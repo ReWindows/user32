@@ -1,3 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":72192,"/size":224,"@id":"ChildWindowFromPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113532,"/size":84,"@id":"IsGetCapturePresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68544,"/size":256,"@id":"RemovePropW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5656,"/size":63,"@id":"?CvtDec@@YAXHPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159204,"/size":357,"@id":"?InternalEnumProps@@YAHPEAUHWND__@@P6AH0PEBGPEAX@Z_JI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39940,"/size":300,"@id":"?SendRegisterMessageToClass@@YAXGIGPEAUHWND__@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561824,"/size":176,"@id":"ChildWindowFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213136,"/size":16,"@id":"GetExtendedPointerDeviceProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155856,"/size":124,"@id":"RemovePropW"}
