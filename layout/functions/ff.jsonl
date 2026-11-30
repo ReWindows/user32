@@ -1,3 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":42160,"/size":256,"@id":"GetComboBoxInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21824,"/size":240,"@id":"WindowFromPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121438,"/size":12,"@id":"__imp_load_DialogBoxIndirectParamW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195344,"/size":16,"@id":"#ordinal2715"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433796,"/size":204,"@id":"?LBPage@@YAHPEAUtagLBIV@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301532,"/size":100,"@id":"?TransferTouchInput@@YAPEAUHTOUCHINPUT__@@PEAU1@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61632,"/size":199,"@id":"?_MonitorFromWindowInternal@@YAPEAUtagMONITOR@@PEAUtagWND@@KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193312,"/size":16,"@id":"EnableMouseInPointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509808,"/size":128,"@id":"GetClassWOWWords"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193712,"/size":16,"@id":"GetComboBoxInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204000,"/size":28,"@id":"GetSystemMetricsForDpi$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194864,"/size":16,"@id":"InheritWindowMonitor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195200,"/size":16,"@id":"IsTopLevelWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26192,"/size":48,"@id":"MBToWCSExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195984,"/size":16,"@id":"NtUserSendInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196352,"/size":16,"@id":"NtUserSetFocus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529432,"/size":144,"@id":"SizeBoxHwnd"}

@@ -1,7 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":112568,"/size":228,"@id":"?WCSToMBEx@@YAHGPEBGHPEAPEADHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68400,"/size":256,"@id":"GetMenuInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69168,"/size":272,"@id":"ModifyMenuA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29536,"/size":304,"@id":"SetWinEventHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132988,"/size":20,"@id":"__C_specific_handler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119214,"/size":12,"@id":"__imp_load_RealGetWindowClassW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124649,"/size":12,"@id":"__imp_load_SetKeyboardState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493136,"/size":32,"@id":"?DestroyPalmRejectionDelayZone@@YAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401136,"/size":128,"@id":"?GetNextDlgHelpItem@@YAPEAUtagWND@@PEAU1@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390644,"/size":384,"@id":"?SLReplaceSel@@YAXPEAUtagED@@PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294256,"/size":160,"@id":"GetMenuInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514544,"/size":128,"@id":"ModifyMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186624,"/size":32,"@id":"RegisterSystemThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154976,"/size":224,"@id":"SetWinEventHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172268,"/size":68,"@id":"_GetMenuState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197350,"/size":6,"@id":"__C_specific_handler"}

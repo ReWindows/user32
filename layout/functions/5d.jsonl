@@ -1,1 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":64304,"/size":256,"@id":"GetMenuItemID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280664,"/size":728,"@id":"?BNCalcRect@@YAXPEAUtagWND@@PEAUHDC__@@PEAUtagRECT@@HI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344652,"/size":132,"@id":"?DbcsCombine@@YAGPEAUHWND__@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114016,"/size":268,"@id":"?InitProcessDpiAwareness@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413592,"/size":120,"@id":"?LBInitDC@@YAXPEAUtagLBIV@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29376,"/size":36,"@id":"BroadcastSystemMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108448,"/size":120,"@id":"GetMenuItemID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202944,"/size":16,"@id":"MITSetLastInputRecipient"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297664,"/size":32,"@id":"RegisterPointerInputTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166272,"/size":32,"@id":"SetTaskmanWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203757,"/size":21,"@id":"`ConvertDIBIcon'::`1'::filt$1"}

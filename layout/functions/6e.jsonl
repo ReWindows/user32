@@ -1,3 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":81600,"/size":240,"@id":"GetScrollBarInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45696,"/size":256,"@id":"GetWindowRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118974,"/size":12,"@id":"__imp_load_RegisterClassW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193824,"/size":16,"@id":"#ordinal2512"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25460,"/size":125,"@id":"?FixupDlgLogFont@@YAHPEAUHDC__@@PEAUtagLOGFONTW@@PEAUDLGTEMPLATE2@@EPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394948,"/size":460,"@id":"?SLUndo@@YAHPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194464,"/size":16,"@id":"GetScrollBarInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194480,"/size":16,"@id":"GetSystemDpiForProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61400,"/size":232,"@id":"GetWindowBordersForDpiWithCompatFlags2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6176,"/size":96,"@id":"GetWindowRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488464,"/size":224,"@id":"MapVirtualKeyExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196944,"/size":16,"@id":"NtUserSignalRedirectionStartComplete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204096,"/size":75,"@id":"_MonitorFromRect$filt$0"}

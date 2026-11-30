@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":18048,"/size":240,"@id":"GetPropW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193280,"/size":16,"@id":"#ordinal2704"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482460,"/size":32,"@id":"?AbandonTransaction@@YAXPEAUtagCONV_INFO@@PEAUtagXACT_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317920,"/size":532,"@id":"?UnlinkConvFromOthers@@YAXPEAUtagCONV_INFO@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128336,"/size":352,"@id":"GetPropW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133456,"/size":64,"@id":"__fnHkINLPMOUSEHOOKSTRUCTEX"}

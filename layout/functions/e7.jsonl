@@ -1,3 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":86416,"/size":272,"@id":"SetRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124433,"/size":12,"@id":"__imp_load_LoadKeyboardLayoutA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124493,"/size":12,"@id":"__imp_load_RegisterHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294900,"/size":252,"@id":"?DesktopWndProcWorker@@YA_JPEAUHWND__@@I_K_JH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202904,"/size":40,"@id":"?ULongLongSub@@YAJ_K0PEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284972,"/size":556,"@id":"?xxxButtonDrawCheck@@YAXPEAUtagBUTN@@PEAUHDC__@@PEAUHBRUSH__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312200,"/size":310,"@id":"?xxxCBUpdateListBoxWindow@@YAXPEAUtagCBox@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415852,"/size":332,"@id":"?xxxInvertLBItem@@YAXPEAUtagLBIV@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87760,"/size":144,"@id":"FilteredProcessRedirectingWndProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5520,"/size":32,"@id":"ReplyMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143152,"/size":48,"@id":"SetRect"}
