@@ -1,5 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":453168,"/size":32,"@id":"DefMDIChildProcA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209808,"/size":16,"@id":"HiliteMenuItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36208,"/size":24,"@id":"LoadImageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524480,"/size":528,"@id":"PaintDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214539,"/size":13,"@id":"`_GetChildControl'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23072,"/size":288,"@id":"LoadImageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179586,"/size":18,"@id":"__imp_load_GetPointerInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163673,"/size":18,"@id":"__imp_load_TranslateMessage"}

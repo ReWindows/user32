@@ -1,11 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":322032,"/size":176,"@id":"?ComboBoxWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418616,"/size":400,"@id":"?CopyDDEData@@YAPEAXPEAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41032,"/size":56,"@id":"?GetIcoCurBpp@@YAKI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190556,"/size":69,"@id":"?MDIRemoveSysMenu@@YAHPEAUHMENU__@@PEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385864,"/size":692,"@id":"?MLDeleteText@@YAKPEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50456,"/size":212,"@id":"?ScaleDPIRect@@YAXPEAUtagRECT@@0GGUtagPOINT@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":331876,"/size":188,"@id":"?xxxPressButton@@YAXPEAUtagCBox@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210752,"/size":16,"@id":"NtRIMGetDevicePreparsedData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212064,"/size":16,"@id":"NtUserSetSystemMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146832,"/size":304,"@id":"SystemParametersInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76048,"/size":96,"@id":"_GetClientRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165052,"/size":84,"@id":"IsFlashWindowExPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42544,"/size":240,"@id":"RegisterWindowMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86608,"/size":256,"@id":"SystemParametersInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180637,"/size":18,"@id":"__imp_load_RIMUnregisterForInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165329,"/size":18,"@id":"__imp_load_SetScrollPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168918,"/size":18,"@id":"__imp_load_SetWindowShowState"}
