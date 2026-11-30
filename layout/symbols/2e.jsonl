@@ -1,10 +1,10 @@
-{"/rva":171472,"/size":0,"/vaddr":6442622416,"@id":"#ordinal2636"}
-{"/rva":208048,"/size":0,"/vaddr":6442658992,"@id":"#ordinal2716"}
-{"/rva":322320,"/size":32,"/vaddr":6442773264,"@id":"?DesktopWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/rva":471908,"/size":432,"/vaddr":6442922852,"@id":"?LBGetItemRect@@YAHPEAUtagLBIV@@HPEAUtagRECT@@@Z"}
-{"/rva":462392,"/size":40,"/vaddr":6442913336,"@id":"?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
-{"/rva":168352,"/size":48,"/vaddr":6442619296,"@id":"GetAwarenessFromDpiAwarenessContext"}
-{"/procedure_size":1233,"/rva":54848,"/size":1233,"/vaddr":6442505792,"@id":"RealGetSystemMetrics"}
+{"/rva":171408,"/size":0,"/vaddr":6442622352,"@id":"#ordinal2636"}
+{"/rva":207984,"/size":0,"/vaddr":6442658928,"@id":"#ordinal2716"}
+{"/rva":321664,"/size":32,"/vaddr":6442772608,"@id":"?DesktopWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":471236,"/size":432,"/vaddr":6442922180,"@id":"?LBGetItemRect@@YAHPEAUtagLBIV@@HPEAUtagRECT@@@Z"}
+{"/rva":461720,"/size":40,"/vaddr":6442912664,"@id":"?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
+{"/rva":168288,"/size":48,"/vaddr":6442619232,"@id":"GetAwarenessFromDpiAwarenessContext"}
+{"/procedure_size":1233,"/rva":54784,"/size":1233,"/vaddr":6442505728,"@id":"RealGetSystemMetrics"}
 {"/procedure_size":85,"/rva":9740,"/size":85,"/vaddr":6442460684,"@id":"ValidateMENUINFO"}
 {"/rva":620856,"/size":0,"/vaddr":6443071800,"@id":"__imp_NtQuerySystemInformation"}
 {"/rva":620440,"/size":0,"/vaddr":6443071384,"@id":"__imp_NtSetValueKey"}
@@ -12,5 +12,5 @@
 {"/rva":625920,"/size":0,"/vaddr":6443076864,"@id":"__imp_NtUserGetDCEx"}
 {"/rva":622744,"/size":0,"/vaddr":6443073688,"@id":"__imp_NtUserQueryDisplayConfig"}
 {"/rva":623768,"/size":0,"/vaddr":6443074712,"@id":"__imp_NtUserReleaseCapture"}
-{"/rva":214439,"/size":12,"/vaddr":6442665383,"@id":"memcmp"}
-{"/procedure_size":190,"/rva":186988,"/size":190,"/vaddr":6442637932,"@id":"xxxMDIDestroy"}
+{"/rva":213783,"/size":12,"/vaddr":6442664727,"@id":"memcmp"}
+{"/procedure_size":190,"/rva":186924,"/size":190,"/vaddr":6442637868,"@id":"xxxMDIDestroy"}
