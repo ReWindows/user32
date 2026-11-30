@@ -2,11 +2,11 @@
 {"/rva":210608,"/size":0,"/vaddr":6442661552,"@id":"#ordinal2711"}
 {"/rva":579568,"/size":0,"/vaddr":6443030512,"@id":"??_C@_0BN@ENJPGKAD@CsrRegisterClientThreadSetup?$AA@"}
 {"/rva":164688,"/size":56,"/vaddr":6442615632,"@id":"?FindAccResource@@YAPEAPEAUtagACCELCACHE@@PEAUHACCEL__@@PEAX@Z"}
-{"/rva":399272,"/size":184,"/vaddr":6442850216,"@id":"?MLKillFocus@@YAXPEAUtagED@@@Z"}
-{"/rva":433980,"/size":104,"/vaddr":6442884924,"@id":"?xxxCaretDestroy@@YAXPEAUtagLBIV@@@Z"}
+{"/rva":399288,"/size":184,"/vaddr":6442850232,"@id":"?MLKillFocus@@YAXPEAUtagED@@@Z"}
+{"/rva":433996,"/size":104,"/vaddr":6442884940,"@id":"?xxxCaretDestroy@@YAXPEAUtagLBIV@@@Z"}
 {"/procedure_size":145,"/rva":57132,"/size":145,"/vaddr":6442508076,"@id":"CLocalHookManager::CallNextHookInChain"}
-{"/rva":357808,"/size":80,"/vaddr":6442808752,"@id":"DefDlgProcA"}
-{"/rva":503712,"/size":272,"/vaddr":6442954656,"@id":"DrawCaptionTempA"}
+{"/rva":357824,"/size":80,"/vaddr":6442808768,"@id":"DefDlgProcA"}
+{"/rva":503728,"/size":272,"/vaddr":6442954672,"@id":"DrawCaptionTempA"}
 {"/rva":139872,"/size":272,"/vaddr":6442590816,"@id":"IsCoreWindow"}
 {"/procedure_size":139,"/rva":196156,"/size":139,"/vaddr":6442647100,"@id":"MDICheckCascadeRect"}
 {"/rva":209984,"/size":16,"/vaddr":6442660928,"@id":"NtUserDelegateCapturePointers"}

@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":466092,"/size":332,"@id":"?MB_UpdateDlgHdr@@YAPEAEPEAUDLGTEMPLATE@@PEAU_MSGBOXDATA@@JJEHHHHPEAGI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466108,"/size":332,"@id":"?MB_UpdateDlgHdr@@YAPEAEPEAUDLGTEMPLATE@@PEAU_MSGBOXDATA@@JJEHHHHPEAGI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210624,"/size":16,"@id":"GetAncestor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184176,"/size":32,"@id":"LoadLocalFonts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67232,"/size":128,"@id":"RegisterClassW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519552,"/size":16,"@id":"SetUserObjectInformationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519568,"/size":16,"@id":"SetUserObjectInformationW"}

@@ -1,7 +1,7 @@
 {"/rva":210288,"/size":0,"/vaddr":6442661232,"@id":"#ordinal2704"}
-{"/rva":499488,"/size":40,"/vaddr":6442950432,"@id":"?AbandonTransaction@@YAXPEAUtagCONV_INFO@@PEAUtagXACT_INFO@@@Z"}
+{"/rva":499504,"/size":40,"/vaddr":6442950448,"@id":"?AbandonTransaction@@YAXPEAUtagCONV_INFO@@PEAUtagXACT_INFO@@@Z"}
 {"/rva":118568,"/size":0,"/vaddr":6442569512,"@id":"?Insert@?$HashTable@PEAX@@QEAA_N_KPEAX@Z"}
-{"/rva":341620,"/size":540,"/vaddr":6442792564,"@id":"?UnlinkConvFromOthers@@YAXPEAUtagCONV_INFO@@H@Z"}
+{"/rva":341636,"/size":540,"/vaddr":6442792580,"@id":"?UnlinkConvFromOthers@@YAXPEAUtagCONV_INFO@@H@Z"}
 {"/rva":16288,"/size":384,"/vaddr":6442467232,"@id":"GetPropW"}
 {"/rva":209904,"/size":16,"/vaddr":6442660848,"@id":"NtUserCopyAcceleratorTable"}
 {"/rva":212928,"/size":16,"/vaddr":6442663872,"@id":"NtUserRequestMoveSizeOperation"}

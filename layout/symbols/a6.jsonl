@@ -1,11 +1,11 @@
-{"/rva":313408,"/size":0,"/vaddr":6442764352,"@id":"#ordinal2526"}
+{"/rva":313424,"/size":0,"/vaddr":6442764368,"@id":"#ordinal2526"}
 {"/rva":145312,"/size":0,"/vaddr":6442596256,"@id":"#ordinal2574"}
 {"/rva":43104,"/size":0,"/vaddr":6442494048,"@id":"#ordinal2635"}
 {"/rva":577176,"/size":0,"/vaddr":6443028120,"@id":"??_C@_0BB@MOANCPGI@ImmSystemHandler?$AA@"}
 {"/rva":591524,"/size":0,"/vaddr":6443042468,"@id":"??_C@_13HADAKIJA@?$AAx?$AA?$AA@"}
-{"/rva":361152,"/size":212,"/vaddr":6442812096,"@id":"?ECEnableDisableIME@@YAXPEAUtagED@@@Z"}
+{"/rva":361168,"/size":212,"/vaddr":6442812112,"@id":"?ECEnableDisableIME@@YAXPEAUtagED@@@Z"}
 {"/rva":697960,"/size":0,"/vaddr":6443148904,"@id":"?gdwEMIControl@@3KA"}
-{"/rva":517488,"/size":32,"/vaddr":6442968432,"@id":"GetDpiFromDpiAwarenessContext"}
+{"/rva":517504,"/size":32,"/vaddr":6442968448,"@id":"GetDpiFromDpiAwarenessContext"}
 {"/rva":184480,"/size":16,"/vaddr":6442635424,"@id":"MITRegisterManipulationThread"}
 {"/rva":210016,"/size":16,"/vaddr":6442660960,"@id":"NtUserDeleteMenu"}
 {"/rva":211008,"/size":16,"/vaddr":6442661952,"@id":"NtUserGetInternalWindowPos"}

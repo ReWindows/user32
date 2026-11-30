@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":544188,"/size":188,"@id":"?DrawDiagonal@@YAHPEAUHDC__@@PEAUtagRECT@@PEAUHBRUSH__@@2I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544204,"/size":188,"@id":"?DrawDiagonal@@YAHPEAUHDC__@@PEAUtagRECT@@PEAUHBRUSH__@@2I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57284,"/size":76,"@id":"?GetLocalCollection@CLocalHookManager@@CAPEAUtagLOCALHOOKCOLLECTION@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16960,"/size":784,"@id":"?ListBoxWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39600,"/size":3405,"@id":"?RealDefWindowProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":331344,"/size":416,"@id":"?xxxCBCompleteEditWindow@@YAXPEAUtagCBox@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331360,"/size":416,"@id":"?xxxCBCompleteEditWindow@@YAXPEAUtagCBox@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125904,"/size":864,"@id":"ClientThreadSetup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167136,"/size":20,"@id":"DestroyCursor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19248,"/size":16,"@id":"EnumDesktopsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210784,"/size":16,"@id":"GetCursorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":549432,"/size":68,"@id":"GetWindowBorders"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549448,"/size":68,"@id":"GetWindowBorders"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178160,"/size":32,"@id":"SetCaretPos"}

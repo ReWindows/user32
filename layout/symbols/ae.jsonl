@@ -1,7 +1,7 @@
 {"/rva":589160,"/size":0,"/vaddr":6443040104,"@id":"??_C@_0BB@LGBABCDD@RegisterDragDrop?$AA@"}
 {"/rva":577400,"/size":0,"/vaddr":6443028344,"@id":"??_C@_0BE@NEOMLMGC@ImmSetActiveContext?$AA@"}
 {"/rva":579112,"/size":0,"/vaddr":6443030056,"@id":"??_C@_15KNBIKKIN@?$AA?$CF?$AAd?$AA?$AA@"}
-{"/rva":334336,"/size":224,"/vaddr":6442785280,"@id":"?xxxCBKillFocusHelper@@YAXPEAUtagCBox@@@Z"}
+{"/rva":334352,"/size":224,"/vaddr":6442785296,"@id":"?xxxCBKillFocusHelper@@YAXPEAUtagCBox@@@Z"}
 {"/rva":592040,"/size":0,"/vaddr":6443042984,"@id":"GUID_VIDEO_SUBGROUP"}
 {"/rva":211120,"/size":16,"/vaddr":6442662064,"@id":"NtUserGetMenuItemRect"}
 {"/procedure_size":594,"/rva":113612,"/size":594,"/vaddr":6442564556,"@id":"ParseDpiAwarenessElement"}

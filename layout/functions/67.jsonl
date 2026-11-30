@@ -2,12 +2,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":123344,"/size":100,"@id":"?CheckValidLayoutName@@YAXPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96608,"/size":68,"@id":"?CopyMsgMask@@YAXPEAUtagMSGMASK@@0PEAEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146080,"/size":288,"@id":"?DispatchHookW@@YA_JH_K_JP6A_JH01@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436844,"/size":208,"@id":"?xxxLBSelRange@@YAXPEAUtagLBIV@@HHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436860,"/size":208,"@id":"?xxxLBSelRange@@YAXPEAUtagLBIV@@HHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193444,"/size":512,"@id":"?xxxStaticPaint@@YAXPEAUtagSTAT@@PEAUHDC__@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209936,"/size":16,"@id":"CreateDCompositionHwndTarget"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303152,"/size":112,"@id":"LoadCursorFromFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303168,"/size":112,"@id":"LoadCursorFromFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212944,"/size":16,"@id":"NtUserResolveDesktopForWOW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":535232,"/size":48,"@id":"SetDlgItemTextA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474080,"/size":360,"@id":"SetSysColorsTemp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535248,"/size":48,"@id":"SetDlgItemTextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474096,"/size":360,"@id":"SetSysColorsTemp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183792,"/size":48,"@id":"__ClientLoadLocalT1Fonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526816,"/size":96,"@id":"__xxxClientCallMinTouchHitTestingCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526832,"/size":96,"@id":"__xxxClientCallMinTouchHitTestingCallback"}

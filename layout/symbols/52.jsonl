@@ -1,6 +1,6 @@
 {"/rva":576904,"/size":0,"/vaddr":6443027848,"@id":"??_C@_1BG@JEHLEJDO@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAl?$AAd?$AA?$CF?$AAw?$AAs?$AA?$AA@"}
 {"/rva":155604,"/size":0,"/vaddr":6442606548,"@id":"?InternalFindWindowExA@@YAPEAUHWND__@@PEAU1@0PEBD1K@Z"}
-{"/rva":427920,"/size":208,"/vaddr":6442878864,"@id":"?SetLastDDEMLError@@YAXPEAUtagCL_INSTANCE_INFO@@K@Z"}
+{"/rva":427936,"/size":208,"/vaddr":6442878880,"@id":"?SetLastDDEMLError@@YAXPEAUtagCL_INSTANCE_INFO@@K@Z"}
 {"/rva":189576,"/size":0,"/vaddr":6442640520,"@id":"?ShiftMenuIDs@@YAXPEAUtagWND@@0@Z"}
 {"/rva":175160,"/size":120,"/vaddr":6442626104,"@id":"?StringDuplicateW@@YAPEAGPEBG@Z"}
 {"/rva":692528,"/size":0,"/vaddr":6443143472,"@id":"?gDefaultClasses@@3PAUtagDEFAULTCLASS@@A"}
@@ -10,7 +10,7 @@
 {"/rva":44208,"/size":384,"/vaddr":6442495152,"@id":"MapWindowPoints"}
 {"/procedure_size":575,"/rva":59096,"/size":575,"/vaddr":6442510040,"@id":"UserCallDlgProcCheckWow"}
 {"/rva":658688,"/size":0,"/vaddr":6443109632,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
-{"/rva":526352,"/size":144,"/vaddr":6442977296,"@id":"__fnSENTDDEMSG"}
+{"/rva":526368,"/size":144,"/vaddr":6442977312,"@id":"__fnSENTDDEMSG"}
 {"/rva":562224,"/size":0,"/vaddr":6443013168,"@id":"__imp_CharPrevW"}
 {"/rva":561768,"/size":0,"/vaddr":6443012712,"@id":"__imp_GetUserDefaultLCID"}
 {"/rva":567048,"/size":0,"/vaddr":6443017992,"@id":"__imp_NtUserGetSystemMenu"}

@@ -2,7 +2,7 @@
 {"/rva":590152,"/size":0,"/vaddr":6443041096,"@id":"??_C@_1BO@ICNAFHAE@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AA?5?$AAM?$AAa?$AAn?$AAa?$AAg?$AAe?$AAr?$AA?$AA@"}
 {"/rva":122244,"/size":220,"/vaddr":6442573188,"@id":"?CliGetPreloadKeyboardLayouts@@YAXPEAUtagFE_KEYBOARDS@@@Z"}
 {"/rva":14484,"/size":84,"/vaddr":6442465428,"@id":"?_GetChildControl@@YAPEAUtagWND@@PEAU1@0@Z"}
-{"/rva":435220,"/size":400,"/vaddr":6442886164,"@id":"?xxxLBButtonUp@@YAXPEAUtagLBIV@@I@Z"}
+{"/rva":435236,"/size":400,"/vaddr":6442886180,"@id":"?xxxLBButtonUp@@YAXPEAUtagLBIV@@I@Z"}
 {"/rva":198704,"/size":84,"/vaddr":6442649648,"@id":"DrawFocusRect"}
 {"/rva":161104,"/size":80,"/vaddr":6442612048,"@id":"IsServerSideWindow"}
 {"/rva":210704,"/size":16,"/vaddr":6442661648,"@id":"NtUserGetClipCursor"}

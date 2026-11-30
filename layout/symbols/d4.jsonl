@@ -2,14 +2,14 @@
 {"/rva":577520,"/size":0,"/vaddr":6443028464,"@id":"??_C@_0BH@MCPHEKIJ@ImmSetConversionStatus?$AA@"}
 {"/rva":577056,"/size":0,"/vaddr":6443028000,"@id":"??_C@_0N@POMBGFBL@CtfImmNotify?$AA@"}
 {"/rva":575384,"/size":0,"/vaddr":6443026328,"@id":"??_C@_19GPGAIFNL@?$AA?4?$AAi?$AAc?$AAo?$AA?$AA@"}
-{"/rva":369236,"/size":228,"/vaddr":6442820180,"@id":"?ECCalcChangeSelection@@YAHPEAUtagED@@KKPEAUtagBLOCK@@1@Z"}
+{"/rva":369252,"/size":228,"/vaddr":6442820196,"@id":"?ECCalcChangeSelection@@YAHPEAUtagED@@KKPEAUtagBLOCK@@1@Z"}
 {"/rva":162032,"/size":36,"/vaddr":6442612976,"@id":"FindWindowW"}
 {"/rva":28256,"/size":160,"/vaddr":6442479200,"@id":"GetClassWord"}
 {"/rva":211888,"/size":0,"/vaddr":6442662832,"@id":"InitializeGenericHidInjection"}
-{"/rva":508816,"/size":0,"/vaddr":6442959760,"@id":"IsCharUpperW"}
+{"/rva":508832,"/size":0,"/vaddr":6442959776,"@id":"IsCharUpperW"}
 {"/rva":212624,"/size":0,"/vaddr":6442663568,"@id":"NtUserQueryBSDRWindow"}
 {"/rva":212816,"/size":16,"/vaddr":6442663760,"@id":"NtUserRegisterShellPTPListener"}
-{"/rva":478304,"/size":16,"/vaddr":6442929248,"@id":"RIMGetDevicePropertiesLockfree"}
+{"/rva":478320,"/size":16,"/vaddr":6442929264,"@id":"RIMGetDevicePropertiesLockfree"}
 {"/rva":162656,"/size":48,"/vaddr":6442613600,"@id":"ScrollDC"}
 {"/rva":213920,"/size":16,"/vaddr":6442664864,"@id":"ShowWindow"}
 {"/rva":167968,"/size":88,"/vaddr":6442618912,"@id":"__ClientImmProcessKey"}

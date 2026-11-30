@@ -1,13 +1,13 @@
 {"/rva":213680,"/size":0,"/vaddr":6442664624,"@id":"#ordinal2622"}
 {"/rva":576128,"/size":0,"/vaddr":6443027072,"@id":"??_C@_1CO@GNIBFJNI@?$AAd?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAF?$AAi?$AAl?$AAt?$AAe?$AAr?$AAi?$AAn?$AAg?$AA?$AA@"}
-{"/rva":551924,"/size":508,"/vaddr":6443002868,"@id":"?_TTUpdateRankWithSegment@@YAXJJJJPEAUtagPOINT@@PEAGUtagRECT@@PEBUtagTOUCHTARGETINGCONTACT@@@Z"}
+{"/rva":551940,"/size":508,"/vaddr":6443002884,"@id":"?_TTUpdateRankWithSegment@@YAXJJJJPEAUtagPOINT@@PEAGUtagRECT@@PEBUtagTOUCHTARGETINGCONTACT@@@Z"}
 {"/rva":191468,"/size":0,"/vaddr":6442642412,"@id":"?xxxSetFrameTitle@@YAXPEAUtagWND@@0PEAG@Z"}
 {"/procedure_size":65,"/rva":59680,"/size":65,"/vaddr":6442510624,"@id":"FilterProcessWindowMessageHook"}
 {"/rva":181744,"/size":16,"/vaddr":6442632688,"@id":"GetKeyNameTextW"}
 {"/rva":183840,"/size":32,"/vaddr":6442634784,"@id":"GetProcessDefaultLayout"}
 {"/rva":204304,"/size":16,"/vaddr":6442655248,"@id":"IsCharAlphaNumericWStub"}
 {"/rva":212608,"/size":16,"/vaddr":6442663552,"@id":"NtUserPromotePointer"}
-{"/rva":519840,"/size":240,"/vaddr":6442970784,"@id":"ToAsciiEx"}
+{"/rva":519856,"/size":240,"/vaddr":6442970800,"@id":"ToAsciiEx"}
 {"/rva":560184,"/size":0,"/vaddr":6443011128,"@id":"__imp_GetLayout"}
 {"/rva":563512,"/size":0,"/vaddr":6443014456,"@id":"__imp_NtEnumerateKey"}
 {"/rva":564184,"/size":0,"/vaddr":6443015128,"@id":"__imp_NtUserCreateLocalMemHandle"}

@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":210336,"/size":16,"@id":"#ordinal2519"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99092,"/size":68,"@id":"?BitmapSize@@YAHJJJPEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367208,"/size":40,"@id":"?EcImeGetDocFeedMin@@YAKPEAUtagED@@PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367224,"/size":40,"@id":"?EcImeGetDocFeedMin@@YAKPEAUtagED@@PEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12100,"/size":104,"@id":"?IncLocalAtomCount@@YAGG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11620,"/size":55,"@id":"?xxxBNGetDC@@YAPEAUHDC__@@PEAUtagBUTN@@PEAPEAUHBRUSH__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199840,"/size":48,"@id":"BringWindowToTop"}
@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":213856,"/size":16,"@id":"NtUserSetWindowWord"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213968,"/size":16,"@id":"NtUserShutdownBlockReasonQuery"}
 {"/cfg_edges":[],"/instructions":[],"/rva":93904,"/size":84,"@id":"ReleaseDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220758,"/size":75,"@id":"_MonitorFromRect$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221149,"/size":21,"@id":"`RtlGetIdFromDirectory'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220774,"/size":75,"@id":"_MonitorFromRect$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221165,"/size":21,"@id":"`RtlGetIdFromDirectory'::`1'::filt$0"}

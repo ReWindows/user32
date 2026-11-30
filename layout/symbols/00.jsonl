@@ -1,9 +1,9 @@
 {"/rva":590520,"/size":0,"/vaddr":6443041464,"@id":"??_C@_1BC@EFMLIMPA@?$AA0?$AA0?$AA0?$AA0?$AA0?$AA4?$AA0?$AA9?$AA?$AA@"}
 {"/rva":190096,"/size":0,"/vaddr":6442641040,"@id":"?AppendToWindowsMenu@@YAHPEAUtagWND@@0@Z"}
 {"/rva":103500,"/size":0,"/vaddr":6442554444,"@id":"?CommonOpenWindowStation@@YAPEAUHWINSTA__@@PEBU_UNICODE_STRING@@HK@Z"}
-{"/rva":491600,"/size":144,"/vaddr":6442942544,"@id":"?GetCurrentProcessName@@YAHPEAGH@Z"}
+{"/rva":491616,"/size":144,"/vaddr":6442942560,"@id":"?GetCurrentProcessName@@YAHPEAGH@Z"}
 {"/rva":12204,"/size":116,"/vaddr":6442463148,"@id":"?LocalToGlobalAtom@@YAGG@Z"}
-{"/rva":464784,"/size":872,"/vaddr":6442915728,"@id":"?MB_DlgProc@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":464800,"/size":872,"/vaddr":6442915744,"@id":"?MB_DlgProc@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/procedure_size":56,"/rva":90844,"/size":56,"/vaddr":6442541788,"@id":"AcquireGlobalGdiResources"}
 {"/rva":16672,"/size":144,"/vaddr":6442467616,"@id":"GetDesktopWindow"}
 {"/rva":211904,"/size":16,"/vaddr":6442662848,"@id":"NtUserInitializeInputDeviceInjection"}
