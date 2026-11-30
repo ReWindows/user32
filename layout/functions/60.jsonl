@@ -3,4 +3,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":344984,"/size":112,"@id":"?ECAnsiPrev@@YAPEADPEAUtagED@@PEAD1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370724,"/size":584,"@id":"?MLIchToXYPos@@YAXPEAUtagED@@PEAUHDC__@@KHPEAUtagPOINT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161280,"/size":112,"@id":"SetMenuItemInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510640,"/size":64,"@id":"SetWindowRgnEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510624,"/size":64,"@id":"SetWindowRgnEx"}

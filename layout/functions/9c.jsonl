@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":501904,"/size":16,"@id":"?DispatchLocalReAlloc@@YAPEAXPEAXII0PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522060,"/size":440,"@id":"?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501888,"/size":16,"@id":"?DispatchLocalReAlloc@@YAPEAXPEAXII0PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522044,"/size":440,"@id":"?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120068,"/size":68,"@id":"?SetFeKeyboardFlags@@YAXGPEAUtagFE_KEYBOARDS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330656,"/size":248,"@id":"?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z"}

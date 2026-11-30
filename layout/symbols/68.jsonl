@@ -3,12 +3,12 @@
 {"/rva":293708,"/size":68,"/vaddr":6442744652,"@id":"?IsLocalHookInstalled@CLocalHookManager@@SA_NH@Z"}
 {"/rva":370624,"/size":100,"/vaddr":6442821568,"@id":"?MLIchToLine@@YAHPEAUtagED@@K@Z"}
 {"/rva":192848,"/size":0,"/vaddr":6442643792,"@id":"CloseWindowStation"}
-{"/rva":481920,"/size":48,"/vaddr":6442932864,"@id":"GetInputState"}
+{"/rva":481904,"/size":48,"/vaddr":6442932848,"@id":"GetInputState"}
 {"/rva":151184,"/size":32,"/vaddr":6442602128,"@id":"GetModernAppWindow"}
 {"/rva":194976,"/size":16,"/vaddr":6442645920,"@id":"NtUserInjectGenericHidInput"}
 {"/rva":195088,"/size":16,"/vaddr":6442646032,"@id":"NtUserInvalidateRgn"}
-{"/rva":441456,"/size":48,"/vaddr":6442892400,"@id":"ScrollChildren"}
-{"/rva":489584,"/size":96,"/vaddr":6442940528,"@id":"VkKeyScanA"}
+{"/rva":441440,"/size":48,"/vaddr":6442892384,"@id":"ScrollChildren"}
+{"/rva":489568,"/size":96,"/vaddr":6442940512,"@id":"VkKeyScanA"}
 {"/rva":159296,"/size":80,"/vaddr":6442610240,"@id":"__ClientCopyImage"}
 {"/rva":147184,"/size":112,"/vaddr":6442598128,"@id":"__ClientGetMessageMPH"}
 {"/rva":540840,"/size":0,"/vaddr":6442991784,"@id":"__imp_FindFirstFileW"}

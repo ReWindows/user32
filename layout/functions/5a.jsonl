@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":167632,"/size":319,"@id":"?InternalDialogBox@@YA_JPEAXPEAUDLGTEMPLATE@@PEAUHWND__@@P6A_J2I_K_J@Z4I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507408,"/size":160,"@id":"?PowerSuspendResumeCallback@@YAKPEAXK0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452020,"/size":188,"@id":"?StartTaskModalDialog@@YAXPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507392,"/size":160,"@id":"?PowerSuspendResumeCallback@@YAKPEAXK0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452004,"/size":188,"@id":"?StartTaskModalDialog@@YAXPEAUHWND__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78416,"/size":247,"@id":"?ValidateHwnd@@YAPEAUtagWND@@PEAUHWND__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309268,"/size":1405,"@id":"?xxxCBInternalUpdateEditWindow@@YAXPEAUtagCBox@@PEAUHDC__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157264,"/size":32,"@id":"GetMessageTime"}

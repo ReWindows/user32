@@ -6,7 +6,7 @@
 {"/rva":191672,"/size":0,"/vaddr":6442642616,"@id":"?xxxBNGetDC@@YAPEAUHDC__@@PEAUtagBUTN@@PEAPEAUHBRUSH__@@@Z"}
 {"/rva":182560,"/size":48,"/vaddr":6442633504,"@id":"BringWindowToTop"}
 {"/rva":5584,"/size":512,"/vaddr":6442456528,"@id":"EnumDisplaySettingsExA"}
-{"/rva":497696,"/size":192,"/vaddr":6442948640,"@id":"GetKeyboardType"}
+{"/rva":497680,"/size":192,"/vaddr":6442948624,"@id":"GetKeyboardType"}
 {"/rva":167200,"/size":128,"/vaddr":6442618144,"@id":"GetPropA"}
 {"/rva":30368,"/size":356,"/vaddr":6442481312,"@id":"GetWindow"}
 {"/procedure_size":175,"/rva":51100,"/size":175,"/vaddr":6442502044,"@id":"InternalCopyImage"}

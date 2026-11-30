@@ -1,4 +1,4 @@
-{"/rva":475208,"/size":776,"/vaddr":6442926152,"@id":"?AnimateBlend@@YAHPEAUtagWND@@PEAUHDC__@@1KHH@Z"}
+{"/rva":475192,"/size":776,"/vaddr":6442926136,"@id":"?AnimateBlend@@YAHPEAUtagWND@@PEAUHDC__@@1KHH@Z"}
 {"/rva":321392,"/size":40,"/vaddr":6442772336,"@id":"?ExitWindowsThread@@YAKPEAX@Z"}
 {"/rva":332000,"/size":112,"/vaddr":6442782944,"@id":"?GetCharsetEnumProc@@YAHPEAUtagLOGFONTW@@PEAUtagTEXTMETRICW@@K_J@Z"}
 {"/rva":62128,"/size":0,"/vaddr":6442513072,"@id":"?RealGetSystemMetrics@@YAHH@Z"}
@@ -7,10 +7,10 @@
 {"/rva":134368,"/size":64,"/vaddr":6442585312,"@id":"CheckDlgButton"}
 {"/procedure_size":21,"/rva":203301,"/size":21,"/vaddr":6442654245,"@id":"GetHimetricScaleFactorFromPixelLocation$filt$0"}
 {"/rva":194512,"/size":16,"/vaddr":6442645456,"@id":"NtUserGetThreadDesktop"}
-{"/rva":461712,"/size":16,"/vaddr":6442912656,"@id":"RIMGetSourceProcessId"}
-{"/rva":505904,"/size":176,"/vaddr":6442956848,"@id":"__fnINPAINTCLIPBRD"}
+{"/rva":461696,"/size":16,"/vaddr":6442912640,"@id":"RIMGetSourceProcessId"}
+{"/rva":505888,"/size":176,"/vaddr":6442956832,"@id":"__fnINPAINTCLIPBRD"}
 {"/rva":545576,"/size":0,"/vaddr":6442996520,"@id":"__imp_NtUserSendInput"}
 {"/rva":544696,"/size":0,"/vaddr":6442995640,"@id":"__imp_NtUserSetMenu"}
 {"/rva":540360,"/size":0,"/vaddr":6442991304,"@id":"__imp_RestoreDC"}
-{"/procedure_size":21,"/rva":429410,"/size":21,"/vaddr":6442880354,"@id":"`xxxLbDir'::`1'::filt$0"}
+{"/procedure_size":21,"/rva":429394,"/size":21,"/vaddr":6442880338,"@id":"`xxxLbDir'::`1'::filt$0"}
 {"/rva":542072,"/size":0,"/vaddr":6442993016,"@id":"api-ms-win-security-base-l1-1-0_NULL_THUNK_DATA"}

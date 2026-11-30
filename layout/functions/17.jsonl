@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":131456,"/size":698,"@id":"?RealSystemParametersInfoW@@YAHIIPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":391876,"/size":232,"@id":"?SLSetFocus@@YAXPEAUtagED@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":149568,"/size":92,"@id":"?UninitializeUMHandleList@@YAXPEAUtagUMHANDLELIST@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514144,"/size":64,"@id":"GetWindowModuleFileName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514128,"/size":64,"@id":"GetWindowModuleFileName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324240,"/size":528,"@id":"UserLpkPSMTextOut"}

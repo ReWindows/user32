@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":158368,"/size":112,"@id":"GetMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185888,"/size":64,"@id":"LoadBitmapA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195328,"/size":16,"@id":"LockWorkStation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434816,"/size":112,"@id":"SetMagnificationDesktopMagnification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434800,"/size":112,"@id":"SetMagnificationDesktopMagnification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186208,"/size":32,"@id":"ShowOwnedPopups"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502928,"/size":96,"@id":"__ClientFindMnemChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502912,"/size":96,"@id":"__ClientFindMnemChar"}

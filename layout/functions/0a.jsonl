@@ -12,6 +12,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":95152,"/size":256,"@id":"HMValidateHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157760,"/size":448,"@id":"InitDManipHook"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205616,"/size":28,"@id":"SetScrollInfo$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452744,"/size":184,"@id":"StringExHandleOtherFlagsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505472,"/size":144,"@id":"__fnINLPKDRAWSWITCHWND"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452728,"/size":184,"@id":"StringExHandleOtherFlagsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505456,"/size":144,"@id":"__fnINLPKDRAWSWITCHWND"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197682,"/size":12,"@id":"__imp_load_PowerUnregisterSuspendResumeNotification"}

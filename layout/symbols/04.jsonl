@@ -2,7 +2,7 @@
 {"/rva":180984,"/size":0,"/vaddr":6442631928,"@id":"?CreateMDIChild@@YAHPEAUtagSHORTCREATE@@PEAUtagMDICREATESTRUCTW@@KPEAPEAUHMENU__@@PEAUtagWND@@@Z"}
 {"/rva":120508,"/size":0,"/vaddr":6442571452,"@id":"?ProcessRegistrationMessage@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/rva":344376,"/size":276,"/vaddr":6442795320,"@id":"?UserGetCharDimensionsEx@@YAHPEAUHDC__@@PEAUHFONT__@@PEAUtagTEXTMETRICW@@PEAH@Z"}
-{"/rva":418708,"/size":260,"/vaddr":6442869652,"@id":"?xxxLBSetCurSel@@YAHPEAUtagLBIV@@H@Z"}
+{"/rva":418692,"/size":260,"/vaddr":6442869636,"@id":"?xxxLBSetCurSel@@YAHPEAUtagLBIV@@H@Z"}
 {"/rva":402544,"/size":208,"/vaddr":6442853488,"@id":"DdeFreeStringHandle"}
 {"/rva":193120,"/size":0,"/vaddr":6442644064,"@id":"DoSoundConnect"}
 {"/rva":186160,"/size":48,"/vaddr":6442637104,"@id":"EnumClipboardFormats"}
@@ -15,7 +15,7 @@
 {"/rva":161984,"/size":272,"/vaddr":6442612928,"@id":"RegisterMessagePumpHook"}
 {"/procedure_size":21,"/rva":204752,"/size":21,"/vaddr":6442655696,"@id":"ScreenToClient$filt$0"}
 {"/rva":180560,"/size":52,"/vaddr":6442631504,"@id":"SendMessageTimeoutA"}
-{"/rva":504320,"/size":96,"/vaddr":6442955264,"@id":"__fnHkINLPDEBUGHOOKSTRUCT"}
+{"/rva":504304,"/size":96,"/vaddr":6442955248,"@id":"__fnHkINLPDEBUGHOOKSTRUCT"}
 {"/rva":542336,"/size":0,"/vaddr":6442993280,"@id":"__imp_NtOpenDirectoryObject"}
 {"/rva":543232,"/size":0,"/vaddr":6442994176,"@id":"__imp_NtUserChangeClipboardChain"}
 {"/rva":545760,"/size":0,"/vaddr":6442996704,"@id":"__imp_NtUserQueryBSDRWindow"}

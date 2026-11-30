@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":22732,"/size":112,"@id":"?StringDuplicateW@@YAPEAGPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8224,"/size":112,"@id":"GetNextDlgTabItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":80512,"/size":384,"@id":"MapWindowPoints"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506416,"/size":144,"@id":"__fnSENTDDEMSG"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506400,"/size":144,"@id":"__fnSENTDDEMSG"}

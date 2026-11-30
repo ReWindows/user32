@@ -17,10 +17,10 @@
 {"/rva":194768,"/size":0,"/vaddr":6442645712,"@id":"GhostWindowFromHungWindow"}
 {"/rva":95152,"/size":256,"/vaddr":6442546096,"@id":"HMValidateHandle"}
 {"/rva":157760,"/size":448,"/vaddr":6442608704,"@id":"InitDManipHook"}
-{"/rva":434992,"/size":112,"/vaddr":6442885936,"@id":"SetMagnificationInputTransform"}
+{"/rva":434976,"/size":112,"/vaddr":6442885920,"@id":"SetMagnificationInputTransform"}
 {"/procedure_size":28,"/rva":205616,"/size":28,"/vaddr":6442656560,"@id":"SetScrollInfo$fin$0"}
-{"/procedure_size":184,"/rva":452744,"/size":184,"/vaddr":6442903688,"@id":"StringExHandleOtherFlagsW"}
-{"/rva":505472,"/size":144,"/vaddr":6442956416,"@id":"__fnINLPKDRAWSWITCHWND"}
+{"/procedure_size":184,"/rva":452728,"/size":184,"/vaddr":6442903672,"@id":"StringExHandleOtherFlagsW"}
+{"/rva":505456,"/size":144,"/vaddr":6442956400,"@id":"__fnINLPKDRAWSWITCHWND"}
 {"/rva":539864,"/size":0,"/vaddr":6442990808,"@id":"__imp_CreateRectRgnIndirect"}
 {"/rva":542144,"/size":0,"/vaddr":6442993088,"@id":"__imp_NtPowerInformation"}
 {"/rva":545336,"/size":0,"/vaddr":6442996280,"@id":"__imp_NtUserMagSetContextInformation"}

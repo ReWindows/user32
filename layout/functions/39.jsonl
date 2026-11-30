@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":107436,"/size":228,"@id":"?SetMenuItemInfoStruct@@YAXPEAUHMENU__@@I_KPEAGPEAUtagMENUITEMINFOW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":299712,"/size":48,"@id":"DialogBoxIndirectParamA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193808,"/size":16,"@id":"GetDisplayAutoRotationPreferences"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442304,"/size":64,"@id":"GetMenuCheckMarkDimensions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442288,"/size":64,"@id":"GetMenuCheckMarkDimensions"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46944,"/size":576,"@id":"GetWindowRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443888,"/size":40,"@id":"__ClientRevokeDragDrop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443872,"/size":40,"@id":"__ClientRevokeDragDrop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198415,"/size":12,"@id":"__imp_load_EdpSetSourceAppIdForClipboard"}

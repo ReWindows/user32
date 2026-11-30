@@ -7,9 +7,9 @@
 {"/rva":185888,"/size":64,"/vaddr":6442636832,"@id":"LoadBitmapA"}
 {"/rva":195328,"/size":0,"/vaddr":6442646272,"@id":"LockWorkStation"}
 {"/rva":196800,"/size":16,"/vaddr":6442647744,"@id":"NtUserSetWindowShowState"}
-{"/rva":434816,"/size":112,"/vaddr":6442885760,"@id":"SetMagnificationDesktopMagnification"}
+{"/rva":434800,"/size":112,"/vaddr":6442885744,"@id":"SetMagnificationDesktopMagnification"}
 {"/rva":186208,"/size":32,"/vaddr":6442637152,"@id":"ShowOwnedPopups"}
-{"/rva":502928,"/size":96,"/vaddr":6442953872,"@id":"__ClientFindMnemChar"}
+{"/rva":502912,"/size":96,"/vaddr":6442953856,"@id":"__ClientFindMnemChar"}
 {"/rva":540096,"/size":0,"/vaddr":6442991040,"@id":"__imp_DeleteEnhMetaFile"}
 {"/rva":540248,"/size":0,"/vaddr":6442991192,"@id":"__imp_GdiCreateLocalMetaFilePict"}
 {"/rva":544424,"/size":0,"/vaddr":6442995368,"@id":"__imp_NtUserHideCaret"}

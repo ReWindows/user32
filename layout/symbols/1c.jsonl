@@ -2,7 +2,7 @@
 {"/rva":351880,"/size":184,"/vaddr":6442802824,"@id":"?ECSetEditClip@@YAXPEAUtagED@@PEAUHDC__@@H@Z"}
 {"/rva":300972,"/size":292,"/vaddr":6442751916,"@id":"?GetTouchInputInfoWorker@@YAHPEAUHTOUCHINPUT__@@IPEAUtagTOUCHINPUT@@H@Z"}
 {"/rva":171524,"/size":64,"/vaddr":6442622468,"@id":"?RecalculateScrollRanges@@YAXPEAUtagWND@@H@Z"}
-{"/rva":474112,"/size":44,"/vaddr":6442925056,"@id":"?UnlockUMHandleList@@YAHPEAUtagUMHANDLELIST@@@Z"}
+{"/rva":474096,"/size":44,"/vaddr":6442925040,"@id":"?UnlockUMHandleList@@YAHPEAUtagUMHANDLELIST@@@Z"}
 {"/rva":285528,"/size":112,"/vaddr":6442736472,"@id":"?xxxButtonDrawNewState@@YAXPEAUtagBUTN@@PEAUHDC__@@PEAUHBRUSH__@@I@Z"}
 {"/rva":194848,"/size":0,"/vaddr":6442645792,"@id":"ImpersonateDdeClientWindow"}
 {"/rva":56656,"/size":288,"/vaddr":6442507600,"@id":"IsWindow"}

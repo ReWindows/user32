@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":523020,"/size":736,"@id":"?DrawBox@@YAHPEAUHDC__@@PEAUtagRECT@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523004,"/size":736,"@id":"?DrawBox@@YAHPEAUHDC__@@PEAUtagRECT@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347744,"/size":160,"@id":"?ECGetBrush@@YAPEAUHBRUSH__@@PEAUtagED@@PEAUHDC__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458116,"/size":332,"@id":"?EnterReaderMode@@YAHPEAUtagREADERMODE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458100,"/size":332,"@id":"?EnterReaderMode@@YAHPEAUtagREADERMODE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104900,"/size":68,"@id":"?ImeMarkUsedContext@@YAXPEAUHWND__@@PEAUHIMC__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142720,"/size":16,"@id":"?RealEnableScrollBar@@YAHPEAUHWND__@@II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169780,"/size":346,"@id":"?xxxChildResize@@YAXPEAUtagWND@@I@Z"}

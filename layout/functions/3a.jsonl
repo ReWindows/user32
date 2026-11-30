@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":159776,"/size":39,"@id":"?RealGetQueueStatus@@YAKI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159664,"/size":32,"@id":"ChangeWindowMessageFilter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280272,"/size":168,"@id":"CliImmSetHotKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509748,"/size":28,"@id":"DrawCaption$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509732,"/size":28,"@id":"DrawCaption$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10272,"/size":516,"@id":"GetClassInfoExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61840,"/size":288,"@id":"GetSystemMetrics"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501976,"/size":8,"@id":"_TlgDefineProvider_annotation__Tlgg_User32TraceLoggingProviderProv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501960,"/size":8,"@id":"_TlgDefineProvider_annotation__Tlgg_User32TraceLoggingProviderProv"}

@@ -10,12 +10,12 @@
 {"/procedure_size":532,"/rva":19996,"/size":532,"/vaddr":6442470940,"@id":"ClassNameToVersion"}
 {"/procedure_size":143,"/rva":178784,"/size":143,"/vaddr":6442629728,"@id":"ConvertMemHandle"}
 {"/procedure_size":500,"/rva":123248,"/size":500,"/vaddr":6442574192,"@id":"InternalDdeInitialize"}
-{"/rva":492480,"/size":0,"/vaddr":6442943424,"@id":"IsCharAlphaA"}
+{"/rva":492464,"/size":0,"/vaddr":6442943408,"@id":"IsCharAlphaA"}
 {"/rva":193072,"/size":16,"/vaddr":6442644016,"@id":"NtUserDestroyMenu"}
 {"/rva":194352,"/size":16,"/vaddr":6442645296,"@id":"NtUserGetProcessWindowStation"}
 {"/rva":196400,"/size":16,"/vaddr":6442647344,"@id":"NtUserSetInteractiveCtrlRotationAngle"}
 {"/rva":195904,"/size":16,"/vaddr":6442646848,"@id":"RemoveMenu"}
-{"/procedure_size":1049,"/rva":515168,"/size":1049,"/vaddr":6442966112,"@id":"SdcCompat::ConvertDisplayConfigPathToInternalPath"}
+{"/procedure_size":1049,"/rva":515152,"/size":1049,"/vaddr":6442966096,"@id":"SdcCompat::ConvertDisplayConfigPathToInternalPath"}
 {"/rva":196704,"/size":16,"/vaddr":6442647648,"@id":"SetWindowCompositionTransition"}
 {"/rva":155728,"/size":80,"/vaddr":6442606672,"@id":"__ClientMonitorEnumProc"}
 {"/rva":544960,"/size":0,"/vaddr":6442995904,"@id":"__imp_NtUserWaitAvailableMessageEx"}

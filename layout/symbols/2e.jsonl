@@ -1,9 +1,9 @@
 {"/rva":195520,"/size":0,"/vaddr":6442646464,"@id":"#ordinal2716"}
 {"/rva":556912,"/size":0,"/vaddr":6443007856,"@id":"??_C@_0BB@BPOEGBEM@ImmSetOpenStatus?$AA@"}
 {"/rva":294848,"/size":32,"/vaddr":6442745792,"@id":"?DesktopWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/rva":413064,"/size":420,"/vaddr":6442864008,"@id":"?LBGetItemRect@@YAHPEAUtagLBIV@@HPEAUtagRECT@@@Z"}
+{"/rva":413048,"/size":420,"/vaddr":6442863992,"@id":"?LBGetItemRect@@YAHPEAUtagLBIV@@HPEAUtagRECT@@@Z"}
 {"/rva":289152,"/size":432,"/vaddr":6442740096,"@id":"?Scale424@@YAXPEAKPEAEJHHHH1JHHJ@Z"}
-{"/rva":497536,"/size":32,"/vaddr":6442948480,"@id":"GetAwarenessFromDpiAwarenessContext"}
+{"/rva":497520,"/size":32,"/vaddr":6442948464,"@id":"GetAwarenessFromDpiAwarenessContext"}
 {"/procedure_size":1723,"/rva":62128,"/size":1723,"/vaddr":6442513072,"@id":"RealGetSystemMetrics"}
 {"/rva":543936,"/size":0,"/vaddr":6442994880,"@id":"__imp_NtMITBindInputTypeToMonitors"}
 {"/rva":542224,"/size":0,"/vaddr":6442993168,"@id":"__imp_NtQuerySystemInformation"}

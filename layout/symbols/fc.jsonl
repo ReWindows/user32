@@ -1,7 +1,7 @@
 {"/rva":294016,"/size":16,"/vaddr":6442744960,"@id":"?Call@CMouseHook@@UEAA_JH_K_J@Z"}
 {"/rva":350988,"/size":144,"/vaddr":6442801932,"@id":"?ECMergeUndoInsertInfo@@YAXPEAUtagUNDO@@KK@Z"}
-{"/rva":530288,"/size":80,"/vaddr":6442981232,"@id":"?EnumPwndDlgChildProc@@YAHPEAUtagWND@@_J@Z"}
-{"/rva":513088,"/size":80,"/vaddr":6442964032,"@id":"AppendMenuA"}
+{"/rva":530272,"/size":80,"/vaddr":6442981216,"@id":"?EnumPwndDlgChildProc@@YAHPEAUtagWND@@_J@Z"}
+{"/rva":513072,"/size":80,"/vaddr":6442964016,"@id":"AppendMenuA"}
 {"/rva":164480,"/size":32,"/vaddr":6442615424,"@id":"DestroyCaret"}
 {"/rva":297312,"/size":80,"/vaddr":6442748256,"@id":"GetPointerPenInfo"}
 {"/rva":194944,"/size":0,"/vaddr":6442645888,"@id":"InitializeTouchInjection"}

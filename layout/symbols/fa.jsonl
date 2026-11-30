@@ -1,5 +1,5 @@
 {"/rva":193280,"/size":0,"/vaddr":6442644224,"@id":"#ordinal2704"}
-{"/rva":482460,"/size":32,"/vaddr":6442933404,"@id":"?AbandonTransaction@@YAXPEAUtagCONV_INFO@@PEAUtagXACT_INFO@@@Z"}
+{"/rva":482444,"/size":32,"/vaddr":6442933388,"@id":"?AbandonTransaction@@YAXPEAUtagCONV_INFO@@PEAUtagXACT_INFO@@@Z"}
 {"/rva":317920,"/size":532,"/vaddr":6442768864,"@id":"?UnlinkConvFromOthers@@YAXPEAUtagCONV_INFO@@H@Z"}
 {"/rva":128336,"/size":352,"/vaddr":6442579280,"@id":"GetPropW"}
 {"/rva":192928,"/size":16,"/vaddr":6442643872,"@id":"NtUserCopyAcceleratorTable"}

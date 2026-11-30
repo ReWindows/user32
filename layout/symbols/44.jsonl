@@ -4,7 +4,7 @@
 {"/rva":74540,"/size":44,"/vaddr":6442525484,"@id":"?_BeginIfHookedUserApiHook@@YAHXZ"}
 {"/rva":669544,"/size":0,"/vaddr":6443120488,"@id":"?pfnLocalSize@@3P6AIPEAX0@ZEA"}
 {"/rva":161552,"/size":16,"/vaddr":6442612496,"@id":"CharLowerWStub"}
-{"/rva":429872,"/size":96,"/vaddr":6442880816,"@id":"DlgDirListW"}
+{"/rva":429856,"/size":96,"/vaddr":6442880800,"@id":"DlgDirListW"}
 {"/rva":36736,"/size":1312,"/vaddr":6442487680,"@id":"DrawTextExWorker"}
 {"/rva":297552,"/size":80,"/vaddr":6442748496,"@id":"GetPointerTouchInfoHistory"}
 {"/rva":193232,"/size":16,"/vaddr":6442644176,"@id":"NtUserDwmKernelShutdown"}

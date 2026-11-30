@@ -1,11 +1,11 @@
 {"/rva":193376,"/size":0,"/vaddr":6442644320,"@id":"#ordinal2615"}
 {"/rva":558104,"/size":0,"/vaddr":6443009048,"@id":"??_C@_1BI@CMEFKPBA@?$AAS?$AAu?$AAb?$AAs?$AAt?$AAi?$AAt?$AAu?$AAt?$AAe?$AAs?$AA?$AA@"}
 {"/rva":313356,"/size":108,"/vaddr":6442764300,"@id":"?CBNcCreateHandler@@YAJPEAUtagCBox@@PEAUtagWND@@@Z"}
-{"/rva":414368,"/size":52,"/vaddr":6442865312,"@id":"?LBTermDC@@YAXPEAUtagLBIV@@@Z"}
+{"/rva":414352,"/size":52,"/vaddr":6442865296,"@id":"?LBTermDC@@YAXPEAUtagLBIV@@@Z"}
 {"/rva":160816,"/size":0,"/vaddr":6442611760,"@id":"?TSFRangeFromEvent@@YAKKW4TSFLocality@@@Z"}
-{"/rva":433368,"/size":64,"/vaddr":6442884312,"@id":"?xxxLBoxDoDeleteItems@@YAXPEAUtagLBIV@@@Z"}
+{"/rva":433352,"/size":64,"/vaddr":6442884296,"@id":"?xxxLBoxDoDeleteItems@@YAXPEAUtagLBIV@@@Z"}
 {"/procedure_size":24,"/rva":99280,"/size":24,"/vaddr":6442550224,"@id":"CBaseLocalHook<4>::CallNext"}
-{"/rva":528892,"/size":64,"/vaddr":6442979836,"@id":"GetPrimaryMonitorWorkRect"}
+{"/rva":528876,"/size":64,"/vaddr":6442979820,"@id":"GetPrimaryMonitorWorkRect"}
 {"/rva":124960,"/size":96,"/vaddr":6442575904,"@id":"GetShellWindow"}
 {"/rva":196112,"/size":16,"/vaddr":6442647056,"@id":"NtUserSetCalibrationData"}
 {"/rva":195552,"/size":16,"/vaddr":6442646496,"@id":"PhysicalToLogicalPointForPerMonitorDPI"}

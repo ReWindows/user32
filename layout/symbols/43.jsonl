@@ -1,7 +1,7 @@
-{"/rva":466060,"/size":228,"/vaddr":6442917004,"@id":"?ClStartAdvise@@YAHPEAUtagXACT_INFO@@@Z"}
+{"/rva":466044,"/size":228,"/vaddr":6442916988,"@id":"?ClStartAdvise@@YAHPEAUtagXACT_INFO@@@Z"}
 {"/rva":175856,"/size":0,"/vaddr":6442626800,"@id":"?DefFrameProcWorker@@YA_JPEAUHWND__@@0I_K_JH@Z"}
-{"/rva":525900,"/size":68,"/vaddr":6442976844,"@id":"?GetCaptionChar@@YAGI@Z"}
-{"/rva":473652,"/size":224,"/vaddr":6442924596,"@id":"?GrowUMHandleList@@YAHPEAUtagUMHANDLELIST@@@Z"}
+{"/rva":525884,"/size":68,"/vaddr":6442976828,"@id":"?GetCaptionChar@@YAGI@Z"}
+{"/rva":473636,"/size":224,"/vaddr":6442924580,"@id":"?GrowUMHandleList@@YAHPEAUtagUMHANDLELIST@@@Z"}
 {"/rva":566044,"/size":0,"/vaddr":6443016988,"@id":"?mpTypeIich@@3QBEB"}
 {"/rva":319504,"/size":720,"/vaddr":6442770448,"@id":"DdeConnectList"}
 {"/rva":186656,"/size":0,"/vaddr":6442637600,"@id":"GetClipboardOwner"}

@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":301808,"/size":328,"@id":"#ordinal1502"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98876,"/size":164,"@id":"?RunHookChain@CLocalHookManager@@SA_JHH_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509504,"/size":80,"@id":"?fnTOUCH@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509488,"/size":80,"@id":"?fnTOUCH@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8048,"/size":16,"@id":"CharLowerA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":299040,"/size":128,"@id":"CreateAcceleratorTableA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98032,"/size":112,"@id":"GetWindowDpiAwarenessContext"}

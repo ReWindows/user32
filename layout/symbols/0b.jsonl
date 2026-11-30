@@ -2,7 +2,7 @@
 {"/rva":92368,"/size":256,"/vaddr":6442543312,"@id":"CallWindowProcW"}
 {"/rva":298912,"/size":128,"/vaddr":6442749856,"@id":"CopyAcceleratorTableA"}
 {"/rva":402944,"/size":32,"/vaddr":6442853888,"@id":"DdeQueryStringA"}
-{"/rva":507024,"/size":224,"/vaddr":6442957968,"@id":"DrawCaptionTempW"}
+{"/rva":507008,"/size":224,"/vaddr":6442957952,"@id":"DrawCaptionTempW"}
 {"/rva":154504,"/size":56,"/vaddr":6442605448,"@id":"GetNonChildAncestor"}
 {"/rva":196176,"/size":0,"/vaddr":6442647120,"@id":"NtUserSetTimer"}
 {"/rva":539744,"/size":0,"/vaddr":6442990688,"@id":"__imp_GdiLoadType1Fonts"}

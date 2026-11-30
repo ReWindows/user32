@@ -7,7 +7,7 @@
 {"/rva":193888,"/size":0,"/vaddr":6442644832,"@id":"GetGestureConfig"}
 {"/procedure_size":21,"/rva":205584,"/size":21,"/vaddr":6442656528,"@id":"IsWindowEnabled$filt$0"}
 {"/rva":195296,"/size":0,"/vaddr":6442646240,"@id":"LockWindowStation"}
-{"/rva":462096,"/size":8,"/vaddr":6442913040,"@id":"MITWaitForMultipleObjectsEx"}
+{"/rva":462080,"/size":8,"/vaddr":6442913024,"@id":"MITWaitForMultipleObjectsEx"}
 {"/rva":138256,"/size":720,"/vaddr":6442589200,"@id":"UnregisterClassW"}
 {"/rva":539632,"/size":0,"/vaddr":6442990576,"@id":"__imp_GetTextAlign"}
 {"/rva":547104,"/size":0,"/vaddr":6442998048,"@id":"__imp_NtUserCopyAcceleratorTable"}

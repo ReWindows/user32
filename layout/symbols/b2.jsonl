@@ -1,10 +1,10 @@
-{"/rva":434992,"/size":0,"/vaddr":6442885936,"@id":"#ordinal2001"}
+{"/rva":434976,"/size":0,"/vaddr":6442885920,"@id":"#ordinal2001"}
 {"/rva":556656,"/size":0,"/vaddr":6443007600,"@id":"??_C@_0BB@GAPKNCDL@ImmGetOpenStatus?$AA@"}
 {"/rva":81568,"/size":48,"/vaddr":6442532512,"@id":"?DefWindowProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
 {"/rva":351132,"/size":92,"/vaddr":6442802076,"@id":"?ECNextIch@@YAKPEAUtagED@@PEADK@Z"}
 {"/rva":295212,"/size":228,"/vaddr":6442746156,"@id":"?GetMouseKeyState@@YAGXZ"}
 {"/rva":383576,"/size":1004,"/vaddr":6442834520,"@id":"?SLDrawText@@YAXPEAUtagED@@PEAUHDC__@@K@Z"}
-{"/rva":492320,"/size":0,"/vaddr":6442943264,"@id":"CharNextExA"}
+{"/rva":492304,"/size":0,"/vaddr":6442943248,"@id":"CharNextExA"}
 {"/rva":52816,"/size":580,"/vaddr":6442503760,"@id":"CreateIconIndirect"}
 {"/rva":7728,"/size":52,"/vaddr":6442458672,"@id":"GetResizableBorderHeightForDpi"}
 {"/rva":193840,"/size":16,"/vaddr":6442644784,"@id":"NtUserGetDoubleClickTime"}

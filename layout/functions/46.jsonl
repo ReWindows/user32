@@ -2,5 +2,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":282064,"/size":100,"@id":"?GetAlignment@@YAGPEAUtagWND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127160,"/size":456,"@id":"?InitOemXlateTables@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186832,"/size":32,"@id":"?RealMDIRedrawFrame@@YAXPEAUHWND__@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462064,"/size":16,"@id":"MITSynthesizeMouseWheel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441552,"/size":272,"@id":"TranslateMDISysAccel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462048,"/size":16,"@id":"MITSynthesizeMouseWheel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441536,"/size":272,"@id":"TranslateMDISysAccel"}

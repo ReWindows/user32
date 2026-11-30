@@ -3,7 +3,7 @@
 {"/rva":672092,"/size":0,"/vaddr":6443123036,"@id":"?cHandlesAllocated@@3HA"}
 {"/rva":673576,"/size":0,"/vaddr":6443124520,"@id":"?gEventSource@@3_KA"}
 {"/procedure_size":21,"/rva":205210,"/size":21,"/vaddr":6442656154,"@id":"GetSubMenu$filt$0"}
-{"/rva":492544,"/size":0,"/vaddr":6442943488,"@id":"IsCharLowerW"}
+{"/rva":492528,"/size":0,"/vaddr":6442943472,"@id":"IsCharLowerW"}
 {"/procedure_size":484,"/rva":146248,"/size":484,"/vaddr":6442597192,"@id":"MenuLoadChicagoTemplates"}
 {"/rva":196048,"/size":16,"/vaddr":6442646992,"@id":"SetActiveWindow"}
 {"/rva":59120,"/size":16,"/vaddr":6442510064,"@id":"_UnlockResource"}

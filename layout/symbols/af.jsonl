@@ -8,7 +8,7 @@
 {"/rva":283884,"/size":688,"/vaddr":6442734828,"@id":"?xxxBNPaint@@YAXPEAUtagBUTN@@PEAUHDC__@@@Z"}
 {"/rva":311164,"/size":300,"/vaddr":6442762108,"@id":"?xxxCBPaint@@YAXPEAUtagCBox@@PEAUHDC__@@@Z"}
 {"/rva":162368,"/size":128,"/vaddr":6442613312,"@id":"CheckMenuItem"}
-{"/rva":461840,"/size":16,"/vaddr":6442912784,"@id":"DWMBindCursorToOutputConfig"}
+{"/rva":461824,"/size":16,"/vaddr":6442912768,"@id":"DWMBindCursorToOutputConfig"}
 {"/rva":182048,"/size":48,"/vaddr":6442632992,"@id":"FrameRect"}
 {"/rva":153648,"/size":80,"/vaddr":6442604592,"@id":"InSendMessage"}
 {"/rva":541208,"/size":0,"/vaddr":6442992152,"@id":"__imp_GetCPInfo"}
@@ -20,6 +20,6 @@
 {"/rva":545648,"/size":0,"/vaddr":6442996592,"@id":"__imp_NtUserRegisterTouchHitTestingWindow"}
 {"/rva":544936,"/size":0,"/vaddr":6442995880,"@id":"__imp_NtUserWindowFromDC"}
 {"/rva":197368,"/size":0,"/vaddr":6442648312,"@id":"__tailMerge_api_ms_win_power_setting_l1_1_0_dll"}
-{"/rva":506896,"/size":80,"/vaddr":6442957840,"@id":"__xxxClientUpdateDpi"}
+{"/rva":506880,"/size":80,"/vaddr":6442957824,"@id":"__xxxClientUpdateDpi"}
 {"/rva":166672,"/size":0,"/vaddr":6442617616,"@id":"dummyImmSetCompositionFontW"}
 {"/rva":671848,"/size":0,"/vaddr":6443122792,"@id":"ghmodUserApiHook"}

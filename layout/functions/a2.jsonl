@@ -4,6 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":76728,"/size":328,"@id":"FindNCHit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73416,"/size":56,"@id":"GetCurrentThreadDesktopWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119696,"/size":80,"@id":"OpenWindowStationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":461616,"/size":16,"@id":"RIMFreeInputBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":461056,"/size":16,"@id":"ReasonCodeNeedsComment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505360,"/size":112,"@id":"__fnINLPHELPINFOSTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461600,"/size":16,"@id":"RIMFreeInputBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461040,"/size":16,"@id":"ReasonCodeNeedsComment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505344,"/size":112,"@id":"__fnINLPHELPINFOSTRUCT"}

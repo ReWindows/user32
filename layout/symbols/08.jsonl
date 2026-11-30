@@ -5,7 +5,7 @@
 {"/rva":673704,"/size":0,"/vaddr":6443124648,"@id":"?pfnWowDlgProcEx@@3P6AHPEAUHWND__@@I_K_JKPEAX@ZEA"}
 {"/rva":618691,"/size":0,"/vaddr":6443069635,"@id":"DefWindowProcW#1"}
 {"/procedure_size":116,"/rva":67144,"/size":116,"/vaddr":6442518088,"@id":"GetCurrentThreadCompositedDpi"}
-{"/rva":498176,"/size":32,"/vaddr":6442949120,"@id":"GetWinStationInfo"}
+{"/rva":498160,"/size":32,"/vaddr":6442949104,"@id":"GetWinStationInfo"}
 {"/rva":6736,"/size":12,"/vaddr":6442457680,"@id":"SetWindowLongA"}
 {"/rva":130672,"/size":96,"/vaddr":6442581616,"@id":"__fnDWORD"}
 {"/rva":544184,"/size":0,"/vaddr":6442995128,"@id":"__imp_NtRIMReadInput"}

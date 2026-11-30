@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":194480,"/size":16,"@id":"GetSystemDpiForProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61400,"/size":232,"@id":"GetWindowBordersForDpiWithCompatFlags2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6176,"/size":96,"@id":"GetWindowRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488432,"/size":224,"@id":"MapVirtualKeyExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488416,"/size":224,"@id":"MapVirtualKeyExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196944,"/size":16,"@id":"NtUserSignalRedirectionStartComplete"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204096,"/size":75,"@id":"_MonitorFromRect$filt$0"}

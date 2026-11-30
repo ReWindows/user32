@@ -9,7 +9,7 @@
 {"/procedure_size":754,"/rva":79744,"/size":754,"/vaddr":6442530688,"@id":"ImeWndProcWorker"}
 {"/rva":192688,"/size":16,"/vaddr":6442643632,"@id":"NtUserCalculatePopupWindowPosition"}
 {"/rva":197104,"/size":0,"/vaddr":6442648048,"@id":"NtUserUnregisterSessionPort"}
-{"/rva":502624,"/size":64,"/vaddr":6442953568,"@id":"__ClientCopyDDEOut2"}
+{"/rva":502608,"/size":64,"/vaddr":6442953552,"@id":"__ClientCopyDDEOut2"}
 {"/rva":539912,"/size":0,"/vaddr":6442990856,"@id":"__imp_PlayEnhMetaFile"}
 {"/rva":542696,"/size":0,"/vaddr":6442993640,"@id":"__imp_RtlIsThreadWithinLoaderCallout"}
 {"/rva":166672,"/size":0,"/vaddr":6442617616,"@id":"dummyImmLoadLayout"}

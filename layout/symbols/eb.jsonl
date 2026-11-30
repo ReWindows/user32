@@ -1,12 +1,12 @@
 {"/rva":166704,"/size":0,"/vaddr":6442617648,"@id":"?DefaultPostDispatchProc@@YAX_JPEBUtagMSG@@1PEAX@Z"}
 {"/rva":398720,"/size":324,"/vaddr":6442849664,"@id":"?FreeDDEData@@YAXPEAXHH@Z"}
 {"/rva":291920,"/size":32,"/vaddr":6442742864,"@id":"?GestureIDFromWParam@@YAK_K@Z"}
-{"/rva":428780,"/size":630,"/vaddr":6442879724,"@id":"?xxxLbDir@@YAHPEAUtagLBIV@@IPEAG@Z"}
-{"/rva":481792,"/size":96,"/vaddr":6442932736,"@id":"DeferredDesktopRotation"}
+{"/rva":428764,"/size":630,"/vaddr":6442879708,"@id":"?xxxLbDir@@YAHPEAUtagLBIV@@IPEAG@Z"}
+{"/rva":481776,"/size":96,"/vaddr":6442932720,"@id":"DeferredDesktopRotation"}
 {"/rva":334032,"/size":48,"/vaddr":6442784976,"@id":"GetDialogControlDpiChangeBehavior"}
 {"/rva":194496,"/size":16,"/vaddr":6442645440,"@id":"NtUserGetSystemMenu"}
 {"/rva":197120,"/size":0,"/vaddr":6442648064,"@id":"NtUserUnregisterUserApiHook"}
-{"/rva":457568,"/size":80,"/vaddr":6442908512,"@id":"OemToCharBuffW"}
+{"/rva":457552,"/size":80,"/vaddr":6442908496,"@id":"OemToCharBuffW"}
 {"/rva":155200,"/size":80,"/vaddr":6442606144,"@id":"ToUnicodeEx"}
 {"/rva":540672,"/size":0,"/vaddr":6442991616,"@id":"__imp_GlobalFindAtomA"}
 {"/rva":547176,"/size":0,"/vaddr":6442998120,"@id":"__imp_NtUserChildWindowFromPointEx"}

@@ -2,13 +2,13 @@
 {"/rva":112496,"/size":0,"/vaddr":6442563440,"@id":"?InitProcessGdiScaling@@YAXXZ"}
 {"/rva":120348,"/size":160,"/vaddr":6442571292,"@id":"?MakeInstSpecificAtom@@YAGGPEAUHWND__@@@Z"}
 {"/rva":402300,"/size":180,"/vaddr":6442853244,"@id":"?ParseInstSpecificAtom@@YAPEAUHWND__@@GPEAG@Z"}
-{"/rva":512736,"/size":192,"/vaddr":6442963680,"@id":"?fnHkINLPCWPRETSTRUCTA@@YA_JPEAUtagWND@@I_K_J1@Z"}
+{"/rva":512720,"/size":192,"/vaddr":6442963664,"@id":"?fnHkINLPCWPRETSTRUCTA@@YA_JPEAUtagWND@@I_K_J1@Z"}
 {"/rva":669392,"/size":0,"/vaddr":6443120336,"@id":"?gmph@@3UtagMESSAGEPUMPHOOK@@A"}
 {"/procedure_size":519,"/rva":108824,"/size":519,"/vaddr":6442559768,"@id":"LoadNaturalInputHandler"}
 {"/rva":193728,"/size":16,"/vaddr":6442644672,"@id":"NtUserGetCurrentInputMessageSource"}
 {"/rva":196240,"/size":0,"/vaddr":6442647184,"@id":"NtUserSetDesktopColorTransform"}
 {"/rva":197056,"/size":0,"/vaddr":6442648000,"@id":"NtUserUnhookWinEvent"}
-{"/procedure_size":21,"/rva":514775,"/size":21,"/vaddr":6442965719,"@id":"RegisterDeviceNotificationA$filt$0"}
+{"/procedure_size":21,"/rva":514759,"/size":21,"/vaddr":6442965703,"@id":"RegisterDeviceNotificationA$filt$0"}
 {"/rva":634588,"/size":0,"/vaddr":6443085532,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-1-0"}
 {"/rva":545816,"/size":0,"/vaddr":6442996760,"@id":"__imp_NtUserPaintMonitor"}
 {"/rva":543480,"/size":0,"/vaddr":6442994424,"@id":"__imp_NtUserSystemParametersInfoForDpi"}

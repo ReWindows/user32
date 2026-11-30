@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":196976,"/size":16,"@id":"#ordinal2010"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128688,"/size":160,"@id":"#ordinal2712"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342376,"/size":192,"@id":"?ECSetPasswordChar@@YAXPEAUtagED@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435472,"/size":8,"@id":"?MDIActivateDlgProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":414788,"/size":308,"@id":"?xxxAlterHilite@@YAXPEAUtagLBIV@@HHHHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435456,"/size":8,"@id":"?MDIActivateDlgProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414772,"/size":308,"@id":"?xxxAlterHilite@@YAXPEAUtagLBIV@@HHHHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8668,"/size":116,"@id":"?xxxSaveDlgFocus@@YAHPEAUtagWND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8464,"/size":32,"@id":"CreateDialogIndirectParamW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":300032,"/size":320,"@id":"GetIconInfoExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26672,"/size":224,"@id":"GetWindowThreadProcessId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488832,"/size":144,"@id":"RemovePropA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488816,"/size":144,"@id":"RemovePropA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70944,"/size":16,"@id":"SetWindowLongPtrW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133520,"/size":64,"@id":"__fnHkINDWORD"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201369,"/size":21,"@id":"`ConvertDIBBitmap'::`1'::filt$1"}

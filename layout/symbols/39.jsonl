@@ -11,9 +11,9 @@
 {"/rva":299712,"/size":48,"/vaddr":6442750656,"@id":"DialogBoxIndirectParamA"}
 {"/rva":186128,"/size":32,"/vaddr":6442637072,"@id":"GetClipboardSequenceNumberStub"}
 {"/rva":193808,"/size":0,"/vaddr":6442644752,"@id":"GetDisplayAutoRotationPreferences"}
-{"/rva":442304,"/size":64,"/vaddr":6442893248,"@id":"GetMenuCheckMarkDimensions"}
+{"/rva":442288,"/size":64,"/vaddr":6442893232,"@id":"GetMenuCheckMarkDimensions"}
 {"/rva":46944,"/size":576,"/vaddr":6442497888,"@id":"GetWindowRect"}
-{"/rva":443888,"/size":40,"/vaddr":6442894832,"@id":"__ClientRevokeDragDrop"}
+{"/rva":443872,"/size":40,"/vaddr":6442894816,"@id":"__ClientRevokeDragDrop"}
 {"/rva":541080,"/size":0,"/vaddr":6442992024,"@id":"__imp_LoadResource"}
 {"/rva":544688,"/size":0,"/vaddr":6442995632,"@id":"__imp_NtMITSetLastInputRecipient"}
 {"/rva":542632,"/size":0,"/vaddr":6442993576,"@id":"__imp_NtOpenProcessToken"}

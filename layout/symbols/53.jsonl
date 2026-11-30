@@ -10,8 +10,8 @@
 {"/rva":194800,"/size":16,"/vaddr":6442645744,"@id":"NtUserHidePointerContactVisualization"}
 {"/rva":194848,"/size":16,"/vaddr":6442645792,"@id":"NtUserImpersonateDdeClientWindow"}
 {"/rva":196000,"/size":16,"/vaddr":6442646944,"@id":"NtUserSendInteractiveControlHapticsReport"}
-{"/rva":498992,"/size":32,"/vaddr":6442949936,"@id":"RegisterFrostWindow"}
-{"/rva":499168,"/size":32,"/vaddr":6442950112,"@id":"SetDeskWallpaper"}
+{"/rva":498976,"/size":32,"/vaddr":6442949920,"@id":"RegisterFrostWindow"}
+{"/rva":499152,"/size":32,"/vaddr":6442950096,"@id":"SetDeskWallpaper"}
 {"/rva":634508,"/size":0,"/vaddr":6443085452,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
 {"/rva":543896,"/size":0,"/vaddr":6442994840,"@id":"__imp_NtMITSynthesizeMouseInput"}
 {"/rva":542792,"/size":0,"/vaddr":6442993736,"@id":"__imp_NtQueryValueKey"}

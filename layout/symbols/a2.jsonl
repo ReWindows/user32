@@ -8,8 +8,8 @@
 {"/rva":73416,"/size":56,"/vaddr":6442524360,"@id":"GetCurrentThreadDesktopWindow"}
 {"/rva":119696,"/size":80,"/vaddr":6442570640,"@id":"OpenWindowStationA"}
 {"/procedure_size":296,"/rva":120508,"/size":296,"/vaddr":6442571452,"@id":"ProcessRegistrationMessage"}
-{"/rva":461616,"/size":16,"/vaddr":6442912560,"@id":"RIMFreeInputBuffer"}
-{"/rva":461056,"/size":16,"/vaddr":6442912000,"@id":"ReasonCodeNeedsComment"}
-{"/rva":505360,"/size":0,"/vaddr":6442956304,"@id":"__fnINLPHELPINFOSTRUCT"}
+{"/rva":461600,"/size":16,"/vaddr":6442912544,"@id":"RIMFreeInputBuffer"}
+{"/rva":461040,"/size":16,"/vaddr":6442911984,"@id":"ReasonCodeNeedsComment"}
+{"/rva":505344,"/size":0,"/vaddr":6442956288,"@id":"__fnINLPHELPINFOSTRUCT"}
 {"/rva":541848,"/size":0,"/vaddr":6442992792,"@id":"__imp_CharPrevA"}
 {"/rva":543224,"/size":0,"/vaddr":6442994168,"@id":"__imp_NtUserSetClipboardViewer"}

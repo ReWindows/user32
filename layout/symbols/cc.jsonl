@@ -1,12 +1,12 @@
-{"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"??1?$ComPtr@UIDCompositionVisualPartner2@@@WRL@Microsoft@@QEAA@XZ"}
-{"/rva":475984,"/size":164,"/vaddr":6442926928,"@id":"?EnableMMCSSForRIT@@YAXH@Z"}
+{"/rva":492592,"/size":0,"/vaddr":6442943536,"@id":"??1?$ComPtr@UIDCompositionVisualPartner2@@@WRL@Microsoft@@QEAA@XZ"}
+{"/rva":475968,"/size":164,"/vaddr":6442926912,"@id":"?EnableMMCSSForRIT@@YAXH@Z"}
 {"/rva":672184,"/size":0,"/vaddr":6443123128,"@id":"?gpfnAvSetMmThreadCharacteristics@@3P6APEAXPEBGPEAK@ZEA"}
 {"/rva":285712,"/size":256,"/vaddr":6442736656,"@id":"?xxxDrawButton@@YAXPEAUtagBUTN@@PEAUHDC__@@I@Z"}
 {"/rva":296464,"/size":48,"/vaddr":6442747408,"@id":"CallWindowProcA"}
 {"/rva":192944,"/size":0,"/vaddr":6442643888,"@id":"CreateAcceleratorTableW"}
-{"/rva":483072,"/size":208,"/vaddr":6442934016,"@id":"DdeAbandonTransaction"}
-{"/rva":525968,"/size":304,"/vaddr":6442976912,"@id":"DrawFrame"}
-{"/rva":498208,"/size":32,"/vaddr":6442949152,"@id":"GetWindowContextHelpId"}
+{"/rva":483056,"/size":208,"/vaddr":6442934000,"@id":"DdeAbandonTransaction"}
+{"/rva":525952,"/size":304,"/vaddr":6442976896,"@id":"DrawFrame"}
+{"/rva":498192,"/size":32,"/vaddr":6442949136,"@id":"GetWindowContextHelpId"}
 {"/rva":194960,"/size":0,"/vaddr":6442645904,"@id":"InjectDeviceInput"}
 {"/rva":193360,"/size":16,"/vaddr":6442644304,"@id":"NtEnableOneCoreTransformMode"}
 {"/rva":192640,"/size":16,"/vaddr":6442643584,"@id":"NtUserBlockInput"}

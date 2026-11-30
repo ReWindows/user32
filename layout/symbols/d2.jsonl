@@ -2,8 +2,8 @@
 {"/rva":340680,"/size":1392,"/vaddr":6442791624,"@id":"?ECSetFont@@YAXPEAUtagED@@PEAUHFONT__@@H@Z"}
 {"/rva":356188,"/size":176,"/vaddr":6442807132,"@id":"?ECUpdateFormat@@YAXPEAUtagED@@KK@Z"}
 {"/rva":42216,"/size":0,"/vaddr":6442493160,"@id":"?LoadAniIcon@@YAPEAUHICON__@@PEAU_FILEINFO@@PEAGKKK@Z"}
-{"/rva":427348,"/size":84,"/vaddr":6442878292,"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z"}
-{"/rva":454256,"/size":464,"/vaddr":6442905200,"@id":"MessageBoxTimeoutW"}
+{"/rva":427332,"/size":84,"/vaddr":6442878276,"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z"}
+{"/rva":454240,"/size":464,"/vaddr":6442905184,"@id":"MessageBoxTimeoutW"}
 {"/rva":194144,"/size":16,"/vaddr":6442645088,"@id":"NtUserGetOwnerTransformedMonitorRect"}
 {"/rva":195040,"/size":16,"/vaddr":6442645984,"@id":"NtUserInjectTouchInput"}
 {"/rva":158272,"/size":96,"/vaddr":6442609216,"@id":"RegisterPowerSettingNotification"}

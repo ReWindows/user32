@@ -8,7 +8,7 @@
 {"/rva":151056,"/size":48,"/vaddr":6442602000,"@id":"GetDpiForMonitorInternal"}
 {"/rva":145392,"/size":48,"/vaddr":6442596336,"@id":"RealGetWindowClassW"}
 {"/rva":297696,"/size":0,"/vaddr":6442748640,"@id":"RegisterPointerInputTargetEx"}
-{"/procedure_size":51,"/rva":516736,"/size":51,"/vaddr":6442967680,"@id":"SdcCompat::DisplayConfigModeSortSdcv1"}
+{"/procedure_size":51,"/rva":516720,"/size":51,"/vaddr":6442967664,"@id":"SdcCompat::DisplayConfigModeSortSdcv1"}
 {"/rva":148736,"/size":80,"/vaddr":6442599680,"@id":"TranslateMessageEx"}
 {"/rva":197232,"/size":16,"/vaddr":6442648176,"@id":"WaitForRedirectionStartComplete"}
 {"/rva":540448,"/size":0,"/vaddr":6442991392,"@id":"__imp_CreateDIBitmap"}

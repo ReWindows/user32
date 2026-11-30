@@ -2,7 +2,7 @@
 {"/rva":362684,"/size":1760,"/vaddr":6442813628,"@id":"?MLBuildchLines@@YAXPEAUtagED@@KHHPEAJ1@Z"}
 {"/rva":74584,"/size":88,"/vaddr":6442525528,"@id":"?SetThreadDpiAwarenessContextFromWindow@@YAKPEAUHWND__@@@Z"}
 {"/rva":672032,"/size":0,"/vaddr":6443122976,"@id":"?pdiLocal@@3PEAUtagDESKTOPINFO@@EA"}
-{"/rva":482096,"/size":192,"/vaddr":6442933040,"@id":"GetScrollRange"}
+{"/rva":482080,"/size":192,"/vaddr":6442933024,"@id":"GetScrollRange"}
 {"/rva":166432,"/size":48,"/vaddr":6442617376,"@id":"LoadRemoteFonts"}
 {"/rva":129968,"/size":160,"/vaddr":6442580912,"@id":"MsgWaitForMultipleObjects"}
 {"/rva":195152,"/size":16,"/vaddr":6442646096,"@id":"NtUserIsNonClientDpiScalingEnabled"}

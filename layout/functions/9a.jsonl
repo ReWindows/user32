@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":334080,"/size":80,"@id":"GetDialogDpiChangeBehavior"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136496,"/size":128,"@id":"GetMessageW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197104,"/size":16,"@id":"NtUserUnregisterSessionPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502624,"/size":64,"@id":"__ClientCopyDDEOut2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502608,"/size":64,"@id":"__ClientCopyDDEOut2"}

@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":357696,"/size":144,"@id":"?EditWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58540,"/size":580,"@id":"?LoadDIB@@YAPEAXPEAUHINSTANCE__@@PEBGPEAGKKIPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58100,"/size":437,"@id":"?ObjectFromDIBResource@@YAPEAXPEAUHINSTANCE__@@PEBGPEAGKKI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496304,"/size":112,"@id":"AdjustWindowRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496816,"/size":368,"@id":"CreateDesktopExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496288,"/size":112,"@id":"AdjustWindowRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496800,"/size":368,"@id":"CreateDesktopExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167472,"/size":48,"@id":"DialogBoxIndirectParamW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204928,"/size":41,"@id":"DispatchClientMessage$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205392,"/size":57,"@id":"MonitorFromWindow$filt$0"}

@@ -1,9 +1,9 @@
 {"/rva":348600,"/size":68,"/vaddr":6442799544,"@id":"?ECInOutReconversionMode@@YAXPEAUtagED@@H@Z"}
-{"/rva":435480,"/size":228,"/vaddr":6442886424,"@id":"?MDIActivateDlgProcWorker@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":435464,"/size":228,"/vaddr":6442886408,"@id":"?MDIActivateDlgProcWorker@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/rva":317720,"/size":200,"/vaddr":6442768664,"@id":"?ShutdownConversation@@YAXPEAUtagCONV_INFO@@H@Z"}
 {"/rva":671896,"/size":0,"/vaddr":6443122840,"@id":"?gcyGray@@3HA"}
-{"/rva":432816,"/size":552,"/vaddr":6442883760,"@id":"?xxxLBSize@@YAXPEAUtagLBIV@@HH@Z"}
-{"/procedure_size":46,"/rva":507328,"/size":46,"/vaddr":6442958272,"@id":"DeviceNotificationCallback"}
+{"/rva":432800,"/size":552,"/vaddr":6442883744,"@id":"?xxxLBSize@@YAXPEAUtagLBIV@@HH@Z"}
+{"/procedure_size":46,"/rva":507312,"/size":46,"/vaddr":6442958256,"@id":"DeviceNotificationCallback"}
 {"/rva":59328,"/size":64,"/vaddr":6442510272,"@id":"GetPrimaryMonitorRect"}
 {"/procedure_size":877,"/rva":42216,"/size":877,"/vaddr":6442493160,"@id":"LoadAniIcon"}
 {"/rva":193776,"/size":16,"/vaddr":6442644720,"@id":"NtUserGetDCEx"}

@@ -2,11 +2,11 @@
 {"/rva":192576,"/size":0,"/vaddr":6442643520,"@id":"#ordinal2588"}
 {"/rva":562224,"/size":0,"/vaddr":6443013168,"@id":"??_C@_1M@GCMBNJNI@?$AAG?$AAh?$AAo?$AAs?$AAt?$AA?$AA@"}
 {"/rva":316544,"/size":656,"/vaddr":6442767488,"@id":"?FreeConversationResources@@YAXPEAUtagCONV_INFO@@@Z"}
-{"/rva":414216,"/size":152,"/vaddr":6442865160,"@id":"?LBSetItemData@@YAHPEAUtagLBIV@@H_J@Z"}
+{"/rva":414200,"/size":152,"/vaddr":6442865144,"@id":"?LBSetItemData@@YAHPEAUtagLBIV@@H_J@Z"}
 {"/rva":9360,"/size":12,"/vaddr":6442460304,"@id":"EnumDesktopsA"}
 {"/rva":34908,"/size":72,"/vaddr":6442485852,"@id":"IsVisible"}
 {"/rva":155680,"/size":48,"/vaddr":6442606624,"@id":"IsWindowRedirectedForPrint"}
-{"/rva":490096,"/size":32,"/vaddr":6442941040,"@id":"SendIMEMessageExW"}
+{"/rva":490080,"/size":32,"/vaddr":6442941024,"@id":"SendIMEMessageExW"}
 {"/rva":196336,"/size":16,"/vaddr":6442647280,"@id":"SetFeatureReportResponse"}
 {"/rva":196992,"/size":16,"/vaddr":6442647936,"@id":"SoundSentry"}
 {"/rva":104672,"/size":96,"/vaddr":6442555616,"@id":"TranslateMessage"}

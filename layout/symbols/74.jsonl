@@ -3,7 +3,7 @@
 {"/rva":41968,"/size":0,"/vaddr":6442492912,"@id":"?StaticCallback@@YAHPEAUHDC__@@_J_KHH@Z"}
 {"/rva":180336,"/size":0,"/vaddr":6442631280,"@id":"?fnEMSETSEL@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
 {"/procedure_size":21,"/rva":205735,"/size":21,"/vaddr":6442656679,"@id":"GetLastActivePopup$filt$0"}
-{"/rva":497888,"/size":96,"/vaddr":6442948832,"@id":"GetProgmanWindow"}
+{"/rva":497872,"/size":96,"/vaddr":6442948816,"@id":"GetProgmanWindow"}
 {"/rva":132624,"/size":32,"/vaddr":6442583568,"@id":"IsRectEmpty"}
 {"/rva":143728,"/size":192,"/vaddr":6442594672,"@id":"UnionRect"}
 {"/rva":543200,"/size":0,"/vaddr":6442994144,"@id":"__imp_NtUserGetClipboardOwner"}

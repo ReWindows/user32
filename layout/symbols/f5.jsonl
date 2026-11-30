@@ -10,7 +10,7 @@
 {"/rva":150064,"/size":32,"/vaddr":6442601008,"@id":"EnumDisplaySettingsW"}
 {"/procedure_size":30,"/rva":56152,"/size":30,"/vaddr":6442507096,"@id":"GetIcoCurWidth"}
 {"/rva":64528,"/size":1424,"/vaddr":6442515472,"@id":"GetWindowInfo"}
-{"/rva":514208,"/size":80,"/vaddr":6442965152,"@id":"GetWindowTextLengthA"}
+{"/rva":514192,"/size":80,"/vaddr":6442965136,"@id":"GetWindowTextLengthA"}
 {"/procedure_size":21,"/rva":204688,"/size":21,"/vaddr":6442655632,"@id":"GetWindowTextW$filt$0"}
 {"/procedure_size":327,"/rva":145036,"/size":327,"/vaddr":6442595980,"@id":"InternalEnumProps"}
 {"/rva":132160,"/size":336,"/vaddr":6442583104,"@id":"MonitorFromWindow"}

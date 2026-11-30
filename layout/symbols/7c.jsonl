@@ -1,10 +1,10 @@
 {"/rva":291296,"/size":296,"/vaddr":6442742240,"@id":"?CopyGestureInfoHandle@@YAHPEAUHGESTUREINFO__@@PEAPEAU1@@Z"}
 {"/rva":348436,"/size":104,"/vaddr":6442799380,"@id":"?ECGetEditDC@@YAPEAUHDC__@@PEAUtagED@@H@Z"}
-{"/rva":490384,"/size":176,"/vaddr":6442941328,"@id":"?IMEIndicatorGetMenuIDData@@YAHPEAIPEAK@Z"}
+{"/rva":490368,"/size":176,"/vaddr":6442941312,"@id":"?IMEIndicatorGetMenuIDData@@YAHPEAIPEAK@Z"}
 {"/rva":103332,"/size":68,"/vaddr":6442554276,"@id":"?ImeIsUsableContext@@YAHPEAUHWND__@@PEAUHIMC__@@@Z"}
 {"/rva":152688,"/size":416,"/vaddr":6442603632,"@id":"?LoadAcc@@YAPEAXPEAUHINSTANCE__@@PEAX@Z"}
 {"/rva":198512,"/size":32,"/vaddr":6442649456,"@id":"?Pel4Checked@@YAEPEAEI0@Z"}
-{"/rva":467604,"/size":72,"/vaddr":6442918548,"@id":"?SpontaneousClientMessage@@YAHPEAUtagCL_CONV_INFO@@I_J@Z"}
+{"/rva":467588,"/size":72,"/vaddr":6442918532,"@id":"?SpontaneousClientMessage@@YAHPEAUtagCL_CONV_INFO@@I_J@Z"}
 {"/rva":101800,"/size":296,"/vaddr":6442552744,"@id":"MNLookUpItem"}
 {"/rva":195840,"/size":0,"/vaddr":6442646784,"@id":"NtUserRegisterTouchHitTestingWindow"}
 {"/rva":180496,"/size":64,"/vaddr":6442631440,"@id":"SendNotifyMessageA"}

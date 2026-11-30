@@ -1,9 +1,9 @@
 {"/rva":196032,"/size":0,"/vaddr":6442646976,"@id":"#ordinal2513"}
 {"/rva":52732,"/size":0,"/vaddr":6442503676,"@id":"?CreateIcoCur@@YAPEAUHICON__@@PEAUtagCURSORDATA@@@Z"}
-{"/rva":492352,"/size":0,"/vaddr":6442943296,"@id":"CharPrevW"}
+{"/rva":492336,"/size":0,"/vaddr":6442943280,"@id":"CharPrevW"}
 {"/procedure_size":363,"/rva":169236,"/size":363,"/vaddr":6442620180,"@id":"DefMDIChildProcWorker"}
 {"/rva":154336,"/size":112,"/vaddr":6442605280,"@id":"GetDisplayConfigBufferSizes"}
-{"/rva":497648,"/size":32,"/vaddr":6442948592,"@id":"GetInputDesktop"}
+{"/rva":497632,"/size":32,"/vaddr":6442948576,"@id":"GetInputDesktop"}
 {"/rva":194784,"/size":0,"/vaddr":6442645728,"@id":"HandleDelegatedInput"}
 {"/rva":194832,"/size":0,"/vaddr":6442645776,"@id":"HungWindowFromGhostWindow"}
 {"/rva":70768,"/size":64,"/vaddr":6442521712,"@id":"IsThreadDesktopComposited"}

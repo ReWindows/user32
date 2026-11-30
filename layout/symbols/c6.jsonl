@@ -3,8 +3,8 @@
 {"/rva":345320,"/size":404,"/vaddr":6442796264,"@id":"?ECCchInWidth@@YAKPEAUtagED@@PEAUHDC__@@PEADKHH@Z"}
 {"/rva":171588,"/size":0,"/vaddr":6442622532,"@id":"?MDISetMenu@@YAPEAUHMENU__@@PEAUtagWND@@HPEAU1@1@Z"}
 {"/rva":81616,"/size":0,"/vaddr":6442532560,"@id":"?RealDefWindowProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/rva":482868,"/size":204,"/vaddr":6442933812,"@id":"?ValidateTransaction@@YAHPEAUHCONV__@@PEAXPEAPEAUtagCONV_INFO@@PEAPEAUtagXACT_INFO@@@Z"}
-{"/rva":530652,"/size":304,"/vaddr":6442981596,"@id":"?_TTIntersectLine@@YAHUtagPOINT@@0PEBUtagTOUCHTARGETINGCONTACT@@PEAU1@2@Z"}
+{"/rva":482852,"/size":204,"/vaddr":6442933796,"@id":"?ValidateTransaction@@YAHPEAUHCONV__@@PEAXPEAPEAUtagCONV_INFO@@PEAPEAUtagXACT_INFO@@@Z"}
+{"/rva":530636,"/size":304,"/vaddr":6442981580,"@id":"?_TTIntersectLine@@YAHUtagPOINT@@0PEBUtagTOUCHTARGETINGCONTACT@@PEAU1@2@Z"}
 {"/rva":313976,"/size":992,"/vaddr":6442764920,"@id":"?xxxCBCreateHandler@@YA_JPEAUtagCBox@@PEAUtagWND@@@Z"}
 {"/procedure_size":846,"/rva":40080,"/size":846,"/vaddr":6442491024,"@id":"DT_GetLineBreak"}
 {"/rva":192960,"/size":16,"/vaddr":6442643904,"@id":"NtUserCreateDCompositionHwndTarget"}
