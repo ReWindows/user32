@@ -1,7 +1,6 @@
-{"@id":"RIMReadInput#1","symbol_ids":["RIMReadInput"]}
-{"@id":"SetClassLongW#1","symbol_ids":["SetClassLongW"]}
-{"@id":"__imp_load_CreateDesktopW","symbol_ids":["__imp_load_CreateDesktopW"]}
-{"@id":"__imp_load_EnumChildWindows","symbol_ids":["__imp_load_EnumChildWindows"]}
-{"@id":"__imp_load_GetWindowLongPtrA","symbol_ids":["__imp_load_GetWindowLongPtrA"]}
-{"@id":"__imp_load_IsWindow","symbol_ids":["__imp_load_IsWindow"]}
-{"@id":"__imp_load_SetWindowPlacement","symbol_ids":["__imp_load_SetWindowPlacement"]}
+{"@id":"#ordinal2549","symbol_ids":["#ordinal2549","NtUserSetPrecisionTouchPadConfiguration"]}
+{"@id":"CreateMenuFromResource","symbol_ids":["CreateMenuFromResource","LoadMenuIndirectA","LoadMenuIndirectW"]}
+{"@id":"DlgDirSelectExA","symbol_ids":["DlgDirSelectExA"]}
+{"@id":"ECNcDestroyHandler","symbol_ids":["ECNcDestroyHandler"]}
+{"@id":"GetProcessDpiAwarenessInternal","symbol_ids":["GetProcessDpiAwarenessInternal"]}
+{"@id":"__fnINLPDRAWITEMSTRUCT","symbol_ids":["__fnINLPDRAWITEMSTRUCT"]}

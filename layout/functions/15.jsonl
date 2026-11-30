@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":50592,"/size":16,"@id":"CheckRadioButton#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65072,"/size":16,"@id":"MoveWindow#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67088,"/size":16,"@id":"PhysicalToLogicalPointForPerMonitorDPI#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58864,"/size":16,"@id":"SendEventMessage#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51184,"/size":32,"@id":"__imp_load_GetComboBoxInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58640,"/size":32,"@id":"__imp_load_InSendMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76400,"/size":32,"@id":"__imp_load_RIMGetDevicePreparsedData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54912,"/size":32,"@id":"__imp_load_VkKeyScanExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214480,"/size":16,"@id":"#ordinal2579"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211344,"/size":16,"@id":"DrawAnimatedRects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601664,"/size":32,"@id":"IMPQueryIMEW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214192,"/size":16,"@id":"NtUserMagSetContextInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353648,"/size":352,"@id":"Scale824"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215392,"/size":128,"@id":"__tailMerge_api_ms_win_power_base_l1_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619552,"/size":608,"@id":"fnIMECONTROL"}

@@ -1,8 +1,8 @@
-{"@id":"ChangeDisplaySettingsExW","symbol_ids":["ChangeDisplaySettingsExW","ChangeDisplaySettingsExW_Forwarder"]}
-{"@id":"EnumDesktopWindows#1","symbol_ids":["EnumDesktopWindows"]}
-{"@id":"GetDoubleClickTime","symbol_ids":["GetDoubleClickTime","GetDoubleClickTime_Forwarder"]}
-{"@id":"GetPriorityClipboardFormat","symbol_ids":["GetPriorityClipboardFormat","GetPriorityClipboardFormat_Forwarder"]}
-{"@id":"IsCreateMenuPresent","symbol_ids":["IsCreateMenuPresent","IsGetMenuItemInfoAPresent","IsGetMenuStatePresent","IsSetMenuDefaultItemPresent"]}
-{"@id":"__imp_load_GetGestureConfig","symbol_ids":["__imp_load_GetGestureConfig"]}
-{"@id":"__imp_load_InvalidateRgn","symbol_ids":["__imp_load_InvalidateRgn"]}
-{"@id":"__imp_load_OpenWindowStationA","symbol_ids":["__imp_load_OpenWindowStationA"]}
+{"@id":"ChangeDisplaySettingsExW","symbol_ids":["ChangeDisplaySettingsExW"]}
+{"@id":"GetDoubleClickTime","symbol_ids":["GetDoubleClickTime","NtUserGetDoubleClickTime"]}
+{"@id":"GetPriorityClipboardFormat","symbol_ids":["GetPriorityClipboardFormat","GetPriorityClipboardFormatStub"]}
+{"@id":"InjectTouchInput","symbol_ids":["InjectTouchInput","NtUserInjectTouchInput"]}
+{"@id":"ModifyMenuItem","symbol_ids":["ModifyMenuItem"]}
+{"@id":"NtUserRegisterServicesProcess","symbol_ids":["NtUserRegisterServicesProcess","RegisterServicesProcess"]}
+{"@id":"RemoveOverlaps","symbol_ids":["RemoveOverlaps"]}
+{"@id":"ScaleDIB","symbol_ids":["ScaleDIB"]}

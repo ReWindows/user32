@@ -1,5 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":18496,"/size":112,"@id":"CheckMenuRadioItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21088,"/size":48,"@id":"GetMessagePos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68432,"/size":16,"@id":"HungWindowFromGhostWindow#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63184,"/size":32,"@id":"__imp_load_OffsetRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60640,"/size":32,"@id":"__imp_load_ScrollDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218416,"/size":26,"@id":"CallHookWithSEH$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7920,"/size":352,"@id":"CheckMenuRadioItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178592,"/size":208,"@id":"CsrBroadcastSystemMessageExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31532,"/size":520,"@id":"GetIcoCurHeight"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173056,"/size":32,"@id":"GetMessagePos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167800,"/size":200,"@id":"RtlMBMessageWParamCharToWCS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165408,"/size":144,"@id":"_GetMenuDefaultItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68160,"/size":128,"@id":"_GetWindowLong"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216528,"/size":32,"@id":"__imp_load_EdpGetAppLockerUniqueAppIdentifier"}

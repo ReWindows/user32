@@ -1,3 +1,7 @@
-{"@id":"SendDlgItemMessageA","symbol_ids":["SendDlgItemMessageA","SendDlgItemMessageA_Forwarder"]}
-{"@id":"__imp_load_BeginPaint","symbol_ids":["__imp_load_BeginPaint"]}
-{"@id":"__imp_load_FindWindowExW","symbol_ids":["__imp_load_FindWindowExW"]}
+{"@id":"#ordinal2707","symbol_ids":["#ordinal2707","GetWindowDPI"]}
+{"@id":"ClRespExecuteAck","symbol_ids":["ClRespExecuteAck"]}
+{"@id":"EnumPropsW","symbol_ids":["EnumPropsW"]}
+{"@id":"LoadIcons","symbol_ids":["LoadIcons"]}
+{"@id":"SLPaste","symbol_ids":["SLPaste"]}
+{"@id":"SendDlgItemMessageA","symbol_ids":["SendDlgItemMessageA"]}
+{"@id":"WOWModuleUnload","symbol_ids":["WOWModuleUnload"]}

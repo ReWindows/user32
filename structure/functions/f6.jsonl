@@ -1,7 +1,6 @@
-{"@id":"CreateDialogParamW#1","symbol_ids":["CreateDialogParamW"]}
-{"@id":"GetClassNameW#1","symbol_ids":["GetClassNameW"]}
-{"@id":"PrintWindow#1","symbol_ids":["PrintWindow"]}
-{"@id":"SetActiveImmersiveWindow","symbol_ids":["SetActiveImmersiveWindow","SetActiveImmersiveWindow_Forwarder"]}
-{"@id":"SetLayeredWindowAttributes#1","symbol_ids":["SetLayeredWindowAttributes"]}
-{"@id":"SetSysColors","symbol_ids":["SetSysColors","SetSysColors_Forwarder"]}
-{"@id":"ToAscii#1","symbol_ids":["ToAscii"]}
+{"@id":"#ordinal2518","symbol_ids":["#ordinal2518","RegisterNaturalInputHandler"]}
+{"@id":"#ordinal2537","symbol_ids":["#ordinal2537","NtUserSendEventMessage"]}
+{"@id":"AddInstance","symbol_ids":["AddInstance"]}
+{"@id":"SetSysColors","symbol_ids":["SetSysColors"]}
+{"@id":"__ClientCopyDDEIn2","symbol_ids":["__ClientCopyDDEIn2"]}
+{"@id":"mndtRelease","symbol_ids":["mndtRelease"]}

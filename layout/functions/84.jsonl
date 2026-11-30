@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":74672,"/size":32,"@id":"__imp_load_SystemParametersInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537200,"/size":128,"@id":"CreateMDIWindowA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642632,"/size":84,"@id":"EnumPwndDlgChildProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95488,"/size":96,"@id":"GetResizeBorderWidthInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172480,"/size":80,"@id":"__ClientWaitMessageExMPH"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150688,"/size":240,"@id":"__fnINLPCREATESTRUCT"}

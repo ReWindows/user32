@@ -1,2 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":56688,"/size":16,"@id":"TrackPopupMenu#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52016,"/size":32,"@id":"__imp_load_EndPaint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212432,"/size":16,"@id":"GetRawPointerDeviceData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":613520,"/size":144,"@id":"__fnCOPYGLOBALDATA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128272,"/size":176,"@id":"__fnHkINLPMSG"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614400,"/size":192,"@id":"__fnINCNTOUTSTRING"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215744,"/size":32,"@id":"__imp_load_AlphaBlend"}

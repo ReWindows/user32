@@ -1,3 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":71856,"/size":16,"@id":"CloseDesktop#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60928,"/size":32,"@id":"__imp_load_EnableScrollBar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69440,"/size":32,"@id":"__imp_load_RegisterClassExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419556,"/size":308,"@id":"FindMnemChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":622000,"/size":64,"@id":"GetWindowModuleFileName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11052,"/size":356,"@id":"InitClientDrawing"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520656,"/size":92,"@id":"LBEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112740,"/size":104,"@id":"LocalToGlobalAtom"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218660,"/size":28,"@id":"MDIRedrawFrame$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408432,"/size":528,"@id":"UserLpkPSMTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":598888,"/size":216,"@id":"ValidateTransaction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508872,"/size":264,"@id":"xxxLBSetCurSel"}

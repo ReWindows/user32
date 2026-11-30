@@ -1,4 +1,10 @@
-{"@id":"IsIconic","symbol_ids":["IsIconic","IsIconic_Forwarder"]}
-{"@id":"__imp_load_GetActiveWindow","symbol_ids":["__imp_load_GetActiveWindow"]}
-{"@id":"__imp_load_GetFocus","symbol_ids":["__imp_load_GetFocus"]}
-{"@id":"__imp_load_QueryDisplayConfig","symbol_ids":["__imp_load_QueryDisplayConfig"]}
+{"@id":"#ordinal2570","symbol_ids":["#ordinal2570","SetThreadQueueMergeSetting"]}
+{"@id":"AddLink","symbol_ids":["AddLink"]}
+{"@id":"CheckProcessForClipboardAccess","symbol_ids":["CheckProcessForClipboardAccess","NtUserCheckProcessForClipboardAccess"]}
+{"@id":"CreateDesktopA","symbol_ids":["CreateDesktopA"]}
+{"@id":"DdeImpersonateClient","symbol_ids":["DdeImpersonateClient"]}
+{"@id":"EnumHwndDlgChildProc","symbol_ids":["EnumHwndDlgChildProc"]}
+{"@id":"GrayStringW","symbol_ids":["GrayStringW"]}
+{"@id":"IsIconic","symbol_ids":["IsIconic"]}
+{"@id":"_ClientGetDDEHookData","symbol_ids":["_ClientGetDDEHookData"]}
+{"@id":"dummyCtfImmTIMActivate","symbol_ids":["dummyCtfImmTIMActivate"]}

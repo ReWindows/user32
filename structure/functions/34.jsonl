@@ -1,8 +1,6 @@
-{"@id":"EnumDesktopWindows","symbol_ids":["EnumDesktopWindows","EnumDesktopWindows_Forwarder"]}
-{"@id":"GetCaretPos","symbol_ids":["GetCaretPos","GetCaretPos_Forwarder"]}
-{"@id":"GetClipboardFormatNameW#1","symbol_ids":["GetClipboardFormatNameW"]}
-{"@id":"RegisterDeviceNotificationW","symbol_ids":["RegisterDeviceNotificationW","RegisterDeviceNotificationW_Forwarder"]}
-{"@id":"__imp_load_CopyImage","symbol_ids":["__imp_load_CopyImage"]}
-{"@id":"__imp_load_GetWindow","symbol_ids":["__imp_load_GetWindow"]}
-{"@id":"__imp_load_GetWindowDC","symbol_ids":["__imp_load_GetWindowDC"]}
-{"@id":"__imp_load_SetCapture","symbol_ids":["__imp_load_SetCapture"]}
+{"@id":"#ordinal2592","symbol_ids":["#ordinal2592","NtUserSetInteractiveControlFocus"]}
+{"@id":"EnumDesktopWindows","symbol_ids":["EnumDesktopWindows"]}
+{"@id":"GetCaretPos","symbol_ids":["GetCaretPos","NtUserGetCaretPos"]}
+{"@id":"RealDefWindowProcA","symbol_ids":["RealDefWindowProcA"]}
+{"@id":"__ClientWOWTask16SchedNotify","symbol_ids":["__ClientWOWTask16SchedNotify"]}
+{"@id":"__imp_load_EdpGetContextForWindow","symbol_ids":["__imp_load_EdpGetContextForWindow"]}
