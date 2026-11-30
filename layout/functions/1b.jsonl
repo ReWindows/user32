@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29024,"/size":256,"@id":"RealChildWindowFromPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127312,"/size":12,"@id":"__imp_load_GetGuiResources"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119550,"/size":12,"@id":"__imp_load_GetMessageExtraInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132543,"/size":12,"@id":"__imp_load_InitializeInputDeviceInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166672,"/size":16,"@id":"#ordinal1554"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362192,"/size":440,"@id":"EditWndProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529016,"/size":72,"@id":"GetWindowBordersForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293232,"/size":32,"@id":"SetWindowsHookA"}
