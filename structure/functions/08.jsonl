@@ -1,8 +1,4 @@
-{"@id":"?ExtractIconFromICO@@YAIPEAGHHHPEAPEAUHICON__@@I@Z","symbol_ids":["?ExtractIconFromICO@@YAIPEAGHHHPEAPEAUHICON__@@I@Z"]}
-{"@id":"?LoadNaturalInputHandler@@YAP6A_JPEAUHWND__@@I_K_J@ZXZ","symbol_ids":["?LoadNaturalInputHandler@@YAP6A_JPEAUHWND__@@I_K_J@ZXZ"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_BugFix_ConvertLegacyTargetId@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_BugFix_ConvertLegacyTargetId@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_03_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_03_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
-{"@id":"GetCurrentThreadCompositedDpi","symbol_ids":["GetCurrentThreadCompositedDpi"]}
-{"@id":"GetWinStationInfo","symbol_ids":["GetWinStationInfo"]}
-{"@id":"SetWindowLongA","symbol_ids":["SetWindowLongA"]}
-{"@id":"__fnDWORD","symbol_ids":["__fnDWORD","__fnEMPTY"]}
+{"@id":"#ordinal2688","symbol_ids":["#ordinal2688","RegisterTouchpadCapableThread_Forwarder"]}
+{"@id":"SetWindowLongA","symbol_ids":["SetWindowLongA","SetWindowLongA_Forwarder"]}
+{"@id":"__imp_load_EnumWindows","symbol_ids":["__imp_load_EnumWindows"]}
+{"@id":"__imp_load_SetCursorPos","symbol_ids":["__imp_load_SetCursorPos"]}

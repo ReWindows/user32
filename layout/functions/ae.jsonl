@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":247328,"/size":148,"@id":"?OnPastingData@@YAXQEAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":594548,"/size":164,"@id":"?SetCaretPosition@Control@Scrollbar@@YAXPEAUtagSBWND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":494868,"/size":224,"@id":"?xxxCBKillFocusHelper@@YAXPEAUtagCBox@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":274240,"/size":80,"@id":"SetValidatedThreadDpiAwarenessContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551308,"/size":120,"@id":"wil_details_NtQueryWnfStateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12379,"/size":139,"@id":"__imp_load_CopyAcceleratorTableW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8460,"/size":20,"@id":"__imp_load_CreateDialogParamW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34220,"/size":18,"@id":"__imp_load_PackTouchHitTestingProximityEvaluation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26276,"/size":18,"@id":"__imp_load_SetActiveImmersiveWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22811,"/size":139,"@id":"__imp_load_SetDisplayAutoRotationPreferences"}
