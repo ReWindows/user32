@@ -13,7 +13,7 @@
 {"/rva":194208,"/size":16,"/vaddr":6442645152,"@id":"RIMEnableMonitorMappingForDevice"}
 {"/rva":195904,"/size":16,"/vaddr":6442646848,"@id":"ShellHandwritingHandleDelegatedInput"}
 {"/rva":157936,"/size":112,"/vaddr":6442608880,"@id":"__ClientLoadMenu"}
-{"/rva":731500,"/size":0,"/vaddr":6443182444,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l1-1-0"}
+{"/rva":731484,"/size":0,"/vaddr":6443182428,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l1-1-0"}
 {"/rva":633968,"/size":0,"/vaddr":6443084912,"@id":"__imp_NtMITSynthesizeTouchInput"}
 {"/rva":637640,"/size":0,"/vaddr":6443088584,"@id":"__imp_NtUserInjectPointerInput"}
 {"/rva":635392,"/size":0,"/vaddr":6443086336,"@id":"__imp_NtUserProcessConnect"}
@@ -21,4 +21,4 @@
 {"/rva":778160,"/size":0,"/vaddr":6443229104,"@id":"g_wil_details_pfnRtlRegisterFeatureConfigurationChangeNotification"}
 {"/rva":774192,"/size":0,"/vaddr":6443225136,"@id":"guah"}
 {"/rva":776344,"/size":0,"/vaddr":6443227288,"@id":"szDummyGlobalForZeroPadding"}
-{"/rva":700552,"/size":0,"/vaddr":6443151496,"@id":"api-ms-win-power-setting-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":700536,"/size":0,"/vaddr":6443151480,"@id":"api-ms-win-power-setting-l1-1-0_NULL_THUNK_DATA_DLB"}

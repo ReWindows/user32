@@ -12,7 +12,7 @@
 {"/rva":11728,"/size":92,"/vaddr":6442462672,"@id":"SendMessageA"}
 {"/procedure_size":827,"/rva":74184,"/size":827,"/vaddr":6442525128,"@id":"SmartStretchDIBits"}
 {"/rva":597680,"/size":32,"/vaddr":6443048624,"@id":"VkKeyScanW"}
-{"/rva":731460,"/size":0,"/vaddr":6443182404,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
+{"/rva":731444,"/size":0,"/vaddr":6443182388,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
 {"/rva":631840,"/size":0,"/vaddr":6443082784,"@id":"__imp_GetCurrentThread"}
 {"/rva":638768,"/size":0,"/vaddr":6443089712,"@id":"__imp_NtUserMagControl"}
 {"/rva":184320,"/size":16,"/vaddr":6442635264,"@id":"dummyImmUnlockIMC"}

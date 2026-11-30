@@ -4,7 +4,7 @@
 {"/rva":318648,"/size":104,"/vaddr":6442769592,"@id":"?TransferTouchInput@@YAPEAUHTOUCHINPUT__@@PEAU1@_K@Z"}
 {"/rva":38288,"/size":0,"/vaddr":6442489232,"@id":"?_MonitorFromWindowInternal@@YAPEAUtagMONITOR@@PEAUtagWND@@KH@Z"}
 {"/rva":191680,"/size":0,"/vaddr":6442642624,"@id":"EnableMouseInPointer"}
-{"/rva":699120,"/size":0,"/vaddr":6443150064,"@id":"Feature_TestValidate__private_descriptor"}
+{"/rva":699104,"/size":0,"/vaddr":6443150048,"@id":"Feature_TestValidate__private_descriptor"}
 {"/rva":192112,"/size":0,"/vaddr":6442643056,"@id":"GetComboBoxInfo"}
 {"/procedure_size":28,"/rva":211424,"/size":28,"/vaddr":6442662368,"@id":"GetSystemMetricsForDpi$fin$0"}
 {"/rva":193344,"/size":0,"/vaddr":6442644288,"@id":"InheritWindowMonitor"}

@@ -2,7 +2,7 @@
 {"/rva":59228,"/size":44,"/vaddr":6442510172,"@id":"?FixupCallbackPointers@@YAXPEAU_CAPTUREBUF@@@Z"}
 {"/rva":206412,"/size":324,"/vaddr":6442657356,"@id":"?GetCursorHeight@@YAHXZ"}
 {"/procedure_size":369,"/rva":150376,"/size":369,"/vaddr":6442601320,"@id":"AddEllipsisAndDrawLine"}
-{"/rva":715284,"/size":0,"/vaddr":6443166228,"@id":"DefWindowProcA#1"}
+{"/rva":715268,"/size":0,"/vaddr":6443166212,"@id":"DefWindowProcA#1"}
 {"/procedure_size":107,"/rva":78628,"/size":107,"/vaddr":6442529572,"@id":"LookupIconIdFromDirectoryWorker"}
 {"/rva":192672,"/size":16,"/vaddr":6442643616,"@id":"NtUserGetPointerDeviceOrientation"}
 {"/rva":192864,"/size":16,"/vaddr":6442643808,"@id":"NtUserGetRawInputData"}

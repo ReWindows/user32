@@ -11,7 +11,7 @@
 {"/rva":654080,"/size":0,"/vaddr":6443105024,"@id":"Feature_BackportGetActiveWindowInUserMode_logged_traits"}
 {"/rva":582896,"/size":32,"/vaddr":6443033840,"@id":"GetSendMessageReceiver"}
 {"/rva":194448,"/size":16,"/vaddr":6442645392,"@id":"RIMRemoveInputObserver"}
-{"/rva":732020,"/size":0,"/vaddr":6443182964,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-0"}
+{"/rva":732004,"/size":0,"/vaddr":6443182948,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-0"}
 {"/rva":594832,"/size":112,"/vaddr":6443045776,"@id":"__fnOUTLPTITLEBARINFOEX"}
 {"/rva":635976,"/size":0,"/vaddr":6443086920,"@id":"__imp_NtUserRealInternalGetMessage"}
 {"/rva":634744,"/size":0,"/vaddr":6443085688,"@id":"__imp_NtUserRegisterShellHookWindow"}

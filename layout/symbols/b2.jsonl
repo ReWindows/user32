@@ -1,5 +1,5 @@
 {"/rva":478144,"/size":0,"/vaddr":6442929088,"@id":"#ordinal2001"}
-{"/rva":653768,"/size":0,"/vaddr":6443104712,"@id":"??_C@_0P@CGFPMHEL@FNID_MDICLIENT@"}
+{"/rva":653800,"/size":0,"/vaddr":6443104744,"@id":"??_C@_0P@CGFPMHEL@FNID_MDICLIENT@"}
 {"/rva":651680,"/size":0,"/vaddr":6443102624,"@id":"??_C@_1EC@NOBLIPJE@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAe?$AAd?$AAp?$AAu@"}
 {"/rva":93008,"/size":48,"/vaddr":6442543952,"@id":"?DefWindowProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
 {"/rva":373760,"/size":104,"/vaddr":6442824704,"@id":"?ECNextIch@@YAKPEAUtagED@@PEADK@Z"}
@@ -11,7 +11,7 @@
 {"/rva":11372,"/size":68,"/vaddr":6442462316,"@id":"GetResizableBorderHeightForDpi"}
 {"/rva":192256,"/size":16,"/vaddr":6442643200,"@id":"NtUserGetDoubleClickTime"}
 {"/rva":313728,"/size":36,"/vaddr":6442764672,"@id":"UnregisterPointerInputTargetEx"}
-{"/rva":669432,"/size":0,"/vaddr":6443120376,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
+{"/rva":669420,"/size":0,"/vaddr":6443120364,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
 {"/rva":630856,"/size":0,"/vaddr":6443081800,"@id":"__imp_BitBlt"}
 {"/rva":638736,"/size":0,"/vaddr":6443089680,"@id":"__imp_NtUserCreateDCompositionHwndTarget"}
 {"/rva":638472,"/size":0,"/vaddr":6443089416,"@id":"__imp_NtUserEndDeferWindowPosEx"}

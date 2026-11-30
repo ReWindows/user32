@@ -10,7 +10,7 @@
 {"/rva":194032,"/size":16,"/vaddr":6442644976,"@id":"NtUserPhysicalToLogicalDpiPointForWindow"}
 {"/rva":196496,"/size":12,"/vaddr":6442647440,"@id":"NtUserRealWaitMessageEx"}
 {"/rva":227184,"/size":32,"/vaddr":6442678128,"@id":"UserRealizePalette"}
-{"/rva":731800,"/size":0,"/vaddr":6443182744,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
+{"/rva":731784,"/size":0,"/vaddr":6443182728,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
 {"/rva":630608,"/size":0,"/vaddr":6443081552,"@id":"__imp_GdiCreateLocalEnhMetaFile"}
 {"/rva":634064,"/size":0,"/vaddr":6443085008,"@id":"__imp_NtUserSetCancelRotationDelayHintWindow"}
 {"/procedure_size":21,"/rva":214211,"/size":21,"/vaddr":6442665155,"@id":"`LoadCursorIconFromFileMap'::`1'::filt$1"}

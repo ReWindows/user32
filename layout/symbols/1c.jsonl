@@ -10,7 +10,7 @@
 {"/rva":191712,"/size":16,"/vaddr":6442642656,"@id":"NtUserEnableMouseInputForCursorSuppression"}
 {"/rva":192144,"/size":16,"/vaddr":6442643088,"@id":"NtUserGetCursor"}
 {"/rva":194144,"/size":16,"/vaddr":6442645088,"@id":"QuerySendMessage"}
-{"/rva":732000,"/size":0,"/vaddr":6443182944,"@id":"__IMPORT_DESCRIPTOR_KERNELBASE"}
+{"/rva":731984,"/size":0,"/vaddr":6443182928,"@id":"__IMPORT_DESCRIPTOR_KERNELBASE"}
 {"/rva":631304,"/size":0,"/vaddr":6443082248,"@id":"__imp_GlobalAlloc"}
 {"/rva":631320,"/size":0,"/vaddr":6443082264,"@id":"__imp_LocalUnlock"}
 {"/rva":637360,"/size":0,"/vaddr":6443088304,"@id":"__imp_NtUserPerMonitorDPIPhysicalToLogicalPoint"}

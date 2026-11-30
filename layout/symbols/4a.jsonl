@@ -1,5 +1,5 @@
 {"/rva":654464,"/size":0,"/vaddr":6443105408,"@id":"??_C@_1CG@EEBEBJMH@?$AAD?$AAD?$AAE?$AAM?$AAL?$AAU?$AAn?$AAi?$AAc?$AAo?$AAd?$AAe?$AAC?$AAl?$AAi@"}
-{"/rva":667200,"/size":0,"/vaddr":6443118144,"@id":"??_C@_1HI@GDNOOBBC@?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
+{"/rva":667120,"/size":0,"/vaddr":6443118064,"@id":"??_C@_1HI@GDNOOBBC@?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
 {"/rva":222622,"/size":274,"/vaddr":6442673566,"@id":"?CallWindowProcAorW@@YA_JP6A_JPEAUHWND__@@I_K_J@Z0W4_WM_VALUE@@12H@Z"}
 {"/rva":521284,"/size":112,"/vaddr":6442972228,"@id":"?ReaderFeedback@@YAXPEAUtagWND@@PEAUtagREADERINFO@@@Z"}
 {"/rva":535076,"/size":404,"/vaddr":6442986020,"@id":"?SvSpontPoke@@YAHPEAUtagSVR_CONV_INFO@@_J@Z"}
@@ -11,7 +11,7 @@
 {"/procedure_size":356,"/rva":157032,"/size":356,"/vaddr":6442607976,"@id":"LazyInitClientDrawing"}
 {"/rva":181680,"/size":32,"/vaddr":6442632624,"@id":"LoadBitmapW"}
 {"/rva":19408,"/size":36,"/vaddr":6442470352,"@id":"RegisterNaturalInputHandler"}
-{"/rva":731840,"/size":0,"/vaddr":6443182784,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-privateprofile-l1-1-0"}
+{"/rva":731824,"/size":0,"/vaddr":6443182768,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-privateprofile-l1-1-0"}
 {"/rva":631328,"/size":0,"/vaddr":6443082272,"@id":"__imp_LocalAlloc"}
 {"/rva":634304,"/size":0,"/vaddr":6443085248,"@id":"__imp_NtUserGetPriorityClipboardFormat"}
 {"/rva":637768,"/size":0,"/vaddr":6443088712,"@id":"__imp_NtUserGhostWindowFromHungWindow"}
@@ -20,4 +20,4 @@
 {"/procedure_size":21,"/rva":214163,"/size":21,"/vaddr":6442665107,"@id":"`RegisterDeviceNotificationWorker'::`1'::filt$0"}
 {"/rva":184096,"/size":16,"/vaddr":6442635040,"@id":"dummyImmConfigureIMEW"}
 {"/rva":184448,"/size":16,"/vaddr":6442635392,"@id":"dummyImmRegisterClient"}
-{"/rva":699504,"/size":0,"/vaddr":6443150448,"@id":"WINSTA_NULL_THUNK_DATA_DLN"}
+{"/rva":699488,"/size":0,"/vaddr":6443150432,"@id":"WINSTA_NULL_THUNK_DATA_DLN"}

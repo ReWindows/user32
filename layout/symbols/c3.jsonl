@@ -11,7 +11,7 @@
 {"/rva":63312,"/size":144,"/vaddr":6442514256,"@id":"RegisterClassW"}
 {"/rva":318960,"/size":360,"/vaddr":6442769904,"@id":"SendTouchFrame"}
 {"/rva":226848,"/size":16,"/vaddr":6442677792,"@id":"SetUserObjectInformationW"}
-{"/rva":731920,"/size":0,"/vaddr":6443182864,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-obsolete-l1-2-0"}
+{"/rva":731904,"/size":0,"/vaddr":6443182848,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-obsolete-l1-2-0"}
 {"/rva":639056,"/size":0,"/vaddr":6443090000,"@id":"__guard_xfg_check_icall_fptr"}
 {"/rva":630576,"/size":0,"/vaddr":6443081520,"@id":"__imp_GetTextFaceAliasW"}
 {"/rva":629928,"/size":0,"/vaddr":6443080872,"@id":"__imp_IntersectClipRect"}

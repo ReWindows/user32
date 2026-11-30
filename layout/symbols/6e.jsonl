@@ -3,7 +3,7 @@
 {"/rva":129116,"/size":0,"/vaddr":6442580060,"@id":"?FixupDlgLogFont@@YAHPEAUHDC__@@PEAUtagLOGFONTW@@PEAUDLGTEMPLATE2@@EPEAE@Z"}
 {"/rva":422700,"/size":484,"/vaddr":6442873644,"@id":"?SLUndo@@YAHPEAUtagED@@@Z"}
 {"/procedure_size":922,"/rva":126400,"/size":922,"/vaddr":6442577344,"@id":"ButtonWndProcWorker"}
-{"/rva":699064,"/size":0,"/vaddr":6443150008,"@id":"Feature_TestConfNum__private_descriptor"}
+{"/rva":699048,"/size":0,"/vaddr":6443149992,"@id":"Feature_TestConfNum__private_descriptor"}
 {"/rva":192944,"/size":0,"/vaddr":6442643888,"@id":"GetScrollBarInfo"}
 {"/rva":192960,"/size":0,"/vaddr":6442643904,"@id":"GetSystemDpiForProcess"}
 {"/rva":32004,"/size":240,"/vaddr":6442482948,"@id":"GetWindowBordersForDpiWithCompatFlags2"}

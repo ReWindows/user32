@@ -14,7 +14,7 @@
 {"/rva":584272,"/size":32,"/vaddr":6443035216,"@id":"RegisterFrostWindow"}
 {"/rva":585424,"/size":32,"/vaddr":6443036368,"@id":"SetDeskWallpaper"}
 {"/rva":782160,"/size":0,"/vaddr":6443233104,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxuxorvmgxlivUdrmwldhUxlivUmgfhviUigoUxorvmgUwzbglmzUlyquivUznwGEUkivxlnkOlyq@userrtl"}
-{"/rva":731560,"/size":0,"/vaddr":6443182504,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
+{"/rva":731544,"/size":0,"/vaddr":6443182488,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
 {"/rva":633600,"/size":0,"/vaddr":6443084544,"@id":"__imp_NtQueryValueKey"}
 {"/rva":635944,"/size":0,"/vaddr":6443086888,"@id":"__imp_NtUserCreateMenu"}
 {"/rva":637656,"/size":0,"/vaddr":6443088600,"@id":"__imp_NtUserInjectKeyboardInput"}

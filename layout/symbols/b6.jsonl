@@ -8,7 +8,7 @@
 {"/rva":144112,"/size":448,"/vaddr":6442595056,"@id":"GetParent"}
 {"/rva":193232,"/size":0,"/vaddr":6442644176,"@id":"GetWindowRgnEx"}
 {"/rva":195424,"/size":0,"/vaddr":6442646368,"@id":"NtUserSetInternalWindowPos"}
-{"/rva":731700,"/size":0,"/vaddr":6443182644,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-1-0"}
+{"/rva":731684,"/size":0,"/vaddr":6443182628,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-1-0"}
 {"/rva":632152,"/size":0,"/vaddr":6443083096,"@id":"__imp_CharLowerBuffW"}
 {"/rva":630408,"/size":0,"/vaddr":6443081352,"@id":"__imp_GdiProcessSetup"}
 {"/rva":630520,"/size":0,"/vaddr":6443081464,"@id":"__imp_GetCharWidthA"}

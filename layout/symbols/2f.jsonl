@@ -15,6 +15,6 @@
 {"/rva":177648,"/size":80,"/vaddr":6442628592,"@id":"UnregisterDeviceNotification"}
 {"/rva":202788,"/size":36,"/vaddr":6442653732,"@id":"WPP_INIT_CONTROL_ARRAY"}
 {"/rva":58704,"/size":128,"/vaddr":6442509648,"@id":"__ClientAddFontResourceW"}
-{"/rva":699240,"/size":0,"/vaddr":6443150184,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_service_private_l1_1_0_dll"}
+{"/rva":699224,"/size":0,"/vaddr":6443150168,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_service_private_l1_1_0_dll"}
 {"/rva":637272,"/size":0,"/vaddr":6443088216,"@id":"__imp_NtRIMGetDevicePreparsedData"}
 {"/rva":637488,"/size":0,"/vaddr":6443088432,"@id":"__imp_NtUserLockWindowUpdate"}

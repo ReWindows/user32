@@ -23,4 +23,4 @@
 {"/rva":630232,"/size":0,"/vaddr":6443081176,"@id":"__imp_SetLayout"}
 {"/rva":815120,"/size":0,"/vaddr":6443266064,"@id":"__imp_WinStationSendMessageW"}
 {"/rva":633288,"/size":0,"/vaddr":6443084232,"@id":"__imp_isspace"}
-{"/rva":700576,"/size":0,"/vaddr":6443151520,"@id":"api-ms-win-power-base-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":700560,"/size":0,"/vaddr":6443151504,"@id":"api-ms-win-power-base-l1-1-0_NULL_THUNK_DATA_DLB"}

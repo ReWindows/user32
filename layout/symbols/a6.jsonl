@@ -13,4 +13,4 @@
 {"/rva":635848,"/size":0,"/vaddr":6443086792,"@id":"__imp_NtUserGetPointerInfoList"}
 {"/rva":634608,"/size":0,"/vaddr":6443085552,"@id":"__imp_NtUserLW_LoadFonts"}
 {"/rva":184384,"/size":16,"/vaddr":6442635328,"@id":"dummyImmLockImeDpi"}
-{"/rva":700656,"/size":0,"/vaddr":6443151600,"@id":"MSIMG32_NULL_THUNK_DATA_DLB"}
+{"/rva":700640,"/size":0,"/vaddr":6443151584,"@id":"MSIMG32_NULL_THUNK_DATA_DLB"}

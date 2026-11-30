@@ -12,7 +12,7 @@
 {"/procedure_size":3095,"/rva":94064,"/size":3095,"/vaddr":6442545008,"@id":"RealDefWindowProcWorker"}
 {"/rva":597648,"/size":32,"/vaddr":6443048592,"@id":"SetClassLongW"}
 {"/procedure_size":229,"/rva":117660,"/size":229,"/vaddr":6442568604,"@id":"SetMenuItemInfoStruct"}
-{"/rva":699368,"/size":0,"/vaddr":6443150312,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win32_subsystem_query_l1_1_0_dll"}
+{"/rva":699352,"/size":0,"/vaddr":6443150296,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win32_subsystem_query_l1_1_0_dll"}
 {"/rva":632240,"/size":0,"/vaddr":6443083184,"@id":"__imp_CharPrevExA"}
 {"/rva":630080,"/size":0,"/vaddr":6443081024,"@id":"__imp_GdiAddFontResourceW"}
 {"/rva":633880,"/size":0,"/vaddr":6443084824,"@id":"__imp_NtUserSetCursorIconDataEx"}

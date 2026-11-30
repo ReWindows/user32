@@ -1,7 +1,7 @@
 {"/rva":196128,"/size":0,"/vaddr":6442647072,"@id":"#ordinal2010"}
 {"/rva":142752,"/size":0,"/vaddr":6442593696,"@id":"#ordinal2712"}
 {"/rva":627248,"/size":0,"/vaddr":6443078192,"@id":"??_7?$CBaseLocalHook@$06@@6B@"}
-{"/rva":667512,"/size":0,"/vaddr":6443118456,"@id":"??_C@_0CH@KDLBKGJD@?$HL7B051648?9D996?9466B?981C5?947E032@"}
+{"/rva":667456,"/size":0,"/vaddr":6443118400,"@id":"??_C@_0CH@KDLBKGJD@?$HL7B051648?9D996?9466B?981C5?947E032@"}
 {"/rva":364188,"/size":216,"/vaddr":6442815132,"@id":"?ECSetPasswordChar@@YAXPEAUtagED@@I@Z"}
 {"/rva":479072,"/size":0,"/vaddr":6442930016,"@id":"?MDIActivateDlgProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/rva":781752,"/size":0,"/vaddr":6443232696,"@id":"?szERROR@@3PAGA"}
@@ -14,7 +14,7 @@
 {"/rva":191696,"/size":16,"/vaddr":6442642640,"@id":"NtUserEnableMouseInPointerForWindow"}
 {"/rva":563328,"/size":176,"/vaddr":6443014272,"@id":"RemovePropA"}
 {"/rva":91200,"/size":16,"/vaddr":6442542144,"@id":"SetWindowLongPtrW"}
-{"/rva":732060,"/size":0,"/vaddr":6443183004,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-appinit-l1-1-0"}
+{"/rva":732044,"/size":0,"/vaddr":6443182988,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-appinit-l1-1-0"}
 {"/rva":153056,"/size":80,"/vaddr":6442604000,"@id":"__fnHkINDWORD"}
 {"/rva":635896,"/size":0,"/vaddr":6443086840,"@id":"__imp_NtUserGetDManipHookInitFunction"}
 {"/rva":632776,"/size":0,"/vaddr":6443083720,"@id":"__imp_RtlSetLastWin32Error"}

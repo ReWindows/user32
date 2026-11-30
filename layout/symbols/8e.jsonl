@@ -12,8 +12,8 @@
 {"/rva":563856,"/size":320,"/vaddr":6443014800,"@id":"SetClassLongPtrA"}
 {"/rva":52512,"/size":148,"/vaddr":6442503456,"@id":"SetProcessDpiAwarenessContext"}
 {"/rva":585920,"/size":32,"/vaddr":6443036864,"@id":"SwapMouseButton"}
-{"/rva":731980,"/size":0,"/vaddr":6443182924,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-private-l1-1-0"}
-{"/rva":731480,"/size":0,"/vaddr":6443182424,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
+{"/rva":731964,"/size":0,"/vaddr":6443182908,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-private-l1-1-0"}
+{"/rva":731464,"/size":0,"/vaddr":6443182408,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
 {"/rva":638704,"/size":0,"/vaddr":6443089648,"@id":"__imp_NtUserDeleteMenu"}
 {"/rva":637048,"/size":0,"/vaddr":6443087992,"@id":"__imp_NtUserRegisterServicesProcess"}
 {"/rva":635560,"/size":0,"/vaddr":6443086504,"@id":"__imp_NtUserTransformPoint"}
