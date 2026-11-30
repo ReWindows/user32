@@ -1,9 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":508848,"/size":80,"@id":"#ordinal1552"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157684,"/size":48,"@id":"??$DisplayDelete@UDISPLAYCONFIG_PATH_INFO_INTERNAL@@@@YAXPEAUDISPLAYCONFIG_PATH_INFO_INTERNAL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18948,"/size":68,"@id":"?LBEvent@@YAXPEAUtagLBIV@@IH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457116,"/size":116,"@id":"?LBGetScrollFlags@@YAKPEAUtagLBIV@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547848,"/size":60,"@id":"?SetWindowState@@YAXPEAUtagWND@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548880,"/size":32,"@id":"AllowForegroundActivation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483904,"/size":176,"@id":"ChangeMenuW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212544,"/size":16,"@id":"ExcludeUpdateRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155376,"/size":28,"@id":"FindWindowExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75984,"/size":272,"@id":"FindWindowExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110472,"/size":84,"@id":"IsClipCursorPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106247,"/size":18,"@id":"__imp_load_CreateAcceleratorTableW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114415,"/size":18,"@id":"__imp_load_DisplayConfigSetDeviceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106427,"/size":18,"@id":"__imp_load_GetKeyboardType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114505,"/size":18,"@id":"__imp_load_GetMonitorInfoW"}
