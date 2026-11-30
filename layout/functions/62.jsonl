@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":214912,"/size":16,"@id":"#ordinal2609"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215008,"/size":16,"@id":"#ordinal2609"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7284,"/size":124,"@id":"ApplyFunctionToObjects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214720,"/size":16,"@id":"GetDCEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519736,"/size":220,"@id":"GetWindowBordersWithCompatFlags2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162256,"/size":64,"@id":"IsImmersiveProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497424,"/size":32,"@id":"IsQueueAttached"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214816,"/size":16,"@id":"GetDCEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519832,"/size":220,"@id":"GetWindowBordersWithCompatFlags2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162208,"/size":64,"@id":"IsImmersiveProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497520,"/size":32,"@id":"IsQueueAttached"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5328,"/size":32,"@id":"SwitchToThisWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83708,"/size":40,"@id":"wcsncpycch"}

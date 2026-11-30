@@ -1,11 +1,11 @@
 {"/rva":547192,"/size":0,"/vaddr":6442998136,"@id":"??_C@_0BG@HKJMAPDL@ImmSetStatusWindowPos?$AA@"}
 {"/rva":62088,"/size":424,"/vaddr":6442513032,"@id":"AdjustWindowRectExInternal"}
-{"/rva":115280,"/size":76,"/vaddr":6442566224,"@id":"CreateIcoCur"}
+{"/rva":116528,"/size":76,"/vaddr":6442567472,"@id":"CreateIcoCur"}
 {"/rva":21028,"/size":256,"/vaddr":6442471972,"@id":"ImeBroadCastMsg"}
-{"/rva":216496,"/size":16,"/vaddr":6442667440,"@id":"RegisterBSDRWindow"}
+{"/rva":216592,"/size":16,"/vaddr":6442667536,"@id":"RegisterBSDRWindow"}
 {"/rva":659136,"/size":0,"/vaddr":6443110080,"@id":"StaticLookaside"}
-{"/rva":473728,"/size":452,"/vaddr":6442924672,"@id":"SvStartAdviseUpdate"}
-{"/rva":313096,"/size":84,"/vaddr":6442764040,"@id":"TransferTouchInput"}
+{"/rva":473824,"/size":452,"/vaddr":6442924768,"@id":"SvStartAdviseUpdate"}
+{"/rva":313192,"/size":84,"/vaddr":6442764136,"@id":"TransferTouchInput"}
 {"/rva":532624,"/size":0,"/vaddr":6442983568,"@id":"__imp_DisableThreadLibraryCalls"}
 {"/rva":531784,"/size":0,"/vaddr":6442982728,"@id":"__imp_GetWindowExtEx"}
 {"/rva":532488,"/size":0,"/vaddr":6442983432,"@id":"__imp_GlobalFlags"}

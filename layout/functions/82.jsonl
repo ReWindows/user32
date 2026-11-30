@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":14488,"/size":232,"@id":"DT_BreakAWord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437696,"/size":444,"@id":"DlgDirSelectHelper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214624,"/size":16,"@id":"GetClipCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215584,"/size":16,"@id":"GetWindowFeedbackSetting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333640,"/size":284,"@id":"IsSeShutdownNameEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338328,"/size":288,"@id":"ProcessAsyncDDEMsg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437792,"/size":444,"@id":"DlgDirSelectHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214720,"/size":16,"@id":"GetClipCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215680,"/size":16,"@id":"GetWindowFeedbackSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333736,"/size":284,"@id":"IsSeShutdownNameEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338424,"/size":288,"@id":"ProcessAsyncDDEMsg"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5500,"/size":164,"@id":"UnInitDManipHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144992,"/size":96,"@id":"__fnINOUTLPSIZE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144944,"/size":96,"@id":"__fnINOUTLPSIZE"}

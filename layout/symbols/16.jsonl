@@ -1,11 +1,11 @@
 {"/rva":557496,"/size":0,"/vaddr":6443008440,"@id":"??_C@_0BA@NDEIKCNO@OleUninitialize?$AA@"}
-{"/rva":173732,"/size":252,"/vaddr":6442624676,"@id":"CallWindowProcAorW"}
-{"/rva":161808,"/size":16,"/vaddr":6442612752,"@id":"CharUpperAStub"}
+{"/rva":173828,"/size":252,"/vaddr":6442624772,"@id":"CallWindowProcAorW"}
+{"/rva":161760,"/size":16,"/vaddr":6442612704,"@id":"CharUpperAStub"}
 {"/rva":4496,"/size":80,"/vaddr":6442455440,"@id":"CvtDec"}
-{"/rva":133296,"/size":672,"/vaddr":6442584240,"@id":"GetWindowWorker"}
-{"/rva":216336,"/size":16,"/vaddr":6442667280,"@id":"PaintMonitor"}
-{"/rva":507680,"/size":176,"/vaddr":6442958624,"@id":"PowerSuspendResumeCallback"}
-{"/rva":163536,"/size":80,"/vaddr":6442614480,"@id":"__fnHkINLPMSLLHOOKSTRUCT"}
+{"/rva":133248,"/size":672,"/vaddr":6442584192,"@id":"GetWindowWorker"}
+{"/rva":216432,"/size":16,"/vaddr":6442667376,"@id":"PaintMonitor"}
+{"/rva":507776,"/size":176,"/vaddr":6442958720,"@id":"PowerSuspendResumeCallback"}
+{"/rva":163488,"/size":80,"/vaddr":6442614432,"@id":"__fnHkINLPMSLLHOOKSTRUCT"}
 {"/rva":533312,"/size":0,"/vaddr":6442984256,"@id":"__imp_CharNextExA"}
 {"/rva":534152,"/size":0,"/vaddr":6442985096,"@id":"__imp_RtlUnicodeToMultiByteSize"}
 {"/rva":532768,"/size":0,"/vaddr":6442983712,"@id":"api-ms-win-core-localization-obsolete-l1-3-0_NULL_THUNK_DATA"}

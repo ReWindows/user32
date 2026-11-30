@@ -1,8 +1,8 @@
 {"/rva":552384,"/size":0,"/vaddr":6443003328,"@id":"??_C@_09EMDEGKGL@ComboLBox?$AA@"}
-{"/rva":119336,"/size":60,"/vaddr":6442570280,"@id":"BitmapWidth"}
-{"/rva":130544,"/size":32,"/vaddr":6442581488,"@id":"DdeInitializeW"}
-{"/rva":513056,"/size":44,"/vaddr":6442964000,"@id":"SetDisplayConfig2"}
-{"/rva":335360,"/size":288,"/vaddr":6442786304,"@id":"TabbedTextOutA"}
-{"/rva":504800,"/size":80,"/vaddr":6442955744,"@id":"__fnOUTLPSCROLLBARINFO"}
+{"/rva":120704,"/size":60,"/vaddr":6442571648,"@id":"BitmapWidth"}
+{"/rva":130496,"/size":32,"/vaddr":6442581440,"@id":"DdeInitializeW"}
+{"/rva":513152,"/size":44,"/vaddr":6442964096,"@id":"SetDisplayConfig2"}
+{"/rva":335456,"/size":288,"/vaddr":6442786400,"@id":"TabbedTextOutA"}
+{"/rva":504896,"/size":80,"/vaddr":6442955840,"@id":"__fnOUTLPSCROLLBARINFO"}
 {"/rva":531608,"/size":0,"/vaddr":6442982552,"@id":"__imp_GetPixel"}
 {"/rva":534688,"/size":0,"/vaddr":6442985632,"@id":"__imp_NtUserSystemParametersInfo"}

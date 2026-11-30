@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":510432,"/size":48,"@id":"BroadcastSystemMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510528,"/size":48,"@id":"BroadcastSystemMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9920,"/size":20,"@id":"DdeCreateStringHandleW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334160,"/size":128,"@id":"DrawTextA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160432,"/size":32,"@id":"GetCursorPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170800,"/size":28,"@id":"LoadBitmapW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174400,"/size":16,"@id":"MITActivateInputProcessing"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334256,"/size":128,"@id":"DrawTextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160384,"/size":32,"@id":"GetCursorPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170896,"/size":28,"@id":"LoadBitmapW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174496,"/size":16,"@id":"MITActivateInputProcessing"}

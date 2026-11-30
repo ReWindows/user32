@@ -1,9 +1,9 @@
-{"/rva":297080,"/size":616,"/vaddr":6442748024,"@id":"CliSaveImeHotKey"}
-{"/rva":88256,"/size":160,"/vaddr":6442539200,"@id":"CreateWindowInBandEx"}
-{"/rva":360944,"/size":136,"/vaddr":6442811888,"@id":"ECLock"}
+{"/rva":297176,"/size":616,"/vaddr":6442748120,"@id":"CliSaveImeHotKey"}
+{"/rva":88096,"/size":160,"/vaddr":6442539040,"@id":"CreateWindowInBandEx"}
+{"/rva":361040,"/size":136,"/vaddr":6442811984,"@id":"ECLock"}
 {"/rva":21340,"/size":244,"/vaddr":6442472284,"@id":"PaintRect"}
 {"/rva":60388,"/size":92,"/vaddr":6442511332,"@id":"_EndDManipHook"}
-{"/rva":621700,"/size":0,"/vaddr":6443072644,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-privateprofile-l1-1-1"}
+{"/rva":621716,"/size":0,"/vaddr":6443072660,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-privateprofile-l1-1-1"}
 {"/rva":533160,"/size":0,"/vaddr":6442984104,"@id":"__imp_CharUpperBuffW"}
 {"/rva":531920,"/size":0,"/vaddr":6442982864,"@id":"__imp_CreateCompatibleBitmap"}
 {"/rva":535760,"/size":0,"/vaddr":6442986704,"@id":"__imp_NtUserGetControlColor"}
@@ -11,4 +11,4 @@
 {"/rva":533056,"/size":0,"/vaddr":6442984000,"@id":"__imp_RegCloseKey"}
 {"/rva":532872,"/size":0,"/vaddr":6442983816,"@id":"__imp_SetCurrentDirectoryW"}
 {"/rva":656144,"/size":0,"/vaddr":6443107088,"@id":"gDefaultClasses"}
-{"/rva":422220,"/size":540,"/vaddr":6442873164,"@id":"xxxSetLBScrollParms"}
+{"/rva":422316,"/size":540,"/vaddr":6442873260,"@id":"xxxSetLBScrollParms"}

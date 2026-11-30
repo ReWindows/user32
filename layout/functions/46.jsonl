@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":191584,"/size":144,"@id":"ButtonWndProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115076,"/size":204,"@id":"CheckImageSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518068,"/size":60,"@id":"GetCaptionChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466416,"/size":16,"@id":"MITSynthesizeMouseWheel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344236,"/size":152,"@id":"RectFromDLURect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451696,"/size":256,"@id":"TranslateMDISysAccel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179964,"/size":364,"@id":"xxxSetFrameTitle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191680,"/size":144,"@id":"ButtonWndProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116324,"/size":204,"@id":"CheckImageSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518164,"/size":60,"@id":"GetCaptionChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466512,"/size":16,"@id":"MITSynthesizeMouseWheel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344332,"/size":152,"@id":"RectFromDLURect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451792,"/size":256,"@id":"TranslateMDISysAccel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180060,"/size":364,"@id":"xxxSetFrameTitle"}
