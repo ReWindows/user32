@@ -1,11 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":557344,"/size":32,"@id":"#ordinal2575"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157776,"/size":32,"@id":"#ordinal2599"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334720,"/size":192,"@id":"?ComboBoxMsgOKInInit@@YAHIPEA_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328080,"/size":48,"@id":"?GetPointerFrameArrivalTimes@@YAHIIPEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460644,"/size":276,"@id":"?LBGetText@@YAHPEAUtagLBIV@@HHHPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":461076,"/size":312,"@id":"?xxxLBBinarySearchString@@YAHPEAUtagLBIV@@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211376,"/size":16,"@id":"AddVisualIdentifier"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491504,"/size":32,"@id":"GetMenuContextHelpId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7680,"/size":32,"@id":"ValidateRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198208,"/size":152,"@id":"__ClientExtTextOutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210592,"/size":332,"@id":"__report_gsfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110320,"/size":133,"@id":"InternalClipCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112983,"/size":18,"@id":"__imp_load_ValidateRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104416,"/size":390,"@id":"__report_gsfailure"}
