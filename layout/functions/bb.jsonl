@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":32560,"/size":60,"@id":"BitmapWidth"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154960,"/size":28,"@id":"DdeInitializeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202736,"/size":16,"@id":"NtGdiDdDDIDestroyDCFromMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360416,"/size":272,"@id":"TabbedTextOutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155760,"/size":28,"@id":"DdeInitializeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203536,"/size":16,"@id":"NtGdiDdDDIDestroyDCFromMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360608,"/size":272,"@id":"TabbedTextOutA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9408,"/size":128,"@id":"__fnOUTLPSCROLLBARINFO"}
