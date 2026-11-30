@@ -5,4 +5,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":200960,"/size":16,"@id":"GetListBoxInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201376,"/size":16,"@id":"GetSystemMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514948,"/size":507,"@id":"SdcCompat::ConvertDisplayConfigToInternalPaths"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504592,"/size":96,"@id":"__fnKEYBOARDCORRECTIONCALLOUT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504752,"/size":96,"@id":"__fnKEYBOARDCORRECTIONCALLOUT"}

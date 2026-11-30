@@ -3,7 +3,7 @@
 {"/rva":37808,"/size":48,"/vaddr":6442488752,"@id":"?DefWindowProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
 {"/rva":353964,"/size":92,"/vaddr":6442804908,"@id":"?ECNextIch@@YAKPEAUtagED@@PEADK@Z"}
 {"/rva":299180,"/size":228,"/vaddr":6442750124,"@id":"?GetMouseKeyState@@YAGXZ"}
-{"/rva":386336,"/size":1000,"/vaddr":6442837280,"@id":"?SLDrawText@@YAXPEAUtagED@@PEAUHDC__@@K@Z"}
+{"/rva":386488,"/size":1000,"/vaddr":6442837432,"@id":"?SLDrawText@@YAXPEAUtagED@@PEAUHDC__@@K@Z"}
 {"/rva":493664,"/size":0,"/vaddr":6442944608,"@id":"CharNextExA"}
 {"/rva":63088,"/size":580,"/vaddr":6442514032,"@id":"CreateIconIndirect"}
 {"/rva":5048,"/size":52,"/vaddr":6442455992,"@id":"GetResizableBorderHeightForDpi"}

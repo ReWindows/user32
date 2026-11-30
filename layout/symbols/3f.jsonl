@@ -13,7 +13,7 @@
 {"/rva":6336,"/size":32,"/vaddr":6442457280,"@id":"SetModernAppWindow"}
 {"/rva":499344,"/size":128,"/vaddr":6442950288,"@id":"ToAscii"}
 {"/rva":631348,"/size":0,"/vaddr":6443082292,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
-{"/rva":504096,"/size":80,"/vaddr":6442955040,"@id":"__fnINOUTDRAG"}
+{"/rva":504256,"/size":80,"/vaddr":6442955200,"@id":"__fnINOUTDRAG"}
 {"/rva":546536,"/size":0,"/vaddr":6442997480,"@id":"__imp_NtUserDisableImmersiveOwner"}
 {"/rva":544736,"/size":0,"/vaddr":6442995680,"@id":"__imp_NtUserSignalRedirectionStartComplete"}
 {"/rva":544632,"/size":0,"/vaddr":6442995576,"@id":"__imp_NtUserUpdateDefaultDesktopThumbnail"}

@@ -10,7 +10,7 @@
 {"/rva":201744,"/size":0,"/vaddr":6442652688,"@id":"InitializeInputDeviceInjection"}
 {"/rva":188652,"/size":84,"/vaddr":6442639596,"@id":"MapServerToClientPfn"}
 {"/rva":455168,"/size":96,"/vaddr":6442906112,"@id":"MessageBoxA"}
-{"/rva":504176,"/size":96,"/vaddr":6442955120,"@id":"__fnINOUTMENUGETOBJECT"}
+{"/rva":504336,"/size":96,"/vaddr":6442955280,"@id":"__fnINOUTMENUGETOBJECT"}
 {"/rva":539848,"/size":0,"/vaddr":6442990792,"@id":"__imp_DeleteMetaFile"}
 {"/rva":546032,"/size":0,"/vaddr":6442996976,"@id":"__imp_NtUserGetPointerCursorId"}
 {"/rva":205115,"/size":12,"/vaddr":6442656059,"@id":"__imp_load_EdpClearClipboardMetaData"}

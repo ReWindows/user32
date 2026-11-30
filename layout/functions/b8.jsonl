@@ -7,4 +7,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":202480,"/size":16,"@id":"NtUserRegisterBSDRWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528528,"/size":208,"@id":"PSMGetTextExtent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170848,"/size":192,"@id":"RegisterUserApiHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503872,"/size":80,"@id":"__fnINLPDELETEITEMSTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504032,"/size":80,"@id":"__fnINLPDELETEITEMSTRUCT"}

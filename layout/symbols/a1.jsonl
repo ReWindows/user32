@@ -6,7 +6,7 @@
 {"/rva":170096,"/size":96,"/vaddr":6442621040,"@id":"GetUserObjectInformationA"}
 {"/rva":201616,"/size":16,"/vaddr":6442652560,"@id":"NtUserGhostWindowFromHungWindow"}
 {"/rva":202960,"/size":16,"/vaddr":6442653904,"@id":"SetCoreWindow"}
-{"/rva":504896,"/size":160,"/vaddr":6442955840,"@id":"__fnPOUTLPINT"}
+{"/rva":503792,"/size":160,"/vaddr":6442954736,"@id":"__fnPOUTLPINT"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"__imp_NtMITDisableMouseIntercept"}
 {"/rva":546384,"/size":0,"/vaddr":6442997328,"@id":"__imp_NtUserEnableWindowResizeOptimization"}
 {"/rva":544936,"/size":0,"/vaddr":6442995880,"@id":"__imp_NtUserSetMirrorRendering"}

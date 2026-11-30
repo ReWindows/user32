@@ -1,7 +1,7 @@
 {"/rva":484400,"/size":0,"/vaddr":6442935344,"@id":"#ordinal2540"}
 {"/rva":191264,"/size":144,"/vaddr":6442642208,"@id":"?ButtonWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/rva":205280,"/size":16,"/vaddr":6442656224,"@id":"?Pel8Checked@@YAEPEAEI0@Z"}
-{"/rva":385344,"/size":992,"/vaddr":6442836288,"@id":"?SLDrawLine@@YAXPEAUtagED@@PEAUHDC__@@HHKHH@Z"}
+{"/rva":385496,"/size":992,"/vaddr":6442836440,"@id":"?SLDrawLine@@YAXPEAUtagED@@PEAUHDC__@@HHKHH@Z"}
 {"/rva":497088,"/size":48,"/vaddr":6442948032,"@id":"CascadeChildWindows"}
 {"/rva":89472,"/size":80,"/vaddr":6442540416,"@id":"GetClassInfoW"}
 {"/rva":126176,"/size":352,"/vaddr":6442577120,"@id":"IsWindowVisible"}

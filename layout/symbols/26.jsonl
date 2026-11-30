@@ -1,7 +1,7 @@
 {"/rva":170404,"/size":0,"/vaddr":6442621348,"@id":"?ExitWindowsWorker@@YAHIH@Z"}
 {"/rva":435532,"/size":124,"/vaddr":6442886476,"@id":"?LBCalcVarITopScrollAmt@@YAHPEAUtagLBIV@@HH@Z"}
 {"/rva":372940,"/size":364,"/vaddr":6442823884,"@id":"?MLEnsureCaretVisible@@YAHPEAUtagED@@@Z"}
-{"/rva":380764,"/size":1760,"/vaddr":6442831708,"@id":"?MLScroll@@YAJPEAUtagED@@HHHH@Z"}
+{"/rva":380916,"/size":1760,"/vaddr":6442831860,"@id":"?MLScroll@@YAJPEAUtagED@@HHHH@Z"}
 {"/rva":86832,"/size":272,"/vaddr":6442537776,"@id":"CreateWindowInBand"}
 {"/rva":11376,"/size":48,"/vaddr":6442462320,"@id":"DrawTextExW"}
 {"/rva":513040,"/size":64,"/vaddr":6442963984,"@id":"GetWindowModuleFileNameA"}
