@@ -1,19 +1,19 @@
-{"/procedure_size":98,"/rva":508848,"/size":98,"/vaddr":6442959792,"@id":"<lambda_7e6bba2a811224aef299adbb422d8192>::operator()<HashTable<void * __ptr64>,unsigned __int64 & __ptr64>"}
-{"/rva":167260,"/size":0,"/vaddr":6442618204,"@id":"??0UserWindowPropMangerClassA@@AEAA@XZ"}
-{"/rva":577496,"/size":0,"/vaddr":6443028440,"@id":"??_C@_0BG@HKJMAPDL@ImmSetStatusWindowPos?$AA@"}
-{"/rva":427888,"/size":16,"/vaddr":6442878832,"@id":"?DispatchLocalReAlloc@@YAPEAXPEAXII0PEAPEAX@Z"}
-{"/rva":542480,"/size":448,"/vaddr":6442993424,"@id":"?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z"}
-{"/rva":123052,"/size":72,"/vaddr":6442573996,"@id":"?SetFeKeyboardFlags@@YAXGPEAUtagFE_KEYBOARDS@@@Z"}
-{"/rva":354484,"/size":248,"/vaddr":6442805428,"@id":"?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z"}
+{"/procedure_size":98,"/rva":508416,"/size":98,"/vaddr":6442959360,"@id":"<lambda_7e6bba2a811224aef299adbb422d8192>::operator()<HashTable<void * __ptr64>,unsigned __int64 & __ptr64>"}
+{"/rva":167548,"/size":0,"/vaddr":6442618492,"@id":"??0UserWindowPropMangerClassA@@AEAA@XZ"}
+{"/rva":577352,"/size":0,"/vaddr":6443028296,"@id":"??_C@_0BG@HKJMAPDL@ImmSetStatusWindowPos?$AA@"}
+{"/rva":427456,"/size":16,"/vaddr":6442878400,"@id":"?DispatchLocalReAlloc@@YAPEAXPEAXII0PEAPEAX@Z"}
+{"/rva":542048,"/size":448,"/vaddr":6442992992,"@id":"?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z"}
+{"/rva":119580,"/size":72,"/vaddr":6442570524,"@id":"?SetFeKeyboardFlags@@YAXGPEAUtagFE_KEYBOARDS@@@Z"}
+{"/rva":354052,"/size":248,"/vaddr":6442804996,"@id":"?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z"}
 {"/rva":698680,"/size":0,"/vaddr":6443149624,"@id":"?pfn16GlobalFree@@3P6AXG@ZEA"}
-{"/procedure_size":70,"/rva":89976,"/size":70,"/vaddr":6442540920,"@id":"CreateIcoCur"}
-{"/procedure_size":252,"/rva":25492,"/size":252,"/vaddr":6442476436,"@id":"ImeBroadCastMsg"}
-{"/rva":212688,"/size":16,"/vaddr":6442663632,"@id":"RegisterBSDRWindow"}
-{"/rva":561640,"/size":0,"/vaddr":6443012584,"@id":"__imp_DisableThreadLibraryCalls"}
+{"/procedure_size":70,"/rva":57740,"/size":70,"/vaddr":6442508684,"@id":"CreateIcoCur"}
+{"/procedure_size":252,"/rva":132268,"/size":252,"/vaddr":6442583212,"@id":"ImeBroadCastMsg"}
+{"/rva":211072,"/size":16,"/vaddr":6442662016,"@id":"RegisterBSDRWindow"}
+{"/rva":561600,"/size":0,"/vaddr":6443012544,"@id":"__imp_DisableThreadLibraryCalls"}
 {"/rva":560824,"/size":0,"/vaddr":6443011768,"@id":"__imp_GetWindowExtEx"}
-{"/rva":561472,"/size":0,"/vaddr":6443012416,"@id":"__imp_GlobalFlags"}
-{"/rva":564608,"/size":0,"/vaddr":6443015552,"@id":"__imp_NtMITUpdateInputGlobals"}
-{"/rva":563368,"/size":0,"/vaddr":6443014312,"@id":"__imp_NtQueryInformationToken"}
-{"/rva":567696,"/size":0,"/vaddr":6443018640,"@id":"__imp_NtUserDwmGetRemoteSessionOcclusionEvent"}
-{"/rva":566128,"/size":0,"/vaddr":6443017072,"@id":"__imp_NtUserSetFeatureReportResponse"}
+{"/rva":561480,"/size":0,"/vaddr":6443012424,"@id":"__imp_GlobalFlags"}
+{"/rva":564584,"/size":0,"/vaddr":6443015528,"@id":"__imp_NtMITUpdateInputGlobals"}
+{"/rva":563344,"/size":0,"/vaddr":6443014288,"@id":"__imp_NtQueryInformationToken"}
+{"/rva":567672,"/size":0,"/vaddr":6443018616,"@id":"__imp_NtUserDwmGetRemoteSessionOcclusionEvent"}
+{"/rva":566104,"/size":0,"/vaddr":6443017048,"@id":"__imp_NtUserSetFeatureReportResponse"}
 {"/rva":564152,"/size":0,"/vaddr":6443015096,"@id":"__imp_NtUserUpdatePerUserSystemParameters"}

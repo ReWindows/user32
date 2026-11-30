@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":508848,"/size":98,"@id":"<lambda_7e6bba2a811224aef299adbb422d8192>::operator()<HashTable<void * __ptr64>,unsigned __int64 & __ptr64>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167260,"/size":108,"@id":"??0UserWindowPropMangerClassA@@AEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427888,"/size":16,"@id":"?DispatchLocalReAlloc@@YAPEAXPEAXII0PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542480,"/size":448,"@id":"?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123052,"/size":72,"@id":"?SetFeKeyboardFlags@@YAXGPEAUtagFE_KEYBOARDS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354484,"/size":248,"@id":"?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508416,"/size":98,"@id":"<lambda_7e6bba2a811224aef299adbb422d8192>::operator()<HashTable<void * __ptr64>,unsigned __int64 & __ptr64>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167548,"/size":108,"@id":"??0UserWindowPropMangerClassA@@AEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427456,"/size":16,"@id":"?DispatchLocalReAlloc@@YAPEAXPEAXII0PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542048,"/size":448,"@id":"?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119580,"/size":72,"@id":"?SetFeKeyboardFlags@@YAXGPEAUtagFE_KEYBOARDS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354052,"/size":248,"@id":"?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z"}
