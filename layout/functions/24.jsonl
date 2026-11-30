@@ -1,10 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":557312,"/size":80,"@id":"#ordinal2554"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145932,"/size":292,"@id":"?ResetUserApiHook@@YAXPEAUtagUSERAPIHOOK@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550240,"/size":80,"@id":"#ordinal2554"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144540,"/size":292,"@id":"?ResetUserApiHook@@YAXPEAUtagUSERAPIHOOK@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86020,"/size":320,"@id":"?RtlGetIdFromDirectory@@YAHPEAEHHHKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68468,"/size":60,"@id":"?_GetDlgItem@@YAPEAUtagWND@@PEAU1@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":224324,"/size":40,"@id":"Feature_Servicing_TopDownDIB__private_IsEnabledDeviceUsage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217968,"/size":16,"@id":"GetInputLocaleInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335568,"/size":96,"@id":"GetPointerTouchInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216144,"/size":16,"@id":"GetInputLocaleInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329024,"/size":96,"@id":"GetPointerTouchInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85168,"/size":48,"@id":"LoadCursorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510128,"/size":80,"@id":"OemToCharA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":576164,"/size":312,"@id":"SdcCompat::ValidateSDCv1ModeInfoArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503056,"/size":80,"@id":"OemToCharA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569092,"/size":312,"@id":"SdcCompat::ValidateSDCv1ModeInfoArray"}
