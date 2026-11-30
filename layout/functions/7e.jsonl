@@ -1,3 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":26624,"/size":240,"@id":"CloseClipboard"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28576,"/size":256,"@id":"GetClipboardFormatNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20208,"/size":288,"@id":"InsertMenuW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586420,"/size":808,"@id":"?DrawBox@@YAHPEAUHDC__@@PEAUtagRECT@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388316,"/size":180,"@id":"?ECGetBrush@@YAPEAUHBRUSH__@@PEAUtagED@@PEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518024,"/size":340,"@id":"?EnterReaderMode@@YAHPEAUtagREADERMODE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38704,"/size":80,"@id":"?ImeMarkUsedContext@@YAXPEAUHWND__@@PEAUHIMC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453216,"/size":264,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169472,"/size":32,"@id":"?RealEnableScrollBar@@YAHPEAUHWND__@@II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189348,"/size":292,"@id":"?xxxChildResize@@YAXPEAUtagWND@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182720,"/size":32,"@id":"CloseClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357984,"/size":288,"@id":"DdeDisconnectList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182624,"/size":32,"@id":"GetClipboardFormatNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129632,"/size":128,"@id":"InsertMenuW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521152,"/size":496,"@id":"IsSETEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80880,"/size":52,"@id":"PtiCurrent"}

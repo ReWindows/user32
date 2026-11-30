@@ -1,4 +1,9 @@
-{"@id":"DllMain","symbol_ids":["DllMain"]}
-{"@id":"EnumDisplayDevicesW","symbol_ids":["EnumDisplayDevicesW","EnumDisplayDevicesW_Forwarder"]}
-{"@id":"SetMenuInfo","symbol_ids":["SetMenuInfo","SetMenuInfo_Forwarder"]}
-{"@id":"SetWindowFeedbackSetting","symbol_ids":["SetWindowFeedbackSetting","SetWindowFeedbackSetting_Forwarder"]}
+{"@id":"?FreeLookasideEntry@@YAXPEAU_LOOKASIDE@@PEAX@Z","symbol_ids":["?FreeLookasideEntry@@YAXPEAU_LOOKASIDE@@PEAX@Z"]}
+{"@id":"?GetWindowWorker@@YAPEAUtagWND@@PEAU1@IH@Z","symbol_ids":["?GetWindowWorker@@YAPEAUtagWND@@PEAU1@IH@Z","GetWindowWorker"]}
+{"@id":"?RealDrawCaption@@YAHPEAUHWND__@@PEAUHDC__@@PEBUtagRECT@@I@Z","symbol_ids":["?RealDrawCaption@@YAHPEAUHWND__@@PEAUHDC__@@PEBUtagRECT@@I@Z"]}
+{"@id":"DisplayExitWindowsWarnings","symbol_ids":["DisplayExitWindowsWarnings"]}
+{"@id":"EnumDisplayDevicesW","symbol_ids":["EnumDisplayDevicesW"]}
+{"@id":"MessageBoxExA","symbol_ids":["MessageBoxExA"]}
+{"@id":"NtUserUnlockWindowStation","symbol_ids":["NtUserUnlockWindowStation","UnlockWindowStation"]}
+{"@id":"SetMenuInfo","symbol_ids":["SetMenuInfo"]}
+{"@id":"`LoadCursorIconFromFileMap'::`1'::filt$0","symbol_ids":["`LoadCursorIconFromFileMap'::`1'::filt$0"]}
