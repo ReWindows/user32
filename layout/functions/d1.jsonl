@@ -1,3 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":32592,"/size":224,"@id":"GetCaretBlinkTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132759,"/size":133,"@id":"__imp_load_InjectGenericHidInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128154,"/size":14,"@id":"__imp_load_UnregisterPowerSettingNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151392,"/size":48,"@id":"?PowerNotificationCallback@@YAKPEAXK0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30040,"/size":80,"@id":"?ReadChunk@@YAHPEAU_FILEINFO@@PEAU_RTAG@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44832,"/size":320,"@id":"CreateIconFromResourceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193600,"/size":16,"@id":"GetCaretBlinkTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205184,"/size":21,"@id":"GetWindowLongW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204224,"/size":21,"@id":"IsWindow$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300640,"/size":32,"@id":"LookupIconIdFromDirectory"}

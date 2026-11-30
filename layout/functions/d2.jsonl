@@ -1,3 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":85920,"/size":256,"@id":"RegisterPowerSettingNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8160,"/size":256,"@id":"SendNotifyMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80336,"/size":256,"@id":"SetScrollInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185096,"/size":425,"@id":"?CreateIcoCurIndirect@@YAPEAUHICON__@@PEAUtagCURSORDATA@@IIPEBE1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340760,"/size":1392,"@id":"?ECSetFont@@YAXPEAUtagED@@PEAUHFONT__@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356268,"/size":176,"@id":"?ECUpdateFormat@@YAXPEAUtagED@@KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40936,"/size":877,"@id":"?LoadAniIcon@@YAPEAUHICON__@@PEAU_FILEINFO@@PEAGKKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427492,"/size":84,"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454400,"/size":464,"@id":"MessageBoxTimeoutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158208,"/size":96,"@id":"RegisterPowerSettingNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151440,"/size":112,"@id":"SendNotifyMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137232,"/size":272,"@id":"SetScrollInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175216,"/size":128,"@id":"__fnOUTLPRECT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310753,"/size":41,"@id":"`xxxCBInternalUpdateEditWindow'::`1'::fin$0"}

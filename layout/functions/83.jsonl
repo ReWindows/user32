@@ -1,6 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":123920,"/size":78,"@id":"IsActivateKeyboardLayoutPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103600,"/size":256,"@id":"PackTouchHitTestingProximityEvaluation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5168,"/size":240,"@id":"RegisterRawInputDevices"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24992,"/size":256,"@id":"SetParent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130771,"/size":12,"@id":"__imp_load_CloseWindowStation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119142,"/size":12,"@id":"__imp_load_ShowWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99944,"/size":463,"@id":"?GetMenuItemInfoInternalW@@YAHPEAUHMENU__@@IHPEAUtagMENUITEMINFOW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21832,"/size":375,"@id":"?InternalEnumObjects@@YAHPEAUHWINSTA__@@P6AHPEAG_J@Z2H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495484,"/size":52,"@id":"?InternalRelease@?$ComPtr@UIDCompositionVisualPartner2@@@WRL@Microsoft@@IEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359000,"/size":184,"@id":"?NextWordLpkCallBack@@YAXPEAUtagED@@KHPEAK1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462568,"/size":572,"@id":"?xxxSetStaticImage@@YAPEAXPEAUtagSTAT@@PEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5696,"/size":16,"@id":"CharUpperBuffW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192720,"/size":16,"@id":"CheckWindowThreadDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194576,"/size":16,"@id":"GetWindowCompositionInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198084,"/size":78,"@id":"IsEdpUtilGetEnterpriseContextByProcessPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473264,"/size":96,"@id":"PackTouchHitTestingProximityEvaluation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163344,"/size":32,"@id":"SetParent"}
