@@ -1,12 +1,12 @@
 {"/rva":577448,"/size":0,"/vaddr":6443028392,"@id":"??_C@_0BA@OCEOEGCO@ImmUnlockImeDpi?$AA@"}
-{"/rva":317940,"/size":252,"/vaddr":6442768884,"@id":"?CallWindowProcAorW@@YA_JP6A_JPEAUHWND__@@I_K_J@Z0W4_WM_VALUE@@12H@Z"}
-{"/rva":527600,"/size":32,"/vaddr":6442978544,"@id":"?InitTask@@YAHIKKPEBD0KKKKKKK@Z"}
-{"/rva":474848,"/size":96,"/vaddr":6442925792,"@id":"?ReaderFeedback@@YAXPEAUtagWND@@PEAUtagREADERINFO@@@Z"}
-{"/rva":485700,"/size":416,"/vaddr":6442936644,"@id":"?SvSpontPoke@@YAHPEAUtagSVR_CONV_INFO@@_J@Z"}
+{"/rva":317956,"/size":252,"/vaddr":6442768900,"@id":"?CallWindowProcAorW@@YA_JP6A_JPEAUHWND__@@I_K_J@Z0W4_WM_VALUE@@12H@Z"}
+{"/rva":527616,"/size":32,"/vaddr":6442978560,"@id":"?InitTask@@YAHIKKPEBD0KKKKKKK@Z"}
+{"/rva":474864,"/size":96,"/vaddr":6442925808,"@id":"?ReaderFeedback@@YAXPEAUtagWND@@PEAUtagREADERINFO@@@Z"}
+{"/rva":485716,"/size":416,"/vaddr":6442936660,"@id":"?SvSpontPoke@@YAHPEAUtagSVR_CONV_INFO@@_J@Z"}
 {"/rva":118416,"/size":0,"/vaddr":6442569360,"@id":"?ValidateDpiAwarenessContext@@YAKPEAUDPI_AWARENESS_CONTEXT__@@@Z"}
-{"/rva":533488,"/size":0,"/vaddr":6442984432,"@id":"BroadcastSystemMessage"}
+{"/rva":533504,"/size":0,"/vaddr":6442984448,"@id":"BroadcastSystemMessage"}
 {"/rva":11696,"/size":28,"/vaddr":6442462640,"@id":"DdeCreateStringHandleW"}
-{"/rva":346704,"/size":128,"/vaddr":6442797648,"@id":"DrawTextA"}
+{"/rva":346720,"/size":128,"/vaddr":6442797664,"@id":"DrawTextA"}
 {"/rva":5648,"/size":0,"/vaddr":6442456592,"@id":"GetCursorPos"}
 {"/rva":7164,"/size":124,"/vaddr":6442458108,"@id":"GetMaxTrackSize"}
 {"/procedure_size":291,"/rva":102156,"/size":291,"/vaddr":6442553100,"@id":"LazyInitClientDrawing"}
@@ -18,7 +18,7 @@
 {"/rva":563776,"/size":0,"/vaddr":6443014720,"@id":"__imp_NtUserGetPriorityClipboardFormat"}
 {"/rva":566912,"/size":0,"/vaddr":6443017856,"@id":"__imp_NtUserGhostWindowFromHungWindow"}
 {"/rva":566160,"/size":0,"/vaddr":6443017104,"@id":"__imp_NtUserSetDialogControlDpiChangeBehavior"}
-{"/procedure_size":21,"/rva":222315,"/size":21,"/vaddr":6442673259,"@id":"`RegisterDeviceNotificationWorker'::`1'::filt$0"}
+{"/procedure_size":21,"/rva":222331,"/size":21,"/vaddr":6442673275,"@id":"`RegisterDeviceNotificationWorker'::`1'::filt$0"}
 {"/rva":184576,"/size":0,"/vaddr":6442635520,"@id":"dummyImmConfigureIMEW"}
 {"/rva":184576,"/size":0,"/vaddr":6442635520,"@id":"dummyImmRegisterClient"}
 {"/rva":627528,"/size":0,"/vaddr":6443078472,"@id":"WINSTA_NULL_THUNK_DATA_DLN"}

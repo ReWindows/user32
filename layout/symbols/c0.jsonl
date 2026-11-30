@@ -1,8 +1,8 @@
 {"/rva":118160,"/size":0,"/vaddr":6442569104,"@id":"#ordinal2557"}
 {"/rva":91328,"/size":0,"/vaddr":6442542272,"@id":"?ConvertPNGToDIBIcon@@YAPEAXPEAEK@Z"}
-{"/rva":422528,"/size":312,"/vaddr":6442873472,"@id":"?CopyBitmap@@YAPEAUHBITMAP__@@PEAU1@@Z"}
+{"/rva":422544,"/size":312,"/vaddr":6442873488,"@id":"?CopyBitmap@@YAPEAUHBITMAP__@@PEAU1@@Z"}
 {"/rva":9120,"/size":0,"/vaddr":6442460064,"@id":"?CreateHook@CHookFactory@@SAPEAVILocalHook@@I@Z"}
-{"/rva":312032,"/size":528,"/vaddr":6442762976,"@id":"?Scale48@@YAXPEAKPEAEJHHHH1JHHJ@Z"}
+{"/rva":312048,"/size":528,"/vaddr":6442762992,"@id":"?Scale48@@YAXPEAKPEAEJHHHH1JHHJ@Z"}
 {"/rva":31456,"/size":80,"/vaddr":6442482400,"@id":"DefDlgProcW"}
 {"/rva":211440,"/size":0,"/vaddr":6442662384,"@id":"GetRegisteredRawInputDevices"}
 {"/procedure_size":417,"/rva":8512,"/size":417,"/vaddr":6442459456,"@id":"LoadICSLibrary"}

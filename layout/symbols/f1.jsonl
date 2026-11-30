@@ -1,13 +1,13 @@
 {"/rva":588228,"/size":0,"/vaddr":6443039172,"@id":"??_C@_03DBKJMAGF@End?$AA@"}
 {"/rva":579072,"/size":0,"/vaddr":6443030016,"@id":"??_C@_1CG@OGNFGGLN@?$AAk?$AAe?$AAy?$AAb?$AAo?$AAa?$AAr?$AAd?$AAl?$AAa?$AAy?$AAo?$AAu?$AAt?$AA?4?$AAi?$AAn?$AAi?$AA?$AA@"}
 {"/rva":197268,"/size":0,"/vaddr":6442648212,"@id":"?ConvertMemHandle@@YAPEAXPEAXI@Z"}
-{"/rva":462936,"/size":388,"/vaddr":6442913880,"@id":"?LogMessageBox@@YAHPEAU_ERROR_ELEMENT@@@Z"}
-{"/rva":342960,"/size":256,"/vaddr":6442793904,"@id":"DdeConnect"}
+{"/rva":462952,"/size":388,"/vaddr":6442913896,"@id":"?LogMessageBox@@YAHPEAU_ERROR_ELEMENT@@@Z"}
+{"/rva":342976,"/size":256,"/vaddr":6442793920,"@id":"DdeConnect"}
 {"/rva":211744,"/size":0,"/vaddr":6442662688,"@id":"GetWindowProcessHandle"}
-{"/rva":508736,"/size":16,"/vaddr":6442959680,"@id":"IsCharAlphaNumericAStub"}
+{"/rva":508752,"/size":16,"/vaddr":6442959696,"@id":"IsCharAlphaNumericAStub"}
 {"/procedure_size":67,"/rva":15544,"/size":67,"/vaddr":6442466488,"@id":"LBSetCItemFullMax"}
 {"/rva":212752,"/size":16,"/vaddr":6442663696,"@id":"RegisterPointerDeviceNotifications"}
-{"/rva":540880,"/size":528,"/vaddr":6442991824,"@id":"SetDisplayConfig"}
+{"/rva":540896,"/size":528,"/vaddr":6442991840,"@id":"SetDisplayConfig"}
 {"/rva":156480,"/size":32,"/vaddr":6442607424,"@id":"SetTimer"}
 {"/rva":214320,"/size":16,"/vaddr":6442665264,"@id":"WindowFromPhysicalPoint"}
 {"/rva":560200,"/size":0,"/vaddr":6443011144,"@id":"__imp_GetMapMode"}

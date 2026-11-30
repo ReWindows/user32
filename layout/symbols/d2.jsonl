@@ -1,9 +1,9 @@
 {"/rva":201504,"/size":0,"/vaddr":6442652448,"@id":"?CreateIcoCurIndirect@@YAPEAUHICON__@@PEAUtagCURSORDATA@@IIPEBE1@Z"}
-{"/rva":364716,"/size":1384,"/vaddr":6442815660,"@id":"?ECSetFont@@YAXPEAUtagED@@PEAUHFONT__@@H@Z"}
-{"/rva":380496,"/size":180,"/vaddr":6442831440,"@id":"?ECUpdateFormat@@YAXPEAUtagED@@KK@Z"}
+{"/rva":364732,"/size":1384,"/vaddr":6442815676,"@id":"?ECSetFont@@YAXPEAUtagED@@PEAUHFONT__@@H@Z"}
+{"/rva":380512,"/size":180,"/vaddr":6442831456,"@id":"?ECUpdateFormat@@YAXPEAUtagED@@KK@Z"}
 {"/rva":101272,"/size":0,"/vaddr":6442552216,"@id":"?LoadAniIcon@@YAPEAUHICON__@@PEAU_FILEINFO@@PEAGKKK@Z"}
-{"/rva":445348,"/size":92,"/vaddr":6442896292,"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z"}
-{"/rva":470576,"/size":464,"/vaddr":6442921520,"@id":"MessageBoxTimeoutW"}
+{"/rva":445364,"/size":92,"/vaddr":6442896308,"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z"}
+{"/rva":470592,"/size":464,"/vaddr":6442921536,"@id":"MessageBoxTimeoutW"}
 {"/rva":211152,"/size":16,"/vaddr":6442662096,"@id":"NtUserGetOwnerTransformedMonitorRect"}
 {"/rva":212048,"/size":16,"/vaddr":6442662992,"@id":"NtUserInjectTouchInput"}
 {"/rva":170272,"/size":96,"/vaddr":6442621216,"@id":"RegisterPowerSettingNotification"}
@@ -14,5 +14,5 @@
 {"/rva":194416,"/size":128,"/vaddr":6442645360,"@id":"__fnOUTLPRECT"}
 {"/rva":561736,"/size":0,"/vaddr":6443012680,"@id":"__imp_IsValidLocale"}
 {"/rva":565320,"/size":0,"/vaddr":6443016264,"@id":"__imp_NtUserRegisterEdgy"}
-{"/procedure_size":41,"/rva":334222,"/size":41,"/vaddr":6442785166,"@id":"`xxxCBInternalUpdateEditWindow'::`1'::fin$0"}
+{"/procedure_size":41,"/rva":334238,"/size":41,"/vaddr":6442785182,"@id":"`xxxCBInternalUpdateEditWindow'::`1'::fin$0"}
 {"/rva":561360,"/size":0,"/vaddr":6443012304,"@id":"api-ms-win-core-file-l1-1-0_NULL_THUNK_DATA"}

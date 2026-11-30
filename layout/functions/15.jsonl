@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":213840,"/size":16,"@id":"#ordinal2579"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171328,"/size":646,"@id":"?CreateDlgFont@@YAPEAUHFONT__@@PEAUHDC__@@PEAPEAGPEAUDLGTEMPLATE2@@KPEAHII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416876,"/size":164,"@id":"?MLGetLine@@YAJPEAUtagED@@KKPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416892,"/size":164,"@id":"?MLGetLine@@YAJPEAUtagED@@KKPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5416,"/size":48,"@id":"?SP_GetFmtValue@@YAPEBDPEBDPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527920,"/size":160,"@id":"?_CreateWindowEx@@YAPEAUHWND__@@KPEBG0KHHHHPEAU1@PEAUHMENU__@@PEAX3W4ZBID@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527936,"/size":160,"@id":"?_CreateWindowEx@@YAPEAUHWND__@@KPEBG0KHHHHPEAU1@PEAUHMENU__@@PEAX3W4ZBID@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210192,"/size":16,"@id":"DrawAnimatedRects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506208,"/size":32,"@id":"IMPQueryIMEW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506224,"/size":32,"@id":"IMPQueryIMEW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213488,"/size":16,"@id":"NtUserMagSetContextInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":331760,"/size":36,"@id":"`xxxCBCompleteEditWindow'::`1'::fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331776,"/size":36,"@id":"`xxxCBCompleteEditWindow'::`1'::fin$1"}

@@ -1,9 +1,9 @@
 {"/rva":578392,"/size":0,"/vaddr":6443029336,"@id":"??_C@_19FKLFLPMF@?$AAt?$AAr?$AAu?$AAe?$AA?$AA@"}
 {"/rva":576376,"/size":0,"/vaddr":6443027320,"@id":"??_C@_1BG@LEMKJAJM@?$AAG?$AAd?$AAi?$AAS?$AAc?$AAa?$AAl?$AAi?$AAn?$AAg?$AA?$AA@"}
 {"/rva":191276,"/size":0,"/vaddr":6442642220,"@id":"?ClearWindowState@@YAXPEAUtagWND@@I@Z"}
-{"/rva":217260,"/size":496,"/vaddr":6442668204,"@id":"?DIBFromBitmap@@YAPEAXPEAUHBITMAP__@@PEAUHDC__@@PEAK@Z"}
+{"/rva":217272,"/size":496,"/vaddr":6442668216,"@id":"?DIBFromBitmap@@YAPEAXPEAUHBITMAP__@@PEAUHDC__@@PEAK@Z"}
 {"/rva":179760,"/size":0,"/vaddr":6442630704,"@id":"CountClipboardFormats"}
-{"/rva":336688,"/size":160,"/vaddr":6442787632,"@id":"DlgDirSelectComboBoxExA"}
+{"/rva":336704,"/size":160,"/vaddr":6442787648,"@id":"DlgDirSelectComboBoxExA"}
 {"/rva":211536,"/size":16,"/vaddr":6442662480,"@id":"NtUserGetTitleBarInfo"}
 {"/rva":212896,"/size":0,"/vaddr":6442663840,"@id":"NtUserRemoveMenu"}
 {"/rva":160944,"/size":0,"/vaddr":6442611888,"@id":"RegisterClipboardFormatW"}

@@ -1,8 +1,8 @@
 {"/rva":213312,"/size":0,"/vaddr":6442664256,"@id":"#ordinal2532"}
 {"/rva":208480,"/size":0,"/vaddr":6442659424,"@id":"#ordinal2535"}
-{"/rva":540832,"/size":0,"/vaddr":6442991776,"@id":"#ordinal2619"}
+{"/rva":540848,"/size":0,"/vaddr":6442991792,"@id":"#ordinal2619"}
 {"/rva":212112,"/size":0,"/vaddr":6442663056,"@id":"#ordinal2705"}
-{"/rva":399656,"/size":856,"/vaddr":6442850600,"@id":"?MLMouseMotion@@YAXPEAUtagED@@IIPEAUtagPOINT@@@Z"}
+{"/rva":399672,"/size":856,"/vaddr":6442850616,"@id":"?MLMouseMotion@@YAXPEAUtagED@@IIPEAUtagPOINT@@@Z"}
 {"/rva":168960,"/size":48,"/vaddr":6442619904,"@id":"?SkipSz@@YAPEAEPEAG@Z"}
 {"/rva":56560,"/size":384,"/vaddr":6442507504,"@id":"CallNextHookEx"}
 {"/rva":179760,"/size":24,"/vaddr":6442630704,"@id":"CountClipboardFormatsStub"}

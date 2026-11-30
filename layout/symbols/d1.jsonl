@@ -4,9 +4,9 @@
 {"/rva":176984,"/size":88,"/vaddr":6442627928,"@id":"?ReadChunk@@YAHPEAU_FILEINFO@@PEAU_RTAG@@PEAX@Z"}
 {"/rva":73472,"/size":224,"/vaddr":6442524416,"@id":"CreateIconFromResourceEx"}
 {"/rva":210672,"/size":0,"/vaddr":6442661616,"@id":"GetCaretBlinkTime"}
-{"/procedure_size":21,"/rva":219776,"/size":21,"/vaddr":6442670720,"@id":"GetWindowLongW$filt$0"}
-{"/procedure_size":21,"/rva":219552,"/size":21,"/vaddr":6442670496,"@id":"IsWindow$filt$0"}
-{"/rva":323824,"/size":32,"/vaddr":6442774768,"@id":"LookupIconIdFromDirectory"}
+{"/procedure_size":21,"/rva":219792,"/size":21,"/vaddr":6442670736,"@id":"GetWindowLongW$filt$0"}
+{"/procedure_size":21,"/rva":219568,"/size":21,"/vaddr":6442670512,"@id":"IsWindow$filt$0"}
+{"/rva":323840,"/size":32,"/vaddr":6442774784,"@id":"LookupIconIdFromDirectory"}
 {"/rva":211264,"/size":16,"/vaddr":6442662208,"@id":"NtUserGetPointerDevices"}
 {"/rva":212624,"/size":16,"/vaddr":6442663568,"@id":"QueryBSDRWindow"}
 {"/rva":561728,"/size":0,"/vaddr":6443012672,"@id":"__imp_GetACP"}

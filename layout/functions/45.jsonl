@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":213632,"/size":16,"@id":"#ordinal2637"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191824,"/size":72,"@id":"?_DefSetText@@YAHPEAUHWND__@@PEBGH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551100,"/size":140,"@id":"?_TTAddLineAndSegmentIntersection@@YAXUtagPOINT@@0JJJJPEAU1@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551116,"/size":140,"@id":"?_TTAddLineAndSegmentIntersection@@YAXUtagPOINT@@0JJJJPEAU1@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":82256,"/size":544,"@id":"AdjustWindowRectExForDpi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521744,"/size":32,"@id":"CreateSystemThreads"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521760,"/size":32,"@id":"CreateSystemThreads"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213648,"/size":16,"@id":"NtUserSetShellWindowEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214272,"/size":16,"@id":"NtUserWaitForRedirectionStartComplete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520208,"/size":144,"@id":"TranslateAccelerator"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526688,"/size":128,"@id":"__xxxClientCallDelegateThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520224,"/size":144,"@id":"TranslateAccelerator"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526704,"/size":128,"@id":"__xxxClientCallDelegateThread"}

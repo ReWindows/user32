@@ -1,8 +1,8 @@
-{"/rva":509956,"/size":64,"/vaddr":6442960900,"@id":"?Delete@?$HashTable@PEAX@@QEAAXAEAUHashTableIter@1@@Z"}
+{"/rva":509972,"/size":64,"/vaddr":6442960916,"@id":"?Delete@?$HashTable@PEAX@@QEAAXAEAUHashTableIter@1@@Z"}
 {"/rva":135876,"/size":348,"/vaddr":6442586820,"@id":"?NeedsEndEllipsis@@YAHPEAUHDC__@@PEBGPEAHPEAUDRAWTEXTDATA@@I3H@Z"}
 {"/rva":100032,"/size":100,"/vaddr":6442550976,"@id":"?ReadFilePtrCopy@@YAHPEAU_FILEINFO@@PEAXK@Z"}
 {"/rva":46112,"/size":0,"/vaddr":6442497056,"@id":"?_GetWindowLong@@YAKPEAUtagWND@@HH@Z"}
-{"/rva":533856,"/size":256,"/vaddr":6442984800,"@id":"GetMenuItemInfoA"}
+{"/rva":533872,"/size":256,"/vaddr":6442984816,"@id":"GetMenuItemInfoA"}
 {"/rva":141168,"/size":256,"/vaddr":6442592112,"@id":"IsWindowUnicode"}
 {"/procedure_size":500,"/rva":190664,"/size":500,"/vaddr":6442641608,"@id":"MDIAddSysMenu"}
 {"/rva":210032,"/size":16,"/vaddr":6442660976,"@id":"NtUserDeleteWindowGroup"}
@@ -12,5 +12,5 @@
 {"/rva":566112,"/size":0,"/vaddr":6443017056,"@id":"__imp_NtUserSetForegroundWindowForApplication"}
 {"/rva":562912,"/size":0,"/vaddr":6443013856,"@id":"__imp_RtlInitStrongEnumerationHashTable"}
 {"/rva":215617,"/size":18,"/vaddr":6442666561,"@id":"__imp_load_EdpSetSourceIsEnlightenedForClipboard"}
-{"/procedure_size":21,"/rva":515154,"/size":21,"/vaddr":6442966098,"@id":"`InnerGrayStringAorW'::`1'::filt$1"}
+{"/procedure_size":21,"/rva":515170,"/size":21,"/vaddr":6442966114,"@id":"`InnerGrayStringAorW'::`1'::filt$1"}
 {"/rva":562056,"/size":0,"/vaddr":6443013000,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}

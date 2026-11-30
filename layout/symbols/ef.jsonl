@@ -1,10 +1,10 @@
 {"/rva":113204,"/size":128,"/vaddr":6442564148,"@id":"?ParseGdiScalingElement@@YAHXZ"}
 {"/rva":90908,"/size":180,"/vaddr":6442541852,"@id":"?_SetCursorIconData@@YAHPEAUHICON__@@PEAUtagCURSORDATA@@@Z"}
 {"/rva":19216,"/size":32,"/vaddr":6442470160,"@id":"EnumWindowStationsW"}
-{"/rva":504016,"/size":0,"/vaddr":6442954960,"@id":"GetAltTabInfo"}
+{"/rva":504032,"/size":0,"/vaddr":6442954976,"@id":"GetAltTabInfo"}
 {"/rva":212336,"/size":16,"/vaddr":6442663280,"@id":"NtUserLockWorkStation"}
 {"/procedure_size":42,"/rva":152628,"/size":42,"/vaddr":6442603572,"@id":"QdcCompat::GetNextModeArrayEntry"}
-{"/rva":477840,"/size":16,"/vaddr":6442928784,"@id":"ReasonCodeNeedsBugID"}
+{"/rva":477856,"/size":16,"/vaddr":6442928800,"@id":"ReasonCodeNeedsBugID"}
 {"/procedure_size":579,"/rva":68576,"/size":579,"/vaddr":6442519520,"@id":"RegisterDefaultClass"}
 {"/rva":564360,"/size":0,"/vaddr":6443015304,"@id":"__imp_NtUserLoadKeyboardLayoutEx"}
 {"/rva":563656,"/size":0,"/vaddr":6443014600,"@id":"__imp_NtUserUnregisterClass"}

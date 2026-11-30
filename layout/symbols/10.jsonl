@@ -1,8 +1,8 @@
 {"/rva":22344,"/size":0,"/vaddr":6442473288,"@id":"?DestroyIMEUI@@YAXPEAUtagIMEUI@@@Z"}
-{"/rva":375760,"/size":64,"/vaddr":6442826704,"@id":"?ECReleaseEditDC@@YAXPEAUtagED@@PEAUHDC__@@H@Z"}
+{"/rva":375776,"/size":64,"/vaddr":6442826720,"@id":"?ECReleaseEditDC@@YAXPEAUtagED@@PEAUHDC__@@H@Z"}
 {"/rva":125612,"/size":92,"/vaddr":6442576556,"@id":"?LoadCursorsAndIcons@@YAHXZ"}
 {"/rva":121180,"/size":196,"/vaddr":6442572124,"@id":"?OpenKeyboardLayoutFile@@YAPEAXPEAGGPEAI111PEAUtagKBDTABLE_MULT_INTERNAL@@@Z"}
-{"/rva":459776,"/size":64,"/vaddr":6442910720,"@id":"?Release@tagMNIDROPTARGET@@UEAAKXZ"}
+{"/rva":459792,"/size":64,"/vaddr":6442910736,"@id":"?Release@tagMNIDROPTARGET@@UEAAKXZ"}
 {"/rva":17752,"/size":152,"/vaddr":6442468696,"@id":"?xxxLBShowHideScrollBars@@YAXPEAUtagLBIV@@@Z"}
 {"/rva":60624,"/size":16,"/vaddr":6442511568,"@id":"DispatchMessageA"}
 {"/rva":129136,"/size":160,"/vaddr":6442580080,"@id":"GetRealWindowOwner"}
@@ -10,9 +10,9 @@
 {"/rva":211904,"/size":0,"/vaddr":6442662848,"@id":"InitializeInputDeviceInjection"}
 {"/rva":212176,"/size":0,"/vaddr":6442663120,"@id":"IsOneCoreTransformMode"}
 {"/rva":202480,"/size":80,"/vaddr":6442653424,"@id":"MapServerToClientPfn"}
-{"/rva":469440,"/size":96,"/vaddr":6442920384,"@id":"MessageBoxA"}
+{"/rva":469456,"/size":96,"/vaddr":6442920400,"@id":"MessageBoxA"}
 {"/rva":209968,"/size":16,"/vaddr":6442660912,"@id":"NtUserDeferWindowDpiChanges"}
-{"/rva":525712,"/size":96,"/vaddr":6442976656,"@id":"__fnINOUTMENUGETOBJECT"}
+{"/rva":525728,"/size":96,"/vaddr":6442976672,"@id":"__fnINOUTMENUGETOBJECT"}
 {"/rva":560632,"/size":0,"/vaddr":6443011576,"@id":"__imp_DeleteMetaFile"}
 {"/rva":567208,"/size":0,"/vaddr":6443018152,"@id":"__imp_NtUserGetPointerCursorId"}
 {"/rva":215545,"/size":18,"/vaddr":6442666489,"@id":"__imp_load_EdpClearClipboardMetaData"}

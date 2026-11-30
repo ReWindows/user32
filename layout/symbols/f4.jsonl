@@ -1,12 +1,12 @@
 {"/rva":581056,"/size":0,"/vaddr":6443032000,"@id":"??_C@_06LKBCGDFD@Button?$AA@"}
 {"/rva":699032,"/size":0,"/vaddr":6443149976,"@id":"?gpfnAvRevertMmThreadCharacteristics@@3P6AHPEAX@ZEA"}
-{"/rva":457520,"/size":32,"/vaddr":6442908464,"@id":"DefMDIChildProcA"}
+{"/rva":457536,"/size":32,"/vaddr":6442908480,"@id":"DefMDIChildProcA"}
 {"/rva":211824,"/size":0,"/vaddr":6442662768,"@id":"HiliteMenuItem"}
 {"/rva":74336,"/size":24,"/vaddr":6442525280,"@id":"LoadImageW"}
-{"/rva":530192,"/size":512,"/vaddr":6442981136,"@id":"PaintDesktop"}
-{"/rva":525248,"/size":112,"/vaddr":6442976192,"@id":"__fnTOUCHHITTESTING"}
+{"/rva":530208,"/size":512,"/vaddr":6442981152,"@id":"PaintDesktop"}
+{"/rva":525264,"/size":112,"/vaddr":6442976208,"@id":"__fnTOUCHHITTESTING"}
 {"/rva":563944,"/size":0,"/vaddr":6443014888,"@id":"__imp_NtUserCreateWindowStation"}
 {"/rva":565976,"/size":0,"/vaddr":6443016920,"@id":"__imp_NtUserSetShellWindowEx"}
 {"/rva":566208,"/size":0,"/vaddr":6443017152,"@id":"__imp_NtUserSetTimer"}
 {"/rva":562824,"/size":0,"/vaddr":6443013768,"@id":"__imp_RtlFreeUnicodeString"}
-{"/procedure_size":13,"/rva":219339,"/size":13,"/vaddr":6442670283,"@id":"`_GetChildControl'::`1'::filt$0"}
+{"/procedure_size":13,"/rva":219355,"/size":13,"/vaddr":6442670299,"@id":"`_GetChildControl'::`1'::filt$0"}

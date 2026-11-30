@@ -1,11 +1,11 @@
 {"/rva":577224,"/size":0,"/vaddr":6443028168,"@id":"??_C@_0BJ@ONKIJFKB@ImmSetCompositionStringW?$AA@"}
-{"/rva":545368,"/size":300,"/vaddr":6442996312,"@id":"?DrawIt@@YAHPEAUHDC__@@PEAUtagRECT@@IG@Z"}
-{"/rva":426816,"/size":288,"/vaddr":6442877760,"@id":"?InternalDdeQueryString@@YAKKPEAUHSZ__@@PEAXKH@Z"}
+{"/rva":545384,"/size":300,"/vaddr":6442996328,"@id":"?DrawIt@@YAHPEAUHDC__@@PEAUtagRECT@@IG@Z"}
+{"/rva":426832,"/size":288,"/vaddr":6442877776,"@id":"?InternalDdeQueryString@@YAKKPEAUHSZ__@@PEAXKH@Z"}
 {"/rva":178304,"/size":32,"/vaddr":6442629248,"@id":"AllowSetForegroundWindow"}
 {"/procedure_size":31,"/rva":57092,"/size":31,"/vaddr":6442508036,"@id":"CLocalHookManager::GetHookChainHeadOfType"}
-{"/rva":424592,"/size":384,"/vaddr":6442875536,"@id":"DdeAddData"}
+{"/rva":424608,"/size":384,"/vaddr":6442875552,"@id":"DdeAddData"}
 {"/rva":174096,"/size":32,"/vaddr":6442625040,"@id":"GetMessageExtraInfo"}
-{"/procedure_size":28,"/rva":221616,"/size":28,"/vaddr":6442672560,"@id":"GetSystemMetrics$fin$0"}
+{"/procedure_size":28,"/rva":221632,"/size":28,"/vaddr":6442672576,"@id":"GetSystemMetrics$fin$0"}
 {"/rva":184688,"/size":304,"/vaddr":6442635632,"@id":"GetTopWindow"}
 {"/procedure_size":97,"/rva":191172,"/size":97,"/vaddr":6442642116,"@id":"MDIRedrawFrame"}
 {"/rva":29152,"/size":208,"/vaddr":6442480096,"@id":"SetPropW"}

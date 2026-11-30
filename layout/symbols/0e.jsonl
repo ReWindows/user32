@@ -1,7 +1,7 @@
 {"/rva":105500,"/size":232,"/vaddr":6442556444,"@id":"?CliSetSingleHotKey@@YAHPEAU_KEY_BASIC_INFORMATION@@PEAX@Z"}
 {"/rva":697120,"/size":0,"/vaddr":6443148064,"@id":"?g_pfnEditWndProcW@@3P6A_JPEAUHWND__@@I_K_J@ZEA"}
 {"/rva":696872,"/size":0,"/vaddr":6443147816,"@id":"?pfnLoadResource@@3P6APEAXPEAX0@ZEA"}
-{"/rva":321328,"/size":32,"/vaddr":6442772272,"@id":"RegisterEdgy"}
+{"/rva":321344,"/size":32,"/vaddr":6442772288,"@id":"RegisterEdgy"}
 {"/rva":181056,"/size":0,"/vaddr":6442632000,"@id":"SetThreadDesktop"}
 {"/rva":561456,"/size":0,"/vaddr":6443012400,"@id":"__imp_LocalReAlloc"}
 {"/rva":567536,"/size":0,"/vaddr":6443018480,"@id":"__imp_NtUserEnumDisplayMonitors"}

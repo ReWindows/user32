@@ -1,9 +1,9 @@
 {"/rva":588944,"/size":0,"/vaddr":6443039888,"@id":"??_C@_1BC@LJHJGOKJ@?$AA?$CF?$AAw?$AAs?$AA?5?$AA?9?$AA?$CF?$AAw?$AAc?$AA?$AA@"}
-{"/rva":350064,"/size":592,"/vaddr":6442801008,"@id":"?DDEMLClientWndProc@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":350080,"/size":592,"/vaddr":6442801024,"@id":"?DDEMLClientWndProc@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/rva":697100,"/size":0,"/vaddr":6443148044,"@id":"?cHandlesAllocated@@3HA"}
 {"/rva":698696,"/size":0,"/vaddr":6443149640,"@id":"?gEventSource@@3_KA"}
-{"/procedure_size":21,"/rva":222099,"/size":21,"/vaddr":6442673043,"@id":"GetSubMenu$filt$0"}
-{"/rva":508784,"/size":0,"/vaddr":6442959728,"@id":"IsCharLowerW"}
+{"/procedure_size":21,"/rva":222115,"/size":21,"/vaddr":6442673059,"@id":"GetSubMenu$filt$0"}
+{"/rva":508800,"/size":0,"/vaddr":6442959744,"@id":"IsCharLowerW"}
 {"/procedure_size":494,"/rva":158672,"/size":494,"/vaddr":6442609616,"@id":"MenuLoadChicagoTemplates"}
 {"/procedure_size":1327,"/rva":103768,"/size":1327,"/vaddr":6442554712,"@id":"RtlLoadObjectFromDIBFile"}
 {"/rva":213056,"/size":16,"/vaddr":6442664000,"@id":"SetActiveWindow"}
