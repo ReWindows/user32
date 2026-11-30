@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":361540,"/size":88,"@id":"?ECInOutReconversionMode@@YAXPEAUtagED@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557176,"/size":40,"@id":"?Init@?$HashTable@_N@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467500,"/size":236,"@id":"?MDIActivateDlgProcWorker@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326292,"/size":208,"@id":"?ShutdownConversation@@YAXPEAUtagCONV_INFO@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130684,"/size":322,"@id":"?xxxLBSize@@YAXPEAUtagLBIV@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184672,"/size":64,"@id":"DeviceNotificationCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362244,"/size":88,"@id":"?ECInOutReconversionMode@@YAXPEAUtagED@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557416,"/size":40,"@id":"?Init@?$HashTable@_N@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467724,"/size":236,"@id":"?MDIActivateDlgProcWorker@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326996,"/size":208,"@id":"?ShutdownConversation@@YAXPEAUtagCONV_INFO@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130812,"/size":322,"@id":"?xxxLBSize@@YAXPEAUtagLBIV@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184800,"/size":64,"@id":"DeviceNotificationCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37004,"/size":64,"@id":"GetPrimaryMonitorRect"}

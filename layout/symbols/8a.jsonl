@@ -1,12 +1,12 @@
-{"/rva":292112,"/size":132,"/vaddr":6442743056,"@id":"??$Write@U?$_tlgWrapSz@D@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@D@@@Z"}
+{"/rva":293824,"/size":132,"/vaddr":6442744768,"@id":"??$Write@U?$_tlgWrapSz@D@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@D@@@Z"}
 {"/rva":634616,"/size":0,"/vaddr":6443085560,"@id":"??_C@_19GPGAIFNL@?$AA?4?$AAi?$AAc?$AAo@"}
-{"/rva":485088,"/size":448,"/vaddr":6442936032,"@id":"CheckMenuRadioItem"}
+{"/rva":485312,"/size":448,"/vaddr":6442936256,"@id":"CheckMenuRadioItem"}
 {"/rva":18928,"/size":224,"/vaddr":6442469872,"@id":"CsrBroadcastSystemMessageExW"}
 {"/procedure_size":25,"/rva":75648,"/size":25,"/vaddr":6442526592,"@id":"GetIcoCurHeight"}
-{"/rva":176816,"/size":32,"/vaddr":6442627760,"@id":"GetMessagePos"}
-{"/rva":187152,"/size":16,"/vaddr":6442638096,"@id":"NtUserGetCaretBlinkTime"}
-{"/rva":187344,"/size":16,"/vaddr":6442638288,"@id":"NtUserGetDisplayAutoRotationPreferences"}
-{"/rva":187392,"/size":16,"/vaddr":6442638336,"@id":"NtUserGetExtendedPointerDeviceProperty"}
+{"/rva":176944,"/size":32,"/vaddr":6442627888,"@id":"GetMessagePos"}
+{"/rva":187280,"/size":16,"/vaddr":6442638224,"@id":"NtUserGetCaretBlinkTime"}
+{"/rva":187472,"/size":16,"/vaddr":6442638416,"@id":"NtUserGetDisplayAutoRotationPreferences"}
+{"/rva":187520,"/size":16,"/vaddr":6442638464,"@id":"NtUserGetExtendedPointerDeviceProperty"}
 {"/rva":9468,"/size":180,"/vaddr":6442460412,"@id":"RtlMBMessageWParamCharToWCS"}
 {"/rva":115760,"/size":160,"/vaddr":6442566704,"@id":"_GetMenuDefaultItem"}
 {"/procedure_size":244,"/rva":107792,"/size":244,"/vaddr":6442558736,"@id":"_GetWindowLong"}
@@ -14,4 +14,4 @@
 {"/rva":621712,"/size":0,"/vaddr":6443072656,"@id":"__imp_NtUserGetDisplayAutoRotationPreferencesByProcessId"}
 {"/rva":621456,"/size":0,"/vaddr":6443072400,"@id":"__imp_NtUserGetPointerInputTransform"}
 {"/rva":619736,"/size":0,"/vaddr":6443070680,"@id":"__imp_NtUserUnregisterUserApiHook"}
-{"/rva":192733,"/size":18,"/vaddr":6442643677,"@id":"__imp_load_EdpGetAppLockerUniqueAppIdentifier"}
+{"/rva":192861,"/size":18,"/vaddr":6442643805,"@id":"__imp_load_EdpGetAppLockerUniqueAppIdentifier"}

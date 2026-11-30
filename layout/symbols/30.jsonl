@@ -1,13 +1,13 @@
 {"/rva":632368,"/size":0,"/vaddr":6443083312,"@id":"??_C@_1BG@DMFFACFP@?$AAg?$AAd?$AAi?$AAS?$AAc?$AAa?$AAl?$AAi?$AAn?$AAg@"}
-{"/rva":412988,"/size":96,"/vaddr":6442863932,"@id":"?BestSetLastDDEMLError@@YAXK@Z"}
-{"/rva":364392,"/size":292,"/vaddr":6442815336,"@id":"?ECPrevIch@@YAKPEAUtagED@@PEADK@Z"}
-{"/rva":551644,"/size":236,"/vaddr":6443002588,"@id":"?GetSystemModulePath@@YAIKPEAGKPEBG@Z"}
-{"/rva":408108,"/size":156,"/vaddr":6442859052,"@id":"?MLLineLength@@YAKPEAUtagED@@K@Z"}
+{"/rva":413216,"/size":96,"/vaddr":6442864160,"@id":"?BestSetLastDDEMLError@@YAXK@Z"}
+{"/rva":365096,"/size":292,"/vaddr":6442816040,"@id":"?ECPrevIch@@YAKPEAUtagED@@PEADK@Z"}
+{"/rva":551884,"/size":236,"/vaddr":6443002828,"@id":"?GetSystemModulePath@@YAIKPEAGKPEBG@Z"}
+{"/rva":408812,"/size":156,"/vaddr":6442859756,"@id":"?MLLineLength@@YAKPEAUtagED@@K@Z"}
 {"/rva":67584,"/size":56,"/vaddr":6442518528,"@id":"?ReadFilePtr@@YAHPEAU_FILEINFO@@PEAPEAXK@Z"}
 {"/rva":758496,"/size":0,"/vaddr":6443209440,"@id":"?gfDpiAwarenessInitialized@@3HA"}
 {"/rva":758520,"/size":0,"/vaddr":6443209464,"@id":"?pciiList@@3PEAUtagCL_INSTANCE_INFO@@EA"}
-{"/rva":549936,"/size":0,"/vaddr":6443000880,"@id":"RealGetWindowClass"}
-{"/rva":139072,"/size":128,"/vaddr":6442590016,"@id":"RtlWCSMessageWParamCharToMB"}
+{"/rva":550176,"/size":0,"/vaddr":6443001120,"@id":"RealGetWindowClass"}
+{"/rva":139200,"/size":128,"/vaddr":6442590144,"@id":"RtlWCSMessageWParamCharToMB"}
 {"/procedure_size":520,"/rva":29040,"/size":520,"/vaddr":6442479984,"@id":"SendRegisterMessageToClass"}
 {"/rva":613976,"/size":0,"/vaddr":6443064920,"@id":"__imp_CopyEnhMetaFileW"}
 {"/rva":613848,"/size":0,"/vaddr":6443064792,"@id":"__imp_GdiFixUpHandle"}
@@ -15,4 +15,4 @@
 {"/rva":620864,"/size":0,"/vaddr":6443071808,"@id":"__imp_NtUserMoveWindow"}
 {"/rva":620504,"/size":0,"/vaddr":6443071448,"@id":"__imp_NtUserRegisterPointerDeviceNotifications"}
 {"/rva":616856,"/size":0,"/vaddr":6443067800,"@id":"__imp__wcsicmp"}
-{"/rva":179760,"/size":16,"/vaddr":6442630704,"@id":"dummyImmWINNLSEnableIME"}
+{"/rva":179888,"/size":16,"/vaddr":6442630832,"@id":"dummyImmWINNLSEnableIME"}

@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":35464,"/size":332,"@id":"?CliGetImeHotKeysFromRegistry@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403296,"/size":176,"@id":"?SLKillFocus@@YAXPEAUtagED@@PEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195427,"/size":21,"@id":"GetWindowLongA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190752,"/size":16,"@id":"NtUserSetProcessRestrictionExemption"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411520,"/size":416,"@id":"PrivateExtractIconExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404000,"/size":176,"@id":"?SLKillFocus@@YAXPEAUtagED@@PEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195699,"/size":21,"@id":"GetWindowLongA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190880,"/size":16,"@id":"NtUserSetProcessRestrictionExemption"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412224,"/size":416,"@id":"PrivateExtractIconExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51408,"/size":264,"@id":"User32InitializeImmEntryTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191717,"/size":139,"@id":"__imp_load_PowerRegisterSuspendResumeNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179312,"/size":16,"@id":"dummyImmGetCompositionFontW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191845,"/size":139,"@id":"__imp_load_PowerRegisterSuspendResumeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179440,"/size":16,"@id":"dummyImmGetCompositionFontW"}

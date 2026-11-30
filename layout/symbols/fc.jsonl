@@ -1,13 +1,13 @@
 {"/rva":636896,"/size":0,"/vaddr":6443087840,"@id":"??_C@_1CA@GGLBOFAC@?$AAD?$AAD?$AAE?$AAM?$AAL?$AAA?$AAn?$AAs?$AAi?$AAS?$AAe?$AAr?$AAv?$AAe?$AAr@"}
-{"/rva":297104,"/size":16,"/vaddr":6442748048,"@id":"?Call@CMouseHook@@UEAA_JH_K_J@Z"}
-{"/rva":364144,"/size":144,"/vaddr":6442815088,"@id":"?ECMergeUndoInsertInfo@@YAXPEAUtagUNDO@@KK@Z"}
-{"/rva":605252,"/size":84,"/vaddr":6443056196,"@id":"?EnumPwndDlgChildProc@@YAHPEAUtagWND@@_J@Z"}
-{"/rva":194536,"/size":344,"/vaddr":6442645480,"@id":"?wil_details_GetCurrentFeatureEnabledState@@YA?ATwil_details_FeatureStateCache@@PEBUwil_details_FeatureDescriptor@@PEAH@Z"}
-{"/rva":585216,"/size":96,"/vaddr":6443036160,"@id":"AppendMenuA"}
+{"/rva":298816,"/size":16,"/vaddr":6442749760,"@id":"?Call@CMouseHook@@UEAA_JH_K_J@Z"}
+{"/rva":364848,"/size":144,"/vaddr":6442815792,"@id":"?ECMergeUndoInsertInfo@@YAXPEAUtagUNDO@@KK@Z"}
+{"/rva":605492,"/size":84,"/vaddr":6443056436,"@id":"?EnumPwndDlgChildProc@@YAHPEAUtagWND@@_J@Z"}
+{"/rva":193940,"/size":332,"/vaddr":6442644884,"@id":"?wil_details_GetCurrentFeatureEnabledState@@YA?ATwil_details_FeatureStateCache@@PEBUwil_details_FeatureDescriptor@@PEAH@Z"}
+{"/rva":585456,"/size":96,"/vaddr":6443036400,"@id":"AppendMenuA"}
 {"/rva":15632,"/size":32,"/vaddr":6442466576,"@id":"DestroyCaret"}
-{"/rva":207936,"/size":96,"/vaddr":6442658880,"@id":"GetPointerPenInfo"}
-{"/rva":188544,"/size":0,"/vaddr":6442639488,"@id":"InitializeTouchInjection"}
-{"/rva":187632,"/size":16,"/vaddr":6442638576,"@id":"NtUserMagGetContextInformation"}
+{"/rva":208208,"/size":96,"/vaddr":6442659152,"@id":"GetPointerPenInfo"}
+{"/rva":188672,"/size":0,"/vaddr":6442639616,"@id":"InitializeTouchInjection"}
+{"/rva":187760,"/size":16,"/vaddr":6442638704,"@id":"NtUserMagGetContextInformation"}
 {"/procedure_size":1248,"/rva":64112,"/size":1248,"/vaddr":6442515056,"@id":"RegisterClassExWOWW"}
 {"/rva":11488,"/size":112,"/vaddr":6442462432,"@id":"__fnINOUTLPSCROLLINFO"}
 {"/rva":757416,"/size":0,"/vaddr":6443208360,"@id":"__hmod__MSIMG32_dll"}
@@ -17,4 +17,4 @@
 {"/rva":621520,"/size":0,"/vaddr":6443072464,"@id":"__imp_NtUserGetPointerDevice"}
 {"/rva":621512,"/size":0,"/vaddr":6443072456,"@id":"__imp_NtUserGetPointerDeviceCursors"}
 {"/rva":618992,"/size":0,"/vaddr":6443069936,"@id":"__imp_NtUserShowCaret"}
-{"/rva":192504,"/size":139,"/vaddr":6442643448,"@id":"__imp_load_EdpCanCallerAccessWin32Clipboard"}
+{"/rva":192632,"/size":139,"/vaddr":6442643576,"@id":"__imp_load_EdpCanCallerAccessWin32Clipboard"}

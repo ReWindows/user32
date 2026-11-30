@@ -1,18 +1,18 @@
-{"/rva":190688,"/size":0,"/vaddr":6442641632,"@id":"#ordinal2549"}
+{"/rva":190816,"/size":0,"/vaddr":6442641760,"@id":"#ordinal2549"}
 {"/rva":16464,"/size":0,"/vaddr":6442467408,"@id":"#ordinal2600"}
-{"/procedure_size":97,"/rva":555224,"/size":97,"/vaddr":6443006168,"@id":"<lambda_c3a9ea51112eca2c73c2575dd52bea0e>::operator()<HashTable<void *>,unsigned __int64 &>"}
-{"/rva":126076,"/size":0,"/vaddr":6442577020,"@id":"?GetSizeDialogTemplate@@YAKPEAUHINSTANCE__@@PEBUDLGTEMPLATE@@@Z"}
-{"/rva":465168,"/size":88,"/vaddr":6442916112,"@id":"?LBGetVariableHeightItemHeight@@YAHPEAUtagLBIV@@H@Z"}
-{"/rva":405380,"/size":292,"/vaddr":6442856324,"@id":"?SLPasteText@@YAKPEAUtagED@@@Z"}
-{"/rva":343720,"/size":232,"/vaddr":6442794664,"@id":"?SendMessageFontToDescendants@@YAXPEAUtagWND@@PEAUHFONT__@@@Z"}
-{"/rva":761296,"/size":0,"/vaddr":6443212240,"@id":"?gdwEMIThreadID@@3PEAXEA"}
-{"/rva":124096,"/size":0,"/vaddr":6442575040,"@id":"?xxxRemoveDefaultButton@@YAXPEAUtagWND@@0@Z"}
-{"/rva":154624,"/size":0,"/vaddr":6442605568,"@id":"CreateMenuFromResource"}
-{"/rva":463760,"/size":192,"/vaddr":6442914704,"@id":"DlgDirSelectExA"}
-{"/rva":168512,"/size":96,"/vaddr":6442619456,"@id":"GetProcessDpiAwarenessInternal"}
-{"/rva":188960,"/size":16,"/vaddr":6442639904,"@id":"NtUserLogicalToPhysicalDpiPointForWindow"}
-{"/rva":190240,"/size":16,"/vaddr":6442641184,"@id":"NtUserSetCoreWindowPartner"}
-{"/rva":211664,"/size":144,"/vaddr":6442662608,"@id":"__fnINLPDRAWITEMSTRUCT"}
+{"/procedure_size":97,"/rva":555464,"/size":97,"/vaddr":6443006408,"@id":"<lambda_c3a9ea51112eca2c73c2575dd52bea0e>::operator()<HashTable<void *>,unsigned __int64 &>"}
+{"/rva":126204,"/size":0,"/vaddr":6442577148,"@id":"?GetSizeDialogTemplate@@YAKPEAUHINSTANCE__@@PEBUDLGTEMPLATE@@@Z"}
+{"/rva":465392,"/size":88,"/vaddr":6442916336,"@id":"?LBGetVariableHeightItemHeight@@YAHPEAUtagLBIV@@H@Z"}
+{"/rva":406084,"/size":292,"/vaddr":6442857028,"@id":"?SLPasteText@@YAKPEAUtagED@@@Z"}
+{"/rva":344424,"/size":232,"/vaddr":6442795368,"@id":"?SendMessageFontToDescendants@@YAXPEAUtagWND@@PEAUHFONT__@@@Z"}
+{"/rva":761312,"/size":0,"/vaddr":6443212256,"@id":"?gdwEMIThreadID@@3PEAXEA"}
+{"/rva":124224,"/size":0,"/vaddr":6442575168,"@id":"?xxxRemoveDefaultButton@@YAXPEAUtagWND@@0@Z"}
+{"/rva":154752,"/size":0,"/vaddr":6442605696,"@id":"CreateMenuFromResource"}
+{"/rva":463984,"/size":192,"/vaddr":6442914928,"@id":"DlgDirSelectExA"}
+{"/rva":168640,"/size":96,"/vaddr":6442619584,"@id":"GetProcessDpiAwarenessInternal"}
+{"/rva":189088,"/size":16,"/vaddr":6442640032,"@id":"NtUserLogicalToPhysicalDpiPointForWindow"}
+{"/rva":190368,"/size":16,"/vaddr":6442641312,"@id":"NtUserSetCoreWindowPartner"}
+{"/rva":211936,"/size":144,"/vaddr":6442662880,"@id":"__fnINLPDRAWITEMSTRUCT"}
 {"/rva":615264,"/size":0,"/vaddr":6443066208,"@id":"__imp_GetStringTypeA"}
 {"/rva":614928,"/size":0,"/vaddr":6443065872,"@id":"__imp_GlobalLock"}
 {"/rva":622280,"/size":0,"/vaddr":6443073224,"@id":"__imp_NtUserClearForeground"}
