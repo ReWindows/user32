@@ -1,8 +1,2 @@
-{"@id":"?DefaultPostDispatchProc@@YAX_JPEBUtagMSG@@1PEAX@Z","symbol_ids":["?DefaultPostDispatchProc@@YAX_JPEBUtagMSG@@1PEAX@Z","SetDebugErrorLevel","_guard_check_icall_nop","dummyCtfImmRestoreToolbarWnd","dummyImmUnlockImeDpi"]}
-{"@id":"?FreeDDEData@@YAXPEAXHH@Z","symbol_ids":["?FreeDDEData@@YAXPEAXHH@Z"]}
-{"@id":"?GestureIDFromWParam@@YAK_K@Z","symbol_ids":["?GestureIDFromWParam@@YAK_K@Z"]}
-{"@id":"?xxxLbDir@@YAHPEAUtagLBIV@@IPEAG@Z","symbol_ids":["?xxxLbDir@@YAHPEAUtagLBIV@@IPEAG@Z"]}
-{"@id":"GetDialogControlDpiChangeBehavior","symbol_ids":["GetDialogControlDpiChangeBehavior"]}
-{"@id":"NtUserUnregisterUserApiHook","symbol_ids":["NtUserUnregisterUserApiHook","UnregisterUserApiHook"]}
-{"@id":"OemToCharBuffW","symbol_ids":["OemToCharBuffW"]}
-{"@id":"ToUnicodeEx","symbol_ids":["ToUnicodeEx"]}
+{"@id":"ToUnicodeEx","symbol_ids":["ToUnicodeEx","ToUnicodeEx_Forwarder"]}
+{"@id":"__imp_load_CheckDlgButton","symbol_ids":["__imp_load_CheckDlgButton"]}

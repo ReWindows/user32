@@ -1,10 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":195472,"/size":16,"@id":"#ordinal2589"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196576,"/size":16,"@id":"#ordinal2593"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200208,"/size":535,"@id":"?ConvertDIBBitmap@@YAPEAUHBITMAP__@@PEFAUtagBITMAPINFOHEADER@@KKKIPEAPEAU2@PEAPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346204,"/size":72,"@id":"?ECClearText@@YAXPEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339592,"/size":108,"@id":"?ECInitInsert@@YAXPEAUtagED@@PEAUHKL__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102468,"/size":132,"@id":"?SendMessageToUI@@YA_JPEAUtagIMEUI@@I_K_JH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497760,"/size":112,"@id":"CreateWindowStationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152256,"/size":128,"@id":"InitializeLpkHooks"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154496,"/size":48,"@id":"LoadAcceleratorsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502672,"/size":96,"@id":"__ClientCallLocalMouseHooks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112972,"/size":1764,"@id":"?wvsprintfA_worker@@YAHPEADPEBD0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126260,"/size":80,"@id":"IsAddClipboardFormatListenerPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58608,"/size":256,"@id":"LoadAcceleratorsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118590,"/size":12,"@id":"__imp_load_RegisterWindowMessageW"}

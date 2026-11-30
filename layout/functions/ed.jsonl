@@ -1,13 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":197728,"/size":16,"@id":"#ordinal2576"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173856,"/size":52,"@id":"?FindPwndChild@@YAPEAUtagWND@@PEAU1@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19452,"/size":771,"@id":"?RegisterClassExWOWW@@YAGPEAUtagWNDCLASSEXW@@PEAUtagWOWCLS@@GKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308924,"/size":353,"@id":"?xxxCBGetTextHelper@@YAJPEAUtagCBox@@HPEAGH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322240,"/size":80,"@id":"CancelShutdown"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441616,"/size":48,"@id":"CascadeWindows"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513840,"/size":55,"@id":"GetClassLongA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":531028,"/size":64,"@id":"GetContextHelpId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184944,"/size":64,"@id":"GetDlgItemTextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195504,"/size":16,"@id":"GetInternalWindowPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196608,"/size":16,"@id":"InvalidateRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99408,"/size":48,"@id":"PostThreadMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202956,"/size":4,"@id":"_TlgDefineProvider_annotation__Tlgg_TraceLoggingProviderForDiagTrackProv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38384,"/size":256,"@id":"GetDlgItemTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46720,"/size":256,"@id":"InvalidateRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8672,"/size":256,"@id":"PostThreadMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121474,"/size":12,"@id":"__imp_load_SendDlgItemMessageW"}
