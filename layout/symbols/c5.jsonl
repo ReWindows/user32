@@ -1,12 +1,12 @@
-{"/rva":464640,"/size":0,"/vaddr":6442915584,"@id":"#ordinal2002"}
-{"/procedure_size":416,"/rva":154120,"/size":416,"/vaddr":6442605064,"@id":"MenuLoadWinTemplates"}
-{"/rva":187632,"/size":16,"/vaddr":6442638576,"@id":"NtUserGetWindowCompositionAttribute"}
-{"/rva":187760,"/size":16,"/vaddr":6442638704,"@id":"NtUserGetWindowRgnEx"}
-{"/rva":189600,"/size":0,"/vaddr":6442640544,"@id":"NtUserSetClassWord"}
+{"/rva":465952,"/size":0,"/vaddr":6442916896,"@id":"#ordinal2002"}
+{"/procedure_size":416,"/rva":154712,"/size":416,"/vaddr":6442605656,"@id":"MenuLoadWinTemplates"}
+{"/rva":188224,"/size":16,"/vaddr":6442639168,"@id":"NtUserGetWindowCompositionAttribute"}
+{"/rva":188352,"/size":16,"/vaddr":6442639296,"@id":"NtUserGetWindowRgnEx"}
+{"/rva":190192,"/size":0,"/vaddr":6442641136,"@id":"NtUserSetClassWord"}
 {"/procedure_size":617,"/rva":23500,"/size":617,"/vaddr":6442474444,"@id":"OpenKeyboardLayoutFileWorker"}
-{"/rva":189312,"/size":16,"/vaddr":6442640256,"@id":"ReleaseDwmHitTestWaiters"}
-{"/rva":416832,"/size":1008,"/vaddr":6442867776,"@id":"WinHelpA"}
-{"/rva":578960,"/size":112,"/vaddr":6443029904,"@id":"__fnINOUTNEXTMENU"}
+{"/rva":189904,"/size":16,"/vaddr":6442640848,"@id":"ReleaseDwmHitTestWaiters"}
+{"/rva":418640,"/size":1008,"/vaddr":6442869584,"@id":"WinHelpA"}
+{"/rva":580272,"/size":112,"/vaddr":6443031216,"@id":"__fnINOUTNEXTMENU"}
 {"/rva":794824,"/size":0,"/vaddr":6443245768,"@id":"__imp_EdpSetEnterpriseIdForClipboard"}
 {"/rva":613552,"/size":0,"/vaddr":6443064496,"@id":"__imp_GetBkColor"}
 {"/rva":622080,"/size":0,"/vaddr":6443073024,"@id":"__imp_NtUserDoSoundDisconnect"}
@@ -15,4 +15,4 @@
 {"/rva":617784,"/size":0,"/vaddr":6443068728,"@id":"__imp_NtUserSetImeOwnerWindow"}
 {"/rva":616112,"/size":0,"/vaddr":6443067056,"@id":"__imp_WaitForThreadpoolTimerCallbacks"}
 {"/rva":635264,"/size":0,"/vaddr":6443086208,"@id":"__sz_api_ms_win_power_base_l1_1_0_dll"}
-{"/procedure_size":27,"/rva":195264,"/size":27,"/vaddr":6442646208,"@id":"`BitmapFromDIB'::`1'::filt$0"}
+{"/procedure_size":27,"/rva":196928,"/size":27,"/vaddr":6442647872,"@id":"`BitmapFromDIB'::`1'::filt$0"}
