@@ -1,13 +1,13 @@
 {"/rva":112192,"/size":0,"/vaddr":6442563136,"@id":"#ordinal2572"}
 {"/rva":188944,"/size":0,"/vaddr":6442639888,"@id":"#ordinal2588"}
-{"/rva":652952,"/size":0,"/vaddr":6443103896,"@id":"??_C@_1BA@POLEIGAF@?$AAx?$AA?3?$AA?2?$AA?4?$AA?4?$AA?4?$AA?2@"}
-{"/rva":326472,"/size":744,"/vaddr":6442777416,"@id":"?FreeConversationResources@@YAXPEAUtagCONV_INFO@@@Z"}
-{"/rva":563208,"/size":164,"/vaddr":6443014152,"@id":"?InitWinpropManagerInSecondPhase@UserWindowPropMangerClassW@@AEAAXXZ"}
-{"/rva":451112,"/size":160,"/vaddr":6442902056,"@id":"?LBSetItemData@@YAHPEAUtagLBIV@@H_J@Z"}
-{"/rva":297296,"/size":32,"/vaddr":6442748240,"@id":"EnumDesktopsA"}
+{"/rva":652904,"/size":0,"/vaddr":6443103848,"@id":"??_C@_1BA@POLEIGAF@?$AAx?$AA?3?$AA?2?$AA?4?$AA?4?$AA?4?$AA?2@"}
+{"/rva":327368,"/size":744,"/vaddr":6442778312,"@id":"?FreeConversationResources@@YAXPEAUtagCONV_INFO@@@Z"}
+{"/rva":563528,"/size":164,"/vaddr":6443014472,"@id":"?InitWinpropManagerInSecondPhase@UserWindowPropMangerClassW@@AEAAXXZ"}
+{"/rva":451432,"/size":160,"/vaddr":6442902376,"@id":"?LBSetItemData@@YAHPEAUtagLBIV@@H_J@Z"}
+{"/rva":298192,"/size":32,"/vaddr":6442749136,"@id":"EnumDesktopsA"}
 {"/rva":132328,"/size":80,"/vaddr":6442583272,"@id":"IsVisible"}
 {"/rva":108000,"/size":48,"/vaddr":6442558944,"@id":"IsWindowRedirectedForPrint"}
-{"/rva":554224,"/size":32,"/vaddr":6443005168,"@id":"SendIMEMessageExW"}
+{"/rva":554544,"/size":32,"/vaddr":6443005488,"@id":"SendIMEMessageExW"}
 {"/rva":193360,"/size":16,"/vaddr":6442644304,"@id":"SetFeatureReportResponse"}
 {"/rva":194208,"/size":16,"/vaddr":6442645152,"@id":"SoundSentry"}
 {"/rva":108688,"/size":112,"/vaddr":6442559632,"@id":"TranslateMessage"}
@@ -16,4 +16,4 @@
 {"/rva":626368,"/size":0,"/vaddr":6443077312,"@id":"__imp_NtConfigureInputSpace"}
 {"/rva":624792,"/size":0,"/vaddr":6443075736,"@id":"__imp_NtRIMOnPnpNotification"}
 {"/procedure_size":306,"/rva":144592,"/size":306,"/vaddr":6442595536,"@id":"fnHkINLPCWPSTRUCTW"}
-{"/rva":763176,"/size":0,"/vaddr":6443214120,"@id":"gfServerProcess"}
+{"/rva":763240,"/size":0,"/vaddr":6443214184,"@id":"gfServerProcess"}

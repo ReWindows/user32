@@ -5,3 +5,4 @@
 {"@id":"GrayStringA","symbol_ids":["GrayStringA"]}
 {"@id":"NtRIMAreSiblingDevices","symbol_ids":["NtRIMAreSiblingDevices","RIMAreSiblingDevices"]}
 {"@id":"NtRIMQueryDevicePath","symbol_ids":["NtRIMQueryDevicePath","RIMQueryDevicePath"]}
+{"@id":"wil_details_FeatureReporting_ReportUsageToService","symbol_ids":["wil_details_FeatureReporting_ReportUsageToService"]}

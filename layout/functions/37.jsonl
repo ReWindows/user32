@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":557680,"/size":98,"@id":"<lambda_c3a9ea51112eca2c73c2575dd52bea0e>::operator()<HashTable<void *>,unsigned short &>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425456,"/size":132,"@id":"??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558000,"/size":98,"@id":"<lambda_c3a9ea51112eca2c73c2575dd52bea0e>::operator()<HashTable<void *>,unsigned short &>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426336,"/size":132,"@id":"??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127596,"/size":188,"@id":"?GetDialogMonitor@@YAPEAUtagMONITOR@@PEAUHWND__@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115708,"/size":81,"@id":"?SendOpenStatusNotify@@YAXPEAUtagIMEUI@@PEAUHWND__@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528056,"/size":404,"@id":"?TransactionComplete@@YAHPEAUtagXACT_INFO@@PEAUHDDEDATA__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556752,"/size":32,"@id":"ChangeClipboardChain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545552,"/size":1712,"@id":"DdeClientTransaction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528376,"/size":404,"@id":"?TransactionComplete@@YAHPEAUtagXACT_INFO@@PEAUHDDEDATA__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557072,"/size":32,"@id":"ChangeClipboardChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545872,"/size":1712,"@id":"DdeClientTransaction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190784,"/size":16,"@id":"GetPointerDeviceRects"}
 {"/cfg_edges":[],"/instructions":[],"/rva":110208,"/size":352,"@id":"GetWindowLongPtrW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191952,"/size":16,"@id":"LogicalToPhysicalPointForPerMonitorDPI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16800,"/size":64,"@id":"__ClientThreadSetup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155872,"/size":160,"@id":"__fnINSTRINGNULL"}
-{"/cfg_edges":[],"/instructions":[],"/rva":585296,"/size":352,"@id":"__fnINWPARAMDBCSCHAR"}
+{"/cfg_edges":[],"/instructions":[],"/rva":585280,"/size":352,"@id":"__fnINWPARAMDBCSCHAR"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195667,"/size":18,"@id":"__imp_load_EdpGetClipboardAccessDeniedData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182576,"/size":16,"@id":"dummyImmSetCandidateWindow"}

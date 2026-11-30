@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":78000,"/size":272,"@id":"?CheckImageSize@@YAHPEFAUtagBITMAPINFOHEADER@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":564692,"/size":192,"@id":"?CreatePalmRejectionDelayZoneInternal@@YAJPEAUIVisualInternal@Internal@Composition@UI@Windows@@PEBUtagRECT@@01HPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565012,"/size":192,"@id":"?CreatePalmRejectionDelayZoneInternal@@YAJPEAUIVisualInternal@Internal@Composition@UI@Windows@@PEBUtagRECT@@01HPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187356,"/size":255,"@id":"?SendMessageTimeoutWorker@@YA_JPEAUHWND__@@I_K_JIIPEA_KH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516208,"/size":268,"@id":"?StaticCallback@@YAHPEAUHDC__@@_J_KHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441688,"/size":688,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199612,"/size":84,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_ClipboardCredentialMonitor@@@details@wil@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516528,"/size":268,"@id":"?StaticCallback@@YAHPEAUHDC__@@_J_KHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442584,"/size":688,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201612,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_ClipboardCredentialMonitor@@@details@wil@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13072,"/size":158,"@id":"?fnEMSETSEL@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202475,"/size":21,"@id":"GetLastActivePopup$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573888,"/size":96,"@id":"GetProgmanWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204811,"/size":21,"@id":"GetLastActivePopup$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573872,"/size":96,"@id":"GetProgmanWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155824,"/size":48,"@id":"IsRectEmpty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165712,"/size":224,"@id":"UnionRect"}

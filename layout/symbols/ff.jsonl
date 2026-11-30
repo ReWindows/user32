@@ -1,11 +1,11 @@
 {"/rva":191920,"/size":0,"/vaddr":6442642864,"@id":"#ordinal2715"}
 {"/rva":638816,"/size":0,"/vaddr":6443089760,"@id":"??_C@_1BI@LMBALDDC@?$AAp?$AAe?$AAr?$AA?5?$AAm?$AAo?$AAn?$AAi?$AAt?$AAo?$AAr@"}
-{"/rva":467960,"/size":200,"/vaddr":6442918904,"@id":"?LBPage@@YAHPEAUtagLBIV@@HH@Z"}
-{"/rva":310648,"/size":104,"/vaddr":6442761592,"@id":"?TransferTouchInput@@YAPEAUHTOUCHINPUT__@@PEAU1@_K@Z"}
+{"/rva":468280,"/size":200,"/vaddr":6442919224,"@id":"?LBPage@@YAHPEAUtagLBIV@@HH@Z"}
+{"/rva":311544,"/size":104,"/vaddr":6442762488,"@id":"?TransferTouchInput@@YAPEAUHTOUCHINPUT__@@PEAU1@_K@Z"}
 {"/rva":38384,"/size":0,"/vaddr":6442489328,"@id":"?_MonitorFromWindowInternal@@YAPEAUtagMONITOR@@PEAUtagWND@@KH@Z"}
 {"/rva":189760,"/size":0,"/vaddr":6442640704,"@id":"EnableMouseInPointer"}
 {"/rva":190192,"/size":0,"/vaddr":6442641136,"@id":"GetComboBoxInfo"}
-{"/procedure_size":28,"/rva":200464,"/size":28,"/vaddr":6442651408,"@id":"GetSystemMetricsForDpi$fin$0"}
+{"/procedure_size":28,"/rva":202800,"/size":28,"/vaddr":6442653744,"@id":"GetSystemMetricsForDpi$fin$0"}
 {"/rva":191424,"/size":0,"/vaddr":6442642368,"@id":"InheritWindowMonitor"}
 {"/procedure_size":329,"/rva":5124,"/size":329,"/vaddr":6442456068,"@id":"InternalDialogBox"}
 {"/rva":191776,"/size":0,"/vaddr":6442642720,"@id":"IsTopLevelWindow"}
@@ -14,7 +14,7 @@
 {"/rva":193376,"/size":0,"/vaddr":6442644320,"@id":"NtUserSetFocus"}
 {"/rva":193792,"/size":16,"/vaddr":6442644736,"@id":"NtUserSetTargetForResourceBrokering"}
 {"/procedure_size":827,"/rva":68696,"/size":827,"/vaddr":6442519640,"@id":"ReadIconGuts"}
-{"/rva":608524,"/size":152,"/vaddr":6443059468,"@id":"SizeBoxHwnd"}
+{"/rva":608508,"/size":152,"/vaddr":6443059452,"@id":"SizeBoxHwnd"}
 {"/rva":194512,"/size":16,"/vaddr":6442645456,"@id":"WindowFromPoint"}
 {"/procedure_size":51,"/rva":136516,"/size":51,"/vaddr":6442587460,"@id":"_FindDlgItem"}
 {"/rva":621888,"/size":0,"/vaddr":6443072832,"@id":"__imp_NtUserDrawCaptionTemp"}

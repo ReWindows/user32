@@ -1,15 +1,15 @@
-{"/rva":640968,"/size":0,"/vaddr":6443091912,"@id":"??_C@_1BC@LOKIKAGI@?$AAD?$AAD?$AAE?$AAM?$AAL?$AAM?$AAo?$AAm@"}
-{"/rva":568796,"/size":144,"/vaddr":6443019740,"@id":"?StringCbCatNW@@YAJPEAG_KPEBG1@Z"}
+{"/rva":641144,"/size":0,"/vaddr":6443092088,"@id":"??_C@_1BC@LOKIKAGI@?$AAD?$AAD?$AAE?$AAM?$AAL?$AAM?$AAo?$AAm@"}
+{"/rva":569124,"/size":144,"/vaddr":6443020068,"@id":"?StringCbCatNW@@YAJPEAG_KPEBG1@Z"}
 {"/rva":10168,"/size":0,"/vaddr":6442461112,"@id":"?_ClientEventCallback@@YAKPEAUtagCL_INSTANCE_INFO@@PEAUtagEVENT_PACKET@@@Z"}
-{"/rva":444064,"/size":104,"/vaddr":6442895008,"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"}
+{"/rva":444960,"/size":104,"/vaddr":6442895904,"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"}
 {"/procedure_size":344,"/rva":59696,"/size":344,"/vaddr":6442510640,"@id":"CreateIMEUI"}
 {"/rva":62164,"/size":564,"/vaddr":6442513108,"@id":"CreateWindowInternal"}
 {"/rva":158752,"/size":128,"/vaddr":6442609696,"@id":"FillRect"}
 {"/procedure_size":656,"/rva":111488,"/size":656,"/vaddr":6442562432,"@id":"GetWindowData"}
-{"/rva":554000,"/size":32,"/vaddr":6443004944,"@id":"IMPGetIMEA"}
+{"/rva":554320,"/size":32,"/vaddr":6443005264,"@id":"IMPGetIMEA"}
 {"/rva":194224,"/size":0,"/vaddr":6442645168,"@id":"NtUserTrackMouseEvent"}
 {"/rva":192592,"/size":16,"/vaddr":6442643536,"@id":"RIMUpdateInputObserverRegistration"}
-{"/procedure_size":75,"/rva":201133,"/size":75,"/vaddr":6442652077,"@id":"_MonitorFromPoint$filt$1"}
+{"/procedure_size":75,"/rva":203469,"/size":75,"/vaddr":6442654413,"@id":"_MonitorFromPoint$filt$1"}
 {"/rva":619104,"/size":0,"/vaddr":6443070048,"@id":"__imp_FindResourceExA"}
 {"/rva":621664,"/size":0,"/vaddr":6443072608,"@id":"__imp_NtUserEnableScrollBar"}
 {"/rva":622776,"/size":0,"/vaddr":6443073720,"@id":"__imp_NtUserFunctionalizeDisplayConfig"}
@@ -17,4 +17,4 @@
 {"/rva":625368,"/size":0,"/vaddr":6443076312,"@id":"__imp_NtUserGetWindowProcessHandle"}
 {"/rva":625304,"/size":0,"/vaddr":6443076248,"@id":"__imp_NtUserInheritWindowMonitor"}
 {"/rva":195266,"/size":139,"/vaddr":6442646210,"@id":"__imp_load_WinStationGetLoggedOnCount"}
-{"/rva":687776,"/size":0,"/vaddr":6443138720,"@id":"wtdccm_NULL_THUNK_DATA_DLB"}
+{"/rva":687808,"/size":0,"/vaddr":6443138752,"@id":"wtdccm_NULL_THUNK_DATA_DLB"}

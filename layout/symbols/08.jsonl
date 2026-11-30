@@ -1,10 +1,10 @@
-{"/rva":652984,"/size":0,"/vaddr":6443103928,"@id":"??_C@_19NMPHGKFO@?$AA?$CG?$AA?$CF?$AAd?$AA?5@"}
-{"/rva":412656,"/size":192,"/vaddr":6442863600,"@id":"?ExtractIconFromICO@@YAIPEAGHHHPEAPEAUHICON__@@I@Z"}
+{"/rva":652936,"/size":0,"/vaddr":6443103880,"@id":"??_C@_19NMPHGKFO@?$AA?$CG?$AA?$CF?$AAd?$AA?5@"}
+{"/rva":413552,"/size":192,"/vaddr":6442864496,"@id":"?ExtractIconFromICO@@YAIPEAGHHHPEAPEAUHICON__@@I@Z"}
 {"/rva":19308,"/size":0,"/vaddr":6442470252,"@id":"?LoadNaturalInputHandler@@YAP6A_JPEAUHWND__@@I_K_J@ZXZ"}
-{"/rva":763872,"/size":0,"/vaddr":6443214816,"@id":"?guiContextInfo@@3UPROCESS_UICONTEXT_INFORMATION@@A"}
-{"/rva":702286,"/size":0,"/vaddr":6443153230,"@id":"DefWindowProcW#1"}
+{"/rva":763936,"/size":0,"/vaddr":6443214880,"@id":"?guiContextInfo@@3UPROCESS_UICONTEXT_INFORMATION@@A"}
+{"/rva":702318,"/size":0,"/vaddr":6443153262,"@id":"DefWindowProcW#1"}
 {"/rva":44420,"/size":136,"/vaddr":6442495364,"@id":"GetCurrentThreadCompositedDpi"}
-{"/rva":574464,"/size":32,"/vaddr":6443025408,"@id":"GetWinStationInfo"}
+{"/rva":574448,"/size":32,"/vaddr":6443025392,"@id":"GetWinStationInfo"}
 {"/rva":13360,"/size":32,"/vaddr":6442464304,"@id":"SetWindowLongA"}
 {"/procedure_size":158,"/rva":36268,"/size":158,"/vaddr":6442487212,"@id":"ValidateDpiAwarenessContextEx"}
 {"/rva":146272,"/size":112,"/vaddr":6442597216,"@id":"__fnDWORD"}

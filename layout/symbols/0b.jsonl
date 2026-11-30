@@ -1,12 +1,11 @@
-{"/rva":655008,"/size":0,"/vaddr":6443105952,"@id":"??_C@_1CM@EMFIJOLJ@?$AAC?$AAr?$AAo?$AAs?$AAs?$AAP?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs?$AAC?$AAh?$AAi@"}
-{"/rva":197388,"/size":68,"/vaddr":6442648332,"@id":"?BitmapSize_OLD@@YAHJJJPEAJ@Z"}
-{"/rva":599512,"/size":408,"/vaddr":6443050456,"@id":"?RemoveGaps@@YAHPEAUtagRECT@@I@Z"}
-{"/rva":765528,"/size":0,"/vaddr":6443216472,"@id":"?gpfnGetIMEMenuItemData@@3P6A_JXZEA"}
-{"/rva":296100,"/size":120,"/vaddr":6442747044,"@id":"?wil_RtlStagingConfig_RecordFeatureUsage@@YAJIIH@Z"}
+{"/rva":654960,"/size":0,"/vaddr":6443105904,"@id":"??_C@_1CM@EMFIJOLJ@?$AAC?$AAr?$AAo?$AAs?$AAs?$AAP?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs?$AAC?$AAh?$AAi@"}
+{"/rva":199032,"/size":68,"/vaddr":6442649976,"@id":"?BitmapSize_OLD@@YAHJJJPEAJ@Z"}
+{"/rva":599496,"/size":408,"/vaddr":6443050440,"@id":"?RemoveGaps@@YAHPEAUtagRECT@@I@Z"}
+{"/rva":765512,"/size":0,"/vaddr":6443216456,"@id":"?gpfnGetIMEMenuItemData@@3P6A_JXZEA"}
 {"/rva":98656,"/size":256,"/vaddr":6442549600,"@id":"CallWindowProcW"}
-{"/rva":306912,"/size":144,"/vaddr":6442757856,"@id":"CopyAcceleratorTableA"}
-{"/rva":422144,"/size":48,"/vaddr":6442873088,"@id":"DdeQueryStringA"}
-{"/rva":588448,"/size":240,"/vaddr":6443039392,"@id":"DrawCaptionTempW"}
+{"/rva":307808,"/size":144,"/vaddr":6442758752,"@id":"CopyAcceleratorTableA"}
+{"/rva":423040,"/size":48,"/vaddr":6442873984,"@id":"DdeQueryStringA"}
+{"/rva":588432,"/size":240,"/vaddr":6443039376,"@id":"DrawCaptionTempW"}
 {"/rva":120428,"/size":52,"/vaddr":6442571372,"@id":"GetNonChildAncestor"}
 {"/rva":193168,"/size":0,"/vaddr":6442644112,"@id":"NtUserSetTimer"}
 {"/rva":620256,"/size":0,"/vaddr":6443071200,"@id":"__imp_EventActivityIdControl"}
@@ -17,4 +16,4 @@
 {"/rva":624464,"/size":0,"/vaddr":6443075408,"@id":"__imp_NtUserSetCalibrationData"}
 {"/rva":623248,"/size":0,"/vaddr":6443074192,"@id":"__imp_NtUserSetForegroundWindow"}
 {"/rva":182112,"/size":16,"/vaddr":6442633056,"@id":"dummyIMPQueryIMEA"}
-{"/rva":200043,"/size":12,"/vaddr":6442650987,"@id":"memset"}
+{"/rva":202379,"/size":12,"/vaddr":6442653323,"@id":"memset"}

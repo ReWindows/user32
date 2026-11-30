@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":193328,"/size":16,"@id":"#ordinal2661"}
-{"/cfg_edges":[],"/instructions":[],"/rva":414208,"/size":76,"@id":"?ApplyFreeDataHandle@@YAHPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418144,"/size":56,"@id":"?EnumHwndDlgChildProc@@YAHPEAUHWND__@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415104,"/size":76,"@id":"?ApplyFreeDataHandle@@YAHPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419040,"/size":56,"@id":"?EnumHwndDlgChildProc@@YAHPEAUHWND__@@_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144912,"/size":880,"@id":"GetClassLongW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303728,"/size":28,"@id":"`MDIRedrawFrame'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304624,"/size":28,"@id":"`MDIRedrawFrame'::`1'::fin$0"}

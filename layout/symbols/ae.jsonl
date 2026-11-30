@@ -1,6 +1,6 @@
-{"/rva":654600,"/size":0,"/vaddr":6443105544,"@id":"??_C@_05ONJLGLMB@MSAA_@"}
-{"/rva":199080,"/size":152,"/vaddr":6442650024,"@id":"?OnPastingData@@YAXQEAXH@Z"}
-{"/rva":320364,"/size":224,"/vaddr":6442771308,"@id":"?xxxCBKillFocusHelper@@YAXPEAUtagCBox@@@Z"}
+{"/rva":654552,"/size":0,"/vaddr":6443105496,"@id":"??_C@_05ONJLGLMB@MSAA_@"}
+{"/rva":201080,"/size":152,"/vaddr":6442652024,"@id":"?OnPastingData@@YAXQEAXH@Z"}
+{"/rva":321260,"/size":224,"/vaddr":6442772204,"@id":"?xxxCBKillFocusHelper@@YAXPEAUtagCBox@@@Z"}
 {"/rva":639616,"/size":0,"/vaddr":6443090560,"@id":"GUID_VIDEO_SUBGROUP"}
 {"/rva":190624,"/size":16,"/vaddr":6442641568,"@id":"NtUserGetMenuItemRect"}
 {"/procedure_size":630,"/rva":51088,"/size":630,"/vaddr":6442502032,"@id":"ParseDpiAwarenessElement"}
@@ -8,4 +8,5 @@
 {"/rva":622896,"/size":0,"/vaddr":6443073840,"@id":"__imp_NtUserArrangeIconicWindows"}
 {"/rva":625576,"/size":0,"/vaddr":6443076520,"@id":"__imp_NtUserGetPrecisionTouchPadConfiguration"}
 {"/rva":621952,"/size":0,"/vaddr":6443072896,"@id":"__imp_NtUserUpdateInputContext"}
-{"/rva":762432,"/size":0,"/vaddr":6443213376,"@id":"fpLpkDrawTextEx"}
+{"/rva":762480,"/size":0,"/vaddr":6443213424,"@id":"fpLpkDrawTextEx"}
+{"/rva":199352,"/size":148,"/vaddr":6442650296,"@id":"wil_details_NtQueryWnfStateData"}

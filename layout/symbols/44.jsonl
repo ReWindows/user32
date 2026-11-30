@@ -1,12 +1,12 @@
 {"/rva":190848,"/size":0,"/vaddr":6442641792,"@id":"#ordinal2653"}
-{"/rva":651008,"/size":0,"/vaddr":6443101952,"@id":"??_C@_0BN@DEFCDLII@RtlQueryFeatureConfiguration@"}
+{"/rva":640104,"/size":0,"/vaddr":6443091048,"@id":"??_C@_0BN@DEFCDLII@RtlQueryFeatureConfiguration@"}
 {"/rva":635776,"/size":0,"/vaddr":6443086720,"@id":"??_C@_19DOGDICKI@?$AA?4?$AAe?$AAx?$AAe@"}
-{"/rva":353712,"/size":360,"/vaddr":6442804656,"@id":"?ECResultStrHandler@@YAHPEAUtagED@@@Z"}
+{"/rva":354608,"/size":360,"/vaddr":6442805552,"@id":"?ECResultStrHandler@@YAHPEAUtagED@@@Z"}
 {"/rva":106248,"/size":48,"/vaddr":6442557192,"@id":"?_BeginIfHookedUserApiHook@@YAHXZ"}
-{"/rva":556784,"/size":32,"/vaddr":6443007728,"@id":"CharLowerWStub"}
-{"/rva":466368,"/size":96,"/vaddr":6442917312,"@id":"DlgDirListW"}
+{"/rva":557104,"/size":32,"/vaddr":6443008048,"@id":"CharLowerWStub"}
+{"/rva":466688,"/size":96,"/vaddr":6442917632,"@id":"DlgDirListW"}
 {"/rva":147912,"/size":1272,"/vaddr":6442598856,"@id":"DrawTextExWorker"}
-{"/rva":305536,"/size":80,"/vaddr":6442756480,"@id":"GetPointerTouchInfoHistory"}
+{"/rva":306432,"/size":80,"/vaddr":6442757376,"@id":"GetPointerTouchInfoHistory"}
 {"/rva":189696,"/size":16,"/vaddr":6442640640,"@id":"NtUserDwmKernelShutdown"}
 {"/rva":190576,"/size":16,"/vaddr":6442641520,"@id":"NtUserGetListBoxInfo"}
 {"/rva":621232,"/size":0,"/vaddr":6443072176,"@id":"__imp_NtOpenKey"}

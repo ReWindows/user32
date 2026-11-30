@@ -1,11 +1,11 @@
 {"/rva":179808,"/size":0,"/vaddr":6442630752,"@id":"#ordinal2581"}
 {"/rva":168616,"/size":0,"/vaddr":6442619560,"@id":"?AddInstance@@YAPEAXPEAX@Z"}
-{"/rva":558916,"/size":284,"/vaddr":6443009860,"@id":"?CleanupWinpropManager@UserWindowPropMangerClassA@@SAXXZ"}
-{"/rva":415172,"/size":268,"/vaddr":6442866116,"@id":"?CopyPalette@@YAPEAUHPALETTE__@@PEAU1@@Z"}
+{"/rva":559236,"/size":284,"/vaddr":6443010180,"@id":"?CleanupWinpropManager@UserWindowPropMangerClassA@@SAXXZ"}
+{"/rva":416068,"/size":268,"/vaddr":6442867012,"@id":"?CopyPalette@@YAPEAUHPALETTE__@@PEAU1@@Z"}
 {"/rva":146944,"/size":0,"/vaddr":6442597888,"@id":"?GetNextWordbreak@@YAPEBGKPEBG0KPEAUDRAWTEXTDATA@@@Z"}
-{"/rva":450544,"/size":568,"/vaddr":6442901488,"@id":"?LBPrintCallback@@YAHPEAUHDC__@@_J_KHH@Z"}
-{"/rva":440676,"/size":188,"/vaddr":6442891620,"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"}
-{"/rva":510640,"/size":80,"/vaddr":6442961584,"@id":"CharToOemA"}
+{"/rva":450864,"/size":568,"/vaddr":6442901808,"@id":"?LBPrintCallback@@YAHPEAUHDC__@@_J_KHH@Z"}
+{"/rva":441572,"/size":188,"/vaddr":6442892516,"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"}
+{"/rva":510960,"/size":80,"/vaddr":6442961904,"@id":"CharToOemA"}
 {"/rva":26448,"/size":80,"/vaddr":6442477392,"@id":"CtxInitUser32"}
 {"/rva":7440,"/size":144,"/vaddr":6442458384,"@id":"EnableMenuItem"}
 {"/rva":191568,"/size":0,"/vaddr":6442642512,"@id":"InjectMouseInput"}
@@ -18,4 +18,4 @@
 {"/rva":626624,"/size":0,"/vaddr":6443077568,"@id":"__guard_check_icall_fptr"}
 {"/rva":623608,"/size":0,"/vaddr":6443074552,"@id":"__imp_NtUserBuildNameList"}
 {"/rva":623288,"/size":0,"/vaddr":6443074232,"@id":"__imp_NtUserUpdateInstance"}
-{"/procedure_size":28,"/rva":203358,"/size":28,"/vaddr":6442654302,"@id":"__xxxClientBroadcastThemeChange$fin$0"}
+{"/procedure_size":28,"/rva":205694,"/size":28,"/vaddr":6442656638,"@id":"__xxxClientBroadcastThemeChange$fin$0"}

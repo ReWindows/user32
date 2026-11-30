@@ -2,9 +2,8 @@
 {"/rva":637472,"/size":0,"/vaddr":6443088416,"@id":"??_C@_0L@PGFOMHLI@ImmEscapeW@"}
 {"/rva":635888,"/size":0,"/vaddr":6443086832,"@id":"??_C@_1BI@CMEFKPBA@?$AAS?$AAu?$AAb?$AAs?$AAt?$AAi?$AAt?$AAu?$AAt?$AAe?$AAs@"}
 {"/rva":6288,"/size":0,"/vaddr":6442457232,"@id":"?PrivateEnumProc@@YAHPEAUHINSTANCE__@@PEBG1_J@Z"}
-{"/rva":764968,"/size":0,"/vaddr":6443215912,"@id":"?g_wil_details_realtimeFeatureUsageHook@@3P6AXIIE@ZEA"}
 {"/rva":181568,"/size":32,"/vaddr":6442632512,"@id":"DwmLockScreenUpdates"}
-{"/rva":556912,"/size":32,"/vaddr":6443007856,"@id":"EmptyClipboardStub"}
+{"/rva":557232,"/size":32,"/vaddr":6443008176,"@id":"EmptyClipboardStub"}
 {"/rva":191712,"/size":16,"/vaddr":6442642656,"@id":"NtUserIsMouseInputEnabled"}
 {"/rva":194384,"/size":16,"/vaddr":6442645328,"@id":"NtUserUpdateWindowTrackingInfo"}
 {"/procedure_size":45,"/rva":52312,"/size":45,"/vaddr":6442503256,"@id":"QdcCompat::FindModeArrayEntry"}

@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":29388,"/size":620,"@id":"?BroadcastSystemMessageWorker@@YAJKPEAKI_K_JPEAUBSMINFO@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370852,"/size":152,"@id":"?ECUnlock@@YAXPEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372784,"/size":652,"@id":"?GetActualNegA@@YAIPEAUHDC__@@PEAUtagED@@HPEADKHPEAUSTRIPINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371748,"/size":152,"@id":"?ECUnlock@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373680,"/size":652,"@id":"?GetActualNegA@@YAIPEAUHDC__@@PEAUtagED@@HPEADKHPEAUSTRIPINFO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":91168,"/size":128,"@id":"?ImeWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21684,"/size":280,"@id":"?LoadKeyboardLayoutWorker@@YAPEAUHKL__@@PEAU1@PEBGGIH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100048,"/size":1954,"@id":"?UserCallWinProcCheckWow@@YA_JPEAU_ACTIVATION_CONTEXT@@P6A_JPEAUtagWND@@I_K_J@ZPEAUHWND__@@W4_WM_VALUE@@23PEAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190400,"/size":16,"@id":"GetGestureConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200270,"/size":21,"@id":"IsWindowEnabled$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202606,"/size":21,"@id":"IsWindowEnabled$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191872,"/size":16,"@id":"LockWindowStation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152912,"/size":768,"@id":"UnregisterClassW"}

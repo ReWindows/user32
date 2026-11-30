@@ -11,3 +11,4 @@
 {"@id":"GetUnpredictedMessagePos","symbol_ids":["GetUnpredictedMessagePos"]}
 {"@id":"NtUserSetWindowCompositionTransition","symbol_ids":["NtUserSetWindowCompositionTransition","SetWindowCompositionTransition"]}
 {"@id":"NtUserUpdateWindowInputSinkHints","symbol_ids":["NtUserUpdateWindowInputSinkHints","UpdateWindowInputSinkHints"]}
+{"@id":"wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath","symbol_ids":["wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath"]}

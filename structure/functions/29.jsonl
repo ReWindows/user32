@@ -9,3 +9,4 @@
 {"@id":"LoadKeyboardLayoutEx","symbol_ids":["LoadKeyboardLayoutEx"]}
 {"@id":"MITGetCursorUpdateHandle","symbol_ids":["MITGetCursorUpdateHandle"]}
 {"@id":"RegisterDeviceNotificationA","symbol_ids":["RegisterDeviceNotificationA"]}
+{"@id":"wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState","symbol_ids":["wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState"]}

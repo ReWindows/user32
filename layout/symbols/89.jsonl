@@ -1,18 +1,18 @@
 {"/rva":193648,"/size":0,"/vaddr":6442644592,"@id":"#ordinal2549"}
 {"/rva":16464,"/size":0,"/vaddr":6442467408,"@id":"#ordinal2600"}
-{"/procedure_size":97,"/rva":557912,"/size":97,"/vaddr":6443008856,"@id":"<lambda_c3a9ea51112eca2c73c2575dd52bea0e>::operator()<HashTable<void *>,unsigned __int64 &>"}
+{"/procedure_size":97,"/rva":558232,"/size":97,"/vaddr":6443009176,"@id":"<lambda_c3a9ea51112eca2c73c2575dd52bea0e>::operator()<HashTable<void *>,unsigned __int64 &>"}
 {"/rva":128988,"/size":0,"/vaddr":6442579932,"@id":"?GetSizeDialogTemplate@@YAKPEAUHINSTANCE__@@PEBUDLGTEMPLATE@@@Z"}
-{"/rva":467872,"/size":88,"/vaddr":6442918816,"@id":"?LBGetVariableHeightItemHeight@@YAHPEAUtagLBIV@@H@Z"}
-{"/rva":406852,"/size":292,"/vaddr":6442857796,"@id":"?SLPasteText@@YAKPEAUtagED@@@Z"}
-{"/rva":345192,"/size":232,"/vaddr":6442796136,"@id":"?SendMessageFontToDescendants@@YAXPEAUtagWND@@PEAUHFONT__@@@Z"}
-{"/rva":765456,"/size":0,"/vaddr":6443216400,"@id":"?gdwEMIThreadID@@3PEAXEA"}
+{"/rva":468192,"/size":88,"/vaddr":6442919136,"@id":"?LBGetVariableHeightItemHeight@@YAHPEAUtagLBIV@@H@Z"}
+{"/rva":407748,"/size":292,"/vaddr":6442858692,"@id":"?SLPasteText@@YAKPEAUtagED@@@Z"}
+{"/rva":346088,"/size":232,"/vaddr":6442797032,"@id":"?SendMessageFontToDescendants@@YAXPEAUtagWND@@PEAUHFONT__@@@Z"}
+{"/rva":765440,"/size":0,"/vaddr":6443216384,"@id":"?gdwEMIThreadID@@3PEAXEA"}
 {"/rva":127008,"/size":0,"/vaddr":6442577952,"@id":"?xxxRemoveDefaultButton@@YAXPEAUtagWND@@0@Z"}
 {"/rva":157536,"/size":0,"/vaddr":6442608480,"@id":"CreateMenuFromResource"}
-{"/rva":466464,"/size":192,"/vaddr":6442917408,"@id":"DlgDirSelectExA"}
+{"/rva":466784,"/size":192,"/vaddr":6442917728,"@id":"DlgDirSelectExA"}
 {"/rva":171424,"/size":96,"/vaddr":6442622368,"@id":"GetProcessDpiAwarenessInternal"}
 {"/rva":191920,"/size":16,"/vaddr":6442642864,"@id":"NtUserLogicalToPhysicalDpiPointForWindow"}
 {"/rva":193200,"/size":16,"/vaddr":6442644144,"@id":"NtUserSetCoreWindowPartner"}
-{"/rva":216560,"/size":144,"/vaddr":6442667504,"@id":"__fnINLPDRAWITEMSTRUCT"}
+{"/rva":218896,"/size":144,"/vaddr":6442669840,"@id":"__fnINLPDRAWITEMSTRUCT"}
 {"/rva":619376,"/size":0,"/vaddr":6443070320,"@id":"__imp_GetStringTypeA"}
 {"/rva":619040,"/size":0,"/vaddr":6443069984,"@id":"__imp_GlobalLock"}
 {"/rva":626424,"/size":0,"/vaddr":6443077368,"@id":"__imp_NtUserClearForeground"}

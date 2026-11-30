@@ -1,8 +1,8 @@
-{"/rva":651040,"/size":0,"/vaddr":6443101984,"@id":"??_C@_0BG@LJJEOHNN@RtlNotifyFeatureUsage@"}
-{"/rva":653944,"/size":0,"/vaddr":6443104888,"@id":"??_C@_0BO@INDCFIDG@AvSetMmThreadCharacteristicsW@"}
+{"/rva":640080,"/size":0,"/vaddr":6443091024,"@id":"??_C@_0BG@LJJEOHNN@RtlNotifyFeatureUsage@"}
+{"/rva":653896,"/size":0,"/vaddr":6443104840,"@id":"??_C@_0BO@INDCFIDG@AvSetMmThreadCharacteristicsW@"}
 {"/rva":133924,"/size":0,"/vaddr":6442584868,"@id":"?RepaintButton@@YAXPEAUtagBUTN@@@Z"}
-{"/rva":501944,"/size":84,"/vaddr":6442952888,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
-{"/rva":485616,"/size":420,"/vaddr":6442936560,"@id":"?xxxMDINext@@YAXPEAUtagWND@@0H@Z"}
+{"/rva":502264,"/size":84,"/vaddr":6442953208,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/rva":485936,"/size":420,"/vaddr":6442936880,"@id":"?xxxMDINext@@YAXPEAUtagWND@@0H@Z"}
 {"/rva":179840,"/size":160,"/vaddr":6442630784,"@id":"CreateWindowExA"}
 {"/rva":14848,"/size":32,"/vaddr":6442465792,"@id":"EnableWindow"}
 {"/rva":131872,"/size":324,"/vaddr":6442582816,"@id":"EnumDisplaySettingsExW"}
@@ -13,12 +13,12 @@
 {"/rva":192080,"/size":0,"/vaddr":6442643024,"@id":"NtUserPaintMenuBar"}
 {"/rva":193808,"/size":0,"/vaddr":6442644752,"@id":"NtUserSetThreadInputBlocked"}
 {"/rva":193824,"/size":0,"/vaddr":6442644768,"@id":"NtUserSetWindowBand"}
-{"/rva":605792,"/size":912,"/vaddr":6443056736,"@id":"RealDrawFrameControl"}
+{"/rva":605776,"/size":912,"/vaddr":6443056720,"@id":"RealDrawFrameControl"}
 {"/procedure_size":143,"/rva":28016,"/size":143,"/vaddr":6442478960,"@id":"RepositionRect"}
 {"/rva":193888,"/size":16,"/vaddr":6442644832,"@id":"SetWindowPlacement"}
 {"/procedure_size":92,"/rva":24924,"/size":92,"/vaddr":6442475868,"@id":"StringCchCopyW"}
 {"/rva":60288,"/size":216,"/vaddr":6442511232,"@id":"__ClientLoadImage"}
-{"/rva":718320,"/size":0,"/vaddr":6443169264,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":718352,"/size":0,"/vaddr":6443169296,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":626080,"/size":0,"/vaddr":6443077024,"@id":"__imp_NtUserEnableTouchPad"}
 {"/rva":625696,"/size":0,"/vaddr":6443076640,"@id":"__imp_NtUserGetMouseMovePointsEx"}
 {"/rva":622240,"/size":0,"/vaddr":6443073184,"@id":"__imp_NtUserGetUnpredictedMessagePos"}

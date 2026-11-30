@@ -1,8 +1,8 @@
 {"/rva":638376,"/size":0,"/vaddr":6443089320,"@id":"??_C@_0BH@PFJIAOEP@ImmGetCompositionFontW@"}
-{"/rva":427488,"/size":52,"/vaddr":6442878432,"@id":"?Compare@UsageIndexProperty@details_abi@wil@@QEBAHPEAX_K@Z"}
-{"/rva":396156,"/size":316,"/vaddr":6442847100,"@id":"?MLSetFocus@@YAXPEAUtagED@@@Z"}
-{"/rva":442536,"/size":88,"/vaddr":6442893480,"@id":"?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z"}
-{"/rva":347940,"/size":376,"/vaddr":6442798884,"@id":"?xxxGNM_FindNextMnem@@YAPEAUtagWND@@PEAU1@0G@Z"}
+{"/rva":428368,"/size":52,"/vaddr":6442879312,"@id":"?Compare@UsageIndexProperty@details_abi@wil@@QEBAHPEAX_K@Z"}
+{"/rva":397052,"/size":316,"/vaddr":6442847996,"@id":"?MLSetFocus@@YAXPEAUtagED@@@Z"}
+{"/rva":443432,"/size":88,"/vaddr":6442894376,"@id":"?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z"}
+{"/rva":348836,"/size":376,"/vaddr":6442799780,"@id":"?xxxGNM_FindNextMnem@@YAPEAUtagWND@@PEAU1@0G@Z"}
 {"/rva":164928,"/size":160,"/vaddr":6442615872,"@id":"DestroyAcceleratorTable"}
 {"/rva":162768,"/size":112,"/vaddr":6442613712,"@id":"GetIconInfo"}
 {"/rva":191696,"/size":0,"/vaddr":6442642640,"@id":"IsMouseInPointerEnabled"}

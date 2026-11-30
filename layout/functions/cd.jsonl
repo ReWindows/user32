@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":343120,"/size":92,"@id":"?CvtDec@@YAXHPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344016,"/size":92,"@id":"?CvtDec@@YAXHPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167428,"/size":378,"@id":"?InternalEnumProps@@YAHPEAUHWND__@@P6AH0PEBGPEAX@Z_JI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30160,"/size":520,"@id":"?SendRegisterMessageToClass@@YAXGIGPEAUHWND__@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569920,"/size":176,"@id":"ChildWindowFromPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":331696,"/size":16,"@id":"DdeSetQualityOfService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569904,"/size":176,"@id":"ChildWindowFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332592,"/size":16,"@id":"DdeSetQualityOfService"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190352,"/size":16,"@id":"GetExtendedPointerDeviceProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156144,"/size":128,"@id":"RemovePropW"}

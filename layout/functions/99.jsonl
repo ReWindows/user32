@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":422240,"/size":48,"@id":"?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CA@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":602916,"/size":328,"@id":"?DrawIt@@YAHPEAUHDC__@@PEAUtagRECT@@IG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421352,"/size":316,"@id":"?InternalDdeQueryString@@YAKKPEAUHSZ__@@PEAXKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423136,"/size":48,"@id":"?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CA@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":602900,"/size":328,"@id":"?DrawIt@@YAHPEAUHDC__@@PEAUtagRECT@@IG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422248,"/size":316,"@id":"?InternalDdeQueryString@@YAKKPEAUHSZ__@@PEAXKH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177440,"/size":32,"@id":"AllowSetForegroundWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416720,"/size":448,"@id":"DdeAddData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417616,"/size":448,"@id":"DdeAddData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176448,"/size":32,"@id":"GetMessageExtraInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200544,"/size":28,"@id":"GetSystemMetrics$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217520,"/size":96,"@id":"GetTopWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202880,"/size":28,"@id":"GetSystemMetrics$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219856,"/size":96,"@id":"GetTopWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156832,"/size":192,"@id":"SetPropW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102480,"/size":16,"@id":"SetWindowLongW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14128,"/size":112,"@id":"__fnDWORDOPTINLPMSG"}

@@ -1,9 +1,9 @@
-{"/rva":305796,"/size":864,"/vaddr":6442756740,"@id":"?CreateIcoCurIndirect@@YAPEAUHICON__@@PEAUtagCURSORDATA@@IIPEBE1@Z"}
-{"/rva":354404,"/size":1472,"/vaddr":6442805348,"@id":"?ECSetFont@@YAXPEAUtagED@@PEAUHFONT__@@H@Z"}
-{"/rva":371004,"/size":180,"/vaddr":6442821948,"@id":"?ECUpdateFormat@@YAXPEAUtagED@@KK@Z"}
+{"/rva":306692,"/size":864,"/vaddr":6442757636,"@id":"?CreateIcoCurIndirect@@YAPEAUHICON__@@PEAUtagCURSORDATA@@IIPEBE1@Z"}
+{"/rva":355300,"/size":1472,"/vaddr":6442806244,"@id":"?ECSetFont@@YAXPEAUtagED@@PEAUHFONT__@@H@Z"}
+{"/rva":371900,"/size":180,"/vaddr":6442822844,"@id":"?ECUpdateFormat@@YAXPEAUtagED@@KK@Z"}
 {"/rva":66512,"/size":0,"/vaddr":6442517456,"@id":"?LoadAniIcon@@YAPEAUHICON__@@PEAU_FILEINFO@@PEAGKKK@Z"}
-{"/rva":463728,"/size":92,"/vaddr":6442914672,"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z"}
-{"/rva":503600,"/size":464,"/vaddr":6442954544,"@id":"MessageBoxTimeoutW"}
+{"/rva":464048,"/size":92,"/vaddr":6442914992,"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z"}
+{"/rva":503920,"/size":464,"/vaddr":6442954864,"@id":"MessageBoxTimeoutW"}
 {"/rva":190656,"/size":16,"/vaddr":6442641600,"@id":"NtUserGetOwnerTransformedMonitorRect"}
 {"/rva":191600,"/size":16,"/vaddr":6442642544,"@id":"NtUserInjectTouchInput"}
 {"/rva":172480,"/size":96,"/vaddr":6442623424,"@id":"RegisterPowerSettingNotification"}
@@ -11,10 +11,10 @@
 {"/rva":166688,"/size":144,"/vaddr":6442617632,"@id":"SendNotifyMessageW"}
 {"/rva":193536,"/size":16,"/vaddr":6442644480,"@id":"SetLayeredWindowAttributes"}
 {"/rva":117136,"/size":168,"/vaddr":6442568080,"@id":"SetScrollInfo"}
-{"/rva":718980,"/size":0,"/vaddr":6443169924,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-1"}
+{"/rva":719012,"/size":0,"/vaddr":6443169956,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-1"}
 {"/rva":14448,"/size":144,"/vaddr":6442465392,"@id":"__fnOUTLPRECT"}
 {"/rva":619360,"/size":0,"/vaddr":6443070304,"@id":"__imp_IsValidLocale"}
 {"/rva":622936,"/size":0,"/vaddr":6443073880,"@id":"__imp_NtUserBeginDeferWindowPos"}
 {"/rva":623424,"/size":0,"/vaddr":6443074368,"@id":"__imp_NtUserRegisterEdgy"}
-{"/procedure_size":47,"/rva":320247,"/size":47,"/vaddr":6442771191,"@id":"`xxxCBInternalUpdateEditWindow'::`1'::fin$0"}
+{"/procedure_size":47,"/rva":321143,"/size":47,"/vaddr":6442772087,"@id":"`xxxCBInternalUpdateEditWindow'::`1'::fin$0"}
 {"/rva":618912,"/size":0,"/vaddr":6443069856,"@id":"api-ms-win-core-file-l1-1-0_NULL_THUNK_DATA"}

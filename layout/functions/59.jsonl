@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":191360,"/size":16,"@id":"#ordinal2539"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297904,"/size":204,"@id":"??0PerfRegion@InputTraceLogging@@QEAA@PEBDPEBU01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351984,"/size":224,"@id":"?ECImmSetCompositionFont@@YAXPEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352208,"/size":444,"@id":"?ECImmSetCompositionWindow@@YAXPEAUtagED@@JJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298800,"/size":204,"@id":"??0PerfRegion@InputTraceLogging@@QEAA@PEBDPEBU01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352880,"/size":224,"@id":"?ECImmSetCompositionFont@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353104,"/size":444,"@id":"?ECImmSetCompositionWindow@@YAXPEAUtagED@@JJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128568,"/size":124,"@id":"?FixupDlgFaceName@@YAXPEAUtagLOGFONTW@@EEPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388280,"/size":280,"@id":"?MLInsertchLine@@YAHPEAUtagED@@KKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512516,"/size":428,"@id":"?ReaderMouseMove@@YAXPEAUtagWND@@PEAUtagREADERINFO@@_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325444,"/size":152,"@id":"?xxxCBSetFontHandler@@YAXPEAUtagCBox@@PEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389176,"/size":280,"@id":"?MLInsertchLine@@YAHPEAUtagED@@KKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512836,"/size":428,"@id":"?ReaderMouseMove@@YAXPEAUtagWND@@PEAUtagREADERINFO@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326340,"/size":152,"@id":"?xxxCBSetFontHandler@@YAXPEAUtagCBox@@PEAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129604,"/size":471,"@id":"?xxxSetLBScrollParms@@YAHPEAUtagLBIV@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190032,"/size":16,"@id":"FrostCrashedWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194128,"/size":16,"@id":"NtUserShutdownReasonDestroy"}

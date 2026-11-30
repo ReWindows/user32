@@ -1,8 +1,8 @@
 {"/rva":189088,"/size":0,"/vaddr":6442640032,"@id":"#ordinal2533"}
 {"/rva":60704,"/size":48,"/vaddr":6442511648,"@id":"?AddModuleReference@WindowServicesCommon@@YA_NP6AXPEAUHWND__@@@Z@Z"}
-{"/rva":410540,"/size":228,"/vaddr":6442861484,"@id":"?MLStripCrCrLf@@YAXPEAUtagED@@@Z"}
-{"/rva":304192,"/size":32,"/vaddr":6442755136,"@id":"?ScrollBarWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/rva":443716,"/size":28,"/vaddr":6442894660,"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/rva":411436,"/size":228,"/vaddr":6442862380,"@id":"?MLStripCrCrLf@@YAXPEAUtagED@@@Z"}
+{"/rva":305088,"/size":32,"/vaddr":6442756032,"@id":"?ScrollBarWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":444612,"/size":28,"/vaddr":6442895556,"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/rva":189456,"/size":0,"/vaddr":6442640400,"@id":"DeleteMenu"}
 {"/rva":190528,"/size":0,"/vaddr":6442641472,"@id":"GetKeyboardLayoutList"}
 {"/rva":34000,"/size":272,"/vaddr":6442484944,"@id":"GetSystemMetricsForDpi"}
@@ -12,7 +12,7 @@
 {"/rva":192416,"/size":16,"/vaddr":6442643360,"@id":"RIMObserveNextInput"}
 {"/rva":192576,"/size":16,"/vaddr":6442643520,"@id":"RIMUnregisterForInput"}
 {"/rva":174928,"/size":32,"/vaddr":6442625872,"@id":"SetCITInfo"}
-{"/rva":557168,"/size":0,"/vaddr":6443008112,"@id":"SetClipboardViewer"}
+{"/rva":557488,"/size":0,"/vaddr":6443008432,"@id":"SetClipboardViewer"}
 {"/procedure_size":209,"/rva":38384,"/size":209,"/vaddr":6442489328,"@id":"_MonitorFromWindowInternal"}
 {"/rva":761544,"/size":0,"/vaddr":6443212488,"@id":"__hmod__ext_ms_win_edputil_policy_l1_1_0_dll"}
 {"/rva":618248,"/size":0,"/vaddr":6443069192,"@id":"__imp_EnumFontsW"}

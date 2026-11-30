@@ -1,7 +1,7 @@
-{"/rva":603572,"/size":160,"/vaddr":6443054516,"@id":"?FillTriangle@@YAHPEAUHDC__@@PEAUtagRECT@@PEAUHBRUSH__@@I@Z"}
+{"/rva":603556,"/size":160,"/vaddr":6443054500,"@id":"?FillTriangle@@YAHPEAUHDC__@@PEAUtagRECT@@PEAUHBRUSH__@@I@Z"}
 {"/rva":164004,"/size":60,"/vaddr":6442614948,"@id":"?InitializeUMHandleList@@YAJPEAUtagUMHANDLELIST@@@Z"}
-{"/rva":421904,"/size":32,"/vaddr":6442872848,"@id":"DdeCreateStringHandleA"}
-{"/procedure_size":28,"/rva":202787,"/size":28,"/vaddr":6442653731,"@id":"EnableScrollBar$fin$0"}
+{"/rva":422800,"/size":32,"/vaddr":6442873744,"@id":"DdeCreateStringHandleA"}
+{"/procedure_size":28,"/rva":205123,"/size":28,"/vaddr":6442656067,"@id":"EnableScrollBar$fin$0"}
 {"/procedure_size":422,"/rva":146944,"/size":422,"/vaddr":6442597888,"@id":"GetNextWordbreak"}
 {"/rva":191392,"/size":16,"/vaddr":6442642336,"@id":"NtUserHungWindowFromGhostWindow"}
 {"/rva":191568,"/size":16,"/vaddr":6442642512,"@id":"NtUserInjectMouseInput"}

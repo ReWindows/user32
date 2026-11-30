@@ -1,10 +1,10 @@
-{"/rva":640928,"/size":0,"/vaddr":6443091872,"@id":"??_C@_09FJIIHIEE@MDIClient@"}
-{"/rva":655960,"/size":0,"/vaddr":6443106904,"@id":"??_C@_13LFIEIAHP@?$AAp@"}
-{"/rva":559200,"/size":0,"/vaddr":6443010144,"@id":"?CreateAndSetSharedWindowProp@UserWindowPropMangerClassA@@AEAAPEAU_SHAREDPROP@@PEAUtagCLIENTWNDINFO@@GPEAX@Z"}
-{"/rva":512944,"/size":148,"/vaddr":6442963888,"@id":"?ReaderProcInternal@@YAJ_JHHH@Z"}
-{"/rva":560736,"/size":0,"/vaddr":6443011680,"@id":"?RemoveSharedWindowProp@UserWindowPropMangerClassA@@AEAAPEAXPEAUtagWND@@G@Z"}
-{"/rva":320300,"/size":64,"/vaddr":6442771244,"@id":"?xxxCBInvertStaticWindow@@YAXPEAUtagCBox@@HPEAUHDC__@@@Z"}
-{"/rva":598080,"/size":48,"/vaddr":6443049024,"@id":"DisplayConfigSetDeviceInfo"}
+{"/rva":641104,"/size":0,"/vaddr":6443092048,"@id":"??_C@_09FJIIHIEE@MDIClient@"}
+{"/rva":655912,"/size":0,"/vaddr":6443106856,"@id":"??_C@_13LFIEIAHP@?$AAp@"}
+{"/rva":559520,"/size":0,"/vaddr":6443010464,"@id":"?CreateAndSetSharedWindowProp@UserWindowPropMangerClassA@@AEAAPEAU_SHAREDPROP@@PEAUtagCLIENTWNDINFO@@GPEAX@Z"}
+{"/rva":513264,"/size":148,"/vaddr":6442964208,"@id":"?ReaderProcInternal@@YAJ_JHHH@Z"}
+{"/rva":561056,"/size":0,"/vaddr":6443012000,"@id":"?RemoveSharedWindowProp@UserWindowPropMangerClassA@@AEAAPEAXPEAUtagWND@@G@Z"}
+{"/rva":321196,"/size":64,"/vaddr":6442772140,"@id":"?xxxCBInvertStaticWindow@@YAXPEAUtagCBox@@HPEAUHDC__@@@Z"}
+{"/rva":598064,"/size":48,"/vaddr":6443049008,"@id":"DisplayConfigSetDeviceInfo"}
 {"/rva":138320,"/size":48,"/vaddr":6442589264,"@id":"GetFocus"}
 {"/rva":176640,"/size":32,"/vaddr":6442627584,"@id":"MapVirtualKeyExW"}
 {"/rva":190992,"/size":16,"/vaddr":6442641936,"@id":"NtUserGetRegisteredRawInputDevices"}
@@ -16,3 +16,4 @@
 {"/rva":626384,"/size":0,"/vaddr":6443077328,"@id":"__imp_NtUserCompositionInputSinkViewInstanceIdFromPoint"}
 {"/rva":622480,"/size":0,"/vaddr":6443073424,"@id":"__imp_NtUserRegisterSiblingFrostWindow"}
 {"/rva":620640,"/size":0,"/vaddr":6443071584,"@id":"__imp_RtlCreateHashTable"}
+{"/rva":764704,"/size":0,"/vaddr":6443215648,"@id":"g_wil_details_realtimeFeatureUsageHook"}

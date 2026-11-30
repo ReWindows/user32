@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":603572,"/size":160,"@id":"?FillTriangle@@YAHPEAUHDC__@@PEAUtagRECT@@PEAUHBRUSH__@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603556,"/size":160,"@id":"?FillTriangle@@YAHPEAUHDC__@@PEAUtagRECT@@PEAUHBRUSH__@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164004,"/size":60,"@id":"?InitializeUMHandleList@@YAJPEAUtagUMHANDLELIST@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421904,"/size":32,"@id":"DdeCreateStringHandleA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202787,"/size":28,"@id":"EnableScrollBar$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422800,"/size":32,"@id":"DdeCreateStringHandleA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205123,"/size":28,"@id":"EnableScrollBar$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193392,"/size":16,"@id":"NtUserSetForegroundRedirectionForActivationObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194304,"/size":16,"@id":"NtUserUnregisterHotKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13024,"/size":48,"@id":"SetProcessDPIAware"}

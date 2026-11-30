@@ -1,10 +1,10 @@
 {"/rva":635504,"/size":0,"/vaddr":6443086448,"@id":"??_C@_1DA@FKJDDCGN@?$AAK?$AAe?$AAy?$AAb?$AAo?$AAa?$AAr?$AAd?$AA?5?$AAL?$AAa?$AAy?$AAo?$AAu?$AAt@"}
-{"/rva":469396,"/size":340,"/vaddr":6442920340,"@id":"?AppendToWindowsMenu@@YAHPEAUtagWND@@0@Z"}
+{"/rva":469716,"/size":340,"/vaddr":6442920660,"@id":"?AppendToWindowsMenu@@YAHPEAUtagWND@@0@Z"}
 {"/rva":18628,"/size":0,"/vaddr":6442469572,"@id":"?CommonOpenWindowStation@@YAPEAUHWINSTA__@@PEBU_UNICODE_STRING@@HK@Z"}
-{"/rva":532244,"/size":172,"/vaddr":6442983188,"@id":"?GetCurrentProcessName@@YAHPEAGH@Z"}
+{"/rva":532564,"/size":172,"/vaddr":6442983508,"@id":"?GetCurrentProcessName@@YAHPEAGH@Z"}
 {"/rva":29220,"/size":124,"/vaddr":6442480164,"@id":"?LocalToGlobalAtom@@YAGG@Z"}
-{"/rva":497536,"/size":944,"/vaddr":6442948480,"@id":"?MB_DlgProc@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/rva":568520,"/size":224,"/vaddr":6443019464,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z"}
+{"/rva":497856,"/size":944,"/vaddr":6442948800,"@id":"?MB_DlgProc@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":568840,"/size":232,"/vaddr":6443019784,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z"}
 {"/procedure_size":63,"/rva":86832,"/size":63,"/vaddr":6442537776,"@id":"AcquireGlobalGdiResources"}
 {"/rva":31120,"/size":144,"/vaddr":6442482064,"@id":"GetDesktopWindow"}
 {"/rva":191456,"/size":16,"/vaddr":6442642400,"@id":"NtUserInitializeInputDeviceInjection"}

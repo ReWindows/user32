@@ -2,13 +2,13 @@
 {"/rva":134780,"/size":132,"/vaddr":6442585724,"@id":"?FreeLookasideEntry@@YAXPEAU_LOOKASIDE@@PEAX@Z"}
 {"/rva":181792,"/size":16,"/vaddr":6442632736,"@id":"?GetHookType@?$CBaseLocalHook@$06@@UEBAIXZ"}
 {"/rva":145792,"/size":0,"/vaddr":6442596736,"@id":"?GetWindowWorker@@YAPEAUtagWND@@PEAU1@IH@Z"}
-{"/rva":506912,"/size":120,"/vaddr":6442957856,"@id":"?RealDrawCaption@@YAHPEAUHWND__@@PEAUHDC__@@PEBUtagRECT@@I@Z"}
+{"/rva":507232,"/size":120,"/vaddr":6442958176,"@id":"?RealDrawCaption@@YAHPEAUHWND__@@PEAUHDC__@@PEBUtagRECT@@I@Z"}
 {"/rva":765264,"/size":0,"/vaddr":6443216208,"@id":"?gpfnAvSetMmThreadPriority@@3P6AHPEAXW4_AVRT_PRIORITY@@@ZEA"}
 {"/rva":635312,"/size":0,"/vaddr":6443086256,"@id":"?szWindowsKey@@3QBGB"}
-{"/rva":332288,"/size":704,"/vaddr":6442783232,"@id":"DisplayExitWindowsWarnings"}
+{"/rva":333184,"/size":704,"/vaddr":6442784128,"@id":"DisplayExitWindowsWarnings"}
 {"/rva":161904,"/size":224,"/vaddr":6442612848,"@id":"EnumDisplayDevicesW"}
-{"/rva":557136,"/size":32,"/vaddr":6443008080,"@id":"IsCharLowerWStub"}
-{"/rva":502512,"/size":48,"/vaddr":6442953456,"@id":"MessageBoxExA"}
+{"/rva":557456,"/size":32,"/vaddr":6443008400,"@id":"IsCharLowerWStub"}
+{"/rva":502832,"/size":48,"/vaddr":6442953776,"@id":"MessageBoxExA"}
 {"/rva":194288,"/size":0,"/vaddr":6442645232,"@id":"NtUserUnlockWindowStation"}
 {"/rva":11936,"/size":76,"/vaddr":6442462880,"@id":"SetMenuInfo"}
 {"/rva":193872,"/size":16,"/vaddr":6442644816,"@id":"SetWindowFeedbackSetting"}
@@ -17,4 +17,5 @@
 {"/rva":619304,"/size":0,"/vaddr":6443070248,"@id":"__imp_IsDBCSLeadByte"}
 {"/rva":624720,"/size":0,"/vaddr":6443075664,"@id":"__imp_NtRIMUpdateInputObserverRegistration"}
 {"/rva":621824,"/size":0,"/vaddr":6443072768,"@id":"__imp_NtUserChangeDisplaySettings"}
-{"/procedure_size":21,"/rva":203310,"/size":21,"/vaddr":6442654254,"@id":"`LoadCursorIconFromFileMap'::`1'::filt$0"}
+{"/procedure_size":21,"/rva":205646,"/size":21,"/vaddr":6442656590,"@id":"`LoadCursorIconFromFileMap'::`1'::filt$0"}
+{"/rva":199500,"/size":164,"/vaddr":6442650444,"@id":"wil_details_NtUpdateWnfStateData"}

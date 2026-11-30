@@ -1,15 +1,15 @@
-{"/procedure_size":97,"/rva":557912,"/size":97,"/vaddr":6443008856,"@id":"<lambda_d95372074aefd6889307dbcb5ec37323>::operator()<HashTable<void *>,unsigned __int64 &>"}
-{"/rva":311776,"/size":176,"/vaddr":6442762720,"@id":"?ComboBoxWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/rva":607200,"/size":240,"/vaddr":6443058144,"@id":"?DT_BreakAWord@@YAPEBGPEAUHDC__@@PEBGHHIHPEAUDRAWTEXTDATA@@H@Z"}
-{"/rva":309828,"/size":36,"/vaddr":6442760772,"@id":"?GetTouchInputDataSize@@YAII@Z"}
+{"/procedure_size":97,"/rva":558232,"/size":97,"/vaddr":6443009176,"@id":"<lambda_d95372074aefd6889307dbcb5ec37323>::operator()<HashTable<void *>,unsigned __int64 &>"}
+{"/rva":312672,"/size":176,"/vaddr":6442763616,"@id":"?ComboBoxWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":607184,"/size":240,"/vaddr":6443058128,"@id":"?DT_BreakAWord@@YAPEBGPEAUHDC__@@PEBGHHIHPEAUDRAWTEXTDATA@@H@Z"}
+{"/rva":310724,"/size":36,"/vaddr":6442761668,"@id":"?GetTouchInputDataSize@@YAII@Z"}
 {"/rva":151536,"/size":0,"/vaddr":6442602480,"@id":"?RealSystemParametersInfoW@@YAHIIPEAXI@Z"}
-{"/rva":560736,"/size":128,"/vaddr":6443011680,"@id":"?RemoveSharedWindowProp@UserWindowPropMangerClassW@@AEAAPEAXPEAUtagWND@@G@Z"}
-{"/rva":408440,"/size":260,"/vaddr":6442859384,"@id":"?SLSetFocus@@YAXPEAUtagED@@@Z"}
+{"/rva":561056,"/size":128,"/vaddr":6443012000,"@id":"?RemoveSharedWindowProp@UserWindowPropMangerClassW@@AEAAPEAXPEAUtagWND@@G@Z"}
+{"/rva":409336,"/size":260,"/vaddr":6442860280,"@id":"?SLSetFocus@@YAXPEAUtagED@@@Z"}
 {"/rva":163404,"/size":0,"/vaddr":6442614348,"@id":"?UninitializeUMHandleList@@YAXPEAUtagUMHANDLELIST@@@Z"}
-{"/rva":590944,"/size":0,"/vaddr":6443041888,"@id":"GetWindowModuleFileName"}
+{"/rva":590928,"/size":0,"/vaddr":6443041872,"@id":"GetWindowModuleFileName"}
 {"/procedure_size":70,"/rva":132516,"/size":70,"/vaddr":6442583460,"@id":"LBEvent"}
 {"/rva":190192,"/size":16,"/vaddr":6442641136,"@id":"NtUserGetComboBoxInfo"}
-{"/rva":334848,"/size":592,"/vaddr":6442785792,"@id":"UserLpkPSMTextOut"}
+{"/rva":335744,"/size":592,"/vaddr":6442786688,"@id":"UserLpkPSMTextOut"}
 {"/rva":619064,"/size":0,"/vaddr":6443070008,"@id":"__imp_LocalSize"}
 {"/rva":622704,"/size":0,"/vaddr":6443073648,"@id":"__imp_NtUserGetCursorPos"}
 {"/rva":625872,"/size":0,"/vaddr":6443076816,"@id":"__imp_NtUserGetDesktopID"}
