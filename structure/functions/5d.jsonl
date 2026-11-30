@@ -2,7 +2,6 @@
 {"@id":"CliGetImeHotKeysFromRegistry","symbol_ids":["CliGetImeHotKeysFromRegistry"]}
 {"@id":"EnableEnumProc","symbol_ids":["EnableEnumProc"]}
 {"@id":"GetMenuItemID","symbol_ids":["GetMenuItemID"]}
-{"@id":"NtDCompositionSetResourceDeletedNotificationTag","symbol_ids":["NtDCompositionSetResourceDeletedNotificationTag","ZwDCompositionSetResourceDeletedNotificationTag"]}
 {"@id":"RegisterPointerInputTarget","symbol_ids":["RegisterPointerInputTarget"]}
 {"@id":"SetTaskmanWindow","symbol_ids":["SetTaskmanWindow"]}
 {"@id":"WOWLoadBitmapA","symbol_ids":["WOWLoadBitmapA"]}

@@ -1,7 +1,6 @@
 {"@id":"DdeInitializeA","symbol_ids":["DdeInitializeA"]}
 {"@id":"LinkTransaction","symbol_ids":["LinkTransaction"]}
 {"@id":"ModifyMenuW","symbol_ids":["ModifyMenuW"]}
-{"@id":"NtUserSetImeOwnerWindow","symbol_ids":["NtUserSetImeOwnerWindow","ZwUserSetImeOwnerWindow"]}
 {"@id":"__report_securityfailure","symbol_ids":["__report_securityfailure"]}
 {"@id":"xxxLBSelRange","symbol_ids":["xxxLBSelRange"]}
 {"@id":"xxxLBoxCtlHScrollMultiColumn","symbol_ids":["xxxLBoxCtlHScrollMultiColumn"]}

@@ -3,7 +3,7 @@
 {"@id":"CsrBroadcastSystemMessageExW","symbol_ids":["CsrBroadcastSystemMessageExW"]}
 {"@id":"GetIcoCurHeight","symbol_ids":["GetIcoCurHeight"]}
 {"@id":"GetMessagePos","symbol_ids":["GetMessagePos"]}
-{"@id":"NtUserCallOneParam","symbol_ids":["NtUserCallOneParam","ZwUserCallOneParam"]}
 {"@id":"RtlMBMessageWParamCharToWCS","symbol_ids":["RtlMBMessageWParamCharToWCS"]}
 {"@id":"_GetMenuDefaultItem","symbol_ids":["_GetMenuDefaultItem"]}
 {"@id":"_GetWindowLong","symbol_ids":["_GetWindowLong"]}
+{"@id":"__imp_load_EdpGetAppLockerUniqueAppIdentifier","symbol_ids":["__imp_load_EdpGetAppLockerUniqueAppIdentifier"]}

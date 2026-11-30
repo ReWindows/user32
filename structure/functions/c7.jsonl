@@ -1,12 +1,7 @@
-{"@id":"EdpContextGetCallerToken","symbol_ids":["EdpContextGetCallerToken"]}
-{"@id":"GetPointerDeviceProperties","symbol_ids":["GetPointerDeviceProperties","NtUserGetPointerDeviceProperties","ZwUserGetPointerDeviceProperties"]}
+{"@id":"GetPointerDeviceProperties","symbol_ids":["GetPointerDeviceProperties","NtUserGetPointerDeviceProperties"]}
 {"@id":"LBPrintCallback","symbol_ids":["LBPrintCallback"]}
 {"@id":"LoadKeyboardLayoutW","symbol_ids":["LoadKeyboardLayoutW"]}
-{"@id":"NtGdiDdDDIConfigureSharedResource","symbol_ids":["NtGdiDdDDIConfigureSharedResource","ZwGdiDdDDIConfigureSharedResource"]}
-{"@id":"NtGdiEngCreateBitmap","symbol_ids":["NtGdiEngCreateBitmap","ZwGdiEngCreateBitmap"]}
-{"@id":"NtGdiIcmBrushInfo","symbol_ids":["NtGdiIcmBrushInfo","ZwGdiIcmBrushInfo"]}
-{"@id":"NtUserQueryWindow","symbol_ids":["NtUserQueryWindow","ZwUserQueryWindow"]}
-{"@id":"NtUserRealChildWindowFromPoint","symbol_ids":["NtUserRealChildWindowFromPoint","RealChildWindowFromPoint","ZwUserRealChildWindowFromPoint"]}
+{"@id":"NtUserRealChildWindowFromPoint","symbol_ids":["NtUserRealChildWindowFromPoint","RealChildWindowFromPoint"]}
 {"@id":"ScrollWindowEx","symbol_ids":["ScrollWindowEx"]}
 {"@id":"SkipIDorString","symbol_ids":["SkipIDorString"]}
 {"@id":"StringCchCopyNW","symbol_ids":["StringCchCopyNW"]}

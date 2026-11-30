@@ -1,11 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":535872,"/size":424,"@id":"ClRespUnadviseAck"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462496,"/size":176,"@id":"InternalFreeDataHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497480,"/size":360,"@id":"MDIActivateDlgInit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216480,"/size":32,"@id":"NtGdiAbortPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218048,"/size":32,"@id":"NtGdiDdCanCreateD3DBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218208,"/size":32,"@id":"NtGdiDdCreateMoComp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220896,"/size":32,"@id":"NtGdiDdDDIOpenResourceFromNtHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206816,"/size":32,"@id":"NtGdiExtTextOutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240096,"/size":32,"@id":"NtUserShutdownBlockReasonCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451132,"/size":672,"@id":"SLMouseToIch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80196,"/size":108,"@id":"ScaleSystemMetricForDPI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577904,"/size":424,"@id":"ClRespUnadviseAck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491008,"/size":176,"@id":"InternalFreeDataHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529336,"/size":360,"@id":"MDIActivateDlgInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56428,"/size":576,"@id":"ParseDpiAwarenessElement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479904,"/size":660,"@id":"SLMouseToIch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76484,"/size":76,"@id":"SetValidatedThreadDpiAwarenessContext"}

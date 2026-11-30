@@ -1,10 +1,4 @@
 {"@id":"DeviceNotificationCallback","symbol_ids":["DeviceNotificationCallback"]}
 {"@id":"ECSetPasswordChar","symbol_ids":["ECSetPasswordChar"]}
 {"@id":"LoadAniIcon","symbol_ids":["LoadAniIcon"]}
-{"@id":"NtGdiDdDDIDestroyKeyedMutex","symbol_ids":["NtGdiDdDDIDestroyKeyedMutex","ZwGdiDdDDIDestroyKeyedMutex"]}
-{"@id":"NtGdiDestroyPhysicalMonitor","symbol_ids":["NtGdiDestroyPhysicalMonitor","ZwGdiDestroyPhysicalMonitor"]}
-{"@id":"NtGdiGetEudcTimeStampEx","symbol_ids":["NtGdiGetEudcTimeStampEx","ZwGdiGetEudcTimeStampEx"]}
-{"@id":"NtUserSetSensorPresence","symbol_ids":["NtUserSetSensorPresence","ZwUserSetSensorPresence"]}
-{"@id":"NtUserSetWindowRgnEx","symbol_ids":["NtUserSetWindowRgnEx","ZwUserSetWindowRgnEx"]}
 {"@id":"ReaderWndProc","symbol_ids":["ReaderWndProc"]}
-{"@id":"SrpGetEnterpriseId","symbol_ids":["SrpGetEnterpriseId"]}

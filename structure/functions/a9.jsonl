@@ -5,5 +5,3 @@
 {"@id":"GrayStringA","symbol_ids":["GrayStringA"]}
 {"@id":"IsHelpParent","symbol_ids":["IsHelpParent"]}
 {"@id":"MB_UpdateDlgHdr","symbol_ids":["MB_UpdateDlgHdr"]}
-{"@id":"NtGdiDdQueryDirectDrawObject","symbol_ids":["NtGdiDdQueryDirectDrawObject","ZwGdiDdQueryDirectDrawObject"]}
-{"@id":"NtGdiSetMiterLimit","symbol_ids":["NtGdiSetMiterLimit","ZwGdiSetMiterLimit"]}

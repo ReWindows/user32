@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":460172,"/size":228,"@id":"CopyPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343840,"/size":32,"@id":"MenuWndProcA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217152,"/size":32,"@id":"NtGdiClearBrushAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":231328,"/size":32,"@id":"NtSetCompositionSurfaceOutOfFrameDirectFlipNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506528,"/size":144,"@id":"SetMenuItemBitmaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":242756,"/size":27,"@id":"VersionRegisterClass$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488688,"/size":224,"@id":"CopyPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357936,"/size":32,"@id":"MenuWndProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607856,"/size":16,"@id":"RealSystemParametersInfoForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542928,"/size":144,"@id":"SetMenuItemBitmaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217715,"/size":27,"@id":"VersionRegisterClass$fin$0"}

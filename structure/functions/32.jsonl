@@ -2,9 +2,6 @@
 {"@id":"GetClassNameA","symbol_ids":["GetClassNameA"]}
 {"@id":"GetDPIMonitorRect","symbol_ids":["GetDPIMonitorRect"]}
 {"@id":"InflateRect","symbol_ids":["InflateRect"]}
-{"@id":"NtGdiDvpGetVideoPortBandwidth","symbol_ids":["NtGdiDvpGetVideoPortBandwidth","ZwGdiDvpGetVideoPortBandwidth"]}
-{"@id":"NtGdiDvpGetVideoPortConnectInfo","symbol_ids":["NtGdiDvpGetVideoPortConnectInfo","ZwGdiDvpGetVideoPortConnectInfo"]}
-{"@id":"NtUserGetMessage","symbol_ids":["NtUserGetMessage","ZwUserGetMessage"]}
 {"@id":"PostQuitMessage","symbol_ids":["PostQuitMessage"]}
 {"@id":"RIMAddInputObserver","symbol_ids":["RIMAddInputObserver"]}
 {"@id":"RegisterLogonProcess","symbol_ids":["RegisterLogonProcess"]}

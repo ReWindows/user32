@@ -1,9 +1,8 @@
-{"@id":"#ordinal2544","symbol_ids":["#ordinal2544","NtUserEnableTouchPad","ZwUserEnableTouchPad"]}
+{"@id":"#ordinal2544","symbol_ids":["#ordinal2544","NtUserEnableTouchPad"]}
 {"@id":"CheckMenuItem","symbol_ids":["CheckMenuItem"]}
 {"@id":"DispatchLocalAlloc","symbol_ids":["DispatchLocalAlloc"]}
 {"@id":"FrameRect","symbol_ids":["FrameRect"]}
 {"@id":"InSendMessage","symbol_ids":["InSendMessage"]}
-{"@id":"NtGdiCreateRectRgn","symbol_ids":["NtGdiCreateRectRgn","ZwGdiCreateRectRgn"]}
 {"@id":"ParseInstSpecificAtom","symbol_ids":["ParseInstSpecificAtom"]}
 {"@id":"_LoadKeyboardLayoutEx","symbol_ids":["_LoadKeyboardLayoutEx"]}
 {"@id":"__tailMerge_api_ms_win_power_setting_l1_1_0_dll","symbol_ids":["__tailMerge_api_ms_win_power_setting_l1_1_0_dll"]}

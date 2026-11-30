@@ -1,4 +1,4 @@
-{"@id":"#ordinal2520","symbol_ids":["#ordinal2520","NtUserIsMouseInputEnabled","ZwUserIsMouseInputEnabled"]}
+{"@id":"#ordinal2520","symbol_ids":["#ordinal2520","NtUserIsMouseInputEnabled"]}
 {"@id":"ClientToScreen","symbol_ids":["ClientToScreen"]}
 {"@id":"CreateDialogIndirectParamA","symbol_ids":["CreateDialogIndirectParamA"]}
 {"@id":"DispatchClientMessage","symbol_ids":["DispatchClientMessage"]}
@@ -6,5 +6,4 @@
 {"@id":"InternalDdeCreateStringHandle","symbol_ids":["InternalDdeCreateStringHandle"]}
 {"@id":"LookupIconIdFromDirectoryEx","symbol_ids":["LookupIconIdFromDirectoryEx"]}
 {"@id":"MapVirtualKeyW","symbol_ids":["MapVirtualKeyW"]}
-{"@id":"NtUserTestForInteractiveUser","symbol_ids":["NtUserTestForInteractiveUser","ZwUserTestForInteractiveUser"]}
 {"@id":"xxxInsureVisible","symbol_ids":["xxxInsureVisible"]}

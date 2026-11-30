@@ -2,13 +2,11 @@
 {"@id":"DispatchMessageA","symbol_ids":["DispatchMessageA"]}
 {"@id":"GetRealWindowOwner","symbol_ids":["GetRealWindowOwner"]}
 {"@id":"ImeNotifyHandler","symbol_ids":["ImeNotifyHandler"]}
-{"@id":"InitializeInputDeviceInjection","symbol_ids":["InitializeInputDeviceInjection","NtUserInitializeInputDeviceInjection","ZwUserInitializeInputDeviceInjection"]}
+{"@id":"InitializeInputDeviceInjection","symbol_ids":["InitializeInputDeviceInjection","NtUserInitializeInputDeviceInjection"]}
 {"@id":"MapServerToClientPfn","symbol_ids":["MapServerToClientPfn"]}
 {"@id":"MessageBoxA","symbol_ids":["MessageBoxA"]}
-{"@id":"NtGdiCLIPOBJ_cEnumStart","symbol_ids":["NtGdiCLIPOBJ_cEnumStart","ZwGdiCLIPOBJ_cEnumStart"]}
-{"@id":"NtGdiDdCreateSurfaceEx","symbol_ids":["NtGdiDdCreateSurfaceEx","ZwGdiDdCreateSurfaceEx"]}
-{"@id":"NtGdiUpdateTransform","symbol_ids":["NtGdiUpdateTransform","ZwGdiUpdateTransform"]}
 {"@id":"Scale88","symbol_ids":["Scale88"]}
 {"@id":"SetSelected","symbol_ids":["SetSelected"]}
 {"@id":"__fnINOUTMENUGETOBJECT","symbol_ids":["__fnINOUTMENUGETOBJECT"]}
+{"@id":"__imp_load_EdpClearClipboardMetaData","symbol_ids":["__imp_load_EdpClearClipboardMetaData"]}
 {"@id":"__xxxClientCallManipulationThread","symbol_ids":["__xxxClientCallManipulationThread"]}

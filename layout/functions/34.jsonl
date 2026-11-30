@@ -1,11 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":580804,"/size":380,"@id":"EdpContextGetEnterpriseContextByToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96224,"/size":48,"@id":"EnumDesktopWindows"}
-{"/cfg_edges":[],"/instructions":[],"/rva":233696,"/size":32,"@id":"GetCaretPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218944,"/size":32,"@id":"NtGdiDdDDICreateKeyedMutex2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219424,"/size":32,"@id":"NtGdiDdDDIDestroySynchronizationObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212032,"/size":32,"@id":"NtGdiGetTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210752,"/size":32,"@id":"NtGdiSetBitmapBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240736,"/size":32,"@id":"NtUserUpdateLayeredWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194400,"/size":176,"@id":"OpenPoliciesKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85888,"/size":96,"@id":"RealDefWindowProcA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":376384,"/size":112,"@id":"__ClientWOWTask16SchedNotify"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213200,"/size":16,"@id":"#ordinal2592"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103632,"/size":48,"@id":"EnumDesktopWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210800,"/size":16,"@id":"GetCaretPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88112,"/size":96,"@id":"RealDefWindowProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":613264,"/size":96,"@id":"__ClientWOWTask16SchedNotify"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215520,"/size":32,"@id":"__imp_load_EdpGetContextForWindow"}

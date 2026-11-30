@@ -1,9 +1,6 @@
-{"@id":"GetGuiResources","symbol_ids":["GetGuiResources","NtUserGetGuiResources","ZwUserGetGuiResources"]}
+{"@id":"GetGuiResources","symbol_ids":["GetGuiResources","NtUserGetGuiResources"]}
 {"@id":"GetRect","symbol_ids":["GetRect"]}
-{"@id":"NtGdiCancelDC","symbol_ids":["NtGdiCancelDC","ZwGdiCancelDC"]}
-{"@id":"NtGdiOffsetClipRgn","symbol_ids":["NtGdiOffsetClipRgn","ZwGdiOffsetClipRgn"]}
-{"@id":"NtUserGetHimetricScaleFactorFromPixelLocation","symbol_ids":["NtUserGetHimetricScaleFactorFromPixelLocation","ZwUserGetHimetricScaleFactorFromPixelLocation"]}
-{"@id":"NtUserRegisterHotKey","symbol_ids":["NtUserRegisterHotKey","RegisterHotKey","ZwUserRegisterHotKey"]}
+{"@id":"NtUserRegisterHotKey","symbol_ids":["NtUserRegisterHotKey","RegisterHotKey"]}
 {"@id":"RegisterDManipHook","symbol_ids":["RegisterDManipHook"]}
 {"@id":"SetMagnificationDesktopColorEffect","symbol_ids":["SetMagnificationDesktopColorEffect"]}
 {"@id":"SetProgmanWindow","symbol_ids":["SetProgmanWindow"]}

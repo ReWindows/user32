@@ -1,6 +1,5 @@
 {"@id":"BeginDeferWindowPos","symbol_ids":["BeginDeferWindowPos"]}
 {"@id":"DlgDirSelectComboBoxExW","symbol_ids":["DlgDirSelectComboBoxExW"]}
 {"@id":"FlashWindow","symbol_ids":["FlashWindow"]}
-{"@id":"NtUserSetWindowRgn","symbol_ids":["NtUserSetWindowRgn","ZwUserSetWindowRgn"]}
 {"@id":"RealGetScrollInfo","symbol_ids":["RealGetScrollInfo"]}
 {"@id":"RegisterClassExWOWA","symbol_ids":["RegisterClassExWOWA"]}

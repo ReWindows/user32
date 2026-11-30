@@ -1,11 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":379920,"/size":16,"@id":"GetKeyNameTextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175264,"/size":16,"@id":"GetProcessDefaultLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433668,"/size":260,"@id":"MLInsertchLine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":222240,"/size":32,"@id":"NtGdiDdDDISetQueuedLimit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207072,"/size":32,"@id":"NtGdiGetRegionData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228224,"/size":32,"@id":"NtGdiHLSurfGetInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206048,"/size":32,"@id":"NtGdiIntersectClipRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":229792,"/size":32,"@id":"NtGdiSetLinkedUFIs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448340,"/size":400,"@id":"SLIchToLeftXPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340240,"/size":240,"@id":"ToAsciiEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181872,"/size":168,"@id":"xxxMDINext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616720,"/size":16,"@id":"GetKeyNameTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181472,"/size":32,"@id":"GetProcessDefaultLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460580,"/size":260,"@id":"MLInsertchLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477104,"/size":396,"@id":"SLIchToLeftXPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609920,"/size":240,"@id":"ToAsciiEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188024,"/size":168,"@id":"xxxMDINext"}

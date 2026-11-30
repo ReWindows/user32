@@ -2,12 +2,9 @@
 {"@id":"DesktopWndProcWorker","symbol_ids":["DesktopWndProcWorker"]}
 {"@id":"DestroyAcceleratorTable","symbol_ids":["DestroyAcceleratorTable"]}
 {"@id":"GetIconInfo","symbol_ids":["GetIconInfo"]}
-{"@id":"IsMouseInPointerEnabled","symbol_ids":["IsMouseInPointerEnabled","NtUserIsMouseInPointerEnabled","ZwUserIsMouseInPointerEnabled"]}
+{"@id":"IsMouseInPointerEnabled","symbol_ids":["IsMouseInPointerEnabled","NtUserIsMouseInPointerEnabled"]}
 {"@id":"MLChar","symbol_ids":["MLChar"]}
-{"@id":"NtDCompositionConfirmFrame","symbol_ids":["NtDCompositionConfirmFrame","ZwDCompositionConfirmFrame"]}
-{"@id":"NtRIMRemoveInputObserver","symbol_ids":["NtRIMRemoveInputObserver","ZwRIMRemoveInputObserver"]}
-{"@id":"NtUserAssociateInputContext","symbol_ids":["NtUserAssociateInputContext","ZwUserAssociateInputContext"]}
-{"@id":"NtUserDiscardPointerFrameMessages","symbol_ids":["NtUserDiscardPointerFrameMessages","SkipPointerFrameMessages","ZwUserDiscardPointerFrameMessages"]}
-{"@id":"NtUserWaitMessage","symbol_ids":["NtUserWaitMessage","WaitMessage","ZwUserWaitMessage"]}
+{"@id":"NtUserDiscardPointerFrameMessages","symbol_ids":["NtUserDiscardPointerFrameMessages","SkipPointerFrameMessages"]}
+{"@id":"NtUserWaitMessage","symbol_ids":["NtUserWaitMessage","WaitMessage"]}
 {"@id":"ThunkedMenuItemInfo","symbol_ids":["ThunkedMenuItemInfo"]}
 {"@id":"UnlinkTransaction","symbol_ids":["UnlinkTransaction"]}

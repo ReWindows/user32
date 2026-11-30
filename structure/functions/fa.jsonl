@@ -1,8 +1,5 @@
+{"@id":"#ordinal2704","symbol_ids":["#ordinal2704","NtUserEnableChildWindowDpiMessage"]}
 {"@id":"BltColor","symbol_ids":["BltColor"]}
 {"@id":"GetPropW","symbol_ids":["GetPropW"]}
-{"@id":"NtCreateCompositionInputSink","symbol_ids":["NtCreateCompositionInputSink","ZwCreateCompositionInputSink"]}
-{"@id":"NtGdiDdDDIEnumAdapters","symbol_ids":["NtGdiDdDDIEnumAdapters","ZwGdiDdDDIEnumAdapters"]}
-{"@id":"NtGdiGetRgnBox","symbol_ids":["NtGdiGetRgnBox","ZwGdiGetRgnBox"]}
-{"@id":"NtUserSetWindowFNID","symbol_ids":["NtUserSetWindowFNID","ZwUserSetWindowFNID"]}
 {"@id":"SLCalcStringWidth","symbol_ids":["SLCalcStringWidth"]}
 {"@id":"__fnHkINLPMOUSEHOOKSTRUCTEX","symbol_ids":["__fnHkINLPMOUSEHOOKSTRUCTEX"]}

@@ -1,14 +1,10 @@
-{"@id":"#ordinal2566","symbol_ids":["#ordinal2566","NtUserSetWindowArrangement","ZwUserSetWindowArrangement"]}
+{"@id":"#ordinal2566","symbol_ids":["#ordinal2566","NtUserSetWindowArrangement"]}
 {"@id":"FindPwndChild","symbol_ids":["FindPwndChild"]}
 {"@id":"GetMenuStringW","symbol_ids":["GetMenuStringW"]}
 {"@id":"InSendMessageEx","symbol_ids":["InSendMessageEx"]}
 {"@id":"LBCalcItemRowsAndColumns","symbol_ids":["LBCalcItemRowsAndColumns"]}
 {"@id":"LoadOLEOnce","symbol_ids":["LoadOLEOnce"]}
-{"@id":"MoveWindow","symbol_ids":["MoveWindow","NtUserMoveWindow","ZwUserMoveWindow"]}
-{"@id":"NtGdiCreatePen","symbol_ids":["NtGdiCreatePen","ZwGdiCreatePen"]}
-{"@id":"NtGdiDdDDINetDispGetNextChunkInfo","symbol_ids":["NtGdiDdDDINetDispGetNextChunkInfo","ZwGdiDdDDINetDispGetNextChunkInfo"]}
-{"@id":"NtGdiDdDDIOpenAdapterFromDeviceName","symbol_ids":["NtGdiDdDDIOpenAdapterFromDeviceName","ZwGdiDdDDIOpenAdapterFromDeviceName"]}
-{"@id":"NtGdiRectVisible","symbol_ids":["NtGdiRectVisible","ZwGdiRectVisible"]}
+{"@id":"MoveWindow","symbol_ids":["MoveWindow","NtUserMoveWindow"]}
 {"@id":"UserLpkTabbedTextOut","symbol_ids":["UserLpkTabbedTextOut"]}
 {"@id":"fnGESTURE","symbol_ids":["fnGESTURE"]}
 {"@id":"xxxDestroyLBox","symbol_ids":["xxxDestroyLBox"]}

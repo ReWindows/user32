@@ -1,10 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":105308,"/size":756,"@id":"CommonCreateWindowStation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220864,"/size":32,"@id":"NtGdiDdDDIOpenResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211776,"/size":32,"@id":"NtGdiFillRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211488,"/size":32,"@id":"NtUserBitBltSysBmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":233952,"/size":32,"@id":"NtUserGetDManipHookInitFunction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76584,"/size":168,"@id":"RealAdjustWindowRectExForDpi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173328,"/size":32,"@id":"SetCursorPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":533024,"/size":80,"@id":"StaticWndProcA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335468,"/size":100,"@id":"TransferGestureInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174432,"/size":144,"@id":"__ClientImmLoadLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119548,"/size":756,"@id":"CommonCreateWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154240,"/size":128,"@id":"GetThreadDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179184,"/size":32,"@id":"SetCursorPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575056,"/size":80,"@id":"StaticWndProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356444,"/size":100,"@id":"TransferGestureInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180272,"/size":128,"@id":"__ClientImmLoadLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215584,"/size":32,"@id":"__imp_load_EdpSetEnterpriseIdForClipboard"}

@@ -1,11 +1,6 @@
-{"@id":"CloseWindowStation","symbol_ids":["CloseWindowStation","NtUserCloseWindowStation","ZwUserCloseWindowStation"]}
+{"@id":"CloseWindowStation","symbol_ids":["CloseWindowStation","NtUserCloseWindowStation"]}
 {"@id":"ECClearText","symbol_ids":["ECClearText"]}
 {"@id":"GetInputState","symbol_ids":["GetInputState"]}
-{"@id":"NtDCompositionSetResourceAnimationProperty","symbol_ids":["NtDCompositionSetResourceAnimationProperty","ZwDCompositionSetResourceAnimationProperty"]}
-{"@id":"NtDCompositionUpdatePointerCapture","symbol_ids":["NtDCompositionUpdatePointerCapture","ZwDCompositionUpdatePointerCapture"]}
-{"@id":"NtGdiDdDDISharedPrimaryUnLockNotification","symbol_ids":["NtGdiDdDDISharedPrimaryUnLockNotification","ZwGdiDdDDISharedPrimaryUnLockNotification"]}
-{"@id":"NtGdiEngLineTo","symbol_ids":["NtGdiEngLineTo","ZwGdiEngLineTo"]}
-{"@id":"NtUpdateInputSinkTransforms","symbol_ids":["NtUpdateInputSinkTransforms","ZwUpdateInputSinkTransforms"]}
 {"@id":"ScrollChildren","symbol_ids":["ScrollChildren"]}
 {"@id":"VkKeyScanA","symbol_ids":["VkKeyScanA"]}
 {"@id":"__ClientCopyImage","symbol_ids":["__ClientCopyImage"]}

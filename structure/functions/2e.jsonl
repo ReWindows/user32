@@ -1,6 +1,5 @@
+{"@id":"GetAwarenessFromDpiAwarenessContext","symbol_ids":["GetAwarenessFromDpiAwarenessContext"]}
 {"@id":"GetParentDialog","symbol_ids":["GetParentDialog"]}
-{"@id":"NtGdiQueryFontAssocInfo","symbol_ids":["NtGdiQueryFontAssocInfo","ZwGdiQueryFontAssocInfo"]}
-{"@id":"NtUserHwndQueryRedirectionInfo","symbol_ids":["NtUserHwndQueryRedirectionInfo","ZwUserHwndQueryRedirectionInfo"]}
 {"@id":"RealGetSystemMetrics","symbol_ids":["RealGetSystemMetrics"]}
 {"@id":"RegisterIMEClass","symbol_ids":["RegisterIMEClass"]}
 {"@id":"ValidateMENUINFO","symbol_ids":["ValidateMENUINFO"]}

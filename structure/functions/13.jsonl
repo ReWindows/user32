@@ -3,8 +3,6 @@
 {"@id":"ECGetDBCSVector","symbol_ids":["ECGetDBCSVector"]}
 {"@id":"FindExistingCursorIcon","symbol_ids":["FindExistingCursorIcon"]}
 {"@id":"GetAlignment","symbol_ids":["GetAlignment"]}
-{"@id":"NtDCompositionCreateConnection","symbol_ids":["NtDCompositionCreateConnection","ZwDCompositionCreateConnection"]}
-{"@id":"NtGdiSetBitmapDimension","symbol_ids":["NtGdiSetBitmapDimension","ZwGdiSetBitmapDimension"]}
 {"@id":"RealAdjustWindowRectEx","symbol_ids":["RealAdjustWindowRectEx"]}
 {"@id":"UnmaximizeChildWindows","symbol_ids":["UnmaximizeChildWindows"]}
 {"@id":"UnregisterClassA","symbol_ids":["UnregisterClassA"]}

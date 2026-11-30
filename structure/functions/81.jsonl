@@ -1,9 +1,6 @@
 {"@id":"DrawMenuBarTemp","symbol_ids":["DrawMenuBarTemp"]}
 {"@id":"EndDialog","symbol_ids":["EndDialog"]}
-{"@id":"GetWindowPlacement","symbol_ids":["GetWindowPlacement","NtUserGetWindowPlacement","ZwUserGetWindowPlacement"]}
-{"@id":"NtGdiDdDDIAcquireSwapChain","symbol_ids":["NtGdiDdDDIAcquireSwapChain","ZwGdiDdDDIAcquireSwapChain"]}
-{"@id":"NtGdiDdDDIGetDisplayModeList","symbol_ids":["NtGdiDdDDIGetDisplayModeList","ZwGdiDdDDIGetDisplayModeList"]}
-{"@id":"NtGdiGetCertificateSize","symbol_ids":["NtGdiGetCertificateSize","ZwGdiGetCertificateSize"]}
+{"@id":"GetWindowPlacement","symbol_ids":["GetWindowPlacement","NtUserGetWindowPlacement"]}
 {"@id":"SetWindowStationUser","symbol_ids":["SetWindowStationUser"]}
 {"@id":"UninitializeUMHandleList","symbol_ids":["UninitializeUMHandleList"]}
 {"@id":"WINNLSEnableIME","symbol_ids":["WINNLSEnableIME"]}

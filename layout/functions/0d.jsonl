@@ -1,11 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":342000,"/size":16,"@id":"DispatchLocalReAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8256,"/size":84,"@id":"DrawFocusRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416804,"/size":176,"@id":"ECUpdateFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":331872,"/size":192,"@id":"InitDst8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153424,"/size":80,"@id":"IsServerSideWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214624,"/size":32,"@id":"NtDCompositionCreateAndBindSharedSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226656,"/size":32,"@id":"NtGdiGetBoundsRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227328,"/size":32,"@id":"NtGdiGetFontFileInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207328,"/size":32,"@id":"NtGdiPolyPolyDraw"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207008,"/size":32,"@id":"NtUserFindExistingCursorIcon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95152,"/size":160,"@id":"fnEMSETSEL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611920,"/size":16,"@id":"DispatchLocalReAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175728,"/size":84,"@id":"DrawFocusRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444116,"/size":176,"@id":"ECUpdateFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351872,"/size":188,"@id":"InitDst8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157584,"/size":80,"@id":"IsServerSideWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104128,"/size":160,"@id":"fnEMSETSEL"}

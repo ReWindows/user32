@@ -1,12 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":499684,"/size":56,"@id":"ByteOutsetRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508672,"/size":280,"@id":"MonitorConv"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208224,"/size":32,"@id":"NtGdiD3dDrawPrimitives2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":222112,"/size":32,"@id":"NtGdiDdDDISetDodIndirectSwapchain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223584,"/size":32,"@id":"NtGdiDdGetMoCompFormats"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230624,"/size":32,"@id":"NtGdiXLATEOBJ_iXlate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210048,"/size":32,"@id":"NtUserCallHwndParam"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213280,"/size":32,"@id":"NtUserCheckMenuItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205504,"/size":32,"@id":"NtUserPostMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152500,"/size":44,"@id":"SP_Reverse"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588328,"/size":260,"@id":"SrpCreateEnterpriseContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72960,"/size":512,"@id":"_MonitorFromRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532004,"/size":56,"@id":"ByteOutsetRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544912,"/size":280,"@id":"MonitorConv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156616,"/size":40,"@id":"SP_Reverse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78032,"/size":512,"@id":"_MonitorFromRect"}

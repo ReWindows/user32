@@ -1,13 +1,11 @@
+{"@id":"#ordinal2594","symbol_ids":["#ordinal2594","NtUserSetInteractiveCtrlRotationAngle"]}
 {"@id":"AllocUMHandle","symbol_ids":["AllocUMHandle"]}
 {"@id":"BuildHwndList","symbol_ids":["BuildHwndList"]}
 {"@id":"GetDialogBaseUnits","symbol_ids":["GetDialogBaseUnits"]}
 {"@id":"GetDlgItemTextA","symbol_ids":["GetDlgItemTextA"]}
 {"@id":"GetLastActivePopup","symbol_ids":["GetLastActivePopup"]}
 {"@id":"InitClsMenuNameW","symbol_ids":["InitClsMenuNameW"]}
-{"@id":"IsClipboardFormatAvailable","symbol_ids":["IsClipboardFormatAvailable","NtUserIsClipboardFormatAvailable","ZwUserIsClipboardFormatAvailable"]}
-{"@id":"NtGdiDdDDIOfferAllocations","symbol_ids":["NtGdiDdDDIOfferAllocations","ZwGdiDdDDIOfferAllocations"]}
-{"@id":"NtGdiDdQueryMoCompStatus","symbol_ids":["NtGdiDdQueryMoCompStatus","ZwGdiDdQueryMoCompStatus"]}
-{"@id":"NtUserSetThreadDesktop","symbol_ids":["NtUserSetThreadDesktop","SetThreadDesktop","ZwUserSetThreadDesktop"]}
+{"@id":"IsClipboardFormatAvailable","symbol_ids":["IsClipboardFormatAvailable","IsClipboardFormatAvailableStub"]}
 {"@id":"SetShellWindow","symbol_ids":["SetShellWindow"]}
 {"@id":"SetWindowTextW","symbol_ids":["SetWindowTextW"]}
 {"@id":"ShowStartGlass","symbol_ids":["ShowStartGlass"]}

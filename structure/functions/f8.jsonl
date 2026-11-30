@@ -1,9 +1,5 @@
-{"@id":"#ordinal2563","symbol_ids":["#ordinal2563","NtUserClearForeground","ZwUserClearForeground"]}
+{"@id":"#ordinal2563","symbol_ids":["#ordinal2563","NtUserClearForeground"]}
 {"@id":"EnterReaderMode","symbol_ids":["EnterReaderMode"]}
-{"@id":"NtGdiDDCCIGetTimingReport","symbol_ids":["NtGdiDDCCIGetTimingReport","ZwGdiDDCCIGetTimingReport"]}
-{"@id":"NtGdiDdSetOverlayPosition","symbol_ids":["NtGdiDdSetOverlayPosition","ZwGdiDdSetOverlayPosition"]}
-{"@id":"NtGdiEngTransparentBlt","symbol_ids":["NtGdiEngTransparentBlt","ZwGdiEngTransparentBlt"]}
-{"@id":"NtGdiPATHOBJ_vGetBounds","symbol_ids":["NtGdiPATHOBJ_vGetBounds","ZwGdiPATHOBJ_vGetBounds"]}
-{"@id":"NtHWCursorUpdatePointer","symbol_ids":["NtHWCursorUpdatePointer","ZwHWCursorUpdatePointer"]}
-{"@id":"NtUserShowScrollBar","symbol_ids":["NtUserShowScrollBar","ShowScrollBar","ZwUserShowScrollBar"]}
+{"@id":"NtUserShowScrollBar","symbol_ids":["NtUserShowScrollBar","ShowScrollBar"]}
+{"@id":"ScaleRgn","symbol_ids":["ScaleRgn"]}
 {"@id":"__ClientFreeLibrary","symbol_ids":["__ClientFreeLibrary"]}

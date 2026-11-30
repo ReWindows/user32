@@ -1,9 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":572208,"/size":488,"@id":"AddPathEllipsis"}
-{"/cfg_edges":[],"/instructions":[],"/rva":402584,"/size":48,"@id":"EcImeGetDocFeedMin"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160000,"/size":64,"@id":"GetMenuDefaultItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":92980,"/size":444,"@id":"ImeSystemHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223008,"/size":32,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":229376,"/size":32,"@id":"NtGdiSTROBJ_vEnumStart"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209472,"/size":32,"@id":"NtUserSetWindowsHookEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171152,"/size":64,"@id":"__delayLoadHelper2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181720,"/size":76,"@id":"xxxMNCanClose"}
+{"/cfg_edges":[],"/instructions":[],"/rva":633744,"/size":488,"@id":"AddPathEllipsis"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428472,"/size":48,"@id":"EcImeGetDocFeedMin"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164672,"/size":64,"@id":"GetMenuDefaultItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100532,"/size":412,"@id":"ImeSystemHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176560,"/size":64,"@id":"__delayLoadHelper2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187872,"/size":76,"@id":"xxxMNCanClose"}

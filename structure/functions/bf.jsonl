@@ -1,10 +1,9 @@
 {"@id":"ClSpontAdviseData","symbol_ids":["ClSpontAdviseData"]}
 {"@id":"ClStartAdvise","symbol_ids":["ClStartAdvise"]}
-{"@id":"EdpContextSerializerUpdateOrAddKeyValue","symbol_ids":["EdpContextSerializerUpdateOrAddKeyValue"]}
-{"@id":"GetClipboardAccessToken","symbol_ids":["GetClipboardAccessToken","NtUserGetClipboardAccessToken","ZwUserGetClipboardAccessToken"]}
+{"@id":"GetClipboardAccessToken","symbol_ids":["GetClipboardAccessToken","NtUserGetClipboardAccessToken"]}
 {"@id":"GetRawInputDeviceInfoW","symbol_ids":["GetRawInputDeviceInfoW"]}
-{"@id":"GetRawInputDeviceList","symbol_ids":["GetRawInputDeviceList","NtUserGetRawInputDeviceList","ZwUserGetRawInputDeviceList"]}
-{"@id":"NtUserSetDisplayAutoRotationPreferences","symbol_ids":["NtUserSetDisplayAutoRotationPreferences","SetDisplayAutoRotationPreferences","ZwUserSetDisplayAutoRotationPreferences"]}
+{"@id":"GetRawInputDeviceList","symbol_ids":["GetRawInputDeviceList","NtUserGetRawInputDeviceList"]}
+{"@id":"NtUserSetDisplayAutoRotationPreferences","symbol_ids":["NtUserSetDisplayAutoRotationPreferences","SetDisplayAutoRotationPreferences"]}
 {"@id":"SLUndo","symbol_ids":["SLUndo"]}
 {"@id":"SP_GetFmtValueW","symbol_ids":["SP_GetFmtValueW"]}
 {"@id":"SetClassLongA","symbol_ids":["SetClassLongA"]}
@@ -13,3 +12,4 @@
 {"@id":"WowGetDefWindowProcBits","symbol_ids":["WowGetDefWindowProcBits"]}
 {"@id":"_GetClassData","symbol_ids":["_GetClassData"]}
 {"@id":"_IsWindowVisible","symbol_ids":["_IsWindowVisible"]}
+{"@id":"__xxxClientBroadcastThemeChange","symbol_ids":["__xxxClientBroadcastThemeChange"]}

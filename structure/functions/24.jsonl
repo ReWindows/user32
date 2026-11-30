@@ -1,13 +1,7 @@
 {"@id":"#ordinal2554","symbol_ids":["#ordinal2554","PostUIActions"]}
-{"@id":"GetInputLocaleInfo","symbol_ids":["GetInputLocaleInfo","NtUserGetInputLocaleInfo","ZwUserGetInputLocaleInfo"]}
+{"@id":"GetInputLocaleInfo","symbol_ids":["GetInputLocaleInfo","NtUserGetInputLocaleInfo"]}
 {"@id":"GetPointerTouchInfo","symbol_ids":["GetPointerTouchInfo"]}
 {"@id":"LoadCursorW","symbol_ids":["LoadCursorW"]}
-{"@id":"NtGdiEndDoc","symbol_ids":["NtGdiEndDoc","ZwGdiEndDoc"]}
-{"@id":"NtGdiEngAssociateSurface","symbol_ids":["NtGdiEngAssociateSurface","ZwGdiEngAssociateSurface"]}
-{"@id":"NtGdiPolyDraw","symbol_ids":["NtGdiPolyDraw","ZwGdiPolyDraw"]}
-{"@id":"NtGdiRemoveMergeFont","symbol_ids":["NtGdiRemoveMergeFont","ZwGdiRemoveMergeFont"]}
-{"@id":"NtUserAutoRotateScreen","symbol_ids":["NtUserAutoRotateScreen","ZwUserAutoRotateScreen"]}
-{"@id":"NtUserGetIconSize","symbol_ids":["NtUserGetIconSize","ZwUserGetIconSize"]}
 {"@id":"OemToCharA","symbol_ids":["OemToCharA"]}
 {"@id":"StaticNotifyParent","symbol_ids":["StaticNotifyParent"]}
 {"@id":"WOWCleanup","symbol_ids":["WOWCleanup"]}

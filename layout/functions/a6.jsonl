@@ -1,11 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9184,"/size":48,"@id":"#ordinal2526"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144864,"/size":288,"@id":"#ordinal2574"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336228,"/size":264,"@id":"GetClientKeyboardType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214304,"/size":32,"@id":"NtCreateCompositionSurfaceHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220608,"/size":32,"@id":"NtGdiDdDDINetDispStopSessions"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205312,"/size":32,"@id":"NtGdiGetCharSet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":231232,"/size":32,"@id":"NtSetCompositionSurfaceAnalogExclusive"}
-{"/cfg_edges":[],"/instructions":[],"/rva":235840,"/size":32,"@id":"NtUserHardErrorControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207136,"/size":32,"@id":"NtUserSystemParametersInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240480,"/size":32,"@id":"NtUserUnloadKeyboardLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369212,"/size":144,"@id":"xxxCBSetFontHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8704,"/size":48,"@id":"#ordinal2526"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149664,"/size":288,"@id":"#ordinal2574"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604832,"/size":264,"@id":"GetClientKeyboardType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175144,"/size":56,"@id":"MonitorDpiFromDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399484,"/size":144,"@id":"xxxCBSetFontHandler"}

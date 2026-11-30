@@ -1,5 +1,4 @@
 {"@id":"DisableProcessWindowsGhosting","symbol_ids":["DisableProcessWindowsGhosting"]}
-{"@id":"EdpContextGetEnterpriseIdForClipboard","symbol_ids":["EdpContextGetEnterpriseIdForClipboard"]}
 {"@id":"GetScrollPos","symbol_ids":["GetScrollPos"]}
 {"@id":"PostThreadMessageA","symbol_ids":["PostThreadMessageA"]}
 {"@id":"SendMessageCallbackA","symbol_ids":["SendMessageCallbackA"]}

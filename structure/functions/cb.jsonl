@@ -2,10 +2,5 @@
 {"@id":"GetKBCodePage","symbol_ids":["GetKBCodePage"]}
 {"@id":"GetNextDlgHelpItem","symbol_ids":["GetNextDlgHelpItem"]}
 {"@id":"GetWindowTextW","symbol_ids":["GetWindowTextW"]}
-{"@id":"NtGdiDvpReleaseNotification","symbol_ids":["NtGdiDvpReleaseNotification","ZwGdiDvpReleaseNotification"]}
-{"@id":"NtGdiDvpWaitForVideoPortSync","symbol_ids":["NtGdiDvpWaitForVideoPortSync","ZwGdiDvpWaitForVideoPortSync"]}
-{"@id":"NtGdiEngLockSurface","symbol_ids":["NtGdiEngLockSurface","ZwGdiEngLockSurface"]}
-{"@id":"NtGdiFONTOBJ_vGetInfo","symbol_ids":["NtGdiFONTOBJ_vGetInfo","ZwGdiFONTOBJ_vGetInfo"]}
-{"@id":"NtGdiGetCharABCWidthsW","symbol_ids":["NtGdiGetCharABCWidthsW","ZwGdiGetCharABCWidthsW"]}
 {"@id":"StringCopyWorkerW","symbol_ids":["StringCopyWorkerW"]}
 {"@id":"xxxGNM_FindNextMnem","symbol_ids":["xxxGNM_FindNextMnem"]}

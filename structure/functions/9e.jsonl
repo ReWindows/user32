@@ -1,12 +1,7 @@
 {"@id":"ECSetMargin","symbol_ids":["ECSetMargin"]}
 {"@id":"GetAppCompatFlags2","symbol_ids":["GetAppCompatFlags2"]}
 {"@id":"ImeWndProcW","symbol_ids":["ImeWndProcW"]}
-{"@id":"InitializePointerDeviceInjection","symbol_ids":["InitializePointerDeviceInjection","NtUserInitializePointerDeviceInjection","ZwUserInitializePointerDeviceInjection"]}
+{"@id":"InitializePointerDeviceInjection","symbol_ids":["InitializePointerDeviceInjection","NtUserInitializePointerDeviceInjection"]}
 {"@id":"ListBoxWndProcWorker","symbol_ids":["ListBoxWndProcWorker"]}
-{"@id":"NtGdiDDCCISetVCPFeature","symbol_ids":["NtGdiDDCCISetVCPFeature","ZwGdiDDCCISetVCPFeature"]}
-{"@id":"NtGdiDdDDIGetRuntimeData","symbol_ids":["NtGdiDdDDIGetRuntimeData","ZwGdiDdDDIGetRuntimeData"]}
-{"@id":"NtGdiDdDDISetContextSchedulingPriority","symbol_ids":["NtGdiDdDDISetContextSchedulingPriority","ZwGdiDdDDISetContextSchedulingPriority"]}
-{"@id":"NtGdiStrokePath","symbol_ids":["NtGdiStrokePath","ZwGdiStrokePath"]}
-{"@id":"NtSetCompositionSurfaceBufferCompositionModeAndOrientation","symbol_ids":["NtSetCompositionSurfaceBufferCompositionModeAndOrientation","ZwSetCompositionSurfaceBufferCompositionModeAndOrientation"]}
 {"@id":"Scale2424","symbol_ids":["Scale2424"]}
 {"@id":"_NextControl","symbol_ids":["_NextControl"]}

@@ -1,8 +1,6 @@
-{"@id":"#ordinal2548","symbol_ids":["#ordinal2548","NtUserGetPrecisionTouchPadConfiguration","ZwUserGetPrecisionTouchPadConfiguration"]}
+{"@id":"#ordinal2548","symbol_ids":["#ordinal2548","NtUserGetPrecisionTouchPadConfiguration"]}
+{"@id":"#ordinal2591","symbol_ids":["#ordinal2591","NtUserSendInteractiveControlHapticsReport"]}
 {"@id":"CloseWindow","symbol_ids":["CloseWindow"]}
-{"@id":"NtGdiDdDDICheckOcclusion","symbol_ids":["NtGdiDdDDICheckOcclusion","ZwGdiDdDDICheckOcclusion"]}
-{"@id":"NtGdiDdDDIGetDeviceState","symbol_ids":["NtGdiDdDDIGetDeviceState","ZwGdiDdDDIGetDeviceState"]}
-{"@id":"NtGdiDdDDIGetPresentQueueEvent","symbol_ids":["NtGdiDdDDIGetPresentQueueEvent","ZwGdiDdDDIGetPresentQueueEvent"]}
 {"@id":"ToAscii","symbol_ids":["ToAscii"]}
 {"@id":"__fnINOUTDRAG","symbol_ids":["__fnINOUTDRAG"]}
 {"@id":"__imp_load_PowerWriteDCValueIndex","symbol_ids":["__imp_load_PowerWriteDCValueIndex"]}

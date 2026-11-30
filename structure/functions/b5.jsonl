@@ -1,12 +1,9 @@
 {"@id":"#ordinal2514","symbol_ids":["#ordinal2514","RegisterEdgy"]}
 {"@id":"DrawTextW","symbol_ids":["DrawTextW"]}
-{"@id":"GetAutoRotationState","symbol_ids":["GetAutoRotationState","NtUserGetAutoRotationState","ZwUserGetAutoRotationState"]}
+{"@id":"GetAutoRotationState","symbol_ids":["GetAutoRotationState","NtUserGetAutoRotationState"]}
 {"@id":"GetKeyNameTextA","symbol_ids":["GetKeyNameTextA"]}
 {"@id":"HowManyColors","symbol_ids":["HowManyColors"]}
-{"@id":"NtGdiGetBitmapDimension","symbol_ids":["NtGdiGetBitmapDimension","ZwGdiGetBitmapDimension"]}
-{"@id":"NtGdiUpdateColors","symbol_ids":["NtGdiUpdateColors","ZwGdiUpdateColors"]}
-{"@id":"NtUserSetManipulationInputTarget","symbol_ids":["NtUserSetManipulationInputTarget","ZwUserSetManipulationInputTarget"]}
-{"@id":"NtUserUserHandleGrantAccess","symbol_ids":["NtUserUserHandleGrantAccess","UserHandleGrantAccess","ZwUserUserHandleGrantAccess"]}
+{"@id":"NtUserUserHandleGrantAccess","symbol_ids":["NtUserUserHandleGrantAccess","UserHandleGrantAccess"]}
 {"@id":"RegisterClipboardFormatA","symbol_ids":["RegisterClipboardFormatA","RegisterWindowMessageA"]}
 {"@id":"SvSpontPoke","symbol_ids":["SvSpontPoke"]}
 {"@id":"ValidateAnih","symbol_ids":["ValidateAnih"]}

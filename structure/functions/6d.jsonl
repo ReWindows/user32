@@ -1,12 +1,8 @@
 {"@id":"CallMsgFilter","symbol_ids":["CallMsgFilter","CallMsgFilterA"]}
 {"@id":"GetClassInfoA","symbol_ids":["GetClassInfoA"]}
 {"@id":"GetUnpredictedMessagePos","symbol_ids":["GetUnpredictedMessagePos"]}
-{"@id":"IsWindowBroadcastingDpiToChildren","symbol_ids":["IsWindowBroadcastingDpiToChildren","NtUserIsWindowBroadcastingDpiToChildren","ZwUserIsWindowBroadcastingDpiToChildren"]}
 {"@id":"MLSize","symbol_ids":["MLSize"]}
-{"@id":"NtGdiDdDDILock2","symbol_ids":["NtGdiDdDDILock2","ZwGdiDdDDILock2"]}
-{"@id":"NtUserSetThreadLayoutHandles","symbol_ids":["NtUserSetThreadLayoutHandles","ZwUserSetThreadLayoutHandles"]}
-{"@id":"NtUserSetWinEventHook","symbol_ids":["NtUserSetWinEventHook","ZwUserSetWinEventHook"]}
-{"@id":"NtUserSetWindowCompositionTransition","symbol_ids":["NtUserSetWindowCompositionTransition","SetWindowCompositionTransition","ZwUserSetWindowCompositionTransition"]}
-{"@id":"NtUserUpdateWindowInputSinkHints","symbol_ids":["NtUserUpdateWindowInputSinkHints","UpdateWindowInputSinkHints","ZwUserUpdateWindowInputSinkHints"]}
+{"@id":"NtUserSetWindowCompositionTransition","symbol_ids":["NtUserSetWindowCompositionTransition","SetWindowCompositionTransition"]}
+{"@id":"NtUserUpdateWindowInputSinkHints","symbol_ids":["NtUserUpdateWindowInputSinkHints","UpdateWindowInputSinkHints"]}
 {"@id":"SetFeKeyboardFlags","symbol_ids":["SetFeKeyboardFlags"]}
 {"@id":"xxxSetISelBase","symbol_ids":["xxxSetISelBase"]}

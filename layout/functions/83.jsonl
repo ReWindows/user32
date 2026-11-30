@@ -1,10 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":6608,"/size":16,"@id":"CharUpperBuffW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":232224,"/size":32,"@id":"CheckWindowThreadDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":235616,"/size":32,"@id":"GetWindowCompositionInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217120,"/size":32,"@id":"NtGdiClearBitmapAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217344,"/size":32,"@id":"NtGdiCreateColorTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218688,"/size":32,"@id":"NtGdiDdDDICloseAdapter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":224064,"/size":32,"@id":"NtGdiDdUnattachSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208896,"/size":32,"@id":"NtUserGetControlBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":239616,"/size":32,"@id":"NtUserSetSysColors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543920,"/size":104,"@id":"PackTouchHitTestingProximityEvaluation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6480,"/size":16,"@id":"CharUpperBuffW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210080,"/size":16,"@id":"CheckWindowThreadDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211696,"/size":16,"@id":"GetWindowCompositionInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215204,"/size":92,"@id":"IsEdpUtilGetEnterpriseContextByProcessPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":585968,"/size":104,"@id":"PackTouchHitTestingProximityEvaluation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177984,"/size":32,"@id":"SetParent"}

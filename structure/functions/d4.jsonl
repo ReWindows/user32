@@ -4,10 +4,7 @@
 {"@id":"InDesktopHeap","symbol_ids":["InDesktopHeap"]}
 {"@id":"IsCharUpperW","symbol_ids":["IsCharUpperW","IsCharUpperWStub"]}
 {"@id":"LBTermDC","symbol_ids":["LBTermDC"]}
-{"@id":"NtGdiBeginGdiRendering","symbol_ids":["NtGdiBeginGdiRendering","ZwGdiBeginGdiRendering"]}
-{"@id":"NtGdiDdSetExclusiveMode","symbol_ids":["NtGdiDdSetExclusiveMode","ZwGdiDdSetExclusiveMode"]}
-{"@id":"NtUserInternalGetWindowIcon","symbol_ids":["NtUserInternalGetWindowIcon","ZwUserInternalGetWindowIcon"]}
-{"@id":"NtUserQueryBSDRWindow","symbol_ids":["NtUserQueryBSDRWindow","QueryBSDRWindow","ZwUserQueryBSDRWindow"]}
+{"@id":"NtUserQueryBSDRWindow","symbol_ids":["NtUserQueryBSDRWindow","QueryBSDRWindow"]}
 {"@id":"RemoveGaps","symbol_ids":["RemoveGaps"]}
 {"@id":"ScrollDC","symbol_ids":["ScrollDC"]}
 {"@id":"__ClientImmProcessKey","symbol_ids":["__ClientImmProcessKey"]}

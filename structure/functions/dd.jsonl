@@ -2,8 +2,6 @@
 {"@id":"FindWindowExA","symbol_ids":["FindWindowExA"]}
 {"@id":"ImeRunHelp","symbol_ids":["ImeRunHelp"]}
 {"@id":"LockSetForegroundWindow","symbol_ids":["LockSetForegroundWindow"]}
-{"@id":"NtDCompositionSetDebugCounter","symbol_ids":["NtDCompositionSetDebugCounter","ZwDCompositionSetDebugCounter"]}
-{"@id":"NtUserCallHwndParamLock","symbol_ids":["NtUserCallHwndParamLock","ZwUserCallHwndParamLock"]}
 {"@id":"SubtractRect","symbol_ids":["SubtractRect"]}
 {"@id":"__fnINLPUAHDRAWMENUITEM","symbol_ids":["__fnINLPUAHDRAWMENUITEM"]}
 {"@id":"xxxLBSetRedraw","symbol_ids":["xxxLBSetRedraw"]}

@@ -1,7 +1,5 @@
 {"@id":"CreateLocalMemHandle","symbol_ids":["CreateLocalMemHandle"]}
 {"@id":"HFill","symbol_ids":["HFill"]}
-{"@id":"NtGdiDdBeginMoCompFrame","symbol_ids":["NtGdiDdBeginMoCompFrame","ZwGdiDdBeginMoCompFrame"]}
-{"@id":"NtGdiDdDDIGetContextSchedulingPriority","symbol_ids":["NtGdiDdDDIGetContextSchedulingPriority","ZwGdiDdDDIGetContextSchedulingPriority"]}
 {"@id":"NumToHexAscii","symbol_ids":["NumToHexAscii"]}
 {"@id":"RealGetWindowClass","symbol_ids":["RealGetWindowClass","RealGetWindowClassA"]}
 {"@id":"RtlWCSMessageWParamCharToMB","symbol_ids":["RtlWCSMessageWParamCharToMB"]}

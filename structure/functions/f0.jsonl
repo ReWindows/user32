@@ -1,12 +1,7 @@
 {"@id":"GetScrollRange","symbol_ids":["GetScrollRange"]}
 {"@id":"LoadRemoteFonts","symbol_ids":["LoadRemoteFonts"]}
 {"@id":"MsgWaitForMultipleObjects","symbol_ids":["MsgWaitForMultipleObjects"]}
-{"@id":"NtGdiDDCCISaveCurrentSettings","symbol_ids":["NtGdiDDCCISaveCurrentSettings","ZwGdiDDCCISaveCurrentSettings"]}
-{"@id":"NtGdiDdDDINetDispStartMiracastDisplayDevice","symbol_ids":["NtGdiDdDDINetDispStartMiracastDisplayDevice","ZwGdiDdDDINetDispStartMiracastDisplayDevice"]}
-{"@id":"NtGdiDvpUpdateVideoPort","symbol_ids":["NtGdiDvpUpdateVideoPort","ZwGdiDvpUpdateVideoPort"]}
-{"@id":"NtGdiEnumObjects","symbol_ids":["NtGdiEnumObjects","ZwGdiEnumObjects"]}
-{"@id":"NtGdiGetStockObject","symbol_ids":["NtGdiGetStockObject","ZwGdiGetStockObject"]}
-{"@id":"NtUserShowWindowAsync","symbol_ids":["NtUserShowWindowAsync","ShowWindowAsync","ZwUserShowWindowAsync"]}
+{"@id":"NtUserShowWindowAsync","symbol_ids":["NtUserShowWindowAsync","ShowWindowAsync"]}
 {"@id":"SP_GetFmtValue","symbol_ids":["SP_GetFmtValue"]}
 {"@id":"ShutdownBlockReasonCreate","symbol_ids":["ShutdownBlockReasonCreate"]}
 {"@id":"xxxCBGetFocusHelper","symbol_ids":["xxxCBGetFocusHelper"]}

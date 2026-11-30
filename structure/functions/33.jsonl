@@ -2,8 +2,5 @@
 {"@id":"EcImeGetDocFeedMin","symbol_ids":["EcImeGetDocFeedMin"]}
 {"@id":"GetMenuDefaultItem","symbol_ids":["GetMenuDefaultItem"]}
 {"@id":"ImeSystemHandler","symbol_ids":["ImeSystemHandler"]}
-{"@id":"NtGdiDdDDIWaitForVerticalBlankEvent","symbol_ids":["NtGdiDdDDIWaitForVerticalBlankEvent","ZwGdiDdDDIWaitForVerticalBlankEvent"]}
-{"@id":"NtGdiSTROBJ_vEnumStart","symbol_ids":["NtGdiSTROBJ_vEnumStart","ZwGdiSTROBJ_vEnumStart"]}
-{"@id":"NtUserSetWindowsHookEx","symbol_ids":["NtUserSetWindowsHookEx","ZwUserSetWindowsHookEx"]}
 {"@id":"__delayLoadHelper2","symbol_ids":["__delayLoadHelper2"]}
 {"@id":"xxxMNCanClose","symbol_ids":["xxxMNCanClose"]}

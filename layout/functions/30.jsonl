@@ -1,9 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":190084,"/size":108,"@id":"CreateLocalMemHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184864,"/size":224,"@id":"HFill"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218016,"/size":32,"@id":"NtGdiDdBeginMoCompFrame"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219744,"/size":32,"@id":"NtGdiDdDDIGetContextSchedulingPriority"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319288,"/size":56,"@id":"NumToHexAscii"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559808,"/size":176,"@id":"RealGetWindowClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118200,"/size":136,"@id":"RtlWCSMessageWParamCharToMB"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99804,"/size":244,"@id":"SendRegisterMessageToClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355896,"/size":36,"@id":"xxxCBCompleteEditWindow$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197140,"/size":108,"@id":"CreateLocalMemHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192916,"/size":220,"@id":"HFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324408,"/size":56,"@id":"NumToHexAscii"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600160,"/size":176,"@id":"RealGetWindowClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125244,"/size":132,"@id":"RtlWCSMessageWParamCharToMB"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96920,"/size":248,"@id":"SendRegisterMessageToClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371368,"/size":36,"@id":"xxxCBCompleteEditWindow$fin$1"}

@@ -1,9 +1,6 @@
 {"@id":"ClRespPokeAck","symbol_ids":["ClRespPokeAck"]}
 {"@id":"CreateIconFromResourceEx","symbol_ids":["CreateIconFromResourceEx"]}
-{"@id":"GetCaretBlinkTime","symbol_ids":["GetCaretBlinkTime","NtUserGetCaretBlinkTime","ZwUserGetCaretBlinkTime"]}
+{"@id":"GetCaretBlinkTime","symbol_ids":["GetCaretBlinkTime","NtUserGetCaretBlinkTime"]}
 {"@id":"LookupIconIdFromDirectory","symbol_ids":["LookupIconIdFromDirectory"]}
-{"@id":"NtGdiDdDDISetVidPnSourceHwProtection","symbol_ids":["NtGdiDdDDISetVidPnSourceHwProtection","ZwGdiDdDDISetVidPnSourceHwProtection"]}
-{"@id":"NtGdiPATHOBJ_bEnum","symbol_ids":["NtGdiPATHOBJ_bEnum","ZwGdiPATHOBJ_bEnum"]}
-{"@id":"NtUserUpdateInstance","symbol_ids":["NtUserUpdateInstance","ZwUserUpdateInstance"]}
 {"@id":"UMHandleActiveEntryFromHandle","symbol_ids":["UMHandleActiveEntryFromHandle"]}
 {"@id":"xxxLBoxDrawItem","symbol_ids":["xxxLBoxDrawItem"]}

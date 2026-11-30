@@ -6,5 +6,4 @@
 {"@id":"InternalGetWindowText","symbol_ids":["InternalGetWindowText"]}
 {"@id":"LBGetItemData","symbol_ids":["LBGetItemData"]}
 {"@id":"LoadBmp","symbol_ids":["LoadBmp"]}
-{"@id":"NtGdiMirrorWindowOrg","symbol_ids":["NtGdiMirrorWindowOrg","ZwGdiMirrorWindowOrg"]}
 {"@id":"_ClientCopyDDEOut1","symbol_ids":["_ClientCopyDDEOut1"]}

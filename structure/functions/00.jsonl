@@ -1,8 +1,6 @@
-{"@id":"NtGdiDdGetFlipStatus","symbol_ids":["NtGdiDdGetFlipStatus","ZwGdiDdGetFlipStatus"]}
-{"@id":"NtGdiPtInRegion","symbol_ids":["NtGdiPtInRegion","ZwGdiPtInRegion"]}
-{"@id":"NtUserGetKeyboardLayoutName","symbol_ids":["NtUserGetKeyboardLayoutName","ZwUserGetKeyboardLayoutName"]}
-{"@id":"NtUserRegisterErrorReportingDialog","symbol_ids":["NtUserRegisterErrorReportingDialog","RegisterErrorReportingDialog","ZwUserRegisterErrorReportingDialog"]}
+{"@id":"NtUserRegisterErrorReportingDialog","symbol_ids":["NtUserRegisterErrorReportingDialog","RegisterErrorReportingDialog"]}
 {"@id":"QueryDisplayConfig","symbol_ids":["QueryDisplayConfig"]}
+{"@id":"ShowCaret","symbol_ids":["ShowCaret","ShowCaretStub"]}
 {"@id":"_TTIntersectSegmentAndLine","symbol_ids":["_TTIntersectSegmentAndLine"]}
 {"@id":"_TlgEnableCallback","symbol_ids":["_TlgEnableCallback"]}
 {"@id":"xxxLBPaint","symbol_ids":["xxxLBPaint"]}

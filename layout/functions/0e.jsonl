@@ -1,9 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":219904,"/size":32,"@id":"NtGdiDdDDIGetOverlayState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220096,"/size":32,"@id":"NtGdiDdDDIGetScanLine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223264,"/size":32,"@id":"NtGdiDdFlipToGDISurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209952,"/size":32,"@id":"NtGdiGetDCforBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228064,"/size":32,"@id":"NtGdiGetSuggestedOPMProtectedOutputArraySize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":234368,"/size":32,"@id":"NtUserGetImeInfoEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":236736,"/size":32,"@id":"NtUserLinkDpiCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190928,"/size":16,"@id":"RealMDIRedrawFrame"}
-{"/cfg_edges":[],"/instructions":[],"/rva":489184,"/size":1296,"@id":"xxxDlgDirListHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197792,"/size":32,"@id":"RealMDIRedrawFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176256,"/size":16,"@id":"SetThreadDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517884,"/size":1300,"@id":"xxxDlgDirListHelper"}

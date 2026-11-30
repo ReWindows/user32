@@ -1,8 +1,10 @@
-{"@id":"#ordinal2533","symbol_ids":["#ordinal2533","NtUserCanBrokerForceForeground","ZwUserCanBrokerForceForeground"]}
-{"@id":"DeleteMenu","symbol_ids":["DeleteMenu","NtUserDeleteMenu","ZwUserDeleteMenu"]}
-{"@id":"GetKeyboardLayoutList","symbol_ids":["GetKeyboardLayoutList","NtUserGetKeyboardLayoutList","ZwUserGetKeyboardLayoutList"]}
-{"@id":"IsTouchWindow","symbol_ids":["IsTouchWindow","NtUserIsTouchWindow","ZwUserIsTouchWindow"]}
-{"@id":"NtUserSetWindowPos","symbol_ids":["NtUserSetWindowPos","SetWindowPos","ZwUserSetWindowPos"]}
+{"@id":"#ordinal2533","symbol_ids":["#ordinal2533","NtUserCanBrokerForceForeground"]}
+{"@id":"DeleteMenu","symbol_ids":["DeleteMenu","NtUserDeleteMenu"]}
+{"@id":"GetKeyboardLayoutList","symbol_ids":["GetKeyboardLayoutList","NtUserGetKeyboardLayoutList"]}
+{"@id":"GetSystemMetricsForDpi","symbol_ids":["GetSystemMetricsForDpi"]}
+{"@id":"IsTouchWindow","symbol_ids":["IsTouchWindow","NtUserIsTouchWindow"]}
+{"@id":"NtUserSetWindowPos","symbol_ids":["NtUserSetWindowPos","SetWindowPos"]}
 {"@id":"RIMObserveNextInput","symbol_ids":["RIMObserveNextInput"]}
 {"@id":"SLDrawLine","symbol_ids":["SLDrawLine"]}
+{"@id":"SetClipboardViewer","symbol_ids":["SetClipboardViewer","SetClipboardViewerStub"]}
 {"@id":"xxxCBGetTextHelper$fin$0","symbol_ids":["xxxCBGetTextHelper$fin$0"]}

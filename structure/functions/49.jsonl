@@ -1,11 +1,8 @@
-{"@id":"#ordinal2558","symbol_ids":["#ordinal2558","NtUserTransformRect","ZwUserTransformRect"]}
+{"@id":"#ordinal2558","symbol_ids":["#ordinal2558","TransformRect"]}
 {"@id":"ButtonWndProcA","symbol_ids":["ButtonWndProcA"]}
 {"@id":"CopyRect","symbol_ids":["CopyRect"]}
 {"@id":"ECGetModKeys","symbol_ids":["ECGetModKeys"]}
 {"@id":"MLChangeSelection","symbol_ids":["MLChangeSelection"]}
 {"@id":"MessageBoxTimeoutA","symbol_ids":["MessageBoxTimeoutA"]}
-{"@id":"NtGdiExtGetObjectW","symbol_ids":["NtGdiExtGetObjectW","ZwGdiExtGetObjectW"]}
-{"@id":"NtGdiLineTo","symbol_ids":["NtGdiLineTo","ZwGdiLineTo"]}
-{"@id":"NtUserGetClassName","symbol_ids":["NtUserGetClassName","ZwUserGetClassName"]}
-{"@id":"NtUserSetMenuDefaultItem","symbol_ids":["NtUserSetMenuDefaultItem","SetMenuDefaultItem","ZwUserSetMenuDefaultItem"]}
+{"@id":"NtUserSetMenuDefaultItem","symbol_ids":["NtUserSetMenuDefaultItem","SetMenuDefaultItem"]}
 {"@id":"TransferUMHandle","symbol_ids":["TransferUMHandle"]}

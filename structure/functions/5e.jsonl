@@ -2,7 +2,7 @@
 {"@id":"CascadeWindowsEnum","symbol_ids":["CascadeWindowsEnum"]}
 {"@id":"CommonOpenWindowStation","symbol_ids":["CommonOpenWindowStation"]}
 {"@id":"CreateMDIWindowW","symbol_ids":["CreateMDIWindowW"]}
-{"@id":"NtUserSetMirrorRendering","symbol_ids":["NtUserSetMirrorRendering","SetMirrorRendering","ZwUserSetMirrorRendering"]}
+{"@id":"NtUserSetMirrorRendering","symbol_ids":["NtUserSetMirrorRendering","SetMirrorRendering"]}
 {"@id":"SendDlgItemMessageW","symbol_ids":["SendDlgItemMessageW"]}
 {"@id":"__ClientCopyDDEIn1","symbol_ids":["__ClientCopyDDEIn1"]}
 {"@id":"__ClientGetDDEHookData","symbol_ids":["__ClientGetDDEHookData"]}

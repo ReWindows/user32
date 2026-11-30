@@ -1,10 +1,5 @@
 {"@id":"#ordinal2527","symbol_ids":["#ordinal2527","InternalEnumDesktopWindows"]}
 {"@id":"DefWindowProcW","symbol_ids":["DefWindowProcW"]}
-{"@id":"NtGdiAddEmbFontToDC","symbol_ids":["NtGdiAddEmbFontToDC","ZwGdiAddEmbFontToDC"]}
-{"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceSupport","symbol_ids":["NtGdiDdDDINetDispQueryMiracastDisplayDeviceSupport","ZwGdiDdDDINetDispQueryMiracastDisplayDeviceSupport"]}
-{"@id":"NtGdiDdDDIWaitForVerticalBlankEvent2","symbol_ids":["NtGdiDdDDIWaitForVerticalBlankEvent2","ZwGdiDdDDIWaitForVerticalBlankEvent2"]}
-{"@id":"NtGdiSetColorAdjustment","symbol_ids":["NtGdiSetColorAdjustment","ZwGdiSetColorAdjustment"]}
-{"@id":"NtGdiSetUMPDSandboxState","symbol_ids":["NtGdiSetUMPDSandboxState","ZwGdiSetUMPDSandboxState"]}
-{"@id":"NtQueryCompositionInputSink","symbol_ids":["NtQueryCompositionInputSink","ZwQueryCompositionInputSink"]}
+{"@id":"TimerProcExceptionFilter","symbol_ids":["TimerProcExceptionFilter"]}
 {"@id":"__ClientGetListboxString","symbol_ids":["__ClientGetListboxString"]}
 {"@id":"__fnINSIZECLIPBRD","symbol_ids":["__fnINSIZECLIPBRD"]}

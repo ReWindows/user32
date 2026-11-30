@@ -1,10 +1,6 @@
 {"@id":"CharUpperBuffW","symbol_ids":["CharUpperBuffW","CharUpperBuffWStub"]}
-{"@id":"CheckWindowThreadDesktop","symbol_ids":["CheckWindowThreadDesktop","NtUserCheckWindowThreadDesktop","ZwUserCheckWindowThreadDesktop"]}
-{"@id":"GetWindowCompositionInfo","symbol_ids":["GetWindowCompositionInfo","NtUserGetWindowCompositionInfo","ZwUserGetWindowCompositionInfo"]}
-{"@id":"NtGdiClearBitmapAttributes","symbol_ids":["NtGdiClearBitmapAttributes","ZwGdiClearBitmapAttributes"]}
-{"@id":"NtGdiCreateColorTransform","symbol_ids":["NtGdiCreateColorTransform","ZwGdiCreateColorTransform"]}
-{"@id":"NtGdiDdDDICloseAdapter","symbol_ids":["NtGdiDdDDICloseAdapter","ZwGdiDdDDICloseAdapter"]}
-{"@id":"NtGdiDdUnattachSurface","symbol_ids":["NtGdiDdUnattachSurface","ZwGdiDdUnattachSurface"]}
-{"@id":"NtUserGetControlBrush","symbol_ids":["NtUserGetControlBrush","ZwUserGetControlBrush"]}
-{"@id":"NtUserSetSysColors","symbol_ids":["NtUserSetSysColors","ZwUserSetSysColors"]}
+{"@id":"CheckWindowThreadDesktop","symbol_ids":["CheckWindowThreadDesktop","NtUserCheckWindowThreadDesktop"]}
+{"@id":"GetWindowCompositionInfo","symbol_ids":["GetWindowCompositionInfo","NtUserGetWindowCompositionInfo"]}
+{"@id":"IsEdpUtilGetEnterpriseContextByProcessPresent","symbol_ids":["IsEdpUtilGetEnterpriseContextByProcessPresent"]}
 {"@id":"PackTouchHitTestingProximityEvaluation","symbol_ids":["PackTouchHitTestingProximityEvaluation"]}
+{"@id":"SetParent","symbol_ids":["SetParent","SetParentStub"]}

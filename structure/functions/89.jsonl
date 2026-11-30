@@ -1,7 +1,6 @@
-{"@id":"#ordinal2549","symbol_ids":["#ordinal2549","NtUserSetPrecisionTouchPadConfiguration","ZwUserSetPrecisionTouchPadConfiguration"]}
+{"@id":"#ordinal2549","symbol_ids":["#ordinal2549","NtUserSetPrecisionTouchPadConfiguration"]}
 {"@id":"CreateMenuFromResource","symbol_ids":["CreateMenuFromResource","LoadMenuIndirectA","LoadMenuIndirectW"]}
 {"@id":"DlgDirSelectExA","symbol_ids":["DlgDirSelectExA"]}
 {"@id":"ECNcDestroyHandler","symbol_ids":["ECNcDestroyHandler"]}
 {"@id":"GetProcessDpiAwarenessInternal","symbol_ids":["GetProcessDpiAwarenessInternal"]}
-{"@id":"NtGdiDdDDIPollDisplayChildren","symbol_ids":["NtGdiDdDDIPollDisplayChildren","ZwGdiDdDDIPollDisplayChildren"]}
 {"@id":"__fnINLPDRAWITEMSTRUCT","symbol_ids":["__fnINLPDRAWITEMSTRUCT"]}

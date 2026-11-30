@@ -1,9 +1,7 @@
 {"@id":"CompareReasons","symbol_ids":["CompareReasons"]}
-{"@id":"ControlMagnification","symbol_ids":["ControlMagnification","NtUserMagControl","ZwUserMagControl"]}
+{"@id":"ControlMagnification","symbol_ids":["ControlMagnification","NtUserMagControl"]}
 {"@id":"DdeQueryNextServer","symbol_ids":["DdeQueryNextServer"]}
 {"@id":"DirectedYield","symbol_ids":["DirectedYield"]}
 {"@id":"DumpDDEMessage","symbol_ids":["DumpDDEMessage"]}
 {"@id":"GetUserObjectInformationA","symbol_ids":["GetUserObjectInformationA"]}
-{"@id":"NtRIMAddInputObserver","symbol_ids":["NtRIMAddInputObserver","ZwRIMAddInputObserver"]}
-{"@id":"NtUserSetThreadState","symbol_ids":["NtUserSetThreadState","ZwUserSetThreadState"]}
 {"@id":"ResetUserApiHook","symbol_ids":["ResetUserApiHook"]}

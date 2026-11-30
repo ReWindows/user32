@@ -9,11 +9,7 @@
 {"@id":"GetWindowTextLengthA","symbol_ids":["GetWindowTextLengthA"]}
 {"@id":"InternalEnumProps","symbol_ids":["InternalEnumProps"]}
 {"@id":"MonitorFromWindow","symbol_ids":["MonitorFromWindow"]}
-{"@id":"NtGdiAbortDoc","symbol_ids":["NtGdiAbortDoc","ZwGdiAbortDoc"]}
-{"@id":"NtGdiCreateCompatibleDC","symbol_ids":["NtGdiCreateCompatibleDC","ZwGdiCreateCompatibleDC"]}
-{"@id":"NtGdiDdDDIChangeVideoMemoryReservation","symbol_ids":["NtGdiDdDDIChangeVideoMemoryReservation","ZwGdiDdDDIChangeVideoMemoryReservation"]}
-{"@id":"NtGdiStretchDIBitsInternal","symbol_ids":["NtGdiStretchDIBitsInternal","ZwGdiStretchDIBitsInternal"]}
-{"@id":"NtUserSetFeatureReportResponse","symbol_ids":["NtUserSetFeatureReportResponse","SetFeatureReportResponse","ZwUserSetFeatureReportResponse"]}
+{"@id":"NtUserSetFeatureReportResponse","symbol_ids":["NtUserSetFeatureReportResponse","SetFeatureReportResponse"]}
 {"@id":"RealSystemParametersInfoW","symbol_ids":["RealSystemParametersInfoW"]}
 {"@id":"UnlinkConvFromOthers","symbol_ids":["UnlinkConvFromOthers"]}
 {"@id":"__fnINOUTSTYLECHANGE","symbol_ids":["__fnINOUTSTYLECHANGE"]}

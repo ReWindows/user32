@@ -2,14 +2,10 @@
 {"@id":"DDEMLServerWndProc","symbol_ids":["DDEMLServerWndProc"]}
 {"@id":"DeferWindowPosAndBand","symbol_ids":["DeferWindowPosAndBand"]}
 {"@id":"DrawIcon","symbol_ids":["DrawIcon"]}
-{"@id":"GetClipboardSequenceNumber","symbol_ids":["GetClipboardSequenceNumber","NtUserGetClipboardSequenceNumber","ZwUserGetClipboardSequenceNumber"]}
-{"@id":"GetWindowBand","symbol_ids":["GetWindowBand","NtUserGetWindowBand","ZwUserGetWindowBand"]}
+{"@id":"GetClipboardSequenceNumber","symbol_ids":["GetClipboardSequenceNumber","GetClipboardSequenceNumberStub"]}
+{"@id":"GetWindowBand","symbol_ids":["GetWindowBand","NtUserGetWindowBand"]}
 {"@id":"HMValidateHandleNoSecure","symbol_ids":["HMValidateHandleNoSecure"]}
 {"@id":"IsDPIAbsoluteSysMet","symbol_ids":["IsDPIAbsoluteSysMet"]}
-{"@id":"NtGdiDdDDIOpenAdapterFromHdc","symbol_ids":["NtGdiDdDDIOpenAdapterFromHdc","ZwGdiDdDDIOpenAdapterFromHdc"]}
-{"@id":"NtGdiExtCreatePen","symbol_ids":["NtGdiExtCreatePen","ZwGdiExtCreatePen"]}
-{"@id":"NtGdiFONTOBJ_pvTrueTypeFontFile","symbol_ids":["NtGdiFONTOBJ_pvTrueTypeFontFile","ZwGdiFONTOBJ_pvTrueTypeFontFile"]}
-{"@id":"NtGdiMakeInfoDC","symbol_ids":["NtGdiMakeInfoDC","ZwGdiMakeInfoDC"]}
 {"@id":"TileWindows","symbol_ids":["TileWindows"]}
 {"@id":"_GetChildControl","symbol_ids":["_GetChildControl"]}
 {"@id":"_GetWindowLongPtr","symbol_ids":["_GetWindowLongPtr"]}

@@ -1,14 +1,11 @@
 {"@id":"#ordinal2572","symbol_ids":["#ordinal2572","IsCoreWindow"]}
+{"@id":"#ordinal2588","symbol_ids":["#ordinal2588","NtUserAcquireInteractiveControlBackgroundAccess"]}
 {"@id":"EnumDesktopsA","symbol_ids":["EnumDesktopsA"]}
 {"@id":"FlipUserTextOutW","symbol_ids":["FlipUserTextOutW"]}
 {"@id":"IsVisible","symbol_ids":["IsVisible"]}
 {"@id":"IsWindowRedirectedForPrint","symbol_ids":["IsWindowRedirectedForPrint"]}
 {"@id":"MLPasteText","symbol_ids":["MLPasteText"]}
 {"@id":"MLShiftchLines","symbol_ids":["MLShiftchLines"]}
-{"@id":"NtGdiCreateBitmap","symbol_ids":["NtGdiCreateBitmap","ZwGdiCreateBitmap"]}
-{"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport","symbol_ids":["NtGdiDdDDICheckMultiPlaneOverlaySupport","ZwGdiDdDDICheckMultiPlaneOverlaySupport"]}
-{"@id":"NtGdiEngCreateClip","symbol_ids":["NtGdiEngCreateClip","ZwGdiEngCreateClip"]}
-{"@id":"NtUserEnumDisplaySettings","symbol_ids":["NtUserEnumDisplaySettings","ZwUserEnumDisplaySettings"]}
 {"@id":"SendIMEMessageExW","symbol_ids":["SendIMEMessageExW"]}
 {"@id":"StringCbPrintfW","symbol_ids":["StringCbPrintfW"]}
 {"@id":"TranslateMessage","symbol_ids":["TranslateMessage"]}

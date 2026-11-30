@@ -6,8 +6,6 @@
 {"@id":"GetTopWindow","symbol_ids":["GetTopWindow"]}
 {"@id":"ImeSetImc","symbol_ids":["ImeSetImc"]}
 {"@id":"MDIRedrawFrame","symbol_ids":["MDIRedrawFrame"]}
-{"@id":"NtBindCompositionSurface","symbol_ids":["NtBindCompositionSurface","ZwBindCompositionSurface"]}
-{"@id":"NtGdiGetTextFaceW","symbol_ids":["NtGdiGetTextFaceW","ZwGdiGetTextFaceW"]}
 {"@id":"ReaderMouseMove","symbol_ids":["ReaderMouseMove"]}
 {"@id":"SetPropW","symbol_ids":["SetPropW"]}
 {"@id":"SetWindowLongW","symbol_ids":["SetWindowLongW"]}

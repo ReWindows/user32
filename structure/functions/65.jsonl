@@ -1,15 +1,11 @@
-{"@id":"BlockInput","symbol_ids":["BlockInput","NtUserBlockInput","ZwUserBlockInput"]}
+{"@id":"BlockInput","symbol_ids":["BlockInput","NtUserBlockInput"]}
 {"@id":"CharUpperA","symbol_ids":["CharUpperA","CharUpperAStub"]}
 {"@id":"ECUnlock","symbol_ids":["ECUnlock"]}
 {"@id":"EvaluateProximityToPolygon","symbol_ids":["EvaluateProximityToPolygon"]}
 {"@id":"GetDialogMonitor","symbol_ids":["GetDialogMonitor"]}
-{"@id":"GetRawInputData","symbol_ids":["GetRawInputData","NtUserGetRawInputData","ZwUserGetRawInputData"]}
+{"@id":"GetRawInputData","symbol_ids":["GetRawInputData","NtUserGetRawInputData"]}
 {"@id":"IsThreadMessageQueueAttached","symbol_ids":["IsThreadMessageQueueAttached"]}
 {"@id":"LBSetTabStops","symbol_ids":["LBSetTabStops"]}
-{"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceStatus","symbol_ids":["NtGdiDdDDINetDispQueryMiracastDisplayDeviceStatus","ZwGdiDdDDINetDispQueryMiracastDisplayDeviceStatus"]}
-{"@id":"NtGdiDvpGetVideoSignalStatus","symbol_ids":["NtGdiDvpGetVideoSignalStatus","ZwGdiDvpGetVideoSignalStatus"]}
-{"@id":"NtUserSelectPalette","symbol_ids":["NtUserSelectPalette","ZwUserSelectPalette"]}
-{"@id":"NtUserSetProcessDpiAwareness","symbol_ids":["NtUserSetProcessDpiAwareness","ZwUserSetProcessDpiAwareness"]}
 {"@id":"SetScrollRange","symbol_ids":["SetScrollRange"]}
 {"@id":"TouchTargetingRank","symbol_ids":["TouchTargetingRank"]}
 {"@id":"xxxCaretDestroy","symbol_ids":["xxxCaretDestroy"]}

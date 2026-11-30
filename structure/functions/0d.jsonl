@@ -3,9 +3,4 @@
 {"@id":"ECUpdateFormat","symbol_ids":["ECUpdateFormat"]}
 {"@id":"InitDst8","symbol_ids":["InitDst8"]}
 {"@id":"IsServerSideWindow","symbol_ids":["IsServerSideWindow"]}
-{"@id":"NtDCompositionCreateAndBindSharedSection","symbol_ids":["NtDCompositionCreateAndBindSharedSection","ZwDCompositionCreateAndBindSharedSection"]}
-{"@id":"NtGdiGetBoundsRect","symbol_ids":["NtGdiGetBoundsRect","ZwGdiGetBoundsRect"]}
-{"@id":"NtGdiGetFontFileInfo","symbol_ids":["NtGdiGetFontFileInfo","ZwGdiGetFontFileInfo"]}
-{"@id":"NtGdiPolyPolyDraw","symbol_ids":["NtGdiPolyPolyDraw","ZwGdiPolyPolyDraw"]}
-{"@id":"NtUserFindExistingCursorIcon","symbol_ids":["NtUserFindExistingCursorIcon","ZwUserFindExistingCursorIcon"]}
 {"@id":"fnEMSETSEL","symbol_ids":["fnEMSETSEL"]}

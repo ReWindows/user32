@@ -1,5 +1,4 @@
-{"@id":"#ordinal2010","symbol_ids":["#ordinal2010","NtUserSlicerControl","ZwUserSlicerControl"]}
-{"@id":"#ordinal2583","symbol_ids":["#ordinal2583","GetSystemDPI"]}
+{"@id":"#ordinal2010","symbol_ids":["#ordinal2010","NtUserSlicerControl"]}
 {"@id":"CliSetDefaultImeHotKeys","symbol_ids":["CliSetDefaultImeHotKeys"]}
 {"@id":"CreateDialogIndirectParamW","symbol_ids":["CreateDialogIndirectParamW"]}
 {"@id":"CreateHandle","symbol_ids":["CreateHandle"]}
@@ -8,9 +7,6 @@
 {"@id":"GetWindowThreadProcessId","symbol_ids":["GetWindowThreadProcessId"]}
 {"@id":"InitializeUMHandleList","symbol_ids":["InitializeUMHandleList"]}
 {"@id":"MLBuildchLines","symbol_ids":["MLBuildchLines"]}
-{"@id":"NtGdiDdColorControl","symbol_ids":["NtGdiDdColorControl","ZwGdiDdColorControl"]}
-{"@id":"NtUserBuildHwndList","symbol_ids":["NtUserBuildHwndList","ZwUserBuildHwndList"]}
-{"@id":"NtUserSetMenu","symbol_ids":["NtUserSetMenu","ZwUserSetMenu"]}
 {"@id":"RemovePropA","symbol_ids":["RemovePropA"]}
 {"@id":"SendWinHelpMessage","symbol_ids":["SendWinHelpMessage"]}
 {"@id":"SetWindowLongPtrW","symbol_ids":["SetWindowLongPtrW"]}

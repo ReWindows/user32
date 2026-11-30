@@ -1,11 +1,7 @@
-{"@id":"EdpContextFreeEnterpriseContext","symbol_ids":["EdpContextFreeEnterpriseContext"]}
 {"@id":"GetProgmanWindow","symbol_ids":["GetProgmanWindow"]}
 {"@id":"IsRectEmpty","symbol_ids":["IsRectEmpty"]}
 {"@id":"MB_FindDlgTemplateSize","symbol_ids":["MB_FindDlgTemplateSize"]}
 {"@id":"MLSetHandle","symbol_ids":["MLSetHandle"]}
-{"@id":"NtGdiExtCreateRegion","symbol_ids":["NtGdiExtCreateRegion","ZwGdiExtCreateRegion"]}
-{"@id":"NtGdiSTROBJ_bEnum","symbol_ids":["NtGdiSTROBJ_bEnum","ZwGdiSTROBJ_bEnum"]}
-{"@id":"NtUserNotifyIMEStatus","symbol_ids":["NtUserNotifyIMEStatus","ZwUserNotifyIMEStatus"]}
 {"@id":"UnionRect","symbol_ids":["UnionRect"]}
 {"@id":"_PrevControl","symbol_ids":["_PrevControl"]}
 {"@id":"fnHkINLPCWPRETSTRUCTA","symbol_ids":["fnHkINLPCWPRETSTRUCTA"]}

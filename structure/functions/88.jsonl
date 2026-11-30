@@ -1,13 +1,12 @@
-{"@id":"#ordinal2511","symbol_ids":["#ordinal2511","NtUserSetFallbackForeground","ZwUserSetFallbackForeground"]}
+{"@id":"#ordinal2511","symbol_ids":["#ordinal2511","NtUserSetFallbackForeground"]}
 {"@id":"ECGetBrush","symbol_ids":["ECGetBrush"]}
-{"@id":"GetMouseMovePointsEx","symbol_ids":["GetMouseMovePointsEx","NtUserGetMouseMovePointsEx","ZwUserGetMouseMovePointsEx"]}
+{"@id":"GetMouseMovePointsEx","symbol_ids":["GetMouseMovePointsEx","NtUserGetMouseMovePointsEx"]}
 {"@id":"IsCharAlphaW","symbol_ids":["IsCharAlphaW","IsCharAlphaWStub"]}
 {"@id":"IsInsideUserApiHook","symbol_ids":["IsInsideUserApiHook"]}
 {"@id":"MaybeTranslateExecuteData","symbol_ids":["MaybeTranslateExecuteData"]}
-{"@id":"NtGdiEngCopyBits","symbol_ids":["NtGdiEngCopyBits","ZwGdiEngCopyBits"]}
-{"@id":"NtGdiSelectClipPath","symbol_ids":["NtGdiSelectClipPath","ZwGdiSelectClipPath"]}
-{"@id":"NtUserOpenThreadDesktop","symbol_ids":["NtUserOpenThreadDesktop","OpenThreadDesktop","ZwUserOpenThreadDesktop"]}
+{"@id":"NtUserOpenThreadDesktop","symbol_ids":["NtUserOpenThreadDesktop","OpenThreadDesktop"]}
 {"@id":"SetLastErrorEx","symbol_ids":["SetLastErrorEx"]}
+{"@id":"SetWindowCompositionAttribute","symbol_ids":["SetWindowCompositionAttribute","SetWindowCompositionAttributeStub"]}
 {"@id":"SetWindowState","symbol_ids":["SetWindowState"]}
 {"@id":"UserRegisterWowHandlers","symbol_ids":["UserRegisterWowHandlers"]}
 {"@id":"_SetWindowLong","symbol_ids":["_SetWindowLong"]}

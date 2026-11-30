@@ -1,11 +1,9 @@
-{"@id":"CalcMenuBar","symbol_ids":["CalcMenuBar","NtUserCalcMenuBar","ZwUserCalcMenuBar"]}
+{"@id":"CalcMenuBar","symbol_ids":["CalcMenuBar","NtUserCalcMenuBar"]}
 {"@id":"CreateAniIcon","symbol_ids":["CreateAniIcon"]}
 {"@id":"FixupDlgLogFont","symbol_ids":["FixupDlgLogFont"]}
 {"@id":"InitUserApiHook","symbol_ids":["InitUserApiHook"]}
 {"@id":"InternalGetWindowIcon","symbol_ids":["InternalGetWindowIcon"]}
 {"@id":"IsWindowInDestroy","symbol_ids":["IsWindowInDestroy"]}
-{"@id":"NtGdiSwapBuffers","symbol_ids":["NtGdiSwapBuffers","ZwGdiSwapBuffers"]}
-{"@id":"NtRIMUpdateInputObserverRegistration","symbol_ids":["NtRIMUpdateInputObserverRegistration","ZwRIMUpdateInputObserverRegistration"]}
 {"@id":"SetForegroundWindow","symbol_ids":["SetForegroundWindow"]}
 {"@id":"SetLastDDEMLError","symbol_ids":["SetLastDDEMLError"]}
 {"@id":"ShiftMenuIDs","symbol_ids":["ShiftMenuIDs"]}

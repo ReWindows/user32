@@ -1,6 +1,6 @@
 {"@id":"ForwardTouchMessage","symbol_ids":["ForwardTouchMessage"]}
-{"@id":"GetLayeredWindowAttributes","symbol_ids":["GetLayeredWindowAttributes","NtUserGetLayeredWindowAttributes","ZwUserGetLayeredWindowAttributes"]}
-{"@id":"NtUserSetKeyboardState","symbol_ids":["NtUserSetKeyboardState","SetKeyboardState","ZwUserSetKeyboardState"]}
+{"@id":"GetLayeredWindowAttributes","symbol_ids":["GetLayeredWindowAttributes","NtUserGetLayeredWindowAttributes"]}
+{"@id":"NtUserSetKeyboardState","symbol_ids":["NtUserSetKeyboardState","SetKeyboardState"]}
 {"@id":"UpdateLinkIfChanged","symbol_ids":["UpdateLinkIfChanged"]}
 {"@id":"_ClientFreeDDEHandle","symbol_ids":["_ClientFreeDDEHandle"]}
 {"@id":"_TTIntersectLine","symbol_ids":["_TTIntersectLine"]}

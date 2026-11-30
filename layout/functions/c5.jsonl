@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":496880,"/size":160,"@id":"#ordinal2002"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183588,"/size":284,"@id":"DefFrameProcWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103700,"/size":108,"@id":"IncGlobalAtomCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21460,"/size":428,"@id":"MenuLoadWinTemplates"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209376,"/size":32,"@id":"NtUserFillWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":238784,"/size":32,"@id":"NtUserSetClassWord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108532,"/size":1152,"@id":"OpenKeyboardLayoutFileWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72372,"/size":44,"@id":"ValidateHwndNoRip"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184432,"/size":336,"@id":"WinHelpA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528736,"/size":160,"@id":"#ordinal2002"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189748,"/size":284,"@id":"DefFrameProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110644,"/size":108,"@id":"IncGlobalAtomCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17604,"/size":428,"@id":"MenuLoadWinTemplates"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213024,"/size":16,"@id":"NtUserSetClassWord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115160,"/size":520,"@id":"OpenKeyboardLayoutFileWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83116,"/size":44,"@id":"ValidateHwndNoRip"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192480,"/size":340,"@id":"WinHelpA"}

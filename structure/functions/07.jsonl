@@ -1,13 +1,7 @@
 {"@id":"DefDlgProcA","symbol_ids":["DefDlgProcA"]}
 {"@id":"DrawCaptionTempA","symbol_ids":["DrawCaptionTempA"]}
-{"@id":"GetEnterpriseId","symbol_ids":["GetEnterpriseId"]}
 {"@id":"MDICheckCascadeRect","symbol_ids":["MDICheckCascadeRect"]}
-{"@id":"NtGdiDdDDIReclaimAllocations2","symbol_ids":["NtGdiDdDDIReclaimAllocations2","ZwGdiDdDDIReclaimAllocations2"]}
-{"@id":"NtGdiFullscreenControl","symbol_ids":["NtGdiFullscreenControl","ZwGdiFullscreenControl"]}
-{"@id":"NtGdiPolyTextOutW","symbol_ids":["NtGdiPolyTextOutW","ZwGdiPolyTextOutW"]}
-{"@id":"NtGdiUnmapMemFont","symbol_ids":["NtGdiUnmapMemFont","ZwGdiUnmapMemFont"]}
-{"@id":"NtUserMinMaximize","symbol_ids":["NtUserMinMaximize","ZwUserMinMaximize"]}
-{"@id":"NtUserSetCapture","symbol_ids":["NtUserSetCapture","SetCapture","ZwUserSetCapture"]}
+{"@id":"NtUserSetCapture","symbol_ids":["NtUserSetCapture","SetCapture"]}
 {"@id":"ScrollBarWndProcA","symbol_ids":["ScrollBarWndProcA"]}
 {"@id":"SetUserObjectSecurity","symbol_ids":["SetUserObjectSecurity"]}
 {"@id":"UserCallWinProcCheckWow","symbol_ids":["UserCallWinProcCheckWow"]}

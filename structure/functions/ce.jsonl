@@ -1,11 +1,9 @@
-{"@id":"CloseDesktop","symbol_ids":["CloseDesktop","NtUserCloseDesktop","ZwUserCloseDesktop"]}
-{"@id":"DragDetect","symbol_ids":["DragDetect","NtUserDragDetect","ZwUserDragDetect"]}
-{"@id":"DragObject","symbol_ids":["DragObject","NtUserDragObject","ZwUserDragObject"]}
-{"@id":"EndPaint","symbol_ids":["EndPaint","NtUserEndPaint","ZwUserEndPaint"]}
+{"@id":"CloseDesktop","symbol_ids":["CloseDesktop","NtUserCloseDesktop"]}
+{"@id":"DragDetect","symbol_ids":["DragDetect","NtUserDragDetect"]}
+{"@id":"DragObject","symbol_ids":["DragObject","NtUserDragObject"]}
+{"@id":"EndPaint","symbol_ids":["EndPaint","NtUserEndPaint"]}
 {"@id":"GetPointerFrameTouchInfoHistory","symbol_ids":["GetPointerFrameTouchInfoHistory"]}
 {"@id":"LockUMHandleList","symbol_ids":["LockUMHandleList"]}
 {"@id":"MessageBoxW","symbol_ids":["MessageBoxW"]}
-{"@id":"NtGdiGetTextExtent","symbol_ids":["NtGdiGetTextExtent","ZwGdiGetTextExtent"]}
-{"@id":"NtUserSetCursor","symbol_ids":["NtUserSetCursor","SetCursor","ZwUserSetCursor"]}
 {"@id":"OemToCharW","symbol_ids":["OemToCharW"]}
 {"@id":"mndtAddRef","symbol_ids":["mndtAddRef"]}

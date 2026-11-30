@@ -1,8 +1,5 @@
 {"@id":"EnumWindowStationsW","symbol_ids":["EnumWindowStationsW"]}
 {"@id":"GetAltTabInfo","symbol_ids":["GetAltTabInfo","GetAltTabInfoA"]}
-{"@id":"NtDCompositionDestroyChannel","symbol_ids":["NtDCompositionDestroyChannel","ZwDCompositionDestroyChannel"]}
-{"@id":"NtGdiGetRandomRgn","symbol_ids":["NtGdiGetRandomRgn","ZwGdiGetRandomRgn"]}
-{"@id":"NtUserThunkedMenuItemInfo","symbol_ids":["NtUserThunkedMenuItemInfo","ZwUserThunkedMenuItemInfo"]}
 {"@id":"ReasonCodeNeedsBugID","symbol_ids":["ReasonCodeNeedsBugID"]}
 {"@id":"RegisterDefaultClass","symbol_ids":["RegisterDefaultClass"]}
 {"@id":"RepositionDescendants","symbol_ids":["RepositionDescendants"]}

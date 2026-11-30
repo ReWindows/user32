@@ -1,7 +1,5 @@
 {"@id":"CBNcCreateHandler","symbol_ids":["CBNcCreateHandler"]}
-{"@id":"EdpContextQueryPolicyForClipboard","symbol_ids":["EdpContextQueryPolicyForClipboard"]}
 {"@id":"EqualRect","symbol_ids":["EqualRect"]}
-{"@id":"FindResourceExW","symbol_ids":["FindResourceExW"]}
 {"@id":"LoadImageA","symbol_ids":["LoadImageA"]}
 {"@id":"TranslateAcceleratorW","symbol_ids":["TranslateAcceleratorW"]}
 {"@id":"UnloadKeyboardLayout","symbol_ids":["UnloadKeyboardLayout"]}

@@ -1,10 +1,6 @@
-{"@id":"EdpContextCleanupLibrary","symbol_ids":["EdpContextCleanupLibrary"]}
+{"@id":"#ordinal2597","symbol_ids":["#ordinal2597","SetCITInfo"]}
 {"@id":"ExitWindowsThread","symbol_ids":["ExitWindowsThread"]}
 {"@id":"LastFullVisible","symbol_ids":["LastFullVisible"]}
-{"@id":"NtGdiDdDDIQueryVidPnExclusiveOwnership","symbol_ids":["NtGdiDdDDIQueryVidPnExclusiveOwnership","ZwGdiDdDDIQueryVidPnExclusiveOwnership"]}
-{"@id":"NtGdiDdDestroySurface","symbol_ids":["NtGdiDdDestroySurface","ZwGdiDdDestroySurface"]}
-{"@id":"NtGdiDdUnlock","symbol_ids":["NtGdiDdUnlock","ZwGdiDdUnlock"]}
-{"@id":"NtUserChangeDisplaySettings","symbol_ids":["NtUserChangeDisplaySettings","ZwUserChangeDisplaySettings"]}
 {"@id":"Scale424","symbol_ids":["Scale424"]}
 {"@id":"SetMenuItemInfoW","symbol_ids":["SetMenuItemInfoW"]}
 {"@id":"SetWindowRgnEx","symbol_ids":["SetWindowRgnEx"]}

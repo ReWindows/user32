@@ -6,11 +6,6 @@
 {"@id":"FindCharPosition","symbol_ids":["FindCharPosition"]}
 {"@id":"GetWindowTextLengthW","symbol_ids":["GetWindowTextLengthW"]}
 {"@id":"HelpMenu","symbol_ids":["HelpMenu"]}
-{"@id":"NtGdiBeginPath","symbol_ids":["NtGdiBeginPath","ZwGdiBeginPath"]}
-{"@id":"NtGdiDdDDISetDisplayMode","symbol_ids":["NtGdiDdDDISetDisplayMode","ZwGdiDdDDISetDisplayMode"]}
-{"@id":"NtGdiDdDDISharedPrimaryLockNotification","symbol_ids":["NtGdiDdDDISharedPrimaryLockNotification","ZwGdiDdDDISharedPrimaryLockNotification"]}
-{"@id":"NtUserGetCursorFrameInfo","symbol_ids":["NtUserGetCursorFrameInfo","ZwUserGetCursorFrameInfo"]}
-{"@id":"NtUserYieldTask","symbol_ids":["NtUserYieldTask","ZwUserYieldTask"]}
 {"@id":"__imp_load_PowerGetActiveScheme","symbol_ids":["__imp_load_PowerGetActiveScheme"]}
 {"@id":"keybd_event","symbol_ids":["keybd_event"]}
 {"@id":"mndtQueryInterface","symbol_ids":["mndtQueryInterface"]}

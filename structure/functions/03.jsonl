@@ -1,7 +1,6 @@
+{"@id":"GetDpiForSystem","symbol_ids":["GetDpiForSystem"]}
 {"@id":"IMPSetIMEW","symbol_ids":["IMPSetIMEW"]}
 {"@id":"MenuWndProcWorker","symbol_ids":["MenuWndProcWorker"]}
-{"@id":"NtGdiEndGdiRendering","symbol_ids":["NtGdiEndGdiRendering","ZwGdiEndGdiRendering"]}
-{"@id":"NtUserGetGestureExtArgs","symbol_ids":["NtUserGetGestureExtArgs","ZwUserGetGestureExtArgs"]}
 {"@id":"RegisterService","symbol_ids":["RegisterService"]}
 {"@id":"Scale48","symbol_ids":["Scale48"]}
 {"@id":"_HasCaptionIcon","symbol_ids":["_HasCaptionIcon"]}

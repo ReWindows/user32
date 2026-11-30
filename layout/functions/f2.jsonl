@@ -1,8 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":363564,"/size":112,"@id":"CBNcCreateHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":582336,"/size":232,"@id":"EdpContextQueryPolicyForClipboard"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143120,"/size":48,"@id":"EqualRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203568,"/size":16,"@id":"FindResourceExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20512,"/size":96,"@id":"LoadImageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152544,"/size":64,"@id":"TranslateAcceleratorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340784,"/size":48,"@id":"UnloadKeyboardLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545840,"/size":192,"@id":"_UserTestTokenForInteractive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385084,"/size":112,"@id":"CBNcCreateHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148304,"/size":48,"@id":"EqualRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16864,"/size":96,"@id":"LoadImageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155344,"/size":64,"@id":"TranslateAcceleratorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610576,"/size":48,"@id":"UnloadKeyboardLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587888,"/size":192,"@id":"_UserTestTokenForInteractive"}

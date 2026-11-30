@@ -2,14 +2,10 @@
 {"@id":"DrawStateW","symbol_ids":["DrawStateW"]}
 {"@id":"IMPQueryIMEA","symbol_ids":["IMPQueryIMEA"]}
 {"@id":"ImeSetContextHandler","symbol_ids":["ImeSetContextHandler"]}
-{"@id":"NtGdiDdAttachSurface","symbol_ids":["NtGdiDdAttachSurface","ZwGdiDdAttachSurface"]}
-{"@id":"NtGdiDdDDIOpenSyncObjectNtHandleFromName","symbol_ids":["NtGdiDdDDIOpenSyncObjectNtHandleFromName","ZwGdiDdDDIOpenSyncObjectNtHandleFromName"]}
-{"@id":"NtGdiGetGlyphIndicesWInternal","symbol_ids":["NtGdiGetGlyphIndicesWInternal","ZwGdiGetGlyphIndicesWInternal"]}
-{"@id":"NtUserCreateWindowStation","symbol_ids":["NtUserCreateWindowStation","ZwUserCreateWindowStation"]}
-{"@id":"NtUserGetTouchInputInfo","symbol_ids":["NtUserGetTouchInputInfo","ZwUserGetTouchInputInfo"]}
-{"@id":"NtUserMessageCall","symbol_ids":["NtUserMessageCall","ZwUserMessageCall"]}
-{"@id":"NtUserRegisterSessionPort","symbol_ids":["NtUserRegisterSessionPort","RegisterSessionPort","ZwUserRegisterSessionPort"]}
+{"@id":"NtUserMessageCall","symbol_ids":["NtUserMessageCall"]}
+{"@id":"NtUserRegisterSessionPort","symbol_ids":["NtUserRegisterSessionPort","RegisterSessionPort"]}
 {"@id":"ReadIconFromFileMap","symbol_ids":["ReadIconFromFileMap"]}
+{"@id":"RealGetSystemMetricsForDpi","symbol_ids":["RealGetSystemMetricsForDpi"]}
 {"@id":"StaticRepaint","symbol_ids":["StaticRepaint"]}
 {"@id":"_GetSubMenu","symbol_ids":["_GetSubMenu"]}
 {"@id":"__fnINLPWINDOWPOS","symbol_ids":["__fnINLPWINDOWPOS","__fnSHELLWINDOWMANAGEMENTNOTIFY"]}

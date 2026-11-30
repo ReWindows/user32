@@ -4,14 +4,10 @@
 {"@id":"ECMenu","symbol_ids":["ECMenu"]}
 {"@id":"ECSetText","symbol_ids":["ECSetText"]}
 {"@id":"EnableMenuItem","symbol_ids":["EnableMenuItem"]}
-{"@id":"InjectMouseInput","symbol_ids":["InjectMouseInput","NtUserInjectMouseInput","ZwUserInjectMouseInput"]}
+{"@id":"InjectMouseInput","symbol_ids":["InjectMouseInput","NtUserInjectMouseInput"]}
 {"@id":"IntersectRect","symbol_ids":["IntersectRect"]}
 {"@id":"MLEnsureCaretVisible","symbol_ids":["MLEnsureCaretVisible"]}
-{"@id":"NtGdiDdDDIUnpinDirectFlipResources","symbol_ids":["NtGdiDdDDIUnpinDirectFlipResources","ZwGdiDdDDIUnpinDirectFlipResources"]}
-{"@id":"NtGdiGetMonitorID","symbol_ids":["NtGdiGetMonitorID","ZwGdiGetMonitorID"]}
-{"@id":"NtTokenManagerGetAnalogExclusiveTokenEvent","symbol_ids":["NtTokenManagerGetAnalogExclusiveTokenEvent","ZwTokenManagerGetAnalogExclusiveTokenEvent"]}
-{"@id":"NtUserCallHwndOpt","symbol_ids":["NtUserCallHwndOpt","ZwUserCallHwndOpt"]}
-{"@id":"NtUserUpdatePerUserSystemParameters","symbol_ids":["NtUserUpdatePerUserSystemParameters","ZwUserUpdatePerUserSystemParameters"]}
 {"@id":"RtlGetExpWinVer","symbol_ids":["RtlGetExpWinVer"]}
 {"@id":"UserGetCharDimensionsEx","symbol_ids":["UserGetCharDimensionsEx"]}
 {"@id":"_GetNextDlgGroupItem","symbol_ids":["_GetNextDlgGroupItem"]}
+{"@id":"__xxxClientBroadcastThemeChange$fin$0","symbol_ids":["__xxxClientBroadcastThemeChange$fin$0"]}

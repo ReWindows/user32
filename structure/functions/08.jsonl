@@ -1,9 +1,4 @@
-{"@id":"GetEnterpriseContext","symbol_ids":["GetEnterpriseContext"]}
 {"@id":"GetWinStationInfo","symbol_ids":["GetWinStationInfo"]}
 {"@id":"GetWindowFrameMetricInternal","symbol_ids":["GetWindowFrameMetricInternal"]}
-{"@id":"NtGdiDdDDIEnumAdapters2","symbol_ids":["NtGdiDdDDIEnumAdapters2","ZwGdiDdDDIEnumAdapters2"]}
-{"@id":"NtGdiDdDDIUpdateGpuVirtualAddress","symbol_ids":["NtGdiDdDDIUpdateGpuVirtualAddress","ZwGdiDdDDIUpdateGpuVirtualAddress"]}
-{"@id":"NtGdiExtFloodFill","symbol_ids":["NtGdiExtFloodFill","ZwGdiExtFloodFill"]}
-{"@id":"NtGdiGetLinkedUFIs","symbol_ids":["NtGdiGetLinkedUFIs","ZwGdiGetLinkedUFIs"]}
 {"@id":"SetWindowLongA","symbol_ids":["SetWindowLongA"]}
 {"@id":"__fnDWORD","symbol_ids":["__fnDWORD"]}

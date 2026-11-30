@@ -1,6 +1,5 @@
 {"@id":"CopyPalette","symbol_ids":["CopyPalette"]}
 {"@id":"MenuWndProcA","symbol_ids":["MenuWndProcA"]}
-{"@id":"NtGdiClearBrushAttributes","symbol_ids":["NtGdiClearBrushAttributes","ZwGdiClearBrushAttributes"]}
-{"@id":"NtSetCompositionSurfaceOutOfFrameDirectFlipNotification","symbol_ids":["NtSetCompositionSurfaceOutOfFrameDirectFlipNotification","ZwSetCompositionSurfaceOutOfFrameDirectFlipNotification"]}
+{"@id":"RealSystemParametersInfoForDpi","symbol_ids":["RealSystemParametersInfoForDpi"]}
 {"@id":"SetMenuItemBitmaps","symbol_ids":["SetMenuItemBitmaps"]}
 {"@id":"VersionRegisterClass$fin$0","symbol_ids":["VersionRegisterClass$fin$0"]}

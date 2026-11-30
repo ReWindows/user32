@@ -1,11 +1,6 @@
-{"@id":"#ordinal2539","symbol_ids":["#ordinal2539","NtUserHidePointerContactVisualization","ZwUserHidePointerContactVisualization"]}
-{"@id":"EdpContextSetEnterpriseIdForClipboard","symbol_ids":["EdpContextSetEnterpriseIdForClipboard"]}
-{"@id":"FrostCrashedWindow","symbol_ids":["FrostCrashedWindow","NtUserFrostCrashedWindow","ZwUserFrostCrashedWindow"]}
+{"@id":"#ordinal2539","symbol_ids":["#ordinal2539","NtUserHidePointerContactVisualization"]}
+{"@id":"FrostCrashedWindow","symbol_ids":["FrostCrashedWindow","NtUserFrostCrashedWindow"]}
 {"@id":"MLSetTabStops","symbol_ids":["MLSetTabStops"]}
-{"@id":"NtDCompositionRemoveCrossDeviceVisualChild","symbol_ids":["NtDCompositionRemoveCrossDeviceVisualChild","ZwDCompositionRemoveCrossDeviceVisualChild"]}
-{"@id":"NtGdiGetFontFileData","symbol_ids":["NtGdiGetFontFileData","ZwGdiGetFontFileData"]}
-{"@id":"NtGdiSetVirtualResolution","symbol_ids":["NtGdiSetVirtualResolution","ZwGdiSetVirtualResolution"]}
-{"@id":"NtUserDisplayConfigGetDeviceInfo","symbol_ids":["NtUserDisplayConfigGetDeviceInfo","ZwUserDisplayConfigGetDeviceInfo"]}
-{"@id":"NtUserShutdownReasonDestroy","symbol_ids":["NtUserShutdownReasonDestroy","ShutdownBlockReasonDestroy","ZwUserShutdownReasonDestroy"]}
+{"@id":"NtUserShutdownReasonDestroy","symbol_ids":["NtUserShutdownReasonDestroy","ShutdownBlockReasonDestroy"]}
 {"@id":"ReaderProcInternal","symbol_ids":["ReaderProcInternal"]}
 {"@id":"__imp_load_PowerSettingRegisterNotification","symbol_ids":["__imp_load_PowerSettingRegisterNotification"]}

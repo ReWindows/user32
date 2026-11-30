@@ -1,12 +1,6 @@
 {"@id":"CtfLoadThreadLayout","symbol_ids":["CtfLoadThreadLayout"]}
 {"@id":"LBReleaseDC","symbol_ids":["LBReleaseDC"]}
-{"@id":"NtGdiCreateCompatibleBitmap","symbol_ids":["NtGdiCreateCompatibleBitmap","ZwGdiCreateCompatibleBitmap"]}
-{"@id":"NtGdiInitSpool","symbol_ids":["NtGdiInitSpool","ZwGdiInitSpool"]}
-{"@id":"NtGdiSetFontEnumeration","symbol_ids":["NtGdiSetFontEnumeration","ZwGdiSetFontEnumeration"]}
-{"@id":"NtGdiUMPDEngFreeUserMem","symbol_ids":["NtGdiUMPDEngFreeUserMem","ZwGdiUMPDEngFreeUserMem"]}
-{"@id":"NtUserGetKeyState","symbol_ids":["NtUserGetKeyState","ZwUserGetKeyState"]}
-{"@id":"NtUserUnregisterUserApiHook","symbol_ids":["NtUserUnregisterUserApiHook","UnregisterUserApiHook","ZwUserUnregisterUserApiHook"]}
-{"@id":"NtUserValidateTimerCallback","symbol_ids":["NtUserValidateTimerCallback","ZwUserValidateTimerCallback"]}
+{"@id":"NtUserUnregisterUserApiHook","symbol_ids":["NtUserUnregisterUserApiHook","UnregisterUserApiHook"]}
 {"@id":"OemToCharBuffW","symbol_ids":["OemToCharBuffW"]}
 {"@id":"SetManipulationInputTarget","symbol_ids":["SetManipulationInputTarget"]}
 {"@id":"ToUnicodeEx","symbol_ids":["ToUnicodeEx"]}

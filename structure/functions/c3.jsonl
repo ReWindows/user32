@@ -1,10 +1,8 @@
 {"@id":"BitBltSysBmp","symbol_ids":["BitBltSysBmp"]}
 {"@id":"ConvertDIBBitmap","symbol_ids":["ConvertDIBBitmap"]}
 {"@id":"DispatchLocalSize","symbol_ids":["DispatchLocalSize"]}
-{"@id":"GetAncestor","symbol_ids":["GetAncestor","NtUserGetAncestor","ZwUserGetAncestor"]}
+{"@id":"GetAncestor","symbol_ids":["GetAncestor","NtUserGetAncestor"]}
 {"@id":"LoadLocalFonts","symbol_ids":["LoadLocalFonts"]}
-{"@id":"NtGdiDdDDISetSyncRefreshCountWaitTarget","symbol_ids":["NtGdiDdDDISetSyncRefreshCountWaitTarget","ZwGdiDdDDISetSyncRefreshCountWaitTarget"]}
-{"@id":"NtGdiGetPath","symbol_ids":["NtGdiGetPath","ZwGdiGetPath"]}
 {"@id":"RegisterClassW","symbol_ids":["RegisterClassW"]}
 {"@id":"SetUserObjectInformationW","symbol_ids":["SetUserObjectInformationW"]}
 {"@id":"xxxNotifyOwner","symbol_ids":["xxxNotifyOwner"]}
