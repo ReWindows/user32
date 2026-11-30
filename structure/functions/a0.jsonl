@@ -1,8 +1,2 @@
-{"@id":"#ordinal1502","symbol_ids":["#ordinal1502","SendTouchFrame"]}
-{"@id":"CharLowerA","symbol_ids":["CharLowerA","CharLowerAStub"]}
-{"@id":"CreateAcceleratorTableA","symbol_ids":["CreateAcceleratorTableA"]}
-{"@id":"GetWindowDpiAwarenessContext","symbol_ids":["GetWindowDpiAwarenessContext"]}
-{"@id":"LoadAcceleratorsA","symbol_ids":["LoadAcceleratorsA"]}
-{"@id":"PowerNotificationCallback","symbol_ids":["PowerNotificationCallback"]}
-{"@id":"PrivateExtractIconsA","symbol_ids":["PrivateExtractIconsA"]}
-{"@id":"xxxLBSize","symbol_ids":["xxxLBSize"]}
+{"@id":"UnpackDDElParam#1","symbol_ids":["UnpackDDElParam"]}
+{"@id":"__tailMerge_ext_ms_win_ntuser_server_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_ntuser_server_l1_1_0_dll"]}

@@ -1,8 +1,8 @@
-{"@id":"DT_BreakAWord","symbol_ids":["DT_BreakAWord"]}
-{"@id":"DlgDirSelectHelper","symbol_ids":["DlgDirSelectHelper"]}
-{"@id":"GetClipCursor","symbol_ids":["GetClipCursor","NtUserGetClipCursor"]}
-{"@id":"GetWindowFeedbackSetting","symbol_ids":["GetWindowFeedbackSetting","NtUserGetWindowFeedbackSetting"]}
-{"@id":"IsSeShutdownNameEnabled","symbol_ids":["IsSeShutdownNameEnabled"]}
-{"@id":"ProcessAsyncDDEMsg","symbol_ids":["ProcessAsyncDDEMsg"]}
-{"@id":"SetPhysicalCursorPos","symbol_ids":["SetPhysicalCursorPos"]}
-{"@id":"UnInitDManipHook","symbol_ids":["UnInitDManipHook"]}
+{"@id":"EnumThreadWindows#1","symbol_ids":["EnumThreadWindows"]}
+{"@id":"GetClassInfoExA#1","symbol_ids":["GetClassInfoExA"]}
+{"@id":"GetClipCursor","symbol_ids":["GetClipCursor","GetClipCursor_Forwarder"]}
+{"@id":"RedrawWindow","symbol_ids":["RedrawWindow","RedrawWindow_Forwarder"]}
+{"@id":"SetPhysicalCursorPos","symbol_ids":["SetPhysicalCursorPos","SetPhysicalCursorPos_Forwarder"]}
+{"@id":"SetWindowLongW#1","symbol_ids":["SetWindowLongW"]}
+{"@id":"__imp_load_DestroyIcon","symbol_ids":["__imp_load_DestroyIcon"]}
+{"@id":"__imp_load_ShowCursor","symbol_ids":["__imp_load_ShowCursor"]}

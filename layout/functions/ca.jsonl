@@ -1,9 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":176428,"/size":196,"@id":"CommonCreateDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34044,"/size":1412,"@id":"ConvertDIBIcon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202576,"/size":32,"@id":"EnableSessionForMMCSS"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202624,"/size":224,"@id":"GetReasonTitleFromReasonCode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212496,"/size":16,"@id":"GetThreadDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96768,"/size":192,"@id":"GetWindowTextA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356880,"/size":68,"@id":"LoadMenuA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186268,"/size":140,"@id":"SwitchWindowsMenus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":642184,"/size":60,"@id":"_ClientToScreen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50832,"/size":16,"@id":"GetDlgCtrlID#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40496,"/size":64,"@id":"GetThreadDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32656,"/size":96,"@id":"GetWindowTextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77712,"/size":37,"@id":"__DllMainCRTStartup$filt$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52640,"/size":32,"@id":"__imp_load_LoadBitmapA"}

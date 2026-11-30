@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":623000,"/size":536,"@id":"AddNextContiguousRectangle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546272,"/size":312,"@id":"DrawCommandRectangle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484004,"/size":156,"@id":"MLLineLength"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213392,"/size":16,"@id":"NtUserPrintWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608352,"/size":96,"@id":"ScrollWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":622704,"/size":112,"@id":"SetMenuItemInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346044,"/size":248,"@id":"xxxBNInitDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57920,"/size":16,"@id":"PeekMessageW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71808,"/size":16,"@id":"SetThreadDesktop#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35856,"/size":128,"@id":"SetWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66464,"/size":16,"@id":"SetWindowTextW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27168,"/size":64,"@id":"ShutdownBlockReasonDestroy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66624,"/size":32,"@id":"__imp_load_GetClientRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67152,"/size":32,"@id":"__imp_load_WindowFromPoint"}

@@ -1,9 +1,3 @@
-{"@id":"AppendMenuA","symbol_ids":["AppendMenuA"]}
-{"@id":"DestroyCaret","symbol_ids":["DestroyCaret"]}
-{"@id":"GetNaturalInputHandler","symbol_ids":["GetNaturalInputHandler"]}
-{"@id":"GetPointerPenInfo","symbol_ids":["GetPointerPenInfo"]}
-{"@id":"InitializeTouchInjection","symbol_ids":["InitializeTouchInjection","NtUserInitializeTouchInjection"]}
-{"@id":"RegisterClassExWOWW","symbol_ids":["RegisterClassExWOWW"]}
-{"@id":"__fnINOUTLPSCROLLINFO","symbol_ids":["__fnINOUTLPSCROLLINFO"]}
-{"@id":"__imp_load_EdpCanCallerAccessWin32Clipboard","symbol_ids":["__imp_load_EdpCanCallerAccessWin32Clipboard"]}
-{"@id":"xxxRestoreDlgFocus","symbol_ids":["xxxRestoreDlgFocus"]}
+{"@id":"DestroyCaret","symbol_ids":["DestroyCaret","DestroyCaret_Forwarder"]}
+{"@id":"__imp_load_PostThreadMessageW","symbol_ids":["__imp_load_PostThreadMessageW"]}
+{"@id":"__tailMerge_ext_ms_win_rtcore_ntuser_syscolors_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_rtcore_ntuser_syscolors_l1_1_0_dll"]}

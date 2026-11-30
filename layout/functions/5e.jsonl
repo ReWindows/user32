@@ -1,10 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8752,"/size":32,"@id":"#ordinal2568"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536384,"/size":816,"@id":"CascadeWindowsEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121152,"/size":268,"@id":"CommonOpenWindowStation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537328,"/size":128,"@id":"CreateMDIWindowW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214240,"/size":16,"@id":"NtUserSetMirrorRendering"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6800,"/size":80,"@id":"SendDlgItemMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612256,"/size":128,"@id":"__ClientCopyDDEIn1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612960,"/size":80,"@id":"__ClientGetDDEHookData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215200,"/size":32,"@id":"__imp_load_PowerWriteACValueIndex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378620,"/size":76,"@id":"xxxCBInvertStaticWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51584,"/size":16,"@id":"DrawEdge#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12112,"/size":112,"@id":"SendDlgItemMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59424,"/size":16,"@id":"UnregisterDeviceNotification#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59296,"/size":32,"@id":"__imp_load_ExitWindowsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65760,"/size":32,"@id":"__imp_load_KillTimer"}

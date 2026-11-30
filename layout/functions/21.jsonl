@@ -1,8 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":178912,"/size":16,"@id":"CharPrevA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19896,"/size":152,"@id":"CommonLoadMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612064,"/size":16,"@id":"DispatchLocalLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212080,"/size":16,"@id":"GetListBoxInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":605572,"/size":620,"@id":"GetServerIMEKeyboardLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212480,"/size":16,"@id":"GetSystemMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12596,"/size":236,"@id":"LoadAndSendWatermarkStrings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615568,"/size":96,"@id":"__fnKEYBOARDCORRECTIONCALLOUT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19760,"/size":80,"@id":"GetSystemMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65120,"/size":16,"@id":"SetWindowPos#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56128,"/size":32,"@id":"__imp_load_CreatePopupMenu"}

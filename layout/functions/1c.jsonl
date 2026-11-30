@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":205660,"/size":164,"@id":"GetRemoteKeyboardLayoutFromConfigData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121420,"/size":132,"@id":"GetWindowStationName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212800,"/size":16,"@id":"ImpersonateDdeClientWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101840,"/size":328,"@id":"IsWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491816,"/size":388,"@id":"LaunchHelp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483420,"/size":584,"@id":"MLInsertCrCrLf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33728,"/size":64,"@id":"IsWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68624,"/size":16,"@id":"RegisterWindowArrangementCallout#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75056,"/size":32,"@id":"__imp_load_IsProcessDPIAware"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68016,"/size":32,"@id":"__imp_load_UnhookWindowsHookEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67200,"/size":32,"@id":"__imp_load_WindowFromPhysicalPoint"}

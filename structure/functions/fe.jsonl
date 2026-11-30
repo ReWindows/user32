@@ -1,4 +1,4 @@
-{"@id":"ByteOutsetRect","symbol_ids":["ByteOutsetRect"]}
-{"@id":"MonitorConv","symbol_ids":["MonitorConv"]}
-{"@id":"SP_Reverse","symbol_ids":["SP_Reverse"]}
-{"@id":"_MonitorFromRect","symbol_ids":["_MonitorFromRect"]}
+{"@id":"GetDlgItemInt#1","symbol_ids":["GetDlgItemInt"]}
+{"@id":"TrackMouseEvent","symbol_ids":["TrackMouseEvent","TrackMouseEvent_Forwarder"]}
+{"@id":"__imp_load_AnimateWindow","symbol_ids":["__imp_load_AnimateWindow"]}
+{"@id":"__imp_load_GetWindowRect","symbol_ids":["__imp_load_GetWindowRect"]}
