@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":64688,"/size":16,"@id":"DestroyWindow#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72800,"/size":16,"@id":"LoadCursorW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55104,"/size":32,"@id":"__imp_load_MapVirtualKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50176,"/size":128,"@id":"__tailMerge_ext_ms_win_ntuser_dialogbox_l1_1_2_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91028,"/size":508,"@id":"AdjustWindowRectExInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35840,"/size":84,"@id":"CreateIcoCur"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100112,"/size":272,"@id":"ImeBroadCastMsg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584288,"/size":460,"@id":"SvStartAdviseUpdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364332,"/size":92,"@id":"TransferTouchInput"}

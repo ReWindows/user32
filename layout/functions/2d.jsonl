@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30608,"/size":64,"@id":"DestroyWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76864,"/size":16,"@id":"RIMGetPhysicalDeviceRect#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46784,"/size":64,"@id":"RIMSetTestModeStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54416,"/size":16,"@id":"RegisterHotKey#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52192,"/size":16,"@id":"SetWindowRgn#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67104,"/size":32,"@id":"__imp_load_MapWindowPoints"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40284,"/size":360,"@id":"CreateScreenBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402432,"/size":160,"@id":"DdeDisconnect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211856,"/size":16,"@id":"DestroyWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191888,"/size":160,"@id":"__ClientLpkDrawTextEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614976,"/size":224,"@id":"__fnIMECONTROL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216544,"/size":128,"@id":"__tailMerge_WINSTA_dll"}

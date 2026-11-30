@@ -1,3 +1,5 @@
-{"@id":"MonitorFromRect#1","symbol_ids":["MonitorFromRect"]}
-{"@id":"__imp_load_GetLastActivePopup","symbol_ids":["__imp_load_GetLastActivePopup"]}
-{"@id":"__imp_load_GetWindowRgnBox","symbol_ids":["__imp_load_GetWindowRgnBox"]}
+{"@id":"#ordinal1550","symbol_ids":["#ordinal1550","DwmGetRedirSurfaceUpdateId"]}
+{"@id":"EnumPropsExA","symbol_ids":["EnumPropsExA"]}
+{"@id":"MonitorFromRect$filt$0","symbol_ids":["MonitorFromRect$filt$0"]}
+{"@id":"WOWFindResourceExWCover","symbol_ids":["WOWFindResourceExWCover"]}
+{"@id":"xxxCheckDefPushButton","symbol_ids":["xxxCheckDefPushButton"]}

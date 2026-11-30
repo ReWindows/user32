@@ -1,7 +1,9 @@
-{"@id":"ChangeWindowMessageFilterEx#1","symbol_ids":["ChangeWindowMessageFilterEx"]}
-{"@id":"DialogBoxIndirectParamW","symbol_ids":["DialogBoxIndirectParamW","DialogBoxIndirectParamW_Forwarder"]}
-{"@id":"GetKeyboardLayout#1","symbol_ids":["GetKeyboardLayout"]}
-{"@id":"IsRegisterPowerSettingNotificationPresent","symbol_ids":["IsRegisterPowerSettingNotificationPresent","IsUnregisterPowerSettingNotificationPresent"]}
-{"@id":"SendMessageW","symbol_ids":["SendMessageW","SendMessageW_Forwarder"]}
-{"@id":"__imp_load_RIMFreeInputBuffer","symbol_ids":["__imp_load_RIMFreeInputBuffer"]}
-{"@id":"__tailMerge_ext_ms_win_rtcore_ntuser_rawinput_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_rtcore_ntuser_rawinput_l1_1_0_dll"]}
+{"@id":"#ordinal2515","symbol_ids":["#ordinal2515","UnregisterEdgy"]}
+{"@id":"AdjustWindowRect","symbol_ids":["AdjustWindowRect"]}
+{"@id":"CreateDesktopExA","symbol_ids":["CreateDesktopExA"]}
+{"@id":"DialogBoxIndirectParamW","symbol_ids":["DialogBoxIndirectParamW"]}
+{"@id":"DispatchClientMessage$filt$0","symbol_ids":["DispatchClientMessage$filt$0"]}
+{"@id":"MonitorFromWindow$filt$0","symbol_ids":["MonitorFromWindow$filt$0"]}
+{"@id":"SendMessageW","symbol_ids":["SendMessageW"]}
+{"@id":"__fnINDESTROYCLIPBRD","symbol_ids":["__fnINDESTROYCLIPBRD"]}
+{"@id":"__fnOPTOUTLPDWORDOPTOUTLPDWORD","symbol_ids":["__fnOPTOUTLPDWORDOPTOUTLPDWORD","__fnOUTDWORDDWORD"]}

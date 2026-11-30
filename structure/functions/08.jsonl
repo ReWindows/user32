@@ -1,5 +1,4 @@
-{"@id":"CopyIcon#1","symbol_ids":["CopyIcon"]}
-{"@id":"DefWindowProcW#1","symbol_ids":["DefWindowProcW"]}
-{"@id":"SetWindowLongA","symbol_ids":["SetWindowLongA","SetWindowLongA_Forwarder"]}
-{"@id":"__imp_load_EnumWindows","symbol_ids":["__imp_load_EnumWindows"]}
-{"@id":"__imp_load_SetCursorPos","symbol_ids":["__imp_load_SetCursorPos"]}
+{"@id":"GetWinStationInfo","symbol_ids":["GetWinStationInfo"]}
+{"@id":"GetWindowFrameMetricInternal","symbol_ids":["GetWindowFrameMetricInternal"]}
+{"@id":"SetWindowLongA","symbol_ids":["SetWindowLongA"]}
+{"@id":"__fnDWORD","symbol_ids":["__fnDWORD"]}

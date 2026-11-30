@@ -1,4 +1,5 @@
-{"@id":"PackDDElParam#1","symbol_ids":["PackDDElParam"]}
-{"@id":"RegisterDeviceNotificationW#1","symbol_ids":["RegisterDeviceNotificationW"]}
-{"@id":"__imp_load_CopyRect","symbol_ids":["__imp_load_CopyRect"]}
-{"@id":"__imp_load_LockWindowUpdate","symbol_ids":["__imp_load_LockWindowUpdate"]}
+{"@id":"#ordinal2557","symbol_ids":["#ordinal2557","TransformPoint"]}
+{"@id":"DefDlgProcW","symbol_ids":["DefDlgProcW"]}
+{"@id":"GetRegisteredRawInputDevices","symbol_ids":["GetRegisteredRawInputDevices","NtUserGetRegisteredRawInputDevices"]}
+{"@id":"LoadICSLibrary","symbol_ids":["LoadICSLibrary"]}
+{"@id":"MLInsertText","symbol_ids":["MLInsertText"]}

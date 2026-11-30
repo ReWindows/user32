@@ -1,7 +1,9 @@
-{"@id":"?wvsprintfA_worker@@YAHPEADPEBD0@Z","symbol_ids":["?wvsprintfA_worker@@YAHPEADPEBD0@Z"]}
-{"@id":"GetCaretBlinkTime#1","symbol_ids":["GetCaretBlinkTime"]}
-{"@id":"IsAddClipboardFormatListenerPresent","symbol_ids":["IsAddClipboardFormatListenerPresent","IsAttachThreadInputPresent","IsChangeClipboardChainPresent","IsCloseClipboardPresent","IsCloseGestureInfoHandlePresent","IsDrawTextExWPresent","IsDrawTextWPresent","IsEmptyClipboardPresent","IsEnableScrollBarPresent","IsExitWindowsExPresent","IsFlashWindowExPresent","IsFreeDDElParamPresent","IsGetClipboardDataPresent","IsGetClipboardFormatNameWPresent","IsGetClipboardOwnerPresent","IsGetClipboardSequenceNumberPresent","IsGetClipboardViewerPresent","IsGetGestureConfigPresent","IsGetGestureInfoPresent","IsGetGuiResourcesPresent","IsGetMenuBarInfoPresent","IsGetPriorityClipboardFormatPresent","IsGetScrollBarInfoPresent","IsGetScrollInfoPresent","IsGetScrollPosPresent","IsGetTouchInputInfoPresent","IsGetUserObjectSecurityPresent","IsIsClipboardFormatAvailablePresent","IsIsTouchWindowPresent","IsLockWorkStationPresent","IsMessageBeepPresent","IsOpenClipboardPresent","IsPackDDElParamPresent","IsPrivateExtractIconsWPresent","IsRegisterClipboardFormatAPresent","IsRegisterClipboardFormatWPresent","IsRegisterDeviceNotificationWPresent","IsReleaseDwmHitTestWaitersPresent","IsRemoveClipboardFormatListenerPresent","IsScrollDCPresent","IsScrollWindowExPresent","IsSetClipboardDataPresent","IsSetClipboardViewerPresent","IsSetScrollInfoPresent","IsSetScrollPosPresent","IsSetScrollRangePresent","IsSetUserObjectSecurityPresent","IsShowScrollBarPresent","IsShutdownBlockReasonCreatePresent","IsShutdownBlockReasonDestroyPresent","IsTabbedTextOutWPresent","IsUnpackDDElParamPresent","IsUnregisterDeviceNotificationPresent","IsWaitForInputIdlePresent","IsWinHelpWPresent"]}
-{"@id":"LoadAcceleratorsW","symbol_ids":["LoadAcceleratorsW","LoadAcceleratorsW_Forwarder"]}
-{"@id":"RIMRemoveInputObserver#1","symbol_ids":["RIMRemoveInputObserver"]}
-{"@id":"SwitchDesktop#1","symbol_ids":["SwitchDesktop"]}
-{"@id":"__imp_load_RegisterWindowMessageW","symbol_ids":["__imp_load_RegisterWindowMessageW"]}
+{"@id":"#ordinal2589","symbol_ids":["#ordinal2589","NtUserGetInteractiveControlInfo"]}
+{"@id":"#ordinal2593","symbol_ids":["#ordinal2593","NtUserInteractiveControlQueryUsage"]}
+{"@id":"CreateWindowStationA","symbol_ids":["CreateWindowStationA"]}
+{"@id":"InitializeLpkHooks","symbol_ids":["InitializeLpkHooks"]}
+{"@id":"LoadAcceleratorsW","symbol_ids":["LoadAcceleratorsW"]}
+{"@id":"MDIClientWndProcWorker","symbol_ids":["MDIClientWndProcWorker"]}
+{"@id":"SetThreadDpiAwarenessContextFromWindow","symbol_ids":["SetThreadDpiAwarenessContextFromWindow"]}
+{"@id":"SyncSoftKbdState","symbol_ids":["SyncSoftKbdState"]}
+{"@id":"ValidateHSZ","symbol_ids":["ValidateHSZ"]}

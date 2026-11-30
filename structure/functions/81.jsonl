@@ -1,9 +1,7 @@
-{"@id":"EndDialog","symbol_ids":["EndDialog","EndDialog_Forwarder"]}
-{"@id":"GetWindowPlacement","symbol_ids":["GetWindowPlacement","GetWindowPlacement_Forwarder"]}
-{"@id":"__imp_load_CharToOemBuffA","symbol_ids":["__imp_load_CharToOemBuffA"]}
-{"@id":"__imp_load_FlashWindowEx","symbol_ids":["__imp_load_FlashWindowEx"]}
-{"@id":"__imp_load_OpenDesktopW","symbol_ids":["__imp_load_OpenDesktopW"]}
-{"@id":"__imp_load_SetDlgItemTextW","symbol_ids":["__imp_load_SetDlgItemTextW"]}
-{"@id":"__imp_load_UpdateWindowTrackingInfo","symbol_ids":["__imp_load_UpdateWindowTrackingInfo"]}
-{"@id":"__imp_load_ValidateRgn","symbol_ids":["__imp_load_ValidateRgn"]}
-{"@id":"_initterm","symbol_ids":["_initterm"]}
+{"@id":"DrawMenuBarTemp","symbol_ids":["DrawMenuBarTemp"]}
+{"@id":"EndDialog","symbol_ids":["EndDialog"]}
+{"@id":"GetWindowPlacement","symbol_ids":["GetWindowPlacement","NtUserGetWindowPlacement"]}
+{"@id":"SetWindowStationUser","symbol_ids":["SetWindowStationUser"]}
+{"@id":"UninitializeUMHandleList","symbol_ids":["UninitializeUMHandleList"]}
+{"@id":"WINNLSEnableIME","symbol_ids":["WINNLSEnableIME"]}
+{"@id":"__ClientCharToWchar","symbol_ids":["__ClientCharToWchar"]}

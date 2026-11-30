@@ -1,13 +1,4 @@
-{"@id":"CheckDlgButton","symbol_ids":["CheckDlgButton","CheckDlgButton_Forwarder"]}
-{"@id":"IsClipboardFormatAvailable#1","symbol_ids":["IsClipboardFormatAvailable"]}
-{"@id":"IsZoomed#1","symbol_ids":["IsZoomed"]}
-{"@id":"RIMGetSourceProcessId","symbol_ids":["RIMGetSourceProcessId","RIMGetSourceProcessId_Forwarder"]}
-{"@id":"RIMGetSourceProcessId#1","symbol_ids":["RIMGetSourceProcessId"]}
-{"@id":"UnregisterClassA#1","symbol_ids":["UnregisterClassA"]}
-{"@id":"VkKeyScanW#1","symbol_ids":["VkKeyScanW"]}
-{"@id":"__imp_load_DrawTextW","symbol_ids":["__imp_load_DrawTextW"]}
-{"@id":"__imp_load_GetDlgItem","symbol_ids":["__imp_load_GetDlgItem"]}
-{"@id":"__imp_load_RegisterRawInputDevices","symbol_ids":["__imp_load_RegisterRawInputDevices"]}
-{"@id":"__imp_load_SetRect","symbol_ids":["__imp_load_SetRect"]}
-{"@id":"__imp_load_SetWindowLongPtrA","symbol_ids":["__imp_load_SetWindowLongPtrA"]}
-{"@id":"__tailMerge_ext_ms_win_ntuser_window_l1_1_4_dll","symbol_ids":["__tailMerge_ext_ms_win_ntuser_window_l1_1_4_dll"]}
+{"@id":"AllocLookasideEntry","symbol_ids":["AllocLookasideEntry"]}
+{"@id":"CheckDlgButton","symbol_ids":["CheckDlgButton"]}
+{"@id":"UserCallWinProc$fin$0","symbol_ids":["UserCallWinProc$fin$0"]}
+{"@id":"__fnINPAINTCLIPBRD","symbol_ids":["__fnINPAINTCLIPBRD"]}

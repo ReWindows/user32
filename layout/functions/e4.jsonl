@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":57584,"/size":16,"@id":"GetMessageA#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24944,"/size":80,"@id":"GetScrollPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58672,"/size":16,"@id":"InSendMessage#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21968,"/size":96,"@id":"PostThreadMessageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60784,"/size":32,"@id":"__imp_load_GetScrollPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182448,"/size":32,"@id":"DisableProcessWindowsGhosting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196624,"/size":112,"@id":"GetScrollPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168096,"/size":128,"@id":"PostThreadMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601440,"/size":144,"@id":"SendMessageCallbackA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161872,"/size":96,"@id":"__fnEMPTY"}

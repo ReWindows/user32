@@ -1,4 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":53328,"/size":16,"@id":"FrameRect#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50976,"/size":16,"@id":"MessageBoxW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65744,"/size":16,"@id":"SetCoalescableTimer#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65280,"/size":32,"@id":"__imp_load_SetWindowDisplayAffinity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198660,"/size":108,"@id":"CreateLocalMemHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194436,"/size":220,"@id":"HFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324856,"/size":56,"@id":"NumToHexAscii"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601120,"/size":176,"@id":"RealGetWindowClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126524,"/size":132,"@id":"RtlWCSMessageWParamCharToMB"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98392,"/size":248,"@id":"SendRegisterMessageToClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372440,"/size":36,"@id":"xxxCBCompleteEditWindow$fin$1"}

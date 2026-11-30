@@ -1,6 +1,10 @@
-{"@id":"EvaluateProximityToRect#1","symbol_ids":["EvaluateProximityToRect"]}
-{"@id":"GetUserObjectInformationW#1","symbol_ids":["GetUserObjectInformationW"]}
-{"@id":"HideCaret","symbol_ids":["HideCaret","HideCaret_Forwarder"]}
-{"@id":"PostMessageA","symbol_ids":["PostMessageA","PostMessageA_Forwarder"]}
-{"@id":"RegisterWindowArrangementCallout","symbol_ids":["RegisterWindowArrangementCallout","RegisterWindowArrangementCallout_Forwarder"]}
-{"@id":"__tailMerge_ext_ms_win_ntuser_windowstation_l1_1_1_dll","symbol_ids":["__tailMerge_ext_ms_win_ntuser_windowstation_l1_1_1_dll"]}
+{"@id":"CItemInWindow","symbol_ids":["CItemInWindow"]}
+{"@id":"ChangeDisplaySettingsExA","symbol_ids":["ChangeDisplaySettingsExA"]}
+{"@id":"ChangeMenuA","symbol_ids":["ChangeMenuA"]}
+{"@id":"HideCaret","symbol_ids":["HideCaret","HideCaretStub"]}
+{"@id":"LBoxGetSelItems","symbol_ids":["LBoxGetSelItems"]}
+{"@id":"NtUserRedrawWindow","symbol_ids":["NtUserRedrawWindow","RedrawWindow"]}
+{"@id":"NtUserSetProcessWindowStation","symbol_ids":["NtUserSetProcessWindowStation","SetProcessWindowStation"]}
+{"@id":"PostMessageA","symbol_ids":["PostMessageA"]}
+{"@id":"ValidateDpiAwarenessContext","symbol_ids":["ValidateDpiAwarenessContext"]}
+{"@id":"__xxxClientEnableMMCSS","symbol_ids":["__xxxClientEnableMMCSS"]}

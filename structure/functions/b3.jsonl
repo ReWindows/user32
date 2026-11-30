@@ -1,3 +1,5 @@
-{"@id":"EnumDisplayMonitors","symbol_ids":["EnumDisplayMonitors","EnumDisplayMonitors_Forwarder"]}
-{"@id":"__imp_load_CallMsgFilterW","symbol_ids":["__imp_load_CallMsgFilterW"]}
-{"@id":"__imp_load_PostMessageW","symbol_ids":["__imp_load_PostMessageW"]}
+{"@id":"EnumDisplayMonitors","symbol_ids":["EnumDisplayMonitors","NtUserEnumDisplayMonitors"]}
+{"@id":"MLKeyDown","symbol_ids":["MLKeyDown"]}
+{"@id":"SP_ReverseW","symbol_ids":["SP_ReverseW"]}
+{"@id":"TransactionComplete","symbol_ids":["TransactionComplete"]}
+{"@id":"xxxCheckRedraw","symbol_ids":["xxxCheckRedraw"]}
