@@ -1,13 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":211232,"/size":16,"@id":"#ordinal2621"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116084,"/size":44,"@id":"??0HashTableIter@?$HashTable@_N@@AEAA@PEAU_RTL_DYNAMIC_HASH_TABLE_ENTRY@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147556,"/size":124,"@id":"?CommonLoadMenu@@YAPEAUHMENU__@@PEAUHINSTANCE__@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410588,"/size":1092,"@id":"?SLKeyDown@@YAXPEAUtagED@@KH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466364,"/size":132,"@id":"?SendHelpMessage@@YAXPEAUHWND__@@HHPEAXKP6AXPEAUtagHELPINFO@@@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97056,"/size":448,"@id":"DrawStateW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504848,"/size":32,"@id":"IMPQueryIMEA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215712,"/size":16,"@id":"NtUserMessageCall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214160,"/size":16,"@id":"NtUserRegisterSessionPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449264,"/size":64,"@id":"SetMagnificationDesktopSamplingMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171300,"/size":76,"@id":"_GetSubMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162112,"/size":116,"@id":"__AllocAndInitClientWindowInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160592,"/size":96,"@id":"__fnINLPWINDOWPOS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133970,"/size":18,"@id":"__imp_load_FindWindowW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151201,"/size":18,"@id":"__imp_load_GetClipCursor"}
