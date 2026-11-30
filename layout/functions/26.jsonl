@@ -1,6 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":125600,"/size":512,"@id":"CreateWindowInBand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104064,"/size":320,"@id":"DrawTextExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74848,"/size":272,"@id":"SendInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98400,"/size":320,"@id":"SendMessageTimeoutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7185,"/size":139,"@id":"__imp_load_GetNextDlgTabItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28628,"/size":18,"@id":"__imp_load_RealGetWindowClassA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389908,"/size":105,"@id":"?ExitWindowsWorker@@YAHIH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663564,"/size":212,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_10_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566492,"/size":144,"@id":"?LBCalcVarITopScrollAmt@@YAHPEAUtagLBIV@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518684,"/size":348,"@id":"?MLEnsureCaretVisible@@YAHPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15708,"/size":1724,"@id":"?MLScroll@@YAJPEAUtagED@@HHHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171008,"/size":160,"@id":"CreateWindowInBand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194992,"/size":48,"@id":"DrawTextExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476400,"/size":16,"@id":"MenuItemFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313040,"/size":436,"@id":"SendMessageTimeoutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298112,"/size":64,"@id":"_GetParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344960,"/size":96,"@id":"__fnHkINLPKBDLLHOOKSTRUCT"}

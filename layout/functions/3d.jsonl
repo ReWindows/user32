@@ -1,4 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":129520,"/size":272,"@id":"#ordinal2691"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61984,"/size":336,"@id":"CreateCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25465,"/size":18,"@id":"__imp_load_ChildWindowFromPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13965,"/size":18,"@id":"__imp_load_InsertMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642520,"/size":380,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_BugFix_ConvertLegacyTargetId@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462184,"/size":120,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447320,"/size":120,"@id":"?StringDuplicateA@@YAPEADPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131216,"/size":240,"@id":"CreateCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479040,"/size":12,"@id":"NtUserRealWaitMessageEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422336,"/size":32,"@id":"UserRealizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":676218,"/size":21,"@id":"`LoadCursorIconFromFileMap'::`1'::filt$1"}

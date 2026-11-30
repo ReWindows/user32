@@ -1,5 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":158496,"/size":272,"@id":"ChildWindowFromPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17908,"/size":84,"@id":"IsGetCapturePresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181200,"/size":256,"@id":"RemovePropW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26306,"/size":18,"@id":"__imp_load_DefMDIChildProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20583,"/size":18,"@id":"__imp_load_GetQueueStatusReadonly"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433096,"/size":104,"@id":"?CvtDec@@YAXHPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":662068,"/size":224,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_SettingsDel@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353524,"/size":492,"@id":"?InternalEnumProps@@YAHPEAUHWND__@@P6AH0PEBGPEAX@Z_JI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53752,"/size":296,"@id":"?SendRegisterMessageToClass@@YAXGIGPEAUHWND__@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359056,"/size":96,"@id":"ChildWindowFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474800,"/size":16,"@id":"GetExtendedPointerDeviceProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320192,"/size":160,"@id":"RemovePropW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":678063,"/size":44,"@id":"`RealGetScrollInfo'::`1'::filt$0"}

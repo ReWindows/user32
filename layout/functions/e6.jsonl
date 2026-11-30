@@ -1,4 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":178480,"/size":272,"@id":"LogicalToPhysicalPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221232,"/size":288,"@id":"RIMGetDevicePreparsedData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223872,"/size":400,"@id":"RIMRegisterForInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26882,"/size":18,"@id":"__imp_load_SetTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422416,"/size":48,"@id":"#ordinal2700"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233576,"/size":37,"@id":"?PromoteToTouch@Pointer@InputTraceLogging@@SAXPEAUHWND__@@IPEBUtagTOUCHINPUT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121248,"/size":148,"@id":"?SwitchWindowsMenus@@YAHPEAUHMENU__@@00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549600,"/size":64,"@id":"?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311612,"/size":356,"@id":"GetMonitorWorkRectForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472336,"/size":32,"@id":"IsCharLowerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476336,"/size":16,"@id":"LogicalToPhysicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476704,"/size":16,"@id":"NtRIMFreeInputBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479024,"/size":16,"@id":"NtUserRealInternalGetMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583168,"/size":48,"@id":"RIMRegisterForInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374576,"/size":112,"@id":"__fnOUTDWORDINDWORD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110688,"/size":118,"@id":"`anonymous namespace'::SetWindowServicesFlag"}

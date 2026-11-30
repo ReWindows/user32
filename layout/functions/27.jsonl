@@ -1,3 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":32932,"/size":20,"@id":"__imp_load_GetSysColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19860,"/size":139,"@id":"__imp_load_HasDeferredKeyboardInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34846,"/size":139,"@id":"__imp_load_RIMGetDevicePreparsedDataLockfree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162860,"/size":76,"@id":"?BitmapSize@@YAHJJJPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486496,"/size":28,"@id":"?DesktopWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472368,"/size":24,"@id":"?ScrollBarWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600144,"/size":504,"@id":"?TrackThumb@Scrollbar@@YAXPEAUtagWND@@I_K_JPEAUtagSBCALC@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171168,"/size":160,"@id":"CreateWindowInBandEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488064,"/size":48,"@id":"Feature_TouchpadPublicApis__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608420,"/size":332,"@id":"WPP_SF_qsllllDddddd"}
