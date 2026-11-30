@@ -1,10 +1,4 @@
-{"@id":"#ordinal2709","symbol_ids":["#ordinal2709"]}
-{"@id":"#ordinal2809","symbol_ids":["#ordinal2809"]}
-{"@id":"GetThreadDpiAwarenessContext","symbol_ids":["GetThreadDpiAwarenessContext"]}
-{"@id":"SetCursorPos","symbol_ids":["SetCursorPos","SetPhysicalCursorPos"]}
-{"@id":"sub_00017420","symbol_ids":["sub_00017420"]}
-{"@id":"sub_000215BC","symbol_ids":["sub_000215BC"]}
-{"@id":"sub_00023074","symbol_ids":["sub_00023074"]}
-{"@id":"sub_000647C0","symbol_ids":["sub_000647C0"]}
-{"@id":"sub_000728D8","symbol_ids":["sub_000728D8"]}
-{"@id":"sub_000770A0","symbol_ids":["sub_000770A0"]}
+{"@id":"#ordinal2809","symbol_ids":["#ordinal2809","GetLatestInputMessageData_Forwarder"]}
+{"@id":"GetThreadDpiAwarenessContext","symbol_ids":["GetThreadDpiAwarenessContext","GetThreadDpiAwarenessContext_Forwarder"]}
+{"@id":"SetCursorPos","symbol_ids":["SetCursorPos","SetCursorPos_Forwarder"]}
+{"@id":"__imp_load_FlashWindow","symbol_ids":["__imp_load_FlashWindow"]}

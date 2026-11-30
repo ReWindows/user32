@@ -1,14 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":350720,"/size":78,"@id":"DrawFocusRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338992,"/size":29,"@id":"IsServerSideWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115792,"/size":49,"@id":"sub_0001C450"}
-{"/cfg_edges":[],"/instructions":[],"/rva":265548,"/size":117,"@id":"sub_00040D4C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325616,"/size":309,"@id":"sub_0004F7F0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400864,"/size":256,"@id":"sub_00061DE0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405856,"/size":157,"@id":"sub_00063160"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472960,"/size":372,"@id":"sub_00073780"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483200,"/size":193,"@id":"sub_00075F80"}
-{"/cfg_edges":[],"/instructions":[],"/rva":487420,"/size":25,"@id":"sub_00076FFC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":487920,"/size":23,"@id":"sub_000771F0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520392,"/size":110,"@id":"sub_0007F0C8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":549996,"/size":22,"@id":"sub_0008646C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562560,"/size":194,"@id":"sub_00089580"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43216,"/size":96,"@id":"DrawFocusRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12021,"/size":18,"@id":"__imp_load_VkKeyScanW"}

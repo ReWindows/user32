@@ -1,11 +1,5 @@
-{"@id":"#ordinal2511","symbol_ids":["#ordinal2511"]}
-{"@id":"GetMouseMovePointsEx","symbol_ids":["GetMouseMovePointsEx"]}
-{"@id":"IsCharAlphaW","symbol_ids":["IsCharAlphaW"]}
 {"@id":"SetLastErrorEx","symbol_ids":["SetLastErrorEx"]}
-{"@id":"SetWindowCompositionAttribute","symbol_ids":["SetWindowCompositionAttribute"]}
-{"@id":"UpdateDefaultDesktopThumbnail","symbol_ids":["UpdateDefaultDesktopThumbnail"]}
-{"@id":"UserRegisterWowHandlers","symbol_ids":["UserRegisterWowHandlers"]}
-{"@id":"sub_000207FC","symbol_ids":["sub_000207FC"]}
-{"@id":"sub_00044044","symbol_ids":["sub_00044044"]}
-{"@id":"sub_00044700","symbol_ids":["sub_00044700"]}
-{"@id":"sub_0009643C","symbol_ids":["sub_0009643C"]}
+{"@id":"SetWindowCompositionAttribute","symbol_ids":["SetWindowCompositionAttribute","SetWindowCompositionAttribute_Forwarder"]}
+{"@id":"__imp_load_GetDisplayAutoRotationPreferences","symbol_ids":["__imp_load_GetDisplayAutoRotationPreferences"]}
+{"@id":"__imp_load_SendEventMessage","symbol_ids":["__imp_load_SendEventMessage"]}
+{"@id":"__imp_load_SystemParametersInfoW","symbol_ids":["__imp_load_SystemParametersInfoW"]}

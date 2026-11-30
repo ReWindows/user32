@@ -1,8 +1,3 @@
-{"@id":"#ordinal2661","symbol_ids":["#ordinal2661"]}
-{"@id":"GetClassLongW","symbol_ids":["GetClassLongW"]}
-{"@id":"RIMAreSiblingDevices","symbol_ids":["RIMAreSiblingDevices"]}
-{"@id":"sub_0000C900","symbol_ids":["sub_0000C900"]}
-{"@id":"sub_0005D110","symbol_ids":["sub_0005D110"]}
-{"@id":"sub_00072850","symbol_ids":["sub_00072850"]}
-{"@id":"sub_00077510","symbol_ids":["sub_00077510"]}
-{"@id":"sub_000845D8","symbol_ids":["sub_000845D8"]}
+{"@id":"GetClassLongW","symbol_ids":["GetClassLongW","GetClassLongW_Forwarder"]}
+{"@id":"__imp_load_LookupIconIdFromDirectory","symbol_ids":["__imp_load_LookupIconIdFromDirectory"]}
+{"@id":"__imp_load_RemoveClipboardFormatListener","symbol_ids":["__imp_load_RemoveClipboardFormatListener"]}

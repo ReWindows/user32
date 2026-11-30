@@ -1,11 +1,2 @@
-{"@id":"DwmKernelShutdown","symbol_ids":["DwmKernelShutdown"]}
-{"@id":"LoadStringW","symbol_ids":["LoadStringW"]}
-{"@id":"SetProcessWindowStation","symbol_ids":["SetProcessWindowStation"]}
-{"@id":"sub_00013500","symbol_ids":["sub_00013500"]}
-{"@id":"sub_0003F7D0","symbol_ids":["sub_0003F7D0"]}
-{"@id":"sub_00043140","symbol_ids":["sub_00043140"]}
-{"@id":"sub_00071E68","symbol_ids":["sub_00071E68"]}
-{"@id":"sub_000849C4","symbol_ids":["sub_000849C4"]}
-{"@id":"sub_00086D90","symbol_ids":["sub_00086D90"]}
-{"@id":"sub_00091D74","symbol_ids":["sub_00091D74"]}
-{"@id":"sub_0009D540","symbol_ids":["sub_0009D540"]}
+{"@id":"SetProcessWindowStation","symbol_ids":["SetProcessWindowStation","SetProcessWindowStation_Forwarder"]}
+{"@id":"__imp_load_TabbedTextOutA","symbol_ids":["__imp_load_TabbedTextOutA"]}

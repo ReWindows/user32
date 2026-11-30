@@ -1,8 +1,5 @@
-{"@id":"DdeInitializeA","symbol_ids":["DdeInitializeA"]}
-{"@id":"ModifyMenuW","symbol_ids":["ModifyMenuW"]}
-{"@id":"sub_0002029C","symbol_ids":["sub_0002029C"]}
-{"@id":"sub_0002C72C","symbol_ids":["sub_0002C72C"]}
-{"@id":"sub_000730E4","symbol_ids":["sub_000730E4"]}
-{"@id":"sub_0007E0EC","symbol_ids":["sub_0007E0EC"]}
-{"@id":"sub_000815A4","symbol_ids":["sub_000815A4"]}
-{"@id":"sub_0008E7CC","symbol_ids":["sub_0008E7CC"]}
+{"@id":"IsGetClassLongAPresent","symbol_ids":["IsGetClassLongAPresent","IsGetClassLongWPresent","IsRealGetWindowClassAPresent","IsRealGetWindowClassWPresent"]}
+{"@id":"ModifyMenuW","symbol_ids":["ModifyMenuW","ModifyMenuW_Forwarder"]}
+{"@id":"__imp_load_DispatchMessageA","symbol_ids":["__imp_load_DispatchMessageA"]}
+{"@id":"__imp_load_GetCurrentInputMessageSource","symbol_ids":["__imp_load_GetCurrentInputMessageSource"]}
+{"@id":"__imp_load_GetMenuItemCount","symbol_ids":["__imp_load_GetMenuItemCount"]}

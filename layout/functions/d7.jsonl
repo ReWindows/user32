@@ -1,8 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":475424,"/size":6,"@id":"#ordinal2589"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476512,"/size":6,"@id":"#ordinal2593"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474288,"/size":6,"@id":"#ordinal2644"}
-{"/cfg_edges":[],"/instructions":[],"/rva":641680,"/size":116,"@id":"CreateWindowStationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342000,"/size":106,"@id":"InitializeLpkHooks"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353440,"/size":47,"@id":"LoadAcceleratorsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195048,"/size":591,"@id":"sub_0002F9E8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310848,"/size":200,"@id":"sub_0004BE40"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104280,"/size":1756,"@id":"?wvsprintfA_worker@@YAHPEADPEBD0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15636,"/size":84,"@id":"IsAddClipboardFormatListenerPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49696,"/size":96,"@id":"LoadAcceleratorsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14576,"/size":18,"@id":"__imp_load_RegisterWindowMessageW"}

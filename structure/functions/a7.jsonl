@@ -1,10 +1,5 @@
-{"@id":"#ordinal2517","symbol_ids":["#ordinal2517"]}
-{"@id":"DlgDirSelectExW","symbol_ids":["DlgDirSelectExW"]}
-{"@id":"GetCurrentInputMessageSource","symbol_ids":["GetCurrentInputMessageSource"]}
-{"@id":"PtInRect","symbol_ids":["PtInRect"]}
-{"@id":"sub_0000CAE0","symbol_ids":["sub_0000CAE0"]}
-{"@id":"sub_00033044","symbol_ids":["sub_00033044"]}
-{"@id":"sub_0003E298","symbol_ids":["sub_0003E298"]}
-{"@id":"sub_000708E0","symbol_ids":["sub_000708E0"]}
-{"@id":"sub_00087C28","symbol_ids":["sub_00087C28"]}
-{"@id":"sub_0009FDB4","symbol_ids":["sub_0009FDB4"]}
+{"@id":"DlgDirSelectExW","symbol_ids":["DlgDirSelectExW","DlgDirSelectExW_Forwarder"]}
+{"@id":"GetCurrentInputMessageSource","symbol_ids":["GetCurrentInputMessageSource","GetCurrentInputMessageSource_Forwarder"]}
+{"@id":"PtInRect","symbol_ids":["PtInRect","PtInRect_Forwarder"]}
+{"@id":"__imp_load_ClipCursor","symbol_ids":["__imp_load_ClipCursor"]}
+{"@id":"__imp_load_InvalidateRect","symbol_ids":["__imp_load_InvalidateRect"]}

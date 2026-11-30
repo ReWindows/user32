@@ -1,6 +1,4 @@
-{"@id":"ChangeDisplaySettingsExA","symbol_ids":["ChangeDisplaySettingsExA"]}
-{"@id":"ChangeMenuA","symbol_ids":["ChangeMenuA"]}
-{"@id":"HideCaret","symbol_ids":["HideCaret"]}
-{"@id":"PostMessageA","symbol_ids":["PostMessageA"]}
-{"@id":"sub_0007B65C","symbol_ids":["sub_0007B65C"]}
-{"@id":"sub_000930D8","symbol_ids":["sub_000930D8"]}
+{"@id":"ChangeDisplaySettingsExA","symbol_ids":["ChangeDisplaySettingsExA","ChangeDisplaySettingsExA_Forwarder"]}
+{"@id":"HideCaret","symbol_ids":["HideCaret","HideCaret_Forwarder"]}
+{"@id":"PostMessageA","symbol_ids":["PostMessageA","PostMessageA_Forwarder"]}
+{"@id":"__imp_load_DefRawInputProc","symbol_ids":["__imp_load_DefRawInputProc"]}

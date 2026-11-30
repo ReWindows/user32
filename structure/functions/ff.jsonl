@@ -1,10 +1,4 @@
-{"@id":"#ordinal2715","symbol_ids":["#ordinal2715"]}
-{"@id":"EnableMouseInPointer","symbol_ids":["EnableMouseInPointer"]}
-{"@id":"GetComboBoxInfo","symbol_ids":["GetComboBoxInfo"]}
-{"@id":"InheritWindowMonitor","symbol_ids":["InheritWindowMonitor"]}
-{"@id":"IsTopLevelWindow","symbol_ids":["IsTopLevelWindow"]}
-{"@id":"MBToWCSExt","symbol_ids":["MBToWCSExt"]}
-{"@id":"WindowFromPoint","symbol_ids":["WindowFromPoint"]}
-{"@id":"sub_00018D80","symbol_ids":["sub_00018D80"]}
-{"@id":"sub_0001D0B0","symbol_ids":["sub_0001D0B0"]}
-{"@id":"sub_0002F124","symbol_ids":["sub_0002F124"]}
+{"@id":"EnableMouseInPointer","symbol_ids":["EnableMouseInPointer","EnableMouseInPointer_Forwarder"]}
+{"@id":"GetComboBoxInfo","symbol_ids":["GetComboBoxInfo","GetComboBoxInfo_Forwarder"]}
+{"@id":"WindowFromPoint","symbol_ids":["WindowFromPoint","WindowFromPoint_Forwarder"]}
+{"@id":"__imp_load_DialogBoxIndirectParamW","symbol_ids":["__imp_load_DialogBoxIndirectParamW"]}

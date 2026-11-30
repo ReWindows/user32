@@ -1,9 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":126384,"/size":131,"@id":"GetMenuStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":238032,"/size":70,"@id":"GetTabbedTextExtentW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":285776,"/size":24,"@id":"OffsetRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357616,"/size":173,"@id":"SystemParametersInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200172,"/size":293,"@id":"sub_00030DEC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526036,"/size":293,"@id":"sub_000806D4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527208,"/size":42,"@id":"sub_00080B68"}
-{"/cfg_edges":[],"/instructions":[],"/rva":618912,"/size":515,"@id":"sub_000971A0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":632608,"/size":52,"@id":"sub_0009A720"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46176,"/size":80,"@id":"DestroyIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53504,"/size":128,"@id":"GetMenuStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63344,"/size":128,"@id":"GetTabbedTextExtentW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74560,"/size":96,"@id":"OffsetRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78528,"/size":112,"@id":"SystemParametersInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17433,"/size":18,"@id":"__imp_load_GetClipboardOwner"}

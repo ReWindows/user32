@@ -1,11 +1,4 @@
-{"@id":"#ordinal2637","symbol_ids":["#ordinal2637"]}
-{"@id":"AdjustWindowRectExForDpi","symbol_ids":["AdjustWindowRectExForDpi"]}
-{"@id":"CreateSystemThreads","symbol_ids":["CreateSystemThreads"]}
-{"@id":"TranslateAccelerator","symbol_ids":["TranslateAccelerator","TranslateAcceleratorA"]}
-{"@id":"sub_00039070","symbol_ids":["sub_00039070"]}
-{"@id":"sub_000707FC","symbol_ids":["sub_000707FC"]}
-{"@id":"sub_00070B5C","symbol_ids":["sub_00070B5C"]}
-{"@id":"sub_00085C3C","symbol_ids":["sub_00085C3C"]}
-{"@id":"sub_00087388","symbol_ids":["sub_00087388"]}
-{"@id":"sub_000914BC","symbol_ids":["sub_000914BC"]}
-{"@id":"sub_000A0388","symbol_ids":["sub_000A0388"]}
+{"@id":"__imp_load_CompositionInputSinkViewInstanceIdFromPoint","symbol_ids":["__imp_load_CompositionInputSinkViewInstanceIdFromPoint"]}
+{"@id":"__imp_load_DeleteMenu","symbol_ids":["__imp_load_DeleteMenu"]}
+{"@id":"__imp_load_GetPointerFrameTouchInfo","symbol_ids":["__imp_load_GetPointerFrameTouchInfo"]}
+{"@id":"__imp_load_SetClipboardData","symbol_ids":["__imp_load_SetClipboardData"]}

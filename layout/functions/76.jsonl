@@ -1,8 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":507920,"/size":187,"@id":"SetDlgItemInt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110340,"/size":404,"@id":"sub_0001AF04"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472120,"/size":66,"@id":"sub_00073438"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498812,"/size":149,"@id":"sub_00079C7C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512920,"/size":63,"@id":"sub_0007D398"}
-{"/cfg_edges":[],"/instructions":[],"/rva":644256,"/size":142,"@id":"sub_0009D4A0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":647584,"/size":21,"@id":"sub_0009E1A0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":659639,"/size":21,"@id":"sub_000A10B7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42688,"/size":112,"@id":"SetDlgItemInt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17109,"/size":18,"@id":"__imp_load_ChangeClipboardChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17127,"/size":18,"@id":"__imp_load_GetScrollRange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11895,"/size":18,"@id":"__imp_load_MapVirtualKeyA"}

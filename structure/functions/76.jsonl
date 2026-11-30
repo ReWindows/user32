@@ -1,8 +1,4 @@
-{"@id":"SetDlgItemInt","symbol_ids":["SetDlgItemInt"]}
-{"@id":"sub_0001AF04","symbol_ids":["sub_0001AF04"]}
-{"@id":"sub_00073438","symbol_ids":["sub_00073438"]}
-{"@id":"sub_00079C7C","symbol_ids":["sub_00079C7C"]}
-{"@id":"sub_0007D398","symbol_ids":["sub_0007D398"]}
-{"@id":"sub_0009D4A0","symbol_ids":["sub_0009D4A0"]}
-{"@id":"sub_0009E1A0","symbol_ids":["sub_0009E1A0"]}
-{"@id":"sub_000A10B7","symbol_ids":["sub_000A10B7"]}
+{"@id":"SetDlgItemInt","symbol_ids":["SetDlgItemInt","SetDlgItemInt_Forwarder"]}
+{"@id":"__imp_load_ChangeClipboardChain","symbol_ids":["__imp_load_ChangeClipboardChain"]}
+{"@id":"__imp_load_GetScrollRange","symbol_ids":["__imp_load_GetScrollRange"]}
+{"@id":"__imp_load_MapVirtualKeyA","symbol_ids":["__imp_load_MapVirtualKeyA"]}

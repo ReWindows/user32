@@ -1,8 +1,7 @@
-{"@id":"DwmValidateWindow","symbol_ids":["DwmValidateWindow"]}
-{"@id":"GetNextDlgGroupItem","symbol_ids":["GetNextDlgGroupItem"]}
-{"@id":"LockWindowUpdate","symbol_ids":["LockWindowUpdate"]}
-{"@id":"sub_000247F8","symbol_ids":["sub_000247F8"]}
-{"@id":"sub_0002884C","symbol_ids":["sub_0002884C"]}
-{"@id":"sub_0004EE90","symbol_ids":["sub_0004EE90"]}
-{"@id":"sub_00077310","symbol_ids":["sub_00077310"]}
+{"@id":"GetNextDlgGroupItem","symbol_ids":["GetNextDlgGroupItem","GetNextDlgGroupItem_Forwarder"]}
+{"@id":"IsCloseDesktopPresent","symbol_ids":["IsCloseDesktopPresent","IsCloseWindowStationPresent","IsCreateDesktopWPresent","IsCreateWindowStationWPresent","IsEnumDesktopWindowsPresent","IsEnumDesktopsWPresent","IsEnumWindowStationsWPresent","IsGetProcessWindowStationPresent","IsGetThreadDesktopPresent","IsGetUserObjectInformationWPresent","IsOpenThreadDesktopPresent","IsOpenWindowStationWPresent","IsSetProcessWindowStationPresent","IsSetThreadDesktopPresent","IsSwitchDesktopPresent"]}
+{"@id":"LockWindowUpdate","symbol_ids":["LockWindowUpdate","LockWindowUpdate_Forwarder"]}
+{"@id":"__imp_load_IsDialogMessageW","symbol_ids":["__imp_load_IsDialogMessageW"]}
+{"@id":"__imp_load_RegisterTouchpadCapableThread","symbol_ids":["__imp_load_RegisterTouchpadCapableThread"]}
+{"@id":"__imp_load_SetDisplayConfig","symbol_ids":["__imp_load_SetDisplayConfig"]}
 {"@id":"wvsprintfA","symbol_ids":["wvsprintfA"]}

@@ -1,6 +1,11 @@
-{"/rva":449520,"/size":7,"/vaddr":6442900464,"@id":"DwmLockScreenUpdates"}
-{"/rva":479136,"/size":6,"/vaddr":6442930080,"@id":"SkipPointerFrameMessages"}
-{"/procedure_size":196,"/rva":150144,"/size":196,"/vaddr":6442601088,"@id":"sub_00024A80"}
-{"/procedure_size":101,"/rva":450772,"/size":101,"/vaddr":6442901716,"@id":"sub_0006E0D4"}
-{"/procedure_size":147,"/rva":558192,"/size":147,"/vaddr":6443009136,"@id":"sub_00088470"}
-{"/procedure_size":110,"/rva":654656,"/size":110,"/vaddr":6443105600,"@id":"sub_0009FD40"}
+{"/rva":94816,"/size":144,"/vaddr":6442545760,"@id":"CreateDesktopW_Forwarder"}
+{"/rva":39488,"/size":128,"/vaddr":6442490432,"@id":"DlgDirListW_Forwarder"}
+{"/rva":69056,"/size":0,"/vaddr":6442520000,"@id":"DwmLockScreenUpdates"}
+{"/rva":12572,"/size":0,"/vaddr":6442463516,"@id":"IsGetMenuPresent"}
+{"/rva":19072,"/size":0,"/vaddr":6442470016,"@id":"IsLoadRemoteFontsPresent"}
+{"/rva":24396,"/size":0,"/vaddr":6442475340,"@id":"IsSetParentPresent"}
+{"/rva":89280,"/size":80,"/vaddr":6442540224,"@id":"SetWindowDisplayAffinity_Forwarder"}
+{"/rva":207704,"/size":0,"/vaddr":6442658648,"@id":"__imp_SetThreadInputBlocked"}
+{"/rva":29189,"/size":19,"/vaddr":6442480133,"@id":"__imp_load_GetWindowLongW"}
+{"/rva":26944,"/size":18,"/vaddr":6442477888,"@id":"__imp_load_GetWindowPlacement"}
+{"/rva":12304,"/size":18,"/vaddr":6442463248,"@id":"__imp_load_ToAsciiEx"}

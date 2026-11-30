@@ -1,6 +1,5 @@
-{"@id":"#ordinal2707","symbol_ids":["#ordinal2707"]}
-{"@id":"EnumPropsW","symbol_ids":["EnumPropsW"]}
-{"@id":"GetProcessUIContextInformation","symbol_ids":["GetProcessUIContextInformation"]}
-{"@id":"SendDlgItemMessageA","symbol_ids":["SendDlgItemMessageA"]}
-{"@id":"sub_00072C18","symbol_ids":["sub_00072C18"]}
-{"@id":"sub_000A0A38","symbol_ids":["sub_000A0A38"]}
+{"@id":"#ordinal2707","symbol_ids":["#ordinal2707","GetWindowDPI_Forwarder"]}
+{"@id":"EnumPropsW","symbol_ids":["EnumPropsW","EnumPropsW_Forwarder"]}
+{"@id":"SendDlgItemMessageA","symbol_ids":["SendDlgItemMessageA","SendDlgItemMessageA_Forwarder"]}
+{"@id":"__imp_load_BeginPaint","symbol_ids":["__imp_load_BeginPaint"]}
+{"@id":"__imp_load_FindWindowExW","symbol_ids":["__imp_load_FindWindowExW"]}

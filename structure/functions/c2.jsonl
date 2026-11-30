@@ -1,8 +1,8 @@
-{"@id":"DdeQueryStringW","symbol_ids":["DdeQueryStringW"]}
-{"@id":"IsWinEventHookInstalled","symbol_ids":["IsWinEventHookInstalled"]}
-{"@id":"MITSynthesizeTouchInput","symbol_ids":["MITSynthesizeTouchInput"]}
-{"@id":"NotifyWinEvent","symbol_ids":["NotifyWinEvent"]}
-{"@id":"TabbedTextOutW","symbol_ids":["TabbedTextOutW"]}
-{"@id":"sub_0005C460","symbol_ids":["sub_0005C460"]}
-{"@id":"sub_00072F5C","symbol_ids":["sub_00072F5C"]}
-{"@id":"sub_0009A960","symbol_ids":["sub_0009A960"]}
+{"@id":"IsWinEventHookInstalled","symbol_ids":["IsWinEventHookInstalled","IsWinEventHookInstalled_Forwarder"]}
+{"@id":"NotifyWinEvent","symbol_ids":["NotifyWinEvent","NotifyWinEvent_Forwarder"]}
+{"@id":"TabbedTextOutW","symbol_ids":["TabbedTextOutW","TabbedTextOutW_Forwarder"]}
+{"@id":"__imp_load_BeginLayoutUpdate","symbol_ids":["__imp_load_BeginLayoutUpdate"]}
+{"@id":"__imp_load_DefFrameProcA","symbol_ids":["__imp_load_DefFrameProcA"]}
+{"@id":"__imp_load_GetMenuItemInfoA","symbol_ids":["__imp_load_GetMenuItemInfoA"]}
+{"@id":"__imp_load_SetClipboardViewer","symbol_ids":["__imp_load_SetClipboardViewer"]}
+{"@id":"__raise_securityfailure","symbol_ids":["__raise_securityfailure"]}

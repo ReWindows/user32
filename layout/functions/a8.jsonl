@@ -1,12 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":476608,"/size":6,"@id":"#ordinal2520"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477872,"/size":6,"@id":"#ordinal2643"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457488,"/size":418,"@id":"ClientToScreen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171392,"/size":33,"@id":"CreateDialogIndirectParamA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13344,"/size":126,"@id":"LookupIconIdFromDirectoryEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364256,"/size":15,"@id":"MapVirtualKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179016,"/size":115,"@id":"sub_0002BB48"}
-{"/cfg_edges":[],"/instructions":[],"/rva":249056,"/size":57,"@id":"sub_0003CCE0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":295232,"/size":435,"@id":"sub_00048140"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325472,"/size":126,"@id":"sub_0004F760"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378192,"/size":85,"@id":"sub_0005C550"}
-{"/cfg_edges":[],"/instructions":[],"/rva":659051,"/size":6,"@id":"sub_000A0E6B"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79952,"/size":80,"@id":"ClientToScreen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37856,"/size":128,"@id":"CreateDialogIndirectParamA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10980,"/size":84,"@id":"IsCopyAcceleratorTableWPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50128,"/size":80,"@id":"MapVirtualKeyW"}

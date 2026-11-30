@@ -1,11 +1,6 @@
-{"@id":"GetWindowModuleFileName","symbol_ids":["GetWindowModuleFileName","GetWindowModuleFileNameA"]}
-{"@id":"UserLpkPSMTextOut","symbol_ids":["UserLpkPSMTextOut"]}
-{"@id":"sub_00007AF8","symbol_ids":["sub_00007AF8"]}
-{"@id":"sub_00018E00","symbol_ids":["sub_00018E00"]}
-{"@id":"sub_00019D68","symbol_ids":["sub_00019D68"]}
-{"@id":"sub_00035768","symbol_ids":["sub_00035768"]}
-{"@id":"sub_0005C61C","symbol_ids":["sub_0005C61C"]}
-{"@id":"sub_00085478","symbol_ids":["sub_00085478"]}
-{"@id":"sub_0008E008","symbol_ids":["sub_0008E008"]}
-{"@id":"sub_0008EABC","symbol_ids":["sub_0008EABC"]}
-{"@id":"sub_00095380","symbol_ids":["sub_00095380"]}
+{"@id":"__imp_load_EnableScrollBar","symbol_ids":["__imp_load_EnableScrollBar"]}
+{"@id":"__imp_load_OemToCharA","symbol_ids":["__imp_load_OemToCharA"]}
+{"@id":"__imp_load_OemToCharBuffA","symbol_ids":["__imp_load_OemToCharBuffA"]}
+{"@id":"__imp_load_RegisterClassExW","symbol_ids":["__imp_load_RegisterClassExW"]}
+{"@id":"__imp_load_RegisterNaturalInputHandler","symbol_ids":["__imp_load_RegisterNaturalInputHandler"]}
+{"@id":"__imp_load_UpdatePerUserSystemParameters","symbol_ids":["__imp_load_UpdatePerUserSystemParameters"]}

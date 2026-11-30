@@ -1,10 +1,7 @@
-{"/rva":479392,"/size":6,"/vaddr":6442930336,"@id":"#ordinal2530"}
-{"/rva":360048,"/size":13,"/vaddr":6442810992,"@id":"#ordinal2587"}
-{"/rva":478320,"/size":6,"/vaddr":6442929264,"@id":"SetFocus"}
-{"/procedure_size":356,"/rva":52128,"/size":356,"/vaddr":6442503072,"@id":"sub_0000CBA0"}
-{"/procedure_size":1761,"/rva":198008,"/size":1761,"/vaddr":6442648952,"@id":"sub_00030578"}
-{"/procedure_size":656,"/rva":220112,"/size":656,"/vaddr":6442671056,"@id":"sub_00035BD0"}
-{"/procedure_size":206,"/rva":381420,"/size":206,"/vaddr":6442832364,"@id":"sub_0005D1EC"}
-{"/procedure_size":299,"/rva":512068,"/size":299,"/vaddr":6442963012,"@id":"sub_0007D044"}
-{"/procedure_size":60,"/rva":579952,"/size":60,"/vaddr":6443030896,"@id":"sub_0008D970"}
-{"/procedure_size":153,"/rva":585760,"/size":153,"/vaddr":6443036704,"@id":"sub_0008F020"}
+{"/rva":29208,"/size":0,"/vaddr":6442480152,"@id":"IsEnumWindowStationsAPresent"}
+{"/rva":14240,"/size":0,"/vaddr":6442465184,"@id":"IsPostMessageWPresent"}
+{"/rva":24396,"/size":84,"/vaddr":6442475340,"@id":"IsUnhookWindowsHookExPresent"}
+{"/rva":88352,"/size":0,"/vaddr":6442539296,"@id":"SetFocus"}
+{"/rva":78528,"/size":112,"/vaddr":6442529472,"@id":"SystemParametersInfoA_Forwarder"}
+{"/rva":116464,"/size":0,"/vaddr":6442567408,"@id":"__imp_DelayLoadFailureHook"}
+{"/rva":123728,"/size":0,"/vaddr":6442574672,"@id":"__sz_ext_ms_win_ntuser_message_l1_1_2_dll"}

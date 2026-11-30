@@ -1,8 +1,4 @@
-{"@id":"#ordinal2598","symbol_ids":["#ordinal2598"]}
-{"@id":"DwmGetRemoteSessionOcclusionEvent","symbol_ids":["DwmGetRemoteSessionOcclusionEvent"]}
-{"@id":"GetPointerTouchpadInfo","symbol_ids":["GetPointerTouchpadInfo"]}
-{"@id":"sub_0003F370","symbol_ids":["sub_0003F370"]}
-{"@id":"sub_0006D3D4","symbol_ids":["sub_0006D3D4"]}
-{"@id":"sub_00076E10","symbol_ids":["sub_00076E10"]}
-{"@id":"sub_00098634","symbol_ids":["sub_00098634"]}
-{"@id":"sub_000A0F85","symbol_ids":["sub_000A0F85"]}
+{"@id":"DwmGetRemoteSessionOcclusionEvent","symbol_ids":["DwmGetRemoteSessionOcclusionEvent","DwmGetRemoteSessionOcclusionEvent_Forwarder"]}
+{"@id":"IsNotifyWinEventPresent","symbol_ids":["IsNotifyWinEventPresent","IsSetWinEventHookPresent","IsUnhookWinEventPresent"]}
+{"@id":"__imp_load_EnableMouseInPointer","symbol_ids":["__imp_load_EnableMouseInPointer"]}
+{"@id":"__imp_load_GetPointerDeviceRects","symbol_ids":["__imp_load_GetPointerDeviceRects"]}

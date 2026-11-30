@@ -1,7 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":77552,"/size":33,"@id":"DefFrameProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572048,"/size":239,"@id":"DlgDirListA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11060,"/size":872,"@id":"sub_00002B34"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157120,"/size":586,"@id":"sub_000265C0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338744,"/size":209,"@id":"sub_00052B38"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453336,"/size":794,"@id":"sub_0006EAD8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":662118,"/size":21,"@id":"sub_000A1A66"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80688,"/size":128,"@id":"DefFrameProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39104,"/size":128,"@id":"DlgDirListA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33132,"/size":84,"@id":"IsGetUserObjectSecurityPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31205,"/size":139,"@id":"__imp_load_LoadCursorA"}

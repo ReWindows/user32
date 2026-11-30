@@ -1,8 +1,6 @@
-{"@id":"BeginPaint","symbol_ids":["BeginPaint"]}
-{"@id":"GetClassInfoExW","symbol_ids":["GetClassInfoExW"]}
-{"@id":"GetLastInputInfo","symbol_ids":["GetLastInputInfo"]}
-{"@id":"IMPSetIMEA","symbol_ids":["IMPSetIMEA"]}
-{"@id":"MessageBeep","symbol_ids":["MessageBeep"]}
-{"@id":"UndelegateInput","symbol_ids":["UndelegateInput"]}
-{"@id":"sub_0001C4D0","symbol_ids":["sub_0001C4D0"]}
-{"@id":"sub_00069E80","symbol_ids":["sub_00069E80"]}
+{"@id":"BeginPaint","symbol_ids":["BeginPaint","BeginPaint_Forwarder"]}
+{"@id":"GetClassInfoExW","symbol_ids":["GetClassInfoExW","GetClassInfoExW_Forwarder"]}
+{"@id":"GetLastInputInfo","symbol_ids":["GetLastInputInfo","GetLastInputInfo_Forwarder"]}
+{"@id":"MessageBeep","symbol_ids":["MessageBeep","MessageBeep_Forwarder"]}
+{"@id":"__imp_load_DefWindowProcA","symbol_ids":["__imp_load_DefWindowProcA"]}
+{"@id":"__imp_load_FillRect","symbol_ids":["__imp_load_FillRect"]}

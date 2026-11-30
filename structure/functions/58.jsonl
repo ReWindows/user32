@@ -1,7 +1,8 @@
-{"@id":"CharToOemW","symbol_ids":["CharToOemW"]}
-{"@id":"DrawTextExA","symbol_ids":["DrawTextExA"]}
-{"@id":"GetClipboardFormatNameA","symbol_ids":["GetClipboardFormatNameA"]}
-{"@id":"OpenClipboard","symbol_ids":["OpenClipboard"]}
-{"@id":"sub_000430E0","symbol_ids":["sub_000430E0"]}
-{"@id":"sub_000523DC","symbol_ids":["sub_000523DC"]}
-{"@id":"sub_0008E080","symbol_ids":["sub_0008E080"]}
+{"@id":"CharToOemW","symbol_ids":["CharToOemW","CharToOemW_Forwarder"]}
+{"@id":"DrawTextExA","symbol_ids":["DrawTextExA","DrawTextExA_Forwarder"]}
+{"@id":"GetClipboardFormatNameA","symbol_ids":["GetClipboardFormatNameA","GetClipboardFormatNameA_Forwarder"]}
+{"@id":"IsGetKeyboardInputThreadIdPresent","symbol_ids":["IsGetKeyboardInputThreadIdPresent","IsGetLatestInputMessageDataPresent","IsGetPointerIdForPromotionPresent","IsGetPointerTouchpadInfoHistoryPresent","IsGetPointerTouchpadInfoPresent","IsRegisterTouchpadCapableThreadPresent","IsRegisterTouchpadCapableWindowPresent"]}
+{"@id":"OpenClipboard","symbol_ids":["OpenClipboard","OpenClipboard_Forwarder"]}
+{"@id":"TranslateAcceleratorA","symbol_ids":["TranslateAcceleratorA","TranslateAcceleratorA_Forwarder"]}
+{"@id":"__imp_load_FrameRect","symbol_ids":["__imp_load_FrameRect"]}
+{"@id":"__imp_load_ModifyMenuW","symbol_ids":["__imp_load_ModifyMenuW"]}

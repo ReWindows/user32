@@ -1,9 +1,6 @@
-{"@id":"#ordinal2652","symbol_ids":["#ordinal2652"]}
-{"@id":"CharPrevA","symbol_ids":["CharPrevA"]}
-{"@id":"GetListBoxInfo","symbol_ids":["GetListBoxInfo"]}
-{"@id":"GetSystemMenu","symbol_ids":["GetSystemMenu"]}
-{"@id":"OpenThreadDesktop","symbol_ids":["OpenThreadDesktop"]}
-{"@id":"sub_00015280","symbol_ids":["sub_00015280"]}
-{"@id":"sub_0005FC3C","symbol_ids":["sub_0005FC3C"]}
-{"@id":"sub_000630C0","symbol_ids":["sub_000630C0"]}
-{"@id":"sub_0009F52C","symbol_ids":["sub_0009F52C"]}
+{"@id":"GetSystemMenu","symbol_ids":["GetSystemMenu","GetSystemMenu_Forwarder"]}
+{"@id":"OpenThreadDesktop","symbol_ids":["OpenThreadDesktop","OpenThreadDesktop_Forwarder"]}
+{"@id":"__imp_load_CreatePopupMenu","symbol_ids":["__imp_load_CreatePopupMenu"]}
+{"@id":"__imp_load_GetWindowTextLengthA","symbol_ids":["__imp_load_GetWindowTextLengthA"]}
+{"@id":"__imp_load_RegisterDeviceNotificationA","symbol_ids":["__imp_load_RegisterDeviceNotificationA"]}
+{"@id":"__imp_load_SetWindowsHookExA","symbol_ids":["__imp_load_SetWindowsHookExA"]}

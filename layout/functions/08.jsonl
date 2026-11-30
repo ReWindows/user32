@@ -1,7 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":642272,"/size":7,"@id":"GetWinStationInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323920,"/size":11,"@id":"SetWindowLongA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119628,"/size":181,"@id":"sub_0001D34C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211664,"/size":2415,"@id":"sub_00033AD0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":279280,"/size":17,"@id":"sub_000442F0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398528,"/size":87,"@id":"sub_000614C0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546112,"/size":376,"@id":"sub_00085540"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71600,"/size":80,"@id":"#ordinal2688"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93536,"/size":96,"@id":"SetWindowLongA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26224,"/size":18,"@id":"__imp_load_EnumWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25419,"/size":18,"@id":"__imp_load_SetCursorPos"}

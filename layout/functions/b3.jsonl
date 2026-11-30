@@ -1,7 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":474928,"/size":6,"@id":"EnumDisplayMonitors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22416,"/size":642,"@id":"sub_00005790"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181852,"/size":202,"@id":"sub_0002C65C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215240,"/size":1047,"@id":"sub_000348C8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355424,"/size":85,"@id":"sub_00056C60"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527076,"/size":125,"@id":"sub_00080AE4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655220,"/size":110,"@id":"sub_0009FF74"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77216,"/size":128,"@id":"EnumDisplayMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15016,"/size":18,"@id":"__imp_load_CallMsgFilterW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15407,"/size":18,"@id":"__imp_load_PostMessageW"}

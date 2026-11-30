@@ -1,8 +1,5 @@
-{"@id":"CreateWindowIndirect","symbol_ids":["CreateWindowIndirect"]}
-{"@id":"LoadMenuW","symbol_ids":["LoadMenuW"]}
-{"@id":"ReleaseCapture","symbol_ids":["ReleaseCapture"]}
-{"@id":"sub_000583B4","symbol_ids":["sub_000583B4"]}
-{"@id":"sub_00058540","symbol_ids":["sub_00058540"]}
-{"@id":"sub_00076128","symbol_ids":["sub_00076128"]}
-{"@id":"sub_00081924","symbol_ids":["sub_00081924"]}
-{"@id":"sub_000A1DF0","symbol_ids":["sub_000A1DF0"]}
+{"@id":"LoadMenuW","symbol_ids":["LoadMenuW","LoadMenuW_Forwarder"]}
+{"@id":"ReleaseCapture","symbol_ids":["ReleaseCapture","ReleaseCapture_Forwarder"]}
+{"@id":"__imp_load_IsHungAppWindow","symbol_ids":["__imp_load_IsHungAppWindow"]}
+{"@id":"__imp_load_MonitorFromRect","symbol_ids":["__imp_load_MonitorFromRect"]}
+{"@id":"__imp_load_TransformRect","symbol_ids":["__imp_load_TransformRect"]}

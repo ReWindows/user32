@@ -1,9 +1,4 @@
-{"@id":"#ordinal2695","symbol_ids":["#ordinal2695"]}
-{"@id":"DdeCreateStringHandleA","symbol_ids":["DdeCreateStringHandleA"]}
-{"@id":"SetProcessDPIAware","symbol_ids":["SetProcessDPIAware"]}
-{"@id":"SetProcessDpiAwarenessInternal","symbol_ids":["SetProcessDpiAwarenessInternal"]}
-{"@id":"UserClientDllInitialize","symbol_ids":["UserClientDllInitialize"]}
-{"@id":"sub_0000116C","symbol_ids":["sub_0000116C"]}
-{"@id":"sub_00059800","symbol_ids":["sub_00059800"]}
-{"@id":"sub_00081874","symbol_ids":["sub_00081874"]}
-{"@id":"sub_000871E4","symbol_ids":["sub_000871E4"]}
+{"@id":"?UserRtlFreeMem@@YAXPEAX@Z","symbol_ids":["?UserRtlFreeMem@@YAXPEAX@Z"]}
+{"@id":"SetProcessDPIAware","symbol_ids":["SetProcessDPIAware","SetProcessDPIAware_Forwarder"]}
+{"@id":"SetProcessDpiAwarenessInternal","symbol_ids":["SetProcessDpiAwarenessInternal","SetProcessDpiAwarenessInternal_Forwarder"]}
+{"@id":"__imp_load_SetFeatureReportResponse","symbol_ids":["__imp_load_SetFeatureReportResponse"]}

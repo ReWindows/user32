@@ -1,11 +1,5 @@
-{"@id":"#ordinal2568","symbol_ids":["#ordinal2568"]}
-{"@id":"CreateMDIWindowW","symbol_ids":["CreateMDIWindowW"]}
-{"@id":"SendDlgItemMessageW","symbol_ids":["SendDlgItemMessageW"]}
-{"@id":"sub_00011CE8","symbol_ids":["sub_00011CE8"]}
-{"@id":"sub_0003457C","symbol_ids":["sub_0003457C"]}
-{"@id":"sub_0004A264","symbol_ids":["sub_0004A264"]}
-{"@id":"sub_00070740","symbol_ids":["sub_00070740"]}
-{"@id":"sub_00073918","symbol_ids":["sub_00073918"]}
-{"@id":"sub_000840BC","symbol_ids":["sub_000840BC"]}
-{"@id":"sub_00084D94","symbol_ids":["sub_00084D94"]}
-{"@id":"sub_000A1E0B","symbol_ids":["sub_000A1E0B"]}
+{"@id":"SendDlgItemMessageW","symbol_ids":["SendDlgItemMessageW","SendDlgItemMessageW_Forwarder"]}
+{"@id":"__imp_load_ExitWindowsEx","symbol_ids":["__imp_load_ExitWindowsEx"]}
+{"@id":"__imp_load_KillTimer","symbol_ids":["__imp_load_KillTimer"]}
+{"@id":"__imp_load_LockWindowStation","symbol_ids":["__imp_load_LockWindowStation"]}
+{"@id":"__imp_load_RIMGetDevicePropertiesLockfree","symbol_ids":["__imp_load_RIMGetDevicePropertiesLockfree"]}

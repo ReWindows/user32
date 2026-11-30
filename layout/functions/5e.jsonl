@@ -1,11 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":437008,"/size":7,"@id":"#ordinal2568"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438576,"/size":113,"@id":"CreateMDIWindowW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349536,"/size":72,"@id":"SendDlgItemMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72936,"/size":400,"@id":"sub_00011CE8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214396,"/size":134,"@id":"sub_0003457C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303716,"/size":180,"@id":"sub_0004A264"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460608,"/size":32,"@id":"sub_00070740"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473368,"/size":135,"@id":"sub_00073918"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540860,"/size":124,"@id":"sub_000840BC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544148,"/size":196,"@id":"sub_00084D94"}
-{"/cfg_edges":[],"/instructions":[],"/rva":663051,"/size":28,"@id":"sub_000A1E0B"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42560,"/size":128,"@id":"SendDlgItemMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17055,"/size":18,"@id":"__imp_load_ExitWindowsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25635,"/size":18,"@id":"__imp_load_KillTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20573,"/size":18,"@id":"__imp_load_LockWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34602,"/size":18,"@id":"__imp_load_RIMGetDevicePropertiesLockfree"}

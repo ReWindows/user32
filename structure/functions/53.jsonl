@@ -1,9 +1,4 @@
-{"@id":"DrawIconEx","symbol_ids":["DrawIconEx"]}
-{"@id":"GetCursor","symbol_ids":["GetCursor"]}
-{"@id":"GetPointerFrameInfo","symbol_ids":["GetPointerFrameInfo"]}
-{"@id":"RegisterFrostWindow","symbol_ids":["RegisterFrostWindow"]}
-{"@id":"SetDeskWallpaper","symbol_ids":["SetDeskWallpaper"]}
-{"@id":"sub_000080B4","symbol_ids":["sub_000080B4"]}
-{"@id":"sub_0004C170","symbol_ids":["sub_0004C170"]}
-{"@id":"sub_0007C4B4","symbol_ids":["sub_0007C4B4"]}
-{"@id":"sub_000A1892","symbol_ids":["sub_000A1892"]}
+{"@id":"DrawIconEx","symbol_ids":["DrawIconEx","DrawIconEx_Forwarder"]}
+{"@id":"GetCursor","symbol_ids":["GetCursor","GetCursor_Forwarder"]}
+{"@id":"GetPointerFrameInfo","symbol_ids":["GetPointerFrameInfo","GetPointerFrameInfo_Forwarder"]}
+{"@id":"__imp_load_CloseWindow","symbol_ids":["__imp_load_CloseWindow"]}

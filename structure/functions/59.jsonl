@@ -1,7 +1,5 @@
-{"@id":"#ordinal2539","symbol_ids":["#ordinal2539"]}
-{"@id":"FrostCrashedWindow","symbol_ids":["FrostCrashedWindow"]}
-{"@id":"RegisterSessionPort","symbol_ids":["RegisterSessionPort"]}
-{"@id":"sub_00052D14","symbol_ids":["sub_00052D14"]}
-{"@id":"sub_00078E98","symbol_ids":["sub_00078E98"]}
-{"@id":"sub_0007EA98","symbol_ids":["sub_0007EA98"]}
-{"@id":"sub_000A1CDF","symbol_ids":["sub_000A1CDF"]}
+{"@id":"#ordinal2539","symbol_ids":["#ordinal2539","HidePointerContactVisualization_Forwarder"]}
+{"@id":"CallMsgFilterA","symbol_ids":["CallMsgFilterA","CallMsgFilterA_Forwarder"]}
+{"@id":"__imp_load_DialogBoxParamA","symbol_ids":["__imp_load_DialogBoxParamA"]}
+{"@id":"__imp_load_LoadImageA","symbol_ids":["__imp_load_LoadImageA"]}
+{"@id":"__imp_load_ShutdownBlockReasonCreate","symbol_ids":["__imp_load_ShutdownBlockReasonCreate"]}

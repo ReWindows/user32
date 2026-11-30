@@ -1,8 +1,6 @@
-{"@id":"#ordinal2616","symbol_ids":["#ordinal2616"]}
-{"@id":"BeginDeferWindowPos","symbol_ids":["BeginDeferWindowPos"]}
-{"@id":"DlgDirSelectComboBoxExW","symbol_ids":["DlgDirSelectComboBoxExW"]}
-{"@id":"FlashWindow","symbol_ids":["FlashWindow"]}
-{"@id":"sub_00012080","symbol_ids":["sub_00012080"]}
-{"@id":"sub_0003ABD8","symbol_ids":["sub_0003ABD8"]}
-{"@id":"sub_00069A90","symbol_ids":["sub_00069A90"]}
-{"@id":"sub_00071424","symbol_ids":["sub_00071424"]}
+{"@id":"#ordinal2616","symbol_ids":["#ordinal2616","BeginLayoutUpdate_Forwarder"]}
+{"@id":"BeginDeferWindowPos","symbol_ids":["BeginDeferWindowPos","BeginDeferWindowPos_Forwarder"]}
+{"@id":"DlgDirSelectComboBoxExW","symbol_ids":["DlgDirSelectComboBoxExW","DlgDirSelectComboBoxExW_Forwarder"]}
+{"@id":"FlashWindow","symbol_ids":["FlashWindow","FlashWindow_Forwarder"]}
+{"@id":"__imp_load_SendMessageTimeoutW","symbol_ids":["__imp_load_SendMessageTimeoutW"]}
+{"@id":"__imp_load_SetClassWord","symbol_ids":["__imp_load_SetClassWord"]}

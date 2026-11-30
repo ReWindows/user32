@@ -1,9 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":390336,"/size":15,"@id":"CloseClipboard"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501312,"/size":281,"@id":"DdeDisconnectList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":365552,"/size":9,"@id":"GetClipboardFormatNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119904,"/size":149,"@id":"InsertMenuW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403744,"/size":215,"@id":"IsSETEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67536,"/size":4991,"@id":"sub_000107D0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146140,"/size":512,"@id":"sub_00023ADC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361252,"/size":74,"@id":"sub_00058324"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448132,"/size":464,"@id":"sub_0006D684"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59824,"/size":64,"@id":"CloseClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61968,"/size":96,"@id":"GetClipboardFormatNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54480,"/size":128,"@id":"InsertMenuW"}

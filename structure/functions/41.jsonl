@@ -1,13 +1,4 @@
-{"@id":"EnumWindowStationsA","symbol_ids":["EnumWindowStationsA"]}
-{"@id":"IsMenu","symbol_ids":["IsMenu"]}
-{"@id":"sub_0001F0E0","symbol_ids":["sub_0001F0E0"]}
-{"@id":"sub_00052C54","symbol_ids":["sub_00052C54"]}
-{"@id":"sub_0005E688","symbol_ids":["sub_0005E688"]}
-{"@id":"sub_0006C508","symbol_ids":["sub_0006C508"]}
-{"@id":"sub_000731F0","symbol_ids":["sub_000731F0"]}
-{"@id":"sub_00073480","symbol_ids":["sub_00073480"]}
-{"@id":"sub_000736BA","symbol_ids":["sub_000736BA"]}
-{"@id":"sub_00083944","symbol_ids":["sub_00083944"]}
-{"@id":"sub_00086B78","symbol_ids":["sub_00086B78"]}
-{"@id":"sub_00094CE4","symbol_ids":["sub_00094CE4"]}
-{"@id":"sub_0009E5E0","symbol_ids":["sub_0009E5E0"]}
+{"@id":"?MBToWCSEx@@YAHGPEBDHPEAPEAGHH@Z","symbol_ids":["?MBToWCSEx@@YAHGPEBDHPEAPEAGHH@Z"]}
+{"@id":"EnumWindowStationsA","symbol_ids":["EnumWindowStationsA","EnumWindowStationsA_Forwarder"]}
+{"@id":"IsMenu","symbol_ids":["IsMenu","IsMenu_Forwarder"]}
+{"@id":"__imp_load_GetMenuContextHelpId","symbol_ids":["__imp_load_GetMenuContextHelpId"]}

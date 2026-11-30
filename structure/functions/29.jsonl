@@ -1,11 +1,4 @@
-{"@id":"CalculatePopupWindowPosition","symbol_ids":["CalculatePopupWindowPosition"]}
-{"@id":"IsCharAlphaNumericW","symbol_ids":["IsCharAlphaNumericW"]}
-{"@id":"LoadKeyboardLayoutEx","symbol_ids":["LoadKeyboardLayoutEx"]}
-{"@id":"MITGetCursorUpdateHandle","symbol_ids":["MITGetCursorUpdateHandle"]}
-{"@id":"RegisterDeviceNotificationA","symbol_ids":["RegisterDeviceNotificationA"]}
-{"@id":"sub_000241F0","symbol_ids":["sub_000241F0"]}
-{"@id":"sub_00036150","symbol_ids":["sub_00036150"]}
-{"@id":"sub_00055CCC","symbol_ids":["sub_00055CCC"]}
-{"@id":"sub_0005F014","symbol_ids":["sub_0005F014"]}
-{"@id":"sub_00079B20","symbol_ids":["sub_00079B20"]}
-{"@id":"sub_0009B600","symbol_ids":["sub_0009B600"]}
+{"@id":"IsClientToScreenPresent","symbol_ids":["IsClientToScreenPresent","IsGetCursorPosPresent","IsKillTimerPresent","IsMapWindowPointsPresent","IsScreenToClientPresent","IsSetCoalescableTimerPresent","IsSetCursorPosPresent","IsSetTimerPresent"]}
+{"@id":"RegisterDeviceNotificationA","symbol_ids":["RegisterDeviceNotificationA","RegisterDeviceNotificationA_Forwarder"]}
+{"@id":"__imp_load_SetClassLongA","symbol_ids":["__imp_load_SetClassLongA"]}
+{"@id":"__imp_load_SetThreadDesktop","symbol_ids":["__imp_load_SetThreadDesktop"]}

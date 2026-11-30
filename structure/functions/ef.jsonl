@@ -1,13 +1,3 @@
-{"@id":"#ordinal2633","symbol_ids":["#ordinal2633"]}
-{"@id":"EnumWindowStationsW","symbol_ids":["EnumWindowStationsW"]}
-{"@id":"GetAltTabInfo","symbol_ids":["GetAltTabInfo","GetAltTabInfoA","GetAltTabInfoW"]}
-{"@id":"ReasonCodeNeedsBugID","symbol_ids":["ReasonCodeNeedsBugID"]}
-{"@id":"sub_0000E1F0","symbol_ids":["sub_0000E1F0"]}
-{"@id":"sub_00015BE8","symbol_ids":["sub_00015BE8"]}
-{"@id":"sub_000237E4","symbol_ids":["sub_000237E4"]}
-{"@id":"sub_0003F600","symbol_ids":["sub_0003F600"]}
-{"@id":"sub_00072124","symbol_ids":["sub_00072124"]}
-{"@id":"sub_000774F0","symbol_ids":["sub_000774F0"]}
-{"@id":"sub_0007C280","symbol_ids":["sub_0007C280"]}
-{"@id":"sub_00097D70","symbol_ids":["sub_00097D70"]}
-{"@id":"sub_000A040C","symbol_ids":["sub_000A040C"]}
+{"@id":"EnumWindowStationsW","symbol_ids":["EnumWindowStationsW","EnumWindowStationsW_Forwarder"]}
+{"@id":"IsGetModernAppWindowPresent","symbol_ids":["IsGetModernAppWindowPresent","IsGetQueueStatusReadonlyPresent","IsRegisterMessagePumpHookPresent","IsTransformPointPresent","IsTransformRectPresent","IsUnregisterMessagePumpHookPresent"]}
+{"@id":"__imp_load_GetMenuItemInfoW","symbol_ids":["__imp_load_GetMenuItemInfoW"]}

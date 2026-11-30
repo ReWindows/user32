@@ -1,10 +1,6 @@
-{"@id":"#ordinal2597","symbol_ids":["#ordinal2597"]}
-{"@id":"SetDesktopColorTransform","symbol_ids":["SetDesktopColorTransform"]}
-{"@id":"SetMenuItemInfoW","symbol_ids":["SetMenuItemInfoW"]}
-{"@id":"SetShellChangeNotifyWindow","symbol_ids":["SetShellChangeNotifyWindow"]}
-{"@id":"SetWindowRgnEx","symbol_ids":["SetWindowRgnEx"]}
-{"@id":"sub_0002BAA8","symbol_ids":["sub_0002BAA8"]}
-{"@id":"sub_00054AF0","symbol_ids":["sub_00054AF0"]}
-{"@id":"sub_00062794","symbol_ids":["sub_00062794"]}
-{"@id":"sub_00070600","symbol_ids":["sub_00070600"]}
-{"@id":"sub_00083B9C","symbol_ids":["sub_00083B9C"]}
+{"@id":"IsDialogMessageA","symbol_ids":["IsDialogMessageA","IsDialogMessageA_Forwarder"]}
+{"@id":"SetDesktopColorTransform","symbol_ids":["SetDesktopColorTransform","SetDesktopColorTransform_Forwarder"]}
+{"@id":"SetMenuItemInfoW","symbol_ids":["SetMenuItemInfoW","SetMenuItemInfoW_Forwarder"]}
+{"@id":"SetShellChangeNotifyWindow","symbol_ids":["SetShellChangeNotifyWindow","SetShellChangeNotifyWindow_Forwarder"]}
+{"@id":"__imp_load_SubtractRect","symbol_ids":["__imp_load_SubtractRect"]}
+{"@id":"__imp_load_ToUnicodeEx","symbol_ids":["__imp_load_ToUnicodeEx"]}

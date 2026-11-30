@@ -1,9 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":476048,"/size":6,"@id":"#ordinal2652"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421936,"/size":7,"@id":"CharPrevA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475520,"/size":6,"@id":"GetListBoxInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475968,"/size":6,"@id":"GetSystemMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476976,"/size":6,"@id":"OpenThreadDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86656,"/size":1938,"@id":"sub_00015280"}
-{"/cfg_edges":[],"/instructions":[],"/rva":392252,"/size":282,"@id":"sub_0005FC3C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405696,"/size":142,"@id":"sub_000630C0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":652588,"/size":316,"@id":"sub_0009F52C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53920,"/size":80,"@id":"GetSystemMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95872,"/size":112,"@id":"OpenThreadDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13847,"/size":18,"@id":"__imp_load_CreatePopupMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25527,"/size":18,"@id":"__imp_load_GetWindowTextLengthA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17037,"/size":18,"@id":"__imp_load_RegisterDeviceNotificationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26638,"/size":18,"@id":"__imp_load_SetWindowsHookExA"}

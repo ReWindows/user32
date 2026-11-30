@@ -1,9 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":479200,"/size":6,"@id":"TrackMouseEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114036,"/size":114,"@id":"sub_0001BD74"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137072,"/size":116,"@id":"sub_00021770"}
-{"/cfg_edges":[],"/instructions":[],"/rva":404852,"/size":207,"@id":"sub_00062D74"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460552,"/size":37,"@id":"sub_00070708"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525524,"/size":287,"@id":"sub_000804D4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569720,"/size":84,"@id":"sub_0008B178"}
-{"/cfg_edges":[],"/instructions":[],"/rva":660304,"/size":21,"@id":"sub_000A1350"}
-{"/cfg_edges":[],"/instructions":[],"/rva":660608,"/size":21,"@id":"sub_000A1480"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67648,"/size":80,"@id":"TrackMouseEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25918,"/size":18,"@id":"__imp_load_AnimateWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21108,"/size":18,"@id":"__imp_load_DwmGetDxRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27515,"/size":18,"@id":"__imp_load_GetWindowRect"}

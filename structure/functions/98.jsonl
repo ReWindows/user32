@@ -1,8 +1,5 @@
-{"@id":"RegisterTouchHitTestingWindow","symbol_ids":["RegisterTouchHitTestingWindow"]}
-{"@id":"SetProcessLaunchForegroundPolicy","symbol_ids":["SetProcessLaunchForegroundPolicy"]}
-{"@id":"UnlockWindowStation","symbol_ids":["UnlockWindowStation"]}
-{"@id":"sub_0003C100","symbol_ids":["sub_0003C100"]}
-{"@id":"sub_00047DE8","symbol_ids":["sub_00047DE8"]}
-{"@id":"sub_00049D54","symbol_ids":["sub_00049D54"]}
-{"@id":"sub_000918F0","symbol_ids":["sub_000918F0"]}
-{"@id":"sub_000A1720","symbol_ids":["sub_000A1720"]}
+{"@id":"RegisterTouchHitTestingWindow","symbol_ids":["RegisterTouchHitTestingWindow","RegisterTouchHitTestingWindow_Forwarder"]}
+{"@id":"UnlockWindowStation","symbol_ids":["UnlockWindowStation","UnlockWindowStation_Forwarder"]}
+{"@id":"__imp_load_GetClassWord","symbol_ids":["__imp_load_GetClassWord"]}
+{"@id":"__imp_load_GetTitleBarInfo","symbol_ids":["__imp_load_GetTitleBarInfo"]}
+{"@id":"__imp_load_InjectDeviceInput","symbol_ids":["__imp_load_InjectDeviceInput"]}

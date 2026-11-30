@@ -1,8 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":491104,"/size":30,"@id":"#ordinal2598"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474576,"/size":6,"@id":"DwmGetRemoteSessionOcclusionEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":489936,"/size":125,"@id":"GetPointerTouchpadInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":258928,"/size":27,"@id":"sub_0003F370"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447444,"/size":49,"@id":"sub_0006D3D4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":486928,"/size":106,"@id":"sub_00076E10"}
-{"/cfg_edges":[],"/instructions":[],"/rva":624180,"/size":396,"@id":"sub_00098634"}
-{"/cfg_edges":[],"/instructions":[],"/rva":659333,"/size":21,"@id":"sub_000A0F85"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68928,"/size":64,"@id":"DwmGetRemoteSessionOcclusionEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22944,"/size":84,"@id":"IsNotifyWinEventPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17181,"/size":18,"@id":"__imp_load_EnableMouseInPointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33638,"/size":18,"@id":"__imp_load_GetPointerDeviceRects"}

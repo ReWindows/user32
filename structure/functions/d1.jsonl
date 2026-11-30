@@ -1,10 +1,5 @@
-{"@id":"CreateIconFromResourceEx","symbol_ids":["CreateIconFromResourceEx"]}
-{"@id":"GetCaretBlinkTime","symbol_ids":["GetCaretBlinkTime"]}
-{"@id":"LookupIconIdFromDirectory","symbol_ids":["LookupIconIdFromDirectory"]}
-{"@id":"QueryBSDRWindow","symbol_ids":["QueryBSDRWindow"]}
-{"@id":"sub_0001A850","symbol_ids":["sub_0001A850"]}
-{"@id":"sub_00020B58","symbol_ids":["sub_00020B58"]}
-{"@id":"sub_0003532C","symbol_ids":["sub_0003532C"]}
-{"@id":"sub_00055100","symbol_ids":["sub_00055100"]}
-{"@id":"sub_0007E82C","symbol_ids":["sub_0007E82C"]}
-{"@id":"sub_0009577C","symbol_ids":["sub_0009577C"]}
+{"@id":"GetCaretBlinkTime","symbol_ids":["GetCaretBlinkTime","GetCaretBlinkTime_Forwarder"]}
+{"@id":"LookupIconIdFromDirectory","symbol_ids":["LookupIconIdFromDirectory","LookupIconIdFromDirectory_Forwarder"]}
+{"@id":"__imp_load_DdeClientTransaction","symbol_ids":["__imp_load_DdeClientTransaction"]}
+{"@id":"__imp_load_InjectGenericHidInput","symbol_ids":["__imp_load_InjectGenericHidInput"]}
+{"@id":"__imp_load_UnregisterPowerSettingNotification","symbol_ids":["__imp_load_UnregisterPowerSettingNotification"]}

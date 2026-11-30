@@ -1,11 +1,5 @@
-{"@id":"#ordinal2813","symbol_ids":["#ordinal2813"]}
-{"@id":"EndTask","symbol_ids":["EndTask"]}
-{"@id":"GetAsyncKeyState","symbol_ids":["GetAsyncKeyState"]}
-{"@id":"IsWindowEnabled","symbol_ids":["IsWindowEnabled"]}
-{"@id":"sub_0003E604","symbol_ids":["sub_0003E604"]}
-{"@id":"sub_00041F70","symbol_ids":["sub_00041F70"]}
-{"@id":"sub_0004BAA8","symbol_ids":["sub_0004BAA8"]}
-{"@id":"sub_0005CF70","symbol_ids":["sub_0005CF70"]}
-{"@id":"sub_0007004C","symbol_ids":["sub_0007004C"]}
-{"@id":"sub_000882EC","symbol_ids":["sub_000882EC"]}
-{"@id":"sub_0008BF14","symbol_ids":["sub_0008BF14"]}
+{"@id":"#ordinal2813","symbol_ids":["#ordinal2813","GetKeyboardInputThreadId_Forwarder"]}
+{"@id":"GetAsyncKeyState","symbol_ids":["GetAsyncKeyState","GetAsyncKeyState_Forwarder"]}
+{"@id":"IsWindowEnabled","symbol_ids":["IsWindowEnabled","IsWindowEnabled_Forwarder"]}
+{"@id":"__imp_load_GrayStringW","symbol_ids":["__imp_load_GrayStringW"]}
+{"@id":"__imp_load_MessageBoxA","symbol_ids":["__imp_load_MessageBoxA"]}

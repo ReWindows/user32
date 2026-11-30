@@ -1,10 +1,7 @@
-{"@id":"DdeFreeDataHandle","symbol_ids":["DdeFreeDataHandle"]}
-{"@id":"EmptyClipboard","symbol_ids":["EmptyClipboard"]}
-{"@id":"EndMenu","symbol_ids":["EndMenu"]}
-{"@id":"InsertMenuA","symbol_ids":["InsertMenuA"]}
-{"@id":"SwitchDesktop","symbol_ids":["SwitchDesktop"]}
-{"@id":"UpdateLayeredWindowIndirect","symbol_ids":["UpdateLayeredWindowIndirect"]}
-{"@id":"sub_00001DF4","symbol_ids":["sub_00001DF4"]}
-{"@id":"sub_000287C4","symbol_ids":["sub_000287C4"]}
-{"@id":"sub_0004A3B0","symbol_ids":["sub_0004A3B0"]}
-{"@id":"sub_00094C48","symbol_ids":["sub_00094C48"]}
+{"@id":"EmptyClipboard","symbol_ids":["EmptyClipboard","EmptyClipboard_Forwarder"]}
+{"@id":"EndMenu","symbol_ids":["EndMenu","EndMenu_Forwarder"]}
+{"@id":"InsertMenuA","symbol_ids":["InsertMenuA","InsertMenuA_Forwarder"]}
+{"@id":"SwitchDesktop","symbol_ids":["SwitchDesktop","SwitchDesktop_Forwarder"]}
+{"@id":"__imp_load_GetKeyboardLayoutNameA","symbol_ids":["__imp_load_GetKeyboardLayoutNameA"]}
+{"@id":"__imp_load_GetNextDlgGroupItem","symbol_ids":["__imp_load_GetNextDlgGroupItem"]}
+{"@id":"_guard_xfg_dispatch_icall_nop","symbol_ids":["_guard_xfg_dispatch_icall_nop"]}

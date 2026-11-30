@@ -1,9 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":474544,"/size":6,"@id":"#ordinal2670"}
-{"/cfg_edges":[],"/instructions":[],"/rva":252208,"/size":212,"@id":"RealGetWindowClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478752,"/size":6,"@id":"SetUserObjectCapability"}
-{"/cfg_edges":[],"/instructions":[],"/rva":91884,"/size":79,"@id":"sub_000166EC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":251708,"/size":58,"@id":"sub_0003D73C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":259664,"/size":66,"@id":"sub_0003F650"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464940,"/size":360,"@id":"sub_0007182C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527256,"/size":60,"@id":"sub_00080B98"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558348,"/size":323,"@id":"sub_0008850C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26458,"/size":18,"@id":"__imp_load_SetWindowDisplayAffinity"}

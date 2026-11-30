@@ -1,6 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":329360,"/size":296,"@id":"ChangeDisplaySettingsExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":578464,"/size":70,"@id":"ChangeMenuA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374544,"/size":15,"@id":"HideCaret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321600,"/size":470,"@id":"PostMessageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505436,"/size":593,"@id":"sub_0007B65C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":602328,"/size":162,"@id":"sub_000930D8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76496,"/size":128,"@id":"ChangeDisplaySettingsExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35856,"/size":80,"@id":"HideCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57568,"/size":112,"@id":"PostMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21742,"/size":18,"@id":"__imp_load_DefRawInputProc"}

@@ -1,12 +1,5 @@
-{"@id":"CharPrevExA","symbol_ids":["CharPrevExA"]}
-{"@id":"MB_GetString","symbol_ids":["MB_GetString"]}
-{"@id":"OemToCharBuffA","symbol_ids":["OemToCharBuffA"]}
-{"@id":"sub_0001EAB8","symbol_ids":["sub_0001EAB8"]}
-{"@id":"sub_0002C524","symbol_ids":["sub_0002C524"]}
-{"@id":"sub_00047DFA","symbol_ids":["sub_00047DFA"]}
-{"@id":"sub_00072FA0","symbol_ids":["sub_00072FA0"]}
-{"@id":"sub_00084058","symbol_ids":["sub_00084058"]}
-{"@id":"sub_00084F24","symbol_ids":["sub_00084F24"]}
-{"@id":"sub_000A09AC","symbol_ids":["sub_000A09AC"]}
-{"@id":"sub_000A0E9B","symbol_ids":["sub_000A0E9B"]}
-{"@id":"sub_000A1132","symbol_ids":["sub_000A1132"]}
+{"@id":"OemToCharBuffA","symbol_ids":["OemToCharBuffA","OemToCharBuffA_Forwarder"]}
+{"@id":"__imp_load_CreateWindowInBand","symbol_ids":["__imp_load_CreateWindowInBand"]}
+{"@id":"__imp_load_EndDialog","symbol_ids":["__imp_load_EndDialog"]}
+{"@id":"__imp_load_GetAsyncKeyState","symbol_ids":["__imp_load_GetAsyncKeyState"]}
+{"@id":"__imp_load_PtInRect","symbol_ids":["__imp_load_PtInRect"]}
