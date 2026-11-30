@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":425540,"/size":108,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":563152,"/size":112,"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544852,"/size":124,"@id":"?StringDuplicateA@@YAPEADPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":302240,"/size":256,"@id":"CreateCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425492,"/size":108,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563104,"/size":112,"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544804,"/size":124,"@id":"?StringDuplicateA@@YAPEADPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302192,"/size":256,"@id":"CreateCursor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191584,"/size":12,"@id":"NtUserRealWaitMessageEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211712,"/size":32,"@id":"UserRealizePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198931,"/size":21,"@id":"`LoadCursorIconFromFileMap'::`1'::filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211664,"/size":32,"@id":"UserRealizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198883,"/size":21,"@id":"`LoadCursorIconFromFileMap'::`1'::filt$1"}
