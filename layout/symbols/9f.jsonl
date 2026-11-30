@@ -19,5 +19,5 @@
 {"/rva":654592,"/size":0,"/vaddr":6443105536,"@id":"__imp_NtUserGetGestureExtArgs"}
 {"/rva":653520,"/size":0,"/vaddr":6443104464,"@id":"__imp_NtUserGetProcessDpiAwarenessContext"}
 {"/rva":216224,"/size":0,"/vaddr":6442667168,"@id":"dummyImmGetCandidateWindow"}
-{"/rva":673952,"/size":0,"/vaddr":6443124896,"@id":"szMS_POPUPHELP"}
+{"/rva":674048,"/size":0,"/vaddr":6443124992,"@id":"szMS_POPUPHELP"}
 {"/rva":650832,"/size":0,"/vaddr":6443101776,"@id":"GDI32_NULL_THUNK_DATA"}

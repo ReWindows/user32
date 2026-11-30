@@ -8,11 +8,11 @@
 {"/rva":212672,"/size":0,"/vaddr":6442663616,"@id":"NtUserRegisterServicesProcess"}
 {"/rva":624692,"/size":140,"/vaddr":6443075636,"@id":"RemoveOverlaps"}
 {"/rva":25320,"/size":552,"/vaddr":6442476264,"@id":"ScaleDIB"}
-{"/rva":736196,"/size":0,"/vaddr":6443187140,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l2-1-0"}
+{"/rva":736292,"/size":0,"/vaddr":6443187236,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l2-1-0"}
 {"/rva":656744,"/size":0,"/vaddr":6443107688,"@id":"__imp_NtUserValidateHandleSecure"}
 {"/rva":802920,"/size":0,"/vaddr":6443253864,"@id":"__imp_PowerSettingUnregisterNotification"}
 {"/rva":653112,"/size":0,"/vaddr":6443104056,"@id":"__imp_RtlAllocateHeap"}
 {"/rva":216224,"/size":0,"/vaddr":6442667168,"@id":"dummyImmGetOpenStatus"}
 {"/rva":771560,"/size":0,"/vaddr":6443222504,"@id":"gpfnInitMPH"}
-{"/rva":675232,"/size":0,"/vaddr":6443126176,"@id":"szIndicDLL"}
+{"/rva":675328,"/size":0,"/vaddr":6443126272,"@id":"szIndicDLL"}
 {"/rva":665144,"/size":0,"/vaddr":6443116088,"@id":"szNaturalInputHandlerKey"}

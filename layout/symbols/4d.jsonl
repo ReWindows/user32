@@ -12,7 +12,7 @@
 {"/rva":211200,"/size":16,"/vaddr":6442662144,"@id":"NtUserGetMenuBarInfo"}
 {"/rva":181104,"/size":32,"/vaddr":6442632048,"@id":"RegisterTouchWindow"}
 {"/rva":612400,"/size":64,"/vaddr":6443063344,"@id":"__ClientCopyDDEOut1"}
-{"/rva":736396,"/size":0,"/vaddr":6443187340,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-obsolete-l1-1-0"}
+{"/rva":736492,"/size":0,"/vaddr":6443187436,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-obsolete-l1-1-0"}
 {"/rva":157312,"/size":0,"/vaddr":6442608256,"@id":"__fnINLPUAHDRAWMENU"}
 {"/rva":650648,"/size":0,"/vaddr":6443101592,"@id":"__imp_ExtTextOutW"}
 {"/rva":652072,"/size":0,"/vaddr":6443103016,"@id":"__imp_IsCharAlphaA"}

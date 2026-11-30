@@ -11,7 +11,7 @@
 {"/rva":581940,"/size":416,"/vaddr":6443032884,"@id":"SvSpontPoke"}
 {"/rva":12832,"/size":52,"/vaddr":6442463776,"@id":"ValidateAnih"}
 {"/rva":121520,"/size":116,"/vaddr":6442572464,"@id":"_MonitorFromWindow"}
-{"/rva":736056,"/size":0,"/vaddr":6443187000,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
+{"/rva":736152,"/size":0,"/vaddr":6443187096,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
 {"/rva":653192,"/size":0,"/vaddr":6443104136,"@id":"__imp_NtUserDisableProcessWindowFiltering"}
 {"/rva":653168,"/size":0,"/vaddr":6443104112,"@id":"__imp_NtUserGetProp"}
 {"/rva":652536,"/size":0,"/vaddr":6443103480,"@id":"__imp_RtlQueryInformationActiveActivationContext"}

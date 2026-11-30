@@ -5,7 +5,7 @@
 {"/rva":213408,"/size":0,"/vaddr":6442664352,"@id":"NtUserSetShellWindowEx"}
 {"/rva":214016,"/size":0,"/vaddr":6442664960,"@id":"NtUserWaitForRedirectionStartComplete"}
 {"/rva":610448,"/size":0,"/vaddr":6443061392,"@id":"TranslateAccelerator"}
-{"/rva":671560,"/size":0,"/vaddr":6443122504,"@id":"WNF_ENTR_EDPENFORCEMENTLEVEL_CACHED_POLICY_VALUE_CHANGED"}
+{"/rva":671656,"/size":0,"/vaddr":6443122600,"@id":"WNF_ENTR_EDPENFORCEMENTLEVEL_CACHED_POLICY_VALUE_CHANGED"}
 {"/rva":653768,"/size":0,"/vaddr":6443104712,"@id":"__imp_NtUserCountClipboardFormats"}
 {"/rva":654408,"/size":0,"/vaddr":6443105352,"@id":"__imp_NtUserGetCursorFrameInfo"}
 {"/rva":653648,"/size":0,"/vaddr":6443104592,"@id":"__imp_NtUserGetUpdateRgn"}

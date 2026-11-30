@@ -1,8 +1,8 @@
 {"/rva":666520,"/size":0,"/vaddr":6443117464,"@id":"??_C@_0CA@CEDGAADP@AvRevertMmThreadCharacteristics?$AA@"}
-{"/rva":672224,"/size":0,"/vaddr":6443123168,"@id":"??_C@_1BK@LBKOFADA@?$AAI?$AAn?$AAp?$AAu?$AAt?$AA?5?$AAM?$AAe?$AAt?$AAh?$AAo?$AAd?$AA?$AA@"}
+{"/rva":672320,"/size":0,"/vaddr":6443123264,"@id":"??_C@_1BK@LBKOFADA@?$AAI?$AAn?$AAp?$AAu?$AAt?$AA?5?$AAM?$AAe?$AAt?$AAh?$AAo?$AAd?$AA?$AA@"}
 {"/rva":129308,"/size":372,"/vaddr":6442580252,"@id":"AddEllipsisAndDrawLine"}
 {"/rva":109476,"/size":740,"/vaddr":6442560420,"@id":"CreateDlgFont"}
-{"/rva":721647,"/size":0,"/vaddr":6443172591,"@id":"DefWindowProcA#1"}
+{"/rva":721743,"/size":0,"/vaddr":6443172687,"@id":"DefWindowProcA#1"}
 {"/rva":602156,"/size":816,"/vaddr":6443053100,"@id":"ImeControlHandler"}
 {"/rva":29888,"/size":112,"/vaddr":6442480832,"@id":"LookupIconIdFromDirectoryWorker"}
 {"/rva":210544,"/size":16,"/vaddr":6442661488,"@id":"NtUserEnableIAMAccess"}

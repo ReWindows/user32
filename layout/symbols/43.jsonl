@@ -1,7 +1,7 @@
 {"/rva":487668,"/size":108,"/vaddr":6442938612,"@id":"BestSetLastDDEMLError"}
 {"/rva":37140,"/size":896,"/vaddr":6442488084,"@id":"BitmapFromDIB"}
 {"/rva":400672,"/size":688,"/vaddr":6442851616,"@id":"DdeConnectList"}
-{"/rva":672496,"/size":0,"/vaddr":6443123440,"@id":"DefaultHotKeyTableJ"}
+{"/rva":672592,"/size":0,"/vaddr":6443123536,"@id":"DefaultHotKeyTableJ"}
 {"/rva":620544,"/size":32,"/vaddr":6443071488,"@id":"DispatchDefWindowProcA"}
 {"/rva":10112,"/size":0,"/vaddr":6442461056,"@id":"GetClipboardOwner"}
 {"/rva":178848,"/size":48,"/vaddr":6442629792,"@id":"GetCursorFrameInfo"}

@@ -12,6 +12,6 @@
 {"/rva":656536,"/size":0,"/vaddr":6443107480,"@id":"__imp_NtUserDwmGetRemoteSessionOcclusionState"}
 {"/rva":654064,"/size":0,"/vaddr":6443105008,"@id":"__imp_NtUserHwndSetRedirectionInfo"}
 {"/rva":214448,"/size":32,"/vaddr":6442665392,"@id":"__imp_load_PowerRegisterSuspendResumeNotification"}
-{"/rva":669216,"/size":0,"/vaddr":6443120160,"@id":"aCNS11643_SmallVariants_EndBreak"}
+{"/rva":669312,"/size":0,"/vaddr":6443120256,"@id":"aCNS11643_SmallVariants_EndBreak"}
 {"/rva":216224,"/size":0,"/vaddr":6442667168,"@id":"dummyImmGetCompositionFontW"}
 {"/rva":768216,"/size":0,"/vaddr":6443219160,"@id":"gpsi"}

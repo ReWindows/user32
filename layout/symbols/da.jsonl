@@ -11,13 +11,13 @@
 {"/rva":6880,"/size":240,"/vaddr":6442457824,"@id":"StaticCallback"}
 {"/rva":209620,"/size":32,"/vaddr":6442660564,"@id":"_DllMainCRTStartupForGS2"}
 {"/rva":144048,"/size":112,"/vaddr":6442594992,"@id":"__ClientCallWinEventProc"}
-{"/rva":735976,"/size":0,"/vaddr":6443186920,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":736656,"/size":0,"/vaddr":6443187600,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":736072,"/size":0,"/vaddr":6443187016,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":736752,"/size":0,"/vaddr":6443187696,"@id":"__NULL_IMPORT_DESCRIPTOR"}
 {"/rva":651344,"/size":0,"/vaddr":6443102288,"@id":"__imp_GetModuleFileNameA"}
 {"/rva":653840,"/size":0,"/vaddr":6443104784,"@id":"__imp_NtUserGetMessage"}
 {"/rva":654376,"/size":0,"/vaddr":6443105320,"@id":"__imp_NtUserPostMessage"}
 {"/rva":655288,"/size":0,"/vaddr":6443106232,"@id":"__imp_NtUserSetBrokeredForeground"}
 {"/rva":652488,"/size":0,"/vaddr":6443103432,"@id":"__imp_RtlQueryElevationFlags"}
 {"/rva":770696,"/size":0,"/vaddr":6443221640,"@id":"gdwEMIControl"}
-{"/rva":675960,"/size":0,"/vaddr":6443126904,"@id":"szCheck"}
+{"/rva":676056,"/size":0,"/vaddr":6443127000,"@id":"szCheck"}
 {"/rva":397724,"/size":104,"/vaddr":6442848668,"@id":"xxxCBPosition"}

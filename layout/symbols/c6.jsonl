@@ -10,4 +10,4 @@
 {"/procedure_size":28,"/rva":217380,"/size":28,"/vaddr":6442668324,"@id":"SetWindowRgn$fin$0"}
 {"/rva":216224,"/size":0,"/vaddr":6442667168,"@id":"VRipOutput"}
 {"/rva":167808,"/size":96,"/vaddr":6442618752,"@id":"__fnINOUTLPUAHMEASUREMENUITEM"}
-{"/rva":668512,"/size":0,"/vaddr":6443119456,"@id":"aiClassOffset"}
+{"/rva":668608,"/size":0,"/vaddr":6443119552,"@id":"aiClassOffset"}

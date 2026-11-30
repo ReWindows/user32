@@ -8,7 +8,7 @@
 {"/rva":210368,"/size":16,"/vaddr":6442661312,"@id":"NtUserDoSoundConnect"}
 {"/rva":212432,"/size":0,"/vaddr":6442663376,"@id":"NtUserPaintMonitor"}
 {"/rva":213376,"/size":16,"/vaddr":6442664320,"@id":"SetProcessRestrictionExemption"}
-{"/rva":736436,"/size":0,"/vaddr":6443187380,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-obsolete-l1-3-0"}
+{"/rva":736532,"/size":0,"/vaddr":6443187476,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-obsolete-l1-3-0"}
 {"/rva":650768,"/size":0,"/vaddr":6443101712,"@id":"__imp_CreateCompatibleDC"}
 {"/rva":654048,"/size":0,"/vaddr":6443104992,"@id":"__imp_NtRIMRemoveInputObserver"}
 {"/rva":655904,"/size":0,"/vaddr":6443106848,"@id":"__imp_NtUserGetWindowDisplayAffinity"}

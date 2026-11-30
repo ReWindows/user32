@@ -1,8 +1,8 @@
-{"/rva":674104,"/size":0,"/vaddr":6443125048,"@id":"??_C@_0BB@LGBABCDD@RegisterDragDrop?$AA@"}
+{"/rva":674200,"/size":0,"/vaddr":6443125144,"@id":"??_C@_0BB@LGBABCDD@RegisterDragDrop?$AA@"}
 {"/rva":662840,"/size":0,"/vaddr":6443113784,"@id":"??_C@_0BE@NEOMLMGC@ImmSetActiveContext?$AA@"}
 {"/rva":665600,"/size":0,"/vaddr":6443116544,"@id":"??_C@_15KNBIKKIN@?$AA?$CF?$AAd?$AA?$AA@"}
 {"/rva":577952,"/size":424,"/vaddr":6443028896,"@id":"ClRespUnadviseAck"}
-{"/rva":676024,"/size":0,"/vaddr":6443126968,"@id":"GUID_VIDEO_SUBGROUP"}
+{"/rva":676120,"/size":0,"/vaddr":6443127064,"@id":"GUID_VIDEO_SUBGROUP"}
 {"/rva":491056,"/size":176,"/vaddr":6442942000,"@id":"InternalFreeDataHandle"}
 {"/rva":529384,"/size":360,"/vaddr":6442980328,"@id":"MDIActivateDlgInit"}
 {"/rva":211216,"/size":16,"/vaddr":6442662160,"@id":"NtUserGetMenuItemRect"}

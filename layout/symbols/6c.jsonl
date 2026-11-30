@@ -10,7 +10,7 @@
 {"/rva":600384,"/size":144,"/vaddr":6443051328,"@id":"RemovePropA"}
 {"/rva":491948,"/size":96,"/vaddr":6442942892,"@id":"SendWinHelpMessage"}
 {"/rva":97712,"/size":16,"/vaddr":6442548656,"@id":"SetWindowLongPtrW"}
-{"/rva":736576,"/size":0,"/vaddr":6443187520,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-appinit-l1-1-0"}
+{"/rva":736672,"/size":0,"/vaddr":6443187616,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-appinit-l1-1-0"}
 {"/rva":127520,"/size":64,"/vaddr":6442578464,"@id":"__fnHkINDWORD"}
 {"/rva":654504,"/size":0,"/vaddr":6443105448,"@id":"__imp_NtUserGetDManipHookInitFunction"}
 {"/rva":652376,"/size":0,"/vaddr":6443103320,"@id":"__imp_RtlSetLastWin32Error"}

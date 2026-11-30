@@ -1,5 +1,5 @@
 {"/rva":10192,"/size":860,"/vaddr":6442461136,"@id":"ClientThreadSetup"}
-{"/rva":672400,"/size":0,"/vaddr":6443123344,"@id":"DefaultHotKeyTableT"}
+{"/rva":672496,"/size":0,"/vaddr":6443123440,"@id":"DefaultHotKeyTableT"}
 {"/rva":164320,"/size":0,"/vaddr":6442615264,"@id":"DestroyCursor"}
 {"/rva":142416,"/size":16,"/vaddr":6442593360,"@id":"EnumDesktopsW"}
 {"/rva":210880,"/size":0,"/vaddr":6442661824,"@id":"GetCursorInfo"}

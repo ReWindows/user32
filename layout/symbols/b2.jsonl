@@ -7,7 +7,7 @@
 {"/rva":528000,"/size":132,"/vaddr":6442978944,"@id":"LBCalcVarITopScrollAmt"}
 {"/rva":210976,"/size":16,"/vaddr":6442661920,"@id":"NtUserGetDoubleClickTime"}
 {"/rva":359600,"/size":32,"/vaddr":6442810544,"@id":"UnregisterPointerInputTargetEx"}
-{"/rva":676056,"/size":0,"/vaddr":6443127000,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
+{"/rva":676152,"/size":0,"/vaddr":6443127096,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
 {"/rva":650760,"/size":0,"/vaddr":6443101704,"@id":"__imp_BitBlt"}
 {"/rva":656648,"/size":0,"/vaddr":6443107592,"@id":"__imp_NtUserCreateDCompositionHwndTarget"}
 {"/rva":656456,"/size":0,"/vaddr":6443107400,"@id":"__imp_NtUserEndDeferWindowPosEx"}

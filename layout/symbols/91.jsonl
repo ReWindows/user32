@@ -13,6 +13,6 @@
 {"/rva":651904,"/size":0,"/vaddr":6443102848,"@id":"__imp_CompareStringOrdinal"}
 {"/rva":655648,"/size":0,"/vaddr":6443106592,"@id":"__imp_NtUserLayoutCompleted"}
 {"/rva":651608,"/size":0,"/vaddr":6443102552,"@id":"__imp_VirtualQueryEx"}
-{"/rva":672544,"/size":0,"/vaddr":6443123488,"@id":"bmap"}
+{"/rva":672640,"/size":0,"/vaddr":6443123584,"@id":"bmap"}
 {"/rva":767408,"/size":0,"/vaddr":6443218352,"@id":"gdmaniph"}
 {"/rva":372004,"/size":92,"/vaddr":6442822948,"@id":"xxxCBGetTextLengthHelper"}

@@ -14,4 +14,4 @@
 {"/rva":651488,"/size":0,"/vaddr":6443102432,"@id":"__imp_IsDBCSLeadByte"}
 {"/rva":654040,"/size":0,"/vaddr":6443104984,"@id":"__imp_NtRIMUpdateInputObserverRegistration"}
 {"/rva":653888,"/size":0,"/vaddr":6443104832,"@id":"__imp_NtUserChangeDisplaySettings"}
-{"/rva":673984,"/size":0,"/vaddr":6443124928,"@id":"szEXECHELP"}
+{"/rva":674080,"/size":0,"/vaddr":6443125024,"@id":"szEXECHELP"}

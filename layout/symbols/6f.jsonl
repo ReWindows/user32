@@ -14,4 +14,4 @@
 {"/rva":767988,"/size":0,"/vaddr":6443218932,"@id":"gDefaultDpiContext"}
 {"/rva":768272,"/size":0,"/vaddr":6443219216,"@id":"ghImm32"}
 {"/rva":664880,"/size":0,"/vaddr":6443115824,"@id":"szRegVK"}
-{"/rva":707104,"/size":0,"/vaddr":6443158048,"@id":"ext-ms-win-edputil-policy-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":707200,"/size":0,"/vaddr":6443158144,"@id":"ext-ms-win-edputil-policy-l1-1-0_NULL_THUNK_DATA_DLN"}

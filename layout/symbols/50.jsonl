@@ -14,7 +14,7 @@
 {"/rva":181648,"/size":16,"/vaddr":6442632592,"@id":"SwitchDesktopWithFade"}
 {"/rva":584208,"/size":144,"/vaddr":6443035152,"@id":"UnpackAndFreeDDEMLDataHandle"}
 {"/rva":166400,"/size":176,"/vaddr":6442617344,"@id":"__ClientLoadStringW"}
-{"/rva":736296,"/size":0,"/vaddr":6443187240,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-2"}
+{"/rva":736392,"/size":0,"/vaddr":6443187336,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-2"}
 {"/rva":650696,"/size":0,"/vaddr":6443101640,"@id":"__imp_SetDIBits"}
 {"/rva":208992,"/size":0,"/vaddr":6442659936,"@id":"dummyCtfImmRestoreToolbarWnd"}
 {"/rva":208208,"/size":160,"/vaddr":6442659152,"@id":"fnHkINLPCWPRETSTRUCTW"}

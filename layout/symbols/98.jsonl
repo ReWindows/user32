@@ -5,7 +5,7 @@
 {"/rva":572560,"/size":1136,"/vaddr":6443023504,"@id":"ReaderWndProc"}
 {"/rva":212736,"/size":16,"/vaddr":6442663680,"@id":"RegisterTouchHitTestingWindow"}
 {"/rva":213840,"/size":16,"/vaddr":6442664784,"@id":"UnlockWindowStation"}
-{"/rva":736616,"/size":0,"/vaddr":6443187560,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
+{"/rva":736712,"/size":0,"/vaddr":6443187656,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
 {"/rva":656792,"/size":0,"/vaddr":6443107736,"@id":"__imp_NtUserBroadcastThemeChangeEvent"}
 {"/rva":653504,"/size":0,"/vaddr":6443104448,"@id":"__imp_NtUserDisplayConfigGetDeviceInfo"}
 {"/rva":770720,"/size":0,"/vaddr":6443221664,"@id":"pfn16GlobalAlloc"}

@@ -14,7 +14,7 @@
 {"/procedure_size":49,"/rva":116816,"/size":49,"/vaddr":6442567760,"@id":"StrEqualIW"}
 {"/rva":582804,"/size":540,"/vaddr":6443033748,"@id":"SvSpontUnadvise"}
 {"/rva":161100,"/size":116,"/vaddr":6442612044,"@id":"_SetWindowsHookEx"}
-{"/rva":672189,"/size":0,"/vaddr":6443123133,"@id":"_TraceLoggingMetadataEnd"}
+{"/rva":672285,"/size":0,"/vaddr":6443123229,"@id":"_TraceLoggingMetadataEnd"}
 {"/rva":654096,"/size":0,"/vaddr":6443105040,"@id":"__imp_NtUserActivateKeyboardLayout"}
 {"/rva":654624,"/size":0,"/vaddr":6443105568,"@id":"__imp_NtUserBuildHwndList"}
 {"/rva":656680,"/size":0,"/vaddr":6443107624,"@id":"__imp_NtUserCompositionInputSinkLuidFromPoint"}

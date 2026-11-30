@@ -2,12 +2,12 @@
 {"/rva":25280,"/size":40,"/vaddr":6442476224,"@id":"LoadCursorA"}
 {"/rva":19808,"/size":88,"/vaddr":6442470752,"@id":"LoadMenuIndirectW"}
 {"/rva":462776,"/size":184,"/vaddr":6442913720,"@id":"MLKillFocus"}
-{"/rva":669504,"/size":0,"/vaddr":6443120448,"@id":"MessageTable"}
+{"/rva":669600,"/size":0,"/vaddr":6443120544,"@id":"MessageTable"}
 {"/rva":123648,"/size":304,"/vaddr":6442574592,"@id":"PeekMessageA"}
 {"/rva":213232,"/size":16,"/vaddr":6442664176,"@id":"SetInternalWindowPos"}
 {"/rva":213328,"/size":16,"/vaddr":6442664272,"@id":"SetMirrorRendering"}
 {"/rva":95212,"/size":68,"/vaddr":6442546156,"@id":"_GetClassLongPtr"}
-{"/rva":706644,"/size":0,"/vaddr":6443157588,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_power_setting_l1_1_0_dll"}
+{"/rva":706740,"/size":0,"/vaddr":6443157684,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_power_setting_l1_1_0_dll"}
 {"/rva":650072,"/size":0,"/vaddr":6443101016,"@id":"__imp_GdiDllInitialize"}
 {"/rva":216224,"/size":0,"/vaddr":6442667168,"@id":"dummyImmFreeLayout"}
 {"/rva":651064,"/size":0,"/vaddr":6443102008,"@id":"api-ms-win-core-errorhandling-l1-1-1_NULL_THUNK_DATA"}

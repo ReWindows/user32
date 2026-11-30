@@ -18,4 +18,4 @@
 {"/rva":654080,"/size":0,"/vaddr":6443105024,"@id":"__imp_NtUserSetSysColors"}
 {"/rva":769760,"/size":0,"/vaddr":6443220704,"@id":"pdiLocal"}
 {"/procedure_size":36,"/rva":371959,"/size":36,"/vaddr":6442822903,"@id":"xxxCBGetTextHelper$fin$0"}
-{"/rva":707016,"/size":0,"/vaddr":6443157960,"@id":"api-ms-win-service-private-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":707112,"/size":0,"/vaddr":6443158056,"@id":"api-ms-win-service-private-l1-1-1_NULL_THUNK_DATA_DLN"}

@@ -10,7 +10,7 @@
 {"/rva":186580,"/size":104,"/vaddr":6442637524,"@id":"TextCopy"}
 {"/rva":610592,"/size":32,"/vaddr":6443061536,"@id":"UnhookWindowsHook"}
 {"/rva":612656,"/size":64,"/vaddr":6443063600,"@id":"__ClientFreeDDEHandle"}
-{"/rva":736456,"/size":0,"/vaddr":6443187400,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-stringansi-l1-1-0"}
+{"/rva":736552,"/size":0,"/vaddr":6443187496,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-stringansi-l1-1-0"}
 {"/rva":650824,"/size":0,"/vaddr":6443101768,"@id":"__imp_GdiGetBitmapBitsSize"}
 {"/rva":651968,"/size":0,"/vaddr":6443102912,"@id":"__imp_IsCharAlphaW"}
 {"/rva":653672,"/size":0,"/vaddr":6443104616,"@id":"__imp_NtUserGetClipboardData"}

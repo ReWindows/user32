@@ -1,5 +1,5 @@
 {"/rva":663456,"/size":0,"/vaddr":6443114400,"@id":"??_C@_0BJ@BIPOEMOA@ImmGetCompositionStringW?$AA@"}
-{"/rva":675840,"/size":0,"/vaddr":6443126784,"@id":"??_C@_1FE@FJLDELP@?$AAL?$AAo?$AAc?$AAa?$AAl?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?9?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?9?$AAD?$AAe?$AAs?$AAk?$AAt?$AAo?$AAp?$AAB@"}
+{"/rva":675936,"/size":0,"/vaddr":6443126880,"@id":"??_C@_1FE@FJLDELP@?$AAL?$AAo?$AAc?$AAa?$AAl?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?9?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?9?$AAD?$AAe?$AAs?$AAk?$AAt?$AAo?$AAp?$AAB@"}
 {"/rva":119548,"/size":756,"/vaddr":6442570492,"@id":"CommonCreateWindowStation"}
 {"/rva":154240,"/size":128,"/vaddr":6442605184,"@id":"GetThreadDpiAwarenessContext"}
 {"/rva":211712,"/size":16,"/vaddr":6442662656,"@id":"NtUserGetWindowDC"}

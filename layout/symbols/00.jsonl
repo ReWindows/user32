@@ -1,4 +1,4 @@
-{"/rva":675488,"/size":0,"/vaddr":6443126432,"@id":"??_C@_1BC@EFMLIMPA@?$AA0?$AA0?$AA0?$AA0?$AA0?$AA4?$AA0?$AA9?$AA?$AA@"}
+{"/rva":675584,"/size":0,"/vaddr":6443126528,"@id":"??_C@_1BC@EFMLIMPA@?$AA0?$AA0?$AA0?$AA0?$AA0?$AA4?$AA0?$AA9?$AA?$AA@"}
 {"/rva":103488,"/size":144,"/vaddr":6442554432,"@id":"GetDesktopWindow"}
 {"/rva":211920,"/size":16,"/vaddr":6442662864,"@id":"NtUserInitializeInputDeviceInjection"}
 {"/rva":212592,"/size":0,"/vaddr":6442663536,"@id":"NtUserRegisterErrorReportingDialog"}

@@ -5,6 +5,6 @@
 {"/rva":209984,"/size":16,"/vaddr":6442660928,"@id":"NtUserCalcMenuBar"}
 {"/rva":214112,"/size":16,"/vaddr":6442665056,"@id":"NtUserRealWaitMessageEx"}
 {"/rva":197344,"/size":32,"/vaddr":6442648288,"@id":"UserRealizePalette"}
-{"/rva":736316,"/size":0,"/vaddr":6443187260,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
+{"/rva":736412,"/size":0,"/vaddr":6443187356,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
 {"/rva":650536,"/size":0,"/vaddr":6443101480,"@id":"__imp_GdiCreateLocalEnhMetaFile"}
 {"/rva":803048,"/size":0,"/vaddr":6443253992,"@id":"ext-ms-win-edputil-policy-l1-1-0_NULL_THUNK_DATA_DLA"}
