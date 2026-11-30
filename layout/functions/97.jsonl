@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":103312,"/size":16,"@id":"DwmLockScreenUpdates"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86336,"/size":240,"@id":"SkipPointerFrameMessages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117015,"/size":18,"@id":"__imp_load_GetWindowLongW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116331,"/size":18,"@id":"__imp_load_GetWindowPlacement"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106589,"/size":18,"@id":"__imp_load_ToAsciiEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154320,"/size":584,"@id":"?PrivateEnumProc@@YAHPEAUHINSTANCE__@@PEBG1_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451492,"/size":448,"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXAEBUCachedUsageData@123@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184800,"/size":32,"@id":"DwmLockScreenUpdates"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95996,"/size":45,"@id":"QdcCompat::FindModeArrayEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182836,"/size":60,"@id":"RtlInitLargeAnsiString"}

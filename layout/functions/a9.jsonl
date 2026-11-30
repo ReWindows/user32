@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":525256,"/size":152,"@id":"?ClStartRequest@@YAHPEAUtagXACT_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465832,"/size":416,"@id":"?xxxLBSetCount@@YAHPEAUtagLBIV@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205424,"/size":20,"@id":"CharLowerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588545,"/size":28,"@id":"DrawFrameControl$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562224,"/size":96,"@id":"GrayStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216048,"/size":16,"@id":"NtRIMAreSiblingDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216256,"/size":16,"@id":"NtRIMQueryDevicePath"}
