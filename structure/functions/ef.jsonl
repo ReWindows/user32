@@ -1,5 +1,3 @@
-{"@id":"EnumWindowStationsW","symbol_ids":["EnumWindowStationsW"]}
-{"@id":"GetAltTabInfo","symbol_ids":["GetAltTabInfo","GetAltTabInfoA"]}
-{"@id":"ReasonCodeNeedsBugID","symbol_ids":["ReasonCodeNeedsBugID"]}
-{"@id":"RegisterDefaultClass","symbol_ids":["RegisterDefaultClass"]}
-{"@id":"RepositionDescendants","symbol_ids":["RepositionDescendants"]}
+{"@id":"DeleteMenu#1","symbol_ids":["DeleteMenu"]}
+{"@id":"GetCursorPos#1","symbol_ids":["GetCursorPos"]}
+{"@id":"__imp_load_GetMenuItemInfoW","symbol_ids":["__imp_load_GetMenuItemInfoW"]}

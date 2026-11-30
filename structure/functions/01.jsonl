@@ -1,12 +1,3 @@
-{"@id":"#ordinal2545","symbol_ids":["#ordinal2545","NtUserGetPhysicalDeviceRect"]}
-{"@id":"GetACPCharSet","symbol_ids":["GetACPCharSet"]}
-{"@id":"MBToWCSEx","symbol_ids":["MBToWCSEx"]}
-{"@id":"ShutdownConversation","symbol_ids":["ShutdownConversation"]}
-{"@id":"SplFreeResource","symbol_ids":["SplFreeResource"]}
-{"@id":"SystemParametersInfoForDpi$fin$0","symbol_ids":["SystemParametersInfoForDpi$fin$0"]}
-{"@id":"SystemParametersInfoW$fin$0","symbol_ids":["SystemParametersInfoW$fin$0"]}
-{"@id":"UserCallWinProcCheckWow$fin$0","symbol_ids":["UserCallWinProcCheckWow$fin$0"]}
-{"@id":"__fnTOUCH","symbol_ids":["__fnTOUCH"]}
+{"@id":"UnregisterHotKey#1","symbol_ids":["UnregisterHotKey"]}
+{"@id":"__imp_load_IsMenu","symbol_ids":["__imp_load_IsMenu"]}
 {"@id":"wsprintfA","symbol_ids":["wsprintfA"]}
-{"@id":"xxxDrawButton","symbol_ids":["xxxDrawButton"]}
-{"@id":"xxxLBCreate","symbol_ids":["xxxLBCreate"]}

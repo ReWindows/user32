@@ -1,11 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":355308,"/size":212,"@id":"AllocGestureDataCopy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166192,"/size":464,"@id":"DrawStateW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":602480,"/size":32,"@id":"IMPQueryIMEA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88768,"/size":816,"@id":"ImeSetContextHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215504,"/size":16,"@id":"NtUserMessageCall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214112,"/size":16,"@id":"NtUserRegisterSessionPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22664,"/size":268,"@id":"ReadIconFromFileMap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":91536,"/size":272,"@id":"RealGetSystemMetricsForDpi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5424,"/size":92,"@id":"StaticRepaint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169588,"/size":60,"@id":"_GetSubMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156384,"/size":96,"@id":"__fnINLPWINDOWPOS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60048,"/size":16,"@id":"RegisterClipboardFormatA#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67584,"/size":32,"@id":"__imp_load_FindWindowW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72624,"/size":32,"@id":"__imp_load_GetClipCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58032,"/size":32,"@id":"__imp_load_SendMessageA"}

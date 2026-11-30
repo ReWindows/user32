@@ -1,8 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":164672,"/size":32,"@id":"#ordinal2582"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182208,"/size":32,"@id":"CreateCaret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545680,"/size":272,"@id":"DrawStateA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212640,"/size":16,"@id":"GetMenuItemRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215328,"/size":16,"@id":"NtUserUpdateDefaultDesktopThumbnail"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110432,"/size":48,"@id":"SetDlgItemTextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177776,"/size":48,"@id":"UnregisterPowerSettingNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217340,"/size":156,"@id":"__GSHandlerCheck_SEH"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8960,"/size":112,"@id":"CreateCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12432,"/size":96,"@id":"SetDlgItemTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28096,"/size":64,"@id":"UnregisterPowerSettingNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74240,"/size":32,"@id":"__imp_load_ChangeDisplaySettingsExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48112,"/size":12,"@id":"_guard_check_icall_nop"}

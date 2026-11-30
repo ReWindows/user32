@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":578944,"/size":424,"@id":"ClRespUnadviseAck"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492192,"/size":176,"@id":"InternalFreeDataHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530408,"/size":360,"@id":"MDIActivateDlgInit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57804,"/size":576,"@id":"ParseDpiAwarenessElement"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481092,"/size":660,"@id":"SLMouseToIch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77956,"/size":76,"@id":"SetValidatedThreadDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67568,"/size":16,"@id":"FindWindowA#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74560,"/size":16,"@id":"QueryDisplayConfig#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55344,"/size":32,"@id":"__imp_load_CopyAcceleratorTableW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49712,"/size":32,"@id":"__imp_load_CreateDialogParamW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75792,"/size":32,"@id":"__imp_load_PackTouchHitTestingProximityEvaluation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68544,"/size":32,"@id":"__imp_load_SetActiveImmersiveWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70944,"/size":128,"@id":"__tailMerge_ext_ms_win_ntuser_windowstation_ansi_l1_1_1_dll"}
