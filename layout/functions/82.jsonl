@@ -1,16 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":467040,"/size":16,"@id":"#ordinal2606"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529440,"/size":284,"@id":"??$ReportFailure_Return@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431764,"/size":352,"@id":"?InitializeNtdllUserPfn@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121972,"/size":1564,"@id":"?LoadBmp@@YAPEAUHBITMAP__@@PEAUHINSTANCE__@@PEBGHHI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":570916,"/size":140,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ValUxPerf2@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51668,"/size":72,"@id":"?xxxLBInvalidateRect@@YAHPEAUtagLBIV@@PEAUtagRECT@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501636,"/size":132,"@id":"CallWin32uFunction<int __cdecl(tagINPUT_MESSAGE_DATA *),&`GetLatestInputMessageData'::`2'::exportName,tagINPUT_MESSAGE_DATA *>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":744662,"/size":21,"@id":"CreateIconFromResourceEx$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467360,"/size":16,"@id":"GetClipCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467488,"/size":16,"@id":"GetDCompositionHwndBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":746064,"/size":21,"@id":"GetTopWindow$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468320,"/size":16,"@id":"GetWindowFeedbackSetting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608308,"/size":578,"@id":"Menus::DrawItemBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":746800,"/size":21,"@id":"RtlGetExpWinVer$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308496,"/size":96,"@id":"__fnINOUTLPSIZE"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474752,"/size":96,"@id":"wil_RtlStagingConfig_RecordFeatureUsage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96656,"/size":80,"@id":"GetClipCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44960,"/size":128,"@id":"RedrawWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47808,"/size":80,"@id":"SetPhysicalCursorPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26602,"/size":18,"@id":"__imp_load_DefMDIChildProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10141,"/size":18,"@id":"__imp_load_DestroyIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19361,"/size":139,"@id":"__imp_load_DwmGetThreadDesktopID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30788,"/size":20,"@id":"__imp_load_ShowCursor"}

@@ -1,11 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":78356,"/size":275,"@id":"?ImeBroadCastMsg@@YAHPEAUtagIMEUI@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477392,"/size":108,"@id":"?InitDst8@@YAXPEAUtagBITMAPINFOHEADER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318260,"/size":401,"@id":"?InitInstrument@@YAHPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298540,"/size":228,"@id":"?LoadAvrt@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":618276,"/size":36,"@id":"?UAHInvalidateMenu@Menus@@YAXPEAUHMENU__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82800,"/size":192,"@id":"?_EndDManipHook@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497152,"/size":28,"@id":"DdeInitializeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":274912,"/size":160,"@id":"ModifyMenuW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":644148,"/size":116,"@id":"WPP_SF_qqqD"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465668,"/size":140,"@id":"__report_securityfailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216068,"/size":364,"@id":"xxxLoadSysMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28136,"/size":84,"@id":"IsGetClassLongAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55200,"/size":128,"@id":"ModifyMenuW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15389,"/size":18,"@id":"__imp_load_DispatchMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33638,"/size":18,"@id":"__imp_load_GetCurrentInputMessageSource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13883,"/size":18,"@id":"__imp_load_GetMenuItemCount"}

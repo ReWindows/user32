@@ -1,11 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29080,"/size":484,"@id":"?CreateDpiCursors@@YAXPEAUHICON__@@PEAUHINSTANCE__@@PEBGKKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522092,"/size":612,"@id":"?ExtractIconFromBMP@@YAIPEAGHHHPEAPEAUHICON__@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314296,"/size":104,"@id":"?GetRegistryKeyWtoIValue@@YAKPEAG0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476872,"/size":196,"@id":"?SetEnableState@@YAHPEAUtagCONV_INFO@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501348,"/size":142,"@id":"CallWin32uFunction<int __cdecl(_LUID *,enum LOW_LATENCY_PROFILE_REQUEST_REASON),&`RequestLowLatencyProfile'::`2'::exportName,_LUID *,enum LOW_LATENCY_PROFILE_REQUEST_REASON>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":331344,"/size":32,"@id":"CharUpperW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":747648,"/size":21,"@id":"GetClientRect$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124608,"/size":496,"@id":"UnregisterClassA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":745531,"/size":81,"@id":"_MonitorFromPoint$filt$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212144,"/size":304,"@id":"__fnPOWERBROADCAST"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473093,"/size":139,"@id":"__imp_load_QueryWin32SubsystemHost"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102384,"/size":80,"@id":"RIMOnPnpNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94096,"/size":96,"@id":"UnregisterClassA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6049,"/size":18,"@id":"__imp_load_CharToOemW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31519,"/size":21,"@id":"__imp_load_GetDCEx"}
