@@ -1,10 +1,10 @@
 {"/rva":553760,"/size":0,"/vaddr":6443004704,"@id":"??_C@_1BI@LMBALDDC@?$AAp?$AAe?$AAr?$AA?5?$AAm?$AAo?$AAn?$AAi?$AAt?$AAo?$AAr?$AA?$AA@"}
 {"/rva":4352,"/size":0,"/vaddr":6442455296,"@id":"?CvtDec@@YAXHPEAPEAG@Z"}
-{"/rva":151852,"/size":0,"/vaddr":6442602796,"@id":"?InternalEnumProps@@YAHPEAUHWND__@@P6AH0PEBGPEAX@Z_JI@Z"}
+{"/rva":151836,"/size":0,"/vaddr":6442602780,"@id":"?InternalEnumProps@@YAHPEAUHWND__@@P6AH0PEBGPEAX@Z_JI@Z"}
 {"/rva":23584,"/size":256,"/vaddr":6442474528,"@id":"?SendRegisterMessageToClass@@YAXGIGPEAUHWND__@@H@Z"}
-{"/rva":497088,"/size":160,"/vaddr":6442948032,"@id":"ChildWindowFromPoint"}
+{"/rva":497072,"/size":160,"/vaddr":6442948016,"@id":"ChildWindowFromPoint"}
 {"/rva":61440,"/size":0,"/vaddr":6442512384,"@id":"DdeSetQualityOfService"}
-{"/rva":202736,"/size":0,"/vaddr":6442653680,"@id":"NtUserReportInertia"}
+{"/rva":202720,"/size":0,"/vaddr":6442653664,"@id":"NtUserReportInertia"}
 {"/rva":147504,"/size":144,"/vaddr":6442598448,"@id":"RemovePropW"}
 {"/rva":541144,"/size":0,"/vaddr":6442992088,"@id":"__imp_GetCurrentThreadId"}
 {"/rva":545504,"/size":0,"/vaddr":6442996448,"@id":"__imp_NtUserLockWindowStation"}

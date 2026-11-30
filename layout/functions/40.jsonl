@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":52544,"/size":176,"@id":"#ordinal2707"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428676,"/size":448,"@id":"?DlgDirSelectHelper@@YAHPEAGHPEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491904,"/size":808,"@id":"?ImeControlHandler@@YA_JPEAUtagIMEUI@@I_K_JH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452564,"/size":844,"@id":"?MessageBoxWorker@@YAHPEAU_MSGBOXDATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484564,"/size":36,"@id":"?UnlinkTransaction@@YAXPEAUtagXACT_INFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":295776,"/size":32,"@id":"EnumPropsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428660,"/size":448,"@id":"?DlgDirSelectHelper@@YAHPEAGHPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491888,"/size":808,"@id":"?ImeControlHandler@@YA_JPEAUtagIMEUI@@I_K_JH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452548,"/size":844,"@id":"?MessageBoxWorker@@YAHPEAU_MSGBOXDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484548,"/size":36,"@id":"?UnlinkTransaction@@YAXPEAUtagXACT_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295760,"/size":32,"@id":"EnumPropsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112424,"/size":72,"@id":"GetMonitorRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201248,"/size":16,"@id":"GetProcessUIContextInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513568,"/size":80,"@id":"SendDlgItemMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201232,"/size":16,"@id":"GetProcessUIContextInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513552,"/size":80,"@id":"SendDlgItemMessageA"}

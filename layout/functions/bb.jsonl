@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":172832,"/size":32,"@id":"#ordinal2713"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186636,"/size":102,"@id":"?CreateLocalMemHandle@@YAPEAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172816,"/size":32,"@id":"#ordinal2713"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186620,"/size":102,"@id":"?CreateLocalMemHandle@@YAPEAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":109744,"/size":32,"@id":"DdeInitializeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203568,"/size":16,"@id":"NtUserShowCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":327088,"/size":288,"@id":"TabbedTextOutA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187952,"/size":80,"@id":"__fnOUTLPSCROLLBARINFO"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203552,"/size":16,"@id":"NtUserShowCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327072,"/size":288,"@id":"TabbedTextOutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187936,"/size":80,"@id":"__fnOUTLPSCROLLBARINFO"}

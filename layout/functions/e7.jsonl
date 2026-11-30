@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":298820,"/size":252,"@id":"?DesktopWndProcWorker@@YA_JPEAUHWND__@@I_K_JH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":290268,"/size":1396,"@id":"?xxxButtonDrawCheck@@YAXPEAUtagBUTN@@PEAUHDC__@@PEAUHBRUSH__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315412,"/size":310,"@id":"?xxxCBUpdateListBoxWindow@@YAXPEAUtagCBox@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417888,"/size":332,"@id":"?xxxInvertLBItem@@YAXPEAUtagLBIV@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162928,"/size":32,"@id":"ReplyMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298804,"/size":252,"@id":"?DesktopWndProcWorker@@YA_JPEAUHWND__@@I_K_JH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290252,"/size":1396,"@id":"?xxxButtonDrawCheck@@YAXPEAUtagBUTN@@PEAUHDC__@@PEAUHBRUSH__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315396,"/size":310,"@id":"?xxxCBUpdateListBoxWindow@@YAXPEAUtagCBox@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417872,"/size":332,"@id":"?xxxInvertLBItem@@YAXPEAUtagLBIV@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162912,"/size":32,"@id":"ReplyMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135200,"/size":32,"@id":"SetRect"}
