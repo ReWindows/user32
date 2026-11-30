@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":201168,"/size":76,"@id":"?BitmapSize@@YAHJJJPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307792,"/size":28,"@id":"?DesktopWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176560,"/size":176,"@id":"CreateWindowInBandEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198204,"/size":40,"@id":"Feature_Backport_EnableWPPForUser32__private_IsEnabledDeviceUsage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201164,"/size":76,"@id":"?BitmapSize@@YAHJJJPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310368,"/size":28,"@id":"?DesktopWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176544,"/size":176,"@id":"CreateWindowInBandEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198188,"/size":40,"@id":"Feature_Backport_EnableWPPForUser32__private_IsEnabledDeviceUsage"}

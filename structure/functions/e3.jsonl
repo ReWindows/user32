@@ -12,4 +12,5 @@
 {"@id":"NtUserShutdownBlockReasonQuery","symbol_ids":["NtUserShutdownBlockReasonQuery","ShutdownBlockReasonQuery"]}
 {"@id":"ReleaseDC","symbol_ids":["ReleaseDC"]}
 {"@id":"_MonitorFromRect$filt$1","symbol_ids":["_MonitorFromRect$filt$1"]}
+{"@id":"__xxxTooltipCallback","symbol_ids":["__xxxTooltipCallback"]}
 {"@id":"`RtlGetIdFromDirectory'::`1'::filt$0","symbol_ids":["`RtlGetIdFromDirectory'::`1'::filt$0"]}
