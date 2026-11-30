@@ -1,9 +1,9 @@
-{"/rva":473420,"/size":160,"/vaddr":6442924364,"@id":"CItemInWindowVarOwnerDraw"}
-{"/rva":175744,"/size":16,"/vaddr":6442626688,"@id":"DrawMenuBar"}
-{"/rva":129296,"/size":48,"/vaddr":6442580240,"@id":"GetClassNameW"}
-{"/rva":205296,"/size":0,"/vaddr":6442656240,"@id":"NtGdiDrawEscape"}
-{"/rva":207488,"/size":0,"/vaddr":6442658432,"@id":"NtGdiPATHOBJ_vEnumStartClipLines"}
-{"/rva":195984,"/size":16,"/vaddr":6442646928,"@id":"ZwUserWindowFromPoint"}
+{"/rva":473404,"/size":160,"/vaddr":6442924348,"@id":"CItemInWindowVarOwnerDraw"}
+{"/rva":175728,"/size":16,"/vaddr":6442626672,"@id":"DrawMenuBar"}
+{"/rva":129280,"/size":48,"/vaddr":6442580224,"@id":"GetClassNameW"}
+{"/rva":205280,"/size":0,"/vaddr":6442656224,"@id":"NtGdiDrawEscape"}
+{"/rva":207472,"/size":0,"/vaddr":6442658416,"@id":"NtGdiPATHOBJ_vEnumStartClipLines"}
+{"/rva":195968,"/size":16,"/vaddr":6442646912,"@id":"ZwUserWindowFromPoint"}
 {"/rva":563864,"/size":0,"/vaddr":6443014808,"@id":"__imp_RtlRetrieveNtUserPfn"}
 {"/rva":578352,"/size":0,"/vaddr":6443029296,"@id":"gapfnScSendMessage"}
 {"/rva":661648,"/size":0,"/vaddr":6443112592,"@id":"pUserHeap"}

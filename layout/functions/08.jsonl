@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":314768,"/size":16,"@id":"GetWinStationInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314752,"/size":16,"@id":"GetWinStationInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":72976,"/size":496,"@id":"GetWindowFrameMetricInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202880,"/size":16,"@id":"NtGdiDdDDIEnumAdapters2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204528,"/size":16,"@id":"NtGdiDdDDIUpdateGpuVirtualAddress"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206224,"/size":16,"@id":"NtGdiExtFloodFill"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206864,"/size":16,"@id":"NtGdiGetLinkedUFIs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158928,"/size":20,"@id":"SetWindowLongA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202864,"/size":16,"@id":"NtGdiDdDDIEnumAdapters2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204512,"/size":16,"@id":"NtGdiDdDDIUpdateGpuVirtualAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206208,"/size":16,"@id":"NtGdiExtFloodFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206848,"/size":16,"@id":"NtGdiGetLinkedUFIs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158912,"/size":20,"@id":"SetWindowLongA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119744,"/size":112,"@id":"__fnDWORD"}
