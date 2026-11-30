@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":181232,"/size":32,"@id":"#ordinal2564"}
-{"/cfg_edges":[],"/instructions":[],"/rva":489920,"/size":304,"@id":"DdeGetData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181216,"/size":32,"@id":"#ordinal2564"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489904,"/size":304,"@id":"DdeGetData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111616,"/size":436,"@id":"DdeNameService"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416528,"/size":608,"@id":"GetDpiScaledSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607456,"/size":32,"@id":"IsValidDpiAwarenessContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213264,"/size":16,"@id":"NtUserSetLayeredWindowAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407456,"/size":48,"@id":"PSMTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416512,"/size":608,"@id":"GetDpiScaledSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607440,"/size":32,"@id":"IsValidDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213248,"/size":16,"@id":"NtUserSetLayeredWindowAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407440,"/size":48,"@id":"PSMTextOut"}

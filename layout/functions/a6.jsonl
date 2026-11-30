@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":8704,"/size":48,"@id":"#ordinal2526"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149664,"/size":288,"@id":"#ordinal2574"}
-{"/cfg_edges":[],"/instructions":[],"/rva":604880,"/size":264,"@id":"GetClientKeyboardType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175144,"/size":56,"@id":"MonitorDpiFromDpiAwarenessContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399484,"/size":144,"@id":"xxxCBSetFontHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149648,"/size":288,"@id":"#ordinal2574"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604864,"/size":264,"@id":"GetClientKeyboardType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175128,"/size":56,"@id":"MonitorDpiFromDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399468,"/size":144,"@id":"xxxCBSetFontHandler"}

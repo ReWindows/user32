@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":210000,"/size":16,"@id":"CalculatePopupWindowPosition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209984,"/size":16,"@id":"CalculatePopupWindowPosition"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133576,"/size":212,"@id":"DT_DrawStr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":587660,"/size":132,"@id":"DeleteLinkCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197824,"/size":16,"@id":"IsCharAlphaNumericW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607616,"/size":48,"@id":"LoadKeyboardLayoutEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171360,"/size":64,"@id":"RegisterDeviceNotificationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587644,"/size":132,"@id":"DeleteLinkCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197808,"/size":16,"@id":"IsCharAlphaNumericW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607600,"/size":48,"@id":"LoadKeyboardLayoutEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171344,"/size":64,"@id":"RegisterDeviceNotificationA"}

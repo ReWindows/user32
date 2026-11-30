@@ -1,8 +1,8 @@
 {"/rva":668792,"/size":0,"/vaddr":6443119736,"@id":"??_C@_1BE@ECHJLGKM@?$AAM?$AAD?$AAI?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt?$AA?$AA@"}
-{"/rva":197140,"/size":108,"/vaddr":6442648084,"@id":"CreateLocalMemHandle"}
-{"/rva":192916,"/size":220,"/vaddr":6442643860,"@id":"HFill"}
-{"/rva":324408,"/size":56,"/vaddr":6442775352,"@id":"NumToHexAscii"}
-{"/rva":600208,"/size":0,"/vaddr":6443051152,"@id":"RealGetWindowClass"}
+{"/rva":197124,"/size":108,"/vaddr":6442648068,"@id":"CreateLocalMemHandle"}
+{"/rva":192900,"/size":220,"/vaddr":6442643844,"@id":"HFill"}
+{"/rva":324392,"/size":56,"/vaddr":6442775336,"@id":"NumToHexAscii"}
+{"/rva":600192,"/size":0,"/vaddr":6443051136,"@id":"RealGetWindowClass"}
 {"/rva":125244,"/size":132,"/vaddr":6442576188,"@id":"RtlWCSMessageWParamCharToMB"}
 {"/rva":96920,"/size":248,"/vaddr":6442547864,"@id":"SendRegisterMessageToClass"}
 {"/rva":769712,"/size":0,"/vaddr":6443220656,"@id":"__hmod__api_ms_win_service_private_l1_1_1_dll"}
@@ -12,6 +12,6 @@
 {"/rva":655592,"/size":0,"/vaddr":6443106536,"@id":"__imp_NtUserMoveWindow"}
 {"/rva":655448,"/size":0,"/vaddr":6443106392,"@id":"__imp_NtUserRegisterPointerDeviceNotifications"}
 {"/rva":652832,"/size":0,"/vaddr":6443103776,"@id":"__imp__wcsicmp"}
-{"/rva":216224,"/size":0,"/vaddr":6442667168,"@id":"dummyImmWINNLSEnableIME"}
+{"/rva":216208,"/size":0,"/vaddr":6442667152,"@id":"dummyImmWINNLSEnableIME"}
 {"/rva":673516,"/size":0,"/vaddr":6443124460,"@id":"mpTypeIich"}
-{"/procedure_size":36,"/rva":371368,"/size":36,"/vaddr":6442822312,"@id":"xxxCBCompleteEditWindow$fin$1"}
+{"/procedure_size":36,"/rva":371352,"/size":36,"/vaddr":6442822296,"@id":"xxxCBCompleteEditWindow$fin$1"}

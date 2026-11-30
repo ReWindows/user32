@@ -1,12 +1,12 @@
 {"/rva":665608,"/size":0,"/vaddr":6443116552,"@id":"??_C@_1DA@POACEFPD@?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAS?$AAt?$AAa?$AAt?$AAi?$AAo?$AAn?$AAs?$AA?$AA@"}
 {"/rva":14288,"/size":332,"/vaddr":6442465232,"@id":"BitBltSysBmp"}
 {"/rva":36540,"/size":600,"/vaddr":6442487484,"@id":"ConvertDIBBitmap"}
-{"/rva":611984,"/size":16,"/vaddr":6443062928,"@id":"DispatchLocalSize"}
-{"/rva":210736,"/size":0,"/vaddr":6442661680,"@id":"GetAncestor"}
-{"/rva":181136,"/size":32,"/vaddr":6442632080,"@id":"LoadLocalFonts"}
+{"/rva":611968,"/size":16,"/vaddr":6443062912,"@id":"DispatchLocalSize"}
+{"/rva":210720,"/size":0,"/vaddr":6442661664,"@id":"GetAncestor"}
+{"/rva":181120,"/size":32,"/vaddr":6442632064,"@id":"LoadLocalFonts"}
 {"/rva":44704,"/size":128,"/vaddr":6442495648,"@id":"RegisterClassW"}
-{"/rva":362944,"/size":316,"/vaddr":6442813888,"@id":"SendTouchFrame"}
-{"/rva":608704,"/size":16,"/vaddr":6443059648,"@id":"SetUserObjectInformationW"}
+{"/rva":362928,"/size":316,"/vaddr":6442813872,"@id":"SendTouchFrame"}
+{"/rva":608688,"/size":16,"/vaddr":6443059632,"@id":"SetUserObjectInformationW"}
 {"/rva":650504,"/size":0,"/vaddr":6443101448,"@id":"__imp_GetTextFaceAliasW"}
 {"/rva":649920,"/size":0,"/vaddr":6443100864,"@id":"__imp_IntersectClipRect"}
 {"/rva":654648,"/size":0,"/vaddr":6443105592,"@id":"__imp_NtUserAlterWindowStyle"}
@@ -14,4 +14,4 @@
 {"/rva":653376,"/size":0,"/vaddr":6443104320,"@id":"__imp_NtUserInternalGetWindowText"}
 {"/rva":655528,"/size":0,"/vaddr":6443106472,"@id":"__imp_NtUserPrintWindow"}
 {"/rva":771648,"/size":0,"/vaddr":6443222592,"@id":"gcsAvrt"}
-{"/rva":513788,"/size":64,"/vaddr":6442964732,"@id":"xxxNotifyOwner"}
+{"/rva":513772,"/size":64,"/vaddr":6442964716,"@id":"xxxNotifyOwner"}

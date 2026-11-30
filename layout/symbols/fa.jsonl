@@ -1,9 +1,9 @@
-{"/rva":210528,"/size":0,"/vaddr":6442661472,"@id":"#ordinal2704"}
-{"/rva":544412,"/size":276,"/vaddr":6442995356,"@id":"BltColor"}
+{"/rva":210512,"/size":0,"/vaddr":6442661456,"@id":"#ordinal2704"}
+{"/rva":544396,"/size":276,"/vaddr":6442995340,"@id":"BltColor"}
 {"/rva":127104,"/size":352,"/vaddr":6442578048,"@id":"GetPropW"}
-{"/rva":210208,"/size":16,"/vaddr":6442661152,"@id":"NtUserCopyAcceleratorTable"}
-{"/rva":471316,"/size":184,"/vaddr":6442922260,"@id":"SLCalcStringWidth"}
-{"/rva":164928,"/size":32,"/vaddr":6442615872,"@id":"ShowCaretStub"}
+{"/rva":210192,"/size":16,"/vaddr":6442661136,"@id":"NtUserCopyAcceleratorTable"}
+{"/rva":471300,"/size":184,"/vaddr":6442922244,"@id":"SLCalcStringWidth"}
+{"/rva":164912,"/size":32,"/vaddr":6442615856,"@id":"ShowCaretStub"}
 {"/rva":127456,"/size":64,"/vaddr":6442578400,"@id":"__fnHkINLPMOUSEHOOKSTRUCTEX"}
 {"/rva":650368,"/size":0,"/vaddr":6443101312,"@id":"__imp_CopyMetaFileW"}
 {"/rva":656392,"/size":0,"/vaddr":6443107336,"@id":"__imp_NtUserGetAutoRotationState"}

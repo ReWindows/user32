@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":160448,"/size":160,"@id":"ConsoleControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190528,"/size":252,"@id":"CreateMDIChild"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436588,"/size":72,"@id":"ECIsAncestorActive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160432,"/size":160,"@id":"ConsoleControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190512,"/size":252,"@id":"CreateMDIChild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436572,"/size":72,"@id":"ECIsAncestorActive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95616,"/size":100,"@id":"GetDlgItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104624,"/size":3708,"@id":"InternalCreateDialog"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160736,"/size":48,"@id":"InternalGetWindowText"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497888,"/size":108,"@id":"LBGetItemData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160720,"/size":48,"@id":"InternalGetWindowText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497872,"/size":108,"@id":"LBGetItemData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25872,"/size":2656,"@id":"LoadBmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":414892,"/size":268,"@id":"_ClientCopyDDEOut1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414876,"/size":268,"@id":"_ClientCopyDDEOut1"}

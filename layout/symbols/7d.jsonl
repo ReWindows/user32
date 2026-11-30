@@ -1,6 +1,6 @@
-{"/rva":527840,"/size":160,"/vaddr":6442978784,"@id":"CItemInWindowVarOwnerDraw"}
-{"/rva":197584,"/size":32,"/vaddr":6442648528,"@id":"DrawMenuBar"}
-{"/rva":149024,"/size":48,"/vaddr":6442599968,"@id":"GetClassNameW"}
+{"/rva":527824,"/size":160,"/vaddr":6442978768,"@id":"CItemInWindowVarOwnerDraw"}
+{"/rva":197568,"/size":32,"/vaddr":6442648512,"@id":"DrawMenuBar"}
+{"/rva":149008,"/size":48,"/vaddr":6442599952,"@id":"GetClassNameW"}
 {"/rva":652448,"/size":0,"/vaddr":6443103392,"@id":"__imp_RtlRetrieveNtUserPfn"}
 {"/rva":649296,"/size":0,"/vaddr":6443100240,"@id":"gapfnScSendMessage"}
 {"/rva":768168,"/size":0,"/vaddr":6443219112,"@id":"pUserHeap"}

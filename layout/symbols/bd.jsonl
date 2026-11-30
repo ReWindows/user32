@@ -1,5 +1,5 @@
-{"/rva":213424,"/size":0,"/vaddr":6442664368,"@id":"NtUserSetSystemMenu"}
-{"/rva":157792,"/size":64,"/vaddr":6442608736,"@id":"RegisterWindowMessageW"}
+{"/rva":213408,"/size":0,"/vaddr":6442664352,"@id":"NtUserSetSystemMenu"}
+{"/rva":157776,"/size":64,"/vaddr":6442608720,"@id":"RegisterWindowMessageW"}
 {"/rva":125776,"/size":320,"/vaddr":6442576720,"@id":"SystemParametersInfoW"}
 {"/rva":54160,"/size":928,"/vaddr":6442505104,"@id":"_GetClientRect"}
 {"/rva":736172,"/size":0,"/vaddr":6443187116,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}

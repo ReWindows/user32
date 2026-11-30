@@ -1,11 +1,11 @@
 {"/rva":662592,"/size":0,"/vaddr":6443113536,"@id":"??_C@_0BC@JMOFLDPH@CtfImmTIMActivate?$AA@"}
 {"/rva":663176,"/size":0,"/vaddr":6443114120,"@id":"??_C@_0L@JGAMEFKO@ImmLockIMC?$AA@"}
-{"/rva":178032,"/size":16,"/vaddr":6442628976,"@id":"CharLowerWStub"}
-{"/rva":517040,"/size":96,"/vaddr":6442967984,"@id":"DlgDirListW"}
+{"/rva":178016,"/size":16,"/vaddr":6442628960,"@id":"CharLowerWStub"}
+{"/rva":517024,"/size":96,"/vaddr":6442967968,"@id":"DlgDirListW"}
 {"/rva":129824,"/size":2336,"/vaddr":6442580768,"@id":"DrawTextExWorker"}
-{"/rva":359472,"/size":80,"/vaddr":6442810416,"@id":"GetPointerTouchInfoHistory"}
-{"/rva":210480,"/size":16,"/vaddr":6442661424,"@id":"NtUserDwmKernelShutdown"}
-{"/rva":211168,"/size":16,"/vaddr":6442662112,"@id":"NtUserGetListBoxInfo"}
+{"/rva":359456,"/size":80,"/vaddr":6442810400,"@id":"GetPointerTouchInfoHistory"}
+{"/rva":210464,"/size":16,"/vaddr":6442661408,"@id":"NtUserDwmKernelShutdown"}
+{"/rva":211152,"/size":16,"/vaddr":6442662096,"@id":"NtUserGetListBoxInfo"}
 {"/rva":23620,"/size":100,"/vaddr":6442474564,"@id":"ReadFilePtrCopy"}
 {"/rva":653064,"/size":0,"/vaddr":6443104008,"@id":"__imp_NtOpenKey"}
 {"/rva":655040,"/size":0,"/vaddr":6443105984,"@id":"__imp_NtUserSetWindowArrangement"}

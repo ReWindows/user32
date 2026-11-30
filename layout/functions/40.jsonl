@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":146336,"/size":192,"@id":"#ordinal2707"}
-{"/cfg_edges":[],"/instructions":[],"/rva":576880,"/size":272,"@id":"ClRespExecuteAck"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354352,"/size":32,"@id":"EnumPropsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146320,"/size":192,"@id":"#ordinal2707"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576864,"/size":272,"@id":"ClRespExecuteAck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354336,"/size":32,"@id":"EnumPropsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12196,"/size":400,"@id":"LoadIcons"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480872,"/size":188,"@id":"SLPaste"}
-{"/cfg_edges":[],"/instructions":[],"/rva":622464,"/size":80,"@id":"SendDlgItemMessageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611328,"/size":32,"@id":"WOWModuleUnload"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480856,"/size":188,"@id":"SLPaste"}
+{"/cfg_edges":[],"/instructions":[],"/rva":622448,"/size":80,"@id":"SendDlgItemMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611312,"/size":32,"@id":"WOWModuleUnload"}

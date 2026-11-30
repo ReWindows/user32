@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":88752,"/size":112,"@id":"AdjustWindowRectExForDpi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611888,"/size":32,"@id":"CreateSystemThreads"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611872,"/size":32,"@id":"CreateSystemThreads"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98404,"/size":164,"@id":"ImeWndCreateHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30904,"/size":612,"@id":"LoadIcoCur"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213408,"/size":16,"@id":"NtUserSetShellWindowEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214016,"/size":16,"@id":"NtUserWaitForRedirectionStartComplete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610448,"/size":144,"@id":"TranslateAccelerator"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214672,"/size":128,"@id":"__tailMerge_api_ms_win_service_private_l1_1_1_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190032,"/size":240,"@id":"__xxxClientCallDelegateThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213392,"/size":16,"@id":"NtUserSetShellWindowEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214000,"/size":16,"@id":"NtUserWaitForRedirectionStartComplete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610432,"/size":144,"@id":"TranslateAccelerator"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214656,"/size":128,"@id":"__tailMerge_api_ms_win_service_private_l1_1_1_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190016,"/size":240,"@id":"__xxxClientCallDelegateThread"}

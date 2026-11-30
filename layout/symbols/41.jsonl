@@ -1,10 +1,10 @@
 {"/rva":663144,"/size":0,"/vaddr":6443114088,"@id":"??_C@_0L@PMONEPC@ImmLoadIME?$AA@"}
-{"/rva":160016,"/size":16,"/vaddr":6442610960,"@id":"CharUpperWStub"}
-{"/rva":142320,"/size":32,"/vaddr":6442593264,"@id":"EnumWindowStationsA"}
+{"/rva":160000,"/size":16,"/vaddr":6442610944,"@id":"CharUpperWStub"}
+{"/rva":142304,"/size":32,"/vaddr":6442593248,"@id":"EnumWindowStationsA"}
 {"/rva":76560,"/size":32,"/vaddr":6442527504,"@id":"IsMenu"}
-{"/rva":520604,"/size":200,"/vaddr":6442971548,"@id":"LBGetSetItemHeightHandler"}
+{"/rva":520588,"/size":200,"/vaddr":6442971532,"@id":"LBGetSetItemHeightHandler"}
 {"/rva":82252,"/size":24,"/vaddr":6442533196,"@id":"REBASESHAREDPTR"}
-{"/rva":598416,"/size":80,"/vaddr":6443049360,"@id":"SetConvContext"}
+{"/rva":598400,"/size":80,"/vaddr":6443049344,"@id":"SetConvContext"}
 {"/rva":652608,"/size":0,"/vaddr":6443103552,"@id":"__imp_NtSetSecurityObject"}
 {"/rva":655504,"/size":0,"/vaddr":6443106448,"@id":"__imp_NtUserQuerySendMessage"}
 {"/rva":653664,"/size":0,"/vaddr":6443104608,"@id":"__imp_NtUserSetClipboardData"}

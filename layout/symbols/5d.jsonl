@@ -1,11 +1,11 @@
 {"/rva":666688,"/size":0,"/vaddr":6443117632,"@id":"??_C@_1GM@FDMABGB@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe@"}
 {"/rva":102928,"/size":44,"/vaddr":6442553872,"@id":"BroadcastSystemMessageW"}
 {"/rva":113964,"/size":292,"/vaddr":6442564908,"@id":"CliGetImeHotKeysFromRegistry"}
-{"/rva":351040,"/size":164,"/vaddr":6442801984,"@id":"EnableEnumProc"}
-{"/rva":168464,"/size":124,"/vaddr":6442619408,"@id":"GetMenuItemID"}
-{"/rva":359552,"/size":32,"/vaddr":6442810496,"@id":"RegisterPointerInputTarget"}
-{"/rva":180960,"/size":32,"/vaddr":6442631904,"@id":"SetTaskmanWindow"}
-{"/rva":361472,"/size":176,"/vaddr":6442812416,"@id":"WOWLoadBitmapA"}
+{"/rva":351024,"/size":164,"/vaddr":6442801968,"@id":"EnableEnumProc"}
+{"/rva":168448,"/size":124,"/vaddr":6442619392,"@id":"GetMenuItemID"}
+{"/rva":359536,"/size":32,"/vaddr":6442810480,"@id":"RegisterPointerInputTarget"}
+{"/rva":180944,"/size":32,"/vaddr":6442631888,"@id":"SetTaskmanWindow"}
+{"/rva":361456,"/size":176,"/vaddr":6442812400,"@id":"WOWLoadBitmapA"}
 {"/rva":653952,"/size":0,"/vaddr":6443104896,"@id":"__imp_NtUserPostThreadMessage"}
 {"/rva":655232,"/size":0,"/vaddr":6443106176,"@id":"__imp_NtUserSetCoreWindowPartner"}
 {"/rva":653184,"/size":0,"/vaddr":6443104128,"@id":"__imp_NtUserSetProcessUIAccessZorder"}

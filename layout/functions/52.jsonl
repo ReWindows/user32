@@ -2,6 +2,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":114652,"/size":104,"@id":"CliImmSetHotKeyWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132780,"/size":228,"@id":"DT_DrawJustifiedLine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9344,"/size":112,"@id":"GetNextDlgTabItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139312,"/size":592,"@id":"MapWindowPoints"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139296,"/size":592,"@id":"MapWindowPoints"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86020,"/size":540,"@id":"UserCallDlgProcCheckWow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":616032,"/size":144,"@id":"__fnSENTDDEMSG"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616016,"/size":144,"@id":"__fnSENTDDEMSG"}
