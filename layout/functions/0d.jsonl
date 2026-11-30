@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":115284,"/size":244,"@id":"?CliGetPreloadKeyboardLayouts@@YAXPEAUtagFE_KEYBOARDS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455520,"/size":96,"@id":"?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21556,"/size":88,"@id":"?_GetChildControl@@YAPEAUtagWND@@PEAU1@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471360,"/size":412,"@id":"?xxxLBButtonUp@@YAXPEAUtagLBIV@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198608,"/size":84,"@id":"DrawFocusRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77788,"/size":52,"@id":"GetLogicalDpiFromMonitor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72448,"/size":48,"@id":"IsServerSideWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114308,"/size":244,"@id":"?CliGetPreloadKeyboardLayouts@@YAXPEAUtagFE_KEYBOARDS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452416,"/size":96,"@id":"?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21668,"/size":88,"@id":"?_GetChildControl@@YAPEAUtagWND@@PEAU1@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466688,"/size":412,"@id":"?xxxLBButtonUp@@YAXPEAUtagLBIV@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197152,"/size":84,"@id":"DrawFocusRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77900,"/size":52,"@id":"GetLogicalDpiFromMonitor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72560,"/size":48,"@id":"IsServerSideWindow"}
