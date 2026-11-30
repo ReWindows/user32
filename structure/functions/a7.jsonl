@@ -1,10 +1,4 @@
-{"@id":"#ordinal2517","symbol_ids":["#ordinal2517","NtUserGetTouchValidationStatus"]}
-{"@id":"?BitmapWidth@@YAHJJPEAJ@Z","symbol_ids":["?BitmapWidth@@YAHJJPEAJ@Z"]}
-{"@id":"?RemoveGaps@@YAXPEAUtagRECT@@I@Z","symbol_ids":["?RemoveGaps@@YAXPEAUtagRECT@@I@Z"]}
-{"@id":"?SLChangeSelection@@YAXPEAUtagED@@PEAUHDC__@@KK@Z","symbol_ids":["?SLChangeSelection@@YAXPEAUtagED@@PEAUHDC__@@KK@Z"]}
-{"@id":"?SubscribeFeaturePropertyCacheToEnabledStateChanges@details@wil@@YAXPEATwil_details_FeaturePropertyCache@@W4wil_FeatureChangeTime@@@Z","symbol_ids":["?SubscribeFeaturePropertyCacheToEnabledStateChanges@details@wil@@YAXPEATwil_details_FeaturePropertyCache@@W4wil_FeatureChangeTime@@@Z"]}
-{"@id":"?fnCOPYGLOBALDATA@@YA_JPEAUHWND__@@I_K_J1KH@Z","symbol_ids":["?fnCOPYGLOBALDATA@@YA_JPEAUHWND__@@I_K_J1KH@Z"]}
-{"@id":"DlgDirSelectExW","symbol_ids":["DlgDirSelectExW"]}
-{"@id":"GetCurrentInputMessageSource","symbol_ids":["GetCurrentInputMessageSource","NtUserGetCurrentInputMessageSource"]}
-{"@id":"PtInRect","symbol_ids":["PtInRect"]}
-{"@id":"_IsDescendant","symbol_ids":["_IsDescendant"]}
+{"@id":"GetCurrentInputMessageSource","symbol_ids":["GetCurrentInputMessageSource","GetCurrentInputMessageSource_Forwarder"]}
+{"@id":"PtInRect","symbol_ids":["PtInRect","PtInRect_Forwarder"]}
+{"@id":"__imp_load_ClipCursor","symbol_ids":["__imp_load_ClipCursor"]}
+{"@id":"__imp_load_InvalidateRect","symbol_ids":["__imp_load_InvalidateRect"]}

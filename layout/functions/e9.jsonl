@@ -1,5 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":426112,"/size":64,"@id":"?ApplyFreeDataHandle@@YAHPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429504,"/size":52,"@id":"?EnumHwndDlgChildProc@@YAHPEAUHWND__@@_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87472,"/size":720,"@id":"GetClassLongW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481856,"/size":16,"@id":"RIMAreSiblingDevices"}
-{"/cfg_edges":[],"/instructions":[],"/rva":224454,"/size":28,"@id":"`MDIRedrawFrame'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121536,"/size":256,"@id":"RIMAreSiblingDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143834,"/size":18,"@id":"__imp_load_RemoveClipboardFormatListener"}

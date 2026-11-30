@@ -1,13 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":379724,"/size":48,"@id":"?ECSaveUndo@@YAXPEAUtagUNDO@@0H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524896,"/size":160,"@id":"?SetVideoTimeout@@YAHK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220444,"/size":52,"@id":"?WilApi_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520000,"/size":32,"@id":"ArrangeIconicWindows"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534992,"/size":156,"@id":"GetClassNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155744,"/size":200,"@id":"GetTargetVirtualization"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33040,"/size":48,"@id":"InflateRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223232,"/size":21,"@id":"IsZoomed$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482224,"/size":16,"@id":"MITStopAndEndInertia"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177824,"/size":32,"@id":"PostQuitMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481840,"/size":16,"@id":"RIMAddInputObserver"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181776,"/size":48,"@id":"RegisterLogonProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557244,"/size":588,"@id":"TouchTargetingRankForRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101056,"/size":240,"@id":"InflateRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10112,"/size":224,"@id":"PostQuitMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119472,"/size":304,"@id":"RIMAddInputObserver"}

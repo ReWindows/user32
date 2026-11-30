@@ -1,12 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":177088,"/size":28,"@id":"?DispatchDefWindowProcW@@YA_JPEAUtagWND@@I_K_J1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368036,"/size":296,"@id":"?ECSetCaretHandler@@YAXPEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371796,"/size":276,"@id":"?HanjaKeyHandler@@YAHPEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199764,"/size":207,"@id":"?MDICompleteChildCreation@@YAHPEAUHWND__@@PEAUHMENU__@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407980,"/size":444,"@id":"?MLSetCaretPosition@@YAXPEAUtagED@@PEAUHDC__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409244,"/size":32,"@id":"?SLCalcXOffsetLeft@@YAHPEAUtagED@@PEAUHDC__@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182128,"/size":32,"@id":"DisableProcessWindowsGhosting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502640,"/size":128,"@id":"GetScrollPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202096,"/size":144,"@id":"PostThreadMessageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508832,"/size":144,"@id":"SendMessageCallbackA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161344,"/size":96,"@id":"__fnEMPTY"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527600,"/size":80,"@id":"__fnGETWINDOWDATA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127280,"/size":32,"@id":"DisableProcessWindowsGhosting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80240,"/size":256,"@id":"GetScrollPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141648,"/size":84,"@id":"IsInsertMenuItemWPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144158,"/size":18,"@id":"__imp_load_GetScrollPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146803,"/size":18,"@id":"__imp_load_UnregisterMessagePumpHook"}
