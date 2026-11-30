@@ -1,6 +1,7 @@
 {"@id":"#ordinal2594","symbol_ids":["#ordinal2594","NtUserSetInteractiveCtrlRotationAngle"]}
 {"@id":"#ordinal2617","symbol_ids":["#ordinal2617","NtUserIsResizeLayoutSynchronizationEnabled"]}
 {"@id":"?InitClientDrawing@@YAHXZ","symbol_ids":["?InitClientDrawing@@YAHXZ"]}
+{"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z","symbol_ids":["?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"]}
 {"@id":"?RegisterClassWOWA@@YAGPEAUtagWNDCLASSA@@PEAUtagWOWCLS@@@Z","symbol_ids":["?RegisterClassWOWA@@YAGPEAUtagWNDCLASSA@@PEAUtagWOWCLS@@@Z"]}
 {"@id":"GetDialogBaseUnits","symbol_ids":["GetDialogBaseUnits"]}
 {"@id":"GetDlgItemTextA","symbol_ids":["GetDlgItemTextA"]}

@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":186160,"/size":32,"@id":"#ordinal2577"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90980,"/size":63,"@id":"?AcquireGlobalGdiResources@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210968,"/size":108,"@id":"?AppendReason@@YAHPEAU_REASONDATA@@PEAU_REASON@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186736,"/size":32,"@id":"#ordinal2577"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91524,"/size":63,"@id":"?AcquireGlobalGdiResources@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211560,"/size":108,"@id":"?AppendReason@@YAHPEAU_REASONDATA@@PEAU_REASON@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64688,"/size":464,"@id":"?BuildHwndList@@YAKPEAUHDESK__@@PEAUHWND__@@HHKPEAPEAU_tagHWNDCACHE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192116,"/size":136,"@id":"?ChildMinMaxInfo@@YAXPEAUtagWND@@PEAUtagMINMAXINFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93140,"/size":107,"@id":"?LookupIconIdFromDirectoryWorker@@YAHPEAEHHHKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218928,"/size":16,"@id":"NtUserSetCursorPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109472,"/size":84,"@id":"OpenDesktopW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192708,"/size":136,"@id":"?ChildMinMaxInfo@@YAXPEAUtagWND@@PEAUtagMINMAXINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93684,"/size":107,"@id":"?LookupIconIdFromDirectoryWorker@@YAHPEAEHHHKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219520,"/size":16,"@id":"NtUserSetCursorPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110048,"/size":84,"@id":"OpenDesktopW"}

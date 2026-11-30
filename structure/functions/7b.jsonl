@@ -10,3 +10,4 @@
 {"@id":"__ClientNoMemoryPopup","symbol_ids":["__ClientNoMemoryPopup"]}
 {"@id":"__fnCOPYDATA","symbol_ids":["__fnCOPYDATA"]}
 {"@id":"`ScaleDIB'::`1'::filt$0","symbol_ids":["`ScaleDIB'::`1'::filt$0"]}
+{"@id":"wil_StagingConfig_QueryFeatureState","symbol_ids":["wil_StagingConfig_QueryFeatureState"]}

@@ -3,3 +3,4 @@
 {"@id":"GetWinStationInfo","symbol_ids":["GetWinStationInfo"]}
 {"@id":"SetWindowLongA","symbol_ids":["SetWindowLongA"]}
 {"@id":"__fnDWORD","symbol_ids":["__fnDWORD"]}
+{"@id":"wil_details_StagingConfig_AreAnyFeaturesConfigured","symbol_ids":["wil_details_StagingConfig_AreAnyFeaturesConfigured"]}

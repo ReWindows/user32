@@ -1,5 +1,7 @@
 {"@id":"#ordinal2560","symbol_ids":["#ordinal2560","GetHimetricScaleFactorFromPixelLocation"]}
 {"@id":"#ordinal2714","symbol_ids":["#ordinal2714","GetOemCheckboxSize"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_230582584@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_230582584@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
+{"@id":"?Record@UsageIndexes@details_abi@wil@@QEAAXXZ","symbol_ids":["?Record@UsageIndexes@details_abi@wil@@QEAAXXZ"]}
 {"@id":"?RemoveHook@CLocalHookManager@@SA_NPEAUHHOOK__@@@Z","symbol_ids":["?RemoveHook@CLocalHookManager@@SA_NPEAUHHOOK__@@@Z"]}
 {"@id":"?xxxBNOwnerDraw@@YAXPEAUtagBUTN@@PEAUHDC__@@I@Z","symbol_ids":["?xxxBNOwnerDraw@@YAXPEAUtagBUTN@@PEAUHDC__@@I@Z"]}
 {"@id":"EndDeferWindowPos","symbol_ids":["EndDeferWindowPos"]}
