@@ -1,8 +1,8 @@
 {"/rva":211520,"/size":0,"/vaddr":6442662464,"@id":"GetRawPointerDeviceData"}
 {"/rva":211632,"/size":16,"/vaddr":6442662576,"@id":"NtUserGetTouchValidationStatus"}
-{"/rva":613360,"/size":144,"/vaddr":6443064304,"@id":"__fnCOPYGLOBALDATA"}
+{"/rva":613408,"/size":144,"/vaddr":6443064352,"@id":"__fnCOPYGLOBALDATA"}
 {"/rva":127584,"/size":176,"/vaddr":6442578528,"@id":"__fnHkINLPMSG"}
-{"/rva":614240,"/size":192,"/vaddr":6443065184,"@id":"__fnINCNTOUTSTRING"}
+{"/rva":614288,"/size":192,"/vaddr":6443065232,"@id":"__fnINCNTOUTSTRING"}
 {"/rva":769696,"/size":0,"/vaddr":6443220640,"@id":"__hmod__api_ms_win_power_setting_l1_1_0_dll"}
 {"/rva":652280,"/size":0,"/vaddr":6443103224,"@id":"__imp_EventWriteTransfer"}
 {"/rva":656608,"/size":0,"/vaddr":6443107552,"@id":"__imp_NtUserDestroyMenu"}

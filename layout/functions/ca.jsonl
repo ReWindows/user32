@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":95792,"/size":192,"@id":"GetWindowTextA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356752,"/size":68,"@id":"LoadMenuA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185356,"/size":140,"@id":"SwitchWindowsMenus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":642024,"/size":60,"@id":"_ClientToScreen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642072,"/size":60,"@id":"_ClientToScreen"}

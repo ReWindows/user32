@@ -1,13 +1,13 @@
 {"/rva":668688,"/size":0,"/vaddr":6443119632,"@id":"??_C@_07OOFFCIDH@ListBox?$AA@"}
-{"/rva":603856,"/size":0,"/vaddr":6443054800,"@id":"CharPrevExA"}
+{"/rva":603904,"/size":0,"/vaddr":6443054848,"@id":"CharPrevExA"}
 {"/rva":198444,"/size":168,"/vaddr":6442649388,"@id":"EnableMMCSSForRIT"}
-{"/rva":553152,"/size":40,"/vaddr":6443004096,"@id":"MB_GetString"}
+{"/rva":553200,"/size":40,"/vaddr":6443004144,"@id":"MB_GetString"}
 {"/procedure_size":57,"/rva":217652,"/size":57,"/vaddr":6442668596,"@id":"MonitorFromPoint$filt$0"}
 {"/rva":134540,"/size":340,"/vaddr":6442585484,"@id":"NeedsEndEllipsis"}
 {"/rva":212928,"/size":0,"/vaddr":6442663872,"@id":"NtUserSetActiveWindow"}
-{"/rva":570608,"/size":80,"/vaddr":6443021552,"@id":"OemToCharBuffA"}
+{"/rva":570656,"/size":80,"/vaddr":6443021600,"@id":"OemToCharBuffA"}
 {"/rva":59696,"/size":144,"/vaddr":6442510640,"@id":"RealDefWindowProcW"}
-{"/rva":580736,"/size":344,"/vaddr":6443031680,"@id":"SvRespAdviseDataAck"}
+{"/rva":580784,"/size":344,"/vaddr":6443031728,"@id":"SvRespAdviseDataAck"}
 {"/rva":651648,"/size":0,"/vaddr":6443102592,"@id":"__imp_GetCurrentDirectoryW"}
 {"/rva":650984,"/size":0,"/vaddr":6443101928,"@id":"__imp_GlobalGetAtomNameW"}
 {"/rva":652416,"/size":0,"/vaddr":6443103360,"@id":"__imp__wtoi"}

@@ -1,6 +1,6 @@
 {"/rva":360400,"/size":48,"/vaddr":6442811344,"@id":"CreateIconFromResource"}
 {"/rva":210496,"/size":0,"/vaddr":6442661440,"@id":"DwmKernelStartup"}
-{"/rva":445648,"/size":3120,"/vaddr":6442896592,"@id":"EditWndProc"}
+{"/rva":445696,"/size":3120,"/vaddr":6442896640,"@id":"EditWndProc"}
 {"/rva":362352,"/size":48,"/vaddr":6442813296,"@id":"GetTouchInputInfo"}
 {"/rva":76272,"/size":96,"/vaddr":6442527216,"@id":"GetWindowLongPtrA"}
 {"/rva":149664,"/size":288,"/vaddr":6442600608,"@id":"IsShellManagedWindow"}
@@ -8,8 +8,8 @@
 {"/rva":210112,"/size":16,"/vaddr":6442661056,"@id":"NtUserClearForeground"}
 {"/rva":212352,"/size":16,"/vaddr":6442663296,"@id":"NtUserMoveWindow"}
 {"/rva":212832,"/size":16,"/vaddr":6442663776,"@id":"ResolveDesktopForWOW"}
-{"/rva":471608,"/size":32,"/vaddr":6442922552,"@id":"SLCalcXOffsetLeft"}
-{"/rva":479016,"/size":168,"/vaddr":6442929960,"@id":"SLKillFocus"}
+{"/rva":471656,"/size":32,"/vaddr":6442922600,"@id":"SLCalcXOffsetLeft"}
+{"/rva":479064,"/size":168,"/vaddr":6442930008,"@id":"SLKillFocus"}
 {"/rva":802992,"/size":0,"/vaddr":6443253936,"@id":"__imp_EdpGetContextForWindow"}
 {"/rva":803032,"/size":0,"/vaddr":6443253976,"@id":"__imp_EdpSetSourceIsEnlightenedForClipboard"}
 {"/rva":650576,"/size":0,"/vaddr":6443101520,"@id":"__imp_GetTextMetricsW"}

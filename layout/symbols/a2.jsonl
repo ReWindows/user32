@@ -1,4 +1,4 @@
-{"/rva":605264,"/size":0,"/vaddr":6443056208,"@id":"#ordinal2569"}
+{"/rva":605312,"/size":0,"/vaddr":6443056256,"@id":"#ordinal2569"}
 {"/rva":675632,"/size":0,"/vaddr":6443126576,"@id":"??_C@_1BC@PNBEMOHK@?$AAE?$AA0?$AA0?$AA1?$AA0?$AA4?$AA1?$AA1?$AA?$AA@"}
 {"/rva":114256,"/size":232,"/vaddr":6442565200,"@id":"CliSetSingleHotKey"}
 {"/rva":178896,"/size":64,"/vaddr":6442629840,"@id":"DlgSetFocus"}
@@ -8,8 +8,8 @@
 {"/rva":120304,"/size":96,"/vaddr":6442571248,"@id":"OpenWindowStationA"}
 {"/rva":169156,"/size":316,"/vaddr":6442620100,"@id":"ProcessRegistrationMessage"}
 {"/rva":208992,"/size":0,"/vaddr":6442659936,"@id":"RIMFreeInputBuffer"}
-{"/rva":574592,"/size":16,"/vaddr":6443025536,"@id":"ReasonCodeNeedsComment"}
+{"/rva":574640,"/size":16,"/vaddr":6443025584,"@id":"ReasonCodeNeedsComment"}
 {"/rva":4416,"/size":80,"/vaddr":6442455360,"@id":"StaticWndProcW"}
-{"/rva":614896,"/size":0,"/vaddr":6443065840,"@id":"__fnINLPHELPINFOSTRUCT"}
+{"/rva":614944,"/size":0,"/vaddr":6443065888,"@id":"__fnINLPHELPINFOSTRUCT"}
 {"/rva":652096,"/size":0,"/vaddr":6443103040,"@id":"__imp_CharPrevA"}
 {"/rva":653728,"/size":0,"/vaddr":6443104672,"@id":"__imp_NtUserSetClipboardViewer"}

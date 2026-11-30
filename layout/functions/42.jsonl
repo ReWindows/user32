@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":161216,"/size":132,"@id":"ChangeDisplaySettingsExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210976,"/size":16,"@id":"GetDoubleClickTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":603904,"/size":32,"@id":"GetPriorityClipboardFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603952,"/size":32,"@id":"GetPriorityClipboardFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212032,"/size":16,"@id":"InjectTouchInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":181796,"/size":276,"@id":"ModifyMenuItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212672,"/size":16,"@id":"NtUserRegisterServicesProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":624644,"/size":140,"@id":"RemoveOverlaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624692,"/size":140,"@id":"RemoveOverlaps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25320,"/size":552,"@id":"ScaleDIB"}

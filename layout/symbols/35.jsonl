@@ -1,10 +1,10 @@
 {"/rva":662296,"/size":0,"/vaddr":6443113240,"@id":"??_C@_1O@KFLILLAF@?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?$AA@"}
 {"/rva":161348,"/size":284,"/vaddr":6442612292,"@id":"ChangeDispSettingsNotificationW"}
-{"/rva":624784,"/size":732,"/vaddr":6443075728,"@id":"DrawBox"}
-{"/rva":421396,"/size":128,"/vaddr":6442872340,"@id":"ECGetText"}
-{"/rva":632476,"/size":148,"/vaddr":6443083420,"@id":"FillTriangle"}
+{"/rva":624832,"/size":732,"/vaddr":6443075776,"@id":"DrawBox"}
+{"/rva":421444,"/size":128,"/vaddr":6442872388,"@id":"ECGetText"}
+{"/rva":632524,"/size":148,"/vaddr":6443083468,"@id":"FillTriangle"}
 {"/rva":213376,"/size":0,"/vaddr":6442664320,"@id":"NtUserSetProcessRestrictionExemption"}
-{"/rva":486688,"/size":416,"/vaddr":6442937632,"@id":"PrivateExtractIconExW"}
+{"/rva":486736,"/size":416,"/vaddr":6442937680,"@id":"PrivateExtractIconExW"}
 {"/rva":45024,"/size":224,"/vaddr":6442495968,"@id":"User32InitializeImmEntryTable"}
 {"/rva":651040,"/size":0,"/vaddr":6443101984,"@id":"__imp_GetLastError"}
 {"/rva":651280,"/size":0,"/vaddr":6443102224,"@id":"__imp_GlobalHandle"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":213568,"/size":16,"@id":"#ordinal2579"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210432,"/size":16,"@id":"DrawAnimatedRects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":601504,"/size":32,"@id":"IMPQueryIMEW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601552,"/size":32,"@id":"IMPQueryIMEW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213280,"/size":16,"@id":"NtUserMagSetContextInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353520,"/size":352,"@id":"Scale824"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214480,"/size":128,"@id":"__tailMerge_api_ms_win_power_base_l1_1_0_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":619392,"/size":608,"@id":"fnIMECONTROL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619440,"/size":608,"@id":"fnIMECONTROL"}

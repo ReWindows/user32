@@ -1,12 +1,12 @@
 {"/rva":211840,"/size":0,"/vaddr":6442662784,"@id":"#ordinal2539"}
-{"/rva":598944,"/size":272,"/vaddr":6443049888,"@id":"CallMsgFilterA"}
+{"/rva":598992,"/size":272,"/vaddr":6443049936,"@id":"CallMsgFilterA"}
 {"/rva":210720,"/size":0,"/vaddr":6442661664,"@id":"FrostCrashedWindow"}
 {"/rva":9984,"/size":16,"/vaddr":6442460928,"@id":"IsCharAlphaWStub"}
-{"/rva":603952,"/size":16,"/vaddr":6443054896,"@id":"IsCharLowerAStub"}
-{"/rva":484312,"/size":316,"/vaddr":6442935256,"@id":"MLSetTabStops"}
+{"/rva":604000,"/size":16,"/vaddr":6443054944,"@id":"IsCharLowerAStub"}
+{"/rva":484360,"/size":316,"/vaddr":6442935304,"@id":"MLSetTabStops"}
 {"/rva":211744,"/size":16,"/vaddr":6442662688,"@id":"NtUserGetWindowFeedbackSetting"}
 {"/rva":213664,"/size":0,"/vaddr":6442664608,"@id":"NtUserShutdownReasonDestroy"}
-{"/rva":572304,"/size":144,"/vaddr":6443023248,"@id":"ReaderProcInternal"}
+{"/rva":572352,"/size":144,"/vaddr":6443023296,"@id":"ReaderProcInternal"}
 {"/rva":212688,"/size":16,"/vaddr":6442663632,"@id":"RegisterSessionPort"}
 {"/rva":650872,"/size":0,"/vaddr":6443101816,"@id":"__imp_ApiSetQueryApiSetPresence"}
 {"/rva":650184,"/size":0,"/vaddr":6443101128,"@id":"__imp_CombineRgn"}

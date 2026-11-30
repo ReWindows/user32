@@ -3,7 +3,7 @@
 {"/rva":662784,"/size":0,"/vaddr":6443113728,"@id":"??_C@_0O@HPILKKJJ@ImmProcessKey?$AA@"}
 {"/rva":675440,"/size":0,"/vaddr":6443126384,"@id":"??_C@_1BG@HBJIMMNM@?$AAk?$AAb?$AAd?$AAj?$AAp?$AAn?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
 {"/rva":180784,"/size":0,"/vaddr":6442631728,"@id":"CreateCaret"}
-{"/rva":544640,"/size":272,"/vaddr":6442995584,"@id":"DrawStateA"}
+{"/rva":544688,"/size":272,"/vaddr":6442995632,"@id":"DrawStateA"}
 {"/rva":211216,"/size":0,"/vaddr":6442662160,"@id":"GetMenuItemRect"}
 {"/rva":211088,"/size":16,"/vaddr":6442662032,"@id":"NtUserGetInteractiveControlInfo"}
 {"/rva":213904,"/size":0,"/vaddr":6442664848,"@id":"NtUserUpdateDefaultDesktopThumbnail"}

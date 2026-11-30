@@ -1,8 +1,8 @@
 {"/rva":209936,"/size":0,"/vaddr":6442660880,"@id":"BeginPaint"}
-{"/rva":424128,"/size":300,"/vaddr":6442875072,"@id":"ECResultStrHandler"}
+{"/rva":424176,"/size":300,"/vaddr":6442875120,"@id":"ECResultStrHandler"}
 {"/rva":44176,"/size":528,"/vaddr":6442495120,"@id":"GetClassInfoExW"}
 {"/rva":156768,"/size":48,"/vaddr":6442607712,"@id":"GetLastInputInfo"}
-{"/rva":601536,"/size":32,"/vaddr":6443052480,"@id":"IMPSetIMEA"}
+{"/rva":601584,"/size":32,"/vaddr":6443052528,"@id":"IMPSetIMEA"}
 {"/rva":197696,"/size":32,"/vaddr":6442648640,"@id":"MessageBeep"}
 {"/rva":211776,"/size":16,"/vaddr":6442662720,"@id":"NtUserGetWindowPlacement"}
 {"/rva":213952,"/size":16,"/vaddr":6442664896,"@id":"UpdateWindowTransform"}

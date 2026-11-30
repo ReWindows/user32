@@ -1,6 +1,6 @@
 {"/rva":212704,"/size":0,"/vaddr":6442663648,"@id":"#ordinal2542"}
 {"/rva":178432,"/size":20,"/vaddr":6442629376,"@id":"EnablePerMonitorDialogScaling"}
-{"/rva":418240,"/size":0,"/vaddr":6442869184,"@id":"IsDialogMessage"}
+{"/rva":418288,"/size":0,"/vaddr":6442869232,"@id":"IsDialogMessage"}
 {"/rva":128256,"/size":208,"/vaddr":6442579200,"@id":"IsProcessDPIAware"}
 {"/rva":13292,"/size":404,"/vaddr":6442464236,"@id":"LoadCursorIconFromFileMap"}
 {"/rva":212768,"/size":0,"/vaddr":6442663712,"@id":"NtUserReleaseDwmHitTestWaiters"}

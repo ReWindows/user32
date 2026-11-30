@@ -3,12 +3,12 @@
 {"/rva":175328,"/size":64,"/vaddr":6442626272,"@id":"CreateDesktopW"}
 {"/rva":126976,"/size":128,"/vaddr":6442577920,"@id":"GetQueueStatus"}
 {"/rva":43044,"/size":72,"/vaddr":6442493988,"@id":"GetRegistryKeyDWORDValue"}
-{"/rva":603984,"/size":0,"/vaddr":6443054928,"@id":"IsCharUpperA"}
+{"/rva":604032,"/size":0,"/vaddr":6443054976,"@id":"IsCharUpperA"}
 {"/rva":213408,"/size":16,"/vaddr":6442664352,"@id":"SetShellWindowEx"}
-{"/rva":618016,"/size":96,"/vaddr":6443068960,"@id":"SetSystemCursor"}
+{"/rva":618064,"/size":96,"/vaddr":6443069008,"@id":"SetSystemCursor"}
 {"/rva":213680,"/size":16,"/vaddr":6442664624,"@id":"ShutdownBlockReasonQuery"}
 {"/rva":112476,"/size":84,"/vaddr":6442563420,"@id":"ValidateCHandle"}
 {"/rva":89216,"/size":340,"/vaddr":6442540160,"@id":"_AdjustWindowRectExForDpi"}
 {"/rva":802984,"/size":0,"/vaddr":6443253928,"@id":"__imp_EdpIsUIPolicyEvaluationEnabledForThread"}
 {"/rva":216224,"/size":0,"/vaddr":6442667168,"@id":"dummyImmGetConversionStatus"}
-{"/rva":505200,"/size":424,"/vaddr":6442956144,"@id":"xxxFindString"}
+{"/rva":505248,"/size":424,"/vaddr":6442956192,"@id":"xxxFindString"}

@@ -1,9 +1,9 @@
 {"/rva":94912,"/size":96,"/vaddr":6442545856,"@id":"AdjustWindowRectEx"}
-{"/rva":588944,"/size":3264,"/vaddr":6443039888,"@id":"AnimateWindow"}
+{"/rva":588992,"/size":3264,"/vaddr":6443039936,"@id":"AnimateWindow"}
 {"/rva":177436,"/size":100,"/vaddr":6442628380,"@id":"ExitWindowsWorker"}
 {"/rva":355068,"/size":356,"/vaddr":6442806012,"@id":"ForwardGestureMessage"}
 {"/rva":212784,"/size":16,"/vaddr":6442663728,"@id":"RemoveInjectionDevice"}
-{"/rva":610160,"/size":128,"/vaddr":6443061104,"@id":"ToUnicodeExNonDestructive"}
+{"/rva":610208,"/size":128,"/vaddr":6443061152,"@id":"ToUnicodeExNonDestructive"}
 {"/rva":154144,"/size":0,"/vaddr":6442605088,"@id":"__fnINOUTLPPOINT5"}
 {"/rva":655144,"/size":0,"/vaddr":6443106088,"@id":"__imp_NtUserSetKeyboardState"}
 {"/rva":653200,"/size":0,"/vaddr":6443104144,"@id":"__imp_gDispatchTableValues"}

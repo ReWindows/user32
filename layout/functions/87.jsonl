@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":594992,"/size":64,"@id":"AbandonEnumerateProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595040,"/size":64,"@id":"AbandonEnumerateProc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209920,"/size":16,"@id":"AttachThreadInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172416,"/size":16,"@id":"CharNextW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70592,"/size":880,"@id":"DispatchMessageWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":599536,"/size":32,"@id":"FindWindowA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599584,"/size":32,"@id":"FindWindowA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359152,"/size":80,"@id":"GetPointerInfoHistory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194520,"/size":584,"@id":"IsFontNotGood"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484628,"/size":212,"@id":"MLStripCrCrLf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609200,"/size":36,"@id":"TileChildWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484676,"/size":212,"@id":"MLStripCrCrLf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609248,"/size":36,"@id":"TileChildWindows"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205648,"/size":208,"@id":"__ClientEventCallback"}

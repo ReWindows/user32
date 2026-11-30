@@ -1,7 +1,7 @@
 {"/rva":666480,"/size":0,"/vaddr":6443117424,"@id":"??_C@_1BA@HAGKAIOE@?$AAC?$AAa?$AAp?$AAt?$AAu?$AAr?$AAe?$AA?$AA@"}
 {"/rva":354428,"/size":212,"/vaddr":6442805372,"@id":"AllocGestureDataCopy"}
 {"/rva":165008,"/size":464,"/vaddr":6442615952,"@id":"DrawStateW"}
-{"/rva":601472,"/size":32,"/vaddr":6443052416,"@id":"IMPQueryIMEA"}
+{"/rva":601520,"/size":32,"/vaddr":6443052464,"@id":"IMPQueryIMEA"}
 {"/rva":87296,"/size":816,"/vaddr":6442538240,"@id":"ImeSetContextHandler"}
 {"/rva":214080,"/size":16,"/vaddr":6442665024,"@id":"NtUserMessageCall"}
 {"/rva":212688,"/size":0,"/vaddr":6442663632,"@id":"NtUserRegisterSessionPort"}

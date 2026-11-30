@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":529216,"/size":120,"@id":"#ordinal2001"}
-{"/cfg_edges":[],"/instructions":[],"/rva":603840,"/size":16,"@id":"CharNextExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529264,"/size":120,"@id":"#ordinal2001"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603888,"/size":16,"@id":"CharNextExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35632,"/size":584,"@id":"CreateIconIndirect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162844,"/size":48,"@id":"FindAccResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527952,"/size":132,"@id":"LBCalcVarITopScrollAmt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528000,"/size":132,"@id":"LBCalcVarITopScrollAmt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346956,"/size":1944,"@id":"xxxButtonDrawCheck"}
 {"/cfg_edges":[],"/instructions":[],"/rva":371404,"/size":36,"@id":"xxxCBCompleteEditWindow$fin$0"}

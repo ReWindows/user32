@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":89556,"/size":508,"@id":"AdjustWindowRectExInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35364,"/size":84,"@id":"CreateIcoCur"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98640,"/size":272,"@id":"ImeBroadCastMsg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":583296,"/size":460,"@id":"SvStartAdviseUpdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583344,"/size":460,"@id":"SvStartAdviseUpdate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363260,"/size":92,"@id":"TransferTouchInput"}

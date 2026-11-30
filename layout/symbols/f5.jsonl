@@ -2,12 +2,12 @@
 {"/rva":149952,"/size":32,"/vaddr":6442600896,"@id":"CheckDBCSEnabledExt"}
 {"/rva":112888,"/size":136,"/vaddr":6442563832,"@id":"CheckValidLayoutName"}
 {"/rva":144672,"/size":80,"/vaddr":6442595616,"@id":"DispatchHookW"}
-{"/rva":631208,"/size":352,"/vaddr":6443082152,"@id":"DrawGrip"}
+{"/rva":631256,"/size":352,"/vaddr":6443082200,"@id":"DrawGrip"}
 {"/rva":142816,"/size":32,"/vaddr":6442593760,"@id":"EnumDisplaySettingsW"}
-{"/rva":571724,"/size":92,"/vaddr":6443022668,"@id":"FScrollEnabled"}
+{"/rva":571772,"/size":92,"/vaddr":6443022716,"@id":"FScrollEnabled"}
 {"/rva":32036,"/size":520,"/vaddr":6442482980,"@id":"GetIcoCurWidth"}
 {"/rva":91584,"/size":1760,"/vaddr":6442542528,"@id":"GetWindowInfo"}
-{"/rva":621904,"/size":80,"/vaddr":6443072848,"@id":"GetWindowTextLengthA"}
+{"/rva":621952,"/size":80,"/vaddr":6443072896,"@id":"GetWindowTextLengthA"}
 {"/rva":158900,"/size":336,"/vaddr":6442609844,"@id":"InternalEnumProps"}
 {"/rva":64912,"/size":336,"/vaddr":6442515856,"@id":"MonitorFromWindow"}
 {"/rva":211376,"/size":16,"/vaddr":6442662320,"@id":"NtUserGetPointerFrameArrivalTimes"}
@@ -26,6 +26,6 @@
 {"/rva":771216,"/size":0,"/vaddr":6443222160,"@id":"gcLoadUserApiHook"}
 {"/rva":770528,"/size":0,"/vaddr":6443221472,"@id":"gcsClipboard"}
 {"/rva":673712,"/size":0,"/vaddr":6443124656,"@id":"gwszNullStr"}
-{"/rva":514200,"/size":2104,"/vaddr":6442965144,"@id":"xxxTrackMouse"}
+{"/rva":514248,"/size":2104,"/vaddr":6442965192,"@id":"xxxTrackMouse"}
 {"/rva":708000,"/size":0,"/vaddr":6443158944,"@id":"WINSTA_NULL_THUNK_DATA_DLB"}
 {"/rva":651152,"/size":0,"/vaddr":6443102096,"@id":"api-ms-win-core-handle-l1-1-0_NULL_THUNK_DATA"}

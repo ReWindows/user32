@@ -1,7 +1,7 @@
 {"/rva":211632,"/size":0,"/vaddr":6442662576,"@id":"#ordinal2517"}
 {"/rva":40380,"/size":180,"/vaddr":6442491324,"@id":"CopyImageFromRes"}
 {"/rva":206624,"/size":588,"/vaddr":6442657568,"@id":"DispatchHookA"}
-{"/rva":517264,"/size":56,"/vaddr":6442968208,"@id":"DlgDirSelectExW"}
+{"/rva":517312,"/size":56,"/vaddr":6442968256,"@id":"DlgDirSelectExW"}
 {"/rva":169472,"/size":264,"/vaddr":6442620416,"@id":"DoCallback"}
 {"/rva":210864,"/size":0,"/vaddr":6442661808,"@id":"GetCurrentInputMessageSource"}
 {"/rva":8816,"/size":144,"/vaddr":6442459760,"@id":"GetHimetricScaleFactorFromPixelLocation"}
@@ -9,10 +9,10 @@
 {"/rva":210128,"/size":16,"/vaddr":6442661072,"@id":"NtUserClipCursor"}
 {"/rva":32652,"/size":436,"/vaddr":6442483596,"@id":"ObjectFromDIBResource"}
 {"/rva":77936,"/size":48,"/vaddr":6442528880,"@id":"PtInRect"}
-{"/rva":572448,"/size":64,"/vaddr":6443023392,"@id":"ReaderSetCursor"}
+{"/rva":572496,"/size":64,"/vaddr":6443023440,"@id":"ReaderSetCursor"}
 {"/rva":85636,"/size":248,"/vaddr":6442536580,"@id":"ValidateHwnd"}
-{"/rva":415112,"/size":204,"/vaddr":6442866056,"@id":"_ClientCopyDDEOut2"}
-{"/rva":641960,"/size":64,"/vaddr":6443092904,"@id":"_IsDescendant"}
+{"/rva":415160,"/size":204,"/vaddr":6442866104,"@id":"_ClientCopyDDEOut2"}
+{"/rva":642008,"/size":64,"/vaddr":6443092952,"@id":"_IsDescendant"}
 {"/rva":650128,"/size":0,"/vaddr":6443101072,"@id":"__imp_GdiConvertBitmapV5"}
 {"/rva":654088,"/size":0,"/vaddr":6443105032,"@id":"__imp_NtUserGetOpenClipboardWindow"}
 {"/rva":802888,"/size":0,"/vaddr":6443253832,"@id":"__imp_PowerSettingRegisterNotification"}

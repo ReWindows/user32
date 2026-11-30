@@ -5,12 +5,12 @@
 {"/rva":401520,"/size":272,"/vaddr":6442852464,"@id":"DdeDisconnectList"}
 {"/rva":10064,"/size":16,"/vaddr":6442461008,"@id":"GetClipboardFormatNameW"}
 {"/rva":136528,"/size":128,"/vaddr":6442587472,"@id":"InsertMenuW"}
-{"/rva":573648,"/size":416,"/vaddr":6443024592,"@id":"IsSETEnabled"}
-{"/rva":529708,"/size":236,"/vaddr":6442980652,"@id":"MDIActivateDlgProcWorker"}
+{"/rva":573696,"/size":416,"/vaddr":6443024640,"@id":"IsSETEnabled"}
+{"/rva":529756,"/size":236,"/vaddr":6442980700,"@id":"MDIActivateDlgProcWorker"}
 {"/rva":211296,"/size":16,"/vaddr":6442662240,"@id":"NtUserGetPointerDevice"}
 {"/rva":213952,"/size":0,"/vaddr":6442664896,"@id":"NtUserUpdateWindowTransform"}
 {"/rva":82120,"/size":48,"/vaddr":6442533064,"@id":"PtiCurrent"}
-{"/rva":481660,"/size":640,"/vaddr":6442932604,"@id":"SLScrollText"}
+{"/rva":481708,"/size":640,"/vaddr":6442932652,"@id":"SLScrollText"}
 {"/rva":650384,"/size":0,"/vaddr":6443101328,"@id":"__imp_CreatePalette"}
 {"/rva":651592,"/size":0,"/vaddr":6443102536,"@id":"__imp_OpenFileMappingW"}
 {"/rva":772280,"/size":0,"/vaddr":6443223224,"@id":"gphwndCache"}

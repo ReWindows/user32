@@ -1,13 +1,13 @@
 {"/rva":160448,"/size":160,"/vaddr":6442611392,"@id":"ConsoleControl"}
 {"/rva":190528,"/size":252,"/vaddr":6442641472,"@id":"CreateMDIChild"}
-{"/rva":436540,"/size":72,"/vaddr":6442887484,"@id":"ECIsAncestorActive"}
+{"/rva":436588,"/size":72,"/vaddr":6442887532,"@id":"ECIsAncestorActive"}
 {"/rva":95616,"/size":100,"/vaddr":6442546560,"@id":"GetDlgItem"}
 {"/rva":104624,"/size":3708,"/vaddr":6442555568,"@id":"InternalCreateDialog"}
 {"/rva":160736,"/size":48,"/vaddr":6442611680,"@id":"InternalGetWindowText"}
-{"/rva":497840,"/size":108,"/vaddr":6442948784,"@id":"LBGetItemData"}
+{"/rva":497888,"/size":108,"/vaddr":6442948832,"@id":"LBGetItemData"}
 {"/rva":25872,"/size":2656,"/vaddr":6442476816,"@id":"LoadBmp"}
 {"/rva":197760,"/size":32,"/vaddr":6442648704,"@id":"SetClipboardViewerStub"}
-{"/rva":414844,"/size":268,"/vaddr":6442865788,"@id":"_ClientCopyDDEOut1"}
+{"/rva":414892,"/size":268,"/vaddr":6442865836,"@id":"_ClientCopyDDEOut1"}
 {"/rva":652960,"/size":0,"/vaddr":6443103904,"@id":"__imp_RtlReleaseActivationContext"}
 {"/rva":652824,"/size":0,"/vaddr":6443103768,"@id":"__imp_RtlRunDecodeUnicodeString"}
 {"/rva":216224,"/size":0,"/vaddr":6442667168,"@id":"dummyCtfImmGetCompatibleKeyboardLayout"}

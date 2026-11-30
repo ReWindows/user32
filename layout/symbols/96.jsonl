@@ -1,8 +1,8 @@
 {"/rva":663416,"/size":0,"/vaddr":6443114360,"@id":"??_C@_0O@KCHCFLMC@ImmGetContext?$AA@"}
 {"/rva":402524,"/size":40,"/vaddr":6442853468,"@id":"DisconnectConv"}
 {"/rva":210512,"/size":0,"/vaddr":6442661456,"@id":"DwmValidateWindow"}
-{"/rva":418704,"/size":128,"/vaddr":6442869648,"@id":"GetNextDlgGroupItem"}
-{"/rva":492436,"/size":288,"/vaddr":6442943380,"@id":"InternalDdeQueryString"}
+{"/rva":418752,"/size":128,"/vaddr":6442869696,"@id":"GetNextDlgGroupItem"}
+{"/rva":492484,"/size":288,"/vaddr":6442943428,"@id":"InternalDdeQueryString"}
 {"/rva":212272,"/size":0,"/vaddr":6442663216,"@id":"LockWindowUpdate"}
 {"/rva":210752,"/size":16,"/vaddr":6442661696,"@id":"NtUserGetAutoRotationState"}
 {"/rva":114964,"/size":196,"/vaddr":6442565908,"@id":"OpenKeyboardLayoutFile"}

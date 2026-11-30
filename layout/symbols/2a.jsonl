@@ -3,11 +3,11 @@
 {"/rva":333560,"/size":120,"/vaddr":6442784504,"@id":"BNReleaseDC"}
 {"/rva":399628,"/size":788,"/vaddr":6442850572,"@id":"ConnectConv"}
 {"/rva":169072,"/size":84,"/vaddr":6442620016,"@id":"DDEMLMotherWndProc"}
-{"/rva":421524,"/size":1012,"/vaddr":6442872468,"@id":"ECImeComposition"}
+{"/rva":421572,"/size":1012,"/vaddr":6442872516,"@id":"ECImeComposition"}
 {"/rva":358864,"/size":80,"/vaddr":6442809808,"@id":"GetPointerFramePenInfo"}
-{"/rva":468568,"/size":1788,"/vaddr":6442919512,"@id":"MLScroll"}
-{"/rva":607680,"/size":64,"/vaddr":6443058624,"@id":"OpenIcon"}
-{"/rva":411072,"/size":1688,"/vaddr":6442862016,"@id":"ProcessDDEMLInitiate"}
+{"/rva":468616,"/size":1788,"/vaddr":6442919560,"@id":"MLScroll"}
+{"/rva":607728,"/size":64,"/vaddr":6443058672,"@id":"OpenIcon"}
+{"/rva":411128,"/size":1688,"/vaddr":6442862072,"@id":"ProcessDDEMLInitiate"}
 {"/rva":178688,"/size":160,"/vaddr":6442629632,"@id":"SetClassLongPtrW"}
 {"/rva":650928,"/size":0,"/vaddr":6443101872,"@id":"__imp_GetAtomNameA"}
 {"/rva":650856,"/size":0,"/vaddr":6443101800,"@id":"__imp_LoadStringBaseExW"}

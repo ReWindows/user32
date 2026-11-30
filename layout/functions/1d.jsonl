@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":114756,"/size":56,"@id":"CloseKeyboardLayoutFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356592,"/size":160,"@id":"GetMenuInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":622224,"/size":128,"@id":"ModifyMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":622272,"/size":128,"@id":"ModifyMenuA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197664,"/size":32,"@id":"RegisterSystemThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163184,"/size":224,"@id":"SetWinEventHook"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136356,"/size":92,"@id":"_GetMenuState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215766,"/size":14,"@id":"__C_specific_handler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378440,"/size":220,"@id":"xxxCBKillFocusHelper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510416,"/size":472,"@id":"xxxLBoxCtlHScroll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510464,"/size":472,"@id":"xxxLBoxCtlHScroll"}

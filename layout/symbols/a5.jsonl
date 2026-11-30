@@ -1,8 +1,8 @@
 {"/rva":211440,"/size":0,"/vaddr":6442662384,"@id":"#ordinal2521"}
-{"/rva":604640,"/size":0,"/vaddr":6443055584,"@id":"#ordinal2561"}
+{"/rva":604688,"/size":0,"/vaddr":6443055632,"@id":"#ordinal2561"}
 {"/rva":209968,"/size":0,"/vaddr":6442660912,"@id":"#ordinal2708"}
-{"/rva":423112,"/size":112,"/vaddr":6442874056,"@id":"ECInitInsert"}
-{"/rva":546424,"/size":120,"/vaddr":6442997368,"@id":"EndTaskModalDialog"}
+{"/rva":423160,"/size":112,"/vaddr":6442874104,"@id":"ECInitInsert"}
+{"/rva":546472,"/size":120,"/vaddr":6442997416,"@id":"EndTaskModalDialog"}
 {"/rva":135352,"/size":232,"/vaddr":6442586296,"@id":"GetDPIServerInfo"}
 {"/rva":154040,"/size":104,"/vaddr":6442604984,"@id":"StringDuplicateA"}
 {"/rva":17504,"/size":100,"/vaddr":6442468448,"@id":"__ClientLoadMenu"}

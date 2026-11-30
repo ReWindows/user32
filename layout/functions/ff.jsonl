@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":430696,"/size":412,"@id":"ECCchInWidth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430744,"/size":412,"@id":"ECCchInWidth"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210560,"/size":16,"@id":"EnableMouseInPointer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579856,"/size":88,"@id":"ExtractDDEDataInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":616944,"/size":144,"@id":"GetClassWOWWords"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579904,"/size":88,"@id":"ExtractDDEDataInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616992,"/size":144,"@id":"GetClassWOWWords"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210848,"/size":16,"@id":"GetComboBoxInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217312,"/size":28,"@id":"GetSystemMetricsForDpi$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211904,"/size":16,"@id":"InheritWindowMonitor"}
@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":212864,"/size":16,"@id":"NtUserSendInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213168,"/size":16,"@id":"NtUserSetFocus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23716,"/size":828,"@id":"ReadIconGuts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559524,"/size":508,"@id":"ServiceMessageBox"}
-{"/cfg_edges":[],"/instructions":[],"/rva":639652,"/size":2052,"@id":"SizeBoxHwnd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559572,"/size":508,"@id":"ServiceMessageBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":639700,"/size":2052,"@id":"SizeBoxHwnd"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108332,"/size":120,"@id":"_FindDlgItem"}

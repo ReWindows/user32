@@ -6,4 +6,4 @@
 {"/rva":655088,"/size":0,"/vaddr":6443106032,"@id":"__imp_NtUserSetProcessInteractionFlags"}
 {"/rva":216224,"/size":0,"/vaddr":6442667168,"@id":"dummyImmSetCompositionStringAW"}
 {"/rva":768240,"/size":0,"/vaddr":6443219184,"@id":"pfnFindResourceExA"}
-{"/rva":517884,"/size":1300,"/vaddr":6442968828,"@id":"xxxDlgDirListHelper"}
+{"/rva":517932,"/size":1300,"/vaddr":6442968876,"@id":"xxxDlgDirListHelper"}

@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":623764,"/size":168,"@id":"CenterRectangles"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492112,"/size":32,"@id":"DdeCmpStringHandles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":623812,"/size":168,"@id":"CenterRectangles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492160,"/size":32,"@id":"DdeCmpStringHandles"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354288,"/size":32,"@id":"EnumPropsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86944,"/size":352,"@id":"GetWindowRgnBox"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172752,"/size":64,"@id":"IsGUIThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413760,"/size":80,"@id":"IsValidGlobalHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413808,"/size":80,"@id":"IsValidGlobalHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355632,"/size":416,"@id":"PreprocessGestureMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509068,"/size":452,"@id":"xxxLBSetSel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501404,"/size":116,"@id":"xxxLBoxDeleteItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509116,"/size":452,"@id":"xxxLBSetSel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501452,"/size":116,"@id":"xxxLBoxDeleteItem"}

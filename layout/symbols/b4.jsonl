@@ -1,5 +1,5 @@
 {"/rva":664560,"/size":0,"/vaddr":6443115504,"@id":"??_C@_1HA@DFEGABBL@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo@"}
-{"/rva":432268,"/size":688,"/vaddr":6442883212,"@id":"ECDoIMEMenuCommand"}
+{"/rva":432316,"/size":688,"/vaddr":6442883260,"@id":"ECDoIMEMenuCommand"}
 {"/rva":43720,"/size":56,"/vaddr":6442494664,"@id":"FixupCallbackPointers"}
 {"/rva":769704,"/size":0,"/vaddr":6443220648,"@id":"__hmod__api_ms_win_power_base_l1_1_0_dll"}
 {"/rva":655992,"/size":0,"/vaddr":6443106936,"@id":"__imp_NtUserGetScrollBarInfo"}

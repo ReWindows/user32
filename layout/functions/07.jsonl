@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":416032,"/size":80,"@id":"DefDlgProcA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":599264,"/size":272,"@id":"DrawCaptionTempA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416080,"/size":80,"@id":"DefDlgProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599312,"/size":272,"@id":"DrawCaptionTempA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191076,"/size":140,"@id":"MDICheckCascadeRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212992,"/size":16,"@id":"NtUserSetCapture"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358304,"/size":32,"@id":"ScrollBarWndProcA"}

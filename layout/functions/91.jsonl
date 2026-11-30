@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":570864,"/size":16,"@id":"ActivateKeyboardLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570912,"/size":16,"@id":"ActivateKeyboardLayout"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112560,"/size":224,"@id":"CreateDialogParamW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492176,"/size":192,"@id":"DdeKeepStringHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":420932,"/size":252,"@id":"ECCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492224,"/size":192,"@id":"DdeKeepStringHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420980,"/size":252,"@id":"ECCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101536,"/size":48,"@id":"EnumWindows"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413648,"/size":112,"@id":"FreeDDElParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413696,"/size":112,"@id":"FreeDDElParam"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211136,"/size":16,"@id":"GetKeyboardState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33088,"/size":400,"@id":"LoadDIB"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481272,"/size":388,"@id":"SLReplaceSel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543072,"/size":40,"@id":"TrackPopupMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481320,"/size":388,"@id":"SLReplaceSel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543120,"/size":40,"@id":"TrackPopupMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372004,"/size":92,"@id":"xxxCBGetTextLengthHelper"}

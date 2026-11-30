@@ -1,5 +1,5 @@
 {"/rva":663120,"/size":0,"/vaddr":6443114064,"@id":"??_C@_0BB@BPOEGBEM@ImmSetOpenStatus?$AA@"}
-{"/rva":604800,"/size":32,"/vaddr":6443055744,"@id":"GetAwarenessFromDpiAwarenessContext"}
+{"/rva":604848,"/size":32,"/vaddr":6443055792,"@id":"GetAwarenessFromDpiAwarenessContext"}
 {"/rva":175044,"/size":76,"/vaddr":6442625988,"@id":"GetParentDialog"}
 {"/rva":90336,"/size":1248,"/vaddr":6442541280,"@id":"RealGetSystemMetrics"}
 {"/rva":41552,"/size":208,"/vaddr":6442492496,"@id":"RegisterIMEClass"}

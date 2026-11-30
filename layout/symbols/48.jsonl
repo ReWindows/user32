@@ -1,10 +1,10 @@
-{"/rva":608448,"/size":0,"/vaddr":6443059392,"@id":"#ordinal2570"}
-{"/rva":587156,"/size":456,"/vaddr":6443038100,"@id":"AddLink"}
+{"/rva":608496,"/size":0,"/vaddr":6443059440,"@id":"#ordinal2570"}
+{"/rva":587204,"/size":456,"/vaddr":6443038148,"@id":"AddLink"}
 {"/rva":210048,"/size":0,"/vaddr":6442660992,"@id":"CheckProcessForClipboardAccess"}
 {"/rva":205856,"/size":64,"/vaddr":6442656800,"@id":"CreateDesktopA"}
 {"/rva":409456,"/size":144,"/vaddr":6442860400,"@id":"DdeImpersonateClient"}
-{"/rva":491184,"/size":52,"/vaddr":6442942128,"@id":"EnumHwndDlgChildProc"}
-{"/rva":606288,"/size":80,"/vaddr":6443057232,"@id":"GrayStringW"}
+{"/rva":491232,"/size":52,"/vaddr":6442942176,"@id":"EnumHwndDlgChildProc"}
+{"/rva":606336,"/size":80,"/vaddr":6443057280,"@id":"GrayStringW"}
 {"/rva":146976,"/size":304,"/vaddr":6442597920,"@id":"IsIconic"}
 {"/rva":212224,"/size":16,"/vaddr":6442663168,"@id":"NtUserKillTimer"}
 {"/rva":213056,"/size":16,"/vaddr":6442664000,"@id":"NtUserSetCoreWindow"}

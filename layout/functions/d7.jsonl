@@ -5,5 +5,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":162384,"/size":56,"@id":"LoadAcceleratorsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183392,"/size":1308,"@id":"MDIClientWndProcWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85948,"/size":72,"@id":"SetThreadDpiAwarenessContextFromWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":603712,"/size":112,"@id":"SyncSoftKbdState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603760,"/size":112,"@id":"SyncSoftKbdState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112156,"/size":52,"@id":"ValidateHSZ"}

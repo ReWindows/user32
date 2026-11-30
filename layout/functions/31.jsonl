@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":212704,"/size":16,"@id":"#ordinal2542"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418240,"/size":464,"@id":"IsDialogMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418288,"/size":464,"@id":"IsDialogMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128256,"/size":208,"@id":"IsProcessDPIAware"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13292,"/size":404,"@id":"LoadCursorIconFromFileMap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212768,"/size":16,"@id":"NtUserReleaseDwmHitTestWaiters"}

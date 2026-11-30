@@ -1,12 +1,12 @@
 {"/rva":71472,"/size":320,"/vaddr":6442522416,"@id":"CallWindowProcW"}
 {"/rva":359680,"/size":128,"/vaddr":6442810624,"@id":"CopyAcceleratorTableA"}
-{"/rva":492368,"/size":32,"/vaddr":6442943312,"@id":"DdeQueryStringA"}
-{"/rva":616448,"/size":224,"/vaddr":6443067392,"@id":"DrawCaptionTempW"}
+{"/rva":492416,"/size":32,"/vaddr":6442943360,"@id":"DdeQueryStringA"}
+{"/rva":616496,"/size":224,"/vaddr":6443067440,"@id":"DrawCaptionTempW"}
 {"/rva":97532,"/size":52,"/vaddr":6442548476,"@id":"GetNonChildAncestor"}
-{"/rva":528084,"/size":80,"/vaddr":6442979028,"@id":"LBGetVariableHeightItemHeight"}
+{"/rva":528132,"/size":80,"/vaddr":6442979076,"@id":"LBGetVariableHeightItemHeight"}
 {"/rva":213040,"/size":0,"/vaddr":6442663984,"@id":"NtUserSetTimer"}
 {"/rva":673328,"/size":0,"/vaddr":6443124272,"@id":"SEBbuttons"}
-{"/rva":485388,"/size":220,"/vaddr":6442936332,"@id":"SLCreate"}
+{"/rva":485436,"/size":220,"/vaddr":6442936380,"@id":"SLCreate"}
 {"/rva":736336,"/size":0,"/vaddr":6443187280,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-2-0"}
 {"/rva":650048,"/size":0,"/vaddr":6443100992,"@id":"__imp_GdiLoadType1Fonts"}
 {"/rva":656808,"/size":0,"/vaddr":6443107752,"@id":"__imp_NtUserBeginPaint"}

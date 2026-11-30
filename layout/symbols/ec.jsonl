@@ -5,9 +5,9 @@
 {"/rva":212192,"/size":0,"/vaddr":6442663136,"@id":"IsTouchWindow"}
 {"/rva":210096,"/size":16,"/vaddr":6442661040,"@id":"NtUserChildWindowFromPointEx"}
 {"/rva":213552,"/size":0,"/vaddr":6442664496,"@id":"NtUserSetWindowPos"}
-{"/rva":574912,"/size":16,"/vaddr":6443025856,"@id":"RIMObserveNextInput"}
-{"/rva":574928,"/size":16,"/vaddr":6443025872,"@id":"RIMUnregisterForInput"}
-{"/rva":473240,"/size":1000,"/vaddr":6442924184,"@id":"SLDrawLine"}
+{"/rva":574960,"/size":16,"/vaddr":6443025904,"@id":"RIMObserveNextInput"}
+{"/rva":574976,"/size":16,"/vaddr":6443025920,"@id":"RIMUnregisterForInput"}
+{"/rva":473288,"/size":1000,"/vaddr":6442924232,"@id":"SLDrawLine"}
 {"/rva":10000,"/size":32,"/vaddr":6442460944,"@id":"SetCITInfo"}
 {"/rva":197760,"/size":0,"/vaddr":6442648704,"@id":"SetClipboardViewer"}
 {"/rva":769744,"/size":0,"/vaddr":6443220688,"@id":"__hmod__ext_ms_win_edputil_policy_l1_1_0_dll"}

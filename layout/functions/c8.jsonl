@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":114488,"/size":164,"@id":"CliReadRegistryValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":598112,"/size":136,"@id":"DdeSetUserHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416112,"/size":368,"@id":"GetDlgItemInt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":598160,"/size":136,"@id":"DdeSetUserHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416160,"/size":368,"@id":"GetDlgItemInt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136848,"/size":116,"@id":"InsertMenuItemW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464888,"/size":312,"@id":"MLMoveSelection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464936,"/size":312,"@id":"MLMoveSelection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160940,"/size":160,"@id":"SetWindowsHookExAW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560032,"/size":8992,"@id":"SoftModalMessageBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560080,"/size":8992,"@id":"SoftModalMessageBox"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215780,"/size":36,"@id":"__GSHandlerCheck"}
-{"/cfg_edges":[],"/instructions":[],"/rva":619136,"/size":176,"@id":"fnCOPYGLOBALDATA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619184,"/size":176,"@id":"fnCOPYGLOBALDATA"}

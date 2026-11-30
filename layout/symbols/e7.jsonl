@@ -6,7 +6,7 @@
 {"/rva":148768,"/size":16,"/vaddr":6442599712,"@id":"RealSetScrollInfo"}
 {"/rva":166112,"/size":32,"/vaddr":6442617056,"@id":"ReplyMessage"}
 {"/rva":149248,"/size":48,"/vaddr":6442600192,"@id":"SetRect"}
-{"/rva":587104,"/size":52,"/vaddr":6443038048,"@id":"UnlockUMHandleList"}
+{"/rva":587152,"/size":52,"/vaddr":6443038096,"@id":"UnlockUMHandleList"}
 {"/rva":361648,"/size":208,"/vaddr":6442812592,"@id":"WowServerLoadCreateCursorIcon"}
 {"/rva":651712,"/size":0,"/vaddr":6443102656,"@id":"__imp_CreateThread"}
 {"/rva":803024,"/size":0,"/vaddr":6443253968,"@id":"__imp_EdpSetSourceAppIdForClipboard"}

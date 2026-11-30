@@ -4,9 +4,9 @@
 {"/rva":211136,"/size":16,"/vaddr":6442662080,"@id":"NtUserGetKeyboardState"}
 {"/rva":88112,"/size":96,"/vaddr":6442539056,"@id":"RealDefWindowProcA"}
 {"/rva":171360,"/size":64,"/vaddr":6442622304,"@id":"RegisterDeviceNotificationW"}
-{"/rva":608048,"/size":32,"/vaddr":6443058992,"@id":"RegisterKeyboardCorrectionCallout"}
+{"/rva":608096,"/size":32,"/vaddr":6443059040,"@id":"RegisterKeyboardCorrectionCallout"}
 {"/rva":213920,"/size":16,"/vaddr":6442664864,"@id":"UpdateWindowInputSinkHints"}
-{"/rva":613264,"/size":96,"/vaddr":6443064208,"@id":"__ClientWOWTask16SchedNotify"}
+{"/rva":613312,"/size":96,"/vaddr":6443064256,"@id":"__ClientWOWTask16SchedNotify"}
 {"/rva":656192,"/size":0,"/vaddr":6443107136,"@id":"__imp_NtUserGetLayeredWindowAttributes"}
 {"/rva":655744,"/size":0,"/vaddr":6443106688,"@id":"__imp_NtUserInteractiveControlQueryUsage"}
 {"/rva":653528,"/size":0,"/vaddr":6443104472,"@id":"__imp_NtUserSetProcessDpiAwarenessContext"}

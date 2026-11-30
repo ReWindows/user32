@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":9344,"/size":112,"@id":"GetNextDlgTabItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139312,"/size":592,"@id":"MapWindowPoints"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86020,"/size":540,"@id":"UserCallDlgProcCheckWow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615984,"/size":144,"@id":"__fnSENTDDEMSG"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616032,"/size":144,"@id":"__fnSENTDDEMSG"}

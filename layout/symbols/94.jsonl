@@ -1,7 +1,7 @@
 {"/rva":168240,"/size":48,"/vaddr":6442619184,"@id":"BeginDeferWindowPos"}
-{"/rva":603824,"/size":16,"/vaddr":6443054768,"@id":"CharLowerBuffAStub"}
+{"/rva":603872,"/size":16,"/vaddr":6443054816,"@id":"CharLowerBuffAStub"}
 {"/rva":384960,"/size":124,"/vaddr":6442835904,"@id":"DlgDirSelectComboBoxExW"}
-{"/rva":604704,"/size":64,"/vaddr":6443055648,"@id":"FlashWindow"}
+{"/rva":604752,"/size":64,"/vaddr":6443055696,"@id":"FlashWindow"}
 {"/rva":210672,"/size":16,"/vaddr":6442661616,"@id":"NtUserEnumDisplayMonitors"}
 {"/rva":210720,"/size":16,"/vaddr":6442661664,"@id":"NtUserFrostCrashedWindow"}
 {"/rva":211328,"/size":16,"/vaddr":6442662272,"@id":"NtUserGetPointerDeviceProperties"}

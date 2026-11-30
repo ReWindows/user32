@@ -2,12 +2,12 @@
 {"/rva":210768,"/size":0,"/vaddr":6442661712,"@id":"GetCIMSSM"}
 {"/rva":355456,"/size":176,"/vaddr":6442806400,"@id":"GetGestureInfo"}
 {"/rva":676008,"/size":0,"/vaddr":6443126952,"@id":"IID_IDropTarget"}
-{"/rva":603632,"/size":80,"/vaddr":6443054576,"@id":"ImeWndProcA"}
+{"/rva":603680,"/size":80,"/vaddr":6443054624,"@id":"ImeWndProcA"}
 {"/rva":142432,"/size":384,"/vaddr":6442593376,"@id":"InternalEnumObjects"}
-{"/rva":547952,"/size":3536,"/vaddr":6442998896,"@id":"MB_CalcDialogSize"}
+{"/rva":548000,"/size":3536,"/vaddr":6442998944,"@id":"MB_CalcDialogSize"}
 {"/rva":123040,"/size":608,"/vaddr":6442573984,"@id":"MsgWaitForMultipleObjectsEx"}
-{"/rva":574928,"/size":0,"/vaddr":6443025872,"@id":"RIMOnTimerNotification"}
-{"/rva":414356,"/size":488,"/vaddr":6442865300,"@id":"_ClientCopyDDEIn1"}
+{"/rva":574976,"/size":0,"/vaddr":6443025920,"@id":"RIMOnTimerNotification"}
+{"/rva":414404,"/size":488,"/vaddr":6442865348,"@id":"_ClientCopyDDEIn1"}
 {"/rva":80176,"/size":832,"/vaddr":6442531120,"@id":"_GetWindowRect"}
 {"/rva":650752,"/size":0,"/vaddr":6443101696,"@id":"__imp_DeleteDC"}
 {"/rva":652312,"/size":0,"/vaddr":6443103256,"@id":"__imp_EventRegister"}

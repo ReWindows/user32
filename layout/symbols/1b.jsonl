@@ -1,6 +1,6 @@
 {"/rva":208784,"/size":0,"/vaddr":6442659728,"@id":"#ordinal1554"}
 {"/rva":668672,"/size":0,"/vaddr":6443119616,"@id":"??_C@_1BA@CIHEGHHL@?$AAL?$AAi?$AAs?$AAt?$AAB?$AAo?$AAx?$AA?$AA@"}
-{"/rva":449072,"/size":444,"/vaddr":6442900016,"@id":"EditWndProcWorker"}
+{"/rva":449120,"/size":444,"/vaddr":6442900064,"@id":"EditWndProcWorker"}
 {"/rva":110872,"/size":284,"/vaddr":6442561816,"@id":"GetSizeDialogTemplate"}
 {"/rva":403216,"/size":400,"/vaddr":6442854160,"@id":"InitiateEnumerationProc"}
 {"/rva":212256,"/size":16,"/vaddr":6442663200,"@id":"NtUserLockWindowStation"}
@@ -11,5 +11,5 @@
 {"/rva":655768,"/size":0,"/vaddr":6443106712,"@id":"__imp_NtUserInjectMouseInput"}
 {"/rva":653456,"/size":0,"/vaddr":6443104400,"@id":"__imp_NtUserPaintDesktop"}
 {"/rva":653136,"/size":0,"/vaddr":6443104080,"@id":"__imp_NtUserShutdownBlockReasonCreate"}
-{"/rva":513280,"/size":460,"/vaddr":6442964224,"@id":"xxxNewITopEx"}
+{"/rva":513328,"/size":460,"/vaddr":6442964272,"@id":"xxxNewITopEx"}
 {"/rva":652272,"/size":0,"/vaddr":6443103216,"@id":"api-ms-win-core-windowserrorreporting-l1-1-0_NULL_THUNK_DATA"}

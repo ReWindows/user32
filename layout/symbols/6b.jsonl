@@ -1,5 +1,5 @@
 {"/rva":171664,"/size":144,"/vaddr":6442622608,"@id":"CreateWindowExA"}
-{"/rva":438556,"/size":1440,"/vaddr":6442889500,"@id":"ECSetEditClip"}
+{"/rva":438604,"/size":1440,"/vaddr":6442889548,"@id":"ECSetEditClip"}
 {"/rva":172816,"/size":24,"/vaddr":6442623760,"@id":"EnableWindow"}
 {"/rva":142848,"/size":288,"/vaddr":6442593792,"@id":"EnumDisplaySettingsExW"}
 {"/rva":209904,"/size":16,"/vaddr":6442660848,"@id":"NtUserAcquireInteractiveControlBackgroundAccess"}
@@ -8,7 +8,7 @@
 {"/rva":212416,"/size":0,"/vaddr":6442663360,"@id":"NtUserPaintMenuBar"}
 {"/rva":213440,"/size":0,"/vaddr":6442664384,"@id":"NtUserSetThreadInputBlocked"}
 {"/rva":213472,"/size":0,"/vaddr":6442664416,"@id":"NtUserSetWindowBand"}
-{"/rva":632928,"/size":816,"/vaddr":6443083872,"@id":"RealDrawFrameControl"}
+{"/rva":632976,"/size":816,"/vaddr":6443083920,"@id":"RealDrawFrameControl"}
 {"/rva":14620,"/size":888,"/vaddr":6442465564,"@id":"RepositionRect"}
 {"/rva":213536,"/size":16,"/vaddr":6442664480,"@id":"SetWindowPlacement"}
 {"/rva":111572,"/size":44,"/vaddr":6442562516,"@id":"SkipSz"}

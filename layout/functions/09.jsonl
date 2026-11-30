@@ -3,8 +3,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":162256,"/size":128,"@id":"DestroyAcceleratorTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160864,"/size":48,"@id":"GetIconInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212128,"/size":16,"@id":"IsMouseInPointerEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452860,"/size":596,"@id":"MLChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452908,"/size":596,"@id":"MLChar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213712,"/size":16,"@id":"NtUserDiscardPointerFrameMessages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214032,"/size":16,"@id":"NtUserWaitMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136964,"/size":316,"@id":"ThunkedMenuItemInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":598448,"/size":40,"@id":"UnlinkTransaction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":598496,"/size":40,"@id":"UnlinkTransaction"}

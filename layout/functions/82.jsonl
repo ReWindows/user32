@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":129068,"/size":240,"@id":"DT_BreakAWord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517320,"/size":448,"@id":"DlgDirSelectHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517368,"/size":448,"@id":"DlgDirSelectHelper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210816,"/size":16,"@id":"GetClipCursor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211744,"/size":16,"@id":"GetWindowFeedbackSetting"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406044,"/size":292,"@id":"IsSeShutdownNameEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410776,"/size":296,"@id":"ProcessAsyncDDEMsg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608352,"/size":16,"@id":"SetPhysicalCursorPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410832,"/size":296,"@id":"ProcessAsyncDDEMsg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608400,"/size":16,"@id":"SetPhysicalCursorPos"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9164,"/size":180,"@id":"UnInitDManipHook"}

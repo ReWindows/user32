@@ -1,11 +1,11 @@
 {"/rva":663192,"/size":0,"/vaddr":6443114136,"@id":"??_C@_0N@OLIMKHEA@ImmNotifyIME?$AA@"}
 {"/rva":133008,"/size":568,"/vaddr":6442583952,"@id":"DT_GetLineBreak"}
 {"/rva":357088,"/size":32,"/vaddr":6442808032,"@id":"DesktopWndProcA"}
-{"/rva":502724,"/size":120,"/vaddr":6442953668,"@id":"IsSelected"}
-{"/rva":497728,"/size":112,"/vaddr":6442948672,"@id":"LBCalcAllocNeeded"}
+{"/rva":502772,"/size":120,"/vaddr":6442953716,"@id":"IsSelected"}
+{"/rva":497776,"/size":112,"/vaddr":6442948720,"@id":"LBCalcAllocNeeded"}
 {"/rva":210240,"/size":16,"/vaddr":6442661184,"@id":"NtUserCreateDCompositionHwndTarget"}
 {"/rva":214000,"/size":16,"/vaddr":6442664944,"@id":"NtUserWaitAvailableMessageEx"}
-{"/rva":479184,"/size":720,"/vaddr":6442930128,"@id":"SLMouseMotion"}
+{"/rva":479232,"/size":720,"/vaddr":6442930176,"@id":"SLMouseMotion"}
 {"/rva":177984,"/size":32,"/vaddr":6442628928,"@id":"SetParentStub"}
 {"/procedure_size":28,"/rva":217380,"/size":28,"/vaddr":6442668324,"@id":"SetWindowRgn$fin$0"}
 {"/rva":216224,"/size":0,"/vaddr":6442667168,"@id":"VRipOutput"}

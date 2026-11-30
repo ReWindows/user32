@@ -2,12 +2,12 @@
 {"/rva":666496,"/size":0,"/vaddr":6443117440,"@id":"??_C@_0BG@ENBOCIEO@AvSetMmThreadPriority?$AA@"}
 {"/rva":666392,"/size":0,"/vaddr":6443117336,"@id":"??_C@_1BG@LNIDPFMN@?$AAc?$AAs?$AAr?$AAs?$AAr?$AAv?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
 {"/rva":210304,"/size":0,"/vaddr":6442661248,"@id":"DestroyDCompositionHwndTarget"}
-{"/rva":604640,"/size":32,"/vaddr":6443055584,"@id":"EnableMiPShellThread"}
+{"/rva":604688,"/size":32,"/vaddr":6443055632,"@id":"EnableMiPShellThread"}
 {"/rva":191216,"/size":964,"/vaddr":6442642160,"@id":"GetCascadeWindowPos"}
 {"/rva":160032,"/size":48,"/vaddr":6442610976,"@id":"GetDpiForMonitorInternal"}
 {"/rva":157408,"/size":48,"/vaddr":6442608352,"@id":"RealGetWindowClassW"}
 {"/rva":359600,"/size":0,"/vaddr":6442810544,"@id":"RegisterPointerInputTargetEx"}
-{"/rva":539232,"/size":944,"/vaddr":6442990176,"@id":"TileWindowsEnum"}
+{"/rva":539280,"/size":944,"/vaddr":6442990224,"@id":"TileWindowsEnum"}
 {"/rva":157456,"/size":80,"/vaddr":6442608400,"@id":"TranslateMessageEx"}
 {"/rva":214016,"/size":16,"/vaddr":6442664960,"@id":"WaitForRedirectionStartComplete"}
 {"/rva":404928,"/size":352,"/vaddr":6442855872,"@id":"WaitForZombieTerminate"}
@@ -17,6 +17,6 @@
 {"/rva":651824,"/size":0,"/vaddr":6443102768,"@id":"__imp_RegDeleteKeyExW"}
 {"/rva":215488,"/size":32,"/vaddr":6442666432,"@id":"__imp_load_EdpIsUIPolicyEvaluationEnabledForThread"}
 {"/rva":209652,"/size":236,"/vaddr":6442660596,"@id":"__security_init_cookie"}
-{"/rva":506708,"/size":480,"/vaddr":6442957652,"@id":"xxxLBDrawLBItem"}
-{"/rva":510888,"/size":1792,"/vaddr":6442961832,"@id":"xxxLBoxCtlKeyInput"}
+{"/rva":506756,"/size":480,"/vaddr":6442957700,"@id":"xxxLBDrawLBItem"}
+{"/rva":510936,"/size":1792,"/vaddr":6442961880,"@id":"xxxLBoxCtlKeyInput"}
 {"/rva":651872,"/size":0,"/vaddr":6443102816,"@id":"api-ms-win-core-registry-l1-1-0_NULL_THUNK_DATA"}

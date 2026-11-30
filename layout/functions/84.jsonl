@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":537008,"/size":128,"@id":"CreateMDIWindowA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":642472,"/size":84,"@id":"EnumPwndDlgChildProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537056,"/size":128,"@id":"CreateMDIWindowA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642520,"/size":84,"@id":"EnumPwndDlgChildProc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94512,"/size":96,"@id":"GetResizeBorderWidthInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171808,"/size":80,"@id":"__ClientWaitMessageExMPH"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150016,"/size":240,"@id":"__fnINLPCREATESTRUCT"}
