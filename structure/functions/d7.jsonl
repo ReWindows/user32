@@ -7,4 +7,5 @@
 {"@id":"CreateWindowStationA","symbol_ids":["CreateWindowStationA"]}
 {"@id":"InitializeLpkHooks","symbol_ids":["InitializeLpkHooks"]}
 {"@id":"LoadAcceleratorsW","symbol_ids":["LoadAcceleratorsW"]}
+{"@id":"NtRIMGetDevicePreparsedDataLockfree","symbol_ids":["NtRIMGetDevicePreparsedDataLockfree","RIMGetDevicePreparsedDataLockfree"]}
 {"@id":"__ClientCallLocalMouseHooks","symbol_ids":["__ClientCallLocalMouseHooks"]}

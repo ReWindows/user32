@@ -5,6 +5,5 @@
 {"@id":"?xxxLBSetCaret@@YAXPEAUtagLBIV@@H@Z","symbol_ids":["?xxxLBSetCaret@@YAXPEAUtagLBIV@@H@Z"]}
 {"@id":"GetThreadDpiAwarenessContext","symbol_ids":["GetThreadDpiAwarenessContext"]}
 {"@id":"GetWindowRect$filt$0","symbol_ids":["GetWindowRect$filt$0"]}
-{"@id":"SetCursorPos","symbol_ids":["SetCursorPos","SetPhysicalCursorPos"]}
 {"@id":"__ClientImmLoadLayout","symbol_ids":["__ClientImmLoadLayout"]}
 {"@id":"__imp_load_EdpSetEnterpriseIdForClipboard","symbol_ids":["__imp_load_EdpSetEnterpriseIdForClipboard"]}

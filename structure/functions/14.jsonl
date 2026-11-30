@@ -10,8 +10,8 @@
 {"@id":"CreateWindowExW","symbol_ids":["CreateWindowExW"]}
 {"@id":"EnableMenuItem$filt$0","symbol_ids":["EnableMenuItem$filt$0"]}
 {"@id":"GetClassLongPtrA","symbol_ids":["GetClassLongPtrA"]}
+{"@id":"NtRIMGetSourceProcessId","symbol_ids":["NtRIMGetSourceProcessId","RIMGetSourceProcessId"]}
 {"@id":"PeekMessageW","symbol_ids":["PeekMessageW"]}
-{"@id":"RIMReadInput","symbol_ids":["RIMReadInput"]}
 {"@id":"SetClipboardData","symbol_ids":["SetClipboardData"]}
 {"@id":"SetMessageExtraInfo","symbol_ids":["SetMessageExtraInfo"]}
 {"@id":"SetWindowsHookW","symbol_ids":["SetWindowsHookW"]}

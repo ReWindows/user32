@@ -5,6 +5,5 @@
 {"@id":"?HelpMenu@@YAIPEAUHWND__@@PEAUtagPOINT@@@Z","symbol_ids":["?HelpMenu@@YAIPEAUHWND__@@PEAUtagPOINT@@@Z"]}
 {"@id":"EnumDesktopWindows","symbol_ids":["EnumDesktopWindows"]}
 {"@id":"GetCaretPos","symbol_ids":["GetCaretPos","NtUserGetCaretPos"]}
-{"@id":"RegisterDeviceNotificationW","symbol_ids":["RegisterDeviceNotificationW"]}
 {"@id":"__ClientWOWTask16SchedNotify","symbol_ids":["__ClientWOWTask16SchedNotify"]}
 {"@id":"__imp_load_EdpGetContextForWindow","symbol_ids":["__imp_load_EdpGetContextForWindow"]}

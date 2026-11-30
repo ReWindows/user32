@@ -9,7 +9,6 @@
 {"@id":"GetGUIThreadInfo","symbol_ids":["GetGUIThreadInfo","NtUserGetGUIThreadInfo"]}
 {"@id":"GetShellChangeNotifyWindow","symbol_ids":["GetShellChangeNotifyWindow"]}
 {"@id":"IsInDesktopWindowBand$filt$0","symbol_ids":["IsInDesktopWindowBand$filt$0"]}
-{"@id":"MITDisableMouseIntercept","symbol_ids":["MITDisableMouseIntercept"]}
 {"@id":"RegisterTouchWindow","symbol_ids":["RegisterTouchWindow"]}
 {"@id":"__ClientCopyDDEOut1","symbol_ids":["__ClientCopyDDEOut1"]}
 {"@id":"__fnINLPUAHDRAWMENU","symbol_ids":["__fnINLPUAHDRAWMENU","__fnINLPUAHINITMENU","__fnINLPUAHNCPAINTMENUPOPUP","__fnINOUTNEXTMENU"]}

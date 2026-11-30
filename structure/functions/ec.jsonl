@@ -6,6 +6,4 @@
 {"@id":"GetSystemMetricsForDpi","symbol_ids":["GetSystemMetricsForDpi"]}
 {"@id":"IsTouchWindow","symbol_ids":["IsTouchWindow","NtUserIsTouchWindow"]}
 {"@id":"NtUserSetWindowPos","symbol_ids":["NtUserSetWindowPos","SetWindowPos"]}
-{"@id":"RIMObserveNextInput","symbol_ids":["RIMObserveNextInput"]}
-{"@id":"RIMUnregisterForInput","symbol_ids":["RIMUnregisterForInput"]}
 {"@id":"SetClipboardViewer","symbol_ids":["SetClipboardViewer","SetClipboardViewerStub"]}

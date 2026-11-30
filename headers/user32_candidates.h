@@ -13,7 +13,6 @@
 #include "utilities/CGetMessageHook.h"
 #include "utilities/CCallWndProcHook.h"
 #include "utilities/CMouseHook.h"
-#include "utilities/CAutoGdiCallerTelemetry.h"
 #include "utilities/ClientWindowInfoClass.h"
 #include "utilities/PerfRegion.h"
 #include "utilities/Pointer.h"

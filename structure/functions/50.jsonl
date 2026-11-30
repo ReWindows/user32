@@ -7,6 +7,7 @@
 {"@id":"HungWindowFromGhostWindow","symbol_ids":["HungWindowFromGhostWindow","NtUserHungWindowFromGhostWindow"]}
 {"@id":"IsThreadDesktopComposited","symbol_ids":["IsThreadDesktopComposited"]}
 {"@id":"NtUserPerMonitorDPIPhysicalToLogicalPoint","symbol_ids":["NtUserPerMonitorDPIPhysicalToLogicalPoint","PhysicalToLogicalPointForPerMonitorDPI"]}
+{"@id":"NtUserRemoveVisualIdentifier","symbol_ids":["NtUserRemoveVisualIdentifier","RemoveVisualIdentifier"]}
 {"@id":"SetWindowsHookExA","symbol_ids":["SetWindowsHookExA"]}
 {"@id":"SwitchDesktopWithFade","symbol_ids":["SwitchDesktopWithFade"]}
 {"@id":"__ClientLoadStringW","symbol_ids":["__ClientLoadStringW"]}

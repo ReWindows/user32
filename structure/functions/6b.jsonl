@@ -5,7 +5,7 @@
 {"@id":"CreateWindowExA","symbol_ids":["CreateWindowExA"]}
 {"@id":"EnableWindow","symbol_ids":["EnableWindow"]}
 {"@id":"EnumDisplaySettingsExW","symbol_ids":["EnumDisplaySettingsExW"]}
-{"@id":"MITDeactivateInputProcessing","symbol_ids":["MITDeactivateInputProcessing"]}
+{"@id":"NtRIMUnregisterForInput","symbol_ids":["NtRIMUnregisterForInput","RIMUnregisterForInput"]}
 {"@id":"NtUserPaintMenuBar","symbol_ids":["NtUserPaintMenuBar","PaintMenuBar"]}
 {"@id":"NtUserSetThreadInputBlocked","symbol_ids":["NtUserSetThreadInputBlocked","SetThreadInputBlocked"]}
 {"@id":"NtUserSetWindowBand","symbol_ids":["NtUserSetWindowBand","SetWindowBand"]}

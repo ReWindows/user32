@@ -6,7 +6,7 @@
 {"@id":"CharUpperBuffA","symbol_ids":["CharUpperBuffA","CharUpperBuffAStub"]}
 {"@id":"DrawPushButton","symbol_ids":["DrawPushButton"]}
 {"@id":"SetPropA","symbol_ids":["SetPropA"]}
-{"@id":"__ClientCallDummyCallback","symbol_ids":["__ClientCallDummyCallback"]}
+{"@id":"__ClientCallDummyCallback","symbol_ids":["__ClientCallDummyCallback","__ClientCallDummyCallback2"]}
 {"@id":"__fnINCNTOUTSTRINGNULL","symbol_ids":["__fnINCNTOUTSTRINGNULL","__fnPOUTLPINT"]}
 {"@id":"__xxxClientCallDefaultInputHandler","symbol_ids":["__xxxClientCallDefaultInputHandler"]}
 {"@id":"_guard_dispatch_icall_nop","symbol_ids":["_guard_dispatch_icall_nop"]}

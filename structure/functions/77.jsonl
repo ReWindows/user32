@@ -1,5 +1,6 @@
 {"@id":"#ordinal2507","symbol_ids":["#ordinal2507","NtUserSetAutoRotation"]}
 {"@id":"#ordinal2639","symbol_ids":["#ordinal2639","NtSetCursorInputSpace"]}
+{"@id":"?DIBFromBitmap@@YAPEAXPEAUHBITMAP__@@PEAUHDC__@@@Z","symbol_ids":["?DIBFromBitmap@@YAPEAXPEAUHBITMAP__@@PEAUHDC__@@@Z","DIBFromBitmap"]}
 {"@id":"?LBCalcAllocNeeded@@YAHPEAUtagLBIV@@HPEAI@Z","symbol_ids":["?LBCalcAllocNeeded@@YAHPEAUtagLBIV@@HPEAI@Z"]}
 {"@id":"ClientToScreen$filt$0","symbol_ids":["ClientToScreen$filt$0"]}
 {"@id":"DlgDirListComboBoxA","symbol_ids":["DlgDirListComboBoxA"]}

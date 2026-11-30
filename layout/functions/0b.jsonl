@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":93984,"/size":256,"@id":"CallWindowProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322064,"/size":128,"@id":"CopyAcceleratorTableA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427856,"/size":32,"@id":"DdeQueryStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527424,"/size":224,"@id":"DrawCaptionTempW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74564,"/size":60,"@id":"GetNonChildAncestor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211984,"/size":16,"@id":"NtUserSetTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220671,"/size":12,"@id":"memset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536432,"/size":388,"@id":"?RemoveGaps@@YAHPEAUtagRECT@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91232,"/size":256,"@id":"CallWindowProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317856,"/size":128,"@id":"CopyAcceleratorTableA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423504,"/size":32,"@id":"DdeQueryStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521648,"/size":224,"@id":"DrawCaptionTempW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166700,"/size":48,"@id":"GetNonChildAncestor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211536,"/size":16,"@id":"NtUserSetTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214399,"/size":12,"@id":"memset"}

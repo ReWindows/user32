@@ -4,4 +4,5 @@
 {"@id":"?StringDuplicateW@@YAPEAGPEBG@Z","symbol_ids":["?StringDuplicateW@@YAPEAGPEBG@Z"]}
 {"@id":"GetNextDlgTabItem","symbol_ids":["GetNextDlgTabItem"]}
 {"@id":"MapWindowPoints","symbol_ids":["MapWindowPoints"]}
+{"@id":"NtRIMSetTestModeStatus","symbol_ids":["NtRIMSetTestModeStatus","RIMSetTestModeStatus"]}
 {"@id":"__fnSENTDDEMSG","symbol_ids":["__fnSENTDDEMSG"]}

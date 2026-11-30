@@ -3,5 +3,4 @@
 {"@id":"#ordinal2635","symbol_ids":["#ordinal2635","IsWindowGdiScaledX"]}
 {"@id":"?ECEnableDisableIME@@YAXPEAUtagED@@@Z","symbol_ids":["?ECEnableDisableIME@@YAXPEAUtagED@@@Z"]}
 {"@id":"GetDpiFromDpiAwarenessContext","symbol_ids":["GetDpiFromDpiAwarenessContext"]}
-{"@id":"MITRegisterManipulationThread","symbol_ids":["MITRegisterManipulationThread"]}
 {"@id":"NtUserWindowFromDC","symbol_ids":["NtUserWindowFromDC","WindowFromDC"]}

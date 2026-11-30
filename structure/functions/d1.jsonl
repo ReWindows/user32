@@ -5,3 +5,4 @@
 {"@id":"GetWindowLongW$filt$0","symbol_ids":["GetWindowLongW$filt$0"]}
 {"@id":"IsWindow$filt$0","symbol_ids":["IsWindow$filt$0"]}
 {"@id":"LookupIconIdFromDirectory","symbol_ids":["LookupIconIdFromDirectory"]}
+{"@id":"NtRIMReadInput","symbol_ids":["NtRIMReadInput","RIMReadInput"]}

@@ -6,7 +6,6 @@
 {"@id":"?SLGetClipRect@@YAXPEAUtagED@@PEAUHDC__@@KHPEAUtagRECT@@@Z","symbol_ids":["?SLGetClipRect@@YAXPEAUtagED@@PEAUHDC__@@KHPEAUtagRECT@@@Z"]}
 {"@id":"CreateDialogIndirectParamAorW","symbol_ids":["CreateDialogIndirectParamAorW"]}
 {"@id":"IsChild","symbol_ids":["IsChild"]}
-{"@id":"RIMGetDevicePreparsedDataLockfree","symbol_ids":["RIMGetDevicePreparsedDataLockfree"]}
 {"@id":"RecordShutdownReason","symbol_ids":["RecordShutdownReason"]}
 {"@id":"StrEqualIW","symbol_ids":["StrEqualIW"]}
 {"@id":"wvsprintfW","symbol_ids":["wvsprintfW"]}

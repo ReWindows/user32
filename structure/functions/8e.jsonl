@@ -5,7 +5,6 @@
 {"@id":"?xxxLBInsertItem@@YAHPEAUtagLBIV@@PEAGHI@Z","symbol_ids":["?xxxLBInsertItem@@YAHPEAUtagLBIV@@PEAGHI@Z","xxxLBInsertItem"]}
 {"@id":"DrawFrameControl","symbol_ids":["DrawFrameControl"]}
 {"@id":"PrivateExtractIconsW","symbol_ids":["PrivateExtractIconsW"]}
-{"@id":"RIMDeviceIoControl","symbol_ids":["RIMDeviceIoControl"]}
 {"@id":"SetClassLongPtrA","symbol_ids":["SetClassLongPtrA"]}
 {"@id":"SetProcessDpiAwarenessContext","symbol_ids":["SetProcessDpiAwarenessContext"]}
 {"@id":"SwapMouseButton","symbol_ids":["SwapMouseButton"]}

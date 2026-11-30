@@ -5,6 +5,7 @@
 {"@id":"?MLDeleteText@@YAKPEAUtagED@@@Z","symbol_ids":["?MLDeleteText@@YAKPEAUtagED@@@Z"]}
 {"@id":"?ScaleDPIRect@@YAXPEAUtagRECT@@0GGUtagPOINT@@1@Z","symbol_ids":["?ScaleDPIRect@@YAXPEAUtagRECT@@0GGUtagPOINT@@1@Z"]}
 {"@id":"?xxxPressButton@@YAXPEAUtagCBox@@H@Z","symbol_ids":["?xxxPressButton@@YAXPEAUtagCBox@@H@Z"]}
+{"@id":"NtRIMGetDevicePreparsedData","symbol_ids":["NtRIMGetDevicePreparsedData","RIMGetDevicePreparsedData"]}
 {"@id":"NtUserSetSystemMenu","symbol_ids":["NtUserSetSystemMenu","SetSystemMenu"]}
 {"@id":"SystemParametersInfoW","symbol_ids":["SystemParametersInfoW"]}
 {"@id":"_GetClientRect","symbol_ids":["_GetClientRect"]}

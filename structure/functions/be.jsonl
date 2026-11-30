@@ -4,6 +4,7 @@
 {"@id":"?_GetWindowLong@@YAKPEAUtagWND@@HH@Z","symbol_ids":["?_GetWindowLong@@YAKPEAUtagWND@@HH@Z","_GetWindowLong"]}
 {"@id":"GetMenuItemInfoA","symbol_ids":["GetMenuItemInfoA"]}
 {"@id":"IsWindowUnicode","symbol_ids":["IsWindowUnicode"]}
+{"@id":"NtRIMOnPnpNotification","symbol_ids":["NtRIMOnPnpNotification","RIMOnPnpNotification"]}
 {"@id":"SendMessageCallbackW","symbol_ids":["SendMessageCallbackW"]}
 {"@id":"__imp_load_EdpSetSourceIsEnlightenedForClipboard","symbol_ids":["__imp_load_EdpSetSourceIsEnlightenedForClipboard"]}
 {"@id":"`InnerGrayStringAorW'::`1'::filt$1","symbol_ids":["`InnerGrayStringAorW'::`1'::filt$1"]}

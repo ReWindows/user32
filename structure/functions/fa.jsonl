@@ -1,6 +1,6 @@
 {"@id":"#ordinal2704","symbol_ids":["#ordinal2704","NtUserEnableChildWindowDpiMessage"]}
 {"@id":"?AbandonTransaction@@YAXPEAUtagCONV_INFO@@PEAUtagXACT_INFO@@@Z","symbol_ids":["?AbandonTransaction@@YAXPEAUtagCONV_INFO@@PEAUtagXACT_INFO@@@Z"]}
-{"@id":"?Insert@?$HashTable@PEAX@@QEAA_N_KPEAX@Z","symbol_ids":["?Insert@?$HashTable@PEAX@@QEAA_N_KPEAX@Z","HashTable<void * __ptr64>::Insert"]}
+{"@id":"?Insert@?$HashTable@PEAX@@QEAA_N_KPEAX@Z","symbol_ids":["?Insert@?$HashTable@PEAX@@QEAA_N_KPEAX@Z","HashTable<void *>::Insert"]}
 {"@id":"?UnlinkConvFromOthers@@YAXPEAUtagCONV_INFO@@H@Z","symbol_ids":["?UnlinkConvFromOthers@@YAXPEAUtagCONV_INFO@@H@Z"]}
 {"@id":"GetPropW","symbol_ids":["GetPropW"]}
 {"@id":"__fnHkINLPMOUSEHOOKSTRUCTEX","symbol_ids":["__fnHkINLPMOUSEHOOKSTRUCTEX","__fnHkINLPNOTIFYSTRUCT"]}

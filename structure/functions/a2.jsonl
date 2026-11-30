@@ -4,6 +4,5 @@
 {"@id":"FindNCHit","symbol_ids":["FindNCHit"]}
 {"@id":"GetCurrentThreadDesktopWindow","symbol_ids":["GetCurrentThreadDesktopWindow"]}
 {"@id":"OpenWindowStationA","symbol_ids":["OpenWindowStationA"]}
-{"@id":"RIMFreeInputBuffer","symbol_ids":["RIMFreeInputBuffer"]}
 {"@id":"ReasonCodeNeedsComment","symbol_ids":["ReasonCodeNeedsComment"]}
 {"@id":"__fnINLPHELPINFOSTRUCT","symbol_ids":["__fnINLPHELPINFOSTRUCT","__fnINLPHLPSTRUCT","__fnINPGESTURENOTIFYSTRUCT","__fnPOPTINLPUINT","__fnTOUCHHITTESTING"]}

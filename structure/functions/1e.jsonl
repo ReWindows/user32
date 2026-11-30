@@ -1,9 +1,8 @@
 {"@id":"#ordinal2530","symbol_ids":["#ordinal2530","NtUserWaitAvailableMessageEx"]}
 {"@id":"#ordinal2587","symbol_ids":["#ordinal2587","InitDManipHookEx"]}
-{"@id":"#ordinal2646","symbol_ids":["#ordinal2646","NtUserSetForegroundWindowForApplication"]}
+{"@id":"#ordinal2646","symbol_ids":["#ordinal2646","NtUserQueryActivationObject"]}
 {"@id":"?AllocGestureDataCopy@@YAPEAEPEAUHGESTUREINFO__@@PEAK@Z","symbol_ids":["?AllocGestureDataCopy@@YAPEAEPEAUHGESTUREINFO__@@PEAK@Z"]}
 {"@id":"?GetServerIMEKeyboardLayout@@YAKPEAG@Z","symbol_ids":["?GetServerIMEKeyboardLayout@@YAKPEAG@Z"]}
-{"@id":"MITSynthesizeMouseInput","symbol_ids":["MITSynthesizeMouseInput"]}
 {"@id":"NtUserShowWindow","symbol_ids":["NtUserShowWindow","ShowWindow"]}
 {"@id":"NtUserWindowFromPhysicalPoint","symbol_ids":["NtUserWindowFromPhysicalPoint","WindowFromPhysicalPoint"]}
 {"@id":"_MapWindowPoints","symbol_ids":["_MapWindowPoints"]}

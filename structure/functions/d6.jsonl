@@ -5,7 +5,6 @@
 {"@id":"GetClassInfoExW","symbol_ids":["GetClassInfoExW"]}
 {"@id":"GetLastInputInfo","symbol_ids":["GetLastInputInfo"]}
 {"@id":"IMPSetIMEA","symbol_ids":["IMPSetIMEA"]}
-{"@id":"MITCoreMsgKGetConnectionHandle","symbol_ids":["MITCoreMsgKGetConnectionHandle"]}
 {"@id":"MessageBeep","symbol_ids":["MessageBeep"]}
 {"@id":"__fnINLPMDICREATESTRUCT","symbol_ids":["__fnINLPMDICREATESTRUCT"]}
 {"@id":"__fnNCDESTROY","symbol_ids":["__fnNCDESTROY"]}

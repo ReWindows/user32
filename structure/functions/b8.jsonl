@@ -4,6 +4,7 @@
 {"@id":"AddClipboardFormatListener","symbol_ids":["AddClipboardFormatListener","AddClipboardFormatListenerStub"]}
 {"@id":"DdeGetData$filt$0","symbol_ids":["DdeGetData$filt$0"]}
 {"@id":"GetScrollInfo","symbol_ids":["GetScrollInfo"]}
+{"@id":"NtRIMOnTimerNotification","symbol_ids":["NtRIMOnTimerNotification","RIMOnTimerNotification"]}
 {"@id":"NtUserRegisterBSDRWindow","symbol_ids":["NtUserRegisterBSDRWindow","RegisterBSDRWindow"]}
 {"@id":"PSMGetTextExtent","symbol_ids":["PSMGetTextExtent"]}
 {"@id":"RegisterUserApiHook","symbol_ids":["RegisterUserApiHook"]}

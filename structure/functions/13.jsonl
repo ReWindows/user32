@@ -5,7 +5,6 @@
 {"@id":"CharUpperW","symbol_ids":["CharUpperW","CharUpperWStub"]}
 {"@id":"GetClientRect$filt$0","symbol_ids":["GetClientRect$filt$0"]}
 {"@id":"QdcCompat::FilterQdcPaths","symbol_ids":["QdcCompat::FilterQdcPaths"]}
-{"@id":"RIMOnPnpNotification","symbol_ids":["RIMOnPnpNotification"]}
 {"@id":"UnregisterClassA","symbol_ids":["UnregisterClassA"]}
 {"@id":"_MonitorFromPoint$filt$2","symbol_ids":["_MonitorFromPoint$filt$2"]}
 {"@id":"__fnPOWERBROADCAST","symbol_ids":["__fnPOWERBROADCAST"]}

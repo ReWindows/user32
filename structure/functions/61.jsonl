@@ -6,6 +6,5 @@
 {"@id":"GetDlgCtrlID","symbol_ids":["GetDlgCtrlID"]}
 {"@id":"KillTimer","symbol_ids":["KillTimer","NtUserKillTimer"]}
 {"@id":"NtUserTrackPopupMenuEx","symbol_ids":["NtUserTrackPopupMenuEx","TrackPopupMenuEx"]}
-{"@id":"RegisterDeviceNotificationW$filt$0","symbol_ids":["RegisterDeviceNotificationW$filt$0"]}
 {"@id":"SystemParametersInfoForDpi","symbol_ids":["SystemParametersInfoForDpi"]}
 {"@id":"__xxxClientCallDitThread","symbol_ids":["__xxxClientCallDitThread"]}

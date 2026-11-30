@@ -3,4 +3,5 @@
 {"@id":"?xxxLBoxCtlDelete@@YAHPEAUtagLBIV@@H@Z","symbol_ids":["?xxxLBoxCtlDelete@@YAHPEAUtagLBIV@@H@Z"]}
 {"@id":"EnumWindowStationsA","symbol_ids":["EnumWindowStationsA"]}
 {"@id":"IsMenu","symbol_ids":["IsMenu"]}
+{"@id":"NtRIMGetDevicePropertiesLockfree","symbol_ids":["NtRIMGetDevicePropertiesLockfree","RIMGetDevicePropertiesLockfree"]}
 {"@id":"UnregisterDeviceNotification$filt$0","symbol_ids":["UnregisterDeviceNotification$filt$0"]}

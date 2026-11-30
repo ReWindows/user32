@@ -5,8 +5,6 @@
 {"@id":"GetTargetVirtualization","symbol_ids":["GetTargetVirtualization"]}
 {"@id":"InflateRect","symbol_ids":["InflateRect"]}
 {"@id":"IsZoomed$filt$0","symbol_ids":["IsZoomed$filt$0"]}
-{"@id":"MITStopAndEndInertia","symbol_ids":["MITStopAndEndInertia"]}
 {"@id":"PostQuitMessage","symbol_ids":["PostQuitMessage"]}
-{"@id":"RIMAddInputObserver","symbol_ids":["RIMAddInputObserver"]}
 {"@id":"RegisterLogonProcess","symbol_ids":["RegisterLogonProcess"]}
 {"@id":"TouchTargetingRankForRect","symbol_ids":["TouchTargetingRankForRect"]}

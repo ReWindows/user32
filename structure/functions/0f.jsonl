@@ -1,6 +1,6 @@
 {"@id":"?DlgSetFocus@@YAXPEAUHWND__@@@Z","symbol_ids":["?DlgSetFocus@@YAXPEAUHWND__@@@Z","DlgSetFocus"]}
 {"@id":"?GetClipboardCodePage@@YAIKK@Z","symbol_ids":["?GetClipboardCodePage@@YAIKK@Z"]}
-{"@id":"?GetIcoCurWidth@@YAKKHIK@Z","symbol_ids":["?GetIcoCurWidth@@YAKKHIK@Z","GetIcoCurWidth"]}
+{"@id":"?GetIcoCurWidth@@YAKKHIK@Z","symbol_ids":["?GetIcoCurWidth@@YAKKHIK@Z"]}
 {"@id":"?ImeWndProcA@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?ImeWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"]}
 {"@id":"?SyncSoftKbdState@@YAHPEAUHIMC__@@_J@Z","symbol_ids":["?SyncSoftKbdState@@YAHPEAUHIMC__@@_J@Z"]}
 {"@id":"?UserCallWinProc@@YA_JPEAU_ACTIVATION_CONTEXT@@P6A_JPEAUtagWND@@I_K_J@ZPEAUHWND__@@W4_WM_VALUE@@23@Z","symbol_ids":["?UserCallWinProc@@YA_JPEAU_ACTIVATION_CONTEXT@@P6A_JPEAUtagWND@@I_K_J@ZPEAUHWND__@@W4_WM_VALUE@@23@Z","UserCallWinProc"]}
@@ -12,6 +12,5 @@
 {"@id":"HMValidateHandleNoRip","symbol_ids":["HMValidateHandleNoRip"]}
 {"@id":"InternalGetRealClientRect","symbol_ids":["InternalGetRealClientRect"]}
 {"@id":"PrivateExtractIconExA","symbol_ids":["PrivateExtractIconExA"]}
-{"@id":"RIMGetDeviceProperties","symbol_ids":["RIMGetDeviceProperties"]}
 {"@id":"__xxxClientCallDevCallbackSimple","symbol_ids":["__xxxClientCallDevCallbackSimple"]}
 {"@id":"`UserCallDlgProcCheckWow'::`1'::fin$0","symbol_ids":["`UserCallDlgProcCheckWow'::`1'::fin$0"]}

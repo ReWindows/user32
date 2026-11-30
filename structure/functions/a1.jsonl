@@ -6,3 +6,4 @@
 {"@id":"ControlMagnification","symbol_ids":["ControlMagnification","NtUserMagControl"]}
 {"@id":"DdeQueryNextServer","symbol_ids":["DdeQueryNextServer"]}
 {"@id":"GetUserObjectInformationA","symbol_ids":["GetUserObjectInformationA"]}
+{"@id":"NtRIMAddInputObserver","symbol_ids":["NtRIMAddInputObserver","RIMAddInputObserver"]}

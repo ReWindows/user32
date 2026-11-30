@@ -4,7 +4,6 @@
 {"@id":"GetMonitorWorkRectForDpi","symbol_ids":["GetMonitorWorkRectForDpi"]}
 {"@id":"IsCharLowerA","symbol_ids":["IsCharLowerA","IsCharLowerAStub"]}
 {"@id":"LogicalToPhysicalPoint","symbol_ids":["LogicalToPhysicalPoint","NtUserLogicalToPhysicalPoint"]}
+{"@id":"NtRIMFreeInputBuffer","symbol_ids":["NtRIMFreeInputBuffer","RIMFreeInputBuffer"]}
 {"@id":"NtUserRealInternalGetMessage","symbol_ids":["NtUserRealInternalGetMessage"]}
-{"@id":"RIMGetDevicePreparsedData","symbol_ids":["RIMGetDevicePreparsedData"]}
-{"@id":"RIMRegisterForInput","symbol_ids":["RIMRegisterForInput"]}
 {"@id":"__fnOUTDWORDINDWORD","symbol_ids":["__fnOUTDWORDINDWORD"]}

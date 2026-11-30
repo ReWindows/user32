@@ -6,6 +6,5 @@
 {"@id":"?SLScrollText@@YAHPEAUtagED@@PEAUHDC__@@@Z","symbol_ids":["?SLScrollText@@YAHPEAUtagED@@PEAUHDC__@@@Z"]}
 {"@id":"DdeDisconnect","symbol_ids":["DdeDisconnect"]}
 {"@id":"DestroyWindow","symbol_ids":["DestroyWindow","NtUserDestroyWindow"]}
-{"@id":"RIMSetTestModeStatus","symbol_ids":["RIMSetTestModeStatus"]}
 {"@id":"__ClientLpkDrawTextEx","symbol_ids":["__ClientLpkDrawTextEx"]}
 {"@id":"__fnIMECONTROL","symbol_ids":["__fnIMECONTROL"]}

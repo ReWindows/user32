@@ -2,3 +2,4 @@
 {"@id":"ConsoleControl","symbol_ids":["ConsoleControl"]}
 {"@id":"GetDlgItem","symbol_ids":["GetDlgItem"]}
 {"@id":"InternalGetWindowText","symbol_ids":["InternalGetWindowText"]}
+{"@id":"NtUserSetMagnificationDesktopMagnifierOffsetsDWMUpdated","symbol_ids":["NtUserSetMagnificationDesktopMagnifierOffsetsDWMUpdated","SetMagnificationDesktopMagnifierOffsetsDWMUpdated"]}

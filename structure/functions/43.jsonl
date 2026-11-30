@@ -7,5 +7,6 @@
 {"@id":"GetCursorFrameInfo","symbol_ids":["GetCursorFrameInfo"]}
 {"@id":"GetOpenClipboardWindow","symbol_ids":["GetOpenClipboardWindow","GetOpenClipboardWindowStub"]}
 {"@id":"GetWindowDC","symbol_ids":["GetWindowDC","NtUserGetWindowDC"]}
+{"@id":"NtRIMEnableMonitorMappingForDevice","symbol_ids":["NtRIMEnableMonitorMappingForDevice","RIMEnableMonitorMappingForDevice"]}
 {"@id":"__imp_load_EdpFreeContext","symbol_ids":["__imp_load_EdpFreeContext"]}
 {"@id":"`RtlLoadObjectFromDIBFile'::`1'::filt$0","symbol_ids":["`RtlLoadObjectFromDIBFile'::`1'::filt$0"]}

@@ -5,6 +5,5 @@
 {"@id":"DisplayConfigSetDeviceInfo","symbol_ids":["DisplayConfigSetDeviceInfo"]}
 {"@id":"GetFocus","symbol_ids":["GetFocus"]}
 {"@id":"MapVirtualKeyExW","symbol_ids":["MapVirtualKeyExW"]}
-{"@id":"RIMGetPhysicalDeviceRect","symbol_ids":["RIMGetPhysicalDeviceRect"]}
 {"@id":"RegisterShellHookWindow","symbol_ids":["RegisterShellHookWindow"]}
 {"@id":"UpdateLayeredWindow","symbol_ids":["UpdateLayeredWindow"]}

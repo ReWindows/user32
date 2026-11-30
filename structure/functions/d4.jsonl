@@ -3,8 +3,8 @@
 {"@id":"GetClassWord","symbol_ids":["GetClassWord"]}
 {"@id":"InitializeGenericHidInjection","symbol_ids":["InitializeGenericHidInjection","NtUserInitializeGenericHidInjection"]}
 {"@id":"IsCharUpperW","symbol_ids":["IsCharUpperW","IsCharUpperWStub"]}
+{"@id":"NtRIMSetExtendedDeviceProperty","symbol_ids":["NtRIMSetExtendedDeviceProperty","RIMSetExtendedDeviceProperty"]}
 {"@id":"NtUserQueryBSDRWindow","symbol_ids":["NtUserQueryBSDRWindow","QueryBSDRWindow"]}
-{"@id":"RIMGetDevicePropertiesLockfree","symbol_ids":["RIMGetDevicePropertiesLockfree"]}
 {"@id":"ScrollDC","symbol_ids":["ScrollDC"]}
 {"@id":"__ClientImmProcessKey","symbol_ids":["__ClientImmProcessKey"]}
 {"@id":"__ClientPrinterThunk","symbol_ids":["__ClientPrinterThunk"]}

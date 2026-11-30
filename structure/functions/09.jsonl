@@ -3,5 +3,6 @@
 {"@id":"DestroyAcceleratorTable","symbol_ids":["DestroyAcceleratorTable"]}
 {"@id":"GetIconInfo","symbol_ids":["GetIconInfo"]}
 {"@id":"IsMouseInPointerEnabled","symbol_ids":["IsMouseInPointerEnabled","NtUserIsMouseInPointerEnabled"]}
+{"@id":"NtRIMRemoveInputObserver","symbol_ids":["NtRIMRemoveInputObserver","RIMRemoveInputObserver"]}
 {"@id":"NtUserDiscardPointerFrameMessages","symbol_ids":["NtUserDiscardPointerFrameMessages","SkipPointerFrameMessages"]}
 {"@id":"NtUserWaitMessage","symbol_ids":["NtUserWaitMessage","WaitMessage"]}

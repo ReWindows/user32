@@ -6,4 +6,5 @@
 {"@id":"EnumPropsW","symbol_ids":["EnumPropsW"]}
 {"@id":"GetMonitorRect","symbol_ids":["GetMonitorRect"]}
 {"@id":"GetProcessUIContextInformation","symbol_ids":["GetProcessUIContextInformation","NtUserGetProcessUIContextInformation"]}
+{"@id":"NtRIMGetDeviceProperties","symbol_ids":["NtRIMGetDeviceProperties","RIMGetDeviceProperties"]}
 {"@id":"SendDlgItemMessageA","symbol_ids":["SendDlgItemMessageA"]}
