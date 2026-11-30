@@ -1,6 +1,6 @@
 {"/rva":583368,"/size":0,"/vaddr":6443034312,"@id":"??_C@_1CA@PPHMAADH@?$AAD?$AAD?$AAE?$AAM?$AAL?$AAA?$AAn?$AAs?$AAi?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt?$AA?$AA@"}
 {"/rva":372980,"/size":304,"/vaddr":6442823924,"@id":"FindMnemChar"}
-{"/rva":537408,"/size":0,"/vaddr":6442988352,"@id":"GetWindowModuleFileName"}
+{"/rva":537376,"/size":0,"/vaddr":6442988320,"@id":"GetWindowModuleFileName"}
 {"/rva":108648,"/size":376,"/vaddr":6442559592,"@id":"InitClientDrawing"}
 {"/rva":470384,"/size":92,"/vaddr":6442921328,"@id":"LBEvent"}
 {"/rva":96920,"/size":104,"/vaddr":6442547864,"@id":"LocalToGlobalAtom"}
@@ -10,7 +10,7 @@
 {"/rva":202192,"/size":0,"/vaddr":6442653136,"@id":"NtUserCallHwnd"}
 {"/rva":212256,"/size":0,"/vaddr":6442663200,"@id":"NtUserGetComboBoxInfo"}
 {"/rva":361920,"/size":528,"/vaddr":6442812864,"@id":"UserLpkPSMTextOut"}
-{"/rva":535592,"/size":216,"/vaddr":6442986536,"@id":"ValidateTransaction"}
+{"/rva":535560,"/size":216,"/vaddr":6442986504,"@id":"ValidateTransaction"}
 {"/rva":205152,"/size":16,"/vaddr":6442656096,"@id":"ZwGdiDdDDIEscape"}
 {"/rva":207072,"/size":16,"/vaddr":6442658016,"@id":"ZwGdiDdGetDriverInfo"}
 {"/rva":211184,"/size":16,"/vaddr":6442662128,"@id":"ZwUpdateInputSinkTransforms"}

@@ -1,5 +1,5 @@
 {"/rva":200320,"/size":0,"/vaddr":6442651264,"@id":"CalcMenuBar"}
-{"/rva":184516,"/size":416,"/vaddr":6442635460,"@id":"CreateAniIcon"}
+{"/rva":184512,"/size":416,"/vaddr":6442635456,"@id":"CreateAniIcon"}
 {"/rva":99416,"/size":128,"/vaddr":6442550360,"@id":"FixupDlgLogFont"}
 {"/rva":17908,"/size":428,"/vaddr":6442468852,"@id":"InitUserApiHook"}
 {"/rva":180336,"/size":16,"/vaddr":6442631280,"@id":"InternalGetWindowIcon"}

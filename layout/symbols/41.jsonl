@@ -10,7 +10,7 @@
 {"/rva":211408,"/size":0,"/vaddr":6442662352,"@id":"NtUserCheckAccessForIntegrityLevel"}
 {"/rva":215792,"/size":0,"/vaddr":6442666736,"@id":"NtUserValidateHandleSecure"}
 {"/rva":37536,"/size":24,"/vaddr":6442488480,"@id":"REBASESHAREDPTR"}
-{"/rva":535232,"/size":80,"/vaddr":6442986176,"@id":"SetConvContext"}
+{"/rva":535200,"/size":80,"/vaddr":6442986144,"@id":"SetConvContext"}
 {"/rva":205168,"/size":16,"/vaddr":6442656112,"@id":"ZwGdiDdDDIEvict"}
 {"/rva":199472,"/size":16,"/vaddr":6442650416,"@id":"ZwGdiDrawStream"}
 {"/rva":209632,"/size":16,"/vaddr":6442660576,"@id":"ZwGdiMirrorWindowOrg"}

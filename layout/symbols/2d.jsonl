@@ -8,7 +8,7 @@
 {"/rva":208832,"/size":0,"/vaddr":6442659776,"@id":"NtGdiGetCurrentDpiInfo"}
 {"/rva":211296,"/size":0,"/vaddr":6442662240,"@id":"NtUserBuildHimcList"}
 {"/rva":213440,"/size":0,"/vaddr":6442664384,"@id":"NtUserInitializePointerDeviceInjection"}
-{"/rva":511744,"/size":0,"/vaddr":6442962688,"@id":"RIMSetTestModeStatus"}
+{"/rva":511712,"/size":0,"/vaddr":6442962656,"@id":"RIMSetTestModeStatus"}
 {"/rva":202736,"/size":16,"/vaddr":6442653680,"@id":"ZwDCompositionCreateDwmChannel"}
 {"/rva":205808,"/size":16,"/vaddr":6442656752,"@id":"ZwGdiDdDDIOpenNtHandleFromName"}
 {"/rva":200432,"/size":16,"/vaddr":6442651376,"@id":"ZwUserCallHwndParam"}

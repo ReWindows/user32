@@ -1,6 +1,6 @@
 {"/rva":574968,"/size":0,"/vaddr":6443025912,"@id":"??_C@_0O@EDFBNPJF@ImmIMPGetIMEA?$AA@"}
 {"/rva":363328,"/size":28,"/vaddr":6442814272,"@id":"DdeInitializeA"}
-{"/rva":535188,"/size":44,"/vaddr":6442986132,"@id":"LinkTransaction"}
+{"/rva":535156,"/size":44,"/vaddr":6442986100,"@id":"LinkTransaction"}
 {"/rva":177072,"/size":124,"/vaddr":6442628016,"@id":"ModifyMenuW"}
 {"/rva":199328,"/size":0,"/vaddr":6442650272,"@id":"NtUserGetKeyboardLayoutList"}
 {"/rva":214912,"/size":0,"/vaddr":6442665856,"@id":"NtUserSetImeOwnerWindow"}

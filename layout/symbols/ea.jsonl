@@ -16,7 +16,7 @@
 {"/rva":199040,"/size":16,"/vaddr":6442649984,"@id":"ZwUserRemoveProp"}
 {"/rva":15056,"/size":96,"/vaddr":6442466000,"@id":"__ClientGetTextExtentPointW"}
 {"/rva":355792,"/size":112,"/vaddr":6442806736,"@id":"__fnHkINLPRECT"}
-{"/rva":358224,"/size":0,"/vaddr":6442809168,"@id":"__fnINLPHLPSTRUCT"}
+{"/rva":357936,"/size":0,"/vaddr":6442808880,"@id":"__fnINLPHLPSTRUCT"}
 {"/rva":566944,"/size":0,"/vaddr":6443017888,"@id":"__imp_GetPrivateProfileStringW"}
 {"/rva":565472,"/size":0,"/vaddr":6443016416,"@id":"__imp_SetTextCharacterExtra"}
 {"/rva":576976,"/size":0,"/vaddr":6443027920,"@id":"szEMIKey"}

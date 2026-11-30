@@ -7,4 +7,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":207408,"/size":16,"@id":"NtGdiDdUnattachSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199856,"/size":16,"@id":"NtUserGetControlBrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215152,"/size":16,"@id":"NtUserSetSysColors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522752,"/size":104,"@id":"PackTouchHitTestingProximityEvaluation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522720,"/size":104,"@id":"PackTouchHitTestingProximityEvaluation"}

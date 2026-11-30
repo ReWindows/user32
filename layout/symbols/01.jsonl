@@ -13,7 +13,7 @@
 {"/procedure_size":28,"/rva":217248,"/size":28,"/vaddr":6442668192,"@id":"SystemParametersInfoW$fin$0"}
 {"/procedure_size":57,"/rva":216816,"/size":57,"/vaddr":6442667760,"@id":"UserCallWinProcCheckWow$fin$0"}
 {"/rva":202336,"/size":16,"/vaddr":6442653280,"@id":"ZwUserPaintDesktop"}
-{"/rva":358096,"/size":128,"/vaddr":6442809040,"@id":"__fnTOUCH"}
+{"/rva":358224,"/size":128,"/vaddr":6442809168,"@id":"__fnTOUCH"}
 {"/rva":565584,"/size":0,"/vaddr":6443016528,"@id":"__imp_GetCharABCWidthsW"}
 {"/rva":668264,"/size":0,"/vaddr":6443119208,"@id":"pfn16GlobalFree"}
 {"/rva":142800,"/size":48,"/vaddr":6442593744,"@id":"wsprintfA"}

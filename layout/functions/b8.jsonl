@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":211216,"/size":16,"@id":"AddClipboardFormatListener"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524944,"/size":784,"@id":"AnimateBlend"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524912,"/size":784,"@id":"AnimateBlend"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33560,"/size":464,"@id":"DIBFromBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169944,"/size":696,"@id":"DialogBox2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86320,"/size":556,"@id":"EnumWindowsWorker"}

@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":19264,"/size":96,"@id":"LoadImageA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141760,"/size":52,"@id":"TranslateAcceleratorW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":318960,"/size":48,"@id":"UnloadKeyboardLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524672,"/size":192,"@id":"_UserTestTokenForInteractive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524640,"/size":192,"@id":"_UserTestTokenForInteractive"}

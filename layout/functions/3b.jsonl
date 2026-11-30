@@ -10,5 +10,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":205728,"/size":16,"@id":"NtGdiDdDDIOpenAdapterFromDeviceName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198736,"/size":16,"@id":"NtGdiRectVisible"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362448,"/size":672,"@id":"UserLpkTabbedTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505712,"/size":80,"@id":"fnGESTURE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505680,"/size":80,"@id":"fnGESTURE"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471060,"/size":276,"@id":"xxxDestroyLBox"}

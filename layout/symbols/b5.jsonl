@@ -11,8 +11,8 @@
 {"/rva":215776,"/size":0,"/vaddr":6442666720,"@id":"NtUserUserHandleGrantAccess"}
 {"/rva":138896,"/size":0,"/vaddr":6442589840,"@id":"RegisterClipboardFormatA"}
 {"/rva":214784,"/size":0,"/vaddr":6442665728,"@id":"SetDisplayAutoRotationPreferences"}
-{"/rva":518676,"/size":416,"/vaddr":6442969620,"@id":"SvSpontPoke"}
-{"/rva":184932,"/size":60,"/vaddr":6442635876,"@id":"ValidateAnih"}
+{"/rva":518644,"/size":416,"/vaddr":6442969588,"@id":"SvSpontPoke"}
+{"/rva":184928,"/size":64,"/vaddr":6442635872,"@id":"ValidateAnih"}
 {"/rva":202992,"/size":16,"/vaddr":6442653936,"@id":"ZwDCompositionGetFrameSurfaceUpdates"}
 {"/rva":205040,"/size":16,"/vaddr":6442655984,"@id":"ZwGdiDdDDIDestroyKeyedMutex"}
 {"/rva":205264,"/size":16,"/vaddr":6442656208,"@id":"ZwGdiDdDDIGetDWMVerticalBlankEvent"}

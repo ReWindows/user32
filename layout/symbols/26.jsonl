@@ -2,7 +2,7 @@
 {"/rva":153904,"/size":288,"/vaddr":6442604848,"@id":"CreateWindowInBand"}
 {"/rva":113632,"/size":48,"/vaddr":6442564576,"@id":"DrawTextExW"}
 {"/rva":387356,"/size":1112,"/vaddr":6442838300,"@id":"ECInsertText"}
-{"/rva":537408,"/size":64,"/vaddr":6442988352,"@id":"GetWindowModuleFileNameA"}
+{"/rva":537376,"/size":64,"/vaddr":6442988320,"@id":"GetWindowModuleFileNameA"}
 {"/rva":213888,"/size":0,"/vaddr":6442664832,"@id":"MenuItemFromPoint"}
 {"/rva":204544,"/size":0,"/vaddr":6442655488,"@id":"NtGdiDdDDIAcquireKeyedMutex2"}
 {"/rva":201168,"/size":0,"/vaddr":6442652112,"@id":"NtGdiGetCharWidthInfo"}

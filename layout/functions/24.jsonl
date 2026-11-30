@@ -8,6 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":209904,"/size":16,"@id":"NtGdiRemoveMergeFont"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211264,"/size":16,"@id":"NtUserAutoRotateScreen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200080,"/size":16,"@id":"NtUserGetIconSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507136,"/size":80,"@id":"OemToCharA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511772,"/size":84,"@id":"StaticNotifyParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507104,"/size":80,"@id":"OemToCharA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511740,"/size":84,"@id":"StaticNotifyParent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":319680,"/size":32,"@id":"WOWCleanup"}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":506896,"/size":112,"@id":"CharToOemW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506864,"/size":112,"@id":"CharToOemW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328560,"/size":368,"@id":"ComboBoxWndProcA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30624,"/size":192,"@id":"CopyBmp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438404,"/size":392,"@id":"CopyDDEData"}

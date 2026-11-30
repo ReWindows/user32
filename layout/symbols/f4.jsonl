@@ -8,6 +8,6 @@
 {"/rva":503504,"/size":512,"/vaddr":6442954448,"@id":"PaintDesktop"}
 {"/rva":207264,"/size":16,"/vaddr":6442658208,"@id":"ZwGdiDdQueryMoCompStatus"}
 {"/rva":622356,"/size":0,"/vaddr":6443073300,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_service_private_l1_1_1_dll"}
-{"/rva":358224,"/size":128,"/vaddr":6442809168,"@id":"__fnTOUCHHITTESTING"}
+{"/rva":357936,"/size":128,"/vaddr":6442808880,"@id":"__fnTOUCHHITTESTING"}
 {"/rva":568120,"/size":0,"/vaddr":6443019064,"@id":"__imp_RtlFreeUnicodeString"}
 {"/rva":669112,"/size":0,"/vaddr":6443120056,"@id":"gpfnOLEOleUninitialize"}

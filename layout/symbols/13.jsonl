@@ -10,7 +10,7 @@
 {"/rva":202720,"/size":0,"/vaddr":6442653664,"@id":"NtDCompositionCreateConnection"}
 {"/rva":202368,"/size":0,"/vaddr":6442653312,"@id":"NtGdiSetBitmapDimension"}
 {"/rva":200416,"/size":0,"/vaddr":6442651360,"@id":"NtUserDestroyWindow"}
-{"/rva":511744,"/size":0,"/vaddr":6442962688,"@id":"RIMOnPnpNotification"}
+{"/rva":511712,"/size":0,"/vaddr":6442962656,"@id":"RIMOnPnpNotification"}
 {"/rva":76304,"/size":32,"/vaddr":6442527248,"@id":"RealAdjustWindowRectEx"}
 {"/rva":483540,"/size":360,"/vaddr":6442934484,"@id":"UnmaximizeChildWindows"}
 {"/rva":137008,"/size":368,"/vaddr":6442587952,"@id":"UnregisterClassA"}

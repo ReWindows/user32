@@ -5,12 +5,12 @@
 {"/rva":211840,"/size":0,"/vaddr":6442662784,"@id":"DragObject"}
 {"/rva":198320,"/size":0,"/vaddr":6442649264,"@id":"EndPaint"}
 {"/rva":323488,"/size":64,"/vaddr":6442774432,"@id":"GetPointerFrameTouchInfoHistory"}
-{"/rva":523632,"/size":52,"/vaddr":6442974576,"@id":"LockUMHandleList"}
+{"/rva":523600,"/size":52,"/vaddr":6442974544,"@id":"LockUMHandleList"}
 {"/rva":496432,"/size":92,"/vaddr":6442947376,"@id":"MessageBoxW"}
 {"/rva":200272,"/size":0,"/vaddr":6442651216,"@id":"NtGdiGetTextExtent"}
 {"/rva":212080,"/size":0,"/vaddr":6442663024,"@id":"NtUserEndMenu"}
 {"/rva":198336,"/size":0,"/vaddr":6442649280,"@id":"NtUserSetCursor"}
-{"/rva":507376,"/size":96,"/vaddr":6442958320,"@id":"OemToCharW"}
+{"/rva":507344,"/size":96,"/vaddr":6442958288,"@id":"OemToCharW"}
 {"/rva":214256,"/size":0,"/vaddr":6442665200,"@id":"RegisterErrorReportingDialog"}
 {"/rva":208944,"/size":16,"/vaddr":6442659888,"@id":"ZwGdiGetEmbUFI"}
 {"/rva":209360,"/size":16,"/vaddr":6442660304,"@id":"ZwGdiGetStringBitmapW"}

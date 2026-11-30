@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":211328,"/size":16,"@id":"CalculatePopupWindowPosition"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118488,"/size":220,"@id":"DT_DrawStr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524396,"/size":132,"@id":"DeleteLinkCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524364,"/size":132,"@id":"DeleteLinkCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178128,"/size":16,"@id":"IsCharAlphaNumericW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317008,"/size":48,"@id":"LoadKeyboardLayoutEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204880,"/size":16,"@id":"NtGdiDdDDICreateOutputDupl"}

@@ -1,4 +1,4 @@
-{"/rva":513248,"/size":384,"/vaddr":6442964192,"@id":"ClRespAdviseAck"}
+{"/rva":513216,"/size":384,"/vaddr":6442964160,"@id":"ClRespAdviseAck"}
 {"/rva":369328,"/size":116,"/vaddr":6442820272,"@id":"GetCharsetEnumProc"}
 {"/rva":60320,"/size":336,"/vaddr":6442511264,"@id":"GetClassLongW"}
 {"/rva":212416,"/size":0,"/vaddr":6442663360,"@id":"GetDpiMetrics"}
@@ -10,7 +10,7 @@
 {"/rva":210512,"/size":0,"/vaddr":6442661456,"@id":"NtGdiUnloadPrinterDriver"}
 {"/rva":211040,"/size":0,"/vaddr":6442661984,"@id":"NtTokenManagerConfirmOutstandingAnalogToken"}
 {"/rva":215824,"/size":0,"/vaddr":6442666768,"@id":"NtUserWaitForInputIdle"}
-{"/rva":511744,"/size":0,"/vaddr":6442962688,"@id":"RIMAreSiblingDevices"}
+{"/rva":511712,"/size":0,"/vaddr":6442962656,"@id":"RIMAreSiblingDevices"}
 {"/rva":48124,"/size":820,"/vaddr":6442499068,"@id":"VerNtUserCreateWindowEx"}
 {"/rva":200368,"/size":16,"/vaddr":6442651312,"@id":"ZwGdiCreateDIBSection"}
 {"/rva":204080,"/size":16,"/vaddr":6442655024,"@id":"ZwGdiCreateEllipticRgn"}

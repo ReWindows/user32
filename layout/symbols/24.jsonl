@@ -2,7 +2,7 @@
 {"/rva":573968,"/size":0,"/vaddr":6443024912,"@id":"??_C@_0BE@IKABLEIG@ImmEnumInputContext?$AA@"}
 {"/rva":577712,"/size":0,"/vaddr":6443028656,"@id":"??_C@_19DOGDICKI@?$AA?4?$AAe?$AAx?$AAe?$AA?$AA@"}
 {"/rva":155968,"/size":16,"/vaddr":6442606912,"@id":"CharNextWStub"}
-{"/rva":511536,"/size":96,"/vaddr":6442962480,"@id":"DwmHintDxUpdate"}
+{"/rva":511504,"/size":96,"/vaddr":6442962448,"@id":"DwmHintDxUpdate"}
 {"/rva":212544,"/size":0,"/vaddr":6442663488,"@id":"GetInputLocaleInfo"}
 {"/rva":323792,"/size":80,"/vaddr":6442774736,"@id":"GetPointerTouchInfo"}
 {"/rva":25664,"/size":40,"/vaddr":6442476608,"@id":"LoadCursorW"}
@@ -12,8 +12,8 @@
 {"/rva":209904,"/size":0,"/vaddr":6442660848,"@id":"NtGdiRemoveMergeFont"}
 {"/rva":211264,"/size":0,"/vaddr":6442662208,"@id":"NtUserAutoRotateScreen"}
 {"/rva":200080,"/size":0,"/vaddr":6442651024,"@id":"NtUserGetIconSize"}
-{"/rva":507136,"/size":80,"/vaddr":6442958080,"@id":"OemToCharA"}
-{"/rva":511772,"/size":84,"/vaddr":6442962716,"@id":"StaticNotifyParent"}
+{"/rva":507104,"/size":80,"/vaddr":6442958048,"@id":"OemToCharA"}
+{"/rva":511740,"/size":84,"/vaddr":6442962684,"@id":"StaticNotifyParent"}
 {"/rva":319680,"/size":32,"/vaddr":6442770624,"@id":"WOWCleanup"}
 {"/rva":204912,"/size":16,"/vaddr":6442655856,"@id":"ZwGdiDdDDICreatePagingQueue"}
 {"/rva":206592,"/size":16,"/vaddr":6442657536,"@id":"ZwGdiDdDDISetVidPnSourceOwner1"}

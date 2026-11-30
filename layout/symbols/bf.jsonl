@@ -1,5 +1,5 @@
-{"/rva":515128,"/size":588,"/vaddr":6442966072,"@id":"ClSpontAdviseData"}
-{"/rva":515716,"/size":236,"/vaddr":6442966660,"@id":"ClStartAdvise"}
+{"/rva":515096,"/size":588,"/vaddr":6442966040,"@id":"ClSpontAdviseData"}
+{"/rva":515684,"/size":236,"/vaddr":6442966628,"@id":"ClStartAdvise"}
 {"/rva":212224,"/size":0,"/vaddr":6442663168,"@id":"GetClipboardAccessToken"}
 {"/rva":180272,"/size":16,"/vaddr":6442631216,"@id":"GetRawInputDeviceInfoW"}
 {"/rva":212992,"/size":0,"/vaddr":6442663936,"@id":"GetRawInputDeviceList"}

@@ -11,7 +11,7 @@
 {"/rva":199872,"/size":0,"/vaddr":6442650816,"@id":"NtUserGetClassName"}
 {"/rva":202032,"/size":0,"/vaddr":6442652976,"@id":"NtUserSetMenuDefaultItem"}
 {"/rva":213968,"/size":0,"/vaddr":6442664912,"@id":"OpenInputDesktop"}
-{"/rva":523684,"/size":152,"/vaddr":6442974628,"@id":"TransferUMHandle"}
+{"/rva":523652,"/size":152,"/vaddr":6442974596,"@id":"TransferUMHandle"}
 {"/rva":17148,"/size":36,"/vaddr":6442468092,"@id":"ULongAdd"}
 {"/rva":204672,"/size":16,"/vaddr":6442655616,"@id":"ZwGdiDdDDICheckMultiPlaneOverlaySupport2"}
 {"/rva":206064,"/size":16,"/vaddr":6442657008,"@id":"ZwGdiDdDDIPresentMultiPlaneOverlay"}

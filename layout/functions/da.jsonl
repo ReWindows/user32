@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":200320,"/size":16,"@id":"CalcMenuBar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184516,"/size":416,"@id":"CreateAniIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184512,"/size":416,"@id":"CreateAniIcon"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99416,"/size":128,"@id":"FixupDlgLogFont"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17908,"/size":428,"@id":"InitUserApiHook"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180336,"/size":16,"@id":"InternalGetWindowIcon"}

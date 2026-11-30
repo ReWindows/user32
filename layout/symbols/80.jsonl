@@ -3,7 +3,7 @@
 {"/rva":181432,"/size":424,"/vaddr":6442632376,"@id":"CsrTestShutdownPrivilege"}
 {"/rva":442144,"/size":32,"/vaddr":6442893088,"@id":"DdeCreateStringHandleA"}
 {"/procedure_size":28,"/rva":217397,"/size":28,"/vaddr":6442668341,"@id":"EnableScrollBar$fin$0"}
-{"/rva":184480,"/size":36,"/vaddr":6442635424,"@id":"GetCursorBitCount"}
+{"/rva":184472,"/size":40,"/vaddr":6442635416,"@id":"GetCursorBitCount"}
 {"/rva":205568,"/size":0,"/vaddr":6442656512,"@id":"NtGdiDdDDIMapGpuVirtualAddress"}
 {"/rva":210576,"/size":0,"/vaddr":6442661520,"@id":"NtGdiWidenPath"}
 {"/rva":213312,"/size":0,"/vaddr":6442664256,"@id":"NtUserHungWindowFromGhostWindow"}
@@ -12,7 +12,7 @@
 {"/rva":158960,"/size":96,"/vaddr":6442609904,"@id":"SetProcessDPIAware"}
 {"/rva":37296,"/size":132,"/vaddr":6442488240,"@id":"SetProcessDpiAwarenessInternal"}
 {"/rva":4800,"/size":924,"/vaddr":6442455744,"@id":"StaticWndProcWorker"}
-{"/rva":518328,"/size":348,"/vaddr":6442969272,"@id":"SvSpontExecute"}
+{"/rva":518296,"/size":348,"/vaddr":6442969240,"@id":"SvSpontExecute"}
 {"/rva":41824,"/size":56,"/vaddr":6442492768,"@id":"UserClientDllInitialize"}
 {"/rva":206336,"/size":16,"/vaddr":6442657280,"@id":"ZwGdiDdDDIRender"}
 {"/rva":197968,"/size":16,"/vaddr":6442648912,"@id":"ZwUserGetKeyState"}

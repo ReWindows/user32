@@ -9,7 +9,7 @@
 {"/rva":206432,"/size":0,"/vaddr":6442657376,"@id":"NtGdiDdDDISetDisplayPrivateDriverFormat"}
 {"/rva":215360,"/size":0,"/vaddr":6442666304,"@id":"NtUserSetWindowStationUser"}
 {"/rva":201408,"/size":0,"/vaddr":6442652352,"@id":"NtUserTrackMouseEvent"}
-{"/rva":511760,"/size":12,"/vaddr":6442962704,"@id":"RIMUpdateInputObserverRegistration"}
+{"/rva":511728,"/size":12,"/vaddr":6442962672,"@id":"RIMUpdateInputObserverRegistration"}
 {"/rva":207104,"/size":16,"/vaddr":6442658048,"@id":"ZwGdiDdGetDxHandle"}
 {"/rva":198480,"/size":16,"/vaddr":6442649424,"@id":"ZwGdiDeleteObjectApp"}
 {"/rva":213040,"/size":16,"/vaddr":6442663984,"@id":"ZwUserGetTopLevelWindow"}

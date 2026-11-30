@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":535888,"/size":48,"@id":"BroadcastSystemMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535856,"/size":48,"@id":"BroadcastSystemMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97088,"/size":24,"@id":"DdeCreateStringHandleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360272,"/size":128,"@id":"DrawTextA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146400,"/size":32,"@id":"GetCursorPos"}

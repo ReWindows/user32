@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":383880,"/size":412,"@id":"ECCchInWidth"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212032,"/size":16,"@id":"EnableMouseInPointer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516652,"/size":88,"@id":"ExtractDDEDataInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516620,"/size":88,"@id":"ExtractDDEDataInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503328,"/size":144,"@id":"GetClassWOWWords"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212256,"/size":16,"@id":"GetComboBoxInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169604,"/size":340,"@id":"InternalDialogBox"}
@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":204976,"/size":16,"@id":"NtGdiDdDDIDestroyAllocation2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199984,"/size":16,"@id":"NtUserSendInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199216,"/size":16,"@id":"NtUserSetFocus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183652,"/size":828,"@id":"ReadIconGuts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183652,"/size":820,"@id":"ReadIconGuts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497520,"/size":512,"@id":"ServiceMessageBox"}
 {"/cfg_edges":[],"/instructions":[],"/rva":555712,"/size":740,"@id":"SizeBoxHwnd"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100612,"/size":124,"@id":"_FindDlgItem"}

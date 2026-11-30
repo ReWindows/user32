@@ -21,5 +21,5 @@
 {"/rva":214464,"/size":16,"/vaddr":6442665408,"@id":"ZwUserReleaseDwmHitTestWaiters"}
 {"/rva":565256,"/size":0,"/vaddr":6443016200,"@id":"__imp_SetBkMode"}
 {"/rva":216064,"/size":0,"/vaddr":6442667008,"@id":"dummyImmSetCompositionFontA"}
-{"/rva":506400,"/size":0,"/vaddr":6442957344,"@id":"fnINPAINTCLIPBRD"}
+{"/rva":506368,"/size":0,"/vaddr":6442957312,"@id":"fnINPAINTCLIPBRD"}
 {"/rva":665840,"/size":0,"/vaddr":6443116784,"@id":"pfnLoadResource"}

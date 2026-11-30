@@ -8,9 +8,9 @@
 {"/rva":205264,"/size":0,"/vaddr":6442656208,"@id":"NtGdiDdDDIGetDWMVerticalBlankEvent"}
 {"/rva":201488,"/size":0,"/vaddr":6442652432,"@id":"NtUserSetActiveWindow"}
 {"/rva":214800,"/size":0,"/vaddr":6442665744,"@id":"NtUserSetDisplayConfig"}
-{"/rva":507216,"/size":80,"/vaddr":6442958160,"@id":"OemToCharBuffA"}
+{"/rva":507184,"/size":80,"/vaddr":6442958128,"@id":"OemToCharBuffA"}
 {"/rva":54656,"/size":144,"/vaddr":6442505600,"@id":"RealDefWindowProcW"}
-{"/rva":517520,"/size":344,"/vaddr":6442968464,"@id":"SvRespAdviseDataAck"}
+{"/rva":517488,"/size":344,"/vaddr":6442968432,"@id":"SvRespAdviseDataAck"}
 {"/rva":205456,"/size":16,"/vaddr":6442656400,"@id":"ZwGdiDdDDIGetSharedPrimaryHandle"}
 {"/rva":199744,"/size":16,"/vaddr":6442650688,"@id":"ZwGdiGetDCPoint"}
 {"/rva":212080,"/size":16,"/vaddr":6442663024,"@id":"ZwUserEndMenu"}

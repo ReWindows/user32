@@ -1,5 +1,5 @@
 {"/rva":214816,"/size":0,"/vaddr":6442665760,"@id":"#ordinal2532"}
-{"/rva":529264,"/size":0,"/vaddr":6442980208,"@id":"#ordinal2535"}
+{"/rva":529232,"/size":0,"/vaddr":6442980176,"@id":"#ordinal2535"}
 {"/rva":88384,"/size":624,"/vaddr":6442539328,"@id":"CallNextHookEx"}
 {"/rva":161936,"/size":16,"/vaddr":6442612880,"@id":"CreateMenu"}
 {"/rva":636452,"/size":0,"/vaddr":6443087396,"@id":"DefDlgProcA#1"}
@@ -14,7 +14,7 @@
 {"/rva":214304,"/size":0,"/vaddr":6442665248,"@id":"NtUserRegisterPointerDeviceNotifications"}
 {"/rva":201712,"/size":0,"/vaddr":6442652656,"@id":"PaintMenuBar"}
 {"/rva":422068,"/size":244,"/vaddr":6442873012,"@id":"SLCalcXOffsetSpecial"}
-{"/rva":531600,"/size":256,"/vaddr":6442982544,"@id":"TakeWindowSnapshot"}
+{"/rva":531568,"/size":256,"/vaddr":6442982512,"@id":"TakeWindowSnapshot"}
 {"/rva":213104,"/size":16,"/vaddr":6442664048,"@id":"ZwUserGetWOWClass"}
 {"/rva":198272,"/size":16,"/vaddr":6442649216,"@id":"ZwUserValidateTimerCallback"}
 {"/rva":565808,"/size":0,"/vaddr":6443016752,"@id":"__imp_CreateDCW"}

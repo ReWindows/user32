@@ -1,5 +1,5 @@
 {"/rva":186948,"/size":164,"/vaddr":6442637892,"@id":"CliReadRegistryValue"}
-{"/rva":534976,"/size":136,"/vaddr":6442985920,"@id":"DdeSetUserHandle"}
+{"/rva":534944,"/size":136,"/vaddr":6442985888,"@id":"DdeSetUserHandle"}
 {"/rva":369856,"/size":368,"/vaddr":6442820800,"@id":"GetDlgItemInt"}
 {"/rva":123088,"/size":116,"/vaddr":6442574032,"@id":"InsertMenuItemW"}
 {"/rva":417020,"/size":312,"/vaddr":6442867964,"@id":"MLMoveSelection"}
@@ -16,5 +16,5 @@
 {"/rva":566008,"/size":0,"/vaddr":6443016952,"@id":"__imp_GetTextExtentPointW"}
 {"/rva":567880,"/size":0,"/vaddr":6443018824,"@id":"__imp_NtOpenThreadToken"}
 {"/rva":567352,"/size":0,"/vaddr":6443018296,"@id":"__imp_lstrlenW"}
-{"/rva":505536,"/size":176,"/vaddr":6442956480,"@id":"fnCOPYGLOBALDATA"}
+{"/rva":505504,"/size":176,"/vaddr":6442956448,"@id":"fnCOPYGLOBALDATA"}
 {"/rva":622608,"/size":0,"/vaddr":6443073552,"@id":"api-ms-win-power-setting-l1-1-0_NULL_THUNK_DATA_DLN"}

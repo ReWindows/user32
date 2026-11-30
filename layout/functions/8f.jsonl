@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":545168,"/size":388,"@id":"AlignRects"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159600,"/size":140,"@id":"CreateDesktopExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119604,"/size":76,"@id":"DT_GetLongChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534448,"/size":528,"@id":"DdeQueryConvInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534416,"/size":528,"@id":"DdeQueryConvInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77632,"/size":200,"@id":"DefWindowProcA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380644,"/size":880,"@id":"ECSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150816,"/size":240,"@id":"GetIconInfoExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537680,"/size":112,"@id":"InsertMenuItemA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537648,"/size":112,"@id":"InsertMenuItemA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203984,"/size":16,"@id":"NtGdiColorCorrectPalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213968,"/size":16,"@id":"NtUserOpenInputDesktop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152512,"/size":64,"@id":"RealSetWindowRgn"}

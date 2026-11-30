@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":205264,"/size":16,"@id":"NtGdiDdDDIGetDWMVerticalBlankEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201488,"/size":16,"@id":"NtUserSetActiveWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214800,"/size":16,"@id":"NtUserSetDisplayConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507216,"/size":80,"@id":"OemToCharBuffA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507184,"/size":80,"@id":"OemToCharBuffA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54656,"/size":144,"@id":"RealDefWindowProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517520,"/size":344,"@id":"SvRespAdviseDataAck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517488,"/size":344,"@id":"SvRespAdviseDataAck"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347116,"/size":124,"@id":"xxxCBNcDestroyHandler"}

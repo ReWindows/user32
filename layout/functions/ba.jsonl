@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":213248,"/size":16,"@id":"#ordinal2505"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392732,"/size":2888,"@id":"ECTabTheTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508176,"/size":124,"@id":"EnterReaderModeHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508144,"/size":124,"@id":"EnterReaderModeHelper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212336,"/size":16,"@id":"GetDesktopID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187836,"/size":236,"@id":"GetRemoteInputLanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84460,"/size":72,"@id":"ImeIsUsableContext"}

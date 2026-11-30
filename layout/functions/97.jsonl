@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":206160,"/size":16,"@id":"NtGdiDdDDIQueryResourceInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155984,"/size":64,"@id":"RtlInitLargeAnsiString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70584,"/size":244,"@id":"ScaleWindowRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522856,"/size":116,"@id":"_ValidatePointerTargetingInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522824,"/size":116,"@id":"_ValidatePointerTargetingInput"}

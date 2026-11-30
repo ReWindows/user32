@@ -10,7 +10,7 @@
 {"/rva":206048,"/size":0,"/vaddr":6442656992,"@id":"NtGdiDdDDIPresent"}
 {"/rva":210688,"/size":0,"/vaddr":6442661632,"@id":"NtNotifyPresentToCompositionSurface"}
 {"/rva":214320,"/size":0,"/vaddr":6442665264,"@id":"NtUserRegisterPointerInputTarget"}
-{"/rva":511744,"/size":0,"/vaddr":6442962688,"@id":"RIMOnTimerNotification"}
+{"/rva":511712,"/size":0,"/vaddr":6442962656,"@id":"RIMOnTimerNotification"}
 {"/rva":200128,"/size":16,"/vaddr":6442651072,"@id":"ZwGdiComputeXformCoefficients"}
 {"/rva":201008,"/size":16,"/vaddr":6442651952,"@id":"ZwGdiDdCreateSurfaceEx"}
 {"/rva":208400,"/size":16,"/vaddr":6442659344,"@id":"ZwGdiEngTransparentBlt"}

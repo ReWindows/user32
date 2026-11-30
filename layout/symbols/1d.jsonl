@@ -3,7 +3,7 @@
 {"/rva":101568,"/size":64,"/vaddr":6442552512,"@id":"CloseKeyboardLayoutFile"}
 {"/rva":320224,"/size":160,"/vaddr":6442771168,"@id":"GetMenuInfo"}
 {"/rva":197024,"/size":16,"/vaddr":6442647968,"@id":"GetTextExtentPointW"}
-{"/rva":537792,"/size":128,"/vaddr":6442988736,"@id":"ModifyMenuA"}
+{"/rva":537760,"/size":128,"/vaddr":6442988704,"@id":"ModifyMenuA"}
 {"/rva":199472,"/size":0,"/vaddr":6442650416,"@id":"NtGdiDrawStream"}
 {"/rva":209488,"/size":0,"/vaddr":6442660432,"@id":"NtGdiHT_Get8BPPFormatPalette"}
 {"/rva":212000,"/size":0,"/vaddr":6442662944,"@id":"NtUserEnableChildWindowDpiMessage"}
