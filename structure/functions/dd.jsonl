@@ -1,9 +1,1 @@
-{"@id":"?InitWinpropManagerInSecondPhase@UserWindowPropMangerClassA@@AEAAXXZ","symbol_ids":["?InitWinpropManagerInSecondPhase@UserWindowPropMangerClassA@@AEAAXXZ","UserWindowPropMangerClassA::InitWinpropManagerInSecondPhase"]}
-{"@id":"?LoadIcons@@YAHXZ","symbol_ids":["?LoadIcons@@YAHXZ"]}
-{"@id":"?_FindDlgItem@@YAPEAUtagWND@@PEAU1@K@Z","symbol_ids":["?_FindDlgItem@@YAPEAUtagWND@@PEAU1@K@Z"]}
-{"@id":"?xxxCBCommandHandler@@YAJPEAUtagCBox@@KPEAUHWND__@@@Z","symbol_ids":["?xxxCBCommandHandler@@YAJPEAUtagCBox@@KPEAUHWND__@@@Z"]}
-{"@id":"CloseTouchInputHandle","symbol_ids":["CloseTouchInputHandle"]}
-{"@id":"FindWindowExA","symbol_ids":["FindWindowExA"]}
-{"@id":"LockSetForegroundWindow","symbol_ids":["LockSetForegroundWindow"]}
-{"@id":"SubtractRect","symbol_ids":["SubtractRect"]}
-{"@id":"__fnINLPUAHDRAWMENUITEM","symbol_ids":["__fnINLPUAHDRAWMENUITEM"]}
+{"@id":"SubtractRect","symbol_ids":["SubtractRect","SubtractRect_Forwarder"]}
