@@ -4,6 +4,7 @@
 {"@id":"?LBInitDC@@YAXPEAUtagLBIV@@@Z","symbol_ids":["?LBInitDC@@YAXPEAUtagLBIV@@@Z"]}
 {"@id":"BroadcastSystemMessageW","symbol_ids":["BroadcastSystemMessageW"]}
 {"@id":"GetMenuItemID","symbol_ids":["GetMenuItemID"]}
+{"@id":"MITSetLastInputRecipient","symbol_ids":["MITSetLastInputRecipient"]}
 {"@id":"RegisterPointerInputTarget","symbol_ids":["RegisterPointerInputTarget"]}
 {"@id":"SetTaskmanWindow","symbol_ids":["SetTaskmanWindow"]}
 {"@id":"`ConvertDIBIcon'::`1'::filt$1","symbol_ids":["`ConvertDIBIcon'::`1'::filt$1"]}

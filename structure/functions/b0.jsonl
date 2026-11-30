@@ -7,4 +7,3 @@
 {"@id":"IsValidDpiAwarenessContext","symbol_ids":["IsValidDpiAwarenessContext"]}
 {"@id":"NtUserSetLayeredWindowAttributes","symbol_ids":["NtUserSetLayeredWindowAttributes","SetLayeredWindowAttributes"]}
 {"@id":"PSMTextOut","symbol_ids":["PSMTextOut"]}
-{"@id":"__xxxClientCallMsgRoutingInfoCallback","symbol_ids":["__xxxClientCallMsgRoutingInfoCallback"]}

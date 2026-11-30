@@ -1,3 +1,4 @@
+{"@id":"#ordinal2630","symbol_ids":["#ordinal2630","NtUserGetWindowGroupId"]}
 {"@id":"?AllocAndSetDDEData@@YAPEAXPEAEKGG@Z","symbol_ids":["?AllocAndSetDDEData@@YAPEAXPEAEKGG@Z"]}
 {"@id":"?Convert1BppToMonoBitmap@@YAPEAUHBITMAP__@@PEAUHDC__@@PEAU1@@Z","symbol_ids":["?Convert1BppToMonoBitmap@@YAPEAUHBITMAP__@@PEAUHDC__@@PEAU1@@Z"]}
 {"@id":"?DDEMLServerWndProc@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?DDEMLServerWndProc@@YA_JPEAUHWND__@@I_K_J@Z"]}
@@ -9,6 +10,5 @@
 {"@id":"IsWinEventHookInstalled","symbol_ids":["IsWinEventHookInstalled"]}
 {"@id":"MITSynthesizeTouchInput","symbol_ids":["MITSynthesizeTouchInput"]}
 {"@id":"NotifyWinEvent","symbol_ids":["NotifyWinEvent"]}
-{"@id":"NtUserUnhookWindowsHookEx","symbol_ids":["NtUserUnhookWindowsHookEx","UnhookWindowsHookEx"]}
 {"@id":"TabbedTextOutW","symbol_ids":["TabbedTextOutW"]}
 {"@id":"__raise_securityfailure","symbol_ids":["__raise_securityfailure"]}

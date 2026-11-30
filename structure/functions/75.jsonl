@@ -1,4 +1,5 @@
 {"@id":"?ScrollMDIChildren@@YAXPEAUHWND__@@HIH@Z","symbol_ids":["?ScrollMDIChildren@@YAXPEAUHWND__@@HIH@Z"]}
+{"@id":"?_GetWindowCallbackFromHWND@@YAJPEAUHWND__@@PEAP6AX0@Z@Z","symbol_ids":["?_GetWindowCallbackFromHWND@@YAJPEAUHWND__@@PEAP6AX0@Z@Z","_GetWindowCallbackFromHWND"]}
 {"@id":"BuildReasonArray","symbol_ids":["BuildReasonArray"]}
 {"@id":"CharToOemBuffA","symbol_ids":["CharToOemBuffA"]}
 {"@id":"GetClientRect","symbol_ids":["GetClientRect"]}

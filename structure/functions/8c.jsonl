@@ -1,4 +1,6 @@
 {"@id":"#ordinal2553","symbol_ids":["#ordinal2553","ToUnicodeExNonDestructive"]}
+{"@id":"#ordinal2626","symbol_ids":["#ordinal2626","NtUserRequestMoveSizeOperation"]}
 {"@id":"?CreateLogSource@@YAJXZ","symbol_ids":["?CreateLogSource@@YAJXZ"]}
 {"@id":"DefRawInputProc","symbol_ids":["DefRawInputProc"]}
+{"@id":"MapVisualRelativePoints","symbol_ids":["MapVisualRelativePoints","NtMapVisualRelativePoints"]}
 {"@id":"RegisterSuspendResumeNotification","symbol_ids":["RegisterSuspendResumeNotification"]}

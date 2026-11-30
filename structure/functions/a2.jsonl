@@ -1,4 +1,5 @@
 {"@id":"#ordinal2569","symbol_ids":["#ordinal2569","GetModernAppWindow"]}
+{"@id":"??_E?$CBaseLocalHook@$03@@MEAAPEAXI@Z","symbol_ids":["??_E?$CBaseLocalHook@$03@@MEAAPEAXI@Z","??_ECCallWndProcHook@@UEAAPEAXI@Z","??_G?$CBaseLocalHook@$03@@MEAAPEAXI@Z","??_GCCallWndProcHook@@UEAAPEAXI@Z"]}
 {"@id":"?SLInsertText@@YAKPEAUtagED@@PEADK@Z","symbol_ids":["?SLInsertText@@YAKPEAUtagED@@PEADK@Z"]}
 {"@id":"FindNCHit","symbol_ids":["FindNCHit"]}
 {"@id":"GetCurrentThreadDesktopWindow","symbol_ids":["GetCurrentThreadDesktopWindow"]}

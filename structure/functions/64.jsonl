@@ -1,4 +1,5 @@
 {"@id":"?DrawDiagonal@@YAHPEAUHDC__@@PEAUtagRECT@@PEAUHBRUSH__@@2I@Z","symbol_ids":["?DrawDiagonal@@YAHPEAUHDC__@@PEAUtagRECT@@PEAUHBRUSH__@@2I@Z"]}
+{"@id":"?GetLocalCollection@CLocalHookManager@@CAPEAUtagLOCALHOOKCOLLECTION@@XZ","symbol_ids":["?GetLocalCollection@CLocalHookManager@@CAPEAUtagLOCALHOOKCOLLECTION@@XZ"]}
 {"@id":"?ListBoxWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z","symbol_ids":["?ListBoxWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"]}
 {"@id":"?RealDefWindowProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z","symbol_ids":["?RealDefWindowProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z","RealDefWindowProcWorker"]}
 {"@id":"?xxxCBCompleteEditWindow@@YAXPEAUtagCBox@@@Z","symbol_ids":["?xxxCBCompleteEditWindow@@YAXPEAUtagCBox@@@Z"]}

@@ -2,6 +2,7 @@
 {"@id":"?FixupDlgLogFont@@YAHPEAUHDC__@@PEAUtagLOGFONTW@@PEAUDLGTEMPLATE2@@EPEAE@Z","symbol_ids":["?FixupDlgLogFont@@YAHPEAUHDC__@@PEAUtagLOGFONTW@@PEAUDLGTEMPLATE2@@EPEAE@Z","FixupDlgLogFont"]}
 {"@id":"?SLUndo@@YAHPEAUtagED@@@Z","symbol_ids":["?SLUndo@@YAHPEAUtagED@@@Z"]}
 {"@id":"GetScrollBarInfo","symbol_ids":["GetScrollBarInfo","NtUserGetScrollBarInfo"]}
+{"@id":"GetSystemDpiForProcess","symbol_ids":["GetSystemDpiForProcess","NtUserGetSystemDpiForProcess"]}
 {"@id":"GetWindowBordersForDpiWithCompatFlags2","symbol_ids":["GetWindowBordersForDpiWithCompatFlags2"]}
 {"@id":"GetWindowRgn","symbol_ids":["GetWindowRgn"]}
 {"@id":"MapVirtualKeyExA","symbol_ids":["MapVirtualKeyExA"]}

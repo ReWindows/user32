@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":352604,"/size":120,"@id":"?ECInvalidateClient@@YAXPEAUtagED@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345908,"/size":64,"@id":"?EcImeGetDocFeedMax@@YAKPEAUtagED@@PEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6808,"/size":164,"@id":"?UnInitDManipHook@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318224,"/size":124,"@id":"?xxxCBNcDestroyHandler@@YAXPEAUtagWND@@PEAUtagCBox@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202496,"/size":16,"@id":"NtUserRegisterDManipHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195584,"/size":16,"@id":"#ordinal2629"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349240,"/size":120,"@id":"?ECInvalidateClient@@YAXPEAUtagED@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342580,"/size":64,"@id":"?EcImeGetDocFeedMax@@YAKPEAUtagED@@PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295544,"/size":164,"@id":"?UnInitDManipHook@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314456,"/size":124,"@id":"?xxxCBNcDestroyHandler@@YAXPEAUtagWND@@PEAUtagCBox@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198240,"/size":16,"@id":"NtUserRegisterDManipHook"}

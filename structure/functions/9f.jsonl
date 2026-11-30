@@ -8,4 +8,4 @@
 {"@id":"NtUserRegisterSessionPort","symbol_ids":["NtUserRegisterSessionPort","RegisterSessionPort"]}
 {"@id":"SetMagnificationDesktopSamplingMode","symbol_ids":["SetMagnificationDesktopSamplingMode"]}
 {"@id":"_GetSubMenu","symbol_ids":["_GetSubMenu"]}
-{"@id":"__fnINLPWINDOWPOS","symbol_ids":["__fnINLPWINDOWPOS","__fnSHELLWINDOWMANAGEMENTNOTIFY"]}
+{"@id":"__fnINLPWINDOWPOS","symbol_ids":["__fnINLPWINDOWPOS"]}

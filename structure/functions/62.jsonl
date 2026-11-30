@@ -8,5 +8,6 @@
 {"@id":"GetDCEx","symbol_ids":["GetDCEx","NtUserGetDCEx"]}
 {"@id":"IsImmersiveProcess","symbol_ids":["IsImmersiveProcess"]}
 {"@id":"IsQueueAttached","symbol_ids":["IsQueueAttached"]}
+{"@id":"MITDispatchCompletion","symbol_ids":["MITDispatchCompletion"]}
 {"@id":"SwitchToThisWindow","symbol_ids":["SwitchToThisWindow"]}
 {"@id":"wcsncpycch","symbol_ids":["wcsncpycch"]}

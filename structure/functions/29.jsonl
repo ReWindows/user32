@@ -8,4 +8,4 @@
 {"@id":"IsCharAlphaNumericW","symbol_ids":["IsCharAlphaNumericW","IsCharAlphaNumericWStub"]}
 {"@id":"LoadKeyboardLayoutEx","symbol_ids":["LoadKeyboardLayoutEx"]}
 {"@id":"MITGetCursorUpdateHandle","symbol_ids":["MITGetCursorUpdateHandle"]}
-{"@id":"RegisterDeviceNotificationA","symbol_ids":["RegisterDeviceNotificationA","RegisterDeviceNotificationW"]}
+{"@id":"RegisterDeviceNotificationA","symbol_ids":["RegisterDeviceNotificationA"]}

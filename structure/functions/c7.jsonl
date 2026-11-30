@@ -4,6 +4,7 @@
 {"@id":"?LoadPreloadKeyboardLayouts@@YAXXZ","symbol_ids":["?LoadPreloadKeyboardLayouts@@YAXXZ"]}
 {"@id":"?MDIClientWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z","symbol_ids":["?MDIClientWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z","MDIClientWndProcWorker"]}
 {"@id":"?MLIchToYPos@@YAHPEAUtagED@@KH@Z","symbol_ids":["?MLIchToYPos@@YAHPEAUtagED@@KH@Z"]}
+{"@id":"?Remove@?$CBaseLocalHook@$02@@UEAA_NPEAPEAVILocalHook@@@Z","symbol_ids":["?Remove@?$CBaseLocalHook@$02@@UEAA_NPEAPEAVILocalHook@@@Z","?Remove@?$CBaseLocalHook@$03@@UEAA_NPEAPEAVILocalHook@@@Z","?Remove@?$CBaseLocalHook@$06@@UEAA_NPEAPEAVILocalHook@@@Z"]}
 {"@id":"?TabTextOut@@YAJPEAUHDC__@@HHPEBGHHPEBHHHH@Z","symbol_ids":["?TabTextOut@@YAJPEAUHDC__@@HHPEBGHHPEBHHHH@Z"]}
 {"@id":"GetPointerDeviceProperties","symbol_ids":["GetPointerDeviceProperties","NtUserGetPointerDeviceProperties"]}
 {"@id":"LoadKeyboardLayoutW","symbol_ids":["LoadKeyboardLayoutW"]}

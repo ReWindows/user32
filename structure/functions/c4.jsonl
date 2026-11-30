@@ -6,7 +6,6 @@
 {"@id":"?xxxCBGetFocusHelper@@YAXPEAUtagCBox@@@Z","symbol_ids":["?xxxCBGetFocusHelper@@YAXPEAUtagCBox@@@Z"]}
 {"@id":"ChildWindowFromPointEx","symbol_ids":["ChildWindowFromPointEx","NtUserChildWindowFromPointEx"]}
 {"@id":"DWMSetCursorOrientation","symbol_ids":["DWMSetCursorOrientation"]}
-{"@id":"GetDpiDepSysMetCachePlateauSlot","symbol_ids":["GetDpiDepSysMetCachePlateauSlot"]}
 {"@id":"GetSendMessageReceiver","symbol_ids":["GetSendMessageReceiver"]}
 {"@id":"RIMRemoveInputObserver","symbol_ids":["RIMRemoveInputObserver"]}
 {"@id":"__fnOUTLPTITLEBARINFOEX","symbol_ids":["__fnOUTLPTITLEBARINFOEX"]}

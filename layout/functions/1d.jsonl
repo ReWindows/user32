@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":403424,"/size":124,"@id":"?GetNextDlgHelpItem@@YAPEAUtagWND@@PEAU1@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":393372,"/size":380,"@id":"?SLReplaceSel@@YAXPEAUtagED@@PEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298224,"/size":160,"@id":"GetMenuInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513424,"/size":128,"@id":"ModifyMenuA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190928,"/size":32,"@id":"RegisterSystemThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158208,"/size":208,"@id":"SetWinEventHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122716,"/size":84,"@id":"_GetMenuState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204086,"/size":6,"@id":"__C_specific_handler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492544,"/size":32,"@id":"?DestroyPalmRejectionDelayZone@@YAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400592,"/size":128,"@id":"?GetNextDlgHelpItem@@YAPEAUtagWND@@PEAU1@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390100,"/size":384,"@id":"?SLReplaceSel@@YAXPEAUtagED@@PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293664,"/size":160,"@id":"GetMenuInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513968,"/size":128,"@id":"ModifyMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189168,"/size":32,"@id":"RegisterSystemThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158688,"/size":224,"@id":"SetWinEventHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174812,"/size":68,"@id":"_GetMenuState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199894,"/size":6,"@id":"__C_specific_handler"}

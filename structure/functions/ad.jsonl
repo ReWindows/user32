@@ -1,6 +1,5 @@
 {"@id":"#ordinal2572","symbol_ids":["#ordinal2572","IsCoreWindow"]}
 {"@id":"#ordinal2588","symbol_ids":["#ordinal2588","NtUserAcquireInteractiveControlBackgroundAccess"]}
-{"@id":"?CheckForGdiScalingIFEO@@YAHXZ","symbol_ids":["?CheckForGdiScalingIFEO@@YAHXZ","CheckForGdiScalingIFEO"]}
 {"@id":"?FreeConversationResources@@YAXPEAUtagCONV_INFO@@@Z","symbol_ids":["?FreeConversationResources@@YAXPEAUtagCONV_INFO@@@Z"]}
 {"@id":"?LBSetItemData@@YAHPEAUtagLBIV@@H_J@Z","symbol_ids":["?LBSetItemData@@YAHPEAUtagLBIV@@H_J@Z"]}
 {"@id":"EnumDesktopsA","symbol_ids":["EnumDesktopsA"]}

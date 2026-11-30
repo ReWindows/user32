@@ -2,4 +2,4 @@
 {"@id":"?GetACPCharSet@@YAIXZ","symbol_ids":["?GetACPCharSet@@YAIXZ"]}
 {"@id":"GetLayeredWindowAttributes","symbol_ids":["GetLayeredWindowAttributes","NtUserGetLayeredWindowAttributes"]}
 {"@id":"NtUserSetKeyboardState","symbol_ids":["NtUserSetKeyboardState","SetKeyboardState"]}
-{"@id":"__fnINLPCOMPAREITEMSTRUCT","symbol_ids":["__fnINLPCOMPAREITEMSTRUCT"]}
+{"@id":"__fnINLPCOMPAREITEMSTRUCT","symbol_ids":["__fnINLPCOMPAREITEMSTRUCT","__fnSHELLWINDOWMANAGEMENTNOTIFY"]}

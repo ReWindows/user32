@@ -1,4 +1,6 @@
+{"@id":"#ordinal2715","symbol_ids":["#ordinal2715","NtUserLogicalToPhysicalDpiPointForWindow"]}
 {"@id":"?LBPage@@YAHPEAUtagLBIV@@HH@Z","symbol_ids":["?LBPage@@YAHPEAUtagLBIV@@HH@Z"]}
+{"@id":"?TransferTouchInput@@YAPEAUHTOUCHINPUT__@@PEAU1@_K@Z","symbol_ids":["?TransferTouchInput@@YAPEAUHTOUCHINPUT__@@PEAU1@_K@Z"]}
 {"@id":"?_MonitorFromWindowInternal@@YAPEAUtagMONITOR@@PEAUtagWND@@KH@Z","symbol_ids":["?_MonitorFromWindowInternal@@YAPEAUtagMONITOR@@PEAUtagWND@@KH@Z","_MonitorFromWindowInternal"]}
 {"@id":"EnableMouseInPointer","symbol_ids":["EnableMouseInPointer","NtUserEnableMouseInPointer"]}
 {"@id":"GetClassWOWWords","symbol_ids":["GetClassWOWWords"]}

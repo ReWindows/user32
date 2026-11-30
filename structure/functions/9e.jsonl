@@ -1,5 +1,5 @@
 {"@id":"?ForwardGestureMessage@@YAHPEAUHWND__@@I_K_JH1KHPEA_J@Z","symbol_ids":["?ForwardGestureMessage@@YAHPEAUHWND__@@I_K_JH1KHPEA_J@Z"]}
-{"@id":"?InternalCreateDialog@@YAPEAUHWND__@@PEAXPEAUDLGTEMPLATE@@KPEAU1@P6A_J2I_K_J@Z4I@Z","symbol_ids":["?InternalCreateDialog@@YAPEAUHWND__@@PEAXPEAUDLGTEMPLATE@@KPEAU1@P6A_J2I_K_J@Z4I@Z"]}
+{"@id":"?InternalCreateDialog@@YAPEAUHWND__@@PEAXPEAUDLGTEMPLATE@@KPEAU1@P6A_J2I_K_J@Z4I@Z","symbol_ids":["?InternalCreateDialog@@YAPEAUHWND__@@PEAXPEAUDLGTEMPLATE@@KPEAU1@P6A_J2I_K_J@Z4I@Z","InternalCreateDialog"]}
 {"@id":"?IsInsideUserApiHook@@YAHXZ","symbol_ids":["?IsInsideUserApiHook@@YAHXZ"]}
 {"@id":"?IsValidGlobalHandle@@YAHPEAX@Z","symbol_ids":["?IsValidGlobalHandle@@YAHPEAX@Z"]}
 {"@id":"?MenuWndProcW@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?MenuWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"]}

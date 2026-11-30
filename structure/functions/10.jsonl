@@ -6,8 +6,8 @@
 {"@id":"?xxxLBShowHideScrollBars@@YAXPEAUtagLBIV@@@Z","symbol_ids":["?xxxLBShowHideScrollBars@@YAXPEAUtagLBIV@@@Z"]}
 {"@id":"DispatchMessageA","symbol_ids":["DispatchMessageA"]}
 {"@id":"InitializeInputDeviceInjection","symbol_ids":["InitializeInputDeviceInjection","NtUserInitializeInputDeviceInjection"]}
+{"@id":"IsOneCoreTransformMode","symbol_ids":["IsOneCoreTransformMode","NtIsOneCoreTransformMode"]}
 {"@id":"MapServerToClientPfn","symbol_ids":["MapServerToClientPfn"]}
 {"@id":"MessageBoxA","symbol_ids":["MessageBoxA"]}
 {"@id":"__fnINOUTMENUGETOBJECT","symbol_ids":["__fnINOUTMENUGETOBJECT"]}
 {"@id":"__imp_load_EdpClearClipboardMetaData","symbol_ids":["__imp_load_EdpClearClipboardMetaData"]}
-{"@id":"__xxxClientCallManipulationThread","symbol_ids":["__xxxClientCallManipulationThread"]}

@@ -2,5 +2,6 @@
 {"@id":"?LogMessageBox@@YAHPEAU_ERROR_ELEMENT@@@Z","symbol_ids":["?LogMessageBox@@YAHPEAU_ERROR_ELEMENT@@@Z"]}
 {"@id":"?SetWindowsHookExAW@@YAPEAUHHOOK__@@HP6A_JH_K_J@ZPEAUHINSTANCE__@@KK@Z","symbol_ids":["?SetWindowsHookExAW@@YAPEAUHHOOK__@@HP6A_JH_K_J@ZPEAUHINSTANCE__@@KK@Z"]}
 {"@id":"DdeConnect","symbol_ids":["DdeConnect"]}
+{"@id":"GetWindowProcessHandle","symbol_ids":["GetWindowProcessHandle","NtUserGetWindowProcessHandle"]}
 {"@id":"SetDisplayConfig","symbol_ids":["SetDisplayConfig"]}
 {"@id":"SetTimer","symbol_ids":["SetTimer"]}

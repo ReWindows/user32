@@ -1,5 +1,6 @@
+{"@id":"#ordinal2632","symbol_ids":["#ordinal2632","NtUserSetWindowGroup"]}
 {"@id":"?ECCchInWidth@@YAKPEAUtagED@@PEAUHDC__@@PEADKHH@Z","symbol_ids":["?ECCchInWidth@@YAKPEAUtagED@@PEAUHDC__@@PEADKHH@Z"]}
-{"@id":"?MDISetMenu@@YAPEAUHMENU__@@PEAUtagWND@@HPEAU1@1@Z","symbol_ids":["?MDISetMenu@@YAPEAUHMENU__@@PEAUtagWND@@HPEAU1@1@Z"]}
+{"@id":"?MDISetMenu@@YAPEAUHMENU__@@PEAUtagWND@@HPEAU1@1@Z","symbol_ids":["?MDISetMenu@@YAPEAUHMENU__@@PEAUtagWND@@HPEAU1@1@Z","MDISetMenu"]}
 {"@id":"?RealDefWindowProcW@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?RealDefWindowProcW@@YA_JPEAUHWND__@@I_K_J@Z","RealDefWindowProcW"]}
 {"@id":"?ValidateTransaction@@YAHPEAUHCONV__@@PEAXPEAPEAUtagCONV_INFO@@PEAPEAUtagXACT_INFO@@@Z","symbol_ids":["?ValidateTransaction@@YAHPEAUHCONV__@@PEAXPEAPEAUtagCONV_INFO@@PEAPEAUtagXACT_INFO@@@Z"]}
 {"@id":"?_TTIntersectLine@@YAHUtagPOINT@@0PEBUtagTOUCHTARGETINGCONTACT@@PEAU1@2@Z","symbol_ids":["?_TTIntersectLine@@YAHUtagPOINT@@0PEBUtagTOUCHTARGETINGCONTACT@@PEAU1@2@Z"]}

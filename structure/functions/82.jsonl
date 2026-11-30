@@ -1,3 +1,4 @@
+{"@id":"#ordinal2606","symbol_ids":["#ordinal2606","NtUserEnableSoftwareCursorForScreenCapture"]}
 {"@id":"?InitializeNtdllUserPfn@@YAHXZ","symbol_ids":["?InitializeNtdllUserPfn@@YAHXZ","InitializeNtdllUserPfn"]}
 {"@id":"?LoadBmp@@YAPEAUHBITMAP__@@PEAUHINSTANCE__@@PEBGHHI@Z","symbol_ids":["?LoadBmp@@YAPEAUHBITMAP__@@PEAUHINSTANCE__@@PEBGHHI@Z","LoadBmp"]}
 {"@id":"?xxxLBInvalidateRect@@YAHPEAUtagLBIV@@PEAUtagRECT@@H@Z","symbol_ids":["?xxxLBInvalidateRect@@YAHPEAUtagLBIV@@PEAUtagRECT@@H@Z"]}

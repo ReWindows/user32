@@ -7,6 +7,7 @@
 {"@id":"CharToOemBuffW","symbol_ids":["CharToOemBuffW"]}
 {"@id":"GetPointerInputTransform","symbol_ids":["GetPointerInputTransform","NtUserGetPointerInputTransform"]}
 {"@id":"GetSysColor","symbol_ids":["GetSysColor"]}
+{"@id":"GetThreadDpiHostingBehavior","symbol_ids":["GetThreadDpiHostingBehavior"]}
 {"@id":"GetWindowLongA","symbol_ids":["GetWindowLongA"]}
 {"@id":"IsSysFontAndDefaultMode","symbol_ids":["IsSysFontAndDefaultMode"]}
 {"@id":"MenuWindowProcW","symbol_ids":["MenuWindowProcW"]}

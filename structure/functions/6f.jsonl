@@ -1,6 +1,7 @@
 {"@id":"#ordinal2515","symbol_ids":["#ordinal2515","UnregisterEdgy"]}
+{"@id":"??_ECMouseHook@@UEAAPEAXI@Z","symbol_ids":["??_ECMouseHook@@UEAAPEAXI@Z","??_GCMouseHook@@UEAAPEAXI@Z"]}
 {"@id":"?EditWndProcA@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?EditWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"]}
-{"@id":"?LoadDIB@@YAPEAXPEAUHINSTANCE__@@PEBGPEAGKKIPEAK@Z","symbol_ids":["?LoadDIB@@YAPEAXPEAUHINSTANCE__@@PEBGPEAGKKIPEAK@Z"]}
+{"@id":"?LoadDIB@@YAPEAXPEAUHINSTANCE__@@PEBGPEAGKKIPEAK@Z","symbol_ids":["?LoadDIB@@YAPEAXPEAUHINSTANCE__@@PEBGPEAGKKIPEAK@Z","LoadDIB"]}
 {"@id":"?ObjectFromDIBResource@@YAPEAXPEAUHINSTANCE__@@PEBGPEAGKKI@Z","symbol_ids":["?ObjectFromDIBResource@@YAPEAXPEAUHINSTANCE__@@PEBGPEAGKKI@Z","ObjectFromDIBResource"]}
 {"@id":"AdjustWindowRect","symbol_ids":["AdjustWindowRect"]}
 {"@id":"CreateDesktopExA","symbol_ids":["CreateDesktopExA"]}
