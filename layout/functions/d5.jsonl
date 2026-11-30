@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":579744,"/size":32,"@id":"#ordinal2584"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433332,"/size":32,"@id":"??1?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435872,"/size":40,"@id":"?EnsureSubscribedToFeatureConfigurationChanges@details@wil@@YAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438096,"/size":52,"@id":"?GetLastErrorFailHr@details@wil@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580592,"/size":32,"@id":"#ordinal2584"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437044,"/size":32,"@id":"??1?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386272,"/size":40,"@id":"?EnsureSubscribedToFeatureConfigurationChanges@details@wil@@YAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441328,"/size":52,"@id":"?GetLastErrorFailHr@details@wil@@YAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183488,"/size":16,"@id":"?GetNextHook@?$CBaseLocalHook@$02@@UEBAPEAVILocalHook@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":596132,"/size":204,"@id":"?InitClsMenuNameW@@YAHPEAUtagCLSMENUNAME@@PEBGPEAU_IN_STRING@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503080,"/size":616,"@id":"?MB_CalcDialogSize@@YAXPEAUtagMONITOR@@PEAUHDC__@@PEAU_MSGBOXDATA@@HHHHPEAH333@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450684,"/size":56,"@id":"?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":596980,"/size":204,"@id":"?InitClsMenuNameW@@YAHPEAUtagCLSMENUNAME@@PEBGPEAU_IN_STRING@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505224,"/size":616,"@id":"?MB_CalcDialogSize@@YAXPEAUtagMONITOR@@PEAUHDC__@@PEAU_MSGBOXDATA@@HHHHPEAH333@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453340,"/size":56,"@id":"?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196192,"/size":16,"@id":"NtUserUndelegateInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201504,"/size":112,"@id":"WPP_SF_dddd"}

@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":193728,"/size":16,"@id":"#ordinal2706"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400800,"/size":296,"@id":"?MLPasteText@@YAKPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402248,"/size":296,"@id":"?MLPasteText@@YAKPEAUtagED@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158264,"/size":416,"@id":"?MenuLoadWinTemplates@@YAPEAEPEAEPEAPEAUHMENU__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9104,"/size":39,"@id":"?RealGetQueueStatus@@YAKI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178384,"/size":32,"@id":"ChangeWindowMessageFilter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294704,"/size":168,"@id":"CliImmSetHotKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516278,"/size":28,"@id":"DrawCaption$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295344,"/size":168,"@id":"CliImmSetHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518422,"/size":28,"@id":"DrawCaption$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179776,"/size":448,"@id":"GetClassInfoExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37712,"/size":316,"@id":"GetSystemMetrics"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203208,"/size":104,"@id":"WPP_SF_Ldq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204184,"/size":104,"@id":"WPP_SF_Ldq"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183904,"/size":16,"@id":"dummyCtfImmDispatchDefImeMessage"}

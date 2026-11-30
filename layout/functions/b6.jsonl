@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":617816,"/size":92,"@id":"?IsHelpParent@@YAHPEAUtagWND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505988,"/size":372,"@id":"?MB_UpdateDlgItem@@YAPEAEPEAUDLGITEMTEMPLATE@@PEAU_MSGBOXDATA@@HJJHHHHPEAGIH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":618664,"/size":92,"@id":"?IsHelpParent@@YAHPEAUtagWND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508132,"/size":372,"@id":"?MB_UpdateDlgItem@@YAPEAEPEAUDLGITEMTEMPLATE@@PEAU_MSGBOXDATA@@HJJHHHHPEAGIH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68860,"/size":276,"@id":"?ReadIconFromFileMap@@YAPEAUHICON__@@PEAU_FILEINFO@@HKKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522672,"/size":64,"@id":"CreateSyntheticPointerDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338240,"/size":16,"@id":"DdeGetQualityOfService"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522160,"/size":16,"@id":"DwmGetDxRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524816,"/size":64,"@id":"CreateSyntheticPointerDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338880,"/size":16,"@id":"DdeGetQualityOfService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524304,"/size":16,"@id":"DwmGetDxRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177328,"/size":32,"@id":"GetCapture"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144112,"/size":448,"@id":"GetParent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193232,"/size":16,"@id":"GetWindowRgnEx"}
