@@ -1,14 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":622156,"/size":98,"@id":"<lambda_c3a9ea51112eca2c73c2575dd52bea0e>::operator()<HashTable<void *>,unsigned short &>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":532128,"/size":132,"@id":"??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181752,"/size":188,"@id":"?GetDialogMonitor@@YAPEAUtagMONITOR@@PEAUHWND__@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117324,"/size":248,"@id":"?SendOpenStatusNotify@@YAXPEAUtagIMEUI@@PEAUHWND__@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612300,"/size":404,"@id":"?TransactionComplete@@YAHPEAUtagXACT_INFO@@PEAUHDDEDATA__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504968,"/size":142,"@id":"CallWin32uFunction<int __cdecl(enum COREMESSAGINGK_ENDPOINT_ID,tagMsgRoutingInfo *),&`RegisterCoreMessagingEndPoint'::`2'::exportName,enum COREMESSAGINGK_ENDPOINT_ID,tagMsgRoutingInfo *>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438240,"/size":32,"@id":"ChangeClipboardChain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":254336,"/size":1728,"@id":"DdeClientTransaction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471824,"/size":16,"@id":"GetPointerDeviceRects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102352,"/size":416,"@id":"GetWindowLongPtrW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472960,"/size":16,"@id":"LogicalToPhysicalPointForPerMonitorDPI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337664,"/size":64,"@id":"__ClientThreadSetup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390368,"/size":240,"@id":"__fnINWPARAMDBCSCHAR"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476755,"/size":18,"@id":"__imp_load_EdpGetClipboardAccessDeniedData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101744,"/size":272,"@id":"ChangeClipboardChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40384,"/size":352,"@id":"DdeClientTransaction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214240,"/size":272,"@id":"GetPointerDeviceRects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195488,"/size":272,"@id":"GetWindowLongPtrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179328,"/size":272,"@id":"LogicalToPhysicalPointForPerMonitorDPI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14277,"/size":18,"@id":"__imp_load_CheckMenuRadioItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8046,"/size":18,"@id":"__imp_load_MessageBoxIndirectW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35730,"/size":18,"@id":"__imp_load_RIMRegisterForInputEx"}

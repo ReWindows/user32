@@ -1,6 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":170080,"/size":248,"@id":"?ExtractIconFromICO@@YAIPEAGHHHPEAPEAUHICON__@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322488,"/size":776,"@id":"?LoadNaturalInputHandler@@YAP6A_JPEAUHWND__@@I_K_J@ZXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72612,"/size":156,"@id":"GetCurrentThreadCompositedDpi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":632464,"/size":32,"@id":"GetWinStationInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438400,"/size":32,"@id":"SetWindowLongA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":296240,"/size":96,"@id":"__fnDWORD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136368,"/size":256,"@id":"#ordinal2688"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198960,"/size":272,"@id":"SetWindowLongA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26544,"/size":18,"@id":"__imp_load_EnumWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25739,"/size":18,"@id":"__imp_load_SetCursorPos"}
