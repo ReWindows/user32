@@ -1,12 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":89004,"/size":941,"@id":"?CopyIcoCur@@YAPEAUHICON__@@PEAU1@HHHI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416564,"/size":32,"@id":"?MLShiftchLines@@YAXPEAUtagED@@KH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350024,"/size":128,"@id":"?SetCommonStateFlags@@YAXPEAUHWND__@@0PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128564,"/size":304,"@id":"?ThunkedMenuItemInfo@@YAHPEAUHMENU__@@IHHPEAUtagMENUITEMINFOW@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158096,"/size":96,"@id":"CopyIcon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211024,"/size":16,"@id":"GetPointerDevices"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211088,"/size":16,"@id":"GetPointerType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120788,"/size":44,"@id":"IsNonImmersiveBand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180688,"/size":32,"@id":"SetMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":91952,"/size":160,"@id":"SetThreadDpiAwarenessContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200080,"/size":176,"@id":"WinHelpW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":222407,"/size":25,"@id":"wcscmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87312,"/size":272,"@id":"GetPointerDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82720,"/size":256,"@id":"GetPointerType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97968,"/size":256,"@id":"RIMSetExtendedDeviceProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24560,"/size":272,"@id":"SetMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40448,"/size":240,"@id":"SetThreadDpiAwarenessContext"}
