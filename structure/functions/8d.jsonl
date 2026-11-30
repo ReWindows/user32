@@ -1,10 +1,5 @@
-{"@id":"?AddHook@CLocalHookManager@@SAPEAUHHOOK__@@IP6A_JH_K_J@Z_N@Z","symbol_ids":["?AddHook@CLocalHookManager@@SAPEAUHHOOK__@@IP6A_JH_K_J@Z_N@Z"]}
-{"@id":"?ClRespPokeAck@@YAHPEAUtagXACT_INFO@@I_J@Z","symbol_ids":["?ClRespPokeAck@@YAHPEAUtagXACT_INFO@@I_J@Z"]}
-{"@id":"?StaticWndProcA@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?StaticWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"]}
-{"@id":"?StringCbPrintfExW@@YAJPEAG_KPEAPEAGPEA_KKPEBGZZ","symbol_ids":["?StringCbPrintfExW@@YAJPEAG_KPEAPEAGPEA_KKPEBGZZ"]}
-{"@id":"CopyAcceleratorTableW","symbol_ids":["CopyAcceleratorTableW","NtUserCopyAcceleratorTable"]}
-{"@id":"CreateIcon","symbol_ids":["CreateIcon"]}
-{"@id":"DefMDIChildProcW","symbol_ids":["DefMDIChildProcW"]}
-{"@id":"GetDpiForWindow","symbol_ids":["GetDpiForWindow"]}
-{"@id":"GetTitleBarInfo","symbol_ids":["GetTitleBarInfo","NtUserGetTitleBarInfo"]}
-{"@id":"SdcCompat::EnforceSDCCloneSourceIndexCoherency","symbol_ids":["SdcCompat::EnforceSDCCloneSourceIndexCoherency"]}
+{"@id":"CopyAcceleratorTableW","symbol_ids":["CopyAcceleratorTableW","CopyAcceleratorTableW_Forwarder"]}
+{"@id":"__imp_load_GetScrollInfo","symbol_ids":["__imp_load_GetScrollInfo"]}
+{"@id":"__imp_load_LoadAcceleratorsW","symbol_ids":["__imp_load_LoadAcceleratorsW"]}
+{"@id":"__imp_load_SetProcessWindowStation","symbol_ids":["__imp_load_SetProcessWindowStation"]}
+{"@id":"_encoded_null","symbol_ids":["_encoded_null"]}
