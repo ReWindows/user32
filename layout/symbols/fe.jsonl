@@ -2,8 +2,8 @@
 {"/rva":118672,"/size":0,"/vaddr":6442569616,"@id":"IsRIMRegisterForInputPresent"}
 {"/rva":115016,"/size":0,"/vaddr":6442565960,"@id":"IsSetMessageExtraInfoPresent"}
 {"/rva":113360,"/size":133,"/vaddr":6442564304,"@id":"TrackMouseEvent"}
-{"/rva":165668,"/size":0,"/vaddr":6442616612,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_server_l1_1_0_dll"}
-{"/rva":165828,"/size":0,"/vaddr":6442616772,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_ntuser_dc_access_l1_1_0_dll"}
+{"/rva":165748,"/size":0,"/vaddr":6442616692,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_server_l1_1_0_dll"}
+{"/rva":165908,"/size":0,"/vaddr":6442616852,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_ntuser_dc_access_l1_1_0_dll"}
 {"/rva":116763,"/size":18,"/vaddr":6442567707,"@id":"__imp_load_GetWindowRect"}
 {"/rva":124032,"/size":0,"/vaddr":6442574976,"@id":"api-ms-win-core-processthreads-l1-1-0_NULL_THUNK_DATA"}
 {"/rva":218264,"/size":0,"/vaddr":6442669208,"@id":"ext-ms-win-ntuser-synch-l1-1-0_NULL_THUNK_DATA_DLA"}

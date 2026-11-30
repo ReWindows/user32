@@ -1,4 +1,4 @@
-{"/rva":134208,"/size":0,"/vaddr":6442585152,"@id":"??_C@_1BI@CIDKFIBO@?$AAG?$AAe?$AAt?$AAM?$AAe?$AAn?$AAu?$AAI?$AAn?$AAf?$AAo@"}
+{"/rva":134240,"/size":0,"/vaddr":6442585184,"@id":"??_C@_1BI@CIDKFIBO@?$AAG?$AAe?$AAt?$AAM?$AAe?$AAn?$AAu?$AAI?$AAn?$AAf?$AAo@"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"AdjustWindowRectEx"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"AnimateWindow"}
 {"/rva":95632,"/size":0,"/vaddr":6442546576,"@id":"RemoveInjectionDevice"}
@@ -8,6 +8,6 @@
 {"/rva":118114,"/size":18,"/vaddr":6442569058,"@id":"__imp_load_GetPointerPenInfoHistory"}
 {"/rva":112560,"/size":20,"/vaddr":6442563504,"@id":"__imp_load_GetThreadDpiAwarenessContext"}
 {"/rva":109296,"/size":0,"/vaddr":6442560240,"@id":"__tailMerge_ext_ms_win_ntuser_rectangle_ext_l1_1_0_dll"}
-{"/rva":177080,"/size":0,"/vaddr":6442628024,"@id":"ext-ms-win-ntuser-keyboard-l1-1-0_NULL_THUNK_DATA_DLB"}
-{"/rva":177672,"/size":0,"/vaddr":6442628616,"@id":"ext-ms-win-rtcore-ntuser-misc-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":177160,"/size":0,"/vaddr":6442628104,"@id":"ext-ms-win-ntuser-keyboard-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":177752,"/size":0,"/vaddr":6442628696,"@id":"ext-ms-win-rtcore-ntuser-misc-l1-1-0_NULL_THUNK_DATA_DLB"}
 {"/rva":218952,"/size":0,"/vaddr":6442669896,"@id":"ext-ms-win-rtcore-ntuser-private-l1-1-0_NULL_THUNK_DATA_DLA"}

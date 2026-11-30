@@ -1,8 +1,8 @@
-{"/rva":140232,"/size":0,"/vaddr":6442591176,"@id":"??_C@_1CC@KAEMGJAL@?$AAT?$AAr?$AAa?$AAn?$AAs?$AAl?$AAa?$AAt?$AAe?$AAM?$AAe?$AAs?$AAs?$AAa?$AAg@"}
-{"/rva":142824,"/size":0,"/vaddr":6442593768,"@id":"??_C@_1CE@EKLFMGGH@?$AAS?$AAe?$AAt?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAL?$AAo?$AAn?$AAg?$AAP?$AAt@"}
-{"/rva":136224,"/size":0,"/vaddr":6442587168,"@id":"??_C@_1DI@JLABJLPA@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
+{"/rva":140264,"/size":0,"/vaddr":6442591208,"@id":"??_C@_1CC@KAEMGJAL@?$AAT?$AAr?$AAa?$AAn?$AAs?$AAl?$AAa?$AAt?$AAe?$AAM?$AAe?$AAs?$AAs?$AAa?$AAg@"}
+{"/rva":142856,"/size":0,"/vaddr":6442593800,"@id":"??_C@_1CE@EKLFMGGH@?$AAS?$AAe?$AAt?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAL?$AAo?$AAn?$AAg?$AAP?$AAt@"}
+{"/rva":136256,"/size":0,"/vaddr":6442587200,"@id":"??_C@_1DI@JLABJLPA@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"AttachThreadInput"}
-{"/rva":188283,"/size":0,"/vaddr":6442639227,"@id":"CharNextW"}
+{"/rva":188363,"/size":0,"/vaddr":6442639307,"@id":"CharNextW"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"FindWindowA"}
 {"/rva":83488,"/size":0,"/vaddr":6442534432,"@id":"GetPointerInfoHistory"}
 {"/rva":82464,"/size":256,"/vaddr":6442533408,"@id":"InjectTouchInput_Forwarder"}
@@ -10,4 +10,4 @@
 {"/rva":219208,"/size":0,"/vaddr":6442670152,"@id":"__imp_GetDesktopWindow"}
 {"/rva":218448,"/size":0,"/vaddr":6442669392,"@id":"__imp_GetDlgItem"}
 {"/rva":119032,"/size":18,"/vaddr":6442569976,"@id":"__imp_load_RIMGetDeviceProperties"}
-{"/rva":176944,"/size":0,"/vaddr":6442627888,"@id":"ext-ms-win-ntuser-caret-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":177024,"/size":0,"/vaddr":6442627968,"@id":"ext-ms-win-ntuser-caret-l1-1-0_NULL_THUNK_DATA_DLB"}

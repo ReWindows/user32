@@ -1,5 +1,5 @@
 {"/rva":29312,"/size":0,"/vaddr":6442480256,"@id":"AddClipboardFormatListener"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"GetScrollInfo"}
-{"/rva":166468,"/size":0,"/vaddr":6442617412,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_rim_l1_2_0_dll"}
+{"/rva":166548,"/size":0,"/vaddr":6442617492,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_rim_l1_2_0_dll"}
 {"/rva":108041,"/size":18,"/vaddr":6442558985,"@id":"__imp_load_LoadMenuW"}
-{"/rva":178184,"/size":0,"/vaddr":6442629128,"@id":"ext-ms-win-rtcore-ntuser-dialogbox-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":178264,"/size":0,"/vaddr":6442629208,"@id":"ext-ms-win-rtcore-ntuser-dialogbox-l1-1-0_NULL_THUNK_DATA_DLB"}

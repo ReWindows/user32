@@ -5,11 +5,11 @@
 {"/rva":115016,"/size":0,"/vaddr":6442565960,"@id":"IsEndDeferWindowPosPresent"}
 {"/rva":105656,"/size":0,"/vaddr":6442556600,"@id":"IsMapVirtualKeyAPresent"}
 {"/rva":73184,"/size":256,"/vaddr":6442524128,"@id":"SetWindowLongA_Forwarder"}
-{"/rva":165860,"/size":0,"/vaddr":6442616804,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_ntuser_dc_access_l1_1_1_dll"}
+{"/rva":165940,"/size":0,"/vaddr":6442616884,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_ntuser_dc_access_l1_1_1_dll"}
 {"/rva":123952,"/size":0,"/vaddr":6442574896,"@id":"__imp_HeapFree"}
 {"/rva":219448,"/size":0,"/vaddr":6442670392,"@id":"__imp_ScreenToClient"}
 {"/rva":219720,"/size":0,"/vaddr":6442670664,"@id":"__imp_SetParent"}
 {"/rva":117988,"/size":18,"/vaddr":6442568932,"@id":"__imp_load_GetPointerDevices"}
 {"/rva":115935,"/size":18,"/vaddr":6442566879,"@id":"__imp_load_GetTopWindow"}
 {"/rva":123840,"/size":0,"/vaddr":6442574784,"@id":"api-ms-win-core-apiquery-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":178160,"/size":0,"/vaddr":6442629104,"@id":"ext-ms-win-rtcore-ntuser-dc-access-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":178240,"/size":0,"/vaddr":6442629184,"@id":"ext-ms-win-rtcore-ntuser-dc-access-l1-1-1_NULL_THUNK_DATA_DLB"}

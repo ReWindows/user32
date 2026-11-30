@@ -1,9 +1,9 @@
-{"/rva":146696,"/size":0,"/vaddr":6442597640,"@id":"??_C@_1CK@JIAABLKO@?$AAR?$AAI?$AAM?$AAO?$AAn?$AAP?$AAn?$AAp?$AAN?$AAo?$AAt?$AAi?$AAf?$AAi?$AAc@"}
-{"/rva":145688,"/size":0,"/vaddr":6442596632,"@id":"??_C@_1DO@IIEAPDBF@?$AAU?$AAn?$AAr?$AAe?$AAg?$AAi?$AAs?$AAt?$AAe?$AAr?$AAP?$AAo?$AAi?$AAn?$AAt@"}
+{"/rva":146728,"/size":0,"/vaddr":6442597672,"@id":"??_C@_1CK@JIAABLKO@?$AAR?$AAI?$AAM?$AAO?$AAn?$AAP?$AAn?$AAp?$AAN?$AAo?$AAt?$AAi?$AAf?$AAi?$AAc@"}
+{"/rva":145720,"/size":0,"/vaddr":6442596664,"@id":"??_C@_1DO@IIEAPDBF@?$AAU?$AAn?$AAr?$AAe?$AAg?$AAi?$AAs?$AAt?$AAe?$AAr?$AAP?$AAo?$AAi?$AAn?$AAt@"}
 {"/rva":208360,"/size":0,"/vaddr":6442659304,"@id":"HotPatchSpareGlobal12"}
 {"/rva":115016,"/size":0,"/vaddr":6442565960,"@id":"IsRegisterClassExWPresent"}
 {"/rva":58064,"/size":0,"/vaddr":6442509008,"@id":"WaitMessage"}
 {"/rva":217144,"/size":0,"/vaddr":6442668088,"@id":"__imp_HideCaret"}
 {"/rva":218120,"/size":0,"/vaddr":6442669064,"@id":"__imp_InjectDeviceInput"}
 {"/rva":114397,"/size":18,"/vaddr":6442565341,"@id":"__imp_load_SystemParametersInfoA"}
-{"/rva":167480,"/size":0,"/vaddr":6442618424,"@id":"ext-ms-win-ntuser-rectangle-ext-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":167560,"/size":0,"/vaddr":6442618504,"@id":"ext-ms-win-ntuser-rectangle-ext-l1-1-0_NULL_THUNK_DATA_DLN"}

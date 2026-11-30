@@ -1,4 +1,4 @@
-{"/rva":140976,"/size":0,"/vaddr":6442591920,"@id":"??_C@_1BM@OCDNAIMM@?$AAG?$AAe?$AAt?$AAC?$AAl?$AAa?$AAs?$AAs?$AAI?$AAn?$AAf?$AAo?$AAW@"}
+{"/rva":141008,"/size":0,"/vaddr":6442591952,"@id":"??_C@_1BM@OCDNAIMM@?$AAG?$AAe?$AAt?$AAC?$AAl?$AAa?$AAs?$AAs?$AAI?$AAn?$AAf?$AAo?$AAW@"}
 {"/rva":20496,"/size":0,"/vaddr":6442471440,"@id":"AppendMenuW"}
 {"/rva":76528,"/size":0,"/vaddr":6442527472,"@id":"EnumThreadWindows"}
 {"/rva":19968,"/size":0,"/vaddr":6442470912,"@id":"GetMenuItemCount"}
@@ -7,4 +7,4 @@
 {"/rva":118672,"/size":0,"/vaddr":6442569616,"@id":"IsRemoveInjectionDevicePresent"}
 {"/rva":115016,"/size":0,"/vaddr":6442565960,"@id":"IsScreenToClientPresent"}
 {"/rva":115364,"/size":18,"/vaddr":6442566308,"@id":"__imp_load_GetDesktopWindow"}
-{"/rva":167192,"/size":0,"/vaddr":6442618136,"@id":"ext-ms-win-ntuser-menu-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":167272,"/size":0,"/vaddr":6442618216,"@id":"ext-ms-win-ntuser-menu-l1-1-0_NULL_THUNK_DATA_DLN"}

@@ -1,4 +1,4 @@
-{"/rva":136496,"/size":0,"/vaddr":6442587440,"@id":"??_C@_1BE@OLBNEGCC@?$AAS?$AAe?$AAt?$AAC?$AAu?$AAr?$AAs?$AAo?$AAr@"}
+{"/rva":136528,"/size":0,"/vaddr":6442587472,"@id":"??_C@_1BE@OLBNEGCC@?$AAS?$AAe?$AAt?$AAC?$AAu?$AAr?$AAs?$AAo?$AAr@"}
 {"/rva":4400,"/size":0,"/vaddr":6442455344,"@id":"CreateCaret"}
 {"/rva":103200,"/size":0,"/vaddr":6442554144,"@id":"DrawStateA"}
 {"/rva":112580,"/size":0,"/vaddr":6442563524,"@id":"IsUpdateWindowPresent"}
@@ -9,5 +9,5 @@
 {"/rva":218336,"/size":0,"/vaddr":6442669280,"@id":"__imp_DestroyCursor"}
 {"/rva":219488,"/size":0,"/vaddr":6442670432,"@id":"__imp_GetPropW"}
 {"/rva":114613,"/size":18,"/vaddr":6442565557,"@id":"__imp_load_ChangeDisplaySettingsExW"}
-{"/rva":129616,"/size":0,"/vaddr":6442580560,"@id":"__sz_ext_ms_win_rtcore_ntuser_mouse_l1_1_0_dll"}
+{"/rva":129648,"/size":0,"/vaddr":6442580592,"@id":"__sz_ext_ms_win_rtcore_ntuser_mouse_l1_1_0_dll"}
 {"/rva":104336,"/size":12,"/vaddr":6442555280,"@id":"_guard_check_icall_nop"}

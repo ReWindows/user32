@@ -4,4 +4,4 @@
 {"/rva":107951,"/size":18,"/vaddr":6442558895,"@id":"__imp_load_DeleteMenu"}
 {"/rva":117772,"/size":18,"/vaddr":6442568716,"@id":"__imp_load_GetPointerFrameTouchInfo"}
 {"/rva":108426,"/size":18,"/vaddr":6442559370,"@id":"__imp_load_SetClipboardData"}
-{"/rva":129168,"/size":0,"/vaddr":6442580112,"@id":"__sz_ext_ms_win_rtcore_ntuser_dpi_l1_2_1_dll"}
+{"/rva":129200,"/size":0,"/vaddr":6442580144,"@id":"__sz_ext_ms_win_rtcore_ntuser_dpi_l1_2_1_dll"}

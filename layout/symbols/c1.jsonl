@@ -1,4 +1,4 @@
-{"/rva":142080,"/size":0,"/vaddr":6442593024,"@id":"??_C@_1BM@CCBBCPJJ@?$AAG?$AAe?$AAt?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt?$AAR?$AAe?$AAc?$AAt@"}
+{"/rva":142112,"/size":0,"/vaddr":6442593056,"@id":"??_C@_1BM@CCBBCPJJ@?$AAG?$AAe?$AAt?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt?$AAR?$AAe?$AAc?$AAt@"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"ChangeDisplaySettingsExA"}
 {"/rva":30288,"/size":240,"/vaddr":6442481232,"@id":"GetKeyboardState_Forwarder"}
 {"/rva":5376,"/size":0,"/vaddr":6442456320,"@id":"HideCaret"}
@@ -10,4 +10,4 @@
 {"/rva":36528,"/size":240,"/vaddr":6442487472,"@id":"ShowCursor_Forwarder"}
 {"/rva":218392,"/size":0,"/vaddr":6442669336,"@id":"__imp_ClipCursor"}
 {"/rva":109182,"/size":18,"/vaddr":6442560126,"@id":"__imp_load_DefRawInputProc"}
-{"/rva":129216,"/size":0,"/vaddr":6442580160,"@id":"__sz_ext_ms_win_rtcore_ntuser_dpi_l1_1_0_dll"}
+{"/rva":129248,"/size":0,"/vaddr":6442580192,"@id":"__sz_ext_ms_win_rtcore_ntuser_dpi_l1_1_0_dll"}

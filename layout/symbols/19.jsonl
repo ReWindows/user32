@@ -1,8 +1,8 @@
-{"/rva":140344,"/size":0,"/vaddr":6442591288,"@id":"??_C@_1BM@BIIKMHGA@?$AAG?$AAe?$AAt?$AAM?$AAe?$AAs?$AAs?$AAa?$AAg?$AAe?$AAP?$AAo?$AAs@"}
+{"/rva":140376,"/size":0,"/vaddr":6442591320,"@id":"??_C@_1BM@BIIKMHGA@?$AAG?$AAe?$AAt?$AAM?$AAe?$AAs?$AAs?$AAa?$AAg?$AAe?$AAP?$AAo?$AAs@"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"BeginLayoutUpdate"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"GetQueueStatusReadonly"}
 {"/rva":56432,"/size":272,"/vaddr":6442507376,"@id":"SendMessageW_Forwarder"}
-{"/rva":126180,"/size":0,"/vaddr":6442577124,"@id":"__guard_iat_table"}
+{"/rva":126208,"/size":0,"/vaddr":6442577152,"@id":"__guard_iat_table"}
 {"/rva":217584,"/size":0,"/vaddr":6442668528,"@id":"__imp_AppendMenuW"}
 {"/rva":219544,"/size":0,"/vaddr":6442670488,"@id":"__imp_GetWindowRect"}
 {"/rva":218232,"/size":0,"/vaddr":6442669176,"@id":"__imp_IsWinEventHookInstalled"}

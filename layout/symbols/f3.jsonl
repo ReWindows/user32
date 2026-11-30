@@ -11,4 +11,4 @@
 {"/rva":117844,"/size":18,"/vaddr":6442568788,"@id":"__imp_load_IsMouseInPointerEnabled"}
 {"/rva":117045,"/size":0,"/vaddr":6442567989,"@id":"__tailMerge_ext_ms_win_rtcore_ntuser_winstamin_l1_1_0_dll"}
 {"/rva":4104,"/size":168,"/vaddr":6442455048,"@id":"_tlgWriteTransfer_EventWriteTransfer"}
-{"/rva":179848,"/size":0,"/vaddr":6442630792,"@id":"ext-ms-win-ntuser-touch-hittest-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":179928,"/size":0,"/vaddr":6442630872,"@id":"ext-ms-win-ntuser-touch-hittest-l1-1-0_NULL_THUNK_DATA_DLB"}

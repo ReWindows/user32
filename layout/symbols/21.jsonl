@@ -1,6 +1,6 @@
-{"/rva":131768,"/size":0,"/vaddr":6442582712,"@id":"??_C@_1BG@ECHJGICN@?$AAC?$AAh?$AAa?$AAr?$AAT?$AAo?$AAO?$AAe?$AAm?$AAA@"}
-{"/rva":139040,"/size":0,"/vaddr":6442589984,"@id":"??_C@_1CC@NNFNHNMN@?$AAG?$AAe?$AAt?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAM?$AAe?$AAt?$AAr?$AAi?$AAc@"}
-{"/rva":188333,"/size":0,"/vaddr":6442639277,"@id":"CharPrevA"}
+{"/rva":131800,"/size":0,"/vaddr":6442582744,"@id":"??_C@_1BG@ECHJGICN@?$AAC?$AAh?$AAa?$AAr?$AAT?$AAo?$AAO?$AAe?$AAm?$AAA@"}
+{"/rva":139072,"/size":0,"/vaddr":6442590016,"@id":"??_C@_1CC@NNFNHNMN@?$AAG?$AAe?$AAt?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAM?$AAe?$AAt?$AAr?$AAi?$AAc@"}
+{"/rva":188413,"/size":0,"/vaddr":6442639357,"@id":"CharPrevA"}
 {"/rva":18704,"/size":240,"/vaddr":6442469648,"@id":"DestroyMenu_Forwarder"}
 {"/rva":17968,"/size":0,"/vaddr":6442468912,"@id":"GetSystemMenu"}
 {"/rva":115016,"/size":0,"/vaddr":6442565960,"@id":"IsGetWindowInfoPresent"}

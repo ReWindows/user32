@@ -1,4 +1,4 @@
-{"/rva":127000,"/size":0,"/vaddr":6442577944,"@id":"??_C@_1DM@KEPFIKDM@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
+{"/rva":127032,"/size":0,"/vaddr":6442577976,"@id":"??_C@_1DM@KEPFIKDM@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
 {"/rva":41408,"/size":272,"/vaddr":6442492352,"@id":"AreDpiAwarenessContextsEqual_Forwarder"}
 {"/rva":81440,"/size":0,"/vaddr":6442532384,"@id":"CloseDesktop"}
 {"/rva":43504,"/size":0,"/vaddr":6442494448,"@id":"EndPaint"}
@@ -9,4 +9,4 @@
 {"/rva":7168,"/size":0,"/vaddr":6442458112,"@id":"OemToCharW"}
 {"/rva":217984,"/size":0,"/vaddr":6442668928,"@id":"__imp_RIMFreeInputBuffer"}
 {"/rva":217768,"/size":0,"/vaddr":6442668712,"@id":"__imp_SetMenu"}
-{"/rva":127280,"/size":0,"/vaddr":6442578224,"@id":"__sz_ext_ms_win_rtcore_ntuser_misc_l1_1_0_dll"}
+{"/rva":127312,"/size":0,"/vaddr":6442578256,"@id":"__sz_ext_ms_win_rtcore_ntuser_misc_l1_1_0_dll"}

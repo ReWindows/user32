@@ -1,6 +1,6 @@
-{"/rva":145096,"/size":0,"/vaddr":6442596040,"@id":"??_C@_1CE@NPLJGLHA@?$AAG?$AAe?$AAt?$AAP?$AAo?$AAi?$AAn?$AAt?$AAe?$AAr?$AAD?$AAe?$AAv?$AAi?$AAc@"}
-{"/rva":143520,"/size":0,"/vaddr":6442594464,"@id":"??_C@_1CI@FOCAOKHI@?$AAR?$AAe?$AAa?$AAl?$AAG?$AAe?$AAt?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAC?$AAl@"}
-{"/rva":137336,"/size":0,"/vaddr":6442588280,"@id":"??_C@_1DC@CEDGCNII@?$AAG?$AAe?$AAt?$AAD?$AAp?$AAi?$AAF?$AAo?$AAr?$AAM?$AAo?$AAn?$AAi?$AAt?$AAo@"}
+{"/rva":145128,"/size":0,"/vaddr":6442596072,"@id":"??_C@_1CE@NPLJGLHA@?$AAG?$AAe?$AAt?$AAP?$AAo?$AAi?$AAn?$AAt?$AAe?$AAr?$AAD?$AAe?$AAv?$AAi?$AAc@"}
+{"/rva":143552,"/size":0,"/vaddr":6442594496,"@id":"??_C@_1CI@FOCAOKHI@?$AAR?$AAe?$AAa?$AAl?$AAG?$AAe?$AAt?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAC?$AAl@"}
+{"/rva":137368,"/size":0,"/vaddr":6442588312,"@id":"??_C@_1DC@CEDGCNII@?$AAG?$AAe?$AAt?$AAD?$AAp?$AAi?$AAF?$AAo?$AAr?$AAM?$AAo?$AAn?$AAi?$AAt?$AAo@"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"GetGestureInfo"}
 {"/rva":114120,"/size":0,"/vaddr":6442565064,"@id":"IsEnumDisplaySettingsExWPresent"}
 {"/rva":115016,"/size":0,"/vaddr":6442565960,"@id":"IsGetMessageWPresent"}
@@ -8,7 +8,7 @@
 {"/rva":34176,"/size":240,"/vaddr":6442485120,"@id":"IsRectEmpty_Forwarder"}
 {"/rva":104964,"/size":84,"/vaddr":6442555908,"@id":"IsShowCaretPresent"}
 {"/rva":35760,"/size":0,"/vaddr":6442486704,"@id":"MsgWaitForMultipleObjectsEx"}
-{"/rva":197848,"/size":0,"/vaddr":6442648792,"@id":"RIMOnTimerNotification"}
+{"/rva":197928,"/size":0,"/vaddr":6442648872,"@id":"RIMOnTimerNotification"}
 {"/rva":33408,"/size":256,"/vaddr":6442484352,"@id":"UnionRect_Forwarder"}
 {"/rva":220168,"/size":0,"/vaddr":6442671112,"@id":"__imp_EnableMouseInPointer"}
 {"/rva":124168,"/size":0,"/vaddr":6442575112,"@id":"__imp_EventRegister"}

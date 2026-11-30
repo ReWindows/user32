@@ -1,10 +1,10 @@
-{"/rva":134256,"/size":0,"/vaddr":6442585200,"@id":"??_C@_1BA@EALHIPLI@?$AAS?$AAe?$AAt?$AAM?$AAe?$AAn?$AAu@"}
-{"/rva":136528,"/size":0,"/vaddr":6442587472,"@id":"??_C@_1EG@PHKBPBHD@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAr?$AAt?$AAc?$AAo@"}
-{"/rva":126304,"/size":0,"/vaddr":6442577248,"@id":"??_C@_1FC@KHPOPCJL@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
+{"/rva":134288,"/size":0,"/vaddr":6442585232,"@id":"??_C@_1BA@EALHIPLI@?$AAS?$AAe?$AAt?$AAM?$AAe?$AAn?$AAu@"}
+{"/rva":136560,"/size":0,"/vaddr":6442587504,"@id":"??_C@_1EG@PHKBPBHD@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAr?$AAt?$AAc?$AAo@"}
+{"/rva":126336,"/size":0,"/vaddr":6442577280,"@id":"??_C@_1FC@KHPOPCJL@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
 {"/rva":7696,"/size":256,"/vaddr":6442458640,"@id":"CharToOemBuffW_Forwarder"}
 {"/rva":84000,"/size":272,"/vaddr":6442534944,"@id":"GetPointerFrameInfoHistory_Forwarder"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"SetThreadDesktop"}
-{"/rva":165476,"/size":0,"/vaddr":6442616420,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_menu_l1_1_0_dll"}
+{"/rva":165556,"/size":0,"/vaddr":6442616500,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_menu_l1_1_0_dll"}
 {"/rva":123960,"/size":0,"/vaddr":6442574904,"@id":"__imp_HeapAlloc"}
 {"/rva":217896,"/size":0,"/vaddr":6442668840,"@id":"__imp_IntersectRect"}
 {"/rva":217480,"/size":0,"/vaddr":6442668424,"@id":"__imp_LoadKeyboardLayoutA"}

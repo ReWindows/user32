@@ -1,5 +1,5 @@
-{"/rva":144184,"/size":0,"/vaddr":6442595128,"@id":"??_C@_1CC@BLBCKOGF@?$AAI?$AAn?$AAj?$AAe?$AAc?$AAt?$AAT?$AAo?$AAu?$AAc?$AAh?$AAI?$AAn?$AAp?$AAu@"}
-{"/rva":141888,"/size":0,"/vaddr":6442592832,"@id":"??_C@_1DC@KLAAKMGO@?$AAA?$AAl?$AAl?$AAo?$AAw?$AAS?$AAe?$AAt?$AAF?$AAo?$AAr?$AAe?$AAg?$AAr?$AAo@"}
+{"/rva":144216,"/size":0,"/vaddr":6442595160,"@id":"??_C@_1CC@BLBCKOGF@?$AAI?$AAn?$AAj?$AAe?$AAc?$AAt?$AAT?$AAo?$AAu?$AAc?$AAh?$AAI?$AAn?$AAp?$AAu@"}
+{"/rva":141920,"/size":0,"/vaddr":6442592864,"@id":"??_C@_1DC@KLAAKMGO@?$AAA?$AAl?$AAl?$AAo?$AAw?$AAS?$AAe?$AAt?$AAF?$AAo?$AAr?$AAe?$AAg?$AAr?$AAo@"}
 {"/rva":23744,"/size":0,"/vaddr":6442474688,"@id":"CheckMenuRadioItem"}
 {"/rva":55472,"/size":0,"/vaddr":6442506416,"@id":"GetMessagePos"}
 {"/rva":43776,"/size":256,"/vaddr":6442494720,"@id":"GetUpdateRect_Forwarder"}
@@ -7,4 +7,4 @@
 {"/rva":220200,"/size":0,"/vaddr":6442671144,"@id":"__imp_GetPointerDeviceProperties"}
 {"/rva":117664,"/size":18,"/vaddr":6442568608,"@id":"__imp_load_GetPointerFrameTouchInfoHistory"}
 {"/rva":109513,"/size":18,"/vaddr":6442560457,"@id":"__imp_load_OffsetRect"}
-{"/rva":127184,"/size":0,"/vaddr":6442578128,"@id":"__sz_ext_ms_win_ntuser_menu_l1_1_0_dll"}
+{"/rva":127216,"/size":0,"/vaddr":6442578160,"@id":"__sz_ext_ms_win_ntuser_menu_l1_1_0_dll"}

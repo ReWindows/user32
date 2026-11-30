@@ -1,10 +1,10 @@
-{"/rva":144784,"/size":0,"/vaddr":6442595728,"@id":"??_C@_1DC@BDMILGMF@?$AAG?$AAe?$AAt?$AAP?$AAo?$AAi?$AAn?$AAt?$AAe?$AAr?$AAP?$AAe?$AAn?$AAI?$AAn@"}
+{"/rva":144816,"/size":0,"/vaddr":6442595760,"@id":"??_C@_1DC@BDMILGMF@?$AAG?$AAe?$AAt?$AAP?$AAo?$AAi?$AAn?$AAt?$AAe?$AAr?$AAP?$AAe?$AAn?$AAI?$AAn@"}
 {"/rva":53376,"/size":272,"/vaddr":6442504320,"@id":"EnumDisplayMonitors_Forwarder"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"GetShellWindow"}
 {"/rva":59104,"/size":240,"/vaddr":6442510048,"@id":"InSendMessage_Forwarder"}
 {"/rva":118672,"/size":0,"/vaddr":6442569616,"@id":"IsInjectPointerInputPresent"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"PhysicalToLogicalPointForPerMonitorDPI"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"SetWindowDisplayAffinity"}
-{"/rva":147704,"/size":0,"/vaddr":6442598648,"@id":"_TraceLoggingMetadata"}
+{"/rva":147760,"/size":0,"/vaddr":6442598704,"@id":"_TraceLoggingMetadata"}
 {"/rva":113263,"/size":18,"/vaddr":6442564207,"@id":"__imp_load_DrawIconEx"}
-{"/rva":126832,"/size":0,"/vaddr":6442577776,"@id":"__sz_ext_ms_win_ntuser_menu_l1_1_3_dll"}
+{"/rva":126864,"/size":0,"/vaddr":6442577808,"@id":"__sz_ext_ms_win_ntuser_menu_l1_1_3_dll"}

@@ -1,5 +1,5 @@
-{"/rva":142704,"/size":0,"/vaddr":6442593648,"@id":"??_C@_1CE@OGNGPEOP@?$AAG?$AAe?$AAt?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAL?$AAo?$AAn?$AAg?$AAP?$AAt@"}
-{"/rva":132928,"/size":0,"/vaddr":6442583872,"@id":"??_C@_1DA@JBPHKJIA@?$AAD?$AAe?$AAs?$AAt?$AAr?$AAo?$AAy?$AAA?$AAc?$AAc?$AAe?$AAl?$AAe?$AAr?$AAa@"}
+{"/rva":142736,"/size":0,"/vaddr":6442593680,"@id":"??_C@_1CE@OGNGPEOP@?$AAG?$AAe?$AAt?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAL?$AAo?$AAn?$AAg?$AAP?$AAt@"}
+{"/rva":132960,"/size":0,"/vaddr":6442583904,"@id":"??_C@_1DA@JBPHKJIA@?$AAD?$AAe?$AAs?$AAt?$AAr?$AAo?$AAy?$AAA?$AAc?$AAc?$AAe?$AAl?$AAe?$AAr?$AAa@"}
 {"/rva":8208,"/size":0,"/vaddr":6442459152,"@id":"ActivateKeyboardLayout"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"CreateDialogParamW"}
 {"/rva":76256,"/size":0,"/vaddr":6442527200,"@id":"EnumWindows"}
@@ -16,4 +16,4 @@
 {"/rva":217096,"/size":0,"/vaddr":6442668040,"@id":"__imp_GetCaretPos"}
 {"/rva":217616,"/size":0,"/vaddr":6442668560,"@id":"__imp_TrackPopupMenu"}
 {"/rva":113001,"/size":18,"/vaddr":6442563945,"@id":"__imp_load_WindowFromDC"}
-{"/rva":177016,"/size":0,"/vaddr":6442627960,"@id":"ext-ms-win-ntuser-chartranslation-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":177096,"/size":0,"/vaddr":6442628040,"@id":"ext-ms-win-ntuser-chartranslation-l1-1-0_NULL_THUNK_DATA_DLB"}

@@ -1,6 +1,6 @@
-{"/rva":138536,"/size":0,"/vaddr":6442589480,"@id":"??_C@_1CC@OGIFCAOH@?$AAG?$AAe?$AAt?$AAS?$AAy?$AAs?$AAC?$AAo?$AAl?$AAo?$AAr?$AAB?$AAr?$AAu?$AAs@"}
-{"/rva":142272,"/size":0,"/vaddr":6442593216,"@id":"??_C@_1CO@JGBJFEIJ@?$AAL?$AAo?$AAg?$AAi?$AAc?$AAa?$AAl?$AAT?$AAo?$AAP?$AAh?$AAy?$AAs?$AAi?$AAc@"}
-{"/rva":188672,"/size":0,"/vaddr":6442639616,"@id":"CharUpperBuffW"}
+{"/rva":138568,"/size":0,"/vaddr":6442589512,"@id":"??_C@_1CC@OGIFCAOH@?$AAG?$AAe?$AAt?$AAS?$AAy?$AAs?$AAC?$AAo?$AAl?$AAo?$AAr?$AAB?$AAr?$AAu?$AAs@"}
+{"/rva":142304,"/size":0,"/vaddr":6442593248,"@id":"??_C@_1CO@JGBJFEIJ@?$AAL?$AAo?$AAg?$AAi?$AAc?$AAa?$AAl?$AAT?$AAo?$AAP?$AAh?$AAy?$AAs?$AAi?$AAc@"}
+{"/rva":188752,"/size":0,"/vaddr":6442639696,"@id":"CharUpperBuffW"}
 {"/rva":105488,"/size":0,"/vaddr":6442556432,"@id":"IsActivateKeyboardLayoutPresent"}
 {"/rva":109008,"/size":0,"/vaddr":6442559952,"@id":"IsDefRawInputProcPresent"}
 {"/rva":115016,"/size":0,"/vaddr":6442565960,"@id":"IsWindowFromPhysicalPointPresent"}

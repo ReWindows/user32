@@ -11,5 +11,5 @@
 {"/rva":109146,"/size":18,"/vaddr":6442560090,"@id":"__imp_load_GetRawInputDeviceInfoW"}
 {"/rva":110293,"/size":27,"/vaddr":6442561237,"@id":"__imp_load_InternalClipCursor"}
 {"/rva":116655,"/size":18,"/vaddr":6442567599,"@id":"__imp_load_SetMessageExtraInfo"}
-{"/rva":126400,"/size":0,"/vaddr":6442577344,"@id":"__sz_ext_ms_win_ntuser_chartranslation_l1_1_0_dll"}
-{"/rva":168632,"/size":0,"/vaddr":6442619576,"@id":"ext-ms-win-rtcore-ntuser-sysparams-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":126432,"/size":0,"/vaddr":6442577376,"@id":"__sz_ext_ms_win_ntuser_chartranslation_l1_1_0_dll"}
+{"/rva":168712,"/size":0,"/vaddr":6442619656,"@id":"ext-ms-win-rtcore-ntuser-sysparams-l1-1-0_NULL_THUNK_DATA_DLN"}

@@ -2,7 +2,7 @@
 {"/rva":46672,"/size":256,"/vaddr":6442497616,"@id":"FrameRect_Forwarder"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"GetClassWord"}
 {"/rva":97440,"/size":0,"/vaddr":6442548384,"@id":"InitializeGenericHidInjection"}
-{"/rva":195446,"/size":0,"/vaddr":6442646390,"@id":"IsCharUpperW"}
+{"/rva":195526,"/size":0,"/vaddr":6442646470,"@id":"IsCharUpperW"}
 {"/rva":93760,"/size":0,"/vaddr":6442544704,"@id":"RIMGetDevicePropertiesLockfree"}
 {"/rva":98224,"/size":260,"/vaddr":6442549168,"@id":"RIMQueryDevicePath_Forwarder"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"ScrollDC"}
@@ -14,4 +14,4 @@
 {"/rva":107367,"/size":139,"/vaddr":6442558311,"@id":"__imp_load_EnableMenuItem"}
 {"/rva":117718,"/size":18,"/vaddr":6442568662,"@id":"__imp_load_GetPointerFrameInfoHistory"}
 {"/rva":112385,"/size":18,"/vaddr":6442563329,"@id":"__imp_load_SetThreadDpiAwarenessContext"}
-{"/rva":167320,"/size":0,"/vaddr":6442618264,"@id":"ext-ms-win-ntuser-menu-l1-1-3_NULL_THUNK_DATA_DLN"}
+{"/rva":167400,"/size":0,"/vaddr":6442618344,"@id":"ext-ms-win-ntuser-menu-l1-1-3_NULL_THUNK_DATA_DLN"}

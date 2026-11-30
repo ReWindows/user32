@@ -1,9 +1,9 @@
-{"/rva":136680,"/size":0,"/vaddr":6442587624,"@id":"??_C@_1BI@CJFOIPJH@?$AAL?$AAo?$AAa?$AAd?$AAC?$AAu?$AAr?$AAs?$AAo?$AAr?$AAA@"}
+{"/rva":136712,"/size":0,"/vaddr":6442587656,"@id":"??_C@_1BI@CJFOIPJH@?$AAL?$AAo?$AAa?$AAd?$AAC?$AAu?$AAr?$AAs?$AAo?$AAr?$AAA@"}
 {"/rva":103200,"/size":0,"/vaddr":6442554144,"@id":"CallMsgFilterA"}
 {"/rva":36768,"/size":240,"/vaddr":6442487712,"@id":"GetCursor_Forwarder"}
 {"/rva":105488,"/size":0,"/vaddr":6442556432,"@id":"IsGetKeyboardLayoutListPresent"}
 {"/rva":48896,"/size":256,"/vaddr":6442499840,"@id":"SetSysColors_Forwarder"}
-{"/rva":165636,"/size":0,"/vaddr":6442616580,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_rectangle_ext_l1_1_0_dll"}
+{"/rva":165716,"/size":0,"/vaddr":6442616660,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_rectangle_ext_l1_1_0_dll"}
 {"/rva":123832,"/size":0,"/vaddr":6442574776,"@id":"__imp_ApiSetQueryApiSetPresence"}
 {"/rva":118042,"/size":18,"/vaddr":6442568986,"@id":"__imp_load_SkipPointerFrameMessages"}
-{"/rva":167968,"/size":0,"/vaddr":6442618912,"@id":"ext-ms-win-rtcore-ntuser-dialogbox-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":168048,"/size":0,"/vaddr":6442618992,"@id":"ext-ms-win-rtcore-ntuser-dialogbox-l1-1-0_NULL_THUNK_DATA_DLN"}

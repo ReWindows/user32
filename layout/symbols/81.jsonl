@@ -7,5 +7,5 @@
 {"/rva":220080,"/size":0,"/vaddr":6442671024,"@id":"__imp_UnregisterPointerInputTarget"}
 {"/rva":105433,"/size":18,"/vaddr":6442556377,"@id":"__imp_load_CharToOemBuffA"}
 {"/rva":104314,"/size":22,"/vaddr":6442555258,"@id":"_initterm"}
-{"/rva":177472,"/size":0,"/vaddr":6442628416,"@id":"ext-ms-win-ntuser-menu-l1-1-1_NULL_THUNK_DATA_DLB"}
-{"/rva":169448,"/size":0,"/vaddr":6442620392,"@id":"ext-ms-win-rtcore-ntuser-window-ext-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":177552,"/size":0,"/vaddr":6442628496,"@id":"ext-ms-win-ntuser-menu-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":169528,"/size":0,"/vaddr":6442620472,"@id":"ext-ms-win-rtcore-ntuser-window-ext-l1-1-1_NULL_THUNK_DATA_DLN"}

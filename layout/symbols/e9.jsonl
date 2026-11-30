@@ -1,8 +1,8 @@
-{"/rva":140272,"/size":0,"/vaddr":6442591216,"@id":"??_C@_1CC@OEICKPLD@?$AAD?$AAi?$AAs?$AAp?$AAa?$AAt?$AAc?$AAh?$AAM?$AAe?$AAs?$AAs?$AAa?$AAg?$AAe@"}
-{"/rva":132976,"/size":0,"/vaddr":6442583920,"@id":"??_C@_1CM@FNOAAOBA@?$AAC?$AAo?$AAp?$AAy?$AAA?$AAc?$AAc?$AAe?$AAl?$AAe?$AAr?$AAa?$AAt?$AAo?$AAr@"}
+{"/rva":140304,"/size":0,"/vaddr":6442591248,"@id":"??_C@_1CC@OEICKPLD@?$AAD?$AAi?$AAs?$AAp?$AAa?$AAt?$AAc?$AAh?$AAM?$AAe?$AAs?$AAs?$AAa?$AAg?$AAe@"}
+{"/rva":133008,"/size":0,"/vaddr":6442583952,"@id":"??_C@_1CM@FNOAAOBA@?$AAC?$AAo?$AAp?$AAy?$AAA?$AAc?$AAc?$AAe?$AAl?$AAe?$AAr?$AAa?$AAt?$AAo?$AAr@"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"GetClassLongW"}
 {"/rva":115016,"/size":0,"/vaddr":6442565960,"@id":"IsGetWindowLongWPresent"}
-{"/rva":197287,"/size":0,"/vaddr":6442648231,"@id":"RIMAreSiblingDevices"}
+{"/rva":197367,"/size":0,"/vaddr":6442648311,"@id":"RIMAreSiblingDevices"}
 {"/rva":219984,"/size":0,"/vaddr":6442670928,"@id":"__imp_CreateDesktopW"}
 {"/rva":124056,"/size":0,"/vaddr":6442575000,"@id":"__imp_RegGetValueW"}
 {"/rva":108462,"/size":18,"/vaddr":6442559406,"@id":"__imp_load_RemoveClipboardFormatListener"}

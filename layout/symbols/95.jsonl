@@ -1,9 +1,9 @@
-{"/rva":147488,"/size":0,"/vaddr":6442598432,"@id":"??_C@_1BK@JHMIDBDI@?$AAO?$AAC?$AAF?$AAW?$AA_?$AAE?$AAn?$AAa?$AAb?$AAl?$AAe?$AAd@"}
-{"/rva":137656,"/size":0,"/vaddr":6442588600,"@id":"??_C@_1DK@KCLIMODA@?$AAA?$AAr?$AAe?$AAD?$AAp?$AAi?$AAA?$AAw?$AAa?$AAr?$AAe?$AAn?$AAe?$AAs?$AAs@"}
+{"/rva":147520,"/size":0,"/vaddr":6442598464,"@id":"??_C@_1BK@JHMIDBDI@?$AAO?$AAC?$AAF?$AAW?$AA_?$AAE?$AAn?$AAa?$AAb?$AAl?$AAe?$AAd@"}
+{"/rva":137688,"/size":0,"/vaddr":6442588632,"@id":"??_C@_1DK@KCLIMODA@?$AAA?$AAr?$AAe?$AAD?$AAp?$AAi?$AAA?$AAw?$AAa?$AAr?$AAe?$AAn?$AAe?$AAs?$AAs@"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"CheckDlgButton"}
 {"/rva":115016,"/size":0,"/vaddr":6442565960,"@id":"IsFindWindowWPresent"}
 {"/rva":111596,"/size":0,"/vaddr":6442562540,"@id":"IsGetAwarenessFromDpiAwarenessContextPresent"}
-{"/rva":197733,"/size":0,"/vaddr":6442648677,"@id":"RIMGetSourceProcessId"}
+{"/rva":197813,"/size":0,"/vaddr":6442648757,"@id":"RIMGetSourceProcessId"}
 {"/rva":29792,"/size":256,"/vaddr":6442480736,"@id":"RegisterPowerSettingNotification_Forwarder"}
 {"/rva":70640,"/size":272,"/vaddr":6442521584,"@id":"ScreenToClient_Forwarder"}
 {"/rva":12352,"/size":224,"/vaddr":6442463296,"@id":"VkKeyScanW_Forwarder"}

@@ -2,11 +2,11 @@
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"GetModernAppWindow"}
 {"/rva":106856,"/size":0,"/vaddr":6442557800,"@id":"IsGetMenuItemInfoWPresent"}
 {"/rva":8736,"/size":0,"/vaddr":6442459680,"@id":"VkKeyScanA"}
-{"/rva":166308,"/size":0,"/vaddr":6442617252,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_ntuser_window_ext_l1_1_1_dll"}
+{"/rva":166388,"/size":0,"/vaddr":6442617332,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_ntuser_window_ext_l1_1_1_dll"}
 {"/rva":207968,"/size":0,"/vaddr":6442658912,"@id":"__hmod__ext_ms_win_ntuser_server_l1_1_0_dll"}
 {"/rva":218832,"/size":0,"/vaddr":6442669776,"@id":"__imp_GetClipboardData"}
 {"/rva":217416,"/size":0,"/vaddr":6442668360,"@id":"__imp_SetKeyboardState"}
 {"/rva":109911,"/size":141,"/vaddr":6442560855,"@id":"__imp_load_IsWinEventHookInstalled"}
 {"/rva":112911,"/size":18,"/vaddr":6442563855,"@id":"__imp_load_PrintWindow"}
 {"/rva":112071,"/size":139,"/vaddr":6442563015,"@id":"__imp_load_SetProcessDPIAware"}
-{"/rva":168072,"/size":0,"/vaddr":6442619016,"@id":"ext-ms-win-rtcore-ntuser-dpi-l1-2-2_NULL_THUNK_DATA_DLN"}
+{"/rva":168152,"/size":0,"/vaddr":6442619096,"@id":"ext-ms-win-rtcore-ntuser-dpi-l1-2-2_NULL_THUNK_DATA_DLN"}

@@ -1,4 +1,4 @@
-{"/rva":136144,"/size":0,"/vaddr":6442587088,"@id":"??_C@_1BE@BOAAKFJO@?$AAE?$AAq?$AAu?$AAa?$AAl?$AAR?$AAe?$AAc?$AAt@"}
+{"/rva":136176,"/size":0,"/vaddr":6442587120,"@id":"??_C@_1BE@BOAAKFJO@?$AAE?$AAq?$AAu?$AAa?$AAl?$AAR?$AAe?$AAc?$AAt@"}
 {"/rva":38032,"/size":240,"/vaddr":6442488976,"@id":"ClipCursor_Forwarder"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"CompositionInputSinkViewInstanceIdFromPoint"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"DisableImmersiveOwner"}
@@ -14,4 +14,4 @@
 {"/rva":115436,"/size":18,"/vaddr":6442566380,"@id":"__imp_load_GetWindowLongPtrA"}
 {"/rva":116241,"/size":18,"/vaddr":6442567185,"@id":"__imp_load_IsWindow"}
 {"/rva":115989,"/size":18,"/vaddr":6442566933,"@id":"__imp_load_SetWindowPlacement"}
-{"/rva":168040,"/size":0,"/vaddr":6442618984,"@id":"ext-ms-win-rtcore-ntuser-dpi-l1-2-0_NULL_THUNK_DATA_DLN"}
+{"/rva":168120,"/size":0,"/vaddr":6442619064,"@id":"ext-ms-win-rtcore-ntuser-dpi-l1-2-0_NULL_THUNK_DATA_DLN"}

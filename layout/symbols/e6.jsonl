@@ -1,7 +1,7 @@
-{"/rva":131640,"/size":0,"/vaddr":6442582584,"@id":"??_C@_1BK@MJOCMFBB@?$AAD?$AAe?$AAs?$AAt?$AAr?$AAo?$AAy?$AAC?$AAa?$AAr?$AAe?$AAt@"}
-{"/rva":129008,"/size":0,"/vaddr":6442579952,"@id":"??_C@_1EI@PMOHBMPD@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAr?$AAt?$AAc?$AAo@"}
+{"/rva":131672,"/size":0,"/vaddr":6442582616,"@id":"??_C@_1BK@MJOCMFBB@?$AAD?$AAe?$AAs?$AAt?$AAr?$AAo?$AAy?$AAC?$AAa?$AAr?$AAe?$AAt@"}
+{"/rva":129040,"/size":0,"/vaddr":6442579984,"@id":"??_C@_1EI@PMOHBMPD@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAr?$AAt?$AAc?$AAo@"}
 {"/rva":79104,"/size":256,"/vaddr":6442530048,"@id":"GetAncestor_Forwarder"}
-{"/rva":195270,"/size":0,"/vaddr":6442646214,"@id":"IsCharLowerA"}
+{"/rva":195350,"/size":0,"/vaddr":6442646294,"@id":"IsCharLowerA"}
 {"/rva":112580,"/size":0,"/vaddr":6442563524,"@id":"IsDrawFocusRectPresent"}
 {"/rva":105488,"/size":0,"/vaddr":6442556432,"@id":"IsGetKeyboardTypePresent"}
 {"/rva":117544,"/size":0,"/vaddr":6442568488,"@id":"IsGetPointerPenInfoHistoryPresent"}

@@ -1,4 +1,4 @@
-{"/rva":142240,"/size":0,"/vaddr":6442593184,"@id":"??_C@_1BO@CKAEDCLG@?$AAS?$AAc?$AAr?$AAe?$AAe?$AAn?$AAT?$AAo?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt@"}
+{"/rva":142272,"/size":0,"/vaddr":6442593216,"@id":"??_C@_1BO@CKAEDCLG@?$AAS?$AAc?$AAr?$AAe?$AAe?$AAn?$AAT?$AAo?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt@"}
 {"/rva":88368,"/size":0,"/vaddr":6442539312,"@id":"GetRawPointerDeviceData"}
 {"/rva":93232,"/size":256,"/vaddr":6442544176,"@id":"RIMGetDevicePreparsedDataLockfree_Forwarder"}
 {"/rva":80400,"/size":240,"/vaddr":6442531344,"@id":"SetProcessWindowStation_Forwarder"}

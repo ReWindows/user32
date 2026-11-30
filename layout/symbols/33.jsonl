@@ -1,5 +1,5 @@
-{"/rva":132880,"/size":0,"/vaddr":6442583824,"@id":"??_C@_1DA@PAFDKNGJ@?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAA?$AAc?$AAc?$AAe?$AAl?$AAe?$AAr?$AAa?$AAt@"}
-{"/rva":128608,"/size":0,"/vaddr":6442579552,"@id":"??_C@_1FE@KCDHGPGA@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAr?$AAt?$AAc?$AAo@"}
+{"/rva":132912,"/size":0,"/vaddr":6442583856,"@id":"??_C@_1DA@PAFDKNGJ@?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAA?$AAc?$AAc?$AAe?$AAl?$AAe?$AAr?$AAa?$AAt@"}
+{"/rva":128640,"/size":0,"/vaddr":6442579584,"@id":"??_C@_1FE@KCDHGPGA@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAr?$AAt?$AAc?$AAo@"}
 {"/rva":86576,"/size":240,"/vaddr":6442537520,"@id":"EnableMouseInPointer_Forwarder"}
 {"/rva":23232,"/size":0,"/vaddr":6442474176,"@id":"GetMenuDefaultItem"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"SetWindowArrangement"}
@@ -7,4 +7,4 @@
 {"/rva":103328,"/size":68,"/vaddr":6442554272,"@id":"__delayLoadHelper2"}
 {"/rva":219400,"/size":0,"/vaddr":6442670344,"@id":"__imp_ChildWindowFromPointEx"}
 {"/rva":218464,"/size":0,"/vaddr":6442669408,"@id":"__imp_SetProcessDPIAware"}
-{"/rva":128416,"/size":0,"/vaddr":6442579360,"@id":"__sz_ext_ms_win_rtcore_ntuser_dc_access_l1_1_0_dll"}
+{"/rva":128448,"/size":0,"/vaddr":6442579392,"@id":"__sz_ext_ms_win_rtcore_ntuser_dc_access_l1_1_0_dll"}

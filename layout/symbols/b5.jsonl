@@ -1,13 +1,13 @@
-{"/rva":133536,"/size":0,"/vaddr":6442584480,"@id":"??_C@_1CA@FAAOMGHG@?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAP?$AAo?$AAp?$AAu?$AAp?$AAM?$AAe?$AAn?$AAu@"}
+{"/rva":133568,"/size":0,"/vaddr":6442584512,"@id":"??_C@_1CA@FAAOMGHG@?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAP?$AAo?$AAp?$AAu?$AAp?$AAM?$AAe?$AAn?$AAu@"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"DrawTextW"}
 {"/rva":65520,"/size":224,"/vaddr":6442516464,"@id":"GetQueueStatus_Forwarder"}
 {"/rva":105156,"/size":0,"/vaddr":6442556100,"@id":"IsCharToOemBuffAPresent"}
 {"/rva":111184,"/size":84,"/vaddr":6442562128,"@id":"IsGetDCExPresent"}
 {"/rva":94288,"/size":256,"/vaddr":6442545232,"@id":"RIMFreeInputBuffer_Forwarder"}
 {"/rva":27600,"/size":0,"/vaddr":6442478544,"@id":"RegisterClipboardFormatA"}
-{"/rva":201900,"/size":0,"/vaddr":6442652844,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
+{"/rva":201980,"/size":0,"/vaddr":6442652924,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
 {"/rva":217544,"/size":0,"/vaddr":6442668488,"@id":"__imp_CheckMenuRadioItem"}
 {"/rva":108534,"/size":18,"/vaddr":6442559478,"@id":"__imp_load_EmptyClipboard"}
 {"/rva":108005,"/size":18,"/vaddr":6442558949,"@id":"__imp_load_GetMenuItemID"}
 {"/rva":115773,"/size":18,"/vaddr":6442566717,"@id":"__imp_load_SendNotifyMessageW"}
-{"/rva":180024,"/size":0,"/vaddr":6442630968,"@id":"ext-ms-win-ntuser-rim-l1-2-0_NULL_THUNK_DATA_DLB"}
+{"/rva":180104,"/size":0,"/vaddr":6442631048,"@id":"ext-ms-win-ntuser-rim-l1-2-0_NULL_THUNK_DATA_DLB"}

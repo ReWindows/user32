@@ -13,4 +13,4 @@
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"UserHandleGrantAccess"}
 {"/rva":102960,"/size":48,"/vaddr":6442553904,"@id":"WinHelpW"}
 {"/rva":219920,"/size":0,"/vaddr":6442670864,"@id":"__imp_IsZoomed"}
-{"/rva":178424,"/size":0,"/vaddr":6442629368,"@id":"ext-ms-win-rtcore-ntuser-gui-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":178504,"/size":0,"/vaddr":6442629448,"@id":"ext-ms-win-rtcore-ntuser-gui-l1-1-0_NULL_THUNK_DATA_DLB"}

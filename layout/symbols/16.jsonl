@@ -1,5 +1,5 @@
-{"/rva":141264,"/size":0,"/vaddr":6442592208,"@id":"??_C@_1CG@BOOOMPFB@?$AAG?$AAe?$AAt?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAP?$AAl?$AAa?$AAc?$AAe?$AAm@"}
-{"/rva":146256,"/size":0,"/vaddr":6442597200,"@id":"??_C@_1EG@CIKKKKIM@?$AAR?$AAI?$AAM?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AAI?$AAn?$AAp?$AAu?$AAt?$AAO@"}
+{"/rva":141296,"/size":0,"/vaddr":6442592240,"@id":"??_C@_1CG@BOOOMPFB@?$AAG?$AAe?$AAt?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAP?$AAl?$AAa?$AAc?$AAe?$AAm@"}
+{"/rva":146288,"/size":0,"/vaddr":6442597232,"@id":"??_C@_1EG@CIKKKKIM@?$AAR?$AAI?$AAM?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AAI?$AAn?$AAp?$AAu?$AAt?$AAO@"}
 {"/rva":11104,"/size":256,"/vaddr":6442462048,"@id":"GetKeyState_Forwarder"}
 {"/rva":108324,"/size":0,"/vaddr":6442559268,"@id":"IsGetClipboardFormatNameWPresent"}
 {"/rva":114120,"/size":0,"/vaddr":6442565064,"@id":"IsGetMonitorInfoWPresent"}
@@ -8,4 +8,4 @@
 {"/rva":217824,"/size":0,"/vaddr":6442668768,"@id":"__imp_GetRawInputDeviceList"}
 {"/rva":218376,"/size":0,"/vaddr":6442669320,"@id":"__imp_SetCursor"}
 {"/rva":113019,"/size":21,"/vaddr":6442563963,"@id":"__imp_load_SetWindowRgn"}
-{"/rva":168240,"/size":0,"/vaddr":6442619184,"@id":"ext-ms-win-rtcore-ntuser-gui-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":168320,"/size":0,"/vaddr":6442619264,"@id":"ext-ms-win-rtcore-ntuser-gui-l1-1-0_NULL_THUNK_DATA_DLN"}

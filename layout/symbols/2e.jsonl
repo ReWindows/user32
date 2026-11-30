@@ -1,5 +1,5 @@
 {"/rva":41904,"/size":0,"/vaddr":6442492848,"@id":"#ordinal2636"}
-{"/rva":144840,"/size":0,"/vaddr":6442595784,"@id":"??_C@_1CO@KFLPMBPB@?$AAG?$AAe?$AAt?$AAP?$AAo?$AAi?$AAn?$AAt?$AAe?$AAr?$AAF?$AAr?$AAa?$AAm?$AAe@"}
+{"/rva":144872,"/size":0,"/vaddr":6442595816,"@id":"??_C@_1CO@KFLPMBPB@?$AAG?$AAe?$AAt?$AAP?$AAo?$AAi?$AAn?$AAt?$AAe?$AAr?$AAF?$AAr?$AAa?$AAm?$AAe@"}
 {"/rva":41168,"/size":0,"/vaddr":6442492112,"@id":"GetAwarenessFromDpiAwarenessContext"}
 {"/rva":96896,"/size":256,"/vaddr":6442547840,"@id":"InjectPointerInput_Forwarder"}
 {"/rva":111764,"/size":0,"/vaddr":6442562708,"@id":"IsGetDpiForMonitorInternalPresent"}
@@ -9,4 +9,4 @@
 {"/rva":219552,"/size":0,"/vaddr":6442670496,"@id":"__imp_FindWindowExW"}
 {"/rva":114487,"/size":18,"/vaddr":6442565431,"@id":"__imp_load_EnumDisplaySettingsExW"}
 {"/rva":119086,"/size":18,"/vaddr":6442570030,"@id":"__imp_load_RIMAddInputObserver"}
-{"/rva":180056,"/size":0,"/vaddr":6442631000,"@id":"ext-ms-win-ntuser-rim-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":180136,"/size":0,"/vaddr":6442631080,"@id":"ext-ms-win-ntuser-rim-l1-1-1_NULL_THUNK_DATA_DLB"}

@@ -1,9 +1,9 @@
-{"/rva":134568,"/size":0,"/vaddr":6442585512,"@id":"??_C@_1BM@CGBNMHHP@?$AAO?$AAp?$AAe?$AAn?$AAC?$AAl?$AAi?$AAp?$AAb?$AAo?$AAa?$AAr?$AAd@"}
-{"/rva":128928,"/size":0,"/vaddr":6442579872,"@id":"??_C@_1EI@EEFLHLJG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAr?$AAt?$AAc?$AAo@"}
+{"/rva":134600,"/size":0,"/vaddr":6442585544,"@id":"??_C@_1BM@CGBNMHHP@?$AAO?$AAp?$AAe?$AAn?$AAC?$AAl?$AAi?$AAp?$AAb?$AAo?$AAa?$AAr?$AAd@"}
+{"/rva":128960,"/size":0,"/vaddr":6442579904,"@id":"??_C@_1EI@EEFLHLJG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAr?$AAt?$AAc?$AAo@"}
 {"/rva":41904,"/size":272,"/vaddr":6442492848,"@id":"GetCurrentDpiInfoForWindow_Forwarder"}
 {"/rva":112580,"/size":0,"/vaddr":6442563524,"@id":"IsEndPaintPresent"}
 {"/rva":68544,"/size":256,"/vaddr":6442519488,"@id":"RemovePropW_Forwarder"}
 {"/rva":105397,"/size":18,"/vaddr":6442556341,"@id":"__imp_load_OemToCharA"}
 {"/rva":116367,"/size":18,"/vaddr":6442567311,"@id":"__imp_load_RegisterClassExW"}
-{"/rva":167736,"/size":0,"/vaddr":6442618680,"@id":"ext-ms-win-ntuser-server-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":167816,"/size":0,"/vaddr":6442618760,"@id":"ext-ms-win-ntuser-server-l1-1-0_NULL_THUNK_DATA_DLN"}
 {"/rva":218384,"/size":0,"/vaddr":6442669328,"@id":"ext-ms-win-rtcore-ntuser-cursor-l1-1-0_NULL_THUNK_DATA_DLA"}

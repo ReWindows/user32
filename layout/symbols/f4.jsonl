@@ -1,5 +1,5 @@
-{"/rva":141712,"/size":0,"/vaddr":6442592656,"@id":"??_C@_1BK@IIJLEGPE@?$AAE?$AAn?$AAa?$AAb?$AAl?$AAe?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw@"}
-{"/rva":135232,"/size":0,"/vaddr":6442586176,"@id":"??_C@_1EC@KOCKLNAB@?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAe?$AAr?$AAP?$AAo?$AAw?$AAe?$AAr?$AAS?$AAe@"}
+{"/rva":141744,"/size":0,"/vaddr":6442592688,"@id":"??_C@_1BK@IIJLEGPE@?$AAE?$AAn?$AAa?$AAb?$AAl?$AAe?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw@"}
+{"/rva":135264,"/size":0,"/vaddr":6442586208,"@id":"??_C@_1EC@KOCKLNAB@?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAe?$AAr?$AAP?$AAo?$AAw?$AAe?$AAr?$AAS?$AAe@"}
 {"/rva":18944,"/size":256,"/vaddr":6442469888,"@id":"CheckMenuItem_Forwarder"}
 {"/rva":103200,"/size":0,"/vaddr":6442554144,"@id":"DefMDIChildProcA"}
 {"/rva":103200,"/size":0,"/vaddr":6442554144,"@id":"HiliteMenuItem"}
@@ -8,5 +8,5 @@
 {"/rva":219320,"/size":0,"/vaddr":6442670264,"@id":"__imp_GetClassInfoW"}
 {"/rva":117790,"/size":18,"/vaddr":6442568734,"@id":"__imp_load_GetPointerInfo"}
 {"/rva":115737,"/size":18,"/vaddr":6442566681,"@id":"__imp_load_TranslateMessage"}
-{"/rva":167704,"/size":0,"/vaddr":6442618648,"@id":"ext-ms-win-ntuser-rim-l1-1-2_NULL_THUNK_DATA_DLN"}
+{"/rva":167784,"/size":0,"/vaddr":6442618728,"@id":"ext-ms-win-ntuser-rim-l1-1-2_NULL_THUNK_DATA_DLN"}
 {"/rva":218456,"/size":0,"/vaddr":6442669400,"@id":"ext-ms-win-rtcore-ntuser-dialogbox-l1-1-0_NULL_THUNK_DATA_DLA"}

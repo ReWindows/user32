@@ -1,4 +1,4 @@
-{"/rva":136816,"/size":0,"/vaddr":6442587760,"@id":"??_C@_1M@MCGNIIBI@?$AAG?$AAe?$AAt?$AAD?$AAC@"}
+{"/rva":136848,"/size":0,"/vaddr":6442587792,"@id":"??_C@_1M@MCGNIIBI@?$AAG?$AAe?$AAt?$AAD?$AAC@"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"CallWindowProcA"}
 {"/rva":14128,"/size":0,"/vaddr":6442465072,"@id":"CreateAcceleratorTableW"}
 {"/rva":103184,"/size":0,"/vaddr":6442554128,"@id":"DdeAbandonTransaction"}
@@ -7,8 +7,8 @@
 {"/rva":96128,"/size":0,"/vaddr":6442547072,"@id":"InjectDeviceInput"}
 {"/rva":104964,"/size":0,"/vaddr":6442555908,"@id":"IsGetCaretBlinkTimePresent"}
 {"/rva":104964,"/size":0,"/vaddr":6442555908,"@id":"IsGetCaretPosPresent"}
-{"/rva":166532,"/size":0,"/vaddr":6442617476,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_rim_l1_1_2_dll"}
-{"/rva":165572,"/size":0,"/vaddr":6442616516,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_ntuser_powermanagement_l1_1_0_dll"}
+{"/rva":166612,"/size":0,"/vaddr":6442617556,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_rim_l1_1_2_dll"}
+{"/rva":165652,"/size":0,"/vaddr":6442616596,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_ntuser_powermanagement_l1_1_0_dll"}
 {"/rva":208200,"/size":0,"/vaddr":6442659144,"@id":"__hmod__ext_ms_win_rtcore_ntuser_usersecurity_l1_1_0_dll"}
 {"/rva":219288,"/size":0,"/vaddr":6442670232,"@id":"__imp_DispatchMessageW"}
 {"/rva":218816,"/size":0,"/vaddr":6442669760,"@id":"__imp_GetClipboardSequenceNumber"}

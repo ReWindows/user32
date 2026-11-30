@@ -1,4 +1,4 @@
-{"/rva":139776,"/size":0,"/vaddr":6442590720,"@id":"??_C@_1CE@LPPGCGFM@?$AAM?$AAo?$AAn?$AAi?$AAt?$AAo?$AAr?$AAF?$AAr?$AAo?$AAm?$AAW?$AAi?$AAn?$AAd@"}
+{"/rva":139808,"/size":0,"/vaddr":6442590752,"@id":"??_C@_1CE@LPPGCGFM@?$AAM?$AAo?$AAn?$AAi?$AAt?$AAo?$AAr?$AAF?$AAr?$AAo?$AAm?$AAW?$AAi?$AAn?$AAd@"}
 {"/rva":78832,"/size":0,"/vaddr":6442529776,"@id":"CallNextHookEx"}
 {"/rva":18224,"/size":0,"/vaddr":6442469168,"@id":"CreateMenu"}
 {"/rva":75456,"/size":0,"/vaddr":6442526400,"@id":"EnumChildWindows"}
@@ -10,4 +10,4 @@
 {"/rva":115382,"/size":18,"/vaddr":6442566326,"@id":"__imp_load_PostQuitMessage"}
 {"/rva":115683,"/size":18,"/vaddr":6442566627,"@id":"__imp_load_SetParent"}
 {"/rva":110670,"/size":0,"/vaddr":6442561614,"@id":"__tailMerge_ext_ms_win_rtcore_ntuser_cursor_l1_1_1_dll"}
-{"/rva":167936,"/size":0,"/vaddr":6442618880,"@id":"ext-ms-win-rtcore-ntuser-dc-access-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":168016,"/size":0,"/vaddr":6442618960,"@id":"ext-ms-win-rtcore-ntuser-dc-access-l1-1-0_NULL_THUNK_DATA_DLN"}

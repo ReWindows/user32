@@ -1,4 +1,4 @@
-{"/rva":145136,"/size":0,"/vaddr":6442596080,"@id":"??_C@_1CC@FGPLFKNM@?$AAG?$AAe?$AAt?$AAP?$AAo?$AAi?$AAn?$AAt?$AAe?$AAr?$AAD?$AAe?$AAv?$AAi?$AAc@"}
+{"/rva":145168,"/size":0,"/vaddr":6442596112,"@id":"??_C@_1CC@FGPLFKNM@?$AAG?$AAe?$AAt?$AAP?$AAo?$AAi?$AAn?$AAt?$AAe?$AAr?$AAD?$AAe?$AAv?$AAi?$AAc@"}
 {"/rva":29312,"/size":240,"/vaddr":6442480256,"@id":"AddClipboardFormatListener_Forwarder"}
 {"/rva":61584,"/size":0,"/vaddr":6442512528,"@id":"IsChild"}
 {"/rva":118672,"/size":0,"/vaddr":6442569616,"@id":"IsRIMGetDevicePropertiesLockfreePresent"}
@@ -6,7 +6,7 @@
 {"/rva":110556,"/size":0,"/vaddr":6442561500,"@id":"IsSetCursorPresent"}
 {"/rva":93232,"/size":0,"/vaddr":6442544176,"@id":"RIMGetDevicePreparsedDataLockfree"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"RecordShutdownReason"}
-{"/rva":163334,"/size":0,"/vaddr":6442614278,"@id":"_TraceLoggingMetadataEnd"}
+{"/rva":163390,"/size":0,"/vaddr":6442614334,"@id":"_TraceLoggingMetadataEnd"}
 {"/rva":219608,"/size":0,"/vaddr":6442670552,"@id":"__imp_GetMessageExtraInfo"}
 {"/rva":219872,"/size":0,"/vaddr":6442670816,"@id":"__imp_RegisterWindowMessageW"}
 {"/rva":113634,"/size":18,"/vaddr":6442564578,"@id":"__imp_load_GetCapture"}

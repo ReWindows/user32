@@ -1,10 +1,10 @@
-{"/rva":133512,"/size":0,"/vaddr":6442584456,"@id":"??_C@_1BG@OLJGGDIA@?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAM?$AAe?$AAn?$AAu@"}
-{"/rva":145944,"/size":0,"/vaddr":6442596888,"@id":"??_C@_1DG@EMBMKINB@?$AAE?$AAv?$AAa?$AAl?$AAu?$AAa?$AAt?$AAe?$AAP?$AAr?$AAo?$AAx?$AAi?$AAm?$AAi@"}
+{"/rva":133544,"/size":0,"/vaddr":6442584488,"@id":"??_C@_1BG@OLJGGDIA@?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAM?$AAe?$AAn?$AAu@"}
+{"/rva":145976,"/size":0,"/vaddr":6442596920,"@id":"??_C@_1DG@EMBMKINB@?$AAE?$AAv?$AAa?$AAl?$AAu?$AAa?$AAt?$AAe?$AAP?$AAr?$AAo?$AAx?$AAi?$AAm?$AAi@"}
 {"/rva":115016,"/size":0,"/vaddr":6442565960,"@id":"IsRealChildWindowFromPointPresent"}
 {"/rva":27104,"/size":256,"/vaddr":6442478048,"@id":"SetClipboardData_Forwarder"}
 {"/rva":67552,"/size":0,"/vaddr":6442518496,"@id":"SetForegroundWindow"}
-{"/rva":201940,"/size":0,"/vaddr":6442652884,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":202140,"/size":0,"/vaddr":6442653084,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":202020,"/size":0,"/vaddr":6442652964,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":202220,"/size":0,"/vaddr":6442653164,"@id":"__NULL_IMPORT_DESCRIPTOR"}
 {"/rva":207904,"/size":0,"/vaddr":6442658848,"@id":"__hmod__ext_ms_win_rtcore_ntuser_misc_l1_1_0_dll"}
 {"/rva":115611,"/size":18,"/vaddr":6442566555,"@id":"__imp_load_SetWindowLongW"}
 {"/rva":112083,"/size":0,"/vaddr":6442563027,"@id":"__tailMerge_ext_ms_win_rtcore_ntuser_dpi_l1_1_0_dll"}

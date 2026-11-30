@@ -1,11 +1,11 @@
-{"/rva":138048,"/size":0,"/vaddr":6442588992,"@id":"??_C@_1BG@JIGMIKN@?$AAB?$AAe?$AAg?$AAi?$AAn?$AAP?$AAa?$AAi?$AAn?$AAt@"}
+{"/rva":138080,"/size":0,"/vaddr":6442589024,"@id":"??_C@_1BG@JIGMIKN@?$AAB?$AAe?$AAg?$AAi?$AAn?$AAP?$AAa?$AAi?$AAn?$AAt@"}
 {"/rva":79888,"/size":0,"/vaddr":6442530832,"@id":"CreateWindowStationW"}
 {"/rva":103200,"/size":0,"/vaddr":6442554144,"@id":"DlgDirListComboBoxW"}
 {"/rva":109200,"/size":0,"/vaddr":6442560144,"@id":"IsPtInRectPresent"}
 {"/rva":52592,"/size":0,"/vaddr":6442503536,"@id":"MonitorFromRect"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"SetScrollPos"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"UnpackDDElParam"}
-{"/rva":165924,"/size":0,"/vaddr":6442616868,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_ntuser_dpi_l1_2_1_dll"}
+{"/rva":166004,"/size":0,"/vaddr":6442616948,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_ntuser_dpi_l1_2_1_dll"}
 {"/rva":218352,"/size":0,"/vaddr":6442669296,"@id":"__imp_GetClipCursor"}
 {"/rva":217608,"/size":0,"/vaddr":6442668552,"@id":"__imp_RemoveMenu"}
 {"/rva":111932,"/size":139,"/vaddr":6442562876,"@id":"__imp_load_GetCurrentDpiInfoForWindow"}

@@ -1,5 +1,5 @@
-{"/rva":143256,"/size":0,"/vaddr":6442594200,"@id":"??_C@_1CC@PNGIMBMF@?$AAG?$AAe?$AAt?$AAG?$AAU?$AAI?$AAT?$AAh?$AAr?$AAe?$AAa?$AAd?$AAI?$AAn?$AAf@"}
-{"/rva":132368,"/size":0,"/vaddr":6442583312,"@id":"??_C@_1CE@EJLDPLGL@?$AAG?$AAe?$AAt?$AAK?$AAe?$AAy?$AAb?$AAo?$AAa?$AAr?$AAd?$AAL?$AAa?$AAy?$AAo@"}
+{"/rva":143288,"/size":0,"/vaddr":6442594232,"@id":"??_C@_1CC@PNGIMBMF@?$AAG?$AAe?$AAt?$AAG?$AAU?$AAI?$AAT?$AAh?$AAr?$AAe?$AAa?$AAd?$AAI?$AAn?$AAf@"}
+{"/rva":132400,"/size":0,"/vaddr":6442583344,"@id":"??_C@_1CE@EJLDPLGL@?$AAG?$AAe?$AAt?$AAK?$AAe?$AAy?$AAb?$AAo?$AAa?$AAr?$AAd?$AAL?$AAa?$AAy?$AAo@"}
 {"/rva":55712,"/size":240,"/vaddr":6442506656,"@id":"GetMessageTime_Forwarder"}
 {"/rva":115016,"/size":0,"/vaddr":6442565960,"@id":"IsCallNextHookExPresent"}
 {"/rva":115016,"/size":0,"/vaddr":6442565960,"@id":"IsGetWindowLongPtrWPresent"}
@@ -9,6 +9,6 @@
 {"/rva":220032,"/size":0,"/vaddr":6442670976,"@id":"__imp_GetPointerCursorId"}
 {"/rva":217928,"/size":0,"/vaddr":6442668872,"@id":"__imp_OffsetRect"}
 {"/rva":107807,"/size":18,"/vaddr":6442558751,"@id":"__imp_load_SetMenuDefaultItem"}
-{"/rva":127232,"/size":0,"/vaddr":6442578176,"@id":"__sz_ext_ms_win_ntuser_menu_l1_1_1_dll"}
-{"/rva":128160,"/size":0,"/vaddr":6442579104,"@id":"__sz_ext_ms_win_rtcore_ntuser_cursor_l1_1_0_dll"}
+{"/rva":127264,"/size":0,"/vaddr":6442578208,"@id":"__sz_ext_ms_win_ntuser_menu_l1_1_1_dll"}
+{"/rva":128192,"/size":0,"/vaddr":6442579136,"@id":"__sz_ext_ms_win_rtcore_ntuser_cursor_l1_1_0_dll"}
 {"/rva":110917,"/size":0,"/vaddr":6442561861,"@id":"__tailMerge_ext_ms_win_rtcore_ntuser_dc_access_l1_1_0_dll"}

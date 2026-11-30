@@ -3,12 +3,12 @@
 {"/rva":208448,"/size":0,"/vaddr":6442659392,"@id":"HotPatchSpareGlobal11"}
 {"/rva":25344,"/size":272,"/vaddr":6442476288,"@id":"LoadMenuA_Forwarder"}
 {"/rva":35760,"/size":288,"/vaddr":6442486704,"@id":"MsgWaitForMultipleObjectsEx_Forwarder"}
-{"/rva":198025,"/size":0,"/vaddr":6442648969,"@id":"RIMSetTestModeStatus"}
+{"/rva":198105,"/size":0,"/vaddr":6442649049,"@id":"RIMSetTestModeStatus"}
 {"/rva":208328,"/size":0,"/vaddr":6442659272,"@id":"__hmod__ext_ms_win_ntuser_rim_l1_1_2_dll"}
 {"/rva":217160,"/size":0,"/vaddr":6442668104,"@id":"__imp_CharToOemW"}
 {"/rva":218872,"/size":0,"/vaddr":6442669816,"@id":"__imp_SetCapture"}
 {"/rva":116025,"/size":18,"/vaddr":6442566969,"@id":"__imp_load_MapWindowPoints"}
 {"/rva":108636,"/size":0,"/vaddr":6442559580,"@id":"__tailMerge_ext_ms_win_rtcore_ntuser_powermanagement_l1_1_0_dll"}
-{"/rva":167992,"/size":0,"/vaddr":6442618936,"@id":"ext-ms-win-rtcore-ntuser-dpi-l1-1-0_NULL_THUNK_DATA_DLN"}
-{"/rva":178704,"/size":0,"/vaddr":6442629648,"@id":"ext-ms-win-rtcore-ntuser-usersecurity-l1-1-0_NULL_THUNK_DATA_DLB"}
-{"/rva":178728,"/size":0,"/vaddr":6442629672,"@id":"ext-ms-win-rtcore-ntuser-window-ext-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":168072,"/size":0,"/vaddr":6442619016,"@id":"ext-ms-win-rtcore-ntuser-dpi-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":178784,"/size":0,"/vaddr":6442629728,"@id":"ext-ms-win-rtcore-ntuser-usersecurity-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":178808,"/size":0,"/vaddr":6442629752,"@id":"ext-ms-win-rtcore-ntuser-window-ext-l1-1-0_NULL_THUNK_DATA_DLB"}

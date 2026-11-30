@@ -1,4 +1,4 @@
-{"/rva":141440,"/size":0,"/vaddr":6442592384,"@id":"??_C@_1CE@MEDKHOBI@?$AAE?$AAn?$AAd?$AAD?$AAe?$AAf?$AAe?$AAr?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAP@"}
+{"/rva":141472,"/size":0,"/vaddr":6442592416,"@id":"??_C@_1CE@MEDKHOBI@?$AAE?$AAn?$AAd?$AAD?$AAe?$AAf?$AAe?$AAr?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAP@"}
 {"/rva":105488,"/size":0,"/vaddr":6442556432,"@id":"IsGetLastInputInfoPresent"}
 {"/rva":115016,"/size":0,"/vaddr":6442565960,"@id":"IsGetMessagePosPresent"}
 {"/rva":118588,"/size":0,"/vaddr":6442569532,"@id":"IsInitializePointerDeviceInjectionExPresent"}
@@ -9,4 +9,4 @@
 {"/rva":218848,"/size":0,"/vaddr":6442669792,"@id":"__imp_CountClipboardFormats"}
 {"/rva":115827,"/size":18,"/vaddr":6442566771,"@id":"__imp_load_GetMessageTime"}
 {"/rva":112875,"/size":18,"/vaddr":6442563819,"@id":"__imp_load_UpdateWindow"}
-{"/rva":167776,"/size":0,"/vaddr":6442618720,"@id":"ext-ms-win-ntuser-synch-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":167856,"/size":0,"/vaddr":6442618800,"@id":"ext-ms-win-ntuser-synch-l1-1-0_NULL_THUNK_DATA_DLN"}

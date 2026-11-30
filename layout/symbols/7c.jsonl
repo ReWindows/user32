@@ -6,5 +6,5 @@
 {"/rva":219648,"/size":0,"/vaddr":6442670592,"@id":"__imp_GetWindowThreadProcessId"}
 {"/rva":110797,"/size":18,"/vaddr":6442561741,"@id":"__imp_load_LoadCursorW"}
 {"/rva":108270,"/size":18,"/vaddr":6442559214,"@id":"__imp_load_UnregisterDeviceNotification"}
-{"/rva":147608,"/size":0,"/vaddr":6442598552,"@id":"__pfnDefaultDliFailureHook2"}
+{"/rva":147640,"/size":0,"/vaddr":6442598584,"@id":"__pfnDefaultDliFailureHook2"}
 {"/rva":104016,"/size":36,"/vaddr":6442554960,"@id":"__security_check_cookie"}

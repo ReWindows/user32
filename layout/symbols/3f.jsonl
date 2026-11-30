@@ -1,8 +1,8 @@
-{"/rva":142608,"/size":0,"/vaddr":6442593552,"@id":"??_C@_1BO@DADPGAFF@?$AAG?$AAe?$AAt?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAL?$AAo?$AAn?$AAg?$AAW@"}
+{"/rva":142640,"/size":0,"/vaddr":6442593584,"@id":"??_C@_1BO@DADPGAFF@?$AAG?$AAe?$AAt?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAL?$AAo?$AAn?$AAg?$AAW@"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"CloseWindow"}
 {"/rva":70128,"/size":240,"/vaddr":6442521072,"@id":"GetCursorPos_Forwarder"}
 {"/rva":118672,"/size":0,"/vaddr":6442569616,"@id":"IsRIMGetDevicePreparsedDataLockfreePresent"}
 {"/rva":8464,"/size":0,"/vaddr":6442459408,"@id":"ToAscii"}
-{"/rva":166500,"/size":0,"/vaddr":6442617444,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_rim_l1_1_1_dll"}
+{"/rva":166580,"/size":0,"/vaddr":6442617524,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_rim_l1_1_1_dll"}
 {"/rva":219160,"/size":0,"/vaddr":6442670104,"@id":"__imp_IsWindowEnabled"}
 {"/rva":218864,"/size":0,"/vaddr":6442669808,"@id":"ext-ms-win-rtcore-ntuser-misc-l1-1-0_NULL_THUNK_DATA_DLA"}

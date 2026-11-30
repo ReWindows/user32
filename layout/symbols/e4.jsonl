@@ -1,5 +1,5 @@
-{"/rva":132152,"/size":0,"/vaddr":6442583096,"@id":"??_C@_1BA@FEGMIPNB@?$AAT?$AAo?$AAA?$AAs?$AAc?$AAi?$AAi@"}
-{"/rva":139008,"/size":0,"/vaddr":6442589952,"@id":"??_C@_1BK@GMFOBOCJ@?$AAS?$AAe?$AAt?$AAS?$AAy?$AAs?$AAC?$AAo?$AAl?$AAo?$AAr?$AAs@"}
+{"/rva":132184,"/size":0,"/vaddr":6442583128,"@id":"??_C@_1BA@FEGMIPNB@?$AAT?$AAo?$AAA?$AAs?$AAc?$AAi?$AAi@"}
+{"/rva":139040,"/size":0,"/vaddr":6442589984,"@id":"??_C@_1BK@GMFOBOCJ@?$AAS?$AAe?$AAt?$AAS?$AAy?$AAs?$AAC?$AAo?$AAl?$AAo?$AAr?$AAs@"}
 {"/rva":103008,"/size":0,"/vaddr":6442553952,"@id":"DisableProcessWindowsGhosting"}
 {"/rva":65040,"/size":240,"/vaddr":6442515984,"@id":"GetActiveWindow_Forwarder"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"GetScrollPos"}
@@ -11,5 +11,5 @@
 {"/rva":217448,"/size":0,"/vaddr":6442668392,"@id":"__imp_VkKeyScanA"}
 {"/rva":117898,"/size":18,"/vaddr":6442568842,"@id":"__imp_load_GetPointerInputTransform"}
 {"/rva":123912,"/size":0,"/vaddr":6442574856,"@id":"api-ms-win-core-delayload-l1-1-1_NULL_THUNK_DATA"}
-{"/rva":177392,"/size":0,"/vaddr":6442628336,"@id":"ext-ms-win-ntuser-menu-l1-1-2_NULL_THUNK_DATA_DLB"}
+{"/rva":177472,"/size":0,"/vaddr":6442628416,"@id":"ext-ms-win-ntuser-menu-l1-1-2_NULL_THUNK_DATA_DLB"}
 {"/rva":218424,"/size":0,"/vaddr":6442669368,"@id":"ext-ms-win-rtcore-ntuser-dc-access-l1-1-0_NULL_THUNK_DATA_DLA"}

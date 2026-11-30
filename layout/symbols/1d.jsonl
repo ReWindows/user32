@@ -1,5 +1,5 @@
-{"/rva":135480,"/size":0,"/vaddr":6442586424,"@id":"??_C@_1CC@LOJADNOB@?$AAG?$AAe?$AAt?$AAK?$AAe?$AAy?$AAb?$AAo?$AAa?$AAr?$AAd?$AAS?$AAt?$AAa?$AAt@"}
-{"/rva":131600,"/size":0,"/vaddr":6442582544,"@id":"??_C@_1CE@CHOJGJBB@?$AAS?$AAe?$AAt?$AAC?$AAa?$AAr?$AAe?$AAt?$AAB?$AAl?$AAi?$AAn?$AAk?$AAT?$AAi@"}
+{"/rva":135512,"/size":0,"/vaddr":6442586456,"@id":"??_C@_1CC@LOJADNOB@?$AAG?$AAe?$AAt?$AAK?$AAe?$AAy?$AAb?$AAo?$AAa?$AAr?$AAd?$AAS?$AAt?$AAa?$AAt@"}
+{"/rva":131632,"/size":0,"/vaddr":6442582576,"@id":"??_C@_1CE@CHOJGJBB@?$AAS?$AAe?$AAt?$AAC?$AAa?$AAr?$AAe?$AAt?$AAB?$AAl?$AAi?$AAn?$AAk?$AAT?$AAi@"}
 {"/rva":98848,"/size":236,"/vaddr":6442549792,"@id":"?WCSToMBEx@@YAHGPEBGHPEAPEADHH@Z"}
 {"/rva":24016,"/size":0,"/vaddr":6442474960,"@id":"GetMenuInfo"}
 {"/rva":84784,"/size":256,"/vaddr":6442535728,"@id":"GetPointerTouchInfoHistory_Forwarder"}
@@ -11,5 +11,5 @@
 {"/rva":112367,"/size":18,"/vaddr":6442563311,"@id":"__imp_load_AreDpiAwarenessContextsEqual"}
 {"/rva":116403,"/size":18,"/vaddr":6442567347,"@id":"__imp_load_RealGetWindowClassW"}
 {"/rva":106535,"/size":18,"/vaddr":6442557479,"@id":"__imp_load_SetKeyboardState"}
-{"/rva":166944,"/size":0,"/vaddr":6442617888,"@id":"ext-ms-win-ntuser-keyboard-l1-2-0_NULL_THUNK_DATA_DLN"}
+{"/rva":167024,"/size":0,"/vaddr":6442617968,"@id":"ext-ms-win-ntuser-keyboard-l1-2-0_NULL_THUNK_DATA_DLN"}
 {"/rva":217808,"/size":0,"/vaddr":6442668752,"@id":"ext-ms-win-ntuser-menu-l1-1-3_NULL_THUNK_DATA_DLA"}

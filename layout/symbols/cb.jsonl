@@ -1,4 +1,4 @@
-{"/rva":138152,"/size":0,"/vaddr":6442589096,"@id":"??_C@_1BK@PLPMOKMI@?$AAG?$AAe?$AAt?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAR?$AAg?$AAn@"}
+{"/rva":138184,"/size":0,"/vaddr":6442589128,"@id":"??_C@_1BK@PLPMOKMI@?$AAG?$AAe?$AAt?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAR?$AAg?$AAn@"}
 {"/rva":73952,"/size":256,"/vaddr":6442524896,"@id":"GetWindowLongPtrW_Forwarder"}
 {"/rva":69072,"/size":0,"/vaddr":6442520016,"@id":"GetWindowTextW"}
 {"/rva":208376,"/size":0,"/vaddr":6442659320,"@id":"HotPatchSpareGlobal3"}
@@ -7,4 +7,4 @@
 {"/rva":115016,"/size":0,"/vaddr":6442565960,"@id":"IsWaitMessagePresent"}
 {"/rva":110275,"/size":18,"/vaddr":6442561219,"@id":"__imp_load_MsgWaitForMultipleObjects"}
 {"/rva":124144,"/size":0,"/vaddr":6442575088,"@id":"api-ms-win-core-util-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":168192,"/size":0,"/vaddr":6442619136,"@id":"ext-ms-win-rtcore-ntuser-draw-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":168272,"/size":0,"/vaddr":6442619216,"@id":"ext-ms-win-rtcore-ntuser-draw-l1-1-0_NULL_THUNK_DATA_DLN"}

@@ -1,10 +1,10 @@
-{"/rva":140488,"/size":0,"/vaddr":6442591432,"@id":"??_C@_1BK@DBGDPMIH@?$AAS?$AAe?$AAn?$AAd?$AAM?$AAe?$AAs?$AAs?$AAa?$AAg?$AAe?$AAW@"}
-{"/rva":133712,"/size":0,"/vaddr":6442584656,"@id":"??_C@_1CC@LJDAHPFL@?$AAG?$AAe?$AAt?$AAM?$AAe?$AAn?$AAu?$AAI?$AAt?$AAe?$AAm?$AAC?$AAo?$AAu?$AAn@"}
+{"/rva":140520,"/size":0,"/vaddr":6442591464,"@id":"??_C@_1BK@DBGDPMIH@?$AAS?$AAe?$AAn?$AAd?$AAM?$AAe?$AAs?$AAs?$AAa?$AAg?$AAe?$AAW@"}
+{"/rva":133744,"/size":0,"/vaddr":6442584688,"@id":"??_C@_1CC@LJDAHPFL@?$AAG?$AAe?$AAt?$AAM?$AAe?$AAn?$AAu?$AAI?$AAt?$AAe?$AAm?$AAC?$AAo?$AAu?$AAn@"}
 {"/rva":14128,"/size":256,"/vaddr":6442465072,"@id":"CreateAcceleratorTableW_Forwarder"}
 {"/rva":108764,"/size":84,"/vaddr":6442559708,"@id":"IsUnregisterPowerSettingNotificationPresent"}
 {"/rva":71456,"/size":0,"/vaddr":6442522400,"@id":"MapWindowPoints"}
 {"/rva":52336,"/size":256,"/vaddr":6442503280,"@id":"MonitorFromPoint_Forwarder"}
-{"/rva":201840,"/size":0,"/vaddr":6442652784,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
+{"/rva":201920,"/size":0,"/vaddr":6442652864,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
 {"/rva":219888,"/size":0,"/vaddr":6442670832,"@id":"__imp_GetClassInfoExW"}
 {"/rva":219800,"/size":0,"/vaddr":6442670744,"@id":"__imp_PostQuitMessage"}
 {"/rva":218768,"/size":0,"/vaddr":6442669712,"@id":"__imp_RegisterClipboardFormatA"}

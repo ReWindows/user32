@@ -1,8 +1,8 @@
-{"/rva":143144,"/size":0,"/vaddr":6442594088,"@id":"??_C@_1BK@PNFNHNJN@?$AAG?$AAe?$AAt?$AAT?$AAo?$AAp?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw@"}
+{"/rva":143176,"/size":0,"/vaddr":6442594120,"@id":"??_C@_1BK@PNFNHNJN@?$AAG?$AAe?$AAt?$AAT?$AAo?$AAp?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw@"}
 {"/rva":103200,"/size":0,"/vaddr":6442554144,"@id":"DrawStateW"}
 {"/rva":97712,"/size":256,"/vaddr":6442548656,"@id":"InjectGenericHidInput_Forwarder"}
 {"/rva":64560,"/size":240,"/vaddr":6442515504,"@id":"IsWindowVisible_Forwarder"}
-{"/rva":165988,"/size":0,"/vaddr":6442616932,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_ntuser_dpi_l1_2_0_dll"}
+{"/rva":166068,"/size":0,"/vaddr":6442617012,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_ntuser_dpi_l1_2_0_dll"}
 {"/rva":124136,"/size":0,"/vaddr":6442575080,"@id":"__imp_DecodePointer"}
 {"/rva":218640,"/size":0,"/vaddr":6442669584,"@id":"__imp_DrawFocusRect"}
 {"/rva":217880,"/size":0,"/vaddr":6442668824,"@id":"__imp_SetRect"}

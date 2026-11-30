@@ -1,5 +1,5 @@
-{"/rva":131208,"/size":0,"/vaddr":6442582152,"@id":"??_C@_1DK@PEJPPMGP@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
-{"/rva":140128,"/size":0,"/vaddr":6442591072,"@id":"??_C@_1EO@EFLNJEDN@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAr?$AAt?$AAc?$AAo@"}
+{"/rva":131240,"/size":0,"/vaddr":6442582184,"@id":"??_C@_1DK@PEJPPMGP@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
+{"/rva":140160,"/size":0,"/vaddr":6442591104,"@id":"??_C@_1EO@EFLNJEDN@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAr?$AAt?$AAc?$AAo@"}
 {"/rva":13104,"/size":240,"/vaddr":6442464048,"@id":"GetLastInputInfo_Forwarder"}
 {"/rva":117544,"/size":0,"/vaddr":6442568488,"@id":"IsGetPointerFrameInfoHistoryPresent"}
 {"/rva":17168,"/size":0,"/vaddr":6442468112,"@id":"LoadMenuW"}
@@ -7,4 +7,4 @@
 {"/rva":220056,"/size":0,"/vaddr":6442671000,"@id":"__imp_GetPointerFrameTouchInfo"}
 {"/rva":219784,"/size":0,"/vaddr":6442670728,"@id":"__imp_KillTimer"}
 {"/rva":114577,"/size":18,"/vaddr":6442565521,"@id":"__imp_load_MonitorFromRect"}
-{"/rva":127136,"/size":0,"/vaddr":6442578080,"@id":"__sz_ext_ms_win_ntuser_menu_l1_1_2_dll"}
+{"/rva":127168,"/size":0,"/vaddr":6442578112,"@id":"__sz_ext_ms_win_ntuser_menu_l1_1_2_dll"}

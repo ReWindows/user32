@@ -1,4 +1,4 @@
-{"/rva":140024,"/size":0,"/vaddr":6442590968,"@id":"??_C@_1CM@KGNKOLBL@?$AAS?$AAe?$AAt?$AAU?$AAs?$AAe?$AAr?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt?$AAS?$AAe@"}
+{"/rva":140056,"/size":0,"/vaddr":6442591000,"@id":"??_C@_1CM@KGNKOLBL@?$AAS?$AAe?$AAt?$AAU?$AAs?$AAe?$AAr?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt?$AAS?$AAe@"}
 {"/rva":103200,"/size":0,"/vaddr":6442554144,"@id":"DefFrameProcW"}
 {"/rva":103200,"/size":0,"/vaddr":6442554144,"@id":"DlgDirListA"}
 {"/rva":46064,"/size":352,"/vaddr":6442497008,"@id":"DrawIconEx_Forwarder"}
@@ -12,6 +12,6 @@
 {"/rva":219096,"/size":0,"/vaddr":6442670040,"@id":"__imp_DisplayConfigSetDeviceInfo"}
 {"/rva":110887,"/size":18,"/vaddr":6442561831,"@id":"__imp_load_LoadCursorA"}
 {"/rva":123552,"/size":0,"/vaddr":6442574496,"@id":"_load_config_used"}
-{"/rva":178024,"/size":0,"/vaddr":6442628968,"@id":"ext-ms-win-ntuser-synch-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":178104,"/size":0,"/vaddr":6442629048,"@id":"ext-ms-win-ntuser-synch-l1-1-0_NULL_THUNK_DATA_DLB"}
 {"/rva":218728,"/size":0,"/vaddr":6442669672,"@id":"ext-ms-win-rtcore-ntuser-gui-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":169528,"/size":0,"/vaddr":6442620472,"@id":"ext-ms-win-rtcore-ntuser-winstamin-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":169608,"/size":0,"/vaddr":6442620552,"@id":"ext-ms-win-rtcore-ntuser-winstamin-l1-1-0_NULL_THUNK_DATA_DLN"}

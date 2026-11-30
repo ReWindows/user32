@@ -1,10 +1,10 @@
-{"/rva":133920,"/size":0,"/vaddr":6442584864,"@id":"??_C@_1BA@LGCBAOND@?$AAE?$AAn?$AAd?$AAM?$AAe?$AAn?$AAu@"}
-{"/rva":135112,"/size":0,"/vaddr":6442586056,"@id":"??_C@_1DG@OKEBCOLB@?$AAA?$AAd?$AAd?$AAC?$AAl?$AAi?$AAp?$AAb?$AAo?$AAa?$AAr?$AAd?$AAF?$AAo?$AAr@"}
+{"/rva":133952,"/size":0,"/vaddr":6442584896,"@id":"??_C@_1BA@LGCBAOND@?$AAE?$AAn?$AAd?$AAM?$AAe?$AAn?$AAu@"}
+{"/rva":135144,"/size":0,"/vaddr":6442586088,"@id":"??_C@_1DG@OKEBCOLB@?$AAA?$AAd?$AAd?$AAC?$AAl?$AAi?$AAp?$AAb?$AAo?$AAa?$AAr?$AAd?$AAF?$AAo?$AAr@"}
 {"/rva":63968,"/size":352,"/vaddr":6442514912,"@id":"DeferWindowPos_Forwarder"}
 {"/rva":38512,"/size":0,"/vaddr":6442489456,"@id":"GetDCEx"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"IsQueueAttached"}
 {"/rva":103008,"/size":32,"/vaddr":6442553952,"@id":"SwitchToThisWindow"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"UpdateWindowTrackingInfo"}
-{"/rva":202120,"/size":0,"/vaddr":6442653064,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
+{"/rva":202200,"/size":0,"/vaddr":6442653144,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
 {"/rva":218608,"/size":0,"/vaddr":6442669552,"@id":"__imp_BeginPaint"}
 {"/rva":217728,"/size":0,"/vaddr":6442668672,"@id":"__imp_SetMenuDefaultItem"}

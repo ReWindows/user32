@@ -1,5 +1,5 @@
-{"/rva":140208,"/size":0,"/vaddr":6442591152,"@id":"??_C@_1BI@OGIBELCG@?$AAG?$AAe?$AAt?$AAM?$AAe?$AAs?$AAs?$AAa?$AAg?$AAe?$AAW@"}
-{"/rva":146176,"/size":0,"/vaddr":6442597120,"@id":"??_C@_1BK@JDOCMHF@?$AAR?$AAI?$AAM?$AAR?$AAe?$AAa?$AAd?$AAI?$AAn?$AAp?$AAu?$AAt@"}
+{"/rva":140240,"/size":0,"/vaddr":6442591184,"@id":"??_C@_1BI@OGIBELCG@?$AAG?$AAe?$AAt?$AAM?$AAe?$AAs?$AAs?$AAa?$AAg?$AAe?$AAW@"}
+{"/rva":146208,"/size":0,"/vaddr":6442597152,"@id":"??_C@_1BK@JDOCMHF@?$AAR?$AAI?$AAM?$AAR?$AAe?$AAa?$AAd?$AAI?$AAn?$AAp?$AAu?$AAt@"}
 {"/rva":22416,"/size":0,"/vaddr":6442473360,"@id":"GetMenuItemInfoA"}
 {"/rva":108324,"/size":0,"/vaddr":6442559268,"@id":"IsCloseClipboardPresent"}
 {"/rva":115016,"/size":0,"/vaddr":6442565960,"@id":"IsEnumWindowsPresent"}
@@ -9,4 +9,4 @@
 {"/rva":217528,"/size":0,"/vaddr":6442668472,"@id":"__imp_GetSystemMenu"}
 {"/rva":108059,"/size":18,"/vaddr":6442559003,"@id":"__imp_load_LoadMenuA"}
 {"/rva":124048,"/size":0,"/vaddr":6442574992,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":167224,"/size":0,"/vaddr":6442618168,"@id":"ext-ms-win-ntuser-menu-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":167304,"/size":0,"/vaddr":6442618248,"@id":"ext-ms-win-ntuser-menu-l1-1-1_NULL_THUNK_DATA_DLN"}

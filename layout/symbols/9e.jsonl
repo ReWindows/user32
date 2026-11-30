@@ -1,5 +1,5 @@
-{"/rva":142368,"/size":0,"/vaddr":6442593312,"@id":"??_C@_1CA@OPJNGMJK@?$AAM?$AAa?$AAp?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAP?$AAo?$AAi?$AAn?$AAt?$AAs@"}
-{"/rva":139608,"/size":0,"/vaddr":6442590552,"@id":"??_C@_1CM@KCONFION@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAP?$AAa?$AAr?$AAa?$AAm?$AAe?$AAt?$AAe?$AAr@"}
+{"/rva":142400,"/size":0,"/vaddr":6442593344,"@id":"??_C@_1CA@OPJNGMJK@?$AAM?$AAa?$AAp?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAP?$AAo?$AAi?$AAn?$AAt?$AAs@"}
+{"/rva":139640,"/size":0,"/vaddr":6442590584,"@id":"??_C@_1CM@KCONFION@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAP?$AAa?$AAr?$AAa?$AAm?$AAe?$AAt?$AAe?$AAr@"}
 {"/rva":10336,"/size":240,"/vaddr":6442461280,"@id":"GetKeyboardLayout_Forwarder"}
 {"/rva":208344,"/size":0,"/vaddr":6442659288,"@id":"HotPatchSpareGlobal4"}
 {"/rva":95344,"/size":0,"/vaddr":6442546288,"@id":"InitializePointerDeviceInjection"}

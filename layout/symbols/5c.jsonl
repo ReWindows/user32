@@ -2,7 +2,7 @@
 {"/rva":73696,"/size":0,"/vaddr":6442524640,"@id":"GetWindowLongPtrA"}
 {"/rva":108324,"/size":0,"/vaddr":6442559268,"@id":"IsRegisterClipboardFormatAPresent"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"IsShellManagedWindow"}
-{"/rva":166244,"/size":0,"/vaddr":6442617188,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_ntuser_usersecurity_l1_1_0_dll"}
+{"/rva":166324,"/size":0,"/vaddr":6442617268,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_ntuser_usersecurity_l1_1_0_dll"}
 {"/rva":217408,"/size":0,"/vaddr":6442668352,"@id":"__imp_ToAsciiEx"}
 {"/rva":106337,"/size":18,"/vaddr":6442557281,"@id":"__imp_load_LoadKeyboardLayoutW"}
-{"/rva":126688,"/size":0,"/vaddr":6442577632,"@id":"__sz_ext_ms_win_ntuser_keyboard_l1_1_0_dll"}
+{"/rva":126720,"/size":0,"/vaddr":6442577664,"@id":"__sz_ext_ms_win_ntuser_keyboard_l1_1_0_dll"}

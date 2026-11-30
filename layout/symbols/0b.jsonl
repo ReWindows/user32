@@ -3,5 +3,5 @@
 {"/rva":114120,"/size":0,"/vaddr":6442565064,"@id":"IsGetSystemMetricsPresent"}
 {"/rva":111764,"/size":0,"/vaddr":6442562708,"@id":"IsIsProcessDPIAwarePresent"}
 {"/rva":104964,"/size":0,"/vaddr":6442555908,"@id":"IsSetCaretBlinkTimePresent"}
-{"/rva":201960,"/size":0,"/vaddr":6442652904,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
+{"/rva":202040,"/size":0,"/vaddr":6442652984,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
 {"/rva":208144,"/size":0,"/vaddr":6442659088,"@id":"__hmod__ext_ms_win_rtcore_ntuser_mouse_l1_1_0_dll"}

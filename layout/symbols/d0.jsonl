@@ -1,7 +1,7 @@
-{"/rva":132040,"/size":0,"/vaddr":6442582984,"@id":"??_C@_1CO@MMHEOMGI@?$AAA?$AAc?$AAt?$AAi?$AAv?$AAa?$AAt?$AAe?$AAK?$AAe?$AAy?$AAb?$AAo?$AAa?$AAr@"}
+{"/rva":132072,"/size":0,"/vaddr":6442583016,"@id":"??_C@_1CO@MMHEOMGI@?$AAA?$AAc?$AAt?$AAi?$AAv?$AAa?$AAt?$AAe?$AAK?$AAe?$AAy?$AAb?$AAo?$AAa?$AAr@"}
 {"/rva":42960,"/size":272,"/vaddr":6442493904,"@id":"DrawFrameControl_Forwarder"}
 {"/rva":115016,"/size":0,"/vaddr":6442565960,"@id":"IsGetWindowRectPresent"}
-{"/rva":196276,"/size":0,"/vaddr":6442647220,"@id":"LoadStringW"}
+{"/rva":196356,"/size":0,"/vaddr":6442647300,"@id":"LoadStringW"}
 {"/rva":80400,"/size":0,"/vaddr":6442531344,"@id":"SetProcessWindowStation"}
 {"/rva":119188,"/size":0,"/vaddr":6442570132,"@id":"__tailMerge_ext_ms_win_ntuser_rim_l1_2_0_dll"}
 {"/rva":16368,"/size":272,"/vaddr":6442467312,"@id":"keybd_event_Forwarder"}

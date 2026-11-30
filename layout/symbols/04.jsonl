@@ -5,7 +5,7 @@
 {"/rva":80640,"/size":0,"/vaddr":6442531584,"@id":"GetProcessWindowStation"}
 {"/rva":115016,"/size":0,"/vaddr":6442565960,"@id":"IsGetActiveWindowPresent"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"LoadIconW"}
-{"/rva":196215,"/size":0,"/vaddr":6442647159,"@id":"LoadStringA"}
+{"/rva":196295,"/size":0,"/vaddr":6442647239,"@id":"LoadStringA"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"RegisterMessagePumpHook"}
 {"/rva":103184,"/size":16,"/vaddr":6442554128,"@id":"SendMessageTimeoutA"}
 {"/procedure_size":34,"/rva":119946,"/size":34,"/vaddr":6442570890,"@id":"__DllMainCRTStartup$filt$1"}

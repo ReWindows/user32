@@ -1,4 +1,4 @@
-{"/rva":141592,"/size":0,"/vaddr":6442592536,"@id":"??_C@_1BO@JPDGDHHJ@?$AAG?$AAe?$AAt?$AAQ?$AAu?$AAe?$AAu?$AAe?$AAS?$AAt?$AAa?$AAt?$AAu?$AAs@"}
+{"/rva":141624,"/size":0,"/vaddr":6442592568,"@id":"??_C@_1BO@JPDGDHHJ@?$AAG?$AAe?$AAt?$AAQ?$AAu?$AAe?$AAu?$AAe?$AAS?$AAt?$AAa?$AAt?$AAu?$AAs@"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"ForceEnableNumpadTranslation"}
 {"/rva":117544,"/size":0,"/vaddr":6442568488,"@id":"IsGetRawPointerDeviceDataPresent"}
 {"/rva":106856,"/size":0,"/vaddr":6442557800,"@id":"IsRemoveMenuPresent"}
@@ -9,4 +9,4 @@
 {"/rva":24560,"/size":272,"/vaddr":6442475504,"@id":"SetMenu_Forwarder"}
 {"/rva":219048,"/size":0,"/vaddr":6442669992,"@id":"__imp_GetSystemMetrics"}
 {"/rva":108866,"/size":142,"/vaddr":6442559810,"@id":"__imp_load_GetRawInputDeviceList"}
-{"/rva":168448,"/size":0,"/vaddr":6442619392,"@id":"ext-ms-win-rtcore-ntuser-powermanagement-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":168528,"/size":0,"/vaddr":6442619472,"@id":"ext-ms-win-rtcore-ntuser-powermanagement-l1-1-0_NULL_THUNK_DATA_DLN"}

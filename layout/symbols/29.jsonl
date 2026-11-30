@@ -1,9 +1,9 @@
-{"/rva":134344,"/size":0,"/vaddr":6442585288,"@id":"??_C@_1BO@MPFOJOMO@?$AAG?$AAe?$AAt?$AAM?$AAe?$AAn?$AAu?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAA@"}
+{"/rva":134376,"/size":0,"/vaddr":6442585320,"@id":"??_C@_1BO@MPFOJOMO@?$AAG?$AAe?$AAt?$AAM?$AAe?$AAn?$AAu?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAA@"}
 {"/rva":49392,"/size":288,"/vaddr":6442500336,"@id":"ChangeDisplaySettingsExW_Forwarder"}
 {"/rva":7440,"/size":256,"/vaddr":6442458384,"@id":"CharToOemBuffA_Forwarder"}
 {"/rva":90880,"/size":272,"/vaddr":6442541824,"@id":"EvaluateProximityToPolygon_Forwarder"}
 {"/rva":208400,"/size":0,"/vaddr":6442659344,"@id":"HotPatchSpareGlobal9"}
-{"/rva":195151,"/size":0,"/vaddr":6442646095,"@id":"IsCharAlphaNumericW"}
+{"/rva":195231,"/size":0,"/vaddr":6442646175,"@id":"IsCharAlphaNumericW"}
 {"/rva":115016,"/size":0,"/vaddr":6442565960,"@id":"IsClientToScreenPresent"}
 {"/rva":48160,"/size":240,"/vaddr":6442499104,"@id":"ReleaseCapture_Forwarder"}
 {"/rva":207896,"/size":0,"/vaddr":6442658840,"@id":"__hmod__ext_ms_win_ntuser_menu_l1_1_1_dll"}

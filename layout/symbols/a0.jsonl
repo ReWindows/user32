@@ -1,5 +1,5 @@
-{"/rva":141848,"/size":0,"/vaddr":6442592792,"@id":"??_C@_1CI@JAKJNLIB@?$AAS?$AAe?$AAt?$AAF?$AAo?$AAr?$AAe?$AAg?$AAr?$AAo?$AAu?$AAn?$AAd?$AAW?$AAi@"}
-{"/rva":187940,"/size":0,"/vaddr":6442638884,"@id":"CharLowerA"}
+{"/rva":141880,"/size":0,"/vaddr":6442592824,"@id":"??_C@_1CI@JAKJNLIB@?$AAS?$AAe?$AAt?$AAF?$AAo?$AAr?$AAe?$AAg?$AAr?$AAo?$AAu?$AAn?$AAd?$AAW?$AAi@"}
+{"/rva":188020,"/size":0,"/vaddr":6442638964,"@id":"CharLowerA"}
 {"/rva":72192,"/size":224,"/vaddr":6442523136,"@id":"ChildWindowFromPoint_Forwarder"}
 {"/rva":40928,"/size":0,"/vaddr":6442491872,"@id":"GetWindowDpiAwarenessContext"}
 {"/rva":97440,"/size":272,"/vaddr":6442548384,"@id":"InitializeGenericHidInjection_Forwarder"}

@@ -1,9 +1,9 @@
-{"/rva":131872,"/size":0,"/vaddr":6442582816,"@id":"??_C@_1BG@DHALGAGO@?$AAC?$AAh?$AAa?$AAr?$AAT?$AAo?$AAO?$AAe?$AAm?$AAW@"}
-{"/rva":134296,"/size":0,"/vaddr":6442585240,"@id":"??_C@_1BI@NPBJKCLN@?$AAM?$AAo?$AAd?$AAi?$AAf?$AAy?$AAM?$AAe?$AAn?$AAu?$AAW@"}
-{"/rva":143368,"/size":0,"/vaddr":6442594312,"@id":"??_C@_1CI@BPLICCDP@?$AAU?$AAn?$AAh?$AAo?$AAo?$AAk?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AAH?$AAo@"}
-{"/rva":137752,"/size":0,"/vaddr":6442588696,"@id":"??_C@_1DG@HNPJBKO@?$AAG?$AAe?$AAt?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAD?$AAp?$AAi?$AAI?$AAn@"}
-{"/rva":139088,"/size":0,"/vaddr":6442590032,"@id":"??_C@_1EM@DCDPAFOB@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAr?$AAt?$AAc?$AAo@"}
-{"/rva":127472,"/size":0,"/vaddr":6442578416,"@id":"??_C@_1GA@BDMDNJNH@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAr?$AAt?$AAc?$AAo@"}
+{"/rva":131904,"/size":0,"/vaddr":6442582848,"@id":"??_C@_1BG@DHALGAGO@?$AAC?$AAh?$AAa?$AAr?$AAT?$AAo?$AAO?$AAe?$AAm?$AAW@"}
+{"/rva":134328,"/size":0,"/vaddr":6442585272,"@id":"??_C@_1BI@NPBJKCLN@?$AAM?$AAo?$AAd?$AAi?$AAf?$AAy?$AAM?$AAe?$AAn?$AAu?$AAW@"}
+{"/rva":143400,"/size":0,"/vaddr":6442594344,"@id":"??_C@_1CI@BPLICCDP@?$AAU?$AAn?$AAh?$AAo?$AAo?$AAk?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AAH?$AAo@"}
+{"/rva":137784,"/size":0,"/vaddr":6442588728,"@id":"??_C@_1DG@HNPJBKO@?$AAG?$AAe?$AAt?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAD?$AAp?$AAi?$AAI?$AAn@"}
+{"/rva":139120,"/size":0,"/vaddr":6442590064,"@id":"??_C@_1EM@DCDPAFOB@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAr?$AAt?$AAc?$AAo@"}
+{"/rva":127504,"/size":0,"/vaddr":6442578448,"@id":"??_C@_1GA@BDMDNJNH@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAr?$AAt?$AAc?$AAo@"}
 {"/rva":41680,"/size":0,"/vaddr":6442492624,"@id":"GetDpiForSystem"}
 {"/rva":105572,"/size":0,"/vaddr":6442556516,"@id":"IsGetKeyNameTextWPresent"}
 {"/rva":10576,"/size":0,"/vaddr":6442461520,"@id":"RegisterHotKey"}
@@ -11,5 +11,5 @@
 {"/rva":218104,"/size":0,"/vaddr":6442669048,"@id":"__imp_RIMUnregisterForInput"}
 {"/rva":117646,"/size":18,"/vaddr":6442568590,"@id":"__imp_load_GetPointerType"}
 {"/rva":119014,"/size":18,"/vaddr":6442569958,"@id":"__imp_load_InjectPointerInput"}
-{"/rva":131392,"/size":0,"/vaddr":6442582336,"@id":"__sz_ext_ms_win_ntuser_rim_l1_1_1_dll"}
-{"/rva":167656,"/size":0,"/vaddr":6442618600,"@id":"ext-ms-win-ntuser-rim-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":131424,"/size":0,"/vaddr":6442582368,"@id":"__sz_ext_ms_win_ntuser_rim_l1_1_1_dll"}
+{"/rva":167736,"/size":0,"/vaddr":6442618680,"@id":"ext-ms-win-ntuser-rim-l1-1-0_NULL_THUNK_DATA_DLN"}

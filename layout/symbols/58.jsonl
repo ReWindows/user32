@@ -1,13 +1,13 @@
-{"/rva":136120,"/size":0,"/vaddr":6442587064,"@id":"??_C@_1BI@KCBCGPKE@?$AAI?$AAs?$AAR?$AAe?$AAc?$AAt?$AAE?$AAm?$AAp?$AAt?$AAy@"}
-{"/rva":132672,"/size":0,"/vaddr":6442583616,"@id":"??_C@_1BK@JBOOIDKA@?$AAV?$AAk?$AAK?$AAe?$AAy?$AAS?$AAc?$AAa?$AAn?$AAE?$AAx?$AAW@"}
+{"/rva":136152,"/size":0,"/vaddr":6442587096,"@id":"??_C@_1BI@KCBCGPKE@?$AAI?$AAs?$AAR?$AAe?$AAc?$AAt?$AAE?$AAm?$AAp?$AAt?$AAy@"}
+{"/rva":132704,"/size":0,"/vaddr":6442583648,"@id":"??_C@_1BK@JBOOIDKA@?$AAV?$AAk?$AAK?$AAe?$AAy?$AAS?$AAc?$AAa?$AAn?$AAE?$AAx?$AAW@"}
 {"/rva":6624,"/size":0,"/vaddr":6442457568,"@id":"CharToOemW"}
 {"/rva":28320,"/size":0,"/vaddr":6442479264,"@id":"GetClipboardFormatNameA"}
 {"/rva":117544,"/size":0,"/vaddr":6442568488,"@id":"IsRegisterPointerInputTargetExPresent"}
 {"/rva":26384,"/size":0,"/vaddr":6442477328,"@id":"OpenClipboard"}
 {"/rva":92160,"/size":320,"/vaddr":6442543104,"@id":"RIMAddInputObserver_Forwarder"}
 {"/rva":103200,"/size":0,"/vaddr":6442554144,"@id":"TranslateAcceleratorA"}
-{"/rva":165380,"/size":0,"/vaddr":6442616324,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_keyboard_l1_2_0_dll"}
-{"/rva":165444,"/size":0,"/vaddr":6442616388,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_menu_l1_1_2_dll"}
+{"/rva":165460,"/size":0,"/vaddr":6442616404,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_keyboard_l1_2_0_dll"}
+{"/rva":165524,"/size":0,"/vaddr":6442616468,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_menu_l1_1_2_dll"}
 {"/rva":219064,"/size":0,"/vaddr":6442670008,"@id":"__imp_DisplayConfigGetDeviceInfo"}
 {"/rva":218152,"/size":0,"/vaddr":6442669096,"@id":"__imp_InitializeGenericHidInjection"}
 {"/rva":113281,"/size":18,"/vaddr":6442564225,"@id":"__imp_load_FrameRect"}

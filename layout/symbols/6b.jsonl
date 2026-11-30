@@ -4,10 +4,10 @@
 {"/rva":117192,"/size":0,"/vaddr":6442568136,"@id":"IsOpenInputDesktopPresent"}
 {"/rva":63456,"/size":0,"/vaddr":6442514400,"@id":"SetWindowPlacement"}
 {"/rva":103632,"/size":68,"/vaddr":6442554576,"@id":"_DllMainCRTStartup"}
-{"/rva":201880,"/size":0,"/vaddr":6442652824,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":201960,"/size":0,"/vaddr":6442652904,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":217920,"/size":0,"/vaddr":6442668864,"@id":"__imp_CopyRect"}
 {"/rva":119508,"/size":18,"/vaddr":6442570452,"@id":"__imp_load_InitializePointerDeviceInjectionEx"}
 {"/rva":118569,"/size":19,"/vaddr":6442569513,"@id":"__imp_load_RIMObserveNextInput"}
 {"/rva":107825,"/size":18,"/vaddr":6442558769,"@id":"__imp_load_SetMenuInfo"}
 {"/rva":4272,"/size":128,"/vaddr":6442455216,"@id":"_tlgEnableCallback"}
-{"/rva":177992,"/size":0,"/vaddr":6442628936,"@id":"ext-ms-win-ntuser-server-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":178072,"/size":0,"/vaddr":6442629016,"@id":"ext-ms-win-ntuser-server-l1-1-0_NULL_THUNK_DATA_DLB"}

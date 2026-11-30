@@ -5,6 +5,6 @@
 {"/rva":219248,"/size":0,"/vaddr":6442670192,"@id":"__imp_ClientToScreen"}
 {"/rva":217424,"/size":0,"/vaddr":6442668368,"@id":"__imp_CopyAcceleratorTableW"}
 {"/rva":118942,"/size":18,"/vaddr":6442569886,"@id":"__imp_load_InjectKeyboardInput"}
-{"/rva":131040,"/size":0,"/vaddr":6442581984,"@id":"__sz_ext_ms_win_ntuser_rim_l1_1_0_dll"}
-{"/rva":128704,"/size":0,"/vaddr":6442579648,"@id":"__sz_ext_ms_win_rtcore_ntuser_dialogbox_l1_1_0_dll"}
-{"/rva":130112,"/size":0,"/vaddr":6442581056,"@id":"__sz_ext_ms_win_rtcore_ntuser_sysparams_l1_1_0_dll"}
+{"/rva":131072,"/size":0,"/vaddr":6442582016,"@id":"__sz_ext_ms_win_ntuser_rim_l1_1_0_dll"}
+{"/rva":128736,"/size":0,"/vaddr":6442579680,"@id":"__sz_ext_ms_win_rtcore_ntuser_dialogbox_l1_1_0_dll"}
+{"/rva":130144,"/size":0,"/vaddr":6442581088,"@id":"__sz_ext_ms_win_rtcore_ntuser_sysparams_l1_1_0_dll"}

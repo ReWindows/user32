@@ -1,4 +1,4 @@
-{"/rva":142048,"/size":0,"/vaddr":6442592992,"@id":"??_C@_1BO@BCJPCDAH@?$AAG?$AAe?$AAt?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAT?$AAe?$AAx?$AAt?$AAW@"}
+{"/rva":142080,"/size":0,"/vaddr":6442593024,"@id":"??_C@_1BO@BCJPCDAH@?$AAG?$AAe?$AAt?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAT?$AAe?$AAx?$AAt?$AAW@"}
 {"/rva":54944,"/size":240,"/vaddr":6442505888,"@id":"DispatchMessageW_Forwarder"}
 {"/rva":103200,"/size":0,"/vaddr":6442554144,"@id":"DlgDirSelectExW"}
 {"/rva":88656,"/size":0,"/vaddr":6442539600,"@id":"GetCurrentInputMessageSource"}
@@ -7,6 +7,7 @@
 {"/rva":117544,"/size":0,"/vaddr":6442568488,"@id":"IsGetPointerDevicePresent"}
 {"/rva":114120,"/size":0,"/vaddr":6442565064,"@id":"IsMonitorFromRectPresent"}
 {"/rva":34688,"/size":0,"/vaddr":6442485632,"@id":"PtInRect"}
+{"/rva":124264,"/size":0,"/vaddr":6442575208,"@id":"__guard_eh_cont_table"}
 {"/rva":220208,"/size":0,"/vaddr":6442671152,"@id":"__imp_InitializeTouchInjection"}
 {"/rva":110658,"/size":139,"/vaddr":6442561602,"@id":"__imp_load_ClipCursor"}
 {"/rva":112839,"/size":18,"/vaddr":6442563783,"@id":"__imp_load_InvalidateRect"}

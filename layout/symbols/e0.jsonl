@@ -1,4 +1,4 @@
-{"/rva":134632,"/size":0,"/vaddr":6442585576,"@id":"??_C@_1DG@GABOAAGG@?$AAG?$AAe?$AAt?$AAC?$AAl?$AAi?$AAp?$AAb?$AAo?$AAa?$AAr?$AAd?$AAS?$AAe?$AAq@"}
+{"/rva":134664,"/size":0,"/vaddr":6442585608,"@id":"??_C@_1DG@GABOAAGG@?$AAG?$AAe?$AAt?$AAC?$AAl?$AAi?$AAp?$AAb?$AAo?$AAa?$AAr?$AAd?$AAS?$AAe?$AAq@"}
 {"/rva":60624,"/size":256,"/vaddr":6442511568,"@id":"GetClassInfoExW_Forwarder"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"GetClipboardViewer"}
 {"/rva":16128,"/size":0,"/vaddr":6442467072,"@id":"GetKeyboardLayoutNameA"}
@@ -11,4 +11,4 @@
 {"/rva":106409,"/size":18,"/vaddr":6442557353,"@id":"__imp_load_GetKeyboardLayoutNameW"}
 {"/rva":119665,"/size":18,"/vaddr":6442570609,"@id":"__imp_load_InitializeGenericHidInjection"}
 {"/rva":109772,"/size":139,"/vaddr":6442560716,"@id":"__imp_load_NotifyWinEvent"}
-{"/rva":128000,"/size":0,"/vaddr":6442578944,"@id":"__sz_ext_ms_win_ntuser_server_l1_1_1_dll"}
+{"/rva":128032,"/size":0,"/vaddr":6442578976,"@id":"__sz_ext_ms_win_ntuser_server_l1_1_1_dll"}

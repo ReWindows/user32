@@ -1,4 +1,4 @@
-{"/rva":138576,"/size":0,"/vaddr":6442589520,"@id":"??_C@_1CG@MPJGHOCH@?$AAG?$AAe?$AAt?$AAD?$AAo?$AAu?$AAb?$AAl?$AAe?$AAC?$AAl?$AAi?$AAc?$AAk?$AAT@"}
+{"/rva":138608,"/size":0,"/vaddr":6442589552,"@id":"??_C@_1CG@MPJGHOCH@?$AAG?$AAe?$AAt?$AAD?$AAo?$AAu?$AAb?$AAl?$AAe?$AAC?$AAl?$AAi?$AAc?$AAk?$AAT@"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"CloseGestureInfoHandle"}
 {"/rva":63968,"/size":0,"/vaddr":6442514912,"@id":"DeferWindowPos"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"ExitWindowsEx"}
@@ -6,10 +6,10 @@
 {"/rva":31600,"/size":256,"/vaddr":6442482544,"@id":"GetRawInputDeviceList_Forwarder"}
 {"/rva":115016,"/size":0,"/vaddr":6442565960,"@id":"IsGetGUIThreadInfoPresent"}
 {"/rva":112580,"/size":84,"/vaddr":6442563524,"@id":"IsWindowFromDCPresent"}
-{"/rva":165700,"/size":0,"/vaddr":6442616644,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_server_l1_1_1_dll"}
+{"/rva":165780,"/size":0,"/vaddr":6442616724,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_server_l1_1_1_dll"}
 {"/rva":219776,"/size":0,"/vaddr":6442670720,"@id":"__imp_PostThreadMessageW"}
 {"/rva":219104,"/size":0,"/vaddr":6442670048,"@id":"__imp_SystemParametersInfoA"}
 {"/rva":117754,"/size":18,"/vaddr":6442568698,"@id":"__imp_load_GetPointerInfoHistory"}
-{"/rva":127568,"/size":0,"/vaddr":6442578512,"@id":"__sz_ext_ms_win_ntuser_rawinput_l1_1_0_dll"}
+{"/rva":127600,"/size":0,"/vaddr":6442578544,"@id":"__sz_ext_ms_win_ntuser_rawinput_l1_1_0_dll"}
 {"/rva":124248,"/size":0,"/vaddr":6442575192,"@id":"__xi_a"}
-{"/rva":168056,"/size":0,"/vaddr":6442619000,"@id":"ext-ms-win-rtcore-ntuser-dpi-l1-2-1_NULL_THUNK_DATA_DLN"}
+{"/rva":168136,"/size":0,"/vaddr":6442619080,"@id":"ext-ms-win-rtcore-ntuser-dpi-l1-2-1_NULL_THUNK_DATA_DLN"}

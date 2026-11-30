@@ -6,5 +6,5 @@
 {"/procedure_size":16,"/rva":120085,"/size":16,"/vaddr":6442571029,"@id":"__DllMainCRTStartup$fin$5"}
 {"/rva":208256,"/size":0,"/vaddr":6442659200,"@id":"__hmod__ext_ms_win_rtcore_ntuser_wmpointermin_l1_1_0_dll"}
 {"/rva":218896,"/size":0,"/vaddr":6442669840,"@id":"__imp_TrackMouseEvent"}
-{"/rva":147608,"/size":0,"/vaddr":6442598552,"@id":"__pfnDliFailureHook2"}
+{"/rva":147640,"/size":0,"/vaddr":6442598584,"@id":"__pfnDliFailureHook2"}
 {"/rva":217152,"/size":0,"/vaddr":6442668096,"@id":"ext-ms-win-ntuser-caret-l1-1-0_NULL_THUNK_DATA_DLA"}

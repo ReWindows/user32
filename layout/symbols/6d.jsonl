@@ -2,4 +2,4 @@
 {"/rva":82976,"/size":256,"/vaddr":6442533920,"@id":"GetPointerCursorId_Forwarder"}
 {"/rva":117544,"/size":0,"/vaddr":6442568488,"@id":"IsSkipPointerFrameMessagesPresent"}
 {"/rva":219224,"/size":0,"/vaddr":6442670168,"@id":"__imp_RegisterClassW"}
-{"/rva":178472,"/size":0,"/vaddr":6442629416,"@id":"ext-ms-win-rtcore-ntuser-mouse-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":178552,"/size":0,"/vaddr":6442629496,"@id":"ext-ms-win-rtcore-ntuser-mouse-l1-1-0_NULL_THUNK_DATA_DLB"}

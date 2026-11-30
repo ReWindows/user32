@@ -1,4 +1,4 @@
-{"/rva":138336,"/size":0,"/vaddr":6442589280,"@id":"??_C@_1BK@LBLLFMGA@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAF?$AAr?$AAo?$AAm?$AAD?$AAC@"}
+{"/rva":138368,"/size":0,"/vaddr":6442589312,"@id":"??_C@_1BK@LBLLFMGA@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAF?$AAr?$AAo?$AAm?$AAD?$AAC@"}
 {"/rva":87312,"/size":272,"/vaddr":6442538256,"@id":"GetPointerDevices_Forwarder"}
 {"/rva":118672,"/size":0,"/vaddr":6442569616,"@id":"IsInjectMouseInputPresent"}
 {"/rva":15376,"/size":0,"/vaddr":6442466320,"@id":"LoadKeyboardLayoutA"}
@@ -7,4 +7,4 @@
 {"/rva":218776,"/size":0,"/vaddr":6442669720,"@id":"__imp_OpenClipboard"}
 {"/rva":108516,"/size":18,"/vaddr":6442559460,"@id":"__imp_load_CountClipboardFormats"}
 {"/rva":112222,"/size":0,"/vaddr":6442563166,"@id":"__tailMerge_ext_ms_win_rtcore_ntuser_dpi_l1_2_0_dll"}
-{"/rva":178008,"/size":0,"/vaddr":6442628952,"@id":"ext-ms-win-ntuser-server-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":178088,"/size":0,"/vaddr":6442629032,"@id":"ext-ms-win-ntuser-server-l1-1-1_NULL_THUNK_DATA_DLB"}
