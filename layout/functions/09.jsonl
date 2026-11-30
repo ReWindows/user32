@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":448320,"/size":52,"@id":"?Compare@UsageIndexProperty@details_abi@wil@@QEBAHPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417380,"/size":304,"@id":"?MLSetFocus@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463264,"/size":96,"@id":"?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368988,"/size":376,"@id":"?xxxGNM_FindNextMnem@@YAPEAUtagWND@@PEAU1@0G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162192,"/size":152,"@id":"DestroyAcceleratorTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159456,"/size":112,"@id":"GetIconInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206432,"/size":16,"@id":"IsMouseInPointerEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207264,"/size":16,"@id":"NtRIMRemoveInputObserver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208832,"/size":16,"@id":"NtUserDiscardPointerFrameMessages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209120,"/size":16,"@id":"NtUserWaitMessage"}

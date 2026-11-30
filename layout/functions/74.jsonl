@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":443552,"/size":112,"@id":"?<lambda_invoker_cdecl>@<lambda_5035b992506f4af81a770c5842624510>@@CAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44444,"/size":169,"@id":"?CheckImageSize@@YAHPEFAUtagBITMAPINFOHEADER@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565904,"/size":192,"@id":"?CreatePalmRejectionDelayZoneInternal@@YAJPEAUIVisualInternal@Internal@Composition@UI@Windows@@PEBUtagRECT@@01HPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152440,"/size":275,"@id":"?SendMessageTimeoutWorker@@YA_JPEAUHWND__@@I_K_JIIPEA_KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524032,"/size":268,"@id":"?StaticCallback@@YAHPEAUHDC__@@_J_KHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462460,"/size":656,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514928,"/size":528,"@id":"?fnEMSETSEL@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212979,"/size":21,"@id":"GetLastActivePopup$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571776,"/size":96,"@id":"GetProgmanWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149920,"/size":48,"@id":"IsRectEmpty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152768,"/size":208,"@id":"UnionRect"}

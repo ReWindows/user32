@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":207904,"/size":16,"@id":"#ordinal2576"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189088,"/size":60,"@id":"?FindPwndChild@@YAPEAUtagWND@@PEAU1@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31832,"/size":774,"@id":"?RegisterClassExWOWW@@YAGPEAUtagWNDCLASSEXW@@PEAUtagWOWCLS@@GKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336540,"/size":361,"@id":"?xxxCBGetTextHelper@@YAJPEAUtagCBox@@HPEAGH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352576,"/size":96,"@id":"CancelShutdown"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496160,"/size":48,"@id":"CascadeWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223904,"/size":62,"@id":"GetClassLongA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606384,"/size":72,"@id":"GetContextHelpId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576688,"/size":80,"@id":"GetDlgItemTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55448,"/size":408,"@id":"GetDpiDepSysMetCacheMetricSlot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205248,"/size":16,"@id":"GetInternalWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206400,"/size":16,"@id":"InvalidateRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207008,"/size":16,"@id":"NtRIMDeviceIoControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84992,"/size":64,"@id":"PostThreadMessageW"}

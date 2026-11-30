@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":206544,"/size":16,"@id":"#ordinal2706"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414684,"/size":296,"@id":"?MLPasteText@@YAKPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15784,"/size":416,"@id":"?MenuLoadWinTemplates@@YAPEAEPEAEPEAPEAUHMENU__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176400,"/size":39,"@id":"?RealGetQueueStatus@@YAKI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177552,"/size":32,"@id":"ChangeWindowMessageFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304816,"/size":168,"@id":"CliImmSetHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516966,"/size":28,"@id":"DrawCaption$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155680,"/size":528,"@id":"GetClassInfoExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149056,"/size":368,"@id":"GetSystemMetrics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182160,"/size":16,"@id":"dummyCtfImmDispatchDefImeMessage"}

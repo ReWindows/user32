@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":204592,"/size":16,"@id":"#ordinal2615"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341768,"/size":112,"@id":"?CBNcCreateHandler@@YAJPEAUtagCBox@@PEAUtagWND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471408,"/size":72,"@id":"?LBTermDC@@YAXPEAUtagLBIV@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456356,"/size":244,"@id":"?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540320,"/size":128,"@id":"?TSFRangeFromEvent@@YAKKW4TSFLocality@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103592,"/size":35,"@id":"?xxxLBoxDoDeleteItems@@YAXPEAUtagLBIV@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604488,"/size":64,"@id":"GetPrimaryMonitorWorkRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160752,"/size":112,"@id":"GetShellWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182224,"/size":16,"@id":"SetDebugErrorLevel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86184,"/size":152,"@id":"_AdjustWindowRectEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171632,"/size":112,"@id":"__fnSHELLWINDOWMANAGEMENTCALLOUT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211655,"/size":21,"@id":"`SmartStretchDIBits'::`1'::filt$0"}

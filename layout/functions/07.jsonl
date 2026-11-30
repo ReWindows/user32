@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":206560,"/size":16,"@id":"#ordinal2710"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204800,"/size":16,"@id":"#ordinal2711"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162344,"/size":60,"@id":"?FindAccResource@@YAPEAPEAUtagACCELCACHE@@PEAUHACCEL__@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411688,"/size":184,"@id":"?MLKillFocus@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457912,"/size":216,"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472184,"/size":108,"@id":"?xxxCaretDestroy@@YAXPEAUtagLBIV@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366768,"/size":96,"@id":"DefDlgProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552960,"/size":288,"@id":"DrawCaptionTempA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207824,"/size":16,"@id":"NtUserSetCapture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178512,"/size":48,"@id":"SetUserObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579824,"/size":80,"@id":"__fnHkINLPNOTIFYSTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210200,"/size":18,"@id":"__imp_load_WinStationSendMessageW"}

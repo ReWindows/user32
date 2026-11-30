@@ -1,0 +1,12 @@
+{"@id":"#ordinal2610","symbol_ids":["#ordinal2610","NtUserCompositionInputSinkViewInstanceIdFromPoint"]}
+{"@id":"<lambda_dd0410a77784662f495742c414833144>::operator()","symbol_ids":["<lambda_dd0410a77784662f495742c414833144>::operator()"]}
+{"@id":"?ConnectConv@@YAPEAUtagCL_CONV_INFO@@PEAUtagCL_INSTANCE_INFO@@GGPEAUHWND__@@1PEAUtagCONVCONTEXT@@PEAUHCONVLIST__@@K@Z","symbol_ids":["?ConnectConv@@YAPEAUtagCL_CONV_INFO@@PEAUtagCL_INSTANCE_INFO@@GGPEAUHWND__@@1PEAUtagCONVCONTEXT@@PEAUHCONVLIST__@@K@Z"]}
+{"@id":"?DT_InitDrawTextInfo@@YAHPEAUHDC__@@PEAUtagRECT@@IPEAUDRAWTEXTDATA@@PEAUtagDRAWTEXTPARAMS@@@Z","symbol_ids":["?DT_InitDrawTextInfo@@YAHPEAUHDC__@@PEAUtagRECT@@IPEAUDRAWTEXTDATA@@PEAUtagDRAWTEXTPARAMS@@@Z","DT_InitDrawTextInfo"]}
+{"@id":"?SmartStretchDIBits@@YAHPEAUHDC__@@HHHHHHHHPEAXKPEAUtagBITMAPINFO@@2IK@Z","symbol_ids":["?SmartStretchDIBits@@YAHPEAUHDC__@@HHHHHHHHPEAXKPEAUtagBITMAPINFO@@2IK@Z","SmartStretchDIBits"]}
+{"@id":"?WowGetDefWindowProcBits@@YAGPEAEG@Z","symbol_ids":["?WowGetDefWindowProcBits@@YAGPEAEG@Z"]}
+{"@id":"?WowGetModuleHandle@@YAPEAUHINSTANCE__@@PEBG@Z","symbol_ids":["?WowGetModuleHandle@@YAPEAUHINSTANCE__@@PEBG@Z"]}
+{"@id":"?xxxLBPaint@@YAXPEAUtagLBIV@@PEAUHDC__@@PEAUtagRECT@@@Z","symbol_ids":["?xxxLBPaint@@YAXPEAUtagLBIV@@PEAUHDC__@@PEAUtagRECT@@@Z"]}
+{"@id":"GetMenuDefaultItem","symbol_ids":["GetMenuDefaultItem"]}
+{"@id":"InputSpaceRegionFromPoint","symbol_ids":["InputSpaceRegionFromPoint","NtInputSpaceRegionFromPoint"]}
+{"@id":"__delayLoadHelper2","symbol_ids":["__delayLoadHelper2"]}
+{"@id":"xxxMNCanClose","symbol_ids":["xxxMNCanClose"]}

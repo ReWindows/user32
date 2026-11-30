@@ -1,0 +1,16 @@
+{"/rva":531112,"/size":152,"/vaddr":6442982056,"@id":"?ClStartRequest@@YAHPEAUtagXACT_INFO@@@Z"}
+{"/rva":755608,"/size":0,"/vaddr":6443206552,"@id":"?gcsAccelCache@@3U_RTL_CRITICAL_SECTION@@A"}
+{"/rva":467916,"/size":400,"/vaddr":6442918860,"@id":"?xxxLBSetCount@@YAHPEAUtagLBIV@@H@Z"}
+{"/rva":198080,"/size":0,"/vaddr":6442649024,"@id":"CharLowerW"}
+{"/procedure_size":28,"/rva":601974,"/size":28,"/vaddr":6443052918,"@id":"DrawFrameControl$fin$0"}
+{"/rva":553248,"/size":48,"/vaddr":6443004192,"@id":"GetAltTabInfoA"}
+{"/rva":117280,"/size":192,"/vaddr":6442568224,"@id":"GetPrefixCount"}
+{"/rva":572272,"/size":96,"/vaddr":6443023216,"@id":"GrayStringA"}
+{"/rva":206992,"/size":0,"/vaddr":6442657936,"@id":"NtRIMAreSiblingDevices"}
+{"/rva":207216,"/size":0,"/vaddr":6442658160,"@id":"NtRIMQueryDevicePath"}
+{"/rva":615376,"/size":0,"/vaddr":6443066320,"@id":"__imp_GetCurrentProcess"}
+{"/rva":618352,"/size":0,"/vaddr":6443069296,"@id":"__imp_NtUserDisableProcessWindowsGhosting"}
+{"/rva":614288,"/size":0,"/vaddr":6443065232,"@id":"__imp_OffsetWindowOrgEx"}
+{"/rva":616104,"/size":0,"/vaddr":6443067048,"@id":"__imp_SetThreadpoolTimer"}
+{"/rva":616504,"/size":0,"/vaddr":6443067448,"@id":"__imp_strncmp"}
+{"/procedure_size":74,"/rva":173004,"/size":74,"/vaddr":6442623948,"@id":"wil_details_FeatureReporting_ReportUsageToService"}

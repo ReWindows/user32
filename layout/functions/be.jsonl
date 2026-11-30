@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":560644,"/size":76,"@id":"?Delete@?$HashTable@PEAX@@QEAAXAEAUHashTableIter@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115600,"/size":562,"@id":"?NeedsEndEllipsis@@YAHPEAUHDC__@@PEBGPEAHPEAUDRAWTEXTDATA@@I3H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26092,"/size":88,"@id":"?ReadFilePtrCopy@@YAHPEAU_FILEINFO@@PEAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75120,"/size":251,"@id":"?_GetWindowLong@@YAKPEAUtagWND@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587840,"/size":256,"@id":"GetMenuItemInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52224,"/size":40,"@id":"IsWindowUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207184,"/size":16,"@id":"NtRIMOnPnpNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164944,"/size":176,"@id":"SendMessageCallbackW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198112,"/size":112,"@id":"__fnSHELLSYNCDISPLAYCHANGED"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210585,"/size":18,"@id":"__imp_load_EdpSetSourceIsEnlightenedForClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568509,"/size":21,"@id":"`InnerGrayStringAorW'::`1'::filt$1"}

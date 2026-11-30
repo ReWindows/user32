@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":204656,"/size":16,"@id":"#ordinal2611"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447080,"/size":32,"@id":"??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368104,"/size":272,"@id":"?_GetNextDlgGroupItem@@YAPEAUtagWND@@PEAU1@0H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152736,"/size":32,"@id":"CheckDBCSEnabledExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97344,"/size":32,"@id":"EnumDisplaySettingsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62784,"/size":1568,"@id":"GetWindowInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588592,"/size":48,"@id":"GetWindowTextLengthA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212000,"/size":21,"@id":"GetWindowTextW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148672,"/size":384,"@id":"MonitorFromWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208080,"/size":16,"@id":"NtUserSetFeatureReportResponse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152272,"/size":112,"@id":"__fnINOUTSTYLECHANGE"}

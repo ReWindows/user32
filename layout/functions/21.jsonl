@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":205872,"/size":16,"@id":"#ordinal2652"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528336,"/size":288,"@id":"?ClRespExecuteAck@@YAHPEAUtagXACT_INFO@@I_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56480,"/size":140,"@id":"?GetWindowFrameMetricForDpiWithCompatFlags2@@YAHHIK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505572,"/size":204,"@id":"?MB_GetMaxButtonSize@@YAGPEAUHDC__@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9840,"/size":32,"@id":"CharPrevA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205312,"/size":16,"@id":"GetListBoxInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205792,"/size":16,"@id":"GetSystemMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":591028,"/size":500,"@id":"SdcCompat::ConvertDisplayConfigToInternalPaths"}

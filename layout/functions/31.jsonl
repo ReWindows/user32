@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":207504,"/size":16,"@id":"#ordinal2542"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48612,"/size":389,"@id":"?CreateScreenBitmap@@YAPEAUHBITMAP__@@HHIIPEADPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345120,"/size":44,"@id":"?DisconnectConv@@YAXPEAUtagCONV_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519804,"/size":80,"@id":"?FScrollEnabled@@YAHPEAUtagWND@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93536,"/size":78,"@id":"?RealDefWindowProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312752,"/size":496,"@id":"?Scale424@@YAXPEAKPEAEJ1JHHHH1JHHJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174372,"/size":227,"@id":"?wil_RtlStagingConfig_QueryFeatureState@@YAHPEAUwil_FeatureState@@IHPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367632,"/size":472,"@id":"IsDialogMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151312,"/size":112,"@id":"IsProcessDPIAware"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207568,"/size":16,"@id":"NtUserReleaseDwmHitTestWaiters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168624,"/size":112,"@id":"__fnSHELLWINDOWMANAGEMENTNOTIFY"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209904,"/size":18,"@id":"__imp_load_I_ScRegisterDeviceNotification"}

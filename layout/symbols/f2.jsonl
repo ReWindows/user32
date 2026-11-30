@@ -1,0 +1,16 @@
+{"/rva":643296,"/size":0,"/vaddr":6443094240,"@id":"??_C@_1CG@CGJKEFKG@?$AAC?$AAa?$AAl?$AAl?$AAC?$AAo?$AAn?$AAt?$AAe?$AAx?$AAt?$AA?3?$AA?$FL?$AA?$CF?$AAh@"}
+{"/rva":471480,"/size":152,"/vaddr":6442922424,"@id":"?LBoxGetSelItems@@YAHPEAUtagLBIV@@HHPEAH@Z"}
+{"/rva":304756,"/size":60,"/vaddr":6442755700,"@id":"?NumToHexAscii@@YAXKPEAG@Z"}
+{"/rva":756544,"/size":0,"/vaddr":6443207488,"@id":"?g_featureStateManager@details@wil@@3V?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@2@A"}
+{"/rva":756280,"/size":0,"/vaddr":6443207224,"@id":"?g_pMirrorLoadedNotifyW@@3P6AXPEBG@ZEA"}
+{"/rva":151264,"/size":48,"/vaddr":6442602208,"@id":"EqualRect"}
+{"/rva":327776,"/size":208,"/vaddr":6442778720,"@id":"LoadImageA"}
+{"/rva":150720,"/size":64,"/vaddr":6442601664,"@id":"TranslateAcceleratorW"}
+{"/rva":575360,"/size":64,"/vaddr":6443026304,"@id":"UnloadKeyboardLayout"}
+{"/rva":540096,"/size":224,"/vaddr":6442991040,"@id":"_UserTestTokenForInteractive"}
+{"/rva":619792,"/size":0,"/vaddr":6443070736,"@id":"__imp_NtUserUpdateWindowInputSinkHints"}
+{"/rva":616456,"/size":0,"/vaddr":6443067400,"@id":"__imp_RtlLookupEntryHashTable"}
+{"/rva":613520,"/size":0,"/vaddr":6443064464,"@id":"__imp_SetTextColor"}
+{"/rva":616800,"/size":0,"/vaddr":6443067744,"@id":"__imp_strrchr"}
+{"/rva":182864,"/size":16,"/vaddr":6442633808,"@id":"dummyImmTranslateMessage"}
+{"/rva":617184,"/size":0,"/vaddr":6443068128,"@id":"ntdll_NULL_THUNK_DATA"}

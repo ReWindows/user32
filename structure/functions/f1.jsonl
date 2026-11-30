@@ -1,0 +1,7 @@
+{"@id":"?ConvertMemHandle@@YAPEAXPEAXI@Z","symbol_ids":["?ConvertMemHandle@@YAPEAXPEAXI@Z"]}
+{"@id":"?LogMessageBox@@YAHPEAU_ERROR_ELEMENT@@@Z","symbol_ids":["?LogMessageBox@@YAHPEAU_ERROR_ELEMENT@@@Z"]}
+{"@id":"DdeConnect","symbol_ids":["DdeConnect"]}
+{"@id":"GetWindowProcessHandle","symbol_ids":["GetWindowProcessHandle","NtUserGetWindowProcessHandle"]}
+{"@id":"MapPointsByVisualIdentifier","symbol_ids":["MapPointsByVisualIdentifier","NtUserMapPointsByVisualIdentifier"]}
+{"@id":"SetDisplayConfig","symbol_ids":["SetDisplayConfig"]}
+{"@id":"SetTimer","symbol_ids":["SetTimer"]}

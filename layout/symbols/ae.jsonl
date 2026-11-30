@@ -1,0 +1,10 @@
+{"/rva":645032,"/size":0,"/vaddr":6443095976,"@id":"??_C@_05ONJLGLMB@MSAA_@"}
+{"/rva":339040,"/size":224,"/vaddr":6442789984,"@id":"?xxxCBKillFocusHelper@@YAXPEAUtagCBox@@@Z"}
+{"/rva":635776,"/size":0,"/vaddr":6443086720,"@id":"GUID_VIDEO_SUBGROUP"}
+{"/rva":205360,"/size":16,"/vaddr":6442656304,"@id":"NtUserGetMenuItemRect"}
+{"/procedure_size":647,"/rva":142560,"/size":647,"/vaddr":6442593504,"@id":"ParseDpiAwarenessElement"}
+{"/rva":78248,"/size":72,"/vaddr":6442529192,"@id":"SetValidatedThreadDpiAwarenessContext"}
+{"/rva":618856,"/size":0,"/vaddr":6443069800,"@id":"__imp_NtUserArrangeIconicWindows"}
+{"/rva":621496,"/size":0,"/vaddr":6443072440,"@id":"__imp_NtUserGetPrecisionTouchPadConfiguration"}
+{"/rva":617768,"/size":0,"/vaddr":6443068712,"@id":"__imp_NtUserUpdateInputContext"}
+{"/rva":754360,"/size":0,"/vaddr":6443205304,"@id":"fpLpkDrawTextEx"}

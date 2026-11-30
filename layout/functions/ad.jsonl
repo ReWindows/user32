@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":78992,"/size":272,"@id":"#ordinal2572"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203696,"/size":16,"@id":"#ordinal2588"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345164,"/size":756,"@id":"?FreeConversationResources@@YAXPEAUtagCONV_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564520,"/size":164,"@id":"?InitWinpropManagerInSecondPhase@UserWindowPropMangerClassW@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471244,"/size":164,"@id":"?LBSetItemData@@YAHPEAUtagLBIV@@H_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12096,"/size":32,"@id":"EnumDesktopsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98136,"/size":80,"@id":"IsVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52912,"/size":48,"@id":"IsWindowRedirectedForPrint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555600,"/size":32,"@id":"SendIMEMessageExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90624,"/size":108,"@id":"TranslateMessage"}

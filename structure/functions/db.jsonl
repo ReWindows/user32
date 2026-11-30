@@ -1,0 +1,7 @@
+{"@id":"?ClearWindowState@@YAXPEAUtagWND@@I@Z","symbol_ids":["?ClearWindowState@@YAXPEAUtagWND@@I@Z","ClearWindowState"]}
+{"@id":"?DIBFromBitmap@@YAPEAXPEAUHBITMAP__@@PEAUHDC__@@PEAK@Z","symbol_ids":["?DIBFromBitmap@@YAPEAXPEAUHBITMAP__@@PEAUHDC__@@PEAK@Z","DIBFromBitmap"]}
+{"@id":"CountClipboardFormats","symbol_ids":["CountClipboardFormats","CountClipboardFormatsStub"]}
+{"@id":"DlgDirSelectComboBoxExA","symbol_ids":["DlgDirSelectComboBoxExA"]}
+{"@id":"NtUserRemoveMenu","symbol_ids":["NtUserRemoveMenu","RemoveMenu"]}
+{"@id":"RegisterClipboardFormatW","symbol_ids":["RegisterClipboardFormatW","RegisterWindowMessageW"]}
+{"@id":"SetWindowsHookExW","symbol_ids":["SetWindowsHookExW"]}

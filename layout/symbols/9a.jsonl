@@ -1,0 +1,15 @@
+{"/rva":208176,"/size":0,"/vaddr":6442659120,"@id":"#ordinal2586"}
+{"/rva":443864,"/size":44,"/vaddr":6442894808,"@id":"??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/rva":11132,"/size":0,"/vaddr":6442462076,"@id":"?LoadCursorIconFromFileMap@@YAPEAXPEAU_FILEINFO@@PEAPEAGKKKPEAH@Z"}
+{"/rva":316472,"/size":412,"/vaddr":6442767416,"@id":"?PreprocessGestureMessage@@YAHI_KPEA_J@Z"}
+{"/rva":325040,"/size":224,"/vaddr":6442775984,"@id":"?WOWLoadBitmapA@@YAPEAUHBITMAP__@@PEAUHINSTANCE__@@PEBDPEAEK@Z"}
+{"/rva":7616,"/size":392,"/vaddr":6442458560,"@id":"GetClipboardData"}
+{"/rva":366912,"/size":80,"/vaddr":6442817856,"@id":"GetDialogDpiChangeBehavior"}
+{"/rva":148544,"/size":128,"/vaddr":6442599488,"@id":"GetMessageW"}
+{"/procedure_size":714,"/rva":53056,"/size":714,"/vaddr":6442504000,"@id":"ImeWndProcWorker"}
+{"/rva":203824,"/size":16,"/vaddr":6442654768,"@id":"NtUserCalculatePopupWindowPosition"}
+{"/rva":208976,"/size":0,"/vaddr":6442659920,"@id":"NtUserUnregisterSessionPort"}
+{"/rva":577696,"/size":80,"/vaddr":6443028640,"@id":"__ClientCopyDDEOut2"}
+{"/rva":613792,"/size":0,"/vaddr":6443064736,"@id":"__imp_PlayEnhMetaFile"}
+{"/rva":616992,"/size":0,"/vaddr":6443067936,"@id":"__imp_RtlIsThreadWithinLoaderCallout"}
+{"/rva":182608,"/size":16,"/vaddr":6442633552,"@id":"dummyImmLoadLayout"}

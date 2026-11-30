@@ -1,0 +1,12 @@
+{"@id":"??0HashTableIter@?$HashTable@PEAX@@AEAA@PEAU_RTL_DYNAMIC_HASH_TABLE_ENTRY@@@Z","symbol_ids":["??0HashTableIter@?$HashTable@PEAX@@AEAA@PEAU_RTL_DYNAMIC_HASH_TABLE_ENTRY@@@Z"]}
+{"@id":"?CommonCreateDesktop@@YAPEAUHDESK__@@PEAU_UNICODE_STRING@@0PEAU_devicemodeW@@KKPEAU_SECURITY_ATTRIBUTES@@K@Z","symbol_ids":["?CommonCreateDesktop@@YAPEAUHDESK__@@PEAU_UNICODE_STRING@@0PEAU_devicemodeW@@KKPEAU_SECURITY_ATTRIBUTES@@K@Z"]}
+{"@id":"?FlipUserTextOutW@@YAHPEAUHDC__@@HHPEBGH@Z","symbol_ids":["?FlipUserTextOutW@@YAHPEAUHDC__@@HHPEBGH@Z"]}
+{"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z","symbol_ids":["?StringCchCopyW@@YAJPEAG_KPEBG@Z","StringCchCopyW"]}
+{"@id":"?ValidateDialogPwnd@@YAHPEAUtagWND@@@Z","symbol_ids":["?ValidateDialogPwnd@@YAHPEAUtagWND@@@Z","ValidateDialogPwnd"]}
+{"@id":"CalcMenuBar","symbol_ids":["CalcMenuBar","NtUserCalcMenuBar"]}
+{"@id":"InternalGetWindowIcon","symbol_ids":["InternalGetWindowIcon"]}
+{"@id":"IsWindowInDestroy","symbol_ids":["IsWindowInDestroy"]}
+{"@id":"NtRIMUpdateInputObserverRegistration","symbol_ids":["NtRIMUpdateInputObserverRegistration","RIMUpdateInputObserverRegistration"]}
+{"@id":"SetForegroundWindow","symbol_ids":["SetForegroundWindow"]}
+{"@id":"_DllMainCRTStartupForGS2","symbol_ids":["_DllMainCRTStartupForGS2"]}
+{"@id":"__ClientCallWinEventProc","symbol_ids":["__ClientCallWinEventProc"]}

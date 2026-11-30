@@ -1,0 +1,14 @@
+{"/rva":640544,"/size":0,"/vaddr":6443091488,"@id":"??_C@_1BC@MCJHOCDG@?$AAH?$AAo?$AAt?$AA?5?$AAK?$AAe?$AAy?$AAs@"}
+{"/rva":634688,"/size":0,"/vaddr":6443085632,"@id":"??_C@_1O@KFLILLAF@?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm@"}
+{"/rva":134940,"/size":256,"/vaddr":6442585884,"@id":"?CliSetSingleHotKey@@YAHPEAU_KEY_BASIC_INFORMATION@@PEAX@Z"}
+{"/rva":754584,"/size":0,"/vaddr":6443205528,"@id":"?g_pfnEditWndProcW@@3P6A_JPEAUHWND__@@I_K_J@ZEA"}
+{"/rva":754328,"/size":0,"/vaddr":6443205272,"@id":"?pfnLoadResource@@3P6APEAXPEAX0@ZEA"}
+{"/rva":323744,"/size":32,"/vaddr":6442774688,"@id":"RegisterEdgy"}
+{"/rva":178560,"/size":0,"/vaddr":6442629504,"@id":"SetThreadDesktop"}
+{"/rva":614808,"/size":0,"/vaddr":6443065752,"@id":"__imp_HeapAlloc"}
+{"/rva":614864,"/size":0,"/vaddr":6443065808,"@id":"__imp_LocalReAlloc"}
+{"/rva":621944,"/size":0,"/vaddr":6443072888,"@id":"__imp_NtUserEnumDisplayMonitors"}
+{"/rva":618128,"/size":0,"/vaddr":6443069072,"@id":"__imp_NtUserGetQueueStatus"}
+{"/rva":620112,"/size":0,"/vaddr":6443071056,"@id":"__imp_NtUserSetProcessInteractionFlags"}
+{"/rva":615936,"/size":0,"/vaddr":6443066880,"@id":"__imp_WaitForSingleObjectEx"}
+{"/rva":182768,"/size":16,"/vaddr":6442633712,"@id":"dummyImmSetCompositionStringAW"}

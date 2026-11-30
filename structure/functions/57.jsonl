@@ -1,0 +1,12 @@
+{"@id":"#ordinal2618","symbol_ids":["#ordinal2618","SetDisplayConfig2"]}
+{"@id":"?SvRespAdviseDataAck@@YAHPEAUtagXACT_INFO@@I_J@Z","symbol_ids":["?SvRespAdviseDataAck@@YAHPEAUtagXACT_INFO@@I_J@Z"]}
+{"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z","symbol_ids":["?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"]}
+{"@id":"?xxxMDIDestroy@@YAXPEAUtagWND@@PEAUHWND__@@@Z","symbol_ids":["?xxxMDIDestroy@@YAXPEAUtagWND@@PEAUHWND__@@@Z","xxxMDIDestroy"]}
+{"@id":"GetDpiCacheSlot","symbol_ids":["GetDpiCacheSlot"]}
+{"@id":"GetMenuBarInfo","symbol_ids":["GetMenuBarInfo","NtUserGetMenuBarInfo"]}
+{"@id":"GetWindowDisplayAffinity","symbol_ids":["GetWindowDisplayAffinity","NtUserGetWindowDisplayAffinity"]}
+{"@id":"GetWindowLongW","symbol_ids":["GetWindowLongW"]}
+{"@id":"IsDlgButtonChecked","symbol_ids":["IsDlgButtonChecked"]}
+{"@id":"MessageBoxExW","symbol_ids":["MessageBoxExW"]}
+{"@id":"__ClientDeliverUserApc","symbol_ids":["__ClientDeliverUserApc"]}
+{"@id":"dummyIMPQueryIMEW","symbol_ids":["dummyIMPQueryIMEW"]}
