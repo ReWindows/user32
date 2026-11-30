@@ -1,4 +1,13 @@
-{"@id":"__imp_load_IsShellManagedWindow","symbol_ids":["__imp_load_IsShellManagedWindow"]}
-{"@id":"__imp_load_LoadCursorW","symbol_ids":["__imp_load_LoadCursorW"]}
-{"@id":"__imp_load_UnregisterDeviceNotification","symbol_ids":["__imp_load_UnregisterDeviceNotification"]}
+{"@id":"?CopyGestureInfoHandle@@YAHPEAUHGESTUREINFO__@@PEAPEAU1@@Z","symbol_ids":["?CopyGestureInfoHandle@@YAHPEAUHGESTUREINFO__@@PEAPEAU1@@Z"]}
+{"@id":"?ECGetEditDC@@YAPEAUHDC__@@PEAUtagED@@H@Z","symbol_ids":["?ECGetEditDC@@YAPEAUHDC__@@PEAUtagED@@H@Z"]}
+{"@id":"?GetUserWindowProp@UserWindowPropMangerClassW@@SAPEAXPEAUtagWND@@PEBG@Z","symbol_ids":["?GetUserWindowProp@UserWindowPropMangerClassW@@SAPEAXPEAUtagWND@@PEBG@Z","UserWindowPropMangerClassW::GetUserWindowProp"]}
+{"@id":"?IMEIndicatorGetMenuIDData@@YAHPEAIPEAK@Z","symbol_ids":["?IMEIndicatorGetMenuIDData@@YAHPEAIPEAK@Z"]}
+{"@id":"?ImeIsUsableContext@@YAHPEAUHWND__@@PEAUHIMC__@@@Z","symbol_ids":["?ImeIsUsableContext@@YAHPEAUHWND__@@PEAUHIMC__@@@Z"]}
+{"@id":"?LoadAcc@@YAPEAXPEAUHINSTANCE__@@PEAX@Z","symbol_ids":["?LoadAcc@@YAPEAXPEAUHINSTANCE__@@PEAX@Z"]}
+{"@id":"?SmartStretchDIBits@@YAHPEAUHDC__@@HHHHHHHHPEAXPEAUtagBITMAPINFO@@IK@Z","symbol_ids":["?SmartStretchDIBits@@YAHPEAUHDC__@@HHHHHHHHPEAXPEAUtagBITMAPINFO@@IK@Z","SmartStretchDIBits"]}
+{"@id":"?SpontaneousClientMessage@@YAHPEAUtagCL_CONV_INFO@@I_J@Z","symbol_ids":["?SpontaneousClientMessage@@YAHPEAUtagCL_CONV_INFO@@I_J@Z"]}
+{"@id":"MNLookUpItem","symbol_ids":["MNLookUpItem"]}
+{"@id":"NtUserRegisterTouchHitTestingWindow","symbol_ids":["NtUserRegisterTouchHitTestingWindow","RegisterTouchHitTestingWindow"]}
+{"@id":"SendNotifyMessageA","symbol_ids":["SendNotifyMessageA"]}
+{"@id":"UnregisterPointerInputTarget","symbol_ids":["UnregisterPointerInputTarget"]}
 {"@id":"__security_check_cookie","symbol_ids":["__security_check_cookie"]}

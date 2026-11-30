@@ -1,11 +1,16 @@
-{"/rva":54336,"/size":256,"/vaddr":6442505280,"@id":"ActivateKeyboardLayout_Forwarder"}
-{"/rva":38320,"/size":0,"/vaddr":6442489264,"@id":"GetDlgItem"}
-{"/rva":257472,"/size":0,"/vaddr":6442708416,"@id":"__hmod__ext_ms_win_rtcore_ntuser_window_ext_l1_1_0_dll"}
-{"/rva":272480,"/size":0,"/vaddr":6442723424,"@id":"__imp_CancelShutdown"}
-{"/rva":272192,"/size":0,"/vaddr":6442723136,"@id":"__imp_ReleaseCapture"}
-{"/rva":142437,"/size":18,"/vaddr":6442593381,"@id":"__imp_load_GetSubMenu"}
-{"/rva":134924,"/size":18,"/vaddr":6442585868,"@id":"__imp_load_IsWindowVisible"}
-{"/rva":164416,"/size":0,"/vaddr":6442615360,"@id":"__sz_ext_ms_win_ntuser_rectangle_ext_l1_1_0_dll"}
-{"/rva":166032,"/size":0,"/vaddr":6442616976,"@id":"__sz_ext_ms_win_rtcore_ntuser_dc_access_l1_1_1_dll"}
-{"/rva":272272,"/size":0,"/vaddr":6442723216,"@id":"ext-ms-win-ntuser-powermanagement-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":214832,"/size":0,"/vaddr":6442665776,"@id":"ext-ms-win-ntuser-private-l1-3-2_NULL_THUNK_DATA_DLN"}
+{"/rva":580312,"/size":0,"/vaddr":6443031256,"@id":"??_C@_1CK@LNIBBAIG@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAG?$AAd?$AAi?$AAD?$AAP?$AAI?$AAS?$AAc?$AAa?$AAl?$AAi?$AAn?$AAg?$AA?$AA@"}
+{"/rva":697016,"/size":0,"/vaddr":6443147960,"@id":"?aInstance@@3PEAPEAXEA"}
+{"/rva":15372,"/size":0,"/vaddr":6442466316,"@id":"?xxxNewITopEx@@YAXPEAUtagLBIV@@HK@Z"}
+{"/rva":162704,"/size":80,"/vaddr":6442613648,"@id":"ConsoleControl"}
+{"/procedure_size":245,"/rva":195608,"/size":245,"/vaddr":6442646552,"@id":"CreateMDIChild"}
+{"/rva":139456,"/size":416,"/vaddr":6442590400,"@id":"GetDlgItem"}
+{"/procedure_size":138,"/rva":118568,"/size":138,"/vaddr":6442569512,"@id":"HashTable<void * __ptr64>::Insert"}
+{"/procedure_size":3578,"/rva":61136,"/size":3578,"/vaddr":6442512080,"@id":"InternalCreateDialog"}
+{"/rva":163792,"/size":48,"/vaddr":6442614736,"@id":"InternalGetWindowText"}
+{"/procedure_size":902,"/rva":74588,"/size":902,"/vaddr":6442525532,"@id":"LoadBmp"}
+{"/rva":204192,"/size":32,"/vaddr":6442655136,"@id":"SetClipboardViewerStub"}
+{"/rva":566712,"/size":0,"/vaddr":6443017656,"@id":"__imp_NtIsOneCoreTransformMode"}
+{"/rva":566024,"/size":0,"/vaddr":6443016968,"@id":"__imp_NtSetPointerDeviceInputSpace"}
+{"/rva":563416,"/size":0,"/vaddr":6443014360,"@id":"__imp_RtlReleaseActivationContext"}
+{"/rva":563272,"/size":0,"/vaddr":6443014216,"@id":"__imp_RtlRunDecodeUnicodeString"}
+{"/rva":184576,"/size":0,"/vaddr":6442635520,"@id":"dummyCtfImmGetCompatibleKeyboardLayout"}
