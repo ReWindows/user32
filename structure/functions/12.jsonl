@@ -1,7 +1,7 @@
-{"@id":"#ordinal2560","symbol_ids":["#ordinal2560","GetHimetricScaleFactorFromPixelLocation"]}
-{"@id":"#ordinal2714","symbol_ids":["#ordinal2714","GetOemCheckboxSize"]}
-{"@id":"?RemoveHook@CLocalHookManager@@SA_NPEAUHHOOK__@@@Z","symbol_ids":["?RemoveHook@CLocalHookManager@@SA_NPEAUHHOOK__@@@Z"]}
-{"@id":"?xxxBNOwnerDraw@@YAXPEAUtagBUTN@@PEAUHDC__@@I@Z","symbol_ids":["?xxxBNOwnerDraw@@YAXPEAUtagBUTN@@PEAUHDC__@@I@Z"]}
-{"@id":"EndDeferWindowPos","symbol_ids":["EndDeferWindowPos"]}
-{"@id":"MenuWindowProcA","symbol_ids":["MenuWindowProcA"]}
-{"@id":"PrivateRegisterICSProc","symbol_ids":["PrivateRegisterICSProc"]}
+{"@id":"#ordinal2560","symbol_ids":["#ordinal2560","GetHimetricScaleFactorFromPixelLocation_Forwarder"]}
+{"@id":"EndDeferWindowPos","symbol_ids":["EndDeferWindowPos","EndDeferWindowPos_Forwarder"]}
+{"@id":"__imp_load_EnumDisplaySettingsW","symbol_ids":["__imp_load_EnumDisplaySettingsW"]}
+{"@id":"__imp_load_GetMenuDefaultItem","symbol_ids":["__imp_load_GetMenuDefaultItem"]}
+{"@id":"__imp_load_MapVirtualKeyExW","symbol_ids":["__imp_load_MapVirtualKeyExW"]}
+{"@id":"__imp_load_MonitorFromPoint","symbol_ids":["__imp_load_MonitorFromPoint"]}
+{"@id":"__imp_load_SetPhysicalCursorPos","symbol_ids":["__imp_load_SetPhysicalCursorPos"]}
