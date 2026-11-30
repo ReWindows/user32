@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":180220,"/size":36,"@id":"??0_SHAREDPROP@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177488,"/size":112,"@id":"?InitializeCsrUserPfn@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":586704,"/size":16,"@id":"CheckBannedOneCoreTransformApi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586720,"/size":16,"@id":"CheckBannedOneCoreTransformApi"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159744,"/size":236,"@id":"DrawIconEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187680,"/size":16,"@id":"GetCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212432,"/size":80,"@id":"GetPointerFrameInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573264,"/size":32,"@id":"RegisterFrostWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":574416,"/size":32,"@id":"SetDeskWallpaper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":590052,"/size":39,"@id":"`QdcCompat::ConvertPathModalityToDisplayConfig'::`2'::AUTO::~AUTO"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187696,"/size":16,"@id":"GetCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212448,"/size":80,"@id":"GetPointerFrameInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573280,"/size":32,"@id":"RegisterFrostWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574432,"/size":32,"@id":"SetDeskWallpaper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":590068,"/size":39,"@id":"`QdcCompat::ConvertPathModalityToDisplayConfig'::`2'::AUTO::~AUTO"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179824,"/size":16,"@id":"dummyImmGetDefaultIMEWnd"}

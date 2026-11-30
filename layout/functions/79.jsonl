@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":428192,"/size":52,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436140,"/size":108,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428208,"/size":52,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436156,"/size":108,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130452,"/size":162,"@id":"?xxxNewITopEx@@YAXPEAUtagLBIV@@HK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164752,"/size":80,"@id":"ConsoleControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118000,"/size":116,"@id":"GetDlgItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164048,"/size":64,"@id":"InternalGetWindowText"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191008,"/size":16,"@id":"NtUserSetMagnificationDesktopMagnifierOffsetsDWMUpdated"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191024,"/size":16,"@id":"NtUserSetMagnificationDesktopMagnifierOffsetsDWMUpdated"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179456,"/size":16,"@id":"dummyCtfImmGetCompatibleKeyboardLayout"}

@@ -593,6 +593,8 @@ extern "C" {
 // Export: NtUserExcludeUpdateRgn (ABI unverified)
 // Export: FlashWindowEx (ABI unverified)
 // Export: NtUserFlashWindowEx (ABI unverified)
+// Export: #ordinal2806 (ABI unverified)
+// Export: NtUserForceMaxTouchpadSensitivityForCurrentProcess (ABI unverified)
 // Export: #ordinal2642 (ABI unverified)
 // Export: NtUserForceWindowToDpiForTest (ABI unverified)
 // Export: FrostCrashedWindow (ABI unverified)
