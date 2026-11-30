@@ -4,6 +4,7 @@
 {"@id":"?LoadAvrt@@YAHXZ","symbol_ids":["?LoadAvrt@@YAHXZ"]}
 {"@id":"?_EndDManipHook@@YAXXZ","symbol_ids":["?_EndDManipHook@@YAXXZ","_EndDManipHook"]}
 {"@id":"DdeInitializeA","symbol_ids":["DdeInitializeA"]}
+{"@id":"GetScrollbarCodeString","symbol_ids":["GetScrollbarCodeString"]}
 {"@id":"ModifyMenuW","symbol_ids":["ModifyMenuW"]}
 {"@id":"__report_securityfailure","symbol_ids":["__report_securityfailure"]}
 {"@id":"dummyCtfImmSetDefaultRemoteKeyboardLayout","symbol_ids":["dummyCtfImmSetDefaultRemoteKeyboardLayout"]}

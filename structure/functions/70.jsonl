@@ -7,5 +7,6 @@
 {"@id":"GetCIMSSM","symbol_ids":["GetCIMSSM","NtUserGetCIMSSM"]}
 {"@id":"GetGestureInfo","symbol_ids":["GetGestureInfo"]}
 {"@id":"MsgWaitForMultipleObjectsEx","symbol_ids":["MsgWaitForMultipleObjectsEx"]}
+{"@id":"WPP_SF_SS","symbol_ids":["WPP_SF_SS"]}
 {"@id":"_GetWindowRect","symbol_ids":["_GetWindowRect"]}
 {"@id":"`CopyDibHdr'::`1'::filt$0","symbol_ids":["`CopyDibHdr'::`1'::filt$0"]}

@@ -7,3 +7,4 @@
 {"@id":"NtUserSetCursorPos","symbol_ids":["NtUserSetCursorPos","SetCursorPos","SetPhysicalCursorPos"]}
 {"@id":"OpenDesktopW","symbol_ids":["OpenDesktopW"]}
 {"@id":"SetCursorContents","symbol_ids":["SetCursorContents"]}
+{"@id":"WPP_SF_qDDD","symbol_ids":["WPP_SF_qDDD"]}

@@ -1,4 +1,5 @@
 {"@id":"#ordinal2002","symbol_ids":["#ordinal2002","GetMagnificationInputTransform"]}
+{"@id":"GetFnidString","symbol_ids":["GetFnidString"]}
 {"@id":"NtUserSetClassWord","symbol_ids":["NtUserSetClassWord","SetClassWord"]}
 {"@id":"WinHelpA","symbol_ids":["WinHelpA"]}
 {"@id":"__fnINOUTNEXTMENU","symbol_ids":["__fnINOUTNEXTMENU"]}

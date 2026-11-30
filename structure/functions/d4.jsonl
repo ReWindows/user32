@@ -7,6 +7,7 @@
 {"@id":"NtRIMSetExtendedDeviceProperty","symbol_ids":["NtRIMSetExtendedDeviceProperty","RIMSetExtendedDeviceProperty"]}
 {"@id":"NtUserQueryBSDRWindow","symbol_ids":["NtUserQueryBSDRWindow","QueryBSDRWindow"]}
 {"@id":"ScrollDC","symbol_ids":["ScrollDC"]}
+{"@id":"WPP_SF_qd","symbol_ids":["WPP_SF_qd"]}
 {"@id":"__ClientImmProcessKey","symbol_ids":["__ClientImmProcessKey"]}
 {"@id":"__ClientPrinterThunk","symbol_ids":["__ClientPrinterThunk"]}
 {"@id":"__fnINOUTNCCALCSIZE","symbol_ids":["__fnINOUTNCCALCSIZE"]}
