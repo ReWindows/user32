@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":526928,"/size":220,"@id":"#ordinal2555"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32080,"/size":48,"@id":"#ordinal2573"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116680,"/size":129,"@id":"?GetCurrentThreadCompositedDpi@@YAGXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143484,"/size":812,"@id":"?IconFromBestImage@@YAPEAUHICON__@@U_FILEINFO@@PEAUtagICONFILEHEADER@@PEAUtagNEWHEADER@@HHI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143488,"/size":812,"@id":"?IconFromBestImage@@YAPEAUHICON__@@U_FILEINFO@@PEAUtagICONFILEHEADER@@PEAUtagNEWHEADER@@HHI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209164,"/size":148,"@id":"?LoadCursorIconFromResource@@YAPEAXPEAEKPEBGHHI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507920,"/size":80,"@id":"?fnGESTURE@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":326784,"/size":240,"@id":"GetTabbedTextExtentA"}

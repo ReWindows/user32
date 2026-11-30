@@ -3,7 +3,7 @@
 {"/rva":354056,"/size":284,"/vaddr":6442805000,"@id":"?ECPrevIch@@YAKPEAUtagED@@PEADK@Z"}
 {"/rva":491568,"/size":208,"/vaddr":6442942512,"@id":"?GetSystemModulePath@@YAIKPEAGKPEBG@Z"}
 {"/rva":395728,"/size":152,"/vaddr":6442846672,"@id":"?MLLineLength@@YAKPEAUtagED@@K@Z"}
-{"/rva":143432,"/size":52,"/vaddr":6442594376,"@id":"?ReadFilePtr@@YAHPEAU_FILEINFO@@PEAPEAXK@Z"}
+{"/rva":143436,"/size":52,"/vaddr":6442594380,"@id":"?ReadFilePtr@@YAHPEAU_FILEINFO@@PEAPEAXK@Z"}
 {"/rva":294848,"/size":432,"/vaddr":6442745792,"@id":"?Scale824@@YAXPEAKPEAEJHHHH1JHHJ@Z"}
 {"/rva":667984,"/size":0,"/vaddr":6443118928,"@id":"?gfDpiAwarenessInitialized@@3HA"}
 {"/rva":668008,"/size":0,"/vaddr":6443118952,"@id":"?pciiList@@3PEAUtagCL_INSTANCE_INFO@@EA"}

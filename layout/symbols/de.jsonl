@@ -9,7 +9,7 @@
 {"/rva":167552,"/size":48,"/vaddr":6442618496,"@id":"EnumThreadWindows"}
 {"/rva":50688,"/size":64,"/vaddr":6442501632,"@id":"GetMenuItemCount"}
 {"/rva":566840,"/size":0,"/vaddr":6443017784,"@id":"IID_IUnknown"}
-{"/procedure_size":812,"/rva":143484,"/size":812,"/vaddr":6442594428,"@id":"IconFromBestImage"}
+{"/procedure_size":812,"/rva":143488,"/size":812,"/vaddr":6442594432,"@id":"IconFromBestImage"}
 {"/rva":173744,"/size":16,"/vaddr":6442624688,"@id":"MITUpdateInputGlobals"}
 {"/rva":200416,"/size":16,"/vaddr":6442651360,"@id":"NtUserEndPaint"}
 {"/procedure_size":2756,"/rva":515636,"/size":2756,"/vaddr":6442966580,"@id":"SdcCompat::SetDisplayConfigValidateParamsUserMode"}

@@ -14,7 +14,7 @@
 {"/rva":202768,"/size":0,"/vaddr":6442653712,"@id":"NtUserSendInput"}
 {"/rva":203104,"/size":0,"/vaddr":6442654048,"@id":"NtUserSetFocus"}
 {"/rva":203376,"/size":16,"/vaddr":6442654320,"@id":"NtUserSetTargetForResourceBrokering"}
-{"/procedure_size":823,"/rva":144388,"/size":823,"/vaddr":6442595332,"@id":"ReadIconGuts"}
+{"/procedure_size":823,"/rva":144392,"/size":823,"/vaddr":6442595336,"@id":"ReadIconGuts"}
 {"/rva":528020,"/size":172,"/vaddr":6442978964,"@id":"SizeBoxHwnd"}
 {"/rva":204032,"/size":16,"/vaddr":6442654976,"@id":"WindowFromPoint"}
 {"/rva":542712,"/size":0,"/vaddr":6442993656,"@id":"__imp_NtUserDrawCaptionTemp"}

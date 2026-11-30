@@ -1,7 +1,7 @@
 {"/rva":203072,"/size":0,"/vaddr":6442654016,"@id":"#ordinal2511"}
 {"/rva":401760,"/size":176,"/vaddr":6442852704,"@id":"?InternalFreeDataHandle@@YAHPEAUHDDEDATA__@@H@Z"}
 {"/rva":449156,"/size":292,"/vaddr":6442900100,"@id":"?MB_AddPushButtons@@YAPEAEPEAUDLGITEMTEMPLATE@@PEAU_MSGBOXDATA@@II@Z"}
-{"/rva":379968,"/size":0,"/vaddr":6442830912,"@id":"?MLMoveSelectionRestricted@@YAKPEAUtagED@@KH@Z"}
+{"/rva":392528,"/size":0,"/vaddr":6442843472,"@id":"?MLMoveSelectionRestricted@@YAKPEAUtagED@@KH@Z"}
 {"/rva":94016,"/size":0,"/vaddr":6442544960,"@id":"?RegisterDefaultClass@@YAHPEBGH@Z"}
 {"/rva":453584,"/size":492,"/vaddr":6442904528,"@id":"?ServiceMessageBox@@YAHPEBG0IK@Z"}
 {"/rva":669576,"/size":0,"/vaddr":6443120520,"@id":"?pfnWowIlstrcmp@@3P6AHPEBG0@ZEA"}

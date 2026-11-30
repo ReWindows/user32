@@ -3,7 +3,7 @@
 {"/rva":553968,"/size":0,"/vaddr":6443004912,"@id":"??_C@_1BA@MLFFE@?$AAu?$AAn?$AAa?$AAw?$AAa?$AAr?$AAe?$AA?$AA@"}
 {"/rva":564656,"/size":0,"/vaddr":6443015600,"@id":"??_C@_1M@DBIHLLOK@?$AA?$AN?$AA?6?$AA?$CF?$AAs?$AA?$AA?$AA?$AA@"}
 {"/rva":155056,"/size":192,"/vaddr":6442606000,"@id":"?InternalFindWindowExW@@YAPEAUHWND__@@PEAU1@0PEBG1K@Z"}
-{"/rva":405536,"/size":140,"/vaddr":6442856480,"@id":"?ListBoxWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":405584,"/size":144,"/vaddr":6442856528,"@id":"?ListBoxWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/rva":21852,"/size":0,"/vaddr":6442472796,"@id":"?PaintRect@@YAHPEAUHWND__@@0PEAUHDC__@@PEAUHBRUSH__@@PEAUtagRECT@@@Z"}
 {"/rva":32208,"/size":0,"/vaddr":6442483152,"@id":"?StaticWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
 {"/procedure_size":441,"/rva":70688,"/size":441,"/vaddr":6442521632,"@id":"InitProcessGdiScaling"}

@@ -1,7 +1,7 @@
 {"/rva":189544,"/size":0,"/vaddr":6442640488,"@id":"?CreateIcoCurIndirect@@YAPEAUHICON__@@PEAUtagCURSORDATA@@IIPEBE1@Z"}
 {"/rva":343484,"/size":1396,"/vaddr":6442794428,"@id":"?ECSetFont@@YAXPEAUtagED@@PEAUHFONT__@@H@Z"}
 {"/rva":358980,"/size":176,"/vaddr":6442809924,"@id":"?ECUpdateFormat@@YAXPEAUtagED@@KK@Z"}
-{"/rva":142292,"/size":0,"/vaddr":6442593236,"@id":"?LoadAniIcon@@YAPEAUHICON__@@PEAU_FILEINFO@@PEAGKKK@Z"}
+{"/rva":142296,"/size":0,"/vaddr":6442593240,"@id":"?LoadAniIcon@@YAPEAUHICON__@@PEAU_FILEINFO@@PEAGKKK@Z"}
 {"/rva":429296,"/size":84,"/vaddr":6442880240,"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z"}
 {"/rva":456304,"/size":464,"/vaddr":6442907248,"@id":"MessageBoxTimeoutW"}
 {"/rva":201040,"/size":16,"/vaddr":6442651984,"@id":"NtUserGetOwnerTransformedMonitorRect"}

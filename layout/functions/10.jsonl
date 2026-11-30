@@ -8,6 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":201744,"/size":16,"@id":"InitializeInputDeviceInjection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188652,"/size":84,"@id":"MapServerToClientPfn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455168,"/size":96,"@id":"MessageBoxA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504336,"/size":96,"@id":"__fnINOUTMENUGETOBJECT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504176,"/size":96,"@id":"__fnINOUTMENUGETOBJECT"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205115,"/size":12,"@id":"__imp_load_EdpClearClipboardMetaData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505392,"/size":96,"@id":"__xxxClientCallManipulationThread"}
