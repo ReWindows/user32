@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":96144,"/size":80,"@id":"GetParentDialog"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212864,"/size":32,"@id":"NtGdiQueryFontAssocInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":236000,"/size":32,"@id":"NtUserHwndQueryRedirectionInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212832,"/size":32,"@id":"NtGdiQueryFontAssocInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235968,"/size":32,"@id":"NtUserHwndQueryRedirectionInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77312,"/size":992,"@id":"RealGetSystemMetrics"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41224,"/size":216,"@id":"RegisterIMEClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342344,"/size":100,"@id":"ValidateMENUINFO"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204896,"/size":12,"@id":"memcmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175768,"/size":344,"@id":"xxxMDIDestroy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342312,"/size":100,"@id":"ValidateMENUINFO"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204864,"/size":12,"@id":"memcmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175736,"/size":344,"@id":"xxxMDIDestroy"}

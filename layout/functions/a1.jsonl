@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":196160,"/size":64,"@id":"CompareReasons"}
-{"/cfg_edges":[],"/instructions":[],"/rva":237024,"/size":32,"@id":"ControlMagnification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371552,"/size":336,"@id":"DdeQueryNextServer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336096,"/size":32,"@id":"DirectedYield"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385312,"/size":216,"@id":"DumpDDEMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171248,"/size":96,"@id":"GetUserObjectInformationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":231104,"/size":32,"@id":"NtRIMAddInputObserver"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211968,"/size":32,"@id":"NtUserSetThreadState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196128,"/size":64,"@id":"CompareReasons"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236992,"/size":32,"@id":"ControlMagnification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371520,"/size":336,"@id":"DdeQueryNextServer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336064,"/size":32,"@id":"DirectedYield"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385280,"/size":216,"@id":"DumpDDEMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171216,"/size":96,"@id":"GetUserObjectInformationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231072,"/size":32,"@id":"NtRIMAddInputObserver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211936,"/size":32,"@id":"NtUserSetThreadState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18760,"/size":256,"@id":"ResetUserApiHook"}

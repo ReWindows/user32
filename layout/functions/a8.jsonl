@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":236608,"/size":32,"@id":"#ordinal2520"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236576,"/size":32,"@id":"#ordinal2520"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66272,"/size":560,"@id":"ClientToScreen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345792,"/size":48,"@id":"CreateDialogIndirectParamA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345760,"/size":48,"@id":"CreateDialogIndirectParamA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69184,"/size":304,"@id":"DispatchClientMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":242546,"/size":28,"@id":"GetScrollInfo$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242514,"/size":28,"@id":"GetScrollInfo$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104680,"/size":168,"@id":"InternalDdeCreateStringHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23840,"/size":108,"@id":"LookupIconIdFromDirectoryEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157040,"/size":32,"@id":"MapVirtualKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240352,"/size":32,"@id":"NtUserTestForInteractiveUser"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476976,"/size":172,"@id":"xxxInsureVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157008,"/size":32,"@id":"MapVirtualKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240320,"/size":32,"@id":"NtUserTestForInteractiveUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476944,"/size":172,"@id":"xxxInsureVisible"}

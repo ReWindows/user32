@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":54336,"/size":312,"@id":"GetImmFileName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":110516,"/size":664,"@id":"GetKeyboardDllName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":239136,"/size":32,"@id":"NtUserSetImeHotKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143136,"/size":16,"@id":"RealSetScrollInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161440,"/size":16,"@id":"ReplyMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143520,"/size":48,"@id":"SetRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545088,"/size":52,"@id":"UnlockUMHandleList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347616,"/size":160,"@id":"WowServerLoadCreateCursorIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239104,"/size":32,"@id":"NtUserSetImeHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143104,"/size":16,"@id":"RealSetScrollInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161408,"/size":16,"@id":"ReplyMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143488,"/size":48,"@id":"SetRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545056,"/size":52,"@id":"UnlockUMHandleList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347584,"/size":160,"@id":"WowServerLoadCreateCursorIcon"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":38576,"/size":60,"@id":"BitmapWidth"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168256,"/size":28,"@id":"DdeInitializeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":583028,"/size":472,"@id":"EdpContextGetDataInfoFromClipboard"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219264,"/size":32,"@id":"NtGdiDdDDIDestroyDCFromMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219648,"/size":32,"@id":"NtGdiDdDDIFlushHeapTransitions"}
-{"/cfg_edges":[],"/instructions":[],"/rva":382592,"/size":272,"@id":"TabbedTextOutA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187440,"/size":128,"@id":"__fnOUTLPSCROLLBARINFO"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168224,"/size":28,"@id":"DdeInitializeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582996,"/size":472,"@id":"EdpContextGetDataInfoFromClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219232,"/size":32,"@id":"NtGdiDdDDIDestroyDCFromMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219616,"/size":32,"@id":"NtGdiDdDDIFlushHeapTransitions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382560,"/size":272,"@id":"TabbedTextOutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187408,"/size":128,"@id":"__fnOUTLPSCROLLBARINFO"}

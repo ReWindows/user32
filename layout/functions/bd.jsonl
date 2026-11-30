@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":214944,"/size":32,"@id":"NtDCompositionDuplicateHandleToProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214976,"/size":32,"@id":"NtDCompositionDuplicateSwapchainHandleToDwm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230304,"/size":32,"@id":"NtGdiTransparentBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213152,"/size":32,"@id":"NtUserDestroyAcceleratorTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213440,"/size":32,"@id":"NtUserSetSystemMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240704,"/size":32,"@id":"NtUserUpdateInputContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214912,"/size":32,"@id":"NtDCompositionDuplicateHandleToProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214944,"/size":32,"@id":"NtDCompositionDuplicateSwapchainHandleToDwm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230272,"/size":32,"@id":"NtGdiTransparentBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213120,"/size":32,"@id":"NtUserDestroyAcceleratorTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213408,"/size":32,"@id":"NtUserSetSystemMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240672,"/size":32,"@id":"NtUserUpdateInputContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118528,"/size":336,"@id":"SystemParametersInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50016,"/size":432,"@id":"_GetClientRect"}
