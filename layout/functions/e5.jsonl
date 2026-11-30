@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":66448,"/size":96,"@id":"AdjustWindowRectEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479392,"/size":3376,"@id":"AnimateWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170644,"/size":92,"@id":"ExitWindowsWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":305028,"/size":348,"@id":"ForwardGestureMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150656,"/size":96,"@id":"__fnINOUTLPPOINT5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479408,"/size":3376,"@id":"AnimateWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170660,"/size":92,"@id":"ExitWindowsWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305044,"/size":348,"@id":"ForwardGestureMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150672,"/size":96,"@id":"__fnINOUTLPPOINT5"}

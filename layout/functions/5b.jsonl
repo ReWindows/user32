@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":501056,"/size":48,"@id":"BroadcastSystemMessageExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":111968,"/size":472,"@id":"GetBestImage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501072,"/size":48,"@id":"BroadcastSystemMessageExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111984,"/size":472,"@id":"GetBestImage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32112,"/size":672,"@id":"GetMonitorInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216784,"/size":16,"@id":"NtUserRemoveInjectionDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216800,"/size":16,"@id":"NtUserRemoveInjectionDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10960,"/size":160,"@id":"PostMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483568,"/size":1752,"@id":"SmoothScrollWindowEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320488,"/size":1438,"@id":"xxxCBInternalUpdateEditWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483584,"/size":1752,"@id":"SmoothScrollWindowEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320504,"/size":1438,"@id":"xxxCBInternalUpdateEditWindow"}

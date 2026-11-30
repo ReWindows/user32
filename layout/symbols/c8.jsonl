@@ -1,11 +1,11 @@
 {"/rva":76680,"/size":148,"/vaddr":6442527624,"@id":"CliReadRegistryValue"}
-{"/rva":488704,"/size":132,"/vaddr":6442939648,"@id":"DdeSetUserHandle"}
-{"/rva":186048,"/size":320,"/vaddr":6442636992,"@id":"GetDlgItemInt"}
-{"/rva":140288,"/size":108,"/vaddr":6442591232,"@id":"InsertMenuItemW"}
-{"/rva":387916,"/size":304,"/vaddr":6442838860,"@id":"MLMoveSelection"}
-{"/rva":159956,"/size":156,"/vaddr":6442610900,"@id":"SetWindowsHookExAW"}
-{"/rva":197664,"/size":1860,"/vaddr":6442648608,"@id":"SoftModalMessageBox"}
-{"/rva":219392,"/size":32,"/vaddr":6442670336,"@id":"__GSHandlerCheck"}
+{"/rva":488720,"/size":132,"/vaddr":6442939664,"@id":"DdeSetUserHandle"}
+{"/rva":186064,"/size":320,"/vaddr":6442637008,"@id":"GetDlgItemInt"}
+{"/rva":140304,"/size":108,"/vaddr":6442591248,"@id":"InsertMenuItemW"}
+{"/rva":387932,"/size":304,"/vaddr":6442838876,"@id":"MLMoveSelection"}
+{"/rva":159972,"/size":156,"/vaddr":6442610916,"@id":"SetWindowsHookExAW"}
+{"/rva":197680,"/size":1860,"/vaddr":6442648624,"@id":"SoftModalMessageBox"}
+{"/rva":219408,"/size":32,"/vaddr":6442670352,"@id":"__GSHandlerCheck"}
 {"/rva":533232,"/size":0,"/vaddr":6442984176,"@id":"__imp_CharNextW"}
 {"/rva":532600,"/size":0,"/vaddr":6442983544,"@id":"__imp_EnumResourceNamesExW"}
 {"/rva":531832,"/size":0,"/vaddr":6442982776,"@id":"__imp_GetTextExtentPointW"}
@@ -13,5 +13,5 @@
 {"/rva":537928,"/size":0,"/vaddr":6442988872,"@id":"__imp_NtUserFlashWindowEx"}
 {"/rva":537432,"/size":0,"/vaddr":6442988376,"@id":"__imp_NtUserGetWindowBand"}
 {"/rva":533264,"/size":0,"/vaddr":6442984208,"@id":"__imp_lstrlenW"}
-{"/rva":509296,"/size":160,"/vaddr":6442960240,"@id":"fnCOPYGLOBALDATA"}
+{"/rva":509312,"/size":160,"/vaddr":6442960256,"@id":"fnCOPYGLOBALDATA"}
 {"/rva":591384,"/size":0,"/vaddr":6443042328,"@id":"api-ms-win-power-setting-l1-1-0_NULL_THUNK_DATA_DLN"}

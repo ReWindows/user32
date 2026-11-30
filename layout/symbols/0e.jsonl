@@ -1,9 +1,9 @@
-{"/rva":190352,"/size":32,"/vaddr":6442641296,"@id":"RealMDIRedrawFrame"}
-{"/rva":175104,"/size":32,"/vaddr":6442626048,"@id":"RegisterEdgy"}
-{"/rva":169152,"/size":0,"/vaddr":6442620096,"@id":"SetThreadDesktop"}
+{"/rva":190368,"/size":32,"/vaddr":6442641312,"@id":"RealMDIRedrawFrame"}
+{"/rva":175120,"/size":32,"/vaddr":6442626064,"@id":"RegisterEdgy"}
+{"/rva":169168,"/size":0,"/vaddr":6442620112,"@id":"SetThreadDesktop"}
 {"/rva":532416,"/size":0,"/vaddr":6442983360,"@id":"__imp_LocalReAlloc"}
 {"/rva":537944,"/size":0,"/vaddr":6442988888,"@id":"__imp_NtUserEnumDisplayMonitors"}
 {"/rva":536544,"/size":0,"/vaddr":6442987488,"@id":"__imp_NtUserSetProcessInteractionFlags"}
-{"/rva":175648,"/size":0,"/vaddr":6442626592,"@id":"dummyImmSetCompositionStringAW"}
+{"/rva":175664,"/size":0,"/vaddr":6442626608,"@id":"dummyImmSetCompositionStringAW"}
 {"/rva":660088,"/size":0,"/vaddr":6443111032,"@id":"pfnFindResourceExA"}
-{"/rva":438344,"/size":1320,"/vaddr":6442889288,"@id":"xxxDlgDirListHelper"}
+{"/rva":438360,"/size":1320,"/vaddr":6442889304,"@id":"xxxDlgDirListHelper"}

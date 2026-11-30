@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":11360,"/size":32,"@id":"EnumWindowStationsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490048,"/size":48,"@id":"GetAltTabInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465824,"/size":16,"@id":"ReasonCodeNeedsBugID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106752,"/size":580,"@id":"RegisterDefaultClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344484,"/size":460,"@id":"RepositionDescendants"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490064,"/size":48,"@id":"GetAltTabInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465840,"/size":16,"@id":"ReasonCodeNeedsBugID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106768,"/size":580,"@id":"RegisterDefaultClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344500,"/size":460,"@id":"RepositionDescendants"}

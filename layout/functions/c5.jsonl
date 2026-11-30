@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":444688,"/size":160,"@id":"#ordinal2002"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182160,"/size":288,"@id":"DefFrameProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444704,"/size":160,"@id":"#ordinal2002"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182176,"/size":288,"@id":"DefFrameProcWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10852,"/size":108,"@id":"IncGlobalAtomCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96140,"/size":420,"@id":"MenuLoadWinTemplates"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217024,"/size":16,"@id":"NtUserSetClassWord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217040,"/size":16,"@id":"NtUserSetClassWord"}
 {"/cfg_edges":[],"/instructions":[],"/rva":80256,"/size":528,"@id":"OpenKeyboardLayoutFileWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28932,"/size":40,"@id":"ValidateHwndNoRip"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182960,"/size":356,"@id":"WinHelpA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182976,"/size":356,"@id":"WinHelpA"}

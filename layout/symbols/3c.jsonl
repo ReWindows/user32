@@ -1,11 +1,11 @@
 {"/rva":552504,"/size":0,"/vaddr":6443003448,"@id":"??_C@_06KJMEDNIB@Static?$AA@"}
 {"/rva":559288,"/size":0,"/vaddr":6443010232,"@id":"??_C@_13MIIMMPPF@?$AAy?$AA?$AA@"}
-{"/rva":482848,"/size":160,"/vaddr":6442933792,"@id":"CreateWindowIndirect"}
-{"/rva":476976,"/size":152,"/vaddr":6442927920,"@id":"FreeUMHandleEntry"}
+{"/rva":482864,"/size":160,"/vaddr":6442933808,"@id":"CreateWindowIndirect"}
+{"/rva":476992,"/size":152,"/vaddr":6442927936,"@id":"FreeUMHandleEntry"}
 {"/rva":34736,"/size":100,"/vaddr":6442485680,"@id":"HMValidateSharedHandle"}
 {"/rva":98256,"/size":80,"/vaddr":6442549200,"@id":"LoadMenuW"}
-{"/rva":196792,"/size":504,"/vaddr":6442647736,"@id":"MessageBoxWorker"}
-{"/rva":340696,"/size":52,"/vaddr":6442791640,"@id":"ProcessTerminateMsg"}
-{"/rva":172048,"/size":32,"/vaddr":6442622992,"@id":"ReleaseCapture"}
+{"/rva":196808,"/size":504,"/vaddr":6442647752,"@id":"MessageBoxWorker"}
+{"/rva":340712,"/size":52,"/vaddr":6442791656,"@id":"ProcessTerminateMsg"}
+{"/rva":172064,"/size":32,"/vaddr":6442623008,"@id":"ReleaseCapture"}
 {"/rva":534832,"/size":0,"/vaddr":6442985776,"@id":"__imp_NtUserDrawCaption"}
 {"/rva":535792,"/size":0,"/vaddr":6442986736,"@id":"__imp_NtUserFillWindow"}

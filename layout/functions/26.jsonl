@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":313276,"/size":248,"@id":"ComboBoxDBCharHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313292,"/size":248,"@id":"ComboBoxDBCharHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95776,"/size":272,"@id":"CreateWindowInBand"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15184,"/size":48,"@id":"DrawTextExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359704,"/size":1080,"@id":"ECInsertText"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216336,"/size":16,"@id":"MenuItemFromPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178540,"/size":64,"@id":"RecalculateScrollRanges"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359720,"/size":1080,"@id":"ECInsertText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216352,"/size":16,"@id":"MenuItemFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178556,"/size":64,"@id":"RecalculateScrollRanges"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8288,"/size":320,"@id":"SendMessageTimeoutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521104,"/size":52,"@id":"_GetParent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161472,"/size":80,"@id":"__fnHkINLPKBDLLHOOKSTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521120,"/size":52,"@id":"_GetParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161488,"/size":80,"@id":"__fnHkINLPKBDLLHOOKSTRUCT"}
