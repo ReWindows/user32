@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 2627286313U || rva >= image_size) return nullptr;
+if (live_timestamp != 1633517531U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "481635ae927de8c8390b8f7f0a63685a796a9de689ee06c2a59e7d3e3e9f8972"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "67f0e1d7254554d01ca65992db6b5ab7ee7fa372d2078511172a064817c0b560"; }
 
 // RVA 0x112C; ?IsLocalHookInstalled@CLocalHookManager@@SA_NH@Z; PDB internal.
 [[nodiscard]] inline bool CLocalHookManager_IsLocalHookInstalled(std::int32_t p0) {
