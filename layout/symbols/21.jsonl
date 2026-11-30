@@ -22,4 +22,4 @@
 {"/rva":594016,"/size":0,"/vaddr":6443044960,"@id":"__imp_NtUserSetWindowsHookAW"}
 {"/rva":757808,"/size":0,"/vaddr":6443208752,"@id":"__imp_PowerUnregisterSuspendResumeNotification"}
 {"/rva":590056,"/size":0,"/vaddr":6443041000,"@id":"api-ms-win-core-errorhandling-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":652736,"/size":0,"/vaddr":6443103680,"@id":"api-ms-win-power-base-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":652744,"/size":0,"/vaddr":6443103688,"@id":"api-ms-win-power-base-l1-1-0_NULL_THUNK_DATA_DLN"}

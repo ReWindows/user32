@@ -1,4 +1,4 @@
-{"/rva":617448,"/size":0,"/vaddr":6443068392,"@id":"??_C@_1BA@NPEHGALP@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAw?$AAs@"}
+{"/rva":617312,"/size":0,"/vaddr":6443068256,"@id":"??_C@_1BA@NPEHGALP@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAw?$AAs@"}
 {"/rva":383520,"/size":192,"/vaddr":6442834464,"@id":"?ECGetControlBrush@@YAPEAUHBRUSH__@@PEAUtagED@@PEAUHDC__@@J@Z"}
 {"/rva":475108,"/size":396,"/vaddr":6442926052,"@id":"?MDIActivateDlgInit@@YAXPEAUHWND__@@_J@Z"}
 {"/procedure_size":45,"/rva":229056,"/size":45,"/vaddr":6442680000,"@id":"DispatchMessageWorker$filt$0"}

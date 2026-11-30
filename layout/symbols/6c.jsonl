@@ -1,7 +1,7 @@
 {"/rva":219776,"/size":0,"/vaddr":6442670720,"@id":"#ordinal2010"}
 {"/rva":123568,"/size":0,"/vaddr":6442574512,"@id":"#ordinal2712"}
 {"/rva":587416,"/size":0,"/vaddr":6443038360,"@id":"??_7?$CBaseLocalHook@$06@@6B@"}
-{"/rva":611976,"/size":0,"/vaddr":6443062920,"@id":"??_C@_0CH@KDLBKGJD@?$HL7B051648?9D996?9466B?981C5?947E032@"}
+{"/rva":612032,"/size":0,"/vaddr":6443062976,"@id":"??_C@_0CH@KDLBKGJD@?$HL7B051648?9D996?9466B?981C5?947E032@"}
 {"/rva":377616,"/size":216,"/vaddr":6442828560,"@id":"?ECSetPasswordChar@@YAXPEAUtagED@@I@Z"}
 {"/rva":475504,"/size":0,"/vaddr":6442926448,"@id":"?MDIActivateDlgProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/rva":728384,"/size":0,"/vaddr":6443179328,"@id":"?szERROR@@3PAGA"}
@@ -20,5 +20,5 @@
 {"/rva":591544,"/size":0,"/vaddr":6443042488,"@id":"__imp_RtlSetLastWin32Error"}
 {"/procedure_size":21,"/rva":224779,"/size":21,"/vaddr":6442675723,"@id":"`ConvertDIBBitmap'::`1'::filt$1"}
 {"/rva":728120,"/size":0,"/vaddr":6443179064,"@id":"g_pfnResultLoggingCallback"}
-{"/rva":725864,"/size":0,"/vaddr":6443176808,"@id":"ghbrWhite"}
+{"/rva":725856,"/size":0,"/vaddr":6443176800,"@id":"ghbrWhite"}
 {"/rva":590808,"/size":0,"/vaddr":6443041752,"@id":"api-ms-win-core-processthreads-l1-1-1_NULL_THUNK_DATA"}

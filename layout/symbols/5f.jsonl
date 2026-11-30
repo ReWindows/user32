@@ -4,7 +4,7 @@
 {"/rva":42804,"/size":0,"/vaddr":6442493748,"@id":"?ImeSetContextHandler@@YA_JPEAUtagIMEUI@@I_K_J@Z"}
 {"/rva":446932,"/size":292,"/vaddr":6442897876,"@id":"?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@@Z"}
 {"/rva":577904,"/size":368,"/vaddr":6443028848,"@id":"?UserIsFELineBreakEnd@@YAHG@Z"}
-{"/rva":726032,"/size":0,"/vaddr":6443176976,"@id":"?g_MicrosoftTelemetryAssertsTriggeredList@@3PEAUMicrosoftTelemetryAssertTriggeredNode@@EA"}
+{"/rva":726024,"/size":0,"/vaddr":6443176968,"@id":"?g_MicrosoftTelemetryAssertsTriggeredList@@3PEAUMicrosoftTelemetryAssertTriggeredNode@@EA"}
 {"/rva":187936,"/size":144,"/vaddr":6442638880,"@id":"DialogBoxParamW"}
 {"/rva":35600,"/size":416,"/vaddr":6442486544,"@id":"EnumDisplayDevicesA"}
 {"/rva":216416,"/size":0,"/vaddr":6442667360,"@id":"GetPointerDeviceCursors"}

@@ -7,7 +7,7 @@
 {"/rva":133316,"/size":0,"/vaddr":6442584260,"@id":"?SetMenuItemInfoStruct@@YAXPEAUHMENU__@@I_KPEAGPEAUtagMENUITEMINFOW@@@Z"}
 {"/rva":728128,"/size":0,"/vaddr":6443179072,"@id":"?gbICSProcRegistered@@3HA"}
 {"/rva":725800,"/size":0,"/vaddr":6443176744,"@id":"?gfSystemInitialized@@3HA"}
-{"/rva":726056,"/size":0,"/vaddr":6443177000,"@id":"?gphn@@3PEAU_HANDLENODE@@EA"}
+{"/rva":726048,"/size":0,"/vaddr":6443176992,"@id":"?gphn@@3PEAU_HANDLENODE@@EA"}
 {"/rva":331376,"/size":48,"/vaddr":6442782320,"@id":"DialogBoxIndirectParamA"}
 {"/rva":184912,"/size":32,"/vaddr":6442635856,"@id":"GetClipboardSequenceNumberStub"}
 {"/rva":216000,"/size":0,"/vaddr":6442666944,"@id":"GetDisplayAutoRotationPreferences"}

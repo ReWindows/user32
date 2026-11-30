@@ -1,7 +1,7 @@
 {"/rva":616096,"/size":0,"/vaddr":6443067040,"@id":"??_C@_1BC@MCJHOCDG@?$AAH?$AAo?$AAt?$AA?5?$AAK?$AAe?$AAy?$AAs@"}
 {"/rva":604832,"/size":0,"/vaddr":6443055776,"@id":"??_C@_1O@KFLILLAF@?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm@"}
 {"/rva":109556,"/size":256,"/vaddr":6442560500,"@id":"?CliSetSingleHotKey@@YAHPEAU_KEY_BASIC_INFORMATION@@PEAX@Z"}
-{"/rva":725952,"/size":0,"/vaddr":6443176896,"@id":"?g_pfnEditWndProcW@@3P6A_JPEAUHWND__@@I_K_J@ZEA"}
+{"/rva":725976,"/size":0,"/vaddr":6443176920,"@id":"?g_pfnEditWndProcW@@3P6A_JPEAUHWND__@@I_K_J@ZEA"}
 {"/rva":725704,"/size":0,"/vaddr":6443176648,"@id":"?pfnLoadResource@@3P6APEAXPEAX0@ZEA"}
 {"/rva":329200,"/size":32,"/vaddr":6442780144,"@id":"RegisterEdgy"}
 {"/rva":183424,"/size":0,"/vaddr":6442634368,"@id":"SetThreadDesktop"}

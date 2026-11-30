@@ -10,7 +10,7 @@
 {"/rva":725760,"/size":0,"/vaddr":6443176704,"@id":"?ghdcGray@@3PEAUHDC__@@EA"}
 {"/rva":539536,"/size":0,"/vaddr":6442990480,"@id":"CharUpperBuffA"}
 {"/rva":576164,"/size":332,"/vaddr":6443027108,"@id":"DrawPushButton"}
-{"/rva":620976,"/size":0,"/vaddr":6443071920,"@id":"GUID_VIDEO_POWERDOWN_TIMEOUT"}
+{"/rva":621000,"/size":0,"/vaddr":6443071944,"@id":"GUID_VIDEO_POWERDOWN_TIMEOUT"}
 {"/rva":216384,"/size":16,"/vaddr":6442667328,"@id":"NtUserGetPointerCursorId"}
 {"/rva":536304,"/size":224,"/vaddr":6442987248,"@id":"SetPropA"}
 {"/procedure_size":253,"/rva":41712,"/size":253,"/vaddr":6442492656,"@id":"_PeekMessage"}

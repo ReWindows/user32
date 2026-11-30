@@ -1,6 +1,6 @@
 {"/rva":226384,"/size":52,"/vaddr":6442677328,"@id":"??0CAutoGdiCallerTelemetry@@QEAA@PEAX@Z"}
 {"/rva":607288,"/size":0,"/vaddr":6443058232,"@id":"??_C@_0BJ@EGGPJDH@ImmGetCompositionStringA@"}
-{"/rva":612528,"/size":0,"/vaddr":6443063472,"@id":"??_C@_1CO@IHCEHBMA@?$AAC?$AAr?$AAo?$AAs?$AAs?$AAP?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs?$AAP?$AAa?$AAr@"}
+{"/rva":612576,"/size":0,"/vaddr":6443063520,"@id":"??_C@_1CO@IHCEHBMA@?$AAC?$AAr?$AAo?$AAs?$AAs?$AAP?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs?$AAP?$AAa?$AAr@"}
 {"/rva":200096,"/size":0,"/vaddr":6442651040,"@id":"?ConvertMemHandle@@YAPEAXPEAXI@Z"}
 {"/rva":487844,"/size":404,"/vaddr":6442938788,"@id":"?LogMessageBox@@YAHPEAU_ERROR_ELEMENT@@@Z"}
 {"/rva":352240,"/size":272,"/vaddr":6442803184,"@id":"DdeConnect"}

@@ -1,5 +1,5 @@
-{"/rva":620464,"/size":0,"/vaddr":6443071408,"@id":"??_C@_13LNPOMHLG@?$AAo@"}
-{"/rva":612296,"/size":0,"/vaddr":6443063240,"@id":"??_C@_1BO@IJJKMHKB@?$AAU?$AAI?$AAA?$AA_?$AAH?$AAW?$AAN?$AAD?$AAH?$AAe?$AAi?$AAg?$AAh?$AAt@"}
+{"/rva":620492,"/size":0,"/vaddr":6443071436,"@id":"??_C@_13LNPOMHLG@?$AAo@"}
+{"/rva":612416,"/size":0,"/vaddr":6443063360,"@id":"??_C@_1BO@IJJKMHKB@?$AAU?$AAI?$AAA?$AA_?$AAH?$AAW?$AAN?$AAD?$AAH?$AAe?$AAi?$AAg?$AAh?$AAt@"}
 {"/rva":124944,"/size":76,"/vaddr":6442575888,"@id":"?CallHookWithSEH@@YA_KPEAU_GENERICHOOKHEADER@@PEAXPEAK_K@Z"}
 {"/rva":112212,"/size":136,"/vaddr":6442563156,"@id":"?GetWindowStationName@@YAXPEAG_KPEAU_UNICODE_STRING@@@Z"}
 {"/rva":144016,"/size":0,"/vaddr":6442594960,"@id":"?InitUserApiHook@@YAHPEAUHINSTANCE__@@P6AHKPEAX@Z@Z"}
@@ -14,7 +14,7 @@
 {"/rva":219952,"/size":0,"/vaddr":6442670896,"@id":"NtUserUpdateWindowInputSinkHints"}
 {"/rva":219296,"/size":16,"/vaddr":6442670240,"@id":"SetPointerDeviceInputSpace"}
 {"/rva":727680,"/size":0,"/vaddr":6443178624,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxuxorvmgxlivUdrmwldhUxlivUmgfhviUxorvmgUwzbglmzUlyquivUznwGEUkivxlnkOlyq@user32"}
-{"/rva":652544,"/size":0,"/vaddr":6443103488,"@id":"__DELAY_IMPORT_DESCRIPTOR_MSIMG32_dll"}
+{"/rva":652552,"/size":0,"/vaddr":6443103496,"@id":"__DELAY_IMPORT_DESCRIPTOR_MSIMG32_dll"}
 {"/rva":684168,"/size":0,"/vaddr":6443135112,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sidebyside-l1-1-0"}
 {"/rva":589480,"/size":0,"/vaddr":6443040424,"@id":"__imp_CreateFontIndirectW"}
 {"/rva":591000,"/size":0,"/vaddr":6443041944,"@id":"__imp_IsCharAlphaNumericW"}

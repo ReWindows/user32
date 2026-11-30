@@ -1,5 +1,5 @@
 {"/rva":214640,"/size":0,"/vaddr":6442665584,"@id":"#ordinal2616"}
-{"/rva":620460,"/size":0,"/vaddr":6443071404,"@id":"??_C@_13MIIMMPPF@?$AAy@"}
+{"/rva":620488,"/size":0,"/vaddr":6443071432,"@id":"??_C@_13MIIMMPPF@?$AAy@"}
 {"/rva":608376,"/size":0,"/vaddr":6443059320,"@id":"??_C@_19NAAHMDDH@?$AA?4?$AAp?$AAi?$AAf@"}
 {"/rva":160912,"/size":0,"/vaddr":6442611856,"@id":"?Cleanup@?$HashTable@PEAX@@QEAAXXZ"}
 {"/rva":451632,"/size":0,"/vaddr":6442902576,"@id":"?ComboListBoxWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
@@ -17,7 +17,7 @@
 {"/rva":217664,"/size":16,"/vaddr":6442668608,"@id":"NtUserLogicalToPerMonitorDPIPhysicalPoint"}
 {"/procedure_size":211,"/rva":68528,"/size":211,"/vaddr":6442519472,"@id":"RealGetScrollInfo"}
 {"/procedure_size":760,"/rva":15352,"/size":760,"/vaddr":6442466296,"@id":"RegisterClassExWOWA"}
-{"/rva":621016,"/size":0,"/vaddr":6443071960,"@id":"__ResolveDelayLoadedAPIFlags"}
+{"/rva":621024,"/size":0,"/vaddr":6443071968,"@id":"__ResolveDelayLoadedAPIFlags"}
 {"/rva":592528,"/size":0,"/vaddr":6443043472,"@id":"__imp_NtUserFindWindowEx"}
 {"/rva":593536,"/size":0,"/vaddr":6443044480,"@id":"__imp_NtUserMNDragLeave"}
 {"/rva":595080,"/size":0,"/vaddr":6443046024,"@id":"__imp_NtUserRegisterErrorReportingDialog"}

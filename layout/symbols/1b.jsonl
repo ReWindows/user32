@@ -1,6 +1,6 @@
 {"/rva":187008,"/size":0,"/vaddr":6442637952,"@id":"#ordinal1554"}
 {"/rva":441248,"/size":48,"/vaddr":6442892192,"@id":"?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CAXPEAX@Z"}
-{"/rva":726008,"/size":0,"/vaddr":6443176952,"@id":"?s_instance@UserWindowPropMangerClassA@@0PEAV1@EA"}
+{"/rva":726000,"/size":0,"/vaddr":6443176944,"@id":"?s_instance@UserWindowPropMangerClassA@@0PEAV1@EA"}
 {"/rva":398288,"/size":500,"/vaddr":6442849232,"@id":"EditWndProcWorker"}
 {"/procedure_size":289,"/rva":12524,"/size":289,"/vaddr":6442463468,"@id":"GetSizeDialogTemplate"}
 {"/rva":578852,"/size":80,"/vaddr":6443029796,"@id":"GetWindowBordersForDpi"}

@@ -12,7 +12,7 @@
 {"/rva":222512,"/size":228,"/vaddr":6442673456,"@id":"SetWindowsHookExAW"}
 {"/rva":496384,"/size":2304,"/vaddr":6442947328,"@id":"SoftModalMessageBox"}
 {"/procedure_size":106,"/rva":5352,"/size":106,"/vaddr":6442456296,"@id":"TSFRangeFromEvent"}
-{"/rva":652608,"/size":0,"/vaddr":6443103552,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_edputil_policy_l1_1_0_dll"}
+{"/rva":652616,"/size":0,"/vaddr":6443103560,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_edputil_policy_l1_1_0_dll"}
 {"/rva":228296,"/size":36,"/vaddr":6442679240,"@id":"__GSHandlerCheck"}
 {"/rva":591048,"/size":0,"/vaddr":6443041992,"@id":"__imp_CharNextW"}
 {"/rva":590408,"/size":0,"/vaddr":6443041352,"@id":"__imp_EnumResourceNamesExW"}
@@ -22,4 +22,4 @@
 {"/rva":595840,"/size":0,"/vaddr":6443046784,"@id":"__imp_NtUserGetWindowBand"}
 {"/rva":591096,"/size":0,"/vaddr":6443042040,"@id":"__imp_lstrlenW"}
 {"/rva":558784,"/size":80,"/vaddr":6443009728,"@id":"__xxxClientCallDefWindowProc"}
-{"/rva":652792,"/size":0,"/vaddr":6443103736,"@id":"api-ms-win-power-setting-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":652800,"/size":0,"/vaddr":6443103744,"@id":"api-ms-win-power-setting-l1-1-0_NULL_THUNK_DATA_DLN"}

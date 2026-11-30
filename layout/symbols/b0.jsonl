@@ -9,7 +9,7 @@
 {"/rva":550032,"/size":32,"/vaddr":6443000976,"@id":"IsValidDpiAwarenessContext"}
 {"/rva":219200,"/size":0,"/vaddr":6442670144,"@id":"NtUserSetLayeredWindowAttributes"}
 {"/rva":357216,"/size":64,"/vaddr":6442808160,"@id":"PSMTextOut"}
-{"/rva":652576,"/size":0,"/vaddr":6443103520,"@id":"__DELAY_IMPORT_DESCRIPTOR_WINSTA_dll"}
+{"/rva":652584,"/size":0,"/vaddr":6443103528,"@id":"__DELAY_IMPORT_DESCRIPTOR_WINSTA_dll"}
 {"/rva":590512,"/size":0,"/vaddr":6443041456,"@id":"__imp_GetOEMCP"}
 {"/rva":594088,"/size":0,"/vaddr":6443045032,"@id":"__imp_NtUserBuildPropList"}
 {"/rva":595032,"/size":0,"/vaddr":6443045976,"@id":"__imp_NtUserRegisterShellPTPListener"}
