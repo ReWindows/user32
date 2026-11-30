@@ -1,12 +1,12 @@
 {"/rva":548656,"/size":0,"/vaddr":6442999600,"@id":"??_C@_19BDKLHPGC@?$AA?4?$AAc?$AAm?$AAd?$AA?$AA@"}
-{"/rva":512240,"/size":32,"/vaddr":6442963184,"@id":"DisplayConfigSetDeviceInfo"}
+{"/rva":512160,"/size":32,"/vaddr":6442963104,"@id":"DisplayConfigSetDeviceInfo"}
 {"/rva":152640,"/size":16,"/vaddr":6442603584,"@id":"GetFocus"}
 {"/rva":4304,"/size":32,"/vaddr":6442455248,"@id":"MapVirtualKeyExW"}
 {"/rva":214976,"/size":16,"/vaddr":6442665920,"@id":"NtUserGetRegisteredRawInputDevices"}
 {"/rva":215360,"/size":16,"/vaddr":6442666304,"@id":"NtUserInheritWindowMonitor"}
-{"/rva":465536,"/size":16,"/vaddr":6442916480,"@id":"RIMGetPhysicalDeviceRect"}
+{"/rva":465456,"/size":16,"/vaddr":6442916400,"@id":"RIMGetPhysicalDeviceRect"}
 {"/rva":173968,"/size":32,"/vaddr":6442624912,"@id":"RegisterShellHookWindow"}
-{"/rva":297544,"/size":72,"/vaddr":6442748488,"@id":"SkipChunk"}
+{"/rva":297480,"/size":72,"/vaddr":6442748424,"@id":"SkipChunk"}
 {"/rva":184800,"/size":112,"/vaddr":6442635744,"@id":"UpdateLayeredWindow"}
 {"/rva":531536,"/size":0,"/vaddr":6442982480,"@id":"__imp_GdiConvertAndCheckDC"}
 {"/rva":538224,"/size":0,"/vaddr":6442989168,"@id":"__imp_NtUserCompositionInputSinkViewInstanceIdFromPoint"}

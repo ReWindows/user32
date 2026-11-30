@@ -1,13 +1,13 @@
-{"/rva":493696,"/size":32,"/vaddr":6442944640,"@id":"ArrangeIconicWindows"}
+{"/rva":493584,"/size":32,"/vaddr":6442944528,"@id":"ArrangeIconicWindows"}
 {"/rva":208784,"/size":160,"/vaddr":6442659728,"@id":"GetClassNameA"}
 {"/rva":32212,"/size":316,"/vaddr":6442483156,"@id":"GetDPIMonitorRect"}
 {"/rva":148528,"/size":48,"/vaddr":6442599472,"@id":"InflateRect"}
 {"/rva":213552,"/size":16,"/vaddr":6442664496,"@id":"NtUserConfirmResizeCommit"}
 {"/rva":168896,"/size":32,"/vaddr":6442619840,"@id":"PostQuitMessage"}
-{"/rva":465408,"/size":16,"/vaddr":6442916352,"@id":"RIMAddInputObserver"}
+{"/rva":465328,"/size":16,"/vaddr":6442916272,"@id":"RIMAddInputObserver"}
 {"/rva":174080,"/size":48,"/vaddr":6442625024,"@id":"RegisterLogonProcess"}
 {"/rva":147584,"/size":96,"/vaddr":6442598528,"@id":"RegisterWindowMessageA"}
-{"/rva":522332,"/size":588,"/vaddr":6442973276,"@id":"TouchTargetingRankForRect"}
+{"/rva":522252,"/size":588,"/vaddr":6442973196,"@id":"TouchTargetingRankForRect"}
 {"/rva":533344,"/size":0,"/vaddr":6442984288,"@id":"__imp_CharLowerA"}
 {"/rva":537672,"/size":0,"/vaddr":6442988616,"@id":"__imp_NtUserGetMenuBarInfo"}
 {"/rva":535016,"/size":0,"/vaddr":6442985960,"@id":"__imp_NtUserSetDisplayConfig"}

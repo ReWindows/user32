@@ -4,6 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":203840,"/size":224,"@id":"GetReasonTitleFromReasonCode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215040,"/size":16,"@id":"GetThreadDesktop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27856,"/size":176,"@id":"GetWindowTextA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306224,"/size":60,"@id":"LoadMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306160,"/size":60,"@id":"LoadMenuA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178720,"/size":136,"@id":"SwitchWindowsMenus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520348,"/size":52,"@id":"_ClientToScreen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520268,"/size":52,"@id":"_ClientToScreen"}

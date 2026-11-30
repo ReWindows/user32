@@ -1,6 +1,6 @@
 {"/rva":555424,"/size":0,"/vaddr":6443006368,"@id":"??_C@_1BI@MGHGDDLM@?$AAU?$AAs?$AAe?$AAr?$AAD?$AAe?$AAf?$AAi?$AAn?$AAe?$AAd?$AA?$AA@"}
 {"/rva":214768,"/size":0,"/vaddr":6442665712,"@id":"GetPointerDeviceProperties"}
-{"/rva":423584,"/size":504,"/vaddr":6442874528,"@id":"LBPrintCallback"}
+{"/rva":423504,"/size":504,"/vaddr":6442874448,"@id":"LBPrintCallback"}
 {"/rva":126048,"/size":32,"/vaddr":6442576992,"@id":"LoadKeyboardLayoutW"}
 {"/rva":216080,"/size":0,"/vaddr":6442667024,"@id":"NtUserRealChildWindowFromPoint"}
 {"/rva":150608,"/size":32,"/vaddr":6442601552,"@id":"ScrollWindowEx"}
@@ -9,5 +9,5 @@
 {"/rva":55032,"/size":844,"/vaddr":6442505976,"@id":"UserCallWinProc"}
 {"/rva":535840,"/size":0,"/vaddr":6442986784,"@id":"__imp_NtUserCallHwndParamLock"}
 {"/rva":536888,"/size":0,"/vaddr":6442987832,"@id":"__imp_NtUserRegisterSessionPort"}
-{"/rva":445664,"/size":376,"/vaddr":6442896608,"@id":"xxxInitActivateDlg"}
-{"/rva":427316,"/size":80,"/vaddr":6442878260,"@id":"xxxLBInvalidateRect"}
+{"/rva":445584,"/size":376,"/vaddr":6442896528,"@id":"xxxInitActivateDlg"}
+{"/rva":427236,"/size":80,"/vaddr":6442878180,"@id":"xxxLBInvalidateRect"}

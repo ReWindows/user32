@@ -1,6 +1,6 @@
 {"/rva":547840,"/size":0,"/vaddr":6442998784,"@id":"??_C@_0BC@JINGPGID@ImmRegisterClient?$AA@"}
 {"/rva":8704,"/size":176,"/vaddr":6442459648,"@id":"DdeFreeStringHandle"}
-{"/rva":500656,"/size":16,"/vaddr":6442951600,"@id":"DispatchLocalFree"}
+{"/rva":500544,"/size":16,"/vaddr":6442951488,"@id":"DispatchLocalFree"}
 {"/rva":213744,"/size":0,"/vaddr":6442664688,"@id":"DoSoundConnect"}
 {"/rva":189312,"/size":48,"/vaddr":6442640256,"@id":"EnumClipboardFormats"}
 {"/rva":214896,"/size":0,"/vaddr":6442665840,"@id":"GetProcessWindowStation"}
@@ -11,11 +11,11 @@
 {"/rva":216832,"/size":0,"/vaddr":6442667776,"@id":"NtUserSetMenuContextHelpId"}
 {"/rva":168928,"/size":252,"/vaddr":6442619872,"@id":"RegisterMessagePumpHook"}
 {"/rva":184544,"/size":52,"/vaddr":6442635488,"@id":"SendMessageTimeoutA"}
-{"/rva":459648,"/size":188,"/vaddr":6442910592,"@id":"StartTaskModalDialog"}
-{"/rva":502448,"/size":96,"/vaddr":6442953392,"@id":"__fnHkINLPDEBUGHOOKSTRUCT"}
+{"/rva":459568,"/size":188,"/vaddr":6442910512,"@id":"StartTaskModalDialog"}
+{"/rva":502336,"/size":96,"/vaddr":6442953280,"@id":"__fnHkINLPDEBUGHOOKSTRUCT"}
 {"/rva":533800,"/size":0,"/vaddr":6442984744,"@id":"__imp_NtOpenDirectoryObject"}
 {"/rva":534448,"/size":0,"/vaddr":6442985392,"@id":"__imp_NtUserChangeClipboardChain"}
 {"/rva":536968,"/size":0,"/vaddr":6442987912,"@id":"__imp_NtUserQueryBSDRWindow"}
 {"/rva":534920,"/size":0,"/vaddr":6442985864,"@id":"__imp_NtUserToUnicodeEx"}
-{"/rva":321648,"/size":108,"/vaddr":6442772592,"@id":"xxxCBMessageItemHandler"}
-{"/rva":592464,"/size":0,"/vaddr":6443043408,"@id":"api-ms-win-service-private-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":321584,"/size":108,"/vaddr":6442772528,"@id":"xxxCBMessageItemHandler"}
+{"/rva":592448,"/size":0,"/vaddr":6443043392,"@id":"api-ms-win-service-private-l1-1-1_NULL_THUNK_DATA_DLB"}

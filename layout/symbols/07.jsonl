@@ -1,13 +1,13 @@
 {"/rva":215728,"/size":0,"/vaddr":6442666672,"@id":"#ordinal2710"}
 {"/rva":549800,"/size":0,"/vaddr":6443000744,"@id":"??_C@_0BN@ENJPGKAD@CsrRegisterClientThreadSetup?$AA@"}
-{"/rva":342832,"/size":80,"/vaddr":6442793776,"@id":"DefDlgProcA"}
-{"/rva":489040,"/size":272,"/vaddr":6442939984,"@id":"DrawCaptionTempA"}
+{"/rva":342768,"/size":80,"/vaddr":6442793712,"@id":"DefDlgProcA"}
+{"/rva":488960,"/size":272,"/vaddr":6442939904,"@id":"DrawCaptionTempA"}
 {"/rva":139104,"/size":272,"/vaddr":6442590048,"@id":"IsCoreWindow"}
-{"/rva":413344,"/size":144,"/vaddr":6442864288,"@id":"ListBoxWndProcW"}
+{"/rva":413216,"/size":140,"/vaddr":6442864160,"@id":"ListBoxWndProcW"}
 {"/rva":183888,"/size":140,"/vaddr":6442634832,"@id":"MDICheckCascadeRect"}
 {"/rva":213632,"/size":16,"/vaddr":6442664576,"@id":"NtUserDelegateCapturePointers"}
 {"/rva":216512,"/size":0,"/vaddr":6442667456,"@id":"NtUserSetCapture"}
-{"/rva":307744,"/size":32,"/vaddr":6442758688,"@id":"ScrollBarWndProcA"}
+{"/rva":307680,"/size":32,"/vaddr":6442758624,"@id":"ScrollBarWndProcA"}
 {"/rva":172256,"/size":48,"/vaddr":6442623200,"@id":"SetUserObjectSecurity"}
 {"/rva":47696,"/size":1824,"/vaddr":6442498640,"@id":"UserCallWinProcCheckWow"}
 {"/rva":538048,"/size":0,"/vaddr":6442988992,"@id":"__imp_NtUserDwmValidateWindow"}

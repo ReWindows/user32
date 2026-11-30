@@ -1,7 +1,7 @@
 {"/rva":213536,"/size":0,"/vaddr":6442664480,"@id":"#ordinal2610"}
 {"/rva":546016,"/size":0,"/vaddr":6442996960,"@id":"??_C@_1GM@NAACKPOG@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4?$AAm?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?4?$AAc?$AAo?$AAm?$AA?1?$AAS?$AAM?$AAI@"}
-{"/rva":518336,"/size":488,"/vaddr":6442969280,"@id":"AddPathEllipsis"}
-{"/rva":353576,"/size":40,"/vaddr":6442804520,"@id":"EcImeGetDocFeedMin"}
+{"/rva":518256,"/size":488,"/vaddr":6442969200,"@id":"AddPathEllipsis"}
+{"/rva":353512,"/size":40,"/vaddr":6442804456,"@id":"EcImeGetDocFeedMin"}
 {"/rva":158480,"/size":56,"/vaddr":6442609424,"@id":"GetMenuDefaultItem"}
 {"/rva":29696,"/size":416,"/vaddr":6442480640,"@id":"ImeSystemHandler"}
 {"/rva":661776,"/size":0,"/vaddr":6443112720,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxudrmwldhUxlivUmgfhviUxorvmgUwzbglmzUlyquivUznwGEUkivxlnkOlyq@user32"}

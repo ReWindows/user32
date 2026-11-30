@@ -1,5 +1,5 @@
 {"/rva":545696,"/size":0,"/vaddr":6442996640,"@id":"??_C@_1HA@DFEGABBL@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo@"}
-{"/rva":357340,"/size":696,"/vaddr":6442808284,"@id":"ECDoIMEMenuCommand"}
+{"/rva":357276,"/size":696,"/vaddr":6442808220,"@id":"ECDoIMEMenuCommand"}
 {"/rva":81824,"/size":36,"/vaddr":6442532768,"@id":"FixupCallbackPointers"}
 {"/rva":658968,"/size":0,"/vaddr":6443109912,"@id":"__hmod__api_ms_win_power_base_l1_1_0_dll"}
 {"/rva":537488,"/size":0,"/vaddr":6442988432,"@id":"__imp_NtUserGetScrollBarInfo"}
@@ -7,4 +7,4 @@
 {"/rva":537136,"/size":0,"/vaddr":6442988080,"@id":"__imp_NtUserIsWindowBroadcastingDpiToChildren"}
 {"/rva":531544,"/size":0,"/vaddr":6442982488,"@id":"__imp_SetBoundsRect"}
 {"/rva":551088,"/size":0,"/vaddr":6443002032,"@id":"rgstk"}
-{"/rva":318144,"/size":288,"/vaddr":6442769088,"@id":"xxxCBCommandHandler"}
+{"/rva":318080,"/size":288,"/vaddr":6442769024,"@id":"xxxCBCommandHandler"}

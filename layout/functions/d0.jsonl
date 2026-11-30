@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":466152,"/size":248,"@id":"AllocAndSetDDEData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515164,"/size":188,"@id":"DrawDiagonal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466072,"/size":248,"@id":"AllocAndSetDDEData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515084,"/size":188,"@id":"DrawDiagonal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213856,"/size":16,"@id":"DwmKernelShutdown"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127340,"/size":468,"@id":"InitOemXlateTables"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155088,"/size":32,"@id":"LoadStringW"}

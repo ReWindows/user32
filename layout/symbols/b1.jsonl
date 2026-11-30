@@ -1,10 +1,10 @@
 {"/rva":166992,"/size":0,"/vaddr":6442617936,"@id":"CharNextA"}
-{"/rva":407976,"/size":304,"/vaddr":6442858920,"@id":"CopyBitmap"}
+{"/rva":407912,"/size":304,"/vaddr":6442858856,"@id":"CopyBitmap"}
 {"/rva":215568,"/size":0,"/vaddr":6442666512,"@id":"InvalidateRect"}
 {"/rva":215152,"/size":16,"/vaddr":6442666096,"@id":"NtUserGetWindowCompositionInfo"}
 {"/rva":216624,"/size":0,"/vaddr":6442667568,"@id":"NtUserSetDialogControlDpiChangeBehavior"}
-{"/rva":392024,"/size":552,"/vaddr":6442842968,"@id":"SLChangeSelection"}
-{"/rva":402488,"/size":232,"/vaddr":6442853432,"@id":"SLSetFocus"}
+{"/rva":391808,"/size":552,"/vaddr":6442842752,"@id":"SLChangeSelection"}
+{"/rva":402424,"/size":232,"/vaddr":6442853368,"@id":"SLSetFocus"}
 {"/rva":163356,"/size":308,"/vaddr":6442614300,"@id":"VersionRegisterClass"}
 {"/rva":24448,"/size":320,"/vaddr":6442475392,"@id":"WCSToMBEx"}
 {"/rva":161472,"/size":96,"/vaddr":6442612416,"@id":"__fnINSTRING"}

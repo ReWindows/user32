@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":129344,"/size":864,"@id":"CalcWakeMask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":181648,"/size":32,"@id":"DefFrameProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436528,"/size":240,"@id":"DlgDirListA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400552,"/size":252,"@id":"SLPaint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436448,"/size":240,"@id":"DlgDirListA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400488,"/size":252,"@id":"SLPaint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184596,"/size":204,"@id":"SendMessageTimeoutWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73268,"/size":124,"@id":"StringCchPrintfW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158784,"/size":96,"@id":"__fnINOUTLPRECT"}

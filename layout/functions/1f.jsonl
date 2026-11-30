@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":215424,"/size":16,"@id":"InitializePointerDeviceInjectionEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216144,"/size":16,"@id":"NtUserRegisterHotKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171344,"/size":192,"@id":"RegisterDManipHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444144,"/size":208,"@id":"SetMagnificationDesktopColorEffect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497696,"/size":32,"@id":"SetProgmanWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444064,"/size":208,"@id":"SetMagnificationDesktopColorEffect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497584,"/size":32,"@id":"SetProgmanWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144208,"/size":32,"@id":"SetRectEmpty"}

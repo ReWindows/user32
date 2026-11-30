@@ -6,8 +6,8 @@
 {"/rva":142800,"/size":16,"/vaddr":6442593744,"@id":"RealSetScrollInfo"}
 {"/rva":161056,"/size":16,"/vaddr":6442612000,"@id":"ReplyMessage"}
 {"/rva":143936,"/size":32,"/vaddr":6442594880,"@id":"SetRect"}
-{"/rva":476880,"/size":44,"/vaddr":6442927824,"@id":"UnlockUMHandleList"}
-{"/rva":311024,"/size":192,"/vaddr":6442761968,"@id":"WowServerLoadCreateCursorIcon"}
+{"/rva":476800,"/size":44,"/vaddr":6442927744,"@id":"UnlockUMHandleList"}
+{"/rva":310960,"/size":192,"/vaddr":6442761904,"@id":"WowServerLoadCreateCursorIcon"}
 {"/rva":532944,"/size":0,"/vaddr":6442983888,"@id":"__imp_CreateThread"}
 {"/rva":692432,"/size":0,"/vaddr":6443143376,"@id":"__imp_EdpSetSourceAppIdForClipboard"}
 {"/rva":538248,"/size":0,"/vaddr":6442989192,"@id":"__imp_NtUserCloseDesktop"}

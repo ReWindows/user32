@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":494112,"/size":28,"@id":"GetAwarenessFromDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494000,"/size":28,"@id":"GetAwarenessFromDpiAwarenessContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167352,"/size":68,"@id":"GetParentDialog"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62928,"/size":748,"@id":"RealGetSystemMetrics"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97396,"/size":236,"@id":"RegisterIMEClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306284,"/size":96,"@id":"ValidateMENUINFO"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505136,"/size":224,"@id":"__xxxClientCallNonMinUserCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219026,"/size":6,"@id":"memcmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306220,"/size":96,"@id":"ValidateMENUINFO"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505024,"/size":224,"@id":"__xxxClientCallNonMinUserCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219058,"/size":6,"@id":"memcmp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175464,"/size":344,"@id":"xxxMDIDestroy"}

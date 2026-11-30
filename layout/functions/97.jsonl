@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":109184,"/size":768,"@id":"CopyDibHdr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455756,"/size":264,"@id":"CreateLogSource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455676,"/size":264,"@id":"CreateLogSource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174592,"/size":32,"@id":"DwmLockScreenUpdates"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495820,"/size":964,"@id":"InnerGrayStringAorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495708,"/size":964,"@id":"InnerGrayStringAorW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174236,"/size":68,"@id":"RtlInitLargeAnsiString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475872,"/size":112,"@id":"_ValidatePointerTargetingInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219248,"/size":16,"@id":"__guard_ss_verify_sp_default"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475792,"/size":112,"@id":"_ValidatePointerTargetingInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219280,"/size":16,"@id":"__guard_ss_verify_sp_default"}

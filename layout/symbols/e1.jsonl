@@ -3,11 +3,11 @@
 {"/rva":93436,"/size":848,"/vaddr":6442544380,"@id":"CreateWindowInternal"}
 {"/rva":22000,"/size":128,"/vaddr":6442472944,"@id":"FillRect"}
 {"/rva":51456,"/size":768,"/vaddr":6442502400,"@id":"GetWindowData"}
-{"/rva":490944,"/size":32,"/vaddr":6442941888,"@id":"IMPGetIMEA"}
+{"/rva":490832,"/size":32,"/vaddr":6442941776,"@id":"IMPGetIMEA"}
 {"/rva":114112,"/size":928,"/vaddr":6442565056,"@id":"MixRGBA"}
 {"/rva":217296,"/size":0,"/vaddr":6442668240,"@id":"NtUserTrackMouseEvent"}
-{"/rva":465664,"/size":16,"/vaddr":6442916608,"@id":"RIMUpdateInputObserverRegistration"}
-{"/procedure_size":60,"/rva":219441,"/size":60,"/vaddr":6442670385,"@id":"_MonitorFromPoint$filt$1"}
+{"/rva":465584,"/size":16,"/vaddr":6442916528,"@id":"RIMUpdateInputObserverRegistration"}
+{"/procedure_size":60,"/rva":219473,"/size":60,"/vaddr":6442670417,"@id":"_MonitorFromPoint$filt$1"}
 {"/rva":532520,"/size":0,"/vaddr":6442983464,"@id":"__imp_FindResourceExA"}
 {"/rva":535248,"/size":0,"/vaddr":6442986192,"@id":"__imp_NtUserEnableScrollBar"}
 {"/rva":535048,"/size":0,"/vaddr":6442985992,"@id":"__imp_NtUserFunctionalizeDisplayConfig"}

@@ -5,8 +5,8 @@
 {"/rva":215312,"/size":16,"/vaddr":6442666256,"@id":"NtUserHiliteMenuItem"}
 {"/rva":216144,"/size":0,"/vaddr":6442667088,"@id":"NtUserRegisterHotKey"}
 {"/rva":171344,"/size":192,"/vaddr":6442622288,"@id":"RegisterDManipHook"}
-{"/rva":444144,"/size":208,"/vaddr":6442895088,"@id":"SetMagnificationDesktopColorEffect"}
-{"/rva":497696,"/size":32,"/vaddr":6442948640,"@id":"SetProgmanWindow"}
+{"/rva":444064,"/size":208,"/vaddr":6442895008,"@id":"SetMagnificationDesktopColorEffect"}
+{"/rva":497584,"/size":32,"/vaddr":6442948528,"@id":"SetProgmanWindow"}
 {"/rva":144208,"/size":32,"/vaddr":6442595152,"@id":"SetRectEmpty"}
 {"/rva":145216,"/size":96,"/vaddr":6442596160,"@id":"__fnINOUTLPWINDOWPOS"}
 {"/rva":692424,"/size":0,"/vaddr":6443143368,"@id":"__imp_EdpGetAppLockerUniqueAppIdentifier"}

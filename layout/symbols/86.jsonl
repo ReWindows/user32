@@ -1,11 +1,11 @@
-{"/rva":465360,"/size":0,"/vaddr":6442916304,"@id":"#ordinal1551"}
+{"/rva":465280,"/size":0,"/vaddr":6442916224,"@id":"#ordinal1551"}
 {"/rva":547544,"/size":0,"/vaddr":6442998488,"@id":"??_C@_0BG@NLBNDLKE@ImmSetCandidateWindow?$AA@"}
-{"/rva":509824,"/size":48,"/vaddr":6442960768,"@id":"BroadcastSystemMessageA"}
-{"/rva":349620,"/size":120,"/vaddr":6442800564,"@id":"ECIsCharNumeric"}
+{"/rva":509744,"/size":48,"/vaddr":6442960688,"@id":"BroadcastSystemMessageA"}
+{"/rva":349556,"/size":120,"/vaddr":6442800500,"@id":"ECIsCharNumeric"}
 {"/rva":9172,"/size":96,"/vaddr":6442460116,"@id":"GlobalToLocalAtom"}
-{"/rva":464600,"/size":520,"/vaddr":6442915544,"@id":"ParseReasonCode"}
-{"/rva":300968,"/size":0,"/vaddr":6442751912,"@id":"StringCbCopyA"}
-{"/procedure_size":28,"/rva":220352,"/size":28,"/vaddr":6442671296,"@id":"SystemParametersInfoA$fin$0"}
+{"/rva":464520,"/size":520,"/vaddr":6442915464,"@id":"ParseReasonCode"}
+{"/rva":300904,"/size":0,"/vaddr":6442751848,"@id":"StringCbCopyA"}
+{"/procedure_size":28,"/rva":220384,"/size":28,"/vaddr":6442671328,"@id":"SystemParametersInfoA$fin$0"}
 {"/rva":81088,"/size":368,"/vaddr":6442532032,"@id":"__ClientLoadLibrary"}
 {"/rva":532136,"/size":0,"/vaddr":6442983080,"@id":"__imp_GlobalAddAtomW"}
 {"/rva":532360,"/size":0,"/vaddr":6442983304,"@id":"__imp_HeapFree"}
@@ -15,5 +15,5 @@
 {"/rva":534792,"/size":0,"/vaddr":6442985736,"@id":"__imp_NtUserSetWindowsHookEx"}
 {"/rva":660832,"/size":0,"/vaddr":6443111776,"@id":"gcsDManipHook"}
 {"/rva":657520,"/size":0,"/vaddr":6443108464,"@id":"szDefaultHelpFileA"}
-{"/rva":438960,"/size":624,"/vaddr":6442889904,"@id":"xxxLbDir"}
+{"/rva":438880,"/size":624,"/vaddr":6442889824,"@id":"xxxLbDir"}
 {"/rva":532080,"/size":0,"/vaddr":6442983024,"@id":"api-ms-win-core-apiquery-l1-1-0_NULL_THUNK_DATA"}

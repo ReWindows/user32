@@ -4,9 +4,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":66032,"/size":264,"@id":"GetSystemMetricsForDpi"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215696,"/size":16,"@id":"IsTouchWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217088,"/size":16,"@id":"NtUserSetWindowPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465568,"/size":16,"@id":"RIMObserveNextInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465648,"/size":16,"@id":"RIMUnregisterForInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":393368,"/size":992,"@id":"SLDrawLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465488,"/size":16,"@id":"RIMObserveNextInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465568,"/size":16,"@id":"RIMUnregisterForInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393152,"/size":992,"@id":"SLDrawLine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189856,"/size":16,"@id":"SetClipboardViewer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219104,"/size":48,"@id":"__guard_ss_verify_failure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319423,"/size":36,"@id":"xxxCBGetTextHelper$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219136,"/size":48,"@id":"__guard_ss_verify_failure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319359,"/size":36,"@id":"xxxCBGetTextHelper$fin$0"}

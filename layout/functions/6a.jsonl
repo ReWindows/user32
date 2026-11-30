@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":309312,"/size":240,"@id":"CreateDialogParamA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309248,"/size":240,"@id":"CreateDialogParamA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213696,"/size":16,"@id":"DestroyMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358880,"/size":104,"@id":"ECGetEditDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358816,"/size":104,"@id":"ECGetEditDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28032,"/size":128,"@id":"FocusSetIMCContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5184,"/size":80,"@id":"GetPointerInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215136,"/size":16,"@id":"GetWindowCompositionAttribute"}

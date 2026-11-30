@@ -1,9 +1,9 @@
 {"/rva":547104,"/size":0,"/vaddr":6442998048,"@id":"??_C@_0BC@JMOFLDPH@CtfImmTIMActivate?$AA@"}
 {"/rva":547688,"/size":0,"/vaddr":6442998632,"@id":"??_C@_0L@JGAMEFKO@ImmLockIMC?$AA@"}
 {"/rva":171088,"/size":8,"/vaddr":6442622032,"@id":"CharLowerWStub"}
-{"/rva":436768,"/size":96,"/vaddr":6442887712,"@id":"DlgDirListW"}
+{"/rva":436688,"/size":96,"/vaddr":6442887632,"@id":"DlgDirListW"}
 {"/rva":15424,"/size":2368,"/vaddr":6442466368,"@id":"DrawTextExWorker"}
-{"/rva":308832,"/size":80,"/vaddr":6442759776,"@id":"GetPointerTouchInfoHistory"}
+{"/rva":308768,"/size":80,"/vaddr":6442759712,"@id":"GetPointerTouchInfoHistory"}
 {"/rva":213856,"/size":16,"/vaddr":6442664800,"@id":"NtUserDwmKernelShutdown"}
 {"/rva":214608,"/size":16,"/vaddr":6442665552,"@id":"NtUserGetListBoxInfo"}
 {"/rva":91248,"/size":92,"/vaddr":6442542192,"@id":"ReadFilePtrCopy"}

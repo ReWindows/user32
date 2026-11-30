@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":215888,"/size":16,"@id":"#ordinal2578"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306560,"/size":20,"@id":"DesktopWndProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306496,"/size":20,"@id":"DesktopWndProcW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178124,"/size":532,"@id":"MDISetMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217040,"/size":16,"@id":"NtUserSetWindowDisplayAffinity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470224,"/size":172,"@id":"PackAndPostMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307776,"/size":20,"@id":"ScrollBarWndProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470144,"/size":172,"@id":"PackAndPostMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307712,"/size":20,"@id":"ScrollBarWndProcW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174816,"/size":32,"@id":"ShowCursor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179944,"/size":100,"@id":"TextCopy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499104,"/size":32,"@id":"UnhookWindowsHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501344,"/size":64,"@id":"__ClientFreeDDEHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498992,"/size":32,"@id":"UnhookWindowsHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501232,"/size":64,"@id":"__ClientFreeDDEHandle"}

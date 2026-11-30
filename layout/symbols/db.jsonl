@@ -2,9 +2,9 @@
 {"/rva":545984,"/size":0,"/vaddr":6442996928,"@id":"??_C@_1BG@LEMKJAJM@?$AAG?$AAd?$AAi?$AAS?$AAc?$AAa?$AAl?$AAi?$AAn?$AAg?$AA?$AA@"}
 {"/rva":76664,"/size":136,"/vaddr":6442527608,"@id":"CommonOpenDesktop"}
 {"/rva":170864,"/size":0,"/vaddr":6442621808,"@id":"CountClipboardFormats"}
-{"/rva":323952,"/size":160,"/vaddr":6442774896,"@id":"DlgDirSelectComboBoxExA"}
-{"/rva":361560,"/size":92,"/vaddr":6442812504,"@id":"ECNextIch"}
-{"/rva":477500,"/size":148,"/vaddr":6442928444,"@id":"GetCurrentProcessName"}
+{"/rva":323888,"/size":160,"/vaddr":6442774832,"@id":"DlgDirSelectComboBoxExA"}
+{"/rva":361496,"/size":92,"/vaddr":6442812440,"@id":"ECNextIch"}
+{"/rva":477420,"/size":148,"/vaddr":6442928364,"@id":"GetCurrentProcessName"}
 {"/rva":215056,"/size":16,"/vaddr":6442666000,"@id":"NtUserGetTitleBarInfo"}
 {"/rva":216320,"/size":0,"/vaddr":6442667264,"@id":"NtUserRemoveMenu"}
 {"/rva":151520,"/size":0,"/vaddr":6442602464,"@id":"RegisterClipboardFormatW"}

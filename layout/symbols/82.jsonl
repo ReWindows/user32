@@ -1,10 +1,10 @@
 {"/rva":558832,"/size":0,"/vaddr":6443009776,"@id":"??_C@_1BC@OPKBGBJE@?$AAE?$AA0?$AA0?$AA1?$AA0?$AA4?$AA1?$AA2?$AA?$AA@"}
 {"/rva":14584,"/size":232,"/vaddr":6442465528,"@id":"DT_BreakAWord"}
-{"/rva":437088,"/size":444,"/vaddr":6442888032,"@id":"DlgDirSelectHelper"}
+{"/rva":437008,"/size":444,"/vaddr":6442887952,"@id":"DlgDirSelectHelper"}
 {"/rva":214240,"/size":0,"/vaddr":6442665184,"@id":"GetClipCursor"}
 {"/rva":215200,"/size":0,"/vaddr":6442666144,"@id":"GetWindowFeedbackSetting"}
-{"/rva":333144,"/size":284,"/vaddr":6442784088,"@id":"IsSeShutdownNameEnabled"}
-{"/rva":337832,"/size":288,"/vaddr":6442788776,"@id":"ProcessAsyncDDEMsg"}
+{"/rva":333080,"/size":284,"/vaddr":6442784024,"@id":"IsSeShutdownNameEnabled"}
+{"/rva":337768,"/size":288,"/vaddr":6442788712,"@id":"ProcessAsyncDDEMsg"}
 {"/rva":216096,"/size":16,"/vaddr":6442667040,"@id":"RedrawWindow"}
 {"/rva":172624,"/size":32,"/vaddr":6442623568,"@id":"SetPhysicalCursorPos"}
 {"/rva":168800,"/size":16,"/vaddr":6442619744,"@id":"SetThreadDesktopStub"}
@@ -12,5 +12,5 @@
 {"/rva":139504,"/size":0,"/vaddr":6442590448,"@id":"__fnINOUTLPSIZE"}
 {"/rva":535328,"/size":0,"/vaddr":6442986272,"@id":"__imp_NtMITCoreMsgKOpenConnectionTo"}
 {"/rva":552264,"/size":0,"/vaddr":6443003208,"@id":"afClassDWord"}
-{"/rva":175168,"/size":0,"/vaddr":6442626112,"@id":"dummyImmSystemHandler"}
+{"/rva":175104,"/size":0,"/vaddr":6442626048,"@id":"dummyImmSystemHandler"}
 {"/rva":660984,"/size":0,"/vaddr":6443111928,"@id":"gfLogonProcess"}

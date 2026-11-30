@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":477840,"/size":32,"@id":"AnimDec"}
-{"/cfg_edges":[],"/instructions":[],"/rva":332464,"/size":640,"@id":"DisplayExitWindowsWarnings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477760,"/size":32,"@id":"AnimDec"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332400,"/size":640,"@id":"DisplayExitWindowsWarnings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154640,"/size":192,"@id":"EnumDisplayDevicesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25796,"/size":76,"@id":"ImeMarkUsedContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390548,"/size":432,"@id":"MLSetCaretPosition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457904,"/size":48,"@id":"MessageBoxExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390332,"/size":432,"@id":"MLSetCaretPosition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457824,"/size":48,"@id":"MessageBoxExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217376,"/size":16,"@id":"NtUserUnlockWindowStation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497280,"/size":144,"@id":"RegisterClassWOWA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452848,"/size":64,"@id":"SetMenuInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497168,"/size":144,"@id":"RegisterClassWOWA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452768,"/size":64,"@id":"SetMenuInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157192,"/size":164,"@id":"_GetNextDlgTabItem"}

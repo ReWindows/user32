@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":312684,"/size":248,"@id":"ComboBoxDBCharHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312620,"/size":248,"@id":"ComboBoxDBCharHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87248,"/size":272,"@id":"CreateWindowInBand"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15280,"/size":48,"@id":"DrawTextExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359112,"/size":1080,"@id":"ECInsertText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359048,"/size":1080,"@id":"ECInsertText"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215856,"/size":16,"@id":"MenuItemFromPoint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178060,"/size":64,"@id":"RecalculateScrollRanges"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8288,"/size":304,"@id":"SendMessageTimeoutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520400,"/size":52,"@id":"_GetParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520320,"/size":52,"@id":"_GetParent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158400,"/size":80,"@id":"__fnHkINLPKBDLLHOOKSTRUCT"}

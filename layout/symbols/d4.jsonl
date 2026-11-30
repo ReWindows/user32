@@ -1,16 +1,16 @@
 {"/rva":547472,"/size":0,"/vaddr":6442998416,"@id":"??_C@_0BH@MCPHEKIJ@ImmSetConversionStatus?$AA@"}
 {"/rva":547008,"/size":0,"/vaddr":6442997952,"@id":"??_C@_0N@POMBGFBL@CtfImmNotify?$AA@"}
 {"/rva":548704,"/size":0,"/vaddr":6442999648,"@id":"??_C@_19GPGAIFNL@?$AA?4?$AAi?$AAc?$AAo?$AA?$AA@"}
-{"/rva":436084,"/size":444,"/vaddr":6442887028,"@id":"ChopText"}
+{"/rva":436004,"/size":444,"/vaddr":6442886948,"@id":"ChopText"}
 {"/rva":153168,"/size":32,"/vaddr":6442604112,"@id":"FindWindowW"}
 {"/rva":76512,"/size":152,"/vaddr":6442527456,"@id":"GetClassWord"}
 {"/rva":215376,"/size":0,"/vaddr":6442666320,"@id":"InitializeGenericHidInjection"}
-{"/rva":493520,"/size":0,"/vaddr":6442944464,"@id":"IsCharUpperW"}
-{"/rva":424280,"/size":52,"/vaddr":6442875224,"@id":"LBTermDC"}
+{"/rva":493408,"/size":0,"/vaddr":6442944352,"@id":"IsCharUpperW"}
+{"/rva":424200,"/size":52,"/vaddr":6442875144,"@id":"LBTermDC"}
 {"/rva":216048,"/size":0,"/vaddr":6442666992,"@id":"NtUserQueryBSDRWindow"}
 {"/rva":216224,"/size":16,"/vaddr":6442667168,"@id":"NtUserRegisterShellPTPListener"}
-{"/rva":465520,"/size":16,"/vaddr":6442916464,"@id":"RIMGetDevicePropertiesLockfree"}
-{"/rva":513568,"/size":308,"/vaddr":6442964512,"@id":"RemoveGaps"}
+{"/rva":465440,"/size":16,"/vaddr":6442916384,"@id":"RIMGetDevicePropertiesLockfree"}
+{"/rva":513488,"/size":308,"/vaddr":6442964432,"@id":"RemoveGaps"}
 {"/rva":150896,"/size":48,"/vaddr":6442601840,"@id":"ScrollDC"}
 {"/rva":217168,"/size":16,"/vaddr":6442668112,"@id":"ShowWindow"}
 {"/rva":158704,"/size":80,"/vaddr":6442609648,"@id":"__ClientImmProcessKey"}
@@ -23,4 +23,4 @@
 {"/rva":692240,"/size":0,"/vaddr":6443143184,"@id":"__imp_WinStationSendMessageW"}
 {"/rva":533712,"/size":0,"/vaddr":6442984656,"@id":"__imp_isspace"}
 {"/rva":657256,"/size":0,"/vaddr":6443108200,"@id":"pfnLocalSize"}
-{"/rva":592440,"/size":0,"/vaddr":6443043384,"@id":"api-ms-win-power-base-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":592424,"/size":0,"/vaddr":6443043368,"@id":"api-ms-win-power-base-l1-1-0_NULL_THUNK_DATA_DLB"}

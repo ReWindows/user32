@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":142800,"/size":16,"@id":"RealSetScrollInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161056,"/size":16,"@id":"ReplyMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143936,"/size":32,"@id":"SetRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476880,"/size":44,"@id":"UnlockUMHandleList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311024,"/size":192,"@id":"WowServerLoadCreateCursorIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476800,"/size":44,"@id":"UnlockUMHandleList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310960,"/size":192,"@id":"WowServerLoadCreateCursorIcon"}

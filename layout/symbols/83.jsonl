@@ -4,7 +4,7 @@
 {"/rva":213424,"/size":0,"/vaddr":6442664368,"@id":"CheckWindowThreadDesktop"}
 {"/rva":215152,"/size":0,"/vaddr":6442666096,"@id":"GetWindowCompositionInfo"}
 {"/rva":218420,"/size":78,"/vaddr":6442669364,"@id":"IsEdpUtilGetEnterpriseContextByProcessPresent"}
-{"/rva":475776,"/size":96,"/vaddr":6442926720,"@id":"PackTouchHitTestingProximityEvaluation"}
+{"/rva":475696,"/size":96,"/vaddr":6442926640,"@id":"PackTouchHitTestingProximityEvaluation"}
 {"/rva":216176,"/size":16,"/vaddr":6442667120,"@id":"RegisterRawInputDevices"}
 {"/rva":172304,"/size":0,"/vaddr":6442623248,"@id":"SetParent"}
 {"/rva":217184,"/size":16,"/vaddr":6442668128,"@id":"ShowWindowAsync"}

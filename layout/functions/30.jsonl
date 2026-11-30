@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":185420,"/size":104,"@id":"CreateLocalMemHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182928,"/size":224,"@id":"HFill"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297328,"/size":64,"@id":"NumToHexAscii"}
-{"/cfg_edges":[],"/instructions":[],"/rva":489936,"/size":176,"@id":"RealGetWindowClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297264,"/size":64,"@id":"NumToHexAscii"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489824,"/size":176,"@id":"RealGetWindowClass"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130340,"/size":140,"@id":"RtlWCSMessageWParamCharToMB"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26436,"/size":252,"@id":"SendRegisterMessageToClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318848,"/size":36,"@id":"xxxCBCompleteEditWindow$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318784,"/size":36,"@id":"xxxCBCompleteEditWindow$fin$1"}

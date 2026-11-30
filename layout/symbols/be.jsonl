@@ -1,8 +1,8 @@
-{"/rva":510160,"/size":236,"/vaddr":6442961104,"@id":"GetMenuItemInfoA"}
+{"/rva":510080,"/size":236,"/vaddr":6442961024,"@id":"GetMenuItemInfoA"}
 {"/rva":142896,"/size":256,"/vaddr":6442593840,"@id":"IsWindowUnicode"}
 {"/rva":180588,"/size":492,"/vaddr":6442631532,"@id":"MDIAddSysMenu"}
-{"/rva":385324,"/size":208,"/vaddr":6442836268,"@id":"MLLine"}
-{"/rva":407800,"/size":120,"/vaddr":6442858744,"@id":"PciiFromHandle"}
+{"/rva":385260,"/size":208,"/vaddr":6442836204,"@id":"MLLine"}
+{"/rva":407736,"/size":120,"/vaddr":6442858680,"@id":"PciiFromHandle"}
 {"/rva":154048,"/size":144,"/vaddr":6442604992,"@id":"SendMessageCallbackW"}
 {"/rva":159808,"/size":32,"/vaddr":6442610752,"@id":"SetWindowCompositionAttributeStub"}
 {"/rva":535584,"/size":0,"/vaddr":6442986528,"@id":"__imp_NtUserCallTwoParam"}

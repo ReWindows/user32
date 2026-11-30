@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":154352,"/size":288,"@id":"ChangeDispSettingsNotificationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514428,"/size":736,"@id":"DrawBox"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347804,"/size":128,"@id":"ECGetText"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517088,"/size":140,"@id":"FillTriangle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465776,"/size":16,"@id":"MITSetManipulationInputTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514348,"/size":736,"@id":"DrawBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347740,"/size":128,"@id":"ECGetText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517008,"/size":140,"@id":"FillTriangle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465696,"/size":16,"@id":"MITSetManipulationInputTarget"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216912,"/size":16,"@id":"NtUserSetProcessRestrictionExemption"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406608,"/size":416,"@id":"PrivateExtractIconExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406544,"/size":416,"@id":"PrivateExtractIconExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69136,"/size":240,"@id":"User32InitializeImmEntryTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217837,"/size":133,"@id":"__imp_load_PowerRegisterSuspendResumeNotification"}

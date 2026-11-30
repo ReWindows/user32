@@ -1,11 +1,12 @@
 {"/rva":550112,"/size":0,"/vaddr":6443001056,"@id":"??_C@_1GM@FDMABGB@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe@"}
 {"/rva":13168,"/size":36,"/vaddr":6442464112,"@id":"BroadcastSystemMessageW"}
+{"/rva":218760,"/size":40,"/vaddr":6442669704,"@id":"CheckBitmapBitsFitInMemoryBounds"}
 {"/rva":77344,"/size":304,"/vaddr":6442528288,"@id":"CliGetImeHotKeysFromRegistry"}
-{"/rva":300624,"/size":160,"/vaddr":6442751568,"@id":"EnableEnumProc"}
+{"/rva":300560,"/size":160,"/vaddr":6442751504,"@id":"EnableEnumProc"}
 {"/rva":161920,"/size":128,"/vaddr":6442612864,"@id":"GetMenuItemID"}
-{"/rva":308912,"/size":32,"/vaddr":6442759856,"@id":"RegisterPointerInputTarget"}
+{"/rva":308848,"/size":32,"/vaddr":6442759792,"@id":"RegisterPointerInputTarget"}
 {"/rva":174480,"/size":32,"/vaddr":6442625424,"@id":"SetTaskmanWindow"}
-{"/rva":310832,"/size":192,"/vaddr":6442761776,"@id":"WOWLoadBitmapA"}
+{"/rva":310768,"/size":192,"/vaddr":6442761712,"@id":"WOWLoadBitmapA"}
 {"/rva":535176,"/size":0,"/vaddr":6442986120,"@id":"__imp_NtUserPostThreadMessage"}
 {"/rva":536696,"/size":0,"/vaddr":6442987640,"@id":"__imp_NtUserSetCoreWindowPartner"}
 {"/rva":534712,"/size":0,"/vaddr":6442985656,"@id":"__imp_NtUserSetProcessUIAccessZorder"}

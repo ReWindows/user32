@@ -1,13 +1,13 @@
 {"/rva":557512,"/size":0,"/vaddr":6443008456,"@id":"??_C@_0BB@LGBABCDD@RegisterDragDrop?$AA@"}
 {"/rva":547352,"/size":0,"/vaddr":6442998296,"@id":"??_C@_0BE@NEOMLMGC@ImmSetActiveContext?$AA@"}
 {"/rva":548624,"/size":0,"/vaddr":6442999568,"@id":"??_C@_15KNBIKKIN@?$AA?$CF?$AAd?$AA?$AA@"}
-{"/rva":467840,"/size":428,"/vaddr":6442918784,"@id":"ClRespUnadviseAck"}
+{"/rva":467760,"/size":428,"/vaddr":6442918704,"@id":"ClRespUnadviseAck"}
 {"/rva":559352,"/size":0,"/vaddr":6443010296,"@id":"GUID_VIDEO_SUBGROUP"}
-{"/rva":411040,"/size":176,"/vaddr":6442861984,"@id":"InternalFreeDataHandle"}
-{"/rva":444576,"/size":352,"/vaddr":6442895520,"@id":"MDIActivateDlgInit"}
+{"/rva":410976,"/size":176,"/vaddr":6442861920,"@id":"InternalFreeDataHandle"}
+{"/rva":444496,"/size":352,"/vaddr":6442895440,"@id":"MDIActivateDlgInit"}
 {"/rva":214656,"/size":16,"/vaddr":6442665600,"@id":"NtUserGetMenuItemRect"}
 {"/rva":72300,"/size":584,"/vaddr":6442523244,"@id":"ParseDpiAwarenessElement"}
-{"/rva":399892,"/size":660,"/vaddr":6442850836,"@id":"SLMouseToIch"}
+{"/rva":399676,"/size":660,"/vaddr":6442850620,"@id":"SLMouseToIch"}
 {"/rva":55948,"/size":60,"/vaddr":6442506892,"@id":"SetValidatedThreadDpiAwarenessContext"}
 {"/rva":537560,"/size":0,"/vaddr":6442988504,"@id":"__imp_NtUserGetPrecisionTouchPadConfiguration"}
 {"/rva":534392,"/size":0,"/vaddr":6442985336,"@id":"__imp_NtUserUpdateInputContext"}

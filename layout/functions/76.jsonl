@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":207500,"/size":404,"@id":"BuildUserDefinedReasonArray"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413136,"/size":64,"@id":"GetLpszItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":402848,"/size":160,"@id":"MLGetLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413356,"/size":52,"@id":"GetLpszItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402784,"/size":160,"@id":"MLGetLine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216720,"/size":16,"@id":"NtUserSetGestureConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217584,"/size":16,"@id":"NtUserWindowFromPoint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4336,"/size":160,"@id":"SetDlgItemInt"}

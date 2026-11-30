@@ -1,11 +1,11 @@
 {"/rva":548584,"/size":0,"/vaddr":6442999528,"@id":"??_C@_1CG@OGNFGGLN@?$AAk?$AAe?$AAy?$AAb?$AAo?$AAa?$AAr?$AAd?$AAl?$AAa?$AAy?$AAo?$AAu?$AAt?$AA?4?$AAi?$AAn?$AAi?$AA?$AA@"}
-{"/rva":327536,"/size":256,"/vaddr":6442778480,"@id":"DdeConnect"}
-{"/rva":371200,"/size":144,"/vaddr":6442822144,"@id":"EditWndProcA"}
+{"/rva":327472,"/size":256,"/vaddr":6442778416,"@id":"DdeConnect"}
+{"/rva":371136,"/size":144,"/vaddr":6442822080,"@id":"EditWndProcA"}
 {"/rva":212336,"/size":16,"/vaddr":6442663280,"@id":"IsCharAlphaNumericAStub"}
-{"/rva":440496,"/size":144,"/vaddr":6442891440,"@id":"LBSetCItemFullMax"}
-{"/rva":391416,"/size":176,"/vaddr":6442842360,"@id":"MLUpdateiCaretLine"}
+{"/rva":440416,"/size":144,"/vaddr":6442891360,"@id":"LBSetCItemFullMax"}
+{"/rva":391200,"/size":176,"/vaddr":6442842144,"@id":"MLUpdateiCaretLine"}
 {"/rva":216160,"/size":16,"/vaddr":6442667104,"@id":"RegisterPointerDeviceNotifications"}
-{"/rva":512400,"/size":48,"/vaddr":6442963344,"@id":"SetDisplayConfig"}
+{"/rva":512320,"/size":48,"/vaddr":6442963264,"@id":"SetDisplayConfig"}
 {"/rva":151328,"/size":32,"/vaddr":6442602272,"@id":"SetTimer"}
 {"/rva":217568,"/size":16,"/vaddr":6442668512,"@id":"WindowFromPhysicalPoint"}
 {"/rva":531168,"/size":0,"/vaddr":6442982112,"@id":"__imp_GetMapMode"}

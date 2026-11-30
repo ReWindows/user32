@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":213552,"/size":16,"@id":"#ordinal2621"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303864,"/size":216,"@id":"AllocGestureDataCopy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303800,"/size":216,"@id":"AllocGestureDataCopy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71540,"/size":76,"@id":"CheckForGdiScalingIFEO"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13728,"/size":576,"@id":"DrawStateW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491008,"/size":32,"@id":"IMPQueryIMEA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490896,"/size":32,"@id":"IMPQueryIMEA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28528,"/size":820,"@id":"ImeSetContextHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217600,"/size":16,"@id":"NtUserMessageCall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216208,"/size":16,"@id":"NtUserRegisterSessionPort"}

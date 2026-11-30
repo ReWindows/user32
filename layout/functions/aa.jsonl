@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":155600,"/size":48,"@id":"__ClientWOWGetProcModule"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81664,"/size":160,"@id":"__fnOUTSTRING"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217825,"/size":12,"@id":"__imp_load_PowerSettingUnregisterNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219032,"/size":6,"@id":"memcpy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418652,"/size":212,"@id":"xxxLBInitStorage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219064,"/size":6,"@id":"memcpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418572,"/size":212,"@id":"xxxLBInitStorage"}

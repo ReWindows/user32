@@ -2,9 +2,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":212352,"/size":32,"@id":"CharUpperBuffA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203324,"/size":212,"@id":"DrawPushButton"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9268,"/size":160,"@id":"MakeInstSpecificAtom"}
-{"/cfg_edges":[],"/instructions":[],"/rva":402256,"/size":232,"@id":"SLSetCaretPosition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402192,"/size":232,"@id":"SLSetCaretPosition"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188448,"/size":144,"@id":"SetPropA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129168,"/size":176,"@id":"_PeekMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504272,"/size":160,"@id":"__fnINCNTOUTSTRINGNULL"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504800,"/size":80,"@id":"__xxxClientCallDefaultInputHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219072,"/size":32,"@id":"_guard_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504688,"/size":80,"@id":"__xxxClientCallDefaultInputHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219104,"/size":32,"@id":"_guard_dispatch_icall_nop"}

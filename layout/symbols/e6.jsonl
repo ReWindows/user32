@@ -1,8 +1,8 @@
-{"/rva":494512,"/size":0,"/vaddr":6442945456,"@id":"#ordinal2700"}
-{"/rva":493472,"/size":0,"/vaddr":6442944416,"@id":"IsCharLowerA"}
+{"/rva":494400,"/size":0,"/vaddr":6442945344,"@id":"#ordinal2700"}
+{"/rva":493360,"/size":0,"/vaddr":6442944304,"@id":"IsCharLowerA"}
 {"/rva":215824,"/size":0,"/vaddr":6442666768,"@id":"LogicalToPhysicalPoint"}
 {"/rva":217616,"/size":16,"/vaddr":6442668560,"@id":"NtUserRealInternalGetMessage"}
-{"/rva":465472,"/size":16,"/vaddr":6442916416,"@id":"RIMGetDevicePreparsedData"}
+{"/rva":465392,"/size":16,"/vaddr":6442916336,"@id":"RIMGetDevicePreparsedData"}
 {"/rva":172784,"/size":96,"/vaddr":6442623728,"@id":"RIMRegisterForInput"}
 {"/rva":165032,"/size":104,"/vaddr":6442615976,"@id":"RegisterDeviceNotificationWorker"}
 {"/rva":73392,"/size":2112,"/vaddr":6442524336,"@id":"_InitializeImmEntryTable"}

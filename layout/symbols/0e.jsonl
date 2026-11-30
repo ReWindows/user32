@@ -4,6 +4,6 @@
 {"/rva":532416,"/size":0,"/vaddr":6442983360,"@id":"__imp_LocalReAlloc"}
 {"/rva":537944,"/size":0,"/vaddr":6442988888,"@id":"__imp_NtUserEnumDisplayMonitors"}
 {"/rva":536544,"/size":0,"/vaddr":6442987488,"@id":"__imp_NtUserSetProcessInteractionFlags"}
-{"/rva":175168,"/size":0,"/vaddr":6442626112,"@id":"dummyImmSetCompositionStringAW"}
+{"/rva":175104,"/size":0,"/vaddr":6442626048,"@id":"dummyImmSetCompositionStringAW"}
 {"/rva":660088,"/size":0,"/vaddr":6443111032,"@id":"pfnFindResourceExA"}
-{"/rva":437640,"/size":1320,"/vaddr":6442888584,"@id":"xxxDlgDirListHelper"}
+{"/rva":437560,"/size":1320,"/vaddr":6442888504,"@id":"xxxDlgDirListHelper"}

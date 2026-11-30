@@ -1,9 +1,9 @@
 {"/rva":214000,"/size":0,"/vaddr":6442664944,"@id":"#ordinal2544"}
 {"/rva":134144,"/size":128,"/vaddr":6442585088,"@id":"CheckMenuItem"}
-{"/rva":500640,"/size":16,"/vaddr":6442951584,"@id":"DispatchLocalAlloc"}
+{"/rva":500528,"/size":16,"/vaddr":6442951472,"@id":"DispatchLocalAlloc"}
 {"/rva":189536,"/size":48,"/vaddr":6442640480,"@id":"FrameRect"}
 {"/rva":155712,"/size":80,"/vaddr":6442606656,"@id":"InSendMessage"}
-{"/rva":412764,"/size":172,"/vaddr":6442863708,"@id":"ParseInstSpecificAtom"}
+{"/rva":412700,"/size":172,"/vaddr":6442863644,"@id":"ParseInstSpecificAtom"}
 {"/rva":117564,"/size":148,"/vaddr":6442568508,"@id":"_LoadKeyboardLayoutEx"}
 {"/rva":532712,"/size":0,"/vaddr":6442983656,"@id":"__imp_GetCPInfo"}
 {"/rva":533440,"/size":0,"/vaddr":6442984384,"@id":"__imp_GetSystemDirectoryW"}
@@ -13,9 +13,9 @@
 {"/rva":536024,"/size":0,"/vaddr":6442986968,"@id":"__imp_NtUserRealWaitMessageEx"}
 {"/rva":536864,"/size":0,"/vaddr":6442987808,"@id":"__imp_NtUserRegisterTouchHitTestingWindow"}
 {"/rva":217656,"/size":0,"/vaddr":6442668600,"@id":"__tailMerge_api_ms_win_power_setting_l1_1_0_dll"}
-{"/rva":505760,"/size":80,"/vaddr":6442956704,"@id":"__xxxClientUpdateDpi"}
+{"/rva":505648,"/size":80,"/vaddr":6442956592,"@id":"__xxxClientUpdateDpi"}
 {"/rva":559056,"/size":0,"/vaddr":6443010000,"@id":"aiClassWow"}
-{"/rva":175168,"/size":0,"/vaddr":6442626112,"@id":"dummyImmSetCompositionFontW"}
+{"/rva":175104,"/size":0,"/vaddr":6442626048,"@id":"dummyImmSetCompositionFontW"}
 {"/rva":660024,"/size":0,"/vaddr":6443110968,"@id":"gEventSource"}
 {"/rva":660576,"/size":0,"/vaddr":6443111520,"@id":"ghmodUserApiHook"}
-{"/rva":323076,"/size":310,"/vaddr":6442774020,"@id":"xxxCBUpdateListBoxWindow"}
+{"/rva":323012,"/size":310,"/vaddr":6442773956,"@id":"xxxCBUpdateListBoxWindow"}

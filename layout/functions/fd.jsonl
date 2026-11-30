@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":506112,"/size":48,"@id":"GetAltTabInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506000,"/size":48,"@id":"GetAltTabInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97632,"/size":64,"@id":"LoadCursorA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385144,"/size":180,"@id":"MLKillFocus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385080,"/size":180,"@id":"MLKillFocus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128528,"/size":304,"@id":"PeekMessageA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67016,"/size":64,"@id":"_GetClassLongPtr"}

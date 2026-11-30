@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":213920,"/size":16,"@id":"#ordinal2510"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162048,"/size":176,"@id":"CheckRadioButton"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349740,"/size":468,"@id":"ECNcCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349676,"/size":468,"@id":"ECNcCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66960,"/size":56,"@id":"GetClassLongPtrW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307424,"/size":20,"@id":"MenuWndProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307360,"/size":20,"@id":"MenuWndProcW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164876,"/size":100,"@id":"ReadChunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397956,"/size":1080,"@id":"SLKeyDown"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497664,"/size":32,"@id":"SetProcessDefaultLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512144,"/size":96,"@id":"SetWindowTextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397740,"/size":1080,"@id":"SLKeyDown"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497552,"/size":32,"@id":"SetProcessDefaultLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512064,"/size":96,"@id":"SetWindowTextA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151232,"/size":96,"@id":"__fnOUTLPCOMBOBOXINFO"}

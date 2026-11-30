@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":13204,"/size":524,"@id":"BroadcastSystemMessageWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422256,"/size":124,"@id":"Compare"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336400,"/size":80,"@id":"DdeGetLastError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422176,"/size":124,"@id":"Compare"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336336,"/size":80,"@id":"DdeGetLastError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214048,"/size":16,"@id":"EndDeferWindowPosEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22128,"/size":128,"@id":"GetCurrentThreadDesktopHwnd"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31836,"/size":260,"@id":"GetDPIScreenRect"}
@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":216608,"/size":16,"@id":"NtUserSetCursorContents"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138288,"/size":816,"@id":"RealSystemParametersInfoA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121148,"/size":212,"@id":"StringCchCatW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509440,"/size":144,"@id":"fnINPAINTCLIPBRD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509360,"/size":144,"@id":"fnINPAINTCLIPBRD"}

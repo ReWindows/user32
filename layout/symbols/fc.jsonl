@@ -1,11 +1,11 @@
-{"/rva":509744,"/size":80,"/vaddr":6442960688,"@id":"AppendMenuA"}
+{"/rva":509664,"/size":80,"/vaddr":6442960608,"@id":"AppendMenuA"}
 {"/rva":172880,"/size":12,"/vaddr":6442623824,"@id":"DestroyCaret"}
 {"/rva":56512,"/size":64,"/vaddr":6442507456,"@id":"GetNaturalInputHandler"}
-{"/rva":308592,"/size":80,"/vaddr":6442759536,"@id":"GetPointerPenInfo"}
+{"/rva":308528,"/size":80,"/vaddr":6442759472,"@id":"GetPointerPenInfo"}
 {"/rva":215440,"/size":0,"/vaddr":6442666384,"@id":"InitializeTouchInjection"}
 {"/rva":214624,"/size":16,"/vaddr":6442665568,"@id":"NtUserMagGetContextInformation"}
 {"/rva":94348,"/size":772,"/vaddr":6442545292,"@id":"RegisterClassExWOWW"}
-{"/rva":621628,"/size":0,"/vaddr":6443072572,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-1"}
+{"/rva":621612,"/size":0,"/vaddr":6443072556,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-1"}
 {"/rva":159712,"/size":96,"/vaddr":6442610656,"@id":"__fnINOUTLPSCROLLINFO"}
 {"/rva":658984,"/size":0,"/vaddr":6443109928,"@id":"__hmod__MSIMG32_dll"}
 {"/rva":532008,"/size":0,"/vaddr":6442982952,"@id":"__imp_GetDeviceCaps"}

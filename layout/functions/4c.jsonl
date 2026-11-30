@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":494080,"/size":32,"@id":"#ordinal2575"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493968,"/size":32,"@id":"#ordinal2575"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155648,"/size":32,"@id":"#ordinal2599"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106652,"/size":68,"@id":"BitmapSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452816,"/size":32,"@id":"GetMenuContextHelpId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452736,"/size":32,"@id":"GetMenuContextHelpId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172892,"/size":84,"@id":"InitializeCsrUserPfn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115328,"/size":416,"@id":"LoadAcc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449392,"/size":80,"@id":"MDIClientWndProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449312,"/size":80,"@id":"MDIClientWndProcA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187564,"/size":212,"@id":"MDICompleteChildCreation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5296,"/size":32,"@id":"ValidateRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195440,"/size":144,"@id":"__ClientExtTextOutW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212480,"/size":328,"@id":"__report_gsfailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429516,"/size":776,"@id":"xxxLBoxCtlCharInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429436,"/size":776,"@id":"xxxLBoxCtlCharInput"}
