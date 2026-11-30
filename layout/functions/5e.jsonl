@@ -1,12 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":440192,"/size":20,"@id":"#ordinal2568"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209888,"/size":48,"@id":"?AdjustQsBits@@YAKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367740,"/size":228,"@id":"?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342696,"/size":83,"@id":"?IsSelected@@YAHPEAUtagLBIV@@HI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313324,"/size":136,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_CustomKeyboardProfiles@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":590816,"/size":252,"@id":"?SBPosFromPx@Scrollbar@@YAHQEAUtagSBCALC@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442000,"/size":128,"@id":"CreateMDIWindowW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478368,"/size":16,"@id":"NtUserSetMirrorRendering"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361888,"/size":80,"@id":"SendDlgItemMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":627200,"/size":160,"@id":"__ClientCopyDDEIn1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":627792,"/size":80,"@id":"__ClientGetDDEHookData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479700,"/size":18,"@id":"__imp_load_PowerWriteACValueIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53168,"/size":288,"@id":"SendDlgItemMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17119,"/size":18,"@id":"__imp_load_ExitWindowsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25627,"/size":18,"@id":"__imp_load_KillTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20565,"/size":18,"@id":"__imp_load_LockWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34594,"/size":18,"@id":"__imp_load_RIMGetDevicePropertiesLockfree"}

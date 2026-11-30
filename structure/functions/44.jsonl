@@ -1,6 +1,6 @@
-{"@id":"#ordinal2653","symbol_ids":["#ordinal2653","NtUserGetPointerProprietaryId"]}
-{"@id":"?ECResultStrHandler@@YAHPEAUtagED@@@Z","symbol_ids":["?ECResultStrHandler@@YAHPEAUtagED@@@Z"]}
-{"@id":"?_BeginIfHookedUserApiHook@@YAHXZ","symbol_ids":["?_BeginIfHookedUserApiHook@@YAHXZ"]}
-{"@id":"DlgDirListW","symbol_ids":["DlgDirListW"]}
-{"@id":"DrawTextExWorker","symbol_ids":["DrawTextExWorker"]}
-{"@id":"GetPointerTouchInfoHistory","symbol_ids":["GetPointerTouchInfoHistory"]}
+{"@id":"DlgDirListW","symbol_ids":["DlgDirListW","DlgDirListW_Forwarder"]}
+{"@id":"__imp_load_EvaluateProximityToPolygon","symbol_ids":["__imp_load_EvaluateProximityToPolygon"]}
+{"@id":"__imp_load_GetLastInputInfo","symbol_ids":["__imp_load_GetLastInputInfo"]}
+{"@id":"__imp_load_SetDoubleClickTime","symbol_ids":["__imp_load_SetDoubleClickTime"]}
+{"@id":"__imp_load_TrackMouseEvent","symbol_ids":["__imp_load_TrackMouseEvent"]}
+{"@id":"__imp_load_UnlockWindowStation","symbol_ids":["__imp_load_UnlockWindowStation"]}

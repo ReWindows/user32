@@ -1,11 +1,6 @@
-{"@id":"#ordinal2622","symbol_ids":["#ordinal2622","NtUserSetTargetForResourceBrokering"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DefaultKeyboardInputProfile@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DefaultKeyboardInputProfile@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","wil::details::FeatureImpl<__WilFeatureTraits_Feature_DefaultKeyboardInputProfile>::GetCachedFeatureEnabledState"]}
-{"@id":"?REBASESHAREDPTR@@YAPEAXPEAX@Z","symbol_ids":["?REBASESHAREDPTR@@YAPEAXPEAX@Z"]}
-{"@id":"?Scale824@@YAXPEAKPEAEJ1JHHHH1JHHJJ@Z","symbol_ids":["?Scale824@@YAXPEAKPEAEJ1JHHHH1JHHJJ@Z"]}
-{"@id":"?xxxSetFrameTitle@@YAXPEAUtagWND@@0PEAG@Z","symbol_ids":["?xxxSetFrameTitle@@YAXPEAUtagWND@@0PEAG@Z"]}
-{"@id":"GetKeyNameTextW","symbol_ids":["GetKeyNameTextW"]}
-{"@id":"GetProcessDefaultLayout","symbol_ids":["GetProcessDefaultLayout"]}
-{"@id":"ToAsciiEx","symbol_ids":["ToAsciiEx"]}
-{"@id":"WPP_SF_ddsdddd","symbol_ids":["WPP_SF_ddsdddd"]}
-{"@id":"WPP_SF_qddddddd","symbol_ids":["WPP_SF_qddddddd"]}
-{"@id":"wil_details_GetCurrentFeatureEnabledState","symbol_ids":["wil_details_GetCurrentFeatureEnabledState"]}
+{"@id":"GetKeyNameTextW","symbol_ids":["GetKeyNameTextW","GetKeyNameTextW_Forwarder"]}
+{"@id":"GetProcessDefaultLayout","symbol_ids":["GetProcessDefaultLayout","GetProcessDefaultLayout_Forwarder"]}
+{"@id":"IsInitializeInputDeviceInjectionPresent","symbol_ids":["IsInitializeInputDeviceInjectionPresent","IsInitializePointerDeviceInjectionPresent","IsInjectDeviceInputPresent","IsInjectKeyboardInputPresent","IsInjectMouseInputPresent","IsInjectPointerInputPresent","IsRIMAddInputObserverPresent","IsRIMFreeInputBufferPresent","IsRIMGetDevicePreparsedDataLockfreePresent","IsRIMGetDevicePreparsedDataPresent","IsRIMGetDevicePropertiesLockfreePresent","IsRIMGetDevicePropertiesPresent","IsRIMObserveNextInputPresent","IsRIMOnPnpNotificationPresent","IsRIMReadInputPresent","IsRIMRegisterForInputPresent","IsRIMRemoveInputObserverPresent","IsRIMUnregisterForInputPresent","IsRIMUpdateInputObserverRegistrationPresent","IsRemoveInjectionDevicePresent","IsSetFeatureReportResponsePresent"]}
+{"@id":"ToAsciiEx","symbol_ids":["ToAsciiEx","ToAsciiEx_Forwarder"]}
+{"@id":"__imp_load_MessageBeep","symbol_ids":["__imp_load_MessageBeep"]}
+{"@id":"__imp_load_RIMRegisterForInput","symbol_ids":["__imp_load_RIMRegisterForInput"]}

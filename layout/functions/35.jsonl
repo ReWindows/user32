@@ -1,9 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":476272,"/size":16,"@id":"#ordinal2803"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306468,"/size":356,"@id":"?CliGetImeHotKeysFromRegistry@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435912,"/size":184,"@id":"?SLKillFocus@@YAXPEAUtagED@@PEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":622932,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_UxAccOptimization@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":636998,"/size":21,"@id":"GetWindowLongA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478448,"/size":16,"@id":"NtUserSetProcessRestrictionExemption"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433008,"/size":416,"@id":"PrivateExtractIconExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161520,"/size":256,"@id":"User32InitializeImmEntryTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479646,"/size":18,"@id":"__imp_load_PowerRegisterSuspendResumeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21752,"/size":205,"@id":"IsCopyRectPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221200,"/size":256,"@id":"RIMOnAsyncPnpWorkNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31664,"/size":139,"@id":"__imp_load_GetDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26252,"/size":18,"@id":"__imp_load_GetPropA"}
