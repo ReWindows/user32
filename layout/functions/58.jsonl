@@ -1,4 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":6624,"/size":272,"@id":"CharToOemW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28320,"/size":256,"@id":"GetClipboardFormatNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26384,"/size":240,"@id":"OpenClipboard"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113281,"/size":18,"@id":"__imp_load_FrameRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178164,"/size":131,"@id":"?ClearUserApiHook@@YAHPEAUHINSTANCE__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182884,"/size":106,"@id":"?DeleteClientClipboardHandle@@YAHPEAU_HANDLENODE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527112,"/size":160,"@id":"?FreeUMHandleEntry@@YAXPEAUtagUMHANDLELIST@@PEAUtagUMHANDLEENTRY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188784,"/size":16,"@id":"?GetHookType@?$CBaseLocalHook@$02@@UEBAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568036,"/size":524,"@id":"?GetMenuItemInfoInternalA@@YAHPEAUHMENU__@@IHPEAUtagMENUITEMINFOW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370652,"/size":544,"@id":"?_ClientCopyDDEIn1@@YAKPEAXPEAUtagINTDDEINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465640,"/size":200,"@id":"?xxxLBBlockHilite@@YAXPEAUtagLBIV@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509872,"/size":112,"@id":"CharToOemW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362944,"/size":480,"@id":"DrawTextExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541504,"/size":176,"@id":"GetClipboardFormatNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182672,"/size":52,"@id":"OpenClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106628,"/size":96,"@id":"StringVPrintfWorkerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562048,"/size":128,"@id":"__ClientPSMTextOut"}

@@ -1,3 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":53104,"/size":272,"@id":"GetMonitorInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74208,"/size":256,"@id":"SetWindowLongPtrA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107578,"/size":139,"@id":"__imp_load_TrackPopupMenuEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393964,"/size":284,"@id":"?ECResetTextInfo@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401188,"/size":320,"@id":"?NextWordCallBack@@YAXPEAUtagED@@KHPEAK1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374116,"/size":476,"@id":"?RepositionDescendants@@YAPEAXPEAXPEAUtagWND@@UtagSIZE@@2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216608,"/size":16,"@id":"CheckProcessSession"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169248,"/size":160,"@id":"GetMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135696,"/size":736,"@id":"GetMonitorInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557648,"/size":32,"@id":"SetDoubleClickTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187184,"/size":32,"@id":"SetWindowLongPtrA"}
