@@ -1,5 +1,8 @@
-{"@id":"IsDestroyCursorPresent","symbol_ids":["IsDestroyCursorPresent","IsGetClipCursorPresent","IsGetCursorInfoPresent","IsGetCursorPresent","IsLoadCursorAPresent","IsLoadCursorWPresent","IsSetCursorPresent","IsShowCursorPresent"]}
-{"@id":"__DllMainCRTStartup","symbol_ids":["__DllMainCRTStartup"]}
-{"@id":"__imp_load_DrawFocusRect","symbol_ids":["__imp_load_DrawFocusRect"]}
-{"@id":"__imp_load_GetWindowDpiAwarenessContext","symbol_ids":["__imp_load_GetWindowDpiAwarenessContext"]}
-{"@id":"__imp_load_ReleaseDC","symbol_ids":["__imp_load_ReleaseDC"]}
+{"@id":"#ordinal2584","symbol_ids":["#ordinal2584","EnableModernAppWindowKeyboardIntercept"]}
+{"@id":"?EnsureSubscribedToFeatureConfigurationChanges@details@wil@@YAIXZ","symbol_ids":["?EnsureSubscribedToFeatureConfigurationChanges@details@wil@@YAIXZ"]}
+{"@id":"?GetLastErrorFailHr@details@wil@@YAJXZ","symbol_ids":["?GetLastErrorFailHr@details@wil@@YAJXZ"]}
+{"@id":"?GetNextHook@?$CBaseLocalHook@$02@@UEBAPEAVILocalHook@@XZ","symbol_ids":["?GetNextHook@?$CBaseLocalHook@$02@@UEBAPEAVILocalHook@@XZ","?GetNextHook@?$CBaseLocalHook@$03@@UEBAPEAVILocalHook@@XZ","?GetNextHook@?$CBaseLocalHook@$06@@UEBAPEAVILocalHook@@XZ"]}
+{"@id":"?InitClsMenuNameW@@YAHPEAUtagCLSMENUNAME@@PEBGPEAU_IN_STRING@@@Z","symbol_ids":["?InitClsMenuNameW@@YAHPEAUtagCLSMENUNAME@@PEBGPEAU_IN_STRING@@@Z"]}
+{"@id":"?MB_CalcDialogSize@@YAXPEAUtagMONITOR@@PEAUHDC__@@PEAU_MSGBOXDATA@@HHHHPEAH333@Z","symbol_ids":["?MB_CalcDialogSize@@YAXPEAUtagMONITOR@@PEAUHDC__@@PEAU_MSGBOXDATA@@HHHHPEAH333@Z"]}
+{"@id":"?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z","symbol_ids":["?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"]}
+{"@id":"NtUserUndelegateInput","symbol_ids":["NtUserUndelegateInput","UndelegateInput"]}

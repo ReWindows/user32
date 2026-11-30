@@ -1,6 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":61584,"/size":272,"@id":"IsChild"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93232,"/size":256,"@id":"RIMGetDevicePreparsedDataLockfree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113634,"/size":18,"@id":"__imp_load_GetCapture"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116259,"/size":18,"@id":"__imp_load_GetClassInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118132,"/size":18,"@id":"__imp_load_GetPointerDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105084,"/size":18,"@id":"__imp_load_SetCaretBlinkTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322192,"/size":48,"@id":"#ordinal2524"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312436,"/size":232,"@id":"?BNMultiExtent@@YAXGPEAUHDC__@@PEAUtagRECT@@PEAGHPEAH3@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64976,"/size":916,"@id":"?GetWindowData@@YA_KPEAUtagWND@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484304,"/size":80,"@id":"?MDIClientWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418360,"/size":344,"@id":"?MLPaint@@YAXPEAUtagED@@PEAUHDC__@@PEAUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427600,"/size":312,"@id":"?SLGetClipRect@@YAXPEAUtagED@@PEAUHDC__@@KHPEAUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15136,"/size":120,"@id":"CreateDialogIndirectParamAorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81904,"/size":104,"@id":"IsChild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208016,"/size":1684,"@id":"RecordShutdownReason"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114160,"/size":56,"@id":"StrEqualIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170656,"/size":812,"@id":"wvsprintfW"}
