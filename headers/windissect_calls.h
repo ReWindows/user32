@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 555364948U || rva >= image_size) return nullptr;
+if (live_timestamp != 4055678606U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "39a7302d0a62cecba069fa137817efb92132546ce53b00476bf4faaf7705e5c5"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "1284d00cca957a76bd40ea829dc667fda73c298dad56ad97d95c8db65527c95d"; }
 
 // RVA 0x3717C; ?MBToWCSEx@@YAHGPEBDHPEAPEAGHH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_MBToWCSEx(std::uint16_t p0, const void* p1, std::int32_t p2, void* p3, std::int32_t p4, std::int32_t p5) {
