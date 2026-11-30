@@ -1,5 +1,7 @@
+{"@id":"?<lambda_invoker_cdecl>@<lambda_5035b992506f4af81a770c5842624510>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_5035b992506f4af81a770c5842624510>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"]}
 {"@id":"??0UserWindowPropMangerClassA@@AEAA@XZ","symbol_ids":["??0UserWindowPropMangerClassA@@AEAA@XZ","??0UserWindowPropMangerClassW@@AEAA@XZ"]}
 {"@id":"?GetThreadDefCursorSize@@YAHXZ","symbol_ids":["?GetThreadDefCursorSize@@YAHXZ","GetThreadDefCursorSize"]}
 {"@id":"?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z","symbol_ids":["?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z"]}
 {"@id":"?SetFeKeyboardFlags@@YAXGPEAUtagFE_KEYBOARDS@@@Z","symbol_ids":["?SetFeKeyboardFlags@@YAXGPEAUtagFE_KEYBOARDS@@@Z"]}
+{"@id":"?WilApi_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","symbol_ids":["?WilApi_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"]}
 {"@id":"?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z","symbol_ids":["?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z"]}
