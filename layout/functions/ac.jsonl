@@ -1,7 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":26720,"/size":256,"@id":"FindWindowExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136836,"/size":84,"@id":"IsCheckRadioButtonPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150840,"/size":84,"@id":"IsClipCursorPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140787,"/size":18,"@id":"__imp_load_CreateAcceleratorTableW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149062,"/size":18,"@id":"__imp_load_DisplayConfigSetDeviceInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140967,"/size":18,"@id":"__imp_load_GetKeyboardType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149206,"/size":18,"@id":"__imp_load_GetMonitorInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477952,"/size":80,"@id":"#ordinal1552"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153120,"/size":40,"@id":"??$DisplayDelete@UDISPLAYCONFIG_PATH_INFO_INTERNAL@@@@YAXPEAUDISPLAYCONFIG_PATH_INFO_INTERNAL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19192,"/size":68,"@id":"?LBEvent@@YAXPEAUtagLBIV@@IH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432396,"/size":112,"@id":"?LBGetScrollFlags@@YAKPEAUtagLBIV@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515456,"/size":56,"@id":"?SetWindowState@@YAXPEAUtagWND@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516384,"/size":32,"@id":"AllowForegroundActivation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458144,"/size":160,"@id":"ChangeMenuW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208848,"/size":16,"@id":"ExcludeUpdateRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157776,"/size":192,"@id":"FindWindowExW"}

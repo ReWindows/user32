@@ -1,5 +1,12 @@
-{"@id":"DialogBoxParamA","symbol_ids":["DialogBoxParamA","DialogBoxParamA_Forwarder"]}
-{"@id":"GetDC","symbol_ids":["GetDC","GetDC_Forwarder"]}
-{"@id":"GetDlgCtrlID","symbol_ids":["GetDlgCtrlID","GetDlgCtrlID_Forwarder"]}
-{"@id":"KillTimer","symbol_ids":["KillTimer","KillTimer_Forwarder"]}
-{"@id":"PrintWindow","symbol_ids":["PrintWindow","PrintWindow_Forwarder"]}
+{"@id":"?QueryFeatureOverride@@YAHIPEAW4reg_FeatureEnabledState@@@Z","symbol_ids":["?QueryFeatureOverride@@YAHIPEAW4reg_FeatureEnabledState@@@Z"]}
+{"@id":"?fnINPAINTCLIPBRD@@YA_JPEAUHWND__@@I_K_J1KH@Z","symbol_ids":["?fnINPAINTCLIPBRD@@YA_JPEAUHWND__@@I_K_J1KH@Z","?fnINSIZECLIPBRD@@YA_JPEAUHWND__@@I_K_J1KH@Z"]}
+{"@id":"DefDlgProcWorker","symbol_ids":["DefDlgProcWorker"]}
+{"@id":"DestroyReasons","symbol_ids":["DestroyReasons"]}
+{"@id":"DialogBoxParamA","symbol_ids":["DialogBoxParamA"]}
+{"@id":"GetDC","symbol_ids":["GetDC"]}
+{"@id":"GetDlgCtrlID","symbol_ids":["GetDlgCtrlID"]}
+{"@id":"KillTimer","symbol_ids":["KillTimer","NtUserKillTimer"]}
+{"@id":"NtUserTrackPopupMenuEx","symbol_ids":["NtUserTrackPopupMenuEx","TrackPopupMenuEx"]}
+{"@id":"RegisterDeviceNotificationW$filt$0","symbol_ids":["RegisterDeviceNotificationW$filt$0"]}
+{"@id":"SystemParametersInfoForDpi","symbol_ids":["SystemParametersInfoForDpi"]}
+{"@id":"__xxxClientCallDitThread","symbol_ids":["__xxxClientCallDitThread"]}

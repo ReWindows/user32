@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":133610,"/size":18,"@id":"__imp_load_ChildWindowFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58540,"/size":190,"@id":"?CopyBmp@@YAPEAUHBITMAP__@@PEAU1@HHI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503368,"/size":104,"@id":"?StringDuplicateA@@YAPEADPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199968,"/size":256,"@id":"CreateCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177344,"/size":16,"@id":"MITSetInputDelegationMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212688,"/size":12,"@id":"NtUserRealWaitMessageEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520624,"/size":32,"@id":"UserRealizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220032,"/size":21,"@id":"`LoadCursorIconFromFileMap'::`1'::filt$1"}

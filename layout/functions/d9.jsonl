@@ -1,5 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":95920,"/size":240,"@id":"#ordinal2529"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63568,"/size":240,"@id":"GetMenuState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29456,"/size":240,"@id":"UnhookWindowsHookEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153534,"/size":34,"@id":"__DllMainCRTStartup$filt$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146098,"/size":18,"@id":"__imp_load_GetClipboardAccessToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208416,"/size":16,"@id":"#ordinal2529"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209456,"/size":16,"@id":"#ordinal2559"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449156,"/size":168,"@id":"?CItemInWindowVarOwnerDraw@@YAHPEAUtagLBIV@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169792,"/size":24,"@id":"?CallNext@?$CBaseLocalHook@$03@@UEAA_JH_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122560,"/size":652,"@id":"?CommonCreateWindowStation@@YAPEAUHWINSTA__@@PEAU_UNICODE_STRING@@KKPEAU_SECURITY_ATTRIBUTES@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206300,"/size":244,"@id":"?GetRemoteInputLanguage@@YAHPEAG0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187920,"/size":100,"@id":"GetMenuState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182240,"/size":80,"@id":"GetTaskmanWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175776,"/size":48,"@id":"UnhookWindowsHookEx"}

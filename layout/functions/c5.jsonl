@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":84336,"/size":224,"@id":"ReleaseDwmHitTestWaiters"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82288,"/size":256,"@id":"WinHelpA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134330,"/size":18,"@id":"__imp_load_PeekMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147194,"/size":18,"@id":"__imp_load_RegisterTouchPadCapable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450192,"/size":160,"@id":"#ordinal2002"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168840,"/size":120,"@id":"?_SetWindowsHookEx@@YAPEAUHHOOK__@@PEAXPEAGKHP6A_JXZK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211472,"/size":16,"@id":"NtUserSetClassWord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196320,"/size":368,"@id":"WinHelpA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216098,"/size":21,"@id":"`BitmapFromDIB'::`1'::filt$0"}
