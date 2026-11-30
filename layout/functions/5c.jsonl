@@ -1,5 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":76208,"/size":256,"@id":"GetTouchInputInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23552,"/size":256,"@id":"GetWindowLongPtrA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123058,"/size":133,"@id":"__imp_load_LoadImageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124517,"/size":12,"@id":"__imp_load_LoadKeyboardLayoutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125969,"/size":133,"@id":"__imp_load_UnpackDDElParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426796,"/size":440,"@id":"?ChopText@@YAPEAGPEAUtagWND@@HPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431568,"/size":264,"@id":"?LBSetTabStops@@YAHPEAUtagLBIV@@IPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365120,"/size":280,"@id":"?MLChangeSelection@@YAXPEAUtagED@@PEAUHDC__@@KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309284,"/size":84,"@id":"?xxxCBGetTextLengthHelper@@YAJPEAUtagCBox@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300112,"/size":48,"@id":"CreateIconFromResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194960,"/size":16,"@id":"DwmKernelStartup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359552,"/size":3056,"@id":"EditWndProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302208,"/size":48,"@id":"GetTouchInputInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88752,"/size":272,"@id":"GetWindowLongPtrA"}

@@ -1,5 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":126260,"/size":80,"@id":"IsFlashWindowExPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5664,"/size":240,"@id":"RegisterWindowMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":92992,"/size":256,"@id":"SystemParametersInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132711,"/size":12,"@id":"__imp_load_RIMUnregisterForInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126747,"/size":12,"@id":"__imp_load_SetScrollPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303200,"/size":176,"@id":"?ComboBoxWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398532,"/size":388,"@id":"?CopyDDEData@@YAPEAXPEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57328,"/size":48,"@id":"?GetIcoCurBpp@@YAKI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176636,"/size":69,"@id":"?MDIRemoveSysMenu@@YAHPEAUHMENU__@@PEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365996,"/size":688,"@id":"?MLDeleteText@@YAKPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60824,"/size":204,"@id":"?ScaleDPIRect@@YAXPEAUtagRECT@@0GGUtagPOINT@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312996,"/size":188,"@id":"?xxxPressButton@@YAXPEAUtagCBox@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198336,"/size":16,"@id":"NtUserSetSystemMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133696,"/size":320,"@id":"SystemParametersInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74736,"/size":84,"@id":"_GetClientRect"}

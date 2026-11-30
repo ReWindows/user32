@@ -1,4 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29280,"/size":256,"@id":"RealGetWindowClassW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127012,"/size":12,"@id":"__imp_load_GetClipboardData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118530,"/size":12,"@id":"__imp_load_GetCursorPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117348,"/size":213,"@id":"__security_init_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197728,"/size":16,"@id":"#ordinal2556"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339668,"/size":120,"@id":"?ECIsCharNumeric@@YAHPEAUtagED@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145448,"/size":168,"@id":"CategoryMaskFromEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194768,"/size":16,"@id":"DestroyDCompositionHwndTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153248,"/size":48,"@id":"GetDpiForMonitorInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147856,"/size":48,"@id":"RealGetWindowClassW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298048,"/size":32,"@id":"RegisterPointerInputTargetEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517280,"/size":51,"@id":"SdcCompat::DisplayConfigModeSortSdcv1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151200,"/size":80,"@id":"TranslateMessageEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200067,"/size":12,"@id":"__imp_load_EdpIsUIPolicyEvaluationEnabledForThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194060,"/size":212,"@id":"__security_init_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203487,"/size":21,"@id":"`ReadFilePtrCopy'::`1'::filt$0"}

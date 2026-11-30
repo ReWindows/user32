@@ -1,5 +1,7 @@
-{"@id":"GetKeyboardLayout","symbol_ids":["GetKeyboardLayout","GetKeyboardLayout_Forwarder"]}
-{"@id":"GetMenuItemInfoW","symbol_ids":["GetMenuItemInfoW","GetMenuItemInfoW_Forwarder"]}
-{"@id":"PackDDElParam","symbol_ids":["PackDDElParam","PackDDElParam_Forwarder"]}
-{"@id":"__imp_load_EnumDisplayDevicesW","symbol_ids":["__imp_load_EnumDisplayDevicesW"]}
-{"@id":"__imp_load_RemoveMenu","symbol_ids":["__imp_load_RemoveMenu"]}
+{"@id":"?RtlLoadObjectFromDIBFile@@YAPEAXPEBGPEAGKKI@Z","symbol_ids":["?RtlLoadObjectFromDIBFile@@YAPEAXPEBGPEAGKKI@Z","RtlLoadObjectFromDIBFile"]}
+{"@id":"?_ValidatePointerTargetingInput@@YAHPEBUtagTOUCH_HIT_TESTING_INPUT@@@Z","symbol_ids":["?_ValidatePointerTargetingInput@@YAHPEBUtagTOUCH_HIT_TESTING_INPUT@@@Z"]}
+{"@id":"?xxxLBSetFont@@YAXPEAUtagLBIV@@PEAXH@Z","symbol_ids":["?xxxLBSetFont@@YAXPEAUtagLBIV@@PEAXH@Z"]}
+{"@id":"GetKeyboardLayout","symbol_ids":["GetKeyboardLayout"]}
+{"@id":"GetMenuItemInfoW","symbol_ids":["GetMenuItemInfoW"]}
+{"@id":"PackDDElParam","symbol_ids":["PackDDElParam"]}
+{"@id":"`ConvertDIBIcon'::`1'::filt$0","symbol_ids":["`ConvertDIBIcon'::`1'::filt$0"]}
