@@ -5,6 +5,7 @@
 {"@id":"RIMReadInput","symbol_ids":["RIMReadInput","RIMReadInput_Forwarder"]}
 {"@id":"SetClipboardData","symbol_ids":["SetClipboardData","SetClipboardData_Forwarder"]}
 {"@id":"SetMessageExtraInfo","symbol_ids":["SetMessageExtraInfo","SetMessageExtraInfo_Forwarder"]}
+{"@id":"__imp_load_GetPointerTouchpadInfoHistory","symbol_ids":["__imp_load_GetPointerTouchpadInfoHistory"]}
 {"@id":"__imp_load_IsRectEmpty","symbol_ids":["__imp_load_IsRectEmpty"]}
 {"@id":"__imp_load_SetActiveWindow","symbol_ids":["__imp_load_SetActiveWindow"]}
 {"@id":"wsprintfW","symbol_ids":["wsprintfW"]}

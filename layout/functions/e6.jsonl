@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":177888,"/size":272,"@id":"LogicalToPhysicalPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220640,"/size":288,"@id":"RIMGetDevicePreparsedData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223280,"/size":400,"@id":"RIMRegisterForInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26846,"/size":18,"@id":"__imp_load_SetTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178480,"/size":272,"@id":"LogicalToPhysicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221232,"/size":288,"@id":"RIMGetDevicePreparsedData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223872,"/size":400,"@id":"RIMRegisterForInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26882,"/size":18,"@id":"__imp_load_SetTimer"}

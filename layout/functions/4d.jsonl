@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":92288,"/size":256,"@id":"DispatchMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149600,"/size":256,"@id":"DisplayConfigGetDeviceInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167936,"/size":256,"@id":"GetForegroundWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168192,"/size":272,"@id":"GetGUIThreadInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129728,"/size":256,"@id":"GetShellChangeNotifyWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115360,"/size":272,"@id":"RegisterTouchWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92336,"/size":256,"@id":"DispatchMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150192,"/size":256,"@id":"DisplayConfigGetDeviceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168528,"/size":256,"@id":"GetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168784,"/size":272,"@id":"GetGUIThreadInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130320,"/size":256,"@id":"GetShellChangeNotifyWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115408,"/size":272,"@id":"RegisterTouchWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10470,"/size":18,"@id":"__imp_load_GetIconInfoExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6443,"/size":18,"@id":"__imp_load_OemToCharW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15417,"/size":18,"@id":"__imp_load_SendMessageTimeoutA"}

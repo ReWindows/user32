@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":98960,"/size":288,"@id":"SendNotifyMessageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25681,"/size":18,"@id":"__imp_load_GetWindowTrackInfoAsync"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99008,"/size":288,"@id":"SendNotifyMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25717,"/size":18,"@id":"__imp_load_GetWindowTrackInfoAsync"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16975,"/size":18,"@id":"__imp_load_GrayStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20884,"/size":18,"@id":"__imp_load_IsShellManagedWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31125,"/size":18,"@id":"__imp_load_LoadCursorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20920,"/size":18,"@id":"__imp_load_IsShellManagedWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31161,"/size":18,"@id":"__imp_load_LoadCursorW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14694,"/size":18,"@id":"__imp_load_PeekMessageA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16229,"/size":18,"@id":"__imp_load_UnregisterDeviceNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230768,"/size":64,"@id":"__security_check_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231360,"/size":64,"@id":"__security_check_cookie"}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":157328,"/size":304,"@id":"CallWindowProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67328,"/size":272,"@id":"CopyAcceleratorTableA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28646,"/size":18,"@id":"__imp_load_GetClassLongW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157920,"/size":304,"@id":"CallWindowProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67376,"/size":272,"@id":"CopyAcceleratorTableA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28682,"/size":18,"@id":"__imp_load_GetClassLongW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17425,"/size":18,"@id":"__imp_load_WaitForInputIdle"}

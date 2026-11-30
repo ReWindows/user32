@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":148720,"/size":304,"@id":"ChangeDisplaySettingsExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36592,"/size":256,"@id":"HideCaret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94960,"/size":288,"@id":"PostMessageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21770,"/size":18,"@id":"__imp_load_DefRawInputProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149312,"/size":304,"@id":"ChangeDisplaySettingsExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36640,"/size":256,"@id":"HideCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95008,"/size":288,"@id":"PostMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21806,"/size":18,"@id":"__imp_load_DefRawInputProc"}

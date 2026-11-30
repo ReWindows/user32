@@ -1,4 +1,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":15868,"/size":84,"@id":"IsDrawAnimatedRectsPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89136,"/size":272,"@id":"SetMenuDefaultItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188288,"/size":272,"@id":"TranslateMDISysAccel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89184,"/size":272,"@id":"SetMenuDefaultItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188880,"/size":272,"@id":"TranslateMDISysAccel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11779,"/size":18,"@id":"__imp_load_GetKeyNameTextW"}

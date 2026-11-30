@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":62560,"/size":256,"@id":"CreateIconIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26324,"/size":18,"@id":"__imp_load_AdjustWindowRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27453,"/size":18,"@id":"__imp_load_GetDpiForWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33383,"/size":18,"@id":"__imp_load_RegisterPointerDeviceNotifications"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62608,"/size":256,"@id":"CreateIconIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26360,"/size":18,"@id":"__imp_load_AdjustWindowRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27489,"/size":18,"@id":"__imp_load_GetDpiForWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33419,"/size":18,"@id":"__imp_load_RegisterPointerDeviceNotifications"}

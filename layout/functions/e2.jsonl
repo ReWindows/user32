@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":135184,"/size":272,"@id":"#ordinal2506"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200800,"/size":320,"@id":"CreateDesktopW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93632,"/size":256,"@id":"GetQueueStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135776,"/size":272,"@id":"#ordinal2506"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201392,"/size":320,"@id":"CreateDesktopW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93680,"/size":256,"@id":"GetQueueStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19052,"/size":84,"@id":"IsGetShellChangeNotifyWindowPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7679,"/size":18,"@id":"__imp_load_CreateDialogParamA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35492,"/size":18,"@id":"__imp_load_RIMOnAsyncPnpWorkNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35528,"/size":18,"@id":"__imp_load_RIMOnAsyncPnpWorkNotification"}

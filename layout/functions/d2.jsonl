@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":123136,"/size":272,"@id":"RegisterPowerSettingNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99248,"/size":288,"@id":"SendNotifyMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183024,"/size":288,"@id":"SetLayeredWindowAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117616,"/size":288,"@id":"SetScrollInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26036,"/size":18,"@id":"__imp_load_GetProcessDefaultLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123184,"/size":272,"@id":"RegisterPowerSettingNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99296,"/size":288,"@id":"SendNotifyMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183616,"/size":288,"@id":"SetLayeredWindowAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117664,"/size":288,"@id":"SetScrollInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26072,"/size":18,"@id":"__imp_load_GetProcessDefaultLayout"}

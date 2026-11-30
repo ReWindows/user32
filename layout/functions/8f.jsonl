@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":160848,"/size":288,"@id":"DefWindowProcA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64272,"/size":272,"@id":"GetIconInfoExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85792,"/size":288,"@id":"InsertMenuItemA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161440,"/size":288,"@id":"DefWindowProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64320,"/size":272,"@id":"GetIconInfoExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85840,"/size":288,"@id":"InsertMenuItemA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14127,"/size":18,"@id":"__imp_load_GetSystemMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27242,"/size":18,"@id":"__imp_load_LockSetForegroundWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21082,"/size":18,"@id":"__imp_load_RegisterTouchpadCapableWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27723,"/size":18,"@id":"__imp_load_RemovePropA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27278,"/size":18,"@id":"__imp_load_LockSetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21118,"/size":18,"@id":"__imp_load_RegisterTouchpadCapableWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27759,"/size":18,"@id":"__imp_load_RemovePropA"}

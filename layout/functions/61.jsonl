@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":44480,"/size":304,"@id":"DialogBoxParamA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207808,"/size":256,"@id":"GetDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48192,"/size":256,"@id":"GetDlgCtrlID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32112,"/size":205,"@id":"IsSetProcessDpiAwarenessContextPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177088,"/size":272,"@id":"KillTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59200,"/size":272,"@id":"PrintWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24050,"/size":18,"@id":"__imp_load_ChangeDisplaySettingsExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44528,"/size":304,"@id":"DialogBoxParamA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208400,"/size":256,"@id":"GetDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48240,"/size":256,"@id":"GetDlgCtrlID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32148,"/size":205,"@id":"IsSetProcessDpiAwarenessContextPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177680,"/size":272,"@id":"KillTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59248,"/size":272,"@id":"PrintWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24086,"/size":18,"@id":"__imp_load_ChangeDisplaySettingsExA"}

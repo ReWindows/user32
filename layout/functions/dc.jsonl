@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":61376,"/size":256,"@id":"CopyIcon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213072,"/size":272,"@id":"GetPointerDevices"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214992,"/size":272,"@id":"GetPointerType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61424,"/size":256,"@id":"CopyIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213664,"/size":272,"@id":"GetPointerDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215584,"/size":272,"@id":"GetPointerType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8324,"/size":84,"@id":"IsDrawEdgePresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223936,"/size":272,"@id":"RIMSetExtendedDeviceProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90560,"/size":272,"@id":"SetMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211488,"/size":256,"@id":"SetThreadDpiAwarenessContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136752,"/size":272,"@id":"SetWindowBand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121040,"/size":288,"@id":"WinHelpW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224528,"/size":272,"@id":"RIMSetExtendedDeviceProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90608,"/size":272,"@id":"SetMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212080,"/size":256,"@id":"SetThreadDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137344,"/size":272,"@id":"SetWindowBand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121088,"/size":288,"@id":"WinHelpW"}

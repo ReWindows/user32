@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":24592,"/size":84,"@id":"IsClientToScreenPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114816,"/size":272,"@id":"RegisterDeviceNotificationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28803,"/size":18,"@id":"__imp_load_SetClassLongA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30587,"/size":18,"@id":"__imp_load_SetThreadDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24628,"/size":84,"@id":"IsClientToScreenPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114864,"/size":272,"@id":"RegisterDeviceNotificationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28839,"/size":18,"@id":"__imp_load_SetClassLongA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30623,"/size":18,"@id":"__imp_load_SetThreadDesktop"}

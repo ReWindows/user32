@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":16669,"/size":18,"@id":"__imp_load_EnableScrollBar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6389,"/size":18,"@id":"__imp_load_OemToCharA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6461,"/size":18,"@id":"__imp_load_OemToCharBuffA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29055,"/size":18,"@id":"__imp_load_RegisterClassExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20830,"/size":18,"@id":"__imp_load_RegisterNaturalInputHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21064,"/size":18,"@id":"__imp_load_UpdatePerUserSystemParameters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29091,"/size":18,"@id":"__imp_load_RegisterClassExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20866,"/size":18,"@id":"__imp_load_RegisterNaturalInputHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21100,"/size":18,"@id":"__imp_load_UpdatePerUserSystemParameters"}

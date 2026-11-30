@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35540,"/size":12,"@id":"ApiSetQueryApiSetPresence"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148448,"/size":272,"@id":"ChangeDisplaySettingsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35576,"/size":24,"@id":"ApiSetQueryApiSetPresence"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149040,"/size":272,"@id":"ChangeDisplaySettingsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12804,"/size":84,"@id":"IsGetMenuInfoPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221200,"/size":272,"@id":"RIMGetDeviceProperties"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221792,"/size":272,"@id":"RIMGetDeviceProperties"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17443,"/size":18,"@id":"__imp_load_CloseGestureInfoHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26558,"/size":18,"@id":"__imp_load_IsChild"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22119,"/size":18,"@id":"__imp_load_UnionRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26594,"/size":18,"@id":"__imp_load_IsChild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22155,"/size":18,"@id":"__imp_load_UnionRect"}

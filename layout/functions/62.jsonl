@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":207536,"/size":272,"@id":"GetDCEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188016,"/size":272,"@id":"SwitchToThisWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29525,"/size":18,"@id":"__imp_load_OpenDesktopA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208128,"/size":272,"@id":"GetDCEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188608,"/size":272,"@id":"SwitchToThisWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29561,"/size":18,"@id":"__imp_load_OpenDesktopA"}

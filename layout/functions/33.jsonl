@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":125280,"/size":272,"@id":"#ordinal2610"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81616,"/size":272,"@id":"GetMenuDefaultItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230528,"/size":68,"@id":"__delayLoadHelper2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20246,"/size":18,"@id":"__imp_load_GetModernAppWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125328,"/size":272,"@id":"#ordinal2610"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81664,"/size":272,"@id":"GetMenuDefaultItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231120,"/size":68,"@id":"__delayLoadHelper2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20385,"/size":18,"@id":"__imp_load_GetModernAppWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16175,"/size":18,"@id":"__imp_load_GetTabbedTextExtentA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28610,"/size":18,"@id":"__imp_load_UnregisterClassA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28646,"/size":18,"@id":"__imp_load_UnregisterClassA"}

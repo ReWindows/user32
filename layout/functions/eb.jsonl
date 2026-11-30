@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":39264,"/size":272,"@id":"OemToCharBuffW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75920,"/size":320,"@id":"ToUnicodeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39312,"/size":272,"@id":"OemToCharBuffW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75968,"/size":320,"@id":"ToUnicodeEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7571,"/size":18,"@id":"__imp_load_CheckDlgButton"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28965,"/size":18,"@id":"__imp_load_GetClassInfoExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29001,"/size":18,"@id":"__imp_load_GetClassInfoExA"}

@@ -7,4 +7,5 @@
 {"@id":"__imp_load_DestroyCursor","symbol_ids":["__imp_load_DestroyCursor"]}
 {"@id":"__imp_load_GetKeyState","symbol_ids":["__imp_load_GetKeyState"]}
 {"@id":"__imp_load_GetMenuStringW","symbol_ids":["__imp_load_GetMenuStringW"]}
+{"@id":"__imp_load_GetPointerTouchpadInfo","symbol_ids":["__imp_load_GetPointerTouchpadInfo"]}
 {"@id":"__imp_load_LogicalToPhysicalPointForPerMonitorDPI","symbol_ids":["__imp_load_LogicalToPhysicalPointForPerMonitorDPI"]}
