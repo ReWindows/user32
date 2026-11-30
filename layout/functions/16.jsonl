@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":319864,"/size":264,"@id":"CallWindowProcAorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320040,"/size":280,"@id":"CallWindowProcAorW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7108,"/size":76,"@id":"CvtDec"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109408,"/size":700,"@id":"GetWindowWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201936,"/size":16,"@id":"NtGdiD3dContextDestroy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204320,"/size":16,"@id":"NtGdiDdDDISetVidPnSourceOwner1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206112,"/size":16,"@id":"NtGdiEngTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502864,"/size":176,"@id":"PowerSuspendResumeCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148704,"/size":112,"@id":"__fnHkINLPMSLLHOOKSTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110192,"/size":700,"@id":"GetWindowWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202736,"/size":16,"@id":"NtGdiD3dContextDestroy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205120,"/size":16,"@id":"NtGdiDdDDISetVidPnSourceOwner1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206912,"/size":16,"@id":"NtGdiEngTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503136,"/size":176,"@id":"PowerSuspendResumeCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149504,"/size":112,"@id":"__fnHkINLPMSLLHOOKSTRUCT"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":32980,"/size":284,"@id":"Convert1BppToMonoBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102212,"/size":528,"@id":"LoadNaturalInputHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200400,"/size":16,"@id":"NtDCompositionConnectPipe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203664,"/size":16,"@id":"NtGdiDdDDIOutputDuplGetFrameInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205728,"/size":16,"@id":"NtGdiEngCheckAbort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208128,"/size":16,"@id":"NtGdiStartDoc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199808,"/size":16,"@id":"NtUserUnhookWinEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102996,"/size":528,"@id":"LoadNaturalInputHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201200,"/size":16,"@id":"NtDCompositionConnectPipe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204464,"/size":16,"@id":"NtGdiDdDDIOutputDuplGetFrameInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206528,"/size":16,"@id":"NtGdiEngCheckAbort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208928,"/size":16,"@id":"NtGdiStartDoc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200608,"/size":16,"@id":"NtUserUnhookWinEvent"}

@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":485580,"/size":276,"@id":"BltColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110704,"/size":344,"@id":"GetPropW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200256,"/size":16,"@id":"NtCreateCompositionInputSink"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202848,"/size":16,"@id":"NtGdiDdDDIEnumAdapters"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197280,"/size":16,"@id":"NtGdiGetRgnBox"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198016,"/size":16,"@id":"NtUserSetWindowFNID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":420668,"/size":184,"@id":"SLCalcStringWidth"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118064,"/size":64,"@id":"__fnHkINLPMOUSEHOOKSTRUCTEX"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485852,"/size":276,"@id":"BltColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111488,"/size":344,"@id":"GetPropW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201056,"/size":16,"@id":"NtCreateCompositionInputSink"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203648,"/size":16,"@id":"NtGdiDdDDIEnumAdapters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198080,"/size":16,"@id":"NtGdiGetRgnBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198816,"/size":16,"@id":"NtUserSetWindowFNID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420704,"/size":184,"@id":"SLCalcStringWidth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118864,"/size":64,"@id":"__fnHkINLPMOUSEHOOKSTRUCTEX"}
