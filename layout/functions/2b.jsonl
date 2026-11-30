@@ -1,1 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":67072,"/size":240,"@id":"SetActiveWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360416,"/size":640,"@id":"?DDEMLClientWndProc@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":232023,"/size":21,"@id":"GetSubMenu$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543216,"/size":32,"@id":"IsCharLowerW"}

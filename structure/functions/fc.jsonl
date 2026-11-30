@@ -1,5 +1,10 @@
-{"@id":"AppendMenuA","symbol_ids":["AppendMenuA","ArrangeIconicWindows","CallMsgFilterA","CloseTouchInputHandle","CopyAcceleratorTableA","DefFrameProcA","DefFrameProcW","DefMDIChildProcA","DefMDIChildProcW","DelegateInput","DlgDirListA","DlgDirListComboBoxA","DlgDirListComboBoxW","DlgDirListW","DlgDirSelectComboBoxExA","DlgDirSelectComboBoxExW","DlgDirSelectExA","DlgDirSelectExW","DrawMenuBar","DrawStateA","DrawStateW","DrawTextA","EnumDesktopsA","EnumWindowStationsA","ExcludeUpdateRgn","FindWindowExA","FlashWindow","GetDisplayAutoRotationPreferences","GetDlgItemTextA","GetInputDesktop","GetMenuCheckMarkDimensions","GetMenuContextHelpId","GetNextDlgGroupItem","GetOpenClipboardWindow","GetProcessUIContextInformation","GetPropA","GetScrollRange","GetTabbedTextExtentA","GetTabbedTextExtentW","GetWindowContextHelpId","GetWindowTextLengthA","GrayStringA","GrayStringW","HandleDelegatedInput","HiliteMenuItem","InsertMenuA","IsGUIThread","LoadAcceleratorsA","LoadMenuIndirectA","LoadMenuIndirectW","LookupIconIdFromDirectory","OemToCharBuffA","OpenIcon","RegisterClassExA","RegisterTouchWindow","RemovePropA","ReuseDDElParam","SendNotifyMessageA","SetCoreWindow","SetMenuContextHelpId","SetMenuItemBitmaps","SetProcessRestrictionExemption","SetWinEventHook","SetWindowContextHelpId","SetWindowsHookExA","TranslateAcceleratorA","TranslateMDISysAccel","UnhookWinEvent","wvsprintfW"]}
-{"@id":"DestroyCaret","symbol_ids":["DestroyCaret","DestroyCaret_Forwarder"]}
-{"@id":"GetPointerPenInfo","symbol_ids":["GetPointerPenInfo","GetPointerPenInfo_Forwarder"]}
-{"@id":"InitializeTouchInjection","symbol_ids":["InitializeTouchInjection","InitializeTouchInjection_Forwarder"]}
-{"@id":"__imp_load_PostThreadMessageW","symbol_ids":["__imp_load_PostThreadMessageW"]}
+{"@id":"?Call@CMouseHook@@UEAA_JH_K_J@Z","symbol_ids":["?Call@CMouseHook@@UEAA_JH_K_J@Z"]}
+{"@id":"?ECMergeUndoInsertInfo@@YAXPEAUtagUNDO@@KK@Z","symbol_ids":["?ECMergeUndoInsertInfo@@YAXPEAUtagUNDO@@KK@Z"]}
+{"@id":"?EnumPwndDlgChildProc@@YAHPEAUtagWND@@_J@Z","symbol_ids":["?EnumPwndDlgChildProc@@YAHPEAUtagWND@@_J@Z"]}
+{"@id":"?wil_details_GetCurrentFeatureEnabledState@@YA?ATwil_details_FeatureStateCache@@PEBUwil_details_FeatureDescriptor@@PEAH@Z","symbol_ids":["?wil_details_GetCurrentFeatureEnabledState@@YA?ATwil_details_FeatureStateCache@@PEBUwil_details_FeatureDescriptor@@PEAH@Z"]}
+{"@id":"AppendMenuA","symbol_ids":["AppendMenuA"]}
+{"@id":"DestroyCaret","symbol_ids":["DestroyCaret"]}
+{"@id":"GetPointerPenInfo","symbol_ids":["GetPointerPenInfo"]}
+{"@id":"InitializeTouchInjection","symbol_ids":["InitializeTouchInjection","NtUserInitializeTouchInjection"]}
+{"@id":"__fnINOUTLPSCROLLINFO","symbol_ids":["__fnINOUTLPSCROLLINFO"]}
+{"@id":"__imp_load_EdpCanCallerAccessWin32Clipboard","symbol_ids":["__imp_load_EdpCanCallerAccessWin32Clipboard"]}

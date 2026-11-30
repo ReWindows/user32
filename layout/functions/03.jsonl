@@ -1,4 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":41680,"/size":224,"@id":"GetDpiForSystem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10576,"/size":272,"@id":"RegisterHotKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117646,"/size":18,"@id":"__imp_load_GetPointerType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119014,"/size":18,"@id":"__imp_load_InjectPointerInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547440,"/size":48,"@id":"#ordinal2645"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394368,"/size":144,"@id":"?EditWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139136,"/size":576,"@id":"?EnumWindowsWorker@@YAHPEAUHDESK__@@PEAUHWND__@@P6AH1_J@Z2KHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533304,"/size":72,"@id":"?GetConvContext@@YAXPEAUHWND__@@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111056,"/size":52,"@id":"?InitPropListForWnd@UserWindowPropMangerClassA@@CA_NPEAUtagCLIENTWNDINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348272,"/size":112,"@id":"?xxxCBPosition@@YAXPEAUtagCBox@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73488,"/size":204,"@id":"GetDpiForSystem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540432,"/size":32,"@id":"IMPSetIMEW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229168,"/size":21,"@id":"InternalGetWindow$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96864,"/size":1750,"@id":"QdcCompat::ConvertPathModalityToDisplayConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584136,"/size":192,"@id":"_HasCaptionIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214556,"/size":28,"@id":"__report_rangecheckfailure"}
