@@ -1,11 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":474512,"/size":16,"@id":"#ordinal2622"}
-{"/cfg_edges":[],"/instructions":[],"/rva":236804,"/size":299,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DefaultKeyboardInputProfile@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71760,"/size":28,"@id":"?REBASESHAREDPTR@@YAPEAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480368,"/size":448,"@id":"?Scale824@@YAXPEAKPEAEJ1JHHHH1JHHJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":643128,"/size":256,"@id":"?ScaleDPIRect@@YAXREAUtagRECT@@PEAU1@GGUtagPOINT@@2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125532,"/size":580,"@id":"?xxxSetFrameTitle@@YAXPEAUtagWND@@0PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397504,"/size":32,"@id":"GetKeyNameTextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465680,"/size":20,"@id":"GetProcessDefaultLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374096,"/size":288,"@id":"ToAsciiEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":601580,"/size":172,"@id":"WPP_SF_qddddddd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":486200,"/size":352,"@id":"wil_details_GetCurrentFeatureEnabledState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71456,"/size":272,"@id":"GetKeyNameTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171216,"/size":256,"@id":"GetProcessDefaultLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34532,"/size":84,"@id":"IsInitializeInputDeviceInjectionPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76240,"/size":304,"@id":"ToAsciiEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17647,"/size":18,"@id":"__imp_load_MessageBeep"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35084,"/size":18,"@id":"__imp_load_RIMRegisterForInput"}

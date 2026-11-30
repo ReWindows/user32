@@ -1,13 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":472880,"/size":16,"@id":"#ordinal2508"}
-{"/cfg_edges":[],"/instructions":[],"/rva":635280,"/size":32,"@id":"#ordinal2634"}
-{"/cfg_edges":[],"/instructions":[],"/rva":627992,"/size":284,"@id":"?CleanupWinpropManager@UserWindowPropMangerClassW@@SAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":285316,"/size":32,"@id":"?IsRectEmptyInl@@YAHPEBUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189436,"/size":236,"@id":"?MB_FindDlgTemplateSize@@YAIPEAU_MSGBOXDATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225344,"/size":584,"@id":"?fnHkINLPCWPSTRUCTW@@YA_JPEAUtagWND@@I_K_J1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440324,"/size":464,"@id":"?xxxFindString@@YAHPEAUtagLBIV@@PEAGHHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":617504,"/size":72,"@id":"AnyPopup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181680,"/size":36,"@id":"GetActiveWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":566416,"/size":96,"@id":"GetMagnificationDesktopSamplingMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":648312,"/size":21,"@id":"GetWindowTextA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363376,"/size":80,"@id":"ToUnicode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426192,"/size":160,"@id":"WppControlCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135328,"/size":272,"@id":"#ordinal2508"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167824,"/size":256,"@id":"GetActiveWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77152,"/size":304,"@id":"ToUnicode"}
