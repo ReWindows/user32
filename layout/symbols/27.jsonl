@@ -1,4 +1,4 @@
-{"/rva":298784,"/size":20,"/vaddr":6442749728,"@id":"?DesktopWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":298848,"/size":20,"/vaddr":6442749792,"@id":"?DesktopWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/rva":667760,"/size":0,"/vaddr":6443118704,"@id":"?gcLoadMPH@@3JA"}
 {"/rva":95104,"/size":160,"/vaddr":6442546048,"@id":"CreateWindowInBandEx"}
 {"/procedure_size":238,"/rva":21852,"/size":238,"/vaddr":6442472796,"@id":"PaintRect"}

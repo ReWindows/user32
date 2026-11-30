@@ -1,7 +1,7 @@
-{"/rva":354832,"/size":776,"/vaddr":6442805776,"@id":"?ECSetIMEMenu@@YAHPEAUHMENU__@@PEAUHWND__@@UEditMenuItemState@@@Z"}
-{"/rva":432740,"/size":144,"/vaddr":6442883684,"@id":"?LBSetCItemFullMax@@YAXPEAUtagLBIV@@@Z"}
+{"/rva":354896,"/size":776,"/vaddr":6442805840,"@id":"?ECSetIMEMenu@@YAHPEAUHMENU__@@PEAUHWND__@@UEditMenuItemState@@@Z"}
+{"/rva":432804,"/size":144,"/vaddr":6442883748,"@id":"?LBSetCItemFullMax@@YAXPEAUtagLBIV@@@Z"}
 {"/rva":667752,"/size":0,"/vaddr":6443118696,"@id":"?gpfnInitMPH@@3P6AHKPEAX@ZEA"}
-{"/rva":506480,"/size":48,"/vaddr":6442957424,"@id":"GetAltTabInfoW"}
+{"/rva":506544,"/size":48,"/vaddr":6442957488,"@id":"GetAltTabInfoW"}
 {"/rva":164320,"/size":64,"/vaddr":6442615264,"@id":"LoadCursorA"}
 {"/rva":150016,"/size":80,"/vaddr":6442600960,"@id":"LoadMenuIndirectW"}
 {"/rva":560160,"/size":0,"/vaddr":6443011104,"@id":"MessageTable"}
@@ -9,6 +9,6 @@
 {"/rva":203168,"/size":16,"/vaddr":6442654112,"@id":"SetInternalWindowPos"}
 {"/rva":203264,"/size":16,"/vaddr":6442654208,"@id":"SetMirrorRendering"}
 {"/procedure_size":63,"/rva":26808,"/size":63,"/vaddr":6442477752,"@id":"_GetClassLongPtr"}
-{"/rva":600492,"/size":0,"/vaddr":6443051436,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_power_setting_l1_1_0_dll"}
+{"/rva":600500,"/size":0,"/vaddr":6443051444,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_power_setting_l1_1_0_dll"}
 {"/rva":539512,"/size":0,"/vaddr":6442990456,"@id":"__imp_GdiDllInitialize"}
 {"/rva":173968,"/size":0,"/vaddr":6442624912,"@id":"dummyImmFreeLayout"}

@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":59656,"/size":83,"@id":"?GetResizeBorderWidthForDpiWithAppCompat2@@YAHIK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65472,"/size":110,"@id":"?HowManyColors@@YAHPEFAUtagBITMAPINFOHEADER@@HPEAPEAEPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":287380,"/size":40,"@id":"?IsPushButton@@YAIPEAUtagWND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287444,"/size":40,"@id":"?IsPushButton@@YAIPEAUtagWND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10108,"/size":164,"@id":"?RegisterService@@YAXHGPEAUHWND__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199712,"/size":16,"@id":"ChangeWindowMessageFilterEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200096,"/size":16,"@id":"DoSoundDisconnect"}

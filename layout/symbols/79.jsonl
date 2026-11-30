@@ -1,6 +1,6 @@
 {"/rva":559160,"/size":0,"/vaddr":6443010104,"@id":"??_C@_1CK@LNIBBAIG@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAG?$AAd?$AAi?$AAD?$AAP?$AAI?$AAS?$AAc?$AAa?$AAl?$AAi?$AAn?$AAg?$AA?$AA@"}
 {"/rva":667928,"/size":0,"/vaddr":6443118872,"@id":"?aInstance@@3PEAPEAXEA"}
-{"/rva":425276,"/size":448,"/vaddr":6442876220,"@id":"?xxxNewITopEx@@YAXPEAUtagLBIV@@HK@Z"}
+{"/rva":425340,"/size":448,"/vaddr":6442876284,"@id":"?xxxNewITopEx@@YAXPEAUtagLBIV@@HK@Z"}
 {"/rva":152720,"/size":144,"/vaddr":6442603664,"@id":"ConsoleControl"}
 {"/procedure_size":248,"/rva":185024,"/size":248,"/vaddr":6442635968,"@id":"CreateMDIChild"}
 {"/rva":133472,"/size":400,"/vaddr":6442584416,"@id":"GetDlgItem"}

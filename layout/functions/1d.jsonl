@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":403360,"/size":124,"@id":"?GetNextDlgHelpItem@@YAPEAUtagWND@@PEAU1@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":393308,"/size":380,"@id":"?SLReplaceSel@@YAXPEAUtagED@@PEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298160,"/size":160,"@id":"GetMenuInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513360,"/size":128,"@id":"ModifyMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403424,"/size":124,"@id":"?GetNextDlgHelpItem@@YAPEAUtagWND@@PEAU1@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393372,"/size":380,"@id":"?SLReplaceSel@@YAXPEAUtagED@@PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298224,"/size":160,"@id":"GetMenuInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513424,"/size":128,"@id":"ModifyMenuA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190928,"/size":32,"@id":"RegisterSystemThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158208,"/size":208,"@id":"SetWinEventHook"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122716,"/size":84,"@id":"_GetMenuState"}

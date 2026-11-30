@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":441020,"/size":404,"@id":"?ScrollMDIChildren@@YAXPEAUHWND__@@HIH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441084,"/size":404,"@id":"?ScrollMDIChildren@@YAXPEAUHWND__@@HIH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195600,"/size":332,"@id":"BuildReasonArray"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458976,"/size":80,"@id":"CharToOemBuffA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459040,"/size":80,"@id":"CharToOemBuffA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116816,"/size":1200,"@id":"GetClientRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51504,"/size":84,"@id":"IsZoomed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464320,"/size":16,"@id":"MITInjectLegacyISMTouchFrame"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498640,"/size":32,"@id":"RegisterUserHungAppHandlers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445664,"/size":64,"@id":"__ClientLoadOLE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464384,"/size":16,"@id":"MITInjectLegacyISMTouchFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498704,"/size":32,"@id":"RegisterUserHungAppHandlers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445728,"/size":64,"@id":"__ClientLoadOLE"}

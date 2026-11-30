@@ -1,6 +1,6 @@
 {"/rva":200368,"/size":0,"/vaddr":6442651312,"@id":"#ordinal2611"}
 {"/rva":565784,"/size":0,"/vaddr":6443016728,"@id":"??_C@_1DK@FLFNLOEK@?$AAS?$AAe?$AAr?$AAv?$AAi?$AAc?$AAe?$AA?9?$AA0?$AAx?$AA0?$AA0?$AA0?$AA0?$AA0?$AA0?$AA0?$AA0?$AA?9?$AA0?$AA0?$AA0?$AA0?$AA0?$AA0?$AA0?$AA0?$AA$?$AA?$AA@"}
-{"/rva":337536,"/size":276,"/vaddr":6442788480,"@id":"?_GetNextDlgGroupItem@@YAPEAUtagWND@@PEAU1@0H@Z"}
+{"/rva":337600,"/size":276,"/vaddr":6442788544,"@id":"?_GetNextDlgGroupItem@@YAPEAUtagWND@@PEAU1@0H@Z"}
 {"/rva":665472,"/size":0,"/vaddr":6443116416,"@id":"?pfnLocalReAlloc@@3P6APEAXPEAXII0PEAPEAX@ZEA"}
 {"/rva":669600,"/size":0,"/vaddr":6443120544,"@id":"?pfnWowGetProcModule@@3P6AGK@ZEA"}
 {"/rva":135168,"/size":32,"/vaddr":6442586112,"@id":"CheckDBCSEnabledExt"}
@@ -8,8 +8,8 @@
 {"/rva":95328,"/size":32,"/vaddr":6442546272,"@id":"EnumDisplaySettingsW"}
 {"/procedure_size":30,"/rva":63044,"/size":30,"/vaddr":6442513988,"@id":"GetIcoCurWidth"}
 {"/rva":57584,"/size":1456,"/vaddr":6442508528,"@id":"GetWindowInfo"}
-{"/rva":513040,"/size":80,"/vaddr":6442963984,"@id":"GetWindowTextLengthA"}
-{"/procedure_size":21,"/rva":210096,"/size":21,"/vaddr":6442661040,"@id":"GetWindowTextW$filt$0"}
+{"/rva":513104,"/size":80,"/vaddr":6442964048,"@id":"GetWindowTextLengthA"}
+{"/procedure_size":21,"/rva":210160,"/size":21,"/vaddr":6442661104,"@id":"GetWindowTextW$filt$0"}
 {"/procedure_size":327,"/rva":151836,"/size":327,"/vaddr":6442602780,"@id":"InternalEnumProps"}
 {"/rva":130928,"/size":352,"/vaddr":6442581872,"@id":"MonitorFromWindow"}
 {"/rva":201168,"/size":16,"/vaddr":6442652112,"@id":"NtUserGetPointerFrameArrivalTimes"}
@@ -23,5 +23,5 @@
 {"/rva":544536,"/size":0,"/vaddr":6442995480,"@id":"__imp_NtUserSetImeHotKey"}
 {"/rva":543264,"/size":0,"/vaddr":6442994208,"@id":"__imp_NtUserTranslateMessage"}
 {"/rva":540504,"/size":0,"/vaddr":6442991448,"@id":"__imp_SetUnhandledExceptionFilter"}
-{"/rva":601848,"/size":0,"/vaddr":6443052792,"@id":"WINSTA_NULL_THUNK_DATA_DLB"}
+{"/rva":601856,"/size":0,"/vaddr":6443052800,"@id":"WINSTA_NULL_THUNK_DATA_DLB"}
 {"/rva":540608,"/size":0,"/vaddr":6442991552,"@id":"api-ms-win-core-handle-l1-1-0_NULL_THUNK_DATA"}

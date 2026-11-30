@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":360576,"/size":140,"@id":"?EditWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360640,"/size":140,"@id":"?EditWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52720,"/size":543,"@id":"?EnumWindowsWorker@@YAHPEAUHDESK__@@PEAUHWND__@@P6AH1_J@Z2KHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484444,"/size":64,"@id":"?GetConvContext@@YAXPEAUHWND__@@PEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318284,"/size":100,"@id":"?xxxCBPosition@@YAXPEAUtagCBox@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484508,"/size":64,"@id":"?GetConvContext@@YAXPEAUHWND__@@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318348,"/size":100,"@id":"?xxxCBPosition@@YAXPEAUtagCBox@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57248,"/size":188,"@id":"GetDpiForSystem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491360,"/size":32,"@id":"IMPSetIMEW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211776,"/size":21,"@id":"InternalGetWindow$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491424,"/size":32,"@id":"IMPSetIMEW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211840,"/size":21,"@id":"InternalGetWindow$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137200,"/size":1872,"@id":"QdcCompat::ConvertPathModalityToDisplayConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528128,"/size":276,"@id":"_HasCaptionIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528192,"/size":276,"@id":"_HasCaptionIcon"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199144,"/size":20,"@id":"__report_rangecheckfailure"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":77344,"/size":100,"@id":"?CliImmSetHotKeyWorker@@YAHKIIPEAUHKL__@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165316,"/size":29,"@id":"?SP_GetFmtValueW@@YAPEBGPEBGPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":72708,"/size":115,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472128,"/size":544,"@id":"?SvSpontUnadvise@@YAHPEAUtagSVR_CONV_INFO@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472192,"/size":544,"@id":"?SvSpontUnadvise@@YAHPEAUtagSVR_CONV_INFO@@_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200192,"/size":16,"@id":"DwmKernelShutdown"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156144,"/size":32,"@id":"LoadStringW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173856,"/size":16,"@id":"MITSetInputCallbacks"}

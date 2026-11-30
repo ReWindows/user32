@@ -4,5 +4,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":61612,"/size":100,"@id":"?WowGetModuleFileName@@YAHPEAUHINSTANCE__@@PEAGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120080,"/size":880,"@id":"CalcWakeMask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182800,"/size":32,"@id":"DefFrameProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431472,"/size":240,"@id":"DlgDirListA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431536,"/size":240,"@id":"DlgDirListA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160512,"/size":96,"@id":"__fnINOUTLPRECT"}

@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":296080,"/size":300,"@id":"?CopyGestureInfoHandle@@YAHPEAUHGESTUREINFO__@@PEAPEAU1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351220,"/size":104,"@id":"?ECGetEditDC@@YAPEAUHDC__@@PEAUtagED@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491712,"/size":176,"@id":"?IMEIndicatorGetMenuIDData@@YAHPEAIPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296144,"/size":300,"@id":"?CopyGestureInfoHandle@@YAHPEAUHGESTUREINFO__@@PEAPEAU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351284,"/size":104,"@id":"?ECGetEditDC@@YAPEAUHDC__@@PEAUtagED@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491776,"/size":176,"@id":"?IMEIndicatorGetMenuIDData@@YAHPEAIPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22648,"/size":72,"@id":"?ImeIsUsableContext@@YAHPEAUHWND__@@PEAUHIMC__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158896,"/size":420,"@id":"?LoadAcc@@YAPEAXPEAUHINSTANCE__@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205248,"/size":32,"@id":"?Pel4Checked@@YAEPEAEI0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469924,"/size":72,"@id":"?SpontaneousClientMessage@@YAHPEAUtagCL_CONV_INFO@@I_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469988,"/size":72,"@id":"?SpontaneousClientMessage@@YAHPEAUtagCL_CONV_INFO@@I_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125200,"/size":256,"@id":"MNLookUpItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202640,"/size":16,"@id":"NtUserRegisterTouchHitTestingWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184608,"/size":64,"@id":"SendNotifyMessageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301344,"/size":32,"@id":"UnregisterPointerInputTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301408,"/size":32,"@id":"UnregisterPointerInputTarget"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198720,"/size":32,"@id":"__security_check_cookie"}

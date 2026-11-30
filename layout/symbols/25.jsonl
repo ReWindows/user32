@@ -1,13 +1,13 @@
 {"/rva":187692,"/size":0,"/vaddr":6442638636,"@id":"?ChangeDispSettingsNotificationA@@YAXPEAU_UNICODE_STRING@@PEAU_devicemodeW@@KJ@Z"}
 {"/rva":63668,"/size":1456,"/vaddr":6442514612,"@id":"?ConvertDIBIcon@@YAPEAUHICON__@@PEAUtagBITMAPINFOHEADER@@KPEAUHINSTANCE__@@PEBGHKKI@Z"}
-{"/rva":501120,"/size":16,"/vaddr":6442952064,"@id":"?DispatchLocalSize@@YAIPEAX0@Z"}
+{"/rva":501184,"/size":16,"/vaddr":6442952128,"@id":"?DispatchLocalSize@@YAIPEAX0@Z"}
 {"/rva":59872,"/size":0,"/vaddr":6442510816,"@id":"?RealGetSystemMetricsForDpi@@YAHHI@Z"}
 {"/rva":9144,"/size":72,"/vaddr":6442460088,"@id":"?ValidateInstance@@YAPEAUtagCL_INSTANCE_INFO@@PEAX@Z"}
-{"/rva":290184,"/size":68,"/vaddr":6442741128,"@id":"?xxxBNSetCapture@@YAHPEAUtagBUTN@@I@Z"}
-{"/rva":493728,"/size":0,"/vaddr":6442944672,"@id":"IsCharAlphaNumericA"}
+{"/rva":290248,"/size":68,"/vaddr":6442741192,"@id":"?xxxBNSetCapture@@YAHPEAUtagBUTN@@I@Z"}
+{"/rva":493792,"/size":0,"/vaddr":6442944736,"@id":"IsCharAlphaNumericA"}
 {"/rva":17728,"/size":80,"/vaddr":6442468672,"@id":"IsInDesktopWindowBand"}
 {"/procedure_size":69,"/rva":182308,"/size":69,"/vaddr":6442633252,"@id":"MDIRemoveSysMenu"}
-{"/rva":489664,"/size":96,"/vaddr":6442940608,"@id":"MapVirtualKeyA"}
+{"/rva":489728,"/size":96,"/vaddr":6442940672,"@id":"MapVirtualKeyA"}
 {"/procedure_size":3366,"/rva":39504,"/size":3366,"/vaddr":6442490448,"@id":"RealDefWindowProcWorker"}
 {"/rva":190992,"/size":32,"/vaddr":6442641936,"@id":"SetClassLongW"}
 {"/procedure_size":219,"/rva":124980,"/size":219,"/vaddr":6442575924,"@id":"SetMenuItemInfoStruct"}

@@ -1,9 +1,9 @@
-{"/rva":286592,"/size":204,"/vaddr":6442737536,"@id":"?BNMultiDraw@@YAHPEAUHDC__@@_J_KHH@Z"}
-{"/rva":414436,"/size":124,"/vaddr":6442865380,"@id":"?Compare@@YAHPEBG0K@Z"}
+{"/rva":286656,"/size":204,"/vaddr":6442737600,"@id":"?BNMultiDraw@@YAHPEAUHDC__@@_J_KHH@Z"}
+{"/rva":414500,"/size":124,"/vaddr":6442865444,"@id":"?Compare@@YAHPEBG0K@Z"}
 {"/rva":181628,"/size":0,"/vaddr":6442632572,"@id":"?MDIAddSysMenu@@YAHPEAUHMENU__@@PEAUHWND__@@@Z"}
 {"/rva":72400,"/size":0,"/vaddr":6442523344,"@id":"?ParseDpiAwareElement@@YA?AW4DPI_MANIFEST_VALUE@@XZ"}
 {"/rva":167792,"/size":0,"/vaddr":6442618736,"@id":"CharNextA"}
-{"/procedure_size":21,"/rva":210336,"/size":21,"/vaddr":6442661280,"@id":"GetClassLongW$filt$0"}
+{"/procedure_size":21,"/rva":210400,"/size":21,"/vaddr":6442661344,"@id":"GetClassLongW$filt$0"}
 {"/rva":201920,"/size":0,"/vaddr":6442652864,"@id":"InvalidateRect"}
 {"/rva":201504,"/size":16,"/vaddr":6442652448,"@id":"NtUserGetWindowCompositionInfo"}
 {"/rva":203024,"/size":0,"/vaddr":6442653968,"@id":"NtUserSetDialogControlDpiChangeBehavior"}

@@ -1,14 +1,14 @@
 {"/rva":173792,"/size":0,"/vaddr":6442624736,"@id":"#ordinal2515"}
 {"/rva":557040,"/size":0,"/vaddr":6443007984,"@id":"??_C@_19CDGLJBOD@?$AA?4?$AAc?$AAo?$AAm?$AA?$AA@"}
-{"/rva":360432,"/size":144,"/vaddr":6442811376,"@id":"?EditWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":360496,"/size":144,"/vaddr":6442811440,"@id":"?EditWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/rva":60856,"/size":584,"/vaddr":6442511800,"@id":"?LoadDIB@@YAPEAXPEAUHINSTANCE__@@PEBGPEAGKKIPEAK@Z"}
 {"/rva":60416,"/size":0,"/vaddr":6442511360,"@id":"?ObjectFromDIBResource@@YAPEAXPEAUHINSTANCE__@@PEBGPEAGKKI@Z"}
 {"/rva":665532,"/size":0,"/vaddr":6443116476,"@id":"?gfFirstThread@@3HA"}
-{"/rva":496848,"/size":112,"/vaddr":6442947792,"@id":"AdjustWindowRect"}
+{"/rva":496912,"/size":112,"/vaddr":6442947856,"@id":"AdjustWindowRect"}
 {"/rva":197920,"/size":240,"/vaddr":6442648864,"@id":"CreateDesktopExA"}
 {"/rva":175008,"/size":48,"/vaddr":6442625952,"@id":"DialogBoxIndirectParamW"}
-{"/procedure_size":41,"/rva":210208,"/size":41,"/vaddr":6442661152,"@id":"DispatchClientMessage$filt$0"}
-{"/procedure_size":57,"/rva":211680,"/size":57,"/vaddr":6442662624,"@id":"MonitorFromWindow$filt$0"}
+{"/procedure_size":41,"/rva":210272,"/size":41,"/vaddr":6442661216,"@id":"DispatchClientMessage$filt$0"}
+{"/procedure_size":57,"/rva":211744,"/size":57,"/vaddr":6442662688,"@id":"MonitorFromWindow$filt$0"}
 {"/rva":42880,"/size":336,"/vaddr":6442493824,"@id":"SendMessageW"}
 {"/rva":190384,"/size":96,"/vaddr":6442641328,"@id":"__fnINDESTROYCLIPBRD"}
 {"/rva":160032,"/size":0,"/vaddr":6442610976,"@id":"__fnOPTOUTLPDWORDOPTOUTLPDWORD"}
@@ -16,4 +16,4 @@
 {"/rva":542520,"/size":0,"/vaddr":6442993464,"@id":"__imp_NtClose"}
 {"/rva":544152,"/size":0,"/vaddr":6442995096,"@id":"__imp_NtUserSetInformationThread"}
 {"/rva":665504,"/size":0,"/vaddr":6443116448,"@id":"gDefaultDpiContext"}
-{"/rva":600952,"/size":0,"/vaddr":6443051896,"@id":"ext-ms-win-edputil-policy-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":600960,"/size":0,"/vaddr":6443051904,"@id":"ext-ms-win-edputil-policy-l1-1-0_NULL_THUNK_DATA_DLN"}

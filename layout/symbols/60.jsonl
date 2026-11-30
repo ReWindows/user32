@@ -1,13 +1,13 @@
 {"/rva":161952,"/size":0,"/vaddr":6442612896,"@id":"#ordinal2597"}
 {"/rva":555104,"/size":0,"/vaddr":6443006048,"@id":"??_C@_1BK@INEKBHCM@?$AAd?$AAp?$AAi?$AAA?$AAw?$AAa?$AAr?$AAe?$AAn?$AAe?$AAs?$AAs?$AA?$AA@"}
-{"/rva":347784,"/size":112,"/vaddr":6442798728,"@id":"?ECAnsiPrev@@YAPEADPEAUtagED@@PEAD1@Z"}
-{"/rva":373336,"/size":580,"/vaddr":6442824280,"@id":"?MLIchToXYPos@@YAXPEAUtagED@@PEAUHDC__@@KHPEAUtagPOINT@@@Z"}
+{"/rva":347848,"/size":112,"/vaddr":6442798792,"@id":"?ECAnsiPrev@@YAPEADPEAUtagED@@PEAD1@Z"}
+{"/rva":373400,"/size":580,"/vaddr":6442824344,"@id":"?MLIchToXYPos@@YAXPEAUtagED@@PEAUHDC__@@KHPEAUtagPOINT@@@Z"}
 {"/rva":133120,"/size":288,"/vaddr":6442584064,"@id":"InternalGetWindow"}
-{"/rva":337088,"/size":448,"/vaddr":6442788032,"@id":"IsDialogMessageA"}
+{"/rva":337152,"/size":448,"/vaddr":6442788096,"@id":"IsDialogMessageA"}
 {"/rva":200336,"/size":16,"/vaddr":6442651280,"@id":"NtUserEnableTouchPad"}
 {"/rva":203008,"/size":16,"/vaddr":6442653952,"@id":"SetDesktopColorTransform"}
 {"/rva":122928,"/size":112,"/vaddr":6442573872,"@id":"SetMenuItemInfoW"}
-{"/rva":509792,"/size":64,"/vaddr":6442960736,"@id":"SetWindowRgnEx"}
+{"/rva":509856,"/size":64,"/vaddr":6442960800,"@id":"SetWindowRgnEx"}
 {"/rva":700576,"/size":0,"/vaddr":6443151520,"@id":"__imp_EdpGetClipboardAccessDeniedData"}
 {"/rva":543496,"/size":0,"/vaddr":6442994440,"@id":"__imp_NtUserGetClassName"}
 {"/rva":543040,"/size":0,"/vaddr":6442993984,"@id":"__imp_NtUserGetDpiForMonitor"}

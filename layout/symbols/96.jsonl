@@ -1,9 +1,9 @@
 {"/rva":556264,"/size":0,"/vaddr":6443007208,"@id":"??_C@_0O@KCHCFLMC@ImmGetContext?$AA@"}
-{"/rva":447620,"/size":304,"/vaddr":6442898564,"@id":"?DrawCommandRectangle@@YAXPEAUHWND__@@@Z"}
+{"/rva":447684,"/size":304,"/vaddr":6442898628,"@id":"?DrawCommandRectangle@@YAXPEAUHWND__@@@Z"}
 {"/rva":157724,"/size":0,"/vaddr":6442608668,"@id":"?_NextControl@@YAPEAUtagWND@@PEAU1@0I@Z"}
-{"/rva":426164,"/size":2068,"/vaddr":6442877108,"@id":"?xxxTrackMouse@@YAXPEAUtagLBIV@@IUtagPOINT@@@Z"}
+{"/rva":426228,"/size":2068,"/vaddr":6442877172,"@id":"?xxxTrackMouse@@YAXPEAUtagLBIV@@IUtagPOINT@@@Z"}
 {"/rva":200224,"/size":0,"/vaddr":6442651168,"@id":"DwmValidateWindow"}
-{"/rva":337952,"/size":124,"/vaddr":6442788896,"@id":"GetNextDlgGroupItem"}
+{"/rva":338016,"/size":124,"/vaddr":6442788960,"@id":"GetNextDlgGroupItem"}
 {"/rva":202144,"/size":0,"/vaddr":6442653088,"@id":"LockWindowUpdate"}
 {"/rva":200528,"/size":16,"/vaddr":6442651472,"@id":"NtUserGetAutoRotationState"}
 {"/rva":545752,"/size":0,"/vaddr":6442996696,"@id":"__imp_NtUserHandleDelegatedInput"}
