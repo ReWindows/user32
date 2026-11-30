@@ -1,5 +1,10 @@
-{"@id":"LoadCursorA#1","symbol_ids":["LoadCursorA"]}
-{"@id":"PrivateExtractIconsW#1","symbol_ids":["PrivateExtractIconsW"]}
-{"@id":"__imp_load_EndDialog","symbol_ids":["__imp_load_EndDialog"]}
-{"@id":"__imp_load_GetAsyncKeyState","symbol_ids":["__imp_load_GetAsyncKeyState"]}
-{"@id":"__imp_load_PtInRect","symbol_ids":["__imp_load_PtInRect"]}
+{"@id":"CharPrevExA","symbol_ids":["CharPrevExA","CharPrevExAStub"]}
+{"@id":"EnableMMCSSForRIT","symbol_ids":["EnableMMCSSForRIT"]}
+{"@id":"MB_GetString","symbol_ids":["MB_GetString"]}
+{"@id":"MonitorFromPoint$filt$0","symbol_ids":["MonitorFromPoint$filt$0"]}
+{"@id":"NeedsEndEllipsis","symbol_ids":["NeedsEndEllipsis"]}
+{"@id":"NtUserSetActiveWindow","symbol_ids":["NtUserSetActiveWindow","SetActiveWindow"]}
+{"@id":"OemToCharBuffA","symbol_ids":["OemToCharBuffA"]}
+{"@id":"RealDefWindowProcW","symbol_ids":["RealDefWindowProcW"]}
+{"@id":"SvRespAdviseDataAck","symbol_ids":["SvRespAdviseDataAck"]}
+{"@id":"xxxCBNcDestroyHandler","symbol_ids":["xxxCBNcDestroyHandler"]}

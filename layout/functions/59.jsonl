@@ -1,4 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":54320,"/size":16,"@id":"GetKeyboardLayoutList#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49856,"/size":32,"@id":"__imp_load_DialogBoxParamA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53536,"/size":32,"@id":"__imp_load_LoadImageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61552,"/size":32,"@id":"__imp_load_ShutdownBlockReasonCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213360,"/size":16,"@id":"#ordinal2539"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212240,"/size":16,"@id":"FrostCrashedWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485468,"/size":316,"@id":"MLSetTabStops"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215184,"/size":16,"@id":"NtUserShutdownReasonDestroy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573296,"/size":144,"@id":"ReaderProcInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215904,"/size":32,"@id":"__imp_load_PowerSettingRegisterNotification"}

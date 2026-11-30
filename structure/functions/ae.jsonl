@@ -1,7 +1,6 @@
-{"@id":"FindWindowA#1","symbol_ids":["FindWindowA"]}
-{"@id":"QueryDisplayConfig#1","symbol_ids":["QueryDisplayConfig"]}
-{"@id":"__imp_load_CopyAcceleratorTableW","symbol_ids":["__imp_load_CopyAcceleratorTableW"]}
-{"@id":"__imp_load_CreateDialogParamW","symbol_ids":["__imp_load_CreateDialogParamW"]}
-{"@id":"__imp_load_PackTouchHitTestingProximityEvaluation","symbol_ids":["__imp_load_PackTouchHitTestingProximityEvaluation"]}
-{"@id":"__imp_load_SetActiveImmersiveWindow","symbol_ids":["__imp_load_SetActiveImmersiveWindow"]}
-{"@id":"__tailMerge_ext_ms_win_ntuser_windowstation_ansi_l1_1_1_dll","symbol_ids":["__tailMerge_ext_ms_win_ntuser_windowstation_ansi_l1_1_1_dll"]}
+{"@id":"ClRespUnadviseAck","symbol_ids":["ClRespUnadviseAck"]}
+{"@id":"InternalFreeDataHandle","symbol_ids":["InternalFreeDataHandle"]}
+{"@id":"MDIActivateDlgInit","symbol_ids":["MDIActivateDlgInit"]}
+{"@id":"ParseDpiAwarenessElement","symbol_ids":["ParseDpiAwarenessElement"]}
+{"@id":"SLMouseToIch","symbol_ids":["SLMouseToIch"]}
+{"@id":"SetValidatedThreadDpiAwarenessContext","symbol_ids":["SetValidatedThreadDpiAwarenessContext"]}

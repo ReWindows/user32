@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28160,"/size":80,"@id":"CopyRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40784,"/size":80,"@id":"OpenInputDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60384,"/size":16,"@id":"RemoveClipboardFormatListener#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69712,"/size":16,"@id":"SetWindowLongA#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69904,"/size":16,"@id":"SetWindowLongPtrA#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68000,"/size":16,"@id":"SetWindowsHookExW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54336,"/size":32,"@id":"__imp_load_GetKeyboardLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66432,"/size":32,"@id":"__imp_load_SetWindowTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611248,"/size":112,"@id":"#ordinal2558"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334128,"/size":148,"@id":"ButtonWndProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151248,"/size":32,"@id":"CopyRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435048,"/size":68,"@id":"ECGetModKeys"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453732,"/size":280,"@id":"MLChangeSelection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558832,"/size":336,"@id":"MessageBoxTimeoutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214832,"/size":16,"@id":"NtUserSetMenuDefaultItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587892,"/size":152,"@id":"TransferUMHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165144,"/size":24,"@id":"ULongAdd"}
