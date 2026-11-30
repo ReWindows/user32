@@ -1,3 +1,6 @@
-{"@id":"IsProcessDPIAware","symbol_ids":["IsProcessDPIAware","IsProcessDPIAware_Forwarder"]}
-{"@id":"__imp_load_CreateWindowStationW","symbol_ids":["__imp_load_CreateWindowStationW"]}
-{"@id":"__imp_load_SetForegroundWindow","symbol_ids":["__imp_load_SetForegroundWindow"]}
+{"@id":"#ordinal2542","symbol_ids":["#ordinal2542","NtUserRegisterShellPTPListener"]}
+{"@id":"IsDialogMessage","symbol_ids":["IsDialogMessage","IsDialogMessageA"]}
+{"@id":"IsProcessDPIAware","symbol_ids":["IsProcessDPIAware"]}
+{"@id":"LoadCursorIconFromFileMap","symbol_ids":["LoadCursorIconFromFileMap"]}
+{"@id":"NtUserReleaseDwmHitTestWaiters","symbol_ids":["NtUserReleaseDwmHitTestWaiters","ReleaseDwmHitTestWaiters"]}
+{"@id":"__imp_load_I_ScRegisterDeviceNotification","symbol_ids":["__imp_load_I_ScRegisterDeviceNotification"]}

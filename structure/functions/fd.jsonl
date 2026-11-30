@@ -1,5 +1,5 @@
-{"@id":"AllowSetForegroundWindow#1","symbol_ids":["AllowSetForegroundWindow"]}
-{"@id":"LoadCursorA","symbol_ids":["LoadCursorA","LoadCursorA_Forwarder"]}
-{"@id":"PeekMessageA","symbol_ids":["PeekMessageA","PeekMessageA_Forwarder"]}
-{"@id":"__imp_load_EqualRect","symbol_ids":["__imp_load_EqualRect"]}
-{"@id":"__imp_load_ShowOwnedPopups","symbol_ids":["__imp_load_ShowOwnedPopups"]}
+{"@id":"GetAltTabInfoW","symbol_ids":["GetAltTabInfoW"]}
+{"@id":"LoadCursorA","symbol_ids":["LoadCursorA"]}
+{"@id":"MLKillFocus","symbol_ids":["MLKillFocus"]}
+{"@id":"PeekMessageA","symbol_ids":["PeekMessageA"]}
+{"@id":"_GetClassLongPtr","symbol_ids":["_GetClassLongPtr"]}

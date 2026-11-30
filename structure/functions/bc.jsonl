@@ -1,4 +1,7 @@
-{"@id":"GetClassNameA#1","symbol_ids":["GetClassNameA"]}
-{"@id":"GetMenuItemCount#1","symbol_ids":["GetMenuItemCount"]}
-{"@id":"InSendMessageEx#1","symbol_ids":["InSendMessageEx"]}
-{"@id":"__imp_load_LoadCursorA","symbol_ids":["__imp_load_LoadCursorA"]}
+{"@id":"CalcWakeMask","symbol_ids":["CalcWakeMask"]}
+{"@id":"DefFrameProcW","symbol_ids":["DefFrameProcW"]}
+{"@id":"DlgDirListA","symbol_ids":["DlgDirListA"]}
+{"@id":"SLPaint","symbol_ids":["SLPaint"]}
+{"@id":"SendMessageTimeoutWorker","symbol_ids":["SendMessageTimeoutWorker"]}
+{"@id":"StringCchPrintfW","symbol_ids":["StringCchPrintfW"]}
+{"@id":"__fnINOUTLPRECT","symbol_ids":["__fnINOUTLPRECT"]}

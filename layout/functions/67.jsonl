@@ -1,5 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":57024,"/size":16,"@id":"GetMenuDefaultItem#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67856,"/size":16,"@id":"GetWindowThreadProcessId#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12336,"/size":96,"@id":"SetDlgItemTextA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54016,"/size":32,"@id":"__imp_load_ActivateKeyboardLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53824,"/size":32,"@id":"__imp_load_GetIconInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213584,"/size":16,"@id":"#ordinal2534"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211760,"/size":16,"@id":"CreateDCompositionHwndTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324912,"/size":112,"@id":"LoadCursorFromFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460312,"/size":68,"@id":"MLIchToYPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214352,"/size":16,"@id":"NtUserResolveDesktopForWOW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477804,"/size":300,"@id":"SLGetClipRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":623488,"/size":48,"@id":"SetDlgItemTextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571904,"/size":364,"@id":"SetSysColorsTemp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182336,"/size":48,"@id":"__ClientLoadLocalT1Fonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184536,"/size":376,"@id":"xxxChildResize"}

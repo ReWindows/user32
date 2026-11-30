@@ -1,5 +1,10 @@
-{"@id":"DrawEdge#1","symbol_ids":["DrawEdge"]}
-{"@id":"SendDlgItemMessageW","symbol_ids":["SendDlgItemMessageW","SendDlgItemMessageW_Forwarder"]}
-{"@id":"UnregisterDeviceNotification#1","symbol_ids":["UnregisterDeviceNotification"]}
-{"@id":"__imp_load_ExitWindowsEx","symbol_ids":["__imp_load_ExitWindowsEx"]}
-{"@id":"__imp_load_KillTimer","symbol_ids":["__imp_load_KillTimer"]}
+{"@id":"#ordinal2568","symbol_ids":["#ordinal2568","SetModernAppWindow"]}
+{"@id":"CascadeWindowsEnum","symbol_ids":["CascadeWindowsEnum"]}
+{"@id":"CommonOpenWindowStation","symbol_ids":["CommonOpenWindowStation"]}
+{"@id":"CreateMDIWindowW","symbol_ids":["CreateMDIWindowW"]}
+{"@id":"NtUserSetMirrorRendering","symbol_ids":["NtUserSetMirrorRendering","SetMirrorRendering"]}
+{"@id":"SendDlgItemMessageW","symbol_ids":["SendDlgItemMessageW"]}
+{"@id":"__ClientCopyDDEIn1","symbol_ids":["__ClientCopyDDEIn1"]}
+{"@id":"__ClientGetDDEHookData","symbol_ids":["__ClientGetDDEHookData"]}
+{"@id":"__imp_load_PowerWriteACValueIndex","symbol_ids":["__imp_load_PowerWriteACValueIndex"]}
+{"@id":"xxxCBInvertStaticWindow","symbol_ids":["xxxCBInvertStaticWindow"]}

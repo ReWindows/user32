@@ -1,6 +1,7 @@
-{"@id":"EnableWindow#1","symbol_ids":["EnableWindow"]}
-{"@id":"GetNextDlgTabItem","symbol_ids":["GetNextDlgTabItem","GetNextDlgTabItem_Forwarder"]}
-{"@id":"MapWindowPoints","symbol_ids":["MapWindowPoints","MapWindowPoints_Forwarder"]}
-{"@id":"MessageBoxIndirectW#1","symbol_ids":["MessageBoxIndirectW"]}
-{"@id":"__imp_load_GetWindowTextA","symbol_ids":["__imp_load_GetWindowTextA"]}
-{"@id":"__imp_load_MonitorFromWindow","symbol_ids":["__imp_load_MonitorFromWindow"]}
+{"@id":"CheckForDpiAwarenessIFEO","symbol_ids":["CheckForDpiAwarenessIFEO"]}
+{"@id":"CliImmSetHotKeyWorker","symbol_ids":["CliImmSetHotKeyWorker"]}
+{"@id":"DT_DrawJustifiedLine","symbol_ids":["DT_DrawJustifiedLine"]}
+{"@id":"GetNextDlgTabItem","symbol_ids":["GetNextDlgTabItem"]}
+{"@id":"MapWindowPoints","symbol_ids":["MapWindowPoints"]}
+{"@id":"UserCallDlgProcCheckWow","symbol_ids":["UserCallDlgProcCheckWow"]}
+{"@id":"__fnSENTDDEMSG","symbol_ids":["__fnSENTDDEMSG"]}

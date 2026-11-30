@@ -1,8 +1,7 @@
-{"@id":"CreateAcceleratorTableW#1","symbol_ids":["CreateAcceleratorTableW"]}
-{"@id":"EnableShellWindowManagementBehavior","symbol_ids":["EnableShellWindowManagementBehavior","EnableShellWindowManagementBehavior_Forwarder"]}
-{"@id":"GetLastInputInfo#1","symbol_ids":["GetLastInputInfo"]}
-{"@id":"MessageBeep#1","symbol_ids":["MessageBeep"]}
-{"@id":"OpenDesktopA#1","symbol_ids":["OpenDesktopA"]}
-{"@id":"ReplyMessage","symbol_ids":["ReplyMessage","ReplyMessage_Forwarder"]}
-{"@id":"SetRect","symbol_ids":["SetRect","SetRect_Forwarder"]}
-{"@id":"__imp_load_RegisterHotKey","symbol_ids":["__imp_load_RegisterHotKey"]}
+{"@id":"GetImmFileName","symbol_ids":["GetImmFileName"]}
+{"@id":"GetKeyboardDllName","symbol_ids":["GetKeyboardDllName"]}
+{"@id":"RealSetScrollInfo","symbol_ids":["RealSetScrollInfo"]}
+{"@id":"ReplyMessage","symbol_ids":["ReplyMessage"]}
+{"@id":"SetRect","symbol_ids":["SetRect"]}
+{"@id":"UnlockUMHandleList","symbol_ids":["UnlockUMHandleList"]}
+{"@id":"WowServerLoadCreateCursorIcon","symbol_ids":["WowServerLoadCreateCursorIcon"]}
