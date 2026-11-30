@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":486748,"/size":276,"@id":"BltColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486764,"/size":276,"@id":"BltColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112688,"/size":344,"@id":"GetPropW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202528,"/size":16,"@id":"NtCreateCompositionInputSink"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205120,"/size":16,"@id":"NtGdiDdDDIEnumAdapters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205136,"/size":16,"@id":"NtGdiDdDDIEnumAdapters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199552,"/size":16,"@id":"NtGdiGetRgnBox"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200288,"/size":16,"@id":"NtUserSetWindowFNID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421852,"/size":184,"@id":"SLCalcStringWidth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421868,"/size":184,"@id":"SLCalcStringWidth"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120064,"/size":64,"@id":"__fnHkINLPMOUSEHOOKSTRUCTEX"}

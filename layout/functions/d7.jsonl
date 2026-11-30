@@ -2,9 +2,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":145888,"/size":128,"@id":"InitializeLpkHooks"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18720,"/size":96,"@id":"LoadAcceleratorsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164144,"/size":1300,"@id":"MDIClientWndProcWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203808,"/size":16,"@id":"NtGdiBRUSHOBJ_pvGetRbrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206144,"/size":16,"@id":"NtGdiDdDDIQueryRemoteVidPnSourceFromGdiDisplayName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209936,"/size":16,"@id":"NtGdiResizePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210896,"/size":16,"@id":"NtRIMGetDevicePreparsedDataLockfree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544256,"/size":144,"@id":"SyncSoftKbdState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203824,"/size":16,"@id":"NtGdiBRUSHOBJ_pvGetRbrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206160,"/size":16,"@id":"NtGdiDdDDIQueryRemoteVidPnSourceFromGdiDisplayName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209952,"/size":16,"@id":"NtGdiResizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210912,"/size":16,"@id":"NtRIMGetDevicePreparsedDataLockfree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544272,"/size":144,"@id":"SyncSoftKbdState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97024,"/size":64,"@id":"ValidateHSZ"}

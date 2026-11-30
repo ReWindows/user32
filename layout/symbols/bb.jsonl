@@ -1,9 +1,9 @@
 {"/rva":583200,"/size":0,"/vaddr":6443034144,"@id":"??_C@_09EMDEGKGL@ComboLBox?$AA@"}
 {"/rva":34024,"/size":60,"/vaddr":6442484968,"@id":"BitmapWidth"}
 {"/rva":156960,"/size":28,"/vaddr":6442607904,"@id":"DdeInitializeW"}
-{"/rva":205008,"/size":0,"/vaddr":6442655952,"@id":"NtGdiDdDDIDestroyDCFromMemory"}
-{"/rva":361568,"/size":272,"/vaddr":6442812512,"@id":"TabbedTextOutA"}
-{"/rva":203440,"/size":16,"/vaddr":6442654384,"@id":"ZwDCompositionTelemetryAnimationScenarioBegin"}
+{"/rva":205024,"/size":0,"/vaddr":6442655968,"@id":"NtGdiDdDDIDestroyDCFromMemory"}
+{"/rva":361584,"/size":272,"/vaddr":6442812528,"@id":"TabbedTextOutA"}
+{"/rva":203456,"/size":16,"/vaddr":6442654400,"@id":"ZwDCompositionTelemetryAnimationScenarioBegin"}
 {"/rva":199232,"/size":16,"/vaddr":6442650176,"@id":"ZwGdiExtGetObjectW"}
 {"/rva":201920,"/size":16,"/vaddr":6442652864,"@id":"ZwGdiSetBoundsRect"}
 {"/rva":9488,"/size":128,"/vaddr":6442460432,"@id":"__fnOUTLPSCROLLBARINFO"}

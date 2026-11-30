@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":363328,"/size":28,"@id":"DdeInitializeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":535204,"/size":44,"@id":"LinkTransaction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363344,"/size":28,"@id":"DdeInitializeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535220,"/size":44,"@id":"LinkTransaction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177072,"/size":124,"@id":"ModifyMenuW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214912,"/size":16,"@id":"NtUserSetImeOwnerWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214928,"/size":16,"@id":"NtUserSetImeOwnerWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195828,"/size":140,"@id":"__report_securityfailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457992,"/size":204,"@id":"xxxLBSelRange"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470056,"/size":284,"@id":"xxxLBoxCtlHScrollMultiColumn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458008,"/size":204,"@id":"xxxLBSelRange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470072,"/size":284,"@id":"xxxLBoxCtlHScrollMultiColumn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173208,"/size":292,"@id":"xxxLoadSysMenu"}

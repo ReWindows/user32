@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":531872,"/size":64,"@id":"AbandonEnumerateProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531888,"/size":64,"@id":"AbandonEnumerateProc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201680,"/size":16,"@id":"AttachThreadInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155968,"/size":16,"@id":"CharNextW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65744,"/size":848,"@id":"DispatchMessageWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504720,"/size":32,"@id":"FindWindowA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323552,"/size":80,"@id":"GetPointerInfoHistory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504736,"/size":32,"@id":"FindWindowA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323568,"/size":80,"@id":"GetPointerInfoHistory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176688,"/size":272,"@id":"IsFontNotGood"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435164,"/size":212,"@id":"MLStripCrCrLf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208800,"/size":16,"@id":"NtGdiGetColorAdjustment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318240,"/size":48,"@id":"TileChildWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435180,"/size":212,"@id":"MLStripCrCrLf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208816,"/size":16,"@id":"NtGdiGetColorAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318256,"/size":48,"@id":"TileChildWindows"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194720,"/size":208,"@id":"__ClientEventCallback"}

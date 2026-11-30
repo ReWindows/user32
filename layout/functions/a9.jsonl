@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":524928,"/size":32,"@id":"AnimInc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524944,"/size":32,"@id":"AnimInc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161120,"/size":16,"@id":"CharLowerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":549943,"/size":28,"@id":"DrawFrameControl$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550332,"/size":304,"@id":"DrawIt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315696,"/size":96,"@id":"GrayStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557552,"/size":80,"@id":"IsHelpParent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493416,"/size":1256,"@id":"MB_UpdateDlgHdr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207248,"/size":16,"@id":"NtGdiDdQueryDirectDrawObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549959,"/size":28,"@id":"DrawFrameControl$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550348,"/size":304,"@id":"DrawIt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315712,"/size":96,"@id":"GrayStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557568,"/size":80,"@id":"IsHelpParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493432,"/size":1256,"@id":"MB_UpdateDlgHdr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207264,"/size":16,"@id":"NtGdiDdQueryDirectDrawObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201568,"/size":16,"@id":"NtGdiSetMiterLimit"}

@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":478324,"/size":56,"@id":"ByteOutsetRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":487296,"/size":280,"@id":"MonitorConv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478340,"/size":56,"@id":"ByteOutsetRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487312,"/size":280,"@id":"MonitorConv"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199520,"/size":16,"@id":"NtGdiD3dDrawPrimitives2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206448,"/size":16,"@id":"NtGdiDdDDISetDodIndirectSwapchain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207168,"/size":16,"@id":"NtGdiDdGetMoCompFormats"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210656,"/size":16,"@id":"NtGdiXLATEOBJ_iXlate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206464,"/size":16,"@id":"NtGdiDdDDISetDodIndirectSwapchain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207184,"/size":16,"@id":"NtGdiDdGetMoCompFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210672,"/size":16,"@id":"NtGdiXLATEOBJ_iXlate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200432,"/size":16,"@id":"NtUserCallHwndParam"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202048,"/size":16,"@id":"NtUserCheckMenuItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198160,"/size":16,"@id":"NtUserPostMessage"}

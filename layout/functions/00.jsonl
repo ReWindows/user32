@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":207120,"/size":16,"@id":"NtGdiDdGetFlipStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209840,"/size":16,"@id":"NtGdiPtInRegion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212592,"/size":16,"@id":"NtUserGetKeyboardLayoutName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214256,"/size":16,"@id":"NtUserRegisterErrorReportingDialog"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207136,"/size":16,"@id":"NtGdiDdGetFlipStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209856,"/size":16,"@id":"NtGdiPtInRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212608,"/size":16,"@id":"NtUserGetKeyboardLayoutName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214272,"/size":16,"@id":"NtUserRegisterErrorReportingDialog"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156896,"/size":48,"@id":"QueryDisplayConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560428,"/size":392,"@id":"_TTIntersectSegmentAndLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560444,"/size":392,"@id":"_TTIntersectSegmentAndLine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146480,"/size":156,"@id":"_TlgEnableCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457432,"/size":560,"@id":"xxxLBPaint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457448,"/size":560,"@id":"xxxLBPaint"}

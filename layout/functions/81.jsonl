@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":484544,"/size":128,"@id":"DrawMenuBarTemp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484560,"/size":128,"@id":"DrawMenuBarTemp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175280,"/size":304,"@id":"EndDialog"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201312,"/size":16,"@id":"GetWindowPlacement"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204560,"/size":16,"@id":"NtGdiDdDDIAcquireSwapChain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205296,"/size":16,"@id":"NtGdiDdDDIGetDisplayModeList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208752,"/size":16,"@id":"NtGdiGetCertificateSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204576,"/size":16,"@id":"NtGdiDdDDIAcquireSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205312,"/size":16,"@id":"NtGdiDdDDIGetDisplayModeList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208768,"/size":16,"@id":"NtGdiGetCertificateSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193232,"/size":128,"@id":"SetWindowStationUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145360,"/size":100,"@id":"UninitializeUMHandleList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542032,"/size":80,"@id":"WINNLSEnableIME"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353920,"/size":128,"@id":"__ClientCharToWchar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542048,"/size":80,"@id":"WINNLSEnableIME"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353936,"/size":128,"@id":"__ClientCharToWchar"}

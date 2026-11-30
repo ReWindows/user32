@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":150256,"/size":128,"@id":"CommonOpenDesktop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202240,"/size":16,"@id":"CountClipboardFormats"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342176,"/size":160,"@id":"DlgDirSelectComboBoxExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390220,"/size":92,"@id":"ECNextIch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524544,"/size":144,"@id":"GetCurrentProcessName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210224,"/size":16,"@id":"NtGdiSetIcmMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342192,"/size":160,"@id":"DlgDirSelectComboBoxExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390236,"/size":92,"@id":"ECNextIch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524560,"/size":144,"@id":"GetCurrentProcessName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210240,"/size":16,"@id":"NtGdiSetIcmMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201904,"/size":16,"@id":"NtUserRemoveMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144320,"/size":64,"@id":"RegisterClipboardFormatW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146896,"/size":28,"@id":"SetWindowsHookExW"}

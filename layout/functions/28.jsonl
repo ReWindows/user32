@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":51744,"/size":580,"@id":"ClassNameToVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194544,"/size":160,"@id":"ConvertMemHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437840,"/size":60,"@id":"GetFullUserHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437856,"/size":60,"@id":"GetFullUserHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156988,"/size":492,"@id":"InternalDdeInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544464,"/size":16,"@id":"IsCharAlphaA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205584,"/size":16,"@id":"NtGdiDdDDIMarkDeviceAsError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206064,"/size":16,"@id":"NtGdiDdDDIPresentMultiPlaneOverlay"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207104,"/size":16,"@id":"NtGdiDdGetDxHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431448,"/size":260,"@id":"SLPasteText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544480,"/size":16,"@id":"IsCharAlphaA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205600,"/size":16,"@id":"NtGdiDdDDIMarkDeviceAsError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206080,"/size":16,"@id":"NtGdiDdDDIPresentMultiPlaneOverlay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207120,"/size":16,"@id":"NtGdiDdGetDxHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431464,"/size":260,"@id":"SLPasteText"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148384,"/size":112,"@id":"__ClientMonitorEnumProc"}

@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":122736,"/size":272,"@id":"MNLookUpItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200512,"/size":16,"@id":"NtGdiDdCreateSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209280,"/size":16,"@id":"NtGdiGetPhysicalMonitors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210992,"/size":16,"@id":"NtSetCompositionSurfaceIndependentFlipInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214416,"/size":16,"@id":"NtUserRegisterTouchHitTestingWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209296,"/size":16,"@id":"NtGdiGetPhysicalMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211008,"/size":16,"@id":"NtSetCompositionSurfaceIndependentFlipInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214432,"/size":16,"@id":"NtUserRegisterTouchHitTestingWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172848,"/size":108,"@id":"SendNotifyMessageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324016,"/size":16,"@id":"UnregisterPointerInputTarget"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217078,"/size":57,"@id":"UserCallDlgProcCheckWow$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324032,"/size":16,"@id":"UnregisterPointerInputTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217094,"/size":57,"@id":"UserCallDlgProcCheckWow$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79976,"/size":152,"@id":"ValidateDialogPwnd"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97280,"/size":76,"@id":"ValidateInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195376,"/size":36,"@id":"__security_check_cookie"}
