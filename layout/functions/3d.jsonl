@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":53668,"/size":190,"@id":"?CopyBmp@@YAPEAUHBITMAP__@@PEAU1@HHI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":489956,"/size":108,"@id":"?StringDuplicateA@@YAPEADPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184992,"/size":248,"@id":"CreateCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161264,"/size":16,"@id":"MITSetInputDelegationMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197440,"/size":6,"@id":"NtUserRealWaitMessageEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503728,"/size":32,"@id":"UserRealizePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206460,"/size":21,"@id":"`LoadCursorIconFromFileMap'::`1'::filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53572,"/size":190,"@id":"?CopyBmp@@YAPEAUHBITMAP__@@PEAU1@HHI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486900,"/size":108,"@id":"?StringDuplicateA@@YAPEADPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184896,"/size":248,"@id":"CreateCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161168,"/size":16,"@id":"MITSetInputDelegationMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197344,"/size":6,"@id":"NtUserRealWaitMessageEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500704,"/size":32,"@id":"UserRealizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203404,"/size":21,"@id":"`LoadCursorIconFromFileMap'::`1'::filt$1"}

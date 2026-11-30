@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":166816,"/size":16,"@id":"#ordinal1554"}
-{"/cfg_edges":[],"/instructions":[],"/rva":365152,"/size":440,"@id":"EditWndProcWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":532072,"/size":72,"@id":"GetWindowBordersForDpi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":296176,"/size":32,"@id":"SetWindowsHookA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166672,"/size":16,"@id":"#ordinal1554"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362192,"/size":440,"@id":"EditWndProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529032,"/size":72,"@id":"GetWindowBordersForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293232,"/size":32,"@id":"SetWindowsHookA"}
