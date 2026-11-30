@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":461696,"/size":96,"@id":"DdeUnaccessData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581216,"/size":368,"@id":"EdpContextGetEnterpriseContextForCurrentProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496544,"/size":224,"@id":"GetMagnificationDesktopColorEffect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337456,"/size":64,"@id":"GetUserObjectSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":231072,"/size":32,"@id":"NtQueryCompositionSurfaceStatistics"}
-{"/cfg_edges":[],"/instructions":[],"/rva":237344,"/size":32,"@id":"NtUserPaintMonitor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461664,"/size":96,"@id":"DdeUnaccessData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581184,"/size":368,"@id":"EdpContextGetEnterpriseContextForCurrentProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496512,"/size":224,"@id":"GetMagnificationDesktopColorEffect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337424,"/size":64,"@id":"GetUserObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231040,"/size":32,"@id":"NtQueryCompositionSurfaceStatistics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237312,"/size":32,"@id":"NtUserPaintMonitor"}

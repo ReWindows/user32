@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":508156,"/size":276,"@id":"BltColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508124,"/size":276,"@id":"BltColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119952,"/size":352,"@id":"GetPropW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214304,"/size":32,"@id":"NtCreateCompositionInputSink"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219488,"/size":32,"@id":"NtGdiDdDDIEnumAdapters"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208320,"/size":32,"@id":"NtGdiGetRgnBox"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209792,"/size":32,"@id":"NtUserSetWindowFNID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442684,"/size":184,"@id":"SLCalcStringWidth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214272,"/size":32,"@id":"NtCreateCompositionInputSink"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219456,"/size":32,"@id":"NtGdiDdDDIEnumAdapters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208288,"/size":32,"@id":"NtGdiGetRgnBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209760,"/size":32,"@id":"NtUserSetWindowFNID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442652,"/size":184,"@id":"SLCalcStringWidth"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120304,"/size":64,"@id":"__fnHkINLPMOUSEHOOKSTRUCTEX"}

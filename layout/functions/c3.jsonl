@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":15424,"/size":176,"@id":"BitBltSysBmp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36204,"/size":612,"@id":"ConvertDIBBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342048,"/size":16,"@id":"DispatchLocalSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210720,"/size":32,"@id":"GetAncestor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175024,"/size":32,"@id":"LoadLocalFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":222368,"/size":32,"@id":"NtGdiDdDDISetSyncRefreshCountWaitTarget"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227808,"/size":32,"@id":"NtGdiGetPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342016,"/size":16,"@id":"DispatchLocalSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210688,"/size":32,"@id":"GetAncestor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174992,"/size":32,"@id":"LoadLocalFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222336,"/size":32,"@id":"NtGdiDdDDISetSyncRefreshCountWaitTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227776,"/size":32,"@id":"NtGdiGetPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42656,"/size":128,"@id":"RegisterClassW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339808,"/size":16,"@id":"SetUserObjectInformationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485076,"/size":64,"@id":"xxxNotifyOwner"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339776,"/size":16,"@id":"SetUserObjectInformationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485044,"/size":64,"@id":"xxxNotifyOwner"}

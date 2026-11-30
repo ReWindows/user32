@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":174196,"/size":268,"@id":"CallWindowProcAorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174164,"/size":268,"@id":"CallWindowProcAorW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7284,"/size":76,"@id":"CvtDec"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115280,"/size":716,"@id":"GetWindowWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217664,"/size":32,"@id":"NtGdiD3dContextDestroy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":222464,"/size":32,"@id":"NtGdiDdDDISetVidPnSourceOwner1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226048,"/size":32,"@id":"NtGdiEngTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525440,"/size":176,"@id":"PowerSuspendResumeCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160784,"/size":112,"@id":"__fnHkINLPMSLLHOOKSTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217632,"/size":32,"@id":"NtGdiD3dContextDestroy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222432,"/size":32,"@id":"NtGdiDdDDISetVidPnSourceOwner1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226016,"/size":32,"@id":"NtGdiEngTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525408,"/size":176,"@id":"PowerSuspendResumeCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160752,"/size":112,"@id":"__fnHkINLPMSLLHOOKSTRUCT"}
