@@ -1,8 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":150628,"/size":198,"@id":"?InternalFindWindowExA@@YAPEAUHWND__@@PEAU1@0PEBD1K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426032,"/size":208,"@id":"?SetLastDDEMLError@@YAXPEAUtagCL_INSTANCE_INFO@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186144,"/size":173,"@id":"?ShiftMenuIDs@@YAXPEAUtagWND@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22092,"/size":132,"@id":"?StringDuplicateW@@YAPEAGPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7648,"/size":112,"@id":"GetNextDlgTabItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79680,"/size":192,"@id":"MapWindowPoints"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208368,"/size":16,"@id":"NtRIMSetTestModeStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523024,"/size":144,"@id":"__fnSENTDDEMSG"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12000,"/size":256,"@id":"GetNextDlgTabItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106352,"/size":256,"@id":"MapWindowPoints"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173658,"/size":18,"@id":"__imp_load_GetWindowTextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171534,"/size":18,"@id":"__imp_load_MonitorFromWindow"}

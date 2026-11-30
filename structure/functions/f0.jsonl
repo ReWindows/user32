@@ -1,8 +1,4 @@
-{"@id":"?GetDialogDpiScaledSize@@YAHPEAUtagWND@@IPEAUtagSIZE@@@Z","symbol_ids":["?GetDialogDpiScaledSize@@YAHPEAUtagWND@@IPEAUtagSIZE@@@Z"]}
-{"@id":"?MLBuildchLines@@YAXPEAUtagED@@KHHPEAJ1@Z","symbol_ids":["?MLBuildchLines@@YAXPEAUtagED@@KHHPEAJ1@Z"]}
-{"@id":"?SetThreadDpiAwarenessContextFromWindow@@YAKPEAUHWND__@@@Z","symbol_ids":["?SetThreadDpiAwarenessContextFromWindow@@YAKPEAUHWND__@@@Z"]}
-{"@id":"GetScrollRange","symbol_ids":["GetScrollRange"]}
-{"@id":"LoadRemoteFonts","symbol_ids":["LoadRemoteFonts"]}
-{"@id":"MsgWaitForMultipleObjects","symbol_ids":["MsgWaitForMultipleObjects"]}
-{"@id":"NtUserShowWindowAsync","symbol_ids":["NtUserShowWindowAsync","ShowWindowAsync"]}
-{"@id":"ShutdownBlockReasonCreate","symbol_ids":["ShutdownBlockReasonCreate"]}
+{"@id":"LoadRemoteFonts","symbol_ids":["LoadRemoteFonts","LoadRemoteFonts_Forwarder"]}
+{"@id":"MsgWaitForMultipleObjects","symbol_ids":["MsgWaitForMultipleObjects","MsgWaitForMultipleObjects_Forwarder"]}
+{"@id":"ShutdownBlockReasonCreate","symbol_ids":["ShutdownBlockReasonCreate","ShutdownBlockReasonCreate_Forwarder"]}
+{"@id":"__imp_load_IsIconic","symbol_ids":["__imp_load_IsIconic"]}

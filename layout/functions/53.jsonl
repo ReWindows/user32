@@ -1,6 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":176484,"/size":76,"@id":"?InitializeCsrUserPfn@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153152,"/size":228,"@id":"DrawIconEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206080,"/size":16,"@id":"GetCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318592,"/size":80,"@id":"GetPointerFrameInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515568,"/size":32,"@id":"RegisterFrostWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515760,"/size":32,"@id":"SetDeskWallpaper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23632,"/size":336,"@id":"DrawIconEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133184,"/size":224,"@id":"GetCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161812,"/size":84,"@id":"IsAppendMenuWPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174576,"/size":18,"@id":"__imp_load_CloseWindow"}
