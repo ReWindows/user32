@@ -1,4 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":103248,"/size":16,"@id":"DdeInitializeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25120,"/size":224,"@id":"ModifyMenuW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117970,"/size":18,"@id":"__imp_load_GetCurrentInputMessageSource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107969,"/size":18,"@id":"__imp_load_GetMenuItemCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168372,"/size":265,"@id":"?ImeBroadCastMsg@@YAHPEAUtagIMEUI@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318720,"/size":100,"@id":"?InitDst8@@YAXPEAUtagBITMAPINFOHEADER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103292,"/size":161,"@id":"?InitInstrument@@YAHPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198008,"/size":216,"@id":"?LoadAvrt@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166400,"/size":84,"@id":"?_EndDManipHook@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359376,"/size":32,"@id":"DdeInitializeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203952,"/size":128,"@id":"ModifyMenuW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210968,"/size":140,"@id":"__report_securityfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198628,"/size":328,"@id":"xxxLoadSysMenu"}
