@@ -1,2 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":53232,"/size":16,"@id":"GetSysColorBrush#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40960,"/size":64,"@id":"SetProcessWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577240,"/size":248,"@id":"AllocAndSetDDEData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":626556,"/size":192,"@id":"DrawDiagonal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211904,"/size":16,"@id":"DwmKernelShutdown"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11460,"/size":476,"@id":"InitOemXlateTables"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163008,"/size":32,"@id":"LoadStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88032,"/size":64,"@id":"_BeginIfHookedDManipHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87356,"/size":64,"@id":"_IsChild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217632,"/size":32,"@id":"dummyImmGetCompositionWindow"}

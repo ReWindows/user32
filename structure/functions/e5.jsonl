@@ -1,5 +1,5 @@
-{"@id":"AdjustWindowRectEx","symbol_ids":["AdjustWindowRectEx","AdjustWindowRectEx_Forwarder"]}
-{"@id":"AnimateWindow","symbol_ids":["AnimateWindow","AnimateWindow_Forwarder"]}
-{"@id":"RemoveInjectionDevice","symbol_ids":["RemoveInjectionDevice","RemoveInjectionDevice_Forwarder"]}
-{"@id":"SetLastError","symbol_ids":["SetLastError"]}
-{"@id":"__tailMerge_ext_ms_win_ntuser_rectangle_ext_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_ntuser_rectangle_ext_l1_1_0_dll"]}
+{"@id":"AdjustWindowRectEx","symbol_ids":["AdjustWindowRectEx"]}
+{"@id":"AnimateWindow","symbol_ids":["AnimateWindow"]}
+{"@id":"ExitWindowsWorker","symbol_ids":["ExitWindowsWorker"]}
+{"@id":"ForwardGestureMessage","symbol_ids":["ForwardGestureMessage"]}
+{"@id":"__fnINOUTLPPOINT5","symbol_ids":["__fnINOUTLPPOINT5","__fnINOUTLPWINDOWPOS"]}

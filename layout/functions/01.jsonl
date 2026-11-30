@@ -1,3 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":54464,"/size":16,"@id":"UnregisterHotKey#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55584,"/size":32,"@id":"__imp_load_IsMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4784,"/size":48,"@id":"wsprintfA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212688,"/size":16,"@id":"#ordinal2545"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111572,"/size":108,"@id":"GetACPCharSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154944,"/size":264,"@id":"MBToWCSEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404848,"/size":208,"@id":"ShutdownConversation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33852,"/size":100,"@id":"SplFreeResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610172,"/size":28,"@id":"SystemParametersInfoForDpi$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218880,"/size":28,"@id":"SystemParametersInfoW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217936,"/size":71,"@id":"UserCallWinProcCheckWow$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":617024,"/size":112,"@id":"__fnTOUCH"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156720,"/size":48,"@id":"wsprintfA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349588,"/size":1516,"@id":"xxxDrawButton"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522508,"/size":3520,"@id":"xxxLBCreate"}

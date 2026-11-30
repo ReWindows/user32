@@ -1,3 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":75744,"/size":32,"@id":"__imp_load_EvaluateProximityToPolygon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55008,"/size":32,"@id":"__imp_load_GetLastInputInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61936,"/size":32,"@id":"__imp_load_TrackMouseEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518064,"/size":96,"@id":"DlgDirListW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131008,"/size":2336,"@id":"DrawTextExWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360384,"/size":80,"@id":"GetPointerTouchInfoHistory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23796,"/size":100,"@id":"ReadFilePtrCopy"}

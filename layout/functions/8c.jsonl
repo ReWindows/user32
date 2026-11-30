@@ -1,3 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":66144,"/size":32,"@id":"__imp_load_AllowSetForegroundWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50560,"/size":32,"@id":"__imp_load_CheckRadioButton"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66912,"/size":32,"@id":"__imp_load_ScreenToClient"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611168,"/size":128,"@id":"#ordinal2553"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357936,"/size":32,"@id":"DefRawInputProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103804,"/size":60,"@id":"DestroyIMEUI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163204,"/size":220,"@id":"InitLookaside"}
+{"/cfg_edges":[],"/instructions":[],"/rva":618928,"/size":96,"@id":"RegisterSuspendResumeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619536,"/size":640,"@id":"fnCBGETEDITSEL"}

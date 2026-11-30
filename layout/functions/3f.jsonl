@@ -1,1 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17680,"/size":112,"@id":"ToAscii"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212848,"/size":16,"@id":"#ordinal2548"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214304,"/size":16,"@id":"#ordinal2591"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605312,"/size":64,"@id":"CloseWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610800,"/size":128,"@id":"ToAscii"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616048,"/size":96,"@id":"__fnINOUTDRAG"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215744,"/size":32,"@id":"__imp_load_PowerWriteDCValueIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499284,"/size":408,"@id":"xxxLBBinarySearchString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576176,"/size":180,"@id":"xxxNextAniIconStep"}

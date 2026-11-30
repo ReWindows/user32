@@ -1,3 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9072,"/size":48,"@id":"DestroyCaret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58368,"/size":32,"@id":"__imp_load_PostThreadMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75232,"/size":128,"@id":"__tailMerge_ext_ms_win_rtcore_ntuser_syscolors_l1_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621360,"/size":80,"@id":"AppendMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182128,"/size":32,"@id":"DestroyCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118244,"/size":64,"@id":"GetNaturalInputHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360144,"/size":80,"@id":"GetPointerPenInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213376,"/size":16,"@id":"InitializeTouchInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52868,"/size":796,"@id":"RegisterClassExWOWW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167440,"/size":96,"@id":"__fnINOUTLPSCROLLINFO"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216720,"/size":32,"@id":"__imp_load_EdpCanCallerAccessWin32Clipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123300,"/size":172,"@id":"xxxRestoreDlgFocus"}

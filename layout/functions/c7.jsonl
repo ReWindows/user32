@@ -1,7 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":70224,"/size":16,"@id":"GetClassLongW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66320,"/size":16,"@id":"GetPropW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70704,"/size":16,"@id":"RealGetWindowClassW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26272,"/size":144,"@id":"ScrollWindowEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65696,"/size":16,"@id":"SetTimer#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68208,"/size":32,"@id":"__imp_load_GetWindowInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65808,"/size":32,"@id":"__imp_load_IsWindowUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212752,"/size":16,"@id":"GetPointerDeviceProperties"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504656,"/size":512,"@id":"LBPrintCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206336,"/size":48,"@id":"LoadKeyboardLayoutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213968,"/size":16,"@id":"NtUserRealChildWindowFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167536,"/size":48,"@id":"ScrollWindowEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112340,"/size":44,"@id":"SkipIDorString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118056,"/size":152,"@id":"StringCchCopyNW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76352,"/size":1144,"@id":"UserCallWinProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531500,"/size":376,"@id":"xxxInitActivateDlg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508464,"/size":88,"@id":"xxxLBInvalidateRect"}

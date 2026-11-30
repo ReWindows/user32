@@ -1,7 +1,7 @@
-{"@id":"DrawIconEx#1","symbol_ids":["DrawIconEx"]}
-{"@id":"EnumChildWindows#1","symbol_ids":["EnumChildWindows"]}
-{"@id":"GetSystemMetrics#1","symbol_ids":["GetSystemMetrics"]}
-{"@id":"InjectDeviceInput#1","symbol_ids":["InjectDeviceInput"]}
-{"@id":"SetWindowPlacement#1","symbol_ids":["SetWindowPlacement"]}
-{"@id":"__imp_load_DispatchMessageA","symbol_ids":["__imp_load_DispatchMessageA"]}
-{"@id":"__imp_load_GetMenuItemCount","symbol_ids":["__imp_load_GetMenuItemCount"]}
+{"@id":"DdeInitializeA","symbol_ids":["DdeInitializeA"]}
+{"@id":"LinkTransaction","symbol_ids":["LinkTransaction"]}
+{"@id":"ModifyMenuW","symbol_ids":["ModifyMenuW"]}
+{"@id":"__report_securityfailure","symbol_ids":["__report_securityfailure"]}
+{"@id":"xxxLBSelRange","symbol_ids":["xxxLBSelRange"]}
+{"@id":"xxxLBoxCtlHScrollMultiColumn","symbol_ids":["xxxLBoxCtlHScrollMultiColumn"]}
+{"@id":"xxxLoadSysMenu","symbol_ids":["xxxLoadSysMenu"]}

@@ -1,7 +1,10 @@
-{"@id":"GetMenuStringW","symbol_ids":["GetMenuStringW","GetMenuStringW_Forwarder"]}
-{"@id":"GetMessageTime#1","symbol_ids":["GetMessageTime"]}
-{"@id":"GetTitleBarInfo#1","symbol_ids":["GetTitleBarInfo"]}
-{"@id":"InSendMessageEx","symbol_ids":["InSendMessageEx","InSendMessageEx_Forwarder"]}
-{"@id":"IsGetSysColorPresent","symbol_ids":["IsGetSysColorPresent","IsSetSysColorsPresent"]}
-{"@id":"MoveWindow","symbol_ids":["MoveWindow","MoveWindow_Forwarder"]}
-{"@id":"__imp_load_CreateWindowExA","symbol_ids":["__imp_load_CreateWindowExA"]}
+{"@id":"#ordinal2566","symbol_ids":["#ordinal2566","NtUserSetWindowArrangement"]}
+{"@id":"FindPwndChild","symbol_ids":["FindPwndChild"]}
+{"@id":"GetMenuStringW","symbol_ids":["GetMenuStringW"]}
+{"@id":"InSendMessageEx","symbol_ids":["InSendMessageEx"]}
+{"@id":"LBCalcItemRowsAndColumns","symbol_ids":["LBCalcItemRowsAndColumns"]}
+{"@id":"LoadOLEOnce","symbol_ids":["LoadOLEOnce"]}
+{"@id":"MoveWindow","symbol_ids":["MoveWindow","NtUserMoveWindow"]}
+{"@id":"UserLpkTabbedTextOut","symbol_ids":["UserLpkTabbedTextOut"]}
+{"@id":"fnGESTURE","symbol_ids":["fnGESTURE"]}
+{"@id":"xxxDestroyLBox","symbol_ids":["xxxDestroyLBox"]}

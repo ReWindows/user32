@@ -1,6 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":61296,"/size":16,"@id":"GetMenuBarInfo#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72208,"/size":96,"@id":"IsCloseDesktopPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13856,"/size":64,"@id":"LockWindowUpdate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51088,"/size":32,"@id":"__imp_load_IsDialogMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74480,"/size":32,"@id":"__imp_load_SetDisplayConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4768,"/size":16,"@id":"wvsprintfA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403628,"/size":40,"@id":"DisconnectConv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211936,"/size":16,"@id":"DwmValidateWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419856,"/size":128,"@id":"GetNextDlgGroupItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493508,"/size":288,"@id":"InternalDdeQueryString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213696,"/size":16,"@id":"LockWindowUpdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116148,"/size":196,"@id":"OpenKeyboardLayoutFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100384,"/size":176,"@id":"fnEMGETSEL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156768,"/size":968,"@id":"wvsprintfA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384720,"/size":848,"@id":"xxxPressButton"}
