@@ -1,7 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":121520,"/size":144,"@id":"#ordinal2557"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53700,"/size":73,"@id":"?ConvertPNGToDIBIcon@@YAPEAXPEAEK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398264,"/size":300,"@id":"?CopyBitmap@@YAPEAUHBITMAP__@@PEAU1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109832,"/size":133,"@id":"?CreateHook@CHookFactory@@SAPEAVILocalHook@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":290128,"/size":448,"@id":"?Scale48@@YAXPEAKPEAEJHHHH1JHHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75984,"/size":80,"@id":"DefDlgProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195952,"/size":16,"@id":"GetRegisteredRawInputDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128427,"/size":12,"@id":"__imp_load_CopyRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122460,"/size":12,"@id":"__imp_load_LockWindowUpdate"}

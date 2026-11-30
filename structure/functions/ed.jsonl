@@ -1,13 +1,4 @@
-{"@id":"#ordinal2576","symbol_ids":["#ordinal2576","NtUserSetCoreWindowPartner"]}
-{"@id":"?FindPwndChild@@YAPEAUtagWND@@PEAU1@I@Z","symbol_ids":["?FindPwndChild@@YAPEAUtagWND@@PEAU1@I@Z"]}
-{"@id":"?RegisterClassExWOWW@@YAGPEAUtagWNDCLASSEXW@@PEAUtagWOWCLS@@GKH@Z","symbol_ids":["?RegisterClassExWOWW@@YAGPEAUtagWNDCLASSEXW@@PEAUtagWOWCLS@@GKH@Z","RegisterClassExWOWW"]}
-{"@id":"?xxxCBGetTextHelper@@YAJPEAUtagCBox@@HPEAGH@Z","symbol_ids":["?xxxCBGetTextHelper@@YAJPEAUtagCBox@@HPEAGH@Z"]}
-{"@id":"CancelShutdown","symbol_ids":["CancelShutdown"]}
-{"@id":"CascadeWindows","symbol_ids":["CascadeWindows"]}
-{"@id":"GetClassLongA","symbol_ids":["GetClassLongA"]}
-{"@id":"GetContextHelpId","symbol_ids":["GetContextHelpId"]}
-{"@id":"GetDlgItemTextW","symbol_ids":["GetDlgItemTextW"]}
-{"@id":"GetInternalWindowPos","symbol_ids":["GetInternalWindowPos","NtUserGetInternalWindowPos"]}
-{"@id":"InvalidateRgn","symbol_ids":["InvalidateRgn","NtUserInvalidateRgn"]}
-{"@id":"PostThreadMessageW","symbol_ids":["PostThreadMessageW"]}
-{"@id":"_TlgDefineProvider_annotation__Tlgg_TraceLoggingProviderForDiagTrackProv","symbol_ids":["_TlgDefineProvider_annotation__Tlgg_TraceLoggingProviderForDiagTrackProv","_TlgDefineProvider_annotation__Tlgg_User32TraceLoggingProviderProv","_TlgDefineProvider_annotation__Tlgg_hTraceLoggingProviderProv"]}
+{"@id":"GetDlgItemTextW","symbol_ids":["GetDlgItemTextW","GetDlgItemTextW_Forwarder"]}
+{"@id":"InvalidateRgn","symbol_ids":["InvalidateRgn","InvalidateRgn_Forwarder"]}
+{"@id":"PostThreadMessageW","symbol_ids":["PostThreadMessageW","PostThreadMessageW_Forwarder"]}
+{"@id":"__imp_load_SendDlgItemMessageW","symbol_ids":["__imp_load_SendDlgItemMessageW"]}

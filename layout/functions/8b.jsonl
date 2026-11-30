@@ -1,7 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":443632,"/size":112,"@id":"?Drop@tagMNIDROPTARGET@@UEAAJPEAUIDataObject@@KU_POINTL@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62336,"/size":84,"@id":"?RealAdjustWindowRectEx@@YAHPEAUtagRECT@@KHK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":420980,"/size":464,"@id":"?xxxLBoxCtlHScroll@@YAXPEAUtagLBIV@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403040,"/size":32,"@id":"DdeCmpStringHandles"}
-{"/cfg_edges":[],"/instructions":[],"/rva":291344,"/size":32,"@id":"EnumPropsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74352,"/size":328,"@id":"GetWindowRgnBox"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156064,"/size":48,"@id":"IsGUIThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45952,"/size":256,"@id":"GetWindowRgnBox"}

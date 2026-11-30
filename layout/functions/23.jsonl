@@ -1,9 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":346276,"/size":256,"@id":"?ECCopy@@YAKPEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448568,"/size":536,"@id":"?MB_CopyToClipboard@@YAXPEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124544,"/size":522,"@id":"?OpenKeyboardLayoutFileWorker@@YAPEAXPEAG0PEBIPEAI2PEAUtagKBDTABLE_MULT_INTERNAL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108944,"/size":80,"@id":"GetSubMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197056,"/size":16,"@id":"NtUserPhysicalToLogicalPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457824,"/size":128,"@id":"OemKeyScan"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121984,"/size":112,"@id":"OpenDesktopA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19384,"/size":68,"@id":"RtlInitLargeUnicodeString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167072,"/size":80,"@id":"__ClientGetCharsetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64048,"/size":256,"@id":"GetSubMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95248,"/size":256,"@id":"OpenDesktopA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119610,"/size":12,"@id":"__imp_load_GetWindowThreadProcessId"}
