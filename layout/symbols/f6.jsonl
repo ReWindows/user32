@@ -15,8 +15,8 @@
 {"/rva":193536,"/size":16,"/vaddr":6442644480,"@id":"NtInputSpaceRegionFromPoint"}
 {"/rva":182928,"/size":32,"/vaddr":6442633872,"@id":"SetSysColors"}
 {"/rva":586912,"/size":160,"/vaddr":6443037856,"@id":"__ClientCopyDDEIn2"}
-{"/rva":728032,"/size":0,"/vaddr":6443178976,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
-{"/rva":727312,"/size":0,"/vaddr":6443178256,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
+{"/rva":728016,"/size":0,"/vaddr":6443178960,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
+{"/rva":727296,"/size":0,"/vaddr":6443178240,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
 {"/rva":631792,"/size":0,"/vaddr":6443082736,"@id":"__imp_NtUserAutoPromoteMouseInPointer"}
 {"/rva":630656,"/size":0,"/vaddr":6443081600,"@id":"__imp_NtUserDeregisterShellHookWindow"}
 {"/rva":632328,"/size":0,"/vaddr":6443083272,"@id":"__imp_NtUserShellMigrateWindow"}

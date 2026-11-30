@@ -15,4 +15,4 @@
 {"/rva":633760,"/size":0,"/vaddr":6443084704,"@id":"__imp_NtUserGetObjectInformation"}
 {"/rva":628712,"/size":0,"/vaddr":6443079656,"@id":"__imp_RtlCaptureContext"}
 {"/rva":629360,"/size":0,"/vaddr":6443080304,"@id":"__imp_RtlFreeSid"}
-{"/rva":649804,"/size":0,"/vaddr":6443100748,"@id":"_fltused"}
+{"/rva":649802,"/size":0,"/vaddr":6443100746,"@id":"_fltused"}

@@ -4,7 +4,7 @@
 {"/rva":167280,"/size":48,"/vaddr":6442618224,"@id":"?PowerNotificationCallback@@YAKPEAXK0@Z"}
 {"/rva":173868,"/size":100,"/vaddr":6442624812,"@id":"?ReadChunk@@YAHPEAU_FILEINFO@@PEAU_RTAG@@PEAX@Z"}
 {"/rva":577556,"/size":56,"/vaddr":6443028500,"@id":"?WilApi_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"}
-{"/rva":777840,"/size":0,"/vaddr":6443228784,"@id":"?s_hrErrorLast@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
+{"/rva":777824,"/size":0,"/vaddr":6443228768,"@id":"?s_hrErrorLast@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
 {"/procedure_size":131,"/rva":164804,"/size":131,"/vaddr":6442615748,"@id":"ClearUserApiHook"}
 {"/rva":62432,"/size":288,"/vaddr":6442513376,"@id":"CreateIconFromResourceEx"}
 {"/rva":192032,"/size":0,"/vaddr":6442642976,"@id":"GetCaretBlinkTime"}

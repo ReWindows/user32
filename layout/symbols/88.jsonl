@@ -1,5 +1,5 @@
 {"/rva":195264,"/size":0,"/vaddr":6442646208,"@id":"#ordinal2511"}
-{"/rva":661520,"/size":0,"/vaddr":6443112464,"@id":"??_C@_08KFPKLAKH@ReturnHr@"}
+{"/rva":661504,"/size":0,"/vaddr":6443112448,"@id":"??_C@_08KFPKLAKH@ReturnHr@"}
 {"/rva":645152,"/size":0,"/vaddr":6443096096,"@id":"??_C@_0O@BDGDAGGM@ImmLoadLayout@"}
 {"/rva":205320,"/size":116,"/vaddr":6442656264,"@id":"?DestroyTooltipWindow@@YAXXZ"}
 {"/rva":207108,"/size":256,"/vaddr":6442658052,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ClipboardCredentialMonitor@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
@@ -9,7 +9,7 @@
 {"/rva":67056,"/size":0,"/vaddr":6442518000,"@id":"?RegisterDefaultClass@@YAHPEBGH@Z"}
 {"/rva":507448,"/size":564,"/vaddr":6442958392,"@id":"?ServiceMessageBox@@YAHPEBG0IK@Z"}
 {"/rva":13760,"/size":32,"/vaddr":6442464704,"@id":"CharPrevAStub"}
-{"/rva":775088,"/size":0,"/vaddr":6443226032,"@id":"Feature_Backport_EnableWPPForUser32__private_featureState"}
+{"/rva":775096,"/size":0,"/vaddr":6443226040,"@id":"Feature_Backport_EnableWPPForUser32__private_featureState"}
 {"/rva":581600,"/size":48,"/vaddr":6443032544,"@id":"GetDialogBaseUnits96"}
 {"/rva":192560,"/size":0,"/vaddr":6442643504,"@id":"GetMouseMovePointsEx"}
 {"/rva":565472,"/size":0,"/vaddr":6443016416,"@id":"IsCharAlphaW"}

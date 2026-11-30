@@ -8,7 +8,7 @@
 {"/rva":618772,"/size":316,"/vaddr":6443069716,"@id":"?_TTIntersectLine@@YAHUtagPOINT@@0PEBUtagTOUCHTARGETINGCONTACT@@PEAU1@2@Z"}
 {"/rva":331112,"/size":1000,"/vaddr":6442782056,"@id":"?xxxCBCreateHandler@@YA_JPEAUtagCBox@@PEAUtagWND@@@Z"}
 {"/procedure_size":510,"/rva":147068,"/size":510,"/vaddr":6442598012,"@id":"DT_GetLineBreak"}
-{"/rva":694712,"/size":0,"/vaddr":6443145656,"@id":"Feature_Backport_ScrollbarApiCallsOnServerWindows__private_descriptor"}
+{"/rva":694696,"/size":0,"/vaddr":6443145640,"@id":"Feature_Backport_ScrollbarApiCallsOnServerWindows__private_descriptor"}
 {"/rva":649992,"/size":0,"/vaddr":6443100936,"@id":"Feature_TestConfNum_logged_traits"}
 {"/rva":191312,"/size":16,"/vaddr":6442642256,"@id":"NtUserCreateDCompositionHwndTarget"}
 {"/rva":196368,"/size":16,"/vaddr":6442647312,"@id":"NtUserWaitAvailableMessageEx"}

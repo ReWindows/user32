@@ -15,9 +15,9 @@
 {"/rva":194368,"/size":16,"/vaddr":6442645312,"@id":"RIMOnPnpNotification"}
 {"/rva":159648,"/size":336,"/vaddr":6442610592,"@id":"UnregisterClassA"}
 {"/procedure_size":75,"/rva":211378,"/size":75,"/vaddr":6442662322,"@id":"_MonitorFromPoint$filt$2"}
-{"/rva":695080,"/size":0,"/vaddr":6443146024,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_power_base_l1_1_0_dll"}
-{"/rva":727772,"/size":0,"/vaddr":6443178716,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-obsolete-l1-1-0"}
-{"/rva":695304,"/size":0,"/vaddr":6443146248,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":695064,"/size":0,"/vaddr":6443146008,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_power_base_l1_1_0_dll"}
+{"/rva":727756,"/size":0,"/vaddr":6443178700,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-obsolete-l1-1-0"}
+{"/rva":695288,"/size":0,"/vaddr":6443146232,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
 {"/rva":58080,"/size":288,"/vaddr":6442509024,"@id":"__fnPOWERBROADCAST"}
 {"/rva":630976,"/size":0,"/vaddr":6443081920,"@id":"__imp_NtGdiDdDDIEscape"}
 {"/rva":634120,"/size":0,"/vaddr":6443085064,"@id":"__imp_NtUserGetInputContainerId"}

@@ -3,7 +3,7 @@
 {"/rva":183472,"/size":16,"/vaddr":6442634416,"@id":"?GetHookType@?$CBaseLocalHook@$06@@UEBAIXZ"}
 {"/rva":146432,"/size":0,"/vaddr":6442597376,"@id":"?GetWindowWorker@@YAPEAUtagWND@@PEAU1@IH@Z"}
 {"/rva":513648,"/size":120,"/vaddr":6442964592,"@id":"?RealDrawCaption@@YAHPEAUHWND__@@PEAUHDC__@@PEBUtagRECT@@I@Z"}
-{"/rva":777696,"/size":0,"/vaddr":6443228640,"@id":"?gpfnAvSetMmThreadPriority@@3P6AHPEAXW4_AVRT_PRIORITY@@@ZEA"}
+{"/rva":777680,"/size":0,"/vaddr":6443228624,"@id":"?gpfnAvSetMmThreadPriority@@3P6AHPEAXW4_AVRT_PRIORITY@@@ZEA"}
 {"/rva":646736,"/size":0,"/vaddr":6443097680,"@id":"?szWindowsKey@@3QBGB"}
 {"/rva":339648,"/size":704,"/vaddr":6442790592,"@id":"DisplayExitWindowsWarnings"}
 {"/rva":162544,"/size":224,"/vaddr":6442613488,"@id":"EnumDisplayDevicesW"}

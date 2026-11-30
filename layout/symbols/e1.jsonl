@@ -17,4 +17,4 @@
 {"/rva":633688,"/size":0,"/vaddr":6443084632,"@id":"__imp_NtUserGetWindowProcessHandle"}
 {"/rva":633624,"/size":0,"/vaddr":6443084568,"@id":"__imp_NtUserInheritWindowMonitor"}
 {"/rva":197202,"/size":139,"/vaddr":6442648146,"@id":"__imp_load_WinStationGetLoggedOnCount"}
-{"/rva":696680,"/size":0,"/vaddr":6443147624,"@id":"wtdccm_NULL_THUNK_DATA_DLB"}
+{"/rva":696664,"/size":0,"/vaddr":6443147608,"@id":"wtdccm_NULL_THUNK_DATA_DLB"}

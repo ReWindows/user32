@@ -6,7 +6,7 @@
 {"/rva":519060,"/size":80,"/vaddr":6442970004,"@id":"?FScrollEnabled@@YAHPEAUtagWND@@H@Z"}
 {"/rva":179072,"/size":0,"/vaddr":6442630016,"@id":"?RealDefWindowProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/rva":302672,"/size":496,"/vaddr":6442753616,"@id":"?Scale424@@YAXPEAKPEAEJ1JHHHH1JHHJJ@Z"}
-{"/rva":775120,"/size":0,"/vaddr":6443226064,"@id":"Feature_TestValidate__private_featureState"}
+{"/rva":775128,"/size":0,"/vaddr":6443226072,"@id":"Feature_TestValidate__private_featureState"}
 {"/rva":353808,"/size":0,"/vaddr":6442804752,"@id":"IsDialogMessage"}
 {"/rva":153456,"/size":96,"/vaddr":6442604400,"@id":"IsProcessDPIAware"}
 {"/procedure_size":412,"/rva":173400,"/size":412,"/vaddr":6442624344,"@id":"LoadCursorIconFromFileMap"}

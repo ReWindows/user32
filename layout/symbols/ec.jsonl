@@ -4,7 +4,7 @@
 {"/rva":311520,"/size":32,"/vaddr":6442762464,"@id":"?ScrollBarWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/rva":451028,"/size":28,"/vaddr":6442901972,"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/rva":191376,"/size":0,"/vaddr":6442642320,"@id":"DeleteMenu"}
-{"/rva":775112,"/size":0,"/vaddr":6443226056,"@id":"Feature_TestConfNum__private_featureState"}
+{"/rva":775120,"/size":0,"/vaddr":6443226064,"@id":"Feature_TestConfNum__private_featureState"}
 {"/rva":192448,"/size":0,"/vaddr":6442643392,"@id":"GetKeyboardLayoutList"}
 {"/rva":33904,"/size":272,"/vaddr":6442484848,"@id":"GetSystemMetricsForDpi"}
 {"/rva":193712,"/size":0,"/vaddr":6442644656,"@id":"IsTouchWindow"}

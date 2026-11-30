@@ -1,5 +1,5 @@
 {"/rva":195504,"/size":0,"/vaddr":6442646448,"@id":"#ordinal2806"}
-{"/rva":663296,"/size":0,"/vaddr":6443114240,"@id":"??_C@_0BA@MHFGGMCE@UIA_HWNDYOffset@"}
+{"/rva":663280,"/size":0,"/vaddr":6443114224,"@id":"??_C@_0BA@MHFGGMCE@UIA_HWNDYOffset@"}
 {"/rva":567096,"/size":56,"/vaddr":6443018040,"@id":"??_H@YAXPEAX_K1P6APEAX0@Z@Z"}
 {"/rva":369312,"/size":108,"/vaddr":6442820256,"@id":"?ECFindXORblks@@YAXPEAUtagBLOCK@@000@Z"}
 {"/rva":160836,"/size":0,"/vaddr":6442611780,"@id":"?InitClsMenuNameA@@YAHPEAUtagCLSMENUNAME@@PEBDPEAU_IN_STRING@@@Z"}
@@ -15,7 +15,7 @@
 {"/rva":194048,"/size":16,"/vaddr":6442644992,"@id":"PhysicalToLogicalPoint"}
 {"/rva":195200,"/size":16,"/vaddr":6442646144,"@id":"SetDialogControlDpiChangeBehavior"}
 {"/rva":196256,"/size":16,"/vaddr":6442647200,"@id":"UnregisterSessionPort"}
-{"/rva":776592,"/size":0,"/vaddr":6443227536,"@id":"WPP_MAIN_CB"}
+{"/rva":776600,"/size":0,"/vaddr":6443227544,"@id":"WPP_MAIN_CB"}
 {"/rva":617408,"/size":52,"/vaddr":6443068352,"@id":"_ClientToScreen"}
 {"/rva":593088,"/size":128,"/vaddr":6443044032,"@id":"__fnINPGESTURENOTIFYSTRUCT"}
 {"/rva":811168,"/size":0,"/vaddr":6443262112,"@id":"__imp_EdpFreeContext"}

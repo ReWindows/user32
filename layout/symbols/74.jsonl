@@ -1,7 +1,7 @@
 {"/rva":650464,"/size":0,"/vaddr":6443101408,"@id":"??_C@_0BA@KJGLAHAO@DDEMLAnsiServer@"}
 {"/rva":645696,"/size":0,"/vaddr":6443096640,"@id":"??_C@_0BF@KJGDKMPA@CtfImmHideToolbarWnd@"}
 {"/rva":646088,"/size":0,"/vaddr":6443097032,"@id":"??_C@_0BJ@PBDACAHG@ImmSetCompositionStringA@"}
-{"/rva":661224,"/size":0,"/vaddr":6443112168,"@id":"??_C@_0BO@ELAFCPOP@RtlDisownModuleHeapAllocation@"}
+{"/rva":661208,"/size":0,"/vaddr":6443112152,"@id":"??_C@_0BO@ELAFCPOP@RtlDisownModuleHeapAllocation@"}
 {"/rva":650544,"/size":0,"/vaddr":6443101488,"@id":"??_C@_1M@GCMBNJNI@?$AAG?$AAh?$AAo?$AAs?$AAt@"}
 {"/rva":80672,"/size":0,"/vaddr":6442531616,"@id":"?CheckImageSize@@YAHPEFAUtagBITMAPINFOHEADER@@K@Z"}
 {"/rva":573092,"/size":192,"/vaddr":6443024036,"@id":"?CreatePalmRejectionDelayZoneInternal@@YAJPEAUIVisualInternal@Internal@Composition@UI@Windows@@PEBUtagRECT@@01HPEAK@Z"}
