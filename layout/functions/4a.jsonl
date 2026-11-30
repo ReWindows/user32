@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":316596,"/size":252,"@id":"?CallWindowProcAorW@@YA_JP6A_JPEAUHWND__@@I_K_J@Z0W4_WM_VALUE@@12H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526272,"/size":32,"@id":"?InitTask@@YAHIKKPEBD0KKKKKKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473520,"/size":96,"@id":"?ReaderFeedback@@YAXPEAUtagWND@@PEAUtagREADERINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484372,"/size":416,"@id":"?SvSpontPoke@@YAHPEAUtagSVR_CONV_INFO@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116848,"/size":146,"@id":"?ValidateDpiAwarenessContext@@YAKPEAUDPI_AWARENESS_CONTEXT__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532160,"/size":48,"@id":"BroadcastSystemMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12048,"/size":28,"@id":"DdeCreateStringHandleW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345360,"/size":128,"@id":"DrawTextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5712,"/size":32,"@id":"GetCursorPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7164,"/size":124,"@id":"GetMaxTrackSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180304,"/size":32,"@id":"LoadBitmapW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185872,"/size":16,"@id":"MITActivateInputProcessing"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220523,"/size":21,"@id":"`RegisterDeviceNotificationWorker'::`1'::filt$0"}

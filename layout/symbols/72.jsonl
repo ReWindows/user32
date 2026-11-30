@@ -1,0 +1,13 @@
+{"/rva":91968,"/size":0,"/vaddr":6442542912,"@id":"?BitmapFromDIB@@YAPEAUHBITMAP__@@HHGGIHHPEADPEAUtagBITMAPINFO@@PEAUHPALETTE__@@@Z"}
+{"/rva":374480,"/size":284,"/vaddr":6442825424,"@id":"?ECResetTextInfo@@YAXPEAUtagED@@@Z"}
+{"/rva":449824,"/size":12,"/vaddr":6442900768,"@id":"?MDIActivateDlgProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":381608,"/size":320,"/vaddr":6442832552,"@id":"?NextWordCallBack@@YAXPEAUtagED@@KHPEAK1@Z"}
+{"/rva":355780,"/size":464,"/vaddr":6442806724,"@id":"?RepositionDescendants@@YAPEAXPEAXPEAUtagWND@@UtagSIZE@@2@Z"}
+{"/rva":211072,"/size":0,"/vaddr":6442662016,"@id":"CheckProcessSession"}
+{"/rva":166928,"/size":152,"/vaddr":6442617872,"@id":"GetMessageA"}
+{"/rva":73344,"/size":736,"/vaddr":6442524288,"@id":"GetMonitorInfoW"}
+{"/rva":185136,"/size":16,"/vaddr":6442636080,"@id":"MITCoreMsgKOpenConnectionTo"}
+{"/rva":517744,"/size":32,"/vaddr":6442968688,"@id":"SetDoubleClickTime"}
+{"/rva":20000,"/size":20,"/vaddr":6442470944,"@id":"SetWindowLongPtrA"}
+{"/rva":562792,"/size":0,"/vaddr":6443013736,"@id":"__imp_wcstoul"}
+{"/procedure_size":34,"/rva":9924,"/size":34,"/vaddr":6442460868,"@id":"xxxLBoxDoDeleteItems"}

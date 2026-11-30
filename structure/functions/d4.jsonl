@@ -1,0 +1,11 @@
+{"@id":"?ECCalcChangeSelection@@YAHPEAUtagED@@KKPEAUtagBLOCK@@1@Z","symbol_ids":["?ECCalcChangeSelection@@YAHPEAUtagED@@KKPEAUtagBLOCK@@1@Z"]}
+{"@id":"FindWindowW","symbol_ids":["FindWindowW"]}
+{"@id":"GetClassWord","symbol_ids":["GetClassWord"]}
+{"@id":"InitializeGenericHidInjection","symbol_ids":["InitializeGenericHidInjection","NtUserInitializeGenericHidInjection"]}
+{"@id":"IsCharUpperW","symbol_ids":["IsCharUpperW","IsCharUpperWStub"]}
+{"@id":"NtUserQueryBSDRWindow","symbol_ids":["NtUserQueryBSDRWindow","QueryBSDRWindow"]}
+{"@id":"RIMGetDevicePropertiesLockfree","symbol_ids":["RIMGetDevicePropertiesLockfree"]}
+{"@id":"ScrollDC","symbol_ids":["ScrollDC"]}
+{"@id":"__ClientImmProcessKey","symbol_ids":["__ClientImmProcessKey"]}
+{"@id":"__ClientPrinterThunk","symbol_ids":["__ClientPrinterThunk"]}
+{"@id":"__fnINOUTNCCALCSIZE","symbol_ids":["__fnINOUTNCCALCSIZE"]}

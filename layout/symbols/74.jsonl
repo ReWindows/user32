@@ -1,0 +1,12 @@
+{"/rva":90324,"/size":0,"/vaddr":6442541268,"@id":"?CheckImageSize@@YAHPEFAUtagBITMAPINFOHEADER@@K@Z"}
+{"/rva":200636,"/size":0,"/vaddr":6442651580,"@id":"?SendMessageTimeoutWorker@@YA_JPEAUHWND__@@I_K_JIIPEA_KH@Z"}
+{"/rva":196336,"/size":0,"/vaddr":6442647280,"@id":"?StaticCallback@@YAHPEAUHDC__@@_J_KHH@Z"}
+{"/rva":200960,"/size":0,"/vaddr":6442651904,"@id":"?fnEMSETSEL@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
+{"/procedure_size":21,"/rva":220280,"/size":21,"/vaddr":6442671224,"@id":"GetLastActivePopup$filt$0"}
+{"/rva":516240,"/size":96,"/vaddr":6442967184,"@id":"GetProgmanWindow"}
+{"/rva":137776,"/size":48,"/vaddr":6442588720,"@id":"IsRectEmpty"}
+{"/rva":156336,"/size":208,"/vaddr":6442607280,"@id":"UnionRect"}
+{"/rva":563784,"/size":0,"/vaddr":6443014728,"@id":"__imp_NtUserGetClipboardOwner"}
+{"/rva":565880,"/size":0,"/vaddr":6443016824,"@id":"__imp_NtUserSetWindowGroup"}
+{"/rva":565832,"/size":0,"/vaddr":6443016776,"@id":"__imp_NtUserShowScrollBar"}
+{"/rva":563248,"/size":0,"/vaddr":6443014192,"@id":"__imp_RtlRunEncodeUnicodeString"}

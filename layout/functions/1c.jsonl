@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":374812,"/size":192,"@id":"?ECSetEditClip@@YAXPEAUtagED@@PEAUHDC__@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322852,"/size":300,"@id":"?GetTouchInputInfoWorker@@YAHPEAUHTOUCHINPUT__@@IPEAUtagTOUCHINPUT@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189952,"/size":68,"@id":"?RecalculateScrollRanges@@YAXPEAUtagWND@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489624,"/size":52,"@id":"?UnlockUMHandleList@@YAHPEAUtagUMHANDLELIST@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306652,"/size":116,"@id":"?xxxButtonDrawNewState@@YAXPEAUtagBUTN@@PEAUHDC__@@PEAUHBRUSH__@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213216,"/size":16,"@id":"ImpersonateDdeClientWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31344,"/size":288,"@id":"IsWindow"}

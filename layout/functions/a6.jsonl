@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":312144,"/size":48,"@id":"#ordinal2526"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143744,"/size":288,"@id":"#ordinal2574"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43456,"/size":208,"@id":"#ordinal2635"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359808,"/size":212,"@id":"?ECEnableDisableIME@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516160,"/size":32,"@id":"GetDpiFromDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185840,"/size":16,"@id":"MITRegisterManipulationThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215664,"/size":16,"@id":"NtUserWindowFromDC"}

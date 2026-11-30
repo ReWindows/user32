@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":211344,"/size":16,"@id":"#ordinal2516"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133480,"/size":149,"@id":"?DT_AdjustBreakForSurrogatesAndVariationSelectors@@YAHPEBGHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133636,"/size":58,"@id":"?DT_GetLongChar@@YAKPEBGHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119392,"/size":220,"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121612,"/size":164,"@id":"?_LoadKeyboardLayoutEx@@YAPEAUHKL__@@PEAXIIPEAUtagKBDTABLE_MULT_INTERNAL@@PEAU1@PEBGII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507280,"/size":16,"@id":"CharUpperBuffA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545608,"/size":312,"@id":"DrawPushButton"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504304,"/size":208,"@id":"SetPropA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520448,"/size":128,"@id":"__ClientCallDummyCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523648,"/size":176,"@id":"__fnINCNTOUTSTRINGNULL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525280,"/size":80,"@id":"__xxxClientCallDefaultInputHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217408,"/size":16,"@id":"_guard_dispatch_icall_nop"}

@@ -1,0 +1,17 @@
+{"/rva":577208,"/size":0,"/vaddr":6443028152,"@id":"??_C@_0BJ@ONKIJFKB@ImmSetCompositionStringW?$AA@"}
+{"/rva":544040,"/size":300,"/vaddr":6442994984,"@id":"?DrawIt@@YAHPEAUHDC__@@PEAUtagRECT@@IG@Z"}
+{"/rva":425472,"/size":288,"/vaddr":6442876416,"@id":"?InternalDdeQueryString@@YAKKPEAUHSZ__@@PEAXKH@Z"}
+{"/rva":179664,"/size":32,"/vaddr":6442630608,"@id":"AllowSetForegroundWindow"}
+{"/procedure_size":31,"/rva":57444,"/size":31,"/vaddr":6442508388,"@id":"CLocalHookManager::GetHookChainHeadOfType"}
+{"/rva":423248,"/size":384,"/vaddr":6442874192,"@id":"DdeAddData"}
+{"/rva":175488,"/size":32,"/vaddr":6442626432,"@id":"GetMessageExtraInfo"}
+{"/procedure_size":28,"/rva":219824,"/size":28,"/vaddr":6442670768,"@id":"GetSystemMetrics$fin$0"}
+{"/rva":186048,"/size":304,"/vaddr":6442636992,"@id":"GetTopWindow"}
+{"/procedure_size":97,"/rva":192532,"/size":97,"/vaddr":6442643476,"@id":"MDIRedrawFrame"}
+{"/rva":29504,"/size":208,"/vaddr":6442480448,"@id":"SetPropW"}
+{"/rva":45552,"/size":176,"/vaddr":6442496496,"@id":"SetWindowLongW"}
+{"/rva":186880,"/size":112,"/vaddr":6442637824,"@id":"__fnDWORDOPTINLPMSG"}
+{"/rva":561128,"/size":0,"/vaddr":6443012072,"@id":"__imp_AddAtomA"}
+{"/rva":564800,"/size":0,"/vaddr":6443015744,"@id":"__imp_NtRIMAreSiblingDevices"}
+{"/rva":565056,"/size":0,"/vaddr":6443016000,"@id":"__imp_NtUserScrollDC"}
+{"/rva":580048,"/size":0,"/vaddr":6443030992,"@id":"__sz_WINSTA_dll"}

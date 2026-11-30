@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":542116,"/size":744,"@id":"?DrawBox@@YAHPEAUHDC__@@PEAUtagRECT@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370592,"/size":164,"@id":"?ECGetBrush@@YAPEAUHBRUSH__@@PEAUtagED@@PEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473112,"/size":332,"@id":"?EnterReaderMode@@YAHPEAUtagREADERMODE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61144,"/size":72,"@id":"?ImeMarkUsedContext@@YAXPEAUHWND__@@PEAUHIMC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170784,"/size":16,"@id":"?RealEnableScrollBar@@YAHPEAUHWND__@@II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188356,"/size":285,"@id":"?xxxChildResize@@YAXPEAUtagWND@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184560,"/size":32,"@id":"CloseClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342752,"/size":272,"@id":"DdeDisconnectList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184528,"/size":16,"@id":"GetClipboardFormatNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169840,"/size":128,"@id":"InsertMenuW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476064,"/size":448,"@id":"IsSETEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60536,"/size":56,"@id":"PtiCurrent"}

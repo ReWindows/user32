@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":464764,"/size":332,"@id":"?MB_UpdateDlgHdr@@YAPEAEPEAUDLGTEMPLATE@@PEAU_MSGBOXDATA@@JJEHHHHPEAGI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211984,"/size":16,"@id":"GetAncestor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185536,"/size":32,"@id":"LoadLocalFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67584,"/size":128,"@id":"RegisterClassW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518224,"/size":16,"@id":"SetUserObjectInformationW"}

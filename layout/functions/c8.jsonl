@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":209680,"/size":160,"@id":"?GetRemoteKeyboardLayoutFromConfigData@@YAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455136,"/size":304,"@id":"?ValidatePositionableWindow@@YAPEAUtagWND@@PEAUHWND__@@PEAU1@1KPEAUtagMONITOR@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105220,"/size":60,"@id":"?_Hash_bytes@@YA_KPEBE_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477536,"/size":184,"@id":"?xxxNextAniIconStep@@YAXPEAUtagSTAT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501824,"/size":136,"@id":"DdeSetUserHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532311,"/size":21,"@id":"GetClassLongA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201392,"/size":320,"@id":"GetDlgItemInt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65360,"/size":116,"@id":"InsertMenuItemW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5984,"/size":120,"@id":"IsThreadTSFEventAware"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469808,"/size":2160,"@id":"SoftModalMessageBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217048,"/size":36,"@id":"__GSHandlerCheck"}

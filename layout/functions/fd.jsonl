@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":375004,"/size":792,"@id":"?ECSetIMEMenu@@YAHPEAUHMENU__@@PEAUHWND__@@UEditMenuItemState@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15896,"/size":67,"@id":"?LBSetCItemFullMax@@YAXPEAUtagLBIV@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526192,"/size":48,"@id":"GetAltTabInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72800,"/size":60,"@id":"LoadCursorA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176208,"/size":112,"@id":"MakeThreadTSFEventAware"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60592,"/size":384,"@id":"PeekMessageA"}

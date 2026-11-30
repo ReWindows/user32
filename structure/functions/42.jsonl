@@ -1,0 +1,11 @@
+{"@id":"<lambda_b27f91e059e05cd1fa5ef7f2f2bbd7fe>::operator()","symbol_ids":["<lambda_b27f91e059e05cd1fa5ef7f2f2bbd7fe>::operator()"]}
+{"@id":"?CItemInWindow@@YAHPEAUtagLBIV@@H@Z","symbol_ids":["?CItemInWindow@@YAHPEAUtagLBIV@@H@Z","CItemInWindow"]}
+{"@id":"?CopyImageFromRes@@YAPEAUHICON__@@PEAG0PEAUtagCURSORFIND@@I@Z","symbol_ids":["?CopyImageFromRes@@YAPEAUHICON__@@PEAG0PEAUtagCURSORFIND@@I@Z"]}
+{"@id":"?ImeRunHelp@@YAXPEAG@Z","symbol_ids":["?ImeRunHelp@@YAXPEAG@Z"]}
+{"@id":"?LBCalcItemRowsAndColumns@@YAXPEAUtagLBIV@@@Z","symbol_ids":["?LBCalcItemRowsAndColumns@@YAXPEAUtagLBIV@@@Z"]}
+{"@id":"ChangeDisplaySettingsExW","symbol_ids":["ChangeDisplaySettingsExW"]}
+{"@id":"GetDoubleClickTime","symbol_ids":["GetDoubleClickTime","NtUserGetDoubleClickTime"]}
+{"@id":"GetPriorityClipboardFormat","symbol_ids":["GetPriorityClipboardFormat","GetPriorityClipboardFormatStub"]}
+{"@id":"InjectTouchInput","symbol_ids":["InjectTouchInput","NtUserInjectTouchInput"]}
+{"@id":"NtUserRegisterServicesProcess","symbol_ids":["NtUserRegisterServicesProcess","RegisterServicesProcess"]}
+{"@id":"`IconFromBestImage'::`1'::filt$1","symbol_ids":["`IconFromBestImage'::`1'::filt$1"]}

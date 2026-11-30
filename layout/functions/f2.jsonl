@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":431956,"/size":148,"@id":"?LBoxGetSelItems@@YAHPEAUtagLBIV@@HHPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301592,"/size":56,"@id":"?NumToHexAscii@@YAXKPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139552,"/size":48,"@id":"EqualRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76244,"/size":300,"@id":"GetMonitorRectForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196240,"/size":96,"@id":"LoadImageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160400,"/size":64,"@id":"TranslateAcceleratorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519056,"/size":48,"@id":"UnloadKeyboardLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490416,"/size":192,"@id":"_UserTestTokenForInteractive"}

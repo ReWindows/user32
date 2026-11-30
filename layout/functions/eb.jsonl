@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":185920,"/size":16,"@id":"?DefaultPostDispatchProc@@YAX_JPEBUtagMSG@@1PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422128,"/size":332,"@id":"?FreeDDEData@@YAXPEAXHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313676,"/size":36,"@id":"?GestureIDFromWParam@@YAK_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445468,"/size":624,"@id":"?xxxLbDir@@YAHPEAUtagLBIV@@IPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356544,"/size":48,"@id":"GetDialogControlDpiChangeBehavior"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215520,"/size":16,"@id":"NtUserUnregisterUserApiHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472544,"/size":80,"@id":"OemToCharBuffW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169136,"/size":80,"@id":"ToUnicodeEx"}

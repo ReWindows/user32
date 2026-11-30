@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":175748,"/size":83,"@id":"?GetResizeBorderWidthForDpiWithAppCompat2@@YAHIK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94908,"/size":108,"@id":"?HowManyColors@@YAHPEFAUtagBITMAPINFOHEADER@@HPEAPEAEPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303584,"/size":48,"@id":"?IsPushButton@@YAIPEAUtagWND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15972,"/size":156,"@id":"?RegisterService@@YAXHGPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211040,"/size":16,"@id":"ChangeWindowMessageFilterEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211504,"/size":16,"@id":"DoSoundDisconnect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212560,"/size":16,"@id":"GetPointerDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176704,"/size":96,"@id":"GetUpdateRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213360,"/size":16,"@id":"InjectKeyboardInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176192,"/size":16,"@id":"SetCursor"}

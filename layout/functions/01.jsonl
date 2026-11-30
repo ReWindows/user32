@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":212528,"/size":16,"@id":"#ordinal2545"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452496,"/size":796,"@id":"?CascadeWindowsEnum@@YAHPEAUHMONITOR__@@PEAUHDC__@@PEAUtagRECT@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194140,"/size":656,"@id":"?DialogBox2@@YA_JPEAUHWND__@@0HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426560,"/size":16,"@id":"?DispatchLocalUnlock@@YAHPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457552,"/size":320,"@id":"?DragOver@tagMNIDROPTARGET@@UEAAJKU_POINTL@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317168,"/size":64,"@id":"?ForceResetUserApiHook@@YAHPEAUHINSTANCE__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484024,"/size":348,"@id":"?SvSpontExecute@@YAHPEAUtagSVR_CONV_INFO@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159504,"/size":288,"@id":"MBToWCSEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218457,"/size":28,"@id":"SystemParametersInfoForDpi$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219936,"/size":28,"@id":"SystemParametersInfoW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525168,"/size":112,"@id":"__fnTOUCH"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4400,"/size":48,"@id":"wsprintfA"}

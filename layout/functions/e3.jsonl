@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":211696,"/size":16,"@id":"#ordinal2519"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98428,"/size":68,"@id":"?BitmapSize@@YAHJJJPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365864,"/size":40,"@id":"?EcImeGetDocFeedMin@@YAKPEAUtagED@@PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12452,"/size":104,"@id":"?IncLocalAtomCount@@YAGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11972,"/size":55,"@id":"?xxxBNGetDC@@YAPEAUHDC__@@PEAUtagBUTN@@PEAPEAUHBRUSH__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201200,"/size":48,"@id":"BringWindowToTop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23888,"/size":512,"@id":"EnumDisplaySettingsExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204624,"/size":96,"@id":"GetKeyboardType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186576,"/size":304,"@id":"GetPropA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30096,"/size":356,"@id":"GetWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74304,"/size":64,"@id":"MonitorFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215216,"/size":16,"@id":"NtUserSetWindowWord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215328,"/size":16,"@id":"NtUserShutdownBlockReasonQuery"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94704,"/size":84,"@id":"ReleaseDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218870,"/size":75,"@id":"_MonitorFromRect$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219261,"/size":21,"@id":"`RtlGetIdFromDirectory'::`1'::filt$0"}

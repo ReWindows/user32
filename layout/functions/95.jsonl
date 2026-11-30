@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":511232,"/size":352,"@id":"#ordinal2641"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490688,"/size":784,"@id":"?AnimateBlend@@YAHPEAUtagWND@@PEAUHDC__@@1KHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343760,"/size":44,"@id":"?ExitWindowsThread@@YAKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354480,"/size":116,"@id":"?GetCharsetEnumProc@@YAHPEAUtagLOGFONTW@@PEAUtagTEXTMETRICW@@K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77408,"/size":1751,"@id":"?RealGetSystemMetrics@@YAHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412540,"/size":664,"@id":"?SLMouseToIch@@YAKPEAUtagED@@PEAUHDC__@@PEAUtagPOINT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314504,"/size":104,"@id":"?TransferGestureInfo@@YAPEAUHGESTUREINFO__@@PEAU1@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137824,"/size":64,"@id":"CheckDlgButton"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319036,"/size":21,"@id":"GetHimetricScaleFactorFromPixelLocation$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477008,"/size":16,"@id":"RIMGetSourceProcessId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524480,"/size":192,"@id":"__fnINPAINTCLIPBRD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446092,"/size":21,"@id":"`xxxLbDir'::`1'::filt$0"}

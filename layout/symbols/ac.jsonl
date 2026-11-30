@@ -1,0 +1,15 @@
+{"/rva":476544,"/size":0,"/vaddr":6442927488,"@id":"#ordinal1552"}
+{"/procedure_size":98,"/rva":507504,"/size":98,"/vaddr":6442958448,"@id":"<lambda_94ee80dd41248b4659e5fe804cb9b186>::operator()<HashTable<void * __ptr64>,unsigned __int64 & __ptr64>"}
+{"/rva":152976,"/size":40,"/vaddr":6442603920,"@id":"??$DisplayDelete@UDISPLAYCONFIG_PATH_INFO_INTERNAL@@@@YAXPEAUDISPLAYCONFIG_PATH_INFO_INTERNAL@@@Z"}
+{"/rva":19020,"/size":0,"/vaddr":6442469964,"@id":"?LBEvent@@YAXPEAUtagLBIV@@IH@Z"}
+{"/rva":430988,"/size":112,"/vaddr":6442881932,"@id":"?LBGetScrollFlags@@YAKPEAUtagLBIV@@K@Z"}
+{"/rva":514048,"/size":56,"/vaddr":6442964992,"@id":"?SetWindowState@@YAXPEAUtagWND@@I@Z"}
+{"/rva":514976,"/size":32,"/vaddr":6442965920,"@id":"AllowForegroundActivation"}
+{"/rva":456736,"/size":160,"/vaddr":6442907680,"@id":"ChangeMenuW"}
+{"/rva":211904,"/size":0,"/vaddr":6442662848,"@id":"ExcludeUpdateRgn"}
+{"/rva":160208,"/size":192,"/vaddr":6442611152,"@id":"FindWindowExW"}
+{"/rva":211984,"/size":16,"/vaddr":6442662928,"@id":"NtUserGetAncestor"}
+{"/rva":161920,"/size":32,"/vaddr":6442612864,"@id":"ScheduleDispatchNotification"}
+{"/rva":560464,"/size":0,"/vaddr":6443011408,"@id":"__imp_CreateBrushIndirect"}
+{"/rva":563632,"/size":0,"/vaddr":6443014576,"@id":"__imp_NtUserGetClassInfoEx"}
+{"/rva":564968,"/size":0,"/vaddr":6443015912,"@id":"__imp_NtUserSetWindowLongPtr"}

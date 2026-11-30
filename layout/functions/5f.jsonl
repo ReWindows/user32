@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":214448,"/size":16,"@id":"#ordinal2627"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372836,"/size":76,"@id":"?ECIsDBCSLeadByte@@YAHPEAUtagED@@E@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35200,"/size":881,"@id":"?ImeSetContextHandler@@YA_JPEAUtagIMEUI@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547232,"/size":352,"@id":"?UserIsFELineBreakEnd@@YAHG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193504,"/size":144,"@id":"DialogBoxParamW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145104,"/size":464,"@id":"EnumDisplayDevicesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212576,"/size":16,"@id":"GetPointerDeviceCursors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214192,"/size":16,"@id":"NtUserRegisterTasklist"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185760,"/size":32,"@id":"RemoveClipboardFormatListener"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522496,"/size":112,"@id":"__fnGESTURE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164864,"/size":80,"@id":"__xxxClientAllocWindowClassExtraBytes"}

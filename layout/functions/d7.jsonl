@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":212336,"/size":16,"@id":"#ordinal2589"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213424,"/size":16,"@id":"#ordinal2593"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211328,"/size":16,"@id":"#ordinal2644"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368532,"/size":76,"@id":"?ECClearText@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361768,"/size":112,"@id":"?ECInitInsert@@YAXPEAUtagED@@PEAUHKL__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35064,"/size":136,"@id":"?SendMessageToUI@@YA_JPEAUtagIMEUI@@I_K_JH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515744,"/size":112,"@id":"CreateWindowStationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164032,"/size":128,"@id":"InitializeLpkHooks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165568,"/size":56,"@id":"LoadAcceleratorsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520576,"/size":112,"@id":"__ClientCallLocalMouseHooks"}

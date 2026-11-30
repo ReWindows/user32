@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":196968,"/size":245,"@id":"?CreateMDIChild@@YAHPEAUtagSHORTCREATE@@PEAUtagMDICREATESTRUCTW@@KPEAPEAUHMENU__@@PEAUtagWND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15020,"/size":296,"@id":"?ProcessRegistrationMessage@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367112,"/size":280,"@id":"?UserGetCharDimensionsEx@@YAHPEAUHDC__@@PEAUHFONT__@@PEAUtagTEXTMETRICW@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436176,"/size":264,"@id":"?xxxLBSetCurSel@@YAHPEAUtagLBIV@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426000,"/size":208,"@id":"DdeFreeStringHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211488,"/size":16,"@id":"DoSoundConnect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204304,"/size":48,"@id":"EnumClipboardFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212720,"/size":16,"@id":"GetProcessWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74368,"/size":48,"@id":"LoadIconW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322320,"/size":144,"@id":"LoadStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214864,"/size":16,"@id":"NtUserSetMenuContextHelpId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181664,"/size":272,"@id":"RegisterMessagePumpHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220080,"/size":21,"@id":"ScreenToClient$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200576,"/size":60,"@id":"SendMessageTimeoutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522688,"/size":96,"@id":"__fnHkINLPDEBUGHOOKSTRUCT"}

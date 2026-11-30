@@ -1,0 +1,14 @@
+{"/rva":117520,"/size":0,"/vaddr":6442568464,"@id":"?InitWinpropManagerInSecondPhase@UserWindowPropMangerClassA@@AEAAXXZ"}
+{"/rva":124136,"/size":152,"/vaddr":6442575080,"@id":"?LoadIcons@@YAHXZ"}
+{"/rva":14024,"/size":120,"/vaddr":6442464968,"@id":"?_FindDlgItem@@YAPEAUtagWND@@PEAU1@K@Z"}
+{"/rva":698600,"/size":0,"/vaddr":6443149544,"@id":"?pfnWowMsgBoxIndirectCallback@@3P6AXKPEAUtagHELPINFO@@@ZEA"}
+{"/rva":329708,"/size":292,"/vaddr":6442780652,"@id":"?xxxCBCommandHandler@@YAJPEAUtagCBox@@KPEAUHWND__@@@Z"}
+{"/rva":507248,"/size":16,"/vaddr":6442958192,"@id":"CharPrevExAStub"}
+{"/rva":323776,"/size":128,"/vaddr":6442774720,"@id":"CloseTouchInputHandle"}
+{"/rva":158400,"/size":20,"/vaddr":6442609344,"@id":"FindWindowExA"}
+{"/rva":517264,"/size":32,"/vaddr":6442968208,"@id":"LockSetForegroundWindow"}
+{"/rva":136336,"/size":240,"/vaddr":6442587280,"@id":"SubtractRect"}
+{"/rva":6608,"/size":112,"/vaddr":6442457552,"@id":"__fnINLPUAHDRAWMENUITEM"}
+{"/rva":568024,"/size":0,"/vaddr":6443018968,"@id":"__imp_NtUserAcquireInteractiveControlBackgroundAccess"}
+{"/rva":563888,"/size":0,"/vaddr":6443014832,"@id":"__imp_NtUserDrawIconEx"}
+{"/rva":561232,"/size":0,"/vaddr":6443012176,"@id":"api-ms-win-core-delayload-l1-1-0_NULL_THUNK_DATA"}

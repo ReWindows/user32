@@ -1,0 +1,16 @@
+{"/rva":481632,"/size":168,"/vaddr":6442932576,"@id":"?ClStartExecute@@YAHPEAUtagXACT_INFO@@@Z"}
+{"/rva":160528,"/size":64,"/vaddr":6442611472,"@id":"?CtfHookProcWorker@@YA_JH_K_J0@Z"}
+{"/rva":403892,"/size":180,"/vaddr":6442854836,"@id":"?MLUpdateiCaretLine@@YAXPEAUtagED@@@Z"}
+{"/rva":47056,"/size":0,"/vaddr":6442498000,"@id":"?_GetWindowLongPtr@@YA_KPEAUtagWND@@HH@Z"}
+{"/rva":455888,"/size":128,"/vaddr":6442906832,"@id":"CreateMDIWindowA"}
+{"/procedure_size":21,"/rva":218251,"/size":21,"/vaddr":6442669195,"@id":"GetMenuItemCount$filt$0"}
+{"/rva":185936,"/size":0,"/vaddr":6442636880,"@id":"VTagOutput"}
+{"/rva":215648,"/size":16,"/vaddr":6442666592,"@id":"WaitMessage"}
+{"/rva":198064,"/size":80,"/vaddr":6442649008,"@id":"__ClientWaitMessageExMPH"}
+{"/rva":146064,"/size":240,"/vaddr":6442597008,"@id":"__fnINLPCREATESTRUCT"}
+{"/rva":561408,"/size":0,"/vaddr":6443012352,"@id":"__imp_GlobalFree"}
+{"/rva":567976,"/size":0,"/vaddr":6443018920,"@id":"__imp_NtUserCalcMenuBar"}
+{"/rva":567104,"/size":0,"/vaddr":6443018048,"@id":"__imp_NtUserGetProcessUIContextInformation"}
+{"/rva":564312,"/size":0,"/vaddr":6443015256,"@id":"__imp_NtUserSetWindowStationUser"}
+{"/rva":564944,"/size":0,"/vaddr":6443015888,"@id":"__imp_NtUserThunkedMenuInfo"}
+{"/rva":561864,"/size":0,"/vaddr":6443012808,"@id":"api-ms-win-core-memory-l1-1-3_NULL_THUNK_DATA"}

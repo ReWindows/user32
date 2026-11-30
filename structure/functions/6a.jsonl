@@ -1,0 +1,10 @@
+{"@id":"?ECCalcMarginForDBCSFont@@YAXPEAUtagED@@H@Z","symbol_ids":["?ECCalcMarginForDBCSFont@@YAXPEAUtagED@@H@Z"]}
+{"@id":"?MaybeTranslateExecuteData@@YAPEAXPEAXHHH@Z","symbol_ids":["?MaybeTranslateExecuteData@@YAPEAXPEAXHHH@Z"]}
+{"@id":"?MenuLoadChicagoTemplates@@YAPEAUMENUITEMTEMPLATE2@@PEAU1@PEAPEAUHMENU__@@GI@Z","symbol_ids":["?MenuLoadChicagoTemplates@@YAPEAUMENUITEMTEMPLATE2@@PEAU1@PEAPEAUHMENU__@@GI@Z","MenuLoadChicagoTemplates"]}
+{"@id":"?MixRGBI@@YAKPEAKEEEEHH@Z","symbol_ids":["?MixRGBI@@YAKPEAKEEEEHH@Z"]}
+{"@id":"CreateDialogParamA","symbol_ids":["CreateDialogParamA"]}
+{"@id":"DestroyMenu","symbol_ids":["DestroyMenu","NtUserDestroyMenu"]}
+{"@id":"GetPointerInfo","symbol_ids":["GetPointerInfo"]}
+{"@id":"GetWindowCompositionAttribute","symbol_ids":["GetWindowCompositionAttribute","NtUserGetWindowCompositionAttribute"]}
+{"@id":"SendMessageA","symbol_ids":["SendMessageA"]}
+{"@id":"VkKeyScanW","symbol_ids":["VkKeyScanW"]}

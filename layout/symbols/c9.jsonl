@@ -1,0 +1,16 @@
+{"/rva":213648,"/size":0,"/vaddr":6442664592,"@id":"#ordinal2538"}
+{"/rva":121184,"/size":0,"/vaddr":6442572128,"@id":"?CliImmInitializeHotKeys@@YAXKPEAUHKL__@@@Z"}
+{"/rva":507280,"/size":16,"/vaddr":6442958224,"@id":"CharUpperBuffAStub"}
+{"/procedure_size":28,"/rva":218423,"/size":28,"/vaddr":6442669367,"@id":"DefWindowProcA$fin$0"}
+{"/rva":23856,"/size":32,"/vaddr":6442474800,"@id":"EnumDisplaySettingsA"}
+{"/procedure_size":21,"/rva":219984,"/size":21,"/vaddr":6442670928,"@id":"IsIconic$filt$0"}
+{"/rva":211360,"/size":16,"/vaddr":6442662304,"@id":"NtUserDelegateInput"}
+{"/rva":517856,"/size":32,"/vaddr":6442968800,"@id":"SetTSFEventState"}
+{"/rva":215056,"/size":16,"/vaddr":6442666000,"@id":"SetThreadInputBlocked"}
+{"/rva":518112,"/size":112,"/vaddr":6442969056,"@id":"SetUserObjectInformationA"}
+{"/rva":215264,"/size":16,"/vaddr":6442666208,"@id":"ShowSystemCursor"}
+{"/rva":505072,"/size":20,"/vaddr":6442956016,"@id":"WINNLSGetEnableStatus"}
+{"/rva":560384,"/size":0,"/vaddr":6443011328,"@id":"__imp_CreateRectRgn"}
+{"/rva":564760,"/size":0,"/vaddr":6443015704,"@id":"__imp_NtRIMUnregisterForInput"}
+{"/rva":567784,"/size":0,"/vaddr":6443018728,"@id":"__imp_NtUserDelegateCapturePointers"}
+{"/rva":560472,"/size":0,"/vaddr":6443011416,"@id":"__imp_PolyPatBlt"}

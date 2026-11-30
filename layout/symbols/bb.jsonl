@@ -1,0 +1,11 @@
+{"/rva":211312,"/size":0,"/vaddr":6442662256,"@id":"#ordinal2628"}
+{"/rva":184096,"/size":0,"/vaddr":6442635040,"@id":"#ordinal2713"}
+{"/rva":581112,"/size":0,"/vaddr":6443032056,"@id":"??_C@_09EMDEGKGL@ComboLBox?$AA@"}
+{"/rva":178984,"/size":0,"/vaddr":6442629928,"@id":"?CreateLocalMemHandle@@YAPEAXPEAX@Z"}
+{"/rva":176848,"/size":28,"/vaddr":6442627792,"@id":"DdeInitializeW"}
+{"/rva":215232,"/size":0,"/vaddr":6442666176,"@id":"NtUserShowCursor"}
+{"/rva":540080,"/size":40,"/vaddr":6442991024,"@id":"SetDisplayConfig2"}
+{"/rva":346288,"/size":288,"/vaddr":6442797232,"@id":"TabbedTextOutA"}
+{"/rva":204048,"/size":84,"/vaddr":6442654992,"@id":"__fnOUTLPSCROLLBARINFO"}
+{"/rva":560624,"/size":0,"/vaddr":6443011568,"@id":"__imp_GetPixel"}
+{"/rva":564120,"/size":0,"/vaddr":6443015064,"@id":"__imp_NtUserSystemParametersInfo"}

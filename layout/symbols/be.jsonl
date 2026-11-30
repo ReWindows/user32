@@ -1,0 +1,16 @@
+{"/rva":508628,"/size":64,"/vaddr":6442959572,"@id":"?Delete@?$HashTable@PEAX@@QEAAXAEAUHashTableIter@1@@Z"}
+{"/rva":134308,"/size":348,"/vaddr":6442585252,"@id":"?NeedsEndEllipsis@@YAHPEAUHDC__@@PEBGPEAHPEAUDRAWTEXTDATA@@I3H@Z"}
+{"/rva":99368,"/size":100,"/vaddr":6442550312,"@id":"?ReadFilePtrCopy@@YAHPEAU_FILEINFO@@PEAXK@Z"}
+{"/rva":46464,"/size":0,"/vaddr":6442497408,"@id":"?_GetWindowLong@@YAKPEAUtagWND@@HH@Z"}
+{"/rva":532528,"/size":256,"/vaddr":6442983472,"@id":"GetMenuItemInfoA"}
+{"/rva":139600,"/size":256,"/vaddr":6442590544,"@id":"IsWindowUnicode"}
+{"/procedure_size":500,"/rva":192024,"/size":500,"/vaddr":6442642968,"@id":"MDIAddSysMenu"}
+{"/rva":211392,"/size":16,"/vaddr":6442662336,"@id":"NtUserDeleteWindowGroup"}
+{"/rva":165424,"/size":144,"/vaddr":6442616368,"@id":"SendMessageCallbackW"}
+{"/rva":170800,"/size":32,"/vaddr":6442621744,"@id":"SetWindowCompositionAttributeStub"}
+{"/rva":564888,"/size":0,"/vaddr":6443015832,"@id":"__imp_NtUserCallTwoParam"}
+{"/rva":566088,"/size":0,"/vaddr":6443017032,"@id":"__imp_NtUserSetForegroundWindowForApplication"}
+{"/rva":562896,"/size":0,"/vaddr":6443013840,"@id":"__imp_RtlInitStrongEnumerationHashTable"}
+{"/rva":216977,"/size":18,"/vaddr":6442667921,"@id":"__imp_load_EdpSetSourceIsEnlightenedForClipboard"}
+{"/procedure_size":21,"/rva":513826,"/size":21,"/vaddr":6442964770,"@id":"`InnerGrayStringAorW'::`1'::filt$1"}
+{"/rva":562056,"/size":0,"/vaddr":6443013000,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}

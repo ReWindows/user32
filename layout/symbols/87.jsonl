@@ -1,0 +1,12 @@
+{"/rva":576320,"/size":0,"/vaddr":6443027264,"@id":"??_C@_1CI@FEILAMP@?$AAP?$AAe?$AAr?$AAP?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAD?$AAp?$AAi?$AA?$AA@"}
+{"/rva":210912,"/size":0,"/vaddr":6442661856,"@id":"AttachThreadInput"}
+{"/rva":179648,"/size":0,"/vaddr":6442630592,"@id":"CharNextW"}
+{"/rva":50128,"/size":800,"/vaddr":6442501072,"@id":"DispatchMessageWorker"}
+{"/rva":502656,"/size":0,"/vaddr":6442953600,"@id":"FindWindowA"}
+{"/rva":204864,"/size":48,"/vaddr":6442655808,"@id":"GetOemCheckboxSize"}
+{"/rva":319584,"/size":80,"/vaddr":6442770528,"@id":"GetPointerInfoHistory"}
+{"/procedure_size":117,"/rva":204132,"/size":117,"/vaddr":6442655076,"@id":"IsFontNotGood"}
+{"/rva":518336,"/size":48,"/vaddr":6442969280,"@id":"TileChildWindows"}
+{"/rva":521232,"/size":96,"/vaddr":6442972176,"@id":"__ClientEventCallback"}
+{"/rva":560336,"/size":0,"/vaddr":6443011280,"@id":"__imp_GetClipBox"}
+{"/procedure_size":21,"/rva":219643,"/size":21,"/vaddr":6442670587,"@id":"`ReadIconGuts'::`1'::filt$0"}

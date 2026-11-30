@@ -1,0 +1,14 @@
+{"/rva":518752,"/size":0,"/vaddr":6442969696,"@id":"#ordinal2553"}
+{"/rva":214288,"/size":0,"/vaddr":6442665232,"@id":"#ordinal2626"}
+{"/rva":460228,"/size":268,"/vaddr":6442911172,"@id":"?CreateLogSource@@YAJXZ"}
+{"/rva":586276,"/size":0,"/vaddr":6443037220,"@id":"?_TlgEvent@?3??PromoteToGesture@Pointer@InputTraceLogging@@SAXPEAUHWND__@@PEBUtagGESTUREINFO@@@Z@4U<unnamed-type-_TlgEvent>@?3??123@SAX01@Z@B"}
+{"/rva":318416,"/size":32,"/vaddr":6442769360,"@id":"DefRawInputProc"}
+{"/procedure_size":53,"/rva":22696,"/size":53,"/vaddr":6442473640,"@id":"DestroyIMEUI"}
+{"/procedure_size":207,"/rva":25192,"/size":207,"/vaddr":6442476136,"@id":"InitLookaside"}
+{"/rva":213760,"/size":0,"/vaddr":6442664704,"@id":"MapVisualRelativePoints"}
+{"/rva":211616,"/size":16,"/vaddr":6442662560,"@id":"NtUserDwmKernelStartup"}
+{"/rva":213616,"/size":16,"/vaddr":6442664560,"@id":"NtUserIsWindowGDIScaledDpiMessageEnabled"}
+{"/rva":529376,"/size":96,"/vaddr":6442980320,"@id":"RegisterSuspendResumeNotification"}
+{"/rva":733376,"/size":0,"/vaddr":6443184320,"@id":"__imp_EdpClearClipboardMetaData"}
+{"/rva":561952,"/size":0,"/vaddr":6443012896,"@id":"__imp_TerminateProcess"}
+{"/rva":185936,"/size":0,"/vaddr":6442636880,"@id":"dummyImmIsIME"}

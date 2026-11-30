@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":511584,"/size":32,"@id":"#ordinal2645"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380832,"/size":144,"@id":"?EditWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22928,"/size":548,"@id":"?EnumWindowsWorker@@YAHPEAUHDESK__@@PEAUHWND__@@P6AH1_J@Z2KHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498200,"/size":72,"@id":"?GetConvContext@@YAXPEAUHWND__@@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117296,"/size":48,"@id":"?InitPropListForWnd@UserWindowPropMangerClassA@@CA_NPEAUtagCLIENTWNDINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337384,"/size":104,"@id":"?xxxCBPosition@@YAXPEAUtagCBox@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80144,"/size":128,"@id":"GetDpiForSystem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504944,"/size":32,"@id":"IMPSetIMEW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217424,"/size":21,"@id":"InternalGetWindow$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153016,"/size":2420,"@id":"QdcCompat::ConvertPathModalityToDisplayConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548736,"/size":192,"@id":"_HasCaptionIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210460,"/size":28,"@id":"__report_rangecheckfailure"}

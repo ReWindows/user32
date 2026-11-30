@@ -1,0 +1,12 @@
+{"/rva":515952,"/size":0,"/vaddr":6442966896,"@id":"#ordinal2584"}
+{"/rva":185904,"/size":0,"/vaddr":6442636848,"@id":"?GetNextHook@?$CBaseLocalHook@$02@@UEBAPEAVILocalHook@@XZ"}
+{"/rva":525716,"/size":204,"/vaddr":6442976660,"@id":"?InitClsMenuNameW@@YAHPEAUtagCLSMENUNAME@@PEBGPEAU_IN_STRING@@@Z"}
+{"/rva":462292,"/size":616,"/vaddr":6442913236,"@id":"?MB_CalcDialogSize@@YAXPEAUtagMONITOR@@PEAUHDC__@@PEAU_MSGBOXDATA@@HHHHPEAH333@Z"}
+{"/procedure_size":251,"/rva":134656,"/size":251,"/vaddr":6442585600,"@id":"DT_GetExtentMinusPrefixes"}
+{"/rva":214336,"/size":16,"/vaddr":6442665280,"@id":"NtUserSendEventMessage"}
+{"/rva":215440,"/size":0,"/vaddr":6442666384,"@id":"NtUserUndelegateInput"}
+{"/rva":563288,"/size":0,"/vaddr":6443014232,"@id":"__imp_RtlGetActiveConsoleId"}
+{"/rva":560112,"/size":0,"/vaddr":6443011056,"@id":"__imp_SelectObject"}
+{"/rva":560304,"/size":0,"/vaddr":6443011248,"@id":"__imp_TextOutA"}
+{"/procedure_size":512,"/rva":194804,"/size":512,"/vaddr":6442645748,"@id":"xxxStaticPaint"}
+{"/rva":627040,"/size":0,"/vaddr":6443077984,"@id":"MSIMG32_NULL_THUNK_DATA_DLN"}

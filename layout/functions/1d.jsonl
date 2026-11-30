@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":166640,"/size":136,"@id":"?CleanupPropListForWnd@UserWindowPropMangerClassW@@CA_NPEAUtagCLIENTWNDINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424564,"/size":132,"@id":"?GetNextDlgHelpItem@@YAPEAUtagWND@@PEAU1@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413912,"/size":388,"@id":"?SLReplaceSel@@YAXPEAUtagED@@PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316368,"/size":160,"@id":"GetMenuInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533536,"/size":128,"@id":"ModifyMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205456,"/size":32,"@id":"RegisterSystemThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169568,"/size":224,"@id":"SetWinEventHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190660,"/size":76,"@id":"_GetMenuState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215756,"/size":12,"@id":"__C_specific_handler"}

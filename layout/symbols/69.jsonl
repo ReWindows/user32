@@ -1,0 +1,16 @@
+{"/rva":16172,"/size":0,"/vaddr":6442467116,"@id":"?BroadcastSystemMessageWorker@@YAJKPEAKI_K_JPEAUBSMINFO@@H@Z"}
+{"/rva":378984,"/size":168,"/vaddr":6442829928,"@id":"?ECUnlock@@YAXPEAUtagED@@@Z"}
+{"/rva":380976,"/size":632,"/vaddr":6442831920,"@id":"?GetActualNegA@@YAIPEAUHDC__@@PEAUtagED@@HPEADKHPEAUSTRIPINFO@@@Z"}
+{"/rva":37264,"/size":112,"/vaddr":6442488208,"@id":"?ImeWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":120896,"/size":0,"/vaddr":6442571840,"@id":"?LoadKeyboardLayoutWorker@@YAPEAUHKL__@@PEAU1@PEBGGIH@Z"}
+{"/rva":51200,"/size":0,"/vaddr":6442502144,"@id":"?UserCallWinProcCheckWow@@YA_JPEAU_ACTIVATION_CONTEXT@@P6A_JPEAUtagWND@@I_K_J@ZPEAUHWND__@@W4_WM_VALUE@@23PEAXH@Z"}
+{"/rva":212272,"/size":0,"/vaddr":6442663216,"@id":"GetGestureConfig"}
+{"/procedure_size":21,"/rva":220192,"/size":21,"/vaddr":6442671136,"@id":"IsWindowEnabled$filt$0"}
+{"/rva":213664,"/size":0,"/vaddr":6442664608,"@id":"LockWindowStation"}
+{"/rva":477296,"/size":16,"/vaddr":6442928240,"@id":"MITWaitForMultipleObjectsEx"}
+{"/rva":146512,"/size":752,"/vaddr":6442597456,"@id":"UnregisterClassW"}
+{"/rva":560136,"/size":0,"/vaddr":6443011080,"@id":"__imp_GetTextAlign"}
+{"/rva":567824,"/size":0,"/vaddr":6443018768,"@id":"__imp_NtUserCopyAcceleratorTable"}
+{"/rva":567800,"/size":0,"/vaddr":6443018744,"@id":"__imp_NtUserCreateWindowGroup"}
+{"/rva":564024,"/size":0,"/vaddr":6443014968,"@id":"__imp_NtUserRegisterClassExWOW"}
+{"/rva":560424,"/size":0,"/vaddr":6443011368,"@id":"__imp_StretchBlt"}

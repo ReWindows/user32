@@ -1,0 +1,5 @@
+{"@id":"#ordinal2584","symbol_ids":["#ordinal2584","EnableModernAppWindowKeyboardIntercept"]}
+{"@id":"?GetNextHook@?$CBaseLocalHook@$02@@UEBAPEAVILocalHook@@XZ","symbol_ids":["?GetNextHook@?$CBaseLocalHook@$02@@UEBAPEAVILocalHook@@XZ","?GetNextHook@?$CBaseLocalHook@$03@@UEBAPEAVILocalHook@@XZ","?GetNextHook@?$CBaseLocalHook@$06@@UEBAPEAVILocalHook@@XZ"]}
+{"@id":"?InitClsMenuNameW@@YAHPEAUtagCLSMENUNAME@@PEBGPEAU_IN_STRING@@@Z","symbol_ids":["?InitClsMenuNameW@@YAHPEAUtagCLSMENUNAME@@PEBGPEAU_IN_STRING@@@Z"]}
+{"@id":"?MB_CalcDialogSize@@YAXPEAUtagMONITOR@@PEAUHDC__@@PEAU_MSGBOXDATA@@HHHHPEAH333@Z","symbol_ids":["?MB_CalcDialogSize@@YAXPEAUtagMONITOR@@PEAUHDC__@@PEAU_MSGBOXDATA@@HHHHPEAH333@Z"]}
+{"@id":"NtUserUndelegateInput","symbol_ids":["NtUserUndelegateInput","UndelegateInput"]}

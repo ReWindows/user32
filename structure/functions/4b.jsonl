@@ -1,0 +1,13 @@
+{"@id":"#ordinal2552","symbol_ids":["#ordinal2552","RegisterKeyboardCorrectionCallout"]}
+{"@id":"?ImeWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z","symbol_ids":["?ImeWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z","ImeWndProcWorker"]}
+{"@id":"?MLSetTabStops@@YAHPEAUtagED@@IPEAH@Z","symbol_ids":["?MLSetTabStops@@YAHPEAUtagED@@IPEAH@Z"]}
+{"@id":"?QueryInterface@tagMNIDROPTARGET@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@tagMNIDROPTARGET@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?SetUserWindowProp@UserWindowPropMangerClassA@@SAHPEAUtagWND@@PEBDPEAX@Z","symbol_ids":["?SetUserWindowProp@UserWindowPropMangerClassA@@SAHPEAUtagWND@@PEBDPEAX@Z"]}
+{"@id":"?UnpackAndFreeDDEMLDataHandle@@YAPEAXPEAUHDDEDATA__@@H@Z","symbol_ids":["?UnpackAndFreeDDEMLDataHandle@@YAPEAXPEAUHDDEDATA__@@H@Z"]}
+{"@id":"?_InitializeImmEntryTable@@YAXXZ","symbol_ids":["?_InitializeImmEntryTable@@YAXXZ"]}
+{"@id":"DeferWindowPosAndBand","symbol_ids":["DeferWindowPosAndBand"]}
+{"@id":"DrawIcon","symbol_ids":["DrawIcon"]}
+{"@id":"GetClipboardSequenceNumber","symbol_ids":["GetClipboardSequenceNumber","GetClipboardSequenceNumberStub"]}
+{"@id":"GetWindowBand","symbol_ids":["GetWindowBand","NtUserGetWindowBand"]}
+{"@id":"HMValidateHandleNoSecure","symbol_ids":["HMValidateHandleNoSecure"]}
+{"@id":"TileWindows","symbol_ids":["TileWindows"]}

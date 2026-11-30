@@ -1,0 +1,15 @@
+{"/rva":8080,"/size":0,"/vaddr":6442459024,"@id":"#ordinal2568"}
+{"/rva":577448,"/size":0,"/vaddr":6443028392,"@id":"??_C@_0O@OKMLCPNB@ImmLockImeDpi?$AA@"}
+{"/rva":589488,"/size":0,"/vaddr":6443040432,"@id":"??_C@_1CC@HMOCJOFI@?$AAS?$AAh?$AAu?$AAt?$AAd?$AAo?$AAw?$AAn?$AAR?$AAe?$AAa?$AAs?$AAo?$AAn?$AAO?$AAn?$AA?$AA@"}
+{"/rva":179600,"/size":48,"/vaddr":6442630544,"@id":"?AdjustQsBits@@YAKK@Z"}
+{"/rva":430372,"/size":120,"/vaddr":6442881316,"@id":"?IsSelected@@YAHPEAUtagLBIV@@HI@Z"}
+{"/rva":320576,"/size":240,"/vaddr":6442771520,"@id":"?WowServerLoadCreateCursorIcon@@YAPEAUHICON__@@PEAXPEAGKPEBGK01H@Z"}
+{"/rva":698668,"/size":0,"/vaddr":6443149612,"@id":"?gcWheelDelta@@3HA"}
+{"/procedure_size":261,"/rva":101932,"/size":261,"/vaddr":6442552876,"@id":"CommonOpenWindowStation"}
+{"/rva":456016,"/size":128,"/vaddr":6442906960,"@id":"CreateMDIWindowW"}
+{"/rva":214896,"/size":0,"/vaddr":6442665840,"@id":"NtUserSetMirrorRendering"}
+{"/rva":5792,"/size":80,"/vaddr":6442456736,"@id":"SendDlgItemMessageW"}
+{"/rva":520816,"/size":128,"/vaddr":6442971760,"@id":"__ClientCopyDDEIn1"}
+{"/rva":521616,"/size":80,"/vaddr":6442972560,"@id":"__ClientGetDDEHookData"}
+{"/rva":565240,"/size":0,"/vaddr":6443016184,"@id":"__imp_NtUserLockCursor"}
+{"/rva":215907,"/size":18,"/vaddr":6442666851,"@id":"__imp_load_PowerWriteACValueIndex"}
