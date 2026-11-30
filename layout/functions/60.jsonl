@@ -1,8 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":173680,"/size":32,"@id":"#ordinal2597"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326160,"/size":128,"@id":"?Call@?$CBaseLocalHook@$02@@UEAA_JH_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":381552,"/size":120,"@id":"?ECAnsiPrev@@YAPEADPEAUtagED@@PEAD1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558908,"/size":52,"@id":"?InternalRelease@?$ComPtr@UIVisual@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408072,"/size":592,"@id":"?MLIchToXYPos@@YAXPEAUtagED@@PEAUHDC__@@KHPEAUtagPOINT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130400,"/size":112,"@id":"SetMenuItemInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185136,"/size":32,"@id":"SetShellChangeNotifyWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514832,"/size":80,"@id":"SetWindowRgnEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22960,"/size":272,"@id":"SetMenuItemInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109585,"/size":19,"@id":"__imp_load_SubtractRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106265,"/size":18,"@id":"__imp_load_ToUnicodeEx"}

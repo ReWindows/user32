@@ -1,10 +1,3 @@
-{"@id":"#ordinal2611","symbol_ids":["#ordinal2611","NtUserEnableWindowResizeOptimization"]}
-{"@id":"?Feature_Servicing_2108c_33766748__private_IsEnabled@@YAHXZ","symbol_ids":["?Feature_Servicing_2108c_33766748__private_IsEnabled@@YAHXZ"]}
-{"@id":"?_GetNextDlgGroupItem@@YAPEAUtagWND@@PEAU1@0H@Z","symbol_ids":["?_GetNextDlgGroupItem@@YAPEAUtagWND@@PEAU1@0H@Z"]}
-{"@id":"CheckDBCSEnabledExt","symbol_ids":["CheckDBCSEnabledExt"]}
-{"@id":"EnumDisplaySettingsW","symbol_ids":["EnumDisplaySettingsW"]}
-{"@id":"GetWindowInfo","symbol_ids":["GetWindowInfo"]}
-{"@id":"GetWindowTextLengthA","symbol_ids":["GetWindowTextLengthA"]}
-{"@id":"GetWindowTextW$filt$0","symbol_ids":["GetWindowTextW$filt$0"]}
-{"@id":"MonitorFromWindow","symbol_ids":["MonitorFromWindow"]}
-{"@id":"NtUserSetFeatureReportResponse","symbol_ids":["NtUserSetFeatureReportResponse","SetFeatureReportResponse"]}
+{"@id":"EnumDisplaySettingsW","symbol_ids":["EnumDisplaySettingsW","EnumDisplaySettingsW_Forwarder"]}
+{"@id":"GetWindowInfo","symbol_ids":["GetWindowInfo","GetWindowInfo_Forwarder"]}
+{"@id":"MonitorFromWindow","symbol_ids":["MonitorFromWindow","MonitorFromWindow_Forwarder"]}
