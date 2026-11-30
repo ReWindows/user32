@@ -1,4 +1,12 @@
-{"@id":"InflateRect","symbol_ids":["InflateRect","InflateRect_Forwarder"]}
-{"@id":"IsChangeDisplaySettingsExWPresent","symbol_ids":["IsChangeDisplaySettingsExWPresent","IsDisplayConfigGetDeviceInfoPresent","IsDisplayConfigSetDeviceInfoPresent","IsEnumDisplayDevicesWPresent","IsEnumDisplayMonitorsPresent","IsEnumDisplaySettingsExWPresent","IsEnumDisplaySettingsWPresent","IsGetDisplayConfigBufferSizesPresent","IsGetMonitorInfoWPresent","IsGetSystemMetricsPresent","IsIsProcessDPIAwarePresent","IsMonitorFromPointPresent","IsMonitorFromRectPresent","IsMonitorFromWindowPresent","IsQueryDisplayConfigPresent","IsSetDisplayConfigPresent","IsSetProcessDPIAwarePresent","IsSystemParametersInfoAPresent","IsSystemParametersInfoWPresent"]}
-{"@id":"PostQuitMessage","symbol_ids":["PostQuitMessage","PostQuitMessage_Forwarder"]}
-{"@id":"RIMAddInputObserver","symbol_ids":["RIMAddInputObserver","RIMAddInputObserver_Forwarder"]}
+{"@id":"?ECSaveUndo@@YAXPEAUtagUNDO@@0H@Z","symbol_ids":["?ECSaveUndo@@YAXPEAUtagUNDO@@0H@Z"]}
+{"@id":"?SetVideoTimeout@@YAHK@Z","symbol_ids":["?SetVideoTimeout@@YAHK@Z"]}
+{"@id":"ArrangeIconicWindows","symbol_ids":["ArrangeIconicWindows"]}
+{"@id":"GetClassNameA","symbol_ids":["GetClassNameA"]}
+{"@id":"GetTargetVirtualization","symbol_ids":["GetTargetVirtualization"]}
+{"@id":"InflateRect","symbol_ids":["InflateRect"]}
+{"@id":"IsZoomed$filt$0","symbol_ids":["IsZoomed$filt$0"]}
+{"@id":"MITStopAndEndInertia","symbol_ids":["MITStopAndEndInertia"]}
+{"@id":"PostQuitMessage","symbol_ids":["PostQuitMessage"]}
+{"@id":"RIMAddInputObserver","symbol_ids":["RIMAddInputObserver"]}
+{"@id":"RegisterLogonProcess","symbol_ids":["RegisterLogonProcess"]}
+{"@id":"TouchTargetingRankForRect","symbol_ids":["TouchTargetingRankForRect"]}

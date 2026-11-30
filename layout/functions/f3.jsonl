@@ -1,3 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":38880,"/size":256,"@id":"CheckRadioButton"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124541,"/size":12,"@id":"__imp_load_GetKeyboardLayoutList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125524,"/size":12,"@id":"__imp_load_GetMenuInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194816,"/size":16,"@id":"#ordinal2510"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474700,"/size":456,"@id":"?AddLink@@YAHPEAUtagCONV_INFO@@GGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5660,"/size":36,"@id":"?SP_Reverse@@YAXPEAD0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288948,"/size":124,"@id":"?_GetClassLong@@YAKPEAUtagWND@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423600,"/size":240,"@id":"?xxxLBoxDrawItem@@YAXPEAUtagLBIV@@HIIPEAUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159136,"/size":144,"@id":"CheckRadioButton"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150512,"/size":56,"@id":"GetClassLongPtrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499808,"/size":32,"@id":"SetProcessDefaultLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515632,"/size":92,"@id":"SetWindowTextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148992,"/size":80,"@id":"__fnOUTLPCOMBOBOXINFO"}

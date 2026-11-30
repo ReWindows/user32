@@ -1,2 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":99680,"/size":224,"@id":"ShowCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122400,"/size":12,"@id":"__imp_load_UpdateWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196960,"/size":16,"@id":"#ordinal2578"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200788,"/size":758,"@id":"?CopyDibHdr@@YAPEAUtagBITMAPINFOHEADER@@PEFAU1@KPEAPEADPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474420,"/size":44,"@id":"?LockUMHandleList@@YAHPEAUtagUMHANDLELIST@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175492,"/size":261,"@id":"?MakeMenuItem@@YAXPEAGIPEAUtagWND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34124,"/size":80,"@id":"?StaticRepaint@@YAXPEAUtagSTAT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496720,"/size":16,"@id":"?WOWModuleUnload@@YAHPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198240,"/size":16,"@id":"NtUserSetWindowDisplayAffinity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175100,"/size":100,"@id":"TextCopy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501056,"/size":32,"@id":"UnhookWindowsHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503600,"/size":64,"@id":"__ClientFreeDDEHandle"}
