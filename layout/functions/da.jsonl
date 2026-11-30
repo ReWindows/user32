@@ -1,2 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":88528,"/size":80,"@id":"SetForegroundWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28652,"/size":139,"@id":"__imp_load_SetWindowLongW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458728,"/size":48,"@id":"??0HashTableIter@?$HashTable@PEAX@@AEAA@PEAU_RTL_DYNAMIC_HASH_TABLE_ENTRY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371528,"/size":216,"@id":"?CommonCreateDesktop@@YAPEAUHDESK__@@PEAU_UNICODE_STRING@@0PEAU_devicemodeW@@KKPEAU_SECURITY_ATTRIBUTES@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109112,"/size":130,"@id":"?FlipUserTextOutW@@YAHPEAUHDC__@@HHPEBGH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536128,"/size":312,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_11_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450972,"/size":292,"@id":"?GetScrollBarParameters@Scrollbar@@YAHPEAUtagWND@@HPEAUtagSBDATA@@PEAUtagSCROLLINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373056,"/size":368,"@id":"?RenderTooltip@@YAXPEAUHWND__@@PEAUHDC__@@PEAUTooltipInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295944,"/size":116,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61220,"/size":156,"@id":"?ValidateDialogPwnd@@YAHPEAUtagWND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467696,"/size":16,"@id":"CalcMenuBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418528,"/size":32,"@id":"InternalGetWindowIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328864,"/size":48,"@id":"IsWindowInDestroy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471296,"/size":16,"@id":"NtRIMUpdateInputObserverRegistration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387104,"/size":32,"@id":"SetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467296,"/size":32,"@id":"_DllMainCRTStartupForGS2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283488,"/size":108,"@id":"__ClientCallWinEventProc"}

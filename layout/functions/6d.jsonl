@@ -1,1 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":91184,"/size":112,"@id":"GetClassInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154464,"/size":72,"@id":"?CallHookWithSEH@@YA_KPEAU_GENERICHOOKHEADER@@PEAXPEAK_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534072,"/size":376,"@id":"?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159916,"/size":136,"@id":"?GetWindowStationName@@YAXPEAG_KPEAU_UNICODE_STRING@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149572,"/size":676,"@id":"?InitUserApiHook@@YAHPEAUHINSTANCE__@@P6AHKPEAX@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464580,"/size":88,"@id":"?ReaderSetCursor@@YAXPEAUtagREADERINFO@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327616,"/size":804,"@id":"?ScaleDIB@@YAHPEAUtagBITMAPINFOHEADER@@PEAX001J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483632,"/size":80,"@id":"?ScrollBarWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":626496,"/size":288,"@id":"CallMsgFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178736,"/size":128,"@id":"GetClassInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":641856,"/size":32,"@id":"GetUnpredictedMessagePos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472592,"/size":16,"@id":"NtUserSetWindowCompositionTransition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473152,"/size":16,"@id":"NtUserUpdateWindowInputSinkHints"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477504,"/size":92,"@id":"wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath"}
