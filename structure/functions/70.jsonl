@@ -5,7 +5,6 @@
 {"@id":"?MDIActivateDlgSize@@YAXPEAUHWND__@@HH@Z","symbol_ids":["?MDIActivateDlgSize@@YAXPEAUHWND__@@HH@Z"]}
 {"@id":"?SvStartAdviseUpdate@@YAHPEAUtagXACT_INFO@@K@Z","symbol_ids":["?SvStartAdviseUpdate@@YAHPEAUtagXACT_INFO@@K@Z"]}
 {"@id":"?ValidateHSZ@@YAKPEAUHSZ__@@@Z","symbol_ids":["?ValidateHSZ@@YAKPEAUHSZ__@@@Z","ValidateHSZ"]}
-{"@id":"?wil_details_FeatureReporting_IncrementOpportunityInCache@@YAXPEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@IPEAUwil_details_RecordUsageResult@@@Z","symbol_ids":["?wil_details_FeatureReporting_IncrementOpportunityInCache@@YAXPEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@IPEAUwil_details_RecordUsageResult@@@Z"]}
 {"@id":"EdpGetEdpEnforcementLevel2","symbol_ids":["EdpGetEdpEnforcementLevel2"]}
 {"@id":"GetCIMSSM","symbol_ids":["GetCIMSSM","NtUserGetCIMSSM"]}
 {"@id":"GetGestureInfo","symbol_ids":["GetGestureInfo"]}

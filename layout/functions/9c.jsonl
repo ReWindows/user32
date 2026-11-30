@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":169212,"/size":112,"@id":"??0UserWindowPropMangerClassA@@AEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444960,"/size":32,"@id":"?DispatchLocalReAlloc@@YAPEAXPEAXII0PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":583840,"/size":448,"@id":"?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113272,"/size":80,"@id":"?SetFeKeyboardFlags@@YAXGPEAUtagFE_KEYBOARDS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458348,"/size":52,"@id":"?WilApi_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":365740,"/size":300,"@id":"?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167804,"/size":112,"@id":"??0UserWindowPropMangerClassA@@AEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443360,"/size":32,"@id":"?DispatchLocalReAlloc@@YAPEAXPEAXII0PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579168,"/size":448,"@id":"?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112296,"/size":80,"@id":"?SetFeKeyboardFlags@@YAXGPEAUtagFE_KEYBOARDS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364204,"/size":300,"@id":"?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z"}
