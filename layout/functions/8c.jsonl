@@ -1,6 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":519264,"/size":128,"@id":"#ordinal2553"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211520,"/size":16,"@id":"#ordinal2626"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460740,"/size":268,"@id":"?CreateLogSource@@YAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318960,"/size":32,"@id":"DefRawInputProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210992,"/size":16,"@id":"MapVisualRelativePoints"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529888,"/size":96,"@id":"RegisterSuspendResumeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148628,"/size":84,"@id":"IsEnumDisplaySettingsWPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135104,"/size":18,"@id":"__imp_load_AllowSetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137798,"/size":18,"@id":"__imp_load_CheckRadioButton"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134780,"/size":18,"@id":"__imp_load_ScreenToClient"}

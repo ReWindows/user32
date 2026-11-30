@@ -1,10 +1,5 @@
-{"@id":"?CreateAndSetSharedWindowProp@UserWindowPropMangerClassA@@AEAAPEAU_SHAREDPROP@@PEAUtagCLIENTWNDINFO@@GPEAX@Z","symbol_ids":["?CreateAndSetSharedWindowProp@UserWindowPropMangerClassA@@AEAAPEAU_SHAREDPROP@@PEAUtagCLIENTWNDINFO@@GPEAX@Z"]}
-{"@id":"?ReaderProcInternal@@YAJ_JHHH@Z","symbol_ids":["?ReaderProcInternal@@YAJ_JHHH@Z"]}
-{"@id":"?RemoveSharedWindowProp@UserWindowPropMangerClassA@@AEAAPEAXPEAUtagWND@@G@Z","symbol_ids":["?RemoveSharedWindowProp@UserWindowPropMangerClassA@@AEAAPEAXPEAUtagWND@@G@Z","?RemoveSharedWindowProp@UserWindowPropMangerClassW@@AEAAPEAXPEAUtagWND@@G@Z"]}
-{"@id":"?xxxCBInvertStaticWindow@@YAXPEAUtagCBox@@HPEAUHDC__@@@Z","symbol_ids":["?xxxCBInvertStaticWindow@@YAXPEAUtagCBox@@HPEAUHDC__@@@Z"]}
-{"@id":"DisplayConfigSetDeviceInfo","symbol_ids":["DisplayConfigSetDeviceInfo"]}
-{"@id":"GetFocus","symbol_ids":["GetFocus"]}
-{"@id":"MapVirtualKeyExW","symbol_ids":["MapVirtualKeyExW"]}
-{"@id":"RIMGetPhysicalDeviceRect","symbol_ids":["RIMGetPhysicalDeviceRect"]}
-{"@id":"RegisterShellHookWindow","symbol_ids":["RegisterShellHookWindow"]}
-{"@id":"UpdateLayeredWindow","symbol_ids":["UpdateLayeredWindow"]}
+{"@id":"DisplayConfigSetDeviceInfo","symbol_ids":["DisplayConfigSetDeviceInfo","DisplayConfigSetDeviceInfo_Forwarder"]}
+{"@id":"GetFocus","symbol_ids":["GetFocus","GetFocus_Forwarder"]}
+{"@id":"MapVirtualKeyExW","symbol_ids":["MapVirtualKeyExW","MapVirtualKeyExW_Forwarder"]}
+{"@id":"RIMGetPhysicalDeviceRect","symbol_ids":["RIMGetPhysicalDeviceRect","RIMGetPhysicalDeviceRect_Forwarder"]}
+{"@id":"__imp_load_SetSysColors","symbol_ids":["__imp_load_SetSysColors"]}
