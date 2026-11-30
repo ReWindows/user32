@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":537312,"/size":28,"@id":"DefMDIChildProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58768,"/size":48,"@id":"DefWindowProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211856,"/size":16,"@id":"HiliteMenuItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28528,"/size":24,"@id":"LoadImageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":617120,"/size":512,"@id":"PaintDesktop"}

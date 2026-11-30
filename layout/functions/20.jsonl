@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":212960,"/size":16,"@id":"#ordinal2522"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616400,"/size":48,"@id":"ChangeDisplaySettingsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358944,"/size":64,"@id":"GetPointerFramePenInfoHistory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487280,"/size":92,"@id":"GetRawInputBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611616,"/size":60,"@id":"GetWindowModuleFileNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592784,"/size":96,"@id":"GetWindowWord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502352,"/size":372,"@id":"ISelFromPt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502844,"/size":68,"@id":"LBGetDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485108,"/size":280,"@id":"MLCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417136,"/size":320,"@id":"OnDpiChanged"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18320,"/size":432,"@id":"Scale3232"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97584,"/size":128,"@id":"SetWindowRgn"}

@@ -1,0 +1,16 @@
+{"/rva":663280,"/size":0,"/vaddr":6443114224,"@id":"??_C@_0BH@OJAALLJI@ImmGetCompositionFontA?$AA@"}
+{"/rva":663304,"/size":0,"/vaddr":6443114248,"@id":"??_C@_0BH@PFJIAOEP@ImmGetCompositionFontW?$AA@"}
+{"/rva":114756,"/size":56,"/vaddr":6442565700,"@id":"CloseKeyboardLayoutFile"}
+{"/rva":216224,"/size":0,"/vaddr":6442667168,"@id":"DefaultPreDispatchProc"}
+{"/rva":356592,"/size":160,"/vaddr":6442807536,"@id":"GetMenuInfo"}
+{"/rva":622224,"/size":128,"/vaddr":6443073168,"@id":"ModifyMenuA"}
+{"/rva":210528,"/size":16,"/vaddr":6442661472,"@id":"NtUserEnableChildWindowDpiMessage"}
+{"/rva":197664,"/size":32,"/vaddr":6442648608,"@id":"RegisterSystemThread"}
+{"/rva":33488,"/size":0,"/vaddr":6442484432,"@id":"SetMessageQueue"}
+{"/rva":163184,"/size":224,"/vaddr":6442614128,"@id":"SetWinEventHook"}
+{"/rva":136356,"/size":92,"/vaddr":6442587300,"@id":"_GetMenuState"}
+{"/rva":215766,"/size":14,"/vaddr":6442666710,"@id":"__C_specific_handler"}
+{"/rva":654904,"/size":0,"/vaddr":6443105848,"@id":"__imp_NtUserSlicerControl"}
+{"/rva":769944,"/size":0,"/vaddr":6443220888,"@id":"gcOriginalRGBs"}
+{"/rva":378440,"/size":220,"/vaddr":6442829384,"@id":"xxxCBKillFocusHelper"}
+{"/rva":510416,"/size":472,"/vaddr":6442961360,"@id":"xxxLBoxCtlHScroll"}

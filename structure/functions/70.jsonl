@@ -1,0 +1,8 @@
+{"@id":"GetCIMSSM","symbol_ids":["GetCIMSSM","NtUserGetCIMSSM"]}
+{"@id":"GetGestureInfo","symbol_ids":["GetGestureInfo"]}
+{"@id":"ImeWndProcA","symbol_ids":["ImeWndProcA"]}
+{"@id":"InternalEnumObjects","symbol_ids":["InternalEnumObjects"]}
+{"@id":"MB_CalcDialogSize","symbol_ids":["MB_CalcDialogSize"]}
+{"@id":"MsgWaitForMultipleObjectsEx","symbol_ids":["MsgWaitForMultipleObjectsEx"]}
+{"@id":"_ClientCopyDDEIn1","symbol_ids":["_ClientCopyDDEIn1"]}
+{"@id":"_GetWindowRect","symbol_ids":["_GetWindowRect"]}

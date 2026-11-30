@@ -1,0 +1,11 @@
+{"/rva":674192,"/size":0,"/vaddr":6443125136,"@id":"??_C@_19FGKAJLAG@?$AA?$AN?$AA?6?$AA?$CF?$AAs?$AA?$AA@"}
+{"/rva":674968,"/size":0,"/vaddr":6443125912,"@id":"??_C@_1BO@ICNAFHAE@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AA?5?$AAM?$AAa?$AAn?$AAa?$AAg?$AAe?$AAr?$AA?$AA@"}
+{"/rva":611920,"/size":16,"/vaddr":6443062864,"@id":"DispatchLocalReAlloc"}
+{"/rva":175728,"/size":84,"/vaddr":6442626672,"@id":"DrawFocusRect"}
+{"/rva":444116,"/size":176,"/vaddr":6442895060,"@id":"ECUpdateFormat"}
+{"/rva":351872,"/size":188,"/vaddr":6442802816,"@id":"InitDst8"}
+{"/rva":157584,"/size":80,"/vaddr":6442608528,"@id":"IsServerSideWindow"}
+{"/rva":210816,"/size":16,"/vaddr":6442661760,"@id":"NtUserGetClipCursor"}
+{"/rva":654344,"/size":0,"/vaddr":6443105288,"@id":"__imp_NtUserConsoleControl"}
+{"/rva":104128,"/size":160,"/vaddr":6442555072,"@id":"fnEMSETSEL"}
+{"/rva":771624,"/size":0,"/vaddr":6443222568,"@id":"gbICSProcRegistered"}

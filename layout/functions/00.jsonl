@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":212592,"/size":16,"@id":"NtUserRegisterErrorReportingDialog"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171600,"/size":64,"@id":"QueryDisplayConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164928,"/size":32,"@id":"ShowCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":645568,"/size":392,"@id":"_TTIntersectSegmentAndLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160272,"/size":96,"@id":"_TlgEnableCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507480,"/size":560,"@id":"xxxLBPaint"}

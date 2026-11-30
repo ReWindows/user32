@@ -1,0 +1,15 @@
+{"/rva":666552,"/size":0,"/vaddr":6443117496,"@id":"??_C@_0BO@INDCFIDG@AvSetMmThreadCharacteristicsW?$AA@"}
+{"/rva":663824,"/size":0,"/vaddr":6443114768,"@id":"??_C@_1BC@HIBBLOLI@?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?$AA@"}
+{"/rva":490176,"/size":96,"/vaddr":6442941120,"@id":"DdeUnaccessData"}
+{"/rva":210592,"/size":0,"/vaddr":6442661536,"@id":"EnableNonClientDpiScaling"}
+{"/rva":528368,"/size":224,"/vaddr":6442979312,"@id":"GetMagnificationDesktopColorEffect"}
+{"/rva":606064,"/size":64,"/vaddr":6443057008,"@id":"GetUserObjectSecurity"}
+{"/rva":160704,"/size":32,"/vaddr":6442611648,"@id":"HasDeferredKeyboardInput"}
+{"/rva":210368,"/size":16,"/vaddr":6442661312,"@id":"NtUserDoSoundConnect"}
+{"/rva":212432,"/size":0,"/vaddr":6442663376,"@id":"NtUserPaintMonitor"}
+{"/rva":213376,"/size":16,"/vaddr":6442664320,"@id":"SetProcessRestrictionExemption"}
+{"/rva":736436,"/size":0,"/vaddr":6443187380,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-obsolete-l1-3-0"}
+{"/rva":650768,"/size":0,"/vaddr":6443101712,"@id":"__imp_CreateCompatibleDC"}
+{"/rva":654048,"/size":0,"/vaddr":6443104992,"@id":"__imp_NtRIMRemoveInputObserver"}
+{"/rva":655904,"/size":0,"/vaddr":6443106848,"@id":"__imp_NtUserGetWindowDisplayAffinity"}
+{"/rva":653688,"/size":0,"/vaddr":6443104632,"@id":"__imp_NtUserSetWindowCompositionAttribute"}

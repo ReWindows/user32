@@ -1,0 +1,15 @@
+{"/rva":666360,"/size":0,"/vaddr":6443117304,"@id":"??_C@_0BN@ENJPGKAD@CsrRegisterClientThreadSetup?$AA@"}
+{"/rva":416032,"/size":80,"/vaddr":6442866976,"@id":"DefDlgProcA"}
+{"/rva":599264,"/size":272,"/vaddr":6443050208,"@id":"DrawCaptionTempA"}
+{"/rva":144160,"/size":288,"/vaddr":6442595104,"@id":"IsCoreWindow"}
+{"/rva":493104,"/size":144,"/vaddr":6442944048,"@id":"ListBoxWndProcW"}
+{"/rva":191076,"/size":140,"/vaddr":6442642020,"@id":"MDICheckCascadeRect"}
+{"/rva":210256,"/size":16,"/vaddr":6442661200,"@id":"NtUserDelegateCapturePointers"}
+{"/rva":212992,"/size":0,"/vaddr":6442663936,"@id":"NtUserSetCapture"}
+{"/rva":358304,"/size":32,"/vaddr":6442809248,"@id":"ScrollBarWndProcA"}
+{"/rva":178640,"/size":48,"/vaddr":6442629584,"@id":"SetUserObjectSecurity"}
+{"/rva":72112,"/size":1872,"/vaddr":6442523056,"@id":"UserCallWinProcCheckWow"}
+{"/rva":656512,"/size":0,"/vaddr":6443107456,"@id":"__imp_NtUserDwmValidateWindow"}
+{"/rva":653632,"/size":0,"/vaddr":6443104576,"@id":"__imp_NtUserWaitForInputIdle"}
+{"/rva":653072,"/size":0,"/vaddr":6443104016,"@id":"__imp_RtlOpenCurrentUser"}
+{"/rva":215152,"/size":32,"/vaddr":6442666096,"@id":"__imp_load_WinStationSendMessageW"}

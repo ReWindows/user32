@@ -1,0 +1,13 @@
+{"/rva":139060,"/size":252,"/vaddr":6442590004,"@id":"MNLookUpItem"}
+{"/rva":212736,"/size":0,"/vaddr":6442663680,"@id":"NtUserRegisterTouchHitTestingWindow"}
+{"/rva":193136,"/size":64,"/vaddr":6442644080,"@id":"SendNotifyMessageA"}
+{"/rva":359584,"/size":16,"/vaddr":6442810528,"@id":"UnregisterPointerInputTarget"}
+{"/procedure_size":71,"/rva":217113,"/size":71,"/vaddr":6442668057,"@id":"UserCallDlgProcCheckWow$fin$0"}
+{"/rva":85348,"/size":140,"/vaddr":6442536292,"@id":"ValidateDialogPwnd"}
+{"/rva":112400,"/size":76,"/vaddr":6442563344,"@id":"ValidateInstance"}
+{"/rva":650792,"/size":0,"/vaddr":6443101736,"@id":"__imp_GdiValidateHandle"}
+{"/rva":655152,"/size":0,"/vaddr":6443106096,"@id":"__imp_NtUserSetInternalWindowPos"}
+{"/rva":655024,"/size":0,"/vaddr":6443105968,"@id":"__imp_NtUserSetWindowCompositionTransition"}
+{"/rva":676064,"/size":0,"/vaddr":6443127008,"@id":"__pfnDefaultDliFailureHook2"}
+{"/rva":209024,"/size":36,"/vaddr":6442659968,"@id":"__security_check_cookie"}
+{"/rva":651176,"/size":0,"/vaddr":6443102120,"@id":"api-ms-win-core-heap-l1-2-0_NULL_THUNK_DATA"}

@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":133008,"/size":568,"@id":"DT_GetLineBreak"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357088,"/size":32,"@id":"DesktopWndProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502724,"/size":120,"@id":"IsSelected"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497728,"/size":112,"@id":"LBCalcAllocNeeded"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479184,"/size":720,"@id":"SLMouseMotion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217380,"/size":28,"@id":"SetWindowRgn$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167808,"/size":96,"@id":"__fnINOUTLPUAHMEASUREMENUITEM"}

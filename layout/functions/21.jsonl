@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":178016,"/size":16,"@id":"CharPrevA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19896,"/size":152,"@id":"CommonLoadMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611904,"/size":16,"@id":"DispatchLocalLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211168,"/size":16,"@id":"GetListBoxInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605412,"/size":620,"@id":"GetServerIMEKeyboardLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211568,"/size":16,"@id":"GetSystemMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12596,"/size":236,"@id":"LoadAndSendWatermarkStrings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":615696,"/size":96,"@id":"__fnKEYBOARDCORRECTIONCALLOUT"}

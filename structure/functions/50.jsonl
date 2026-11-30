@@ -1,0 +1,17 @@
+{"@id":"#ordinal2513","symbol_ids":["#ordinal2513","NtUserSetActiveProcessForMonitor"]}
+{"@id":"CalcClientScrolling","symbol_ids":["CalcClientScrolling"]}
+{"@id":"CharPrevW","symbol_ids":["CharPrevW","CharPrevWStub"]}
+{"@id":"DefMDIChildProcWorker","symbol_ids":["DefMDIChildProcWorker"]}
+{"@id":"GetDisplayConfigBufferSizes","symbol_ids":["GetDisplayConfigBufferSizes"]}
+{"@id":"GetInputDesktop","symbol_ids":["GetInputDesktop"]}
+{"@id":"HungWindowFromGhostWindow","symbol_ids":["HungWindowFromGhostWindow","NtUserHungWindowFromGhostWindow"]}
+{"@id":"IsThreadDesktopComposited","symbol_ids":["IsThreadDesktopComposited"]}
+{"@id":"LBGetItemRect","symbol_ids":["LBGetItemRect"]}
+{"@id":"MDIActivateDlgProcA","symbol_ids":["MDIActivateDlgProcA","MDIActivateDlgProcW"]}
+{"@id":"MLDrawText","symbol_ids":["MLDrawText"]}
+{"@id":"NtUserPerMonitorDPIPhysicalToLogicalPoint","symbol_ids":["NtUserPerMonitorDPIPhysicalToLogicalPoint","PhysicalToLogicalPointForPerMonitorDPI"]}
+{"@id":"SetWindowsHookExA","symbol_ids":["SetWindowsHookExA"]}
+{"@id":"SwitchDesktopWithFade","symbol_ids":["SwitchDesktopWithFade"]}
+{"@id":"UnpackAndFreeDDEMLDataHandle","symbol_ids":["UnpackAndFreeDDEMLDataHandle"]}
+{"@id":"__ClientLoadStringW","symbol_ids":["__ClientLoadStringW"]}
+{"@id":"fnHkINLPCWPRETSTRUCTW","symbol_ids":["fnHkINLPCWPRETSTRUCTW"]}

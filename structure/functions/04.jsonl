@@ -1,0 +1,16 @@
+{"@id":"#ordinal2504","symbol_ids":["#ordinal2504","NtUserUndelegateInput"]}
+{"@id":"DdeFreeStringHandle","symbol_ids":["DdeFreeStringHandle"]}
+{"@id":"DispatchLocalFree","symbol_ids":["DispatchLocalFree"]}
+{"@id":"DoSoundConnect","symbol_ids":["DoSoundConnect","NtUserDoSoundConnect"]}
+{"@id":"EnumClipboardFormats","symbol_ids":["EnumClipboardFormats"]}
+{"@id":"GetProcessWindowStation","symbol_ids":["GetProcessWindowStation","NtUserGetProcessWindowStation"]}
+{"@id":"GetRegistryKeyValue","symbol_ids":["GetRegistryKeyValue"]}
+{"@id":"GetRemoteKeyboardLayout","symbol_ids":["GetRemoteKeyboardLayout"]}
+{"@id":"LoadIconW","symbol_ids":["LoadIconW"]}
+{"@id":"LoadStringA","symbol_ids":["LoadStringA"]}
+{"@id":"NtUserSetMenuContextHelpId","symbol_ids":["NtUserSetMenuContextHelpId","SetMenuContextHelpId"]}
+{"@id":"RegisterMessagePumpHook","symbol_ids":["RegisterMessagePumpHook"]}
+{"@id":"SendMessageTimeoutA","symbol_ids":["SendMessageTimeoutA"]}
+{"@id":"StartTaskModalDialog","symbol_ids":["StartTaskModalDialog"]}
+{"@id":"__fnHkINLPDEBUGHOOKSTRUCT","symbol_ids":["__fnHkINLPDEBUGHOOKSTRUCT"]}
+{"@id":"xxxCBMessageItemHandler","symbol_ids":["xxxCBMessageItemHandler"]}

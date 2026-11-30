@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":204748,"/size":164,"@id":"GetRemoteKeyboardLayoutFromConfigData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120732,"/size":132,"@id":"GetWindowStationName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211888,"/size":16,"@id":"ImpersonateDdeClientWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101072,"/size":328,"@id":"IsWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491512,"/size":388,"@id":"LaunchHelp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483108,"/size":584,"@id":"MLInsertCrCrLf"}

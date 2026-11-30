@@ -1,0 +1,15 @@
+{"@id":"#ordinal2524","symbol_ids":["#ordinal2524","InternalEnumWindows"]}
+{"@id":"CallWindowServiceCallback","symbol_ids":["CallWindowServiceCallback"]}
+{"@id":"ClStartPoke","symbol_ids":["ClStartPoke"]}
+{"@id":"CreateDialogIndirectParamAorW","symbol_ids":["CreateDialogIndirectParamAorW"]}
+{"@id":"ECImmSetCompositionWindow","symbol_ids":["ECImmSetCompositionWindow"]}
+{"@id":"FixupDdeExecuteIfNecessary","symbol_ids":["FixupDdeExecuteIfNecessary"]}
+{"@id":"IsChild","symbol_ids":["IsChild"]}
+{"@id":"MLSetSelection","symbol_ids":["MLSetSelection"]}
+{"@id":"RIMGetDevicePreparsedDataLockfree","symbol_ids":["RIMGetDevicePreparsedDataLockfree"]}
+{"@id":"RecordShutdownReason","symbol_ids":["RecordShutdownReason"]}
+{"@id":"SLEditWndProc","symbol_ids":["SLEditWndProc"]}
+{"@id":"StrEqualIW","symbol_ids":["StrEqualIW"]}
+{"@id":"SvSpontUnadvise","symbol_ids":["SvSpontUnadvise"]}
+{"@id":"_SetWindowsHookEx","symbol_ids":["_SetWindowsHookEx"]}
+{"@id":"wvsprintfW","symbol_ids":["wvsprintfW"]}

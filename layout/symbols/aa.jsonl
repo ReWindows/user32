@@ -1,0 +1,13 @@
+{"/rva":213360,"/size":0,"/vaddr":6442664304,"@id":"#ordinal2595"}
+{"/rva":179488,"/size":100,"/vaddr":6442630432,"@id":"ClientEmptyClipboard"}
+{"/rva":211648,"/size":0,"/vaddr":6442662592,"@id":"GetUserObjectInformationW"}
+{"/rva":122060,"/size":56,"/vaddr":6442573004,"@id":"InitializeIcs"}
+{"/rva":212112,"/size":16,"/vaddr":6442663056,"@id":"NtUserIsChildWindowDpiMessageEnabled"}
+{"/rva":181296,"/size":32,"/vaddr":6442632240,"@id":"RegisterGhostWindow"}
+{"/rva":176764,"/size":68,"/vaddr":6442627708,"@id":"_DefSetText"}
+{"/rva":161952,"/size":48,"/vaddr":6442612896,"@id":"__ClientWOWGetProcModule"}
+{"/rva":43552,"/size":168,"/vaddr":6442494496,"@id":"__fnOUTSTRING"}
+{"/rva":653880,"/size":0,"/vaddr":6443104824,"@id":"__imp_NtUserRemoveProp"}
+{"/rva":214416,"/size":32,"/vaddr":6442665360,"@id":"__imp_load_PowerSettingUnregisterNotification"}
+{"/rva":216084,"/size":12,"/vaddr":6442667028,"@id":"memcpy"}
+{"/rva":498620,"/size":184,"/vaddr":6442949564,"@id":"xxxLBInitStorage"}

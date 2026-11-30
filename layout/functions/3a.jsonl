@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":212208,"/size":16,"@id":"#ordinal2706"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172432,"/size":32,"@id":"ChangeWindowMessageFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409628,"/size":196,"@id":"CheckForQueuedMessages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323504,"/size":168,"@id":"CliImmSetHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363604,"/size":188,"@id":"ComboBoxMsgOKInInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616900,"/size":28,"@id":"DrawCaption$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546544,"/size":668,"@id":"ErrorMessageInst"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449516,"/size":604,"@id":"GetActualNegA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151520,"/size":560,"@id":"GetClassInfoExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88928,"/size":288,"@id":"GetSystemMetrics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559392,"/size":132,"@id":"SendHelpMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98312,"/size":92,"@id":"SendOpenStatusNotify"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216240,"/size":3,"@id":"_TlgDefineProvider_annotation__Tlgg_User32TraceLoggingProviderProv"}

@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":354768,"/size":300,"@id":"CopyGestureInfoHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":631008,"/size":164,"@id":"DrawFrameControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439996,"/size":788,"@id":"ECSetIMEMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503344,"/size":112,"@id":"LBGetScrollFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115680,"/size":756,"@id":"PrivateExtractIconsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95008,"/size":144,"@id":"SendMessageToUI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600656,"/size":304,"@id":"SetClassLongPtrA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41808,"/size":160,"@id":"SetProcessDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608960,"/size":32,"@id":"SwapMouseButton"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9456,"/size":116,"@id":"fnINWPARAMDBCSCHAR"}

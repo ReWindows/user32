@@ -1,0 +1,6 @@
+{"@id":"CtfLoadThreadLayout","symbol_ids":["CtfLoadThreadLayout"]}
+{"@id":"LBReleaseDC","symbol_ids":["LBReleaseDC"]}
+{"@id":"NtUserUnregisterUserApiHook","symbol_ids":["NtUserUnregisterUserApiHook","UnregisterUserApiHook"]}
+{"@id":"OemToCharBuffW","symbol_ids":["OemToCharBuffW"]}
+{"@id":"SetManipulationInputTarget","symbol_ids":["SetManipulationInputTarget"]}
+{"@id":"ToUnicodeEx","symbol_ids":["ToUnicodeEx"]}

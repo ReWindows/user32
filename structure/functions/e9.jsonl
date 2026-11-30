@@ -1,0 +1,6 @@
+{"@id":"ClRespAdviseAck","symbol_ids":["ClRespAdviseAck"]}
+{"@id":"GetCharsetEnumProc","symbol_ids":["GetCharsetEnumProc"]}
+{"@id":"GetClassLongW","symbol_ids":["GetClassLongW"]}
+{"@id":"MDIClientWndProcW","symbol_ids":["MDIClientWndProcW"]}
+{"@id":"RIMAreSiblingDevices","symbol_ids":["RIMAreSiblingDevices","RIMDeviceIoControl","RIMGetDevicePreparsedData","RIMGetDeviceProperties","RIMGetPhysicalDeviceRect","RIMGetSourceProcessId","RIMOnPnpNotification","RIMOnTimerNotification","RIMReadInput","RIMRegisterForInput","RIMSetTestModeStatus","RIMUnregisterForInput"]}
+{"@id":"VerNtUserCreateWindowEx","symbol_ids":["VerNtUserCreateWindowEx"]}

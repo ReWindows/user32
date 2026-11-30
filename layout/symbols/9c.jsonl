@@ -1,0 +1,15 @@
+{"/rva":662936,"/size":0,"/vaddr":6443113880,"@id":"??_C@_0BG@HKJMAPDL@ImmSetStatusWindowPos?$AA@"}
+{"/rva":89556,"/size":508,"/vaddr":6442540500,"@id":"AdjustWindowRectExInternal"}
+{"/rva":35364,"/size":84,"/vaddr":6442486308,"@id":"CreateIcoCur"}
+{"/rva":98640,"/size":272,"/vaddr":6442549584,"@id":"ImeBroadCastMsg"}
+{"/rva":212576,"/size":16,"/vaddr":6442663520,"@id":"RegisterBSDRWindow"}
+{"/rva":769888,"/size":0,"/vaddr":6443220832,"@id":"StaticLookaside"}
+{"/rva":583296,"/size":460,"/vaddr":6443034240,"@id":"SvStartAdviseUpdate"}
+{"/rva":363260,"/size":92,"/vaddr":6442814204,"@id":"TransferTouchInput"}
+{"/rva":651424,"/size":0,"/vaddr":6443102368,"@id":"__imp_DisableThreadLibraryCalls"}
+{"/rva":650592,"/size":0,"/vaddr":6443101536,"@id":"__imp_GetWindowExtEx"}
+{"/rva":651288,"/size":0,"/vaddr":6443102232,"@id":"__imp_GlobalFlags"}
+{"/rva":652920,"/size":0,"/vaddr":6443103864,"@id":"__imp_NtQueryInformationToken"}
+{"/rva":656544,"/size":0,"/vaddr":6443107488,"@id":"__imp_NtUserDwmGetRemoteSessionOcclusionEvent"}
+{"/rva":655192,"/size":0,"/vaddr":6443106136,"@id":"__imp_NtUserSetFeatureReportResponse"}
+{"/rva":653224,"/size":0,"/vaddr":6443104168,"@id":"__imp_NtUserUpdatePerUserSystemParameters"}

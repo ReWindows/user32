@@ -1,0 +1,8 @@
+{"@id":"#ordinal2503","symbol_ids":["#ordinal2503","NtUserDelegateInput"]}
+{"@id":"IsCharAlphaNumericA","symbol_ids":["IsCharAlphaNumericA","IsCharAlphaNumericAStub"]}
+{"@id":"IsInDesktopWindowBand","symbol_ids":["IsInDesktopWindowBand"]}
+{"@id":"MDIRemoveSysMenu","symbol_ids":["MDIRemoveSysMenu"]}
+{"@id":"MapVirtualKeyA","symbol_ids":["MapVirtualKeyA"]}
+{"@id":"RealDefWindowProcWorker","symbol_ids":["RealDefWindowProcWorker"]}
+{"@id":"SetClassLongW","symbol_ids":["SetClassLongW"]}
+{"@id":"SetMenuItemInfoStruct","symbol_ids":["SetMenuItemInfoStruct"]}

@@ -1,0 +1,5 @@
+{"@id":"DdeUnaccessData","symbol_ids":["DdeUnaccessData"]}
+{"@id":"EnableNonClientDpiScaling","symbol_ids":["EnableNonClientDpiScaling","NtUserEnableNonClientDpiScaling"]}
+{"@id":"GetMagnificationDesktopColorEffect","symbol_ids":["GetMagnificationDesktopColorEffect"]}
+{"@id":"GetUserObjectSecurity","symbol_ids":["GetUserObjectSecurity"]}
+{"@id":"NtUserPaintMonitor","symbol_ids":["NtUserPaintMonitor","PaintMonitor"]}

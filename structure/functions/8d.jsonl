@@ -1,0 +1,9 @@
+{"@id":"CallNaturalInputHandler","symbol_ids":["CallNaturalInputHandler"]}
+{"@id":"CopyAcceleratorTableW","symbol_ids":["CopyAcceleratorTableW","NtUserCopyAcceleratorTable"]}
+{"@id":"CreateIcon","symbol_ids":["CreateIcon"]}
+{"@id":"DefMDIChildProcW","symbol_ids":["DefMDIChildProcW"]}
+{"@id":"GetDpiForWindow","symbol_ids":["GetDpiForWindow"]}
+{"@id":"GetTitleBarInfo","symbol_ids":["GetTitleBarInfo","NtUserGetTitleBarInfo"]}
+{"@id":"SetVideoTimeout","symbol_ids":["SetVideoTimeout"]}
+{"@id":"_TTAddLineAndSegmentIntersection","symbol_ids":["_TTAddLineAndSegmentIntersection"]}
+{"@id":"xxxCBUpdateListBoxWindow$fin$0","symbol_ids":["xxxCBUpdateListBoxWindow$fin$0"]}

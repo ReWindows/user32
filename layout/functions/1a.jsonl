@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":132160,"/size":620,"@id":"DT_InitDrawTextInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":596896,"/size":688,"@id":"DdePostAdvise"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216272,"/size":28,"@id":"DefWindowProcW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438508,"/size":48,"@id":"ECSaveUndo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":585664,"/size":304,"@id":"EvaluateProximityToRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642432,"/size":40,"@id":"FindCharPosition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96464,"/size":80,"@id":"GetWindowTextLengthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491368,"/size":144,"@id":"HelpMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214128,"/size":32,"@id":"__imp_load_PowerGetActiveScheme"}
+{"/cfg_edges":[],"/instructions":[],"/rva":620240,"/size":80,"@id":"keybd_event"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544240,"/size":80,"@id":"mndtQueryInterface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185692,"/size":520,"@id":"xxxMDIActivate"}

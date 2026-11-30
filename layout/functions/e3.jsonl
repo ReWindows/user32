@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":210576,"/size":16,"@id":"#ordinal2519"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193472,"/size":48,"@id":"BringWindowToTop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435160,"/size":1380,"@id":"ECInvalidateClient"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143168,"/size":512,"@id":"EnumDisplaySettingsExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197248,"/size":96,"@id":"GetKeyboardType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150528,"/size":320,"@id":"GetPropA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97168,"/size":364,"@id":"GetWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33652,"/size":184,"@id":"InternalCopyImage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165600,"/size":64,"@id":"MonitorFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213584,"/size":16,"@id":"NtUserSetWindowWord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213680,"/size":16,"@id":"NtUserShutdownBlockReasonQuery"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571816,"/size":96,"@id":"ReaderFeedback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40320,"/size":60,"@id":"ReleaseDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69712,"/size":704,"@id":"SendMessageWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217044,"/size":63,"@id":"_MonitorFromRect$filt$1"}

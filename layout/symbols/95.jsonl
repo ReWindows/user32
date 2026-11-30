@@ -1,0 +1,10 @@
+{"/rva":164372,"/size":124,"/vaddr":6442615316,"@id":"AllocLookasideEntry"}
+{"/rva":8528,"/size":64,"/vaddr":6442459472,"@id":"CheckDlgButton"}
+{"/rva":211584,"/size":16,"/vaddr":6442662528,"@id":"NtUserGetThreadDesktop"}
+{"/rva":574928,"/size":0,"/vaddr":6443025872,"@id":"RIMGetSourceProcessId"}
+{"/procedure_size":71,"/rva":216592,"/size":71,"/vaddr":6442667536,"@id":"UserCallWinProc$fin$0"}
+{"/rva":615344,"/size":192,"/vaddr":6443066288,"@id":"__fnINPAINTCLIPBRD"}
+{"/rva":655336,"/size":0,"/vaddr":6443106280,"@id":"__imp_NtUserSendInput"}
+{"/rva":654528,"/size":0,"/vaddr":6443105472,"@id":"__imp_NtUserSetMenu"}
+{"/rva":650656,"/size":0,"/vaddr":6443101600,"@id":"__imp_RestoreDC"}
+{"/rva":673312,"/size":0,"/vaddr":6443124256,"@id":"szOneChar"}

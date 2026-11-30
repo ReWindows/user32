@@ -1,0 +1,11 @@
+{"/procedure_size":46,"/rva":174592,"/size":46,"/vaddr":6442625536,"@id":"DeviceNotificationCallback"}
+{"/rva":426436,"/size":208,"/vaddr":6442877380,"@id":"ECSetPasswordChar"}
+{"/rva":21604,"/size":884,"/vaddr":6442472548,"@id":"LoadAniIcon"}
+{"/rva":210912,"/size":16,"/vaddr":6442661856,"@id":"NtUserGetDCEx"}
+{"/rva":572512,"/size":1136,"/vaddr":6443023456,"@id":"ReaderWndProc"}
+{"/rva":212736,"/size":16,"/vaddr":6442663680,"@id":"RegisterTouchHitTestingWindow"}
+{"/rva":213840,"/size":16,"/vaddr":6442664784,"@id":"UnlockWindowStation"}
+{"/rva":736616,"/size":0,"/vaddr":6443187560,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
+{"/rva":656792,"/size":0,"/vaddr":6443107736,"@id":"__imp_NtUserBroadcastThemeChangeEvent"}
+{"/rva":653504,"/size":0,"/vaddr":6443104448,"@id":"__imp_NtUserDisplayConfigGetDeviceInfo"}
+{"/rva":770720,"/size":0,"/vaddr":6443221664,"@id":"pfn16GlobalAlloc"}

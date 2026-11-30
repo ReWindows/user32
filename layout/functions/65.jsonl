@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":209952,"/size":16,"@id":"BlockInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163984,"/size":16,"@id":"CharUpperA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443948,"/size":168,"@id":"ECUnlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584304,"/size":1360,"@id":"EvaluateProximityToPolygon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109296,"/size":180,"@id":"GetDialogMonitor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211488,"/size":16,"@id":"GetRawInputData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155312,"/size":32,"@id":"IsThreadMessageQueueAttached"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520908,"/size":252,"@id":"LBSetTabStops"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148352,"/size":144,"@id":"SetScrollRange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":644072,"/size":148,"@id":"TouchTargetingRank"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505032,"/size":92,"@id":"xxxCaretDestroy"}

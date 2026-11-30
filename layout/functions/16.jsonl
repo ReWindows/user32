@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":180020,"/size":252,"@id":"CallWindowProcAorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7332,"/size":76,"@id":"CvtDec"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122288,"/size":716,"@id":"GetWindowWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":617632,"/size":176,"@id":"PowerSuspendResumeCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164496,"/size":80,"@id":"__fnHkINLPMSLLHOOKSTRUCT"}

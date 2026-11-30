@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":213936,"/size":16,"@id":"#ordinal2585"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603824,"/size":16,"@id":"CharLowerBuffA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150256,"/size":256,"@id":"EnableScrollBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158880,"/size":20,"@id":"EnumPropsExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450120,"/size":60,"@id":"IS_UI_LANGID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49676,"/size":244,"@id":"InitProcessDpiAwareness"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453456,"/size":676,"@id":"MLDeleteText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450488,"/size":172,"@id":"NextWordLpkCallBack"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642772,"/size":844,"@id":"TouchTargetingCreateContact"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207212,"/size":612,"@id":"xxxBNPaint"}

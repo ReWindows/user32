@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":211520,"/size":16,"@id":"GetRawPointerDeviceData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":613360,"/size":144,"@id":"__fnCOPYGLOBALDATA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127584,"/size":176,"@id":"__fnHkINLPMSG"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614240,"/size":192,"@id":"__fnINCNTOUTSTRING"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214832,"/size":32,"@id":"__imp_load_AlphaBlend"}

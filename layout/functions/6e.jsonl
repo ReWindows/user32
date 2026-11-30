@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":210960,"/size":16,"@id":"#ordinal2512"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487920,"/size":64,"@id":"ApplyFreeDataHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198976,"/size":2524,"@id":"ButtonWndProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":632436,"/size":40,"@id":"DrawScrollArrow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211552,"/size":16,"@id":"GetScrollBarInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74256,"/size":624,"@id":"GetWindowRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198612,"/size":204,"@id":"LoadAvrt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463120,"/size":868,"@id":"MLMouseMotion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207824,"/size":224,"@id":"MapVirtualKeyExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213696,"/size":16,"@id":"NtUserSignalRedirectionStartComplete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472444,"/size":796,"@id":"SLChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216918,"/size":63,"@id":"_MonitorFromRect$filt$0"}

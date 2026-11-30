@@ -1,0 +1,13 @@
+{"@id":"BestSetLastDDEMLError","symbol_ids":["BestSetLastDDEMLError"]}
+{"@id":"BitmapFromDIB","symbol_ids":["BitmapFromDIB"]}
+{"@id":"DdeConnectList","symbol_ids":["DdeConnectList"]}
+{"@id":"DispatchDefWindowProcA","symbol_ids":["DispatchDefWindowProcA"]}
+{"@id":"GetClipboardOwner","symbol_ids":["GetClipboardOwner","GetClipboardOwnerStub"]}
+{"@id":"GetCursorFrameInfo","symbol_ids":["GetCursorFrameInfo"]}
+{"@id":"GetOpenClipboardWindow","symbol_ids":["GetOpenClipboardWindow","GetOpenClipboardWindowStub"]}
+{"@id":"GetWindowDC","symbol_ids":["GetWindowDC","NtUserGetWindowDC"]}
+{"@id":"IsDPIDWMSysMet","symbol_ids":["IsDPIDWMSysMet"]}
+{"@id":"LBGetText","symbol_ids":["LBGetText"]}
+{"@id":"LogMessageBox","symbol_ids":["LogMessageBox"]}
+{"@id":"__imp_load_EdpFreeContext","symbol_ids":["__imp_load_EdpFreeContext"]}
+{"@id":"xxxLBResetContent","symbol_ids":["xxxLBResetContent"]}

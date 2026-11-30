@@ -1,0 +1,15 @@
+{"/rva":211424,"/size":0,"/vaddr":6442662368,"@id":"#ordinal2548"}
+{"/rva":212880,"/size":0,"/vaddr":6442663824,"@id":"#ordinal2591"}
+{"/rva":604304,"/size":64,"/vaddr":6443055248,"@id":"CloseWindow"}
+{"/rva":528736,"/size":160,"/vaddr":6442979680,"@id":"GetMagnificationInputTransform"}
+{"/rva":211408,"/size":16,"/vaddr":6442662352,"@id":"NtUserGetPointerType"}
+{"/rva":10080,"/size":32,"/vaddr":6442461024,"@id":"RemoveClipboardFormatListenerStub"}
+{"/rva":8752,"/size":32,"/vaddr":6442459696,"@id":"SetModernAppWindow"}
+{"/rva":609792,"/size":128,"/vaddr":6443060736,"@id":"ToAscii"}
+{"/rva":615152,"/size":96,"/vaddr":6443066096,"@id":"__fnINOUTDRAG"}
+{"/rva":656592,"/size":0,"/vaddr":6443107536,"@id":"__imp_NtUserDisableImmersiveOwner"}
+{"/rva":654920,"/size":0,"/vaddr":6443105864,"@id":"__imp_NtUserSignalRedirectionStartComplete"}
+{"/rva":654816,"/size":0,"/vaddr":6443105760,"@id":"__imp_NtUserUpdateDefaultDesktopThumbnail"}
+{"/rva":214320,"/size":32,"/vaddr":6442665264,"@id":"__imp_load_PowerWriteDCValueIndex"}
+{"/rva":498212,"/size":408,"/vaddr":6442949156,"@id":"xxxLBBinarySearchString"}
+{"/rva":575136,"/size":180,"/vaddr":6443026080,"@id":"xxxNextAniIconStep"}

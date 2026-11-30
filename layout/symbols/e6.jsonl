@@ -1,0 +1,13 @@
+{"/rva":197408,"/size":0,"/vaddr":6442648352,"@id":"#ordinal2700"}
+{"/rva":603952,"/size":0,"/vaddr":6443054896,"@id":"IsCharLowerA"}
+{"/rva":212304,"/size":0,"/vaddr":6442663248,"@id":"LogicalToPhysicalPoint"}
+{"/rva":214096,"/size":16,"/vaddr":6442665040,"@id":"NtUserRealInternalGetMessage"}
+{"/rva":574928,"/size":0,"/vaddr":6443025872,"@id":"RIMGetDevicePreparsedData"}
+{"/rva":574928,"/size":0,"/vaddr":6443025872,"@id":"RIMRegisterForInput"}
+{"/rva":171424,"/size":96,"/vaddr":6442622368,"@id":"RegisterDeviceNotificationWorker"}
+{"/rva":45248,"/size":2096,"/vaddr":6442496192,"@id":"_InitializeImmEntryTable"}
+{"/rva":615792,"/size":96,"/vaddr":6443066736,"@id":"__fnOUTDWORDINDWORD"}
+{"/rva":649992,"/size":0,"/vaddr":6443100936,"@id":"__imp_GetHFONT"}
+{"/rva":656232,"/size":0,"/vaddr":6443107176,"@id":"__imp_NtUserGetInteractiveControlDeviceInfo"}
+{"/rva":656040,"/size":0,"/vaddr":6443106984,"@id":"__imp_NtUserGetProcessWindowStation"}
+{"/rva":770360,"/size":0,"/vaddr":6443221304,"@id":"gcHorWheelDelta"}

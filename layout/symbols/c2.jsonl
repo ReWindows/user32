@@ -1,0 +1,14 @@
+{"/rva":492400,"/size":36,"/vaddr":6442943344,"@id":"DdeQueryStringW"}
+{"/rva":402564,"/size":652,"/vaddr":6442853508,"@id":"FreeConversationResources"}
+{"/rva":179968,"/size":52,"/vaddr":6442630912,"@id":"InternalEnumChildWindows"}
+{"/rva":153108,"/size":220,"/vaddr":6442604052,"@id":"InternalFindWindowExA"}
+{"/rva":148032,"/size":272,"/vaddr":6442598976,"@id":"IsWinEventHookInstalled"}
+{"/rva":144752,"/size":304,"/vaddr":6442595696,"@id":"NotifyWinEvent"}
+{"/rva":211232,"/size":16,"/vaddr":6442662176,"@id":"NtUserGetMouseMovePointsEx"}
+{"/rva":213824,"/size":0,"/vaddr":6442664768,"@id":"NtUserUnhookWindowsHookEx"}
+{"/rva":408096,"/size":80,"/vaddr":6442859040,"@id":"TabbedTextOutW"}
+{"/rva":656376,"/size":0,"/vaddr":6443107320,"@id":"__imp_NtUserGetCaretBlinkTime"}
+{"/rva":656344,"/size":0,"/vaddr":6443107288,"@id":"__imp_NtUserGetComboBoxInfo"}
+{"/rva":655480,"/size":0,"/vaddr":6443106424,"@id":"__imp_NtUserRegisterBSDRWindow"}
+{"/rva":655072,"/size":0,"/vaddr":6443106016,"@id":"__imp_NtUserSetProcessWindowStation"}
+{"/rva":209060,"/size":60,"/vaddr":6442660004,"@id":"__raise_securityfailure"}

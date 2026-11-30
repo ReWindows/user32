@@ -1,0 +1,9 @@
+{"@id":"BeginPaint","symbol_ids":["BeginPaint","NtUserBeginPaint"]}
+{"@id":"ECResultStrHandler","symbol_ids":["ECResultStrHandler"]}
+{"@id":"GetClassInfoExW","symbol_ids":["GetClassInfoExW"]}
+{"@id":"GetLastInputInfo","symbol_ids":["GetLastInputInfo"]}
+{"@id":"IMPSetIMEA","symbol_ids":["IMPSetIMEA"]}
+{"@id":"MessageBeep","symbol_ids":["MessageBeep"]}
+{"@id":"__fnINLPMDICREATESTRUCT","symbol_ids":["__fnINLPMDICREATESTRUCT"]}
+{"@id":"__fnNCDESTROY","symbol_ids":["__fnNCDESTROY"]}
+{"@id":"xxxBNReleaseCapture","symbol_ids":["xxxBNReleaseCapture"]}

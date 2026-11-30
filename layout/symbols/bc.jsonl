@@ -1,0 +1,15 @@
+{"/rva":663576,"/size":0,"/vaddr":6443114520,"@id":"??_C@_0O@LLKAOAEE@ImmIMPSetIMEA?$AA@"}
+{"/rva":124480,"/size":624,"/vaddr":6442575424,"@id":"CalcWakeMask"}
+{"/rva":189712,"/size":36,"/vaddr":6442640656,"@id":"DefFrameProcW"}
+{"/rva":672472,"/size":0,"/vaddr":6443123416,"@id":"DefaultHotKeyTableK"}
+{"/rva":516752,"/size":240,"/vaddr":6442967696,"@id":"DlgDirListA"}
+{"/rva":210800,"/size":16,"/vaddr":6442661744,"@id":"NtUserGetCaretPos"}
+{"/rva":211984,"/size":16,"/vaddr":6442662928,"@id":"NtUserInjectKeyboardInput"}
+{"/rva":480564,"/size":260,"/vaddr":6442931508,"@id":"SLPaint"}
+{"/rva":193260,"/size":212,"/vaddr":6442644204,"@id":"SendMessageTimeoutWorker"}
+{"/rva":47656,"/size":136,"/vaddr":6442498600,"@id":"StringCchPrintfW"}
+{"/rva":163408,"/size":96,"/vaddr":6442614352,"@id":"__fnINOUTLPRECT"}
+{"/rva":653736,"/size":0,"/vaddr":6443104680,"@id":"__imp_NtUserGetClipboardViewer"}
+{"/rva":653104,"/size":0,"/vaddr":6443104048,"@id":"__imp_RtlFreeHeap"}
+{"/rva":652704,"/size":0,"/vaddr":6443103648,"@id":"__imp_iswspace"}
+{"/rva":648848,"/size":0,"/vaddr":6443099792,"@id":"_load_config_used"}

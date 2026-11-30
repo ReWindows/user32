@@ -1,0 +1,10 @@
+{"@id":"#ordinal2510","symbol_ids":["#ordinal2510","NtUserEnableIAMAccess"]}
+{"@id":"CheckRadioButton","symbol_ids":["CheckRadioButton"]}
+{"@id":"ECNcCreate","symbol_ids":["ECNcCreate"]}
+{"@id":"GetClassLongPtrW","symbol_ids":["GetClassLongPtrW"]}
+{"@id":"MenuWndProcW","symbol_ids":["MenuWndProcW"]}
+{"@id":"ReadChunk","symbol_ids":["ReadChunk"]}
+{"@id":"SLKeyDown","symbol_ids":["SLKeyDown"]}
+{"@id":"SetProcessDefaultLayout","symbol_ids":["SetProcessDefaultLayout"]}
+{"@id":"SetWindowTextA","symbol_ids":["SetWindowTextA"]}
+{"@id":"__fnOUTLPCOMBOBOXINFO","symbol_ids":["__fnOUTLPCOMBOBOXINFO","__fnSHELLWINDOWMANAGEMENTCALLOUT"]}

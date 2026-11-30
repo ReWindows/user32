@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":577904,"/size":424,"@id":"ClRespUnadviseAck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491008,"/size":176,"@id":"InternalFreeDataHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529336,"/size":360,"@id":"MDIActivateDlgInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56428,"/size":576,"@id":"ParseDpiAwarenessElement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479904,"/size":660,"@id":"SLMouseToIch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76484,"/size":76,"@id":"SetValidatedThreadDpiAwarenessContext"}

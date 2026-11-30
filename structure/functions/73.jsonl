@@ -1,0 +1,10 @@
+{"@id":"#ordinal2578","symbol_ids":["#ordinal2578","NtUserNavigateFocus"]}
+{"@id":"DesktopWndProcW","symbol_ids":["DesktopWndProcW"]}
+{"@id":"MDISetMenu","symbol_ids":["MDISetMenu"]}
+{"@id":"NtUserSetWindowDisplayAffinity","symbol_ids":["NtUserSetWindowDisplayAffinity","SetWindowDisplayAffinity"]}
+{"@id":"PackAndPostMessage","symbol_ids":["PackAndPostMessage"]}
+{"@id":"ScrollBarWndProcW","symbol_ids":["ScrollBarWndProcW"]}
+{"@id":"ShowCursor","symbol_ids":["ShowCursor"]}
+{"@id":"TextCopy","symbol_ids":["TextCopy"]}
+{"@id":"UnhookWindowsHook","symbol_ids":["UnhookWindowsHook"]}
+{"@id":"__ClientFreeDDEHandle","symbol_ids":["__ClientFreeDDEHandle"]}

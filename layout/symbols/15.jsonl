@@ -1,0 +1,14 @@
+{"/rva":213568,"/size":0,"/vaddr":6442664512,"@id":"#ordinal2579"}
+{"/rva":210432,"/size":0,"/vaddr":6442661376,"@id":"DrawAnimatedRects"}
+{"/rva":601504,"/size":32,"/vaddr":6443052448,"@id":"IMPQueryIMEW"}
+{"/rva":210176,"/size":16,"/vaddr":6442661120,"@id":"NtUserCompositionInputSinkLuidFromPoint"}
+{"/rva":213280,"/size":0,"/vaddr":6442664224,"@id":"NtUserMagSetContextInformation"}
+{"/rva":353520,"/size":352,"/vaddr":6442804464,"@id":"Scale824"}
+{"/rva":651672,"/size":0,"/vaddr":6443102616,"@id":"__imp_ExpandEnvironmentStringsW"}
+{"/rva":650608,"/size":0,"/vaddr":6443101552,"@id":"__imp_GetBkMode"}
+{"/rva":652192,"/size":0,"/vaddr":6443103136,"@id":"__imp_LeaveCriticalSection"}
+{"/rva":656832,"/size":0,"/vaddr":6443107776,"@id":"__imp_NtUserOpenClipboard"}
+{"/rva":655368,"/size":0,"/vaddr":6443106312,"@id":"__imp_NtUserRemoveMenu"}
+{"/rva":214480,"/size":128,"/vaddr":6442665424,"@id":"__tailMerge_api_ms_win_power_base_l1_1_0_dll"}
+{"/rva":619392,"/size":608,"/vaddr":6443070336,"@id":"fnIMECONTROL"}
+{"/rva":770816,"/size":0,"/vaddr":6443221760,"@id":"grgbDwpLiteHookMsg"}

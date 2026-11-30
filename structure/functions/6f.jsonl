@@ -1,0 +1,9 @@
+{"@id":"#ordinal2515","symbol_ids":["#ordinal2515","UnregisterEdgy"]}
+{"@id":"AdjustWindowRect","symbol_ids":["AdjustWindowRect"]}
+{"@id":"CreateDesktopExA","symbol_ids":["CreateDesktopExA"]}
+{"@id":"DialogBoxIndirectParamW","symbol_ids":["DialogBoxIndirectParamW"]}
+{"@id":"DispatchClientMessage$filt$0","symbol_ids":["DispatchClientMessage$filt$0"]}
+{"@id":"MonitorFromWindow$filt$0","symbol_ids":["MonitorFromWindow$filt$0"]}
+{"@id":"SendMessageW","symbol_ids":["SendMessageW"]}
+{"@id":"__fnINDESTROYCLIPBRD","symbol_ids":["__fnINDESTROYCLIPBRD"]}
+{"@id":"__fnOPTOUTLPDWORDOPTOUTLPDWORD","symbol_ids":["__fnOPTOUTLPDWORDOPTOUTLPDWORD","__fnOUTDWORDDWORD"]}

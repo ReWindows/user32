@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":142384,"/size":32,"@id":"EnumWindowStationsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599568,"/size":48,"@id":"GetAltTabInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574576,"/size":16,"@id":"ReasonCodeNeedsBugID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55872,"/size":556,"@id":"RegisterDefaultClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417604,"/size":420,"@id":"RepositionDescendants"}

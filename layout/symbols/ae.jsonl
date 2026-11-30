@@ -1,0 +1,14 @@
+{"/rva":674104,"/size":0,"/vaddr":6443125048,"@id":"??_C@_0BB@LGBABCDD@RegisterDragDrop?$AA@"}
+{"/rva":662840,"/size":0,"/vaddr":6443113784,"@id":"??_C@_0BE@NEOMLMGC@ImmSetActiveContext?$AA@"}
+{"/rva":665600,"/size":0,"/vaddr":6443116544,"@id":"??_C@_15KNBIKKIN@?$AA?$CF?$AAd?$AA?$AA@"}
+{"/rva":577904,"/size":424,"/vaddr":6443028848,"@id":"ClRespUnadviseAck"}
+{"/rva":676024,"/size":0,"/vaddr":6443126968,"@id":"GUID_VIDEO_SUBGROUP"}
+{"/rva":491008,"/size":176,"/vaddr":6442941952,"@id":"InternalFreeDataHandle"}
+{"/rva":529336,"/size":360,"/vaddr":6442980280,"@id":"MDIActivateDlgInit"}
+{"/rva":211216,"/size":16,"/vaddr":6442662160,"@id":"NtUserGetMenuItemRect"}
+{"/rva":56428,"/size":576,"/vaddr":6442507372,"@id":"ParseDpiAwarenessElement"}
+{"/rva":479904,"/size":660,"/vaddr":6442930848,"@id":"SLMouseToIch"}
+{"/rva":76484,"/size":76,"/vaddr":6442527428,"@id":"SetValidatedThreadDpiAwarenessContext"}
+{"/rva":656056,"/size":0,"/vaddr":6443107000,"@id":"__imp_NtUserGetPrecisionTouchPadConfiguration"}
+{"/rva":653776,"/size":0,"/vaddr":6443104720,"@id":"__imp_NtUserUpdateInputContext"}
+{"/rva":768232,"/size":0,"/vaddr":6443219176,"@id":"fpLpkDrawTextEx"}

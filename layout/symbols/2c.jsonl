@@ -1,0 +1,8 @@
+{"/rva":675056,"/size":0,"/vaddr":6443126000,"@id":"??_C@_1HI@GDNOOBBC@?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAN?$AAT?$AA?2?$AAC?$AAu@"}
+{"/rva":39320,"/size":280,"/vaddr":6442490264,"@id":"Convert1BppToMonoBitmap"}
+{"/rva":117124,"/size":528,"/vaddr":6442568068,"@id":"LoadNaturalInputHandler"}
+{"/rva":210864,"/size":16,"/vaddr":6442661808,"@id":"NtUserGetCurrentInputMessageSource"}
+{"/rva":213808,"/size":0,"/vaddr":6442664752,"@id":"NtUserUnhookWinEvent"}
+{"/rva":655552,"/size":0,"/vaddr":6443106496,"@id":"__imp_NtUserPaintMonitor"}
+{"/rva":653152,"/size":0,"/vaddr":6443104096,"@id":"__imp_NtUserSystemParametersInfoForDpi"}
+{"/rva":772696,"/size":0,"/vaddr":6443223640,"@id":"bDisableDpiCursorScaling"}

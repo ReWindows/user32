@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":139060,"/size":252,"@id":"MNLookUpItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212736,"/size":16,"@id":"NtUserRegisterTouchHitTestingWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193136,"/size":64,"@id":"SendNotifyMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359584,"/size":16,"@id":"UnregisterPointerInputTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217113,"/size":71,"@id":"UserCallDlgProcCheckWow$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85348,"/size":140,"@id":"ValidateDialogPwnd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112400,"/size":76,"@id":"ValidateInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209024,"/size":36,"@id":"__security_check_cookie"}

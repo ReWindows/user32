@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":502104,"/size":112,"@id":"CItemInWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193712,"/size":208,"@id":"ChangeDisplaySettingsExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541120,"/size":160,"@id":"ChangeMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164960,"/size":32,"@id":"HideCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504360,"/size":148,"@id":"LBoxGetSelItems"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212560,"/size":16,"@id":"NtUserRedrawWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213392,"/size":16,"@id":"NtUserSetProcessWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166944,"/size":184,"@id":"PostMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42128,"/size":80,"@id":"ValidateDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198384,"/size":60,"@id":"__xxxClientEnableMMCSS"}

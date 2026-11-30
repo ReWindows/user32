@@ -1,0 +1,13 @@
+{"/rva":415888,"/size":144,"/vaddr":6442866832,"@id":"DLURectFromRect"}
+{"/rva":489760,"/size":112,"/vaddr":6442940704,"@id":"DdeFreeDataHandle"}
+{"/rva":206304,"/size":0,"/vaddr":6442657248,"@id":"EmptyClipboard"}
+{"/rva":210640,"/size":0,"/vaddr":6442661584,"@id":"EndMenu"}
+{"/rva":415700,"/size":188,"/vaddr":6442866644,"@id":"GetMessageBoxFontForDPI"}
+{"/rva":429208,"/size":196,"/vaddr":6442880152,"@id":"GetNegABCwidthInfo"}
+{"/rva":621984,"/size":128,"/vaddr":6443072928,"@id":"InsertMenuA"}
+{"/rva":180752,"/size":32,"/vaddr":6442631696,"@id":"SwitchDesktop"}
+{"/rva":181696,"/size":100,"/vaddr":6442632640,"@id":"UpdateLayeredWindowIndirect"}
+{"/rva":612672,"/size":128,"/vaddr":6443063616,"@id":"__ClientGetDDEFlags"}
+{"/rva":613792,"/size":224,"/vaddr":6443064736,"@id":"__fnHkOPTINLPEVENTMSG"}
+{"/rva":656384,"/size":0,"/vaddr":6443107328,"@id":"__imp_NtUserGetCIMSSM"}
+{"/rva":651896,"/size":0,"/vaddr":6443102840,"@id":"__imp_WideCharToMultiByte"}

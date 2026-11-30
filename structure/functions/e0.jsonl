@@ -1,0 +1,11 @@
+{"@id":"CallUserpExitWindowsEx","symbol_ids":["CallUserpExitWindowsEx"]}
+{"@id":"DdeAccessData","symbol_ids":["DdeAccessData"]}
+{"@id":"DefaultOWP","symbol_ids":["DefaultOWP","DefaultPreDispatchProc","VRipOutput","VTagOutput","WINNLSGetIMEHotkey","_FreeResource","dummyCtfImmDispatchDefImeMessage","dummyCtfImmGetCompatibleKeyboardLayout","dummyCtfImmHideToolbarWnd","dummyCtfImmNotify","dummyCtfImmSetDefaultRemoteKeyboardLayout","dummyIMPGetIMEA","dummyIMPGetIMEW","dummyIMPQueryIMEA","dummyIMPQueryIMEW","dummyIMPSetIMEA","dummyIMPSetIMEW","dummyImmActivateLayout","dummyImmAssociateContext","dummyImmConfigureIMEW","dummyImmEnumInputContext","dummyImmEscapeAW","dummyImmFreeLayout","dummyImmGetCandidateWindow","dummyImmGetCompositionFontA","dummyImmGetCompositionFontW","dummyImmGetCompositionStringAW","dummyImmGetContext","dummyImmGetConversionStatus","dummyImmGetDefaultIMEWnd","dummyImmGetImeInfoEx","dummyImmGetOpenStatus","dummyImmGetProperty","dummyImmIsIME","dummyImmLoadIME","dummyImmLoadLayout","dummyImmLockIMC","dummyImmLockImeDpi","dummyImmNotifyIME","dummyImmProcessKey","dummyImmPutImeMenuItemsIntoMappedFile","dummyImmRegisterClient","dummyImmReleaseContext","dummyImmSetActiveContext","dummyImmSetCandidateWindow","dummyImmSetCompositionFontA","dummyImmSetCompositionFontW","dummyImmSetCompositionStringAW","dummyImmSetCompositionWindow","dummyImmSetConversionStatus","dummyImmSetOpenStatus","dummyImmSetStatusWindowPos","dummyImmSystemHandler","dummyImmTranslateMessage","dummyImmUnlockIMC","dummyImmWINNLSEnableIME","dummyImmWINNLSGetEnableStatus","dummySendIMEMessageExAW"]}
+{"@id":"ECCutText","symbol_ids":["ECCutText"]}
+{"@id":"GetClipboardViewer","symbol_ids":["GetClipboardViewer","GetClipboardViewerStub"]}
+{"@id":"GetKeyboardLayoutNameA","symbol_ids":["GetKeyboardLayoutNameA"]}
+{"@id":"GetKeyboardLayoutNameW","symbol_ids":["GetKeyboardLayoutNameW"]}
+{"@id":"GetPointerPenInfoHistory","symbol_ids":["GetPointerPenInfoHistory"]}
+{"@id":"HanjaKeyHandler","symbol_ids":["HanjaKeyHandler"]}
+{"@id":"TabTextOut","symbol_ids":["TabTextOut"]}
+{"@id":"_GetProp","symbol_ids":["_GetProp"]}

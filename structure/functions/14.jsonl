@@ -1,0 +1,10 @@
+{"@id":"CreateWindowExW","symbol_ids":["CreateWindowExW"]}
+{"@id":"CtfHookProcWorker","symbol_ids":["CtfHookProcWorker"]}
+{"@id":"GetClassLongPtrA","symbol_ids":["GetClassLongPtrA"]}
+{"@id":"GetIcoCurBpp","symbol_ids":["GetIcoCurBpp"]}
+{"@id":"PeekMessageW","symbol_ids":["PeekMessageW"]}
+{"@id":"SetClipboardData","symbol_ids":["SetClipboardData"]}
+{"@id":"SetMessageExtraInfo","symbol_ids":["SetMessageExtraInfo"]}
+{"@id":"SetWindowsHookW","symbol_ids":["SetWindowsHookW"]}
+{"@id":"_LockResource","symbol_ids":["_LockResource"]}
+{"@id":"wsprintfW","symbol_ids":["wsprintfW"]}

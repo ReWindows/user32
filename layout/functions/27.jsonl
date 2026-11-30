@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":323672,"/size":620,"@id":"CliSaveImeHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171008,"/size":160,"@id":"CreateWindowInBandEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436688,"/size":140,"@id":"ECLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592444,"/size":100,"@id":"FChildVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6148,"/size":252,"@id":"PaintRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82276,"/size":80,"@id":"_EndDManipHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501520,"/size":584,"@id":"xxxSetLBScrollParms"}

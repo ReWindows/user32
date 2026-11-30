@@ -1,0 +1,6 @@
+{"@id":"#ordinal2592","symbol_ids":["#ordinal2592","NtUserSetInteractiveControlFocus"]}
+{"@id":"EnumDesktopWindows","symbol_ids":["EnumDesktopWindows"]}
+{"@id":"GetCaretPos","symbol_ids":["GetCaretPos","NtUserGetCaretPos"]}
+{"@id":"RealDefWindowProcA","symbol_ids":["RealDefWindowProcA"]}
+{"@id":"__ClientWOWTask16SchedNotify","symbol_ids":["__ClientWOWTask16SchedNotify"]}
+{"@id":"__imp_load_EdpGetContextForWindow","symbol_ids":["__imp_load_EdpGetContextForWindow"]}

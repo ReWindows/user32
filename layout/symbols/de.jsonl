@@ -1,0 +1,13 @@
+{"/rva":662816,"/size":0,"/vaddr":6443113760,"@id":"??_C@_0BE@HEMDDHKL@ImmTranslateMessage?$AA@"}
+{"/rva":136768,"/size":80,"/vaddr":6442587712,"@id":"AppendMenuW"}
+{"/rva":438224,"/size":284,"/vaddr":6442889168,"@id":"ECResetTextInfo"}
+{"/rva":101488,"/size":48,"/vaddr":6442552432,"@id":"EnumThreadWindows"}
+{"/rva":76080,"/size":64,"/vaddr":6442527024,"@id":"GetMenuItemCount"}
+{"/rva":675992,"/size":0,"/vaddr":6443126936,"@id":"IID_IUnknown"}
+{"/rva":22812,"/size":804,"/vaddr":6442473756,"@id":"IconFromBestImage"}
+{"/rva":112784,"/size":104,"/vaddr":6442563728,"@id":"IncLocalAtomCount"}
+{"/rva":210656,"/size":16,"/vaddr":6442661600,"@id":"NtUserEndPaint"}
+{"/rva":652384,"/size":0,"/vaddr":6443103328,"@id":"__imp_NlsAnsiCodePage"}
+{"/rva":655264,"/size":0,"/vaddr":6443106208,"@id":"__imp_NtUserSetChildWindowNoActivate"}
+{"/rva":665656,"/size":0,"/vaddr":6443116600,"@id":"gwszShellFont2"}
+{"/rva":652336,"/size":0,"/vaddr":6443103280,"@id":"api-ms-win-security-base-l1-2-0_NULL_THUNK_DATA"}

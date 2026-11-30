@@ -1,0 +1,8 @@
+{"@id":"#ordinal2590","symbol_ids":["#ordinal2590","NtUserGetInteractiveControlDeviceInfo"]}
+{"@id":"DrawDiagonalLine","symbol_ids":["DrawDiagonalLine"]}
+{"@id":"GetUpdateRgn","symbol_ids":["GetUpdateRgn"]}
+{"@id":"MapClientNeuterToClientPfn","symbol_ids":["MapClientNeuterToClientPfn"]}
+{"@id":"RegisterClassA","symbol_ids":["RegisterClassA"]}
+{"@id":"RegisterClassExW","symbol_ids":["RegisterClassExW"]}
+{"@id":"UnregisterMessagePumpHook","symbol_ids":["UnregisterMessagePumpHook"]}
+{"@id":"WindowFromDC","symbol_ids":["WindowFromDC"]}

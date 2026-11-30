@@ -1,0 +1,15 @@
+{"/rva":101400,"/size":88,"/vaddr":6442552344,"@id":"CtfLoadThreadLayout"}
+{"/rva":9904,"/size":80,"/vaddr":6442460848,"@id":"DeferredDesktopRotation"}
+{"/rva":504096,"/size":52,"/vaddr":6442955040,"@id":"LBReleaseDC"}
+{"/rva":211568,"/size":16,"/vaddr":6442662512,"@id":"NtUserGetSystemMenu"}
+{"/rva":213888,"/size":0,"/vaddr":6442664832,"@id":"NtUserUnregisterUserApiHook"}
+{"/rva":570688,"/size":80,"/vaddr":6443021632,"@id":"OemToCharBuffW"}
+{"/rva":208928,"/size":32,"/vaddr":6442659872,"@id":"SetManipulationInputTarget"}
+{"/rva":171520,"/size":80,"/vaddr":6442622464,"@id":"ToUnicodeEx"}
+{"/rva":650960,"/size":0,"/vaddr":6443101904,"@id":"__imp_GlobalFindAtomA"}
+{"/rva":656720,"/size":0,"/vaddr":6443107664,"@id":"__imp_NtUserChildWindowFromPointEx"}
+{"/rva":655944,"/size":0,"/vaddr":6443106888,"@id":"__imp_NtUserGetObjectInformation"}
+{"/rva":652408,"/size":0,"/vaddr":6443103352,"@id":"__imp_RtlCaptureContext"}
+{"/rva":652912,"/size":0,"/vaddr":6443103856,"@id":"__imp_RtlFreeSid"}
+{"/rva":770400,"/size":0,"/vaddr":6443221344,"@id":"gcsLookaside"}
+{"/rva":768288,"/size":0,"/vaddr":6443219232,"@id":"gdwRegisteredClassesMask"}

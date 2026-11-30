@@ -1,0 +1,8 @@
+{"@id":"DefDlgProcA","symbol_ids":["DefDlgProcA"]}
+{"@id":"DrawCaptionTempA","symbol_ids":["DrawCaptionTempA"]}
+{"@id":"MDICheckCascadeRect","symbol_ids":["MDICheckCascadeRect"]}
+{"@id":"NtUserSetCapture","symbol_ids":["NtUserSetCapture","SetCapture"]}
+{"@id":"ScrollBarWndProcA","symbol_ids":["ScrollBarWndProcA"]}
+{"@id":"SetUserObjectSecurity","symbol_ids":["SetUserObjectSecurity"]}
+{"@id":"UserCallWinProcCheckWow","symbol_ids":["UserCallWinProcCheckWow"]}
+{"@id":"__imp_load_WinStationSendMessageW","symbol_ids":["__imp_load_WinStationSendMessageW"]}

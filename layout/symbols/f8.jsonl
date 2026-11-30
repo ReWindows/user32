@@ -1,0 +1,14 @@
+{"/rva":210112,"/size":0,"/vaddr":6442661056,"@id":"#ordinal2563"}
+{"/rva":662328,"/size":0,"/vaddr":6443113272,"@id":"??_C@_01IDAFKMJL@_?$AA@"}
+{"/rva":571276,"/size":324,"/vaddr":6443022220,"@id":"EnterReaderMode"}
+{"/rva":213600,"/size":0,"/vaddr":6442664544,"@id":"NtUserShowScrollBar"}
+{"/rva":198052,"/size":252,"/vaddr":6442648996,"@id":"ScaleRgn"}
+{"/rva":213280,"/size":16,"/vaddr":6442664224,"@id":"SetMagnificationLensCtxInformation"}
+{"/rva":168896,"/size":176,"/vaddr":6442619840,"@id":"__ClientFreeLibrary"}
+{"/rva":652128,"/size":0,"/vaddr":6443103072,"@id":"__imp_CharLowerBuffA"}
+{"/rva":651200,"/size":0,"/vaddr":6443102144,"@id":"__imp_LocalFree"}
+{"/rva":654600,"/size":0,"/vaddr":6443105544,"@id":"__imp_NtUserGetGestureInfo"}
+{"/rva":653280,"/size":0,"/vaddr":6443104224,"@id":"__imp_NtUserNotifyWinEvent"}
+{"/rva":652688,"/size":0,"/vaddr":6443103632,"@id":"__imp_RtlInitializeCriticalSection"}
+{"/rva":652176,"/size":0,"/vaddr":6443103120,"@id":"__imp_Sleep"}
+{"/rva":674696,"/size":0,"/vaddr":6443125640,"@id":"szEMIEnable"}

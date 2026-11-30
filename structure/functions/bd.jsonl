@@ -1,0 +1,3 @@
+{"@id":"NtUserSetSystemMenu","symbol_ids":["NtUserSetSystemMenu","SetSystemMenu"]}
+{"@id":"SystemParametersInfoW","symbol_ids":["SystemParametersInfoW"]}
+{"@id":"_GetClientRect","symbol_ids":["_GetClientRect"]}

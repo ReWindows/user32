@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":217504,"/size":26,"@id":"CallHookWithSEH$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7920,"/size":352,"@id":"CheckMenuRadioItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177696,"/size":208,"@id":"CsrBroadcastSystemMessageExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31516,"/size":520,"@id":"GetIcoCurHeight"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172384,"/size":32,"@id":"GetMessagePos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167128,"/size":200,"@id":"RtlMBMessageWParamCharToWCS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164736,"/size":144,"@id":"_GetMenuDefaultItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67200,"/size":128,"@id":"_GetWindowLong"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215616,"/size":32,"@id":"__imp_load_EdpGetAppLockerUniqueAppIdentifier"}

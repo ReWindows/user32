@@ -1,0 +1,16 @@
+{"@id":"AllowSetForegroundWindow","symbol_ids":["AllowSetForegroundWindow"]}
+{"@id":"BNMultiDraw","symbol_ids":["BNMultiDraw"]}
+{"@id":"DdeAddData","symbol_ids":["DdeAddData"]}
+{"@id":"GetMessageExtraInfo","symbol_ids":["GetMessageExtraInfo"]}
+{"@id":"GetSystemMetrics$fin$0","symbol_ids":["GetSystemMetrics$fin$0"]}
+{"@id":"GetTopWindow","symbol_ids":["GetTopWindow"]}
+{"@id":"ImeSetImc","symbol_ids":["ImeSetImc"]}
+{"@id":"MDIRedrawFrame","symbol_ids":["MDIRedrawFrame"]}
+{"@id":"ReaderMouseMove","symbol_ids":["ReaderMouseMove"]}
+{"@id":"SetPropW","symbol_ids":["SetPropW"]}
+{"@id":"SetWindowLongW","symbol_ids":["SetWindowLongW"]}
+{"@id":"StringCbPrintfExW","symbol_ids":["StringCbPrintfExW"]}
+{"@id":"_GetDlgItem","symbol_ids":["_GetDlgItem"]}
+{"@id":"__fnDWORDOPTINLPMSG","symbol_ids":["__fnDWORDOPTINLPMSG"]}
+{"@id":"fnTOUCH","symbol_ids":["fnTOUCH"]}
+{"@id":"xxxBNSetCapture","symbol_ids":["xxxBNSetCapture"]}

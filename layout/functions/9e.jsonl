@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":426128,"/size":308,"@id":"ECSetMargin"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94416,"/size":96,"@id":"GetAppCompatFlags2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57888,"/size":112,"@id":"ImeWndProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211936,"/size":16,"@id":"InitializePointerDeviceInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493472,"/size":4048,"@id":"ListBoxWndProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352224,"/size":384,"@id":"Scale2424"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108796,"/size":352,"@id":"_NextControl"}

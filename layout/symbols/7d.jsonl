@@ -1,0 +1,7 @@
+{"/rva":527792,"/size":160,"/vaddr":6442978736,"@id":"CItemInWindowVarOwnerDraw"}
+{"/rva":197584,"/size":32,"/vaddr":6442648528,"@id":"DrawMenuBar"}
+{"/rva":149024,"/size":48,"/vaddr":6442599968,"@id":"GetClassNameW"}
+{"/rva":652448,"/size":0,"/vaddr":6443103392,"@id":"__imp_RtlRetrieveNtUserPfn"}
+{"/rva":649296,"/size":0,"/vaddr":6443100240,"@id":"gapfnScSendMessage"}
+{"/rva":768168,"/size":0,"/vaddr":6443219112,"@id":"pUserHeap"}
+{"/rva":652032,"/size":0,"/vaddr":6443102976,"@id":"api-ms-win-core-string-l2-1-0_NULL_THUNK_DATA"}

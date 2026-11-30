@@ -1,0 +1,15 @@
+{"/rva":668800,"/size":0,"/vaddr":6443119744,"@id":"??_C@_1CA@PPHMAADH@?$AAD?$AAD?$AAE?$AAM?$AAL?$AAA?$AAn?$AAs?$AAi?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt?$AA?$AA@"}
+{"/rva":419252,"/size":308,"/vaddr":6442870196,"@id":"FindMnemChar"}
+{"/rva":621840,"/size":0,"/vaddr":6443072784,"@id":"GetWindowModuleFileName"}
+{"/rva":11052,"/size":356,"/vaddr":6442461996,"@id":"InitClientDrawing"}
+{"/rva":520464,"/size":92,"/vaddr":6442971408,"@id":"LBEvent"}
+{"/rva":112052,"/size":104,"/vaddr":6442562996,"@id":"LocalToGlobalAtom"}
+{"/procedure_size":28,"/rva":217748,"/size":28,"/vaddr":6442668692,"@id":"MDIRedrawFrame$fin$0"}
+{"/rva":210848,"/size":16,"/vaddr":6442661792,"@id":"NtUserGetComboBoxInfo"}
+{"/rva":408176,"/size":528,"/vaddr":6442859120,"@id":"UserLpkPSMTextOut"}
+{"/rva":598728,"/size":216,"/vaddr":6443049672,"@id":"ValidateTransaction"}
+{"/rva":651272,"/size":0,"/vaddr":6443102216,"@id":"__imp_LocalSize"}
+{"/rva":656304,"/size":0,"/vaddr":6443107248,"@id":"__imp_NtUserGetDesktopID"}
+{"/rva":655184,"/size":0,"/vaddr":6443106128,"@id":"__imp_NtUserSetFocus"}
+{"/rva":767888,"/size":0,"/vaddr":6443218832,"@id":"idtVtbl"}
+{"/rva":508680,"/size":264,"/vaddr":6442959624,"@id":"xxxLBSetCurSel"}

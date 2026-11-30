@@ -1,0 +1,13 @@
+{"/rva":8752,"/size":0,"/vaddr":6442459696,"@id":"#ordinal2568"}
+{"/rva":662904,"/size":0,"/vaddr":6443113848,"@id":"??_C@_0O@OKMLCPNB@ImmLockImeDpi?$AA@"}
+{"/rva":674928,"/size":0,"/vaddr":6443125872,"@id":"??_C@_1CC@HMOCJOFI@?$AAS?$AAh?$AAu?$AAt?$AAd?$AAo?$AAw?$AAn?$AAR?$AAe?$AAa?$AAs?$AAo?$AAn?$AAO?$AAn?$AA?$AA@"}
+{"/rva":772288,"/size":0,"/vaddr":6443223232,"@id":"ButtonLookaside"}
+{"/rva":536192,"/size":816,"/vaddr":6442987136,"@id":"CascadeWindowsEnum"}
+{"/rva":120464,"/size":268,"/vaddr":6442571408,"@id":"CommonOpenWindowStation"}
+{"/rva":537136,"/size":128,"/vaddr":6442988080,"@id":"CreateMDIWindowW"}
+{"/rva":213328,"/size":0,"/vaddr":6442664272,"@id":"NtUserSetMirrorRendering"}
+{"/rva":6800,"/size":80,"/vaddr":6442457744,"@id":"SendDlgItemMessageW"}
+{"/rva":612096,"/size":128,"/vaddr":6443063040,"@id":"__ClientCopyDDEIn1"}
+{"/rva":612800,"/size":80,"/vaddr":6443063744,"@id":"__ClientGetDDEHookData"}
+{"/rva":214288,"/size":32,"/vaddr":6442665232,"@id":"__imp_load_PowerWriteACValueIndex"}
+{"/rva":378364,"/size":76,"/vaddr":6442829308,"@id":"xxxCBInvertStaticWindow"}

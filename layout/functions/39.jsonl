@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":213008,"/size":16,"@id":"#ordinal2005"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209888,"/size":16,"@id":"#ordinal2509"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147744,"/size":288,"@id":"#ordinal2523"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360448,"/size":48,"@id":"DialogBoxIndirectParamA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210944,"/size":16,"@id":"GetDisplayAutoRotationPreferences"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541568,"/size":1264,"@id":"GetMenuCheckMarkDimensions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79552,"/size":624,"@id":"GetWindowRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406336,"/size":48,"@id":"NeedsDisplayWarning"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543616,"/size":48,"@id":"__ClientRevokeDragDrop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215648,"/size":32,"@id":"__imp_load_EdpSetSourceAppIdForClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544128,"/size":112,"@id":"mndtDrop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346276,"/size":256,"@id":"xxxBNOwnerDraw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397916,"/size":1568,"@id":"xxxCBSetEditItemHeight"}

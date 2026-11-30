@@ -1,0 +1,13 @@
+{"/rva":213056,"/size":0,"/vaddr":6442664000,"@id":"#ordinal2571"}
+{"/rva":210032,"/size":0,"/vaddr":6442660976,"@id":"ChangeWindowMessageFilterEx"}
+{"/rva":611952,"/size":16,"/vaddr":6443062896,"@id":"DispatchLocalUnlock"}
+{"/rva":210384,"/size":0,"/vaddr":6442661328,"@id":"DoSoundDisconnect"}
+{"/rva":211296,"/size":0,"/vaddr":6442662240,"@id":"GetPointerDevice"}
+{"/rva":173056,"/size":112,"/vaddr":6442624000,"@id":"GetUpdateRect"}
+{"/rva":603336,"/size":296,"/vaddr":6443054280,"@id":"ImeSelectHandler"}
+{"/rva":211984,"/size":0,"/vaddr":6442662928,"@id":"InjectKeyboardInput"}
+{"/rva":517768,"/size":116,"/vaddr":6442968712,"@id":"LB_CreateLBLine"}
+{"/rva":30000,"/size":324,"/vaddr":6442480944,"@id":"RtlGetIdFromDirectory"}
+{"/rva":173168,"/size":0,"/vaddr":6442624112,"@id":"SetCursor"}
+{"/rva":524956,"/size":316,"/vaddr":6442975900,"@id":"xxxLBSetFont"}
+{"/rva":802880,"/size":0,"/vaddr":6443253824,"@id":"api-ms-win-power-base-l1-1-0_NULL_THUNK_DATA_DLA"}

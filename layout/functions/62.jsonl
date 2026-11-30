@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":7800,"/size":120,"@id":"ApplyFunctionToObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210912,"/size":16,"@id":"GetDCEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":634908,"/size":216,"@id":"GetWindowBordersWithCompatFlags2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165536,"/size":64,"@id":"IsImmersiveProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607376,"/size":32,"@id":"IsQueueAttached"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9744,"/size":32,"@id":"SwitchToThisWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110216,"/size":44,"@id":"wcsncpycch"}

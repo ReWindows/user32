@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":210160,"/size":16,"@id":"CloseWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431108,"/size":76,"@id":"ECClearText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592544,"/size":48,"@id":"GetInputState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537520,"/size":44,"@id":"ScrollChildren"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601120,"/size":96,"@id":"VkKeyScanA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18240,"/size":80,"@id":"__ClientCopyImage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156656,"/size":112,"@id":"__ClientGetMessageMPH"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214352,"/size":32,"@id":"__imp_load_PowerSetActiveScheme"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543792,"/size":336,"@id":"mndtDragOver"}

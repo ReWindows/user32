@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":607344,"/size":32,"@id":"#ordinal2562"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210064,"/size":16,"@id":"CheckProcessSession"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125104,"/size":140,"@id":"GetMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76592,"/size":860,"@id":"GetMonitorInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608320,"/size":32,"@id":"SetDoubleClickTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104432,"/size":20,"@id":"SetWindowLongPtrA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527720,"/size":72,"@id":"xxxLBoxDoDeleteItems"}

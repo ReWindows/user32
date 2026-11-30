@@ -1,0 +1,7 @@
+{"@id":"GetScrollRange","symbol_ids":["GetScrollRange"]}
+{"@id":"LoadRemoteFonts","symbol_ids":["LoadRemoteFonts"]}
+{"@id":"MsgWaitForMultipleObjects","symbol_ids":["MsgWaitForMultipleObjects"]}
+{"@id":"NtUserShowWindowAsync","symbol_ids":["NtUserShowWindowAsync","ShowWindowAsync"]}
+{"@id":"SP_GetFmtValue","symbol_ids":["SP_GetFmtValue"]}
+{"@id":"ShutdownBlockReasonCreate","symbol_ids":["ShutdownBlockReasonCreate"]}
+{"@id":"xxxCBGetFocusHelper","symbol_ids":["xxxCBGetFocusHelper"]}

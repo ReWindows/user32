@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":492400,"/size":36,"@id":"DdeQueryStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402564,"/size":652,"@id":"FreeConversationResources"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153108,"/size":220,"@id":"InternalFindWindowExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148032,"/size":272,"@id":"IsWinEventHookInstalled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144752,"/size":304,"@id":"NotifyWinEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213824,"/size":16,"@id":"NtUserUnhookWindowsHookEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408096,"/size":80,"@id":"TabbedTextOutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209060,"/size":60,"@id":"__raise_securityfailure"}

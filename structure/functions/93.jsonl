@@ -1,0 +1,7 @@
+{"@id":"CommonCreateWindowStation","symbol_ids":["CommonCreateWindowStation"]}
+{"@id":"GetThreadDpiAwarenessContext","symbol_ids":["GetThreadDpiAwarenessContext"]}
+{"@id":"SetCursorPos","symbol_ids":["SetCursorPos"]}
+{"@id":"StaticWndProcA","symbol_ids":["StaticWndProcA"]}
+{"@id":"TransferGestureInfo","symbol_ids":["TransferGestureInfo"]}
+{"@id":"__ClientImmLoadLayout","symbol_ids":["__ClientImmLoadLayout"]}
+{"@id":"__imp_load_EdpSetEnterpriseIdForClipboard","symbol_ids":["__imp_load_EdpSetEnterpriseIdForClipboard"]}

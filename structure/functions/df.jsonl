@@ -1,0 +1,9 @@
+{"@id":"BroadcastSystemMessageExA","symbol_ids":["BroadcastSystemMessageExA"]}
+{"@id":"ComboListBoxWndProcW","symbol_ids":["ComboListBoxWndProcW","ListBoxWndProcW"]}
+{"@id":"DpiAwarenessContextFromProcessDpiAwareness","symbol_ids":["DpiAwarenessContextFromProcessDpiAwareness"]}
+{"@id":"GetRawInputDeviceInfoA","symbol_ids":["GetRawInputDeviceInfoA"]}
+{"@id":"InvertRect","symbol_ids":["InvertRect"]}
+{"@id":"LoadPreloadKeyboardLayouts","symbol_ids":["LoadPreloadKeyboardLayouts"]}
+{"@id":"UnregisterTouchWindow","symbol_ids":["UnregisterTouchWindow"]}
+{"@id":"__fnHkINLPCBTACTIVATESTRUCT","symbol_ids":["__fnHkINLPCBTACTIVATESTRUCT"]}
+{"@id":"xxxLbInsertFile","symbol_ids":["xxxLbInsertFile"]}

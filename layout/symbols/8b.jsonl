@@ -1,0 +1,16 @@
+{"/rva":623764,"/size":168,"/vaddr":6443074708,"@id":"CenterRectangles"}
+{"/rva":492112,"/size":32,"/vaddr":6442943056,"@id":"DdeCmpStringHandles"}
+{"/rva":354288,"/size":32,"/vaddr":6442805232,"@id":"EnumPropsA"}
+{"/rva":86944,"/size":352,"/vaddr":6442537888,"@id":"GetWindowRgnBox"}
+{"/rva":172752,"/size":64,"/vaddr":6442623696,"@id":"IsGUIThread"}
+{"/rva":413760,"/size":80,"/vaddr":6442864704,"@id":"IsValidGlobalHandle"}
+{"/rva":355632,"/size":416,"/vaddr":6442806576,"@id":"PreprocessGestureMessage"}
+{"/rva":651408,"/size":0,"/vaddr":6443102352,"@id":"__imp_FreeLibrary"}
+{"/rva":654208,"/size":0,"/vaddr":6443105152,"@id":"__imp_NtUserDeferWindowPosAndBand"}
+{"/rva":656632,"/size":0,"/vaddr":6443107576,"@id":"__imp_NtUserDelegateInput"}
+{"/rva":655784,"/size":0,"/vaddr":6443106728,"@id":"__imp_NtUserInjectDeviceInput"}
+{"/rva":655160,"/size":0,"/vaddr":6443106104,"@id":"__imp_NtUserSetInteractiveCtrlRotationAngle"}
+{"/rva":651816,"/size":0,"/vaddr":6443102760,"@id":"__imp_RegCreateKeyExW"}
+{"/rva":769856,"/size":0,"/vaddr":6443220800,"@id":"gpfnAvSetMmThreadPriority"}
+{"/rva":509068,"/size":452,"/vaddr":6442960012,"@id":"xxxLBSetSel"}
+{"/rva":501404,"/size":116,"/vaddr":6442952348,"@id":"xxxLBoxDeleteItem"}

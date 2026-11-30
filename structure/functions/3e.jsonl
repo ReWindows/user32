@@ -1,0 +1,12 @@
+{"@id":"#ordinal2532","symbol_ids":["#ordinal2532","NtUserSetDisplayMapping"]}
+{"@id":"#ordinal2535","symbol_ids":["#ordinal2535","DeferredDesktopRotation"]}
+{"@id":"#ordinal2705","symbol_ids":["#ordinal2705","NtUserIsChildWindowDpiMessageEnabled"]}
+{"@id":"CallNextHookEx","symbol_ids":["CallNextHookEx"]}
+{"@id":"CreateMenu","symbol_ids":["CreateMenu"]}
+{"@id":"EnumChildWindows","symbol_ids":["EnumChildWindows"]}
+{"@id":"GetPointerCursorId","symbol_ids":["GetPointerCursorId","NtUserGetPointerCursorId"]}
+{"@id":"NtUserRegisterManipulationThread","symbol_ids":["NtUserRegisterManipulationThread","RegisterManipulationThread"]}
+{"@id":"NtUserRegisterPointerDeviceNotifications","symbol_ids":["NtUserRegisterPointerDeviceNotifications","RegisterPointerDeviceNotifications"]}
+{"@id":"SLCalcXOffsetSpecial","symbol_ids":["SLCalcXOffsetSpecial"]}
+{"@id":"TakeWindowSnapshot","symbol_ids":["TakeWindowSnapshot"]}
+{"@id":"xxxLBButtonUp","symbol_ids":["xxxLBButtonUp"]}

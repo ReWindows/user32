@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":177536,"/size":128,"@id":"CallUserpExitWindowsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488912,"/size":176,"@id":"DdeAccessData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216224,"/size":16,"@id":"DefaultOWP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431444,"/size":72,"@id":"ECCutText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603872,"/size":32,"@id":"GetClipboardViewer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599952,"/size":112,"@id":"GetKeyboardLayoutNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179920,"/size":48,"@id":"GetKeyboardLayoutNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359312,"/size":80,"@id":"GetPointerPenInfoHistory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429404,"/size":320,"@id":"HanjaKeyHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407504,"/size":320,"@id":"TabTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":646580,"/size":36,"@id":"_GetProp"}

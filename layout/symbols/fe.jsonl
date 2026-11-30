@@ -1,0 +1,8 @@
+{"/rva":532004,"/size":56,"/vaddr":6442982948,"@id":"ByteOutsetRect"}
+{"/rva":544912,"/size":280,"/vaddr":6442995856,"@id":"MonitorConv"}
+{"/rva":212048,"/size":16,"/vaddr":6442662992,"@id":"NtUserInteractiveControlQueryUsage"}
+{"/rva":156616,"/size":40,"/vaddr":6442607560,"@id":"SP_Reverse"}
+{"/rva":213760,"/size":16,"/vaddr":6442664704,"@id":"TrackMouseEvent"}
+{"/rva":78032,"/size":512,"/vaddr":6442528976,"@id":"_MonitorFromRect"}
+{"/rva":652672,"/size":0,"/vaddr":6443103616,"@id":"__imp_RtlCompareUnicodeString"}
+{"/rva":216224,"/size":16,"/vaddr":6442667168,"@id":"dummySendIMEMessageExAW"}

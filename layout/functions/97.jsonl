@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":38036,"/size":364,"@id":"CopyDibHdr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545844,"/size":268,"@id":"CreateLogSource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180896,"/size":32,"@id":"DwmLockScreenUpdates"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606368,"/size":976,"@id":"InnerGrayStringAorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172680,"/size":72,"@id":"RtlInitLargeAnsiString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586072,"/size":116,"@id":"_ValidatePointerTargetingInput"}

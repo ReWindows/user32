@@ -1,0 +1,8 @@
+{"@id":"ChangeDisplaySettingsExW","symbol_ids":["ChangeDisplaySettingsExW"]}
+{"@id":"GetDoubleClickTime","symbol_ids":["GetDoubleClickTime","NtUserGetDoubleClickTime"]}
+{"@id":"GetPriorityClipboardFormat","symbol_ids":["GetPriorityClipboardFormat","GetPriorityClipboardFormatStub"]}
+{"@id":"InjectTouchInput","symbol_ids":["InjectTouchInput","NtUserInjectTouchInput"]}
+{"@id":"ModifyMenuItem","symbol_ids":["ModifyMenuItem"]}
+{"@id":"NtUserRegisterServicesProcess","symbol_ids":["NtUserRegisterServicesProcess","RegisterServicesProcess"]}
+{"@id":"RemoveOverlaps","symbol_ids":["RemoveOverlaps"]}
+{"@id":"ScaleDIB","symbol_ids":["ScaleDIB"]}

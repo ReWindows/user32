@@ -1,0 +1,12 @@
+{"@id":"DialogBoxParamW","symbol_ids":["DialogBoxParamW"]}
+{"@id":"ECWord","symbol_ids":["ECWord"]}
+{"@id":"EnumDisplayDevicesA","symbol_ids":["EnumDisplayDevicesA"]}
+{"@id":"GetMenuItemInfoInternalW","symbol_ids":["GetMenuItemInfoInternalW"]}
+{"@id":"GetPointerDeviceCursors","symbol_ids":["GetPointerDeviceCursors","NtUserGetPointerDeviceCursors"]}
+{"@id":"NtUserRegisterTasklist","symbol_ids":["NtUserRegisterTasklist","RegisterTasklist"]}
+{"@id":"PreprocessTouchInputMessage","symbol_ids":["PreprocessTouchInputMessage"]}
+{"@id":"RemoveClipboardFormatListener","symbol_ids":["RemoveClipboardFormatListener","RemoveClipboardFormatListenerStub"]}
+{"@id":"RtlCaptureLargeAnsiString","symbol_ids":["RtlCaptureLargeAnsiString"]}
+{"@id":"SvSpontAdvise","symbol_ids":["SvSpontAdvise"]}
+{"@id":"__fnGESTURE","symbol_ids":["__fnGESTURE"]}
+{"@id":"xxxLBoxCtlDelete","symbol_ids":["xxxLBoxCtlDelete"]}

@@ -1,0 +1,9 @@
+{"@id":"#ordinal2589","symbol_ids":["#ordinal2589","NtUserGetInteractiveControlInfo"]}
+{"@id":"#ordinal2593","symbol_ids":["#ordinal2593","NtUserInteractiveControlQueryUsage"]}
+{"@id":"CreateWindowStationA","symbol_ids":["CreateWindowStationA"]}
+{"@id":"InitializeLpkHooks","symbol_ids":["InitializeLpkHooks"]}
+{"@id":"LoadAcceleratorsW","symbol_ids":["LoadAcceleratorsW"]}
+{"@id":"MDIClientWndProcWorker","symbol_ids":["MDIClientWndProcWorker"]}
+{"@id":"SetThreadDpiAwarenessContextFromWindow","symbol_ids":["SetThreadDpiAwarenessContextFromWindow"]}
+{"@id":"SyncSoftKbdState","symbol_ids":["SyncSoftKbdState"]}
+{"@id":"ValidateHSZ","symbol_ids":["ValidateHSZ"]}

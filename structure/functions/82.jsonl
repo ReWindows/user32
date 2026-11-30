@@ -1,0 +1,8 @@
+{"@id":"DT_BreakAWord","symbol_ids":["DT_BreakAWord"]}
+{"@id":"DlgDirSelectHelper","symbol_ids":["DlgDirSelectHelper"]}
+{"@id":"GetClipCursor","symbol_ids":["GetClipCursor","NtUserGetClipCursor"]}
+{"@id":"GetWindowFeedbackSetting","symbol_ids":["GetWindowFeedbackSetting","NtUserGetWindowFeedbackSetting"]}
+{"@id":"IsSeShutdownNameEnabled","symbol_ids":["IsSeShutdownNameEnabled"]}
+{"@id":"ProcessAsyncDDEMsg","symbol_ids":["ProcessAsyncDDEMsg"]}
+{"@id":"SetPhysicalCursorPos","symbol_ids":["SetPhysicalCursorPos"]}
+{"@id":"UnInitDManipHook","symbol_ids":["UnInitDManipHook"]}

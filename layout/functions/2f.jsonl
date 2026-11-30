@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":213216,"/size":16,"@id":"#ordinal2594"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586188,"/size":292,"@id":"AllocUMHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102172,"/size":368,"@id":"BuildHwndList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197504,"/size":48,"@id":"GetDialogBaseUnits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":620656,"/size":80,"@id":"GetDlgItemTextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95984,"/size":112,"@id":"GetLastActivePopup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55668,"/size":204,"@id":"InitClsMenuNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176336,"/size":32,"@id":"IsClipboardFormatAvailable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608432,"/size":16,"@id":"SetShellWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96672,"/size":108,"@id":"SetWindowTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608752,"/size":20,"@id":"ShowStartGlass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159236,"/size":156,"@id":"TraceLoggingRegisterEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176272,"/size":64,"@id":"UnregisterDeviceNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43440,"/size":112,"@id":"__ClientAddFontResourceW"}

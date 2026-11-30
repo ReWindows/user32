@@ -1,0 +1,15 @@
+{"/rva":665024,"/size":0,"/vaddr":6443115968,"@id":"??_C@_19PINKOIBI@?$AA?4?$AAb?$AAa?$AAt?$AA?$AA@"}
+{"/rva":502104,"/size":112,"/vaddr":6442953048,"@id":"CItemInWindow"}
+{"/rva":193712,"/size":208,"/vaddr":6442644656,"@id":"ChangeDisplaySettingsExA"}
+{"/rva":541120,"/size":160,"/vaddr":6442992064,"@id":"ChangeMenuA"}
+{"/rva":164960,"/size":0,"/vaddr":6442615904,"@id":"HideCaret"}
+{"/rva":504360,"/size":148,"/vaddr":6442955304,"@id":"LBoxGetSelItems"}
+{"/rva":212560,"/size":0,"/vaddr":6442663504,"@id":"NtUserRedrawWindow"}
+{"/rva":213392,"/size":0,"/vaddr":6442664336,"@id":"NtUserSetProcessWindowStation"}
+{"/rva":166944,"/size":184,"/vaddr":6442617888,"@id":"PostMessageA"}
+{"/rva":181232,"/size":32,"/vaddr":6442632176,"@id":"RegisterWindowArrangementCallout"}
+{"/rva":42128,"/size":80,"/vaddr":6442493072,"@id":"ValidateDpiAwarenessContext"}
+{"/rva":652152,"/size":0,"/vaddr":6443103096,"@id":"__imp_IsCharUpperA"}
+{"/rva":198384,"/size":60,"/vaddr":6442649328,"@id":"__xxxClientEnableMMCSS"}
+{"/rva":216224,"/size":0,"/vaddr":6442667168,"@id":"dummyIMPSetIMEA"}
+{"/rva":216224,"/size":0,"/vaddr":6442667168,"@id":"dummyImmSetStatusWindowPos"}

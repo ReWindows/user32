@@ -1,0 +1,16 @@
+{"/rva":33488,"/size":0,"/vaddr":6442484432,"@id":"DdeGetQualityOfService"}
+{"/rva":208512,"/size":96,"/vaddr":6442659456,"@id":"DwmGetDxRgn"}
+{"/rva":159840,"/size":48,"/vaddr":6442610784,"@id":"GetCapture"}
+{"/rva":127840,"/size":416,"/vaddr":6442578784,"@id":"GetParent"}
+{"/rva":537340,"/size":100,"/vaddr":6442988284,"@id":"GetParentArrangeRect"}
+{"/rva":211792,"/size":0,"/vaddr":6442662736,"@id":"GetWindowRgnEx"}
+{"/rva":458496,"/size":96,"/vaddr":6442909440,"@id":"MLIchToLine"}
+{"/rva":213232,"/size":0,"/vaddr":6442664176,"@id":"NtUserSetInternalWindowPos"}
+{"/rva":580596,"/size":140,"/vaddr":6443031540,"@id":"SpontaneousServerMessage"}
+{"/rva":652008,"/size":0,"/vaddr":6443102952,"@id":"__imp_CharLowerBuffW"}
+{"/rva":650064,"/size":0,"/vaddr":6443101008,"@id":"__imp_GdiProcessSetup"}
+{"/rva":650456,"/size":0,"/vaddr":6443101400,"@id":"__imp_GetCharWidthA"}
+{"/rva":651088,"/size":0,"/vaddr":6443102032,"@id":"__imp_GetFileSize"}
+{"/rva":652696,"/size":0,"/vaddr":6443103640,"@id":"__imp_wcsncpy_s"}
+{"/rva":103824,"/size":216,"/vaddr":6442554768,"@id":"fnPOWERBROADCAST"}
+{"/rva":575904,"/size":296,"/vaddr":6443026848,"@id":"xxxStaticLoadImage"}

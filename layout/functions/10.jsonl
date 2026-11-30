@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":365424,"/size":5224,"@id":"ComboBoxWndProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172464,"/size":16,"@id":"DispatchMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125376,"/size":192,"@id":"GetRealWindowOwner"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96780,"/size":140,"@id":"ImeNotifyHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211920,"/size":16,"@id":"InitializeInputDeviceInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196592,"/size":96,"@id":"MapServerToClientPfn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557040,"/size":96,"@id":"MessageBoxA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353872,"/size":416,"@id":"Scale88"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504588,"/size":132,"@id":"SetSelected"}
+{"/cfg_edges":[],"/instructions":[],"/rva":615248,"/size":96,"@id":"__fnINOUTMENUGETOBJECT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215552,"/size":32,"@id":"__imp_load_EdpClearClipboardMetaData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208608,"/size":96,"@id":"__xxxClientCallManipulationThread"}

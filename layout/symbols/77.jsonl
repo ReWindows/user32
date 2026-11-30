@@ -1,0 +1,16 @@
+{"/rva":212944,"/size":0,"/vaddr":6442663888,"@id":"#ordinal2507"}
+{"/rva":662392,"/size":0,"/vaddr":6443113336,"@id":"??_C@_1BE@CJMCDJKK@?$AAI?$AAM?$AAM?$AA3?$AA2?$AA?4?$AAD?$AAL?$AAL?$AA?$AA@"}
+{"/rva":384464,"/size":240,"/vaddr":6442835408,"@id":"DlgDirListComboBoxA"}
+{"/rva":174496,"/size":64,"/vaddr":6442625440,"@id":"GetAppCompatFlags"}
+{"/rva":359008,"/size":80,"/vaddr":6442809952,"@id":"GetPointerFrameTouchInfo"}
+{"/rva":42208,"/size":40,"/vaddr":6442493152,"@id":"IsValidKernelDpiAwarenessContext"}
+{"/rva":212656,"/size":0,"/vaddr":6442663600,"@id":"NtUserRegisterRawInputDevices"}
+{"/rva":212912,"/size":16,"/vaddr":6442663856,"@id":"NtUserSetActiveProcessForMonitor"}
+{"/rva":212960,"/size":16,"/vaddr":6442663904,"@id":"NtUserSetBrokeredForeground"}
+{"/rva":145888,"/size":448,"/vaddr":6442596832,"@id":"RealMsgWaitForMultipleObjectsEx"}
+{"/rva":82032,"/size":88,"/vaddr":6442532976,"@id":"TestWindowProcess"}
+{"/rva":650688,"/size":0,"/vaddr":6443101632,"@id":"__imp_GetDIBits"}
+{"/rva":651256,"/size":0,"/vaddr":6443102200,"@id":"__imp_GlobalReAlloc"}
+{"/rva":653560,"/size":0,"/vaddr":6443104504,"@id":"__imp_NtUserGetMenuIndex"}
+{"/rva":654576,"/size":0,"/vaddr":6443105520,"@id":"__imp_NtUserMessageCall"}
+{"/rva":100336,"/size":196,"/vaddr":6442551280,"@id":"fnINDEVICECHANGE"}

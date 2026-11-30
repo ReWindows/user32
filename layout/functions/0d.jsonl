@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":611920,"/size":16,"@id":"DispatchLocalReAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175728,"/size":84,"@id":"DrawFocusRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444116,"/size":176,"@id":"ECUpdateFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351872,"/size":188,"@id":"InitDst8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157584,"/size":80,"@id":"IsServerSideWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104128,"/size":160,"@id":"fnEMSETSEL"}

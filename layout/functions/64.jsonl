@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":10192,"/size":860,"@id":"ClientThreadSetup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164320,"/size":32,"@id":"DestroyCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142416,"/size":16,"@id":"EnumDesktopsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210880,"/size":16,"@id":"GetCursorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29688,"/size":200,"@id":"GetIconIdEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":620976,"/size":496,"@id":"GetMenuItemInfoInternalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":634808,"/size":100,"@id":"GetWindowBorders"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452316,"/size":264,"@id":"MLCalcXOffset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474240,"/size":1016,"@id":"SLDrawText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177952,"/size":32,"@id":"SetCaretPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334048,"/size":11884,"@id":"xxxBNDrawText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507188,"/size":204,"@id":"xxxLBGetBrush"}

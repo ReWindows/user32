@@ -1,0 +1,6 @@
+{"@id":"ButtonWndProcW","symbol_ids":["ButtonWndProcW"]}
+{"@id":"CheckImageSize","symbol_ids":["CheckImageSize"]}
+{"@id":"GetCaptionChar","symbol_ids":["GetCaptionChar"]}
+{"@id":"RectFromDLURect","symbol_ids":["RectFromDLURect"]}
+{"@id":"TranslateMDISysAccel","symbol_ids":["TranslateMDISysAccel"]}
+{"@id":"xxxSetFrameTitle","symbol_ids":["xxxSetFrameTitle"]}

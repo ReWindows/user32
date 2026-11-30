@@ -1,0 +1,7 @@
+{"@id":"#ordinal2564","symbol_ids":["#ordinal2564","RegisterWindowArrangementCallout"]}
+{"@id":"DdeGetData","symbol_ids":["DdeGetData"]}
+{"@id":"DdeNameService","symbol_ids":["DdeNameService"]}
+{"@id":"GetDpiScaledSize","symbol_ids":["GetDpiScaledSize"]}
+{"@id":"IsValidDpiAwarenessContext","symbol_ids":["IsValidDpiAwarenessContext"]}
+{"@id":"NtUserSetLayeredWindowAttributes","symbol_ids":["NtUserSetLayeredWindowAttributes","SetLayeredWindowAttributes"]}
+{"@id":"PSMTextOut","symbol_ids":["PSMTextOut"]}

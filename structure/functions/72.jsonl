@@ -1,0 +1,7 @@
+{"@id":"#ordinal2562","symbol_ids":["#ordinal2562","IsMiPShellThreadEnabled"]}
+{"@id":"CheckProcessSession","symbol_ids":["CheckProcessSession","NtUserCheckProcessSession"]}
+{"@id":"GetMessageA","symbol_ids":["GetMessageA"]}
+{"@id":"GetMonitorInfoW","symbol_ids":["GetMonitorInfoW"]}
+{"@id":"SetDoubleClickTime","symbol_ids":["SetDoubleClickTime"]}
+{"@id":"SetWindowLongPtrA","symbol_ids":["SetWindowLongPtrA"]}
+{"@id":"xxxLBoxDoDeleteItems","symbol_ids":["xxxLBoxDoDeleteItems"]}

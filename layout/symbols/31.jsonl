@@ -1,0 +1,13 @@
+{"/rva":212704,"/size":0,"/vaddr":6442663648,"@id":"#ordinal2542"}
+{"/rva":178432,"/size":20,"/vaddr":6442629376,"@id":"EnablePerMonitorDialogScaling"}
+{"/rva":418240,"/size":0,"/vaddr":6442869184,"@id":"IsDialogMessage"}
+{"/rva":128256,"/size":208,"/vaddr":6442579200,"@id":"IsProcessDPIAware"}
+{"/rva":13292,"/size":404,"/vaddr":6442464236,"@id":"LoadCursorIconFromFileMap"}
+{"/rva":212768,"/size":0,"/vaddr":6442663712,"@id":"NtUserReleaseDwmHitTestWaiters"}
+{"/rva":155216,"/size":96,"/vaddr":6442606160,"@id":"__fnSHELLWINDOWMANAGEMENTNOTIFY"}
+{"/rva":651248,"/size":0,"/vaddr":6443102192,"@id":"__imp_GlobalUnlock"}
+{"/rva":656800,"/size":0,"/vaddr":6443107744,"@id":"__imp_NtUserBlockInput"}
+{"/rva":654696,"/size":0,"/vaddr":6443105640,"@id":"__imp_NtUserGetControlBrush"}
+{"/rva":655968,"/size":0,"/vaddr":6443106912,"@id":"__imp_NtUserGetTitleBarInfo"}
+{"/rva":654736,"/size":0,"/vaddr":6443105680,"@id":"__imp_NtUserWindowFromPoint"}
+{"/rva":214640,"/size":32,"/vaddr":6442665584,"@id":"__imp_load_I_ScRegisterDeviceNotification"}

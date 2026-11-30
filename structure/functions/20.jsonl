@@ -1,0 +1,12 @@
+{"@id":"#ordinal2522","symbol_ids":["#ordinal2522","NtUserSetBrokeredForeground"]}
+{"@id":"ChangeDisplaySettingsW","symbol_ids":["ChangeDisplaySettingsW"]}
+{"@id":"GetPointerFramePenInfoHistory","symbol_ids":["GetPointerFramePenInfoHistory"]}
+{"@id":"GetRawInputBuffer","symbol_ids":["GetRawInputBuffer"]}
+{"@id":"GetWindowModuleFileNameW","symbol_ids":["GetWindowModuleFileNameW"]}
+{"@id":"GetWindowWord","symbol_ids":["GetWindowWord"]}
+{"@id":"ISelFromPt","symbol_ids":["ISelFromPt"]}
+{"@id":"LBGetDC","symbol_ids":["LBGetDC"]}
+{"@id":"MLCreate","symbol_ids":["MLCreate"]}
+{"@id":"OnDpiChanged","symbol_ids":["OnDpiChanged"]}
+{"@id":"Scale3232","symbol_ids":["Scale3232"]}
+{"@id":"SetWindowRgn","symbol_ids":["SetWindowRgn"]}

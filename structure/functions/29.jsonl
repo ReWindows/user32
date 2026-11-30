@@ -1,0 +1,6 @@
+{"@id":"CalculatePopupWindowPosition","symbol_ids":["CalculatePopupWindowPosition","NtUserCalculatePopupWindowPosition"]}
+{"@id":"DT_DrawStr","symbol_ids":["DT_DrawStr"]}
+{"@id":"DeleteLinkCount","symbol_ids":["DeleteLinkCount"]}
+{"@id":"IsCharAlphaNumericW","symbol_ids":["IsCharAlphaNumericW","IsCharAlphaNumericWStub"]}
+{"@id":"LoadKeyboardLayoutEx","symbol_ids":["LoadKeyboardLayoutEx"]}
+{"@id":"RegisterDeviceNotificationA","symbol_ids":["RegisterDeviceNotificationA","RegisterDeviceNotificationW"]}

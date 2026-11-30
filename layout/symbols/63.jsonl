@@ -1,0 +1,12 @@
+{"/rva":181536,"/size":0,"/vaddr":6442632480,"@id":"#ordinal2702"}
+{"/rva":672192,"/size":0,"/vaddr":6443123136,"@id":"??_C@_1BM@HCDPHNJP@?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AA?5?$AAP?$AAa?$AAn?$AAe?$AAl?$AA?$AA@"}
+{"/rva":204276,"/size":124,"/vaddr":6442655220,"@id":"AppendReason"}
+{"/rva":201696,"/size":0,"/vaddr":6442652640,"@id":"CharLowerBuffW"}
+{"/rva":579472,"/size":148,"/vaddr":6443030416,"@id":"ClStartRequest"}
+{"/rva":24796,"/size":484,"/vaddr":6442475740,"@id":"CreateDpiCursors"}
+{"/rva":210704,"/size":0,"/vaddr":6442661648,"@id":"FlashWindowEx"}
+{"/rva":211376,"/size":0,"/vaddr":6442662320,"@id":"GetPointerFrameArrivalTimes"}
+{"/rva":153556,"/size":220,"/vaddr":6442604500,"@id":"InitClsMenuNameA"}
+{"/rva":212016,"/size":0,"/vaddr":6442662960,"@id":"InjectPointerInput"}
+{"/rva":655120,"/size":0,"/vaddr":6443106064,"@id":"__imp_NtUserSetMenuContextHelpId"}
+{"/rva":397828,"/size":88,"/vaddr":6442848772,"@id":"xxxCBSetDroppedSize"}

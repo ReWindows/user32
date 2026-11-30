@@ -1,0 +1,11 @@
+{"/rva":662160,"/size":0,"/vaddr":6443113104,"@id":"??_C@_19FKLFLPMF@?$AAt?$AAr?$AAu?$AAe?$AA?$AA@"}
+{"/rva":164192,"/size":128,"/vaddr":6442615136,"@id":"CommonOpenDesktop"}
+{"/rva":181616,"/size":0,"/vaddr":6442632560,"@id":"CountClipboardFormats"}
+{"/rva":384800,"/size":160,"/vaddr":6442835744,"@id":"DlgDirSelectComboBoxExA"}
+{"/rva":437796,"/size":92,"/vaddr":6442888740,"@id":"ECNextIch"}
+{"/rva":587744,"/size":144,"/vaddr":6443038688,"@id":"GetCurrentProcessName"}
+{"/rva":211600,"/size":16,"/vaddr":6442662544,"@id":"NtUserGetTitleBarInfo"}
+{"/rva":212800,"/size":0,"/vaddr":6442663744,"@id":"NtUserRemoveMenu"}
+{"/rva":157792,"/size":0,"/vaddr":6442608736,"@id":"RegisterClipboardFormatW"}
+{"/rva":160912,"/size":28,"/vaddr":6442611856,"@id":"SetWindowsHookExW"}
+{"/rva":653536,"/size":0,"/vaddr":6443104480,"@id":"__imp_NtUserCreateWindowEx"}

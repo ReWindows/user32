@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":177904,"/size":48,"@id":"BroadcastSystemMessageExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30324,"/size":472,"@id":"GetBestImage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81008,"/size":928,"@id":"GetMonitorInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212784,"/size":16,"@id":"NtUserRemoveInjectionDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110496,"/size":148,"@id":"PostMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592988,"/size":1752,"@id":"SmoothScrollWindowEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372444,"/size":5872,"@id":"xxxCBInternalUpdateEditWindow"}

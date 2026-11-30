@@ -1,0 +1,15 @@
+{"/rva":570288,"/size":112,"/vaddr":6443021232,"@id":"CharToOemW"}
+{"/rva":363792,"/size":816,"/vaddr":6442814736,"@id":"ComboBoxWndProcA"}
+{"/rva":36368,"/size":172,"/vaddr":6442487312,"@id":"CopyBmp"}
+{"/rva":488296,"/size":392,"/vaddr":6442939240,"@id":"CopyDDEData"}
+{"/rva":406704,"/size":416,"/vaddr":6442857648,"@id":"DrawTextExA"}
+{"/rva":428520,"/size":688,"/vaddr":6442879464,"@id":"EcImeRequestHandler"}
+{"/rva":181536,"/size":32,"/vaddr":6442632480,"@id":"EnablePerMonitorMenuScaling"}
+{"/rva":599616,"/size":160,"/vaddr":6443050560,"@id":"GetClipboardFormatNameA"}
+{"/rva":211040,"/size":16,"/vaddr":6442661984,"@id":"NtUserGetGuiResources"}
+{"/rva":211392,"/size":16,"/vaddr":6442662336,"@id":"NtUserGetPointerInputTransform"}
+{"/rva":211520,"/size":16,"/vaddr":6442662464,"@id":"NtUserGetRawPointerDeviceData"}
+{"/rva":179440,"/size":48,"/vaddr":6442630384,"@id":"OpenClipboard"}
+{"/procedure_size":126,"/rva":569972,"/size":126,"/vaddr":6443020916,"@id":"StringVPrintfWorkerW"}
+{"/rva":610400,"/size":144,"/vaddr":6443061344,"@id":"TranslateAcceleratorA"}
+{"/rva":613024,"/size":128,"/vaddr":6443063968,"@id":"__ClientPSMTextOut"}

@@ -1,0 +1,13 @@
+{"/rva":211520,"/size":0,"/vaddr":6442662464,"@id":"GetRawPointerDeviceData"}
+{"/rva":211632,"/size":16,"/vaddr":6442662576,"@id":"NtUserGetTouchValidationStatus"}
+{"/rva":613360,"/size":144,"/vaddr":6443064304,"@id":"__fnCOPYGLOBALDATA"}
+{"/rva":127584,"/size":176,"/vaddr":6442578528,"@id":"__fnHkINLPMSG"}
+{"/rva":614240,"/size":192,"/vaddr":6443065184,"@id":"__fnINCNTOUTSTRING"}
+{"/rva":769696,"/size":0,"/vaddr":6443220640,"@id":"__hmod__api_ms_win_power_setting_l1_1_0_dll"}
+{"/rva":652280,"/size":0,"/vaddr":6443103224,"@id":"__imp_EventWriteTransfer"}
+{"/rva":656608,"/size":0,"/vaddr":6443107552,"@id":"__imp_NtUserDestroyMenu"}
+{"/rva":654256,"/size":0,"/vaddr":6443105200,"@id":"__imp_NtUserIsClipboardFormatAvailable"}
+{"/rva":653544,"/size":0,"/vaddr":6443104488,"@id":"__imp_NtUserUnloadKeyboardLayout"}
+{"/rva":214832,"/size":32,"/vaddr":6442665776,"@id":"__imp_load_AlphaBlend"}
+{"/rva":652712,"/size":0,"/vaddr":6443103656,"@id":"__imp_qsort"}
+{"/rva":651336,"/size":0,"/vaddr":6443102280,"@id":"api-ms-win-core-kernel32-private-l1-1-1_NULL_THUNK_DATA"}

@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":422536,"/size":184,"@id":"ECImmSetCompositionFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406384,"/size":192,"@id":"EndTask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148784,"/size":240,"@id":"GetAsyncKeyState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65248,"/size":96,"@id":"IsWindowEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450180,"/size":308,"@id":"NextWordCallBack"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212528,"/size":16,"@id":"NtUserQuerySendMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213536,"/size":16,"@id":"NtUserSetWindowPlacement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76024,"/size":56,"@id":"_EndUserApiHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498804,"/size":1036,"@id":"xxxLBInsertItem"}

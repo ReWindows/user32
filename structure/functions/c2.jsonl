@@ -1,0 +1,8 @@
+{"@id":"DdeQueryStringW","symbol_ids":["DdeQueryStringW"]}
+{"@id":"FreeConversationResources","symbol_ids":["FreeConversationResources"]}
+{"@id":"InternalFindWindowExA","symbol_ids":["InternalFindWindowExA"]}
+{"@id":"IsWinEventHookInstalled","symbol_ids":["IsWinEventHookInstalled"]}
+{"@id":"NotifyWinEvent","symbol_ids":["NotifyWinEvent"]}
+{"@id":"NtUserUnhookWindowsHookEx","symbol_ids":["NtUserUnhookWindowsHookEx","UnhookWindowsHookEx"]}
+{"@id":"TabbedTextOutW","symbol_ids":["TabbedTextOutW"]}
+{"@id":"__raise_securityfailure","symbol_ids":["__raise_securityfailure"]}

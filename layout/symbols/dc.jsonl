@@ -1,0 +1,17 @@
+{"/rva":160784,"/size":80,"/vaddr":6442611728,"@id":"CopyIcon"}
+{"/rva":431516,"/size":752,"/vaddr":6442882460,"@id":"ECDeleteText"}
+{"/rva":94096,"/size":320,"/vaddr":6442545040,"@id":"GetAppCompatFlags2WithDPIAware"}
+{"/rva":211360,"/size":0,"/vaddr":6442662304,"@id":"GetPointerDevices"}
+{"/rva":211408,"/size":0,"/vaddr":6442662352,"@id":"GetPointerType"}
+{"/rva":123004,"/size":36,"/vaddr":6442573948,"@id":"IsNonImmersiveBand"}
+{"/rva":174560,"/size":32,"/vaddr":6442625504,"@id":"SetInputServiceState"}
+{"/rva":180672,"/size":32,"/vaddr":6442631616,"@id":"SetMenu"}
+{"/rva":4112,"/size":304,"/vaddr":6442455056,"@id":"SetThreadDpiAwarenessContext"}
+{"/rva":213472,"/size":16,"/vaddr":6442664416,"@id":"SetWindowBand"}
+{"/rva":213968,"/size":16,"/vaddr":6442664912,"@id":"UserHandleGrantAccess"}
+{"/rva":192304,"/size":176,"/vaddr":6442643248,"@id":"WinHelpW"}
+{"/rva":650240,"/size":0,"/vaddr":6443101184,"@id":"__imp_Ellipse"}
+{"/rva":654672,"/size":0,"/vaddr":6443105616,"@id":"__imp_NtUserBitBltSysBmp"}
+{"/rva":655000,"/size":0,"/vaddr":6443105944,"@id":"__imp_NtUserSetWindowPlacement"}
+{"/rva":768284,"/size":0,"/vaddr":6443219228,"@id":"gfSystemInitialized"}
+{"/rva":216108,"/size":36,"/vaddr":6442667052,"@id":"wcscmp"}

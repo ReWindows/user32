@@ -1,0 +1,12 @@
+{"/rva":669036,"/size":0,"/vaddr":6443119980,"@id":"??_C@_05ILIDNFKK@Ghost?$AA@"}
+{"/rva":28780,"/size":868,"/vaddr":6442479724,"@id":"CopyIcoCur"}
+{"/rva":355424,"/size":32,"/vaddr":6442806368,"@id":"GetGestureExtraArgs"}
+{"/rva":622352,"/size":64,"/vaddr":6443073296,"@id":"RegisterClassExA"}
+{"/rva":413968,"/size":192,"/vaddr":6442864912,"@id":"ReuseDDElParam"}
+{"/rva":213040,"/size":16,"/vaddr":6442663984,"@id":"SetCoalescableTimer"}
+{"/rva":618256,"/size":48,"/vaddr":6443069200,"@id":"UnregisterSuspendResumeNotification"}
+{"/rva":612880,"/size":144,"/vaddr":6443063824,"@id":"__ClientNoMemoryPopup"}
+{"/rva":166144,"/size":112,"/vaddr":6442617088,"@id":"__fnCOPYDATA"}
+{"/rva":655016,"/size":0,"/vaddr":6443105960,"@id":"__imp_NtUserSetWindowDisplayAffinity"}
+{"/rva":667072,"/size":0,"/vaddr":6443118016,"@id":"__sz_ext_ms_win_edputil_policy_l1_1_0_dll"}
+{"/rva":372096,"/size":348,"/vaddr":6442823040,"@id":"xxxCBHideListBoxWindow"}

@@ -1,0 +1,11 @@
+{"/rva":620736,"/size":240,"/vaddr":6443071680,"@id":"GetMenuItemInfoA"}
+{"/rva":67024,"/size":80,"/vaddr":6442517968,"@id":"IsWindowUnicode"}
+{"/rva":187240,"/size":500,"/vaddr":6442638184,"@id":"MDIAddSysMenu"}
+{"/rva":462912,"/size":208,"/vaddr":6442913856,"@id":"MLLine"}
+{"/rva":487788,"/size":132,"/vaddr":6442938732,"@id":"PciiFromHandle"}
+{"/rva":158640,"/size":132,"/vaddr":6442609584,"@id":"SendMessageCallbackW"}
+{"/rva":165472,"/size":32,"/vaddr":6442616416,"@id":"SetWindowCompositionAttributeStub"}
+{"/rva":654112,"/size":0,"/vaddr":6443105056,"@id":"__imp_NtUserCallTwoParam"}
+{"/rva":215680,"/size":32,"/vaddr":6442666624,"@id":"__imp_load_EdpSetSourceIsEnlightenedForClipboard"}
+{"/rva":771600,"/size":0,"/vaddr":6443222544,"@id":"gpac"}
+{"/rva":651792,"/size":0,"/vaddr":6443102736,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}

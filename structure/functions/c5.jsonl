@@ -1,0 +1,8 @@
+{"@id":"#ordinal2002","symbol_ids":["#ordinal2002","GetMagnificationInputTransform"]}
+{"@id":"DefFrameProcWorker","symbol_ids":["DefFrameProcWorker"]}
+{"@id":"IncGlobalAtomCount","symbol_ids":["IncGlobalAtomCount"]}
+{"@id":"MenuLoadWinTemplates","symbol_ids":["MenuLoadWinTemplates"]}
+{"@id":"NtUserSetClassWord","symbol_ids":["NtUserSetClassWord","SetClassWord"]}
+{"@id":"OpenKeyboardLayoutFileWorker","symbol_ids":["OpenKeyboardLayoutFileWorker"]}
+{"@id":"ValidateHwndNoRip","symbol_ids":["ValidateHwndNoRip"]}
+{"@id":"WinHelpA","symbol_ids":["WinHelpA"]}

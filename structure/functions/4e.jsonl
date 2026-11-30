@@ -1,0 +1,7 @@
+{"@id":"#ordinal2598","symbol_ids":["#ordinal2598","DisableDpiCursorScalingForProcess"]}
+{"@id":"DwmGetRemoteSessionOcclusionEvent","symbol_ids":["DwmGetRemoteSessionOcclusionEvent","NtUserDwmGetRemoteSessionOcclusionEvent"]}
+{"@id":"InitializeNtdllUserPfn","symbol_ids":["InitializeNtdllUserPfn"]}
+{"@id":"MLIchToXYPos","symbol_ids":["MLIchToXYPos"]}
+{"@id":"StringDuplicateW","symbol_ids":["StringDuplicateW"]}
+{"@id":"UserTextOutWInternal","symbol_ids":["UserTextOutWInternal"]}
+{"@id":"xxxLBSetCaret","symbol_ids":["xxxLBSetCaret"]}

@@ -1,0 +1,10 @@
+{"@id":"AppendToWindowsMenu","symbol_ids":["AppendToWindowsMenu"]}
+{"@id":"DesktopWndProcWorker","symbol_ids":["DesktopWndProcWorker"]}
+{"@id":"DestroyAcceleratorTable","symbol_ids":["DestroyAcceleratorTable"]}
+{"@id":"GetIconInfo","symbol_ids":["GetIconInfo"]}
+{"@id":"IsMouseInPointerEnabled","symbol_ids":["IsMouseInPointerEnabled","NtUserIsMouseInPointerEnabled"]}
+{"@id":"MLChar","symbol_ids":["MLChar"]}
+{"@id":"NtUserDiscardPointerFrameMessages","symbol_ids":["NtUserDiscardPointerFrameMessages","SkipPointerFrameMessages"]}
+{"@id":"NtUserWaitMessage","symbol_ids":["NtUserWaitMessage","WaitMessage"]}
+{"@id":"ThunkedMenuItemInfo","symbol_ids":["ThunkedMenuItemInfo"]}
+{"@id":"UnlinkTransaction","symbol_ids":["UnlinkTransaction"]}

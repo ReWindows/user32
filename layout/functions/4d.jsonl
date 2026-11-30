@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":70576,"/size":16,"@id":"DispatchMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168288,"/size":32,"@id":"DisplayConfigGetDeviceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437656,"/size":140,"@id":"ECMergeUndoInsertInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210992,"/size":16,"@id":"GetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211008,"/size":16,"@id":"GetGUIThreadInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490604,"/size":404,"@id":"InternalCreateDataHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181104,"/size":32,"@id":"RegisterTouchWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612352,"/size":64,"@id":"__ClientCopyDDEOut1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157312,"/size":96,"@id":"__fnINLPUAHDRAWMENU"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167904,"/size":208,"@id":"__xxxClientExpandStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505796,"/size":316,"@id":"xxxInvertLBItem"}

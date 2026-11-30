@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":35448,"/size":108,"@id":"ChangeDibColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121072,"/size":80,"@id":"CreateWindowStationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384704,"/size":96,"@id":"DlgDirListComboBoxW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197856,"/size":196,"@id":"DwmGetDxSharedSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9572,"/size":172,"@id":"ExtractIconFromICO"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211184,"/size":16,"@id":"GetMagnificationLensCtxInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77984,"/size":48,"@id":"MonitorFromRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9824,"/size":80,"@id":"SetScrollPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592900,"/size":88,"@id":"ShowWindowNoRepaint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414160,"/size":196,"@id":"UnpackDDElParam"}

@@ -1,0 +1,14 @@
+{"/rva":663456,"/size":0,"/vaddr":6443114400,"@id":"??_C@_0BJ@BIPOEMOA@ImmGetCompositionStringW?$AA@"}
+{"/rva":675840,"/size":0,"/vaddr":6443126784,"@id":"??_C@_1FE@FJLDELP@?$AAL?$AAo?$AAc?$AAa?$AAl?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?9?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?9?$AAD?$AAe?$AAs?$AAk?$AAt?$AAo?$AAp?$AAB@"}
+{"/rva":119548,"/size":756,"/vaddr":6442570492,"@id":"CommonCreateWindowStation"}
+{"/rva":154240,"/size":128,"/vaddr":6442605184,"@id":"GetThreadDpiAwarenessContext"}
+{"/rva":211712,"/size":16,"/vaddr":6442662656,"@id":"NtUserGetWindowDC"}
+{"/rva":179184,"/size":32,"/vaddr":6442630128,"@id":"SetCursorPos"}
+{"/rva":575056,"/size":80,"/vaddr":6443026000,"@id":"StaticWndProcA"}
+{"/rva":356444,"/size":100,"/vaddr":6442807388,"@id":"TransferGestureInfo"}
+{"/rva":180272,"/size":128,"/vaddr":6442631216,"@id":"__ClientImmLoadLayout"}
+{"/rva":650248,"/size":0,"/vaddr":6443101192,"@id":"__imp_CreateEllipticRgn"}
+{"/rva":652888,"/size":0,"/vaddr":6443103832,"@id":"__imp_CsrAllocateCaptureBuffer"}
+{"/rva":656328,"/size":0,"/vaddr":6443107272,"@id":"__imp_NtUserGetCursorInfo"}
+{"/rva":215584,"/size":32,"/vaddr":6442666528,"@id":"__imp_load_EdpSetEnterpriseIdForClipboard"}
+{"/rva":216224,"/size":0,"/vaddr":6442667168,"@id":"dummyImmGetImeInfoEx"}

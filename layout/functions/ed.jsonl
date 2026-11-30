@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":213072,"/size":16,"@id":"#ordinal2576"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405280,"/size":80,"@id":"CancelShutdown"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536144,"/size":48,"@id":"CascadeWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208992,"/size":32,"@id":"DefaultPostDispatchProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433996,"/size":76,"@id":"ECInOutReconversionMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":620528,"/size":64,"@id":"GetClassLongA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642556,"/size":136,"@id":"GetContextHelpId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195216,"/size":64,"@id":"GetDlgItemTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":634464,"/size":344,"@id":"GetDpiDepSysMetCacheMetricSlot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211104,"/size":16,"@id":"GetInternalWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212096,"/size":16,"@id":"InvalidateRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552048,"/size":872,"@id":"MB_DlgProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157536,"/size":48,"@id":"PostThreadMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":617808,"/size":112,"@id":"RealDrawCaption"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333980,"/size":68,"@id":"RepaintButton"}

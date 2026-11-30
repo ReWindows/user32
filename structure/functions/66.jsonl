@@ -1,0 +1,5 @@
+{"@id":"BNMultiExtent","symbol_ids":["BNMultiExtent"]}
+{"@id":"GetKeyboardLayout","symbol_ids":["GetKeyboardLayout"]}
+{"@id":"GetMenuItemInfoW","symbol_ids":["GetMenuItemInfoW"]}
+{"@id":"GetSystemModulePath","symbol_ids":["GetSystemModulePath"]}
+{"@id":"PackDDElParam","symbol_ids":["PackDDElParam"]}

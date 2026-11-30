@@ -1,0 +1,14 @@
+{"/rva":663120,"/size":0,"/vaddr":6443114064,"@id":"??_C@_0BB@BPOEGBEM@ImmSetOpenStatus?$AA@"}
+{"/rva":604800,"/size":32,"/vaddr":6443055744,"@id":"GetAwarenessFromDpiAwarenessContext"}
+{"/rva":175044,"/size":76,"/vaddr":6442625988,"@id":"GetParentDialog"}
+{"/rva":90336,"/size":1248,"/vaddr":6442541280,"@id":"RealGetSystemMetrics"}
+{"/rva":41552,"/size":208,"/vaddr":6442492496,"@id":"RegisterIMEClass"}
+{"/rva":356820,"/size":100,"/vaddr":6442807764,"@id":"ValidateMENUINFO"}
+{"/rva":652496,"/size":0,"/vaddr":6443103440,"@id":"__imp_NtQuerySystemInformation"}
+{"/rva":652552,"/size":0,"/vaddr":6443103496,"@id":"__imp_NtSetValueKey"}
+{"/rva":654632,"/size":0,"/vaddr":6443105576,"@id":"__imp_NtUserGetAtomName"}
+{"/rva":656312,"/size":0,"/vaddr":6443107256,"@id":"__imp_NtUserGetDCEx"}
+{"/rva":653496,"/size":0,"/vaddr":6443104440,"@id":"__imp_NtUserQueryDisplayConfig"}
+{"/rva":767984,"/size":0,"/vaddr":6443218928,"@id":"gfFirstThread"}
+{"/rva":216072,"/size":12,"/vaddr":6442667016,"@id":"memcmp"}
+{"/rva":182072,"/size":344,"/vaddr":6442633016,"@id":"xxxMDIDestroy"}
