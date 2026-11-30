@@ -1,6 +1,6 @@
-{"/rva":466304,"/size":272,"/vaddr":6442917248,"@id":"?ClRespExecuteAck@@YAHPEAUtagXACT_INFO@@I_J@Z"}
+{"/rva":466368,"/size":272,"/vaddr":6442917312,"@id":"?ClRespExecuteAck@@YAHPEAUtagXACT_INFO@@I_J@Z"}
 {"/rva":57436,"/size":0,"/vaddr":6442508380,"@id":"?GetWindowFrameMetricForDpiWithCompatFlags2@@YAHHIK@Z"}
-{"/rva":451636,"/size":196,"/vaddr":6442902580,"@id":"?MB_GetMaxButtonSize@@YAGPEAUHDC__@@I@Z"}
+{"/rva":451700,"/size":196,"/vaddr":6442902644,"@id":"?MB_GetMaxButtonSize@@YAGPEAUHDC__@@I@Z"}
 {"/rva":669568,"/size":0,"/vaddr":6443120512,"@id":"?pfnWowTask16SchedNotify@@3P6AKKK@ZEA"}
 {"/rva":173728,"/size":0,"/vaddr":6442624672,"@id":"CharPrevA"}
 {"/procedure_size":137,"/rva":149868,"/size":137,"/vaddr":6442600812,"@id":"CommonLoadMenu"}
@@ -9,8 +9,8 @@
 {"/procedure_size":129,"/rva":108648,"/size":129,"/vaddr":6442559592,"@id":"LoadAndSendWatermarkStrings"}
 {"/rva":201568,"/size":16,"/vaddr":6442652512,"@id":"NtUserGetWindowMinimizeRect"}
 {"/rva":202288,"/size":16,"/vaddr":6442653232,"@id":"OpenThreadDesktop"}
-{"/procedure_size":507,"/rva":514884,"/size":507,"/vaddr":6442965828,"@id":"SdcCompat::ConvertDisplayConfigToInternalPaths"}
-{"/rva":504528,"/size":96,"/vaddr":6442955472,"@id":"__fnKEYBOARDCORRECTIONCALLOUT"}
+{"/procedure_size":507,"/rva":514948,"/size":507,"/vaddr":6442965892,"@id":"SdcCompat::ConvertDisplayConfigToInternalPaths"}
+{"/rva":504592,"/size":96,"/vaddr":6442955536,"@id":"__fnKEYBOARDCORRECTIONCALLOUT"}
 {"/rva":540424,"/size":0,"/vaddr":6442991368,"@id":"__imp_AddAtomW"}
 {"/rva":540600,"/size":0,"/vaddr":6442991544,"@id":"__imp_CloseHandle"}
 {"/rva":541760,"/size":0,"/vaddr":6442992704,"@id":"__imp_EventWrite"}
@@ -21,4 +21,4 @@
 {"/rva":544360,"/size":0,"/vaddr":6442995304,"@id":"__imp_NtUserSetWindowsHookAW"}
 {"/rva":700464,"/size":0,"/vaddr":6443151408,"@id":"__imp_PowerUnregisterSuspendResumeNotification"}
 {"/rva":540520,"/size":0,"/vaddr":6442991464,"@id":"api-ms-win-core-errorhandling-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":600784,"/size":0,"/vaddr":6443051728,"@id":"api-ms-win-power-base-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":600792,"/size":0,"/vaddr":6443051736,"@id":"api-ms-win-power-base-l1-1-0_NULL_THUNK_DATA_DLN"}

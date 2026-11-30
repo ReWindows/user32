@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":435672,"/size":200,"@id":"?LBPage@@YAHPEAUtagLBIV@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435736,"/size":200,"@id":"?LBPage@@YAHPEAUtagLBIV@@HH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113952,"/size":199,"@id":"?_MonitorFromWindowInternal@@YAPEAUtagMONITOR@@PEAUtagWND@@KH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200272,"/size":16,"@id":"EnableMouseInPointer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508960,"/size":128,"@id":"GetClassWOWWords"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509024,"/size":128,"@id":"GetClassWOWWords"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200624,"/size":16,"@id":"GetComboBoxInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210640,"/size":28,"@id":"GetSystemMetricsForDpi$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210704,"/size":28,"@id":"GetSystemMetricsForDpi$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201712,"/size":16,"@id":"InheritWindowMonitor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202032,"/size":16,"@id":"IsTopLevelWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136304,"/size":160,"@id":"MBToWCSExt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202768,"/size":16,"@id":"NtUserSendInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203104,"/size":16,"@id":"NtUserSetFocus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527956,"/size":172,"@id":"SizeBoxHwnd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528020,"/size":172,"@id":"SizeBoxHwnd"}

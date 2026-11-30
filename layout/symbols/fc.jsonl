@@ -1,7 +1,7 @@
-{"/rva":353768,"/size":132,"/vaddr":6442804712,"@id":"?ECMergeUndoInsertInfo@@YAXPEAUtagUNDO@@KK@Z"}
-{"/rva":511920,"/size":80,"/vaddr":6442962864,"@id":"AppendMenuA"}
+{"/rva":353832,"/size":132,"/vaddr":6442804776,"@id":"?ECMergeUndoInsertInfo@@YAXPEAUtagUNDO@@KK@Z"}
+{"/rva":511984,"/size":80,"/vaddr":6442962928,"@id":"AppendMenuA"}
 {"/rva":172416,"/size":16,"/vaddr":6442623360,"@id":"DestroyCaret"}
-{"/rva":300992,"/size":80,"/vaddr":6442751936,"@id":"GetPointerPenInfo"}
+{"/rva":301056,"/size":80,"/vaddr":6442752000,"@id":"GetPointerPenInfo"}
 {"/rva":201792,"/size":0,"/vaddr":6442652736,"@id":"InitializeTouchInjection"}
 {"/rva":200976,"/size":16,"/vaddr":6442651920,"@id":"NtUserMagGetContextInformation"}
 {"/procedure_size":1255,"/rva":91296,"/size":1255,"/vaddr":6442542240,"@id":"RegisterClassExWOWW"}

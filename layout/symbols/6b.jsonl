@@ -1,6 +1,6 @@
 {"/rva":195436,"/size":0,"/vaddr":6442646380,"@id":"?RepaintButton@@YAXPEAUtagBUTN@@@Z"}
-{"/rva":454644,"/size":92,"/vaddr":6442905588,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
-{"/rva":496672,"/size":16,"/vaddr":6442947616,"@id":"?WOWCleanup@@YAHPEAXK@Z"}
+{"/rva":454708,"/size":92,"/vaddr":6442905652,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/rva":496736,"/size":16,"/vaddr":6442947680,"@id":"?WOWCleanup@@YAHPEAXK@Z"}
 {"/rva":182380,"/size":0,"/vaddr":6442633324,"@id":"?xxxMDINext@@YAXPEAUtagWND@@0H@Z"}
 {"/rva":100080,"/size":144,"/vaddr":6442551024,"@id":"CreateWindowExA"}
 {"/rva":168096,"/size":16,"/vaddr":6442619040,"@id":"EnableWindow"}
@@ -12,7 +12,7 @@
 {"/rva":202304,"/size":0,"/vaddr":6442653248,"@id":"NtUserPaintMenuBar"}
 {"/rva":203392,"/size":0,"/vaddr":6442654336,"@id":"NtUserSetThreadInputBlocked"}
 {"/rva":203424,"/size":0,"/vaddr":6442654368,"@id":"NtUserSetWindowBand"}
-{"/rva":525184,"/size":816,"/vaddr":6442976128,"@id":"RealDrawFrameControl"}
+{"/rva":525248,"/size":816,"/vaddr":6442976192,"@id":"RealDrawFrameControl"}
 {"/procedure_size":176,"/rva":112248,"/size":176,"/vaddr":6442563192,"@id":"RepositionRect"}
 {"/rva":203488,"/size":16,"/vaddr":6442654432,"@id":"SetWindowPlacement"}
 {"/rva":87104,"/size":208,"/vaddr":6442538048,"@id":"__ClientLoadImage"}

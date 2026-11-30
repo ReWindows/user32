@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":201264,"/size":16,"@id":"#ordinal2541"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199856,"/size":16,"@id":"#ordinal2550"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320416,"/size":396,"@id":"?InitiateEnumerationProc@@YAHPEAUHWND__@@PEAUtagINIT_ENUM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320480,"/size":396,"@id":"?InitiateEnumerationProc@@YAHPEAUHWND__@@PEAUtagINIT_ENUM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29364,"/size":537,"@id":"?UserCallDlgProcCheckWow@@YAHPEAU_ACTIVATION_CONTEXT@@P6A_JPEAUHWND__@@I_K_J@Z1W4_WM_VALUE@@23PEAXPEA_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424692,"/size":344,"@id":"?xxxLBoxCtlScroll@@YAXPEAUtagLBIV@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297232,"/size":128,"@id":"CloseGestureInfoHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424756,"/size":344,"@id":"?xxxLBoxCtlScroll@@YAXPEAUtagLBIV@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297296,"/size":128,"@id":"CloseGestureInfoHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156256,"/size":72,"@id":"DeferWindowPos"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170224,"/size":180,"@id":"ExitWindowsEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198656,"/size":32,"@id":"GetUpdatedClipboardFormats"}

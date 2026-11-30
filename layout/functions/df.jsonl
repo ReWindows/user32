@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":298380,"/size":124,"@id":"?CallNaturalInputHandler@@YA_JPEAUHWND__@@I_K_JH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298444,"/size":124,"@id":"?CallNaturalInputHandler@@YA_JPEAUHWND__@@I_K_JH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134144,"/size":16,"@id":"?RealSetScrollInfo@@YAHPEAUHWND__@@HPEBUtagSCROLLINFO@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":392868,"/size":184,"@id":"?SLPaste@@YAXPEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512048,"/size":48,"@id":"BroadcastSystemMessageExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512688,"/size":288,"@id":"GetRawInputDeviceInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":392932,"/size":184,"@id":"?SLPaste@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512112,"/size":48,"@id":"BroadcastSystemMessageExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512752,"/size":288,"@id":"GetRawInputDeviceInfoA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154016,"/size":48,"@id":"InvertRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509984,"/size":32,"@id":"UnregisterTouchWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510048,"/size":32,"@id":"UnregisterTouchWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169808,"/size":80,"@id":"__fnHkINLPCBTACTIVATESTRUCT"}

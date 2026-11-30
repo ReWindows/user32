@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":4352,"/size":62,"@id":"?CvtDec@@YAXHPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151836,"/size":327,"@id":"?InternalEnumProps@@YAHPEAUHWND__@@P6AH0PEBGPEAX@Z_JI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23584,"/size":256,"@id":"?SendRegisterMessageToClass@@YAXGIGPEAUHWND__@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497072,"/size":160,"@id":"ChildWindowFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497136,"/size":160,"@id":"ChildWindowFromPoint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202720,"/size":16,"@id":"NtUserReportInertia"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147504,"/size":144,"@id":"RemovePropW"}

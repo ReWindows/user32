@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":295792,"/size":48,"@id":"#ordinal2526"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295856,"/size":48,"@id":"#ordinal2526"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135904,"/size":304,"@id":"#ordinal2574"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339916,"/size":208,"@id":"?ECEnableDisableIME@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339980,"/size":208,"@id":"?ECEnableDisableIME@@YAXPEAUtagED@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173840,"/size":16,"@id":"MITRegisterManipulationThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204000,"/size":16,"@id":"NtUserWindowFromDC"}

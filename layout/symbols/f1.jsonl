@@ -1,11 +1,11 @@
 {"/rva":557584,"/size":0,"/vaddr":6443008528,"@id":"??_C@_1CG@OGNFGGLN@?$AAk?$AAe?$AAy?$AAb?$AAo?$AAa?$AAr?$AAd?$AAl?$AAa?$AAy?$AAo?$AAu?$AAt?$AA?4?$AAi?$AAn?$AAi?$AA?$AA@"}
 {"/rva":192848,"/size":0,"/vaddr":6442643792,"@id":"?ConvertMemHandle@@YAPEAXPEAXI@Z"}
-{"/rva":448708,"/size":384,"/vaddr":6442899652,"@id":"?LogMessageBox@@YAHPEAU_ERROR_ELEMENT@@@Z"}
+{"/rva":448772,"/size":384,"/vaddr":6442899716,"@id":"?LogMessageBox@@YAHPEAU_ERROR_ELEMENT@@@Z"}
 {"/rva":159764,"/size":156,"/vaddr":6442610708,"@id":"?SetWindowsHookExAW@@YAPEAUHHOOK__@@HP6A_JH_K_J@ZPEAUHINSTANCE__@@KK@Z"}
-{"/rva":322480,"/size":256,"/vaddr":6442773424,"@id":"DdeConnect"}
-{"/rva":493728,"/size":16,"/vaddr":6442944672,"@id":"IsCharAlphaNumericAStub"}
+{"/rva":322544,"/size":256,"/vaddr":6442773488,"@id":"DdeConnect"}
+{"/rva":493792,"/size":16,"/vaddr":6442944736,"@id":"IsCharAlphaNumericAStub"}
 {"/rva":202544,"/size":16,"/vaddr":6442653488,"@id":"RegisterPointerDeviceNotifications"}
-{"/rva":518976,"/size":528,"/vaddr":6442969920,"@id":"SetDisplayConfig"}
+{"/rva":519040,"/size":528,"/vaddr":6442969984,"@id":"SetDisplayConfig"}
 {"/rva":151552,"/size":32,"/vaddr":6442602496,"@id":"SetTimer"}
 {"/rva":204016,"/size":16,"/vaddr":6442654960,"@id":"WindowFromPhysicalPoint"}
 {"/rva":539416,"/size":0,"/vaddr":6442990360,"@id":"__imp_GetMapMode"}

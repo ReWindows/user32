@@ -1,5 +1,5 @@
 {"/rva":128432,"/size":0,"/vaddr":6442579376,"@id":"?RealSystemParametersInfoA@@YAHIIPEAXI@Z"}
-{"/rva":418788,"/size":468,"/vaddr":6442869732,"@id":"?xxxLBDrawLBItem@@YAXPEAUtagLBIV@@HPEAUtagRECT@@HPEAUHBRUSH__@@@Z"}
+{"/rva":418852,"/size":468,"/vaddr":6442869796,"@id":"?xxxLBDrawLBItem@@YAXPEAUtagLBIV@@HPEAUtagRECT@@HPEAUHBRUSH__@@@Z"}
 {"/rva":201904,"/size":16,"/vaddr":6442652848,"@id":"NtUserInteractiveControlQueryUsage"}
 {"/rva":203728,"/size":16,"/vaddr":6442654672,"@id":"TrackMouseEvent"}
 {"/rva":114208,"/size":1424,"/vaddr":6442565152,"@id":"_MonitorFromRect"}

@@ -1,11 +1,11 @@
-{"/rva":305840,"/size":176,"/vaddr":6442756784,"@id":"?ComboBoxWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/rva":400340,"/size":388,"/vaddr":6442851284,"@id":"?CopyDDEData@@YAPEAXPEAXH@Z"}
+{"/rva":305904,"/size":176,"/vaddr":6442756848,"@id":"?ComboBoxWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":400404,"/size":388,"/vaddr":6442851348,"@id":"?CopyDDEData@@YAPEAXPEAXH@Z"}
 {"/rva":62964,"/size":48,"/vaddr":6442513908,"@id":"?GetIcoCurBpp@@YAKI@Z"}
 {"/rva":182308,"/size":0,"/vaddr":6442633252,"@id":"?MDIRemoveSysMenu@@YAHPEAUHMENU__@@PEAUHWND__@@@Z"}
-{"/rva":368200,"/size":684,"/vaddr":6442819144,"@id":"?MLDeleteText@@YAKPEAUtagED@@@Z"}
+{"/rva":368264,"/size":684,"/vaddr":6442819208,"@id":"?MLDeleteText@@YAKPEAUtagED@@@Z"}
 {"/rva":118604,"/size":204,"/vaddr":6442569548,"@id":"?ScaleDPIRect@@YAXPEAUtagRECT@@0GGUtagPOINT@@1@Z"}
 {"/rva":667736,"/size":0,"/vaddr":6443118680,"@id":"?gfLogonProcess@@3HA"}
-{"/rva":315744,"/size":192,"/vaddr":6442766688,"@id":"?xxxPressButton@@YAXPEAUtagCBox@@H@Z"}
+{"/rva":315808,"/size":192,"/vaddr":6442766752,"@id":"?xxxPressButton@@YAXPEAUtagCBox@@H@Z"}
 {"/rva":203360,"/size":0,"/vaddr":6442654304,"@id":"NtUserSetSystemMenu"}
 {"/rva":152176,"/size":64,"/vaddr":6442603120,"@id":"RegisterWindowMessageW"}
 {"/rva":129296,"/size":320,"/vaddr":6442580240,"@id":"SystemParametersInfoW"}

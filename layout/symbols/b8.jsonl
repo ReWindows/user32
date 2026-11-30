@@ -2,9 +2,9 @@
 {"/rva":555360,"/size":0,"/vaddr":6443006304,"@id":"??_C@_0BM@EBPEEMIC@CtfImmDispatchDefImeMessage?$AA@"}
 {"/rva":191408,"/size":0,"/vaddr":6442642352,"@id":"?ButtonWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
 {"/rva":176788,"/size":0,"/vaddr":6442627732,"@id":"?DefMDIChildProcWorker@@YA_JPEAUHWND__@@I_K_JH@Z"}
-{"/rva":412136,"/size":192,"/vaddr":6442863080,"@id":"?xxxLBResetContent@@YAHPEAUtagLBIV@@@Z"}
+{"/rva":412200,"/size":192,"/vaddr":6442863144,"@id":"?xxxLBResetContent@@YAHPEAUtagLBIV@@@Z"}
 {"/rva":198688,"/size":0,"/vaddr":6442649632,"@id":"AddClipboardFormatListener"}
-{"/procedure_size":21,"/rva":403176,"/size":21,"/vaddr":6442854120,"@id":"DdeGetData$filt$0"}
+{"/procedure_size":21,"/rva":403240,"/size":21,"/vaddr":6442854184,"@id":"DdeGetData$filt$0"}
 {"/procedure_size":656,"/rva":175488,"/size":656,"/vaddr":6442626432,"@id":"DialogBox2"}
 {"/procedure_size":543,"/rva":52720,"/size":543,"/vaddr":6442503664,"@id":"EnumWindowsWorker"}
 {"/rva":25264,"/size":120,"/vaddr":6442476208,"@id":"GetScrollInfo"}
@@ -12,9 +12,9 @@
 {"/rva":200784,"/size":16,"/vaddr":6442651728,"@id":"NtUserGetGUIThreadInfo"}
 {"/rva":202480,"/size":0,"/vaddr":6442653424,"@id":"NtUserRegisterBSDRWindow"}
 {"/rva":203280,"/size":16,"/vaddr":6442654224,"@id":"NtUserSetPrecisionTouchPadConfiguration"}
-{"/rva":528464,"/size":208,"/vaddr":6442979408,"@id":"PSMGetTextExtent"}
+{"/rva":528528,"/size":208,"/vaddr":6442979472,"@id":"PSMGetTextExtent"}
 {"/rva":170848,"/size":192,"/vaddr":6442621792,"@id":"RegisterUserApiHook"}
-{"/rva":503808,"/size":80,"/vaddr":6442954752,"@id":"__fnINLPDELETEITEMSTRUCT"}
+{"/rva":503872,"/size":80,"/vaddr":6442954816,"@id":"__fnINLPDELETEITEMSTRUCT"}
 {"/rva":546272,"/size":0,"/vaddr":6442997216,"@id":"__imp_NtUserGetClipCursor"}
 {"/rva":545928,"/size":0,"/vaddr":6442996872,"@id":"__imp_NtUserGetRawInputData"}
 {"/rva":545152,"/size":0,"/vaddr":6442996096,"@id":"__imp_NtUserSetActiveWindow"}

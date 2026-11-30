@@ -1,8 +1,8 @@
-{"/rva":508544,"/size":0,"/vaddr":6442959488,"@id":"?fnINPAINTCLIPBRD@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
+{"/rva":508608,"/size":0,"/vaddr":6442959552,"@id":"?fnINPAINTCLIPBRD@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
 {"/rva":668160,"/size":0,"/vaddr":6443119104,"@id":"?gcsMPH@@3U_RTL_CRITICAL_SECTION@@A"}
 {"/rva":30064,"/size":1772,"/vaddr":6442481008,"@id":"DefDlgProcWorker"}
 {"/rva":196720,"/size":108,"/vaddr":6442647664,"@id":"DestroyReasons"}
-{"/rva":302912,"/size":240,"/vaddr":6442753856,"@id":"DialogBoxParamA"}
+{"/rva":302976,"/size":240,"/vaddr":6442753920,"@id":"DialogBoxParamA"}
 {"/rva":147312,"/size":32,"/vaddr":6442598256,"@id":"GetDC"}
 {"/rva":134688,"/size":240,"/vaddr":6442585632,"@id":"GetDlgCtrlID"}
 {"/procedure_size":83,"/rva":59656,"/size":83,"/vaddr":6442510600,"@id":"GetResizeBorderWidthForDpiWithAppCompat2"}
@@ -10,7 +10,7 @@
 {"/rva":200448,"/size":16,"/vaddr":6442651392,"@id":"NtUserExcludeUpdateRgn"}
 {"/rva":203744,"/size":0,"/vaddr":6442654688,"@id":"NtUserTrackPopupMenuEx"}
 {"/rva":202368,"/size":16,"/vaddr":6442653312,"@id":"PrintWindow"}
-{"/procedure_size":21,"/rva":212144,"/size":21,"/vaddr":6442663088,"@id":"RegisterDeviceNotificationW$filt$0"}
+{"/procedure_size":21,"/rva":212208,"/size":21,"/vaddr":6442663152,"@id":"RegisterDeviceNotificationW$filt$0"}
 {"/rva":24384,"/size":160,"/vaddr":6442475328,"@id":"SystemParametersInfoForDpi"}
 {"/rva":543744,"/size":0,"/vaddr":6442994688,"@id":"__imp_NtRIMObserveNextInput"}
 {"/rva":545368,"/size":0,"/vaddr":6442996312,"@id":"__imp_NtUserPromotePointer"}

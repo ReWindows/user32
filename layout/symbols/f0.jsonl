@@ -1,8 +1,8 @@
-{"/rva":335196,"/size":704,"/vaddr":6442786140,"@id":"?GetDialogDpiScaledSize@@YAHPEAUtagWND@@IPEAUtagSIZE@@@Z"}
-{"/rva":365424,"/size":1648,"/vaddr":6442816368,"@id":"?MLBuildchLines@@YAXPEAUtagED@@KHHPEAJ1@Z"}
+{"/rva":335260,"/size":704,"/vaddr":6442786204,"@id":"?GetDialogDpiScaledSize@@YAHPEAUtagWND@@IPEAUtagSIZE@@@Z"}
+{"/rva":365488,"/size":1648,"/vaddr":6442816432,"@id":"?MLBuildchLines@@YAXPEAUtagED@@KHHPEAJ1@Z"}
 {"/rva":29904,"/size":80,"/vaddr":6442480848,"@id":"?SetThreadDpiAwarenessContextFromWindow@@YAKPEAUHWND__@@@Z"}
 {"/rva":667960,"/size":0,"/vaddr":6443118904,"@id":"?pdiLocal@@3PEAUtagDESKTOPINFO@@EA"}
-{"/rva":484048,"/size":192,"/vaddr":6442934992,"@id":"GetScrollRange"}
+{"/rva":484112,"/size":192,"/vaddr":6442935056,"@id":"GetScrollRange"}
 {"/rva":173344,"/size":48,"/vaddr":6442624288,"@id":"LoadRemoteFonts"}
 {"/rva":125840,"/size":160,"/vaddr":6442576784,"@id":"MsgWaitForMultipleObjects"}
 {"/rva":202000,"/size":16,"/vaddr":6442652944,"@id":"NtUserIsNonClientDpiScalingEnabled"}

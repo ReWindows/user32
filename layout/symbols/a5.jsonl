@@ -1,11 +1,11 @@
 {"/rva":173696,"/size":0,"/vaddr":6442624640,"@id":"#ordinal2561"}
 {"/rva":199648,"/size":0,"/vaddr":6442650592,"@id":"#ordinal2708"}
 {"/rva":195932,"/size":0,"/vaddr":6442646876,"@id":"?BuildUserDefinedReasonArray@@YAHPEAU_REASONDATA@@PEAUHKEY__@@HH@Z"}
-{"/rva":351452,"/size":1088,"/vaddr":6442802396,"@id":"?ECInsertText@@YAHPEAUtagED@@PEADPEAK@Z"}
+{"/rva":351516,"/size":1088,"/vaddr":6442802460,"@id":"?ECInsertText@@YAHPEAUtagED@@PEADPEAK@Z"}
 {"/rva":667976,"/size":0,"/vaddr":6443118920,"@id":"?gfForcedDialogsDpiScaling@@3HA"}
-{"/rva":431280,"/size":192,"/vaddr":6442882224,"@id":"?xxxLbInsertFile@@YAHPEAUtagLBIV@@PEAG@Z"}
+{"/rva":431344,"/size":192,"/vaddr":6442882288,"@id":"?xxxLbInsertFile@@YAHPEAUtagLBIV@@PEAG@Z"}
 {"/rva":7328,"/size":128,"/vaddr":6442458272,"@id":"GetDPIServerInfo"}
-{"/rva":463936,"/size":16,"/vaddr":6442914880,"@id":"RIMEnableMonitorMappingForDevice"}
+{"/rva":464000,"/size":16,"/vaddr":6442914944,"@id":"RIMEnableMonitorMappingForDevice"}
 {"/rva":149696,"/size":112,"/vaddr":6442600640,"@id":"__ClientLoadMenu"}
 {"/rva":631288,"/size":0,"/vaddr":6443082232,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l1-1-0"}
 {"/rva":543576,"/size":0,"/vaddr":6442994520,"@id":"__imp_NtMITSynthesizeTouchInput"}
@@ -13,4 +13,4 @@
 {"/rva":543128,"/size":0,"/vaddr":6442994072,"@id":"__imp_NtUserProcessConnect"}
 {"/rva":541104,"/size":0,"/vaddr":6442992048,"@id":"__imp_SearchPathW"}
 {"/rva":663600,"/size":0,"/vaddr":6443114544,"@id":"guah"}
-{"/rva":601728,"/size":0,"/vaddr":6443052672,"@id":"api-ms-win-power-setting-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":601736,"/size":0,"/vaddr":6443052680,"@id":"api-ms-win-power-setting-l1-1-0_NULL_THUNK_DATA_DLB"}

@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":352728,"/size":72,"@id":"?ECIsDBCSLeadByte@@YAHPEAUtagED@@E@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352792,"/size":72,"@id":"?ECIsDBCSLeadByte@@YAHPEAUtagED@@E@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27404,"/size":819,"@id":"?ImeSetContextHandler@@YA_JPEAUtagIMEUI@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526488,"/size":360,"@id":"?UserIsFELineBreakEnd@@YAHG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526552,"/size":360,"@id":"?UserIsFELineBreakEnd@@YAHG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174864,"/size":144,"@id":"DialogBoxParamW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131904,"/size":448,"@id":"EnumDisplayDevicesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201104,"/size":16,"@id":"GetPointerDeviceCursors"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202624,"/size":16,"@id":"NtUserRegisterTasklist"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493824,"/size":16,"@id":"RemoveClipboardFormatListener"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502784,"/size":112,"@id":"__fnGESTURE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493888,"/size":16,"@id":"RemoveClipboardFormatListener"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502848,"/size":112,"@id":"__fnGESTURE"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156016,"/size":80,"@id":"__xxxClientAllocWindowClassExtraBytes"}

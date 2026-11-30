@@ -1,11 +1,11 @@
 {"/rva":562368,"/size":0,"/vaddr":6443013312,"@id":"??_C@_1BI@MGHGDDLM@?$AAU?$AAs?$AAe?$AAr?$AAD?$AAe?$AAf?$AAi?$AAn?$AAe?$AAd?$AA?$AA@"}
-{"/rva":467376,"/size":420,"/vaddr":6442918320,"@id":"?ClRespUnadviseAck@@YAHPEAUtagXACT_INFO@@I_J@Z"}
-{"/rva":329812,"/size":212,"/vaddr":6442780756,"@id":"?DumpDDEMessage@@YAXHI_J@Z"}
+{"/rva":467440,"/size":420,"/vaddr":6442918384,"@id":"?ClRespUnadviseAck@@YAHPEAUtagXACT_INFO@@I_J@Z"}
+{"/rva":329876,"/size":212,"/vaddr":6442780820,"@id":"?DumpDDEMessage@@YAXHI_J@Z"}
 {"/rva":23080,"/size":104,"/vaddr":6442474024,"@id":"?ImeSetImc@@YAXPEAUtagIMEUI@@PEAUHIMC__@@@Z"}
 {"/rva":101632,"/size":240,"/vaddr":6442552576,"@id":"?LoadPreloadKeyboardLayouts@@YAXXZ"}
 {"/rva":177792,"/size":0,"/vaddr":6442628736,"@id":"?MDIClientWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
-{"/rva":373916,"/size":64,"/vaddr":6442824860,"@id":"?MLIchToYPos@@YAHPEAUtagED@@KH@Z"}
-{"/rva":325856,"/size":304,"/vaddr":6442776800,"@id":"?TabTextOut@@YAJPEAUHDC__@@HHPEBGHHPEBHHHH@Z"}
+{"/rva":373980,"/size":64,"/vaddr":6442824924,"@id":"?MLIchToYPos@@YAHPEAUtagED@@KH@Z"}
+{"/rva":325920,"/size":304,"/vaddr":6442776864,"@id":"?TabTextOut@@YAJPEAUHDC__@@HHPEBGHHPEBHHHH@Z"}
 {"/rva":669544,"/size":0,"/vaddr":6443120488,"@id":"?gpfnOLERevokeDD@@3P6A_JXZEA"}
 {"/rva":201120,"/size":0,"/vaddr":6442652064,"@id":"GetPointerDeviceProperties"}
 {"/rva":109776,"/size":32,"/vaddr":6442560720,"@id":"LoadKeyboardLayoutW"}

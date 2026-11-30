@@ -1,5 +1,5 @@
 {"/rva":168536,"/size":200,"/vaddr":6442619480,"@id":"?CommonCreateDesktop@@YAPEAUHDESK__@@PEAU_UNICODE_STRING@@0PEAU_devicemodeW@@KKPEAU_SECURITY_ATTRIBUTES@@K@Z"}
-{"/rva":524092,"/size":232,"/vaddr":6442975036,"@id":"?FlipUserTextOutW@@YAHPEAUHDC__@@HHPEBGH@Z"}
+{"/rva":524156,"/size":232,"/vaddr":6442975100,"@id":"?FlipUserTextOutW@@YAHPEAUHDC__@@HHPEBGH@Z"}
 {"/rva":106004,"/size":120,"/vaddr":6442556948,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
 {"/rva":31836,"/size":0,"/vaddr":6442482780,"@id":"?ValidateDialogPwnd@@YAHPEAUtagWND@@@Z"}
 {"/rva":665480,"/size":0,"/vaddr":6443116424,"@id":"?pfnLocalAlloc@@3P6APEAXIIPEAX@ZEA"}

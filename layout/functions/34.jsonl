@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":203136,"/size":16,"@id":"#ordinal2592"}
-{"/cfg_edges":[],"/instructions":[],"/rva":287136,"/size":144,"@id":"?ButtonWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287200,"/size":144,"@id":"?ButtonWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168136,"/size":88,"@id":"?GetParentDialog@@YAPEAUtagWND@@PEAU1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403484,"/size":136,"@id":"?HelpMenu@@YAIPEAUHWND__@@PEAUtagPOINT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403548,"/size":136,"@id":"?HelpMenu@@YAIPEAUHWND__@@PEAUtagPOINT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169008,"/size":48,"@id":"EnumDesktopWindows"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200576,"/size":16,"@id":"GetCaretPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502560,"/size":80,"@id":"__ClientWOWTask16SchedNotify"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502624,"/size":80,"@id":"__ClientWOWTask16SchedNotify"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205103,"/size":12,"@id":"__imp_load_EdpGetContextForWindow"}

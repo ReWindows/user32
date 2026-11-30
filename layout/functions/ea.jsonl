@@ -4,6 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":54372,"/size":80,"@id":"GetDpiDependentMetric"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201568,"/size":16,"@id":"GetWindowMinimizeRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131520,"/size":336,"@id":"IsWindowArranged"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498432,"/size":32,"@id":"NotifyOverlayWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498496,"/size":32,"@id":"NotifyOverlayWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188016,"/size":96,"@id":"__ClientGetTextExtentPointW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503072,"/size":80,"@id":"__fnHkINLPRECT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503136,"/size":80,"@id":"__fnHkINLPRECT"}

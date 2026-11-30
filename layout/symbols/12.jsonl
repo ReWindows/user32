@@ -1,9 +1,9 @@
 {"/rva":6400,"/size":0,"/vaddr":6442457344,"@id":"#ordinal2560"}
 {"/rva":565232,"/size":0,"/vaddr":6443016176,"@id":"??_C@_1GG@FCJPCINB@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi?$AAe?$AAs?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd@"}
-{"/rva":288884,"/size":268,"/vaddr":6442739828,"@id":"?xxxBNOwnerDraw@@YAXPEAUtagBUTN@@PEAUHDC__@@I@Z"}
+{"/rva":288948,"/size":268,"/vaddr":6442739892,"@id":"?xxxBNOwnerDraw@@YAXPEAUtagBUTN@@PEAUHDC__@@I@Z"}
 {"/rva":166896,"/size":16,"/vaddr":6442617840,"@id":"EndDeferWindowPos"}
 {"/rva":202208,"/size":0,"/vaddr":6442653152,"@id":"MITGetCursorUpdateHandlee"}
-{"/rva":300192,"/size":128,"/vaddr":6442751136,"@id":"MenuWindowProcA"}
+{"/rva":300256,"/size":128,"/vaddr":6442751200,"@id":"MenuWindowProcA"}
 {"/rva":199744,"/size":16,"/vaddr":6442650688,"@id":"NtUserCheckProcessSession"}
 {"/rva":200176,"/size":16,"/vaddr":6442651120,"@id":"NtUserDwmGetRemoteSessionOcclusionState"}
 {"/rva":198576,"/size":32,"/vaddr":6442649520,"@id":"PrivateRegisterICSProc"}

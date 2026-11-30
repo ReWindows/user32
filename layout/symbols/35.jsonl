@@ -1,11 +1,11 @@
 {"/rva":553984,"/size":0,"/vaddr":6443004928,"@id":"??_C@_1O@KFLILLAF@?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?$AA@"}
 {"/rva":77444,"/size":300,"/vaddr":6442528388,"@id":"?CliGetImeHotKeysFromRegistry@@YAHXZ"}
-{"/rva":390948,"/size":160,"/vaddr":6442841892,"@id":"?SLKillFocus@@YAXPEAUtagED@@PEAUHWND__@@@Z"}
+{"/rva":391012,"/size":160,"/vaddr":6442841956,"@id":"?SLKillFocus@@YAXPEAUtagED@@PEAUHWND__@@@Z"}
 {"/procedure_size":268,"/rva":155456,"/size":268,"/vaddr":6442606400,"@id":"ChangeDispSettingsNotificationW"}
-{"/procedure_size":21,"/rva":209973,"/size":21,"/vaddr":6442660917,"@id":"GetWindowLongA$filt$0"}
-{"/rva":464336,"/size":16,"/vaddr":6442915280,"@id":"MITSetManipulationInputTarget"}
+{"/procedure_size":21,"/rva":210037,"/size":21,"/vaddr":6442660981,"@id":"GetWindowLongA$filt$0"}
+{"/rva":464400,"/size":16,"/vaddr":6442915344,"@id":"MITSetManipulationInputTarget"}
 {"/rva":203312,"/size":0,"/vaddr":6442654256,"@id":"NtUserSetProcessRestrictionExemption"}
-{"/rva":398688,"/size":416,"/vaddr":6442849632,"@id":"PrivateExtractIconExW"}
+{"/rva":398752,"/size":416,"/vaddr":6442849696,"@id":"PrivateExtractIconExW"}
 {"/rva":72832,"/size":240,"/vaddr":6442523776,"@id":"User32InitializeImmEntryTable"}
 {"/rva":540496,"/size":0,"/vaddr":6442991440,"@id":"__imp_GetLastError"}
 {"/rva":540720,"/size":0,"/vaddr":6442991664,"@id":"__imp_GlobalHandle"}

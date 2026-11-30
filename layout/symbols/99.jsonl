@@ -1,10 +1,10 @@
 {"/rva":555512,"/size":0,"/vaddr":6443006456,"@id":"??_C@_0BJ@ONKIJFKB@ImmSetCompositionStringW?$AA@"}
-{"/rva":523356,"/size":296,"/vaddr":6442974300,"@id":"?DrawIt@@YAHPEAUHDC__@@PEAUtagRECT@@IG@Z"}
-{"/rva":404340,"/size":284,"/vaddr":6442855284,"@id":"?InternalDdeQueryString@@YAKKPEAUHSZ__@@PEAXKH@Z"}
+{"/rva":523420,"/size":296,"/vaddr":6442974364,"@id":"?DrawIt@@YAHPEAUHDC__@@PEAUtagRECT@@IG@Z"}
+{"/rva":404404,"/size":284,"/vaddr":6442855348,"@id":"?InternalDdeQueryString@@YAKKPEAUHSZ__@@PEAXKH@Z"}
 {"/rva":167760,"/size":32,"/vaddr":6442618704,"@id":"AllowSetForegroundWindow"}
-{"/rva":402048,"/size":384,"/vaddr":6442852992,"@id":"DdeAddData"}
+{"/rva":402112,"/size":384,"/vaddr":6442853056,"@id":"DdeAddData"}
 {"/rva":162944,"/size":32,"/vaddr":6442613888,"@id":"GetMessageExtraInfo"}
-{"/procedure_size":28,"/rva":210576,"/size":28,"/vaddr":6442661520,"@id":"GetSystemMetrics$fin$0"}
+{"/procedure_size":28,"/rva":210640,"/size":28,"/vaddr":6442661584,"@id":"GetSystemMetrics$fin$0"}
 {"/rva":125456,"/size":288,"/vaddr":6442576400,"@id":"GetTopWindow"}
 {"/procedure_size":97,"/rva":182120,"/size":97,"/vaddr":6442633064,"@id":"MDIRedrawFrame"}
 {"/rva":147648,"/size":160,"/vaddr":6442598592,"@id":"SetPropW"}

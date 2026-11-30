@@ -1,13 +1,13 @@
 {"/rva":559824,"/size":0,"/vaddr":6443010768,"@id":"??_C@_09FJIIHIEE@MDIClient?$AA@"}
 {"/rva":553944,"/size":0,"/vaddr":6443004888,"@id":"??_C@_1BG@GCJPEEMM@?$AAp?$AAe?$AAr?$AAm?$AAo?$AAn?$AAi?$AAt?$AAo?$AAr?$AA?$AA@"}
-{"/rva":373240,"/size":96,"/vaddr":6442824184,"@id":"?MLIchToLine@@YAHPEAUtagED@@K@Z"}
+{"/rva":373304,"/size":96,"/vaddr":6442824248,"@id":"?MLIchToLine@@YAHPEAUtagED@@K@Z"}
 {"/rva":199840,"/size":0,"/vaddr":6442650784,"@id":"CloseWindowStation"}
-{"/rva":484000,"/size":48,"/vaddr":6442934944,"@id":"GetInputState"}
+{"/rva":484064,"/size":48,"/vaddr":6442935008,"@id":"GetInputState"}
 {"/rva":158672,"/size":32,"/vaddr":6442609616,"@id":"GetModernAppWindow"}
 {"/rva":201824,"/size":16,"/vaddr":6442652768,"@id":"NtUserInjectGenericHidInput"}
 {"/rva":201936,"/size":16,"/vaddr":6442652880,"@id":"NtUserInvalidateRgn"}
-{"/rva":443440,"/size":48,"/vaddr":6442894384,"@id":"ScrollChildren"}
-{"/rva":490912,"/size":96,"/vaddr":6442941856,"@id":"VkKeyScanA"}
+{"/rva":443504,"/size":48,"/vaddr":6442894448,"@id":"ScrollChildren"}
+{"/rva":490976,"/size":96,"/vaddr":6442941920,"@id":"VkKeyScanA"}
 {"/rva":165360,"/size":80,"/vaddr":6442616304,"@id":"__ClientCopyImage"}
 {"/rva":151712,"/size":112,"/vaddr":6442602656,"@id":"__ClientGetMessageMPH"}
 {"/rva":540576,"/size":0,"/vaddr":6442991520,"@id":"__imp_FindFirstFileW"}
@@ -16,6 +16,6 @@
 {"/rva":700512,"/size":0,"/vaddr":6443151456,"@id":"__imp_PowerWriteACValueIndex"}
 {"/rva":204249,"/size":12,"/vaddr":6442655193,"@id":"__imp_load_PowerSetActiveScheme"}
 {"/procedure_size":21,"/rva":206123,"/size":21,"/vaddr":6442657067,"@id":"`SmartStretchDIBits'::`1'::filt$1"}
-{"/procedure_size":21,"/rva":322096,"/size":21,"/vaddr":6442773040,"@id":"`ValidateConnectParameters'::`1'::filt$0"}
+{"/procedure_size":21,"/rva":322160,"/size":21,"/vaddr":6442773104,"@id":"`ValidateConnectParameters'::`1'::filt$0"}
 {"/rva":173968,"/size":0,"/vaddr":6442624912,"@id":"dummyImmGetCompositionFontA"}
 {"/rva":173904,"/size":16,"/vaddr":6442624848,"@id":"dummyImmUnlockImeDpi"}
