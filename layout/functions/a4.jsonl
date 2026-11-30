@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":7576,"/size":344,"@id":"ClientFrame"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327792,"/size":352,"@id":"ComboBoxWndProcW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":389176,"/size":272,"@id":"ECPrevIch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":535904,"/size":80,"@id":"GetMenuStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535872,"/size":80,"@id":"GetMenuStringA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359936,"/size":80,"@id":"GetTabbedTextExtentW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434208,"/size":268,"@id":"MLUndo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201920,"/size":16,"@id":"NtGdiCreateSessionMappedDIBSection"}

@@ -1,13 +1,13 @@
 {"/rva":211680,"/size":0,"/vaddr":6442662624,"@id":"#ordinal2578"}
 {"/rva":569660,"/size":0,"/vaddr":6443020604,"@id":"??_C@_13FPGAJAPJ@?$AA?2?$AA?$AA@"}
 {"/rva":320208,"/size":28,"/vaddr":6442771152,"@id":"DesktopWndProcW"}
-{"/rva":510176,"/size":80,"/vaddr":6442961120,"@id":"DwmGetRedirSurfacePresentFlags"}
+{"/rva":510144,"/size":80,"/vaddr":6442961088,"@id":"DwmGetRedirSurfacePresentFlags"}
 {"/rva":163236,"/size":524,"/vaddr":6442614180,"@id":"MDISetMenu"}
 {"/rva":202096,"/size":0,"/vaddr":6442653040,"@id":"NtGdiDdAddAttachedSurface"}
 {"/rva":203504,"/size":0,"/vaddr":6442654448,"@id":"NtGdiDdDDIOpenAdapterFromLuid"}
 {"/rva":207088,"/size":0,"/vaddr":6442658032,"@id":"NtGdiGetStats"}
 {"/rva":213040,"/size":0,"/vaddr":6442663984,"@id":"NtUserSetWindowDisplayAffinity"}
-{"/rva":515996,"/size":180,"/vaddr":6442966940,"@id":"PackAndPostMessage"}
+{"/rva":515964,"/size":180,"/vaddr":6442966908,"@id":"PackAndPostMessage"}
 {"/rva":321840,"/size":28,"/vaddr":6442772784,"@id":"ScrollBarWndProcW"}
 {"/rva":159776,"/size":32,"/vaddr":6442610720,"@id":"ShowCursor"}
 {"/rva":165228,"/size":104,"/vaddr":6442616172,"@id":"TextCopy"}

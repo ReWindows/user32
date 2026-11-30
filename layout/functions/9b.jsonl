@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":474720,"/size":112,"@id":"SetMagnificationDesktopMagnification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175648,"/size":32,"@id":"ShowOwnedPopups"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353328,"/size":96,"@id":"__ClientFindMnemChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510976,"/size":584,"@id":"xxxSetStaticImage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510944,"/size":584,"@id":"xxxSetStaticImage"}

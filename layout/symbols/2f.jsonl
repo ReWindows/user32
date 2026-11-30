@@ -1,8 +1,8 @@
 {"/rva":575072,"/size":0,"/vaddr":6443026016,"@id":"??_C@_13DIBMAFH@?$AA?$CJ?$AA?$AA@"}
-{"/rva":521836,"/size":292,"/vaddr":6442972780,"@id":"AllocUMHandle"}
+{"/rva":521804,"/size":292,"/vaddr":6442972748,"@id":"AllocUMHandle"}
 {"/rva":85228,"/size":364,"/vaddr":6442536172,"@id":"BuildHwndList"}
 {"/rva":174688,"/size":40,"/vaddr":6442625632,"@id":"GetDialogBaseUnits"}
-{"/rva":535824,"/size":80,"/vaddr":6442986768,"@id":"GetDlgItemTextA"}
+{"/rva":535792,"/size":80,"/vaddr":6442986736,"@id":"GetDlgItemTextA"}
 {"/rva":79408,"/size":112,"/vaddr":6442530352,"@id":"GetLastActivePopup"}
 {"/rva":50836,"/size":204,"/vaddr":6442501780,"@id":"InitClsMenuNameW"}
 {"/rva":196416,"/size":0,"/vaddr":6442647360,"@id":"IsClipboardFormatAvailable"}

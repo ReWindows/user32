@@ -5,8 +5,8 @@
 {"/rva":208960,"/size":0,"/vaddr":6442659904,"@id":"NtUserAddClipboardFormatListener"}
 {"/rva":209216,"/size":0,"/vaddr":6442660160,"@id":"NtUserChildWindowFromPointEx"}
 {"/rva":196240,"/size":0,"/vaddr":6442647184,"@id":"NtUserSetWindowPos"}
-{"/rva":510576,"/size":16,"/vaddr":6442961520,"@id":"RIMObserveNextInput"}
-{"/rva":510592,"/size":16,"/vaddr":6442961536,"@id":"RIMUnregisterForInput"}
+{"/rva":510544,"/size":16,"/vaddr":6442961488,"@id":"RIMObserveNextInput"}
+{"/rva":510560,"/size":16,"/vaddr":6442961504,"@id":"RIMUnregisterForInput"}
 {"/rva":422500,"/size":1000,"/vaddr":6442873444,"@id":"SLDrawLine"}
 {"/rva":200160,"/size":0,"/vaddr":6442651104,"@id":"SetClipboardViewer"}
 {"/rva":206288,"/size":16,"/vaddr":6442657232,"@id":"ZwGdiFONTOBJ_pfdg"}

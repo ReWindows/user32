@@ -15,7 +15,7 @@
 {"/rva":211760,"/size":0,"/vaddr":6442662704,"@id":"NtUserPerMonitorDPIPhysicalToLogicalPoint"}
 {"/rva":10144,"/size":32,"/vaddr":6442461088,"@id":"SetWindowsHookExA"}
 {"/rva":159888,"/size":16,"/vaddr":6442610832,"@id":"SwitchDesktopWithFade"}
-{"/rva":519808,"/size":144,"/vaddr":6442970752,"@id":"UnpackAndFreeDDEMLDataHandle"}
+{"/rva":519776,"/size":144,"/vaddr":6442970720,"@id":"UnpackAndFreeDDEMLDataHandle"}
 {"/rva":201008,"/size":16,"/vaddr":6442651952,"@id":"ZwDCompositionSetResourceCallbackId"}
 {"/rva":202160,"/size":16,"/vaddr":6442653104,"@id":"ZwGdiDdCanCreateD3DBuffer"}
 {"/rva":204800,"/size":16,"/vaddr":6442655744,"@id":"ZwGdiDdGetDC"}

@@ -3,7 +3,7 @@
 {"/rva":158512,"/size":16,"/vaddr":6442609456,"@id":"GetWindowTrackInfoAsync"}
 {"/rva":211408,"/size":0,"/vaddr":6442662352,"@id":"NtUserIsTouchWindow"}
 {"/rva":199472,"/size":0,"/vaddr":6442650416,"@id":"NtUserSetKeyboardState"}
-{"/rva":534216,"/size":240,"/vaddr":6442985160,"@id":"UpdateLinkIfChanged"}
+{"/rva":534184,"/size":240,"/vaddr":6442985128,"@id":"UpdateLinkIfChanged"}
 {"/rva":211632,"/size":16,"/vaddr":6442662576,"@id":"ZwUserMenuItemFromPoint"}
 {"/rva":212368,"/size":16,"/vaddr":6442663312,"@id":"ZwUserSetActiveProcessForMonitor"}
 {"/rva":367924,"/size":268,"/vaddr":6442818868,"@id":"_ClientFreeDDEHandle"}

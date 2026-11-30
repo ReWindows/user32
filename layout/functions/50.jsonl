@@ -15,6 +15,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":211760,"/size":16,"@id":"NtUserPerMonitorDPIPhysicalToLogicalPoint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10144,"/size":32,"@id":"SetWindowsHookExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159888,"/size":16,"@id":"SwitchDesktopWithFade"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519808,"/size":144,"@id":"UnpackAndFreeDDEMLDataHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519776,"/size":144,"@id":"UnpackAndFreeDDEMLDataHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187584,"/size":176,"@id":"__ClientLoadStringW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8400,"/size":176,"@id":"fnHkINLPCWPRETSTRUCTW"}

@@ -1,13 +1,13 @@
-{"/rva":510496,"/size":0,"/vaddr":6442961440,"@id":"#ordinal1551"}
+{"/rva":510464,"/size":0,"/vaddr":6442961408,"@id":"#ordinal1551"}
 {"/rva":570280,"/size":0,"/vaddr":6443021224,"@id":"??_C@_0BG@NLBNDLKE@ImmSetCandidateWindow?$AA@"}
-{"/rva":534752,"/size":48,"/vaddr":6442985696,"@id":"BroadcastSystemMessageA"}
+{"/rva":534720,"/size":48,"/vaddr":6442985664,"@id":"BroadcastSystemMessageA"}
 {"/rva":375996,"/size":124,"/vaddr":6442826940,"@id":"ECIsCharNumeric"}
 {"/rva":153144,"/size":104,"/vaddr":6442604088,"@id":"GlobalToLocalAtom"}
 {"/rva":206464,"/size":0,"/vaddr":6442657408,"@id":"NtGdiGetCOPPCompatibleOPMInformation"}
 {"/rva":207248,"/size":0,"/vaddr":6442658192,"@id":"NtGdiHT_Get8BPPMaskPalette"}
 {"/rva":197280,"/size":0,"/vaddr":6442648224,"@id":"NtGdiInvertRgn"}
 {"/rva":197168,"/size":0,"/vaddr":6442648112,"@id":"NtUserPostThreadMessage"}
-{"/rva":509536,"/size":512,"/vaddr":6442960480,"@id":"ParseReasonCode"}
+{"/rva":509504,"/size":512,"/vaddr":6442960448,"@id":"ParseReasonCode"}
 {"/rva":308292,"/size":0,"/vaddr":6442759236,"@id":"StringCbCopyA"}
 {"/procedure_size":28,"/rva":214686,"/size":28,"/vaddr":6442665630,"@id":"SystemParametersInfoA$fin$0"}
 {"/rva":207168,"/size":16,"/vaddr":6442658112,"@id":"ZwGdiGetUFIPathname"}

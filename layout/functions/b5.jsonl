@@ -8,6 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":212720,"/size":16,"@id":"NtUserSetManipulationInputTarget"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213520,"/size":16,"@id":"NtUserUserHandleGrantAccess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136912,"/size":96,"@id":"RegisterClipboardFormatA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517540,"/size":416,"@id":"SvSpontPoke"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517508,"/size":416,"@id":"SvSpontPoke"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182660,"/size":60,"@id":"ValidateAnih"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105128,"/size":120,"@id":"_MonitorFromWindow"}

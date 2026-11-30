@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":196704,"/size":16,"@id":"NtGdiLineTo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197616,"/size":16,"@id":"NtUserGetClassName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199776,"/size":16,"@id":"NtUserSetMenuDefaultItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522548,"/size":152,"@id":"TransferUMHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522516,"/size":152,"@id":"TransferUMHandle"}

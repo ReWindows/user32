@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":209152,"/size":16,"@id":"NtUserCheckAccessForIntegrityLevel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213536,"/size":16,"@id":"NtUserValidateHandleSecure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36048,"/size":24,"@id":"REBASESHAREDPTR"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534096,"/size":80,"@id":"SetConvContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534064,"/size":80,"@id":"SetConvContext"}

@@ -1,6 +1,6 @@
-{"/rva":534800,"/size":48,"/vaddr":6442985744,"@id":"BroadcastSystemMessageExA"}
+{"/rva":534768,"/size":48,"/vaddr":6442985712,"@id":"BroadcastSystemMessageExA"}
 {"/rva":442160,"/size":0,"/vaddr":6442893104,"@id":"ComboListBoxWndProcW"}
-{"/rva":535984,"/size":288,"/vaddr":6442986928,"@id":"GetRawInputDeviceInfoA"}
+{"/rva":535952,"/size":288,"/vaddr":6442986896,"@id":"GetRawInputDeviceInfoA"}
 {"/rva":550528,"/size":64,"/vaddr":6443001472,"@id":"InvertRect"}
 {"/rva":183092,"/size":224,"/vaddr":6442634036,"@id":"LoadPreloadKeyboardLayouts"}
 {"/rva":202384,"/size":0,"/vaddr":6442653328,"@id":"NtGdiDdDDICheckMonitorPowerState"}

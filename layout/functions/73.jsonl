@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":203504,"/size":16,"@id":"NtGdiDdDDIOpenAdapterFromLuid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207088,"/size":16,"@id":"NtGdiGetStats"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213040,"/size":16,"@id":"NtUserSetWindowDisplayAffinity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515996,"/size":180,"@id":"PackAndPostMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515964,"/size":180,"@id":"PackAndPostMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321840,"/size":28,"@id":"ScrollBarWndProcW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159776,"/size":32,"@id":"ShowCursor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165228,"/size":104,"@id":"TextCopy"}

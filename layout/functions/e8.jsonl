@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":199872,"/size":16,"@id":"NtUserThunkedMenuInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130624,"/size":1344,"@id":"RealSystemParametersInfoA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101920,"/size":92,"@id":"StringCchCatW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505264,"/size":160,"@id":"fnINPAINTCLIPBRD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505232,"/size":160,"@id":"fnINPAINTCLIPBRD"}

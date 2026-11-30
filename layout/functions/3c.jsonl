@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":527968,"/size":160,"@id":"CreateWindowIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522128,"/size":156,"@id":"FreeUMHandleEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527936,"/size":160,"@id":"CreateWindowIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522096,"/size":156,"@id":"FreeUMHandleEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50140,"/size":116,"@id":"HMValidateSharedHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19856,"/size":112,"@id":"LoadMenuW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":495388,"/size":852,"@id":"MessageBoxWorker"}

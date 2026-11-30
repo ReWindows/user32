@@ -10,7 +10,7 @@
 {"/rva":208544,"/size":0,"/vaddr":6442659488,"@id":"NtQueryCompositionInputSinkLuid"}
 {"/rva":199632,"/size":0,"/vaddr":6442650576,"@id":"NtUserGetClipboardData"}
 {"/rva":10048,"/size":80,"/vaddr":6442460992,"@id":"SetScrollPos"}
-{"/rva":528628,"/size":88,"/vaddr":6442979572,"@id":"ShowWindowNoRepaint"}
+{"/rva":528596,"/size":88,"/vaddr":6442979540,"@id":"ShowWindowNoRepaint"}
 {"/rva":366768,"/size":196,"/vaddr":6442817712,"@id":"UnpackDDElParam"}
 {"/rva":202720,"/size":16,"/vaddr":6442653664,"@id":"ZwGdiDdDDIDestroyAllocation2"}
 {"/rva":198704,"/size":16,"/vaddr":6442649648,"@id":"ZwGdiGetPixel"}

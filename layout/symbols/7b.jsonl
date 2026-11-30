@@ -6,7 +6,7 @@
 {"/rva":201344,"/size":0,"/vaddr":6442652288,"@id":"NtDuplicateCompositionInputSink"}
 {"/rva":204688,"/size":0,"/vaddr":6442655632,"@id":"NtGdiDdDestroyFullscreenSprite"}
 {"/rva":196384,"/size":0,"/vaddr":6442647328,"@id":"NtUserNotifyWinEvent"}
-{"/rva":536784,"/size":64,"/vaddr":6442987728,"@id":"RegisterClassExA"}
+{"/rva":536752,"/size":64,"/vaddr":6442987696,"@id":"RegisterClassExA"}
 {"/rva":366576,"/size":192,"/vaddr":6442817520,"@id":"ReuseDDElParam"}
 {"/rva":196048,"/size":0,"/vaddr":6442646992,"@id":"SetCoalescableTimer"}
 {"/rva":503504,"/size":48,"/vaddr":6442954448,"@id":"UnregisterSuspendResumeNotification"}

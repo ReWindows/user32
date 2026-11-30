@@ -21,4 +21,4 @@
 {"/rva":353328,"/size":96,"/vaddr":6442804272,"@id":"__ClientFindMnemChar"}
 {"/rva":561880,"/size":0,"/vaddr":6443012824,"@id":"__imp_DeleteEnhMetaFile"}
 {"/rva":561896,"/size":0,"/vaddr":6443012840,"@id":"__imp_GdiCreateLocalMetaFilePict"}
-{"/rva":510976,"/size":584,"/vaddr":6442961920,"@id":"xxxSetStaticImage"}
+{"/rva":510944,"/size":584,"/vaddr":6442961888,"@id":"xxxSetStaticImage"}

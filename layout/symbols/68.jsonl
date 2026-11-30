@@ -1,7 +1,7 @@
 {"/rva":579128,"/size":0,"/vaddr":6443030072,"@id":"??_C@_09FJIIHIEE@MDIClient?$AA@"}
 {"/rva":198544,"/size":0,"/vaddr":6442649488,"@id":"CloseWindowStation"}
 {"/rva":383156,"/size":76,"/vaddr":6442834100,"@id":"ECClearText"}
-{"/rva":528304,"/size":48,"/vaddr":6442979248,"@id":"GetInputState"}
+{"/rva":528272,"/size":48,"/vaddr":6442979216,"@id":"GetInputState"}
 {"/rva":313936,"/size":16,"/vaddr":6442764880,"@id":"GetModernAppWindow"}
 {"/rva":200976,"/size":0,"/vaddr":6442651920,"@id":"NtDCompositionSetResourceAnimationProperty"}
 {"/rva":201296,"/size":0,"/vaddr":6442652240,"@id":"NtDCompositionUpdatePointerCapture"}

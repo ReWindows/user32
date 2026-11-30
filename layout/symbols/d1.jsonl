@@ -1,5 +1,5 @@
 {"/rva":571000,"/size":0,"/vaddr":6443021944,"@id":"??_C@_0BD@ICDMHILM@ImmWINNLSEnableIME?$AA@"}
-{"/rva":512768,"/size":304,"/vaddr":6442963712,"@id":"ClRespPokeAck"}
+{"/rva":512736,"/size":304,"/vaddr":6442963680,"@id":"ClRespPokeAck"}
 {"/rva":21232,"/size":160,"/vaddr":6442472176,"@id":"CreateIconFromResourceEx"}
 {"/rva":199552,"/size":0,"/vaddr":6442650496,"@id":"GetCaretBlinkTime"}
 {"/rva":324928,"/size":32,"/vaddr":6442775872,"@id":"LookupIconIdFromDirectory"}
@@ -8,7 +8,7 @@
 {"/rva":210528,"/size":0,"/vaddr":6442661472,"@id":"NtUserGetPointerDevices"}
 {"/rva":213440,"/size":0,"/vaddr":6442664384,"@id":"NtUserUpdateInstance"}
 {"/rva":211840,"/size":0,"/vaddr":6442662784,"@id":"QueryBSDRWindow"}
-{"/rva":522700,"/size":52,"/vaddr":6442973644,"@id":"UMHandleActiveEntryFromHandle"}
+{"/rva":522668,"/size":52,"/vaddr":6442973612,"@id":"UMHandleActiveEntryFromHandle"}
 {"/rva":201232,"/size":16,"/vaddr":6442652176,"@id":"ZwDCompositionTelemetrySetApplicationId"}
 {"/rva":202944,"/size":16,"/vaddr":6442653888,"@id":"ZwGdiDdDDIFreeGpuVirtualAddress"}
 {"/rva":203712,"/size":16,"/vaddr":6442654656,"@id":"ZwGdiDdDDIOutputDuplGetPointerShapeData"}

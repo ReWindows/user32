@@ -1,6 +1,6 @@
 {"/rva":210992,"/size":0,"/vaddr":6442661936,"@id":"#ordinal2505"}
 {"/rva":391596,"/size":2888,"/vaddr":6442842540,"@id":"ECTabTheTextOut"}
-{"/rva":507040,"/size":124,"/vaddr":6442957984,"@id":"EnterReaderModeHelper"}
+{"/rva":507008,"/size":124,"/vaddr":6442957952,"@id":"EnterReaderModeHelper"}
 {"/rva":210080,"/size":0,"/vaddr":6442661024,"@id":"GetDesktopID"}
 {"/rva":185564,"/size":236,"/vaddr":6442636508,"@id":"GetRemoteInputLanguage"}
 {"/rva":82812,"/size":72,"/vaddr":6442533756,"@id":"ImeIsUsableContext"}

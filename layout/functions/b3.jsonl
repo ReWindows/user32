@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":196992,"/size":16,"@id":"NtUserGetUpdateRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197120,"/size":16,"@id":"NtUserSetWindowLong"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171852,"/size":36,"@id":"SP_ReverseW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519404,"/size":404,"@id":"TransactionComplete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519372,"/size":404,"@id":"TransactionComplete"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453916,"/size":76,"@id":"xxxCheckRedraw"}

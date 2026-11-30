@@ -1,6 +1,6 @@
 {"/rva":211824,"/size":0,"/vaddr":6442662768,"@id":"#ordinal2508"}
 {"/rva":569816,"/size":0,"/vaddr":6443020760,"@id":"??_C@_0BI@OGENGOJK@CtfImmRestoreToolbarWnd?$AA@"}
-{"/rva":527888,"/size":80,"/vaddr":6442978832,"@id":"AnyPopup"}
+{"/rva":527856,"/size":80,"/vaddr":6442978800,"@id":"AnyPopup"}
 {"/rva":172144,"/size":320,"/vaddr":6442623088,"@id":"ChangeDispSettingsNotificationA"}
 {"/rva":382516,"/size":228,"/vaddr":6442833460,"@id":"ECCalcChangeSelection"}
 {"/rva":158064,"/size":16,"/vaddr":6442609008,"@id":"GetActiveWindow"}

@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":208384,"/size":16,"@id":"NtGdiXLATEOBJ_hGetColorTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213120,"/size":16,"@id":"NtUserShowSystemCursor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317072,"/size":20,"@id":"SetWindowContextHelpId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517956,"/size":448,"@id":"SvSpontRequest"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517924,"/size":448,"@id":"SvSpontRequest"}
 {"/cfg_edges":[],"/instructions":[],"/rva":557308,"/size":456,"@id":"TouchTargetingIntersectSegment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122672,"/size":392,"@id":"ValidateMENUITEMINFO"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16432,"/size":272,"@id":"__fnINDEVICECHANGE"}

@@ -1,7 +1,7 @@
 {"/rva":570504,"/size":0,"/vaddr":6443021448,"@id":"??_C@_0BH@FLLDEODD@ImmSetCompositionFontW?$AA@"}
 {"/rva":569760,"/size":0,"/vaddr":6443020704,"@id":"??_C@_0BM@EBPEEMIC@CtfImmDispatchDefImeMessage?$AA@"}
 {"/rva":208960,"/size":0,"/vaddr":6442659904,"@id":"AddClipboardFormatListener"}
-{"/rva":523808,"/size":784,"/vaddr":6442974752,"@id":"AnimateBlend"}
+{"/rva":523776,"/size":784,"/vaddr":6442974720,"@id":"AnimateBlend"}
 {"/rva":32176,"/size":384,"/vaddr":6442483120,"@id":"DIBFromBitmap"}
 {"/rva":167672,"/size":696,"/vaddr":6442618616,"@id":"DialogBox2"}
 {"/rva":84672,"/size":556,"/vaddr":6442535616,"@id":"EnumWindowsWorker"}

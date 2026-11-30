@@ -1,7 +1,7 @@
 {"/rva":582600,"/size":0,"/vaddr":6443033544,"@id":"??_C@_0BB@LGBABCDD@RegisterDragDrop?$AA@"}
 {"/rva":570088,"/size":0,"/vaddr":6443021032,"@id":"??_C@_0BE@NEOMLMGC@ImmSetActiveContext?$AA@"}
 {"/rva":573984,"/size":0,"/vaddr":6443024928,"@id":"??_C@_15KNBIKKIN@?$AA?$CF?$AAd?$AA?$AA@"}
-{"/rva":513568,"/size":424,"/vaddr":6442964512,"@id":"ClRespUnadviseAck"}
+{"/rva":513536,"/size":424,"/vaddr":6442964480,"@id":"ClRespUnadviseAck"}
 {"/rva":584168,"/size":0,"/vaddr":6443035112,"@id":"GUID_VIDEO_SUBGROUP"}
 {"/rva":439952,"/size":176,"/vaddr":6442890896,"@id":"InternalFreeDataHandle"}
 {"/rva":474952,"/size":360,"/vaddr":6442925896,"@id":"MDIActivateDlgInit"}

@@ -9,7 +9,7 @@
 {"/rva":199760,"/size":0,"/vaddr":6442650704,"@id":"NtUserSetWindowsHookAW"}
 {"/rva":213200,"/size":0,"/vaddr":6442664144,"@id":"NtUserSlicerControl"}
 {"/rva":316624,"/size":96,"/vaddr":6442767568,"@id":"ScrollWindow"}
-{"/rva":536976,"/size":112,"/vaddr":6442987920,"@id":"SetMenuItemInfoA"}
+{"/rva":536944,"/size":112,"/vaddr":6442987888,"@id":"SetMenuItemInfoA"}
 {"/rva":196240,"/size":0,"/vaddr":6442647184,"@id":"SetWindowPos"}
 {"/rva":213168,"/size":0,"/vaddr":6442664112,"@id":"ShutdownBlockReasonDestroy"}
 {"/rva":202512,"/size":16,"/vaddr":6442653456,"@id":"ZwGdiDdDDICreateAllocation"}

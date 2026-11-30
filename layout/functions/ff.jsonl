@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":382744,"/size":412,"@id":"ECCchInWidth"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209776,"/size":16,"@id":"EnableMouseInPointer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515516,"/size":88,"@id":"ExtractDDEDataInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515484,"/size":88,"@id":"ExtractDDEDataInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502192,"/size":144,"@id":"GetClassWOWWords"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210000,"/size":16,"@id":"GetComboBoxInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167332,"/size":340,"@id":"InternalDialogBox"}

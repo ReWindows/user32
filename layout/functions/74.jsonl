@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":211696,"/size":16,"@id":"NtUserNotifyIMEStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139568,"/size":208,"@id":"UnionRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":371704,"/size":140,"@id":"_PrevControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537200,"/size":192,"@id":"fnHkINLPCWPRETSTRUCTA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537168,"/size":192,"@id":"fnHkINLPCWPRETSTRUCTA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449236,"/size":152,"@id":"xxxLBShowHideScrollBars"}

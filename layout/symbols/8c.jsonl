@@ -12,4 +12,4 @@
 {"/rva":196432,"/size":16,"/vaddr":6442647376,"@id":"ZwUserSetScrollInfo"}
 {"/rva":562960,"/size":0,"/vaddr":6443013904,"@id":"__imp_TerminateProcess"}
 {"/rva":213760,"/size":0,"/vaddr":6442664704,"@id":"dummyImmIsIME"}
-{"/rva":503760,"/size":640,"/vaddr":6442954704,"@id":"fnCBGETEDITSEL"}
+{"/rva":503728,"/size":640,"/vaddr":6442954672,"@id":"fnCBGETEDITSEL"}

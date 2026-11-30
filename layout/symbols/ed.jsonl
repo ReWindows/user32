@@ -4,7 +4,7 @@
 {"/rva":479008,"/size":48,"/vaddr":6442929952,"@id":"CascadeWindows"}
 {"/rva":386120,"/size":100,"/vaddr":6442837064,"@id":"ECInOutReconversionMode"}
 {"/rva":313456,"/size":20,"/vaddr":6442764400,"@id":"ForceFocusBasedMouseWheelRouting"}
-{"/rva":535696,"/size":64,"/vaddr":6442986640,"@id":"GetClassLongA"}
+{"/rva":535664,"/size":64,"/vaddr":6442986608,"@id":"GetClassLongA"}
 {"/rva":556248,"/size":136,"/vaddr":6443007192,"@id":"GetContextHelpId"}
 {"/rva":173312,"/size":64,"/vaddr":6442624256,"@id":"GetDlgItemTextW"}
 {"/rva":210304,"/size":0,"/vaddr":6442661248,"@id":"GetInternalWindowPos"}

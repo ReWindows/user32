@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":537840,"/size":48,"@id":"ChangeDisplaySettingsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537808,"/size":48,"@id":"ChangeDisplaySettingsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362416,"/size":544,"@id":"DDEMLClientWndProc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438400,"/size":304,"@id":"DdeCreateDataHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":307520,"/size":416,"@id":"DdeEnableCallback"}

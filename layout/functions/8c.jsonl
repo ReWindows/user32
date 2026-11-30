@@ -7,4 +7,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":208464,"/size":16,"@id":"NtOpenCompositionSurfaceSectionInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208480,"/size":16,"@id":"NtOpenCompositionSurfaceSwapChainHandleInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503168,"/size":96,"@id":"RegisterSuspendResumeNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503760,"/size":640,"@id":"fnCBGETEDITSEL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503728,"/size":640,"@id":"fnCBGETEDITSEL"}

@@ -13,7 +13,7 @@
 {"/rva":212288,"/size":0,"/vaddr":6442663232,"@id":"RemoveClipboardFormatListener"}
 {"/rva":154240,"/size":208,"/vaddr":6442605184,"@id":"RtlCaptureLargeAnsiString"}
 {"/rva":583224,"/size":0,"/vaddr":6443034168,"@id":"STATUS_LOG_ERROR_MSG_DESC"}
-{"/rva":516728,"/size":464,"/vaddr":6442967672,"@id":"SvSpontAdvise"}
+{"/rva":516696,"/size":464,"/vaddr":6442967640,"@id":"SvSpontAdvise"}
 {"/rva":213264,"/size":0,"/vaddr":6442664208,"@id":"TrackPopupMenuEx"}
 {"/rva":203632,"/size":16,"/vaddr":6442654576,"@id":"ZwGdiDdDDIOpenSyncObjectFromNtHandle2"}
 {"/rva":204304,"/size":16,"/vaddr":6442655248,"@id":"ZwGdiDdDDISetVidPnSourceHwProtection"}

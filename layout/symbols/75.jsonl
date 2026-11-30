@@ -1,7 +1,7 @@
 {"/rva":570680,"/size":0,"/vaddr":6443021624,"@id":"??_C@_0BI@OLHJLMOO@ImmGetCompositionWindow?$AA@"}
 {"/rva":574648,"/size":0,"/vaddr":6443025592,"@id":"??_C@_1CK@PGJLPPCM@?$AAN?$AAo?$AAS?$AAk?$AAi?$AAp?$AAC?$AAW?$AAI?$AAB?$AAM?$AAi?$AAt?$AAi?$AAg?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":187760,"/size":340,"/vaddr":6442638704,"@id":"BuildReasonArray"}
-{"/rva":505584,"/size":80,"/vaddr":6442956528,"@id":"CharToOemBuffA"}
+{"/rva":505552,"/size":80,"/vaddr":6442956496,"@id":"CharToOemBuffA"}
 {"/rva":47872,"/size":848,"/vaddr":6442498816,"@id":"GetClientRect"}
 {"/rva":502336,"/size":32,"/vaddr":6442953280,"@id":"InitTask"}
 {"/rva":51600,"/size":112,"/vaddr":6442502544,"@id":"IsZoomed"}

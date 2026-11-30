@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":208864,"/size":16,"@id":"NtTokenManagerGetOutOfFrameDirectFlipSurfaceUpdates"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198272,"/size":16,"@id":"NtUserSetCursorIconData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212688,"/size":16,"@id":"NtUserSetInternalWindowPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516256,"/size":128,"@id":"SpontaneousServerMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516224,"/size":128,"@id":"SpontaneousServerMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90080,"/size":224,"@id":"fnPOWERBROADCAST"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511560,"/size":296,"@id":"xxxStaticLoadImage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511528,"/size":296,"@id":"xxxStaticLoadImage"}

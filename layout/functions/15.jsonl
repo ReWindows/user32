@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":211616,"/size":16,"@id":"NtUserMagSetContextInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4112,"/size":348,"@id":"Scale824"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194384,"/size":128,"@id":"__tailMerge_api_ms_win_power_base_l1_1_0_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504656,"/size":608,"@id":"fnIMECONTROL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504624,"/size":608,"@id":"fnIMECONTROL"}

@@ -6,5 +6,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":199328,"/size":16,"@id":"NtGdiSetVirtualResolution"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209504,"/size":16,"@id":"NtUserDisplayConfigGetDeviceInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213168,"/size":16,"@id":"NtUserShutdownReasonDestroy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507776,"/size":144,"@id":"ReaderProcInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507744,"/size":144,"@id":"ReaderProcInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194288,"/size":32,"@id":"__imp_load_PowerSettingRegisterNotification"}

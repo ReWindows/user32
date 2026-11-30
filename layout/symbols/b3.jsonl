@@ -10,7 +10,7 @@
 {"/rva":210832,"/size":0,"/vaddr":6442661776,"@id":"NtUserGetUpdatedClipboardFormats"}
 {"/rva":197120,"/size":0,"/vaddr":6442648064,"@id":"NtUserSetWindowLong"}
 {"/rva":171852,"/size":36,"/vaddr":6442622796,"@id":"SP_ReverseW"}
-{"/rva":519404,"/size":404,"/vaddr":6442970348,"@id":"TransactionComplete"}
+{"/rva":519372,"/size":404,"/vaddr":6442970316,"@id":"TransactionComplete"}
 {"/rva":203216,"/size":16,"/vaddr":6442654160,"@id":"ZwGdiDdDDIGetSharedResourceAdapterLuid"}
 {"/rva":205904,"/size":16,"/vaddr":6442656848,"@id":"ZwGdiEngDeletePath"}
 {"/rva":207216,"/size":16,"/vaddr":6442658160,"@id":"ZwGdiHLSurfSetInformation"}

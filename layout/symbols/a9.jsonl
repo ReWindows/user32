@@ -1,4 +1,4 @@
-{"/rva":523776,"/size":32,"/vaddr":6442974720,"@id":"AnimInc"}
+{"/rva":523744,"/size":32,"/vaddr":6442974688,"@id":"AnimInc"}
 {"/rva":158848,"/size":0,"/vaddr":6442609792,"@id":"CharLowerW"}
 {"/procedure_size":28,"/rva":548775,"/size":28,"/vaddr":6442999719,"@id":"DrawFrameControl$fin$0"}
 {"/rva":549164,"/size":304,"/vaddr":6443000108,"@id":"DrawIt"}

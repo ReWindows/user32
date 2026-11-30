@@ -1,6 +1,6 @@
 {"/rva":570736,"/size":0,"/vaddr":6443021680,"@id":"??_C@_0BJ@EGGPJDH@ImmGetCompositionStringA?$AA@"}
 {"/rva":575264,"/size":0,"/vaddr":6443026208,"@id":"??_C@_1M@PIGKLJLL@?$AA?$CF?$AAs?$AA?2?$AA?$CF?$AAd?$AA?$AA@"}
-{"/rva":511856,"/size":256,"/vaddr":6442962800,"@id":"AllocAndSetDDEData"}
+{"/rva":511824,"/size":256,"/vaddr":6442962768,"@id":"AllocAndSetDDEData"}
 {"/rva":582272,"/size":0,"/vaddr":6443033216,"@id":"AveCharWidthData"}
 {"/rva":546156,"/size":200,"/vaddr":6442997100,"@id":"DrawDiagonal"}
 {"/rva":209696,"/size":0,"/vaddr":6442660640,"@id":"DwmKernelShutdown"}

@@ -6,7 +6,7 @@
 {"/rva":322448,"/size":64,"/vaddr":6442773392,"@id":"GetPointerFramePenInfoHistory"}
 {"/rva":436224,"/size":92,"/vaddr":6442887168,"@id":"GetRawInputBuffer"}
 {"/rva":318976,"/size":60,"/vaddr":6442769920,"@id":"GetWindowModuleFileNameW"}
-{"/rva":528544,"/size":84,"/vaddr":6442979488,"@id":"GetWindowWord"}
+{"/rva":528512,"/size":84,"/vaddr":6442979456,"@id":"GetWindowWord"}
 {"/rva":451176,"/size":372,"/vaddr":6442902120,"@id":"ISelFromPt"}
 {"/rva":310416,"/size":48,"/vaddr":6442761360,"@id":"InternalEnumThreadWindows"}
 {"/rva":451668,"/size":68,"/vaddr":6442902612,"@id":"LBGetDC"}

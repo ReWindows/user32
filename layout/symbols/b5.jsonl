@@ -11,7 +11,7 @@
 {"/rva":213520,"/size":0,"/vaddr":6442664464,"@id":"NtUserUserHandleGrantAccess"}
 {"/rva":136912,"/size":0,"/vaddr":6442587856,"@id":"RegisterClipboardFormatA"}
 {"/rva":212528,"/size":0,"/vaddr":6442663472,"@id":"SetDisplayAutoRotationPreferences"}
-{"/rva":517540,"/size":416,"/vaddr":6442968484,"@id":"SvSpontPoke"}
+{"/rva":517508,"/size":416,"/vaddr":6442968452,"@id":"SvSpontPoke"}
 {"/rva":182660,"/size":60,"/vaddr":6442633604,"@id":"ValidateAnih"}
 {"/rva":200736,"/size":16,"/vaddr":6442651680,"@id":"ZwDCompositionGetFrameSurfaceUpdates"}
 {"/rva":202784,"/size":16,"/vaddr":6442653728,"@id":"ZwGdiDdDDIDestroyKeyedMutex"}

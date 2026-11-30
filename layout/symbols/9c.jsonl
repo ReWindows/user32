@@ -7,7 +7,7 @@
 {"/rva":207136,"/size":0,"/vaddr":6442658080,"@id":"NtGdiGetTextExtentExW"}
 {"/rva":211952,"/size":0,"/vaddr":6442662896,"@id":"RegisterBSDRWindow"}
 {"/rva":663328,"/size":0,"/vaddr":6443114272,"@id":"StaticLookaside"}
-{"/rva":518944,"/size":460,"/vaddr":6442969888,"@id":"SvStartAdviseUpdate"}
+{"/rva":518912,"/size":460,"/vaddr":6442969856,"@id":"SvStartAdviseUpdate"}
 {"/rva":326892,"/size":92,"/vaddr":6442777836,"@id":"TransferTouchInput"}
 {"/rva":202624,"/size":16,"/vaddr":6442653568,"@id":"ZwGdiDdDDICreateOutputDupl"}
 {"/rva":198512,"/size":16,"/vaddr":6442649456,"@id":"ZwGdiGetOutlineTextMetricsInternalW"}

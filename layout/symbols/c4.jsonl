@@ -17,7 +17,7 @@
 {"/rva":199952,"/size":0,"/vaddr":6442650896,"@id":"NtUserDdeInitialize"}
 {"/rva":209456,"/size":0,"/vaddr":6442660400,"@id":"NtUserDisableProcessWindowFiltering"}
 {"/rva":211888,"/size":0,"/vaddr":6442662832,"@id":"NtUserQueryInputContext"}
-{"/rva":510608,"/size":16,"/vaddr":6442961552,"@id":"RIMRemoveInputObserver"}
+{"/rva":510576,"/size":16,"/vaddr":6442961520,"@id":"RIMRemoveInputObserver"}
 {"/rva":198128,"/size":16,"/vaddr":6442649072,"@id":"ZwGdiGetDCforBitmap"}
 {"/rva":208848,"/size":16,"/vaddr":6442659792,"@id":"ZwTokenManagerGetAnalogExclusiveTokenEvent"}
 {"/rva":200224,"/size":16,"/vaddr":6442651168,"@id":"ZwUserActivateKeyboardLayout"}

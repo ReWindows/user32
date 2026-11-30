@@ -14,4 +14,4 @@
 {"/rva":355872,"/size":128,"/vaddr":6442806816,"@id":"__fnINOUTDRAG"}
 {"/rva":194176,"/size":32,"/vaddr":6442645120,"@id":"__imp_load_PowerWriteDCValueIndex"}
 {"/rva":447032,"/size":408,"/vaddr":6442897976,"@id":"xxxLBBinarySearchString"}
-{"/rva":510800,"/size":176,"/vaddr":6442961744,"@id":"xxxNextAniIconStep"}
+{"/rva":510768,"/size":176,"/vaddr":6442961712,"@id":"xxxNextAniIconStep"}

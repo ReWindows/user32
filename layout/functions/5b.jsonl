@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":198208,"/size":16,"@id":"NtUserOpenWindowStation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212928,"/size":16,"@id":"NtUserSetSystemTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94368,"/size":148,"@id":"PostMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528716,"/size":1748,"@id":"SmoothScrollWindowEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528684,"/size":1748,"@id":"SmoothScrollWindowEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334712,"/size":2727,"@id":"xxxCBInternalUpdateEditWindow"}

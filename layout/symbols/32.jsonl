@@ -6,7 +6,7 @@
 {"/rva":205424,"/size":0,"/vaddr":6442656368,"@id":"NtGdiDvpGetVideoPortConnectInfo"}
 {"/rva":195760,"/size":0,"/vaddr":6442646704,"@id":"NtUserGetMessage"}
 {"/rva":157088,"/size":20,"/vaddr":6442608032,"@id":"PostQuitMessage"}
-{"/rva":510544,"/size":16,"/vaddr":6442961488,"@id":"RIMAddInputObserver"}
+{"/rva":510512,"/size":16,"/vaddr":6442961456,"@id":"RIMAddInputObserver"}
 {"/rva":159616,"/size":48,"/vaddr":6442610560,"@id":"RegisterLogonProcess"}
 {"/rva":136912,"/size":96,"/vaddr":6442587856,"@id":"RegisterWindowMessageA"}
 {"/rva":557912,"/size":592,"/vaddr":6443008856,"@id":"TouchTargetingRankForRect"}

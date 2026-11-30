@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":100192,"/size":64,"@id":"CloseKeyboardLayoutFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":319328,"/size":160,"@id":"GetMenuInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194768,"/size":16,"@id":"GetTextExtentPointW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536656,"/size":128,"@id":"ModifyMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536624,"/size":128,"@id":"ModifyMenuA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197216,"/size":16,"@id":"NtGdiDrawStream"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207232,"/size":16,"@id":"NtGdiHT_Get8BPPFormatPalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175808,"/size":32,"@id":"RegisterSystemThread"}

@@ -1,8 +1,8 @@
 {"/rva":575088,"/size":0,"/vaddr":6443026032,"@id":"??_C@_1EA@ILBLIGH@?$AAS?$AAh?$AAu?$AAt?$AAd?$AAo?$AAw?$AAn?$AAI?$AAg?$AAn?$AAo?$AAr?$AAe?$AAP?$AAr?$AAe?$AAd?$AAe?$AAf?$AAi?$AAn?$AAe?$AAd?$AAR?$AAe?$AAa?$AAs?$AAo?$AAn?$AAs?$AA?$AA@"}
 {"/rva":200144,"/size":0,"/vaddr":6442651088,"@id":"ChangeClipboardChain"}
-{"/rva":514816,"/size":168,"/vaddr":6442965760,"@id":"ClStartExecute"}
+{"/rva":514784,"/size":168,"/vaddr":6442965728,"@id":"ClStartExecute"}
 {"/rva":166508,"/size":28,"/vaddr":6442617452,"@id":"ClearWindowState"}
-{"/rva":531040,"/size":1584,"/vaddr":6442981984,"@id":"DdeClientTransaction"}
+{"/rva":531008,"/size":1584,"/vaddr":6442981952,"@id":"DdeClientTransaction"}
 {"/rva":210512,"/size":0,"/vaddr":6442661456,"@id":"GetPointerDeviceRects"}
 {"/rva":61168,"/size":752,"/vaddr":6442512112,"@id":"GetWindowLongPtrW"}
 {"/rva":469172,"/size":60,"/vaddr":6442920116,"@id":"InitHStrings"}

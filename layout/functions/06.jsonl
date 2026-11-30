@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":208544,"/size":16,"@id":"NtQueryCompositionInputSinkLuid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199632,"/size":16,"@id":"NtUserGetClipboardData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10048,"/size":80,"@id":"SetScrollPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528628,"/size":88,"@id":"ShowWindowNoRepaint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528596,"/size":88,"@id":"ShowWindowNoRepaint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366768,"/size":196,"@id":"UnpackDDElParam"}

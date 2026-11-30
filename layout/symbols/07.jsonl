@@ -1,6 +1,6 @@
 {"/rva":575280,"/size":0,"/vaddr":6443026224,"@id":"??_C@_0BN@ENJPGKAD@CsrRegisterClientThreadSetup?$AA@"}
 {"/rva":368640,"/size":80,"/vaddr":6442819584,"@id":"DefDlgProcA"}
-{"/rva":537888,"/size":272,"/vaddr":6442988832,"@id":"DrawCaptionTempA"}
+{"/rva":537856,"/size":272,"/vaddr":6442988800,"@id":"DrawCaptionTempA"}
 {"/rva":126016,"/size":288,"/vaddr":6442576960,"@id":"IsCoreWindow"}
 {"/rva":442160,"/size":144,"/vaddr":6442893104,"@id":"ListBoxWndProcW"}
 {"/rva":171228,"/size":140,"/vaddr":6442622172,"@id":"MDICheckCascadeRect"}

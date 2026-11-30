@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":436564,"/size":108,"@id":"BestSetLastDDEMLError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30800,"/size":896,"@id":"BitmapFromDIB"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348160,"/size":688,"@id":"DdeConnectList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534848,"/size":32,"@id":"DispatchDefWindowProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534816,"/size":32,"@id":"DispatchDefWindowProcA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198864,"/size":16,"@id":"GetClipboardOwner"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159024,"/size":48,"@id":"GetCursorFrameInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199104,"/size":16,"@id":"GetOpenClipboardWindow"}

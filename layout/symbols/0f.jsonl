@@ -1,5 +1,5 @@
 {"/rva":579056,"/size":0,"/vaddr":6443030000,"@id":"??_C@_19PLOBJMHF@?$AAE?$AAd?$AAi?$AAt?$AA?$AA@"}
-{"/rva":537840,"/size":48,"/vaddr":6442988784,"@id":"ChangeDisplaySettingsA"}
+{"/rva":537808,"/size":48,"/vaddr":6442988752,"@id":"ChangeDisplaySettingsA"}
 {"/rva":362416,"/size":544,"/vaddr":6442813360,"@id":"DDEMLClientWndProc"}
 {"/rva":438400,"/size":304,"/vaddr":6442889344,"@id":"DdeCreateDataHandle"}
 {"/rva":307520,"/size":416,"/vaddr":6442758464,"@id":"DdeEnableCallback"}
@@ -12,7 +12,7 @@
 {"/rva":209408,"/size":0,"/vaddr":6442660352,"@id":"NtUserDestroyDCompositionHwndTarget"}
 {"/rva":211312,"/size":0,"/vaddr":6442662256,"@id":"NtUserInternalClipCursor"}
 {"/rva":435904,"/size":144,"/vaddr":6442886848,"@id":"PrivateExtractIconExA"}
-{"/rva":510592,"/size":0,"/vaddr":6442961536,"@id":"RIMGetDeviceProperties"}
+{"/rva":510560,"/size":0,"/vaddr":6442961504,"@id":"RIMGetDeviceProperties"}
 {"/rva":552200,"/size":352,"/vaddr":6443003144,"@id":"UserIsFELineBreakEnd"}
 {"/rva":204416,"/size":16,"/vaddr":6442655360,"@id":"ZwGdiDdDDISignalSynchronizationObjectFromCpu"}
 {"/rva":204960,"/size":16,"/vaddr":6442655904,"@id":"ZwGdiDdLock"}

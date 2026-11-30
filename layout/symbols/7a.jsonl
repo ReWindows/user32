@@ -13,7 +13,7 @@
 {"/rva":213120,"/size":0,"/vaddr":6442664064,"@id":"NtUserShowSystemCursor"}
 {"/rva":212464,"/size":0,"/vaddr":6442663408,"@id":"SetClassWord"}
 {"/rva":317072,"/size":20,"/vaddr":6442768016,"@id":"SetWindowContextHelpId"}
-{"/rva":517956,"/size":448,"/vaddr":6442968900,"@id":"SvSpontRequest"}
+{"/rva":517924,"/size":448,"/vaddr":6442968868,"@id":"SvSpontRequest"}
 {"/rva":557308,"/size":456,"/vaddr":6443008252,"@id":"TouchTargetingIntersectSegment"}
 {"/rva":122672,"/size":392,"/vaddr":6442573616,"@id":"ValidateMENUITEMINFO"}
 {"/rva":201552,"/size":16,"/vaddr":6442652496,"@id":"ZwGdiBRUSHOBJ_pvGetRbrush"}

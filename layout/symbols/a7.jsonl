@@ -1,6 +1,6 @@
 {"/rva":210816,"/size":0,"/vaddr":6442661760,"@id":"#ordinal2517"}
 {"/rva":34064,"/size":180,"/vaddr":6442485008,"@id":"CopyImageFromRes"}
-{"/rva":534880,"/size":816,"/vaddr":6442985824,"@id":"DispatchHookA"}
+{"/rva":534848,"/size":816,"/vaddr":6442985792,"@id":"DispatchHookA"}
 {"/rva":466032,"/size":56,"/vaddr":6442916976,"@id":"DlgDirSelectExW"}
 {"/rva":152704,"/size":276,"/vaddr":6442603648,"@id":"DoCallback"}
 {"/rva":210016,"/size":0,"/vaddr":6442660960,"@id":"GetCurrentInputMessageSource"}
@@ -12,7 +12,7 @@
 {"/rva":209248,"/size":0,"/vaddr":6442660192,"@id":"NtUserClipCursor"}
 {"/rva":26412,"/size":452,"/vaddr":6442477356,"@id":"ObjectFromDIBResource"}
 {"/rva":36336,"/size":48,"/vaddr":6442487280,"@id":"PtInRect"}
-{"/rva":507920,"/size":64,"/vaddr":6442958864,"@id":"ReaderSetCursor"}
+{"/rva":507888,"/size":64,"/vaddr":6442958832,"@id":"ReaderSetCursor"}
 {"/rva":79088,"/size":256,"/vaddr":6442530032,"@id":"ValidateHwnd"}
 {"/rva":200640,"/size":16,"/vaddr":6442651584,"@id":"ZwDCompositionGetAnimationTime"}
 {"/rva":201152,"/size":16,"/vaddr":6442652096,"@id":"ZwDCompositionSubmitDWMBatch"}

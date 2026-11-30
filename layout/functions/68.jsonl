@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":198544,"/size":16,"@id":"CloseWindowStation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383156,"/size":76,"@id":"ECClearText"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528304,"/size":48,"@id":"GetInputState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528272,"/size":48,"@id":"GetInputState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200976,"/size":16,"@id":"NtDCompositionSetResourceAnimationProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201296,"/size":16,"@id":"NtDCompositionUpdatePointerCapture"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204384,"/size":16,"@id":"NtGdiDdDDISharedPrimaryUnLockNotification"}

@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":322448,"/size":64,"@id":"GetPointerFramePenInfoHistory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436224,"/size":92,"@id":"GetRawInputBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":318976,"/size":60,"@id":"GetWindowModuleFileNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528544,"/size":84,"@id":"GetWindowWord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528512,"/size":84,"@id":"GetWindowWord"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451176,"/size":372,"@id":"ISelFromPt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451668,"/size":68,"@id":"LBGetDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434476,"/size":280,"@id":"MLCreate"}
