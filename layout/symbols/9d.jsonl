@@ -1,7 +1,7 @@
 {"/rva":192384,"/size":0,"/vaddr":6442643328,"@id":"#ordinal2590"}
-{"/rva":645472,"/size":0,"/vaddr":6443096416,"@id":"??_C@_0BC@JMOFLDPH@CtfImmTIMActivate@"}
-{"/rva":646560,"/size":0,"/vaddr":6443097504,"@id":"??_C@_11LOCGONAA@@"}
-{"/rva":648848,"/size":0,"/vaddr":6443099792,"@id":"??_C@_1GM@LEOCNEBI@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4@"}
+{"/rva":645456,"/size":0,"/vaddr":6443096400,"@id":"??_C@_0BC@JMOFLDPH@CtfImmTIMActivate@"}
+{"/rva":646544,"/size":0,"/vaddr":6443097488,"@id":"??_C@_11LOCGONAA@@"}
+{"/rva":648832,"/size":0,"/vaddr":6443099776,"@id":"??_C@_1GM@LEOCNEBI@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4@"}
 {"/rva":597152,"/size":28,"/vaddr":6443048096,"@id":"?DispatchDefWindowProcA@@YA_JPEAUtagWND@@I_K_J1@Z"}
 {"/rva":357552,"/size":272,"/vaddr":6442808496,"@id":"?ECCreate@@YAHPEAUtagED@@J@Z"}
 {"/rva":350256,"/size":224,"/vaddr":6442801200,"@id":"?GetMessageBoxFontForDpi@@YAPEAUHFONT__@@I@Z"}
@@ -24,9 +24,9 @@
 {"/rva":195440,"/size":16,"/vaddr":6442646384,"@id":"SetKeyboardState"}
 {"/rva":10800,"/size":224,"/vaddr":6442461744,"@id":"UnregisterMessagePumpHook"}
 {"/rva":196416,"/size":16,"/vaddr":6442647360,"@id":"WindowFromDC"}
-{"/rva":626560,"/size":0,"/vaddr":6443077504,"@id":"__imp_GetTextColor"}
-{"/rva":633152,"/size":0,"/vaddr":6443084096,"@id":"__imp_NtRIMGetSourceProcessId"}
-{"/rva":634200,"/size":0,"/vaddr":6443085144,"@id":"__imp_NtUserGetDisplayAutoRotationPreferences"}
-{"/rva":632832,"/size":0,"/vaddr":6443083776,"@id":"__imp_NtUserSetAdditionalForegroundBoostProcesses"}
-{"/rva":628720,"/size":0,"/vaddr":6443079664,"@id":"__imp_RtlLookupFunctionEntry"}
-{"/rva":777400,"/size":0,"/vaddr":6443228344,"@id":"g_wil_details_internalRecordFeatureUsage"}
+{"/rva":626544,"/size":0,"/vaddr":6443077488,"@id":"__imp_GetTextColor"}
+{"/rva":633136,"/size":0,"/vaddr":6443084080,"@id":"__imp_NtRIMGetSourceProcessId"}
+{"/rva":634184,"/size":0,"/vaddr":6443085128,"@id":"__imp_NtUserGetDisplayAutoRotationPreferences"}
+{"/rva":632816,"/size":0,"/vaddr":6443083760,"@id":"__imp_NtUserSetAdditionalForegroundBoostProcesses"}
+{"/rva":628704,"/size":0,"/vaddr":6443079648,"@id":"__imp_RtlLookupFunctionEntry"}
+{"/rva":777368,"/size":0,"/vaddr":6443228312,"@id":"g_wil_details_internalRecordFeatureUsage"}

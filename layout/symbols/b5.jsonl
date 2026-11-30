@@ -1,6 +1,6 @@
 {"/rva":223072,"/size":0,"/vaddr":6442674016,"@id":"#ordinal2514"}
-{"/rva":650128,"/size":0,"/vaddr":6443101072,"@id":"??_C@_08NGGNOKDJ@ComboBox@"}
-{"/rva":643208,"/size":0,"/vaddr":6443094152,"@id":"??_C@_1BE@EJEOHO@?$AA?$AB?$AA?$CF?$AA0?$AA1?$AA6?$AAI?$AA6?$AA4?$AAx@"}
+{"/rva":650112,"/size":0,"/vaddr":6443101056,"@id":"??_C@_08NGGNOKDJ@ComboBox@"}
+{"/rva":643192,"/size":0,"/vaddr":6443094136,"@id":"??_C@_1BE@EJEOHO@?$AA?$AB?$AA?$CF?$AA0?$AA1?$AA6?$AAI?$AA6?$AA4?$AAx@"}
 {"/rva":228080,"/size":1024,"/vaddr":6442679024,"@id":"?DispatchHookA@@YA_JH_K_JP6A_JH01@Z@Z"}
 {"/rva":369256,"/size":56,"/vaddr":6442820200,"@id":"?ECEmptyUndo@@YAXPEAUtagUNDO@@@Z"}
 {"/rva":485796,"/size":96,"/vaddr":6442936740,"@id":"?GetParentArrangeRect@@YAXPEAUtagARRANGEWINDOWSDATA@@PEAUtagMONITOR@@PEAUtagRECT@@@Z"}
@@ -16,11 +16,11 @@
 {"/rva":196336,"/size":0,"/vaddr":6442647280,"@id":"NtUserUserHandleGrantAccess"}
 {"/rva":160960,"/size":0,"/vaddr":6442611904,"@id":"RegisterClipboardFormatA"}
 {"/rva":195216,"/size":16,"/vaddr":6442646160,"@id":"SetDisplayAutoRotationPreferences"}
-{"/rva":727300,"/size":0,"/vaddr":6443178244,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
+{"/rva":727236,"/size":0,"/vaddr":6443178180,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
 {"/rva":152976,"/size":80,"/vaddr":6442603920,"@id":"__fnHkINLPCHARHOOKSTRUCT"}
-{"/rva":626760,"/size":0,"/vaddr":6443077704,"@id":"__imp_GdiTrackHCreate"}
-{"/rva":633120,"/size":0,"/vaddr":6443084064,"@id":"__imp_NtRIMOnTimerNotification"}
-{"/rva":631344,"/size":0,"/vaddr":6443082288,"@id":"__imp_NtUserDisableProcessWindowFiltering"}
-{"/rva":630928,"/size":0,"/vaddr":6443081872,"@id":"__imp_NtUserGetProp"}
-{"/rva":629168,"/size":0,"/vaddr":6443080112,"@id":"__imp_RtlQueryInformationActiveActivationContext"}
-{"/rva":628688,"/size":0,"/vaddr":6443079632,"@id":"__imp___chkstk"}
+{"/rva":626744,"/size":0,"/vaddr":6443077688,"@id":"__imp_GdiTrackHCreate"}
+{"/rva":633104,"/size":0,"/vaddr":6443084048,"@id":"__imp_NtRIMOnTimerNotification"}
+{"/rva":631328,"/size":0,"/vaddr":6443082272,"@id":"__imp_NtUserDisableProcessWindowFiltering"}
+{"/rva":630912,"/size":0,"/vaddr":6443081856,"@id":"__imp_NtUserGetProp"}
+{"/rva":629152,"/size":0,"/vaddr":6443080096,"@id":"__imp_RtlQueryInformationActiveActivationContext"}
+{"/rva":628672,"/size":0,"/vaddr":6443079616,"@id":"__imp___chkstk"}

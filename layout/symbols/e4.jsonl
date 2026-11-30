@@ -1,5 +1,5 @@
-{"/rva":649584,"/size":0,"/vaddr":6443100528,"@id":"??_C@_0BA@LINHOBCH@FNID_MESSAGEWND@"}
-{"/rva":775552,"/size":0,"/vaddr":6443226496,"@id":"?ButtonLookaside@@3U_LOOKASIDE@@A"}
+{"/rva":649528,"/size":0,"/vaddr":6443100472,"@id":"??_C@_0BA@LINHOBCH@FNID_MESSAGEWND@"}
+{"/rva":775536,"/size":0,"/vaddr":6443226480,"@id":"?ButtonLookaside@@3U_LOOKASIDE@@A"}
 {"/rva":176944,"/size":32,"/vaddr":6442627888,"@id":"?DispatchDefWindowProcW@@YA_JPEAUtagWND@@I_K_J1@Z"}
 {"/rva":361432,"/size":332,"/vaddr":6442812376,"@id":"?ECSetCaretHandler@@YAXPEAUtagED@@@Z"}
 {"/rva":365420,"/size":320,"/vaddr":6442816364,"@id":"?HanjaKeyHandler@@YAHPEAUtagED@@@Z"}
@@ -17,10 +17,10 @@
 {"/rva":664784,"/size":0,"/vaddr":6443115728,"@id":"_GUID_117e202d_a859_4c89_873b_c2aa566788e3"}
 {"/rva":180880,"/size":112,"/vaddr":6442631824,"@id":"__fnEMPTY"}
 {"/rva":589344,"/size":96,"/vaddr":6443040288,"@id":"__fnGETWINDOWDATA"}
-{"/rva":629224,"/size":0,"/vaddr":6443080168,"@id":"__imp_CsrClientConnectToServer"}
-{"/rva":626168,"/size":0,"/vaddr":6443077112,"@id":"__imp_ExcludeClipRect"}
-{"/rva":634240,"/size":0,"/vaddr":6443085184,"@id":"__imp_NtUserGetCursor"}
-{"/rva":632040,"/size":0,"/vaddr":6443082984,"@id":"__imp_NtUserGetDC"}
-{"/rva":629744,"/size":0,"/vaddr":6443080688,"@id":"__imp_NtUserSetWindowRgn"}
-{"/rva":628912,"/size":0,"/vaddr":6443079856,"@id":"__imp_RtlInsertEntryHashTable"}
-{"/rva":627040,"/size":0,"/vaddr":6443077984,"@id":"api-ms-win-core-delayload-l1-1-1_NULL_THUNK_DATA"}
+{"/rva":629208,"/size":0,"/vaddr":6443080152,"@id":"__imp_CsrClientConnectToServer"}
+{"/rva":626152,"/size":0,"/vaddr":6443077096,"@id":"__imp_ExcludeClipRect"}
+{"/rva":634224,"/size":0,"/vaddr":6443085168,"@id":"__imp_NtUserGetCursor"}
+{"/rva":632024,"/size":0,"/vaddr":6443082968,"@id":"__imp_NtUserGetDC"}
+{"/rva":629728,"/size":0,"/vaddr":6443080672,"@id":"__imp_NtUserSetWindowRgn"}
+{"/rva":628896,"/size":0,"/vaddr":6443079840,"@id":"__imp_RtlInsertEntryHashTable"}
+{"/rva":627024,"/size":0,"/vaddr":6443077968,"@id":"api-ms-win-core-delayload-l1-1-1_NULL_THUNK_DATA"}

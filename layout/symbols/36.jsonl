@@ -14,7 +14,7 @@
 {"/rva":658560,"/size":0,"/vaddr":6443109504,"@id":"_TraceLoggingMetadata"}
 {"/rva":175600,"/size":112,"/vaddr":6442626544,"@id":"__fnSHELLWINDOWMANAGEMENTCALLOUT"}
 {"/rva":811008,"/size":0,"/vaddr":6443261952,"@id":"__imp_AlphaBlend"}
-{"/rva":626280,"/size":0,"/vaddr":6443077224,"@id":"__imp_GetTextCharacterExtra"}
-{"/rva":634912,"/size":0,"/vaddr":6443085856,"@id":"__imp_NtUserAttachThreadInput"}
-{"/rva":631960,"/size":0,"/vaddr":6443082904,"@id":"__imp_NtUserEvent"}
+{"/rva":626264,"/size":0,"/vaddr":6443077208,"@id":"__imp_GetTextCharacterExtra"}
+{"/rva":634896,"/size":0,"/vaddr":6443085840,"@id":"__imp_NtUserAttachThreadInput"}
+{"/rva":631944,"/size":0,"/vaddr":6443082888,"@id":"__imp_NtUserEvent"}
 {"/procedure_size":21,"/rva":211803,"/size":21,"/vaddr":6442662747,"@id":"`SmartStretchDIBits'::`1'::filt$0"}

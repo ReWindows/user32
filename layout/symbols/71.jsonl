@@ -17,6 +17,6 @@
 {"/rva":191392,"/size":16,"/vaddr":6442642336,"@id":"NtUserDestroyActivationObject"}
 {"/rva":191648,"/size":16,"/vaddr":6442642592,"@id":"NtUserDwmValidateWindow"}
 {"/rva":21088,"/size":396,"/vaddr":6442472032,"@id":"UpdatePerUserSystemParameters"}
-{"/rva":632080,"/size":0,"/vaddr":6443083024,"@id":"__imp_NtUserGetImeHotKey"}
+{"/rva":632064,"/size":0,"/vaddr":6443083008,"@id":"__imp_NtUserGetImeHotKey"}
 {"/rva":198003,"/size":0,"/vaddr":6442648947,"@id":"__tailMerge_wtdccm_dll"}
-{"/rva":695624,"/size":0,"/vaddr":6443146568,"@id":"ext-ms-win32-subsystem-query-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":695568,"/size":0,"/vaddr":6443146512,"@id":"ext-ms-win32-subsystem-query-l1-1-0_NULL_THUNK_DATA_DLN"}

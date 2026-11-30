@@ -1,4 +1,4 @@
-{"/rva":649200,"/size":0,"/vaddr":6443100144,"@id":"??_C@_04HIBGFPH@NULL@"}
+{"/rva":649184,"/size":0,"/vaddr":6443100128,"@id":"??_C@_04HIBGFPH@NULL@"}
 {"/rva":664080,"/size":0,"/vaddr":6443115024,"@id":"??_C@_1M@MKJILGIL@?$AAM?$AAS?$AAA?$AAA?$AA_@"}
 {"/rva":567888,"/size":76,"/vaddr":6443018832,"@id":"?Delete@?$HashTable@PEAX@@QEAAXAEAUHashTableIter@1@@Z"}
 {"/rva":208024,"/size":184,"/vaddr":6442658968,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx14@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
@@ -12,8 +12,8 @@
 {"/rva":164368,"/size":176,"/vaddr":6442615312,"@id":"SendMessageCallbackW"}
 {"/rva":170320,"/size":32,"/vaddr":6442621264,"@id":"SetWindowCompositionAttributeStub"}
 {"/rva":594592,"/size":112,"/vaddr":6443045536,"@id":"__fnSHELLSYNCDISPLAYCHANGED"}
-{"/rva":632648,"/size":0,"/vaddr":6443083592,"@id":"__imp_NtUserSetForegroundWindowForApplication"}
-{"/rva":628880,"/size":0,"/vaddr":6443079824,"@id":"__imp_RtlInitStrongEnumerationHashTable"}
+{"/rva":632632,"/size":0,"/vaddr":6443083576,"@id":"__imp_NtUserSetForegroundWindowForApplication"}
+{"/rva":628864,"/size":0,"/vaddr":6443079808,"@id":"__imp_RtlInitStrongEnumerationHashTable"}
 {"/rva":197729,"/size":18,"/vaddr":6442648673,"@id":"__imp_load_EdpSetSourceIsEnlightenedForClipboard"}
 {"/procedure_size":21,"/rva":575981,"/size":21,"/vaddr":6443026925,"@id":"`InnerGrayStringAorW'::`1'::filt$1"}
-{"/rva":627880,"/size":0,"/vaddr":6443078824,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":627864,"/size":0,"/vaddr":6443078808,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}

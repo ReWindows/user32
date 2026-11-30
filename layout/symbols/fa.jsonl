@@ -1,5 +1,5 @@
 {"/rva":191664,"/size":0,"/vaddr":6442642608,"@id":"#ordinal2704"}
-{"/rva":649768,"/size":0,"/vaddr":6443100712,"@id":"??_C@_09FLKFJBLM@ntdll?4dll@"}
+{"/rva":649752,"/size":0,"/vaddr":6443100696,"@id":"??_C@_09FLKFJBLM@ntdll?4dll@"}
 {"/rva":662976,"/size":0,"/vaddr":6443113920,"@id":"??_C@_1BO@ICNAFHAE@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AA?5?$AAM?$AAa?$AAn?$AAa?$AAg?$AAe?$AAr@"}
 {"/rva":553024,"/size":40,"/vaddr":6443003968,"@id":"?AbandonTransaction@@YAXPEAUtagCONV_INFO@@PEAUtagXACT_INFO@@@Z"}
 {"/rva":568476,"/size":168,"/vaddr":6443019420,"@id":"?Insert@?$HashTable@PEAX@@QEAA_N_KPEAX@Z"}
@@ -10,7 +10,7 @@
 {"/rva":191264,"/size":16,"/vaddr":6442642208,"@id":"NtUserCopyAcceleratorTable"}
 {"/rva":11440,"/size":32,"/vaddr":6442462384,"@id":"ShowCaretStub"}
 {"/rva":13072,"/size":80,"/vaddr":6442464016,"@id":"__fnHkINLPMOUSEHOOKSTRUCTEX"}
-{"/rva":626352,"/size":0,"/vaddr":6443077296,"@id":"__imp_CopyMetaFileW"}
-{"/rva":634856,"/size":0,"/vaddr":6443085800,"@id":"__imp_NtUserCanCurrentThreadChangeForeground"}
-{"/rva":634312,"/size":0,"/vaddr":6443085256,"@id":"__imp_NtUserGetAutoRotationState"}
-{"/rva":632928,"/size":0,"/vaddr":6443083872,"@id":"__imp_NtUserRegisterTouchPadCapable"}
+{"/rva":626336,"/size":0,"/vaddr":6443077280,"@id":"__imp_CopyMetaFileW"}
+{"/rva":634840,"/size":0,"/vaddr":6443085784,"@id":"__imp_NtUserCanCurrentThreadChangeForeground"}
+{"/rva":634296,"/size":0,"/vaddr":6443085240,"@id":"__imp_NtUserGetAutoRotationState"}
+{"/rva":632912,"/size":0,"/vaddr":6443083856,"@id":"__imp_NtUserRegisterTouchPadCapable"}

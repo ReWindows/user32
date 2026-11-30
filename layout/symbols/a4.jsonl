@@ -2,7 +2,7 @@
 {"/rva":567600,"/size":288,"/vaddr":6443018544,"@id":"?CreateAndSetSharedWindowProp@UserWindowPropMangerClassW@@AEAAPEAU_SHAREDPROP@@PEAUtagCLIENTWNDINFO@@GPEAX@Z"}
 {"/rva":169852,"/size":0,"/vaddr":6442620796,"@id":"?CreateAniIcon@@YAPEAUHICON__@@PEBGPEAGHPEAKHPEAPEAU1@K2K@Z"}
 {"/rva":425812,"/size":340,"/vaddr":6442876756,"@id":"?HFill@@YAPEAUHLP@@PEBDK_K@Z"}
-{"/rva":776752,"/size":0,"/vaddr":6443227696,"@id":"?ImeUILookaside@@3U_LOOKASIDE@@A"}
+{"/rva":776736,"/size":0,"/vaddr":6443227680,"@id":"?ImeUILookaside@@3U_LOOKASIDE@@A"}
 {"/rva":317500,"/size":260,"/vaddr":6442768444,"@id":"?PreprocessTouchInputMessage@@YAHI_KPEA_J@Z"}
 {"/rva":458328,"/size":144,"/vaddr":6442909272,"@id":"?SetSelected@@YAXPEAUtagLBIV@@HHI@Z"}
 {"/rva":12628,"/size":380,"/vaddr":6442463572,"@id":"ClientFrame"}
@@ -13,6 +13,6 @@
 {"/rva":113712,"/size":36,"/vaddr":6442564656,"@id":"OffsetRect"}
 {"/rva":4688,"/size":272,"/vaddr":6442455632,"@id":"SystemParametersInfoA"}
 {"/rva":13792,"/size":112,"/vaddr":6442464736,"@id":"__fnINOUTLPMEASUREITEMSTRUCT"}
-{"/rva":628264,"/size":0,"/vaddr":6443079208,"@id":"__imp_AcquireSRWLockShared"}
-{"/rva":633632,"/size":0,"/vaddr":6443084576,"@id":"__imp_NtUserInitializeGenericHidInjection"}
-{"/rva":633328,"/size":0,"/vaddr":6443084272,"@id":"__imp_NtUserOpenInputDesktop"}
+{"/rva":628248,"/size":0,"/vaddr":6443079192,"@id":"__imp_AcquireSRWLockShared"}
+{"/rva":633616,"/size":0,"/vaddr":6443084560,"@id":"__imp_NtUserInitializeGenericHidInjection"}
+{"/rva":633312,"/size":0,"/vaddr":6443084256,"@id":"__imp_NtUserOpenInputDesktop"}

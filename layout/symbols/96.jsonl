@@ -3,7 +3,7 @@
 {"/rva":501136,"/size":376,"/vaddr":6442952080,"@id":"?DrawCommandRectangle@@YAXPEAUHWND__@@@Z"}
 {"/rva":444524,"/size":32,"/vaddr":6442895468,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
 {"/rva":127672,"/size":0,"/vaddr":6442578616,"@id":"?_NextControl@@YAPEAUtagWND@@PEAU1@0I@Z"}
-{"/rva":777724,"/size":0,"/vaddr":6443228668,"@id":"?depth@?4??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4JC"}
+{"/rva":777700,"/size":0,"/vaddr":6443228644,"@id":"?depth@?4??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4JC"}
 {"/rva":467192,"/size":2176,"/vaddr":6442918136,"@id":"?xxxTrackMouse@@YAXPEAUtagLBIV@@IUtagPOINT@@@Z"}
 {"/rva":191648,"/size":0,"/vaddr":6442642592,"@id":"DwmValidateWindow"}
 {"/rva":203012,"/size":40,"/vaddr":6442653956,"@id":"Feature_BackportGetActiveWindowInUserMode__private_IsEnabledDeviceUsage"}
@@ -11,10 +11,10 @@
 {"/rva":193808,"/size":0,"/vaddr":6442644752,"@id":"LockWindowUpdate"}
 {"/rva":192000,"/size":16,"/vaddr":6442642944,"@id":"NtUserGetAutoRotationState"}
 {"/rva":195920,"/size":0,"/vaddr":6442646864,"@id":"NtUserShellHandwritingUndelegateInput"}
-{"/rva":648264,"/size":0,"/vaddr":6443099208,"@id":"WPP_4ed897556bea3a112c739e86a338ab0f_Traceguids"}
-{"/rva":633680,"/size":0,"/vaddr":6443084624,"@id":"__imp_NtUserHandleDelegatedInput"}
-{"/rva":629480,"/size":0,"/vaddr":6443080424,"@id":"__imp_RtlEnterCriticalSection"}
-{"/rva":629568,"/size":0,"/vaddr":6443080512,"@id":"__imp_RtlInitUnicodeString"}
+{"/rva":648248,"/size":0,"/vaddr":6443099192,"@id":"WPP_4ed897556bea3a112c739e86a338ab0f_Traceguids"}
+{"/rva":633664,"/size":0,"/vaddr":6443084608,"@id":"__imp_NtUserHandleDelegatedInput"}
+{"/rva":629464,"/size":0,"/vaddr":6443080408,"@id":"__imp_RtlEnterCriticalSection"}
+{"/rva":629552,"/size":0,"/vaddr":6443080496,"@id":"__imp_RtlInitUnicodeString"}
 {"/procedure_size":168,"/rva":15264,"/size":168,"/vaddr":6442466208,"@id":"fnEMGETSEL"}
 {"/rva":549296,"/size":1760,"/vaddr":6443000240,"@id":"wvsprintfA"}
-{"/rva":627400,"/size":0,"/vaddr":6443078344,"@id":"api-ms-win-core-kernel32-private-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":627384,"/size":0,"/vaddr":6443078328,"@id":"api-ms-win-core-kernel32-private-l1-1-0_NULL_THUNK_DATA"}

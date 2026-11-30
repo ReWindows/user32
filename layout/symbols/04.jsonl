@@ -17,9 +17,9 @@
 {"/procedure_size":21,"/rva":212563,"/size":21,"/vaddr":6442663507,"@id":"ScreenToClient$filt$0"}
 {"/rva":189216,"/size":60,"/vaddr":6442640160,"@id":"SendMessageTimeoutA"}
 {"/rva":589808,"/size":112,"/vaddr":6443040752,"@id":"__fnHkINLPDEBUGHOOKSTRUCT"}
-{"/rva":628808,"/size":0,"/vaddr":6443079752,"@id":"__imp_NtOpenDirectoryObject"}
-{"/rva":630264,"/size":0,"/vaddr":6443081208,"@id":"__imp_NtUserChangeClipboardChain"}
-{"/rva":630760,"/size":0,"/vaddr":6443081704,"@id":"__imp_NtUserGetSendMessageReceiver"}
-{"/rva":633248,"/size":0,"/vaddr":6443084192,"@id":"__imp_NtUserQueryBSDRWindow"}
-{"/rva":631072,"/size":0,"/vaddr":6443082016,"@id":"__imp_NtUserToUnicodeEx"}
-{"/rva":628960,"/size":0,"/vaddr":6443079904,"@id":"__imp_RtlEndEnumerationHashTable"}
+{"/rva":628792,"/size":0,"/vaddr":6443079736,"@id":"__imp_NtOpenDirectoryObject"}
+{"/rva":630248,"/size":0,"/vaddr":6443081192,"@id":"__imp_NtUserChangeClipboardChain"}
+{"/rva":630744,"/size":0,"/vaddr":6443081688,"@id":"__imp_NtUserGetSendMessageReceiver"}
+{"/rva":633232,"/size":0,"/vaddr":6443084176,"@id":"__imp_NtUserQueryBSDRWindow"}
+{"/rva":631056,"/size":0,"/vaddr":6443082000,"@id":"__imp_NtUserToUnicodeEx"}
+{"/rva":628944,"/size":0,"/vaddr":6443079888,"@id":"__imp_RtlEndEnumerationHashTable"}

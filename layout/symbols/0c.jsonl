@@ -5,7 +5,7 @@
 {"/rva":117896,"/size":168,"/vaddr":6442568840,"@id":"?ImeWndCreateHandler@@YAJPEAUtagIMEUI@@PEAUtagCREATESTRUCTW@@@Z"}
 {"/rva":417096,"/size":196,"/vaddr":6442868040,"@id":"?MLSetHandle@@YAXPEAUtagED@@PEAX@Z"}
 {"/rva":442556,"/size":104,"/vaddr":6442893500,"@id":"?NtStatusToHr@details@wil@@YAJJ@Z"}
-{"/rva":777384,"/size":0,"/vaddr":6443228328,"@id":"?g_pfnWilFailFast@wil@@3P6A_NAEBUFailureInfo@1@@_EEA"}
+{"/rva":777352,"/size":0,"/vaddr":6443228296,"@id":"?g_pfnWilFailFast@wil@@3P6A_NAEBUFailureInfo@1@@_EEA"}
 {"/rva":425376,"/size":128,"/vaddr":6442876320,"@id":"DdeUnaccessData"}
 {"/rva":191728,"/size":0,"/vaddr":6442642672,"@id":"EnableNonClientDpiScaling"}
 {"/rva":474896,"/size":240,"/vaddr":6442925840,"@id":"GetMagnificationDesktopColorEffect"}
@@ -14,9 +14,9 @@
 {"/rva":191488,"/size":16,"/vaddr":6442642432,"@id":"NtUserDoSoundConnect"}
 {"/rva":194016,"/size":0,"/vaddr":6442644960,"@id":"NtUserPaintMonitor"}
 {"/rva":195648,"/size":16,"/vaddr":6442646592,"@id":"SetProcessRestrictionExemption"}
-{"/rva":626784,"/size":0,"/vaddr":6443077728,"@id":"__imp_CreateCompatibleDC"}
-{"/rva":633088,"/size":0,"/vaddr":6443084032,"@id":"__imp_NtRIMRemoveInputObserver"}
-{"/rva":633736,"/size":0,"/vaddr":6443084680,"@id":"__imp_NtUserGetWindowDisplayAffinity"}
-{"/rva":630736,"/size":0,"/vaddr":6443081680,"@id":"__imp_NtUserRegisterGhostWindow"}
-{"/rva":630296,"/size":0,"/vaddr":6443081240,"@id":"__imp_NtUserSetWindowCompositionAttribute"}
-{"/rva":628904,"/size":0,"/vaddr":6443079848,"@id":"__imp_strnlen"}
+{"/rva":626768,"/size":0,"/vaddr":6443077712,"@id":"__imp_CreateCompatibleDC"}
+{"/rva":633072,"/size":0,"/vaddr":6443084016,"@id":"__imp_NtRIMRemoveInputObserver"}
+{"/rva":633720,"/size":0,"/vaddr":6443084664,"@id":"__imp_NtUserGetWindowDisplayAffinity"}
+{"/rva":630720,"/size":0,"/vaddr":6443081664,"@id":"__imp_NtUserRegisterGhostWindow"}
+{"/rva":630280,"/size":0,"/vaddr":6443081224,"@id":"__imp_NtUserSetWindowCompositionAttribute"}
+{"/rva":628888,"/size":0,"/vaddr":6443079832,"@id":"__imp_strnlen"}

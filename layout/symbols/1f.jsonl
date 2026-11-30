@@ -20,8 +20,8 @@
 {"/rva":166576,"/size":28,"/vaddr":6442617520,"@id":"SetRectEmpty"}
 {"/rva":156672,"/size":112,"/vaddr":6442607616,"@id":"__fnINOUTLPWINDOWPOS"}
 {"/rva":811216,"/size":0,"/vaddr":6443262160,"@id":"__imp_EdpGetAppLockerUniqueAppIdentifier"}
-{"/rva":627800,"/size":0,"/vaddr":6443078744,"@id":"__imp_GetCurrentProcessId"}
-{"/rva":634440,"/size":0,"/vaddr":6443085384,"@id":"__imp_NtEnableOneCoreTransformMode"}
-{"/rva":631448,"/size":0,"/vaddr":6443082392,"@id":"__imp_NtUserDestroyCaret"}
-{"/rva":629160,"/size":0,"/vaddr":6443080104,"@id":"__imp_memcpy_s"}
+{"/rva":627784,"/size":0,"/vaddr":6443078728,"@id":"__imp_GetCurrentProcessId"}
+{"/rva":634424,"/size":0,"/vaddr":6443085368,"@id":"__imp_NtEnableOneCoreTransformMode"}
+{"/rva":631432,"/size":0,"/vaddr":6443082376,"@id":"__imp_NtUserDestroyCaret"}
+{"/rva":629144,"/size":0,"/vaddr":6443080088,"@id":"__imp_memcpy_s"}
 {"/rva":198260,"/size":36,"/vaddr":6442649204,"@id":"wil_QueryFeatureState"}

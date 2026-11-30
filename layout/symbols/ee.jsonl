@@ -4,7 +4,7 @@
 {"/rva":571772,"/size":216,"/vaddr":6443022716,"@id":"?IsSharedProp@UserWindowPropMangerClassW@@AEAAGPEBG@Z"}
 {"/rva":442072,"/size":264,"/vaddr":6442893016,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
 {"/rva":301268,"/size":236,"/vaddr":6442752212,"@id":"?_ClientGetDDEHookData@@YAKI_JPEAUtagDDEML_MSG_HOOK_DATA@@@Z"}
-{"/rva":777080,"/size":0,"/vaddr":6443228024,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_MTestUx15@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx15@@@details@3@XZ@4V453@A"}
+{"/rva":777048,"/size":0,"/vaddr":6443227992,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_MTestUx15@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx15@@@details@3@XZ@4V453@A"}
 {"/rva":163968,"/size":76,"/vaddr":6442614912,"@id":"AreDpiAwarenessContextsEqual"}
 {"/rva":104256,"/size":172,"/vaddr":6442555200,"@id":"CallMsgFilterW"}
 {"/rva":517456,"/size":96,"/vaddr":6442968400,"@id":"CharToOemBuffW"}
@@ -21,9 +21,9 @@
 {"/rva":562144,"/size":208,"/vaddr":6443013088,"@id":"VkKeyScanExA"}
 {"/rva":588880,"/size":144,"/vaddr":6443039824,"@id":"__ClientRimDevCallback"}
 {"/rva":589536,"/size":272,"/vaddr":6443040480,"@id":"__fnHkINLPCBTCREATESTRUCT"}
-{"/rva":627456,"/size":0,"/vaddr":6443078400,"@id":"__imp_FindResourceExW"}
-{"/rva":633752,"/size":0,"/vaddr":6443084696,"@id":"__imp_NtUserGetWindowCompositionInfo"}
-{"/rva":631248,"/size":0,"/vaddr":6443082192,"@id":"__imp_NtUserRedrawFrameAndHook"}
-{"/rva":633008,"/size":0,"/vaddr":6443083952,"@id":"__imp_NtUserRegisterForCustomDockTargets"}
-{"/rva":629128,"/size":0,"/vaddr":6443080072,"@id":"__imp_RtlGetIntegerAtom"}
-{"/rva":628144,"/size":0,"/vaddr":6443079088,"@id":"__imp_lstrcmpiW"}
+{"/rva":627440,"/size":0,"/vaddr":6443078384,"@id":"__imp_FindResourceExW"}
+{"/rva":633736,"/size":0,"/vaddr":6443084680,"@id":"__imp_NtUserGetWindowCompositionInfo"}
+{"/rva":631232,"/size":0,"/vaddr":6443082176,"@id":"__imp_NtUserRedrawFrameAndHook"}
+{"/rva":632992,"/size":0,"/vaddr":6443083936,"@id":"__imp_NtUserRegisterForCustomDockTargets"}
+{"/rva":629112,"/size":0,"/vaddr":6443080056,"@id":"__imp_RtlGetIntegerAtom"}
+{"/rva":628128,"/size":0,"/vaddr":6443079072,"@id":"__imp_lstrcmpiW"}

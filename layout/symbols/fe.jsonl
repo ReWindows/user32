@@ -5,6 +5,6 @@
 {"/rva":193552,"/size":16,"/vaddr":6442644496,"@id":"NtUserInteractiveControlQueryUsage"}
 {"/rva":196160,"/size":16,"/vaddr":6442647104,"@id":"TrackMouseEvent"}
 {"/rva":38504,"/size":856,"/vaddr":6442489448,"@id":"_MonitorFromRect"}
-{"/rva":629000,"/size":0,"/vaddr":6443079944,"@id":"__imp_RtlCompareUnicodeString"}
+{"/rva":628984,"/size":0,"/vaddr":6443079928,"@id":"__imp_RtlCompareUnicodeString"}
 {"/rva":184672,"/size":12,"/vaddr":6442635616,"@id":"dummySendIMEMessageExAW"}
-{"/rva":627840,"/size":0,"/vaddr":6443078784,"@id":"api-ms-win-core-processthreads-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":627824,"/size":0,"/vaddr":6443078768,"@id":"api-ms-win-core-processthreads-l1-1-0_NULL_THUNK_DATA"}

@@ -1,4 +1,4 @@
-{"/rva":648104,"/size":0,"/vaddr":6443099048,"@id":"??_C@_0BG@LJJEOHNN@RtlNotifyFeatureUsage@"}
+{"/rva":648088,"/size":0,"/vaddr":6443099032,"@id":"??_C@_0BG@LJJEOHNN@RtlNotifyFeatureUsage@"}
 {"/rva":662872,"/size":0,"/vaddr":6443113816,"@id":"??_C@_0BO@INDCFIDG@AvSetMmThreadCharacteristicsW@"}
 {"/rva":134564,"/size":0,"/vaddr":6442585508,"@id":"?RepaintButton@@YAXPEAUtagBUTN@@@Z"}
 {"/rva":508680,"/size":84,"/vaddr":6442959624,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
@@ -18,13 +18,13 @@
 {"/rva":195824,"/size":16,"/vaddr":6442646768,"@id":"SetWindowPlacement"}
 {"/procedure_size":92,"/rva":25232,"/size":92,"/vaddr":6442476176,"@id":"StringCchCopyW"}
 {"/rva":61728,"/size":216,"/vaddr":6442512672,"@id":"__ClientLoadImage"}
-{"/rva":727340,"/size":0,"/vaddr":6443178284,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
-{"/rva":634416,"/size":0,"/vaddr":6443085360,"@id":"__imp_NtUserEnableTouchPad"}
-{"/rva":634032,"/size":0,"/vaddr":6443084976,"@id":"__imp_NtUserGetMouseMovePointsEx"}
-{"/rva":630504,"/size":0,"/vaddr":6443081448,"@id":"__imp_NtUserGetUnpredictedMessagePos"}
-{"/rva":629648,"/size":0,"/vaddr":6443080592,"@id":"__imp_NtUserSetWinEventHook"}
+{"/rva":727276,"/size":0,"/vaddr":6443178220,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":634400,"/size":0,"/vaddr":6443085344,"@id":"__imp_NtUserEnableTouchPad"}
+{"/rva":634016,"/size":0,"/vaddr":6443084960,"@id":"__imp_NtUserGetMouseMovePointsEx"}
+{"/rva":630488,"/size":0,"/vaddr":6443081432,"@id":"__imp_NtUserGetUnpredictedMessagePos"}
+{"/rva":629632,"/size":0,"/vaddr":6443080576,"@id":"__imp_NtUserSetWinEventHook"}
 {"/rva":811056,"/size":0,"/vaddr":6443262000,"@id":"__imp_PowerRegisterSuspendResumeNotification"}
-{"/rva":626256,"/size":0,"/vaddr":6443077200,"@id":"__imp_SetViewportOrgEx"}
-{"/rva":627376,"/size":0,"/vaddr":6443078320,"@id":"__imp_VerifyVersionInfoW"}
+{"/rva":626240,"/size":0,"/vaddr":6443077184,"@id":"__imp_SetViewportOrgEx"}
+{"/rva":627360,"/size":0,"/vaddr":6443078304,"@id":"__imp_VerifyVersionInfoW"}
 {"/rva":164544,"/size":100,"/vaddr":6442615488,"@id":"_tlgEnableCallback"}
-{"/rva":627384,"/size":0,"/vaddr":6443078328,"@id":"api-ms-win-core-kernel32-legacy-l1-1-1_NULL_THUNK_DATA"}
+{"/rva":627368,"/size":0,"/vaddr":6443078312,"@id":"api-ms-win-core-kernel32-legacy-l1-1-1_NULL_THUNK_DATA"}

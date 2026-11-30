@@ -1,7 +1,7 @@
 {"/rva":581600,"/size":0,"/vaddr":6443032544,"@id":"#ordinal2700"}
-{"/rva":649104,"/size":0,"/vaddr":6443100048,"@id":"??_C@_0DC@CHMIAILF@RtlRegisterFeatureConfiguration@"}
-{"/rva":646896,"/size":0,"/vaddr":6443097840,"@id":"??_C@_1BG@LNIDPFMN@?$AAc?$AAs?$AAr?$AAs?$AAr?$AAv?$AA?4?$AAd?$AAl?$AAl@"}
-{"/rva":648616,"/size":0,"/vaddr":6443099560,"@id":"??_C@_1CO@GNIBFJNI@?$AAd?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAF?$AAi@"}
+{"/rva":649088,"/size":0,"/vaddr":6443100032,"@id":"??_C@_0DC@CHMIAILF@RtlRegisterFeatureConfiguration@"}
+{"/rva":646880,"/size":0,"/vaddr":6443097824,"@id":"??_C@_1BG@LNIDPFMN@?$AAc?$AAs?$AAr?$AAs?$AAr?$AAv?$AA?4?$AAd?$AAl?$AAl@"}
+{"/rva":648600,"/size":0,"/vaddr":6443099544,"@id":"??_C@_1CO@GNIBFJNI@?$AAd?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAF?$AAi@"}
 {"/rva":317760,"/size":248,"/vaddr":6442768704,"@id":"?PromoteToTouch@Pointer@InputTraceLogging@@SAXPEAUHWND__@@IPEBUtagTOUCHINPUT@@@Z"}
 {"/rva":479736,"/size":260,"/vaddr":6442930680,"@id":"?SwitchWindowsMenus@@YAHPEAUHMENU__@@00@Z"}
 {"/rva":450160,"/size":64,"/vaddr":6442901104,"@id":"?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
@@ -13,8 +13,8 @@
 {"/rva":194240,"/size":16,"/vaddr":6442645184,"@id":"RIMGetDevicePreparsedData"}
 {"/rva":522736,"/size":48,"/vaddr":6442973680,"@id":"RIMRegisterForInput"}
 {"/rva":593872,"/size":112,"/vaddr":6443044816,"@id":"__fnOUTDWORDINDWORD"}
-{"/rva":625952,"/size":0,"/vaddr":6443076896,"@id":"__imp_GetHFONT"}
-{"/rva":634120,"/size":0,"/vaddr":6443085064,"@id":"__imp_NtUserGetInteractiveControlDeviceInfo"}
-{"/rva":630704,"/size":0,"/vaddr":6443081648,"@id":"__imp_NtUserGetProcessDefaultLayout"}
-{"/rva":633896,"/size":0,"/vaddr":6443084840,"@id":"__imp_NtUserGetProcessWindowStation"}
+{"/rva":625936,"/size":0,"/vaddr":6443076880,"@id":"__imp_GetHFONT"}
+{"/rva":634104,"/size":0,"/vaddr":6443085048,"@id":"__imp_NtUserGetInteractiveControlDeviceInfo"}
+{"/rva":630688,"/size":0,"/vaddr":6443081632,"@id":"__imp_NtUserGetProcessDefaultLayout"}
+{"/rva":633880,"/size":0,"/vaddr":6443084824,"@id":"__imp_NtUserGetProcessWindowStation"}
 {"/procedure_size":120,"/rva":75900,"/size":120,"/vaddr":6442526844,"@id":"`anonymous namespace'::SetWindowServicesFlag"}

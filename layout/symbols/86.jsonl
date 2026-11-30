@@ -9,10 +9,10 @@
 {"/rva":44132,"/size":192,"/vaddr":6442495076,"@id":"GetScreenRectForDpi"}
 {"/procedure_size":28,"/rva":210448,"/size":28,"/vaddr":6442661392,"@id":"SystemParametersInfoA$fin$0"}
 {"/rva":58832,"/size":396,"/vaddr":6442509776,"@id":"__ClientLoadLibrary"}
-{"/rva":626968,"/size":0,"/vaddr":6443077912,"@id":"__imp_GlobalAddAtomW"}
-{"/rva":627192,"/size":0,"/vaddr":6443078136,"@id":"__imp_HeapFree"}
-{"/rva":630240,"/size":0,"/vaddr":6443081184,"@id":"__imp_NtUserGetClipboardSequenceNumber"}
-{"/rva":633608,"/size":0,"/vaddr":6443084552,"@id":"__imp_NtUserInitializePointerDeviceInjectionEx"}
-{"/rva":633432,"/size":0,"/vaddr":6443084376,"@id":"__imp_NtUserKillTimer"}
-{"/rva":629640,"/size":0,"/vaddr":6443080584,"@id":"__imp_NtUserSetWindowsHookEx"}
-{"/rva":626856,"/size":0,"/vaddr":6443077800,"@id":"api-ms-win-core-apiquery-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":626952,"/size":0,"/vaddr":6443077896,"@id":"__imp_GlobalAddAtomW"}
+{"/rva":627176,"/size":0,"/vaddr":6443078120,"@id":"__imp_HeapFree"}
+{"/rva":630224,"/size":0,"/vaddr":6443081168,"@id":"__imp_NtUserGetClipboardSequenceNumber"}
+{"/rva":633592,"/size":0,"/vaddr":6443084536,"@id":"__imp_NtUserInitializePointerDeviceInjectionEx"}
+{"/rva":633416,"/size":0,"/vaddr":6443084360,"@id":"__imp_NtUserKillTimer"}
+{"/rva":629624,"/size":0,"/vaddr":6443080568,"@id":"__imp_NtUserSetWindowsHookEx"}
+{"/rva":626840,"/size":0,"/vaddr":6443077784,"@id":"api-ms-win-core-apiquery-l1-1-0_NULL_THUNK_DATA"}

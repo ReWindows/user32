@@ -1,4 +1,4 @@
-{"/rva":643632,"/size":0,"/vaddr":6443094576,"@id":"??_C@_1DA@FKJDDCGN@?$AAK?$AAe?$AAy?$AAb?$AAo?$AAa?$AAr?$AAd?$AA?5?$AAL?$AAa?$AAy?$AAo?$AAu?$AAt@"}
+{"/rva":643616,"/size":0,"/vaddr":6443094560,"@id":"??_C@_1DA@FKJDDCGN@?$AAK?$AAe?$AAy?$AAb?$AAo?$AAa?$AAr?$AAd?$AA?5?$AAL?$AAa?$AAy?$AAo?$AAu?$AAt@"}
 {"/rva":476132,"/size":340,"/vaddr":6442927076,"@id":"?AppendToWindowsMenu@@YAHPEAUtagWND@@0@Z"}
 {"/rva":18884,"/size":0,"/vaddr":6442469828,"@id":"?CommonOpenWindowStation@@YAPEAUHWINSTA__@@PEBU_UNICODE_STRING@@HK@Z"}
 {"/rva":538980,"/size":172,"/vaddr":6442989924,"@id":"?GetCurrentProcessName@@YAHPEAGH@Z"}
@@ -12,6 +12,6 @@
 {"/rva":40944,"/size":456,"/vaddr":6442491888,"@id":"QueryDisplayConfig"}
 {"/rva":11440,"/size":0,"/vaddr":6442462384,"@id":"ShowCaret"}
 {"/procedure_size":141,"/rva":10296,"/size":141,"/vaddr":6442461240,"@id":"_ClientEventCallback"}
-{"/rva":626320,"/size":0,"/vaddr":6443077264,"@id":"__imp_CreateSolidBrush"}
-{"/rva":634168,"/size":0,"/vaddr":6443085112,"@id":"__imp_NtUserGetForegroundWindow"}
-{"/rva":631560,"/size":0,"/vaddr":6443082504,"@id":"__imp_NtUserSetDialogPointer"}
+{"/rva":626304,"/size":0,"/vaddr":6443077248,"@id":"__imp_CreateSolidBrush"}
+{"/rva":634152,"/size":0,"/vaddr":6443085096,"@id":"__imp_NtUserGetForegroundWindow"}
+{"/rva":631544,"/size":0,"/vaddr":6443082488,"@id":"__imp_NtUserSetDialogPointer"}

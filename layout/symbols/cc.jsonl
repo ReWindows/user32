@@ -1,6 +1,6 @@
 {"/rva":434592,"/size":192,"/vaddr":6442885536,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
 {"/rva":540800,"/size":204,"/vaddr":6442991744,"@id":"?EnableMMCSSForRIT@@YAXH@Z"}
-{"/rva":777712,"/size":0,"/vaddr":6443228656,"@id":"?gpfnAvSetMmThreadCharacteristics@@3P6APEAXPEBGPEAK@ZEA"}
+{"/rva":777688,"/size":0,"/vaddr":6443228632,"@id":"?gpfnAvSetMmThreadCharacteristics@@3P6APEAXPEBGPEAK@ZEA"}
 {"/rva":300484,"/size":268,"/vaddr":6442751428,"@id":"?xxxDrawButton@@YAXPEAUtagBUTN@@PEAUHDC__@@I@Z"}
 {"/rva":222256,"/size":48,"/vaddr":6442673200,"@id":"CallWindowProcA"}
 {"/rva":191280,"/size":0,"/vaddr":6442642224,"@id":"CreateAcceleratorTableW"}
@@ -12,12 +12,12 @@
 {"/rva":190944,"/size":16,"/vaddr":6442641888,"@id":"NtUserBlockInput"}
 {"/rva":195808,"/size":0,"/vaddr":6442646752,"@id":"NtUserSetWindowFeedbackSetting"}
 {"/rva":593760,"/size":112,"/vaddr":6443044704,"@id":"__fnOUTDWORDDWORD"}
-{"/rva":626072,"/size":0,"/vaddr":6443077016,"@id":"__imp_GetBitmapBits"}
-{"/rva":634456,"/size":0,"/vaddr":6443085400,"@id":"__imp_NtUserEnableMouseInputForCursorSuppression"}
-{"/rva":633720,"/size":0,"/vaddr":6443084664,"@id":"__imp_NtUserGetWindowMinimizeRect"}
-{"/rva":630848,"/size":0,"/vaddr":6443081792,"@id":"__imp_NtUserInitThreadCoreMessagingIocp"}
-{"/rva":633000,"/size":0,"/vaddr":6443083944,"@id":"__imp_NtUserRegisterForTooltipDismissNotification"}
-{"/rva":630840,"/size":0,"/vaddr":6443081784,"@id":"__imp_NtUserScheduleDispatchNotification"}
-{"/rva":629048,"/size":0,"/vaddr":6443079992,"@id":"__imp_RtlMultiByteToUnicodeSize"}
+{"/rva":626056,"/size":0,"/vaddr":6443077000,"@id":"__imp_GetBitmapBits"}
+{"/rva":634440,"/size":0,"/vaddr":6443085384,"@id":"__imp_NtUserEnableMouseInputForCursorSuppression"}
+{"/rva":633704,"/size":0,"/vaddr":6443084648,"@id":"__imp_NtUserGetWindowMinimizeRect"}
+{"/rva":630832,"/size":0,"/vaddr":6443081776,"@id":"__imp_NtUserInitThreadCoreMessagingIocp"}
+{"/rva":632984,"/size":0,"/vaddr":6443083928,"@id":"__imp_NtUserRegisterForTooltipDismissNotification"}
+{"/rva":630824,"/size":0,"/vaddr":6443081768,"@id":"__imp_NtUserScheduleDispatchNotification"}
+{"/rva":629032,"/size":0,"/vaddr":6443079976,"@id":"__imp_RtlMultiByteToUnicodeSize"}
 {"/procedure_size":21,"/rva":211711,"/size":21,"/vaddr":6442662655,"@id":"`ReadIconGuts'::`1'::filt$1"}
 {"/rva":774872,"/size":0,"/vaddr":6443225816,"@id":"gHighestUserAddress"}

@@ -14,9 +14,9 @@
 {"/rva":560976,"/size":208,"/vaddr":6443011920,"@id":"RealGetWindowClassA"}
 {"/rva":196240,"/size":16,"/vaddr":6442647184,"@id":"UnregisterHotKey"}
 {"/rva":203144,"/size":104,"/vaddr":6442654088,"@id":"WPP_SF_Ldq"}
-{"/rva":633112,"/size":0,"/vaddr":6443084056,"@id":"__imp_NtRIMQueryDevicePath"}
-{"/rva":630168,"/size":0,"/vaddr":6443081112,"@id":"__imp_NtUserBroadcastImeShowStatusChange"}
-{"/rva":630640,"/size":0,"/vaddr":6443081584,"@id":"__imp_NtUserSwapMouseButton"}
-{"/rva":625936,"/size":0,"/vaddr":6443076880,"@id":"__imp_StretchDIBits"}
+{"/rva":633096,"/size":0,"/vaddr":6443084040,"@id":"__imp_NtRIMQueryDevicePath"}
+{"/rva":630152,"/size":0,"/vaddr":6443081096,"@id":"__imp_NtUserBroadcastImeShowStatusChange"}
+{"/rva":630624,"/size":0,"/vaddr":6443081568,"@id":"__imp_NtUserSwapMouseButton"}
+{"/rva":625920,"/size":0,"/vaddr":6443076864,"@id":"__imp_StretchDIBits"}
 {"/rva":183904,"/size":16,"/vaddr":6442634848,"@id":"dummyCtfImmDispatchDefImeMessage"}
-{"/rva":777440,"/size":0,"/vaddr":6443228384,"@id":"g_wil_details_apiSubscribeFeatureStateChangeNotification"}
+{"/rva":777408,"/size":0,"/vaddr":6443228352,"@id":"g_wil_details_apiSubscribeFeatureStateChangeNotification"}

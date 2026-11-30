@@ -1,4 +1,4 @@
-{"/rva":645040,"/size":0,"/vaddr":6443095984,"@id":"??_C@_0L@PMONEPC@ImmLoadIME@"}
+{"/rva":645024,"/size":0,"/vaddr":6443095968,"@id":"??_C@_0L@PMONEPC@ImmLoadIME@"}
 {"/rva":37192,"/size":168,"/vaddr":6442488136,"@id":"?CliReadRegistryValue@@YAKPEAXPEBG@Z"}
 {"/rva":147068,"/size":0,"/vaddr":6442598012,"@id":"?DT_GetLineBreak@@YAPEAGPEAUHDC__@@PEBGHKPEAHPEAUDRAWTEXTDATA@@H@Z"}
 {"/rva":374996,"/size":316,"/vaddr":6442825940,"@id":"?ECSetText@@YAHPEAUtagED@@PEAD@Z"}
@@ -15,7 +15,7 @@
 {"/rva":195264,"/size":16,"/vaddr":6442646208,"@id":"NtUserSetFallbackForeground"}
 {"/rva":195824,"/size":0,"/vaddr":6442646768,"@id":"NtUserSetWindowPlacement"}
 {"/rva":107416,"/size":60,"/vaddr":6442558360,"@id":"_EndUserApiHook"}
-{"/rva":628000,"/size":0,"/vaddr":6443078944,"@id":"__imp_CompareStringW"}
-{"/rva":634536,"/size":0,"/vaddr":6443085480,"@id":"__imp_NtUserDragObject"}
-{"/rva":631472,"/size":0,"/vaddr":6443082416,"@id":"__imp_NtUserTransformRect"}
+{"/rva":627984,"/size":0,"/vaddr":6443078928,"@id":"__imp_CompareStringW"}
+{"/rva":634520,"/size":0,"/vaddr":6443085464,"@id":"__imp_NtUserDragObject"}
+{"/rva":631456,"/size":0,"/vaddr":6443082400,"@id":"__imp_NtUserTransformRect"}
 {"/procedure_size":712,"/rva":131760,"/size":712,"/vaddr":6442582704,"@id":"xxxLBInsertItem"}

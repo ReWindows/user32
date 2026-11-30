@@ -1,4 +1,4 @@
-{"/rva":645200,"/size":0,"/vaddr":6443096144,"@id":"??_C@_0O@LCNKAFCC@ImmFreeLayout@"}
+{"/rva":645184,"/size":0,"/vaddr":6443096128,"@id":"??_C@_0O@LCNKAFCC@ImmFreeLayout@"}
 {"/rva":367616,"/size":72,"/vaddr":6442818560,"@id":"?ECCutText@@YAXPEAUtagED@@@Z"}
 {"/rva":50540,"/size":0,"/vaddr":6442501484,"@id":"?InitProcessSystemDpiBehavior@@YAXXZ"}
 {"/rva":76504,"/size":0,"/vaddr":6442527448,"@id":"?LoadImageInternal@@YAPEAXPEAUHINSTANCE__@@PEBGIHHI@Z"}
@@ -14,7 +14,7 @@
 {"/rva":158048,"/size":68,"/vaddr":6442608992,"@id":"LoadMenuW"}
 {"/rva":16608,"/size":32,"/vaddr":6442467552,"@id":"ReleaseCapture"}
 {"/procedure_size":222,"/rva":605636,"/size":222,"/vaddr":6443056580,"@id":"SdcCompat::TranslateWddm13VirtualCloneTopologySdcv1Call"}
-{"/rva":695216,"/size":0,"/vaddr":6443146160,"@id":"__DELAY_IMPORT_DESCRIPTOR_winsta_dll"}
-{"/rva":629688,"/size":0,"/vaddr":6443080632,"@id":"__imp_NtUserDrawCaption"}
-{"/rva":631552,"/size":0,"/vaddr":6443082496,"@id":"__imp_NtUserFillWindow"}
-{"/rva":647936,"/size":0,"/vaddr":6443098880,"@id":"__sz_wtdccm_dll"}
+{"/rva":695160,"/size":0,"/vaddr":6443146104,"@id":"__DELAY_IMPORT_DESCRIPTOR_winsta_dll"}
+{"/rva":629672,"/size":0,"/vaddr":6443080616,"@id":"__imp_NtUserDrawCaption"}
+{"/rva":631536,"/size":0,"/vaddr":6443082480,"@id":"__imp_NtUserFillWindow"}
+{"/rva":647920,"/size":0,"/vaddr":6443098864,"@id":"__sz_wtdccm_dll"}

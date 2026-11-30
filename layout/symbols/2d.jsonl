@@ -12,7 +12,7 @@
 {"/rva":194480,"/size":16,"/vaddr":6442645424,"@id":"RIMSetTestModeStatus"}
 {"/rva":588176,"/size":192,"/vaddr":6443039120,"@id":"__ClientLpkDrawTextEx"}
 {"/rva":590416,"/size":240,"/vaddr":6443041360,"@id":"__fnIMECONTROL"}
-{"/rva":626928,"/size":0,"/vaddr":6443077872,"@id":"__imp_GlobalDeleteAtom"}
-{"/rva":630616,"/size":0,"/vaddr":6443081560,"@id":"__imp_NtUserLockSetForegroundWindow"}
-{"/rva":632904,"/size":0,"/vaddr":6443083848,"@id":"__imp_NtUserRemoveVisualIdentifier"}
-{"/rva":631384,"/size":0,"/vaddr":6443082328,"@id":"__imp_NtUserSetSystemTimer"}
+{"/rva":626912,"/size":0,"/vaddr":6443077856,"@id":"__imp_GlobalDeleteAtom"}
+{"/rva":630600,"/size":0,"/vaddr":6443081544,"@id":"__imp_NtUserLockSetForegroundWindow"}
+{"/rva":632888,"/size":0,"/vaddr":6443083832,"@id":"__imp_NtUserRemoveVisualIdentifier"}
+{"/rva":631368,"/size":0,"/vaddr":6443082312,"@id":"__imp_NtUserSetSystemTimer"}

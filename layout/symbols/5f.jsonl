@@ -1,10 +1,10 @@
 {"/rva":194992,"/size":0,"/vaddr":6442645936,"@id":"#ordinal2627"}
-{"/rva":650080,"/size":0,"/vaddr":6443101024,"@id":"??_C@_1O@MHJJMELH@?$AAB?$AAu?$AAt?$AAt?$AAo?$AAn@"}
+{"/rva":650064,"/size":0,"/vaddr":6443101008,"@id":"??_C@_1O@MHJJMELH@?$AAB?$AAu?$AAt?$AAt?$AAo?$AAn@"}
 {"/rva":371836,"/size":64,"/vaddr":6442822780,"@id":"?ECIsDBCSLeadByte@@YAHPEAUtagED@@E@Z"}
 {"/rva":114956,"/size":0,"/vaddr":6442565900,"@id":"?ImeSetContextHandler@@YA_JPEAUtagIMEUI@@I_K_J@Z"}
 {"/rva":442660,"/size":300,"/vaddr":6442893604,"@id":"?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@@Z"}
 {"/rva":229768,"/size":64136,"/vaddr":6442680712,"@id":"?UserIsFELineBreakEnd@@YAHG@Z"}
-{"/rva":777304,"/size":0,"/vaddr":6443228248,"@id":"?g_pfnLoggingCallback@details@wil@@3P6AXAEBUFailureInfo@2@@_EEA"}
+{"/rva":777272,"/size":0,"/vaddr":6443228216,"@id":"?g_pfnLoggingCallback@details@wil@@3P6AXAEBUFailureInfo@2@@_EEA"}
 {"/rva":315504,"/size":160,"/vaddr":6442766448,"@id":"DialogBoxParamW"}
 {"/rva":188768,"/size":180,"/vaddr":6442639712,"@id":"EnumDisplayDevicesA"}
 {"/procedure_size":665,"/rva":88456,"/size":665,"/vaddr":6442539400,"@id":"GetMenuItemInfoInternalW"}
@@ -16,7 +16,7 @@
 {"/rva":196176,"/size":16,"/vaddr":6442647120,"@id":"TrackPopupMenuEx"}
 {"/rva":773896,"/size":0,"/vaddr":6443224840,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivfzkUdrmwldhUxlivUigoUxorvmgUlyquivUznwGEUkivxlnkOlyq@w32crtl"}
 {"/rva":589200,"/size":144,"/vaddr":6443040144,"@id":"__fnGESTURE"}
-{"/rva":633136,"/size":0,"/vaddr":6443084080,"@id":"__imp_NtRIMOnAsyncPnpWorkNotification"}
-{"/rva":626296,"/size":0,"/vaddr":6443077240,"@id":"__imp_SetLayoutWidth"}
-{"/rva":629328,"/size":0,"/vaddr":6443080272,"@id":"__imp_wcsrchr"}
+{"/rva":633120,"/size":0,"/vaddr":6443084064,"@id":"__imp_NtRIMOnAsyncPnpWorkNotification"}
+{"/rva":626280,"/size":0,"/vaddr":6443077224,"@id":"__imp_SetLayoutWidth"}
+{"/rva":629312,"/size":0,"/vaddr":6443080256,"@id":"__imp_wcsrchr"}
 {"/rva":163840,"/size":96,"/vaddr":6442614784,"@id":"__xxxClientAllocWindowClassExtraBytes"}

@@ -2,7 +2,7 @@
 {"/rva":81420,"/size":0,"/vaddr":6442532364,"@id":"?ConvertDIBIcon@@YAPEAUHICON__@@PEAUtagBITMAPINFOHEADER@@KPEAUHINSTANCE__@@PEBGHKKI@Z"}
 {"/rva":41456,"/size":0,"/vaddr":6442492400,"@id":"?RealGetSystemMetricsForDpi@@YAHHI@Z"}
 {"/rva":28888,"/size":100,"/vaddr":6442479832,"@id":"?ValidateInstance@@YAPEAUtagCL_INSTANCE_INFO@@PEAX@Z"}
-{"/rva":777844,"/size":0,"/vaddr":6443228788,"@id":"?s_cErrorCount@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
+{"/rva":777812,"/size":0,"/vaddr":6443228756,"@id":"?s_cErrorCount@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
 {"/rva":299580,"/size":92,"/vaddr":6442750524,"@id":"?xxxBNSetCapture@@YAHPEAUtagBUTN@@I@Z"}
 {"/rva":192736,"/size":0,"/vaddr":6442643680,"@id":"GetPointerFrameTimes"}
 {"/rva":565440,"/size":0,"/vaddr":6443016384,"@id":"IsCharAlphaNumericA"}
@@ -12,10 +12,10 @@
 {"/procedure_size":3095,"/rva":94064,"/size":3095,"/vaddr":6442545008,"@id":"RealDefWindowProcWorker"}
 {"/rva":596800,"/size":32,"/vaddr":6443047744,"@id":"SetClassLongW"}
 {"/procedure_size":229,"/rva":117660,"/size":229,"/vaddr":6442568604,"@id":"SetMenuItemInfoStruct"}
-{"/rva":695280,"/size":0,"/vaddr":6443146224,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win32_subsystem_query_l1_1_0_dll"}
-{"/rva":628176,"/size":0,"/vaddr":6443079120,"@id":"__imp_CharPrevExA"}
-{"/rva":626000,"/size":0,"/vaddr":6443076944,"@id":"__imp_GdiAddFontResourceW"}
-{"/rva":629800,"/size":0,"/vaddr":6443080744,"@id":"__imp_NtUserSetCursorIconDataEx"}
-{"/rva":632624,"/size":0,"/vaddr":6443083568,"@id":"__imp_NtUserSetInputServiceState"}
-{"/rva":629248,"/size":0,"/vaddr":6443080192,"@id":"__imp_strcpy_s"}
+{"/rva":695224,"/size":0,"/vaddr":6443146168,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win32_subsystem_query_l1_1_0_dll"}
+{"/rva":628160,"/size":0,"/vaddr":6443079104,"@id":"__imp_CharPrevExA"}
+{"/rva":625984,"/size":0,"/vaddr":6443076928,"@id":"__imp_GdiAddFontResourceW"}
+{"/rva":629784,"/size":0,"/vaddr":6443080728,"@id":"__imp_NtUserSetCursorIconDataEx"}
+{"/rva":632608,"/size":0,"/vaddr":6443083552,"@id":"__imp_NtUserSetInputServiceState"}
+{"/rva":629232,"/size":0,"/vaddr":6443080176,"@id":"__imp_strcpy_s"}
 {"/rva":184432,"/size":16,"/vaddr":6442635376,"@id":"dummyImmPutImeMenuItemsIntoMappedFile"}

@@ -1,5 +1,5 @@
-{"/rva":646504,"/size":0,"/vaddr":6443097448,"@id":"??_C@_19BDKLHPGC@?$AA?4?$AAc?$AAm?$AAd@"}
-{"/rva":649400,"/size":0,"/vaddr":6443100344,"@id":"??_C@_1BC@EFMLIMPA@?$AA0?$AA0?$AA0?$AA0?$AA0?$AA4?$AA0?$AA9@"}
+{"/rva":646488,"/size":0,"/vaddr":6443097432,"@id":"??_C@_19BDKLHPGC@?$AA?4?$AAc?$AAm?$AAd@"}
+{"/rva":649384,"/size":0,"/vaddr":6443100328,"@id":"??_C@_1BC@EFMLIMPA@?$AA0?$AA0?$AA0?$AA0?$AA0?$AA4?$AA0?$AA9@"}
 {"/rva":529812,"/size":172,"/vaddr":6442980756,"@id":"?ClStartExecute@@YAHPEAUtagXACT_INFO@@@Z"}
 {"/rva":157872,"/size":64,"/vaddr":6442608816,"@id":"?CtfHookProcWorker@@YA_JH_K_J0@Z"}
 {"/rva":404008,"/size":176,"/vaddr":6442854952,"@id":"?MLUpdateiCaretLine@@YAXPEAUtagED@@@Z"}
@@ -13,11 +13,11 @@
 {"/rva":202040,"/size":136,"/vaddr":6442652984,"@id":"WppInitUm"}
 {"/rva":7424,"/size":96,"/vaddr":6442458368,"@id":"__ClientWaitMessageExMPH"}
 {"/rva":155504,"/size":240,"/vaddr":6442606448,"@id":"__fnINLPCREATESTRUCT"}
-{"/rva":627232,"/size":0,"/vaddr":6443078176,"@id":"__imp_GlobalFree"}
-{"/rva":634872,"/size":0,"/vaddr":6443085816,"@id":"__imp_NtUserCalcMenuBar"}
-{"/rva":633904,"/size":0,"/vaddr":6443084848,"@id":"__imp_NtUserGetProcessUIContextInformation"}
-{"/rva":631240,"/size":0,"/vaddr":6443082184,"@id":"__imp_NtUserRedrawTitle"}
-{"/rva":629776,"/size":0,"/vaddr":6443080720,"@id":"__imp_NtUserSetWindowStationUser"}
-{"/rva":631152,"/size":0,"/vaddr":6443082096,"@id":"__imp_NtUserThunkedMenuInfo"}
-{"/rva":631496,"/size":0,"/vaddr":6443082440,"@id":"__imp_NtUserTraceLoggingSendMixedModeTelemetry"}
-{"/rva":627688,"/size":0,"/vaddr":6443078632,"@id":"api-ms-win-core-memory-l1-1-3_NULL_THUNK_DATA"}
+{"/rva":627216,"/size":0,"/vaddr":6443078160,"@id":"__imp_GlobalFree"}
+{"/rva":634856,"/size":0,"/vaddr":6443085800,"@id":"__imp_NtUserCalcMenuBar"}
+{"/rva":633888,"/size":0,"/vaddr":6443084832,"@id":"__imp_NtUserGetProcessUIContextInformation"}
+{"/rva":631224,"/size":0,"/vaddr":6443082168,"@id":"__imp_NtUserRedrawTitle"}
+{"/rva":629760,"/size":0,"/vaddr":6443080704,"@id":"__imp_NtUserSetWindowStationUser"}
+{"/rva":631136,"/size":0,"/vaddr":6443082080,"@id":"__imp_NtUserThunkedMenuInfo"}
+{"/rva":631480,"/size":0,"/vaddr":6443082424,"@id":"__imp_NtUserTraceLoggingSendMixedModeTelemetry"}
+{"/rva":627672,"/size":0,"/vaddr":6443078616,"@id":"api-ms-win-core-memory-l1-1-3_NULL_THUNK_DATA"}

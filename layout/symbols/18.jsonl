@@ -1,8 +1,8 @@
 {"/rva":429920,"/size":12,"/vaddr":6442880864,"@id":"?<lambda_invoker_cdecl>@<lambda_fee8cea507d2413a58be13acfb66740a>@@CA@PEAX@Z"}
 {"/rva":660152,"/size":0,"/vaddr":6443111096,"@id":"??_C@_03DBKJMAGF@End@"}
 {"/rva":661156,"/size":0,"/vaddr":6443112100,"@id":"??_C@_05ONDIOBI@?$CI?$CF?$CDp?$CJ@"}
-{"/rva":645760,"/size":0,"/vaddr":6443096704,"@id":"??_C@_0BF@LPPABCL@ImmSendIMEMessageExW@"}
-{"/rva":646960,"/size":0,"/vaddr":6443097904,"@id":"??_C@_1EA@ILBLIGH@?$AAS?$AAh?$AAu?$AAt?$AAd?$AAo?$AAw?$AAn?$AAI?$AAg?$AAn?$AAo?$AAr?$AAe?$AAP@"}
+{"/rva":645744,"/size":0,"/vaddr":6443096688,"@id":"??_C@_0BF@LPPABCL@ImmSendIMEMessageExW@"}
+{"/rva":646944,"/size":0,"/vaddr":6443097888,"@id":"??_C@_1EA@ILBLIGH@?$AAS?$AAh?$AAu?$AAt?$AAd?$AAo?$AAw?$AAn?$AAI?$AAg?$AAn?$AAo?$AAr?$AAe?$AAP@"}
 {"/rva":87344,"/size":0,"/vaddr":6442538288,"@id":"?AcquireGlobalGdiResources@@YAHXZ"}
 {"/rva":185708,"/size":0,"/vaddr":6442636652,"@id":"?AppendReason@@YAHPEAU_REASONDATA@@PEAU_REASON@@@Z"}
 {"/rva":120456,"/size":408,"/vaddr":6442571400,"@id":"?BuildHwndList@@YAKPEAUHDESK__@@PEAUHWND__@@HHKPEAPEAU_tagHWNDCACHE@@@Z"}
@@ -13,9 +13,9 @@
 {"/rva":195152,"/size":0,"/vaddr":6442646096,"@id":"NtUserSetCursorPos"}
 {"/rva":176720,"/size":84,"/vaddr":6442627664,"@id":"OpenDesktopW"}
 {"/rva":295088,"/size":12,"/vaddr":6442746032,"@id":"SetCursorContents"}
-{"/rva":649224,"/size":0,"/vaddr":6443100168,"@id":"WPP_51f44bc4e13e3a908b728bb89173a0f2_Traceguids"}
+{"/rva":649208,"/size":0,"/vaddr":6443100152,"@id":"WPP_51f44bc4e13e3a908b728bb89173a0f2_Traceguids"}
 {"/rva":204456,"/size":116,"/vaddr":6442655400,"@id":"WPP_SF_qDDD"}
-{"/rva":728000,"/size":0,"/vaddr":6443178944,"@id":"__IMPORT_DESCRIPTOR_GDI32"}
-{"/rva":634608,"/size":0,"/vaddr":6443085552,"@id":"__imp_NtUserDestroyDCompositionHwndTarget"}
-{"/rva":630936,"/size":0,"/vaddr":6443081880,"@id":"__imp_NtUserGetHDevName"}
-{"/rva":629032,"/size":0,"/vaddr":6443079976,"@id":"__imp_VerSetConditionMask"}
+{"/rva":727936,"/size":0,"/vaddr":6443178880,"@id":"__IMPORT_DESCRIPTOR_GDI32"}
+{"/rva":634592,"/size":0,"/vaddr":6443085536,"@id":"__imp_NtUserDestroyDCompositionHwndTarget"}
+{"/rva":630920,"/size":0,"/vaddr":6443081864,"@id":"__imp_NtUserGetHDevName"}
+{"/rva":629016,"/size":0,"/vaddr":6443079960,"@id":"__imp_VerSetConditionMask"}

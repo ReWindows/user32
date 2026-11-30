@@ -1,4 +1,4 @@
-{"/rva":660632,"/size":0,"/vaddr":6443111576,"@id":"??_C@_0N@GIHDBIIF@IXPTelAssert@"}
+{"/rva":660336,"/size":0,"/vaddr":6443111280,"@id":"??_C@_0N@GIHDBIIF@IXPTelAssert@"}
 {"/rva":527920,"/size":544,"/vaddr":6442978864,"@id":"?ClRespRequestData@@YAHPEAUtagXACT_INFO@@I_J@Z"}
 {"/rva":339128,"/size":372,"/vaddr":6442790072,"@id":"?IsSeShutdownNameEnabled@@YAHXZ"}
 {"/rva":401096,"/size":224,"/vaddr":6442852040,"@id":"?MLReplaceSel@@YAXPEAUtagED@@PEAD@Z"}
@@ -8,12 +8,12 @@
 {"/rva":325076,"/size":152,"/vaddr":6442776020,"@id":"?xxxCBGetFocusHelper@@YAXPEAUtagCBox@@@Z"}
 {"/rva":182048,"/size":32,"/vaddr":6442632992,"@id":"CharUpperBuffWStub"}
 {"/rva":191088,"/size":0,"/vaddr":6442642032,"@id":"ChildWindowFromPointEx"}
-{"/rva":650000,"/size":0,"/vaddr":6443100944,"@id":"Feature_BackportGetActiveWindowInUserMode_logged_traits"}
+{"/rva":649984,"/size":0,"/vaddr":6443100928,"@id":"Feature_BackportGetActiveWindowInUserMode_logged_traits"}
 {"/rva":582048,"/size":32,"/vaddr":6443032992,"@id":"GetSendMessageReceiver"}
 {"/rva":194448,"/size":16,"/vaddr":6442645392,"@id":"RIMRemoveInputObserver"}
-{"/rva":727940,"/size":0,"/vaddr":6443178884,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-0"}
+{"/rva":727876,"/size":0,"/vaddr":6443178820,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-0"}
 {"/rva":593984,"/size":112,"/vaddr":6443044928,"@id":"__fnOUTLPTITLEBARINFOEX"}
-{"/rva":631896,"/size":0,"/vaddr":6443082840,"@id":"__imp_NtUserRealInternalGetMessage"}
-{"/rva":630664,"/size":0,"/vaddr":6443081608,"@id":"__imp_NtUserRegisterShellHookWindow"}
-{"/rva":630624,"/size":0,"/vaddr":6443081568,"@id":"__imp_NtUserShowOwnedPopups"}
-{"/rva":632240,"/size":0,"/vaddr":6443083184,"@id":"__imp_NtUserSoundSentry"}
+{"/rva":631880,"/size":0,"/vaddr":6443082824,"@id":"__imp_NtUserRealInternalGetMessage"}
+{"/rva":630648,"/size":0,"/vaddr":6443081592,"@id":"__imp_NtUserRegisterShellHookWindow"}
+{"/rva":630608,"/size":0,"/vaddr":6443081552,"@id":"__imp_NtUserShowOwnedPopups"}
+{"/rva":632224,"/size":0,"/vaddr":6443083168,"@id":"__imp_NtUserSoundSentry"}
