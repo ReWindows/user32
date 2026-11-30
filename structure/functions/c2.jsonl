@@ -1,6 +1,8 @@
-{"@id":"GetSysColor#1","symbol_ids":["GetSysColor"]}
-{"@id":"NotifyWinEvent","symbol_ids":["NotifyWinEvent","NotifyWinEvent_Forwarder"]}
-{"@id":"TabbedTextOutW","symbol_ids":["TabbedTextOutW","TabbedTextOutW_Forwarder"]}
-{"@id":"__imp_load_GetMenuItemInfoA","symbol_ids":["__imp_load_GetMenuItemInfoA"]}
-{"@id":"__imp_load_SetClipboardViewer","symbol_ids":["__imp_load_SetClipboardViewer"]}
+{"@id":"DdeQueryStringW","symbol_ids":["DdeQueryStringW"]}
+{"@id":"FreeConversationResources","symbol_ids":["FreeConversationResources"]}
+{"@id":"InternalFindWindowExA","symbol_ids":["InternalFindWindowExA"]}
+{"@id":"IsWinEventHookInstalled","symbol_ids":["IsWinEventHookInstalled"]}
+{"@id":"NotifyWinEvent","symbol_ids":["NotifyWinEvent"]}
+{"@id":"NtUserUnhookWindowsHookEx","symbol_ids":["NtUserUnhookWindowsHookEx","UnhookWindowsHookEx"]}
+{"@id":"TabbedTextOutW","symbol_ids":["TabbedTextOutW"]}
 {"@id":"__raise_securityfailure","symbol_ids":["__raise_securityfailure"]}

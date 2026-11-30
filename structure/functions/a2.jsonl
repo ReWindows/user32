@@ -1,6 +1,11 @@
-{"@id":"OpenWindowStationA","symbol_ids":["OpenWindowStationA","OpenWindowStationA_Forwarder"]}
-{"@id":"RIMFreeInputBuffer","symbol_ids":["RIMFreeInputBuffer","RIMFreeInputBuffer_Forwarder"]}
-{"@id":"RegisterClassExW#1","symbol_ids":["RegisterClassExW"]}
-{"@id":"__imp_load_CopyIcon","symbol_ids":["__imp_load_CopyIcon"]}
-{"@id":"__imp_load_DialogBoxIndirectParamA","symbol_ids":["__imp_load_DialogBoxIndirectParamA"]}
-{"@id":"__imp_load_GetCursorInfo","symbol_ids":["__imp_load_GetCursorInfo"]}
+{"@id":"#ordinal2569","symbol_ids":["#ordinal2569","GetModernAppWindow"]}
+{"@id":"CliSetSingleHotKey","symbol_ids":["CliSetSingleHotKey"]}
+{"@id":"DlgSetFocus","symbol_ids":["DlgSetFocus"]}
+{"@id":"FindNCHit","symbol_ids":["FindNCHit"]}
+{"@id":"GetCurrentThreadDesktopWindow","symbol_ids":["GetCurrentThreadDesktopWindow"]}
+{"@id":"GetMouseKeyState","symbol_ids":["GetMouseKeyState"]}
+{"@id":"OpenWindowStationA","symbol_ids":["OpenWindowStationA"]}
+{"@id":"ProcessRegistrationMessage","symbol_ids":["ProcessRegistrationMessage"]}
+{"@id":"ReasonCodeNeedsComment","symbol_ids":["ReasonCodeNeedsComment"]}
+{"@id":"StaticWndProcW","symbol_ids":["StaticWndProcW"]}
+{"@id":"__fnINLPHELPINFOSTRUCT","symbol_ids":["__fnINLPHELPINFOSTRUCT","__fnINLPHLPSTRUCT","__fnINPGESTURENOTIFYSTRUCT","__fnPOPTINLPUINT","__fnTOUCHHITTESTING"]}

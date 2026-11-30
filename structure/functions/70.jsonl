@@ -1,7 +1,8 @@
-{"@id":"GetGestureInfo","symbol_ids":["GetGestureInfo","GetGestureInfo_Forwarder"]}
-{"@id":"GetWindowInfo#1","symbol_ids":["GetWindowInfo"]}
-{"@id":"MsgWaitForMultipleObjectsEx","symbol_ids":["MsgWaitForMultipleObjectsEx","MsgWaitForMultipleObjectsEx_Forwarder"]}
-{"@id":"RIMOnTimerNotification","symbol_ids":["RIMOnTimerNotification","RIMOnTimerNotification_Forwarder"]}
-{"@id":"RegisterRawInputDevices#1","symbol_ids":["RegisterRawInputDevices"]}
-{"@id":"__imp_load_EnableShellWindowManagementBehavior","symbol_ids":["__imp_load_EnableShellWindowManagementBehavior"]}
-{"@id":"__imp_load_SoundSentry","symbol_ids":["__imp_load_SoundSentry"]}
+{"@id":"GetCIMSSM","symbol_ids":["GetCIMSSM","NtUserGetCIMSSM"]}
+{"@id":"GetGestureInfo","symbol_ids":["GetGestureInfo"]}
+{"@id":"ImeWndProcA","symbol_ids":["ImeWndProcA"]}
+{"@id":"InternalEnumObjects","symbol_ids":["InternalEnumObjects"]}
+{"@id":"MB_CalcDialogSize","symbol_ids":["MB_CalcDialogSize"]}
+{"@id":"MsgWaitForMultipleObjectsEx","symbol_ids":["MsgWaitForMultipleObjectsEx"]}
+{"@id":"_ClientCopyDDEIn1","symbol_ids":["_ClientCopyDDEIn1"]}
+{"@id":"_GetWindowRect","symbol_ids":["_GetWindowRect"]}

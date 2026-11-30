@@ -1,6 +1,8 @@
-{"@id":"GetTouchInputInfo","symbol_ids":["GetTouchInputInfo","GetTouchInputInfo_Forwarder"]}
-{"@id":"GetWindowLongPtrA","symbol_ids":["GetWindowLongPtrA","GetWindowLongPtrA_Forwarder"]}
-{"@id":"LockWorkStation#1","symbol_ids":["LockWorkStation"]}
-{"@id":"RegisterTouchHitTestingWindow#1","symbol_ids":["RegisterTouchHitTestingWindow"]}
-{"@id":"__imp_load_LoadImageW","symbol_ids":["__imp_load_LoadImageW"]}
-{"@id":"__imp_load_UnpackDDElParam","symbol_ids":["__imp_load_UnpackDDElParam"]}
+{"@id":"CreateIconFromResource","symbol_ids":["CreateIconFromResource"]}
+{"@id":"DwmKernelStartup","symbol_ids":["DwmKernelStartup","NtUserDwmKernelStartup"]}
+{"@id":"EditWndProc","symbol_ids":["EditWndProc"]}
+{"@id":"GetTouchInputInfo","symbol_ids":["GetTouchInputInfo"]}
+{"@id":"GetWindowLongPtrA","symbol_ids":["GetWindowLongPtrA"]}
+{"@id":"SLCalcXOffsetLeft","symbol_ids":["SLCalcXOffsetLeft"]}
+{"@id":"SLKillFocus","symbol_ids":["SLKillFocus"]}
+{"@id":"xxxCBCalcControlRects","symbol_ids":["xxxCBCalcControlRects"]}

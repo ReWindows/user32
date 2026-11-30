@@ -1,5 +1,9 @@
-{"@id":"GetDlgCtrlID#1","symbol_ids":["GetDlgCtrlID"]}
-{"@id":"GetThreadDesktop","symbol_ids":["GetThreadDesktop","GetThreadDesktop_Forwarder"]}
-{"@id":"GetWindowTextA","symbol_ids":["GetWindowTextA","GetWindowTextA_Forwarder"]}
-{"@id":"__DllMainCRTStartup$filt$4","symbol_ids":["__DllMainCRTStartup$filt$4"]}
-{"@id":"__imp_load_LoadBitmapA","symbol_ids":["__imp_load_LoadBitmapA"]}
+{"@id":"CommonCreateDesktop","symbol_ids":["CommonCreateDesktop"]}
+{"@id":"ConvertDIBIcon","symbol_ids":["ConvertDIBIcon"]}
+{"@id":"EnableSessionForMMCSS","symbol_ids":["EnableSessionForMMCSS"]}
+{"@id":"GetReasonTitleFromReasonCode","symbol_ids":["GetReasonTitleFromReasonCode"]}
+{"@id":"GetThreadDesktop","symbol_ids":["GetThreadDesktop","NtUserGetThreadDesktop"]}
+{"@id":"GetWindowTextA","symbol_ids":["GetWindowTextA"]}
+{"@id":"LoadMenuA","symbol_ids":["LoadMenuA"]}
+{"@id":"SwitchWindowsMenus","symbol_ids":["SwitchWindowsMenus"]}
+{"@id":"_ClientToScreen","symbol_ids":["_ClientToScreen"]}

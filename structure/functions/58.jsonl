@@ -1,6 +1,10 @@
-{"@id":"EvaluateProximityToPolygon#1","symbol_ids":["EvaluateProximityToPolygon"]}
-{"@id":"InsertMenuW#1","symbol_ids":["InsertMenuW"]}
-{"@id":"IsCanBrokerForceForegroundPresent","symbol_ids":["IsCanBrokerForceForegroundPresent","IsClientToScreenPresent","IsEnableShellWindowManagementBehaviorPresent","IsEnableWindowPresent","IsGetActiveWindowPresent","IsGetCursorPosPresent","IsGetFocusPresent","IsGetLastActivePopupPresent","IsGetProcessDefaultLayoutPresent","IsGetTitleBarInfoPresent","IsGetWindowTextAPresent","IsGetWindowTrackInfoAsyncPresent","IsGhostWindowFromHungWindowPresent","IsHungWindowFromGhostWindowPresent","IsIsChildWindowDpiMessageEnabledPresent","IsIsHungAppWindowPresent","IsIsWindowEnabledPresent","IsIsZoomedPresent","IsKillTimerPresent","IsLockSetForegroundWindowPresent","IsLogicalToPhysicalPointForPerMonitorDPIPresent","IsMapWindowPointsPresent","IsPhysicalToLogicalPointForPerMonitorDPIPresent","IsRegisterWindowArrangementCalloutPresent","IsScreenToClientPresent","IsSetActiveImmersiveWindowPresent","IsSetActiveWindowPresent","IsSetCoalescableTimerPresent","IsSetCursorPosPresent","IsSetFocusPresent","IsSetProcessDefaultLayoutPresent","IsSetTimerPresent","IsSetWindowArrangementPresent","IsSetWindowPlacementPresent","IsSetWindowTextAPresent","IsShowOwnedPopupsPresent","IsShowWindowAsyncPresent","IsSwitchToThisWindowPresent","IsUpdateWindowTrackingInfoPresent"]}
-{"@id":"OpenClipboard","symbol_ids":["OpenClipboard","OpenClipboard_Forwarder"]}
-{"@id":"__imp_load_FrameRect","symbol_ids":["__imp_load_FrameRect"]}
-{"@id":"__tailMerge_ext_ms_win_ntuser_window_l1_1_1_dll","symbol_ids":["__tailMerge_ext_ms_win_ntuser_window_l1_1_1_dll"]}
+{"@id":"CharToOemW","symbol_ids":["CharToOemW"]}
+{"@id":"ComboBoxWndProcA","symbol_ids":["ComboBoxWndProcA"]}
+{"@id":"CopyBmp","symbol_ids":["CopyBmp"]}
+{"@id":"CopyDDEData","symbol_ids":["CopyDDEData"]}
+{"@id":"DrawTextExA","symbol_ids":["DrawTextExA"]}
+{"@id":"EcImeRequestHandler","symbol_ids":["EcImeRequestHandler"]}
+{"@id":"GetClipboardFormatNameA","symbol_ids":["GetClipboardFormatNameA"]}
+{"@id":"OpenClipboard","symbol_ids":["OpenClipboard"]}
+{"@id":"StringVPrintfWorkerW","symbol_ids":["StringVPrintfWorkerW"]}
+{"@id":"__ClientPSMTextOut","symbol_ids":["__ClientPSMTextOut"]}

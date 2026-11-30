@@ -1,3 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":69568,"/size":16,"@id":"GetClassInfoExW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60768,"/size":16,"@id":"SetScrollPos#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60064,"/size":32,"@id":"__imp_load_RegisterClipboardFormatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39732,"/size":60,"@id":"BitmapWidth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174144,"/size":28,"@id":"DdeInitializeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408080,"/size":272,"@id":"TabbedTextOutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":615760,"/size":96,"@id":"__fnOUTLPSCROLLBARINFO"}

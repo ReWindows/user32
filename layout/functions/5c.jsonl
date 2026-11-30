@@ -1,6 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":25024,"/size":112,"@id":"GetTouchInputInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38112,"/size":80,"@id":"GetWindowLongPtrA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61392,"/size":16,"@id":"LockWorkStation#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75680,"/size":16,"@id":"RegisterTouchHitTestingWindow#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53584,"/size":32,"@id":"__imp_load_LoadImageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61792,"/size":32,"@id":"__imp_load_UnpackDDElParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360592,"/size":48,"@id":"CreateIconFromResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211408,"/size":16,"@id":"DwmKernelStartup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445952,"/size":3120,"@id":"EditWndProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362608,"/size":48,"@id":"GetTouchInputInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77248,"/size":96,"@id":"GetWindowLongPtrA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471920,"/size":32,"@id":"SLCalcXOffsetLeft"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479328,"/size":168,"@id":"SLKillFocus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385452,"/size":9016,"@id":"xxxCBCalcControlRects"}

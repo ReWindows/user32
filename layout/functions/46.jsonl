@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":74368,"/size":16,"@id":"EnumDisplaySettingsExW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20304,"/size":96,"@id":"SetMenuDefaultItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57824,"/size":16,"@id":"SetMessageQueue#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4256,"/size":3,"@id":"_TlgDefineProvider_annotation__Tlgg_hForwarderLoggingProviderProv"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54624,"/size":32,"@id":"__imp_load_GetKeyNameTextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63776,"/size":128,"@id":"__tailMerge_ext_ms_win_ntuser_synch_l1_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199728,"/size":160,"@id":"ButtonWndProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35456,"/size":208,"@id":"CheckImageSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":633024,"/size":64,"@id":"GetCaptionChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417760,"/size":148,"@id":"RectFromDLURect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540336,"/size":260,"@id":"TranslateMDISysAccel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187124,"/size":368,"@id":"xxxSetFrameTitle"}

@@ -1,5 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":55232,"/size":16,"@id":"LoadAcceleratorsW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41552,"/size":80,"@id":"LoadCursorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58624,"/size":16,"@id":"PostQuitMessage#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76112,"/size":32,"@id":"__imp_load_RIMReadInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55392,"/size":32,"@id":"__imp_load_TranslateAcceleratorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607904,"/size":64,"@id":"#ordinal2554"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211968,"/size":16,"@id":"GetInputLocaleInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359552,"/size":80,"@id":"GetPointerTouchInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30880,"/size":40,"@id":"LoadCursorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570688,"/size":80,"@id":"OemToCharA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575136,"/size":80,"@id":"StaticNotifyParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611408,"/size":32,"@id":"WOWCleanup"}

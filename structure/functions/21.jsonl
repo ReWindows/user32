@@ -1,3 +1,8 @@
-{"@id":"GetSystemMenu","symbol_ids":["GetSystemMenu","GetSystemMenu_Forwarder"]}
-{"@id":"SetWindowPos#1","symbol_ids":["SetWindowPos"]}
-{"@id":"__imp_load_CreatePopupMenu","symbol_ids":["__imp_load_CreatePopupMenu"]}
+{"@id":"CharPrevA","symbol_ids":["CharPrevA","CharPrevAStub"]}
+{"@id":"CommonLoadMenu","symbol_ids":["CommonLoadMenu"]}
+{"@id":"DispatchLocalLock","symbol_ids":["DispatchLocalLock"]}
+{"@id":"GetListBoxInfo","symbol_ids":["GetListBoxInfo","NtUserGetListBoxInfo"]}
+{"@id":"GetServerIMEKeyboardLayout","symbol_ids":["GetServerIMEKeyboardLayout"]}
+{"@id":"GetSystemMenu","symbol_ids":["GetSystemMenu","NtUserGetSystemMenu"]}
+{"@id":"LoadAndSendWatermarkStrings","symbol_ids":["LoadAndSendWatermarkStrings"]}
+{"@id":"__fnKEYBOARDCORRECTIONCALLOUT","symbol_ids":["__fnKEYBOARDCORRECTIONCALLOUT"]}
