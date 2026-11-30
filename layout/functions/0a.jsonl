@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":47056,"/size":80,"@id":"GetSysColorBrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85584,"/size":80,"@id":"GhostWindowFromHungWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31932,"/size":84,"@id":"IsGetCurrentDpiInfoForWindowPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108620,"/size":18,"@id":"__DllMainCRTStartup$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108652,"/size":18,"@id":"__DllMainCRTStartup$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14998,"/size":18,"@id":"__imp_load_GetQueueStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17217,"/size":18,"@id":"__imp_load_RegisterDeviceNotificationW"}

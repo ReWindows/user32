@@ -4,7 +4,7 @@
 {"/rva":15804,"/size":0,"/vaddr":6442466748,"@id":"IsGetTabbedTextExtentAPresent"}
 {"/rva":86320,"/size":80,"/vaddr":6442537264,"@id":"IsWindowVisible_Forwarder"}
 {"/rva":42576,"/size":128,"/vaddr":6442493520,"@id":"SendDlgItemMessageW_Forwarder"}
-{"/rva":108048,"/size":48,"/vaddr":6442558992,"@id":"SetWindowWord"}
+{"/rva":108080,"/size":48,"/vaddr":6442559024,"@id":"SetWindowWord"}
 {"/rva":135664,"/size":0,"/vaddr":6442586608,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_ntuser_dpi_l1_2_0_dll"}
 {"/rva":116696,"/size":0,"/vaddr":6442567640,"@id":"__imp_DecodePointer"}
 {"/rva":205528,"/size":0,"/vaddr":6442656472,"@id":"__imp_DrawFocusRect"}

@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":68448,"/size":96,"@id":"#ordinal2610"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52720,"/size":96,"@id":"GetMenuDefaultItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108208,"/size":68,"@id":"__delayLoadHelper2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108240,"/size":68,"@id":"__delayLoadHelper2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20321,"/size":18,"@id":"__imp_load_GetModernAppWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16111,"/size":18,"@id":"__imp_load_GetTabbedTextExtentA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28598,"/size":18,"@id":"__imp_load_UnregisterClassA"}

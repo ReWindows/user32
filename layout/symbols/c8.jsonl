@@ -6,7 +6,7 @@
 {"/rva":86080,"/size":80,"/vaddr":6442537024,"@id":"IsIconic_Forwarder"}
 {"/rva":44832,"/size":112,"/vaddr":6442495776,"@id":"PrintWindow_Forwarder"}
 {"/rva":134416,"/size":0,"/vaddr":6442585360,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_mouse_l1_1_1_dll"}
-{"/rva":108276,"/size":36,"/vaddr":6442559220,"@id":"__GSHandlerCheck"}
+{"/rva":108308,"/size":36,"/vaddr":6442559252,"@id":"__GSHandlerCheck"}
 {"/rva":209544,"/size":0,"/vaddr":6442660488,"@id":"__imp_UpdateLayeredWindow"}
 {"/rva":16533,"/size":18,"/vaddr":6442467477,"@id":"__imp_load_AddClipboardFormatListener"}
 {"/rva":7634,"/size":18,"/vaddr":6442458578,"@id":"__imp_load_SetDlgItemTextA"}

@@ -7,7 +7,7 @@
 {"/rva":87344,"/size":0,"/vaddr":6442538288,"@id":"PhysicalToLogicalPoint"}
 {"/rva":92896,"/size":80,"/vaddr":6442543840,"@id":"RegisterClassExA_Forwarder"}
 {"/rva":135376,"/size":0,"/vaddr":6442586320,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_windowstation_ansi_l1_1_1_dll"}
-{"/procedure_size":18,"/rva":108692,"/size":18,"/vaddr":6442559636,"@id":"__DllMainCRTStartup$filt$4"}
+{"/procedure_size":18,"/rva":108724,"/size":18,"/vaddr":6442559668,"@id":"__DllMainCRTStartup$filt$4"}
 {"/rva":206384,"/size":0,"/vaddr":6442657328,"@id":"__imp_GetMenuStringW"}
 {"/rva":204920,"/size":0,"/vaddr":6442655864,"@id":"__imp_OemToCharW"}
 {"/rva":209944,"/size":0,"/vaddr":6442660888,"@id":"__imp_SetActiveImmersiveWindow"}

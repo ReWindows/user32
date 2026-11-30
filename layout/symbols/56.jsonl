@@ -22,7 +22,7 @@
 {"/rva":13595,"/size":18,"/vaddr":6442464539,"@id":"__imp_load_SetMenu"}
 {"/rva":126880,"/size":0,"/vaddr":6442577824,"@id":"__sz_ext_ms_win_ntuser_sysparams_ext_l1_1_1_dll"}
 {"/rva":19808,"/size":0,"/vaddr":6442470752,"@id":"__tailMerge_ext_ms_win_ntuser_private_l1_3_3_dll"}
-{"/rva":108560,"/size":48,"/vaddr":6442559504,"@id":"_guard_dispatch_icall_nop"}
+{"/rva":108592,"/size":48,"/vaddr":6442559536,"@id":"_guard_dispatch_icall_nop"}
 {"/rva":206176,"/size":0,"/vaddr":6442657120,"@id":"ext-ms-win-ntuser-keyboard-l1-3-0_NULL_THUNK_DATA_DLA"}
 {"/rva":156912,"/size":0,"/vaddr":6442607856,"@id":"ext-ms-win-ntuser-menu-l1-1-3_NULL_THUNK_DATA_DLB"}
 {"/rva":208712,"/size":0,"/vaddr":6442659656,"@id":"ext-ms-win-ntuser-rotationmanager-l1-1-2_NULL_THUNK_DATA_DLA"}

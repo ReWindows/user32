@@ -3,7 +3,7 @@
 {"/rva":44368,"/size":112,"/vaddr":6442495312,"@id":"InvalidateRgn_Forwarder"}
 {"/rva":74576,"/size":0,"/vaddr":6442525520,"@id":"IsRectEmpty"}
 {"/rva":75168,"/size":0,"/vaddr":6442526112,"@id":"UnionRect"}
-{"/procedure_size":18,"/rva":108656,"/size":18,"/vaddr":6442559600,"@id":"__DllMainCRTStartup$filt$2"}
+{"/procedure_size":18,"/rva":108688,"/size":18,"/vaddr":6442559632,"@id":"__DllMainCRTStartup$filt$2"}
 {"/rva":208480,"/size":0,"/vaddr":6442659424,"@id":"__imp_InjectPointerInput"}
 {"/rva":207800,"/size":0,"/vaddr":6442658744,"@id":"__imp_IsShellManagedWindow"}
 {"/rva":205640,"/size":0,"/vaddr":6442656584,"@id":"__imp_LoadImageA"}

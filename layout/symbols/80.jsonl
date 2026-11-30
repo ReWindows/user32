@@ -1,4 +1,4 @@
-{"/rva":104068,"/size":52,"/vaddr":6442555012,"@id":"?UserRtlFreeMem@@YAXPEAX@Z"}
+{"/rva":104100,"/size":52,"/vaddr":6442555044,"@id":"?UserRtlFreeMem@@YAXPEAX@Z"}
 {"/rva":18568,"/size":0,"/vaddr":6442469512,"@id":"IsDwmGetRemoteSessionOcclusionStatePresent"}
 {"/rva":10896,"/size":0,"/vaddr":6442461840,"@id":"IsGetKeyboardLayoutNameWPresent"}
 {"/rva":98288,"/size":0,"/vaddr":6442549232,"@id":"SetProcessDPIAware"}

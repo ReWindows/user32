@@ -1,7 +1,7 @@
 {"/rva":70496,"/size":0,"/vaddr":6442521440,"@id":"#ordinal2707"}
 {"/rva":77008,"/size":80,"/vaddr":6442527952,"@id":"DisplayConfigSetDeviceInfo_Forwarder"}
 {"/rva":82336,"/size":0,"/vaddr":6442533280,"@id":"EnumPropsW"}
-{"/rva":107968,"/size":0,"/vaddr":6442558912,"@id":"GetProcessUIContextInformation"}
+{"/rva":108000,"/size":0,"/vaddr":6442558944,"@id":"GetProcessUIContextInformation"}
 {"/rva":63488,"/size":112,"/vaddr":6442514432,"@id":"GetTouchInputInfo_Forwarder"}
 {"/rva":70880,"/size":80,"/vaddr":6442521824,"@id":"IsShellManagedWindow_Forwarder"}
 {"/rva":42448,"/size":0,"/vaddr":6442493392,"@id":"SendDlgItemMessageA"}

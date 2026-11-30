@@ -11,7 +11,7 @@
 {"/rva":23532,"/size":205,"/vaddr":6442474476,"@id":"IsSystemParametersInfoWPresent"}
 {"/rva":64112,"/size":0,"/vaddr":6442515056,"@id":"IsTouchWindow"}
 {"/rva":102144,"/size":0,"/vaddr":6442553088,"@id":"RIMObserveNextInput"}
-{"/rva":103216,"/size":0,"/vaddr":6442554160,"@id":"RIMUnregisterForInput"}
+{"/rva":103232,"/size":0,"/vaddr":6442554176,"@id":"RIMUnregisterForInput"}
 {"/rva":65600,"/size":0,"/vaddr":6442516544,"@id":"SetClipboardViewer"}
 {"/rva":48272,"/size":96,"/vaddr":6442499216,"@id":"VkKeyScanExA_Forwarder"}
 {"/rva":204912,"/size":0,"/vaddr":6442655856,"@id":"__imp_CharToOemBuffA"}

@@ -1,5 +1,5 @@
 {"/rva":81360,"/size":160,"/vaddr":6442532304,"@id":"DeferWindowPos_Forwarder"}
-{"/rva":107968,"/size":0,"/vaddr":6442558912,"@id":"GetClipboardMetadata"}
+{"/rva":108000,"/size":0,"/vaddr":6442558944,"@id":"GetClipboardMetadata"}
 {"/rva":97248,"/size":0,"/vaddr":6442548192,"@id":"GetDCEx"}
 {"/rva":90416,"/size":0,"/vaddr":6442541360,"@id":"SwitchToThisWindow"}
 {"/rva":133456,"/size":0,"/vaddr":6442584400,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_dialogbox_l1_1_3_dll"}

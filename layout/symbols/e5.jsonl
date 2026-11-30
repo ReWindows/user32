@@ -2,7 +2,7 @@
 {"/rva":79136,"/size":0,"/vaddr":6442530080,"@id":"AnimateWindow"}
 {"/rva":54800,"/size":80,"/vaddr":6442505744,"@id":"LoadMenuIndirectA_Forwarder"}
 {"/rva":57584,"/size":112,"/vaddr":6442508528,"@id":"PostMessageA_Forwarder"}
-{"/rva":103408,"/size":0,"/vaddr":6442554352,"@id":"RemoveInjectionDevice"}
+{"/rva":103440,"/size":0,"/vaddr":6442554384,"@id":"RemoveInjectionDevice"}
 {"/rva":51040,"/size":112,"/vaddr":6442501984,"@id":"TranslateAcceleratorW_Forwarder"}
 {"/rva":190312,"/size":0,"/vaddr":6442641256,"@id":"__hmod__ext_ms_win_ntuser_message_l1_1_2_dll"}
 {"/rva":208264,"/size":0,"/vaddr":6442659208,"@id":"__imp_GetRawInputData"}

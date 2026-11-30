@@ -4,7 +4,7 @@
 {"/rva":69504,"/size":64,"/vaddr":6442520448,"@id":"GetKeyboardInputThreadId_Forwarder"}
 {"/rva":9328,"/size":0,"/vaddr":6442460272,"@id":"IsFillRectPresent"}
 {"/rva":9328,"/size":0,"/vaddr":6442460272,"@id":"IsGetIconInfoPresent"}
-{"/rva":103296,"/size":0,"/vaddr":6442554240,"@id":"RIMUpdateInputObserverRegistration"}
+{"/rva":103312,"/size":0,"/vaddr":6442554256,"@id":"RIMUpdateInputObserverRegistration"}
 {"/rva":66192,"/size":96,"/vaddr":6442517136,"@id":"ShowScrollBar_Forwarder"}
 {"/rva":190352,"/size":0,"/vaddr":6442641296,"@id":"__hmod__ext_ms_win_ntuser_misc_l1_5_0_dll"}
 {"/rva":208248,"/size":0,"/vaddr":6442659192,"@id":"__imp_DragDetect"}

@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":40480,"/size":112,"@id":"GetDlgItemInt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54384,"/size":112,"@id":"InsertMenuItemW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9328,"/size":84,"@id":"IsCreateCursorPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108276,"/size":36,"@id":"__GSHandlerCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108308,"/size":36,"@id":"__GSHandlerCheck"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16533,"/size":18,"@id":"__imp_load_AddClipboardFormatListener"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7634,"/size":18,"@id":"__imp_load_SetDlgItemTextA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20946,"/size":18,"@id":"__imp_load_SetWindowBand"}

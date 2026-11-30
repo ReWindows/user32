@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":99056,"/size":96,"@id":"GetPointerDevices"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99728,"/size":80,"@id":"GetPointerType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8260,"/size":84,"@id":"IsDrawEdgePresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103104,"/size":112,"@id":"RIMSetExtendedDeviceProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103120,"/size":112,"@id":"RIMSetExtendedDeviceProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56032,"/size":96,"@id":"SetMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98512,"/size":80,"@id":"SetThreadDpiAwarenessContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":72288,"/size":112,"@id":"SetWindowBand"}

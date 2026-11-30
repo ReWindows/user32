@@ -1,4 +1,4 @@
-{"/rva":104340,"/size":1728,"/vaddr":6442555284,"@id":"?wvsprintfA_worker@@YAHPEADPEBD0@Z"}
+{"/rva":104372,"/size":1728,"/vaddr":6442555316,"@id":"?wvsprintfA_worker@@YAHPEADPEBD0@Z"}
 {"/rva":69296,"/size":80,"/vaddr":6442520240,"@id":"GetClipboardAccessToken_Forwarder"}
 {"/rva":15636,"/size":0,"/vaddr":6442466580,"@id":"IsAddClipboardFormatListenerPresent"}
 {"/rva":18568,"/size":0,"/vaddr":6442469512,"@id":"IsGetWindowCompositionAttributePresent"}

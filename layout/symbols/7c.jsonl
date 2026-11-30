@@ -15,5 +15,5 @@
 {"/rva":14630,"/size":18,"/vaddr":6442465574,"@id":"__imp_load_PeekMessageA"}
 {"/rva":16165,"/size":18,"/vaddr":6442467109,"@id":"__imp_load_UnregisterDeviceNotification"}
 {"/rva":131000,"/size":0,"/vaddr":6442581944,"@id":"__pfnDefaultDliFailureHook2"}
-{"/rva":108448,"/size":64,"/vaddr":6442559392,"@id":"__security_check_cookie"}
+{"/rva":108480,"/size":64,"/vaddr":6442559424,"@id":"__security_check_cookie"}
 {"/rva":157416,"/size":0,"/vaddr":6442608360,"@id":"ext-ms-win-ntuser-message-l1-1-3_NULL_THUNK_DATA_DLB"}

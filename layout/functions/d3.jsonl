@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":96080,"/size":96,"@id":"OpenWindowStationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108312,"/size":136,"@id":"__GSHandlerCheckCommon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108344,"/size":136,"@id":"__GSHandlerCheckCommon"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27302,"/size":139,"@id":"__imp_load_GetPropW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29061,"/size":18,"@id":"__imp_load_GetWindowLongPtrW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18428,"/size":18,"@id":"__imp_load_RegisterSuspendResumeNotification"}

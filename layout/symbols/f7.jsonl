@@ -8,7 +8,7 @@
 {"/rva":34228,"/size":84,"/vaddr":6442485172,"@id":"IsSetFeatureReportResponsePresent"}
 {"/rva":28032,"/size":0,"/vaddr":6442478976,"@id":"IsSetWindowLongPtrAPresent"}
 {"/rva":64272,"/size":80,"/vaddr":6442515216,"@id":"MessageBeep_Forwarder"}
-{"/rva":103296,"/size":112,"/vaddr":6442554240,"@id":"RIMUpdateInputObserverRegistration_Forwarder"}
+{"/rva":103312,"/size":128,"/vaddr":6442554256,"@id":"RIMUpdateInputObserverRegistration_Forwarder"}
 {"/rva":88240,"/size":128,"/vaddr":6442539184,"@id":"SetCoalescableTimer_Forwarder"}
 {"/rva":97088,"/size":0,"/vaddr":6442548032,"@id":"SetCursor"}
 {"/rva":135472,"/size":0,"/vaddr":6442586416,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_windowstation_l1_1_2_dll"}

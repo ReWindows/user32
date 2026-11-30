@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":104120,"/size":220,"@id":"?WCSToMBEx@@YAHGPEBGHPEAPEADHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104152,"/size":220,"@id":"?WCSToMBEx@@YAHGPEBGHPEAPEADHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52816,"/size":96,"@id":"GetMenuInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55056,"/size":128,"@id":"ModifyMenuA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59408,"/size":80,"@id":"SetMessageQueue"}

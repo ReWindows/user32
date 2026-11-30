@@ -13,5 +13,5 @@
 {"/rva":12286,"/size":18,"/vaddr":6442463230,"@id":"__imp_load_GetKeyboardLayoutNameA"}
 {"/rva":7472,"/size":18,"/vaddr":6442458416,"@id":"__imp_load_GetNextDlgGroupItem"}
 {"/rva":121520,"/size":0,"/vaddr":6442572464,"@id":"__sz_ext_ms_win_ntuser_draw_l1_1_0_dll"}
-{"/rva":108608,"/size":12,"/vaddr":6442559552,"@id":"_guard_xfg_dispatch_icall_nop"}
+{"/rva":108640,"/size":12,"/vaddr":6442559584,"@id":"_guard_xfg_dispatch_icall_nop"}
 {"/rva":158352,"/size":0,"/vaddr":6442609296,"@id":"ext-ms-win-ntuser-private-l1-3-2_NULL_THUNK_DATA_DLB"}

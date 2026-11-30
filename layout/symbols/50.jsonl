@@ -4,14 +4,14 @@
 {"/rva":173132,"/size":0,"/vaddr":6442624076,"@id":"CharPrevW"}
 {"/rva":81824,"/size":80,"/vaddr":6442532768,"@id":"EndDeferWindowPos_Forwarder"}
 {"/rva":77744,"/size":0,"/vaddr":6442528688,"@id":"GetDisplayConfigBufferSizes"}
-{"/rva":107968,"/size":0,"/vaddr":6442558912,"@id":"GetInputDesktop"}
-{"/rva":107968,"/size":0,"/vaddr":6442558912,"@id":"HandleDelegatedInput"}
+{"/rva":108000,"/size":0,"/vaddr":6442558944,"@id":"GetInputDesktop"}
+{"/rva":108000,"/size":0,"/vaddr":6442558944,"@id":"HandleDelegatedInput"}
 {"/rva":85664,"/size":0,"/vaddr":6442536608,"@id":"HungWindowFromGhostWindow"}
 {"/rva":12572,"/size":0,"/vaddr":6442463516,"@id":"IsEndMenuPresent"}
 {"/rva":15804,"/size":0,"/vaddr":6442466748,"@id":"IsGrayStringAPresent"}
 {"/rva":24412,"/size":0,"/vaddr":6442475356,"@id":"IsIsWindowPresent"}
 {"/rva":70960,"/size":0,"/vaddr":6442521904,"@id":"IsThreadDesktopComposited"}
-{"/rva":103104,"/size":112,"/vaddr":6442554048,"@id":"RIMSetExtendedDeviceProperty_Forwarder"}
+{"/rva":103120,"/size":112,"/vaddr":6442554064,"@id":"RIMSetExtendedDeviceProperty_Forwarder"}
 {"/rva":99968,"/size":80,"/vaddr":6442550912,"@id":"RegisterPointerDeviceNotifications_Forwarder"}
 {"/rva":93136,"/size":96,"/vaddr":6442544080,"@id":"SetClassLongA_Forwarder"}
 {"/rva":89888,"/size":0,"/vaddr":6442540832,"@id":"SetWindowsHookExA"}
