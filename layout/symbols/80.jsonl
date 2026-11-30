@@ -11,9 +11,9 @@
 {"/rva":52000,"/size":80,"/vaddr":6442502944,"@id":"SetProcessDpiAwarenessInternal"}
 {"/procedure_size":861,"/rva":135008,"/size":861,"/vaddr":6442585952,"@id":"StaticWndProcWorker"}
 {"/rva":46848,"/size":64,"/vaddr":6442497792,"@id":"UserClientDllInitialize"}
-{"/rva":617976,"/size":0,"/vaddr":6443068920,"@id":"__imp_CreatePen"}
-{"/rva":619520,"/size":0,"/vaddr":6443070464,"@id":"__imp_ExitThread"}
-{"/rva":619312,"/size":0,"/vaddr":6443070256,"@id":"__imp_GetSystemDefaultLangID"}
-{"/rva":625408,"/size":0,"/vaddr":6443076352,"@id":"__imp_NtUserGetWindowDC"}
-{"/rva":624296,"/size":0,"/vaddr":6443075240,"@id":"__imp_NtUserSetGestureConfig"}
-{"/rva":622192,"/size":0,"/vaddr":6443073136,"@id":"__imp_NtUserSwitchDesktop"}
+{"/rva":618056,"/size":0,"/vaddr":6443069000,"@id":"__imp_CreatePen"}
+{"/rva":619600,"/size":0,"/vaddr":6443070544,"@id":"__imp_ExitThread"}
+{"/rva":619392,"/size":0,"/vaddr":6443070336,"@id":"__imp_GetSystemDefaultLangID"}
+{"/rva":625488,"/size":0,"/vaddr":6443076432,"@id":"__imp_NtUserGetWindowDC"}
+{"/rva":624376,"/size":0,"/vaddr":6443075320,"@id":"__imp_NtUserSetGestureConfig"}
+{"/rva":622272,"/size":0,"/vaddr":6443073216,"@id":"__imp_NtUserSwitchDesktop"}

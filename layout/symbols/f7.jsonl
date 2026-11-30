@@ -1,6 +1,6 @@
-{"/rva":652556,"/size":0,"/vaddr":6443103500,"@id":"??_C@_05LKGDKHFF@LogNt@"}
-{"/rva":637680,"/size":0,"/vaddr":6443088624,"@id":"??_C@_0O@FPMJGKEC@ImmIMPGetIMEW@"}
-{"/rva":651672,"/size":0,"/vaddr":6443102616,"@id":"??_C@_0P@FFHJMNLM@SendTouchFrame@"}
+{"/rva":652524,"/size":0,"/vaddr":6443103468,"@id":"??_C@_05LKGDKHFF@LogNt@"}
+{"/rva":637760,"/size":0,"/vaddr":6443088704,"@id":"??_C@_0O@FPMJGKEC@ImmIMPGetIMEW@"}
+{"/rva":651800,"/size":0,"/vaddr":6443102744,"@id":"??_C@_0P@FFHJMNLM@SendTouchFrame@"}
 {"/rva":760016,"/size":0,"/vaddr":6443210960,"@id":"?DefConvContext@@3UtagCONVCONTEXT@@A"}
 {"/rva":431784,"/size":92,"/vaddr":6442882728,"@id":"?GetLocal@?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUThreadLocalData@23@_N@Z"}
 {"/rva":34308,"/size":100,"/vaddr":6442485252,"@id":"?GetResizeBorderWidthForDpiWithAppCompat2@@YAHIK@Z"}

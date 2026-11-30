@@ -3,7 +3,7 @@
 {"/rva":446864,"/size":116,"/vaddr":6442897808,"@id":"?LBGetItemData@@YA_JPEAUtagLBIV@@H@Z"}
 {"/rva":439940,"/size":44,"/vaddr":6442890884,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
 {"/rva":115012,"/size":0,"/vaddr":6442565956,"@id":"?_GetClassLongPtr@@YA_KPEAUtagWND@@HH@Z"}
-{"/rva":762696,"/size":0,"/vaddr":6443213640,"@id":"?g_pfnEditWndProcA@@3P6A_JPEAUHWND__@@I_K_J@ZEA"}
+{"/rva":762720,"/size":0,"/vaddr":6443213664,"@id":"?g_pfnEditWndProcA@@3P6A_JPEAUHWND__@@I_K_J@ZEA"}
 {"/rva":456332,"/size":144,"/vaddr":6442907276,"@id":"?xxxLBSetRedraw@@YAXPEAUtagLBIV@@H@Z"}
 {"/rva":557168,"/size":0,"/vaddr":6443008112,"@id":"CharPrevExA"}
 {"/rva":502688,"/size":48,"/vaddr":6442953632,"@id":"MB_GetString"}
@@ -12,9 +12,9 @@
 {"/rva":193024,"/size":0,"/vaddr":6442643968,"@id":"NtUserSetActiveWindow"}
 {"/rva":511472,"/size":80,"/vaddr":6442962416,"@id":"OemToCharBuffA"}
 {"/procedure_size":139,"/rva":92272,"/size":139,"/vaddr":6442543216,"@id":"RealDefWindowProcW"}
-{"/rva":718712,"/size":0,"/vaddr":6443169656,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-l1-2-0"}
-{"/rva":619480,"/size":0,"/vaddr":6443070424,"@id":"__imp_GetCurrentDirectoryW"}
-{"/rva":618656,"/size":0,"/vaddr":6443069600,"@id":"__imp_GlobalGetAtomNameW"}
-{"/rva":621712,"/size":0,"/vaddr":6443072656,"@id":"__imp_NtUserUpdateWindows"}
-{"/rva":620424,"/size":0,"/vaddr":6443071368,"@id":"__imp__wtoi"}
-{"/rva":619776,"/size":0,"/vaddr":6443070720,"@id":"api-ms-win-core-string-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":719224,"/size":0,"/vaddr":6443170168,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-l1-2-0"}
+{"/rva":619560,"/size":0,"/vaddr":6443070504,"@id":"__imp_GetCurrentDirectoryW"}
+{"/rva":618736,"/size":0,"/vaddr":6443069680,"@id":"__imp_GlobalGetAtomNameW"}
+{"/rva":621792,"/size":0,"/vaddr":6443072736,"@id":"__imp_NtUserUpdateWindows"}
+{"/rva":620504,"/size":0,"/vaddr":6443071448,"@id":"__imp__wtoi"}
+{"/rva":619856,"/size":0,"/vaddr":6443070800,"@id":"api-ms-win-core-string-l1-1-0_NULL_THUNK_DATA"}

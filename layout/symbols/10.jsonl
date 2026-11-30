@@ -16,8 +16,8 @@
 {"/rva":502736,"/size":96,"/vaddr":6442953680,"@id":"MessageBoxA"}
 {"/rva":189408,"/size":16,"/vaddr":6442640352,"@id":"NtUserDeferWindowDpiChanges"}
 {"/rva":584512,"/size":112,"/vaddr":6443035456,"@id":"__fnINOUTMENUGETOBJECT"}
-{"/rva":618136,"/size":0,"/vaddr":6443069080,"@id":"__imp_DeleteMetaFile"}
-{"/rva":625672,"/size":0,"/vaddr":6443076616,"@id":"__imp_NtUserGetPointerCursorId"}
+{"/rva":618216,"/size":0,"/vaddr":6443069160,"@id":"__imp_DeleteMetaFile"}
+{"/rva":625752,"/size":0,"/vaddr":6443076696,"@id":"__imp_NtUserGetPointerCursorId"}
 {"/rva":195721,"/size":18,"/vaddr":6442646665,"@id":"__imp_load_EdpClearClipboardMetaData"}
-{"/rva":656464,"/size":0,"/vaddr":6443107408,"@id":"__pfnDliFailureHook2"}
-{"/rva":618752,"/size":0,"/vaddr":6443069696,"@id":"api-ms-win-core-debug-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":656592,"/size":0,"/vaddr":6443107536,"@id":"__pfnDliFailureHook2"}
+{"/rva":618832,"/size":0,"/vaddr":6443069776,"@id":"api-ms-win-core-debug-l1-1-0_NULL_THUNK_DATA"}

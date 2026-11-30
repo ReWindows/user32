@@ -1,5 +1,5 @@
 {"/rva":190672,"/size":0,"/vaddr":6442641616,"@id":"#ordinal2545"}
-{"/rva":635872,"/size":0,"/vaddr":6443086816,"@id":"??_C@_19CDGLJBOD@?$AA?4?$AAc?$AAo?$AAm@"}
+{"/rva":635952,"/size":0,"/vaddr":6443086896,"@id":"??_C@_19CDGLJBOD@?$AA?4?$AAc?$AAo?$AAm@"}
 {"/rva":199100,"/size":60,"/vaddr":6442650044,"@id":"?BitmapWidth@@YAHJJPEAK@Z"}
 {"/rva":475616,"/size":824,"/vaddr":6442926560,"@id":"?CascadeWindowsEnum@@YAHPEAUHMONITOR__@@PEAUHDC__@@PEAUtagRECT@@_J@Z"}
 {"/rva":5460,"/size":0,"/vaddr":6442456404,"@id":"?DialogBox2@@YA_JPEAUHWND__@@0HH@Z"}
@@ -12,12 +12,12 @@
 {"/procedure_size":28,"/rva":204577,"/size":28,"/vaddr":6442655521,"@id":"SystemParametersInfoForDpi$fin$0"}
 {"/procedure_size":28,"/rva":205392,"/size":28,"/vaddr":6442656336,"@id":"SystemParametersInfoW$fin$0"}
 {"/rva":586576,"/size":144,"/vaddr":6443037520,"@id":"__fnTOUCH"}
-{"/rva":618208,"/size":0,"/vaddr":6443069152,"@id":"__imp_GetCharABCWidthsW"}
-{"/rva":625640,"/size":0,"/vaddr":6443076584,"@id":"__imp_NtUserGetPointerDeviceOrientation"}
-{"/rva":621768,"/size":0,"/vaddr":6443072712,"@id":"__imp_NtUserSetClassLongPtr"}
-{"/rva":623968,"/size":0,"/vaddr":6443074912,"@id":"__imp_NtUserShowWindow"}
-{"/rva":623960,"/size":0,"/vaddr":6443074904,"@id":"__imp_NtUserShowWindowAsync"}
-{"/rva":623872,"/size":0,"/vaddr":6443074816,"@id":"__imp_NtUserUnlockWindowStation"}
-{"/rva":764976,"/size":0,"/vaddr":6443215920,"@id":"g_wil_details_internalSubscribeFeatureStateChangeNotification"}
+{"/rva":618288,"/size":0,"/vaddr":6443069232,"@id":"__imp_GetCharABCWidthsW"}
+{"/rva":625720,"/size":0,"/vaddr":6443076664,"@id":"__imp_NtUserGetPointerDeviceOrientation"}
+{"/rva":621848,"/size":0,"/vaddr":6443072792,"@id":"__imp_NtUserSetClassLongPtr"}
+{"/rva":624048,"/size":0,"/vaddr":6443074992,"@id":"__imp_NtUserShowWindow"}
+{"/rva":624040,"/size":0,"/vaddr":6443074984,"@id":"__imp_NtUserShowWindowAsync"}
+{"/rva":623952,"/size":0,"/vaddr":6443074896,"@id":"__imp_NtUserUnlockWindowStation"}
+{"/rva":765088,"/size":0,"/vaddr":6443216032,"@id":"g_wil_details_internalSubscribeFeatureStateChangeNotification"}
 {"/rva":541168,"/size":48,"/vaddr":6442992112,"@id":"wsprintfA"}
 {"/procedure_size":652,"/rva":136880,"/size":652,"/vaddr":6442587824,"@id":"xxxLBCreate"}

@@ -4,7 +4,7 @@
 {"/rva":427184,"/size":112,"/vaddr":6442878128,"@id":"??R?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAA_N$$QEAPEAX$$QEA_K01$$QEAI@Z"}
 {"/rva":365576,"/size":936,"/vaddr":6442816520,"@id":"?ECMenu@@YAXPEAUHWND__@@PEAUtagED@@PEAUtagPOINT@@@Z"}
 {"/rva":439680,"/size":168,"/vaddr":6442890624,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
-{"/rva":649490,"/size":0,"/vaddr":6443100434,"@id":"?_tlgEvent@?9???0PerfRegion@InputTraceLogging@@QEAA@PEBDPEBU12@@Z@4U<unnamed-type-_tlgEvent>@?9???012@QEAA@01@Z@B"}
+{"/rva":649618,"/size":0,"/vaddr":6443100562,"@id":"?_tlgEvent@?9???0PerfRegion@InputTraceLogging@@QEAA@PEBDPEBU12@@Z@4U<unnamed-type-_tlgEvent>@?9???012@QEAA@01@Z@B"}
 {"/rva":180336,"/size":32,"/vaddr":6442631280,"@id":"ActivateKeyboardLayoutStub"}
 {"/rva":179712,"/size":32,"/vaddr":6442630656,"@id":"CreatePopupMenu"}
 {"/rva":189440,"/size":0,"/vaddr":6442640384,"@id":"DelegateInput"}
@@ -17,6 +17,6 @@
 {"/rva":189472,"/size":16,"/vaddr":6442640416,"@id":"NtUserDestroyActivationObject"}
 {"/rva":189728,"/size":16,"/vaddr":6442640672,"@id":"NtUserDwmValidateWindow"}
 {"/rva":21152,"/size":272,"/vaddr":6442472096,"@id":"UpdatePerUserSystemParameters"}
-{"/rva":623752,"/size":0,"/vaddr":6443074696,"@id":"__imp_NtUserGetImeHotKey"}
+{"/rva":623832,"/size":0,"/vaddr":6443074776,"@id":"__imp_NtUserGetImeHotKey"}
 {"/rva":196067,"/size":0,"/vaddr":6442647011,"@id":"__tailMerge_wtdccm_dll"}
-{"/rva":686712,"/size":0,"/vaddr":6443137656,"@id":"ext-ms-win32-subsystem-query-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":687232,"/size":0,"/vaddr":6443138176,"@id":"ext-ms-win32-subsystem-query-l1-1-0_NULL_THUNK_DATA_DLN"}

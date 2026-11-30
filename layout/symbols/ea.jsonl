@@ -1,6 +1,6 @@
 {"/rva":180912,"/size":0,"/vaddr":6442631856,"@id":"#ordinal2525"}
-{"/rva":638136,"/size":0,"/vaddr":6443089080,"@id":"??_C@_0BF@BHGHLEPM@ImmSendIMEMessageExA@"}
-{"/rva":634928,"/size":0,"/vaddr":6443085872,"@id":"??_C@_1BG@GCJPEEMM@?$AAp?$AAe?$AAr?$AAm?$AAo?$AAn?$AAi?$AAt?$AAo?$AAr@"}
+{"/rva":638216,"/size":0,"/vaddr":6443089160,"@id":"??_C@_0BF@BHGHLEPM@ImmSendIMEMessageExA@"}
+{"/rva":635008,"/size":0,"/vaddr":6443085952,"@id":"??_C@_1BG@GCJPEEMM@?$AAp?$AAe?$AAr?$AAm?$AAo?$AAn?$AAi?$AAt?$AAo?$AAr@"}
 {"/rva":430804,"/size":720,"/vaddr":6442881748,"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"}
 {"/rva":594552,"/size":108,"/vaddr":6443045496,"@id":"?LogCodePointPacket@@YAXW4_DXGK_DIAG_CODE_POINT_TYPE@@III@Z"}
 {"/rva":68696,"/size":0,"/vaddr":6442519640,"@id":"?ReadIconGuts@@YAPEAUtagCURSORRESOURCE@@PEAU_FILEINFO@@PEAKPEAUtagNEWHEADER@@HPEAPEAGHHK@Z"}
@@ -14,9 +14,9 @@
 {"/rva":579984,"/size":112,"/vaddr":6443030928,"@id":"__ClientGetTextExtentPointW"}
 {"/rva":581968,"/size":96,"/vaddr":6443032912,"@id":"__fnHkINLPRECT"}
 {"/rva":583392,"/size":128,"/vaddr":6443034336,"@id":"__fnINLPHLPSTRUCT"}
-{"/rva":619440,"/size":0,"/vaddr":6443070384,"@id":"__imp_GetPrivateProfileStringW"}
-{"/rva":624848,"/size":0,"/vaddr":6443075792,"@id":"__imp_NtRIMGetDevicePreparsedDataLockfree"}
-{"/rva":622040,"/size":0,"/vaddr":6443072984,"@id":"__imp_NtUserGetUpdatedClipboardFormats"}
-{"/rva":624024,"/size":0,"/vaddr":6443074968,"@id":"__imp_NtUserShellHandwritingUndelegateInput"}
-{"/rva":618032,"/size":0,"/vaddr":6443068976,"@id":"__imp_SetTextCharacterExtra"}
-{"/rva":619896,"/size":0,"/vaddr":6443070840,"@id":"api-ms-win-core-string-obsolete-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":619520,"/size":0,"/vaddr":6443070464,"@id":"__imp_GetPrivateProfileStringW"}
+{"/rva":624928,"/size":0,"/vaddr":6443075872,"@id":"__imp_NtRIMGetDevicePreparsedDataLockfree"}
+{"/rva":622120,"/size":0,"/vaddr":6443073064,"@id":"__imp_NtUserGetUpdatedClipboardFormats"}
+{"/rva":624104,"/size":0,"/vaddr":6443075048,"@id":"__imp_NtUserShellHandwritingUndelegateInput"}
+{"/rva":618112,"/size":0,"/vaddr":6443069056,"@id":"__imp_SetTextCharacterExtra"}
+{"/rva":619976,"/size":0,"/vaddr":6443070920,"@id":"api-ms-win-core-string-obsolete-l1-1-0_NULL_THUNK_DATA"}

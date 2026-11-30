@@ -1,5 +1,5 @@
 {"/rva":191856,"/size":0,"/vaddr":6442642800,"@id":"#ordinal2538"}
-{"/rva":641384,"/size":0,"/vaddr":6443092328,"@id":"??_C@_0BD@HHCPFINJ@DDEMLUnicodeServer@"}
+{"/rva":641472,"/size":0,"/vaddr":6443092416,"@id":"??_C@_0BD@HHCPFINJ@DDEMLUnicodeServer@"}
 {"/rva":27684,"/size":0,"/vaddr":6442478628,"@id":"?CliImmInitializeHotKeys@@YAXKPEAUHKL__@@@Z"}
 {"/rva":163000,"/size":200,"/vaddr":6442613944,"@id":"?InternalFindWindowExW@@YAPEAUHWND__@@PEAU1@0PEBG1@Z"}
 {"/rva":435872,"/size":220,"/vaddr":6442886816,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
@@ -13,7 +13,7 @@
 {"/rva":576800,"/size":128,"/vaddr":6443027744,"@id":"SetUserObjectInformationA"}
 {"/rva":194080,"/size":16,"/vaddr":6442645024,"@id":"ShowSystemCursor"}
 {"/rva":554608,"/size":32,"/vaddr":6443005552,"@id":"WINNLSGetEnableStatus"}
-{"/rva":617880,"/size":0,"/vaddr":6443068824,"@id":"__imp_CreateRectRgn"}
-{"/rva":624728,"/size":0,"/vaddr":6443075672,"@id":"__imp_NtRIMUnregisterForInput"}
-{"/rva":626304,"/size":0,"/vaddr":6443077248,"@id":"__imp_NtUserDelegateCapturePointers"}
-{"/rva":617992,"/size":0,"/vaddr":6443068936,"@id":"__imp_PolyPatBlt"}
+{"/rva":617960,"/size":0,"/vaddr":6443068904,"@id":"__imp_CreateRectRgn"}
+{"/rva":624808,"/size":0,"/vaddr":6443075752,"@id":"__imp_NtRIMUnregisterForInput"}
+{"/rva":626384,"/size":0,"/vaddr":6443077328,"@id":"__imp_NtUserDelegateCapturePointers"}
+{"/rva":618072,"/size":0,"/vaddr":6443069016,"@id":"__imp_PolyPatBlt"}

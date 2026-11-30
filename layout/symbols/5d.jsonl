@@ -8,7 +8,7 @@
 {"/rva":516368,"/size":32,"/vaddr":6442967312,"@id":"MITSetLastInputRecipient"}
 {"/rva":306512,"/size":32,"/vaddr":6442757456,"@id":"RegisterPointerInputTarget"}
 {"/rva":181280,"/size":32,"/vaddr":6442632224,"@id":"SetTaskmanWindow"}
-{"/rva":621760,"/size":0,"/vaddr":6443072704,"@id":"__imp_NtUserPostThreadMessage"}
-{"/rva":624416,"/size":0,"/vaddr":6443075360,"@id":"__imp_NtUserSetCoreWindowPartner"}
-{"/rva":623024,"/size":0,"/vaddr":6443073968,"@id":"__imp_NtUserSetProcessUIAccessZorder"}
+{"/rva":621840,"/size":0,"/vaddr":6443072784,"@id":"__imp_NtUserPostThreadMessage"}
+{"/rva":624496,"/size":0,"/vaddr":6443075440,"@id":"__imp_NtUserSetCoreWindowPartner"}
+{"/rva":623104,"/size":0,"/vaddr":6443074048,"@id":"__imp_NtUserSetProcessUIAccessZorder"}
 {"/procedure_size":21,"/rva":203958,"/size":21,"/vaddr":6442654902,"@id":"`ConvertDIBIcon'::`1'::filt$1"}

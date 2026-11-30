@@ -1,6 +1,6 @@
 {"/rva":426688,"/size":132,"/vaddr":6442877632,"@id":"??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/rva":638064,"/size":0,"/vaddr":6443089008,"@id":"??_C@_0BE@LPNAGBML@ImmGetDefaultIMEWnd@"}
-{"/rva":765400,"/size":0,"/vaddr":6443216344,"@id":"?s_hrErrorLast@?1??RecordReturn@details@wil@@YAHJ@Z@4JC"}
+{"/rva":638144,"/size":0,"/vaddr":6443089088,"@id":"??_C@_0BE@LPNAGBML@ImmGetDefaultIMEWnd@"}
+{"/rva":765408,"/size":0,"/vaddr":6443216352,"@id":"?s_hrErrorLast@?1??RecordReturn@details@wil@@YAHJ@Z@4JC"}
 {"/rva":188976,"/size":0,"/vaddr":6442639920,"@id":"AttachThreadInput"}
 {"/rva":174544,"/size":0,"/vaddr":6442625488,"@id":"CharNextW"}
 {"/rva":98928,"/size":848,"/vaddr":6442549872,"@id":"DispatchMessageWorker"}
@@ -10,6 +10,6 @@
 {"/procedure_size":124,"/rva":15404,"/size":124,"/vaddr":6442466348,"@id":"IsFontNotGood"}
 {"/rva":577024,"/size":64,"/vaddr":6443027968,"@id":"TileChildWindows"}
 {"/rva":10080,"/size":88,"/vaddr":6442461024,"@id":"__ClientEventCallback"}
-{"/rva":617832,"/size":0,"/vaddr":6443068776,"@id":"__imp_GetClipBox"}
-{"/rva":621568,"/size":0,"/vaddr":6443072512,"@id":"__imp_NtUserChangeWindowMessageFilter"}
+{"/rva":617912,"/size":0,"/vaddr":6443068856,"@id":"__imp_GetClipBox"}
+{"/rva":621648,"/size":0,"/vaddr":6443072592,"@id":"__imp_NtUserChangeWindowMessageFilter"}
 {"/procedure_size":21,"/rva":203706,"/size":21,"/vaddr":6442654650,"@id":"`ReadIconGuts'::`1'::filt$0"}

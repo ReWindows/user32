@@ -1,11 +1,12 @@
 {"/rva":193200,"/size":0,"/vaddr":6442644144,"@id":"#ordinal2576"}
-{"/rva":637504,"/size":0,"/vaddr":6443088448,"@id":"??_C@_0N@POMBGFBL@CtfImmNotify@"}
+{"/rva":637584,"/size":0,"/vaddr":6443088528,"@id":"??_C@_0N@POMBGFBL@CtfImmNotify@"}
 {"/rva":470056,"/size":60,"/vaddr":6442921000,"@id":"?FindPwndChild@@YAPEAUtagWND@@PEAU1@I@Z"}
 {"/rva":64224,"/size":0,"/vaddr":6442515168,"@id":"?RegisterClassExWOWW@@YAGPEAUtagWNDCLASSEXW@@PEAUtagWOWCLS@@GKH@Z"}
-{"/rva":763248,"/size":0,"/vaddr":6443214192,"@id":"?gcsAvrt@@3U_RTL_CRITICAL_SECTION@@A"}
+{"/rva":763312,"/size":0,"/vaddr":6443214256,"@id":"?gcsAvrt@@3U_RTL_CRITICAL_SECTION@@A"}
 {"/rva":318764,"/size":363,"/vaddr":6442769708,"@id":"?xxxCBGetTextHelper@@YAJPEAUtagCBox@@HPEAGH@Z"}
 {"/rva":333088,"/size":96,"/vaddr":6442784032,"@id":"CancelShutdown"}
 {"/rva":486832,"/size":48,"/vaddr":6442937776,"@id":"CascadeWindows"}
+{"/rva":616984,"/size":0,"/vaddr":6443067928,"@id":"Feature_TestUx32__private_requiresFeatures"}
 {"/rva":571840,"/size":32,"/vaddr":6443022784,"@id":"ForceFocusBasedMouseWheelRouting"}
 {"/rva":221376,"/size":62,"/vaddr":6442672320,"@id":"GetClassLongA"}
 {"/rva":609780,"/size":72,"/vaddr":6443060724,"@id":"GetContextHelpId"}
@@ -17,5 +18,5 @@
 {"/rva":107408,"/size":64,"/vaddr":6442558352,"@id":"PostThreadMessageW"}
 {"/procedure_size":44,"/rva":133924,"/size":44,"/vaddr":6442584868,"@id":"RepaintButton"}
 {"/rva":798848,"/size":0,"/vaddr":6443249792,"@id":"__imp_I_ScUnregisterDeviceNotification"}
-{"/rva":624552,"/size":0,"/vaddr":6443075496,"@id":"__imp_NtUserRestoreWindowDpiChanges"}
-{"/rva":620560,"/size":0,"/vaddr":6443071504,"@id":"__imp_RtlDeleteHashTable"}
+{"/rva":624632,"/size":0,"/vaddr":6443075576,"@id":"__imp_NtUserRestoreWindowDpiChanges"}
+{"/rva":620640,"/size":0,"/vaddr":6443071584,"@id":"__imp_RtlDeleteHashTable"}

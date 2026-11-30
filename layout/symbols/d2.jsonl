@@ -11,10 +11,10 @@
 {"/rva":166688,"/size":144,"/vaddr":6442617632,"@id":"SendNotifyMessageW"}
 {"/rva":193536,"/size":16,"/vaddr":6442644480,"@id":"SetLayeredWindowAttributes"}
 {"/rva":117136,"/size":168,"/vaddr":6442568080,"@id":"SetScrollInfo"}
-{"/rva":719012,"/size":0,"/vaddr":6443169956,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-1"}
+{"/rva":719524,"/size":0,"/vaddr":6443170468,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-1"}
 {"/rva":14448,"/size":144,"/vaddr":6442465392,"@id":"__fnOUTLPRECT"}
-{"/rva":619360,"/size":0,"/vaddr":6443070304,"@id":"__imp_IsValidLocale"}
-{"/rva":622936,"/size":0,"/vaddr":6443073880,"@id":"__imp_NtUserBeginDeferWindowPos"}
-{"/rva":623424,"/size":0,"/vaddr":6443074368,"@id":"__imp_NtUserRegisterEdgy"}
+{"/rva":619440,"/size":0,"/vaddr":6443070384,"@id":"__imp_IsValidLocale"}
+{"/rva":623016,"/size":0,"/vaddr":6443073960,"@id":"__imp_NtUserBeginDeferWindowPos"}
+{"/rva":623504,"/size":0,"/vaddr":6443074448,"@id":"__imp_NtUserRegisterEdgy"}
 {"/procedure_size":47,"/rva":321143,"/size":47,"/vaddr":6442772087,"@id":"`xxxCBInternalUpdateEditWindow'::`1'::fin$0"}
-{"/rva":618912,"/size":0,"/vaddr":6443069856,"@id":"api-ms-win-core-file-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":618992,"/size":0,"/vaddr":6443069936,"@id":"api-ms-win-core-file-l1-1-0_NULL_THUNK_DATA"}

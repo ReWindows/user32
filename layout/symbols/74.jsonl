@@ -1,8 +1,8 @@
-{"/rva":641328,"/size":0,"/vaddr":6443092272,"@id":"??_C@_0BA@KJGLAHAO@DDEMLAnsiServer@"}
-{"/rva":638112,"/size":0,"/vaddr":6443089056,"@id":"??_C@_0BF@KJGDKMPA@CtfImmHideToolbarWnd@"}
-{"/rva":638504,"/size":0,"/vaddr":6443089448,"@id":"??_C@_0BJ@PBDACAHG@ImmSetCompositionStringA@"}
-{"/rva":652248,"/size":0,"/vaddr":6443103192,"@id":"??_C@_0BO@ELAFCPOP@RtlDisownModuleHeapAllocation@"}
-{"/rva":641408,"/size":0,"/vaddr":6443092352,"@id":"??_C@_1M@GCMBNJNI@?$AAG?$AAh?$AAo?$AAs?$AAt@"}
+{"/rva":641416,"/size":0,"/vaddr":6443092360,"@id":"??_C@_0BA@KJGLAHAO@DDEMLAnsiServer@"}
+{"/rva":638192,"/size":0,"/vaddr":6443089136,"@id":"??_C@_0BF@KJGDKMPA@CtfImmHideToolbarWnd@"}
+{"/rva":638584,"/size":0,"/vaddr":6443089528,"@id":"??_C@_0BJ@PBDACAHG@ImmSetCompositionStringA@"}
+{"/rva":652928,"/size":0,"/vaddr":6443103872,"@id":"??_C@_0BO@ELAFCPOP@RtlDisownModuleHeapAllocation@"}
+{"/rva":641496,"/size":0,"/vaddr":6443092440,"@id":"??_C@_1M@GCMBNJNI@?$AAG?$AAh?$AAo?$AAs?$AAt@"}
 {"/rva":78000,"/size":272,"/vaddr":6442528944,"@id":"?CheckImageSize@@YAHPEFAUtagBITMAPINFOHEADER@@K@Z"}
 {"/rva":565012,"/size":192,"/vaddr":6443015956,"@id":"?CreatePalmRejectionDelayZoneInternal@@YAJPEAUIVisualInternal@Internal@Composition@UI@Windows@@PEBUtagRECT@@01HPEAK@Z"}
 {"/rva":187356,"/size":0,"/vaddr":6442638300,"@id":"?SendMessageTimeoutWorker@@YA_JPEAUHWND__@@I_K_JIIPEA_KH@Z"}
@@ -14,6 +14,6 @@
 {"/rva":573872,"/size":96,"/vaddr":6443024816,"@id":"GetProgmanWindow"}
 {"/rva":155824,"/size":48,"/vaddr":6442606768,"@id":"IsRectEmpty"}
 {"/rva":165712,"/size":224,"/vaddr":6442616656,"@id":"UnionRect"}
-{"/rva":621984,"/size":0,"/vaddr":6443072928,"@id":"__imp_NtUserGetClipboardOwner"}
-{"/rva":623984,"/size":0,"/vaddr":6443074928,"@id":"__imp_NtUserShowScrollBar"}
-{"/rva":620960,"/size":0,"/vaddr":6443071904,"@id":"__imp_RtlRunEncodeUnicodeString"}
+{"/rva":622064,"/size":0,"/vaddr":6443073008,"@id":"__imp_NtUserGetClipboardOwner"}
+{"/rva":624064,"/size":0,"/vaddr":6443075008,"@id":"__imp_NtUserShowScrollBar"}
+{"/rva":621040,"/size":0,"/vaddr":6443071984,"@id":"__imp_RtlRunEncodeUnicodeString"}

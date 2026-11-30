@@ -13,10 +13,10 @@
 {"/rva":172576,"/size":76,"/vaddr":6442623520,"@id":"RegisterDeviceNotificationW"}
 {"/rva":575408,"/size":32,"/vaddr":6443026352,"@id":"RegisterKeyboardCorrectionCallout"}
 {"/rva":194368,"/size":16,"/vaddr":6442645312,"@id":"UpdateWindowInputSinkHints"}
-{"/rva":625736,"/size":0,"/vaddr":6443076680,"@id":"__imp_NtUserGetLayeredWindowAttributes"}
-{"/rva":625200,"/size":0,"/vaddr":6443076144,"@id":"__imp_NtUserInteractiveControlQueryUsage"}
-{"/rva":623184,"/size":0,"/vaddr":6443074128,"@id":"__imp_NtUserSetProcessDpiAwarenessContext"}
-{"/rva":622056,"/size":0,"/vaddr":6443073000,"@id":"__imp_NtUserTranslateAccelerator"}
-{"/rva":620952,"/size":0,"/vaddr":6443071896,"@id":"__imp_RtlGetThreadLangIdByIndex"}
+{"/rva":625816,"/size":0,"/vaddr":6443076760,"@id":"__imp_NtUserGetLayeredWindowAttributes"}
+{"/rva":625280,"/size":0,"/vaddr":6443076224,"@id":"__imp_NtUserInteractiveControlQueryUsage"}
+{"/rva":623264,"/size":0,"/vaddr":6443074208,"@id":"__imp_NtUserSetProcessDpiAwarenessContext"}
+{"/rva":622136,"/size":0,"/vaddr":6443073080,"@id":"__imp_NtUserTranslateAccelerator"}
+{"/rva":621032,"/size":0,"/vaddr":6443071976,"@id":"__imp_RtlGetThreadLangIdByIndex"}
 {"/rva":195703,"/size":18,"/vaddr":6442646647,"@id":"__imp_load_EdpGetContextForWindow"}
 {"/rva":762560,"/size":0,"/vaddr":6443213504,"@id":"hmodUser"}

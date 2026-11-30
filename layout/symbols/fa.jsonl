@@ -1,6 +1,6 @@
 {"/rva":189744,"/size":0,"/vaddr":6442640688,"@id":"#ordinal2704"}
-{"/rva":656408,"/size":0,"/vaddr":6443107352,"@id":"??_C@_09FLKFJBLM@ntdll?4dll@"}
-{"/rva":654000,"/size":0,"/vaddr":6443104944,"@id":"??_C@_1BO@ICNAFHAE@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AA?5?$AAM?$AAa?$AAn?$AAa?$AAg?$AAe?$AAr@"}
+{"/rva":656576,"/size":0,"/vaddr":6443107520,"@id":"??_C@_09FLKFJBLM@ntdll?4dll@"}
+{"/rva":654128,"/size":0,"/vaddr":6443105072,"@id":"??_C@_1BO@ICNAFHAE@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AA?5?$AAM?$AAa?$AAn?$AAa?$AAg?$AAe?$AAr@"}
 {"/rva":544992,"/size":40,"/vaddr":6442995936,"@id":"?AbandonTransaction@@YAXPEAUtagCONV_INFO@@PEAUtagXACT_INFO@@@Z"}
 {"/rva":560396,"/size":168,"/vaddr":6443011340,"@id":"?Insert@?$HashTable@PEAX@@QEAA_N_KPEAX@Z"}
 {"/rva":438172,"/size":56,"/vaddr":6442889116,"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$01@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"}
@@ -10,6 +10,6 @@
 {"/rva":189344,"/size":16,"/vaddr":6442640288,"@id":"NtUserCopyAcceleratorTable"}
 {"/rva":11312,"/size":32,"/vaddr":6442462256,"@id":"ShowCaretStub"}
 {"/rva":12944,"/size":80,"/vaddr":6442463888,"@id":"__fnHkINLPMOUSEHOOKSTRUCTEX"}
-{"/rva":618096,"/size":0,"/vaddr":6443069040,"@id":"__imp_CopyMetaFileW"}
-{"/rva":625976,"/size":0,"/vaddr":6443076920,"@id":"__imp_NtUserGetAutoRotationState"}
-{"/rva":624592,"/size":0,"/vaddr":6443075536,"@id":"__imp_NtUserRegisterTouchPadCapable"}
+{"/rva":618176,"/size":0,"/vaddr":6443069120,"@id":"__imp_CopyMetaFileW"}
+{"/rva":626056,"/size":0,"/vaddr":6443077000,"@id":"__imp_NtUserGetAutoRotationState"}
+{"/rva":624672,"/size":0,"/vaddr":6443075616,"@id":"__imp_NtUserRegisterTouchPadCapable"}

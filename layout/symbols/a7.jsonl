@@ -1,5 +1,5 @@
 {"/rva":191120,"/size":0,"/vaddr":6442642064,"@id":"#ordinal2517"}
-{"/rva":639808,"/size":0,"/vaddr":6443090752,"@id":"??_C@_1EC@MMKOCAHK@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAe?$AAd?$AAp?$AAu@"}
+{"/rva":639888,"/size":0,"/vaddr":6443090832,"@id":"??_C@_1EC@MMKOCAHK@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAe?$AAd?$AAp?$AAu@"}
 {"/rva":398184,"/size":600,"/vaddr":6442849128,"@id":"?SLChangeSelection@@YAXPEAUtagED@@PEAUHDC__@@KK@Z"}
 {"/rva":508160,"/size":192,"/vaddr":6442959104,"@id":"?fnCOPYGLOBALDATA@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
 {"/rva":466976,"/size":56,"/vaddr":6442917920,"@id":"DlgDirSelectExW"}
@@ -11,12 +11,12 @@
 {"/rva":40288,"/size":44,"/vaddr":6442491232,"@id":"PtInRect"}
 {"/procedure_size":289,"/rva":107104,"/size":289,"/vaddr":6442558048,"@id":"ValidateHwnd"}
 {"/rva":608848,"/size":60,"/vaddr":6443059792,"@id":"_IsDescendant"}
-{"/rva":626672,"/size":0,"/vaddr":6443077616,"@id":"__guard_eh_cont_table"}
-{"/rva":617816,"/size":0,"/vaddr":6443068760,"@id":"__imp_GdiConvertBitmapV5"}
-{"/rva":621608,"/size":0,"/vaddr":6443072552,"@id":"__imp_NtUserGetOpenClipboardWindow"}
-{"/rva":624240,"/size":0,"/vaddr":6443075184,"@id":"__imp_NtUserSetMagnificationDesktopMagnifierOffsetsDWMUpdated"}
+{"/rva":626752,"/size":0,"/vaddr":6443077696,"@id":"__guard_eh_cont_table"}
+{"/rva":617896,"/size":0,"/vaddr":6443068840,"@id":"__imp_GdiConvertBitmapV5"}
+{"/rva":621688,"/size":0,"/vaddr":6443072632,"@id":"__imp_NtUserGetOpenClipboardWindow"}
+{"/rva":624320,"/size":0,"/vaddr":6443075264,"@id":"__imp_NtUserSetMagnificationDesktopMagnifierOffsetsDWMUpdated"}
 {"/rva":798800,"/size":0,"/vaddr":6443249744,"@id":"__imp_PowerSettingRegisterNotification"}
-{"/rva":620680,"/size":0,"/vaddr":6443071624,"@id":"__imp_RtlAnsiStringToUnicodeString"}
+{"/rva":620760,"/size":0,"/vaddr":6443071704,"@id":"__imp_RtlAnsiStringToUnicodeString"}
 {"/rva":798752,"/size":0,"/vaddr":6443249696,"@id":"__imp_WinStationQueryInformationW"}
 {"/rva":195540,"/size":0,"/vaddr":6442646484,"@id":"__tailMerge_ext_ms_win_edputil_policy_l1_1_0_dll"}
-{"/rva":618960,"/size":0,"/vaddr":6443069904,"@id":"api-ms-win-core-heap-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":619040,"/size":0,"/vaddr":6443069984,"@id":"api-ms-win-core-heap-l1-1-0_NULL_THUNK_DATA"}

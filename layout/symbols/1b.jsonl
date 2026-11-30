@@ -1,7 +1,7 @@
 {"/rva":516176,"/size":0,"/vaddr":6442967120,"@id":"#ordinal1554"}
 {"/rva":426968,"/size":0,"/vaddr":6442877912,"@id":"??1?$unique_ptr@V?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@Uprocess_heap_deleter@3@@wistd@@QEAA@XZ"}
-{"/rva":764664,"/size":0,"/vaddr":6443215608,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_MTestUx14@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx14@@@details@3@XZ@4V453@A"}
-{"/rva":765528,"/size":0,"/vaddr":6443216472,"@id":"?s_instance@UserWindowPropMangerClassA@@0PEAV1@EA"}
+{"/rva":764728,"/size":0,"/vaddr":6443215672,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_MTestUx14@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx14@@@details@3@XZ@4V453@A"}
+{"/rva":765656,"/size":0,"/vaddr":6443216600,"@id":"?s_instance@UserWindowPropMangerClassA@@0PEAV1@EA"}
 {"/rva":445632,"/size":492,"/vaddr":6442896576,"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"}
 {"/rva":378256,"/size":504,"/vaddr":6442829200,"@id":"EditWndProcWorker"}
 {"/procedure_size":256,"/rva":128988,"/size":256,"/vaddr":6442579932,"@id":"GetSizeDialogTemplate"}
@@ -11,9 +11,9 @@
 {"/rva":193584,"/size":16,"/vaddr":6442644528,"@id":"SetMenuContextHelpId"}
 {"/rva":301712,"/size":32,"/vaddr":6442752656,"@id":"SetWindowsHookA"}
 {"/rva":761560,"/size":0,"/vaddr":6443212504,"@id":"__hmod__ext_ms_win32_subsystem_query_l1_1_0_dll"}
-{"/rva":626568,"/size":0,"/vaddr":6443077512,"@id":"__imp_NtUserBeginLayoutUpdate"}
-{"/rva":626520,"/size":0,"/vaddr":6443077464,"@id":"__imp_NtUserCanBrokerForceForeground"}
-{"/rva":625232,"/size":0,"/vaddr":6443076176,"@id":"__imp_NtUserInjectMouseInput"}
-{"/rva":621584,"/size":0,"/vaddr":6443072528,"@id":"__imp_NtUserPaintDesktop"}
-{"/rva":622504,"/size":0,"/vaddr":6443073448,"@id":"__imp_NtUserShutdownBlockReasonCreate"}
+{"/rva":626648,"/size":0,"/vaddr":6443077592,"@id":"__imp_NtUserBeginLayoutUpdate"}
+{"/rva":626600,"/size":0,"/vaddr":6443077544,"@id":"__imp_NtUserCanBrokerForceForeground"}
+{"/rva":625312,"/size":0,"/vaddr":6443076256,"@id":"__imp_NtUserInjectMouseInput"}
+{"/rva":621664,"/size":0,"/vaddr":6443072608,"@id":"__imp_NtUserPaintDesktop"}
+{"/rva":622584,"/size":0,"/vaddr":6443073528,"@id":"__imp_NtUserShutdownBlockReasonCreate"}
 {"/procedure_size":162,"/rva":132948,"/size":162,"/vaddr":6442583892,"@id":"xxxNewITopEx"}

@@ -1,7 +1,8 @@
 {"/rva":298448,"/size":132,"/vaddr":6442749392,"@id":"??$Write@U?$_tlgWrapSz@D@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@D@@@Z"}
-{"/rva":635792,"/size":0,"/vaddr":6443086736,"@id":"??_C@_19GPGAIFNL@?$AA?4?$AAi?$AAc?$AAo@"}
+{"/rva":635872,"/size":0,"/vaddr":6443086816,"@id":"??_C@_19GPGAIFNL@?$AA?4?$AAi?$AAc?$AAo@"}
 {"/rva":488112,"/size":448,"/vaddr":6442939056,"@id":"CheckMenuRadioItem"}
 {"/rva":18928,"/size":224,"/vaddr":6442469872,"@id":"CsrBroadcastSystemMessageExW"}
+{"/rva":616936,"/size":0,"/vaddr":6443067880,"@id":"Feature_UxSettingTest__private_requiresFeatures"}
 {"/procedure_size":25,"/rva":75360,"/size":25,"/vaddr":6442526304,"@id":"GetIcoCurHeight"}
 {"/rva":179776,"/size":32,"/vaddr":6442630720,"@id":"GetMessagePos"}
 {"/rva":190112,"/size":16,"/vaddr":6442641056,"@id":"NtUserGetCaretBlinkTime"}
@@ -10,8 +11,8 @@
 {"/rva":9468,"/size":180,"/vaddr":6442460412,"@id":"RtlMBMessageWParamCharToWCS"}
 {"/rva":117568,"/size":160,"/vaddr":6442568512,"@id":"_GetMenuDefaultItem"}
 {"/procedure_size":244,"/rva":109616,"/size":244,"/vaddr":6442560560,"@id":"_GetWindowLong"}
-{"/rva":618008,"/size":0,"/vaddr":6443068952,"@id":"__imp_GetViewportOrgEx"}
-{"/rva":625856,"/size":0,"/vaddr":6443076800,"@id":"__imp_NtUserGetDisplayAutoRotationPreferencesByProcessId"}
-{"/rva":625600,"/size":0,"/vaddr":6443076544,"@id":"__imp_NtUserGetPointerInputTransform"}
-{"/rva":623848,"/size":0,"/vaddr":6443074792,"@id":"__imp_NtUserUnregisterUserApiHook"}
+{"/rva":618088,"/size":0,"/vaddr":6443069032,"@id":"__imp_GetViewportOrgEx"}
+{"/rva":625936,"/size":0,"/vaddr":6443076880,"@id":"__imp_NtUserGetDisplayAutoRotationPreferencesByProcessId"}
+{"/rva":625680,"/size":0,"/vaddr":6443076624,"@id":"__imp_NtUserGetPointerInputTransform"}
+{"/rva":623928,"/size":0,"/vaddr":6443074872,"@id":"__imp_NtUserUnregisterUserApiHook"}
 {"/rva":195757,"/size":18,"/vaddr":6442646701,"@id":"__imp_load_EdpGetAppLockerUniqueAppIdentifier"}

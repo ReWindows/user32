@@ -1,6 +1,6 @@
 {"/rva":350160,"/size":0,"/vaddr":6442801104,"@id":"#ordinal2557"}
-{"/rva":637696,"/size":0,"/vaddr":6443088640,"@id":"??_C@_0P@KLJNOAPA@ImmGetProperty@"}
-{"/rva":635968,"/size":0,"/vaddr":6443086912,"@id":"??_C@_15KNBIKKIN@?$AA?$CF?$AAd@"}
+{"/rva":637776,"/size":0,"/vaddr":6443088720,"@id":"??_C@_0P@KLJNOAPA@ImmGetProperty@"}
+{"/rva":636048,"/size":0,"/vaddr":6443086992,"@id":"??_C@_15KNBIKKIN@?$AA?$CF?$AAd@"}
 {"/rva":80464,"/size":1500,"/vaddr":6442531408,"@id":"?ConvertPNGToDIBIcon@@YAPEAXPEAEK@Z"}
 {"/rva":415180,"/size":392,"/vaddr":6442866124,"@id":"?CopyBitmap@@YAPEAUHBITMAP__@@PEAU1@@Z"}
 {"/rva":302340,"/size":340,"/vaddr":6442753284,"@id":"?CreateHook@CHookFactory@@SAPEAVILocalHook@@I@Z"}
@@ -8,6 +8,6 @@
 {"/rva":190992,"/size":0,"/vaddr":6442641936,"@id":"GetRegisteredRawInputDevices"}
 {"/procedure_size":458,"/rva":19876,"/size":458,"/vaddr":6442470820,"@id":"LoadICSLibrary"}
 {"/rva":192992,"/size":16,"/vaddr":6442643936,"@id":"NtUserSetActivationFilter"}
-{"/rva":618704,"/size":0,"/vaddr":6443069648,"@id":"__imp_GlobalFindAtomW"}
-{"/rva":622152,"/size":0,"/vaddr":6443073096,"@id":"__imp_NtUserGetWinStationInfo"}
-{"/rva":620432,"/size":0,"/vaddr":6443071376,"@id":"__imp_RtlRaiseException"}
+{"/rva":618784,"/size":0,"/vaddr":6443069728,"@id":"__imp_GlobalFindAtomW"}
+{"/rva":622232,"/size":0,"/vaddr":6443073176,"@id":"__imp_NtUserGetWinStationInfo"}
+{"/rva":620512,"/size":0,"/vaddr":6443071456,"@id":"__imp_RtlRaiseException"}

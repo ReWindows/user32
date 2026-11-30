@@ -15,8 +15,8 @@
 {"/rva":557488,"/size":0,"/vaddr":6443008432,"@id":"SetClipboardViewer"}
 {"/procedure_size":209,"/rva":38384,"/size":209,"/vaddr":6442489328,"@id":"_MonitorFromWindowInternal"}
 {"/rva":761544,"/size":0,"/vaddr":6443212488,"@id":"__hmod__ext_ms_win_edputil_policy_l1_1_0_dll"}
-{"/rva":618248,"/size":0,"/vaddr":6443069192,"@id":"__imp_EnumFontsW"}
-{"/rva":621624,"/size":0,"/vaddr":6443072568,"@id":"__imp_NtUserHwndQueryRedirectionInfo"}
-{"/rva":625248,"/size":0,"/vaddr":6443076192,"@id":"__imp_NtUserInjectGenericHidInput"}
-{"/rva":622032,"/size":0,"/vaddr":6443072976,"@id":"__imp_NtUserRemoveClipboardFormatListener"}
-{"/rva":621320,"/size":0,"/vaddr":6443072264,"@id":"__imp_NtUserSetSysColors"}
+{"/rva":618328,"/size":0,"/vaddr":6443069272,"@id":"__imp_EnumFontsW"}
+{"/rva":621704,"/size":0,"/vaddr":6443072648,"@id":"__imp_NtUserHwndQueryRedirectionInfo"}
+{"/rva":625328,"/size":0,"/vaddr":6443076272,"@id":"__imp_NtUserInjectGenericHidInput"}
+{"/rva":622112,"/size":0,"/vaddr":6443073056,"@id":"__imp_NtUserRemoveClipboardFormatListener"}
+{"/rva":621400,"/size":0,"/vaddr":6443072344,"@id":"__imp_NtUserSetSysColors"}

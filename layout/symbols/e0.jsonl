@@ -1,5 +1,5 @@
 {"/rva":179216,"/size":0,"/vaddr":6442630160,"@id":"#ordinal2612"}
-{"/rva":655056,"/size":0,"/vaddr":6443106000,"@id":"??_C@_1EO@MKJBFCEM@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?4?$AAW?$AAi?$AAn?$AAd?$AAo@"}
+{"/rva":655184,"/size":0,"/vaddr":6443106128,"@id":"??_C@_1EO@MKJBFCEM@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?4?$AAW?$AAi?$AAn?$AAd?$AAo@"}
 {"/rva":302112,"/size":0,"/vaddr":6442753056,"@id":"?CallNext@?$CBaseLocalHook@$02@@UEAA_JH_K_J@Z"}
 {"/rva":361984,"/size":808,"/vaddr":6442812928,"@id":"?ECDoIMEMenuCommand@@YAHPEAUtagED@@HPEAUHWND__@@@Z"}
 {"/rva":113844,"/size":0,"/vaddr":6442564788,"@id":"?FilterProcessWindowMessageHook@@YAXPEAUHWND__@@W4_WM_VALUE@@_K_J@Z"}
@@ -20,7 +20,7 @@
 {"/rva":551968,"/size":112,"/vaddr":6443002912,"@id":"GetKeyboardLayoutNameA"}
 {"/rva":180400,"/size":64,"/vaddr":6442631344,"@id":"GetKeyboardLayoutNameW"}
 {"/rva":306352,"/size":80,"/vaddr":6442757296,"@id":"GetPointerPenInfoHistory"}
-{"/rva":620240,"/size":0,"/vaddr":6443071184,"@id":"__imp_CloseThreadpoolTimer"}
-{"/rva":618336,"/size":0,"/vaddr":6443069280,"@id":"__imp_GetViewportExtEx"}
-{"/rva":623448,"/size":0,"/vaddr":6443074392,"@id":"__imp_NtUserGetCPD"}
-{"/rva":622136,"/size":0,"/vaddr":6443073080,"@id":"__imp_NtUserMsgWaitForMultipleObjectsEx"}
+{"/rva":620320,"/size":0,"/vaddr":6443071264,"@id":"__imp_CloseThreadpoolTimer"}
+{"/rva":618416,"/size":0,"/vaddr":6443069360,"@id":"__imp_GetViewportExtEx"}
+{"/rva":623528,"/size":0,"/vaddr":6443074472,"@id":"__imp_NtUserGetCPD"}
+{"/rva":622216,"/size":0,"/vaddr":6443073160,"@id":"__imp_NtUserMsgWaitForMultipleObjectsEx"}

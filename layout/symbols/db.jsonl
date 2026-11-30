@@ -1,5 +1,5 @@
-{"/rva":637552,"/size":0,"/vaddr":6443088496,"@id":"??_C@_0O@HPILKKJJ@ImmProcessKey@"}
-{"/rva":652592,"/size":0,"/vaddr":6443103536,"@id":"??_C@_1CC@NCIPMFAO@?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAu?$AA?$CJ?$AA?2?$AA?$CF?$AAh?$AAs?$AA?$CB?$AA?$CF?$AAp?$AA?3@"}
+{"/rva":637632,"/size":0,"/vaddr":6443088576,"@id":"??_C@_0O@HPILKKJJ@ImmProcessKey@"}
+{"/rva":652560,"/size":0,"/vaddr":6443103504,"@id":"??_C@_1CC@NCIPMFAO@?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAu?$AA?$CJ?$AA?2?$AA?$CF?$AAh?$AAs?$AA?$CB?$AA?$CF?$AAp?$AA?3@"}
 {"/rva":564964,"/size":48,"/vaddr":6443015908,"@id":"?ClearWindowState@@YAXPEAUtagWND@@I@Z"}
 {"/rva":82188,"/size":0,"/vaddr":6442533132,"@id":"?DIBFromBitmap@@YAPEAXPEAUHBITMAP__@@PEAUHDC__@@PEAK@Z"}
 {"/rva":16288,"/size":0,"/vaddr":6442467232,"@id":"CountClipboardFormats"}
@@ -8,4 +8,4 @@
 {"/rva":192880,"/size":0,"/vaddr":6442643824,"@id":"NtUserRemoveMenu"}
 {"/rva":161232,"/size":0,"/vaddr":6442612176,"@id":"RegisterClipboardFormatW"}
 {"/rva":161552,"/size":32,"/vaddr":6442612496,"@id":"SetWindowsHookExW"}
-{"/rva":622456,"/size":0,"/vaddr":6443073400,"@id":"__imp_NtUserCreateWindowEx"}
+{"/rva":622536,"/size":0,"/vaddr":6443073480,"@id":"__imp_NtUserCreateWindowEx"}

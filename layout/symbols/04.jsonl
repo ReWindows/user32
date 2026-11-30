@@ -1,5 +1,5 @@
-{"/rva":652576,"/size":0,"/vaddr":6443103520,"@id":"??_C@_08IAOKKAJK@FailFast@"}
-{"/rva":653872,"/size":0,"/vaddr":6443104816,"@id":"??_C@_1BC@DLDEEDCF@?$AAa?$AAv?$AAr?$AAt?$AA?4?$AAd?$AAl?$AAl@"}
+{"/rva":652544,"/size":0,"/vaddr":6443103488,"@id":"??_C@_08IAOKKAJK@FailFast@"}
+{"/rva":654000,"/size":0,"/vaddr":6443104944,"@id":"??_C@_1BC@DLDEEDCF@?$AAa?$AAv?$AAr?$AAt?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":476592,"/size":368,"/vaddr":6442927536,"@id":"?CreateMDIChild@@YAHPEAUtagSHORTCREATE@@PEAUtagMDICREATESTRUCTW@@KPEAPEAUHMENU__@@PEAUtagWND@@@Z"}
 {"/rva":120896,"/size":368,"/vaddr":6442571840,"@id":"?ProcessRegistrationMessage@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/rva":442140,"/size":152,"/vaddr":6442893084,"@id":"?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
@@ -17,9 +17,9 @@
 {"/procedure_size":21,"/rva":204611,"/size":21,"/vaddr":6442655555,"@id":"ScreenToClient$filt$0"}
 {"/rva":187296,"/size":60,"/vaddr":6442638240,"@id":"SendMessageTimeoutA"}
 {"/rva":581680,"/size":112,"/vaddr":6443032624,"@id":"__fnHkINLPDEBUGHOOKSTRUCT"}
-{"/rva":620496,"/size":0,"/vaddr":6443071440,"@id":"__imp_NtOpenDirectoryObject"}
-{"/rva":622016,"/size":0,"/vaddr":6443072960,"@id":"__imp_NtUserChangeClipboardChain"}
-{"/rva":622496,"/size":0,"/vaddr":6443073440,"@id":"__imp_NtUserGetSendMessageReceiver"}
-{"/rva":624912,"/size":0,"/vaddr":6443075856,"@id":"__imp_NtUserQueryBSDRWindow"}
-{"/rva":621328,"/size":0,"/vaddr":6443072272,"@id":"__imp_NtUserToUnicodeEx"}
-{"/rva":620648,"/size":0,"/vaddr":6443071592,"@id":"__imp_RtlEndEnumerationHashTable"}
+{"/rva":620576,"/size":0,"/vaddr":6443071520,"@id":"__imp_NtOpenDirectoryObject"}
+{"/rva":622096,"/size":0,"/vaddr":6443073040,"@id":"__imp_NtUserChangeClipboardChain"}
+{"/rva":622576,"/size":0,"/vaddr":6443073520,"@id":"__imp_NtUserGetSendMessageReceiver"}
+{"/rva":624992,"/size":0,"/vaddr":6443075936,"@id":"__imp_NtUserQueryBSDRWindow"}
+{"/rva":621408,"/size":0,"/vaddr":6443072352,"@id":"__imp_NtUserToUnicodeEx"}
+{"/rva":620728,"/size":0,"/vaddr":6443071672,"@id":"__imp_RtlEndEnumerationHashTable"}

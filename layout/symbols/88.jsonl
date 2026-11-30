@@ -1,6 +1,6 @@
 {"/rva":193344,"/size":0,"/vaddr":6442644288,"@id":"#ordinal2511"}
-{"/rva":652544,"/size":0,"/vaddr":6443103488,"@id":"??_C@_08KFPKLAKH@ReturnHr@"}
-{"/rva":637568,"/size":0,"/vaddr":6443088512,"@id":"??_C@_0O@BDGDAGGM@ImmLoadLayout@"}
+{"/rva":652512,"/size":0,"/vaddr":6443103456,"@id":"??_C@_08KFPKLAKH@ReturnHr@"}
+{"/rva":637648,"/size":0,"/vaddr":6443088592,"@id":"??_C@_0O@BDGDAGGM@ImmLoadLayout@"}
 {"/rva":199860,"/size":256,"/vaddr":6442650804,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ClipboardCredentialMonitor@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":417228,"/size":196,"/vaddr":6442868172,"@id":"?InternalFreeDataHandle@@YAHPEAUHDDEDATA__@@H@Z"}
 {"/rva":496364,"/size":300,"/vaddr":6442947308,"@id":"?MB_AddPushButtons@@YAPEAEPEAUDLGITEMTEMPLATE@@PEAU_MSGBOXDATA@@II@Z"}
@@ -21,6 +21,6 @@
 {"/rva":577712,"/size":16,"/vaddr":6443028656,"@id":"UserRegisterWowHandlers"}
 {"/procedure_size":171,"/rva":102496,"/size":171,"/vaddr":6442553440,"@id":"_SetWindowLong"}
 {"/rva":46912,"/size":2392,"/vaddr":6442497856,"@id":"_UserClientDllInitialize"}
-{"/rva":622248,"/size":0,"/vaddr":6443073192,"@id":"__imp_NtUserDwmLockScreenUpdates"}
-{"/rva":622392,"/size":0,"/vaddr":6443073336,"@id":"__imp_NtUserUpdateWindow"}
+{"/rva":622328,"/size":0,"/vaddr":6443073272,"@id":"__imp_NtUserDwmLockScreenUpdates"}
+{"/rva":622472,"/size":0,"/vaddr":6443073416,"@id":"__imp_NtUserUpdateWindow"}
 {"/rva":195423,"/size":21,"/vaddr":6442646367,"@id":"__imp_load_WinStationQueryInformationW"}

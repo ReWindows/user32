@@ -1,6 +1,6 @@
 {"/rva":112192,"/size":0,"/vaddr":6442563136,"@id":"#ordinal2572"}
 {"/rva":188944,"/size":0,"/vaddr":6442639888,"@id":"#ordinal2588"}
-{"/rva":652904,"/size":0,"/vaddr":6443103848,"@id":"??_C@_1BA@POLEIGAF@?$AAx?$AA?3?$AA?2?$AA?4?$AA?4?$AA?4?$AA?2@"}
+{"/rva":653032,"/size":0,"/vaddr":6443103976,"@id":"??_C@_1BA@POLEIGAF@?$AAx?$AA?3?$AA?2?$AA?4?$AA?4?$AA?4?$AA?2@"}
 {"/rva":327368,"/size":744,"/vaddr":6442778312,"@id":"?FreeConversationResources@@YAXPEAUtagCONV_INFO@@@Z"}
 {"/rva":563528,"/size":164,"/vaddr":6443014472,"@id":"?InitWinpropManagerInSecondPhase@UserWindowPropMangerClassW@@AEAAXXZ"}
 {"/rva":451432,"/size":160,"/vaddr":6442902376,"@id":"?LBSetItemData@@YAHPEAUtagLBIV@@H_J@Z"}
@@ -11,9 +11,9 @@
 {"/rva":193360,"/size":16,"/vaddr":6442644304,"@id":"SetFeatureReportResponse"}
 {"/rva":194208,"/size":16,"/vaddr":6442645152,"@id":"SoundSentry"}
 {"/rva":108688,"/size":112,"/vaddr":6442559632,"@id":"TranslateMessage"}
-{"/rva":618296,"/size":0,"/vaddr":6443069240,"@id":"__imp_GdiConvertMetaFilePict"}
-{"/rva":618152,"/size":0,"/vaddr":6443069096,"@id":"__imp_GetTextCharsetInfo"}
-{"/rva":626368,"/size":0,"/vaddr":6443077312,"@id":"__imp_NtConfigureInputSpace"}
-{"/rva":624792,"/size":0,"/vaddr":6443075736,"@id":"__imp_NtRIMOnPnpNotification"}
+{"/rva":618376,"/size":0,"/vaddr":6443069320,"@id":"__imp_GdiConvertMetaFilePict"}
+{"/rva":618232,"/size":0,"/vaddr":6443069176,"@id":"__imp_GetTextCharsetInfo"}
+{"/rva":626448,"/size":0,"/vaddr":6443077392,"@id":"__imp_NtConfigureInputSpace"}
+{"/rva":624872,"/size":0,"/vaddr":6443075816,"@id":"__imp_NtRIMOnPnpNotification"}
 {"/procedure_size":306,"/rva":144592,"/size":306,"/vaddr":6442595536,"@id":"fnHkINLPCWPSTRUCTW"}
-{"/rva":763240,"/size":0,"/vaddr":6443214184,"@id":"gfServerProcess"}
+{"/rva":763304,"/size":0,"/vaddr":6443214248,"@id":"gfServerProcess"}
