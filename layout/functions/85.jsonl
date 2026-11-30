@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":459040,"/size":680,"@id":"?ErrorMessageInst@@YAHPEAU_MSGBOXDATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10824,"/size":100,"@id":"?GetACPCharSet@@YAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207680,"/size":16,"@id":"GetLayeredWindowAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210512,"/size":16,"@id":"NtUserSetKeyboardState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458912,"/size":680,"@id":"?ErrorMessageInst@@YAHPEAU_MSGBOXDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10136,"/size":100,"@id":"?GetACPCharSet@@YAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206080,"/size":16,"@id":"GetLayeredWindowAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208912,"/size":16,"@id":"NtUserSetKeyboardState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7840,"/size":48,"@id":"ReportInertia"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168736,"/size":96,"@id":"__fnINLPCOMPAREITEMSTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166560,"/size":96,"@id":"__fnINLPCOMPAREITEMSTRUCT"}
