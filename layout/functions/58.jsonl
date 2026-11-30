@@ -1,6 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":75776,"/size":16,"@id":"EvaluateProximityToPolygon#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56496,"/size":16,"@id":"InsertMenuW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68832,"/size":96,"@id":"IsCanBrokerForceForegroundPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25504,"/size":64,"@id":"OpenClipboard"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53296,"/size":32,"@id":"__imp_load_FrameRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64272,"/size":128,"@id":"__tailMerge_ext_ms_win_ntuser_window_l1_1_1_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571328,"/size":112,"@id":"CharToOemW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364896,"/size":816,"@id":"ComboBoxWndProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36848,"/size":192,"@id":"CopyBmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489480,"/size":392,"@id":"CopyDDEData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407808,"/size":416,"@id":"DrawTextExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429672,"/size":688,"@id":"EcImeRequestHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600624,"/size":160,"@id":"GetClipboardFormatNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180848,"/size":48,"@id":"OpenClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571012,"/size":126,"@id":"StringVPrintfWorkerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614032,"/size":128,"@id":"__ClientPSMTextOut"}

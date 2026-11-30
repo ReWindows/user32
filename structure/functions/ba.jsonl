@@ -1,4 +1,9 @@
-{"@id":"InitializePointerDeviceInjection#1","symbol_ids":["InitializePointerDeviceInjection"]}
-{"@id":"VkKeyScanExW","symbol_ids":["VkKeyScanExW","VkKeyScanExW_Forwarder"]}
-{"@id":"__imp_load_ClientToScreen","symbol_ids":["__imp_load_ClientToScreen"]}
-{"@id":"__imp_load_CreateDialogIndirectParamW","symbol_ids":["__imp_load_CreateDialogIndirectParamW"]}
+{"@id":"#ordinal2505","symbol_ids":["#ordinal2505","NtUserHandleDelegatedInput"]}
+{"@id":"ECTabTheTextOut","symbol_ids":["ECTabTheTextOut"]}
+{"@id":"EnterReaderModeHelper","symbol_ids":["EnterReaderModeHelper"]}
+{"@id":"GetDesktopID","symbol_ids":["GetDesktopID","NtUserGetDesktopID"]}
+{"@id":"GetRemoteInputLanguage","symbol_ids":["GetRemoteInputLanguage"]}
+{"@id":"ImeIsUsableContext","symbol_ids":["ImeIsUsableContext"]}
+{"@id":"VkKeyScanExW","symbol_ids":["VkKeyScanExW"]}
+{"@id":"__imp_load_I_ScUnregisterDeviceNotification","symbol_ids":["__imp_load_I_ScUnregisterDeviceNotification"]}
+{"@id":"mndtDragEnter","symbol_ids":["mndtDragEnter"]}

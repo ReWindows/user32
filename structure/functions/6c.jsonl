@@ -1,3 +1,14 @@
-{"@id":"CreateDialogIndirectParamW","symbol_ids":["CreateDialogIndirectParamW","CreateDialogIndirectParamW_Forwarder"]}
-{"@id":"GetWindowThreadProcessId","symbol_ids":["GetWindowThreadProcessId","GetWindowThreadProcessId_Forwarder"]}
-{"@id":"SetWindowLongPtrW","symbol_ids":["SetWindowLongPtrW","SetWindowLongPtrW_Forwarder"]}
+{"@id":"#ordinal2010","symbol_ids":["#ordinal2010","NtUserSlicerControl"]}
+{"@id":"CliSetDefaultImeHotKeys","symbol_ids":["CliSetDefaultImeHotKeys"]}
+{"@id":"CreateDialogIndirectParamW","symbol_ids":["CreateDialogIndirectParamW"]}
+{"@id":"CreateHandle","symbol_ids":["CreateHandle"]}
+{"@id":"ECEnableDisableIME","symbol_ids":["ECEnableDisableIME"]}
+{"@id":"GetIconInfoExA","symbol_ids":["GetIconInfoExA"]}
+{"@id":"GetWindowThreadProcessId","symbol_ids":["GetWindowThreadProcessId"]}
+{"@id":"InitializeUMHandleList","symbol_ids":["InitializeUMHandleList"]}
+{"@id":"MLBuildchLines","symbol_ids":["MLBuildchLines"]}
+{"@id":"RemovePropA","symbol_ids":["RemovePropA"]}
+{"@id":"SendWinHelpMessage","symbol_ids":["SendWinHelpMessage"]}
+{"@id":"SetWindowLongPtrW","symbol_ids":["SetWindowLongPtrW"]}
+{"@id":"__fnHkINDWORD","symbol_ids":["__fnHkINDWORD"]}
+{"@id":"xxxButtonDrawNewState","symbol_ids":["xxxButtonDrawNewState"]}

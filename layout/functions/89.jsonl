@@ -1,7 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":76144,"/size":16,"@id":"RIMReadInput#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70320,"/size":16,"@id":"SetClassLongW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71280,"/size":32,"@id":"__imp_load_CreateDesktopW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67488,"/size":32,"@id":"__imp_load_EnumChildWindows"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69776,"/size":32,"@id":"__imp_load_GetWindowLongPtrA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64560,"/size":32,"@id":"__imp_load_IsWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65184,"/size":32,"@id":"__imp_load_SetWindowPlacement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214768,"/size":16,"@id":"#ordinal2549"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19984,"/size":88,"@id":"CreateMenuFromResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518160,"/size":176,"@id":"DlgDirSelectExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424984,"/size":296,"@id":"ECNcDestroyHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158880,"/size":80,"@id":"GetProcessDpiAwarenessInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173664,"/size":112,"@id":"__fnINLPDRAWITEMSTRUCT"}

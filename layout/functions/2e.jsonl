@@ -1,2 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":74336,"/size":32,"@id":"__imp_load_EnumDisplaySettingsExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76160,"/size":32,"@id":"__imp_load_RIMAddInputObserver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605808,"/size":32,"@id":"GetAwarenessFromDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176452,"/size":76,"@id":"GetParentDialog"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91808,"/size":1248,"@id":"RealGetSystemMetrics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42916,"/size":220,"@id":"RegisterIMEClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357700,"/size":100,"@id":"ValidateMENUINFO"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217496,"/size":12,"@id":"memcmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183496,"/size":344,"@id":"xxxMDIDestroy"}

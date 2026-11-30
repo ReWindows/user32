@@ -1,1 +1,3 @@
-{"@id":"CheckMenuItem#1","symbol_ids":["CheckMenuItem"]}
+{"@id":"Convert1BppToMonoBitmap","symbol_ids":["Convert1BppToMonoBitmap"]}
+{"@id":"LoadNaturalInputHandler","symbol_ids":["LoadNaturalInputHandler"]}
+{"@id":"NtUserUnhookWinEvent","symbol_ids":["NtUserUnhookWinEvent","UnhookWinEvent"]}

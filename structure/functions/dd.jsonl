@@ -1,6 +1,7 @@
-{"@id":"GetLastActivePopup#1","symbol_ids":["GetLastActivePopup"]}
-{"@id":"IsAdjustWindowRectExPresent","symbol_ids":["IsAdjustWindowRectExPresent","IsAllowSetForegroundWindowPresent","IsAnimateWindowPresent","IsBringWindowToTopPresent","IsCallNextHookExPresent","IsCreateWindowExAPresent","IsCreateWindowExWPresent","IsDefWindowProcAPresent","IsDefWindowProcWPresent","IsDestroyWindowPresent","IsEnumChildWindowsPresent","IsEnumThreadWindowsPresent","IsEnumWindowsPresent","IsFindWindowAPresent","IsFindWindowExWPresent","IsFindWindowWPresent","IsGetAncestorPresent","IsGetClientRectPresent","IsGetDesktopWindowPresent","IsGetForegroundWindowPresent","IsGetGUIThreadInfoPresent","IsGetLayeredWindowAttributesPresent","IsGetParentPresent","IsGetPropWPresent","IsGetShellWindowPresent","IsGetWindowDisplayAffinityPresent","IsGetWindowInfoPresent","IsGetWindowPlacementPresent","IsGetWindowPresent","IsGetWindowRectPresent","IsGetWindowTextLengthWPresent","IsGetWindowTextWPresent","IsGetWindowThreadProcessIdPresent","IsIsChildPresent","IsIsIconicPresent","IsIsWindowPresent","IsIsWindowUnicodePresent","IsIsWindowVisiblePresent","IsLogicalToPhysicalPointPresent","IsMoveWindowPresent","IsRemovePropWPresent","IsSetForegroundWindowPresent","IsSetLayeredWindowAttributesPresent","IsSetParentPresent","IsSetPropWPresent","IsSetWindowDisplayAffinityPresent","IsSetWindowPosPresent","IsSetWindowTextWPresent","IsSetWindowsHookExWPresent","IsShowWindowPresent","IsSoundSentryPresent","IsUnhookWindowsHookExPresent","IsUpdateLayeredWindowPresent","IsWindowFromPhysicalPointPresent","IsWindowFromPointPresent"]}
-{"@id":"LockSetForegroundWindow","symbol_ids":["LockSetForegroundWindow","LockSetForegroundWindow_Forwarder"]}
-{"@id":"RegisterClassW#1","symbol_ids":["RegisterClassW"]}
-{"@id":"SubtractRect","symbol_ids":["SubtractRect","SubtractRect_Forwarder"]}
-{"@id":"__imp_load_MessageBoxIndirectA","symbol_ids":["__imp_load_MessageBoxIndirectA"]}
+{"@id":"CloseTouchInputHandle","symbol_ids":["CloseTouchInputHandle"]}
+{"@id":"FindWindowExA","symbol_ids":["FindWindowExA"]}
+{"@id":"ImeRunHelp","symbol_ids":["ImeRunHelp"]}
+{"@id":"LockSetForegroundWindow","symbol_ids":["LockSetForegroundWindow"]}
+{"@id":"SubtractRect","symbol_ids":["SubtractRect"]}
+{"@id":"__fnINLPUAHDRAWMENUITEM","symbol_ids":["__fnINLPUAHDRAWMENUITEM"]}
+{"@id":"xxxLBSetRedraw","symbol_ids":["xxxLBSetRedraw"]}

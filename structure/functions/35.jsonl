@@ -1,4 +1,8 @@
-{"@id":"IsCopyRectPresent","symbol_ids":["IsCopyRectPresent","IsEqualRectPresent","IsInflateRectPresent","IsIntersectRectPresent","IsIsRectEmptyPresent","IsOffsetRectPresent","IsPtInRectPresent","IsSetRectEmptyPresent","IsSetRectPresent","IsSubtractRectPresent","IsUnionRectPresent"]}
-{"@id":"ToUnicodeEx#1","symbol_ids":["ToUnicodeEx"]}
-{"@id":"__imp_load_GetDC","symbol_ids":["__imp_load_GetDC"]}
-{"@id":"__tailMerge_ext_ms_win_ntuser_dialogbox_l1_1_1_dll","symbol_ids":["__tailMerge_ext_ms_win_ntuser_dialogbox_l1_1_1_dll"]}
+{"@id":"ChangeDispSettingsNotificationW","symbol_ids":["ChangeDispSettingsNotificationW"]}
+{"@id":"DrawBox","symbol_ids":["DrawBox"]}
+{"@id":"ECGetText","symbol_ids":["ECGetText"]}
+{"@id":"FillTriangle","symbol_ids":["FillTriangle"]}
+{"@id":"NtUserSetProcessRestrictionExemption","symbol_ids":["NtUserSetProcessRestrictionExemption","SetProcessRestrictionExemption"]}
+{"@id":"PrivateExtractIconExW","symbol_ids":["PrivateExtractIconExW"]}
+{"@id":"User32InitializeImmEntryTable","symbol_ids":["User32InitializeImmEntryTable"]}
+{"@id":"__imp_load_PowerRegisterSuspendResumeNotification","symbol_ids":["__imp_load_PowerRegisterSuspendResumeNotification"]}

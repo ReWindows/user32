@@ -1,3 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9120,"/size":48,"@id":"GetCaretBlinkTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59808,"/size":16,"@id":"SetClipboardViewer#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62576,"/size":32,"@id":"__imp_load_UnregisterPowerSettingNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578144,"/size":304,"@id":"ClRespPokeAck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24768,"/size":236,"@id":"CreateIconFromResourceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212208,"/size":16,"@id":"GetCaretBlinkTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362272,"/size":32,"@id":"LookupIconIdFromDirectory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588092,"/size":52,"@id":"UMHandleActiveEntryFromHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514104,"/size":248,"@id":"xxxLBoxDrawItem"}

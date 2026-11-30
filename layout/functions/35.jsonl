@@ -1,4 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":63376,"/size":96,"@id":"IsCopyRectPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54224,"/size":16,"@id":"ToUnicodeEx#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73056,"/size":32,"@id":"__imp_load_GetDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49568,"/size":128,"@id":"__tailMerge_ext_ms_win_ntuser_dialogbox_l1_1_1_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162516,"/size":284,"@id":"ChangeDispSettingsNotificationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":625824,"/size":732,"@id":"DrawBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422548,"/size":128,"@id":"ECGetText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":633516,"/size":148,"@id":"FillTriangle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214800,"/size":16,"@id":"NtUserSetProcessRestrictionExemption"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487872,"/size":416,"@id":"PrivateExtractIconExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46400,"/size":224,"@id":"User32InitializeImmEntryTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215872,"/size":32,"@id":"__imp_load_PowerRegisterSuspendResumeNotification"}

@@ -1,3 +1,6 @@
-{"@id":"ToAsciiEx#1","symbol_ids":["ToAsciiEx"]}
-{"@id":"__imp_load_SetClassLongA","symbol_ids":["__imp_load_SetClassLongA"]}
-{"@id":"__imp_load_SetThreadDesktop","symbol_ids":["__imp_load_SetThreadDesktop"]}
+{"@id":"CalculatePopupWindowPosition","symbol_ids":["CalculatePopupWindowPosition","NtUserCalculatePopupWindowPosition"]}
+{"@id":"DT_DrawStr","symbol_ids":["DT_DrawStr"]}
+{"@id":"DeleteLinkCount","symbol_ids":["DeleteLinkCount"]}
+{"@id":"IsCharAlphaNumericW","symbol_ids":["IsCharAlphaNumericW","IsCharAlphaNumericWStub"]}
+{"@id":"LoadKeyboardLayoutEx","symbol_ids":["LoadKeyboardLayoutEx"]}
+{"@id":"RegisterDeviceNotificationA","symbol_ids":["RegisterDeviceNotificationA","RegisterDeviceNotificationW"]}

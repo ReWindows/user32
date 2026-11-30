@@ -1,4 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19168,"/size":80,"@id":"GetMenuItemID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53616,"/size":16,"@id":"LoadImageW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76816,"/size":16,"@id":"RIMSetTestModeStatus#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63120,"/size":16,"@id":"UnionRect#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104192,"/size":44,"@id":"BroadcastSystemMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360584,"/size":40,"@id":"CheckBitmapBitsFitInMemoryBounds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115148,"/size":292,"@id":"CliGetImeHotKeysFromRegistry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351520,"/size":164,"@id":"EnableEnumProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169648,"/size":124,"@id":"GetMenuItemID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360464,"/size":32,"@id":"RegisterPointerInputTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182384,"/size":32,"@id":"SetTaskmanWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362544,"/size":208,"@id":"WOWLoadBitmapA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122148,"/size":108,"@id":"xxxSaveDlgFocus"}

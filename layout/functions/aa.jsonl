@@ -1,4 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":59760,"/size":16,"@id":"GetClipboardOwner#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40560,"/size":112,"@id":"GetUserObjectInformationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49216,"/size":32,"@id":"__imp_load_CharToOemA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59072,"/size":32,"@id":"__imp_load_SetUserObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214784,"/size":16,"@id":"#ordinal2595"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180896,"/size":100,"@id":"ClientEmptyClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213072,"/size":16,"@id":"GetUserObjectInformationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123244,"/size":56,"@id":"InitializeIcs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352856,"/size":40,"@id":"Pel4Checked"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182720,"/size":32,"@id":"RegisterGhostWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178172,"/size":68,"@id":"_DefSetText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163120,"/size":48,"@id":"__ClientWOWGetProcModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44928,"/size":168,"@id":"__fnOUTSTRING"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215840,"/size":32,"@id":"__imp_load_PowerSettingUnregisterNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217508,"/size":12,"@id":"memcpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499692,"/size":184,"@id":"xxxLBInitStorage"}

@@ -1,2 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":49376,"/size":16,"@id":"CharToOemA#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50080,"/size":16,"@id":"EndDialog#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197360,"/size":224,"@id":"CreateCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197584,"/size":432,"@id":"CreateIcoCurIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557660,"/size":420,"@id":"MB_UpdateDlgItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215536,"/size":16,"@id":"NtUserRealWaitMessageEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198768,"/size":32,"@id":"UserRealizePalette"}

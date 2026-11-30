@@ -1,3 +1,9 @@
-{"@id":"CloseDesktop#1","symbol_ids":["CloseDesktop"]}
-{"@id":"__imp_load_EnableScrollBar","symbol_ids":["__imp_load_EnableScrollBar"]}
-{"@id":"__imp_load_RegisterClassExW","symbol_ids":["__imp_load_RegisterClassExW"]}
+{"@id":"FindMnemChar","symbol_ids":["FindMnemChar"]}
+{"@id":"GetWindowModuleFileName","symbol_ids":["GetWindowModuleFileName","GetWindowModuleFileNameA"]}
+{"@id":"InitClientDrawing","symbol_ids":["InitClientDrawing"]}
+{"@id":"LBEvent","symbol_ids":["LBEvent"]}
+{"@id":"LocalToGlobalAtom","symbol_ids":["LocalToGlobalAtom"]}
+{"@id":"MDIRedrawFrame$fin$0","symbol_ids":["MDIRedrawFrame$fin$0"]}
+{"@id":"UserLpkPSMTextOut","symbol_ids":["UserLpkPSMTextOut"]}
+{"@id":"ValidateTransaction","symbol_ids":["ValidateTransaction"]}
+{"@id":"xxxLBSetCurSel","symbol_ids":["xxxLBSetCurSel"]}

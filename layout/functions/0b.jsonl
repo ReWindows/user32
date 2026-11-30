@@ -1,3 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":64784,"/size":16,"@id":"AnimateWindow#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70192,"/size":32,"@id":"__imp_load_GetClassLongW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59488,"/size":32,"@id":"__imp_load_WaitForInputIdle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72944,"/size":320,"@id":"CallWindowProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360624,"/size":128,"@id":"CopyAcceleratorTableA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493440,"/size":32,"@id":"DdeQueryStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":617456,"/size":224,"@id":"DrawCaptionTempW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99004,"/size":52,"@id":"GetNonChildAncestor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529156,"/size":80,"@id":"LBGetVariableHeightItemHeight"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214464,"/size":16,"@id":"NtUserSetTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486576,"/size":220,"@id":"SLCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217520,"/size":12,"@id":"memset"}

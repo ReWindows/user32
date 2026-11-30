@@ -1,5 +1,3 @@
-{"@id":"GetClassNameW","symbol_ids":["GetClassNameW","GetClassNameW_Forwarder"]}
-{"@id":"KillTimer#1","symbol_ids":["KillTimer"]}
-{"@id":"__imp_load_AdjustWindowRectEx","symbol_ids":["__imp_load_AdjustWindowRectEx"]}
-{"@id":"__imp_load_FreeDDElParam","symbol_ids":["__imp_load_FreeDDElParam"]}
-{"@id":"__imp_load_GetWindowLongA","symbol_ids":["__imp_load_GetWindowLongA"]}
+{"@id":"CItemInWindowVarOwnerDraw","symbol_ids":["CItemInWindowVarOwnerDraw"]}
+{"@id":"DrawMenuBar","symbol_ids":["DrawMenuBar"]}
+{"@id":"GetClassNameW","symbol_ids":["GetClassNameW"]}

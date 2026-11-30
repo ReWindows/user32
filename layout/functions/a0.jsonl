@@ -1,2 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":61824,"/size":16,"@id":"UnpackDDElParam#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63504,"/size":128,"@id":"__tailMerge_ext_ms_win_ntuser_server_l1_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364048,"/size":316,"@id":"#ordinal1502"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181824,"/size":16,"@id":"CharLowerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360752,"/size":128,"@id":"CreateAcceleratorTableA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6400,"/size":80,"@id":"GetWindowDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362032,"/size":56,"@id":"LoadAcceleratorsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104944,"/size":48,"@id":"PowerNotificationCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488288,"/size":176,"@id":"PrivateExtractIconsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526344,"/size":2448,"@id":"xxxLBSize"}
