@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":152224,"/size":48,"@id":"BeginDeferWindowPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341328,"/size":124,"@id":"DlgDirSelectComboBoxExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313392,"/size":64,"@id":"FlashWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200512,"/size":16,"@id":"NtUserSetWindowRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129488,"/size":368,"@id":"RealGetScrollInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137472,"/size":832,"@id":"RegisterClassExWOWA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152704,"/size":48,"@id":"BeginDeferWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342224,"/size":124,"@id":"DlgDirSelectComboBoxExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314176,"/size":64,"@id":"FlashWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201024,"/size":16,"@id":"NtUserSetWindowRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129968,"/size":368,"@id":"RealGetScrollInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137952,"/size":832,"@id":"RegisterClassExWOWA"}
