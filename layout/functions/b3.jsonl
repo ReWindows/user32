@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":346840,"/size":332,"@id":"?FindMnemChar@@YAHPEAGGHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298056,"/size":48,"@id":"?GetHookChainHeadOfType@CLocalHookManager@@CAPEAPEAVILocalHook@@PEAUtagLOCALHOOKCOLLECTION@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415092,"/size":472,"@id":"?InternalCreateDataHandle@@YAPEAUHDDEDATA__@@PEAUtagCL_INSTANCE_INFO@@PEAEKKKGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193460,"/size":208,"@id":"?wil_details_FeatureReporting_ReportUsageToServiceDirect@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":305788,"/size":356,"@id":"?wil_details_RecordCachedUsage@@YAXIPEAUwil_details_FeatureReportingCache@@P6AXIIIPEBD@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187136,"/size":16,"@id":"EnumDisplayMonitors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198605,"/size":21,"@id":"GetMenuItemID$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":564960,"/size":21,"@id":"`InnerGrayStringAorW'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343064,"/size":332,"@id":"?FindMnemChar@@YAHPEAGGHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297208,"/size":48,"@id":"?GetHookChainHeadOfType@CLocalHookManager@@CAPEAPEAVILocalHook@@PEAUtagLOCALHOOKCOLLECTION@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411316,"/size":472,"@id":"?InternalCreateDataHandle@@YAPEAUHDDEDATA__@@PEAUtagCL_INSTANCE_INFO@@PEAEKKKGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193348,"/size":208,"@id":"?wil_details_FeatureReporting_ReportUsageToServiceDirect@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187024,"/size":16,"@id":"EnumDisplayMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197757,"/size":21,"@id":"GetMenuItemID$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555296,"/size":21,"@id":"`InnerGrayStringAorW'::`1'::filt$0"}

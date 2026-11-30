@@ -1,6 +1,5 @@
 {"@id":"#ordinal1554","symbol_ids":["#ordinal1554","DwmHintDxUpdate"]}
 {"@id":"??1?$unique_ptr@V?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@Uprocess_heap_deleter@3@@wistd@@QEAA@XZ","symbol_ids":["??1?$unique_ptr@V?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@Uprocess_heap_deleter@3@@wistd@@QEAA@XZ","??1?$unique_ptr@V?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@Uprocess_heap_deleter@3@@wistd@@QEAA@XZ"]}
-{"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z","symbol_ids":["?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"]}
 {"@id":"EditWndProcWorker","symbol_ids":["EditWndProcWorker"]}
 {"@id":"GetWindowBordersForDpi","symbol_ids":["GetWindowBordersForDpi"]}
 {"@id":"SetWindowsHookA","symbol_ids":["SetWindowsHookA"]}

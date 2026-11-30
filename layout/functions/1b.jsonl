@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":513408,"/size":16,"@id":"#ordinal1554"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425220,"/size":36,"@id":"??1?$unique_ptr@V?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@Uprocess_heap_deleter@3@@wistd@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442832,"/size":492,"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":376592,"/size":504,"@id":"EditWndProcWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":603984,"/size":80,"@id":"GetWindowBordersForDpi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297088,"/size":32,"@id":"SetWindowsHookA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503744,"/size":16,"@id":"#ordinal1554"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421212,"/size":36,"@id":"??1?$unique_ptr@V?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@Uprocess_heap_deleter@3@@wistd@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372816,"/size":504,"@id":"EditWndProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594320,"/size":80,"@id":"GetWindowBordersForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296240,"/size":32,"@id":"SetWindowsHookA"}

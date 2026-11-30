@@ -3,7 +3,6 @@
 {"@id":"?GetCurrentProcessName@@YAHPEAGH@Z","symbol_ids":["?GetCurrentProcessName@@YAHPEAGH@Z"]}
 {"@id":"?LocalToGlobalAtom@@YAGG@Z","symbol_ids":["?LocalToGlobalAtom@@YAGG@Z"]}
 {"@id":"?MB_DlgProc@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?MB_DlgProc@@YA_JPEAUHWND__@@I_K_J@Z"]}
-{"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z","symbol_ids":["?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z"]}
 {"@id":"NtUserRegisterErrorReportingDialog","symbol_ids":["NtUserRegisterErrorReportingDialog","RegisterErrorReportingDialog"]}
 {"@id":"QueryDisplayConfig","symbol_ids":["QueryDisplayConfig"]}
 {"@id":"ShowCaret","symbol_ids":["ShowCaret","ShowCaretStub"]}

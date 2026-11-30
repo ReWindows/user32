@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":190272,"/size":16,"@id":"#ordinal2531"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311360,"/size":4764,"@id":"?ComboBoxWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":300524,"/size":340,"@id":"?ScrollBarWndProcWorker@@YA_JPEAUHWND__@@I_K_JH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412816,"/size":400,"@id":"?_GetWindowWord@@YAGPEAUtagWND@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190160,"/size":16,"@id":"#ordinal2531"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307584,"/size":4764,"@id":"?ComboBoxWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299676,"/size":340,"@id":"?ScrollBarWndProcWorker@@YA_JPEAUHWND__@@I_K_JH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409040,"/size":400,"@id":"?_GetWindowWord@@YAGPEAUtagWND@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22936,"/size":368,"@id":"GetActiveKeyboardName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39340,"/size":124,"@id":"GetMonitorRectForDpiContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115600,"/size":96,"@id":"UpdateWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115520,"/size":96,"@id":"UpdateWindow"}
