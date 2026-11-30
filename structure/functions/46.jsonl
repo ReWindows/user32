@@ -1,4 +1,5 @@
 {"@id":"?ApplyFunctionToObjects@@YAXKKP6AHPEAX@Z@Z","symbol_ids":["?ApplyFunctionToObjects@@YAXKKP6AHPEAX@Z@Z"]}
+{"@id":"?EvaluateCurrentStateFromRegistry@@YAHIHW4reg_FeatureStage@@EPEAE@Z","symbol_ids":["?EvaluateCurrentStateFromRegistry@@YAHIHW4reg_FeatureStage@@EPEAE@Z"]}
 {"@id":"?GetAlignment@@YAGPEAUtagWND@@@Z","symbol_ids":["?GetAlignment@@YAGPEAUtagWND@@@Z"]}
 {"@id":"?InitOemXlateTables@@YAXXZ","symbol_ids":["?InitOemXlateTables@@YAXXZ","InitOemXlateTables"]}
 {"@id":"?RealMDIRedrawFrame@@YAXPEAUHWND__@@H@Z","symbol_ids":["?RealMDIRedrawFrame@@YAXPEAUHWND__@@H@Z"]}

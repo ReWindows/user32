@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":210544,"/size":16,"@id":"#ordinal2706"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401724,"/size":260,"@id":"?MLPasteText@@YAKPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211040,"/size":16,"@id":"#ordinal2706"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402220,"/size":260,"@id":"?MLPasteText@@YAKPEAUtagED@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21592,"/size":399,"@id":"?MenuLoadWinTemplates@@YAPEAEPEAEPEAPEAUHMENU__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177200,"/size":39,"@id":"?RealGetQueueStatus@@YAKI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175520,"/size":32,"@id":"ChangeWindowMessageFilter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":302368,"/size":172,"@id":"CliImmSetHotKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529636,"/size":28,"@id":"DrawCaption$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177696,"/size":39,"@id":"?RealGetQueueStatus@@YAKI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176016,"/size":32,"@id":"ChangeWindowMessageFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302864,"/size":172,"@id":"CliImmSetHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530132,"/size":28,"@id":"DrawCaption$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11840,"/size":528,"@id":"GetClassInfoExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32416,"/size":256,"@id":"GetSystemMetrics"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427536,"/size":12,"@id":"_TlgDefineProvider_annotation__Tlgg_User32TraceLoggingProviderProv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428032,"/size":12,"@id":"_TlgDefineProvider_annotation__Tlgg_User32TraceLoggingProviderProv"}
