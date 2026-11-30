@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":462272,"/size":680,"@id":"?ErrorMessageInst@@YAHPEAU_MSGBOXDATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172296,"/size":104,"@id":"?GetACPCharSet@@YAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211056,"/size":16,"@id":"GetLayeredWindowAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213456,"/size":16,"@id":"NtUserSetKeyboardState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173984,"/size":96,"@id":"__fnINLPCOMPAREITEMSTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461840,"/size":680,"@id":"?ErrorMessageInst@@YAHPEAU_MSGBOXDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118280,"/size":104,"@id":"?GetACPCharSet@@YAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209440,"/size":16,"@id":"GetLayeredWindowAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211840,"/size":16,"@id":"NtUserSetKeyboardState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172160,"/size":96,"@id":"__fnINLPCOMPAREITEMSTRUCT"}

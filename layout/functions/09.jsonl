@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":404792,"/size":284,"@id":"?MLSetFocus@@YAXPEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359548,"/size":392,"@id":"?xxxGNM_FindNextMnem@@YAPEAUtagWND@@PEAU1@0G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164544,"/size":144,"@id":"DestroyAcceleratorTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97952,"/size":80,"@id":"GetIconInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212128,"/size":16,"@id":"IsMouseInPointerEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214000,"/size":16,"@id":"NtUserDiscardPointerFrameMessages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214288,"/size":16,"@id":"NtUserWaitMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404360,"/size":284,"@id":"?MLSetFocus@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359116,"/size":392,"@id":"?xxxGNM_FindNextMnem@@YAPEAUtagWND@@PEAU1@0G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164720,"/size":144,"@id":"DestroyAcceleratorTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160128,"/size":80,"@id":"GetIconInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210512,"/size":16,"@id":"IsMouseInPointerEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212384,"/size":16,"@id":"NtUserDiscardPointerFrameMessages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212672,"/size":16,"@id":"NtUserWaitMessage"}
