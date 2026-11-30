@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":79600,"/size":288,"@id":"AppendMenuW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166160,"/size":272,"@id":"EnumThreadWindows"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83072,"/size":256,"@id":"GetMenuItemCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19040,"/size":84,"@id":"IsCompositionInputSinkLuidFromPointPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11452,"/size":84,"@id":"IsGetKeyboardLayoutNameAPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25937,"/size":18,"@id":"__imp_load_GetDesktopWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51776,"/size":112,"@id":"AppendMenuW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82432,"/size":96,"@id":"EnumThreadWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52912,"/size":80,"@id":"GetMenuItemCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18736,"/size":84,"@id":"IsCompositionInputSinkLuidFromPointPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11148,"/size":84,"@id":"IsGetKeyboardLayoutNameAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25633,"/size":18,"@id":"__imp_load_GetDesktopWindow"}

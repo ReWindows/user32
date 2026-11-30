@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":212176,"/size":256,"@id":"IsProcessDPIAware"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30149,"/size":18,"@id":"__imp_load_CreateWindowStationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16451,"/size":18,"@id":"__imp_load_DrawStateA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6794,"/size":18,"@id":"__imp_load_ReuseDDElParam"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25793,"/size":18,"@id":"__imp_load_SetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98224,"/size":64,"@id":"IsProcessDPIAware"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29845,"/size":18,"@id":"__imp_load_CreateWindowStationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16147,"/size":18,"@id":"__imp_load_DrawStateA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6490,"/size":18,"@id":"__imp_load_ReuseDDElParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25489,"/size":18,"@id":"__imp_load_SetForegroundWindow"}

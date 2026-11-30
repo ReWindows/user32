@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35832,"/size":24,"@id":"ApiSetQueryApiSetPresence"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150160,"/size":272,"@id":"ChangeDisplaySettingsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13044,"/size":84,"@id":"IsGetMenuInfoPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":222912,"/size":272,"@id":"RIMGetDeviceProperties"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17683,"/size":18,"@id":"__imp_load_CloseGestureInfoHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26850,"/size":18,"@id":"__imp_load_IsChild"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22411,"/size":18,"@id":"__imp_load_UnionRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35528,"/size":24,"@id":"ApiSetQueryApiSetPresence"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76512,"/size":80,"@id":"ChangeDisplaySettingsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12740,"/size":84,"@id":"IsGetMenuInfoPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102032,"/size":112,"@id":"RIMGetDeviceProperties"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17379,"/size":18,"@id":"__imp_load_CloseGestureInfoHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26546,"/size":18,"@id":"__imp_load_IsChild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22107,"/size":18,"@id":"__imp_load_UnionRect"}

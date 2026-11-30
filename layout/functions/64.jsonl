@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":206896,"/size":256,"@id":"DestroyCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203392,"/size":272,"@id":"EnumDesktopsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207408,"/size":256,"@id":"GetCursorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37408,"/size":272,"@id":"SetCaretPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23002,"/size":139,"@id":"__imp_load_GetDisplayAutoRotationPreferencesByProcessId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26184,"/size":18,"@id":"__imp_load_SetWindowsHookExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16487,"/size":139,"@id":"__imp_load_ShutdownBlockReasonDestroy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96496,"/size":80,"@id":"DestroyCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95280,"/size":112,"@id":"EnumDesktopsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96656,"/size":80,"@id":"GetCursorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36032,"/size":80,"@id":"SetCaretPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22698,"/size":139,"@id":"__imp_load_GetDisplayAutoRotationPreferencesByProcessId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25880,"/size":18,"@id":"__imp_load_SetWindowsHookExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16183,"/size":139,"@id":"__imp_load_ShutdownBlockReasonDestroy"}

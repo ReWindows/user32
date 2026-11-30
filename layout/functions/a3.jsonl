@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":39296,"/size":272,"@id":"OemToCharBuffA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21695,"/size":18,"@id":"__imp_load_CreateWindowInBand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8370,"/size":18,"@id":"__imp_load_EndDialog"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12361,"/size":18,"@id":"__imp_load_GetAsyncKeyState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22285,"/size":18,"@id":"__imp_load_PtInRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36704,"/size":112,"@id":"OemToCharBuffA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21391,"/size":18,"@id":"__imp_load_CreateWindowInBand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8066,"/size":18,"@id":"__imp_load_EndDialog"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12057,"/size":18,"@id":"__imp_load_GetAsyncKeyState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21981,"/size":18,"@id":"__imp_load_PtInRect"}
