@@ -1,10 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":108032,"/size":656,"@id":"?CreateIMEUI@@YAPEAUHWND__@@PEAUtagIMEUI@@PEAUHKL__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":279556,"/size":552,"@id":"?InitPSBCalc@Scrollbar@@YAXPEAUtagWND@@PEAUtagSBCALC@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":235656,"/size":236,"@id":"?InternalCopyImage@@YAPEAXPEAXIHHI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275152,"/size":96,"@id":"?StaticWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70624,"/size":1040,"@id":"CalcWakeMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102448,"/size":40,"@id":"DefFrameProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572128,"/size":256,"@id":"DlgDirListA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":592208,"/size":20,"@id":"Feature_NonclientScrollbarCrossProcInstrumentation__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":594664,"/size":72,"@id":"GetScrollbarTypeString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363168,"/size":96,"@id":"__fnINOUTLPRECT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80688,"/size":128,"@id":"DefFrameProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39104,"/size":128,"@id":"DlgDirListA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33132,"/size":84,"@id":"IsGetUserObjectSecurityPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31205,"/size":139,"@id":"__imp_load_LoadCursorA"}
