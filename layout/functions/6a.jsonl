@@ -1,6 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":18704,"/size":240,"@id":"DestroyMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83232,"/size":256,"@id":"GetPointerInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12352,"/size":224,"@id":"VkKeyScanW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110851,"/size":18,"@id":"__imp_load_DestroyCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106679,"/size":18,"@id":"__imp_load_GetKeyState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107753,"/size":18,"@id":"__imp_load_GetMenuStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375956,"/size":504,"@id":"?ECCalcMarginForDBCSFont@@YAXPEAUtagED@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518572,"/size":464,"@id":"?MaybeTranslateExecuteData@@YAPEAXPEAXHHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139600,"/size":517,"@id":"?MenuLoadChicagoTemplates@@YAPEAUMENUITEMTEMPLATE2@@PEAU1@PEAPEAUHMENU__@@GI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319396,"/size":156,"@id":"?MixRGBI@@YAKPEAKEEEEHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331696,"/size":240,"@id":"CreateDialogParamA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212144,"/size":16,"@id":"DestroyMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329488,"/size":96,"@id":"GetPointerInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213808,"/size":16,"@id":"GetWindowCompositionAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224312,"/size":28,"@id":"MicrosoftTelemetryAssertTriggeredNoArgs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38704,"/size":112,"@id":"SendMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178896,"/size":32,"@id":"VkKeyScanW"}
