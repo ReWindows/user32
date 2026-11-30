@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":426480,"/size":308,"@id":"ECSetMargin"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95184,"/size":96,"@id":"GetAppCompatFlags2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58560,"/size":112,"@id":"ImeWndProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212704,"/size":16,"@id":"InitializePointerDeviceInjection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493808,"/size":4048,"@id":"ListBoxWndProcWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352480,"/size":384,"@id":"Scale2424"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109564,"/size":352,"@id":"_NextControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426464,"/size":308,"@id":"ECSetMargin"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95392,"/size":96,"@id":"GetAppCompatFlags2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58768,"/size":112,"@id":"ImeWndProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212848,"/size":16,"@id":"InitializePointerDeviceInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493696,"/size":4048,"@id":"ListBoxWndProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352416,"/size":384,"@id":"Scale2424"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109484,"/size":352,"@id":"_NextControl"}

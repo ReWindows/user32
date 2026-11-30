@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":42640,"/size":100,"@id":"#ordinal2557"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84304,"/size":80,"@id":"DefDlgProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212304,"/size":16,"@id":"GetRegisteredRawInputDevices"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122404,"/size":424,"@id":"LoadICSLibrary"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459584,"/size":1352,"@id":"MLInsertText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42848,"/size":100,"@id":"#ordinal2557"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84512,"/size":80,"@id":"DefDlgProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212448,"/size":16,"@id":"GetRegisteredRawInputDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122324,"/size":424,"@id":"LoadICSLibrary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459568,"/size":1352,"@id":"MLInsertText"}

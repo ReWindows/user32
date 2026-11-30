@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":558480,"/size":272,"@id":"MessageBoxTimeoutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173344,"/size":88,"@id":"RegisterPowerSettingNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558368,"/size":272,"@id":"MessageBoxTimeoutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173264,"/size":88,"@id":"RegisterPowerSettingNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104496,"/size":96,"@id":"SendNotifyMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149248,"/size":272,"@id":"SetScrollInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168080,"/size":128,"@id":"__fnOUTLPRECT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149168,"/size":272,"@id":"SetScrollInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168000,"/size":128,"@id":"__fnOUTLPRECT"}

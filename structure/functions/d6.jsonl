@@ -4,6 +4,7 @@
 {"@id":"GetLastInputInfo","symbol_ids":["GetLastInputInfo"]}
 {"@id":"IMPSetIMEA","symbol_ids":["IMPSetIMEA"]}
 {"@id":"MessageBeep","symbol_ids":["MessageBeep"]}
+{"@id":"ULongLongAdd","symbol_ids":["ULongLongAdd"]}
 {"@id":"__fnINLPMDICREATESTRUCT","symbol_ids":["__fnINLPMDICREATESTRUCT"]}
 {"@id":"__fnNCDESTROY","symbol_ids":["__fnNCDESTROY"]}
 {"@id":"xxxBNReleaseCapture","symbol_ids":["xxxBNReleaseCapture"]}

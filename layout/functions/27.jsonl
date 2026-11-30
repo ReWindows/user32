@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":323928,"/size":620,"@id":"CliSaveImeHotKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171760,"/size":160,"@id":"CreateWindowInBandEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437040,"/size":140,"@id":"ECLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":592748,"/size":100,"@id":"FChildVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323752,"/size":620,"@id":"CliSaveImeHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171680,"/size":160,"@id":"CreateWindowInBandEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437024,"/size":140,"@id":"ECLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592636,"/size":100,"@id":"FChildVisible"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6148,"/size":252,"@id":"PaintRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83044,"/size":80,"@id":"_EndDManipHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501856,"/size":584,"@id":"xxxSetLBScrollParms"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83252,"/size":80,"@id":"_EndDManipHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501744,"/size":584,"@id":"xxxSetLBScrollParms"}

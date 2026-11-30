@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":180720,"/size":52,"@id":"#ordinal2525"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180068,"/size":92,"@id":"GetRegistryKeyWtoIValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212528,"/size":16,"@id":"GetWindowMinimizeRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146144,"/size":336,"@id":"IsWindowArranged"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551792,"/size":560,"@id":"MB_CopyToClipboard"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607952,"/size":32,"@id":"NotifyOverlayWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174128,"/size":96,"@id":"__ClientGetTextExtentPointW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":614016,"/size":80,"@id":"__fnHkINLPRECT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180864,"/size":52,"@id":"#ordinal2525"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180212,"/size":92,"@id":"GetRegistryKeyWtoIValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212672,"/size":16,"@id":"GetWindowMinimizeRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146064,"/size":336,"@id":"IsWindowArranged"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551680,"/size":560,"@id":"MB_CopyToClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607840,"/size":32,"@id":"NotifyOverlayWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174048,"/size":96,"@id":"__ClientGetTextExtentPointW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":613904,"/size":80,"@id":"__fnHkINLPRECT"}

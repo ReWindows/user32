@@ -1,8 +1,8 @@
-{"/rva":489040,"/size":224,"/vaddr":6442939984,"@id":"CopyPalette"}
-{"/rva":358208,"/size":32,"/vaddr":6442809152,"@id":"MenuWndProcA"}
-{"/rva":608160,"/size":16,"/vaddr":6443059104,"@id":"RealSystemParametersInfoForDpi"}
-{"/rva":543232,"/size":144,"/vaddr":6442994176,"@id":"SetMenuItemBitmaps"}
-{"/procedure_size":27,"/rva":218483,"/size":27,"/vaddr":6442669427,"@id":"VersionRegisterClass$fin$0"}
+{"/rva":489024,"/size":224,"/vaddr":6442939968,"@id":"CopyPalette"}
+{"/rva":358144,"/size":32,"/vaddr":6442809088,"@id":"MenuWndProcA"}
+{"/rva":608048,"/size":16,"/vaddr":6443058992,"@id":"RealSystemParametersInfoForDpi"}
+{"/rva":543120,"/size":144,"/vaddr":6442994064,"@id":"SetMenuItemBitmaps"}
+{"/procedure_size":27,"/rva":218627,"/size":27,"/vaddr":6442669571,"@id":"VersionRegisterClass$fin$0"}
 {"/rva":650632,"/size":0,"/vaddr":6443101576,"@id":"__imp_GetTextCharset"}
-{"/rva":651832,"/size":0,"/vaddr":6443102776,"@id":"__imp_RegQueryValueExW"}
-{"/rva":662364,"/size":0,"/vaddr":6443113308,"@id":"cMapOemOic"}
+{"/rva":651808,"/size":0,"/vaddr":6443102752,"@id":"__imp_RegQueryValueExW"}
+{"/rva":662348,"/size":0,"/vaddr":6443113292,"@id":"cMapOemOic"}

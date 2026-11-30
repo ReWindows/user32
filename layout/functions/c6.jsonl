@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":133776,"/size":568,"@id":"DT_GetLineBreak"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357344,"/size":32,"@id":"DesktopWndProcA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503060,"/size":120,"@id":"IsSelected"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498064,"/size":112,"@id":"LBCalcAllocNeeded"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479388,"/size":720,"@id":"SLMouseMotion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218148,"/size":28,"@id":"SetWindowRgn$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168560,"/size":96,"@id":"__fnINOUTLPUAHMEASUREMENUITEM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133696,"/size":568,"@id":"DT_GetLineBreak"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357280,"/size":32,"@id":"DesktopWndProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502948,"/size":120,"@id":"IsSelected"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497952,"/size":112,"@id":"LBCalcAllocNeeded"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479372,"/size":720,"@id":"SLMouseMotion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218292,"/size":28,"@id":"SetWindowRgn$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168480,"/size":96,"@id":"__fnINOUTLPUAHMEASUREMENUITEM"}

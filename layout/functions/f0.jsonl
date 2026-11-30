@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":592896,"/size":192,"@id":"GetScrollRange"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181792,"/size":48,"@id":"LoadRemoteFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146480,"/size":160,"@id":"MsgWaitForMultipleObjects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214416,"/size":16,"@id":"NtUserShowWindowAsync"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157320,"/size":48,"@id":"SP_GetFmtValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168864,"/size":96,"@id":"ShutdownBlockReasonCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371752,"/size":152,"@id":"xxxCBGetFocusHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592784,"/size":192,"@id":"GetScrollRange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181936,"/size":48,"@id":"LoadRemoteFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146400,"/size":160,"@id":"MsgWaitForMultipleObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214560,"/size":16,"@id":"NtUserShowWindowAsync"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157240,"/size":48,"@id":"SP_GetFmtValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168784,"/size":96,"@id":"ShutdownBlockReasonCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371736,"/size":152,"@id":"xxxCBGetFocusHelper"}
