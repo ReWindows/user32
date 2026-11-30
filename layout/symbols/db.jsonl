@@ -1,7 +1,7 @@
 {"/rva":556952,"/size":0,"/vaddr":6443007896,"@id":"??_C@_19FKLFLPMF@?$AAt?$AAr?$AAu?$AAe?$AA?$AA@"}
 {"/rva":554480,"/size":0,"/vaddr":6443005424,"@id":"??_C@_1BG@LEMKJAJM@?$AAG?$AAd?$AAi?$AAS?$AAc?$AAa?$AAl?$AAi?$AAn?$AAg?$AA?$AA@"}
 {"/rva":183820,"/size":0,"/vaddr":6442634764,"@id":"?ClearWindowState@@YAXPEAUtagWND@@I@Z"}
-{"/rva":208148,"/size":468,"/vaddr":6442659092,"@id":"?DIBFromBitmap@@YAPEAXPEAUHBITMAP__@@PEAUHDC__@@PEAK@Z"}
+{"/rva":208156,"/size":468,"/vaddr":6442659100,"@id":"?DIBFromBitmap@@YAPEAXPEAUHBITMAP__@@PEAUHDC__@@PEAK@Z"}
 {"/rva":187728,"/size":0,"/vaddr":6442638672,"@id":"CountClipboardFormats"}
 {"/rva":317248,"/size":160,"/vaddr":6442768192,"@id":"DlgDirSelectComboBoxExA"}
 {"/rva":203008,"/size":16,"/vaddr":6442653952,"@id":"NtUserGetTitleBarInfo"}

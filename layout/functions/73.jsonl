@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":203856,"/size":16,"@id":"#ordinal2578"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207376,"/size":748,"@id":"?CopyDibHdr@@YAPEAUtagBITMAPINFOHEADER@@PEFAU1@KPEAPEADPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207376,"/size":758,"@id":"?CopyDibHdr@@YAPEAUtagBITMAPINFOHEADER@@PEFAU1@KPEAPEADPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":477032,"/size":44,"@id":"?LockUMHandleList@@YAHPEAUtagUMHANDLELIST@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182976,"/size":250,"@id":"?MakeMenuItem@@YAXPEAGIPEAUtagWND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20828,"/size":80,"@id":"?StaticRepaint@@YAXPEAUtagSTAT@@@Z"}

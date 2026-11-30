@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 3545688605U || rva >= image_size) return nullptr;
+if (live_timestamp != 3428273969U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "9a61b62a79177e32bd94dcde7725590e137e8c5fc648510b778b535b95e5967d"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "be646157223c81bb8509a5668fc1fa12a1b02f9912d9f70893e26875b9cdd490"; }
 
 // RVA 0x11C0; ?CvtDec@@YAXHPEAPEAG@Z; PDB internal.
 inline void global_CvtDec(std::int32_t p0, void* p1) {
@@ -1954,10 +1954,10 @@ inline void global_RepaintButton(void* p0) {
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x32D14; ?DIBFromBitmap@@YAPEAXPEAUHBITMAP__@@PEAUHDC__@@PEAK@Z; PDB internal.
+// RVA 0x32D1C; ?DIBFromBitmap@@YAPEAXPEAUHBITMAP__@@PEAUHDC__@@PEAK@Z; PDB internal.
 [[nodiscard]] inline void* global_DIBFromBitmap(void* p0, void* p1, void* p2) {
     using Fn = void* (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x32D14U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x32D1CU)));
     return target(p0, p1, p2);
 }
 

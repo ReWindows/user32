@@ -7,7 +7,7 @@
 {"/procedure_size":109,"/rva":26700,"/size":109,"/vaddr":6442477644,"@id":"FocusSetIMCContext"}
 {"/rva":6928,"/size":72,"/vaddr":6442457872,"@id":"GetPointerInfo"}
 {"/rva":203088,"/size":0,"/vaddr":6442654032,"@id":"GetWindowCompositionAttribute"}
-{"/rva":208784,"/size":20,"/vaddr":6442659728,"@id":"MicrosoftTelemetryAssertTriggeredNoArgs"}
+{"/rva":208792,"/size":20,"/vaddr":6442659736,"@id":"MicrosoftTelemetryAssertTriggeredNoArgs"}
 {"/rva":21696,"/size":108,"/vaddr":6442472640,"@id":"SendMessageA"}
 {"/procedure_size":749,"/rva":78892,"/size":749,"/vaddr":6442529836,"@id":"SmartStretchDIBits"}
 {"/rva":171312,"/size":16,"/vaddr":6442622256,"@id":"VkKeyScanW"}

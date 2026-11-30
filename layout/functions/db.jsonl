@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":183820,"/size":19,"@id":"?ClearWindowState@@YAXPEAUtagWND@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208148,"/size":468,"@id":"?DIBFromBitmap@@YAPEAXPEAUHBITMAP__@@PEAUHDC__@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208156,"/size":468,"@id":"?DIBFromBitmap@@YAPEAXPEAUHBITMAP__@@PEAUHDC__@@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187728,"/size":32,"@id":"CountClipboardFormats"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317248,"/size":160,"@id":"DlgDirSelectComboBoxExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204304,"/size":16,"@id":"NtUserRemoveMenu"}

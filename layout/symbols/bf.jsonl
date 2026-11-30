@@ -9,7 +9,7 @@
 {"/rva":174992,"/size":16,"/vaddr":6442625936,"@id":"GetRawInputDeviceInfoW"}
 {"/rva":202896,"/size":0,"/vaddr":6442653840,"@id":"GetRawInputDeviceList"}
 {"/rva":494560,"/size":16,"/vaddr":6442945504,"@id":"IsCharAlphaAStub"}
-{"/rva":208804,"/size":716,"/vaddr":6442659748,"@id":"MicrosoftTelemetryAssertTriggeredWorker"}
+{"/rva":208812,"/size":708,"/vaddr":6442659756,"@id":"MicrosoftTelemetryAssertTriggeredWorker"}
 {"/rva":202704,"/size":16,"/vaddr":6442653648,"@id":"NtUserGetPointerDeviceCursors"}
 {"/rva":204640,"/size":0,"/vaddr":6442655584,"@id":"NtUserSetDisplayAutoRotationPreferences"}
 {"/procedure_size":29,"/rva":168340,"/size":29,"/vaddr":6442619284,"@id":"SP_GetFmtValueW"}
