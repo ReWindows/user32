@@ -6,3 +6,4 @@
 {"@id":"Menus::GetUAHCacheData","symbol_ids":["Menus::GetUAHCacheData"]}
 {"@id":"RegisterClassW","symbol_ids":["RegisterClassW"]}
 {"@id":"SetUserObjectInformationW","symbol_ids":["SetUserObjectInformationW"]}
+{"@id":"WPP_SF_qqD","symbol_ids":["WPP_SF_qqD","WPP_SF_qqd"]}

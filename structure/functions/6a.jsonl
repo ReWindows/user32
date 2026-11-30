@@ -10,5 +10,6 @@
 {"@id":"MicrosoftTelemetryAssertTriggeredNoArgs","symbol_ids":["MicrosoftTelemetryAssertTriggeredNoArgs"]}
 {"@id":"SendMessageA","symbol_ids":["SendMessageA"]}
 {"@id":"VkKeyScanW","symbol_ids":["VkKeyScanW"]}
+{"@id":"WPP_SF_qDDdd","symbol_ids":["WPP_SF_qDDdd"]}
 {"@id":"WPP_SF_qqDqqd","symbol_ids":["WPP_SF_qqDqqd"]}
 {"@id":"WPP_SF_qsdl","symbol_ids":["WPP_SF_qsdl"]}

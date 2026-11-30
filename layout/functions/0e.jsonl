@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":337096,"/size":264,"@id":"?CliSetSingleHotKey@@YAHPEAU_KEY_BASIC_INFORMATION@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":678276,"/size":224,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ClipboardNullTerminationFix@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":599996,"/size":392,"@id":"?UAHPaintPopupNC@Menus@@YA_NPEAUtagUMENU@@PEAUHWND__@@1PEAUHDC__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":391904,"/size":32,"@id":"SetThreadDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":619504,"/size":32,"@id":"UMenuWndProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":620736,"/size":76,"@id":"<lambda_4a1db2d3056a0426c4a88d53e0614a35>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334840,"/size":264,"@id":"?CliSetSingleHotKey@@YAHPEAU_KEY_BASIC_INFORMATION@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":716636,"/size":208,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ClipboardNullTerminationFix@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614440,"/size":956,"@id":"?UAHPaintPopupNC@Menus@@YA_NPEAUtagUMENU@@PEAUHWND__@@1PEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386320,"/size":32,"@id":"SetThreadDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663216,"/size":32,"@id":"UMenuWndProcA"}

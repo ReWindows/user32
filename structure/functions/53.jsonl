@@ -1,5 +1,4 @@
 {"@id":"??0_SHAREDPROP@@QEAA@XZ","symbol_ids":["??0_SHAREDPROP@@QEAA@XZ"]}
-{"@id":"?GETCLIENTWNDINFOOFFSET@@YAHPEBUtagWND@@@Z","symbol_ids":["?GETCLIENTWNDINFOOFFSET@@YAHPEBUtagWND@@@Z"]}
 {"@id":"?InitializeCsrUserPfn@@YAHXZ","symbol_ids":["?InitializeCsrUserPfn@@YAHXZ"]}
 {"@id":"DrawIconEx","symbol_ids":["DrawIconEx"]}
 {"@id":"GetCursor","symbol_ids":["GetCursor","NtUserGetCursor"]}

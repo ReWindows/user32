@@ -8,6 +8,7 @@
 {"@id":"EnumPropsExW","symbol_ids":["EnumPropsExW"]}
 {"@id":"IS_UI_LANGID","symbol_ids":["IS_UI_LANGID"]}
 {"@id":"Menus::DrawItemText","symbol_ids":["Menus::DrawItemText"]}
+{"@id":"Menus::SetGapState","symbol_ids":["Menus::SetGapState"]}
 {"@id":"TouchTargetingCreateContact","symbol_ids":["TouchTargetingCreateContact"]}
 {"@id":"WPP_SF_qsDdddddl","symbol_ids":["WPP_SF_qsDdddddl"]}
 {"@id":"`SmartStretchDIBits'::`1'::filt$2","symbol_ids":["`SmartStretchDIBits'::`1'::filt$2"]}

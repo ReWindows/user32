@@ -12,3 +12,4 @@
 {"@id":"NotifyOverlayWindow","symbol_ids":["NotifyOverlayWindow"]}
 {"@id":"__ClientGetTextExtentPointW","symbol_ids":["__ClientGetTextExtentPointW"]}
 {"@id":"__fnHkINLPRECT","symbol_ids":["__fnHkINLPRECT"]}
+{"@id":"__xxxClientTrackSystemMenu","symbol_ids":["__xxxClientTrackSystemMenu"]}

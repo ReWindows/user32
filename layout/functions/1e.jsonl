@@ -1,11 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":477152,"/size":16,"@id":"#ordinal2530"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354832,"/size":32,"@id":"#ordinal2587"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536576,"/size":48,"@id":"?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CA@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399460,"/size":316,"@id":"?AllocGestureDataCopy@@YAPEAEPEAUHGESTUREINFO__@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424364,"/size":740,"@id":"?GetServerIMEKeyboardLayout@@YAKPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506944,"/size":142,"@id":"CallWin32uFunction<int __cdecl(tagPROCESS_WIN32_CAPABILITIES *,unsigned long),&`SetProcessWin32Capabilities'::`2'::exportName,tagPROCESS_WIN32_CAPABILITIES *,unsigned long>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475984,"/size":16,"@id":"NtUserSetCoveredWindowStates"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476832,"/size":16,"@id":"NtUserShowWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477216,"/size":16,"@id":"NtUserWindowFromPhysicalPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":251248,"/size":656,"@id":"_MapWindowPoints"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319388,"/size":324,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475712,"/size":16,"@id":"#ordinal2530"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353440,"/size":32,"@id":"#ordinal2587"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533552,"/size":48,"@id":"?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CA@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393540,"/size":268,"@id":"?AllocGestureDataCopy@@YAPEAEPEAUHGESTUREINFO__@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415104,"/size":752,"@id":"?GetServerIMEKeyboardLayout@@YAKPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474544,"/size":16,"@id":"NtUserSetCoveredWindowStates"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475392,"/size":16,"@id":"NtUserShowWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475776,"/size":16,"@id":"NtUserWindowFromPhysicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191536,"/size":704,"@id":"_MapWindowPoints"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317124,"/size":400,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}

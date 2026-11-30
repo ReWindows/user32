@@ -4,6 +4,7 @@
 {"@id":"?Record@UsageIndexes@details_abi@wil@@QEAAXXZ","symbol_ids":["?Record@UsageIndexes@details_abi@wil@@QEAAXXZ"]}
 {"@id":"?RemoveHook@CLocalHookManager@@SA_NPEAUHHOOK__@@@Z","symbol_ids":["?RemoveHook@CLocalHookManager@@SA_NPEAUHHOOK__@@@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ClipboardNullTerminationFix@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ClipboardNullTerminationFix@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
+{"@id":"?SendMenuSelect@Menus@@YAXPEAUHWND__@@0PEAUtagUMENU@@HPEAUtagUMENUSTATE@@@Z","symbol_ids":["?SendMenuSelect@Menus@@YAXPEAUHWND__@@0PEAUtagUMENU@@HPEAUtagUMENUSTATE@@@Z"]}
 {"@id":"?xxxBNOwnerDraw@@YAXPEAUtagBUTN@@PEAUHDC__@@I@Z","symbol_ids":["?xxxBNOwnerDraw@@YAXPEAUtagBUTN@@PEAUHDC__@@I@Z"]}
 {"@id":"EndDeferWindowPos","symbol_ids":["EndDeferWindowPos"]}
 {"@id":"MenuWindowProcA","symbol_ids":["MenuWindowProcA"]}
@@ -11,3 +12,4 @@
 {"@id":"WPP_SF_dqD","symbol_ids":["WPP_SF_dqD"]}
 {"@id":"WPP_SF_qDDlll","symbol_ids":["WPP_SF_qDDlll"]}
 {"@id":"_HANDLEENTRY_FROM_INDEX","symbol_ids":["_HANDLEENTRY_FROM_INDEX"]}
+{"@id":"wcsncmp","symbol_ids":["wcsncmp"]}

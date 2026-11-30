@@ -6,5 +6,5 @@
 {"@id":"Menus::MakeRtoL","symbol_ids":["Menus::MakeRtoL"]}
 {"@id":"NtRIMAreSiblingDevices","symbol_ids":["NtRIMAreSiblingDevices","RIMAreSiblingDevices"]}
 {"@id":"NtRIMQueryDevicePath","symbol_ids":["NtRIMQueryDevicePath","RIMQueryDevicePath"]}
-{"@id":"__xxxClientDrawMenuBarUnderlines","symbol_ids":["__xxxClientDrawMenuBarUnderlines","__xxxClientMNRecomputeBarIfNeeded","__xxxClientMenuBarActivate","__xxxClientMenuBarCompute","__xxxClientMenuBarDraw","__xxxClientTrackSystemMenu"]}
+{"@id":"__xxxClientDrawMenuBarUnderlines","symbol_ids":["__xxxClientDrawMenuBarUnderlines"]}
 {"@id":"wil_details_FeatureReporting_ReportUsageToService","symbol_ids":["wil_details_FeatureReporting_ReportUsageToService"]}

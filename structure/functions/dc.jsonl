@@ -6,7 +6,9 @@
 {"@id":"GetPointerDevices","symbol_ids":["GetPointerDevices","NtUserGetPointerDevices"]}
 {"@id":"GetPointerType","symbol_ids":["GetPointerType","NtUserGetPointerType"]}
 {"@id":"IsNonImmersiveBand","symbol_ids":["IsNonImmersiveBand"]}
+{"@id":"Menus::FindBestPos","symbol_ids":["Menus::FindBestPos"]}
 {"@id":"SetMenu","symbol_ids":["SetMenu"]}
 {"@id":"SetThreadDpiAwarenessContext","symbol_ids":["SetThreadDpiAwarenessContext"]}
+{"@id":"WPP_SF_qP","symbol_ids":["WPP_SF_qP"]}
 {"@id":"WinHelpW","symbol_ids":["WinHelpW"]}
 {"@id":"wcscmp","symbol_ids":["wcscmp"]}

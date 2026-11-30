@@ -5,7 +5,6 @@
 {"@id":"?GetPrimaryMonitor@@YAPEAUtagMONITOR@@XZ","symbol_ids":["?GetPrimaryMonitor@@YAPEAUtagMONITOR@@XZ"]}
 {"@id":"?InternalRelease@?$ComPtr@UIVisual@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ","symbol_ids":["?InternalRelease@?$ComPtr@UIVisual@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ","?InternalRelease@?$ComPtr@UIVisualInternal@Internal@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"]}
 {"@id":"?MLIchToXYPos@@YAXPEAUtagED@@PEAUHDC__@@KHPEAUtagPOINT@@@Z","symbol_ids":["?MLIchToXYPos@@YAXPEAUtagED@@PEAUHDC__@@KHPEAUtagPOINT@@@Z"]}
-{"@id":"?SetMenuItemOp@Menus@@YA_NPEAUHMENU__@@W4tagMENU_OPERATION@@IPEBUtagMENUITEMINFOW@@@Z","symbol_ids":["?SetMenuItemOp@Menus@@YA_NPEAUHMENU__@@W4tagMENU_OPERATION@@IPEBUtagMENUITEMINFOW@@@Z"]}
 {"@id":"SetMenuItemInfoW","symbol_ids":["SetMenuItemInfoW"]}
 {"@id":"SetShellChangeNotifyWindow","symbol_ids":["SetShellChangeNotifyWindow"]}
 {"@id":"SetWindowRgnEx","symbol_ids":["SetWindowRgnEx"]}

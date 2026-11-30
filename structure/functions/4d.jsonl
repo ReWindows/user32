@@ -1,8 +1,9 @@
 {"@id":"?AnimInc@@YAHHHH@Z","symbol_ids":["?AnimInc@@YAHHHH@Z"]}
 {"@id":"?ComboBoxDBCharHandler@@YA_JPEAUtagCBox@@PEAUHWND__@@I_K_J@Z","symbol_ids":["?ComboBoxDBCharHandler@@YA_JPEAUtagCBox@@PEAUHWND__@@I_K_J@Z"]}
 {"@id":"?MLLine@@YAKPEAUtagED@@K@Z","symbol_ids":["?MLLine@@YAKPEAUtagED@@K@Z"]}
-{"@id":"?ModifyMenuItem@@YAXPEAUtagWND@@@Z","symbol_ids":["?ModifyMenuItem@@YAXPEAUtagWND@@@Z","ModifyMenuItem"]}
+{"@id":"?ModifyMenuItem@@YAXPEAUtagWND@@@Z","symbol_ids":["?ModifyMenuItem@@YAXPEAUtagWND@@@Z"]}
 {"@id":"?SkipChunk@@YAHPEAU_FILEINFO@@PEAU_RTAG@@@Z","symbol_ids":["?SkipChunk@@YAHPEAU_FILEINFO@@PEAU_RTAG@@@Z"]}
+{"@id":"?ThunkedMenuItemInfo@Menus@@YAHPEAUHMENU__@@IHHPEAUtagMENUITEMINFOW@@PEBU_UNICODE_STRING@@@Z","symbol_ids":["?ThunkedMenuItemInfo@Menus@@YAHPEAUHMENU__@@IHHPEAUtagMENUITEMINFOW@@PEBU_UNICODE_STRING@@@Z"]}
 {"@id":"DispatchMessageW","symbol_ids":["DispatchMessageW"]}
 {"@id":"DisplayConfigGetDeviceInfo","symbol_ids":["DisplayConfigGetDeviceInfo"]}
 {"@id":"GetForegroundWindow","symbol_ids":["GetForegroundWindow"]}
@@ -12,7 +13,6 @@
 {"@id":"Menus::CreateMenuFontLocal","symbol_ids":["Menus::CreateMenuFontLocal"]}
 {"@id":"RegisterTouchWindow","symbol_ids":["RegisterTouchWindow"]}
 {"@id":"WPP_SF_qD","symbol_ids":["WPP_SF_qD","WPP_SF_qd"]}
-{"@id":"WPP_SF_qdd","symbol_ids":["WPP_SF_qdd"]}
 {"@id":"__ClientCopyDDEOut1","symbol_ids":["__ClientCopyDDEOut1"]}
 {"@id":"__fnINLPUAHDRAWMENU","symbol_ids":["__fnINLPUAHDRAWMENU","__fnINLPUAHINITMENU","__fnINLPUAHNCPAINTMENUPOPUP","__fnINOUTNEXTMENU"]}
 {"@id":"__xxxClientExpandStringW","symbol_ids":["__xxxClientExpandStringW"]}

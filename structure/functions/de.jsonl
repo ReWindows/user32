@@ -7,5 +7,6 @@
 {"@id":"AppendMenuW","symbol_ids":["AppendMenuW"]}
 {"@id":"EnumThreadWindows","symbol_ids":["EnumThreadWindows"]}
 {"@id":"GetMenuItemCount","symbol_ids":["GetMenuItemCount"]}
+{"@id":"Menus::SendUAHMenuMessage","symbol_ids":["Menus::SendUAHMenuMessage"]}
 {"@id":"RemoveThreadTSFEventAwareness","symbol_ids":["RemoveThreadTSFEventAwareness"]}
 {"@id":"SdcCompat::SetDisplayConfigValidateParamsUserMode","symbol_ids":["SdcCompat::SetDisplayConfigValidateParamsUserMode"]}

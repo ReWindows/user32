@@ -10,5 +10,6 @@
 {"@id":"InternalGetWindow$filt$0","symbol_ids":["InternalGetWindow$filt$0"]}
 {"@id":"NtUserRegisterForTooltipDismissNotification","symbol_ids":["NtUserRegisterForTooltipDismissNotification","RegisterForTooltipDismissNotification"]}
 {"@id":"QdcCompat::ConvertPathModalityToDisplayConfig","symbol_ids":["QdcCompat::ConvertPathModalityToDisplayConfig"]}
+{"@id":"WPP_SF_Dqdddd","symbol_ids":["WPP_SF_Dqdddd"]}
 {"@id":"_HasCaptionIcon","symbol_ids":["_HasCaptionIcon"]}
 {"@id":"__report_rangecheckfailure","symbol_ids":["__report_rangecheckfailure"]}

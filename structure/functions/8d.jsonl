@@ -10,4 +10,5 @@
 {"@id":"DefMDIChildProcW","symbol_ids":["DefMDIChildProcW"]}
 {"@id":"GetDpiForWindow","symbol_ids":["GetDpiForWindow"]}
 {"@id":"GetTitleBarInfo","symbol_ids":["GetTitleBarInfo","NtUserGetTitleBarInfo"]}
+{"@id":"Menus::UAHRemoveMenuTreeWorker","symbol_ids":["Menus::UAHRemoveMenuTreeWorker"]}
 {"@id":"SdcCompat::EnforceSDCCloneSourceIndexCoherency","symbol_ids":["SdcCompat::EnforceSDCCloneSourceIndexCoherency"]}

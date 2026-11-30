@@ -1,5 +1,6 @@
 {"@id":"#ordinal2538","symbol_ids":["#ordinal2538","NtUserLayoutCompleted"]}
 {"@id":"?CliImmInitializeHotKeys@@YAXKPEAUHKL__@@@Z","symbol_ids":["?CliImmInitializeHotKeys@@YAXKPEAUHKL__@@@Z","CliImmInitializeHotKeys"]}
+{"@id":"?EndMenuState@Menus@@YAX_NPEAUtagUMENUSTATE@@@Z","symbol_ids":["?EndMenuState@Menus@@YAX_NPEAUtagUMENUSTATE@@@Z"]}
 {"@id":"?InternalFindWindowExW@@YAPEAUHWND__@@PEAU1@0PEBG1@Z","symbol_ids":["?InternalFindWindowExW@@YAPEAUHWND__@@PEAU1@0PEBG1@Z"]}
 {"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z","symbol_ids":["?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"]}
 {"@id":"DefWindowProcA$fin$0","symbol_ids":["DefWindowProcA$fin$0"]}

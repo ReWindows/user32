@@ -1,6 +1,6 @@
 {"@id":"??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z","symbol_ids":["??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z"]}
 {"@id":"?GetDialogMonitor@@YAPEAUtagMONITOR@@PEAUHWND__@@K@Z","symbol_ids":["?GetDialogMonitor@@YAPEAUtagMONITOR@@PEAUHWND__@@K@Z"]}
-{"@id":"?SendMenuSelect@Menus@@YAXPEAUHWND__@@0PEAUtagUMENU@@H@Z","symbol_ids":["?SendMenuSelect@Menus@@YAXPEAUHWND__@@0PEAUtagUMENU@@H@Z"]}
+{"@id":"?InsertMenuItemW@Menus@@YA_NPEAUHMENU__@@I_NPEBUtagMENUITEMINFOW@@K@Z","symbol_ids":["?InsertMenuItemW@Menus@@YA_NPEAUHMENU__@@I_NPEBUtagMENUITEMINFOW@@K@Z"]}
 {"@id":"?SendOpenStatusNotify@@YAXPEAUtagIMEUI@@PEAUHWND__@@H@Z","symbol_ids":["?SendOpenStatusNotify@@YAXPEAUtagIMEUI@@PEAUHWND__@@H@Z","SendOpenStatusNotify"]}
 {"@id":"?TransactionComplete@@YAHPEAUtagXACT_INFO@@PEAUHDDEDATA__@@@Z","symbol_ids":["?TransactionComplete@@YAHPEAUtagXACT_INFO@@PEAUHDDEDATA__@@@Z"]}
 {"@id":"CallWin32uFunction<int __cdecl(enum COREMESSAGINGK_ENDPOINT_ID,tagMsgRoutingInfo *),&`RegisterCoreMessagingEndPoint'::`2'::exportName,enum COREMESSAGINGK_ENDPOINT_ID,tagMsgRoutingInfo *>","symbol_ids":["CallWin32uFunction<int __cdecl(enum COREMESSAGINGK_ENDPOINT_ID,tagMsgRoutingInfo *),&`RegisterCoreMessagingEndPoint'::`2'::exportName,enum COREMESSAGINGK_ENDPOINT_ID,tagMsgRoutingInfo *>"]}

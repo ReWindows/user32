@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":684032,"/size":96,"@id":"#ordinal2570"}
-{"/cfg_edges":[],"/instructions":[],"/rva":671268,"/size":88,"@id":"??EHashTableIter@?$HashTable@_N@@QEAAAEAU01@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":690892,"/size":560,"@id":"?AddNextContiguousRectangle@@YAPEAPEAUtagRECT@@PEAPEAU1@0I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":583440,"/size":36,"@id":"?GetThreadMenuState@Menus@@YAPEAUtagUMENUSTATE@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411208,"/size":376,"@id":"?ISelFromPt@@YAHPEAUtagLBIV@@UtagPOINT@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":232560,"/size":712,"@id":"?_GetClassData@@YA_KPEAUtagCLS@@PEAUtagWND@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":670032,"/size":16,"@id":"?dummyCtfImmTIMActivate@@YAJPEAUHKL__@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":329792,"/size":240,"@id":"?fnPOWERBROADCAST@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119588,"/size":92,"@id":"?xxxCheckRedraw@@YAXPEAUtagLBIV@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506240,"/size":132,"@id":"CallWin32uFunction<int __cdecl(unsigned short),&`NtUserEnsureDpiServerInfoForDpi'::`2'::exportName,unsigned short>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471904,"/size":16,"@id":"CheckProcessForClipboardAccess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":681376,"/size":64,"@id":"CreateDesktopA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502112,"/size":160,"@id":"DdeImpersonateClient"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683280,"/size":96,"@id":"GrayStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89840,"/size":352,"@id":"IsIconic"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475952,"/size":16,"@id":"NtUserSetCoreWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":624028,"/size":133,"@id":"StringVPrintfWorkerW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722288,"/size":96,"@id":"#ordinal2570"}
+{"/cfg_edges":[],"/instructions":[],"/rva":711044,"/size":88,"@id":"??EHashTableIter@?$HashTable@_N@@QEAAAEAU01@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729940,"/size":568,"@id":"?AddNextContiguousRectangle@@YAPEAPEAUtagRECT@@PEAPEAU1@0I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578544,"/size":36,"@id":"?GetThreadMenuState@Menus@@YAPEAUtagUMENUSTATE@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405704,"/size":364,"@id":"?ISelFromPt@@YAHPEAUtagLBIV@@UtagPOINT@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611072,"/size":412,"@id":"?ShiftUAHCacheForInsert@Menus@@YAXPEAUHMENU__@@IK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237616,"/size":528,"@id":"?_GetClassData@@YA_KPEAUtagCLS@@PEAUtagWND@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709920,"/size":16,"@id":"?dummyCtfImmTIMActivate@@YAJPEAUHKL__@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327728,"/size":224,"@id":"?fnPOWERBROADCAST@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137164,"/size":92,"@id":"?xxxCheckRedraw@@YAXPEAUtagLBIV@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503848,"/size":132,"@id":"CallWin32uFunction<int __cdecl(unsigned short),&`NtUserEnsureDpiServerInfoForDpi'::`2'::exportName,unsigned short>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470496,"/size":16,"@id":"CheckProcessForClipboardAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719648,"/size":64,"@id":"CreateDesktopA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500032,"/size":160,"@id":"DdeImpersonateClient"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721536,"/size":96,"@id":"GrayStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90400,"/size":352,"@id":"IsIconic"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474512,"/size":16,"@id":"NtUserSetCoreWindow"}

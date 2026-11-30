@@ -4,6 +4,7 @@
 {"@id":"?LBGetItemRect@@YAHPEAUtagLBIV@@HPEAUtagRECT@@@Z","symbol_ids":["?LBGetItemRect@@YAHPEAUtagLBIV@@HPEAUtagRECT@@@Z"]}
 {"@id":"?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z","symbol_ids":["?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"]}
 {"@id":"GetAwarenessFromDpiAwarenessContext","symbol_ids":["GetAwarenessFromDpiAwarenessContext"]}
+{"@id":"Menus::UpdateDraggingInfo","symbol_ids":["Menus::UpdateDraggingInfo"]}
 {"@id":"NtUserSetWindowMessageCapability","symbol_ids":["NtUserSetWindowMessageCapability","SetWindowMessageCapability"]}
 {"@id":"WPP_SF_Dqq","symbol_ids":["WPP_SF_Dqq"]}
 {"@id":"memcmp","symbol_ids":["memcmp"]}

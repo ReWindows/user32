@@ -10,3 +10,4 @@
 {"@id":"GetKeyboardState","symbol_ids":["GetKeyboardState","NtUserGetKeyboardState"]}
 {"@id":"InjectGenericHidInput","symbol_ids":["InjectGenericHidInput","NtUserInjectGenericHidInput"]}
 {"@id":"TrackPopupMenu","symbol_ids":["TrackPopupMenu"]}
+{"@id":"WPP_SF_qDdqDDq","symbol_ids":["WPP_SF_qDdqDDq"]}

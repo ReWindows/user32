@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":562132,"/size":148,"@id":"?LBoxGetSelItems@@YAHPEAUtagLBIV@@HHPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480116,"/size":60,"@id":"?NumToHexAscii@@YAXKPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272048,"/size":48,"@id":"EqualRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":487648,"/size":80,"@id":"GetPointerFrameTouchpadInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374608,"/size":352,"@id":"LoadImageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":288416,"/size":64,"@id":"TranslateAcceleratorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684416,"/size":64,"@id":"UnloadKeyboardLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":665776,"/size":232,"@id":"_UserTestTokenForInteractive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558964,"/size":112,"@id":"?LBoxGetSelItems@@YAHPEAUtagLBIV@@HHPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478712,"/size":56,"@id":"?NumToHexAscii@@YAXKPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261088,"/size":48,"@id":"EqualRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485760,"/size":80,"@id":"GetPointerFrameTouchpadInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154656,"/size":352,"@id":"LoadImageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281168,"/size":64,"@id":"TranslateAcceleratorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722672,"/size":64,"@id":"UnloadKeyboardLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":705696,"/size":232,"@id":"_UserTestTokenForInteractive"}

@@ -3,4 +3,5 @@
 {"@id":"CreateCursor","symbol_ids":["CreateCursor"]}
 {"@id":"NtUserRealWaitMessageEx","symbol_ids":["NtUserRealWaitMessageEx"]}
 {"@id":"UserRealizePalette","symbol_ids":["UserRealizePalette"]}
+{"@id":"WPP_SF_qqdddD","symbol_ids":["WPP_SF_qqdddD"]}
 {"@id":"`LoadCursorIconFromFileMap'::`1'::filt$1","symbol_ids":["`LoadCursorIconFromFileMap'::`1'::filt$1"]}

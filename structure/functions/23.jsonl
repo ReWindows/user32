@@ -8,4 +8,5 @@
 {"@id":"OemKeyScan","symbol_ids":["OemKeyScan"]}
 {"@id":"OpenDesktopA","symbol_ids":["OpenDesktopA"]}
 {"@id":"RtlInitLargeUnicodeString","symbol_ids":["RtlInitLargeUnicodeString"]}
+{"@id":"UMDIChildResize","symbol_ids":["UMDIChildResize"]}
 {"@id":"__ClientGetCharsetInfo","symbol_ids":["__ClientGetCharsetInfo"]}

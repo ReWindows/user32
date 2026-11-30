@@ -1,5 +1,6 @@
 {"@id":"#ordinal2657","symbol_ids":["#ordinal2657","NtUserSetProcessMousewheelRoutingMode"]}
 {"@id":"?DeleteMenu@Menus@@YA_NPEAUHMENU__@@II@Z","symbol_ids":["?DeleteMenu@Menus@@YA_NPEAUHMENU__@@II@Z"]}
+{"@id":"?DrawMenu@Menus@@YAXPEAUHDC__@@PEAUtagUMENU@@HH_NPEAUHWND__@@2I3@Z","symbol_ids":["?DrawMenu@Menus@@YAXPEAUHDC__@@PEAUtagUMENU@@HH_NPEAUHWND__@@2I3@Z"]}
 {"@id":"?ECIsAncestorActive@@YAHPEAUtagWND@@@Z","symbol_ids":["?ECIsAncestorActive@@YAHPEAUtagWND@@@Z"]}
 {"@id":"?GetPSBInfo@NonClient@Scrollbar@@YAPEAUtagSBINFO@@PEBUtagWND@@@Z","symbol_ids":["?GetPSBInfo@NonClient@Scrollbar@@YAPEAUtagSBINFO@@PEBUtagWND@@@Z"]}
 {"@id":"?_BeginIfHookedDManipHook@@YAHXZ","symbol_ids":["?_BeginIfHookedDManipHook@@YAHXZ"]}

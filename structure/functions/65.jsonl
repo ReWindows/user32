@@ -11,3 +11,4 @@
 {"@id":"IsThreadMessageQueueAttached","symbol_ids":["IsThreadMessageQueueAttached"]}
 {"@id":"SetScrollRange","symbol_ids":["SetScrollRange"]}
 {"@id":"TouchTargetingRank","symbol_ids":["TouchTargetingRank"]}
+{"@id":"strncmp","symbol_ids":["strncmp"]}

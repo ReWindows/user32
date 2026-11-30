@@ -1,6 +1,7 @@
 {"@id":"?GetCharABCWidthsAorW@@YAXPEAUtagED@@PEAUHDC__@@IIPEAU_ABC@@@Z","symbol_ids":["?GetCharABCWidthsAorW@@YAXPEAUtagED@@PEAUHDC__@@IIPEAU_ABC@@@Z"]}
 {"@id":"?MLInsertText@@YAKPEAUtagED@@PEADKH@Z","symbol_ids":["?MLInsertText@@YAKPEAUtagED@@PEADKH@Z"]}
 {"@id":"Menus::GetSystemMenuPopup","symbol_ids":["Menus::GetSystemMenuPopup"]}
+{"@id":"Menus::MNButtonDown","symbol_ids":["Menus::MNButtonDown"]}
 {"@id":"NtUserSetGestureConfig","symbol_ids":["NtUserSetGestureConfig","SetGestureConfig"]}
 {"@id":"NtUserWindowFromPoint","symbol_ids":["NtUserWindowFromPoint","WindowFromPoint"]}
 {"@id":"SetDlgItemInt","symbol_ids":["SetDlgItemInt"]}

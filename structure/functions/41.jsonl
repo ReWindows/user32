@@ -1,3 +1,4 @@
+{"@id":"?DrawMenuBarTempOld@@YAHPEAUHWND__@@PEAUHDC__@@PEBUtagRECT@@PEAUHMENU__@@PEAUHFONT__@@@Z","symbol_ids":["?DrawMenuBarTempOld@@YAHPEAUHWND__@@PEAUHDC__@@PEBUtagRECT@@PEAUHMENU__@@PEAUHFONT__@@@Z"]}
 {"@id":"?ECNcDestroyHandler@@YAXPEAUtagWND@@PEAUtagED@@@Z","symbol_ids":["?ECNcDestroyHandler@@YAXPEAUtagWND@@PEAUtagED@@@Z"]}
 {"@id":"?ProcessDDEMLInitiate@@YAXPEAUtagCL_INSTANCE_INFO@@PEAUHWND__@@GG@Z","symbol_ids":["?ProcessDDEMLInitiate@@YAXPEAUtagCL_INSTANCE_INFO@@PEAUHWND__@@GG@Z"]}
 {"@id":"?Scale3232@@YAXPEAKPEAEJ1JHHHH1JHHJJ@Z","symbol_ids":["?Scale3232@@YAXPEAKPEAEJ1JHHHH1JHHJJ@Z"]}
@@ -5,7 +6,7 @@
 {"@id":"EnumWindowStationsA","symbol_ids":["EnumWindowStationsA"]}
 {"@id":"IsMenu","symbol_ids":["IsMenu"]}
 {"@id":"Menus::ItemHasMnemonic","symbol_ids":["Menus::ItemHasMnemonic"]}
-{"@id":"Menus::TraceMenuItemMutation","symbol_ids":["Menus::TraceMenuItemMutation"]}
 {"@id":"NtRIMGetDevicePropertiesLockfree","symbol_ids":["NtRIMGetDevicePropertiesLockfree","RIMGetDevicePropertiesLockfree"]}
 {"@id":"UnregisterDeviceNotification$filt$0","symbol_ids":["UnregisterDeviceNotification$filt$0"]}
 {"@id":"WPP_SF_ql","symbol_ids":["WPP_SF_ql"]}
+{"@id":"WPP_SF_qqdd","symbol_ids":["WPP_SF_qqdd"]}

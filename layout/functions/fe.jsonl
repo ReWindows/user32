@@ -1,5 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":671632,"/size":60,"@id":"??_GUserWinPropList@@QEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30684,"/size":44,"@id":"?GetNextFilePtr@@YAPEAEQEAU_FILEINFO@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303664,"/size":1594,"@id":"?RealSystemParametersInfoA@@YAHIIPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":241444,"/size":576,"@id":"?xxxLBDrawLBItem@@YAXPEAUtagLBIV@@HPEAUtagRECT@@HPEAUHBRUSH__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107744,"/size":2576,"@id":"_MonitorFromRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":711376,"/size":60,"@id":"??_GUserWinPropList@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579720,"/size":548,"@id":"?GetItemInfo@Menus@@YA_NPEAUHMENU__@@I_NPEAUtagMENUITEMINFOW@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31432,"/size":44,"@id":"?GetNextFilePtr@@YAPEAEQEAU_FILEINFO@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302528,"/size":1578,"@id":"?RealSystemParametersInfoA@@YAHIIPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549332,"/size":140,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_GE_EssentialsBundle_S@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612920,"/size":88,"@id":"?UAHEnsureThemedMenu@Menus@@YA_NPEAUtagUMENU@@PEAUHWND__@@PEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244120,"/size":576,"@id":"?xxxLBDrawLBItem@@YAXPEAUtagLBIV@@HPEAUtagRECT@@HPEAUHBRUSH__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104816,"/size":2592,"@id":"_MonitorFromRect"}

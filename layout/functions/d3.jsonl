@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":536932,"/size":44,"@id":"??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10996,"/size":44,"@id":"?FixupCallbackPointers@@YAXPEAU_CAPTUREBUF@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":285632,"/size":392,"@id":"?GetCursorHeight@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575952,"/size":240,"@id":"GetMagnificationInputTransformForMonitor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21136,"/size":76,"@id":"OpenWindowStationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":696517,"/size":85,"@id":"_MonitorFromRect$filt$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":694268,"/size":104,"@id":"__GSHandlerCheckCommon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533912,"/size":44,"@id":"??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12420,"/size":44,"@id":"?FixupCallbackPointers@@YAXPEAU_CAPTUREBUF@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279224,"/size":392,"@id":"?GetCursorHeight@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570448,"/size":240,"@id":"GetMagnificationInputTransformForMonitor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22224,"/size":76,"@id":"OpenWindowStationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":735797,"/size":85,"@id":"_MonitorFromRect$filt$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733588,"/size":132,"@id":"__GSHandlerCheckCommon"}

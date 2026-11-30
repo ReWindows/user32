@@ -8,5 +8,6 @@
 {"@id":"GetPointerDevice","symbol_ids":["GetPointerDevice","NtUserGetPointerDevice"]}
 {"@id":"GetUpdateRect","symbol_ids":["GetUpdateRect"]}
 {"@id":"InjectKeyboardInput","symbol_ids":["InjectKeyboardInput","NtUserInjectKeyboardInput"]}
+{"@id":"Menus::ChangeMenuWorker","symbol_ids":["Menus::ChangeMenuWorker"]}
 {"@id":"SetCursor","symbol_ids":["SetCursor","SetCursorStub"]}
 {"@id":"__xxxClientDoScrollMenu","symbol_ids":["__xxxClientDoScrollMenu"]}

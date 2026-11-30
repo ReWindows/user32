@@ -7,6 +7,7 @@
 {"@id":"DrawFrame","symbol_ids":["DrawFrame"]}
 {"@id":"GetWindowContextHelpId","symbol_ids":["GetWindowContextHelpId"]}
 {"@id":"InjectDeviceInput","symbol_ids":["InjectDeviceInput","NtUserInjectDeviceInput"]}
+{"@id":"Menus::RefreshUAHCachedSizes","symbol_ids":["Menus::RefreshUAHCachedSizes"]}
 {"@id":"NtUserSetWindowFeedbackSetting","symbol_ids":["NtUserSetWindowFeedbackSetting","SetWindowFeedbackSetting"]}
-{"@id":"WPP_SF_sqDdqDDq","symbol_ids":["WPP_SF_sqDdqDDq"]}
+{"@id":"__xxxClientMenuBarActivate","symbol_ids":["__xxxClientMenuBarActivate"]}
 {"@id":"`ReadIconGuts'::`1'::filt$1","symbol_ids":["`ReadIconGuts'::`1'::filt$1"]}

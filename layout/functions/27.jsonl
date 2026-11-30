@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":38572,"/size":76,"@id":"?BitmapSize@@YAHJJJPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":486000,"/size":32,"@id":"?DesktopWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470800,"/size":24,"@id":"?ScrollBarWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":647760,"/size":504,"@id":"?TrackThumb@Scrollbar@@YAXPEAUtagWND@@I_K_JPEAUtagSBCALC@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159904,"/size":160,"@id":"CreateWindowInBandEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":656060,"/size":336,"@id":"WPP_SF_qsllllDddddd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39196,"/size":76,"@id":"?BitmapSize@@YAHJJJPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484128,"/size":32,"@id":"?DesktopWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466672,"/size":16,"@id":"?ScrollBarWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":688688,"/size":484,"@id":"?TrackThumb@Scrollbar@@YAXPEAUtagWND@@I_K_JPEAUtagSBCALC@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156448,"/size":160,"@id":"CreateWindowInBandEx"}

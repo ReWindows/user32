@@ -59,6 +59,9 @@ pub struct InputTraceLogging_Pointer { _opaque: [u8; 0] }
 pub struct Menus { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct Menus_MenuTraversal { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_Windows__UI__Composition__IVisual { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -87,6 +90,9 @@ pub struct UserWindowPropMangerClassW { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct WindowServicesCommon { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct gshandler_internal__GsFailureOnError { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_0374aa0a5d1201b2358c6bce99369c58 { _opaque: [u8; 0] }

@@ -1,8 +1,8 @@
 {"@id":"?AppendToWindowsMenu@@YAHPEAUtagWND@@0@Z","symbol_ids":["?AppendToWindowsMenu@@YAHPEAUtagWND@@0@Z"]}
-{"@id":"?CommonOpenWindowStation@@YAPEAUHWINSTA__@@PEBU_UNICODE_STRING@@HK@Z","symbol_ids":["?CommonOpenWindowStation@@YAPEAUHWINSTA__@@PEBU_UNICODE_STRING@@HK@Z","CommonOpenWindowStation"]}
+{"@id":"?CommonOpenWindowStation@@YAPEAUHWINSTA__@@PEBU_UNICODE_STRING@@HK@Z","symbol_ids":["?CommonOpenWindowStation@@YAPEAUHWINSTA__@@PEBU_UNICODE_STRING@@HK@Z"]}
 {"@id":"?GetCurrentProcessName@@YAHPEAGH@Z","symbol_ids":["?GetCurrentProcessName@@YAHPEAGH@Z"]}
 {"@id":"?LocalToGlobalAtom@@YAGG@Z","symbol_ids":["?LocalToGlobalAtom@@YAGG@Z"]}
-{"@id":"?MB_DlgProc@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?MB_DlgProc@@YA_JPEAUHWND__@@I_K_J@Z","MB_DlgProc"]}
+{"@id":"?MB_DlgProc@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?MB_DlgProc@@YA_JPEAUHWND__@@I_K_J@Z"]}
 {"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z","symbol_ids":["?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z","wil::details::ReportUsageToServiceDirect"]}
 {"@id":"Menus::RemoveUAHCacheEntryLocked","symbol_ids":["Menus::RemoveUAHCacheEntryLocked"]}
 {"@id":"NtUserRegisterErrorReportingDialog","symbol_ids":["NtUserRegisterErrorReportingDialog","RegisterErrorReportingDialog"]}

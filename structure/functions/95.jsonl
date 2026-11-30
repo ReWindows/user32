@@ -8,6 +8,7 @@
 {"@id":"?SLMouseToIch@@YAKPEAUtagED@@PEAUHDC__@@PEAUtagPOINT@@@Z","symbol_ids":["?SLMouseToIch@@YAKPEAUtagED@@PEAUHDC__@@PEAUtagPOINT@@@Z"]}
 {"@id":"CheckDlgButton","symbol_ids":["CheckDlgButton"]}
 {"@id":"GetHimetricScaleFactorFromPixelLocation$filt$0","symbol_ids":["GetHimetricScaleFactorFromPixelLocation$filt$0"]}
+{"@id":"Menus::MenuFontCharWidth","symbol_ids":["Menus::MenuFontCharWidth"]}
 {"@id":"WppCleanupUm","symbol_ids":["WppCleanupUm"]}
 {"@id":"__fnINPAINTCLIPBRD","symbol_ids":["__fnINPAINTCLIPBRD"]}
 {"@id":"__xxxClientEndScroll","symbol_ids":["__xxxClientEndScroll"]}

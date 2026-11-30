@@ -1,6 +1,7 @@
 {"@id":"#ordinal2533","symbol_ids":["#ordinal2533","NtUserCanCurrentThreadChangeForeground"]}
 {"@id":"??_U_SHAREDPROP@@SAPEAX_K@Z","symbol_ids":["??_U_SHAREDPROP@@SAPEAX_K@Z"]}
 {"@id":"?AddModuleReference@WindowServicesCommon@@YA_NP6AXPEAUHWND__@@@Z@Z","symbol_ids":["?AddModuleReference@WindowServicesCommon@@YA_NP6AXPEAUHWND__@@@Z@Z"]}
+{"@id":"?ArmAutoDismissTimer@Menus@@YAXPEAUtagUPOPUPMENU@@PEAUtagUMENUSTATE@@@Z","symbol_ids":["?ArmAutoDismissTimer@Menus@@YAXPEAUtagUPOPUPMENU@@PEAUtagUMENUSTATE@@@Z"]}
 {"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UserModeMenus@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UserModeMenus@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?MLStripCrCrLf@@YAXPEAUtagED@@@Z","symbol_ids":["?MLStripCrCrLf@@YAXPEAUtagED@@@Z"]}
 {"@id":"?ScrollBarWndProcA@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?ScrollBarWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"]}

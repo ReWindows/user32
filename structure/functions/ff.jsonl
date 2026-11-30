@@ -1,6 +1,5 @@
 {"@id":"#ordinal2715","symbol_ids":["#ordinal2715","NtUserLogicalToPhysicalDpiPointForWindow"]}
 {"@id":"?LBPage@@YAHPEAUtagLBIV@@HH@Z","symbol_ids":["?LBPage@@YAHPEAUtagLBIV@@HH@Z"]}
-{"@id":"?TrackPopupMenuOld@@YAHPEAUHMENU__@@IHHHPEAUHWND__@@PEBUtagRECT@@@Z","symbol_ids":["?TrackPopupMenuOld@@YAHPEAUHMENU__@@IHHHPEAUHWND__@@PEBUtagRECT@@@Z"]}
 {"@id":"?_MonitorFromWindowInternal@@YAPEAUtagMONITOR@@PEAUtagWND@@KH@Z","symbol_ids":["?_MonitorFromWindowInternal@@YAPEAUtagMONITOR@@PEAUtagWND@@KH@Z"]}
 {"@id":"CallWin32uFunction<int __cdecl(void *,unsigned long),&`SetJobUILimits'::`2'::exportName,void *,unsigned long>","symbol_ids":["CallWin32uFunction<int __cdecl(void *,unsigned long),&`SetJobUILimits'::`2'::exportName,void *,unsigned long>"]}
 {"@id":"EnableMouseInPointer","symbol_ids":["EnableMouseInPointer","NtUserEnableMouseInPointer"]}
