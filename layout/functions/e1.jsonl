@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":566740,"/size":144,"@id":"?StringCbCatNW@@YAJPEAG_KPEBG1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566980,"/size":144,"@id":"?StringCbCatNW@@YAJPEAG_KPEBG1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10296,"/size":141,"@id":"?_ClientEventCallback@@YAKPEAUtagCL_INSTANCE_INFO@@PEAUtagEVENT_PACKET@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442512,"/size":104,"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442752,"/size":104,"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66772,"/size":564,"@id":"CreateWindowInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155984,"/size":128,"@id":"FillRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551936,"/size":32,"@id":"IMPGetIMEA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552176,"/size":32,"@id":"IMPGetIMEA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191408,"/size":16,"@id":"NtUserTrackMouseEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200525,"/size":75,"@id":"_MonitorFromPoint$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200717,"/size":75,"@id":"_MonitorFromPoint$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192450,"/size":139,"@id":"__imp_load_WinStationGetLoggedOnCount"}

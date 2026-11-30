@@ -1,9 +1,9 @@
-{"/rva":341836,"/size":720,"/vaddr":6442792780,"@id":"?GetDialogDpiScaledSize@@YAHPEAUtagWND@@IPEAUtagSIZE@@@Z"}
-{"/rva":565544,"/size":56,"/vaddr":6443016488,"@id":"?InternalRelease@?$ComPtr@UIVisualInternal@Internal@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":376376,"/size":1900,"/vaddr":6442827320,"@id":"?MLBuildchLines@@YAXPEAUtagED@@KHHPEAJ1@Z"}
+{"/rva":342076,"/size":720,"/vaddr":6442793020,"@id":"?GetDialogDpiScaledSize@@YAHPEAUtagWND@@IPEAUtagSIZE@@@Z"}
+{"/rva":565784,"/size":56,"/vaddr":6443016728,"@id":"?InternalRelease@?$ComPtr@UIVisualInternal@Internal@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":376616,"/size":1900,"/vaddr":6442827560,"@id":"?MLBuildchLines@@YAXPEAUtagED@@KHHPEAJ1@Z"}
 {"/rva":104600,"/size":120,"/vaddr":6442555544,"@id":"?SetThreadDpiAwarenessContextFromWindow@@YAKPEAUHWND__@@@Z"}
 {"/rva":762576,"/size":0,"/vaddr":6443213520,"@id":"?pdiLocal@@3PEAUtagDESKTOPINFO@@EA"}
-{"/rva":213808,"/size":214,"/vaddr":6442664752,"@id":"GetScrollRange"}
+{"/rva":214000,"/size":214,"/vaddr":6442664944,"@id":"GetScrollRange"}
 {"/rva":178496,"/size":64,"/vaddr":6442629440,"@id":"LoadRemoteFonts"}
 {"/rva":152384,"/size":144,"/vaddr":6442603328,"@id":"MsgWaitForMultipleObjects"}
 {"/rva":188912,"/size":16,"/vaddr":6442639856,"@id":"NtUserIsNonClientDpiScalingEnabled"}
@@ -11,7 +11,7 @@
 {"/rva":191136,"/size":0,"/vaddr":6442642080,"@id":"NtUserShellHandwritingDelegateInput"}
 {"/rva":191296,"/size":0,"/vaddr":6442642240,"@id":"NtUserShowWindowAsync"}
 {"/rva":168944,"/size":112,"/vaddr":6442619888,"@id":"ShutdownBlockReasonCreate"}
-{"/rva":621704,"/size":0,"/vaddr":6443072648,"@id":"__imp_NtUserModifyWindowTouchCapability"}
-{"/rva":621912,"/size":0,"/vaddr":6443072856,"@id":"__imp_NtUserRegisterWindowMessage"}
-{"/rva":618856,"/size":0,"/vaddr":6443069800,"@id":"__imp_OutputDebugStringW"}
+{"/rva":621688,"/size":0,"/vaddr":6443072632,"@id":"__imp_NtUserModifyWindowTouchCapability"}
+{"/rva":621896,"/size":0,"/vaddr":6443072840,"@id":"__imp_NtUserRegisterWindowMessage"}
+{"/rva":618840,"/size":0,"/vaddr":6443069784,"@id":"__imp_OutputDebugStringW"}
 {"/rva":798840,"/size":0,"/vaddr":6443249784,"@id":"api-ms-win-power-setting-l1-1-0_NULL_THUNK_DATA_DLA"}

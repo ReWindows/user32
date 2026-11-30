@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":176576,"/size":80,"@id":"#ordinal2565"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197420,"/size":256,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx15@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64536,"/size":40,"@id":"?GetCursorBitCount@@YAGU_FILEINFO@@IPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":461492,"/size":172,"@id":"?LB_CreateLBLine@@YAXPEAU_WIN32_FIND_DATAW@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461732,"/size":172,"@id":"?LB_CreateLBLine@@YAXPEAU_WIN32_FIND_DATAW@@PEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20132,"/size":458,"@id":"?LoadICSLibrary@@YAPEAUHINSTANCE__@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401172,"/size":420,"@id":"?SLIchToLeftXPos@@YAHPEAUtagED@@PEAUHDC__@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512448,"/size":128,"@id":"EnterReaderModeHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401412,"/size":420,"@id":"?SLIchToLeftXPos@@YAHPEAUtagED@@PEAUHDC__@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512688,"/size":128,"@id":"EnterReaderModeHelper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187472,"/size":16,"@id":"GetDesktopID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13520,"/size":32,"@id":"VkKeyScanExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192154,"/size":139,"@id":"__imp_load_I_ScUnregisterDeviceNotification"}

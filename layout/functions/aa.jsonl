@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":190848,"/size":16,"@id":"#ordinal2595"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424488,"/size":32,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424728,"/size":32,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133892,"/size":163,"@id":"?GrowMem@@YAHPEAUtagLBIV@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407148,"/size":144,"@id":"?SLSetSelection@@YAXPEAUtagED@@KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407388,"/size":144,"@id":"?SLSetSelection@@YAXPEAUtagED@@KK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95792,"/size":1125,"@id":"?SendMessageWorker@@YA_JPEAUtagWND@@I_K_JH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188336,"/size":16,"@id":"GetUserObjectInformationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572992,"/size":32,"@id":"RegisterGhostWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573232,"/size":32,"@id":"RegisterGhostWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171808,"/size":192,"@id":"__fnOUTSTRING"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191907,"/size":18,"@id":"__imp_load_PowerSettingUnregisterNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199411,"/size":12,"@id":"memcpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199603,"/size":12,"@id":"memcpy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194872,"/size":252,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}

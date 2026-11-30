@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":175184,"/size":93,"@id":"?ExitWindowsWorker@@YAHIH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465676,"/size":132,"@id":"?LBCalcVarITopScrollAmt@@YAHPEAUtagLBIV@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384260,"/size":344,"@id":"?MLEnsureCaretVisible@@YAHPEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":392408,"/size":1736,"@id":"?MLScroll@@YAJPEAUtagED@@HHHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465916,"/size":132,"@id":"?LBCalcVarITopScrollAmt@@YAHPEAUtagLBIV@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384500,"/size":344,"@id":"?MLEnsureCaretVisible@@YAHPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":392648,"/size":1736,"@id":"?MLScroll@@YAJPEAUtagED@@HHHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49812,"/size":80,"@id":"?TryGetDwordIFEO@@YAHPEBGPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172000,"/size":160,"@id":"CreateWindowInBand"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143616,"/size":44,"@id":"DrawTextExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189184,"/size":16,"@id":"MenuItemFromPoint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152640,"/size":304,"@id":"SendMessageTimeoutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606996,"/size":52,"@id":"_GetParent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579456,"/size":96,"@id":"__fnHkINLPKBDLLHOOKSTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607236,"/size":52,"@id":"_GetParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579696,"/size":96,"@id":"__fnHkINLPKBDLLHOOKSTRUCT"}

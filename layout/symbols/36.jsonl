@@ -1,8 +1,8 @@
 {"/rva":187024,"/size":0,"/vaddr":6442637968,"@id":"#ordinal2615"}
-{"/rva":321544,"/size":112,"/vaddr":6442772488,"@id":"?CBNcCreateHandler@@YAJPEAUtagCBox@@PEAUtagWND@@@Z"}
-{"/rva":449208,"/size":72,"/vaddr":6442900152,"@id":"?LBTermDC@@YAXPEAUtagLBIV@@@Z"}
-{"/rva":434380,"/size":268,"/vaddr":6442885324,"@id":"?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z"}
-{"/rva":530576,"/size":144,"/vaddr":6442981520,"@id":"?TSFRangeFromEvent@@YAKKW4TSFLocality@@@Z"}
+{"/rva":321784,"/size":112,"/vaddr":6442772728,"@id":"?CBNcCreateHandler@@YAJPEAUtagCBox@@PEAUtagWND@@@Z"}
+{"/rva":449448,"/size":72,"/vaddr":6442900392,"@id":"?LBTermDC@@YAXPEAUtagLBIV@@@Z"}
+{"/rva":434620,"/size":268,"/vaddr":6442885564,"@id":"?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z"}
+{"/rva":530816,"/size":144,"/vaddr":6442981760,"@id":"?TSFRangeFromEvent@@YAKKW4TSFLocality@@@Z"}
 {"/rva":135324,"/size":0,"/vaddr":6442586268,"@id":"?xxxLBoxDoDeleteItems@@YAXPEAUtagLBIV@@@Z"}
 {"/rva":21344,"/size":64,"/vaddr":6442472288,"@id":"GetPrimaryMonitorWorkRect"}
 {"/rva":160752,"/size":112,"/vaddr":6442611696,"@id":"GetShellWindow"}
@@ -14,7 +14,7 @@
 {"/rva":649592,"/size":0,"/vaddr":6443100536,"@id":"_TraceLoggingMetadata"}
 {"/rva":172192,"/size":112,"/vaddr":6442623136,"@id":"__fnSHELLWINDOWMANAGEMENTCALLOUT"}
 {"/rva":798720,"/size":0,"/vaddr":6443249664,"@id":"__imp_AlphaBlend"}
-{"/rva":618152,"/size":0,"/vaddr":6443069096,"@id":"__imp_GetTextCharacterExtra"}
-{"/rva":626704,"/size":0,"/vaddr":6443077648,"@id":"__imp_NtUserAttachThreadInput"}
-{"/rva":621496,"/size":0,"/vaddr":6443072440,"@id":"__imp_NtUserEvent"}
-{"/procedure_size":21,"/rva":200870,"/size":21,"/vaddr":6442651814,"@id":"`SmartStretchDIBits'::`1'::filt$0"}
+{"/rva":618136,"/size":0,"/vaddr":6443069080,"@id":"__imp_GetTextCharacterExtra"}
+{"/rva":626688,"/size":0,"/vaddr":6443077632,"@id":"__imp_NtUserAttachThreadInput"}
+{"/rva":621480,"/size":0,"/vaddr":6443072424,"@id":"__imp_NtUserEvent"}
+{"/procedure_size":21,"/rva":201062,"/size":21,"/vaddr":6442652006,"@id":"`SmartStretchDIBits'::`1'::filt$0"}

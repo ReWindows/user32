@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":300960,"/size":16,"@id":"?Call@CMouseHook@@UEAA_JH_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364064,"/size":144,"@id":"?ECMergeUndoInsertInfo@@YAXPEAUtagUNDO@@KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607268,"/size":84,"@id":"?EnumPwndDlgChildProc@@YAHPEAUtagWND@@_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":587232,"/size":96,"@id":"AppendMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301200,"/size":16,"@id":"?Call@CMouseHook@@UEAA_JH_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364304,"/size":144,"@id":"?ECMergeUndoInsertInfo@@YAXPEAUtagUNDO@@KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607508,"/size":84,"@id":"?EnumPwndDlgChildProc@@YAHPEAUtagWND@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587472,"/size":96,"@id":"AppendMenuA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15888,"/size":32,"@id":"DestroyCaret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212144,"/size":96,"@id":"GetPointerPenInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212336,"/size":96,"@id":"GetPointerPenInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188688,"/size":16,"@id":"InitializeTouchInjection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11616,"/size":112,"@id":"__fnINOUTLPSCROLLINFO"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192712,"/size":139,"@id":"__imp_load_EdpCanCallerAccessWin32Clipboard"}

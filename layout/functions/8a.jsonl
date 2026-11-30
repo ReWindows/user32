@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":295968,"/size":132,"@id":"??$Write@U?$_tlgWrapSz@D@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@D@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485728,"/size":448,"@id":"CheckMenuRadioItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296208,"/size":132,"@id":"??$Write@U?$_tlgWrapSz@D@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@D@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485968,"/size":448,"@id":"CheckMenuRadioItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19184,"/size":224,"@id":"CsrBroadcastSystemMessageExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176960,"/size":32,"@id":"GetMessagePos"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9596,"/size":180,"@id":"RtlMBMessageWParamCharToWCS"}
