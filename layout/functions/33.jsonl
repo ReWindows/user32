@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":66032,"/size":16,"@id":"GetForegroundWindow#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19008,"/size":96,"@id":"GetMenuDefaultItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35584,"/size":112,"@id":"SetWindowArrangement"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8896,"/size":64,"@id":"__delayLoadHelper2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69248,"/size":32,"@id":"__imp_load_UnregisterClassA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":634048,"/size":488,"@id":"AddPathEllipsis"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428824,"/size":48,"@id":"EcImeGetDocFeedMin"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165424,"/size":64,"@id":"GetMenuDefaultItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101300,"/size":412,"@id":"ImeSystemHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177312,"/size":64,"@id":"__delayLoadHelper2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188640,"/size":76,"@id":"xxxMNCanClose"}

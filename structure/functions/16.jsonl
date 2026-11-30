@@ -1,3 +1,5 @@
-{"@id":"GetCursor#1","symbol_ids":["GetCursor"]}
-{"@id":"GetWindowDisplayAffinity#1","symbol_ids":["GetWindowDisplayAffinity"]}
-{"@id":"__imp_load_SetWindowRgn","symbol_ids":["__imp_load_SetWindowRgn"]}
+{"@id":"CallWindowProcAorW","symbol_ids":["CallWindowProcAorW"]}
+{"@id":"CvtDec","symbol_ids":["CvtDec"]}
+{"@id":"GetWindowWorker","symbol_ids":["GetWindowWorker"]}
+{"@id":"PowerSuspendResumeCallback","symbol_ids":["PowerSuspendResumeCallback"]}
+{"@id":"__fnHkINLPMSLLHOOKSTRUCT","symbol_ids":["__fnHkINLPMSLLHOOKSTRUCT"]}

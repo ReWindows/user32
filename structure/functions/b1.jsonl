@@ -1,4 +1,8 @@
-{"@id":"GetDC#1","symbol_ids":["GetDC"]}
-{"@id":"GetUpdateRect#1","symbol_ids":["GetUpdateRect"]}
-{"@id":"InvalidateRect","symbol_ids":["InvalidateRect","InvalidateRect_Forwarder"]}
-{"@id":"RIMOnTimerNotification#1","symbol_ids":["RIMOnTimerNotification"]}
+{"@id":"CharNextA","symbol_ids":["CharNextA","CharNextAStub"]}
+{"@id":"CopyBitmap","symbol_ids":["CopyBitmap"]}
+{"@id":"InvalidateRect","symbol_ids":["InvalidateRect","NtUserInvalidateRect"]}
+{"@id":"SLChangeSelection","symbol_ids":["SLChangeSelection"]}
+{"@id":"SLSetFocus","symbol_ids":["SLSetFocus"]}
+{"@id":"VersionRegisterClass","symbol_ids":["VersionRegisterClass"]}
+{"@id":"WCSToMBEx","symbol_ids":["WCSToMBEx"]}
+{"@id":"__fnINSTRING","symbol_ids":["__fnINSTRING"]}

@@ -1,5 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":59616,"/size":16,"@id":"OpenClipboard#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44528,"/size":80,"@id":"RegisterTouchHitTestingWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69968,"/size":32,"@id":"__imp_load_GetClassWord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68256,"/size":32,"@id":"__imp_load_GetTitleBarInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77120,"/size":32,"@id":"__imp_load_InjectDeviceInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175344,"/size":46,"@id":"DeviceNotificationCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426788,"/size":208,"@id":"ECSetPasswordChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21604,"/size":884,"@id":"LoadAniIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572816,"/size":1136,"@id":"ReaderWndProc"}

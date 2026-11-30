@@ -1,3 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16432,"/size":64,"@id":"GetAsyncKeyState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33536,"/size":64,"@id":"IsWindowEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50896,"/size":32,"@id":"__imp_load_MessageBoxA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422888,"/size":184,"@id":"ECImmSetCompositionFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406688,"/size":192,"@id":"EndTask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149536,"/size":240,"@id":"GetAsyncKeyState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66000,"/size":96,"@id":"IsWindowEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450536,"/size":308,"@id":"NextWordCallBack"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213296,"/size":16,"@id":"NtUserQuerySendMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214304,"/size":16,"@id":"NtUserSetWindowPlacement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76792,"/size":56,"@id":"_EndUserApiHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499140,"/size":1036,"@id":"xxxLBInsertItem"}

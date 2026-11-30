@@ -1,4 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":70560,"/size":16,"@id":"GetClassNameA#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56448,"/size":16,"@id":"GetMenuItemCount#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58720,"/size":16,"@id":"InSendMessageEx#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72720,"/size":32,"@id":"__imp_load_LoadCursorA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125248,"/size":624,"@id":"CalcWakeMask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190480,"/size":36,"@id":"DefFrameProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517088,"/size":240,"@id":"DlgDirListA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480924,"/size":260,"@id":"SLPaint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194028,"/size":212,"@id":"SendMessageTimeoutWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48328,"/size":136,"@id":"StringCchPrintfW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164160,"/size":96,"@id":"__fnINOUTLPRECT"}

@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29392,"/size":112,"@id":"AdjustWindowRectEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29568,"/size":96,"@id":"AnimateWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47024,"/size":64,"@id":"RemoveInjectionDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48592,"/size":16,"@id":"SetLastError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62752,"/size":128,"@id":"__tailMerge_ext_ms_win_ntuser_rectangle_ext_l1_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95680,"/size":96,"@id":"AdjustWindowRectEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589248,"/size":3264,"@id":"AnimateWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178188,"/size":100,"@id":"ExitWindowsWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355324,"/size":356,"@id":"ForwardGestureMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154896,"/size":96,"@id":"__fnINOUTLPPOINT5"}

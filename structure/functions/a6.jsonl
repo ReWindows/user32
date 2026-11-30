@@ -1,4 +1,5 @@
-{"@id":"GetWindowLongA#1","symbol_ids":["GetWindowLongA"]}
-{"@id":"SetUserObjectSecurity#1","symbol_ids":["SetUserObjectSecurity"]}
-{"@id":"__imp_load_GetTouchInputInfo","symbol_ids":["__imp_load_GetTouchInputInfo"]}
-{"@id":"__imp_load_ShowScrollBar","symbol_ids":["__imp_load_ShowScrollBar"]}
+{"@id":"#ordinal2526","symbol_ids":["#ordinal2526","InternalEnumThreadWindows"]}
+{"@id":"#ordinal2574","symbol_ids":["#ordinal2574","IsShellManagedWindow"]}
+{"@id":"GetClientKeyboardType","symbol_ids":["GetClientKeyboardType"]}
+{"@id":"MonitorDpiFromDpiAwarenessContext","symbol_ids":["MonitorDpiFromDpiAwarenessContext"]}
+{"@id":"xxxCBSetFontHandler","symbol_ids":["xxxCBSetFontHandler"]}

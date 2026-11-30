@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":76624,"/size":16,"@id":"RIMOnPnpNotification#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50400,"/size":16,"@id":"SetDlgItemTextA#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76496,"/size":32,"@id":"__imp_load_RIMAreSiblingDevices"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57040,"/size":32,"@id":"__imp_load_SetMenuDefaultItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59104,"/size":128,"@id":"__tailMerge_ext_ms_win_ntuser_misc_l1_5_1_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73088,"/size":128,"@id":"__tailMerge_ext_ms_win_rtcore_ntuser_dc_access_l1_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182000,"/size":32,"@id":"#ordinal2564"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490224,"/size":304,"@id":"DdeGetData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112384,"/size":436,"@id":"DdeNameService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416832,"/size":608,"@id":"GetDpiScaledSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607712,"/size":32,"@id":"IsValidDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214032,"/size":16,"@id":"NtUserSetLayeredWindowAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407760,"/size":48,"@id":"PSMTextOut"}

@@ -1,7 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":49888,"/size":16,"@id":"DialogBoxParamA#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24560,"/size":112,"@id":"GetMenuBarInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32336,"/size":80,"@id":"GetWindowDisplayAffinity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38272,"/size":80,"@id":"GetWindowLongW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11488,"/size":80,"@id":"IsDlgButtonChecked"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56080,"/size":32,"@id":"__imp_load_CreateMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64416,"/size":32,"@id":"__imp_load_DefWindowProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209280,"/size":96,"@id":"#ordinal1553"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211968,"/size":16,"@id":"GetMenuBarInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212496,"/size":16,"@id":"GetWindowDisplayAffinity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68080,"/size":624,"@id":"GetWindowLongW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117204,"/size":380,"@id":"HasExtension"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417440,"/size":48,"@id":"IsDlgButtonChecked"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557488,"/size":48,"@id":"MessageBoxExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57756,"/size":316,"@id":"ParseDpiAwareElement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16960,"/size":544,"@id":"PrivateEnumProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612784,"/size":32,"@id":"__ClientDeliverUserApc"}

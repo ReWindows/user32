@@ -1,6 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":75728,"/size":16,"@id":"EvaluateProximityToRect#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72192,"/size":16,"@id":"GetUserObjectInformationW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9232,"/size":64,"@id":"HideCaret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21680,"/size":112,"@id":"PostMessageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34464,"/size":80,"@id":"RegisterWindowArrangementCallout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71312,"/size":128,"@id":"__tailMerge_ext_ms_win_ntuser_windowstation_l1_1_1_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502440,"/size":112,"@id":"CItemInWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194480,"/size":208,"@id":"ChangeDisplaySettingsExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541424,"/size":160,"@id":"ChangeMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165712,"/size":32,"@id":"HideCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504696,"/size":148,"@id":"LBoxGetSelItems"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213328,"/size":16,"@id":"NtUserRedrawWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214160,"/size":16,"@id":"NtUserSetProcessWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167696,"/size":184,"@id":"PostMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42800,"/size":80,"@id":"ValidateDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199152,"/size":60,"@id":"__xxxClientEnableMMCSS"}

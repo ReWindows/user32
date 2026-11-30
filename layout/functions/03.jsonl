@@ -1,2 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17280,"/size":112,"@id":"RegisterHotKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77264,"/size":32,"@id":"__imp_load_InjectPointerInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95376,"/size":304,"@id":"GetDpiForSystem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601872,"/size":32,"@id":"IMPSetIMEW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358268,"/size":308,"@id":"MenuWndProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105220,"/size":172,"@id":"RegisterService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353312,"/size":464,"@id":"Scale48"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642008,"/size":256,"@id":"_HasCaptionIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210220,"/size":28,"@id":"__report_rangecheckfailure"}

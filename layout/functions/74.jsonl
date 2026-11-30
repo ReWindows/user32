@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":68096,"/size":16,"@id":"CallNextHookEx#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28512,"/size":64,"@id":"IsRectEmpty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67328,"/size":16,"@id":"SetProcessDefaultLayout#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29008,"/size":96,"@id":"UnionRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77644,"/size":34,"@id":"__DllMainCRTStartup$filt$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53440,"/size":32,"@id":"__imp_load_LoadIconW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71632,"/size":32,"@id":"__imp_load_OpenInputDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75968,"/size":128,"@id":"__tailMerge_ext_ms_win_ntuser_rim_l1_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605600,"/size":96,"@id":"GetProgmanWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144752,"/size":48,"@id":"IsRectEmpty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553224,"/size":232,"@id":"MB_FindDlgTemplateSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484208,"/size":220,"@id":"MLSetHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155760,"/size":208,"@id":"UnionRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419464,"/size":140,"@id":"_PrevControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207232,"/size":160,"@id":"fnHkINLPCWPRETSTRUCTA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500752,"/size":152,"@id":"xxxLBShowHideScrollBars"}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":50352,"/size":16,"@id":"GetDlgItemInt#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27936,"/size":64,"@id":"TrackMouseEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64752,"/size":32,"@id":"__imp_load_AnimateWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66672,"/size":32,"@id":"__imp_load_GetWindowRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532340,"/size":56,"@id":"ByteOutsetRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545216,"/size":280,"@id":"MonitorConv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157368,"/size":40,"@id":"SP_Reverse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78800,"/size":512,"@id":"_MonitorFromRect"}

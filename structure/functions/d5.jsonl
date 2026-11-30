@@ -1,7 +1,5 @@
-{"@id":"GetQueueStatus#1","symbol_ids":["GetQueueStatus"]}
-{"@id":"IsCheckDlgButtonPresent","symbol_ids":["IsCheckDlgButtonPresent","IsCreateDialogIndirectParamAPresent","IsCreateDialogIndirectParamWPresent","IsCreateDialogParamAPresent","IsCreateDialogParamWPresent","IsDialogBoxIndirectParamAPresent","IsDialogBoxIndirectParamWPresent","IsDialogBoxParamAPresent","IsDialogBoxParamWPresent","IsEndDialogPresent","IsGetDlgCtrlIDPresent","IsGetDlgItemPresent","IsGetDlgItemTextWPresent","IsIsDlgButtonCheckedPresent","IsMessageBoxAPresent","IsMessageBoxIndirectAPresent","IsMessageBoxIndirectWPresent","IsMessageBoxWPresent","IsSendDlgItemMessageAPresent","IsSendDlgItemMessageWPresent","IsSetDlgItemTextAPresent","IsSetDlgItemTextWPresent"]}
-{"@id":"IsDestroyCursorPresent","symbol_ids":["IsDestroyCursorPresent","IsGetClipCursorPresent","IsGetCursorInfoPresent","IsGetCursorPresent","IsInternalClipCursorPresent","IsLoadCursorAPresent","IsLoadCursorWPresent","IsSetCursorPresent","IsShowCursorPresent"]}
-{"@id":"WindowFromDC#1","symbol_ids":["WindowFromDC"]}
-{"@id":"__DllMainCRTStartup","symbol_ids":["__DllMainCRTStartup"]}
-{"@id":"__imp_load_DrawFocusRect","symbol_ids":["__imp_load_DrawFocusRect"]}
-{"@id":"__imp_load_ReleaseDC","symbol_ids":["__imp_load_ReleaseDC"]}
+{"@id":"#ordinal2584","symbol_ids":["#ordinal2584","EnableModernAppWindowKeyboardIntercept"]}
+{"@id":"DT_GetExtentMinusPrefixes","symbol_ids":["DT_GetExtentMinusPrefixes"]}
+{"@id":"MonitorLink","symbol_ids":["MonitorLink"]}
+{"@id":"RealEnableScrollBar","symbol_ids":["RealEnableScrollBar"]}
+{"@id":"xxxStaticPaint","symbol_ids":["xxxStaticPaint"]}
