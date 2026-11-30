@@ -1,6 +1,8 @@
-{"@id":"#ordinal2636","symbol_ids":["#ordinal2636","GetCurrentDpiInfoForWindow_Forwarder"]}
-{"@id":"GetAwarenessFromDpiAwarenessContext","symbol_ids":["GetAwarenessFromDpiAwarenessContext","GetAwarenessFromDpiAwarenessContext_Forwarder"]}
-{"@id":"IsGetDpiForMonitorInternalPresent","symbol_ids":["IsGetDpiForMonitorInternalPresent","IsGetProcessDpiAwarenessInternalPresent","IsIsProcessDPIAwarePresent","IsSetProcessDPIAwarePresent","IsSetProcessDpiAwarenessInternalPresent"]}
-{"@id":"IsInitializeGenericHidInjectionPresent","symbol_ids":["IsInitializeGenericHidInjectionPresent","IsInitializePointerDeviceInjectionExPresent","IsInjectGenericHidInputPresent"]}
-{"@id":"__imp_load_EnumDisplaySettingsExW","symbol_ids":["__imp_load_EnumDisplaySettingsExW"]}
-{"@id":"__imp_load_RIMAddInputObserver","symbol_ids":["__imp_load_RIMAddInputObserver"]}
+{"@id":"#ordinal2636","symbol_ids":["#ordinal2636","GetCurrentDpiInfoForWindow"]}
+{"@id":"#ordinal2716","symbol_ids":["#ordinal2716","NtUserPhysicalToLogicalDpiPointForWindow"]}
+{"@id":"?DesktopWndProcA@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?DesktopWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"]}
+{"@id":"?LBGetItemRect@@YAHPEAUtagLBIV@@HPEAUtagRECT@@@Z","symbol_ids":["?LBGetItemRect@@YAHPEAUtagLBIV@@HPEAUtagRECT@@@Z"]}
+{"@id":"?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z","symbol_ids":["?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"]}
+{"@id":"?Scale424@@YAXPEAKPEAEJHHHH1JHHJ@Z","symbol_ids":["?Scale424@@YAXPEAKPEAEJHHHH1JHHJ@Z"]}
+{"@id":"GetAwarenessFromDpiAwarenessContext","symbol_ids":["GetAwarenessFromDpiAwarenessContext"]}
+{"@id":"memcmp","symbol_ids":["memcmp"]}
