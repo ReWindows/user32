@@ -10,7 +10,7 @@
 {"/rva":625096,"/size":0,"/vaddr":6443076040,"@id":"Feature_Backport_ScrollbarApiCallsOnServerWindows__private_requiresFeatures"}
 {"/procedure_size":221,"/rva":118112,"/size":221,"/vaddr":6442569056,"@id":"ImeBroadCastMsg"}
 {"/rva":194560,"/size":16,"/vaddr":6442645504,"@id":"RegisterBSDRWindow"}
-{"/rva":203716,"/size":224,"/vaddr":6442654660,"@id":"WPP_SF_qsls"}
+{"/rva":203780,"/size":224,"/vaddr":6442654724,"@id":"WPP_SF_qsls"}
 {"/rva":627488,"/size":0,"/vaddr":6443078432,"@id":"__imp_DisableThreadLibraryCalls"}
 {"/rva":626568,"/size":0,"/vaddr":6443077512,"@id":"__imp_GetWindowExtEx"}
 {"/rva":627288,"/size":0,"/vaddr":6443078232,"@id":"__imp_GlobalFlags"}

@@ -11,7 +11,7 @@
 {"/procedure_size":21,"/rva":222601,"/size":21,"/vaddr":6442673545,"@id":"GetHimetricScaleFactorFromPixelLocation$filt$0"}
 {"/rva":192992,"/size":16,"/vaddr":6442643936,"@id":"NtUserGetThreadDesktop"}
 {"/rva":194320,"/size":16,"/vaddr":6442645264,"@id":"RIMGetSourceProcessId"}
-{"/rva":201792,"/size":96,"/vaddr":6442652736,"@id":"WppCleanupUm"}
+{"/rva":201852,"/size":100,"/vaddr":6442652796,"@id":"WppCleanupUm"}
 {"/rva":592864,"/size":224,"/vaddr":6443043808,"@id":"__fnINPAINTCLIPBRD"}
 {"/rva":632856,"/size":0,"/vaddr":6443083800,"@id":"__imp_NtUserSendInput"}
 {"/rva":631824,"/size":0,"/vaddr":6443082768,"@id":"__imp_NtUserSetMenu"}

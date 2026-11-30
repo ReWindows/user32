@@ -17,6 +17,6 @@
 {"/rva":16368,"/size":80,"/vaddr":6442467312,"@id":"SetScrollPos"}
 {"/rva":195888,"/size":16,"/vaddr":6442646832,"@id":"ShellHandwritingDelegateInput"}
 {"/rva":349936,"/size":192,"/vaddr":6442800880,"@id":"UnpackDDElParam"}
-{"/rva":727256,"/size":0,"/vaddr":6443178200,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-0"}
+{"/rva":727272,"/size":0,"/vaddr":6443178216,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-0"}
 {"/rva":631704,"/size":0,"/vaddr":6443082648,"@id":"__imp_NtUserGetIconInfo"}
 {"/rva":811112,"/size":0,"/vaddr":6443262056,"@id":"__imp_PowerWriteDCValueIndex"}

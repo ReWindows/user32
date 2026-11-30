@@ -11,9 +11,9 @@
 {"/procedure_size":295,"/rva":151552,"/size":295,"/vaddr":6442602496,"@id":"DT_GetExtentMinusPrefixes"}
 {"/rva":194864,"/size":16,"/vaddr":6442645808,"@id":"NtUserSendEventMessage"}
 {"/rva":196192,"/size":0,"/vaddr":6442647136,"@id":"NtUserUndelegateInput"}
-{"/rva":201444,"/size":112,"/vaddr":6442652388,"@id":"WPP_SF_dddd"}
-{"/rva":695256,"/size":0,"/vaddr":6443146200,"@id":"__DELAY_IMPORT_DESCRIPTOR_wtdccm_dll"}
+{"/rva":201504,"/size":112,"/vaddr":6442652448,"@id":"WPP_SF_dddd"}
+{"/rva":695272,"/size":0,"/vaddr":6443146216,"@id":"__DELAY_IMPORT_DESCRIPTOR_wtdccm_dll"}
 {"/rva":629296,"/size":0,"/vaddr":6443080240,"@id":"__imp_RtlGetActiveConsoleId"}
 {"/rva":625824,"/size":0,"/vaddr":6443076768,"@id":"__imp_SelectObject"}
 {"/rva":626024,"/size":0,"/vaddr":6443076968,"@id":"__imp_TextOutA"}
-{"/rva":695328,"/size":0,"/vaddr":6443146272,"@id":"MSIMG32_NULL_THUNK_DATA_DLN"}
+{"/rva":695344,"/size":0,"/vaddr":6443146288,"@id":"MSIMG32_NULL_THUNK_DATA_DLN"}

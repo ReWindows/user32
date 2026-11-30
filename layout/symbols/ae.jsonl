@@ -1,5 +1,5 @@
-{"/rva":663488,"/size":0,"/vaddr":6443114432,"@id":"??_C@_05ONJLGLMB@MSAA_@"}
-{"/rva":208420,"/size":152,"/vaddr":6442659364,"@id":"?OnPastingData@@YAXQEAXH@Z"}
+{"/rva":663464,"/size":0,"/vaddr":6443114408,"@id":"??_C@_05ONJLGLMB@MSAA_@"}
+{"/rva":208484,"/size":152,"/vaddr":6442659428,"@id":"?OnPastingData@@YAXQEAXH@Z"}
 {"/rva":327724,"/size":224,"/vaddr":6442778668,"@id":"?xxxCBKillFocusHelper@@YAXPEAUtagCBox@@@Z"}
 {"/rva":647472,"/size":0,"/vaddr":6443098416,"@id":"GUID_VIDEO_SUBGROUP"}
 {"/rva":192544,"/size":16,"/vaddr":6442643488,"@id":"NtUserGetMenuItemRect"}
@@ -9,4 +9,4 @@
 {"/rva":633896,"/size":0,"/vaddr":6443084840,"@id":"__imp_NtUserGetPrecisionTouchPadConfiguration"}
 {"/rva":630184,"/size":0,"/vaddr":6443081128,"@id":"__imp_NtUserUpdateInputContext"}
 {"/rva":774800,"/size":0,"/vaddr":6443225744,"@id":"fpLpkDrawTextEx"}
-{"/rva":202296,"/size":148,"/vaddr":6442653240,"@id":"wil_details_NtQueryWnfStateData"}
+{"/rva":202360,"/size":148,"/vaddr":6442653304,"@id":"wil_details_NtQueryWnfStateData"}

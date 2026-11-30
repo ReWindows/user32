@@ -2,9 +2,9 @@
 {"/rva":776544,"/size":0,"/vaddr":6443227488,"@id":"?DialogLookaside@@3U_LOOKASIDE@@A"}
 {"/rva":373868,"/size":40,"/vaddr":6442824812,"@id":"?ECSaveUndo@@YAXPEAUtagUNDO@@0H@Z"}
 {"/rva":585808,"/size":192,"/vaddr":6443036752,"@id":"?SetVideoTimeout@@YAHK@Z"}
-{"/rva":577600,"/size":96,"/vaddr":6443028544,"@id":"?WilApi_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
+{"/rva":577612,"/size":84,"/vaddr":6443028556,"@id":"?WilApi_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
 {"/rva":577824,"/size":32,"/vaddr":6443028768,"@id":"ArrangeIconicWindows"}
-{"/rva":202784,"/size":20,"/vaddr":6442653728,"@id":"Feature_Backport_ScrollbarApiCallsOnServerWindows__private_IsEnabledFallback"}
+{"/rva":202848,"/size":20,"/vaddr":6442653792,"@id":"Feature_Backport_ScrollbarApiCallsOnServerWindows__private_IsEnabledFallback"}
 {"/rva":227760,"/size":163,"/vaddr":6442678704,"@id":"GetClassNameA"}
 {"/procedure_size":203,"/rva":602468,"/size":203,"/vaddr":6443053412,"@id":"GetTargetVirtualization"}
 {"/rva":34176,"/size":36,"/vaddr":6442485120,"@id":"InflateRect"}

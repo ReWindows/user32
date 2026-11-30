@@ -10,7 +10,7 @@
 {"/rva":191200,"/size":16,"/vaddr":6442642144,"@id":"NtUserConfigureActivationObject"}
 {"/rva":622224,"/size":12,"/vaddr":6443073168,"@id":"VTagOutput"}
 {"/rva":196400,"/size":16,"/vaddr":6442647344,"@id":"WaitMessage"}
-{"/rva":202040,"/size":136,"/vaddr":6442652984,"@id":"WppInitUm"}
+{"/rva":202104,"/size":136,"/vaddr":6442653048,"@id":"WppInitUm"}
 {"/rva":7424,"/size":96,"/vaddr":6442458368,"@id":"__ClientWaitMessageExMPH"}
 {"/rva":155504,"/size":240,"/vaddr":6442606448,"@id":"__fnINLPCREATESTRUCT"}
 {"/rva":627216,"/size":0,"/vaddr":6443078160,"@id":"__imp_GlobalFree"}

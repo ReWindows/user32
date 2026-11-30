@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":194464,"/size":16,"@id":"NtRIMSetExtendedDeviceProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194128,"/size":16,"@id":"NtUserQueryBSDRWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":583568,"/size":112,"@id":"ScrollDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204572,"/size":88,"@id":"WPP_SF_qd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204636,"/size":88,"@id":"WPP_SF_qd"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171360,"/size":104,"@id":"__ClientImmProcessKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":588720,"/size":160,"@id":"__ClientPrinterThunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156912,"/size":120,"@id":"__fnINOUTNCCALCSIZE"}

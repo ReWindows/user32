@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 1570119857U || rva >= image_size) return nullptr;
+if (live_timestamp != 889701986U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "1e14c0be017101747d64129875ba37ba2d2e07832f6ebd9bd349b120f543cb56"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "55dd3d6c17f493ec36cc6abc10fcd4a4f53852c9e7129d58184b6cbf5ebd1588"; }
 
 // RVA 0x1010; ?RealSystemParametersInfoA@@YAHIIPEAXI@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_RealSystemParametersInfoA(std::uint32_t p0, std::uint32_t p1, void* p2, std::uint32_t p3) {
@@ -1807,59 +1807,59 @@ inline void global_CreateDpiCursors(void* p0, void* p1, const void* p2, std::uin
     return target();
 }
 
-// RVA 0x31170; ?BitmapSize@@YAHJJJPEAK@Z; PDB internal.
+// RVA 0x311AC; ?BitmapSize@@YAHJJJPEAK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_BitmapSize(std::int32_t p0, std::int32_t p1, std::int32_t p2, void* p3) {
     using Fn = std::int32_t (*)(std::int32_t, std::int32_t, std::int32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x31170U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x311ACU)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x311BC; ?BitmapWidth@@YAHJJPEAK@Z; PDB internal.
+// RVA 0x311F8; ?BitmapWidth@@YAHJJPEAK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_BitmapWidth(std::int32_t p0, std::int32_t p1, void* p2) {
     using Fn = std::int32_t (*)(std::int32_t, std::int32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x311BCU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x311F8U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x321C8; ?DestroyTooltipWindow@@YAXXZ; PDB internal.
+// RVA 0x32208; ?DestroyTooltipWindow@@YAXXZ; PDB internal.
 inline void global_DestroyTooltipWindow() {
     using Fn = void (*)();
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x321C8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x32208U)));
     target();
 }
 
-// RVA 0x3223C; ?GetCursorHeight@@YAHXZ; PDB internal.
+// RVA 0x3227C; ?GetCursorHeight@@YAHXZ; PDB internal.
 [[nodiscard]] inline std::int32_t global_GetCursorHeight() {
     using Fn = std::int32_t (*)();
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x3223CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x3227CU)));
     return target();
 }
 
-// RVA 0x32380; ?GetTooltipSizeAndPoint@@YA_NPEAUHFONT__@@PEBGPEAUtagSIZE@@PEAUtagPOINT@@PEA_N@Z; PDB internal.
+// RVA 0x323C0; ?GetTooltipSizeAndPoint@@YA_NPEAUHFONT__@@PEBGPEAUtagSIZE@@PEAUtagPOINT@@PEA_N@Z; PDB internal.
 [[nodiscard]] inline bool global_GetTooltipSizeAndPoint(void* p0, const void* p1, void* p2, void* p3, void* p4) {
     using Fn = bool (*)(void*, const void*, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x32380U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x323C0U)));
     return target(p0, p1, p2, p3, p4);
 }
 
-// RVA 0x32630; ?IsUserSettingEnabled@@YAHK@Z; PDB internal.
+// RVA 0x32670; ?IsUserSettingEnabled@@YAHK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_IsUserSettingEnabled(std::uint32_t p0) {
     using Fn = std::int32_t (*)(std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x32630U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x32670U)));
     return target(p0);
 }
 
-// RVA 0x32664; ?RenderTooltip@@YAXPEAUHWND__@@PEAUHDC__@@PEAUTooltipInfo@@@Z; PDB internal.
+// RVA 0x326A4; ?RenderTooltip@@YAXPEAUHWND__@@PEAUHDC__@@PEAUTooltipInfo@@@Z; PDB internal.
 inline void global_RenderTooltip(void* p0, void* p1, void* p2) {
     using Fn = void (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x32664U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x326A4U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x32E24; ?OnPastingData@@YAXQEAXH@Z; PDB internal.
+// RVA 0x32E64; ?OnPastingData@@YAXQEAXH@Z; PDB internal.
 inline void global_OnPastingData(const void* p0, std::int32_t p1) {
     using Fn = void (*)(const void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x32E24U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x32E64U)));
     target(p0, p1);
 }
 
@@ -5160,10 +5160,10 @@ inline void global_ClearWindowState(void* p0, std::uint32_t p1) {
     return target();
 }
 
-// RVA 0x8CE74; ?SetWindowState@@YAXPEAUtagWND@@I@Z; PDB internal.
+// RVA 0x8CE80; ?SetWindowState@@YAXPEAUtagWND@@I@Z; PDB internal.
 inline void global_SetWindowState(void* p0, std::uint32_t p1) {
     using Fn = void (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8CE74U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8CE80U)));
     target(p0, p1);
 }
 

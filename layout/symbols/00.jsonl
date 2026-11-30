@@ -4,7 +4,7 @@
 {"/rva":538980,"/size":172,"/vaddr":6442989924,"@id":"?GetCurrentProcessName@@YAHPEAGH@Z"}
 {"/rva":29124,"/size":124,"/vaddr":6442480068,"@id":"?LocalToGlobalAtom@@YAGG@Z"}
 {"/rva":504272,"/size":944,"/vaddr":6442955216,"@id":"?MB_DlgProc@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/rva":576912,"/size":228,"/vaddr":6443027856,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z"}
+{"/rva":576920,"/size":232,"/vaddr":6443027864,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z"}
 {"/procedure_size":63,"/rva":87344,"/size":63,"/vaddr":6442538288,"@id":"AcquireGlobalGdiResources"}
 {"/rva":31024,"/size":144,"/vaddr":6442481968,"@id":"GetDesktopWindow"}
 {"/rva":193376,"/size":16,"/vaddr":6442644320,"@id":"NtUserInitializeInputDeviceInjection"}

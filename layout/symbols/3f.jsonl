@@ -15,7 +15,7 @@
 {"/rva":183056,"/size":32,"/vaddr":6442634000,"@id":"RemoveClipboardFormatListenerStub"}
 {"/rva":16144,"/size":32,"/vaddr":6442467088,"@id":"SetModernAppWindow"}
 {"/rva":585168,"/size":128,"/vaddr":6443036112,"@id":"ToAscii"}
-{"/rva":727396,"/size":0,"/vaddr":6443178340,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
+{"/rva":727412,"/size":0,"/vaddr":6443178356,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
 {"/rva":592416,"/size":112,"/vaddr":6443043360,"@id":"__fnINOUTDRAG"}
 {"/rva":634824,"/size":0,"/vaddr":6443085768,"@id":"__imp_NtUserDWP_GetEnabledPopupOffset"}
 {"/rva":634560,"/size":0,"/vaddr":6443085504,"@id":"__imp_NtUserDisableImmersiveOwner"}

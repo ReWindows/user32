@@ -11,7 +11,7 @@
 {"/rva":167328,"/size":144,"/vaddr":6442618272,"@id":"SendNotifyMessageW"}
 {"/rva":195456,"/size":16,"/vaddr":6442646400,"@id":"SetLayeredWindowAttributes"}
 {"/rva":118672,"/size":168,"/vaddr":6442569616,"@id":"SetScrollInfo"}
-{"/rva":727896,"/size":0,"/vaddr":6443178840,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-1"}
+{"/rva":727912,"/size":0,"/vaddr":6443178856,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-1"}
 {"/rva":14704,"/size":144,"/vaddr":6442465648,"@id":"__fnOUTLPRECT"}
 {"/rva":627544,"/size":0,"/vaddr":6443078488,"@id":"__imp_IsValidLocale"}
 {"/rva":631248,"/size":0,"/vaddr":6443082192,"@id":"__imp_NtUserBeginDeferWindowPos"}

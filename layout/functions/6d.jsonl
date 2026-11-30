@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":582080,"/size":32,"@id":"GetUnpredictedMessagePos"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195776,"/size":16,"@id":"NtUserSetWindowCompositionTransition"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196304,"/size":16,"@id":"NtUserUpdateWindowInputSinkHints"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200164,"/size":84,"@id":"wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200224,"/size":84,"@id":"wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath"}

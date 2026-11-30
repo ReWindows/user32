@@ -14,7 +14,7 @@
 {"/procedure_size":285,"/rva":49732,"/size":285,"/vaddr":6442500676,"@id":"InitializeNtdllUserPfn"}
 {"/rva":193920,"/size":16,"/vaddr":6442644864,"@id":"NtUserMenuItemFromPoint"}
 {"/rva":549056,"/size":20,"/vaddr":6443000000,"@id":"SetCancelRotationDelayHintWindow"}
-{"/rva":201284,"/size":72,"/vaddr":6442652228,"@id":"WPP_SF_d"}
+{"/rva":201344,"/size":72,"/vaddr":6442652288,"@id":"WPP_SF_d"}
 {"/rva":626888,"/size":0,"/vaddr":6443077832,"@id":"__imp_GetAtomNameW"}
 {"/rva":627528,"/size":0,"/vaddr":6443078472,"@id":"__imp_GetThreadLocale"}
 {"/rva":633344,"/size":0,"/vaddr":6443084288,"@id":"__imp_NtMapVisualRelativePoints"}

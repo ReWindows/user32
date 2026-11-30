@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":104256,"/size":172,"@id":"CallMsgFilterW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517456,"/size":96,"@id":"CharToOemBuffW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191440,"/size":16,"@id":"DestroySyntheticPointerDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202744,"/size":40,"@id":"Feature_Backport_ScrollbarApiCallsOnServerWindows__private_IsEnabledDeviceUsage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202808,"/size":40,"@id":"Feature_Backport_ScrollbarApiCallsOnServerWindows__private_IsEnabledDeviceUsage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192752,"/size":16,"@id":"GetPointerInputTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157408,"/size":64,"@id":"GetSysColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356288,"/size":80,"@id":"GetThreadDpiHostingBehavior"}

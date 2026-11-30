@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":180992,"/size":32,"@id":"GetKeyNameTextW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":581920,"/size":32,"@id":"GetProcessDefaultLayout"}
 {"/cfg_edges":[],"/instructions":[],"/rva":585296,"/size":256,"@id":"ToAsciiEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200248,"/size":336,"@id":"wil_details_GetCurrentFeatureEnabledState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200308,"/size":336,"@id":"wil_details_GetCurrentFeatureEnabledState"}

@@ -13,7 +13,7 @@
 {"/rva":194944,"/size":0,"/vaddr":6442645888,"@id":"NtUserSetActiveWindow"}
 {"/rva":517888,"/size":80,"/vaddr":6442968832,"@id":"OemToCharBuffA"}
 {"/procedure_size":139,"/rva":93056,"/size":139,"/vaddr":6442544000,"@id":"RealDefWindowProcW"}
-{"/rva":727596,"/size":0,"/vaddr":6443178540,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-l1-2-0"}
+{"/rva":727612,"/size":0,"/vaddr":6443178556,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-l1-2-0"}
 {"/rva":627720,"/size":0,"/vaddr":6443078664,"@id":"__imp_GetCurrentDirectoryW"}
 {"/rva":626896,"/size":0,"/vaddr":6443077840,"@id":"__imp_GlobalGetAtomNameW"}
 {"/rva":629944,"/size":0,"/vaddr":6443080888,"@id":"__imp_NtUserUpdateWindows"}

@@ -2,7 +2,7 @@
 {"/rva":646592,"/size":0,"/vaddr":6443097536,"@id":"??_C@_1M@JCICNEMC@?$AA?$CI?$AA?$CF?$AA?$CD?$AAp?$AA?$CJ@"}
 {"/rva":308416,"/size":128,"/vaddr":6442759360,"@id":"?Call@?$CBaseLocalHook@$06@@UEAA_JH_K_J@Z"}
 {"/rva":437988,"/size":108,"/vaddr":6442888932,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
-{"/rva":576468,"/size":108,"/vaddr":6443027412,"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXXZ"}
+{"/rva":576468,"/size":112,"/vaddr":6443027412,"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXXZ"}
 {"/rva":558100,"/size":124,"/vaddr":6443009044,"@id":"?StringDuplicateA@@YAPEADPEBD@Z"}
 {"/rva":314560,"/size":256,"/vaddr":6442765504,"@id":"CreateCursor"}
 {"/rva":522448,"/size":144,"/vaddr":6442973392,"@id":"DwmGetRedirSurfaceUpdateId"}
@@ -10,7 +10,7 @@
 {"/rva":194032,"/size":16,"/vaddr":6442644976,"@id":"NtUserPhysicalToLogicalDpiPointForWindow"}
 {"/rva":196496,"/size":12,"/vaddr":6442647440,"@id":"NtUserRealWaitMessageEx"}
 {"/rva":226544,"/size":32,"/vaddr":6442677488,"@id":"UserRealizePalette"}
-{"/rva":727656,"/size":0,"/vaddr":6443178600,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
+{"/rva":727672,"/size":0,"/vaddr":6443178616,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
 {"/rva":626512,"/size":0,"/vaddr":6443077456,"@id":"__imp_GdiCreateLocalEnhMetaFile"}
 {"/rva":629968,"/size":0,"/vaddr":6443080912,"@id":"__imp_NtUserSetCancelRotationDelayHintWindow"}
 {"/procedure_size":21,"/rva":213571,"/size":21,"/vaddr":6442664515,"@id":"`LoadCursorIconFromFileMap'::`1'::filt$1"}

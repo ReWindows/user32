@@ -4,7 +4,7 @@
 {"/rva":20464,"/size":0,"/vaddr":6442471408,"@id":"?UpdatePerUserImmEnabling@@YAXXZ"}
 {"/rva":449936,"/size":112,"/vaddr":6442900880,"@id":"?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"}
 {"/rva":451056,"/size":48,"/vaddr":6442902000,"@id":"?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
-{"/rva":777784,"/size":0,"/vaddr":6443228728,"@id":"?s_pfnRtlDisownModuleHeapAllocation@?1??RtlDisownModuleHeapAllocation@details@wil@@YAJPEAX0@Z@4P6AJ00@_EEA"}
+{"/rva":777800,"/size":0,"/vaddr":6443228744,"@id":"?s_pfnRtlDisownModuleHeapAllocation@?1??RtlDisownModuleHeapAllocation@details@wil@@YAJPEAX0@Z@4P6AJ00@_EEA"}
 {"/rva":16480,"/size":32,"/vaddr":6442467424,"@id":"EnumWindowStationsW"}
 {"/rva":559760,"/size":0,"/vaddr":6443010704,"@id":"GetAltTabInfo"}
 {"/rva":193824,"/size":16,"/vaddr":6442644768,"@id":"NtUserLockWorkStation"}

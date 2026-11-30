@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":165728,"/size":56,"@id":"LoadAcceleratorsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194256,"/size":16,"@id":"NtRIMGetDevicePreparsedDataLockfree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":586528,"/size":112,"@id":"__ClientCallLocalMouseHooks"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202176,"/size":120,"@id":"wil_StagingConfig_LogStagedFeatureUsage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202240,"/size":120,"@id":"wil_StagingConfig_LogStagedFeatureUsage"}

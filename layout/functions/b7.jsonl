@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":475296,"/size":96,"@id":"GetMagnificationDesktopSamplingMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":599208,"/size":21,"@id":"GetWindowTextA$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223696,"/size":80,"@id":"ToUnicode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201888,"/size":152,"@id":"WppControlCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201952,"/size":152,"@id":"WppControlCallback"}

@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":41400,"/size":56,"@id":"??$DisplayDelete@UDISPLAYCONFIG_PATH_INFO_INTERNAL@@@@YAXPEAUDISPLAYCONFIG_PATH_INFO_INTERNAL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133156,"/size":70,"@id":"?LBEvent@@YAXPEAUtagLBIV@@IH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457012,"/size":116,"@id":"?LBGetScrollFlags@@YAKPEAUtagLBIV@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577140,"/size":52,"@id":"?SetWindowState@@YAXPEAUtagWND@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577152,"/size":52,"@id":"?SetWindowState@@YAXPEAUtagWND@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":577808,"/size":16,"@id":"AllowForegroundActivation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494224,"/size":176,"@id":"ChangeMenuW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191904,"/size":16,"@id":"ExcludeUpdateRgn"}

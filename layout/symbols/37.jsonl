@@ -5,7 +5,7 @@
 {"/rva":128092,"/size":0,"/vaddr":6442579036,"@id":"?GetDialogMonitor@@YAPEAUtagMONITOR@@PEAUHWND__@@K@Z"}
 {"/rva":117080,"/size":264,"/vaddr":6442568024,"@id":"?SendOpenStatusNotify@@YAXPEAUtagIMEUI@@PEAUHWND__@@H@Z"}
 {"/rva":534792,"/size":404,"/vaddr":6442985736,"@id":"?TransactionComplete@@YAHPEAUtagXACT_INFO@@PEAUHDDEDATA__@@@Z"}
-{"/rva":777472,"/size":0,"/vaddr":6443228416,"@id":"?gpfnOLEOleUninitialize@@3P6A_JXZEA"}
+{"/rva":777480,"/size":0,"/vaddr":6443228424,"@id":"?gpfnOLEOleUninitialize@@3P6A_JXZEA"}
 {"/rva":565152,"/size":0,"/vaddr":6443016096,"@id":"ChangeClipboardChain"}
 {"/rva":553904,"/size":1712,"/vaddr":6443004848,"@id":"DdeClientTransaction"}
 {"/rva":192704,"/size":0,"/vaddr":6442643648,"@id":"GetPointerDeviceRects"}

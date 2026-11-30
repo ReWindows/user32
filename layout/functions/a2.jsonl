@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":583248,"/size":112,"@id":"OpenWindowStationA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522128,"/size":32,"@id":"ReasonCodeNeedsComment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":591392,"/size":128,"@id":"__fnINLPHELPINFOSTRUCT"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199748,"/size":144,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200728,"/size":160,"@id":"wil_details_MapReportingKind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199748,"/size":204,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200788,"/size":160,"@id":"wil_details_MapReportingKind"}

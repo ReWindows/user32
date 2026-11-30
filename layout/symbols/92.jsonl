@@ -3,7 +3,7 @@
 {"/rva":311580,"/size":340,"/vaddr":6442762524,"@id":"?ScrollBarWndProcWorker@@YA_JPEAUHWND__@@I_K_JH@Z"}
 {"/rva":420944,"/size":400,"/vaddr":6442871888,"@id":"?_GetWindowWord@@YAGPEAUtagWND@@H@Z"}
 {"/rva":515488,"/size":176,"/vaddr":6442966432,"@id":"?fnINSIZECLIPBRD@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
-{"/rva":777712,"/size":0,"/vaddr":6443228656,"@id":"?s_szModule@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4PADA"}
+{"/rva":777728,"/size":0,"/vaddr":6443228672,"@id":"?s_szModule@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4PADA"}
 {"/rva":579600,"/size":48,"/vaddr":6443030544,"@id":"DestroyPalmRejectionDelayZone"}
 {"/rva":23244,"/size":368,"/vaddr":6442474188,"@id":"GetActiveKeyboardName"}
 {"/rva":40236,"/size":124,"/vaddr":6442491180,"@id":"GetMonitorRectForDpiContext"}

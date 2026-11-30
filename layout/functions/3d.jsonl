@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":437988,"/size":108,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":576468,"/size":108,"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576468,"/size":112,"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558100,"/size":124,"@id":"?StringDuplicateA@@YAPEADPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":314560,"/size":256,"@id":"CreateCursor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196496,"/size":12,"@id":"NtUserRealWaitMessageEx"}

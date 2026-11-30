@@ -14,7 +14,7 @@
 {"/rva":192816,"/size":16,"/vaddr":6442643760,"@id":"NtUserGetProcessUIContextInformation"}
 {"/rva":192928,"/size":16,"/vaddr":6442643872,"@id":"NtUserGetResizeDCompositionSynchronizationObject"}
 {"/rva":223696,"/size":80,"/vaddr":6442674640,"@id":"ToUnicode"}
-{"/rva":201888,"/size":152,"/vaddr":6442652832,"@id":"WppControlCallback"}
+{"/rva":201952,"/size":152,"/vaddr":6442652896,"@id":"WppControlCallback"}
 {"/rva":631144,"/size":0,"/vaddr":6443082088,"@id":"__imp_NtUserCheckMenuItem"}
 {"/rva":634360,"/size":0,"/vaddr":6443085304,"@id":"__imp_NtUserEndPaint"}
 {"/rva":630112,"/size":0,"/vaddr":6443081056,"@id":"__imp_NtUserGetKeyboardLayoutName"}

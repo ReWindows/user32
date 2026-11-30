@@ -8,7 +8,7 @@
 {"/procedure_size":21,"/rva":210617,"/size":21,"/vaddr":6442661561,"@id":"GetMenu$filt$0"}
 {"/rva":116256,"/size":80,"/vaddr":6442567200,"@id":"GetWindowTextW"}
 {"/rva":193728,"/size":16,"/vaddr":6442644672,"@id":"NtUserIsWindowBroadcastingDpiToChildren"}
-{"/procedure_size":83,"/rva":577336,"/size":83,"/vaddr":6443028280,"@id":"StringCopyWorkerW"}
+{"/procedure_size":83,"/rva":577348,"/size":83,"/vaddr":6443028292,"@id":"StringCopyWorkerW"}
 {"/rva":626064,"/size":0,"/vaddr":6443077008,"@id":"__imp_GdiConvertToDevmodeW"}
 {"/rva":633512,"/size":0,"/vaddr":6443084456,"@id":"__imp_NtUserInvalidateRect"}
 {"/rva":632528,"/size":0,"/vaddr":6443083472,"@id":"__imp_NtUserSetMenuDefaultItem"}

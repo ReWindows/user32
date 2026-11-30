@@ -9,6 +9,6 @@
 {"/rva":12544,"/size":84,"/vaddr":6442463488,"@id":"DrawFocusRect"}
 {"/rva":161680,"/size":80,"/vaddr":6442612624,"@id":"IsServerSideWindow"}
 {"/rva":192064,"/size":16,"/vaddr":6442643008,"@id":"NtUserGetClipCursor"}
-{"/rva":727556,"/size":0,"/vaddr":6443178500,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}
+{"/rva":727572,"/size":0,"/vaddr":6443178516,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}
 {"/rva":631608,"/size":0,"/vaddr":6443082552,"@id":"__imp_NtUserConsoleControl"}
 {"/procedure_size":158,"/rva":13200,"/size":158,"/vaddr":6442464144,"@id":"fnEMSETSEL"}

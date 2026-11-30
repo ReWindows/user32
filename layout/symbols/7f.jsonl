@@ -17,7 +17,7 @@
 {"/rva":39480,"/size":416,"/vaddr":6442490424,"@id":"_MonitorFromPoint"}
 {"/rva":109524,"/size":60,"/vaddr":6442560468,"@id":"_ScreenToClient"}
 {"/rva":496672,"/size":144,"/vaddr":6442947616,"@id":"__ClientRegisterDragDrop"}
-{"/rva":727156,"/size":0,"/vaddr":6443178100,"@id":"__IMPORT_DESCRIPTOR_win32u"}
+{"/rva":727172,"/size":0,"/vaddr":6443178116,"@id":"__IMPORT_DESCRIPTOR_win32u"}
 {"/rva":634568,"/size":0,"/vaddr":6443085512,"@id":"__imp_NtUserDestroyWindow"}
 {"/rva":634024,"/size":0,"/vaddr":6443084968,"@id":"__imp_NtUserGetMenuItemRect"}
 {"/rva":631896,"/size":0,"/vaddr":6443082840,"@id":"__imp_NtUserInjectGesture"}

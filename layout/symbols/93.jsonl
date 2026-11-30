@@ -4,7 +4,7 @@
 {"/rva":611636,"/size":48,"/vaddr":6443062580,"@id":"?DrawScrollArrow@@YAHPEAUHDC__@@PEAUtagRECT@@I@Z"}
 {"/rva":571472,"/size":136,"/vaddr":6443022416,"@id":"?InitWinpropManager@UserWindowPropMangerClassW@@SAXXZ"}
 {"/rva":339500,"/size":52,"/vaddr":6442790444,"@id":"?NeedsDisplayWarning@@YAHIII@Z"}
-{"/rva":777480,"/size":0,"/vaddr":6443228424,"@id":"?gfDMREnable@@3HA"}
+{"/rva":777488,"/size":0,"/vaddr":6443228432,"@id":"?gfDMREnable@@3HA"}
 {"/rva":461992,"/size":496,"/vaddr":6442912936,"@id":"?xxxLBSetCaret@@YAXPEAUtagLBIV@@H@Z"}
 {"/rva":578992,"/size":384,"/vaddr":6443029936,"@id":"CreatePalmRejectionDelayZoneWithViewportClipping"}
 {"/rva":159520,"/size":128,"/vaddr":6442610464,"@id":"GetThreadDpiAwarenessContext"}
@@ -13,7 +13,7 @@
 {"/rva":193136,"/size":16,"/vaddr":6442644080,"@id":"NtUserGetWindowDC"}
 {"/rva":195152,"/size":0,"/vaddr":6442646096,"@id":"SetCursorPos"}
 {"/rva":182240,"/size":144,"/vaddr":6442633184,"@id":"__ClientImmLoadLayout"}
-{"/rva":727196,"/size":0,"/vaddr":6443178140,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-classicprovider-l1-1-0"}
+{"/rva":727212,"/size":0,"/vaddr":6443178156,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-classicprovider-l1-1-0"}
 {"/rva":626176,"/size":0,"/vaddr":6443077120,"@id":"__imp_CreateEllipticRgn"}
 {"/rva":629336,"/size":0,"/vaddr":6443080280,"@id":"__imp_CsrAllocateCaptureBuffer"}
 {"/rva":634216,"/size":0,"/vaddr":6443085160,"@id":"__imp_NtUserGetCursorInfo"}

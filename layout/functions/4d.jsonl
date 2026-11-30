@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":177264,"/size":64,"@id":"GetShellChangeNotifyWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213007,"/size":21,"@id":"IsInDesktopWindowBand$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16752,"/size":32,"@id":"RegisterTouchWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204364,"/size":92,"@id":"WPP_SF_qD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204428,"/size":92,"@id":"WPP_SF_qD"}
 {"/cfg_edges":[],"/instructions":[],"/rva":587072,"/size":80,"@id":"__ClientCopyDDEOut1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":591936,"/size":112,"@id":"__fnINLPUAHDRAWMENU"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57856,"/size":224,"@id":"__xxxClientExpandStringW"}

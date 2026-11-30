@@ -11,5 +11,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":118064,"/size":48,"@id":"SetWindowTextW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":585040,"/size":32,"@id":"ShowStartGlass"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177648,"/size":80,"@id":"UnregisterDeviceNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201756,"/size":36,"@id":"WPP_INIT_CONTROL_ARRAY"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201816,"/size":36,"@id":"WPP_INIT_CONTROL_ARRAY"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58704,"/size":128,"@id":"__ClientAddFontResourceW"}
