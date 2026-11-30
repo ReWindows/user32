@@ -3,7 +3,6 @@
 {"@id":"?RtlLoadObjectFromDIBFile@@YAPEAXPEBGPEAGKKI@Z","symbol_ids":["?RtlLoadObjectFromDIBFile@@YAPEAXPEBGPEAGKKI@Z"]}
 {"@id":"?_ValidatePointerTargetingInput@@YAHPEBUtagTOUCH_HIT_TESTING_INPUT@@@Z","symbol_ids":["?_ValidatePointerTargetingInput@@YAHPEBUtagTOUCH_HIT_TESTING_INPUT@@@Z"]}
 {"@id":"?xxxLBSetFont@@YAXPEAUtagLBIV@@PEAXH@Z","symbol_ids":["?xxxLBSetFont@@YAXPEAUtagLBIV@@PEAXH@Z"]}
-{"@id":"Feature_TouchpadPublicApis__private_IsEnabledFallback","symbol_ids":["Feature_TouchpadPublicApis__private_IsEnabledFallback"]}
 {"@id":"GetKeyboardLayout","symbol_ids":["GetKeyboardLayout"]}
 {"@id":"GetMenuItemInfoW","symbol_ids":["GetMenuItemInfoW"]}
 {"@id":"PackDDElParam","symbol_ids":["PackDDElParam"]}

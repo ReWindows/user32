@@ -1,4 +1,4 @@
-{"@id":"#ordinal2548","symbol_ids":["#ordinal2548","?GetPrecisionTouchPadConfiguration@@YAHPEAUTOUCHPAD_PARAMETERS@@@Z"]}
+{"@id":"#ordinal2548","symbol_ids":["#ordinal2548","?GetPrecisionTouchPadConfiguration@@YAHPEAUtagTOUCHPAD_PARAMETERS_V2@@@Z"]}
 {"@id":"#ordinal2591","symbol_ids":["#ordinal2591","NtUserSendInteractiveControlHapticsReport"]}
 {"@id":"?ECGetDBCSVector@@YAHPEAUtagED@@PEAUHDC__@@E@Z","symbol_ids":["?ECGetDBCSVector@@YAHPEAUtagED@@PEAUHDC__@@E@Z","ECGetDBCSVector"]}
 {"@id":"?ECGetText@@YAKPEAUtagED@@KPEADH@Z","symbol_ids":["?ECGetText@@YAKPEAUtagED@@KPEADH@Z"]}

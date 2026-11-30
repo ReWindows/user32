@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":375120,"/size":16,"@id":"#ordinal1554"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547352,"/size":484,"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21696,"/size":400,"@id":"EditWndProcWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615080,"/size":24,"@id":"Feature_ResponsiblePid__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":642424,"/size":20,"@id":"Feature_UIAccessToCapabilities__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79792,"/size":456,"@id":"GetWindowBordersForDpi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481856,"/size":32,"@id":"SetWindowsHookA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373920,"/size":16,"@id":"#ordinal1554"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549900,"/size":484,"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20496,"/size":400,"@id":"EditWndProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":617624,"/size":24,"@id":"Feature_ResponsiblePid__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":644328,"/size":20,"@id":"Feature_UIAccessToCapabilities__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78592,"/size":456,"@id":"GetWindowBordersForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481536,"/size":32,"@id":"SetWindowsHookA"}
