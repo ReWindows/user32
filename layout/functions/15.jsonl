@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":217488,"/size":16,"@id":"#ordinal2579"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214192,"/size":16,"@id":"DrawAnimatedRects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491648,"/size":32,"@id":"IMPQueryIMEW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217200,"/size":16,"@id":"NtUserMagSetContextInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303248,"/size":432,"@id":"Scale824"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509440,"/size":608,"@id":"fnIMECONTROL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217584,"/size":16,"@id":"#ordinal2579"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214288,"/size":16,"@id":"DrawAnimatedRects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491744,"/size":32,"@id":"IMPQueryIMEW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217296,"/size":16,"@id":"NtUserMagSetContextInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303344,"/size":432,"@id":"Scale824"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509536,"/size":608,"@id":"fnIMECONTROL"}

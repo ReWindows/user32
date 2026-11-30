@@ -1,5 +1,5 @@
 {"/rva":546600,"/size":0,"/vaddr":6442997544,"@id":"??_C@_1BG@JEHLEJDO@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAl?$AAd?$AA?$CF?$AAw?$AAs?$AA?$AA@"}
-{"/rva":167616,"/size":8,"/vaddr":6442618560,"@id":"CharLowerBuffWStub"}
+{"/rva":167568,"/size":8,"/vaddr":6442618512,"@id":"CharLowerBuffWStub"}
 {"/rva":72468,"/size":76,"/vaddr":6442523412,"@id":"CheckForDpiAwarenessIFEO"}
 {"/rva":76828,"/size":100,"/vaddr":6442527772,"@id":"CliImmSetHotKeyWorker"}
 {"/rva":19076,"/size":220,"/vaddr":6442470020,"@id":"DT_DrawJustifiedLine"}
@@ -7,7 +7,7 @@
 {"/rva":43200,"/size":368,"/vaddr":6442494144,"@id":"MapWindowPoints"}
 {"/rva":530256,"/size":0,"/vaddr":6442981200,"@id":"ScaleProc"}
 {"/rva":59680,"/size":536,"/vaddr":6442510624,"@id":"UserCallDlgProcCheckWow"}
-{"/rva":505152,"/size":144,"/vaddr":6442956096,"@id":"__fnSENTDDEMSG"}
+{"/rva":505248,"/size":144,"/vaddr":6442956192,"@id":"__fnSENTDDEMSG"}
 {"/rva":533168,"/size":0,"/vaddr":6442984112,"@id":"__imp_CharPrevW"}
 {"/rva":532696,"/size":0,"/vaddr":6442983640,"@id":"__imp_GetUserDefaultLCID"}
 {"/rva":537480,"/size":0,"/vaddr":6442988424,"@id":"__imp_NtUserGetSystemMenu"}

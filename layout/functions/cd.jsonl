@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":211616,"/size":160,"@id":"ChildWindowFromPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203668,"/size":40,"@id":"IsPushButton"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216720,"/size":16,"@id":"NtUserReportInertia"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154064,"/size":144,"@id":"RemovePropW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211712,"/size":160,"@id":"ChildWindowFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203764,"/size":40,"@id":"IsPushButton"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216816,"/size":16,"@id":"NtUserReportInertia"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154016,"/size":144,"@id":"RemovePropW"}

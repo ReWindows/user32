@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":75936,"/size":92,"@id":"#ordinal2557"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57472,"/size":80,"@id":"DefDlgProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215360,"/size":16,"@id":"GetRegisteredRawInputDevices"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195392,"/size":432,"@id":"LoadICSLibrary"}
-{"/cfg_edges":[],"/instructions":[],"/rva":382196,"/size":1348,"@id":"MLInsertText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215456,"/size":16,"@id":"GetRegisteredRawInputDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195488,"/size":432,"@id":"LoadICSLibrary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382292,"/size":1348,"@id":"MLInsertText"}

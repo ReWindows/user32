@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":465840,"/size":128,"@id":"#ordinal1550"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216400,"/size":16,"@id":"#ordinal2608"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304192,"/size":32,"@id":"EnumPropsExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220029,"/size":57,"@id":"MonitorFromRect$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311152,"/size":176,"@id":"WOWFindResourceExWCover"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465936,"/size":128,"@id":"#ordinal1550"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216496,"/size":16,"@id":"#ordinal2608"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304288,"/size":32,"@id":"EnumPropsExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220125,"/size":57,"@id":"MonitorFromRect$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311248,"/size":176,"@id":"WOWFindResourceExWCover"}
 {"/cfg_edges":[],"/instructions":[],"/rva":82996,"/size":460,"@id":"xxxCheckDefPushButton"}

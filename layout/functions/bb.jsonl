@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":119336,"/size":60,"@id":"BitmapWidth"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130544,"/size":32,"@id":"DdeInitializeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335360,"/size":288,"@id":"TabbedTextOutA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504800,"/size":80,"@id":"__fnOUTLPSCROLLBARINFO"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120704,"/size":60,"@id":"BitmapWidth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130496,"/size":32,"@id":"DdeInitializeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335456,"/size":288,"@id":"TabbedTextOutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504896,"/size":80,"@id":"__fnOUTLPSCROLLBARINFO"}

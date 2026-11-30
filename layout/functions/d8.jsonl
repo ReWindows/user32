@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":216032,"/size":16,"@id":"#ordinal2703"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216128,"/size":16,"@id":"#ordinal2703"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14720,"/size":152,"@id":"DT_AdjustBreakForSurrogatesAndVariationSelectors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189804,"/size":116,"@id":"DeleteClientClipboardHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189900,"/size":116,"@id":"DeleteClientClipboardHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26816,"/size":560,"@id":"IsDialogMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497488,"/size":144,"@id":"LoadKeyboardLayoutA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220690,"/size":28,"@id":"_AdjustWindowRectEx$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497584,"/size":144,"@id":"LoadKeyboardLayoutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220786,"/size":28,"@id":"_AdjustWindowRectEx$fin$0"}

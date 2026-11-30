@@ -1,11 +1,11 @@
 {"/rva":557600,"/size":0,"/vaddr":6443008544,"@id":"??_C@_19FGKAJLAG@?$AA?$AN?$AA?6?$AA?$CF?$AAs?$AA?$AA@"}
 {"/rva":558376,"/size":0,"/vaddr":6443009320,"@id":"??_C@_1BO@ICNAFHAE@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AA?5?$AAM?$AAa?$AAn?$AAa?$AAg?$AAe?$AAr?$AA?$AA@"}
-{"/rva":501296,"/size":16,"/vaddr":6442952240,"@id":"DispatchLocalReAlloc"}
-{"/rva":169920,"/size":80,"/vaddr":6442620864,"@id":"DrawFocusRect"}
-{"/rva":367072,"/size":176,"/vaddr":6442818016,"@id":"ECUpdateFormat"}
-{"/rva":301680,"/size":80,"/vaddr":6442752624,"@id":"InitDst8"}
-{"/rva":156304,"/size":80,"/vaddr":6442607248,"@id":"IsServerSideWindow"}
-{"/rva":214624,"/size":16,"/vaddr":6442665568,"@id":"NtUserGetClipCursor"}
+{"/rva":501392,"/size":16,"/vaddr":6442952336,"@id":"DispatchLocalReAlloc"}
+{"/rva":170016,"/size":80,"/vaddr":6442620960,"@id":"DrawFocusRect"}
+{"/rva":367168,"/size":176,"/vaddr":6442818112,"@id":"ECUpdateFormat"}
+{"/rva":301776,"/size":80,"/vaddr":6442752720,"@id":"InitDst8"}
+{"/rva":156256,"/size":80,"/vaddr":6442607200,"@id":"IsServerSideWindow"}
+{"/rva":214720,"/size":16,"/vaddr":6442665664,"@id":"NtUserGetClipCursor"}
 {"/rva":535816,"/size":0,"/vaddr":6442986760,"@id":"__imp_NtUserConsoleControl"}
 {"/rva":11776,"/size":160,"/vaddr":6442462720,"@id":"fnEMSETSEL"}
 {"/rva":661000,"/size":0,"/vaddr":6443111944,"@id":"gbICSProcRegistered"}
