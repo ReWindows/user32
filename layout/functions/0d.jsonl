@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":94416,"/size":216,"@id":"?CliGetPreloadKeyboardLayouts@@YAXPEAUtagFE_KEYBOARDS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105956,"/size":84,"@id":"?_GetChildControl@@YAPEAUtagWND@@PEAU1@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":419244,"/size":392,"@id":"?xxxLBButtonUp@@YAXPEAUtagLBIV@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112688,"/size":216,"@id":"?CliGetPreloadKeyboardLayouts@@YAXPEAUtagFE_KEYBOARDS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158024,"/size":84,"@id":"?_GetChildControl@@YAPEAUtagWND@@PEAU1@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418892,"/size":392,"@id":"?xxxLBButtonUp@@YAXPEAUtagLBIV@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6096,"/size":80,"@id":"DrawFocusRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158256,"/size":80,"@id":"IsServerSideWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152288,"/size":64,"@id":"IsServerSideWindow"}

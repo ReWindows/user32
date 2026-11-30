@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":194448,"/size":143,"@id":"?ConvertMemHandle@@YAPEAXPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449556,"/size":384,"@id":"?LogMessageBox@@YAHPEAU_ERROR_ELEMENT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163524,"/size":156,"@id":"?SetWindowsHookExAW@@YAPEAUHHOOK__@@HP6A_JH_K_J@ZPEAUHINSTANCE__@@KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323456,"/size":256,"@id":"DdeConnect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519984,"/size":528,"@id":"SetDisplayConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157488,"/size":32,"@id":"SetTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192880,"/size":143,"@id":"?ConvertMemHandle@@YAPEAXPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449204,"/size":384,"@id":"?LogMessageBox@@YAHPEAU_ERROR_ELEMENT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159732,"/size":156,"@id":"?SetWindowsHookExAW@@YAPEAUHHOOK__@@HP6A_JH_K_J@ZPEAUHINSTANCE__@@KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323008,"/size":256,"@id":"DdeConnect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519632,"/size":528,"@id":"SetDisplayConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151520,"/size":32,"@id":"SetTimer"}

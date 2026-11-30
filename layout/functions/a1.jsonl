@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":167228,"/size":116,"@id":"?GlobalToLocalAtom@@YAGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143696,"/size":362,"@id":"?RealGetScrollInfo@@YAHPEAUHWND__@@HPEAUtagSCROLLINFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465256,"/size":72,"@id":"?StaticNotifyParent@@YA_JPEAUtagWND@@0H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201504,"/size":16,"@id":"ControlMagnification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324832,"/size":336,"@id":"DdeQueryNextServer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171824,"/size":96,"@id":"GetUserObjectInformationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164172,"/size":116,"@id":"?GlobalToLocalAtom@@YAGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139008,"/size":362,"@id":"?RealGetScrollInfo@@YAHPEAUHWND__@@HPEAUtagSCROLLINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464904,"/size":72,"@id":"?StaticNotifyParent@@YA_JPEAUtagWND@@0H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199936,"/size":16,"@id":"ControlMagnification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324384,"/size":336,"@id":"DdeQueryNextServer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170128,"/size":96,"@id":"GetUserObjectInformationA"}
