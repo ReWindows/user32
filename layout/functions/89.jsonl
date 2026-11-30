@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":214320,"/size":16,"@id":"#ordinal2549"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214432,"/size":16,"@id":"#ordinal2549"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19968,"/size":88,"@id":"CreateMenuFromResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466304,"/size":176,"@id":"DlgDirSelectExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377080,"/size":312,"@id":"ECNcDestroyHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145872,"/size":48,"@id":"GetProcessDpiAwarenessInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205280,"/size":16,"@id":"NtGdiDdDDIPollDisplayChildren"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153296,"/size":128,"@id":"__fnINLPDRAWITEMSTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466112,"/size":176,"@id":"DlgDirSelectExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376792,"/size":312,"@id":"ECNcDestroyHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145744,"/size":48,"@id":"GetProcessDpiAwarenessInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205392,"/size":16,"@id":"NtGdiDdDDIPollDisplayChildren"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153168,"/size":128,"@id":"__fnINLPDRAWITEMSTRUCT"}

@@ -11,6 +11,7 @@
 {"@id":"NtGdiSelectBitmap","symbol_ids":["NtGdiSelectBitmap","ZwGdiSelectBitmap"]}
 {"@id":"NtGdiSetOPMSigningKeyAndSequenceNumbers","symbol_ids":["NtGdiSetOPMSigningKeyAndSequenceNumbers","ZwGdiSetOPMSigningKeyAndSequenceNumbers"]}
 {"@id":"NtUserGetAppImeLevel","symbol_ids":["NtUserGetAppImeLevel","ZwUserGetAppImeLevel"]}
+{"@id":"ULongLongAdd","symbol_ids":["ULongLongAdd"]}
 {"@id":"__fnINLPMDICREATESTRUCT","symbol_ids":["__fnINLPMDICREATESTRUCT"]}
 {"@id":"__fnNCDESTROY","symbol_ids":["__fnNCDESTROY"]}
 {"@id":"xxxBNReleaseCapture","symbol_ids":["xxxBNReleaseCapture"]}
