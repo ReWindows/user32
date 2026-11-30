@@ -1,9 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":76432,"/size":256,"@id":"#ordinal2560"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120272,"/size":240,"@id":"EndDeferWindowPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163276,"/size":84,"@id":"IsReplyMessagePresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171228,"/size":18,"@id":"__imp_load_EnumDisplaySettingsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162835,"/size":18,"@id":"__imp_load_GetMenuDefaultItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174000,"/size":18,"@id":"__imp_load_GetShellWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161419,"/size":18,"@id":"__imp_load_MapVirtualKeyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171588,"/size":18,"@id":"__imp_load_MonitorFromPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160107,"/size":18,"@id":"__imp_load_SetPhysicalCursorPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315872,"/size":268,"@id":"#ordinal2560"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200848,"/size":48,"@id":"#ordinal2714"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7172,"/size":108,"@id":"?RemoveHook@CLocalHookManager@@SA_NPEAUHHOOK__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302528,"/size":252,"@id":"?xxxBNOwnerDraw@@YAXPEAUtagBUTN@@PEAUHDC__@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171440,"/size":16,"@id":"EndDeferWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315552,"/size":128,"@id":"MenuWindowProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7808,"/size":32,"@id":"PrivateRegisterICSProc"}

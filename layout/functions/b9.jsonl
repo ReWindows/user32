@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":92448,"/size":256,"@id":"DefWindowProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118624,"/size":44,"@id":"#ordinal2527"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112728,"/size":136,"@id":"?AllocLookasideEntry@@YAPEAXPEAU_LOOKASIDE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405148,"/size":1540,"@id":"?SLEditWndProc@@YA_JPEAUHWND__@@PEAUtagED@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84624,"/size":752,"@id":"DefWindowProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210816,"/size":16,"@id":"NtRIMGetPhysicalDeviceRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195920,"/size":208,"@id":"__ClientGetListboxString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520240,"/size":160,"@id":"__fnINSIZECLIPBRD"}

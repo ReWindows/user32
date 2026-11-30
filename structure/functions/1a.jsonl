@@ -1,5 +1,12 @@
-{"@id":"EvaluateProximityToRect","symbol_ids":["EvaluateProximityToRect","EvaluateProximityToRect_Forwarder"]}
-{"@id":"GetWindowTextLengthW","symbol_ids":["GetWindowTextLengthW","GetWindowTextLengthW_Forwarder"]}
-{"@id":"__imp_load_VkKeyScanA","symbol_ids":["__imp_load_VkKeyScanA"]}
-{"@id":"_initterm_e","symbol_ids":["_initterm_e"]}
-{"@id":"keybd_event","symbol_ids":["keybd_event","keybd_event_Forwarder"]}
+{"@id":"?CopyDibHdr@@YAPEAUtagBITMAPINFOHEADER@@PEFAU1@PEAPEADPEAH@Z","symbol_ids":["?CopyDibHdr@@YAPEAUtagBITMAPINFOHEADER@@PEFAU1@PEAPEADPEAH@Z","CopyDibHdr"]}
+{"@id":"?DeleteLinkCount@@YAXPEAUtagCL_INSTANCE_INFO@@PEAUtagLINK_COUNT@@@Z","symbol_ids":["?DeleteLinkCount@@YAXPEAUtagCL_INSTANCE_INFO@@PEAUtagLINK_COUNT@@@Z"]}
+{"@id":"?SplFreeResource@@YAXPEAXPEAUHINSTANCE__@@I@Z","symbol_ids":["?SplFreeResource@@YAXPEAXPEAUHINSTANCE__@@I@Z"]}
+{"@id":"?ValidateAnih@@YAHU_ANIHEADER@@@Z","symbol_ids":["?ValidateAnih@@YAHU_ANIHEADER@@@Z"]}
+{"@id":"?ValidateMENUITEMINFO@@YAHPEAUtagMENUITEMINFOW@@0K@Z","symbol_ids":["?ValidateMENUITEMINFO@@YAHPEAUtagMENUITEMINFOW@@0K@Z","ValidateMENUITEMINFO"]}
+{"@id":"DdePostAdvise","symbol_ids":["DdePostAdvise"]}
+{"@id":"DefWindowProcW$fin$0","symbol_ids":["DefWindowProcW$fin$0"]}
+{"@id":"EvaluateProximityToRect","symbol_ids":["EvaluateProximityToRect"]}
+{"@id":"FindCharPosition","symbol_ids":["FindCharPosition"]}
+{"@id":"GetWindowTextLengthW","symbol_ids":["GetWindowTextLengthW"]}
+{"@id":"__imp_load_PowerGetActiveScheme","symbol_ids":["__imp_load_PowerGetActiveScheme"]}
+{"@id":"keybd_event","symbol_ids":["keybd_event"]}

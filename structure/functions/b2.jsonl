@@ -1,3 +1,9 @@
-{"@id":"CreateIconIndirect","symbol_ids":["CreateIconIndirect","CreateIconIndirect_Forwarder"]}
-{"@id":"__imp_load_AdjustWindowRect","symbol_ids":["__imp_load_AdjustWindowRect"]}
-{"@id":"__imp_load_RegisterPointerDeviceNotifications","symbol_ids":["__imp_load_RegisterPointerDeviceNotifications"]}
+{"@id":"#ordinal2001","symbol_ids":["#ordinal2001","SetMagnificationInputTransform"]}
+{"@id":"?DefWindowProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z","symbol_ids":["?DefWindowProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"]}
+{"@id":"?ECNextIch@@YAKPEAUtagED@@PEADK@Z","symbol_ids":["?ECNextIch@@YAKPEAUtagED@@PEADK@Z"]}
+{"@id":"?GetMouseKeyState@@YAGXZ","symbol_ids":["?GetMouseKeyState@@YAGXZ"]}
+{"@id":"?SLDrawText@@YAXPEAUtagED@@PEAUHDC__@@K@Z","symbol_ids":["?SLDrawText@@YAXPEAUtagED@@PEAUHDC__@@K@Z"]}
+{"@id":"CharNextExA","symbol_ids":["CharNextExA","CharNextExAStub"]}
+{"@id":"CreateIconIndirect","symbol_ids":["CreateIconIndirect"]}
+{"@id":"GetResizableBorderHeightForDpi","symbol_ids":["GetResizableBorderHeightForDpi"]}
+{"@id":"`xxxCBUpdateListBoxWindow'::`1'::fin$0","symbol_ids":["`xxxCBUpdateListBoxWindow'::`1'::fin$0"]}

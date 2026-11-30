@@ -1,4 +1,7 @@
-{"@id":"ReplyMessage","symbol_ids":["ReplyMessage","ReplyMessage_Forwarder"]}
-{"@id":"SetRect","symbol_ids":["SetRect","SetRect_Forwarder"]}
-{"@id":"__imp_load_LoadKeyboardLayoutA","symbol_ids":["__imp_load_LoadKeyboardLayoutA"]}
-{"@id":"__imp_load_RegisterHotKey","symbol_ids":["__imp_load_RegisterHotKey"]}
+{"@id":"?DesktopWndProcWorker@@YA_JPEAUHWND__@@I_K_JH@Z","symbol_ids":["?DesktopWndProcWorker@@YA_JPEAUHWND__@@I_K_JH@Z"]}
+{"@id":"?xxxButtonDrawCheck@@YAXPEAUtagBUTN@@PEAUHDC__@@PEAUHBRUSH__@@@Z","symbol_ids":["?xxxButtonDrawCheck@@YAXPEAUtagBUTN@@PEAUHDC__@@PEAUHBRUSH__@@@Z"]}
+{"@id":"?xxxCBUpdateListBoxWindow@@YAXPEAUtagCBox@@H@Z","symbol_ids":["?xxxCBUpdateListBoxWindow@@YAXPEAUtagCBox@@H@Z"]}
+{"@id":"?xxxInvertLBItem@@YAXPEAUtagLBIV@@HH@Z","symbol_ids":["?xxxInvertLBItem@@YAXPEAUtagLBIV@@HH@Z"]}
+{"@id":"FilteredProcessRedirectingWndProcW","symbol_ids":["FilteredProcessRedirectingWndProcW"]}
+{"@id":"ReplyMessage","symbol_ids":["ReplyMessage"]}
+{"@id":"SetRect","symbol_ids":["SetRect"]}
