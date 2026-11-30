@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":544188,"/size":292,"@id":"AllocUMHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544172,"/size":292,"@id":"AllocUMHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":92556,"/size":364,"@id":"BuildHwndList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190224,"/size":40,"@id":"GetDialogBaseUnits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557280,"/size":80,"@id":"GetDlgItemTextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557264,"/size":80,"@id":"GetDlgItemTextA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86432,"/size":112,"@id":"GetLastActivePopup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51364,"/size":204,"@id":"InitClsMenuNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206560,"/size":32,"@id":"IsClipboardFormatAvailable"}

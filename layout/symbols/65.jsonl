@@ -1,18 +1,18 @@
 {"/rva":231904,"/size":0,"/vaddr":6442682848,"@id":"BlockInput"}
 {"/rva":159056,"/size":0,"/vaddr":6442610000,"@id":"CharUpperA"}
 {"/rva":416644,"/size":192,"/vaddr":6442867588,"@id":"ECUnlock"}
-{"/rva":542304,"/size":1360,"/vaddr":6442993248,"@id":"EvaluateProximityToPolygon"}
+{"/rva":542288,"/size":1360,"/vaddr":6442993232,"@id":"EvaluateProximityToPolygon"}
 {"/rva":102420,"/size":176,"/vaddr":6442553364,"@id":"GetDialogMonitor"}
 {"/rva":235264,"/size":0,"/vaddr":6442686208,"@id":"GetRawInputData"}
 {"/rva":151440,"/size":32,"/vaddr":6442602384,"@id":"IsThreadMessageQueueAttached"}
-{"/rva":492232,"/size":252,"/vaddr":6442943176,"@id":"LBSetTabStops"}
+{"/rva":492216,"/size":252,"/vaddr":6442943160,"@id":"LBSetTabStops"}
 {"/rva":220512,"/size":0,"/vaddr":6442671456,"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceStatus"}
 {"/rva":224832,"/size":0,"/vaddr":6442675776,"@id":"NtGdiDvpGetVideoSignalStatus"}
 {"/rva":205984,"/size":0,"/vaddr":6442656928,"@id":"NtUserSelectPalette"}
 {"/rva":239520,"/size":0,"/vaddr":6442690464,"@id":"NtUserSetProcessDpiAwareness"}
 {"/rva":238144,"/size":0,"/vaddr":6442689088,"@id":"RegisterTasklist"}
 {"/rva":142704,"/size":144,"/vaddr":6442593648,"@id":"SetScrollRange"}
-{"/rva":578020,"/size":148,"/vaddr":6443028964,"@id":"TouchTargetingRank"}
+{"/rva":578004,"/size":148,"/vaddr":6443028948,"@id":"TouchTargetingRank"}
 {"/rva":205312,"/size":32,"/vaddr":6442656256,"@id":"ZwGdiBitBlt"}
 {"/rva":222176,"/size":32,"/vaddr":6442673120,"@id":"ZwGdiDdDDISetGammaRamp"}
 {"/rva":224992,"/size":32,"/vaddr":6442675936,"@id":"ZwGdiDxgGenericThunk"}
@@ -21,4 +21,4 @@
 {"/rva":238496,"/size":32,"/vaddr":6442689440,"@id":"ZwUserReportInertia"}
 {"/rva":591000,"/size":0,"/vaddr":6443041944,"@id":"__imp_SetFileTime"}
 {"/rva":699128,"/size":0,"/vaddr":6443150072,"@id":"gpfnGetIMEMenuItemData"}
-{"/rva":476400,"/size":92,"/vaddr":6442927344,"@id":"xxxCaretDestroy"}
+{"/rva":476384,"/size":92,"/vaddr":6442927328,"@id":"xxxCaretDestroy"}

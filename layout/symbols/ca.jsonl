@@ -18,7 +18,7 @@
 {"/rva":229696,"/size":32,"/vaddr":6442680640,"@id":"ZwGdiSetColorSpace"}
 {"/rva":231136,"/size":32,"/vaddr":6442682080,"@id":"ZwRIMGetDevicePreparsedDataLockfree"}
 {"/rva":208448,"/size":32,"/vaddr":6442659392,"@id":"ZwUserScrollDC"}
-{"/rva":575876,"/size":60,"/vaddr":6443026820,"@id":"_ClientToScreen"}
+{"/rva":575860,"/size":60,"/vaddr":6443026804,"@id":"_ClientToScreen"}
 {"/rva":378672,"/size":0,"/vaddr":6442829616,"@id":"__fnINPGESTURENOTIFYSTRUCT"}
 {"/rva":590504,"/size":0,"/vaddr":6443041448,"@id":"__imp_GetRgnBox"}
 {"/rva":591288,"/size":0,"/vaddr":6443042232,"@id":"__imp_LoadLibraryExW"}

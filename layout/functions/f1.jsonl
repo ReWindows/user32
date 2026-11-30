@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":586272,"/size":104,"@id":"CalcEnterpriseIdsBufferSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586256,"/size":104,"@id":"CalcEnterpriseIdsBufferSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370176,"/size":256,"@id":"DdeConnect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":421680,"/size":160,"@id":"EditWndProcA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492100,"/size":132,"@id":"LBSetCItemFullMax"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492084,"/size":132,"@id":"LBSetCItemFullMax"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442520,"/size":164,"@id":"MLUpdateiCaretLine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216288,"/size":32,"@id":"NtDCompositionTelemetryTouchInteractionEnd"}
 {"/cfg_edges":[],"/instructions":[],"/rva":221984,"/size":32,"@id":"NtGdiDdDDISetAllocationPriority"}
@@ -10,5 +10,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":229056,"/size":32,"@id":"NtGdiPtVisible"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209824,"/size":32,"@id":"NtGdiSetLayout"}
 {"/cfg_edges":[],"/instructions":[],"/rva":229952,"/size":32,"@id":"NtGdiSetPixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":564288,"/size":36,"@id":"SetDisplayConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564272,"/size":36,"@id":"SetDisplayConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156000,"/size":32,"@id":"SetTimer"}

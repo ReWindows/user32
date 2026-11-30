@@ -6,10 +6,10 @@
 {"/rva":214368,"/size":0,"/vaddr":6442665312,"@id":"NtCreateImplicitCompositionInputSink"}
 {"/rva":214144,"/size":0,"/vaddr":6442665088,"@id":"NtGdiDeleteColorSpace"}
 {"/rva":238528,"/size":0,"/vaddr":6442689472,"@id":"NtUserResolveDesktopForWOW"}
-{"/rva":588184,"/size":192,"/vaddr":6443039128,"@id":"QueryFlags"}
+{"/rva":588168,"/size":192,"/vaddr":6443039112,"@id":"QueryFlags"}
 {"/rva":448072,"/size":300,"/vaddr":6442899016,"@id":"SLGetClipRect"}
-{"/rva":558384,"/size":48,"/vaddr":6443009328,"@id":"SetDlgItemTextA"}
-{"/rva":528896,"/size":364,"/vaddr":6442979840,"@id":"SetSysColorsTemp"}
+{"/rva":558368,"/size":48,"/vaddr":6443009312,"@id":"SetDlgItemTextA"}
+{"/rva":528880,"/size":364,"/vaddr":6442979824,"@id":"SetSysColorsTemp"}
 {"/rva":220160,"/size":32,"/vaddr":6442671104,"@id":"ZwGdiDdDDIGetSetSwapChainMetadata"}
 {"/rva":228736,"/size":32,"/vaddr":6442679680,"@id":"ZwGdiPATHOBJ_bEnum"}
 {"/rva":232160,"/size":32,"/vaddr":6442683104,"@id":"ZwUserCheckAccessForIntegrityLevel"}

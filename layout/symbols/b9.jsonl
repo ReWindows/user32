@@ -2,7 +2,7 @@
 {"/rva":612296,"/size":0,"/vaddr":6443063240,"@id":"??_C@_0O@CBKGIDNG@OleInitialize?$AA@"}
 {"/rva":57872,"/size":720,"/vaddr":6442508816,"@id":"DefWindowProcW"}
 {"/rva":99760,"/size":44,"/vaddr":6442550704,"@id":"InternalEnumDesktopWindows"}
-{"/rva":564224,"/size":16,"/vaddr":6443015168,"@id":"IsCharUpperAStub"}
+{"/rva":564208,"/size":16,"/vaddr":6443015152,"@id":"IsCharUpperAStub"}
 {"/rva":216544,"/size":0,"/vaddr":6442667488,"@id":"NtGdiAddEmbFontToDC"}
 {"/rva":220544,"/size":0,"/vaddr":6442671488,"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceSupport"}
 {"/rva":223072,"/size":0,"/vaddr":6442674016,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent2"}

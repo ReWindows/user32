@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":214720,"/size":32,"@id":"NtDCompositionCreateConnection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213952,"/size":32,"@id":"NtGdiSetBitmapDimension"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76064,"/size":32,"@id":"RealAdjustWindowRectEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504980,"/size":360,"@id":"UnmaximizeChildWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504964,"/size":360,"@id":"UnmaximizeChildWindows"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145840,"/size":368,"@id":"UnregisterClassA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":241917,"/size":63,"@id":"_MonitorFromPoint$filt$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17008,"/size":256,"@id":"__fnPOWERBROADCAST"}

@@ -15,4 +15,4 @@
 {"/rva":72016,"/size":56,"/vaddr":6442522960,"@id":"_EndUserApiHook"}
 {"/rva":591928,"/size":0,"/vaddr":6443042872,"@id":"__imp_CompareStringW"}
 {"/rva":698648,"/size":0,"/vaddr":6443149592,"@id":"g_pfnImeWndProcW"}
-{"/rva":470200,"/size":1036,"/vaddr":6442921144,"@id":"xxxLBInsertItem"}
+{"/rva":470184,"/size":1036,"/vaddr":6442921128,"@id":"xxxLBInsertItem"}

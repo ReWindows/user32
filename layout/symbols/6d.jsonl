@@ -2,7 +2,7 @@
 {"/rva":601904,"/size":0,"/vaddr":6443052848,"@id":"??_C@_0BF@LPPABCL@ImmSendIMEMessageExW?$AA@"}
 {"/rva":611832,"/size":0,"/vaddr":6443062776,"@id":"??_C@_0BG@DLJOKLOE@MirrorDrvLoadedNotify?$AA@"}
 {"/rva":603288,"/size":0,"/vaddr":6443054232,"@id":"??_C@_1O@KDKHOMIO@?$AA?$CF?$AA8?$AA?4?$AA8?$AAl?$AAx?$AA?$AA@"}
-{"/rva":558656,"/size":0,"/vaddr":6443009600,"@id":"CallMsgFilter"}
+{"/rva":558640,"/size":0,"/vaddr":6443009584,"@id":"CallMsgFilter"}
 {"/rva":145232,"/size":48,"/vaddr":6442596176,"@id":"GetClassInfoA"}
 {"/rva":337440,"/size":16,"/vaddr":6442788384,"@id":"GetUnpredictedMessagePos"}
 {"/rva":236704,"/size":0,"/vaddr":6442687648,"@id":"IsWindowBroadcastingDpiToChildren"}
@@ -27,4 +27,4 @@
 {"/rva":606240,"/size":0,"/vaddr":6443057184,"@id":"aASCII_Latin1_EndBreak"}
 {"/rva":698992,"/size":0,"/vaddr":6443149936,"@id":"g_hMirrorDrvCompatHelperA"}
 {"/rva":612144,"/size":0,"/vaddr":6443063088,"@id":"szMS_TCARDHELP"}
-{"/rva":485436,"/size":116,"/vaddr":6442936380,"@id":"xxxSetISelBase"}
+{"/rva":485420,"/size":116,"/vaddr":6442936364,"@id":"xxxSetISelBase"}

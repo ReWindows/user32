@@ -11,7 +11,7 @@
 {"/rva":232544,"/size":0,"/vaddr":6442683488,"@id":"NtUserCtxDisplayIOCtl"}
 {"/rva":144288,"/size":48,"/vaddr":6442595232,"@id":"RealGetWindowClassW"}
 {"/rva":345440,"/size":0,"/vaddr":6442796384,"@id":"RegisterPointerInputTargetEx"}
-{"/rva":503792,"/size":928,"/vaddr":6442954736,"@id":"TileWindowsEnum"}
+{"/rva":503776,"/size":928,"/vaddr":6442954720,"@id":"TileWindowsEnum"}
 {"/rva":152832,"/size":80,"/vaddr":6442603776,"@id":"TranslateMessageEx"}
 {"/rva":241088,"/size":0,"/vaddr":6442692032,"@id":"WaitForRedirectionStartComplete"}
 {"/rva":374704,"/size":352,"/vaddr":6442825648,"@id":"WaitForZombieTerminate"}
@@ -21,6 +21,6 @@
 {"/rva":591376,"/size":0,"/vaddr":6443042320,"@id":"__imp_GetModuleHandleW"}
 {"/rva":591896,"/size":0,"/vaddr":6443042840,"@id":"__imp_RegDeleteKeyExW"}
 {"/rva":203104,"/size":240,"/vaddr":6442654048,"@id":"__security_init_cookie"}
-{"/rva":478068,"/size":480,"/vaddr":6442929012,"@id":"xxxLBDrawLBItem"}
-{"/rva":482244,"/size":1788,"/vaddr":6442933188,"@id":"xxxLBoxCtlKeyInput"}
+{"/rva":478052,"/size":480,"/vaddr":6442928996,"@id":"xxxLBDrawLBItem"}
+{"/rva":482228,"/size":1788,"/vaddr":6442933172,"@id":"xxxLBoxCtlKeyInput"}
 {"/rva":591904,"/size":0,"/vaddr":6443042848,"@id":"api-ms-win-core-registry-l1-1-0_NULL_THUNK_DATA"}

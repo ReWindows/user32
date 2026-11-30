@@ -4,8 +4,8 @@
 {"/rva":42000,"/size":80,"/vaddr":6442492944,"@id":"GetClassInfoW"}
 {"/rva":130160,"/size":384,"/vaddr":6442581104,"@id":"IsWindowVisible"}
 {"/rva":343456,"/size":32,"/vaddr":6442794400,"@id":"IsWow64Message"}
-{"/rva":496368,"/size":192,"/vaddr":6442947312,"@id":"LBPage"}
-{"/rva":516688,"/size":416,"/vaddr":6442967632,"@id":"MessageBoxIndirectA"}
+{"/rva":496352,"/size":192,"/vaddr":6442947296,"@id":"LBPage"}
+{"/rva":516672,"/size":416,"/vaddr":6442967616,"@id":"MessageBoxIndirectA"}
 {"/rva":215648,"/size":0,"/vaddr":6442666592,"@id":"NtDCompositionSetChannelCallbackId"}
 {"/rva":228544,"/size":0,"/vaddr":6442679488,"@id":"NtGdiMakeObjectUnXferable"}
 {"/rva":230624,"/size":0,"/vaddr":6442681568,"@id":"NtGdiXLATEOBJ_hGetColorTransform"}
@@ -13,8 +13,8 @@
 {"/rva":240096,"/size":0,"/vaddr":6442691040,"@id":"NtUserShowSystemCursor"}
 {"/rva":238816,"/size":0,"/vaddr":6442689760,"@id":"SetClassWord"}
 {"/rva":339824,"/size":20,"/vaddr":6442790768,"@id":"SetWindowContextHelpId"}
-{"/rva":540308,"/size":448,"/vaddr":6442991252,"@id":"SvSpontRequest"}
-{"/rva":577564,"/size":456,"/vaddr":6443028508,"@id":"TouchTargetingIntersectSegment"}
+{"/rva":540292,"/size":448,"/vaddr":6442991236,"@id":"SvSpontRequest"}
+{"/rva":577548,"/size":456,"/vaddr":6443028492,"@id":"TouchTargetingIntersectSegment"}
 {"/rva":133376,"/size":452,"/vaddr":6442584320,"@id":"ValidateMENUITEMINFO"}
 {"/rva":216864,"/size":32,"/vaddr":6442667808,"@id":"ZwGdiBRUSHOBJ_pvGetRbrush"}
 {"/rva":217344,"/size":32,"/vaddr":6442668288,"@id":"ZwGdiCreateBitmapFromDxSurface2"}

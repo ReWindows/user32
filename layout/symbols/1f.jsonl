@@ -7,7 +7,7 @@
 {"/rva":235936,"/size":0,"/vaddr":6442686880,"@id":"NtUserHiliteMenuItem"}
 {"/rva":237888,"/size":0,"/vaddr":6442688832,"@id":"NtUserRegisterHotKey"}
 {"/rva":172240,"/size":192,"/vaddr":6442623184,"@id":"RegisterDManipHook"}
-{"/rva":497088,"/size":208,"/vaddr":6442948032,"@id":"SetMagnificationDesktopColorEffect"}
+{"/rva":497072,"/size":208,"/vaddr":6442948016,"@id":"SetMagnificationDesktopColorEffect"}
 {"/rva":339584,"/size":16,"/vaddr":6442790528,"@id":"SetProgmanWindow"}
 {"/rva":143792,"/size":32,"/vaddr":6442594736,"@id":"SetRectEmpty"}
 {"/rva":215424,"/size":32,"/vaddr":6442666368,"@id":"ZwDCompositionRegisterVirtualDesktopVisual"}

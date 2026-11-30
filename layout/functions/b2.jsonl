@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":497408,"/size":120,"@id":"#ordinal2001"}
-{"/cfg_edges":[],"/instructions":[],"/rva":564144,"/size":16,"@id":"CharNextExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497392,"/size":120,"@id":"#ordinal2001"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564128,"/size":16,"@id":"CharNextExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35296,"/size":584,"@id":"CreateIconIndirect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158868,"/size":48,"@id":"FindAccResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496156,"/size":132,"@id":"LBCalcVarITopScrollAmt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496140,"/size":132,"@id":"LBCalcVarITopScrollAmt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214880,"/size":32,"@id":"NtDCompositionDestroyConnection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213760,"/size":32,"@id":"NtGdiEqualRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":230080,"/size":32,"@id":"NtGdiSetTextJustification"}

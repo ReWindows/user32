@@ -2,7 +2,7 @@
 {"/rva":80016,"/size":96,"/vaddr":6442530960,"@id":"GetAppCompatFlags2"}
 {"/rva":55920,"/size":112,"/vaddr":6442506864,"@id":"ImeWndProcW"}
 {"/rva":236224,"/size":0,"/vaddr":6442687168,"@id":"InitializePointerDeviceInjection"}
-{"/rva":464880,"/size":4036,"/vaddr":6442915824,"@id":"ListBoxWndProcWorker"}
+{"/rva":464864,"/size":4036,"/vaddr":6442915808,"@id":"ListBoxWndProcWorker"}
 {"/rva":217920,"/size":0,"/vaddr":6442668864,"@id":"NtGdiDDCCISetVCPFeature"}
 {"/rva":220096,"/size":0,"/vaddr":6442671040,"@id":"NtGdiDdDDIGetRuntimeData"}
 {"/rva":222048,"/size":0,"/vaddr":6442672992,"@id":"NtGdiDdDDISetContextSchedulingPriority"}

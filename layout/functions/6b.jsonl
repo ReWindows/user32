@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":212640,"/size":32,"@id":"NtUserPaintMenuBar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":239744,"/size":32,"@id":"NtUserSetThreadInputBlocked"}
 {"/cfg_edges":[],"/instructions":[],"/rva":239840,"/size":32,"@id":"NtUserSetWindowBand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":571440,"/size":816,"@id":"RealDrawFrameControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571424,"/size":816,"@id":"RealDrawFrameControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15696,"/size":480,"@id":"RepositionRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103508,"/size":44,"@id":"SkipSz"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111180,"/size":84,"@id":"StringCchCopyW"}

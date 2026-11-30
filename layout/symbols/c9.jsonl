@@ -15,7 +15,7 @@
 {"/rva":239744,"/size":0,"/vaddr":6442690688,"@id":"SetThreadInputBlocked"}
 {"/rva":339696,"/size":112,"/vaddr":6442790640,"@id":"SetUserObjectInformationA"}
 {"/rva":240096,"/size":0,"/vaddr":6442691040,"@id":"ShowSystemCursor"}
-{"/rva":561840,"/size":56,"/vaddr":6443012784,"@id":"WINNLSGetEnableStatus"}
+{"/rva":561824,"/size":56,"/vaddr":6443012768,"@id":"WINNLSGetEnableStatus"}
 {"/rva":237440,"/size":32,"/vaddr":6442688384,"@id":"ZwUserPrintWindow"}
 {"/rva":589960,"/size":0,"/vaddr":6443040904,"@id":"__imp_CreateRectRgn"}
 {"/rva":590056,"/size":0,"/vaddr":6443041000,"@id":"__imp_PolyPatBlt"}

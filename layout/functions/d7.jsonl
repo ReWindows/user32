@@ -6,5 +6,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":221536,"/size":32,"@id":"NtGdiDdDDIQueryRemoteVidPnSourceFromGdiDisplayName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":229216,"/size":32,"@id":"NtGdiResizePalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231136,"/size":32,"@id":"NtRIMGetDevicePreparsedDataLockfree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":563984,"/size":144,"@id":"SyncSoftKbdState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563968,"/size":144,"@id":"SyncSoftKbdState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104600,"/size":56,"@id":"ValidateHSZ"}

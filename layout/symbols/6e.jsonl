@@ -1,7 +1,7 @@
 {"/rva":234080,"/size":0,"/vaddr":6442685024,"@id":"#ordinal2512"}
 {"/rva":459440,"/size":64,"/vaddr":6442910384,"@id":"ApplyFreeDataHandle"}
 {"/rva":191664,"/size":2508,"/vaddr":6442642608,"@id":"ButtonWndProcWorker"}
-{"/rva":570888,"/size":40,"/vaddr":6443021832,"@id":"DrawScrollArrow"}
+{"/rva":570872,"/size":40,"/vaddr":6443021816,"@id":"DrawScrollArrow"}
 {"/rva":209728,"/size":0,"/vaddr":6442660672,"@id":"GetScrollBarInfo"}
 {"/rva":55520,"/size":400,"/vaddr":6442506464,"@id":"GetWindowRgn"}
 {"/rva":167480,"/size":200,"/vaddr":6442618424,"@id":"LoadAvrt"}

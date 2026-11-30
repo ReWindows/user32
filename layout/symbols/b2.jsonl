@@ -1,10 +1,10 @@
-{"/rva":497408,"/size":0,"/vaddr":6442948352,"@id":"#ordinal2001"}
+{"/rva":497392,"/size":0,"/vaddr":6442948336,"@id":"#ordinal2001"}
 {"/rva":601072,"/size":0,"/vaddr":6443052016,"@id":"??_C@_0BB@GAPKNCDL@ImmGetOpenStatus?$AA@"}
-{"/rva":564144,"/size":0,"/vaddr":6443015088,"@id":"CharNextExA"}
+{"/rva":564128,"/size":0,"/vaddr":6443015072,"@id":"CharNextExA"}
 {"/rva":35296,"/size":584,"/vaddr":6442486240,"@id":"CreateIconIndirect"}
 {"/rva":694336,"/size":0,"/vaddr":6443145280,"@id":"DefConvContext"}
 {"/rva":158868,"/size":48,"/vaddr":6442609812,"@id":"FindAccResource"}
-{"/rva":496156,"/size":132,"/vaddr":6442947100,"@id":"LBCalcVarITopScrollAmt"}
+{"/rva":496140,"/size":132,"/vaddr":6442947084,"@id":"LBCalcVarITopScrollAmt"}
 {"/rva":214880,"/size":0,"/vaddr":6442665824,"@id":"NtDCompositionDestroyConnection"}
 {"/rva":213760,"/size":0,"/vaddr":6442664704,"@id":"NtGdiEqualRgn"}
 {"/rva":230080,"/size":0,"/vaddr":6442681024,"@id":"NtGdiSetTextJustification"}

@@ -2,7 +2,7 @@
 {"/rva":198492,"/size":148,"/vaddr":6442649436,"@id":"ConvertMemHandle"}
 {"/rva":459248,"/size":60,"/vaddr":6442910192,"@id":"GetFullUserHandle"}
 {"/rva":168284,"/size":492,"/vaddr":6442619228,"@id":"InternalDdeInitialize"}
-{"/rva":564176,"/size":0,"/vaddr":6443015120,"@id":"IsCharAlphaA"}
+{"/rva":564160,"/size":0,"/vaddr":6443015104,"@id":"IsCharAlphaA"}
 {"/rva":220448,"/size":0,"/vaddr":6442671392,"@id":"NtGdiDdDDIMarkDeviceAsError"}
 {"/rva":221376,"/size":0,"/vaddr":6442672320,"@id":"NtGdiDdDDIPresentMultiPlaneOverlay"}
 {"/rva":223488,"/size":0,"/vaddr":6442674432,"@id":"NtGdiDdGetDxHandle"}
@@ -11,7 +11,7 @@
 {"/rva":213024,"/size":0,"/vaddr":6442663968,"@id":"RemoveMenu"}
 {"/rva":452440,"/size":260,"/vaddr":6442903384,"@id":"SLPasteText"}
 {"/rva":239904,"/size":0,"/vaddr":6442690848,"@id":"SetWindowCompositionTransition"}
-{"/rva":588636,"/size":208,"/vaddr":6443039580,"@id":"SrpCreateEnterpriseId"}
+{"/rva":588620,"/size":208,"/vaddr":6443039564,"@id":"SrpCreateEnterpriseId"}
 {"/rva":216352,"/size":32,"/vaddr":6442667296,"@id":"ZwDCompositionUpdatePointerCapture"}
 {"/rva":210624,"/size":32,"/vaddr":6442661568,"@id":"ZwGdiSetPixel"}
 {"/rva":230496,"/size":32,"/vaddr":6442681440,"@id":"ZwGdiWidenPath"}

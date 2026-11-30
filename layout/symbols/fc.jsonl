@@ -1,4 +1,4 @@
-{"/rva":556944,"/size":80,"/vaddr":6443007888,"@id":"AppendMenuA"}
+{"/rva":556928,"/size":80,"/vaddr":6443007872,"@id":"AppendMenuA"}
 {"/rva":174720,"/size":16,"/vaddr":6442625664,"@id":"DestroyCaret"}
 {"/rva":109924,"/size":64,"/vaddr":6442560868,"@id":"GetNaturalInputHandler"}
 {"/rva":345088,"/size":80,"/vaddr":6442796032,"@id":"GetPointerPenInfo"}

@@ -7,9 +7,9 @@
 {"/rva":209696,"/size":0,"/vaddr":6442660640,"@id":"NtUserGetDCEx"}
 {"/rva":205024,"/size":0,"/vaddr":6442655968,"@id":"NtUserSetSensorPresence"}
 {"/rva":240000,"/size":0,"/vaddr":6442690944,"@id":"NtUserSetWindowRgnEx"}
-{"/rva":530528,"/size":1136,"/vaddr":6442981472,"@id":"ReaderWndProc"}
+{"/rva":530512,"/size":1136,"/vaddr":6442981456,"@id":"ReaderWndProc"}
 {"/rva":238176,"/size":0,"/vaddr":6442689120,"@id":"RegisterTouchHitTestingWindow"}
-{"/rva":588844,"/size":38,"/vaddr":6443039788,"@id":"SrpGetEnterpriseId"}
+{"/rva":588828,"/size":38,"/vaddr":6443039772,"@id":"SrpGetEnterpriseId"}
 {"/rva":240544,"/size":0,"/vaddr":6442691488,"@id":"UnlockWindowStation"}
 {"/rva":217024,"/size":32,"/vaddr":6442667968,"@id":"ZwGdiCLIPOBJ_ppoGetPath"}
 {"/rva":209440,"/size":32,"/vaddr":6442660384,"@id":"ZwGdiExtCreateRegion"}

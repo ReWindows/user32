@@ -4,13 +4,13 @@
 {"/rva":88348,"/size":140,"/vaddr":6442539292,"@id":"ImeNotifyHandler"}
 {"/rva":236192,"/size":0,"/vaddr":6442687136,"@id":"InitializeInputDeviceInjection"}
 {"/rva":189644,"/size":84,"/vaddr":6442640588,"@id":"MapServerToClientPfn"}
-{"/rva":516496,"/size":96,"/vaddr":6442967440,"@id":"MessageBoxA"}
+{"/rva":516480,"/size":96,"/vaddr":6442967424,"@id":"MessageBoxA"}
 {"/rva":216992,"/size":0,"/vaddr":6442667936,"@id":"NtGdiCLIPOBJ_cEnumStart"}
 {"/rva":211232,"/size":0,"/vaddr":6442662176,"@id":"NtGdiDdCreateSurfaceEx"}
 {"/rva":230464,"/size":0,"/vaddr":6442681408,"@id":"NtGdiUpdateTransform"}
 {"/rva":235200,"/size":0,"/vaddr":6442686144,"@id":"NtUserGetQueueEventStatus"}
 {"/rva":332928,"/size":416,"/vaddr":6442783872,"@id":"Scale88"}
-{"/rva":475956,"/size":132,"/vaddr":6442926900,"@id":"SetSelected"}
+{"/rva":475940,"/size":132,"/vaddr":6442926884,"@id":"SetSelected"}
 {"/rva":215616,"/size":32,"/vaddr":6442666560,"@id":"ZwDCompositionRetireFrame"}
 {"/rva":224032,"/size":32,"/vaddr":6442674976,"@id":"ZwGdiDdSetGammaRamp"}
 {"/rva":227968,"/size":32,"/vaddr":6442678912,"@id":"ZwGdiGetServerMetaFileBits"}

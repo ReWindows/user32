@@ -11,5 +11,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":344316,"/size":420,"@id":"ScrollBarWndProcWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392780,"/size":212,"@id":"SendMessageFontToDescendants"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339696,"/size":112,"@id":"SetUserObjectInformationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561840,"/size":56,"@id":"WINNLSGetEnableStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561824,"/size":56,"@id":"WINNLSGetEnableStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329836,"/size":88,"@id":"xxxButtonNotifyParent"}

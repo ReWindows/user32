@@ -4,7 +4,7 @@
 {"/rva":218048,"/size":0,"/vaddr":6442668992,"@id":"NtGdiDdBeginMoCompFrame"}
 {"/rva":219776,"/size":0,"/vaddr":6442670720,"@id":"NtGdiDdDDIGetContextSchedulingPriority"}
 {"/rva":319320,"/size":56,"/vaddr":6442770264,"@id":"NumToHexAscii"}
-{"/rva":559856,"/size":0,"/vaddr":6443010800,"@id":"RealGetWindowClass"}
+{"/rva":559840,"/size":0,"/vaddr":6443010784,"@id":"RealGetWindowClass"}
 {"/rva":118200,"/size":136,"/vaddr":6442569144,"@id":"RtlWCSMessageWParamCharToMB"}
 {"/rva":99804,"/size":244,"/vaddr":6442550748,"@id":"SendRegisterMessageToClass"}
 {"/rva":218624,"/size":32,"/vaddr":6442669568,"@id":"ZwGdiDdDDICheckOcclusion"}

@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":336640,"/size":48,"@id":"#ordinal2700"}
-{"/cfg_edges":[],"/instructions":[],"/rva":564192,"/size":16,"@id":"IsCharLowerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564176,"/size":16,"@id":"IsCharLowerA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236928,"/size":32,"@id":"LogicalToPhysicalPoint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209568,"/size":32,"@id":"NtGdiUnrealizeObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212512,"/size":32,"@id":"NtUserRealInternalGetMessage"}

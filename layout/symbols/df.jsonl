@@ -1,7 +1,7 @@
-{"/rva":557072,"/size":48,"/vaddr":6443008016,"@id":"BroadcastSystemMessageExA"}
-{"/rva":464736,"/size":0,"/vaddr":6442915680,"@id":"ComboListBoxWndProcW"}
-{"/rva":557440,"/size":288,"/vaddr":6443008384,"@id":"GetRawInputDeviceInfoA"}
-{"/rva":571376,"/size":64,"/vaddr":6443022320,"@id":"InvertRect"}
+{"/rva":557056,"/size":48,"/vaddr":6443008000,"@id":"BroadcastSystemMessageExA"}
+{"/rva":464720,"/size":0,"/vaddr":6442915664,"@id":"ComboListBoxWndProcW"}
+{"/rva":557424,"/size":288,"/vaddr":6443008368,"@id":"GetRawInputDeviceInfoA"}
+{"/rva":571360,"/size":64,"/vaddr":6443022304,"@id":"InvertRect"}
 {"/rva":106436,"/size":224,"/vaddr":6442557380,"@id":"LoadPreloadKeyboardLayouts"}
 {"/rva":218528,"/size":0,"/vaddr":6442669472,"@id":"NtGdiDdDDICheckMonitorPowerState"}
 {"/rva":227552,"/size":0,"/vaddr":6442678496,"@id":"NtGdiGetKerningPairs"}
@@ -9,7 +9,7 @@
 {"/rva":233024,"/size":0,"/vaddr":6442683968,"@id":"NtUserDragObject"}
 {"/rva":210880,"/size":0,"/vaddr":6442661824,"@id":"NtUserEnableScrollBar"}
 {"/rva":207392,"/size":0,"/vaddr":6442658336,"@id":"SetCapture"}
-{"/rva":526128,"/size":16,"/vaddr":6442977072,"@id":"UnregisterTouchWindow"}
+{"/rva":526112,"/size":16,"/vaddr":6442977056,"@id":"UnregisterTouchWindow"}
 {"/rva":227328,"/size":32,"/vaddr":6442678272,"@id":"ZwGdiGetFontFileData"}
 {"/rva":233760,"/size":32,"/vaddr":6442684704,"@id":"ZwUserGetClipCursor"}
 {"/rva":240288,"/size":32,"/vaddr":6442691232,"@id":"ZwUserSoundSentry"}
@@ -17,4 +17,4 @@
 {"/rva":592840,"/size":0,"/vaddr":6443043784,"@id":"__imp_RtlActivateActivationContextUnsafeFast"}
 {"/rva":241392,"/size":0,"/vaddr":6442692336,"@id":"dummyImmAssociateContext"}
 {"/rva":612632,"/size":0,"/vaddr":6443063576,"@id":"szEventMsgFile"}
-{"/rva":491152,"/size":188,"/vaddr":6442942096,"@id":"xxxLbInsertFile"}
+{"/rva":491136,"/size":188,"/vaddr":6442942080,"@id":"xxxLbInsertFile"}

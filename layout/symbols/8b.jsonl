@@ -1,4 +1,4 @@
-{"/rva":565252,"/size":168,"/vaddr":6443016196,"@id":"CenterRectangles"}
+{"/rva":565236,"/size":168,"/vaddr":6443016180,"@id":"CenterRectangles"}
 {"/rva":463520,"/size":32,"/vaddr":6442914464,"@id":"DdeCmpStringHandles"}
 {"/rva":333344,"/size":32,"/vaddr":6442784288,"@id":"EnumPropsA"}
 {"/rva":84624,"/size":272,"/vaddr":6442535568,"@id":"GetWindowRgnBox"}
@@ -15,5 +15,5 @@
 {"/rva":591304,"/size":0,"/vaddr":6443042248,"@id":"__imp_FreeLibrary"}
 {"/rva":591824,"/size":0,"/vaddr":6443042768,"@id":"__imp_RegCreateKeyExW"}
 {"/rva":696160,"/size":0,"/vaddr":6443147104,"@id":"gpfnAvSetMmThreadPriority"}
-{"/rva":480420,"/size":460,"/vaddr":6442931364,"@id":"xxxLBSetSel"}
-{"/rva":472792,"/size":116,"/vaddr":6442923736,"@id":"xxxLBoxDeleteItem"}
+{"/rva":480404,"/size":460,"/vaddr":6442931348,"@id":"xxxLBSetSel"}
+{"/rva":472776,"/size":116,"/vaddr":6442923720,"@id":"xxxLBoxDeleteItem"}

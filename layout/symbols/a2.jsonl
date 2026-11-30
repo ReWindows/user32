@@ -12,7 +12,7 @@
 {"/rva":113312,"/size":96,"/vaddr":6442564256,"@id":"OpenWindowStationA"}
 {"/rva":163412,"/size":316,"/vaddr":6442614356,"@id":"ProcessRegistrationMessage"}
 {"/rva":202448,"/size":0,"/vaddr":6442653392,"@id":"RIMFreeInputBuffer"}
-{"/rva":532608,"/size":16,"/vaddr":6442983552,"@id":"ReasonCodeNeedsComment"}
+{"/rva":532592,"/size":16,"/vaddr":6442983536,"@id":"ReasonCodeNeedsComment"}
 {"/rva":4112,"/size":80,"/vaddr":6442455056,"@id":"StaticWndProcW"}
 {"/rva":227360,"/size":32,"/vaddr":6442678304,"@id":"ZwGdiGetFontFileInfo"}
 {"/rva":231968,"/size":32,"/vaddr":6442682912,"@id":"ZwUserBuildPropList"}

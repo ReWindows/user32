@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":213696,"/size":32,"@id":"CountClipboardFormats"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363312,"/size":160,"@id":"DlgDirSelectComboBoxExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411244,"/size":92,"@id":"ECNextIch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":582808,"/size":184,"@id":"EdpContextSetSourceAppIdForClipboard"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545744,"/size":144,"@id":"GetCurrentProcessName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582792,"/size":184,"@id":"EdpContextSetSourceAppIdForClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545728,"/size":144,"@id":"GetCurrentProcessName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":229792,"/size":32,"@id":"NtGdiSetIcmMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213024,"/size":32,"@id":"NtUserRemoveMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153264,"/size":64,"@id":"RegisterClipboardFormatW"}

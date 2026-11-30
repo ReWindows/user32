@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":238624,"/size":32,"@id":"#ordinal2513"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499788,"/size":1796,"@id":"CalcClientScrolling"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499772,"/size":1796,"@id":"CalcClientScrolling"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198640,"/size":16,"@id":"CharPrevW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176140,"/size":372,"@id":"DefMDIChildProcWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170080,"/size":32,"@id":"GetDisplayConfigBufferSizes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336688,"/size":16,"@id":"GetInputDesktop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":235968,"/size":32,"@id":"HungWindowFromGhostWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74320,"/size":96,"@id":"IsThreadDesktopComposited"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474312,"/size":432,"@id":"LBGetItemRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497888,"/size":12,"@id":"MDIActivateDlgProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474296,"/size":432,"@id":"LBGetItemRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497872,"/size":12,"@id":"MDIActivateDlgProcA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427212,"/size":1656,"@id":"MLDrawText"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214560,"/size":32,"@id":"NtDCompositionCommitChannel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":230880,"/size":32,"@id":"NtQueryCompositionInputQueueAndTransform"}
@@ -15,6 +15,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":237376,"/size":32,"@id":"NtUserPerMonitorDPIPhysicalToLogicalPoint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10464,"/size":32,"@id":"SetWindowsHookExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175376,"/size":16,"@id":"SwitchDesktopWithFade"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542160,"/size":144,"@id":"UnpackAndFreeDDEMLDataHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542144,"/size":144,"@id":"UnpackAndFreeDDEMLDataHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17264,"/size":176,"@id":"__ClientLoadStringW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201616,"/size":192,"@id":"fnHkINLPCWPRETSTRUCTW"}

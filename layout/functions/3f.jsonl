@@ -6,5 +6,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":340144,"/size":128,"@id":"ToAscii"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378224,"/size":128,"@id":"__fnINOUTDRAG"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203536,"/size":32,"@id":"__imp_load_PowerWriteDCValueIndex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469608,"/size":408,"@id":"xxxLBBinarySearchString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":533152,"/size":176,"@id":"xxxNextAniIconStep"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469592,"/size":408,"@id":"xxxLBBinarySearchString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533136,"/size":176,"@id":"xxxNextAniIconStep"}

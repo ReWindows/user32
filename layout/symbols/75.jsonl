@@ -1,9 +1,9 @@
 {"/rva":601640,"/size":0,"/vaddr":6443052584,"@id":"??_C@_0BI@OLHJLMOO@ImmGetCompositionWindow?$AA@"}
 {"/rva":603512,"/size":0,"/vaddr":6443054456,"@id":"??_C@_1CK@PGJLPPCM@?$AAN?$AAo?$AAS?$AAk?$AAi?$AAp?$AAC?$AAW?$AAI?$AAB?$AAM?$AAi?$AAt?$AAi?$AAg?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":196224,"/size":340,"/vaddr":6442647168,"@id":"BuildReasonArray"}
-{"/rva":528128,"/size":80,"/vaddr":6442979072,"@id":"CharToOemBuffA"}
+{"/rva":528112,"/size":80,"/vaddr":6442979056,"@id":"CharToOemBuffA"}
 {"/rva":49152,"/size":864,"/vaddr":6442500096,"@id":"GetClientRect"}
-{"/rva":524912,"/size":32,"/vaddr":6442975856,"@id":"InitTask"}
+{"/rva":524896,"/size":32,"/vaddr":6442975840,"@id":"InitTask"}
 {"/rva":54784,"/size":112,"/vaddr":6442505728,"@id":"IsZoomed"}
 {"/rva":210976,"/size":0,"/vaddr":6442661920,"@id":"NtGdiCreateClientObj"}
 {"/rva":225952,"/size":0,"/vaddr":6442676896,"@id":"NtGdiEngStretchBltROP"}
@@ -16,7 +16,7 @@
 {"/rva":231328,"/size":32,"/vaddr":6442682272,"@id":"ZwSetCompositionSurfaceIndependentFlipInfo"}
 {"/rva":212576,"/size":32,"/vaddr":6442663520,"@id":"ZwUserAttachThreadInput"}
 {"/rva":208192,"/size":32,"/vaddr":6442659136,"@id":"ZwUserInternalGetWindowText"}
-{"/rva":507088,"/size":64,"/vaddr":6442958032,"@id":"__ClientLoadOLE"}
+{"/rva":507072,"/size":64,"/vaddr":6442958016,"@id":"__ClientLoadOLE"}
 {"/rva":592192,"/size":0,"/vaddr":6443043136,"@id":"__imp_CharUpperA"}
 {"/rva":592568,"/size":0,"/vaddr":6443043512,"@id":"__imp_NtCallbackReturn"}
 {"/rva":592880,"/size":0,"/vaddr":6443043824,"@id":"__imp_wcscat_s"}

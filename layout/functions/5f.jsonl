@@ -9,6 +9,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":238144,"/size":32,"@id":"NtUserRegisterTasklist"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348580,"/size":268,"@id":"PreprocessTouchInputMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168052,"/size":204,"@id":"RtlCaptureLargeAnsiString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539080,"/size":464,"@id":"SvSpontAdvise"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539064,"/size":464,"@id":"SvSpontAdvise"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376672,"/size":128,"@id":"__fnGESTURE"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471964,"/size":828,"@id":"xxxLBoxCtlDelete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471948,"/size":828,"@id":"xxxLBoxCtlDelete"}

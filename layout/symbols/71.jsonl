@@ -1,7 +1,7 @@
 {"/rva":89920,"/size":0,"/vaddr":6442540864,"@id":"#ordinal2536"}
 {"/rva":175136,"/size":0,"/vaddr":6442626080,"@id":"#ordinal2567"}
 {"/rva":173264,"/size":16,"/vaddr":6442624208,"@id":"CreatePopupMenu"}
-{"/rva":524560,"/size":167,"/vaddr":6442975504,"@id":"DrawCaption"}
+{"/rva":524544,"/size":167,"/vaddr":6442975488,"@id":"DrawCaption"}
 {"/rva":22384,"/size":1344,"/vaddr":6442473328,"@id":"DrawEdge"}
 {"/rva":407300,"/size":92,"/vaddr":6442858244,"@id":"ECFindXORblks"}
 {"/rva":402548,"/size":68,"/vaddr":6442853492,"@id":"EcImeGetDocFeedMax"}
@@ -9,7 +9,7 @@
 {"/rva":75836,"/size":48,"/vaddr":6442526780,"@id":"IsMsgOverride"}
 {"/rva":319488,"/size":48,"/vaddr":6442770432,"@id":"LoadCursorFromFileW"}
 {"/rva":12336,"/size":96,"/vaddr":6442463280,"@id":"LoadCursorsAndIcons"}
-{"/rva":517104,"/size":192,"/vaddr":6442968048,"@id":"MessageBoxIndirectW"}
+{"/rva":517088,"/size":192,"/vaddr":6442968032,"@id":"MessageBoxIndirectW"}
 {"/rva":216416,"/size":0,"/vaddr":6442667360,"@id":"NtDesktopCaptureBits"}
 {"/rva":223968,"/size":0,"/vaddr":6442674912,"@id":"NtGdiDdSetColorKey"}
 {"/rva":226208,"/size":0,"/vaddr":6442677152,"@id":"NtGdiEudcLoadUnloadLink"}

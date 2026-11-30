@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":238464,"/size":32,"@id":"NtUserRemoveInjectionDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":239712,"/size":32,"@id":"NtUserSetSystemTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103552,"/size":148,"@id":"PostMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550988,"/size":1748,"@id":"SmoothScrollWindowEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550972,"/size":1748,"@id":"SmoothScrollWindowEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356984,"/size":2727,"@id":"xxxCBInternalUpdateEditWindow"}

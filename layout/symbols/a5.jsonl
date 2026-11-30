@@ -1,7 +1,7 @@
 {"/rva":235168,"/size":0,"/vaddr":6442686112,"@id":"#ordinal2521"}
 {"/rva":336128,"/size":0,"/vaddr":6442787072,"@id":"#ordinal2561"}
 {"/rva":398032,"/size":124,"/vaddr":6442848976,"@id":"ECInitInsert"}
-{"/rva":510228,"/size":116,"/vaddr":6442961172,"@id":"EndTaskModalDialog"}
+{"/rva":510212,"/size":116,"/vaddr":6442961156,"@id":"EndTaskModalDialog"}
 {"/rva":190264,"/size":72,"/vaddr":6442641208,"@id":"GetDPIServerInfo"}
 {"/rva":222336,"/size":0,"/vaddr":6442673280,"@id":"NtGdiDdDDISetStereoEnabled"}
 {"/rva":224160,"/size":0,"/vaddr":6442675104,"@id":"NtGdiDdUpdateOverlay"}

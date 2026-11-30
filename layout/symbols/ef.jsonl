@@ -1,10 +1,10 @@
 {"/rva":137136,"/size":32,"/vaddr":6442588080,"@id":"EnumWindowStationsW"}
-{"/rva":559280,"/size":0,"/vaddr":6443010224,"@id":"GetAltTabInfo"}
+{"/rva":559264,"/size":0,"/vaddr":6443010208,"@id":"GetAltTabInfo"}
 {"/rva":214848,"/size":0,"/vaddr":6442665792,"@id":"NtDCompositionDestroyChannel"}
 {"/rva":206432,"/size":0,"/vaddr":6442657376,"@id":"NtGdiGetRandomRgn"}
 {"/rva":236864,"/size":0,"/vaddr":6442687808,"@id":"NtUserLockWorkStation"}
 {"/rva":209888,"/size":0,"/vaddr":6442660832,"@id":"NtUserThunkedMenuItemInfo"}
-{"/rva":532592,"/size":16,"/vaddr":6442983536,"@id":"ReasonCodeNeedsBugID"}
+{"/rva":532576,"/size":16,"/vaddr":6442983520,"@id":"ReasonCodeNeedsBugID"}
 {"/rva":51568,"/size":556,"/vaddr":6442502512,"@id":"RegisterDefaultClass"}
 {"/rva":392352,"/size":428,"/vaddr":6442843296,"@id":"RepositionDescendants"}
 {"/rva":214592,"/size":32,"/vaddr":6442665536,"@id":"ZwDCompositionConfirmFrame"}

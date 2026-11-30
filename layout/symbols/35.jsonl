@@ -1,7 +1,7 @@
 {"/rva":157252,"/size":348,"/vaddr":6442608196,"@id":"ChangeDispSettingsNotificationW"}
-{"/rva":566272,"/size":732,"/vaddr":6443017216,"@id":"DrawBox"}
+{"/rva":566256,"/size":732,"/vaddr":6443017200,"@id":"DrawBox"}
 {"/rva":396220,"/size":128,"/vaddr":6442847164,"@id":"ECGetText"}
-{"/rva":570928,"/size":148,"/vaddr":6443021872,"@id":"FillTriangle"}
+{"/rva":570912,"/size":148,"/vaddr":6443021856,"@id":"FillTriangle"}
 {"/rva":214464,"/size":0,"/vaddr":6442665408,"@id":"NtDCompositionAttachMouseWheelToHwnd"}
 {"/rva":215264,"/size":0,"/vaddr":6442666208,"@id":"NtDCompositionGetFrameSurfaceUpdates"}
 {"/rva":231648,"/size":0,"/vaddr":6442682592,"@id":"NtTokenManagerThread"}

@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":209312,"/size":32,"@id":"NtUserGetUpdateRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339504,"/size":32,"@id":"SetDoubleClickTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96272,"/size":32,"@id":"SetWindowLongPtrA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495924,"/size":72,"@id":"xxxLBoxDoDeleteItems"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495908,"/size":72,"@id":"xxxLBoxDoDeleteItems"}

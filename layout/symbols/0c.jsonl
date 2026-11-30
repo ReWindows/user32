@@ -1,8 +1,8 @@
 {"/rva":603672,"/size":0,"/vaddr":6443054616,"@id":"??_C@_0BO@INDCFIDG@AvSetMmThreadCharacteristicsW?$AA@"}
 {"/rva":599520,"/size":0,"/vaddr":6443050464,"@id":"??_C@_1BC@HIBBLOLI@?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?$AA@"}
 {"/rva":461696,"/size":96,"/vaddr":6442912640,"@id":"DdeUnaccessData"}
-{"/rva":581232,"/size":368,"/vaddr":6443032176,"@id":"EdpContextGetEnterpriseContextForCurrentProcess"}
-{"/rva":496560,"/size":224,"/vaddr":6442947504,"@id":"GetMagnificationDesktopColorEffect"}
+{"/rva":581216,"/size":368,"/vaddr":6443032160,"@id":"EdpContextGetEnterpriseContextForCurrentProcess"}
+{"/rva":496544,"/size":224,"/vaddr":6442947488,"@id":"GetMagnificationDesktopColorEffect"}
 {"/rva":337456,"/size":64,"/vaddr":6442788400,"@id":"GetUserObjectSecurity"}
 {"/rva":231072,"/size":0,"/vaddr":6442682016,"@id":"NtQueryCompositionSurfaceStatistics"}
 {"/rva":232928,"/size":0,"/vaddr":6442683872,"@id":"NtUserDoSoundConnect"}

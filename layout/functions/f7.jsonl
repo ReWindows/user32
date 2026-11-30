@@ -4,9 +4,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":232960,"/size":32,"@id":"DoSoundDisconnect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":234784,"/size":32,"@id":"GetPointerDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94256,"/size":104,"@id":"GetUpdateRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":563604,"/size":300,"@id":"ImeSelectHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563588,"/size":300,"@id":"ImeSelectHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236352,"/size":32,"@id":"InjectKeyboardInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":489116,"/size":116,"@id":"LB_CreateLBLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489100,"/size":116,"@id":"LB_CreateLBLine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214432,"/size":32,"@id":"NtDCompositionAddVisualChild"}
 {"/cfg_edges":[],"/instructions":[],"/rva":221952,"/size":32,"@id":"NtGdiDdDDIReserveGpuVirtualAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208000,"/size":32,"@id":"NtGdiHfontCreate"}
@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":231488,"/size":32,"@id":"NtTokenManagerDeleteOutstandingDirectFlipTokens"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30536,"/size":312,"@id":"RtlGetIdFromDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":109776,"/size":93,"@id":"StringValidateDestAndLengthW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":494512,"/size":316,"@id":"xxxLBSetFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494496,"/size":316,"@id":"xxxLBSetFont"}

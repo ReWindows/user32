@@ -2,9 +2,9 @@
 {"/rva":601112,"/size":0,"/vaddr":6443052056,"@id":"??_C@_0O@OKMLCPNB@ImmLockImeDpi?$AA@"}
 {"/rva":613248,"/size":0,"/vaddr":6443064192,"@id":"??_C@_1CC@HMOCJOFI@?$AAS?$AAh?$AAu?$AAt?$AAd?$AAo?$AAw?$AAn?$AAR?$AAe?$AAa?$AAs?$AAo?$AAn?$AAO?$AAn?$AA?$AA@"}
 {"/rva":698592,"/size":0,"/vaddr":6443149536,"@id":"ButtonLookaside"}
-{"/rva":501632,"/size":832,"/vaddr":6442952576,"@id":"CascadeWindowsEnum"}
+{"/rva":501616,"/size":832,"/vaddr":6442952560,"@id":"CascadeWindowsEnum"}
 {"/rva":113472,"/size":268,"/vaddr":6442564416,"@id":"CommonOpenWindowStation"}
-{"/rva":502592,"/size":128,"/vaddr":6442953536,"@id":"CreateMDIWindowW"}
+{"/rva":502576,"/size":128,"/vaddr":6442953520,"@id":"CreateMDIWindowW"}
 {"/rva":239424,"/size":0,"/vaddr":6442690368,"@id":"NtUserSetMirrorRendering"}
 {"/rva":6800,"/size":80,"/vaddr":6442457744,"@id":"SendDlgItemMessageW"}
 {"/rva":228128,"/size":32,"/vaddr":6442679072,"@id":"ZwGdiGetTextExtentExW"}

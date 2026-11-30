@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":550320,"/size":156,"@id":"CreateWindowIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544480,"/size":156,"@id":"FreeUMHandleEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550304,"/size":156,"@id":"CreateWindowIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544464,"/size":156,"@id":"FreeUMHandleEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74416,"/size":112,"@id":"HMValidateSharedHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21968,"/size":112,"@id":"LoadMenuW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517964,"/size":852,"@id":"MessageBoxWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517948,"/size":852,"@id":"MessageBoxWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213920,"/size":32,"@id":"NtGdiExtEscape"}
 {"/cfg_edges":[],"/instructions":[],"/rva":226304,"/size":32,"@id":"NtGdiFONTOBJ_cGetGlyphs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":232448,"/size":32,"@id":"NtUserCreateDesktopEx"}

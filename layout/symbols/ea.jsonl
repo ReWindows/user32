@@ -4,7 +4,7 @@
 {"/rva":173120,"/size":88,"/vaddr":6442624064,"@id":"GetRegistryKeyWtoIValue"}
 {"/rva":235744,"/size":0,"/vaddr":6442686688,"@id":"GetWindowMinimizeRect"}
 {"/rva":140624,"/size":336,"/vaddr":6442591568,"@id":"IsWindowArranged"}
-{"/rva":513140,"/size":556,"/vaddr":6442964084,"@id":"MB_CopyToClipboard"}
+{"/rva":513124,"/size":556,"/vaddr":6442964068,"@id":"MB_CopyToClipboard"}
 {"/rva":338976,"/size":32,"/vaddr":6442789920,"@id":"NotifyOverlayWindow"}
 {"/rva":210688,"/size":0,"/vaddr":6442661632,"@id":"NtGdiCreatePatternBrushInternal"}
 {"/rva":221472,"/size":0,"/vaddr":6442672416,"@id":"NtGdiDdDDIQueryAllocationResidency"}

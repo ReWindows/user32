@@ -12,8 +12,8 @@
 {"/rva":229152,"/size":0,"/vaddr":6442680096,"@id":"NtGdiRemoveMergeFont"}
 {"/rva":231872,"/size":0,"/vaddr":6442682816,"@id":"NtUserAutoRotateScreen"}
 {"/rva":209376,"/size":0,"/vaddr":6442660320,"@id":"NtUserGetIconSize"}
-{"/rva":528544,"/size":80,"/vaddr":6442979488,"@id":"OemToCharA"}
-{"/rva":532988,"/size":84,"/vaddr":6442983932,"@id":"StaticNotifyParent"}
+{"/rva":528528,"/size":80,"/vaddr":6442979472,"@id":"OemToCharA"}
+{"/rva":532972,"/size":84,"/vaddr":6442983916,"@id":"StaticNotifyParent"}
 {"/rva":341536,"/size":32,"/vaddr":6442792480,"@id":"WOWCleanup"}
 {"/rva":219072,"/size":32,"/vaddr":6442670016,"@id":"ZwGdiDdDDICreatePagingQueue"}
 {"/rva":222464,"/size":32,"/vaddr":6442673408,"@id":"ZwGdiDdDDISetVidPnSourceOwner1"}

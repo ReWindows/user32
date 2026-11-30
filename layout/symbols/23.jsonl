@@ -6,7 +6,7 @@
 {"/rva":235424,"/size":0,"/vaddr":6442686368,"@id":"NtUserGetTopLevelWindow"}
 {"/rva":237408,"/size":0,"/vaddr":6442688352,"@id":"NtUserPhysicalToLogicalPoint"}
 {"/rva":211712,"/size":0,"/vaddr":6442662656,"@id":"NtUserSetClipboardData"}
-{"/rva":528416,"/size":128,"/vaddr":6442979360,"@id":"OemKeyScan"}
+{"/rva":528400,"/size":128,"/vaddr":6442979344,"@id":"OemKeyScan"}
 {"/rva":160240,"/size":112,"/vaddr":6442611184,"@id":"OpenDesktopA"}
 {"/rva":47312,"/size":72,"/vaddr":6442498256,"@id":"RtlInitLargeUnicodeString"}
 {"/rva":220832,"/size":32,"/vaddr":6442671776,"@id":"ZwGdiDdDDIOpenKeyedMutex2"}

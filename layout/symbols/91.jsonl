@@ -9,7 +9,7 @@
 {"/rva":32880,"/size":464,"/vaddr":6442483824,"@id":"LoadDIB"}
 {"/rva":236640,"/size":0,"/vaddr":6442687584,"@id":"NtUserIsTopLevelWindow"}
 {"/rva":452700,"/size":388,"/vaddr":6442903644,"@id":"SLReplaceSel"}
-{"/rva":506720,"/size":36,"/vaddr":6442957664,"@id":"TrackPopupMenu"}
+{"/rva":506704,"/size":36,"/vaddr":6442957648,"@id":"TrackPopupMenu"}
 {"/rva":217504,"/size":32,"/vaddr":6442668448,"@id":"ZwGdiCreateOPMProtectedOutputs"}
 {"/rva":224288,"/size":32,"/vaddr":6442675232,"@id":"ZwGdiDestroyOPMProtectedOutput"}
 {"/rva":213088,"/size":32,"/vaddr":6442664032,"@id":"ZwGdiGetBitmapDimension"}

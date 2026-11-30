@@ -1,9 +1,9 @@
 {"/rva":603896,"/size":0,"/vaddr":6443054840,"@id":"??_C@_0BN@ENJPGKAD@CsrRegisterClientThreadSetup?$AA@"}
 {"/rva":390800,"/size":80,"/vaddr":6442841744,"@id":"DefDlgProcA"}
-{"/rva":558976,"/size":272,"/vaddr":6443009920,"@id":"DrawCaptionTempA"}
-{"/rva":586772,"/size":352,"/vaddr":6443037716,"@id":"GetEnterpriseId"}
+{"/rva":558960,"/size":272,"/vaddr":6443009904,"@id":"DrawCaptionTempA"}
+{"/rva":586756,"/size":352,"/vaddr":6443037700,"@id":"GetEnterpriseId"}
 {"/rva":138896,"/size":288,"/vaddr":6442589840,"@id":"IsCoreWindow"}
-{"/rva":464736,"/size":144,"/vaddr":6442915680,"@id":"ListBoxWndProcW"}
+{"/rva":464720,"/size":144,"/vaddr":6442915664,"@id":"ListBoxWndProcW"}
 {"/rva":185772,"/size":140,"/vaddr":6442636716,"@id":"MDICheckCascadeRect"}
 {"/rva":221760,"/size":0,"/vaddr":6442672704,"@id":"NtGdiDdDDIReclaimAllocations2"}
 {"/rva":226656,"/size":0,"/vaddr":6442677600,"@id":"NtGdiFullscreenControl"}

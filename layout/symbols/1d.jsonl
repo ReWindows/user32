@@ -1,10 +1,10 @@
 {"/rva":601488,"/size":0,"/vaddr":6443052432,"@id":"??_C@_0BH@OJAALLJI@ImmGetCompositionFontA?$AA@"}
 {"/rva":601512,"/size":0,"/vaddr":6443052456,"@id":"??_C@_0BH@PFJIAOEP@ImmGetCompositionFontW?$AA@"}
 {"/rva":108128,"/size":56,"/vaddr":6442559072,"@id":"CloseKeyboardLayoutFile"}
-{"/rva":584068,"/size":124,"/vaddr":6443035012,"@id":"EdpContextGetProcessUniqueAppIdAttributeValue"}
+{"/rva":584052,"/size":124,"/vaddr":6443034996,"@id":"EdpContextGetProcessUniqueAppIdAttributeValue"}
 {"/rva":342080,"/size":160,"/vaddr":6442793024,"@id":"GetMenuInfo"}
 {"/rva":204128,"/size":16,"/vaddr":6442655072,"@id":"GetTextExtentPointW"}
-{"/rva":558112,"/size":128,"/vaddr":6443009056,"@id":"ModifyMenuA"}
+{"/rva":558096,"/size":128,"/vaddr":6443009040,"@id":"ModifyMenuA"}
 {"/rva":208160,"/size":0,"/vaddr":6442659104,"@id":"NtGdiDrawStream"}
 {"/rva":228320,"/size":0,"/vaddr":6442679264,"@id":"NtGdiHT_Get8BPPFormatPalette"}
 {"/rva":233344,"/size":0,"/vaddr":6442684288,"@id":"NtUserEnableChildWindowDpiMessage"}
@@ -18,4 +18,4 @@
 {"/rva":204582,"/size":14,"/vaddr":6442655526,"@id":"__C_specific_handler"}
 {"/rva":696248,"/size":0,"/vaddr":6443147192,"@id":"gcOriginalRGBs"}
 {"/rva":359836,"/size":220,"/vaddr":6442810780,"@id":"xxxCBKillFocusHelper"}
-{"/rva":481772,"/size":472,"/vaddr":6442932716,"@id":"xxxLBoxCtlHScroll"}
+{"/rva":481756,"/size":472,"/vaddr":6442932700,"@id":"xxxLBoxCtlHScroll"}

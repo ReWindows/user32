@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":219712,"/size":32,"@id":"NtGdiDdDDIGetCachedHybridQueryValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175200,"/size":32,"@id":"SetSysColors"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375312,"/size":128,"@id":"__ClientCopyDDEIn2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508128,"/size":44,"@id":"mndtRelease"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508112,"/size":44,"@id":"mndtRelease"}

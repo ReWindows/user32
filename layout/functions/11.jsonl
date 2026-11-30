@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":237664,"/size":32,"@id":"NtUserQuerySendMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212256,"/size":32,"@id":"NtUserSetWindowPlacement"}
 {"/cfg_edges":[],"/instructions":[],"/rva":72016,"/size":56,"@id":"_EndUserApiHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470200,"/size":1036,"@id":"xxxLBInsertItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470184,"/size":1036,"@id":"xxxLBInsertItem"}

@@ -1,7 +1,7 @@
 {"/rva":613512,"/size":0,"/vaddr":6443064456,"@id":"??_C@_1BK@OEDFPCNG@?$AAE?$AAn?$AAt?$AAe?$AAr?$AAp?$AAr?$AAi?$AAs?$AAe?$AAI?$AAd?$AA?$AA@"}
 {"/rva":159404,"/size":132,"/vaddr":6442610348,"@id":"AllocLookasideEntry"}
 {"/rva":9328,"/size":64,"/vaddr":6442460272,"@id":"CheckDlgButton"}
-{"/rva":583576,"/size":156,"/vaddr":6443034520,"@id":"InitializeLocalizedStrings"}
+{"/rva":583560,"/size":156,"/vaddr":6443034504,"@id":"InitializeLocalizedStrings"}
 {"/rva":216096,"/size":0,"/vaddr":6442667040,"@id":"NtDCompositionSynchronize"}
 {"/rva":209024,"/size":0,"/vaddr":6442659968,"@id":"NtGdiDdBlt"}
 {"/rva":218944,"/size":0,"/vaddr":6442669888,"@id":"NtGdiDdDDICreateKeyedMutex"}

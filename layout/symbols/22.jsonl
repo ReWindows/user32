@@ -1,8 +1,8 @@
 {"/rva":333440,"/size":0,"/vaddr":6442784384,"@id":"#ordinal2524"}
 {"/rva":598440,"/size":0,"/vaddr":6443049384,"@id":"??_C@_1BA@HKANFHOJ@?$AAt?$AAr?$AAu?$AAe?$AA?1?$AAp?$AAm?$AA?$AA@"}
 {"/rva":96052,"/size":92,"/vaddr":6442546996,"@id":"CallWindowServiceCallback"}
-{"/rva":564144,"/size":16,"/vaddr":6443015088,"@id":"CharNextExAStub"}
-{"/rva":537336,"/size":148,"/vaddr":6442988280,"@id":"ClStartPoke"}
+{"/rva":564128,"/size":16,"/vaddr":6443015072,"@id":"CharNextExAStub"}
+{"/rva":537320,"/size":148,"/vaddr":6442988264,"@id":"ClStartPoke"}
 {"/rva":102704,"/size":120,"/vaddr":6442553648,"@id":"CreateDialogIndirectParamAorW"}
 {"/rva":397600,"/size":432,"/vaddr":6442848544,"@id":"ECImmSetCompositionWindow"}
 {"/rva":198404,"/size":88,"/vaddr":6442649348,"@id":"EdpSetSourceAppInfoForClipboard"}
@@ -12,11 +12,11 @@
 {"/rva":212160,"/size":0,"/vaddr":6442663104,"@id":"NtUserConsoleControl"}
 {"/rva":205056,"/size":0,"/vaddr":6442656000,"@id":"NtUserGetThreadState"}
 {"/rva":208448,"/size":0,"/vaddr":6442659392,"@id":"NtUserScrollDC"}
-{"/rva":532928,"/size":16,"/vaddr":6442983872,"@id":"RIMGetDevicePreparsedDataLockfree"}
+{"/rva":532912,"/size":16,"/vaddr":6442983856,"@id":"RIMGetDevicePreparsedDataLockfree"}
 {"/rva":194912,"/size":824,"/vaddr":6442645856,"@id":"RecordShutdownReason"}
 {"/rva":446520,"/size":1552,"/vaddr":6442897464,"@id":"SLEditWndProc"}
 {"/procedure_size":49,"/rva":112388,"/size":49,"/vaddr":6442563332,"@id":"StrEqualIW"}
-{"/rva":540756,"/size":540,"/vaddr":6442991700,"@id":"SvSpontUnadvise"}
+{"/rva":540740,"/size":540,"/vaddr":6442991684,"@id":"SvSpontUnadvise"}
 {"/rva":206880,"/size":32,"/vaddr":6442657824,"@id":"ZwGdiSelectFont"}
 {"/rva":155884,"/size":116,"/vaddr":6442606828,"@id":"_SetWindowsHookEx"}
 {"/rva":696344,"/size":0,"/vaddr":6443147288,"@id":"cInstAllocated"}

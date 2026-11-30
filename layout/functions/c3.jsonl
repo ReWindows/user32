@@ -7,4 +7,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":227808,"/size":32,"@id":"NtGdiGetPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42656,"/size":128,"@id":"RegisterClassW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339808,"/size":16,"@id":"SetUserObjectInformationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485092,"/size":64,"@id":"xxxNotifyOwner"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485076,"/size":64,"@id":"xxxNotifyOwner"}

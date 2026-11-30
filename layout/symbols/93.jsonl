@@ -8,7 +8,7 @@
 {"/rva":208224,"/size":0,"/vaddr":6442659168,"@id":"NtUserGetWindowDC"}
 {"/rva":76584,"/size":168,"/vaddr":6442527528,"@id":"RealAdjustWindowRectExForDpi"}
 {"/rva":173360,"/size":32,"/vaddr":6442624304,"@id":"SetCursorPos"}
-{"/rva":533072,"/size":80,"/vaddr":6442984016,"@id":"StaticWndProcA"}
+{"/rva":533056,"/size":80,"/vaddr":6442984000,"@id":"StaticWndProcA"}
 {"/rva":335500,"/size":100,"/vaddr":6442786444,"@id":"TransferGestureInfo"}
 {"/rva":174464,"/size":144,"/vaddr":6442625408,"@id":"__ClientImmLoadLayout"}
 {"/rva":590008,"/size":0,"/vaddr":6443040952,"@id":"__imp_CreateEllipticRgn"}

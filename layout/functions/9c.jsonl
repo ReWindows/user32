@@ -4,5 +4,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":89248,"/size":272,"@id":"ImeBroadCastMsg"}
 {"/cfg_edges":[],"/instructions":[],"/rva":226752,"/size":32,"@id":"NtGdiGetCertificate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":228128,"/size":32,"@id":"NtGdiGetTextExtentExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541296,"/size":460,"@id":"SvStartAdviseUpdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541280,"/size":460,"@id":"SvStartAdviseUpdate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349164,"/size":92,"@id":"TransferTouchInput"}

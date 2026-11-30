@@ -6,7 +6,7 @@
 {"/rva":63616,"/size":624,"/vaddr":6442514560,"@id":"GetWindowLongW"}
 {"/rva":112008,"/size":380,"/vaddr":6442562952,"@id":"HasExtension"}
 {"/rva":391856,"/size":48,"/vaddr":6442842800,"@id":"IsDlgButtonChecked"}
-{"/rva":516640,"/size":48,"/vaddr":6442967584,"@id":"MessageBoxExW"}
+{"/rva":516624,"/size":48,"/vaddr":6442967568,"@id":"MessageBoxExW"}
 {"/rva":20608,"/size":544,"/vaddr":6442471552,"@id":"PrivateEnumProc"}
 {"/rva":216768,"/size":32,"/vaddr":6442667712,"@id":"ZwGdiBRUSHOBJ_DeleteRbrush"}
 {"/rva":218144,"/size":32,"/vaddr":6442669088,"@id":"ZwGdiDdCreateD3DBuffer"}

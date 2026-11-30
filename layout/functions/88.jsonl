@@ -3,11 +3,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":234688,"/size":32,"@id":"GetMouseMovePointsEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10272,"/size":16,"@id":"IsCharAlphaW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71984,"/size":32,"@id":"IsInsideUserApiHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537956,"/size":392,"@id":"MaybeTranslateExecuteData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537940,"/size":392,"@id":"MaybeTranslateExecuteData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":225344,"/size":32,"@id":"NtGdiEngCopyBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":229536,"/size":32,"@id":"NtGdiSelectClipPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":237312,"/size":32,"@id":"NtUserOpenThreadDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528880,"/size":16,"@id":"SetLastErrorEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528864,"/size":16,"@id":"SetLastErrorEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339844,"/size":60,"@id":"SetWindowState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340864,"/size":672,"@id":"UserRegisterWowHandlers"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94004,"/size":140,"@id":"_SetWindowLong"}

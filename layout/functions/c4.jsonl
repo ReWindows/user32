@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":76208,"/size":64,"@id":"#ordinal2547"}
 {"/cfg_edges":[],"/instructions":[],"/rva":232288,"/size":32,"@id":"ChildWindowFromPointEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199168,"/size":32,"@id":"GetSendMessageReceiver"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562108,"/size":200,"@id":"IMEIndicatorGetMenuIDData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562092,"/size":200,"@id":"IMEIndicatorGetMenuIDData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428868,"/size":2392,"@id":"MLEditWndProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509328,"/size":324,"@id":"MonitorStringHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509312,"/size":324,"@id":"MonitorStringHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218656,"/size":32,"@id":"NtGdiDdDDICheckSharedResourceAccess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":221184,"/size":32,"@id":"NtGdiDdDDIOutputDuplGetPointerShapeData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223328,"/size":32,"@id":"NtGdiDdGetAvailDriverMemory"}
@@ -13,6 +13,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":213632,"/size":32,"@id":"NtUserDdeInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":232768,"/size":32,"@id":"NtUserDisableProcessWindowFiltering"}
 {"/cfg_edges":[],"/instructions":[],"/rva":237632,"/size":32,"@id":"NtUserQueryInputContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":532960,"/size":16,"@id":"RIMRemoveInputObserver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532944,"/size":16,"@id":"RIMRemoveInputObserver"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169328,"/size":128,"@id":"__fnOUTLPTITLEBARINFOEX"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484032,"/size":352,"@id":"xxxLBoxCtlScroll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484016,"/size":352,"@id":"xxxLBoxCtlScroll"}

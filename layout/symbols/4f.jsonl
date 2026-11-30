@@ -1,6 +1,6 @@
 {"/rva":601848,"/size":0,"/vaddr":6443052792,"@id":"??_C@_0O@EDFBNPJF@ImmIMPGetIMEA?$AA@"}
 {"/rva":384352,"/size":28,"/vaddr":6442835296,"@id":"DdeInitializeA"}
-{"/rva":556324,"/size":44,"/vaddr":6443007268,"@id":"LinkTransaction"}
+{"/rva":556308,"/size":44,"/vaddr":6443007252,"@id":"LinkTransaction"}
 {"/rva":190336,"/size":128,"/vaddr":6442641280,"@id":"ModifyMenuW"}
 {"/rva":207872,"/size":0,"/vaddr":6442658816,"@id":"NtUserGetKeyboardLayoutList"}
 {"/rva":239200,"/size":0,"/vaddr":6442690144,"@id":"NtUserSetImeOwnerWindow"}
@@ -15,6 +15,6 @@
 {"/rva":202932,"/size":140,"/vaddr":6442653876,"@id":"__report_securityfailure"}
 {"/rva":241392,"/size":0,"/vaddr":6442692336,"@id":"dummyCtfImmSetDefaultRemoteKeyboardLayout"}
 {"/rva":699000,"/size":0,"/vaddr":6443149944,"@id":"g_pMirrorLoadedNotifyA"}
-{"/rva":479400,"/size":204,"/vaddr":6442930344,"@id":"xxxLBSelRange"}
-{"/rva":491464,"/size":284,"/vaddr":6442942408,"@id":"xxxLBoxCtlHScrollMultiColumn"}
+{"/rva":479384,"/size":204,"/vaddr":6442930328,"@id":"xxxLBSelRange"}
+{"/rva":491448,"/size":284,"/vaddr":6442942392,"@id":"xxxLBoxCtlHScrollMultiColumn"}
 {"/rva":185480,"/size":292,"/vaddr":6442636424,"@id":"xxxLoadSysMenu"}

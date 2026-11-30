@@ -1,5 +1,5 @@
-{"/rva":499732,"/size":56,"/vaddr":6442950676,"@id":"ByteOutsetRect"}
-{"/rva":508720,"/size":280,"/vaddr":6442959664,"@id":"MonitorConv"}
+{"/rva":499716,"/size":56,"/vaddr":6442950660,"@id":"ByteOutsetRect"}
+{"/rva":508704,"/size":280,"/vaddr":6442959648,"@id":"MonitorConv"}
 {"/rva":208256,"/size":0,"/vaddr":6442659200,"@id":"NtGdiD3dDrawPrimitives2"}
 {"/rva":222144,"/size":0,"/vaddr":6442673088,"@id":"NtGdiDdDDISetDodIndirectSwapchain"}
 {"/rva":223616,"/size":0,"/vaddr":6442674560,"@id":"NtGdiDdGetMoCompFormats"}
@@ -8,7 +8,7 @@
 {"/rva":213312,"/size":0,"/vaddr":6442664256,"@id":"NtUserCheckMenuItem"}
 {"/rva":205536,"/size":0,"/vaddr":6442656480,"@id":"NtUserPostMessage"}
 {"/rva":152532,"/size":44,"/vaddr":6442603476,"@id":"SP_Reverse"}
-{"/rva":588376,"/size":260,"/vaddr":6443039320,"@id":"SrpCreateEnterpriseContext"}
+{"/rva":588360,"/size":260,"/vaddr":6443039304,"@id":"SrpCreateEnterpriseContext"}
 {"/rva":212032,"/size":0,"/vaddr":6442662976,"@id":"TrackMouseEvent"}
 {"/rva":206752,"/size":32,"/vaddr":6442657696,"@id":"ZwGdiGetDCObject"}
 {"/rva":230720,"/size":32,"/vaddr":6442681664,"@id":"ZwNotifyPresentToCompositionSurface"}

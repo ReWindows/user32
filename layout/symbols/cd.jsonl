@@ -6,9 +6,9 @@
 {"/rva":229376,"/size":0,"/vaddr":6442680320,"@id":"NtGdiSTROBJ_dwGetCodePage"}
 {"/rva":238432,"/size":0,"/vaddr":6442689376,"@id":"NtUserRemoveClipboardFormatListener"}
 {"/rva":238496,"/size":0,"/vaddr":6442689440,"@id":"NtUserReportInertia"}
-{"/rva":588020,"/size":164,"/vaddr":6443038964,"@id":"QueryEnterpriseIds"}
+{"/rva":588004,"/size":164,"/vaddr":6443038948,"@id":"QueryEnterpriseIds"}
 {"/rva":150272,"/size":144,"/vaddr":6442601216,"@id":"RemovePropW"}
-{"/procedure_size":262,"/rva":585880,"/size":262,"/vaddr":6443036824,"@id":"SerializerLookupKeyValueStart"}
+{"/procedure_size":262,"/rva":585864,"/size":262,"/vaddr":6443036808,"@id":"SerializerLookupKeyValueStart"}
 {"/rva":220096,"/size":32,"/vaddr":6442671040,"@id":"ZwGdiDdDDIGetRuntimeData"}
 {"/rva":228512,"/size":32,"/vaddr":6442679456,"@id":"ZwGdiMakeInfoDC"}
 {"/rva":231776,"/size":32,"/vaddr":6442682720,"@id":"ZwUserAddClipboardFormatListener"}

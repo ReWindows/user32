@@ -1,7 +1,7 @@
-{"/rva":537632,"/size":236,"/vaddr":6442988576,"@id":"ClStartUnadvise"}
+{"/rva":537616,"/size":236,"/vaddr":6442988560,"@id":"ClStartUnadvise"}
 {"/rva":395176,"/size":528,"/vaddr":6442846120,"@id":"ECCalcMarginForDBCSFont"}
 {"/rva":457536,"/size":528,"/vaddr":6442908480,"@id":"ExtractIconFromBMP"}
-{"/rva":556248,"/size":76,"/vaddr":6443007192,"@id":"GetConvContext"}
+{"/rva":556232,"/size":76,"/vaddr":6443007176,"@id":"GetConvContext"}
 {"/rva":234208,"/size":0,"/vaddr":6442685152,"@id":"GetGestureConfig"}
 {"/rva":236832,"/size":0,"/vaddr":6442687776,"@id":"LockWindowStation"}
 {"/rva":215296,"/size":0,"/vaddr":6442666240,"@id":"NtDCompositionOpenSharedResource"}
@@ -9,7 +9,7 @@
 {"/rva":222208,"/size":0,"/vaddr":6442673152,"@id":"NtGdiDdDDISetHwProtectionTeardownRecovery"}
 {"/rva":230976,"/size":0,"/vaddr":6442681920,"@id":"NtQueryCompositionInputSinkViewId"}
 {"/rva":234976,"/size":0,"/vaddr":6442685920,"@id":"NtUserGetPointerInfoList"}
-{"/rva":503020,"/size":724,"/vaddr":6442953964,"@id":"ScrollMDIChildren"}
+{"/rva":503004,"/size":724,"/vaddr":6442953948,"@id":"ScrollMDIChildren"}
 {"/rva":50448,"/size":336,"/vaddr":6442501392,"@id":"UnregisterClassW"}
 {"/rva":214560,"/size":32,"/vaddr":6442665504,"@id":"ZwDCompositionCommitChannel"}
 {"/rva":216320,"/size":32,"/vaddr":6442667264,"@id":"ZwDCompositionTelemetryTouchInteractionUpdate"}
@@ -20,4 +20,4 @@
 {"/rva":589840,"/size":0,"/vaddr":6443040784,"@id":"__imp_GetTextAlign"}
 {"/rva":590680,"/size":0,"/vaddr":6443041624,"@id":"__imp_StretchBlt"}
 {"/rva":366620,"/size":1632,"/vaddr":6442817564,"@id":"xxxCBCreateHandler"}
-{"/rva":480880,"/size":112,"/vaddr":6442931824,"@id":"xxxLBoxCaretBlinker"}
+{"/rva":480864,"/size":112,"/vaddr":6442931808,"@id":"xxxLBoxCaretBlinker"}

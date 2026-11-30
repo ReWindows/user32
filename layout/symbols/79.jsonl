@@ -4,7 +4,7 @@
 {"/rva":86592,"/size":100,"/vaddr":6442537536,"@id":"GetDlgItem"}
 {"/rva":96304,"/size":3456,"/vaddr":6442547248,"@id":"InternalCreateDialog"}
 {"/rva":156736,"/size":48,"/vaddr":6442607680,"@id":"InternalGetWindowText"}
-{"/rva":469236,"/size":108,"/vaddr":6442920180,"@id":"LBGetItemData"}
+{"/rva":469220,"/size":108,"/vaddr":6442920164,"@id":"LBGetItemData"}
 {"/rva":27376,"/size":1440,"/vaddr":6442478320,"@id":"LoadBmp"}
 {"/rva":228608,"/size":0,"/vaddr":6442679552,"@id":"NtGdiMirrorWindowOrg"}
 {"/rva":221440,"/size":32,"/vaddr":6442672384,"@id":"ZwGdiDdDDIQueryAdapterInfo"}

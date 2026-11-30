@@ -1,4 +1,4 @@
-{"/rva":580852,"/size":380,"/vaddr":6443031796,"@id":"EdpContextGetEnterpriseContextByToken"}
+{"/rva":580836,"/size":380,"/vaddr":6443031780,"@id":"EdpContextGetEnterpriseContextByToken"}
 {"/rva":96224,"/size":48,"/vaddr":6442547168,"@id":"EnumDesktopWindows"}
 {"/rva":233728,"/size":0,"/vaddr":6442684672,"@id":"GetCaretPos"}
 {"/rva":218976,"/size":0,"/vaddr":6442669920,"@id":"NtGdiDdDDICreateKeyedMutex2"}

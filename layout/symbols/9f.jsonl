@@ -1,7 +1,7 @@
 {"/rva":603600,"/size":0,"/vaddr":6443054544,"@id":"??_C@_1BA@HAGKAIOE@?$AAC?$AAa?$AAp?$AAt?$AAu?$AAr?$AAe?$AA?$AA@"}
 {"/rva":333484,"/size":212,"/vaddr":6442784428,"@id":"AllocGestureDataCopy"}
 {"/rva":166272,"/size":464,"/vaddr":6442617216,"@id":"DrawStateW"}
-{"/rva":561312,"/size":64,"/vaddr":6443012256,"@id":"IMPQueryIMEA"}
+{"/rva":561296,"/size":64,"/vaddr":6443012240,"@id":"IMPQueryIMEA"}
 {"/rva":81204,"/size":836,"/vaddr":6442532148,"@id":"ImeSetContextHandler"}
 {"/rva":218016,"/size":0,"/vaddr":6442668960,"@id":"NtGdiDdAttachSurface"}
 {"/rva":221056,"/size":0,"/vaddr":6442672000,"@id":"NtGdiDdDDIOpenSyncObjectNtHandleFromName"}

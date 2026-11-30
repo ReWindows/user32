@@ -1,11 +1,11 @@
 {"/rva":604160,"/size":0,"/vaddr":6443055104,"@id":"??_C@_1EA@ILBLIGH@?$AAS?$AAh?$AAu?$AAt?$AAd?$AAo?$AAw?$AAn?$AAI?$AAg?$AAn?$AAo?$AAr?$AAe?$AAP?$AAr?$AAe?$AAd?$AAe?$AAf?$AAi?$AAn?$AAe?$AAd?$AAR?$AAe?$AAa?$AAs?$AAo?$AAn?$AAs?$AA?$AA@"}
 {"/rva":214016,"/size":0,"/vaddr":6442664960,"@id":"ChangeClipboardChain"}
-{"/rva":537168,"/size":168,"/vaddr":6442988112,"@id":"ClStartExecute"}
+{"/rva":537152,"/size":168,"/vaddr":6442988096,"@id":"ClStartExecute"}
 {"/rva":181724,"/size":28,"/vaddr":6442632668,"@id":"ClearWindowState"}
-{"/rva":553312,"/size":1584,"/vaddr":6443004256,"@id":"DdeClientTransaction"}
+{"/rva":553296,"/size":1584,"/vaddr":6443004240,"@id":"DdeClientTransaction"}
 {"/rva":234880,"/size":0,"/vaddr":6442685824,"@id":"GetPointerDeviceRects"}
 {"/rva":64240,"/size":752,"/vaddr":6442515184,"@id":"GetWindowLongPtrW"}
-{"/rva":491748,"/size":60,"/vaddr":6442942692,"@id":"InitHStrings"}
+{"/rva":491732,"/size":60,"/vaddr":6442942676,"@id":"InitHStrings"}
 {"/rva":236896,"/size":0,"/vaddr":6442687840,"@id":"LogicalToPhysicalPointForPerMonitorDPI"}
 {"/rva":214400,"/size":0,"/vaddr":6442665344,"@id":"NtDCompositionAddCrossDeviceVisualChild"}
 {"/rva":221088,"/size":0,"/vaddr":6442672032,"@id":"NtGdiDdDDIOpenSynchronizationObject"}

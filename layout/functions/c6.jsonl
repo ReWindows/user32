@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":126320,"/size":1496,"@id":"DT_GetLineBreak"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342624,"/size":32,"@id":"DesktopWndProcA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474124,"/size":120,"@id":"IsSelected"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469124,"/size":112,"@id":"LBCalcAllocNeeded"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474108,"/size":120,"@id":"IsSelected"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469108,"/size":112,"@id":"LBCalcAllocNeeded"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215072,"/size":32,"@id":"NtDCompositionGetAnimationTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217312,"/size":32,"@id":"NtGdiCreateBitmapFromDxSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209952,"/size":32,"@id":"NtGdiCreateDIBSection"}

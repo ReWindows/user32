@@ -2,14 +2,14 @@
 {"/rva":36816,"/size":896,"/vaddr":6442487760,"@id":"BitmapFromDIB"}
 {"/rva":370432,"/size":688,"/vaddr":6442821376,"@id":"DdeConnectList"}
 {"/rva":609984,"/size":0,"/vaddr":6443060928,"@id":"DefaultHotKeyTableJ"}
-{"/rva":557120,"/size":32,"/vaddr":6443008064,"@id":"DispatchDefWindowProcA"}
+{"/rva":557104,"/size":32,"/vaddr":6443008048,"@id":"DispatchDefWindowProcA"}
 {"/rva":211456,"/size":0,"/vaddr":6442662400,"@id":"GetClipboardOwner"}
 {"/rva":173072,"/size":48,"/vaddr":6442624016,"@id":"GetCursorFrameInfo"}
 {"/rva":211936,"/size":0,"/vaddr":6442662880,"@id":"GetOpenClipboardWindow"}
 {"/rva":208224,"/size":0,"/vaddr":6442659168,"@id":"GetWindowDC"}
 {"/rva":23728,"/size":48,"/vaddr":6442474672,"@id":"IsDPIDWMSysMet"}
-{"/rva":469344,"/size":264,"/vaddr":6442920288,"@id":"LBGetText"}
-{"/rva":511012,"/size":388,"/vaddr":6442961956,"@id":"LogMessageBox"}
+{"/rva":469328,"/size":264,"/vaddr":6442920272,"@id":"LBGetText"}
+{"/rva":510996,"/size":388,"/vaddr":6442961940,"@id":"LogMessageBox"}
 {"/rva":217792,"/size":0,"/vaddr":6442668736,"@id":"NtGdiDDCCIGetCapabilitiesStringLength"}
 {"/rva":218592,"/size":0,"/vaddr":6442669536,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport2"}
 {"/rva":223232,"/size":0,"/vaddr":6442674176,"@id":"NtGdiDdEndMoCompFrame"}
@@ -23,4 +23,4 @@
 {"/rva":591864,"/size":0,"/vaddr":6443042808,"@id":"__imp_RegOpenCurrentUser"}
 {"/rva":697004,"/size":0,"/vaddr":6443147948,"@id":"gfDMREnable"}
 {"/rva":694176,"/size":0,"/vaddr":6443145120,"@id":"pfnLockResource"}
-{"/rva":471236,"/size":196,"/vaddr":6442922180,"@id":"xxxLBResetContent"}
+{"/rva":471220,"/size":196,"/vaddr":6442922164,"@id":"xxxLBResetContent"}

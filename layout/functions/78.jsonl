@@ -8,9 +8,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":232544,"/size":32,"@id":"NtUserCtxDisplayIOCtl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144288,"/size":48,"@id":"RealGetWindowClassW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345440,"/size":32,"@id":"RegisterPointerInputTargetEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503792,"/size":928,"@id":"TileWindowsEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503776,"/size":928,"@id":"TileWindowsEnum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152832,"/size":80,"@id":"TranslateMessageEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374704,"/size":352,"@id":"WaitForZombieTerminate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203104,"/size":240,"@id":"__security_init_cookie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478068,"/size":480,"@id":"xxxLBDrawLBItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482244,"/size":1788,"@id":"xxxLBoxCtlKeyInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478052,"/size":480,"@id":"xxxLBDrawLBItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482228,"/size":1788,"@id":"xxxLBoxCtlKeyInput"}

@@ -1,4 +1,4 @@
-{"/rva":495996,"/size":160,"/vaddr":6442946940,"@id":"CItemInWindowVarOwnerDraw"}
+{"/rva":495980,"/size":160,"/vaddr":6442946924,"@id":"CItemInWindowVarOwnerDraw"}
 {"/rva":190864,"/size":16,"/vaddr":6442641808,"@id":"DrawMenuBar"}
 {"/rva":143744,"/size":48,"/vaddr":6442594688,"@id":"GetClassNameW"}
 {"/rva":224384,"/size":0,"/vaddr":6442675328,"@id":"NtGdiDrawEscape"}

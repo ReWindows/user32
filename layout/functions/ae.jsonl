@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":535920,"/size":424,"@id":"ClRespUnadviseAck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535904,"/size":424,"@id":"ClRespUnadviseAck"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462528,"/size":176,"@id":"InternalFreeDataHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497528,"/size":360,"@id":"MDIActivateDlgInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497512,"/size":360,"@id":"MDIActivateDlgInit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216512,"/size":32,"@id":"NtGdiAbortPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218080,"/size":32,"@id":"NtGdiDdCanCreateD3DBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218240,"/size":32,"@id":"NtGdiDdCreateMoComp"}

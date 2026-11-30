@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":463776,"/size":32,"@id":"DdeQueryStringA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379680,"/size":224,"@id":"DrawCaptionTempW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89196,"/size":52,"@id":"GetNonChildAncestor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496288,"/size":80,"@id":"LBGetVariableHeightItemHeight"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496272,"/size":80,"@id":"LBGetVariableHeightItemHeight"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210112,"/size":32,"@id":"NtGdiCreateDIBitmapInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236800,"/size":32,"@id":"NtUserLoadKeyboardLayoutEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205824,"/size":32,"@id":"NtUserSetTimer"}

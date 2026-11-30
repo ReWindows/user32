@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":157120,"/size":132,"@id":"ChangeDisplaySettingsExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45268,"/size":132,"@id":"EdpContextSetProcessEdpState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":582992,"/size":52,"@id":"EdpContextUpdateEdpIsActiveCacheCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582976,"/size":52,"@id":"EdpContextUpdateEdpIsActiveCacheCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210848,"/size":32,"@id":"GetDoubleClickTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":235104,"/size":32,"@id":"GetPriorityClipboardFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236448,"/size":32,"@id":"InjectTouchInput"}
@@ -11,5 +11,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":208576,"/size":32,"@id":"NtGdiPolyPatBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":232576,"/size":32,"@id":"NtUserDeferWindowPosAndBand"}
 {"/cfg_edges":[],"/instructions":[],"/rva":238048,"/size":32,"@id":"NtUserRegisterServicesProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":566132,"/size":140,"@id":"RemoveOverlaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566116,"/size":140,"@id":"RemoveOverlaps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148412,"/size":484,"@id":"ScaleDIB"}

@@ -1,7 +1,7 @@
 {"/rva":7848,"/size":120,"/vaddr":6442458792,"@id":"ApplyFunctionToObjects"}
 {"/rva":662861,"/size":0,"/vaddr":6443113805,"@id":"DefDlgProcW#1"}
 {"/rva":209696,"/size":0,"/vaddr":6442660640,"@id":"GetDCEx"}
-{"/rva":573120,"/size":216,"/vaddr":6443024064,"@id":"GetWindowBordersWithCompatFlags2"}
+{"/rva":573104,"/size":216,"/vaddr":6443024048,"@id":"GetWindowBordersWithCompatFlags2"}
 {"/rva":160624,"/size":64,"/vaddr":6442611568,"@id":"IsImmersiveProcess"}
 {"/rva":338720,"/size":16,"/vaddr":6442789664,"@id":"IsQueueAttached"}
 {"/rva":215936,"/size":0,"/vaddr":6442666880,"@id":"NtDCompositionSetResourceIntegerProperty"}

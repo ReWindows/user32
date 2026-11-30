@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":63616,"/size":624,"@id":"GetWindowLongW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112008,"/size":380,"@id":"HasExtension"}
 {"/cfg_edges":[],"/instructions":[],"/rva":391856,"/size":48,"@id":"IsDlgButtonChecked"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516640,"/size":48,"@id":"MessageBoxExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516624,"/size":48,"@id":"MessageBoxExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20608,"/size":544,"@id":"PrivateEnumProc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375568,"/size":32,"@id":"__ClientDeliverUserApc"}

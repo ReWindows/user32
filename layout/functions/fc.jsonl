@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":556944,"/size":80,"@id":"AppendMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556928,"/size":80,"@id":"AppendMenuA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174720,"/size":16,"@id":"DestroyCaret"}
 {"/cfg_edges":[],"/instructions":[],"/rva":109924,"/size":64,"@id":"GetNaturalInputHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345088,"/size":80,"@id":"GetPointerPenInfo"}

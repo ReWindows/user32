@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":234080,"/size":32,"@id":"#ordinal2512"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459440,"/size":64,"@id":"ApplyFreeDataHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191664,"/size":2508,"@id":"ButtonWndProcWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":570888,"/size":40,"@id":"DrawScrollArrow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570872,"/size":40,"@id":"DrawScrollArrow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209728,"/size":32,"@id":"GetScrollBarInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55520,"/size":400,"@id":"GetWindowRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167480,"/size":200,"@id":"LoadAvrt"}

@@ -1,6 +1,6 @@
 {"/rva":336144,"/size":0,"/vaddr":6442787088,"@id":"#ordinal2584"}
 {"/rva":128376,"/size":216,"/vaddr":6442579320,"@id":"DT_GetExtentMinusPrefixes"}
-{"/rva":509000,"/size":328,"/vaddr":6442959944,"@id":"MonitorLink"}
+{"/rva":508984,"/size":328,"/vaddr":6442959928,"@id":"MonitorLink"}
 {"/rva":215616,"/size":0,"/vaddr":6442666560,"@id":"NtDCompositionRetireFrame"}
 {"/rva":221920,"/size":0,"/vaddr":6442672864,"@id":"NtGdiDdDDIRender"}
 {"/rva":231520,"/size":0,"/vaddr":6442682464,"@id":"NtTokenManagerGetAnalogExclusiveSurfaceUpdates"}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":586544,"/size":228,"@id":"GetEnterpriseContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586528,"/size":228,"@id":"GetEnterpriseContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337520,"/size":16,"@id":"GetWinStationInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79504,"/size":512,"@id":"GetWindowFrameMetricInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":219520,"/size":32,"@id":"NtGdiDdDDIEnumAdapters2"}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":580852,"/size":380,"@id":"EdpContextGetEnterpriseContextByToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580836,"/size":380,"@id":"EdpContextGetEnterpriseContextByToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96224,"/size":48,"@id":"EnumDesktopWindows"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233728,"/size":32,"@id":"GetCaretPos"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218976,"/size":32,"@id":"NtGdiDdDDICreateKeyedMutex2"}

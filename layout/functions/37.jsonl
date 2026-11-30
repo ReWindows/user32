@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":214016,"/size":32,"@id":"ChangeClipboardChain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537168,"/size":168,"@id":"ClStartExecute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537152,"/size":168,"@id":"ClStartExecute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":181724,"/size":28,"@id":"ClearWindowState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553312,"/size":1584,"@id":"DdeClientTransaction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553296,"/size":1584,"@id":"DdeClientTransaction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":234880,"/size":32,"@id":"GetPointerDeviceRects"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64240,"/size":752,"@id":"GetWindowLongPtrW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491748,"/size":60,"@id":"InitHStrings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491732,"/size":60,"@id":"InitHStrings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236896,"/size":32,"@id":"LogicalToPhysicalPointForPerMonitorDPI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214400,"/size":32,"@id":"NtDCompositionAddCrossDeviceVisualChild"}
 {"/cfg_edges":[],"/instructions":[],"/rva":221088,"/size":32,"@id":"NtGdiDdDDIOpenSynchronizationObject"}

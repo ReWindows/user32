@@ -14,9 +14,9 @@
 {"/rva":237952,"/size":0,"/vaddr":6442688896,"@id":"NtUserRegisterPointerDeviceNotifications"}
 {"/rva":212640,"/size":0,"/vaddr":6442663584,"@id":"PaintMenuBar"}
 {"/rva":442900,"/size":244,"/vaddr":6442893844,"@id":"SLCalcXOffsetSpecial"}
-{"/rva":552736,"/size":256,"/vaddr":6443003680,"@id":"TakeWindowSnapshot"}
+{"/rva":552720,"/size":256,"/vaddr":6443003664,"@id":"TakeWindowSnapshot"}
 {"/rva":235552,"/size":32,"/vaddr":6442686496,"@id":"ZwUserGetWOWClass"}
 {"/rva":205760,"/size":32,"/vaddr":6442656704,"@id":"ZwUserValidateTimerCallback"}
 {"/rva":590432,"/size":0,"/vaddr":6443041376,"@id":"__imp_CreateDCW"}
 {"/rva":590560,"/size":0,"/vaddr":6443041504,"@id":"__imp_DeleteObject"}
-{"/rva":477676,"/size":392,"/vaddr":6442928620,"@id":"xxxLBButtonUp"}
+{"/rva":477660,"/size":392,"/vaddr":6442928604,"@id":"xxxLBButtonUp"}

@@ -1,5 +1,5 @@
 {"/rva":601096,"/size":0,"/vaddr":6443052040,"@id":"??_C@_0BA@OCEOEGCO@ImmUnlockImeDpi?$AA@"}
-{"/rva":557024,"/size":0,"/vaddr":6443007968,"@id":"BroadcastSystemMessage"}
+{"/rva":557008,"/size":0,"/vaddr":6443007952,"@id":"BroadcastSystemMessage"}
 {"/rva":104656,"/size":24,"/vaddr":6442555600,"@id":"DdeCreateStringHandleW"}
 {"/rva":381296,"/size":128,"/vaddr":6442832240,"@id":"DrawTextA"}
 {"/rva":156544,"/size":0,"/vaddr":6442607488,"@id":"GetCursorPos"}

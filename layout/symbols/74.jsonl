@@ -1,7 +1,7 @@
 {"/rva":194624,"/size":16,"/vaddr":6442645568,"@id":"EdpContextFreeEnterpriseContext"}
 {"/rva":336736,"/size":88,"/vaddr":6442787680,"@id":"GetProgmanWindow"}
 {"/rva":135424,"/size":48,"/vaddr":6442586368,"@id":"IsRectEmpty"}
-{"/rva":514560,"/size":240,"/vaddr":6442965504,"@id":"MB_FindDlgTemplateSize"}
+{"/rva":514544,"/size":240,"/vaddr":6442965488,"@id":"MB_FindDlgTemplateSize"}
 {"/rva":455340,"/size":256,"/vaddr":6442906284,"@id":"MLSetHandle"}
 {"/rva":209440,"/size":0,"/vaddr":6442660384,"@id":"NtGdiExtCreateRegion"}
 {"/rva":229280,"/size":0,"/vaddr":6442680224,"@id":"NtGdiSTROBJ_bEnum"}
@@ -19,4 +19,4 @@
 {"/rva":199488,"/size":192,"/vaddr":6442650432,"@id":"fnHkINLPCWPRETSTRUCTA"}
 {"/rva":692256,"/size":0,"/vaddr":6443143200,"@id":"gImmApiEntries"}
 {"/rva":602248,"/size":0,"/vaddr":6443053192,"@id":"szRegHKL"}
-{"/rva":471812,"/size":152,"/vaddr":6442922756,"@id":"xxxLBShowHideScrollBars"}
+{"/rva":471796,"/size":152,"/vaddr":6442922740,"@id":"xxxLBShowHideScrollBars"}

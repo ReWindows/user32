@@ -8,9 +8,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":230592,"/size":32,"@id":"NtGdiXLATEOBJ_cGetPalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206016,"/size":32,"@id":"NtUserCallNextHookEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65712,"/size":560,"@id":"ScreenToClient"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561600,"/size":80,"@id":"SendIMEMessageExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561584,"/size":80,"@id":"SendIMEMessageExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182072,"/size":136,"@id":"TextAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":72604,"/size":260,"@id":"_MonitorFromPoint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176664,"/size":52,"@id":"_ScreenToClient"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507152,"/size":128,"@id":"__ClientRegisterDragDrop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507136,"/size":128,"@id":"__ClientRegisterDragDrop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170784,"/size":80,"@id":"mouse_event"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":117440,"/size":624,"@id":"CalcWakeMask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183584,"/size":36,"@id":"DefFrameProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488096,"/size":240,"@id":"DlgDirListA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580572,"/size":104,"@id":"EdpContextBuildEdpEnterpriseContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488080,"/size":240,"@id":"DlgDirListA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580556,"/size":104,"@id":"EdpContextBuildEdpEnterpriseContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215776,"/size":32,"@id":"NtDCompositionSetResourceBufferProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218848,"/size":32,"@id":"NtGdiDdDDICreateContextVirtual"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223008,"/size":32,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromGpu"}

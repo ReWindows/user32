@@ -9,7 +9,7 @@
 {"/rva":224096,"/size":0,"/vaddr":6442675040,"@id":"NtGdiDdUnattachSurface"}
 {"/rva":208928,"/size":0,"/vaddr":6442659872,"@id":"NtUserGetControlBrush"}
 {"/rva":239648,"/size":0,"/vaddr":6442690592,"@id":"NtUserSetSysColors"}
-{"/rva":543968,"/size":104,"/vaddr":6442994912,"@id":"PackTouchHitTestingProximityEvaluation"}
+{"/rva":543952,"/size":104,"/vaddr":6442994896,"@id":"PackTouchHitTestingProximityEvaluation"}
 {"/rva":238016,"/size":0,"/vaddr":6442688960,"@id":"RegisterRawInputDevices"}
 {"/rva":208832,"/size":0,"/vaddr":6442659776,"@id":"SetParent"}
 {"/rva":214080,"/size":0,"/vaddr":6442665024,"@id":"ShowWindowAsync"}

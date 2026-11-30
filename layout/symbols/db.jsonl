@@ -3,8 +3,8 @@
 {"/rva":213696,"/size":0,"/vaddr":6442664640,"@id":"CountClipboardFormats"}
 {"/rva":363312,"/size":160,"/vaddr":6442814256,"@id":"DlgDirSelectComboBoxExA"}
 {"/rva":411244,"/size":92,"/vaddr":6442862188,"@id":"ECNextIch"}
-{"/rva":582808,"/size":184,"/vaddr":6443033752,"@id":"EdpContextSetSourceAppIdForClipboard"}
-{"/rva":545744,"/size":144,"/vaddr":6442996688,"@id":"GetCurrentProcessName"}
+{"/rva":582792,"/size":184,"/vaddr":6443033736,"@id":"EdpContextSetSourceAppIdForClipboard"}
+{"/rva":545728,"/size":144,"/vaddr":6442996672,"@id":"GetCurrentProcessName"}
 {"/rva":229792,"/size":0,"/vaddr":6442680736,"@id":"NtGdiSetIcmMode"}
 {"/rva":209600,"/size":0,"/vaddr":6442660544,"@id":"NtUserGetTitleBarInfo"}
 {"/rva":213024,"/size":0,"/vaddr":6442663968,"@id":"NtUserRemoveMenu"}

@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":208864,"/size":32,"@id":"GetKeyboardState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32880,"/size":464,"@id":"LoadDIB"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452700,"/size":388,"@id":"SLReplaceSel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506720,"/size":36,"@id":"TrackPopupMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506704,"/size":36,"@id":"TrackPopupMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356544,"/size":92,"@id":"xxxCBGetTextLengthHelper"}

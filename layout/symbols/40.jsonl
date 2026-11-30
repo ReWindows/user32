@@ -1,5 +1,5 @@
 {"/rva":600032,"/size":0,"/vaddr":6443050976,"@id":"??_C@_1GM@LEOCNEBI@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4?$AAm?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?4?$AAc?$AAo?$AAm?$AA?1?$AAS?$AAM?$AAI@"}
-{"/rva":534848,"/size":272,"/vaddr":6442985792,"@id":"ClRespExecuteAck"}
+{"/rva":534832,"/size":272,"/vaddr":6442985776,"@id":"ClRespExecuteAck"}
 {"/rva":333408,"/size":32,"/vaddr":6442784352,"@id":"EnumPropsW"}
 {"/rva":611920,"/size":0,"/vaddr":6443062864,"@id":"ErrorInstrumentControlGuid"}
 {"/rva":12548,"/size":288,"/vaddr":6442463492,"@id":"LoadIcons"}
@@ -9,7 +9,7 @@
 {"/rva":210560,"/size":0,"/vaddr":6442661504,"@id":"NtGdiSetBrushOrg"}
 {"/rva":208832,"/size":0,"/vaddr":6442659776,"@id":"NtUserSetParent"}
 {"/rva":452252,"/size":188,"/vaddr":6442903196,"@id":"SLPaste"}
-{"/rva":558304,"/size":80,"/vaddr":6443009248,"@id":"SendDlgItemMessageA"}
+{"/rva":558288,"/size":80,"/vaddr":6443009232,"@id":"SendDlgItemMessageA"}
 {"/rva":341568,"/size":16,"/vaddr":6442792512,"@id":"WOWModuleUnload"}
 {"/rva":218400,"/size":32,"/vaddr":6442669344,"@id":"ZwGdiDdDDIAdjustFullscreenGamma"}
 {"/rva":221600,"/size":32,"/vaddr":6442672544,"@id":"ZwGdiDdDDIQueryResourceInfoFromNtHandle"}
