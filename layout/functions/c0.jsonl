@@ -1,4 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":72832,"/size":112,"@id":"#ordinal2557"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38496,"/size":112,"@id":"DefDlgProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22071,"/size":18,"@id":"__imp_load_CopyRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8868,"/size":18,"@id":"__imp_load_LockWindowUpdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265520,"/size":148,"@id":"#ordinal2557"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137376,"/size":876,"@id":"?ConvertPNGToDIBIcon@@YAPEAXPEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529996,"/size":400,"@id":"?CopyBitmap@@YAPEAUHBITMAP__@@PEAU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484344,"/size":340,"@id":"?CreateHook@CHookFactory@@SAPEAVILocalHook@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466752,"/size":80,"@id":"?GetColorObjects@Scrollbar@@YAPEAUHBRUSH__@@PEAUtagWND@@PEAUHDC__@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101024,"/size":80,"@id":"DefDlgProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470880,"/size":16,"@id":"DwmWindowNotificationsEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472128,"/size":16,"@id":"GetRegisteredRawInputDevices"}

@@ -1,1 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":88448,"/size":80,"@id":"SetFocus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475632,"/size":16,"@id":"#ordinal2530"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353744,"/size":32,"@id":"#ordinal2587"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535104,"/size":48,"@id":"?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CA@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397332,"/size":300,"@id":"?AllocGestureDataCopy@@YAPEAEPEAUHGESTUREINFO__@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421344,"/size":752,"@id":"?GetServerIMEKeyboardLayout@@YAKPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505556,"/size":142,"@id":"CallWin32uFunction<int __cdecl(tagPROCESS_WIN32_CAPABILITIES *,unsigned long),&`SetProcessWin32Capabilities'::`2'::exportName,tagPROCESS_WIN32_CAPABILITIES *,unsigned long>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474384,"/size":16,"@id":"NtUserSetCoveredWindowStates"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475280,"/size":16,"@id":"NtUserShowWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475696,"/size":16,"@id":"NtUserWindowFromPhysicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296640,"/size":688,"@id":"_MapWindowPoints"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241860,"/size":388,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}
