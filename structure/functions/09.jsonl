@@ -1,0 +1,8 @@
+{"@id":"#ordinal2623","symbol_ids":["#ordinal2623","NtUserGetMonitorBrightness"]}
+{"@id":"?MLSetFocus@@YAXPEAUtagED@@@Z","symbol_ids":["?MLSetFocus@@YAXPEAUtagED@@@Z"]}
+{"@id":"?xxxGNM_FindNextMnem@@YAPEAUtagWND@@PEAU1@0G@Z","symbol_ids":["?xxxGNM_FindNextMnem@@YAPEAUtagWND@@PEAU1@0G@Z"]}
+{"@id":"DestroyAcceleratorTable","symbol_ids":["DestroyAcceleratorTable"]}
+{"@id":"GetIconInfo","symbol_ids":["GetIconInfo"]}
+{"@id":"IsMouseInPointerEnabled","symbol_ids":["IsMouseInPointerEnabled","NtUserIsMouseInPointerEnabled"]}
+{"@id":"NtUserDiscardPointerFrameMessages","symbol_ids":["NtUserDiscardPointerFrameMessages","SkipPointerFrameMessages"]}
+{"@id":"NtUserWaitMessage","symbol_ids":["NtUserWaitMessage","WaitMessage"]}

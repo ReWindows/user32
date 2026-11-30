@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":297040,"/size":32,"@id":"#ordinal2514"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510720,"/size":952,"@id":"?DispatchHookA@@YA_JH_K_JP6A_JH01@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347100,"/size":44,"@id":"?ECEmptyUndo@@YAXPEAUtagUNDO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438324,"/size":92,"@id":"?GetParentArrangeRect@@YAXPEAUtagARRANGEWINDOWSDATA@@PEAUtagMONITOR@@PEAUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468804,"/size":444,"@id":"?SvSpontRequest@@YAHPEAUtagSVR_CONV_INFO@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495224,"/size":96,"@id":"?TimerProcExceptionFilter@@YAHK_K_JPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310584,"/size":68,"@id":"?xxxCBNotifyParent@@YAXPEAUtagCBox@@F@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430760,"/size":264,"@id":"?xxxDestroyLBox@@YAXPEAUtagLBIV@@PEAUtagWND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35472,"/size":96,"@id":"DrawTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196160,"/size":16,"@id":"GetAutoRotationState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487488,"/size":176,"@id":"GetKeyNameTextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199728,"/size":16,"@id":"NtUserUserHandleGrantAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24832,"/size":96,"@id":"RegisterClipboardFormatA"}

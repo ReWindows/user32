@@ -1,0 +1,14 @@
+{"/rva":169584,"/size":0,"/vaddr":6442620528,"@id":"#ordinal1554"}
+{"/rva":561920,"/size":0,"/vaddr":6443012864,"@id":"??_C@_1BA@CIHEGHHL@?$AAL?$AAi?$AAs?$AAt?$AAB?$AAo?$AAx?$AA?$AA@"}
+{"/rva":361648,"/size":440,"/vaddr":6442812592,"@id":"EditWndProcWorker"}
+{"/procedure_size":276,"/rva":10348,"/size":276,"/vaddr":6442461292,"@id":"GetSizeDialogTemplate"}
+{"/rva":528456,"/size":72,"/vaddr":6442979400,"@id":"GetWindowBordersForDpi"}
+{"/rva":197840,"/size":16,"/vaddr":6442648784,"@id":"NtUserLockWindowStation"}
+{"/rva":198192,"/size":16,"/vaddr":6442649136,"@id":"RealChildWindowFromPoint"}
+{"/rva":199024,"/size":16,"/vaddr":6442649968,"@id":"SetMenuContextHelpId"}
+{"/rva":292640,"/size":32,"/vaddr":6442743584,"@id":"SetWindowsHookA"}
+{"/rva":547296,"/size":0,"/vaddr":6442998240,"@id":"__imp_NtUserBeginLayoutUpdate"}
+{"/rva":547232,"/size":0,"/vaddr":6442998176,"@id":"__imp_NtUserCanBrokerForceForeground"}
+{"/rva":546080,"/size":0,"/vaddr":6442997024,"@id":"__imp_NtUserInjectMouseInput"}
+{"/rva":543808,"/size":0,"/vaddr":6442994752,"@id":"__imp_NtUserPaintDesktop"}
+{"/rva":543464,"/size":0,"/vaddr":6442994408,"@id":"__imp_NtUserShutdownBlockReasonCreate"}

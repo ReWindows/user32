@@ -1,0 +1,15 @@
+{"/rva":465500,"/size":228,"/vaddr":6442916444,"@id":"?ClStartAdvise@@YAHPEAUtagXACT_INFO@@@Z"}
+{"/rva":178400,"/size":0,"/vaddr":6442629344,"@id":"?DefFrameProcWorker@@YA_JPEAUHWND__@@0I_K_JH@Z"}
+{"/rva":525340,"/size":68,"/vaddr":6442976284,"@id":"?GetCaptionChar@@YAGI@Z"}
+{"/rva":473092,"/size":224,"/vaddr":6442924036,"@id":"?GrowUMHandleList@@YAHPEAUtagUMHANDLELIST@@@Z"}
+{"/rva":566044,"/size":0,"/vaddr":6443016988,"@id":"?mpTypeIich@@3QBEB"}
+{"/procedure_size":948,"/rva":56144,"/size":948,"/vaddr":6442507088,"@id":"BitmapFromDIB"}
+{"/rva":318992,"/size":720,"/vaddr":6442769936,"@id":"DdeConnectList"}
+{"/rva":189200,"/size":0,"/vaddr":6442640144,"@id":"GetClipboardOwner"}
+{"/rva":166528,"/size":48,"/vaddr":6442617472,"@id":"GetCursorFrameInfo"}
+{"/rva":189312,"/size":0,"/vaddr":6442640256,"@id":"GetOpenClipboardWindow"}
+{"/rva":197184,"/size":0,"/vaddr":6442648128,"@id":"GetWindowDC"}
+{"/rva":547160,"/size":0,"/vaddr":6442998104,"@id":"__imp_NtUserCloseWindowStation"}
+{"/rva":545848,"/size":0,"/vaddr":6442996792,"@id":"__imp_NtUserOpenThreadDesktop"}
+{"/rva":200983,"/size":25,"/vaddr":6442651927,"@id":"__imp_load_EdpFreeContext"}
+{"/procedure_size":21,"/rva":203482,"/size":21,"/vaddr":6442654426,"@id":"`RtlLoadObjectFromDIBFile'::`1'::filt$0"}

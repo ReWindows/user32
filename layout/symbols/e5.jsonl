@@ -1,0 +1,12 @@
+{"/rva":521940,"/size":140,"/vaddr":6442972884,"@id":"?RemoveOverlaps@@YAXPEAUtagRECT@@I@Z"}
+{"/rva":27872,"/size":0,"/vaddr":6442478816,"@id":"?RtlCaptureLargeAnsiString@@YAHPEAU_LARGE_IN_STRING@@PEBDH@Z"}
+{"/rva":283036,"/size":232,"/vaddr":6442733980,"@id":"?xxxBNInitDC@@YAPEAUHBRUSH__@@PEAUtagBUTN@@PEAUHDC__@@@Z"}
+{"/rva":60576,"/size":96,"/vaddr":6442511520,"@id":"AdjustWindowRectEx"}
+{"/rva":477616,"/size":3376,"/vaddr":6442928560,"@id":"AnimateWindow"}
+{"/procedure_size":92,"/rva":165536,"/size":92,"/vaddr":6442616480,"@id":"ExitWindowsWorker"}
+{"/rva":198432,"/size":16,"/vaddr":6442649376,"@id":"RemoveInjectionDevice"}
+{"/rva":499632,"/size":128,"/vaddr":6442950576,"@id":"ToUnicodeExNonDestructive"}
+{"/rva":635056,"/size":0,"/vaddr":6443086000,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-3"}
+{"/rva":149216,"/size":0,"/vaddr":6442600160,"@id":"__fnINOUTLPPOINT5"}
+{"/rva":545368,"/size":0,"/vaddr":6442996312,"@id":"__imp_NtUserSetKeyboardState"}
+{"/rva":543560,"/size":0,"/vaddr":6442994504,"@id":"__imp_gDispatchTableValues"}

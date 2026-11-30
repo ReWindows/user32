@@ -1,0 +1,11 @@
+{"@id":"?GetMenuItemInfoInternalW@@YAHPEAUHMENU__@@IHPEAUtagMENUITEMINFOW@@@Z","symbol_ids":["?GetMenuItemInfoInternalW@@YAHPEAUHMENU__@@IHPEAUtagMENUITEMINFOW@@@Z","GetMenuItemInfoInternalW"]}
+{"@id":"?InternalEnumObjects@@YAHPEAUHWINSTA__@@P6AHPEAG_J@Z2H@Z","symbol_ids":["?InternalEnumObjects@@YAHPEAUHWINSTA__@@P6AHPEAG_J@Z2H@Z","InternalEnumObjects"]}
+{"@id":"?InternalRelease@?$ComPtr@UIDCompositionVisualPartner2@@@WRL@Microsoft@@IEAAKXZ","symbol_ids":["?InternalRelease@?$ComPtr@UIDCompositionVisualPartner2@@@WRL@Microsoft@@IEAAKXZ","?InternalRelease@?$ComPtr@UIVisual@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"]}
+{"@id":"?NextWordLpkCallBack@@YAXPEAUtagED@@KHPEAK1@Z","symbol_ids":["?NextWordLpkCallBack@@YAXPEAUtagED@@KHPEAK1@Z"]}
+{"@id":"?xxxSetStaticImage@@YAPEAXPEAUtagSTAT@@PEAXH@Z","symbol_ids":["?xxxSetStaticImage@@YAPEAXPEAUtagSTAT@@PEAXH@Z"]}
+{"@id":"CharUpperBuffW","symbol_ids":["CharUpperBuffW","CharUpperBuffWStub"]}
+{"@id":"CheckWindowThreadDesktop","symbol_ids":["CheckWindowThreadDesktop","NtUserCheckWindowThreadDesktop"]}
+{"@id":"GetWindowCompositionInfo","symbol_ids":["GetWindowCompositionInfo","NtUserGetWindowCompositionInfo"]}
+{"@id":"IsEdpUtilGetEnterpriseContextByProcessPresent","symbol_ids":["IsEdpUtilGetEnterpriseContextByProcessPresent"]}
+{"@id":"PackTouchHitTestingProximityEvaluation","symbol_ids":["PackTouchHitTestingProximityEvaluation"]}
+{"@id":"SetParent","symbol_ids":["SetParent","SetParentStub"]}

@@ -1,0 +1,15 @@
+{"/rva":351552,"/size":776,"/vaddr":6442802496,"@id":"?ECSetIMEMenu@@YAHPEAUHMENU__@@PEAUHWND__@@UEditMenuItemState@@@Z"}
+{"/rva":430344,"/size":152,"/vaddr":6442881288,"@id":"?LBSetCItemFullMax@@YAXPEAUtagLBIV@@@Z"}
+{"/rva":671808,"/size":0,"/vaddr":6443122752,"@id":"?gpfnInitMPH@@3P6AHKPEAX@ZEA"}
+{"/rva":506688,"/size":48,"/vaddr":6442957632,"@id":"GetAltTabInfoW"}
+{"/rva":46832,"/size":64,"/vaddr":6442497776,"@id":"LoadCursorA"}
+{"/rva":140752,"/size":80,"/vaddr":6442591696,"@id":"LoadMenuIndirectW"}
+{"/rva":162496,"/size":112,"/vaddr":6442613440,"@id":"MakeThreadTSFEventAware"}
+{"/rva":562304,"/size":0,"/vaddr":6443013248,"@id":"MessageTable"}
+{"/rva":104112,"/size":304,"/vaddr":6442555056,"@id":"PeekMessageA"}
+{"/rva":198960,"/size":16,"/vaddr":6442649904,"@id":"SetInternalWindowPos"}
+{"/rva":199056,"/size":16,"/vaddr":6442650000,"@id":"SetMirrorRendering"}
+{"/procedure_size":54,"/rva":152760,"/size":54,"/vaddr":6442603704,"@id":"_GetClassLongPtr"}
+{"/rva":603436,"/size":0,"/vaddr":6443054380,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_power_setting_l1_1_0_dll"}
+{"/rva":539768,"/size":0,"/vaddr":6442990712,"@id":"__imp_GdiDllInitialize"}
+{"/rva":169584,"/size":0,"/vaddr":6442620528,"@id":"dummyImmFreeLayout"}

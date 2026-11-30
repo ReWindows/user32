@@ -1,0 +1,7 @@
+{"@id":"?ComboBoxWndProcA@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?ComboBoxWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"]}
+{"@id":"?DT_BreakAWord@@YAPEBGPEAUHDC__@@PEBGHHIHPEAUDRAWTEXTDATA@@H@Z","symbol_ids":["?DT_BreakAWord@@YAPEBGPEAUHDC__@@PEBGHHIHPEAUDRAWTEXTDATA@@H@Z"]}
+{"@id":"?RealSystemParametersInfoW@@YAHIIPEAXI@Z","symbol_ids":["?RealSystemParametersInfoW@@YAHIIPEAXI@Z","RealSystemParametersInfoW"]}
+{"@id":"?SLSetFocus@@YAXPEAUtagED@@@Z","symbol_ids":["?SLSetFocus@@YAXPEAUtagED@@@Z"]}
+{"@id":"?UninitializeUMHandleList@@YAXPEAUtagUMHANDLELIST@@@Z","symbol_ids":["?UninitializeUMHandleList@@YAXPEAUtagUMHANDLELIST@@@Z","UninitializeUMHandleList"]}
+{"@id":"GetWindowModuleFileName","symbol_ids":["GetWindowModuleFileName","GetWindowModuleFileNameA"]}
+{"@id":"UserLpkPSMTextOut","symbol_ids":["UserLpkPSMTextOut"]}

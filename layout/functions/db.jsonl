@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":177368,"/size":19,"@id":"?ClearWindowState@@YAXPEAUtagWND@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185152,"/size":32,"@id":"CountClipboardFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312560,"/size":160,"@id":"DlgDirSelectComboBoxExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198448,"/size":16,"@id":"NtUserRemoveMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153344,"/size":64,"@id":"RegisterClipboardFormatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109024,"/size":20,"@id":"SetWindowsHookExW"}

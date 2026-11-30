@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":124808,"/size":50,"@id":"?CloseKeyboardLayoutFile@@YAXPEAXPEAUtagKBDTABLE_MULT_INTERNAL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355852,"/size":1332,"@id":"?ECWord@@YAXPEAUtagED@@KHPEAK1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108180,"/size":109,"@id":"?FocusSetIMCContext@@YAXPEAUHWND__@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466872,"/size":172,"@id":"?PackAndPostMessage@@YAKPEAUHWND__@@II0_J_K2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390484,"/size":616,"@id":"?SLScrollText@@YAHPEAUtagED@@PEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319712,"/size":160,"@id":"DdeDisconnect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195632,"/size":16,"@id":"DestroyWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461232,"/size":16,"@id":"RIMSetTestModeStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502784,"/size":160,"@id":"__ClientLpkDrawTextEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504128,"/size":224,"@id":"__fnIMECONTROL"}

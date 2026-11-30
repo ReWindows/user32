@@ -1,0 +1,16 @@
+{"/rva":335980,"/size":448,"/vaddr":6442786924,"@id":"?ECCalcMarginForDBCSFont@@YAXPEAUtagED@@H@Z"}
+{"/rva":466484,"/size":388,"/vaddr":6442917428,"@id":"?MaybeTranslateExecuteData@@YAPEAXPEAXHHH@Z"}
+{"/rva":144208,"/size":0,"/vaddr":6442595152,"@id":"?MenuLoadChicagoTemplates@@YAPEAUMENUITEMTEMPLATE2@@PEAU1@PEAPEAUHMENU__@@GI@Z"}
+{"/rva":288188,"/size":164,"/vaddr":6442739132,"@id":"?MixRGBI@@YAKPEAKEEEEHH@Z"}
+{"/rva":298704,"/size":240,"/vaddr":6442749648,"@id":"CreateDialogParamA"}
+{"/rva":195616,"/size":0,"/vaddr":6442646560,"@id":"DestroyMenu"}
+{"/procedure_size":109,"/rva":108180,"/size":109,"/vaddr":6442559124,"@id":"FocusSetIMCContext"}
+{"/rva":6384,"/size":80,"/vaddr":6442457328,"@id":"GetPointerInfo"}
+{"/rva":197152,"/size":0,"/vaddr":6442648096,"@id":"GetWindowCompositionAttribute"}
+{"/rva":160352,"/size":112,"/vaddr":6442611296,"@id":"SendMessageA"}
+{"/procedure_size":749,"/rva":44440,"/size":749,"/vaddr":6442495384,"@id":"SmartStretchDIBits"}
+{"/rva":185072,"/size":32,"/vaddr":6442636016,"@id":"VkKeyScanW"}
+{"/rva":634956,"/size":0,"/vaddr":6443085900,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
+{"/rva":541496,"/size":0,"/vaddr":6442992440,"@id":"__imp_GetCurrentThread"}
+{"/rva":547128,"/size":0,"/vaddr":6442998072,"@id":"__imp_NtUserMagControl"}
+{"/rva":169584,"/size":0,"/vaddr":6442620528,"@id":"dummyImmUnlockIMC"}

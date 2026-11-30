@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":293424,"/size":16,"@id":"?Call@CMouseHook@@UEAA_JH_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350476,"/size":144,"@id":"?ECMergeUndoInsertInfo@@YAXPEAUtagUNDO@@KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529728,"/size":80,"@id":"?EnumPwndDlgChildProc@@YAHPEAUtagWND@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512528,"/size":80,"@id":"AppendMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167360,"/size":32,"@id":"DestroyCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296720,"/size":80,"@id":"GetPointerPenInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197488,"/size":16,"@id":"InitializeTouchInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160672,"/size":80,"@id":"__fnINOUTLPSCROLLINFO"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200754,"/size":133,"@id":"__imp_load_EdpCanCallerAccessWin32Clipboard"}

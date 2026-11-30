@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":155232,"/size":32,"@id":"#ordinal2569"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292720,"/size":64,"@id":"??_E?$CBaseLocalHook@$03@@MEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386244,"/size":416,"@id":"?SLInsertText@@YAKPEAUtagED@@PEADK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76520,"/size":328,"@id":"FindNCHit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73208,"/size":56,"@id":"GetCurrentThreadDesktopWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121360,"/size":80,"@id":"OpenWindowStationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461056,"/size":16,"@id":"RIMFreeInputBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460496,"/size":16,"@id":"ReasonCodeNeedsComment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504624,"/size":112,"@id":"__fnINLPHELPINFOSTRUCT"}

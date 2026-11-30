@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":465728,"/size":164,"@id":"?ClStartExecute@@YAHPEAUtagXACT_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149296,"/size":64,"@id":"?CtfHookProcWorker@@YA_JH_K_J0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380064,"/size":172,"@id":"?MLUpdateiCaretLine@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88560,"/size":534,"@id":"?_GetWindowLongPtr@@YA_KPEAUtagWND@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440560,"/size":128,"@id":"CreateMDIWindowA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203397,"/size":21,"@id":"GetMenuItemCount$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181584,"/size":80,"@id":"__ClientWaitMessageExMPH"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147952,"/size":240,"@id":"__fnINLPCREATESTRUCT"}

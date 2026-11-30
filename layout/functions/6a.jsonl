@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":335980,"/size":448,"@id":"?ECCalcMarginForDBCSFont@@YAXPEAUtagED@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466484,"/size":388,"@id":"?MaybeTranslateExecuteData@@YAPEAXPEAXHHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144208,"/size":484,"@id":"?MenuLoadChicagoTemplates@@YAPEAUMENUITEMTEMPLATE2@@PEAU1@PEAPEAUHMENU__@@GI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288188,"/size":164,"@id":"?MixRGBI@@YAKPEAKEEEEHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298704,"/size":240,"@id":"CreateDialogParamA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195616,"/size":16,"@id":"DestroyMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6384,"/size":80,"@id":"GetPointerInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197152,"/size":16,"@id":"GetWindowCompositionAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160352,"/size":112,"@id":"SendMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185072,"/size":32,"@id":"VkKeyScanW"}

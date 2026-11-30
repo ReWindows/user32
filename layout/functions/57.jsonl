@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":520464,"/size":36,"@id":"#ordinal2618"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289952,"/size":416,"@id":"?Scale88@@YAXPEAKPEAEJHHHH1JHHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467248,"/size":344,"@id":"?SvRespAdviseDataAck@@YAHPEAUtagXACT_INFO@@I_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171420,"/size":321,"@id":"?xxxMDIDestroy@@YAXPEAUtagWND@@PEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60524,"/size":52,"@id":"GetDpiCacheSlot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196624,"/size":16,"@id":"GetMenuBarInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197200,"/size":16,"@id":"GetWindowDisplayAffinity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87696,"/size":288,"@id":"GetWindowLongW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188384,"/size":48,"@id":"IsDlgButtonChecked"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452704,"/size":48,"@id":"MessageBoxExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502112,"/size":16,"@id":"__ClientDeliverUserApc"}

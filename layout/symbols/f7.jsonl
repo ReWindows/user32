@@ -1,0 +1,13 @@
+{"/rva":559440,"/size":0,"/vaddr":6443010384,"@id":"??_C@_1EC@NOBLIPJE@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAe?$AAd?$AAp?$AAu?$AAt?$AAi?$AAl?$AA?9?$AAp?$AAo?$AAl?$AAi?$AAc?$AAy?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA1@"}
+{"/rva":669680,"/size":0,"/vaddr":6443120624,"@id":"?DefConvContext@@3UtagCONVCONTEXT@@A"}
+{"/rva":162616,"/size":0,"/vaddr":6442613560,"@id":"?GetResizeBorderWidthForDpiWithAppCompat2@@YAHIK@Z"}
+{"/rva":58844,"/size":0,"/vaddr":6442509788,"@id":"?HowManyColors@@YAHPEFAUtagBITMAPINFOHEADER@@HPEAPEAEPEAK@Z"}
+{"/rva":281796,"/size":40,"/vaddr":6442732740,"@id":"?IsPushButton@@YAIPEAUtagWND@@@Z"}
+{"/rva":30904,"/size":148,"/vaddr":6442481848,"@id":"?RegisterService@@YAXHGPEAUHWND__@@@Z"}
+{"/rva":195264,"/size":0,"/vaddr":6442646208,"@id":"ChangeWindowMessageFilterEx"}
+{"/rva":195680,"/size":0,"/vaddr":6442646624,"@id":"DoSoundDisconnect"}
+{"/rva":196736,"/size":0,"/vaddr":6442647680,"@id":"GetPointerDevice"}
+{"/rva":162320,"/size":96,"/vaddr":6442613264,"@id":"GetUpdateRect"}
+{"/rva":197536,"/size":0,"/vaddr":6442648480,"@id":"InjectKeyboardInput"}
+{"/rva":162032,"/size":0,"/vaddr":6442612976,"@id":"SetCursor"}
+{"/rva":704576,"/size":0,"/vaddr":6443155520,"@id":"api-ms-win-power-base-l1-1-0_NULL_THUNK_DATA_DLA"}

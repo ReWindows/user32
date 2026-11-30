@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":181328,"/size":143,"@id":"?ConvertMemHandle@@YAPEAXPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446180,"/size":384,"@id":"?LogMessageBox@@YAHPEAU_ERROR_ELEMENT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109044,"/size":208,"@id":"?SetWindowsHookExAW@@YAPEAUHHOOK__@@HP6A_JH_K_J@ZPEAUHINSTANCE__@@KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318736,"/size":256,"@id":"DdeConnect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197280,"/size":16,"@id":"GetWindowProcessHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519936,"/size":528,"@id":"SetDisplayConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150064,"/size":32,"@id":"SetTimer"}

@@ -1,0 +1,15 @@
+{"/rva":31712,"/size":0,"/vaddr":6442482656,"@id":"?PrivateEnumProc@@YAHPEAUHINSTANCE__@@PEBG1_J@Z"}
+{"/procedure_size":426,"/rva":57092,"/size":426,"/vaddr":6442508036,"@id":"CopyDibHdr"}
+{"/rva":169184,"/size":32,"/vaddr":6442620128,"@id":"DwmLockScreenUpdates"}
+{"/rva":189472,"/size":16,"/vaddr":6442640416,"@id":"EmptyClipboardStub"}
+{"/rva":197680,"/size":16,"/vaddr":6442648624,"@id":"NtUserIsMouseInputEnabled"}
+{"/rva":199712,"/size":16,"/vaddr":6442650656,"@id":"NtUserUpdateWindowTrackingInfo"}
+{"/procedure_size":57,"/rva":147488,"/size":57,"/vaddr":6442598432,"@id":"QdcCompat::FindModeArrayEntry"}
+{"/rva":8400,"/size":64,"/vaddr":6442459344,"@id":"RtlInitLargeAnsiString"}
+{"/rva":199504,"/size":16,"/vaddr":6442650448,"@id":"SkipPointerFrameMessages"}
+{"/rva":510288,"/size":32,"/vaddr":6442961232,"@id":"WOWFindWindow"}
+{"/rva":539736,"/size":0,"/vaddr":6442990680,"@id":"__imp_GdiPrinterThunk"}
+{"/rva":540840,"/size":0,"/vaddr":6442991784,"@id":"__imp_GetLogicalDrives"}
+{"/rva":542376,"/size":0,"/vaddr":6442993320,"@id":"__imp_NtQuerySecurityObject"}
+{"/rva":539952,"/size":0,"/vaddr":6442990896,"@id":"__imp_Rectangle"}
+{"/rva":541056,"/size":0,"/vaddr":6442992000,"@id":"api-ms-win-core-kernel32-legacy-l1-1-0_NULL_THUNK_DATA"}

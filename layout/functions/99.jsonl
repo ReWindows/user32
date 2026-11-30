@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":524368,"/size":292,"@id":"?DrawIt@@YAHPEAUHDC__@@PEAUtagRECT@@IG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401472,"/size":284,"@id":"?InternalDdeQueryString@@YAKKPEAUHSZ__@@PEAXKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163360,"/size":32,"@id":"AllowSetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399280,"/size":384,"@id":"DdeAddData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161872,"/size":32,"@id":"GetMessageExtraInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202144,"/size":28,"@id":"GetSystemMetrics$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130304,"/size":304,"@id":"GetTopWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149056,"/size":160,"@id":"SetPropW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87104,"/size":176,"@id":"SetWindowLongW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169632,"/size":112,"@id":"__fnDWORDOPTINLPMSG"}

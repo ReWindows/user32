@@ -1,0 +1,10 @@
+{"@id":"?ClStartUnadvise@@YAHPEAUtagXACT_INFO@@@Z","symbol_ids":["?ClStartUnadvise@@YAHPEAUtagXACT_INFO@@@Z"]}
+{"@id":"?xxxInitActivateDlg@@YAXPEAUHWND__@@PEAUtagWND@@@Z","symbol_ids":["?xxxInitActivateDlg@@YAXPEAUHWND__@@PEAUtagWND@@@Z"]}
+{"@id":"ActivateKeyboardLayout","symbol_ids":["ActivateKeyboardLayout","ActivateKeyboardLayoutStub"]}
+{"@id":"CreateDialogParamW","symbol_ids":["CreateDialogParamW"]}
+{"@id":"DdeKeepStringHandle","symbol_ids":["DdeKeepStringHandle"]}
+{"@id":"EnumWindows","symbol_ids":["EnumWindows"]}
+{"@id":"FreeDDElParam","symbol_ids":["FreeDDElParam"]}
+{"@id":"GetKeyboardState","symbol_ids":["GetKeyboardState","NtUserGetKeyboardState"]}
+{"@id":"InjectGenericHidInput","symbol_ids":["InjectGenericHidInput","NtUserInjectGenericHidInput"]}
+{"@id":"TrackPopupMenu","symbol_ids":["TrackPopupMenu"]}

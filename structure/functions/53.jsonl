@@ -1,0 +1,6 @@
+{"@id":"?InitializeCsrUserPfn@@YAHXZ","symbol_ids":["?InitializeCsrUserPfn@@YAHXZ"]}
+{"@id":"DrawIconEx","symbol_ids":["DrawIconEx"]}
+{"@id":"GetCursor","symbol_ids":["GetCursor","NtUserGetCursor"]}
+{"@id":"GetPointerFrameInfo","symbol_ids":["GetPointerFrameInfo"]}
+{"@id":"RegisterFrostWindow","symbol_ids":["RegisterFrostWindow"]}
+{"@id":"SetDeskWallpaper","symbol_ids":["SetDeskWallpaper"]}

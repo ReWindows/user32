@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":54320,"/size":151,"@id":"?CheckImageSize@@YAHPEFAUtagBITMAPINFOHEADER@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183156,"/size":196,"@id":"?SendMessageTimeoutWorker@@YA_JPEAUHWND__@@I_K_JIIPEA_KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40672,"/size":245,"@id":"?StaticCallback@@YAHPEAUHDC__@@_J_KHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182880,"/size":151,"@id":"?fnEMSETSEL@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203975,"/size":21,"@id":"GetLastActivePopup$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497312,"/size":96,"@id":"GetProgmanWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134080,"/size":32,"@id":"IsRectEmpty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149360,"/size":192,"@id":"UnionRect"}

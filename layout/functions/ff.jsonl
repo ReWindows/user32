@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":197888,"/size":16,"@id":"#ordinal2715"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433236,"/size":204,"@id":"?LBPage@@YAHPEAUtagLBIV@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301020,"/size":100,"@id":"?TransferTouchInput@@YAPEAUHTOUCHINPUT__@@PEAU1@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61424,"/size":199,"@id":"?_MonitorFromWindowInternal@@YAPEAUtagMONITOR@@PEAUtagWND@@KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195856,"/size":16,"@id":"EnableMouseInPointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509216,"/size":128,"@id":"GetClassWOWWords"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196256,"/size":16,"@id":"GetComboBoxInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202208,"/size":28,"@id":"GetSystemMetricsForDpi$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197408,"/size":16,"@id":"InheritWindowMonitor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197744,"/size":16,"@id":"IsTopLevelWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27168,"/size":48,"@id":"MBToWCSExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198528,"/size":16,"@id":"NtUserSendInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198896,"/size":16,"@id":"NtUserSetFocus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528856,"/size":144,"@id":"SizeBoxHwnd"}

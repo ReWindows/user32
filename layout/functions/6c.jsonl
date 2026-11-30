@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":199520,"/size":16,"@id":"#ordinal2010"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130144,"/size":160,"@id":"#ordinal2712"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341864,"/size":192,"@id":"?ECSetPasswordChar@@YAXPEAUtagED@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434912,"/size":8,"@id":"?MDIActivateDlgProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414228,"/size":308,"@id":"?xxxAlterHilite@@YAXPEAUtagLBIV@@HHHHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8668,"/size":116,"@id":"?xxxSaveDlgFocus@@YAHPEAUtagWND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8464,"/size":32,"@id":"CreateDialogIndirectParamW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299520,"/size":320,"@id":"GetIconInfoExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27648,"/size":224,"@id":"GetWindowThreadProcessId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488272,"/size":144,"@id":"RemovePropA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70736,"/size":16,"@id":"SetWindowLongPtrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134976,"/size":64,"@id":"__fnHkINDWORD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202018,"/size":21,"@id":"`ConvertDIBBitmap'::`1'::filt$1"}

@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":98096,"/size":176,"@id":"#ordinal2707"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426164,"/size":456,"@id":"?DlgDirSelectHelper@@YAHPEAGHPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490000,"/size":808,"@id":"?ImeControlHandler@@YA_JPEAUtagIMEUI@@I_K_JH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449980,"/size":860,"@id":"?MessageBoxWorker@@YAHPEAU_MSGBOXDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482036,"/size":36,"@id":"?UnlinkTransaction@@YAXPEAUtagXACT_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290432,"/size":32,"@id":"EnumPropsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59184,"/size":60,"@id":"GetMonitorRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196880,"/size":16,"@id":"GetProcessUIContextInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514256,"/size":80,"@id":"SendDlgItemMessageA"}

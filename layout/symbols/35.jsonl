@@ -1,0 +1,17 @@
+{"/rva":558368,"/size":0,"/vaddr":6443009312,"@id":"??_C@_1O@KFLILLAF@?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?$AA@"}
+{"/rva":111576,"/size":288,"/vaddr":6442562520,"@id":"?CliGetImeHotKeysFromRegistry@@YAHXZ"}
+{"/rva":387748,"/size":160,"/vaddr":6442838692,"@id":"?SLKillFocus@@YAXPEAUtagED@@PEAUHWND__@@@Z"}
+{"/procedure_size":269,"/rva":156200,"/size":269,"/vaddr":6442607144,"@id":"ChangeDispSettingsNotificationW"}
+{"/procedure_size":21,"/rva":202828,"/size":21,"/vaddr":6442653772,"@id":"GetWindowLongA$filt$0"}
+{"/rva":461456,"/size":16,"/vaddr":6442912400,"@id":"MITSetManipulationInputTarget"}
+{"/rva":199120,"/size":0,"/vaddr":6442650064,"@id":"NtUserSetProcessRestrictionExemption"}
+{"/rva":395712,"/size":416,"/vaddr":6442846656,"@id":"PrivateExtractIconExW"}
+{"/rva":117872,"/size":240,"/vaddr":6442568816,"@id":"User32InitializeImmEntryTable"}
+{"/rva":540768,"/size":0,"/vaddr":6442991712,"@id":"__imp_GetLastError"}
+{"/rva":540992,"/size":0,"/vaddr":6442991936,"@id":"__imp_GlobalHandle"}
+{"/rva":541768,"/size":0,"/vaddr":6442992712,"@id":"__imp_IsCharUpperW"}
+{"/rva":546976,"/size":0,"/vaddr":6442997920,"@id":"__imp_NtUserDwmGetRemoteSessionOcclusionState"}
+{"/rva":544216,"/size":0,"/vaddr":6442995160,"@id":"__imp_NtUserHwndSetRedirectionInfo"}
+{"/rva":200093,"/size":133,"/vaddr":6442651037,"@id":"__imp_load_PowerRegisterSuspendResumeNotification"}
+{"/rva":169584,"/size":0,"/vaddr":6442620528,"@id":"dummyImmGetCompositionFontW"}
+{"/rva":671784,"/size":0,"/vaddr":6443122728,"@id":"gpsi"}

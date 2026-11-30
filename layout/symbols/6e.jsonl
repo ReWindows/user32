@@ -1,0 +1,13 @@
+{"/rva":196368,"/size":0,"/vaddr":6442647312,"@id":"#ordinal2512"}
+{"/rva":26436,"/size":0,"/vaddr":6442477380,"@id":"?FixupDlgLogFont@@YAHPEAUHDC__@@PEAUtagLOGFONTW@@PEAUDLGTEMPLATE2@@EPEAE@Z"}
+{"/rva":394404,"/size":460,"/vaddr":6442845348,"@id":"?SLUndo@@YAHPEAUtagED@@@Z"}
+{"/procedure_size":915,"/rva":189632,"/size":915,"/vaddr":6442640576,"@id":"ButtonWndProcWorker"}
+{"/rva":197008,"/size":0,"/vaddr":6442647952,"@id":"GetScrollBarInfo"}
+{"/rva":197024,"/size":0,"/vaddr":6442647968,"@id":"GetSystemDpiForProcess"}
+{"/rva":61192,"/size":232,"/vaddr":6442512136,"@id":"GetWindowBordersForDpiWithCompatFlags2"}
+{"/rva":6176,"/size":96,"/vaddr":6442457120,"@id":"GetWindowRgn"}
+{"/rva":487872,"/size":224,"/vaddr":6442938816,"@id":"MapVirtualKeyExA"}
+{"/rva":197984,"/size":16,"/vaddr":6442648928,"@id":"NtUserNavigateFocus"}
+{"/rva":199488,"/size":0,"/vaddr":6442650432,"@id":"NtUserSignalRedirectionStartComplete"}
+{"/procedure_size":75,"/rva":202304,"/size":75,"/vaddr":6442653248,"@id":"_MonitorFromRect$filt$0"}
+{"/rva":671216,"/size":0,"/vaddr":6443122160,"@id":"gSharedInfo"}

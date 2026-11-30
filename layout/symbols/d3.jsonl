@@ -1,0 +1,14 @@
+{"/rva":558848,"/size":0,"/vaddr":6443009792,"@id":"??_C@_0CA@CEDGAADP@AvRevertMmThreadCharacteristics?$AA@"}
+{"/rva":564880,"/size":0,"/vaddr":6443015824,"@id":"??_C@_1BK@LBKOFADA@?$AAI?$AAn?$AAp?$AAu?$AAt?$AA?5?$AAM?$AAe?$AAt?$AAh?$AAo?$AAd?$AA?$AA@"}
+{"/rva":143400,"/size":36,"/vaddr":6442594344,"@id":"?FixupCallbackPointers@@YAXPEAU_CAPTUREBUF@@@Z"}
+{"/procedure_size":511,"/rva":37476,"/size":511,"/vaddr":6442488420,"@id":"AddEllipsisAndDrawLine"}
+{"/procedure_size":646,"/rva":25624,"/size":646,"/vaddr":6442476568,"@id":"CreateDlgFont"}
+{"/rva":618995,"/size":0,"/vaddr":6443069939,"@id":"DefWindowProcA#1"}
+{"/procedure_size":106,"/rva":48476,"/size":106,"/vaddr":6442499420,"@id":"LookupIconIdFromDirectoryWorker"}
+{"/rva":195840,"/size":16,"/vaddr":6442646784,"@id":"NtUserEnableIAMAccess"}
+{"/rva":196928,"/size":16,"/vaddr":6442647872,"@id":"NtUserGetRawInputData"}
+{"/rva":197424,"/size":16,"/vaddr":6442648368,"@id":"NtUserInitializeGenericHidInjection"}
+{"/rva":110096,"/size":56,"/vaddr":6442561040,"@id":"OpenWindowStationW"}
+{"/procedure_size":75,"/rva":202379,"/size":75,"/vaddr":6442653323,"@id":"_MonitorFromRect$filt$2"}
+{"/rva":201072,"/size":92,"/vaddr":6442652016,"@id":"__GSHandlerCheckCommon"}
+{"/rva":545312,"/size":0,"/vaddr":6442996256,"@id":"__imp_NtUserSetPrecisionTouchPadConfiguration"}

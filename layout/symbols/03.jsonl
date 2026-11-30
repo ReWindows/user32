@@ -1,0 +1,15 @@
+{"/rva":566664,"/size":0,"/vaddr":6443017608,"@id":"??_C@_1BA@POLEIGAF@?$AAx?$AA?3?$AA?2?$AA?4?$AA?4?$AA?4?$AA?2?$AA?$AA@"}
+{"/rva":357328,"/size":140,"/vaddr":6442808272,"@id":"?EditWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":102576,"/size":0,"/vaddr":6442553520,"@id":"?EnumWindowsWorker@@YAHPEAUHDESK__@@PEAUHWND__@@P6AH1_J@Z2KHH@Z"}
+{"/rva":481932,"/size":64,"/vaddr":6442932876,"@id":"?GetConvContext@@YAXPEAUHWND__@@PEAJ@Z"}
+{"/rva":314580,"/size":100,"/vaddr":6442765524,"@id":"?xxxCBPosition@@YAXPEAUtagCBox@@@Z"}
+{"/rva":66624,"/size":120,"/vaddr":6442517568,"@id":"GetDpiForSystem"}
+{"/rva":489472,"/size":32,"/vaddr":6442940416,"@id":"IMPSetIMEW"}
+{"/procedure_size":21,"/rva":201360,"/size":21,"/vaddr":6442652304,"@id":"InternalGetWindow$filt$0"}
+{"/rva":195856,"/size":16,"/vaddr":6442646800,"@id":"NtUserEnableMouseInPointer"}
+{"/rva":196240,"/size":16,"/vaddr":6442647184,"@id":"NtUserGetClipboardAccessToken"}
+{"/rva":196576,"/size":16,"/vaddr":6442647520,"@id":"NtUserGetLayeredWindowAttributes"}
+{"/procedure_size":1929,"/rva":145556,"/size":1929,"/vaddr":6442596500,"@id":"QdcCompat::ConvertPathModalityToDisplayConfig"}
+{"/rva":198272,"/size":16,"/vaddr":6442649216,"@id":"RegisterHotKey"}
+{"/rva":529000,"/size":188,"/vaddr":6442979944,"@id":"_HasCaptionIcon"}
+{"/rva":194712,"/size":20,"/vaddr":6442645656,"@id":"__report_rangecheckfailure"}

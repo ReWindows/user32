@@ -1,0 +1,8 @@
+{"@id":"?ReaderProcInternal@@YAJ_JHHH@Z","symbol_ids":["?ReaderProcInternal@@YAJ_JHHH@Z"]}
+{"@id":"?xxxCBInvertStaticWindow@@YAXPEAUtagCBox@@HPEAUHDC__@@@Z","symbol_ids":["?xxxCBInvertStaticWindow@@YAXPEAUtagCBox@@HPEAUHDC__@@@Z"]}
+{"@id":"DisplayConfigSetDeviceInfo","symbol_ids":["DisplayConfigSetDeviceInfo"]}
+{"@id":"GetFocus","symbol_ids":["GetFocus"]}
+{"@id":"MapVirtualKeyExW","symbol_ids":["MapVirtualKeyExW"]}
+{"@id":"RIMGetPhysicalDeviceRect","symbol_ids":["RIMGetPhysicalDeviceRect"]}
+{"@id":"RegisterShellHookWindow","symbol_ids":["RegisterShellHookWindow"]}
+{"@id":"UpdateLayeredWindow","symbol_ids":["UpdateLayeredWindow"]}

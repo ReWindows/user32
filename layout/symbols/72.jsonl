@@ -1,0 +1,12 @@
+{"/rva":56144,"/size":0,"/vaddr":6442507088,"@id":"?BitmapFromDIB@@YAPEAUHBITMAP__@@HHGGIHHPEADPEAUtagBITMAPINFO@@PEAUHPALETTE__@@@Z"}
+{"/rva":351052,"/size":276,"/vaddr":6442801996,"@id":"?ECResetTextInfo@@YAXPEAUtagED@@@Z"}
+{"/rva":434912,"/size":8,"/vaddr":6442885856,"@id":"?MDIActivateDlgProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":358096,"/size":312,"/vaddr":6442809040,"@id":"?NextWordCallBack@@YAXPEAUtagED@@KHPEAK1@Z"}
+{"/rva":332760,"/size":460,"/vaddr":6442783704,"@id":"?RepositionDescendants@@YAPEAXPEAXPEAUtagWND@@UtagSIZE@@2@Z"}
+{"/rva":195296,"/size":0,"/vaddr":6442646240,"@id":"CheckProcessSession"}
+{"/rva":157776,"/size":144,"/vaddr":6442608720,"@id":"GetMessageA"}
+{"/rva":47136,"/size":736,"/vaddr":6442498080,"@id":"GetMonitorInfoW"}
+{"/rva":169072,"/size":16,"/vaddr":6442620016,"@id":"MITCoreMsgKOpenConnectionTo"}
+{"/rva":498624,"/size":32,"/vaddr":6442949568,"@id":"SetDoubleClickTime"}
+{"/rva":168176,"/size":32,"/vaddr":6442619120,"@id":"SetWindowLongPtrA"}
+{"/rva":542328,"/size":0,"/vaddr":6442993272,"@id":"__imp_wcstoul"}

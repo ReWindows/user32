@@ -1,0 +1,6 @@
+{"@id":"CheckMenuRadioItem","symbol_ids":["CheckMenuRadioItem"]}
+{"@id":"CsrBroadcastSystemMessageExW","symbol_ids":["CsrBroadcastSystemMessageExW"]}
+{"@id":"GetMessagePos","symbol_ids":["GetMessagePos"]}
+{"@id":"RtlMBMessageWParamCharToWCS","symbol_ids":["RtlMBMessageWParamCharToWCS"]}
+{"@id":"_GetMenuDefaultItem","symbol_ids":["_GetMenuDefaultItem"]}
+{"@id":"__imp_load_EdpGetAppLockerUniqueAppIdentifier","symbol_ids":["__imp_load_EdpGetAppLockerUniqueAppIdentifier"]}

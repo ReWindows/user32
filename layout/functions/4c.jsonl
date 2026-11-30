@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":496944,"/size":32,"@id":"#ordinal2575"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158496,"/size":16,"@id":"#ordinal2599"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301872,"/size":192,"@id":"?ComboBoxMsgOKInInit@@YAHIPEA_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125008,"/size":324,"@id":"?GetActiveKeyboardName@@YAXPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407516,"/size":256,"@id":"?LBGetText@@YAHPEAUtagLBIV@@HHHPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407772,"/size":400,"@id":"?xxxLBBinarySearchString@@YAHPEAUtagLBIV@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441808,"/size":32,"@id":"GetMenuContextHelpId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8336,"/size":32,"@id":"ValidateRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502208,"/size":144,"@id":"__ClientExtTextOutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194384,"/size":328,"@id":"__report_gsfailure"}

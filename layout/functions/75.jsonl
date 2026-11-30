@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":438492,"/size":388,"@id":"?ScrollMDIChildren@@YAXPEAUHWND__@@HIH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112908,"/size":314,"@id":"?_GetWindowCallbackFromHWND@@YAJPEAUHWND__@@PEAP6AX0@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190976,"/size":332,"@id":"BuildReasonArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456432,"/size":80,"@id":"CharToOemBuffA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69312,"/size":1248,"@id":"GetClientRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100912,"/size":84,"@id":"IsZoomed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461440,"/size":16,"@id":"MITInjectLegacyISMTouchFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498464,"/size":32,"@id":"RegisterUserHungAppHandlers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443136,"/size":64,"@id":"__ClientLoadOLE"}

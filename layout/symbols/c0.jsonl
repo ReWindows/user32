@@ -1,0 +1,11 @@
+{"/rva":120752,"/size":0,"/vaddr":6442571696,"@id":"#ordinal2557"}
+{"/rva":555104,"/size":0,"/vaddr":6443006048,"@id":"??_C@_1O@MLNKPJLL@?$AA?$CF?$AAs?$AA?$CF?$AAl?$AAl?$AAx?$AA?$AA@"}
+{"/rva":58952,"/size":0,"/vaddr":6442509896,"@id":"?ConvertPNGToDIBIcon@@YAPEAXPEAEK@Z"}
+{"/rva":397272,"/size":300,"/vaddr":6442848216,"@id":"?CopyBitmap@@YAPEAUHBITMAP__@@PEAU1@@Z"}
+{"/rva":108760,"/size":0,"/vaddr":6442559704,"@id":"?CreateHook@CHookFactory@@SAPEAVILocalHook@@I@Z"}
+{"/rva":289152,"/size":448,"/vaddr":6442740096,"@id":"?Scale48@@YAXPEAKPEAEJHHHH1JHHJ@Z"}
+{"/rva":74512,"/size":80,"/vaddr":6442525456,"@id":"DefDlgProcW"}
+{"/rva":196976,"/size":0,"/vaddr":6442647920,"@id":"GetRegisteredRawInputDevices"}
+{"/rva":198560,"/size":16,"/vaddr":6442649504,"@id":"NtUserSetActivationFilter"}
+{"/rva":540712,"/size":0,"/vaddr":6442991656,"@id":"__imp_GlobalFindAtomW"}
+{"/rva":542192,"/size":0,"/vaddr":6442993136,"@id":"__imp_RtlRaiseException"}

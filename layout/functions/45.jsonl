@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":13492,"/size":76,"@id":"?_DefSetText@@YAHPEAUHWND__@@PEBGH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529956,"/size":136,"@id":"?_TTAddLineAndSegmentIntersection@@YAXUtagPOINT@@0JJJJPEAU1@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63792,"/size":528,"@id":"AdjustWindowRectExForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501376,"/size":24,"@id":"CreateSystemThreads"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199152,"/size":16,"@id":"NtUserSetShellWindowEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199776,"/size":16,"@id":"NtUserWaitForRedirectionStartComplete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499760,"/size":144,"@id":"TranslateAccelerator"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178688,"/size":228,"@id":"__xxxClientCallDelegateThread"}

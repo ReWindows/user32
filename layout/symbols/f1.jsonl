@@ -1,0 +1,15 @@
+{"/rva":558208,"/size":0,"/vaddr":6443009152,"@id":"??_C@_1CG@OGNFGGLN@?$AAk?$AAe?$AAy?$AAb?$AAo?$AAa?$AAr?$AAd?$AAl?$AAa?$AAy?$AAo?$AAu?$AAt?$AA?4?$AAi?$AAn?$AAi?$AA?$AA@"}
+{"/rva":181328,"/size":0,"/vaddr":6442632272,"@id":"?ConvertMemHandle@@YAPEAXPEAXI@Z"}
+{"/rva":446180,"/size":384,"/vaddr":6442897124,"@id":"?LogMessageBox@@YAHPEAU_ERROR_ELEMENT@@@Z"}
+{"/rva":109044,"/size":208,"/vaddr":6442559988,"@id":"?SetWindowsHookExAW@@YAPEAUHHOOK__@@HP6A_JH_K_J@ZPEAUHINSTANCE__@@KK@Z"}
+{"/rva":318736,"/size":256,"/vaddr":6442769680,"@id":"DdeConnect"}
+{"/rva":197280,"/size":0,"/vaddr":6442648224,"@id":"GetWindowProcessHandle"}
+{"/rva":491936,"/size":16,"/vaddr":6442942880,"@id":"IsCharAlphaNumericAStub"}
+{"/rva":198288,"/size":16,"/vaddr":6442649232,"@id":"RegisterPointerDeviceNotifications"}
+{"/rva":519936,"/size":528,"/vaddr":6442970880,"@id":"SetDisplayConfig"}
+{"/rva":150064,"/size":32,"/vaddr":6442601008,"@id":"SetTimer"}
+{"/rva":199824,"/size":16,"/vaddr":6442650768,"@id":"WindowFromPhysicalPoint"}
+{"/rva":539672,"/size":0,"/vaddr":6442990616,"@id":"__imp_GetMapMode"}
+{"/rva":547208,"/size":0,"/vaddr":6442998152,"@id":"__imp_NtUserCheckProcessSession"}
+{"/rva":545736,"/size":0,"/vaddr":6442996680,"@id":"__imp_NtUserRegisterDManipHook"}
+{"/rva":541304,"/size":0,"/vaddr":6442992248,"@id":"__imp_UnmapViewOfFile"}
