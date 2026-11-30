@@ -1,9 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":469600,"/size":16,"@id":"#ordinal2703"}
-{"/cfg_edges":[],"/instructions":[],"/rva":692272,"/size":64,"@id":"?AbandonEnumerateProc@@YAHPEAUHWND__@@_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":674280,"/size":100,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_ScrollMenuLifetimeFix@@@details@wil@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73840,"/size":896,"@id":"IsDialogMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709536,"/size":144,"@id":"LoadKeyboardLayoutA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":676084,"/size":300,"@id":"WPP_SF_lddddddddddddddd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":595188,"/size":132,"@id":"WPP_SF_qdddq"}
-{"/cfg_edges":[],"/instructions":[],"/rva":722911,"/size":28,"@id":"_AdjustWindowRectEx$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":714256,"/size":96,"@id":"__xxxClientMNRecomputeBarIfNeeded"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14240,"/size":84,"@id":"IsCallMsgFilterAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41232,"/size":96,"@id":"IsDialogMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49824,"/size":80,"@id":"LoadKeyboardLayoutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21162,"/size":18,"@id":"__imp_load_CheckProcessForClipboardAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17019,"/size":18,"@id":"__imp_load_CountClipboardFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21180,"/size":139,"@id":"__imp_load_LoadRemoteFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17595,"/size":18,"@id":"__imp_load_TabbedTextOutW"}

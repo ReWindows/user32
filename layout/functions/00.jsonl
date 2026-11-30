@@ -1,10 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":439236,"/size":424,"@id":"?AppendToWindowsMenu@@YAHPEAUtagWND@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189708,"/size":402,"@id":"?CommonOpenWindowStation@@YAPEAUHWINSTA__@@PEBU_UNICODE_STRING@@HK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428668,"/size":156,"@id":"?GetCurrentProcessName@@YAHPEAGH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174224,"/size":116,"@id":"?LocalToGlobalAtom@@YAGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443440,"/size":976,"@id":"?MB_DlgProc@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311768,"/size":330,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":604504,"/size":94,"@id":"Menus::RemoveUAHCacheEntryLocked"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470544,"/size":16,"@id":"NtUserRegisterErrorReportingDialog"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203776,"/size":640,"@id":"QueryDisplayConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364816,"/size":28,"@id":"ShowCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83472,"/size":64,"@id":"GetDesktopWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78432,"/size":144,"@id":"QueryDisplayConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36128,"/size":80,"@id":"ShowCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10015,"/size":18,"@id":"__imp_load_ChangeWindowMessageFilterEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16340,"/size":18,"@id":"__imp_load_GetClipboardFormatNameA"}

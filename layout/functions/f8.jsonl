@@ -1,13 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":467120,"/size":16,"@id":"#ordinal2563"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372016,"/size":752,"@id":"?EnableArrows@NonClient@Scrollbar@@YAHPEAUtagWND@@IIH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":286288,"/size":80,"@id":"?MDIClientWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458204,"/size":276,"@id":"?MLUndo@@YAHPEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364844,"/size":52,"@id":"?PwndToPsbwnd@Control@Scrollbar@@YAPEAUtagSBWND@@PEAUtagWND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164016,"/size":80,"@id":"?RealSetWindowRgn@@YAHPEAUHWND__@@PEAUHRGN__@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":594584,"/size":200,"@id":"?RecomputeBarIfNeeded@Menus@@YAXPEAUtagUMENU@@PEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":279484,"/size":124,"@id":"?StringCchCopyNW@@YAJPEAG_KPEBG1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173720,"/size":96,"@id":"?ValidateCHandle@@YA_KPEAXKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72096,"/size":387,"@id":"?_PeekMessage@@YAHPEAUtagMSG@@PEAUHWND__@@IIIIH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":582812,"/size":139,"@id":"Menus::MenuContainsMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315552,"/size":104,"@id":"__ClientFreeLibrary"}
-{"/cfg_edges":[],"/instructions":[],"/rva":723424,"/size":77,"@id":"`UserCallWinProc'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9412,"/size":84,"@id":"IsDrawIconPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19657,"/size":18,"@id":"__imp_load_PromotePointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33970,"/size":18,"@id":"__imp_load_RegisterTouchHitTestingWindow"}
