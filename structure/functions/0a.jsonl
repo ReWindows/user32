@@ -1,0 +1,8 @@
+{"@id":"DwmGetRemoteSessionOcclusionState","symbol_ids":["DwmGetRemoteSessionOcclusionState","DwmGetRemoteSessionOcclusionState_Forwarder"]}
+{"@id":"GetKeyState","symbol_ids":["GetKeyState","GetKeyState_Forwarder"]}
+{"@id":"GetSysColorBrush","symbol_ids":["GetSysColorBrush","GetSysColorBrush_Forwarder"]}
+{"@id":"GhostWindowFromHungWindow","symbol_ids":["GhostWindowFromHungWindow","GhostWindowFromHungWindow_Forwarder"]}
+{"@id":"IsGetCurrentDpiInfoForWindowPresent","symbol_ids":["IsGetCurrentDpiInfoForWindowPresent"]}
+{"@id":"__DllMainCRTStartup$filt$0","symbol_ids":["__DllMainCRTStartup$filt$0"]}
+{"@id":"__imp_load_GetQueueStatus","symbol_ids":["__imp_load_GetQueueStatus"]}
+{"@id":"__imp_load_RegisterDeviceNotificationW","symbol_ids":["__imp_load_RegisterDeviceNotificationW"]}

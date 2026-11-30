@@ -1,0 +1,5 @@
+{"@id":"DrawStateW","symbol_ids":["DrawStateW","DrawStateW_Forwarder"]}
+{"@id":"SetWindowWord","symbol_ids":["SetWindowWord"]}
+{"@id":"__imp_load_FindWindowW","symbol_ids":["__imp_load_FindWindowW"]}
+{"@id":"__imp_load_GetClipCursor","symbol_ids":["__imp_load_GetClipCursor"]}
+{"@id":"__imp_load_SendMessageA","symbol_ids":["__imp_load_SendMessageA"]}

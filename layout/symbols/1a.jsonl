@@ -1,0 +1,16 @@
+{"/rva":80928,"/size":112,"/vaddr":6442531872,"@id":"DefMDIChildProcW_Forwarder"}
+{"/rva":100064,"/size":0,"/vaddr":6442551008,"@id":"EvaluateProximityToRect"}
+{"/rva":85040,"/size":0,"/vaddr":6442535984,"@id":"GetWindowTextLengthW"}
+{"/rva":24396,"/size":0,"/vaddr":6442475340,"@id":"IsDefMDIChildProcWPresent"}
+{"/rva":24480,"/size":0,"/vaddr":6442475424,"@id":"IsSetWindowArrangementPresent"}
+{"/rva":101936,"/size":112,"/vaddr":6442552880,"@id":"RIMGetDeviceProperties_Forwarder"}
+{"/rva":102544,"/size":0,"/vaddr":6442553488,"@id":"RIMRegisterForInputEx"}
+{"/rva":58832,"/size":144,"/vaddr":6442509776,"@id":"SendMessageTimeoutW_Forwarder"}
+{"/rva":208120,"/size":0,"/vaddr":6442659064,"@id":"__imp_CompositionInputSinkLuidFromPoint"}
+{"/rva":207416,"/size":0,"/vaddr":6442658360,"@id":"__imp_FlashWindow"}
+{"/rva":207680,"/size":0,"/vaddr":6442658624,"@id":"__imp_LoadLocalFonts"}
+{"/rva":12268,"/size":18,"/vaddr":6442463212,"@id":"__imp_load_VkKeyScanA"}
+{"/rva":4941,"/size":12,"/vaddr":6442455885,"@id":"_initterm_e"}
+{"/rva":51536,"/size":0,"/vaddr":6442502480,"@id":"keybd_event"}
+{"/rva":116432,"/size":0,"/vaddr":6442567376,"@id":"api-ms-win-core-crt-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":206536,"/size":0,"/vaddr":6442657480,"@id":"ext-ms-win-ntuser-menu-l1-1-1_NULL_THUNK_DATA_DLA"}

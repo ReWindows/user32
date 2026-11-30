@@ -1,0 +1,15 @@
+{"/rva":70480,"/size":0,"/vaddr":6442521424,"@id":"#ordinal2707"}
+{"/rva":76912,"/size":80,"/vaddr":6442527856,"@id":"DisplayConfigSetDeviceInfo_Forwarder"}
+{"/rva":82240,"/size":0,"/vaddr":6442533184,"@id":"EnumPropsW"}
+{"/rva":108032,"/size":0,"/vaddr":6442558976,"@id":"GetProcessUIContextInformation"}
+{"/rva":63472,"/size":112,"/vaddr":6442514416,"@id":"GetTouchInputInfo_Forwarder"}
+{"/rva":70864,"/size":80,"/vaddr":6442521808,"@id":"IsShellManagedWindow_Forwarder"}
+{"/rva":42432,"/size":0,"/vaddr":6442493376,"@id":"SendDlgItemMessageA"}
+{"/rva":135568,"/size":0,"/vaddr":6442586512,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_ntuser_cursor_l1_1_0_dll"}
+{"/rva":208888,"/size":0,"/vaddr":6442659832,"@id":"__imp_MonitorFromPoint"}
+{"/rva":208456,"/size":0,"/vaddr":6442659400,"@id":"__imp_RIMRemoveInputObserver"}
+{"/rva":209688,"/size":0,"/vaddr":6442660632,"@id":"__imp_SetTimer"}
+{"/rva":208792,"/size":0,"/vaddr":6442659736,"@id":"__imp_SystemParametersInfoW"}
+{"/rva":8706,"/size":18,"/vaddr":6442459650,"@id":"__imp_load_BeginPaint"}
+{"/rva":27551,"/size":18,"/vaddr":6442478495,"@id":"__imp_load_FindWindowExW"}
+{"/rva":141928,"/size":0,"/vaddr":6442592872,"@id":"ext-ms-win-ntuser-windowstation-l1-1-1_NULL_THUNK_DATA_DLN"}

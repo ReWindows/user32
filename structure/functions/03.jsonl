@@ -1,0 +1,5 @@
+{"@id":"GetDpiForSystem","symbol_ids":["GetDpiForSystem","GetDpiForSystem_Forwarder"]}
+{"@id":"RegisterHotKey","symbol_ids":["RegisterHotKey","RegisterHotKey_Forwarder"]}
+{"@id":"__imp_load_GetPointerType","symbol_ids":["__imp_load_GetPointerType"]}
+{"@id":"__imp_load_InjectPointerInput","symbol_ids":["__imp_load_InjectPointerInput"]}
+{"@id":"__imp_load_SetProcessDpiAwarenessInternal","symbol_ids":["__imp_load_SetProcessDpiAwarenessInternal"]}

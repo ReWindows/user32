@@ -1,0 +1,5 @@
+{"@id":"RegisterClassExA","symbol_ids":["RegisterClassExA","RegisterClassExA_Forwarder"]}
+{"@id":"ReuseDDElParam","symbol_ids":["ReuseDDElParam","ReuseDDElParam_Forwarder"]}
+{"@id":"SetCoalescableTimer","symbol_ids":["SetCoalescableTimer","SetCoalescableTimer_Forwarder"]}
+{"@id":"UnregisterSuspendResumeNotification","symbol_ids":["UnregisterSuspendResumeNotification","UnregisterSuspendResumeNotification_Forwarder"]}
+{"@id":"__imp_load_GetRawInputDeviceList","symbol_ids":["__imp_load_GetRawInputDeviceList"]}

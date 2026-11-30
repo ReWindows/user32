@@ -1,0 +1,6 @@
+{"@id":"DefRawInputProc","symbol_ids":["DefRawInputProc","DefRawInputProc_Forwarder"]}
+{"@id":"RegisterSuspendResumeNotification","symbol_ids":["RegisterSuspendResumeNotification","RegisterSuspendResumeNotification_Forwarder"]}
+{"@id":"__imp_load_AllowSetForegroundWindow","symbol_ids":["__imp_load_AllowSetForegroundWindow"]}
+{"@id":"__imp_load_CheckRadioButton","symbol_ids":["__imp_load_CheckRadioButton"]}
+{"@id":"__imp_load_EnumDesktopsW","symbol_ids":["__imp_load_EnumDesktopsW"]}
+{"@id":"__imp_load_ScreenToClient","symbol_ids":["__imp_load_ScreenToClient"]}

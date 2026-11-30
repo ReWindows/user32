@@ -1,0 +1,13 @@
+{"/rva":43216,"/size":0,"/vaddr":6442494160,"@id":"DrawFocusRect"}
+{"/rva":24396,"/size":0,"/vaddr":6442475340,"@id":"IsAnimateWindowPresent"}
+{"/rva":24480,"/size":0,"/vaddr":6442475424,"@id":"IsCallWindowProcAPresent"}
+{"/rva":24816,"/size":0,"/vaddr":6442475760,"@id":"IsIsZoomedPresent"}
+{"/rva":5844,"/size":0,"/vaddr":6442456788,"@id":"IsOemToCharBuffWPresent"}
+{"/rva":6352,"/size":0,"/vaddr":6442457296,"@id":"IsReuseDDElParamPresent"}
+{"/rva":67920,"/size":80,"/vaddr":6442518864,"@id":"UnregisterPowerSettingNotification_Forwarder"}
+{"/rva":185700,"/size":0,"/vaddr":6442636644,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}
+{"/rva":205600,"/size":0,"/vaddr":6442656544,"@id":"__imp_DrawEdge"}
+{"/rva":207168,"/size":0,"/vaddr":6442658112,"@id":"__imp_DrawTextExW"}
+{"/rva":206504,"/size":0,"/vaddr":6442657448,"@id":"__imp_TrackPopupMenuEx"}
+{"/rva":12021,"/size":18,"/vaddr":6442462965,"@id":"__imp_load_VkKeyScanW"}
+{"/rva":160992,"/size":0,"/vaddr":6442611936,"@id":"ext-ms-win-rtcore-ntuser-cursor-l1-1-0_NULL_THUNK_DATA_DLB"}

@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":97616,"/size":96,"@id":"#ordinal2636"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97536,"/size":80,"@id":"GetAwarenessFromDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32000,"/size":84,"@id":"IsGetDpiForMonitorInternalPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34128,"/size":84,"@id":"IsInitializeGenericHidInjectionPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24076,"/size":18,"@id":"__imp_load_EnumDisplaySettingsExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21409,"/size":139,"@id":"__imp_load_GetWindowCompositionAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34710,"/size":18,"@id":"__imp_load_RIMAddInputObserver"}

@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":77344,"/size":96,"@id":"EnumDisplaySettingsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18568,"/size":84,"@id":"IsCancelShutdownPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72192,"/size":80,"@id":"SetThreadInputBlocked"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27034,"/size":18,"@id":"__imp_load_ChildWindowFromPointEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25900,"/size":18,"@id":"__imp_load_EndDeferWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33656,"/size":18,"@id":"__imp_load_InitializeTouchInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20537,"/size":18,"@id":"__imp_load_SetWindowStationUser"}

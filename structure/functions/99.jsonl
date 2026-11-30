@@ -1,0 +1,8 @@
+{"@id":"AllowSetForegroundWindow","symbol_ids":["AllowSetForegroundWindow","AllowSetForegroundWindow_Forwarder"]}
+{"@id":"GetMessageExtraInfo","symbol_ids":["GetMessageExtraInfo","GetMessageExtraInfo_Forwarder"]}
+{"@id":"GetTopWindow","symbol_ids":["GetTopWindow","GetTopWindow_Forwarder"]}
+{"@id":"SetPropW","symbol_ids":["SetPropW","SetPropW_Forwarder"]}
+{"@id":"SetWindowLongW","symbol_ids":["SetWindowLongW","SetWindowLongW_Forwarder"]}
+{"@id":"__imp_load_IsDlgButtonChecked","symbol_ids":["__imp_load_IsDlgButtonChecked"]}
+{"@id":"__imp_load_SetFocus","symbol_ids":["__imp_load_SetFocus"]}
+{"@id":"__imp_load_SetWindowTextA","symbol_ids":["__imp_load_SetWindowTextA"]}

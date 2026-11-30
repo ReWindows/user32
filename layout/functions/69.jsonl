@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":62256,"/size":144,"@id":"GetGestureConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22860,"/size":84,"@id":"IsIsWinEventHookInstalledPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71216,"/size":80,"@id":"LockWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94016,"/size":96,"@id":"UnregisterClassW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16821,"/size":18,"@id":"__imp_load_DrawTextExW"}

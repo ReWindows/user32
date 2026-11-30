@@ -1,0 +1,14 @@
+{"/rva":43536,"/size":0,"/vaddr":6442494480,"@id":"ExcludeUpdateRgn"}
+{"/rva":82752,"/size":0,"/vaddr":6442533696,"@id":"FindWindowExW"}
+{"/rva":6592,"/size":0,"/vaddr":6442457536,"@id":"IsCheckRadioButtonPresent"}
+{"/rva":30772,"/size":84,"/vaddr":6442481716,"@id":"IsClipCursorPresent"}
+{"/rva":34128,"/size":84,"/vaddr":6442485072,"@id":"IsInjectGenericHidInputPresent"}
+{"/rva":87600,"/size":80,"/vaddr":6442538544,"@id":"RemovePropA_Forwarder"}
+{"/rva":207776,"/size":0,"/vaddr":6442658720,"@id":"__imp_IsThreadDesktopComposited"}
+{"/rva":209704,"/size":0,"/vaddr":6442660648,"@id":"__imp_ShowOwnedPopups"}
+{"/rva":11823,"/size":18,"/vaddr":6442462767,"@id":"__imp_load_CreateAcceleratorTableW"}
+{"/rva":23932,"/size":18,"/vaddr":6442474876,"@id":"__imp_load_DisplayConfigSetDeviceInfo"}
+{"/rva":12003,"/size":18,"/vaddr":6442462947,"@id":"__imp_load_GetKeyboardType"}
+{"/rva":24094,"/size":18,"/vaddr":6442475038,"@id":"__imp_load_GetMonitorInfoW"}
+{"/rva":13757,"/size":18,"/vaddr":6442464701,"@id":"__imp_load_SetMenuItemInfoA"}
+{"/rva":108576,"/size":48,"/vaddr":6442559520,"@id":"_guard_dispatch_icall"}

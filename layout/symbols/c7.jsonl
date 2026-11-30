@@ -1,0 +1,16 @@
+{"/rva":74080,"/size":96,"/vaddr":6442525024,"@id":"CopyRect_Forwarder"}
+{"/rva":10980,"/size":0,"/vaddr":6442461924,"@id":"IsDestroyAcceleratorTablePresent"}
+{"/rva":15804,"/size":0,"/vaddr":6442466748,"@id":"IsDrawTextWPresent"}
+{"/rva":24648,"/size":0,"/vaddr":6442475592,"@id":"IsFindWindowExWPresent"}
+{"/rva":34212,"/size":0,"/vaddr":6442485156,"@id":"IsInjectKeyboardInputPresent"}
+{"/rva":34380,"/size":84,"/vaddr":6442485324,"@id":"IsRIMQueryDevicePathPresent"}
+{"/rva":18904,"/size":84,"/vaddr":6442469848,"@id":"IsUnregisterMessagePumpHookPresent"}
+{"/rva":49872,"/size":0,"/vaddr":6442500816,"@id":"LoadKeyboardLayoutW"}
+{"/rva":64960,"/size":80,"/vaddr":6442515904,"@id":"RegisterTouchWindow_Forwarder"}
+{"/rva":65344,"/size":0,"/vaddr":6442516288,"@id":"ScrollWindowEx"}
+{"/rva":134704,"/size":0,"/vaddr":6442585648,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_private_l1_1_0_dll"}
+{"/rva":207464,"/size":0,"/vaddr":6442658408,"@id":"__imp_EnumClipboardFormats"}
+{"/rva":208840,"/size":0,"/vaddr":6442659784,"@id":"__imp_SetDisplayConfig"}
+{"/rva":208360,"/size":0,"/vaddr":6442659304,"@id":"__imp_SubtractRect"}
+{"/rva":26746,"/size":18,"/vaddr":6442477690,"@id":"__imp_load_GetWindowInfo"}
+{"/rva":25581,"/size":18,"/vaddr":6442476525,"@id":"__imp_load_IsWindowUnicode"}

@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":24648,"/size":84,"@id":"IsFindWindowExAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51376,"/size":96,"@id":"VkKeyScanExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26710,"/size":18,"@id":"__imp_load_ClientToScreen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7454,"/size":18,"@id":"__imp_load_CreateDialogIndirectParamW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25990,"/size":18,"@id":"__imp_load_IsGUIThread"}

@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":51760,"/size":112,"@id":"AppendMenuW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82336,"/size":96,"@id":"EnumThreadWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52896,"/size":80,"@id":"GetMenuItemCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18736,"/size":84,"@id":"IsCompositionInputSinkLuidFromPointPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11148,"/size":84,"@id":"IsGetKeyboardLayoutNameAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25617,"/size":18,"@id":"__imp_load_GetDesktopWindow"}

@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":81568,"/size":80,"@id":"#ordinal2567"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52160,"/size":64,"@id":"CreatePopupMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108032,"/size":48,"@id":"DelegateInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43088,"/size":128,"@id":"DrawEdge"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85904,"/size":80,"@id":"IsHungAppWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41936,"/size":80,"@id":"MessageBoxIndirectW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73184,"/size":80,"@id":"UpdatePerUserSystemParameters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10388,"/size":18,"@id":"__imp_load_InvertRect"}

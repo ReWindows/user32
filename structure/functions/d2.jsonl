@@ -1,0 +1,6 @@
+{"@id":"MessageBoxTimeoutW","symbol_ids":["MessageBoxTimeoutW","MessageBoxTimeoutW_Forwarder"]}
+{"@id":"RegisterPowerSettingNotification","symbol_ids":["RegisterPowerSettingNotification","RegisterPowerSettingNotification_Forwarder"]}
+{"@id":"SendNotifyMessageW","symbol_ids":["SendNotifyMessageW","SendNotifyMessageW_Forwarder"]}
+{"@id":"SetLayeredWindowAttributes","symbol_ids":["SetLayeredWindowAttributes","SetLayeredWindowAttributes_Forwarder"]}
+{"@id":"SetScrollInfo","symbol_ids":["SetScrollInfo","SetScrollInfo_Forwarder"]}
+{"@id":"__imp_load_GetProcessDefaultLayout","symbol_ids":["__imp_load_GetProcessDefaultLayout"]}

@@ -1,0 +1,7 @@
+{"@id":"IsEnumDesktopsAPresent","symbol_ids":["IsEnumDesktopsAPresent","IsEnumWindowStationsAPresent","IsGetUserObjectInformationAPresent"]}
+{"@id":"IsLoadBitmapAPresent","symbol_ids":["IsLoadBitmapAPresent","IsLoadBitmapWPresent","IsWindowFromDCPresent"]}
+{"@id":"__imp_load_CharToOemBuffW","symbol_ids":["__imp_load_CharToOemBuffW"]}
+{"@id":"__imp_load_GetClassInfoA","symbol_ids":["__imp_load_GetClassInfoA"]}
+{"@id":"__imp_load_InitializePointerDeviceInjection","symbol_ids":["__imp_load_InitializePointerDeviceInjection"]}
+{"@id":"__imp_load_SetRectEmpty","symbol_ids":["__imp_load_SetRectEmpty"]}
+{"@id":"__imp_load_SwitchDesktop","symbol_ids":["__imp_load_SwitchDesktop"]}

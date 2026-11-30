@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":96480,"/size":80,"@id":"GetClipCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44928,"/size":128,"@id":"RedrawWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47776,"/size":80,"@id":"SetPhysicalCursorPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26566,"/size":18,"@id":"__imp_load_DefMDIChildProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10141,"/size":18,"@id":"__imp_load_DestroyIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30752,"/size":20,"@id":"__imp_load_ShowCursor"}

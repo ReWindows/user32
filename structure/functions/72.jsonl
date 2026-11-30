@@ -1,0 +1,9 @@
+{"@id":"GetMessageA","symbol_ids":["GetMessageA","GetMessageA_Forwarder"]}
+{"@id":"GetMonitorInfoW","symbol_ids":["GetMonitorInfoW","GetMonitorInfoW_Forwarder"]}
+{"@id":"IsAppendMenuAPresent","symbol_ids":["IsAppendMenuAPresent","IsAppendMenuWPresent","IsCheckMenuItemPresent","IsCheckMenuRadioItemPresent","IsCreatePopupMenuPresent","IsDeleteMenuPresent","IsDestroyMenuPresent","IsEnableMenuItemPresent","IsEndMenuPresent","IsGetMenuCheckMarkDimensionsPresent","IsGetMenuContextHelpIdPresent","IsGetMenuDefaultItemPresent","IsGetMenuItemCountPresent","IsGetMenuItemIDPresent","IsGetMenuItemInfoAPresent","IsGetMenuItemInfoWPresent","IsGetMenuItemRectPresent","IsGetMenuPresent","IsGetMenuStringAPresent","IsGetMenuStringWPresent","IsGetSubMenuPresent","IsGetSystemMenuPresent","IsHiliteMenuItemPresent","IsInsertMenuAPresent","IsInsertMenuWPresent","IsLoadMenuAPresent","IsLoadMenuIndirectAPresent","IsLoadMenuIndirectWPresent","IsLoadMenuWPresent","IsRemoveMenuPresent","IsSetMenuContextHelpIdPresent","IsSetMenuItemBitmapsPresent","IsSetMenuItemInfoAPresent","IsSetMenuItemInfoWPresent","IsTrackPopupMenuPresent"]}
+{"@id":"SetDoubleClickTime","symbol_ids":["SetDoubleClickTime","SetDoubleClickTime_Forwarder"]}
+{"@id":"SetWindowLongPtrA","symbol_ids":["SetWindowLongPtrA","SetWindowLongPtrA_Forwarder"]}
+{"@id":"__imp_load_GetDlgItemTextW","symbol_ids":["__imp_load_GetDlgItemTextW"]}
+{"@id":"__imp_load_MessageBoxTimeoutW","symbol_ids":["__imp_load_MessageBoxTimeoutW"]}
+{"@id":"__imp_load_ScrollWindowEx","symbol_ids":["__imp_load_ScrollWindowEx"]}
+{"@id":"__imp_load_TrackPopupMenuEx","symbol_ids":["__imp_load_TrackPopupMenuEx"]}

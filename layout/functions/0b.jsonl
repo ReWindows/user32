@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":79616,"/size":128,"@id":"CallWindowProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47856,"/size":112,"@id":"CopyAcceleratorTableA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28618,"/size":18,"@id":"__imp_load_GetClassLongW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17361,"/size":18,"@id":"__imp_load_WaitForInputIdle"}

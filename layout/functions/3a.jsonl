@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":91200,"/size":112,"@id":"GetClassInfoExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77936,"/size":80,"@id":"GetSystemMetrics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92496,"/size":112,"@id":"RealGetWindowClassA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51216,"/size":80,"@id":"UnregisterHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24040,"/size":18,"@id":"__imp_load_ChangeDisplaySettingsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7544,"/size":18,"@id":"__imp_load_CreateDialogIndirectParamA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22453,"/size":18,"@id":"__imp_load_DeferredDesktopRotation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7418,"/size":18,"@id":"__imp_load_DialogBoxParamW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7904,"/size":18,"@id":"__imp_load_DlgDirSelectComboBoxExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16394,"/size":139,"@id":"__imp_load_IsClipboardFormatAvailable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11751,"/size":18,"@id":"__imp_load_UnloadKeyboardLayout"}

@@ -1,0 +1,7 @@
+{"@id":"DefWindowProcA","symbol_ids":["DefWindowProcA","DefWindowProcA_Forwarder"]}
+{"@id":"GetIconInfoExW","symbol_ids":["GetIconInfoExW","GetIconInfoExW_Forwarder"]}
+{"@id":"InsertMenuItemA","symbol_ids":["InsertMenuItemA","InsertMenuItemA_Forwarder"]}
+{"@id":"__imp_load_GetSystemMenu","symbol_ids":["__imp_load_GetSystemMenu"]}
+{"@id":"__imp_load_LockSetForegroundWindow","symbol_ids":["__imp_load_LockSetForegroundWindow"]}
+{"@id":"__imp_load_RegisterTouchpadCapableWindow","symbol_ids":["__imp_load_RegisterTouchpadCapableWindow"]}
+{"@id":"__imp_load_RemovePropA","symbol_ids":["__imp_load_RemovePropA"]}

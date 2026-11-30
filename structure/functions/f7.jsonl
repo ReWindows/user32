@@ -1,0 +1,9 @@
+{"@id":"ChangeWindowMessageFilterEx","symbol_ids":["ChangeWindowMessageFilterEx","ChangeWindowMessageFilterEx_Forwarder"]}
+{"@id":"GetPointerDevice","symbol_ids":["GetPointerDevice","GetPointerDevice_Forwarder"]}
+{"@id":"GetUpdateRect","symbol_ids":["GetUpdateRect","GetUpdateRect_Forwarder"]}
+{"@id":"InjectKeyboardInput","symbol_ids":["InjectKeyboardInput","InjectKeyboardInput_Forwarder"]}
+{"@id":"SetCursor","symbol_ids":["SetCursor","SetCursor_Forwarder"]}
+{"@id":"__imp_load_InjectMouseInput","symbol_ids":["__imp_load_InjectMouseInput"]}
+{"@id":"__imp_load_ModifyMenuA","symbol_ids":["__imp_load_ModifyMenuA"]}
+{"@id":"__imp_load_SetClassLongW","symbol_ids":["__imp_load_SetClassLongW"]}
+{"@id":"__imp_load_ToAscii","symbol_ids":["__imp_load_ToAscii"]}

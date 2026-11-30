@@ -1,0 +1,7 @@
+{"@id":"#ordinal2579","symbol_ids":["#ordinal2579","SetWindowShowState_Forwarder"]}
+{"@id":"DrawAnimatedRects","symbol_ids":["DrawAnimatedRects","DrawAnimatedRects_Forwarder"]}
+{"@id":"__imp_load_GetComboBoxInfo","symbol_ids":["__imp_load_GetComboBoxInfo"]}
+{"@id":"__imp_load_InSendMessage","symbol_ids":["__imp_load_InSendMessage"]}
+{"@id":"__imp_load_RIMGetDevicePreparsedData","symbol_ids":["__imp_load_RIMGetDevicePreparsedData"]}
+{"@id":"__imp_load_SetAutoRotation","symbol_ids":["__imp_load_SetAutoRotation"]}
+{"@id":"__imp_load_VkKeyScanExW","symbol_ids":["__imp_load_VkKeyScanExW"]}

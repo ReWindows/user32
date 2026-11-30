@@ -1,0 +1,9 @@
+{"@id":"GetClipboardViewer","symbol_ids":["GetClipboardViewer","GetClipboardViewer_Forwarder"]}
+{"@id":"GetKeyboardLayoutNameA","symbol_ids":["GetKeyboardLayoutNameA","GetKeyboardLayoutNameA_Forwarder"]}
+{"@id":"GetKeyboardLayoutNameW","symbol_ids":["GetKeyboardLayoutNameW","GetKeyboardLayoutNameW_Forwarder"]}
+{"@id":"__imp_load_CreateCaret","symbol_ids":["__imp_load_CreateCaret"]}
+{"@id":"__imp_load_GetKeyboardLayoutNameW","symbol_ids":["__imp_load_GetKeyboardLayoutNameW"]}
+{"@id":"__imp_load_GetScrollBarInfo","symbol_ids":["__imp_load_GetScrollBarInfo"]}
+{"@id":"__imp_load_InitializeGenericHidInjection","symbol_ids":["__imp_load_InitializeGenericHidInjection"]}
+{"@id":"__imp_load_NotifyWinEvent","symbol_ids":["__imp_load_NotifyWinEvent"]}
+{"@id":"__imp_load_SetScrollInfo","symbol_ids":["__imp_load_SetScrollInfo"]}

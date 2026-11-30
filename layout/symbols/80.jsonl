@@ -1,0 +1,12 @@
+{"/rva":103976,"/size":52,"/vaddr":6442554920,"@id":"?UserRtlFreeMem@@YAXPEAX@Z"}
+{"/rva":18568,"/size":0,"/vaddr":6442469512,"@id":"IsDwmGetRemoteSessionOcclusionStatePresent"}
+{"/rva":10896,"/size":0,"/vaddr":6442461840,"@id":"IsGetKeyboardLayoutNameWPresent"}
+{"/rva":98192,"/size":0,"/vaddr":6442549136,"@id":"SetProcessDPIAware"}
+{"/rva":98336,"/size":0,"/vaddr":6442549280,"@id":"SetProcessDpiAwarenessInternal"}
+{"/rva":134608,"/size":0,"/vaddr":6442585552,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_private_l1_3_1_dll"}
+{"/rva":190512,"/size":0,"/vaddr":6442641456,"@id":"__hmod__ext_ms_win_ntuser_private_l1_5_0_dll"}
+{"/rva":207872,"/size":0,"/vaddr":6442658816,"@id":"__imp_DisableImmersiveOwner"}
+{"/rva":206424,"/size":0,"/vaddr":6442657368,"@id":"__imp_SetMenuContextHelpId"}
+{"/rva":34728,"/size":18,"/vaddr":6442485672,"@id":"__imp_load_SetFeatureReportResponse"}
+{"/rva":125536,"/size":0,"/vaddr":6442576480,"@id":"__sz_ext_ms_win_ntuser_private_l1_3_1_dll"}
+{"/rva":140168,"/size":0,"/vaddr":6442591112,"@id":"ext-ms-win-ntuser-sysparams-ext-l1-1-0_NULL_THUNK_DATA_DLN"}

@@ -1,0 +1,7 @@
+{"@id":"DllMain","symbol_ids":["DllMain"]}
+{"@id":"EnumDisplayDevicesW","symbol_ids":["EnumDisplayDevicesW","EnumDisplayDevicesW_Forwarder"]}
+{"@id":"MessageBoxExA","symbol_ids":["MessageBoxExA","MessageBoxExA_Forwarder"]}
+{"@id":"SetMenuInfo","symbol_ids":["SetMenuInfo","SetMenuInfo_Forwarder"]}
+{"@id":"__imp_load_GetMenu","symbol_ids":["__imp_load_GetMenu"]}
+{"@id":"__imp_load_GetPhysicalCursorPos","symbol_ids":["__imp_load_GetPhysicalCursorPos"]}
+{"@id":"__imp_load_ScrollWindow","symbol_ids":["__imp_load_ScrollWindow"]}

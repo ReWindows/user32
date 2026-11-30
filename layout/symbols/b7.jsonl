@@ -1,0 +1,15 @@
+{"/rva":71296,"/size":0,"/vaddr":6442522240,"@id":"#ordinal2508"}
+{"/rva":68528,"/size":224,"/vaddr":6442519472,"@id":"CreateWindowInBand_Forwarder"}
+{"/rva":82976,"/size":0,"/vaddr":6442533920,"@id":"GetActiveWindow"}
+{"/rva":28016,"/size":0,"/vaddr":6442478960,"@id":"IsRegisterClassAPresent"}
+{"/rva":10896,"/size":0,"/vaddr":6442461840,"@id":"IsSendInputPresent"}
+{"/rva":50896,"/size":0,"/vaddr":6442501840,"@id":"ToUnicode"}
+{"/rva":50752,"/size":144,"/vaddr":6442501696,"@id":"ToUnicodeEx_Forwarder"}
+{"/rva":188520,"/size":0,"/vaddr":6442639464,"@id":"__dllonexit_data"}
+{"/rva":205992,"/size":0,"/vaddr":6442656936,"@id":"__imp_GetKeyboardLayoutNameW"}
+{"/rva":209776,"/size":0,"/vaddr":6442660720,"@id":"__imp_GetLastActivePopup"}
+{"/rva":208432,"/size":0,"/vaddr":6442659376,"@id":"__imp_SetFeatureReportResponse"}
+{"/rva":127984,"/size":0,"/vaddr":6442578928,"@id":"__sz_ext_ms_win_ntuser_windowclass_l1_1_0_dll"}
+{"/rva":128080,"/size":0,"/vaddr":6442579024,"@id":"__sz_ext_ms_win_ntuser_windowclass_l1_1_2_dll"}
+{"/rva":206040,"/size":0,"/vaddr":6442656984,"@id":"ext-ms-win-ntuser-keyboard-l1-1-0_NULL_THUNK_DATA_DLA"}
+{"/rva":208632,"/size":0,"/vaddr":6442659576,"@id":"ext-ms-win-ntuser-rim-l1-2-1_NULL_THUNK_DATA_DLA"}

@@ -1,0 +1,15 @@
+{"/rva":60112,"/size":112,"/vaddr":6442511056,"@id":"DrawAnimatedRects_Forwarder"}
+{"/rva":48960,"/size":96,"/vaddr":6442499904,"@id":"GetKeyNameTextW_Forwarder"}
+{"/rva":56912,"/size":0,"/vaddr":6442507856,"@id":"GetMessageTime"}
+{"/rva":99056,"/size":0,"/vaddr":6442550000,"@id":"GetPointerFrameInfoHistory"}
+{"/rva":18484,"/size":0,"/vaddr":6442469428,"@id":"IsBeginLayoutUpdatePresent"}
+{"/rva":34296,"/size":0,"/vaddr":6442485240,"@id":"IsRIMOnAsyncPnpWorkNotificationPresent"}
+{"/rva":71008,"/size":80,"/vaddr":6442521952,"@id":"IsThreadMessageQueueAttached_Forwarder"}
+{"/rva":47312,"/size":96,"/vaddr":6442498256,"@id":"LoadIconW_Forwarder"}
+{"/rva":35936,"/size":0,"/vaddr":6442486880,"@id":"SetCaretBlinkTime"}
+{"/rva":185820,"/size":0,"/vaddr":6442636764,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-rtlsupport-l1-1-0"}
+{"/rva":209416,"/size":0,"/vaddr":6442660360,"@id":"__imp_CreateWindowExW"}
+{"/rva":26548,"/size":18,"/vaddr":6442477492,"@id":"__imp_load_EnumPropsExW"}
+{"/rva":25455,"/size":18,"/vaddr":6442476399,"@id":"__imp_load_GetAncestor"}
+{"/rva":16322,"/size":18,"/vaddr":6442467266,"@id":"__imp_load_ReleaseDwmHitTestWaiters"}
+{"/rva":32566,"/size":0,"/vaddr":6442483510,"@id":"__tailMerge_ext_ms_win_rtcore_ntuser_dpi_l1_2_2_dll"}

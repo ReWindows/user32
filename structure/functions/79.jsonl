@@ -1,0 +1,4 @@
+{"@id":"GetDlgItem","symbol_ids":["GetDlgItem","GetDlgItem_Forwarder"]}
+{"@id":"IsGetLastActivePopupPresent","symbol_ids":["IsGetLastActivePopupPresent","IsGetProcessDefaultLayoutPresent","IsGetTitleBarInfoPresent","IsIsHungAppWindowPresent","IsIsZoomedPresent","IsLockSetForegroundWindowPresent","IsSetProcessDefaultLayoutPresent","IsSetWindowPlacementPresent","IsSetWindowTextAPresent","IsShowOwnedPopupsPresent"]}
+{"@id":"__imp_load_GetSubMenu","symbol_ids":["__imp_load_GetSubMenu"]}
+{"@id":"__imp_load_IsWindowVisible","symbol_ids":["__imp_load_IsWindowVisible"]}

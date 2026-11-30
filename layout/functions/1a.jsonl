@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":100064,"/size":112,"@id":"EvaluateProximityToRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85040,"/size":80,"@id":"GetWindowTextLengthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102544,"/size":192,"@id":"RIMRegisterForInputEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12268,"/size":18,"@id":"__imp_load_VkKeyScanA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4941,"/size":12,"@id":"_initterm_e"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51536,"/size":112,"@id":"keybd_event"}

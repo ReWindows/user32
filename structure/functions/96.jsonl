@@ -1,0 +1,7 @@
+{"@id":"GetNextDlgGroupItem","symbol_ids":["GetNextDlgGroupItem","GetNextDlgGroupItem_Forwarder"]}
+{"@id":"IsCloseDesktopPresent","symbol_ids":["IsCloseDesktopPresent","IsCloseWindowStationPresent","IsCreateDesktopWPresent","IsCreateWindowStationWPresent","IsEnumDesktopWindowsPresent","IsEnumDesktopsWPresent","IsEnumWindowStationsWPresent","IsGetProcessWindowStationPresent","IsGetThreadDesktopPresent","IsGetUserObjectInformationWPresent","IsOpenThreadDesktopPresent","IsOpenWindowStationWPresent","IsSetProcessWindowStationPresent","IsSetThreadDesktopPresent","IsSwitchDesktopPresent"]}
+{"@id":"LockWindowUpdate","symbol_ids":["LockWindowUpdate","LockWindowUpdate_Forwarder"]}
+{"@id":"__imp_load_IsDialogMessageW","symbol_ids":["__imp_load_IsDialogMessageW"]}
+{"@id":"__imp_load_RegisterTouchpadCapableThread","symbol_ids":["__imp_load_RegisterTouchpadCapableThread"]}
+{"@id":"__imp_load_SetDisplayConfig","symbol_ids":["__imp_load_SetDisplayConfig"]}
+{"@id":"wvsprintfA","symbol_ids":["wvsprintfA"]}

@@ -1,0 +1,10 @@
+{"/rva":14240,"/size":0,"/vaddr":6442465184,"@id":"IsSendMessageTimeoutAPresent"}
+{"/rva":78176,"/size":80,"/vaddr":6442529120,"@id":"MonitorFromWindow_Forwarder"}
+{"/rva":66448,"/size":0,"/vaddr":6442517392,"@id":"TabbedTextOutA"}
+{"/rva":209928,"/size":0,"/vaddr":6442660872,"@id":"__imp_EndDeferWindowPos"}
+{"/rva":210200,"/size":0,"/vaddr":6442661144,"@id":"__imp_GetClassNameW"}
+{"/rva":207696,"/size":0,"/vaddr":6442658640,"@id":"__imp_IsThreadMessageQueueAttached"}
+{"/rva":23986,"/size":18,"/vaddr":6442474930,"@id":"__imp_load_EnumDisplaySettingsA"}
+{"/rva":17613,"/size":18,"/vaddr":6442468557,"@id":"__imp_load_RegisterClipboardFormatW"}
+{"/rva":130800,"/size":0,"/vaddr":6442581744,"@id":"__sz_ext_ms_win_ntuser_rim_l1_2_0_dll"}
+{"/rva":158400,"/size":0,"/vaddr":6442609344,"@id":"ext-ms-win-ntuser-private-l1-3-1_NULL_THUNK_DATA_DLB"}

@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":78960,"/size":80,"@id":"AllowSetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83856,"/size":64,"@id":"GetMessageExtraInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84384,"/size":80,"@id":"GetTopWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88912,"/size":112,"@id":"SetPropW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93824,"/size":96,"@id":"SetWindowLongW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7688,"/size":18,"@id":"__imp_load_IsDlgButtonChecked"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26116,"/size":18,"@id":"__imp_load_SetFocus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26422,"/size":18,"@id":"__imp_load_SetWindowTextA"}

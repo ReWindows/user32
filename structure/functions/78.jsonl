@@ -1,0 +1,9 @@
+{"@id":"GetDpiForMonitorInternal","symbol_ids":["GetDpiForMonitorInternal","GetDpiForMonitorInternal_Forwarder"]}
+{"@id":"RIMQueryDevicePath","symbol_ids":["RIMQueryDevicePath","RIMQueryDevicePath_Forwarder"]}
+{"@id":"RealGetWindowClassW","symbol_ids":["RealGetWindowClassW","RealGetWindowClassW_Forwarder"]}
+{"@id":"WaitForRedirectionStartComplete","symbol_ids":["WaitForRedirectionStartComplete","WaitForRedirectionStartComplete_Forwarder"]}
+{"@id":"__imp_load_GetClipboardData","symbol_ids":["__imp_load_GetClipboardData"]}
+{"@id":"__imp_load_GetCursorPos","symbol_ids":["__imp_load_GetCursorPos"]}
+{"@id":"__imp_load_GetMenuCheckMarkDimensions","symbol_ids":["__imp_load_GetMenuCheckMarkDimensions"]}
+{"@id":"__imp_load_SwitchToThisWindow","symbol_ids":["__imp_load_SwitchToThisWindow"]}
+{"@id":"__security_init_cookie","symbol_ids":["__security_init_cookie"]}

@@ -1,0 +1,4 @@
+{"@id":"DestroyWindow","symbol_ids":["DestroyWindow","DestroyWindow_Forwarder"]}
+{"@id":"__imp_load_DlgDirListA","symbol_ids":["__imp_load_DlgDirListA"]}
+{"@id":"__imp_load_GetMonitorInfoA","symbol_ids":["__imp_load_GetMonitorInfoA"]}
+{"@id":"__imp_load_MapWindowPoints","symbol_ids":["__imp_load_MapWindowPoints"]}

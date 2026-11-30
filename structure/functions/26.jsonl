@@ -1,0 +1,6 @@
+{"@id":"CreateWindowInBand","symbol_ids":["CreateWindowInBand","CreateWindowInBand_Forwarder"]}
+{"@id":"DrawTextExW","symbol_ids":["DrawTextExW","DrawTextExW_Forwarder"]}
+{"@id":"SendInput","symbol_ids":["SendInput","SendInput_Forwarder"]}
+{"@id":"SendMessageTimeoutW","symbol_ids":["SendMessageTimeoutW","SendMessageTimeoutW_Forwarder"]}
+{"@id":"__imp_load_GetNextDlgTabItem","symbol_ids":["__imp_load_GetNextDlgTabItem"]}
+{"@id":"__imp_load_RealGetWindowClassA","symbol_ids":["__imp_load_RealGetWindowClassA"]}

@@ -1,0 +1,15 @@
+{"/rva":72480,"/size":0,"/vaddr":6442523424,"@id":"#ordinal2579"}
+{"/rva":60112,"/size":0,"/vaddr":6442511056,"@id":"DrawAnimatedRects"}
+{"/rva":70480,"/size":80,"/vaddr":6442521424,"@id":"GetWindowDPI_Forwarder"}
+{"/rva":24480,"/size":0,"/vaddr":6442475424,"@id":"IsEnableWindowPresent"}
+{"/rva":15888,"/size":0,"/vaddr":6442466832,"@id":"IsFlashWindowPresent"}
+{"/rva":30024,"/size":0,"/vaddr":6442480968,"@id":"IsGetProcessWindowStationPresent"}
+{"/rva":14324,"/size":84,"/vaddr":6442465268,"@id":"IsSendNotifyMessageWPresent"}
+{"/rva":209048,"/size":0,"/vaddr":6442659992,"@id":"__imp_BringWindowToTop"}
+{"/rva":208192,"/size":0,"/vaddr":6442659136,"@id":"__imp_GetPointerIdForPromotion"}
+{"/rva":7526,"/size":18,"/vaddr":6442458470,"@id":"__imp_load_GetComboBoxInfo"}
+{"/rva":15124,"/size":139,"/vaddr":6442466068,"@id":"__imp_load_InSendMessage"}
+{"/rva":34620,"/size":18,"/vaddr":6442485564,"@id":"__imp_load_RIMGetDevicePreparsedData"}
+{"/rva":22646,"/size":18,"/vaddr":6442473590,"@id":"__imp_load_SetAutoRotation"}
+{"/rva":12376,"/size":18,"/vaddr":6442463320,"@id":"__imp_load_VkKeyScanExW"}
+{"/rva":158968,"/size":0,"/vaddr":6442609912,"@id":"ext-ms-win-ntuser-rectangle-ext-l1-1-0_NULL_THUNK_DATA_DLB"}

@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":45632,"/size":80,"@id":"CopyIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98960,"/size":96,"@id":"GetPointerDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99632,"/size":80,"@id":"GetPointerType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8260,"/size":84,"@id":"IsDrawEdgePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103008,"/size":112,"@id":"RIMSetExtendedDeviceProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56016,"/size":96,"@id":"SetMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98416,"/size":80,"@id":"SetThreadDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72272,"/size":112,"@id":"SetWindowBand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67056,"/size":128,"@id":"WinHelpW"}

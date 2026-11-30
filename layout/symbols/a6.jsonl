@@ -1,0 +1,15 @@
+{"/rva":70864,"/size":0,"/vaddr":6442521808,"@id":"#ordinal2574"}
+{"/rva":129904,"/size":0,"/vaddr":6442580848,"@id":"??_C@_1FE@LCJEPBKB@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAr?$AAt?$AAc?$AAo@"}
+{"/rva":75248,"/size":80,"/vaddr":6442526192,"@id":"GetAutoRotationState_Forwarder"}
+{"/rva":23432,"/size":0,"/vaddr":6442474376,"@id":"IsChangeDisplaySettingsAPresent"}
+{"/rva":24648,"/size":0,"/vaddr":6442475592,"@id":"IsGetWindowTextLengthWPresent"}
+{"/rva":28100,"/size":0,"/vaddr":6442479044,"@id":"IsRealGetWindowClassAPresent"}
+{"/rva":19072,"/size":0,"/vaddr":6442470016,"@id":"IsRecordShutdownReasonPresent"}
+{"/rva":24396,"/size":0,"/vaddr":6442475340,"@id":"IsSetWindowsHookExAPresent"}
+{"/rva":59088,"/size":112,"/vaddr":6442510032,"@id":"SendNotifyMessageA_Forwarder"}
+{"/rva":51216,"/size":80,"/vaddr":6442502160,"@id":"UnregisterHotKey_Forwarder"}
+{"/rva":190552,"/size":0,"/vaddr":6442641496,"@id":"__hmod__ext_ms_win_ntuser_rotationmanager_l1_1_0_dll"}
+{"/rva":205144,"/size":0,"/vaddr":6442656088,"@id":"__imp_DlgDirSelectComboBoxExA"}
+{"/rva":31811,"/size":21,"/vaddr":6442482755,"@id":"__imp_load_GetDpiForSystem"}
+{"/rva":17505,"/size":18,"/vaddr":6442468449,"@id":"__imp_load_GetTouchInputInfo"}
+{"/rva":17559,"/size":18,"/vaddr":6442468503,"@id":"__imp_load_ShowScrollBar"}

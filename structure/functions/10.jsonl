@@ -1,0 +1,6 @@
+{"@id":"DispatchMessageA","symbol_ids":["DispatchMessageA","DispatchMessageA_Forwarder"]}
+{"@id":"InitializeInputDeviceInjection","symbol_ids":["InitializeInputDeviceInjection","InitializeInputDeviceInjection_Forwarder"]}
+{"@id":"MessageBoxA","symbol_ids":["MessageBoxA","MessageBoxA_Forwarder"]}
+{"@id":"_CRT_INIT","symbol_ids":["_CRT_INIT"]}
+{"@id":"__DllMainCRTStartup$fin$5","symbol_ids":["__DllMainCRTStartup$fin$5"]}
+{"@id":"__imp_load_DwmLockScreenUpdates","symbol_ids":["__imp_load_DwmLockScreenUpdates"]}

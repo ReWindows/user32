@@ -1,0 +1,7 @@
+{"@id":"IsCallMsgFilterAPresent","symbol_ids":["IsCallMsgFilterAPresent","IsCallMsgFilterWPresent","IsDispatchMessageAPresent","IsDispatchMessageWPresent","IsGetMessageAPresent","IsGetMessageWPresent","IsGetQueueStatusPresent","IsInSendMessageExPresent","IsInSendMessagePresent","IsPeekMessageAPresent","IsPeekMessageWPresent","IsPostMessageAPresent","IsPostMessageWPresent","IsPostQuitMessagePresent","IsPostThreadMessageAPresent","IsPostThreadMessageWPresent","IsRegisterWindowMessageAPresent","IsRegisterWindowMessageWPresent","IsSendMessageAPresent","IsSendMessageCallbackWPresent","IsSendMessageTimeoutAPresent","IsSendMessageTimeoutWPresent","IsSendMessageWPresent","IsSetMessageExtraInfoPresent","IsSetMessageQueuePresent","IsTranslateMessagePresent"]}
+{"@id":"IsDialogMessageW","symbol_ids":["IsDialogMessageW","IsDialogMessageW_Forwarder"]}
+{"@id":"LoadKeyboardLayoutA","symbol_ids":["LoadKeyboardLayoutA","LoadKeyboardLayoutA_Forwarder"]}
+{"@id":"__imp_load_CheckProcessForClipboardAccess","symbol_ids":["__imp_load_CheckProcessForClipboardAccess"]}
+{"@id":"__imp_load_CountClipboardFormats","symbol_ids":["__imp_load_CountClipboardFormats"]}
+{"@id":"__imp_load_LoadRemoteFonts","symbol_ids":["__imp_load_LoadRemoteFonts"]}
+{"@id":"__imp_load_TabbedTextOutW","symbol_ids":["__imp_load_TabbedTextOutW"]}

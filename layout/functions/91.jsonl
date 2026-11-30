@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":48352,"/size":80,"@id":"ActivateKeyboardLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38240,"/size":128,"@id":"CreateDialogParamW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82432,"/size":96,"@id":"EnumWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37264,"/size":80,"@id":"FreeDDElParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49456,"/size":80,"@id":"GetKeyboardState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100976,"/size":112,"@id":"InjectGenericHidInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34464,"/size":84,"@id":"IsRIMSetExtendedDevicePropertyPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56256,"/size":144,"@id":"TrackPopupMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16929,"/size":18,"@id":"__imp_load_AttachThreadInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10738,"/size":139,"@id":"__imp_load_TranslateAcceleratorA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9097,"/size":18,"@id":"__imp_load_WindowFromDC"}

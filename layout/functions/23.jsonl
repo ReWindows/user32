@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":53840,"/size":80,"@id":"GetSubMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54784,"/size":80,"@id":"LoadMenuIndirectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94448,"/size":112,"@id":"OpenDesktopA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27996,"/size":20,"@id":"__imp_load_GetWindowThreadProcessId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7261,"/size":18,"@id":"__imp_load_MessageBoxExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18464,"/size":20,"@id":"__imp_load_UnregisterSuspendResumeNotification"}

@@ -1,0 +1,4 @@
+{"@id":"EnableMouseInPointer","symbol_ids":["EnableMouseInPointer","EnableMouseInPointer_Forwarder"]}
+{"@id":"GetComboBoxInfo","symbol_ids":["GetComboBoxInfo","GetComboBoxInfo_Forwarder"]}
+{"@id":"WindowFromPoint","symbol_ids":["WindowFromPoint","WindowFromPoint_Forwarder"]}
+{"@id":"__imp_load_DialogBoxIndirectParamW","symbol_ids":["__imp_load_DialogBoxIndirectParamW"]}

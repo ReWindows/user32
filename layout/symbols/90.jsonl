@@ -1,0 +1,10 @@
+{"/rva":24732,"/size":84,"/vaddr":6442475676,"@id":"IsGetDpiForWindowPresent"}
+{"/rva":101600,"/size":112,"/vaddr":6442552544,"@id":"RIMGetDevicePreparsedDataLockfree_Forwarder"}
+{"/rva":87520,"/size":80,"/vaddr":6442538464,"@id":"RegisterWindowArrangementCallout_Forwarder"}
+{"/rva":96080,"/size":80,"/vaddr":6442547024,"@id":"SetProcessWindowStation_Forwarder"}
+{"/rva":205128,"/size":0,"/vaddr":6442656072,"@id":"__imp_CreateDialogIndirectParamA"}
+{"/rva":205224,"/size":0,"/vaddr":6442656168,"@id":"__imp_DlgDirListA"}
+{"/rva":205584,"/size":0,"/vaddr":6442656528,"@id":"__imp_DrawFrameControl"}
+{"/rva":206848,"/size":0,"/vaddr":6442657792,"@id":"__imp_SendNotifyMessageW"}
+{"/rva":8688,"/size":18,"/vaddr":6442459632,"@id":"__imp_load_EndPaint"}
+{"/rva":204992,"/size":0,"/vaddr":6442655936,"@id":"ext-ms-win-ntuser-dde-l1-1-0_NULL_THUNK_DATA_DLA"}

@@ -1,0 +1,4 @@
+{"@id":"GetLayeredWindowAttributes","symbol_ids":["GetLayeredWindowAttributes","GetLayeredWindowAttributes_Forwarder"]}
+{"@id":"__imp_load_CreateWindowExW","symbol_ids":["__imp_load_CreateWindowExW"]}
+{"@id":"__imp_load_DestroyMenu","symbol_ids":["__imp_load_DestroyMenu"]}
+{"@id":"__imp_load_EndMenu","symbol_ids":["__imp_load_EndMenu"]}

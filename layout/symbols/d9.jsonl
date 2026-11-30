@@ -1,0 +1,14 @@
+{"/rva":68752,"/size":0,"/vaddr":6442519696,"@id":"#ordinal2529"}
+{"/rva":53408,"/size":0,"/vaddr":6442504352,"@id":"GetMenuState"}
+{"/rva":6508,"/size":0,"/vaddr":6442457452,"@id":"IsDlgDirListAPresent"}
+{"/rva":15720,"/size":0,"/vaddr":6442466664,"@id":"IsGetGestureInfoPresent"}
+{"/rva":12572,"/size":0,"/vaddr":6442463516,"@id":"IsHiliteMenuItemPresent"}
+{"/rva":19072,"/size":0,"/vaddr":6442470016,"@id":"IsIsThreadMessageQueueAttachedPresent"}
+{"/rva":10896,"/size":0,"/vaddr":6442461840,"@id":"IsMapVirtualKeyExWPresent"}
+{"/rva":90496,"/size":0,"/vaddr":6442541440,"@id":"UnhookWindowsHookEx"}
+{"/procedure_size":18,"/rva":108738,"/size":18,"/vaddr":6442559682,"@id":"__DllMainCRTStartup$filt$3"}
+{"/rva":210544,"/size":0,"/vaddr":6442661488,"@id":"__imp_GetProcessWindowStation"}
+{"/rva":207152,"/size":0,"/vaddr":6442658096,"@id":"__imp_MessageBeep"}
+{"/rva":19657,"/size":139,"/vaddr":6442470601,"@id":"__imp_load_GetClipboardAccessToken"}
+{"/rva":122720,"/size":0,"/vaddr":6442573664,"@id":"__sz_ext_ms_win_ntuser_keyboard_l1_2_0_dll"}
+{"/rva":207544,"/size":0,"/vaddr":6442658488,"@id":"ext-ms-win-ntuser-misc-l1-5-1_NULL_THUNK_DATA_DLA"}

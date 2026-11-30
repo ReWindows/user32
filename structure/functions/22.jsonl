@@ -1,0 +1,7 @@
+{"@id":"IsChild","symbol_ids":["IsChild","IsChild_Forwarder"]}
+{"@id":"RIMGetDevicePreparsedDataLockfree","symbol_ids":["RIMGetDevicePreparsedDataLockfree","RIMGetDevicePreparsedDataLockfree_Forwarder"]}
+{"@id":"RecordShutdownReason","symbol_ids":["RecordShutdownReason","RecordShutdownReason_Forwarder"]}
+{"@id":"__imp_load_GetCapture","symbol_ids":["__imp_load_GetCapture"]}
+{"@id":"__imp_load_GetClassInfoW","symbol_ids":["__imp_load_GetClassInfoW"]}
+{"@id":"__imp_load_GetPointerDevice","symbol_ids":["__imp_load_GetPointerDevice"]}
+{"@id":"__imp_load_SetCaretBlinkTime","symbol_ids":["__imp_load_SetCaretBlinkTime"]}

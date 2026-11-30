@@ -1,0 +1,5 @@
+{"@id":"GetGestureConfig","symbol_ids":["GetGestureConfig","GetGestureConfig_Forwarder"]}
+{"@id":"IsIsWinEventHookInstalledPresent","symbol_ids":["IsIsWinEventHookInstalledPresent"]}
+{"@id":"LockWindowStation","symbol_ids":["LockWindowStation","LockWindowStation_Forwarder"]}
+{"@id":"UnregisterClassW","symbol_ids":["UnregisterClassW","UnregisterClassW_Forwarder"]}
+{"@id":"__imp_load_DrawTextExW","symbol_ids":["__imp_load_DrawTextExW"]}

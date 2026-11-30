@@ -1,0 +1,17 @@
+{"/rva":70560,"/size":0,"/vaddr":6442521504,"@id":"#ordinal2599"}
+{"/rva":68928,"/size":64,"/vaddr":6442519872,"@id":"DwmGetRemoteSessionOcclusionEvent_Forwarder"}
+{"/rva":52624,"/size":0,"/vaddr":6442503568,"@id":"GetMenuContextHelpId"}
+{"/rva":92256,"/size":80,"/vaddr":6442543200,"@id":"GetWindowLongPtrA_Forwarder"}
+{"/rva":28184,"/size":0,"/vaddr":6442479128,"@id":"IsGetClassLongPtrAPresent"}
+{"/rva":24396,"/size":0,"/vaddr":6442475340,"@id":"IsGetDesktopWindowPresent"}
+{"/rva":55392,"/size":80,"/vaddr":6442506336,"@id":"SetMenuContextHelpId_Forwarder"}
+{"/rva":45344,"/size":0,"/vaddr":6442496288,"@id":"ValidateRgn"}
+{"/rva":207376,"/size":0,"/vaddr":6442658320,"@id":"__imp_CloseGestureInfoHandle"}
+{"/rva":210480,"/size":0,"/vaddr":6442661424,"@id":"__imp_EnumDesktopWindows"}
+{"/rva":208200,"/size":0,"/vaddr":6442659144,"@id":"__imp_GetPointerTouchpadInfoHistory"}
+{"/rva":116440,"/size":0,"/vaddr":6442567384,"@id":"__imp__initterm_e"}
+{"/rva":9079,"/size":18,"/vaddr":6442460023,"@id":"__imp_load_ValidateRect"}
+{"/rva":21301,"/size":18,"/vaddr":6442472245,"@id":"__imp_load_WaitForRedirectionStartComplete"}
+{"/rva":5040,"/size":432,"/vaddr":6442455984,"@id":"__report_gsfailure"}
+{"/rva":116792,"/size":0,"/vaddr":6442567736,"@id":"__xc_z"}
+{"/rva":208736,"/size":0,"/vaddr":6442659680,"@id":"ext-ms-win-ntuser-server-l1-1-0_NULL_THUNK_DATA_DLA"}

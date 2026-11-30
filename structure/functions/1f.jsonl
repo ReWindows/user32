@@ -1,0 +1,5 @@
+{"@id":"GetGuiResources","symbol_ids":["GetGuiResources","GetGuiResources_Forwarder"]}
+{"@id":"InitializePointerDeviceInjectionEx","symbol_ids":["InitializePointerDeviceInjectionEx","InitializePointerDeviceInjectionEx_Forwarder"]}
+{"@id":"SetRectEmpty","symbol_ids":["SetRectEmpty","SetRectEmpty_Forwarder"]}
+{"@id":"__imp_load_EnumWindowStationsW","symbol_ids":["__imp_load_EnumWindowStationsW"]}
+{"@id":"__imp_load_SetMenuContextHelpId","symbol_ids":["__imp_load_SetMenuContextHelpId"]}

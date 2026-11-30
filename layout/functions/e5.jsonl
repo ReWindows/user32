@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":78752,"/size":112,"@id":"AdjustWindowRectEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79040,"/size":96,"@id":"AnimateWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103312,"/size":80,"@id":"RemoveInjectionDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26854,"/size":18,"@id":"__imp_load_BeginDeferWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32711,"/size":18,"@id":"__imp_load_GetThreadDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20892,"/size":18,"@id":"__imp_load_GetWindowDPI"}

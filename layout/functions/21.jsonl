@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":53920,"/size":80,"@id":"GetSystemMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95872,"/size":112,"@id":"OpenThreadDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13847,"/size":18,"@id":"__imp_load_CreatePopupMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25527,"/size":18,"@id":"__imp_load_GetWindowTextLengthA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17037,"/size":18,"@id":"__imp_load_RegisterDeviceNotificationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26638,"/size":18,"@id":"__imp_load_SetWindowsHookExA"}

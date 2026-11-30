@@ -1,0 +1,6 @@
+{"@id":"RegisterPointerDeviceNotifications","symbol_ids":["RegisterPointerDeviceNotifications","RegisterPointerDeviceNotifications_Forwarder"]}
+{"@id":"SetDisplayConfig","symbol_ids":["SetDisplayConfig","SetDisplayConfig_Forwarder"]}
+{"@id":"SetTimer","symbol_ids":["SetTimer","SetTimer_Forwarder"]}
+{"@id":"WindowFromPhysicalPoint","symbol_ids":["WindowFromPhysicalPoint","WindowFromPhysicalPoint_Forwarder"]}
+{"@id":"__imp_load_GetMessagePos","symbol_ids":["__imp_load_GetMessagePos"]}
+{"@id":"__imp_load_MapDialogRect","symbol_ids":["__imp_load_MapDialogRect"]}

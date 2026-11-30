@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":108080,"/size":32,"@id":"SetLastErrorEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72384,"/size":96,"@id":"SetWindowCompositionAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22471,"/size":18,"@id":"__imp_load_GetDisplayAutoRotationPreferences"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15052,"/size":18,"@id":"__imp_load_SendEventMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23860,"/size":18,"@id":"__imp_load_SystemParametersInfoW"}

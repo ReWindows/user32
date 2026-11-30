@@ -1,0 +1,11 @@
+{"/rva":62496,"/size":0,"/vaddr":6442513440,"@id":"GetGuiResources"}
+{"/rva":84144,"/size":80,"/vaddr":6442535088,"@id":"GetPropW_Forwarder"}
+{"/rva":100608,"/size":0,"/vaddr":6442551552,"@id":"InitializePointerDeviceInjectionEx"}
+{"/rva":23432,"/size":0,"/vaddr":6442474376,"@id":"IsQueryDisplayConfigPresent"}
+{"/rva":78096,"/size":80,"/vaddr":6442529040,"@id":"MonitorFromRect_Forwarder"}
+{"/rva":58688,"/size":144,"/vaddr":6442509632,"@id":"SendMessageTimeoutA_Forwarder"}
+{"/rva":74752,"/size":0,"/vaddr":6442525696,"@id":"SetRectEmpty"}
+{"/rva":190744,"/size":0,"/vaddr":6442641688,"@id":"__hmod__ext_ms_win_ntuser_windowclass_l1_1_1_dll"}
+{"/rva":116600,"/size":0,"/vaddr":6442567544,"@id":"__imp_GetCurrentProcessId"}
+{"/rva":30595,"/size":18,"/vaddr":6442481539,"@id":"__imp_load_EnumWindowStationsW"}
+{"/rva":13649,"/size":18,"/vaddr":6442464593,"@id":"__imp_load_SetMenuContextHelpId"}

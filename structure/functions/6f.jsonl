@@ -1,0 +1,8 @@
+{"@id":"AdjustWindowRect","symbol_ids":["AdjustWindowRect","AdjustWindowRect_Forwarder"]}
+{"@id":"DialogBoxIndirectParamW","symbol_ids":["DialogBoxIndirectParamW","DialogBoxIndirectParamW_Forwarder"]}
+{"@id":"IsInsertMenuItemAPresent","symbol_ids":["IsInsertMenuItemAPresent","IsInsertMenuItemWPresent","IsIsMenuPresent","IsTrackPopupMenuExPresent"]}
+{"@id":"IsRegisterPowerSettingNotificationPresent","symbol_ids":["IsRegisterPowerSettingNotificationPresent","IsRegisterSuspendResumeNotificationPresent","IsUnregisterPowerSettingNotificationPresent","IsUnregisterSuspendResumeNotificationPresent"]}
+{"@id":"SendMessageW","symbol_ids":["SendMessageW","SendMessageW_Forwarder"]}
+{"@id":"__imp_load_RIMFreeInputBuffer","symbol_ids":["__imp_load_RIMFreeInputBuffer"]}
+{"@id":"__imp_load_RegisterForTooltipDismissNotification","symbol_ids":["__imp_load_RegisterForTooltipDismissNotification"]}
+{"@id":"__imp_load_WaitMessage","symbol_ids":["__imp_load_WaitMessage"]}

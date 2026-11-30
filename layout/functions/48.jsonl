@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":68224,"/size":80,"@id":"CheckProcessForClipboardAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63840,"/size":176,"@id":"GrayStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85984,"/size":80,"@id":"IsIconic"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26926,"/size":18,"@id":"__imp_load_GetActiveWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27497,"/size":18,"@id":"__imp_load_GetFocus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24058,"/size":18,"@id":"__imp_load_QueryDisplayConfig"}

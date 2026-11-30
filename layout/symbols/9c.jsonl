@@ -1,0 +1,16 @@
+{"/rva":91088,"/size":112,"/vaddr":6442542032,"@id":"GetClassInfoA_Forwarder"}
+{"/rva":6676,"/size":0,"/vaddr":6442457620,"@id":"IsDialogBoxParamAPresent"}
+{"/rva":190128,"/size":0,"/vaddr":6442641072,"@id":"__hmod__ext_ms_win_ntuser_gui_l1_3_0_dll"}
+{"/rva":190504,"/size":0,"/vaddr":6442641448,"@id":"__hmod__ext_ms_win_ntuser_private_l1_6_2_dll"}
+{"/rva":116560,"/size":0,"/vaddr":6442567504,"@id":"__imp_DisableThreadLibraryCalls"}
+{"/rva":210408,"/size":0,"/vaddr":6442661352,"@id":"__imp_EnumDesktopsA"}
+{"/rva":207656,"/size":0,"/vaddr":6442658600,"@id":"__imp_SetWindowStationUser"}
+{"/rva":209024,"/size":0,"/vaddr":6442659968,"@id":"__imp_SetWindowsHookExW"}
+{"/rva":16551,"/size":18,"/vaddr":6442467495,"@id":"__imp_load_GetTabbedTextExtentW"}
+{"/rva":12358,"/size":18,"/vaddr":6442463302,"@id":"__imp_load_MapVirtualKeyW"}
+{"/rva":6977,"/size":0,"/vaddr":6442457921,"@id":"__tailMerge_ext_ms_win_ntuser_dialogbox_l1_1_2_dll"}
+{"/rva":156320,"/size":0,"/vaddr":6442607264,"@id":"ext-ms-win-ntuser-gui-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":157384,"/size":0,"/vaddr":6442608328,"@id":"ext-ms-win-ntuser-message-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":139552,"/size":0,"/vaddr":6442590496,"@id":"ext-ms-win-ntuser-private-l1-6-3_NULL_THUNK_DATA_DLN"}
+{"/rva":210568,"/size":0,"/vaddr":6442661512,"@id":"ext-ms-win-ntuser-windowstation-l1-1-0_NULL_THUNK_DATA_DLA"}
+{"/rva":161160,"/size":0,"/vaddr":6442612104,"@id":"ext-ms-win-rtcore-ntuser-dpi-l1-1-0_NULL_THUNK_DATA_DLB"}

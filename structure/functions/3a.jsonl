@@ -1,0 +1,11 @@
+{"@id":"GetClassInfoExA","symbol_ids":["GetClassInfoExA","GetClassInfoExA_Forwarder"]}
+{"@id":"GetSystemMetrics","symbol_ids":["GetSystemMetrics","GetSystemMetrics_Forwarder"]}
+{"@id":"RealGetWindowClassA","symbol_ids":["RealGetWindowClassA","RealGetWindowClassA_Forwarder"]}
+{"@id":"UnregisterHotKey","symbol_ids":["UnregisterHotKey","UnregisterHotKey_Forwarder"]}
+{"@id":"__imp_load_ChangeDisplaySettingsA","symbol_ids":["__imp_load_ChangeDisplaySettingsA"]}
+{"@id":"__imp_load_CreateDialogIndirectParamA","symbol_ids":["__imp_load_CreateDialogIndirectParamA"]}
+{"@id":"__imp_load_DeferredDesktopRotation","symbol_ids":["__imp_load_DeferredDesktopRotation"]}
+{"@id":"__imp_load_DialogBoxParamW","symbol_ids":["__imp_load_DialogBoxParamW"]}
+{"@id":"__imp_load_DlgDirSelectComboBoxExA","symbol_ids":["__imp_load_DlgDirSelectComboBoxExA"]}
+{"@id":"__imp_load_IsClipboardFormatAvailable","symbol_ids":["__imp_load_IsClipboardFormatAvailable"]}
+{"@id":"__imp_load_UnloadKeyboardLayout","symbol_ids":["__imp_load_UnloadKeyboardLayout"]}

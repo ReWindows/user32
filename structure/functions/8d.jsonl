@@ -1,0 +1,8 @@
+{"@id":"CopyAcceleratorTableW","symbol_ids":["CopyAcceleratorTableW","CopyAcceleratorTableW_Forwarder"]}
+{"@id":"DefMDIChildProcW","symbol_ids":["DefMDIChildProcW","DefMDIChildProcW_Forwarder"]}
+{"@id":"GetDpiForWindow","symbol_ids":["GetDpiForWindow","GetDpiForWindow_Forwarder"]}
+{"@id":"GetTitleBarInfo","symbol_ids":["GetTitleBarInfo","GetTitleBarInfo_Forwarder"]}
+{"@id":"__imp_load_GetScrollInfo","symbol_ids":["__imp_load_GetScrollInfo"]}
+{"@id":"__imp_load_LoadAcceleratorsW","symbol_ids":["__imp_load_LoadAcceleratorsW"]}
+{"@id":"__imp_load_SetProcessWindowStation","symbol_ids":["__imp_load_SetProcessWindowStation"]}
+{"@id":"_encoded_null","symbol_ids":["_encoded_null"]}

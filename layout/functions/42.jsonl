@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":76624,"/size":128,"@id":"ChangeDisplaySettingsExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67376,"/size":48,"@id":"GetDoubleClickTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62752,"/size":80,"@id":"GetPriorityClipboardFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99792,"/size":80,"@id":"InjectTouchInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12656,"/size":84,"@id":"IsCreateMenuPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6352,"/size":84,"@id":"IsDdeAbandonTransactionPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17253,"/size":18,"@id":"__imp_load_GetGestureConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9151,"/size":18,"@id":"__imp_load_InvalidateRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29515,"/size":139,"@id":"__imp_load_OpenWindowStationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14220,"/size":20,"@id":"__imp_load_SendMessageCallbackW"}

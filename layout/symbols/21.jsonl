@@ -1,0 +1,16 @@
+{"/rva":172982,"/size":0,"/vaddr":6442623926,"@id":"CharPrevA"}
+{"/rva":52320,"/size":80,"/vaddr":6442503264,"@id":"DestroyMenu_Forwarder"}
+{"/rva":53920,"/size":0,"/vaddr":6442504864,"@id":"GetSystemMenu"}
+{"/rva":18652,"/size":0,"/vaddr":6442469596,"@id":"IsGetWindowDPIPresent"}
+{"/rva":24396,"/size":0,"/vaddr":6442475340,"@id":"IsGetWindowInfoPresent"}
+{"/rva":24480,"/size":0,"/vaddr":6442475424,"@id":"IsIsChildWindowDpiMessageEnabledPresent"}
+{"/rva":95872,"/size":0,"/vaddr":6442546816,"@id":"OpenThreadDesktop"}
+{"/rva":64416,"/size":160,"/vaddr":6442515360,"@id":"PrivateExtractIconsW_Forwarder"}
+{"/rva":93632,"/size":96,"/vaddr":6442544576,"@id":"SetWindowLongPtrA_Forwarder"}
+{"/rva":206488,"/size":0,"/vaddr":6442657432,"@id":"__imp_GetMenuItemCount"}
+{"/rva":206856,"/size":0,"/vaddr":6442657800,"@id":"__imp_GetMessageTime"}
+{"/rva":13847,"/size":18,"/vaddr":6442464791,"@id":"__imp_load_CreatePopupMenu"}
+{"/rva":25527,"/size":18,"/vaddr":6442476471,"@id":"__imp_load_GetWindowTextLengthA"}
+{"/rva":17037,"/size":18,"/vaddr":6442467981,"@id":"__imp_load_RegisterDeviceNotificationA"}
+{"/rva":26638,"/size":18,"/vaddr":6442477582,"@id":"__imp_load_SetWindowsHookExA"}
+{"/rva":116520,"/size":0,"/vaddr":6442567464,"@id":"api-ms-win-core-errorhandling-l1-1-0_NULL_THUNK_DATA"}

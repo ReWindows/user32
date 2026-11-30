@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":94960,"/size":112,"@id":"CreateWindowStationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39360,"/size":128,"@id":"DlgDirListComboBoxW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18652,"/size":84,"@id":"IsCheckProcessForClipboardAccessPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78096,"/size":80,"@id":"MonitorFromRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65856,"/size":112,"@id":"SetScrollPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37536,"/size":112,"@id":"UnpackDDElParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7670,"/size":18,"@id":"__imp_load_DlgDirSelectExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32289,"/size":139,"@id":"__imp_load_GetCurrentDpiInfoForWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27016,"/size":18,"@id":"__imp_load_GhostWindowFromHungWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13505,"/size":18,"@id":"__imp_load_InsertMenuW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15461,"/size":18,"@id":"__imp_load_SetMessageQueue"}

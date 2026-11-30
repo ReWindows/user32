@@ -1,0 +1,10 @@
+{"@id":"BringWindowToTop","symbol_ids":["BringWindowToTop","BringWindowToTop_Forwarder"]}
+{"@id":"GetKeyboardType","symbol_ids":["GetKeyboardType","GetKeyboardType_Forwarder"]}
+{"@id":"GetPropA","symbol_ids":["GetPropA","GetPropA_Forwarder"]}
+{"@id":"GetWindow","symbol_ids":["GetWindow","GetWindow_Forwarder"]}
+{"@id":"MonitorFromPoint","symbol_ids":["MonitorFromPoint","MonitorFromPoint_Forwarder"]}
+{"@id":"ReleaseDC","symbol_ids":["ReleaseDC","ReleaseDC_Forwarder"]}
+{"@id":"__imp_load_DrawAnimatedRects","symbol_ids":["__imp_load_DrawAnimatedRects"]}
+{"@id":"__imp_load_GetMessageW","symbol_ids":["__imp_load_GetMessageW"]}
+{"@id":"__imp_load_GetParent","symbol_ids":["__imp_load_GetParent"]}
+{"@id":"__imp_load_SetProcessDefaultLayout","symbol_ids":["__imp_load_SetProcessDefaultLayout"]}

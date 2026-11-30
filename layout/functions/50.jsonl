@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":75504,"/size":80,"@id":"#ordinal2513"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77648,"/size":96,"@id":"GetDisplayConfigBufferSizes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85568,"/size":80,"@id":"HungWindowFromGhostWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70944,"/size":64,"@id":"IsThreadDesktopComposited"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89792,"/size":112,"@id":"SetWindowsHookExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72720,"/size":96,"@id":"SwitchDesktopWithFade"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28955,"/size":18,"@id":"__imp_load_GetClassLongA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17289,"/size":18,"@id":"__imp_load_GetPriorityClipboardFormat"}

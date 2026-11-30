@@ -1,0 +1,5 @@
+{"@id":"GetCaretBlinkTime","symbol_ids":["GetCaretBlinkTime","GetCaretBlinkTime_Forwarder"]}
+{"@id":"LookupIconIdFromDirectory","symbol_ids":["LookupIconIdFromDirectory","LookupIconIdFromDirectory_Forwarder"]}
+{"@id":"__imp_load_DdeClientTransaction","symbol_ids":["__imp_load_DdeClientTransaction"]}
+{"@id":"__imp_load_InjectGenericHidInput","symbol_ids":["__imp_load_InjectGenericHidInput"]}
+{"@id":"__imp_load_UnregisterPowerSettingNotification","symbol_ids":["__imp_load_UnregisterPowerSettingNotification"]}

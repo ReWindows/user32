@@ -1,0 +1,7 @@
+{"@id":"DialogBoxParamA","symbol_ids":["DialogBoxParamA","DialogBoxParamA_Forwarder"]}
+{"@id":"GetDC","symbol_ids":["GetDC","GetDC_Forwarder"]}
+{"@id":"GetDlgCtrlID","symbol_ids":["GetDlgCtrlID","GetDlgCtrlID_Forwarder"]}
+{"@id":"IsSetProcessDpiAwarenessContextPresent","symbol_ids":["IsSetProcessDpiAwarenessContextPresent"]}
+{"@id":"KillTimer","symbol_ids":["KillTimer","KillTimer_Forwarder"]}
+{"@id":"PrintWindow","symbol_ids":["PrintWindow","PrintWindow_Forwarder"]}
+{"@id":"__imp_load_ChangeDisplaySettingsExA","symbol_ids":["__imp_load_ChangeDisplaySettingsExA"]}

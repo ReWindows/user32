@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":72032,"/size":80,"@id":"#ordinal2649"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87440,"/size":80,"@id":"#ordinal2666"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83040,"/size":80,"@id":"GetAncestor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71088,"/size":64,"@id":"LoadLocalFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92960,"/size":80,"@id":"RegisterClassW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13361,"/size":18,"@id":"__imp_load_HiliteMenuItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4680,"/size":16,"@id":"_decode_pointer"}

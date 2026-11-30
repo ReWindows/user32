@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":77552,"/size":96,"@id":"EnumDisplaySettingsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84560,"/size":96,"@id":"GetWindowInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84960,"/size":80,"@id":"GetWindowTextLengthA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78176,"/size":80,"@id":"MonitorFromWindow"}

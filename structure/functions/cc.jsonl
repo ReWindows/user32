@@ -1,0 +1,8 @@
+{"@id":"CallWindowProcA","symbol_ids":["CallWindowProcA","CallWindowProcA_Forwarder"]}
+{"@id":"CreateAcceleratorTableW","symbol_ids":["CreateAcceleratorTableW","CreateAcceleratorTableW_Forwarder"]}
+{"@id":"DdeAbandonTransaction","symbol_ids":["DdeAbandonTransaction","DdeAbandonTransaction_Forwarder"]}
+{"@id":"GetWindowContextHelpId","symbol_ids":["GetWindowContextHelpId","GetWindowContextHelpId_Forwarder"]}
+{"@id":"InjectDeviceInput","symbol_ids":["InjectDeviceInput","InjectDeviceInput_Forwarder"]}
+{"@id":"__imp_load_GetRawInputData","symbol_ids":["__imp_load_GetRawInputData"]}
+{"@id":"__imp_load_SendInput","symbol_ids":["__imp_load_SendInput"]}
+{"@id":"__imp_load_SetShellChangeNotifyWindow","symbol_ids":["__imp_load_SetShellChangeNotifyWindow"]}

@@ -1,0 +1,6 @@
+{"@id":"#ordinal2566","symbol_ids":["#ordinal2566","SetWindowArrangement_Forwarder"]}
+{"@id":"GetMenuStringW","symbol_ids":["GetMenuStringW","GetMenuStringW_Forwarder"]}
+{"@id":"InSendMessageEx","symbol_ids":["InSendMessageEx","InSendMessageEx_Forwarder"]}
+{"@id":"IsGetSysColorPresent","symbol_ids":["IsGetSysColorPresent","IsSetSysColorsPresent"]}
+{"@id":"MoveWindow","symbol_ids":["MoveWindow","MoveWindow_Forwarder"]}
+{"@id":"__imp_load_CreateWindowExA","symbol_ids":["__imp_load_CreateWindowExA"]}

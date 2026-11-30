@@ -1,0 +1,4 @@
+{"@id":"LogicalToPhysicalPoint","symbol_ids":["LogicalToPhysicalPoint","LogicalToPhysicalPoint_Forwarder"]}
+{"@id":"RIMGetDevicePreparsedData","symbol_ids":["RIMGetDevicePreparsedData","RIMGetDevicePreparsedData_Forwarder"]}
+{"@id":"RIMRegisterForInput","symbol_ids":["RIMRegisterForInput","RIMRegisterForInput_Forwarder"]}
+{"@id":"__imp_load_SetTimer","symbol_ids":["__imp_load_SetTimer"]}

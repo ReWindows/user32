@@ -1,0 +1,15 @@
+{"/rva":76624,"/size":128,"/vaddr":6442527568,"@id":"ChangeDisplaySettingsExW_Forwarder"}
+{"/rva":36272,"/size":112,"/vaddr":6442487216,"@id":"CharToOemBuffA_Forwarder"}
+{"/rva":99952,"/size":112,"/vaddr":6442550896,"@id":"EvaluateProximityToPolygon_Forwarder"}
+{"/rva":179293,"/size":0,"/vaddr":6442630237,"@id":"IsCharAlphaNumericW"}
+{"/rva":24564,"/size":0,"/vaddr":6442475508,"@id":"IsClientToScreenPresent"}
+{"/rva":30856,"/size":0,"/vaddr":6442481800,"@id":"IsInternalClipCursorPresent"}
+{"/rva":64736,"/size":0,"/vaddr":6442515680,"@id":"RegisterDeviceNotificationA"}
+{"/rva":67424,"/size":64,"/vaddr":6442518368,"@id":"ReleaseCapture_Forwarder"}
+{"/rva":58240,"/size":80,"/vaddr":6442509184,"@id":"ReplyMessage_Forwarder"}
+{"/rva":190248,"/size":0,"/vaddr":6442641192,"@id":"__hmod__ext_ms_win_ntuser_menu_l1_1_1_dll"}
+{"/rva":208920,"/size":0,"/vaddr":6442659864,"@id":"__imp_EnumDisplayMonitors"}
+{"/rva":28775,"/size":18,"/vaddr":6442479719,"@id":"__imp_load_SetClassLongA"}
+{"/rva":30559,"/size":18,"/vaddr":6442481503,"@id":"__imp_load_SetThreadDesktop"}
+{"/rva":205816,"/size":0,"/vaddr":6442656760,"@id":"ext-ms-win-ntuser-gui-l1-3-0_NULL_THUNK_DATA_DLA"}
+{"/rva":159208,"/size":0,"/vaddr":6442610152,"@id":"ext-ms-win-ntuser-sysparams-ext-l1-1-1_NULL_THUNK_DATA_DLB"}

@@ -1,0 +1,7 @@
+{"@id":"#ordinal2636","symbol_ids":["#ordinal2636","GetCurrentDpiInfoForWindow_Forwarder"]}
+{"@id":"GetAwarenessFromDpiAwarenessContext","symbol_ids":["GetAwarenessFromDpiAwarenessContext","GetAwarenessFromDpiAwarenessContext_Forwarder"]}
+{"@id":"IsGetDpiForMonitorInternalPresent","symbol_ids":["IsGetDpiForMonitorInternalPresent","IsGetProcessDpiAwarenessInternalPresent","IsIsProcessDPIAwarePresent","IsSetProcessDPIAwarePresent","IsSetProcessDpiAwarenessInternalPresent"]}
+{"@id":"IsInitializeGenericHidInjectionPresent","symbol_ids":["IsInitializeGenericHidInjectionPresent","IsInitializePointerDeviceInjectionExPresent","IsInjectGenericHidInputPresent"]}
+{"@id":"__imp_load_EnumDisplaySettingsExW","symbol_ids":["__imp_load_EnumDisplaySettingsExW"]}
+{"@id":"__imp_load_GetWindowCompositionAttribute","symbol_ids":["__imp_load_GetWindowCompositionAttribute"]}
+{"@id":"__imp_load_RIMAddInputObserver","symbol_ids":["__imp_load_RIMAddInputObserver"]}

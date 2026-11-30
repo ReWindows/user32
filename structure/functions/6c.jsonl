@@ -1,0 +1,4 @@
+{"@id":"CreateDialogIndirectParamW","symbol_ids":["CreateDialogIndirectParamW","CreateDialogIndirectParamW_Forwarder"]}
+{"@id":"GetWindowThreadProcessId","symbol_ids":["GetWindowThreadProcessId","GetWindowThreadProcessId_Forwarder"]}
+{"@id":"RemovePropA","symbol_ids":["RemovePropA","RemovePropA_Forwarder"]}
+{"@id":"SetWindowLongPtrW","symbol_ids":["SetWindowLongPtrW","SetWindowLongPtrW_Forwarder"]}

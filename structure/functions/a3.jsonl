@@ -1,0 +1,5 @@
+{"@id":"OemToCharBuffA","symbol_ids":["OemToCharBuffA","OemToCharBuffA_Forwarder"]}
+{"@id":"__imp_load_CreateWindowInBand","symbol_ids":["__imp_load_CreateWindowInBand"]}
+{"@id":"__imp_load_EndDialog","symbol_ids":["__imp_load_EndDialog"]}
+{"@id":"__imp_load_GetAsyncKeyState","symbol_ids":["__imp_load_GetAsyncKeyState"]}
+{"@id":"__imp_load_PtInRect","symbol_ids":["__imp_load_PtInRect"]}

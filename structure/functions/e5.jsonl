@@ -1,0 +1,6 @@
+{"@id":"AdjustWindowRectEx","symbol_ids":["AdjustWindowRectEx","AdjustWindowRectEx_Forwarder"]}
+{"@id":"AnimateWindow","symbol_ids":["AnimateWindow","AnimateWindow_Forwarder"]}
+{"@id":"RemoveInjectionDevice","symbol_ids":["RemoveInjectionDevice","RemoveInjectionDevice_Forwarder"]}
+{"@id":"__imp_load_BeginDeferWindowPos","symbol_ids":["__imp_load_BeginDeferWindowPos"]}
+{"@id":"__imp_load_GetThreadDpiAwarenessContext","symbol_ids":["__imp_load_GetThreadDpiAwarenessContext"]}
+{"@id":"__imp_load_GetWindowDPI","symbol_ids":["__imp_load_GetWindowDPI"]}

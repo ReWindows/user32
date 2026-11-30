@@ -1,0 +1,7 @@
+{"@id":"DestroyCursor","symbol_ids":["DestroyCursor","DestroyCursor_Forwarder"]}
+{"@id":"EnumDesktopsW","symbol_ids":["EnumDesktopsW","EnumDesktopsW_Forwarder"]}
+{"@id":"GetCursorInfo","symbol_ids":["GetCursorInfo","GetCursorInfo_Forwarder"]}
+{"@id":"SetCaretPos","symbol_ids":["SetCaretPos","SetCaretPos_Forwarder"]}
+{"@id":"__imp_load_GetDisplayAutoRotationPreferencesByProcessId","symbol_ids":["__imp_load_GetDisplayAutoRotationPreferencesByProcessId"]}
+{"@id":"__imp_load_SetWindowsHookExW","symbol_ids":["__imp_load_SetWindowsHookExW"]}
+{"@id":"__imp_load_ShutdownBlockReasonDestroy","symbol_ids":["__imp_load_ShutdownBlockReasonDestroy"]}

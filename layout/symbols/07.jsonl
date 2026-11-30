@@ -1,0 +1,12 @@
+{"/rva":123048,"/size":0,"/vaddr":6442573992,"@id":"??_C@_1DM@BMEJONFJ@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
+{"/rva":46096,"/size":80,"/vaddr":6442497040,"@id":"CreateIconIndirect_Forwarder"}
+{"/rva":38368,"/size":0,"/vaddr":6442489312,"@id":"DefDlgProcA"}
+{"/rva":85120,"/size":112,"/vaddr":6442536064,"@id":"GetWindowTextW_Forwarder"}
+{"/rva":31832,"/size":0,"/vaddr":6442482776,"@id":"IsGetDpiForSystemPresent"}
+{"/rva":11148,"/size":0,"/vaddr":6442462092,"@id":"IsVkKeyScanAPresent"}
+{"/rva":64336,"/size":80,"/vaddr":6442515280,"@id":"OpenClipboard_Forwarder"}
+{"/rva":58080,"/size":80,"/vaddr":6442509024,"@id":"RegisterWindowMessageA_Forwarder"}
+{"/rva":103632,"/size":0,"/vaddr":6442554576,"@id":"SetUserObjectSecurity"}
+{"/rva":205032,"/size":0,"/vaddr":6442655976,"@id":"__imp_DefDlgProcA"}
+{"/rva":207712,"/size":0,"/vaddr":6442658656,"@id":"__imp_RecordShutdownReason"}
+{"/rva":7814,"/size":18,"/vaddr":6442458758,"@id":"__imp_load_DlgDirSelectExW"}

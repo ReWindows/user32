@@ -1,0 +1,6 @@
+{"@id":"CharToOemBuffA","symbol_ids":["CharToOemBuffA","CharToOemBuffA_Forwarder"]}
+{"@id":"GetClientRect","symbol_ids":["GetClientRect","GetClientRect_Forwarder"]}
+{"@id":"IsZoomed","symbol_ids":["IsZoomed","IsZoomed_Forwarder"]}
+{"@id":"__imp_load_GetClassInfoExW","symbol_ids":["__imp_load_GetClassInfoExW"]}
+{"@id":"__imp_load_GetMenuBarInfo","symbol_ids":["__imp_load_GetMenuBarInfo"]}
+{"@id":"__imp_load_PhysicalToLogicalPointForPerMonitorDPI","symbol_ids":["__imp_load_PhysicalToLogicalPointForPerMonitorDPI"]}

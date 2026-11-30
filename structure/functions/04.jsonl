@@ -1,0 +1,8 @@
+{"@id":"EnumClipboardFormats","symbol_ids":["EnumClipboardFormats","EnumClipboardFormats_Forwarder"]}
+{"@id":"GetProcessWindowStation","symbol_ids":["GetProcessWindowStation","GetProcessWindowStation_Forwarder"]}
+{"@id":"LoadIconW","symbol_ids":["LoadIconW","LoadIconW_Forwarder"]}
+{"@id":"RegisterMessagePumpHook","symbol_ids":["RegisterMessagePumpHook","RegisterMessagePumpHook_Forwarder"]}
+{"@id":"SendMessageTimeoutA","symbol_ids":["SendMessageTimeoutA","SendMessageTimeoutA_Forwarder"]}
+{"@id":"__DllMainCRTStartup$filt$1","symbol_ids":["__DllMainCRTStartup$filt$1"]}
+{"@id":"__imp_load_OpenThreadDesktop","symbol_ids":["__imp_load_OpenThreadDesktop"]}
+{"@id":"__imp_load_SendMessageW","symbol_ids":["__imp_load_SendMessageW"]}

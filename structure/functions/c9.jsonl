@@ -1,0 +1,7 @@
+{"@id":"EnumDisplaySettingsA","symbol_ids":["EnumDisplaySettingsA","EnumDisplaySettingsA_Forwarder"]}
+{"@id":"IsCancelShutdownPresent","symbol_ids":["IsCancelShutdownPresent","IsCreateWindowInBandPresent","IsDisableImmersiveOwnerPresent","IsDwmGetDxRgnPresent","IsDwmGetRemoteSessionOcclusionEventPresent","IsDwmGetRemoteSessionOcclusionStatePresent","IsDwmLockScreenUpdatesPresent","IsGetClipboardAccessTokenPresent","IsGetHimetricScaleFactorFromPixelLocationPresent","IsGetWindowBandPresent","IsGetWindowCompositionAttributePresent","IsHidePointerContactVisualizationPresent","IsIsShellFrameWindowPresent","IsIsShellManagedWindowPresent","IsIsThreadDesktopCompositedPresent","IsLockWindowStationPresent","IsPromotePointerPresent","IsRegisterNaturalInputHandlerPresent","IsSendGesturePresent","IsSendTouchFramePresent","IsSetWindowCompositionAttributePresent","IsUnlockWindowStationPresent","IsWaitForRedirectionStartCompletePresent"]}
+{"@id":"SetThreadInputBlocked","symbol_ids":["SetThreadInputBlocked","SetThreadInputBlocked_Forwarder"]}
+{"@id":"__imp_load_ChildWindowFromPointEx","symbol_ids":["__imp_load_ChildWindowFromPointEx"]}
+{"@id":"__imp_load_EndDeferWindowPos","symbol_ids":["__imp_load_EndDeferWindowPos"]}
+{"@id":"__imp_load_InitializeTouchInjection","symbol_ids":["__imp_load_InitializeTouchInjection"]}
+{"@id":"__imp_load_SetWindowStationUser","symbol_ids":["__imp_load_SetWindowStationUser"]}

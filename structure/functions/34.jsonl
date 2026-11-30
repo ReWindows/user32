@@ -1,0 +1,7 @@
+{"@id":"EnumDesktopWindows","symbol_ids":["EnumDesktopWindows","EnumDesktopWindows_Forwarder"]}
+{"@id":"GetCaretPos","symbol_ids":["GetCaretPos","GetCaretPos_Forwarder"]}
+{"@id":"RegisterDeviceNotificationW","symbol_ids":["RegisterDeviceNotificationW","RegisterDeviceNotificationW_Forwarder"]}
+{"@id":"__imp_load_CopyImage","symbol_ids":["__imp_load_CopyImage"]}
+{"@id":"__imp_load_GetWindow","symbol_ids":["__imp_load_GetWindow"]}
+{"@id":"__imp_load_GetWindowDC","symbol_ids":["__imp_load_GetWindowDC"]}
+{"@id":"__imp_load_SetCapture","symbol_ids":["__imp_load_SetCapture"]}

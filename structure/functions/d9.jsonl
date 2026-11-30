@@ -1,0 +1,6 @@
+{"@id":"#ordinal2529","symbol_ids":["#ordinal2529","DisableImmersiveOwner_Forwarder"]}
+{"@id":"GetMenuState","symbol_ids":["GetMenuState","GetMenuState_Forwarder"]}
+{"@id":"IsIsThreadMessageQueueAttachedPresent","symbol_ids":["IsIsThreadMessageQueueAttachedPresent","IsLoadLocalFontsPresent","IsLoadRemoteFontsPresent","IsRecordShutdownReasonPresent","IsSetThreadInputBlockedPresent","IsSetWindowStationUserPresent","IsSwitchDesktopWithFadePresent","IsUpdatePerUserSystemParametersPresent"]}
+{"@id":"UnhookWindowsHookEx","symbol_ids":["UnhookWindowsHookEx","UnhookWindowsHookEx_Forwarder"]}
+{"@id":"__DllMainCRTStartup$filt$3","symbol_ids":["__DllMainCRTStartup$filt$3"]}
+{"@id":"__imp_load_GetClipboardAccessToken","symbol_ids":["__imp_load_GetClipboardAccessToken"]}

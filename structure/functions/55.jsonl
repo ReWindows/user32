@@ -1,0 +1,5 @@
+{"@id":"DisplayConfigSetDeviceInfo","symbol_ids":["DisplayConfigSetDeviceInfo","DisplayConfigSetDeviceInfo_Forwarder"]}
+{"@id":"GetFocus","symbol_ids":["GetFocus","GetFocus_Forwarder"]}
+{"@id":"MapVirtualKeyExW","symbol_ids":["MapVirtualKeyExW","MapVirtualKeyExW_Forwarder"]}
+{"@id":"UpdateLayeredWindow","symbol_ids":["UpdateLayeredWindow","UpdateLayeredWindow_Forwarder"]}
+{"@id":"__imp_load_SetSysColors","symbol_ids":["__imp_load_SetSysColors"]}

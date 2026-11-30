@@ -1,0 +1,8 @@
+{"@id":"DialogBoxIndirectParamA","symbol_ids":["DialogBoxIndirectParamA","DialogBoxIndirectParamA_Forwarder"]}
+{"@id":"GetDisplayAutoRotationPreferences","symbol_ids":["GetDisplayAutoRotationPreferences","GetDisplayAutoRotationPreferences_Forwarder"]}
+{"@id":"GetMenuCheckMarkDimensions","symbol_ids":["GetMenuCheckMarkDimensions","GetMenuCheckMarkDimensions_Forwarder"]}
+{"@id":"GetWindowRect","symbol_ids":["GetWindowRect","GetWindowRect_Forwarder"]}
+{"@id":"__imp_load_CallWindowProcA","symbol_ids":["__imp_load_CallWindowProcA"]}
+{"@id":"__imp_load_DisableProcessWindowsGhosting","symbol_ids":["__imp_load_DisableProcessWindowsGhosting"]}
+{"@id":"__imp_load_EnableWindow","symbol_ids":["__imp_load_EnableWindow"]}
+{"@id":"__imp_load_GetShellChangeNotifyWindow","symbol_ids":["__imp_load_GetShellChangeNotifyWindow"]}

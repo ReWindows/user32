@@ -1,0 +1,9 @@
+{"@id":"IsGetMessagePosPresent","symbol_ids":["IsGetMessagePosPresent","IsGetMessageTimePresent","IsSendNotifyMessageWPresent"]}
+{"@id":"ShowCursor","symbol_ids":["ShowCursor","ShowCursor_Forwarder"]}
+{"@id":"__imp_load_AppendMenuA","symbol_ids":["__imp_load_AppendMenuA"]}
+{"@id":"__imp_load_GetAutoRotationState","symbol_ids":["__imp_load_GetAutoRotationState"]}
+{"@id":"__imp_load_GetMessageA","symbol_ids":["__imp_load_GetMessageA"]}
+{"@id":"__imp_load_GetMessageTime","symbol_ids":["__imp_load_GetMessageTime"]}
+{"@id":"__imp_load_IsThreadMessageQueueAttached","symbol_ids":["__imp_load_IsThreadMessageQueueAttached"]}
+{"@id":"__imp_load_TransformPoint","symbol_ids":["__imp_load_TransformPoint"]}
+{"@id":"__imp_load_UpdateWindow","symbol_ids":["__imp_load_UpdateWindow"]}

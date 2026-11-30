@@ -1,0 +1,5 @@
+{"@id":"SetLastErrorEx","symbol_ids":["SetLastErrorEx"]}
+{"@id":"SetWindowCompositionAttribute","symbol_ids":["SetWindowCompositionAttribute","SetWindowCompositionAttribute_Forwarder"]}
+{"@id":"__imp_load_GetDisplayAutoRotationPreferences","symbol_ids":["__imp_load_GetDisplayAutoRotationPreferences"]}
+{"@id":"__imp_load_SendEventMessage","symbol_ids":["__imp_load_SendEventMessage"]}
+{"@id":"__imp_load_SystemParametersInfoW","symbol_ids":["__imp_load_SystemParametersInfoW"]}

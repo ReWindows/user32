@@ -1,0 +1,14 @@
+{"/rva":127008,"/size":0,"/vaddr":6442577952,"@id":"??_C@_1EA@EOLBBGDA@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
+{"/rva":120992,"/size":0,"/vaddr":6442571936,"@id":"??_C@_1EG@CDDLDLMI@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
+{"/rva":51760,"/size":0,"/vaddr":6442502704,"@id":"AppendMenuW"}
+{"/rva":82336,"/size":0,"/vaddr":6442533280,"@id":"EnumThreadWindows"}
+{"/rva":52896,"/size":0,"/vaddr":6442503840,"@id":"GetMenuItemCount"}
+{"/rva":18736,"/size":84,"/vaddr":6442469680,"@id":"IsCompositionInputSinkLuidFromPointPresent"}
+{"/rva":11148,"/size":0,"/vaddr":6442462092,"@id":"IsGetKeyboardLayoutNameAPresent"}
+{"/rva":24480,"/size":0,"/vaddr":6442475424,"@id":"IsGetTopWindowPresent"}
+{"/rva":9328,"/size":0,"/vaddr":6442460272,"@id":"IsLoadIconAPresent"}
+{"/rva":34212,"/size":0,"/vaddr":6442485156,"@id":"IsRemoveInjectionDevicePresent"}
+{"/rva":24564,"/size":0,"/vaddr":6442475508,"@id":"IsScreenToClientPresent"}
+{"/rva":15804,"/size":0,"/vaddr":6442466748,"@id":"IsWinHelpWPresent"}
+{"/rva":25617,"/size":18,"/vaddr":6442476561,"@id":"__imp_load_GetDesktopWindow"}
+{"/rva":137840,"/size":0,"/vaddr":6442588784,"@id":"ext-ms-win-ntuser-menu-l1-1-0_NULL_THUNK_DATA_DLN"}

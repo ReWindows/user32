@@ -1,0 +1,4 @@
+{"@id":"IsWindow","symbol_ids":["IsWindow","IsWindow_Forwarder"]}
+{"@id":"__imp_load_IsProcessDPIAware","symbol_ids":["__imp_load_IsProcessDPIAware"]}
+{"@id":"__imp_load_UnhookWindowsHookEx","symbol_ids":["__imp_load_UnhookWindowsHookEx"]}
+{"@id":"__imp_load_WindowFromPhysicalPoint","symbol_ids":["__imp_load_WindowFromPhysicalPoint"]}

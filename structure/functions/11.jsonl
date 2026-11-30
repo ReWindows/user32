@@ -1,0 +1,5 @@
+{"@id":"#ordinal2813","symbol_ids":["#ordinal2813","GetKeyboardInputThreadId_Forwarder"]}
+{"@id":"GetAsyncKeyState","symbol_ids":["GetAsyncKeyState","GetAsyncKeyState_Forwarder"]}
+{"@id":"IsWindowEnabled","symbol_ids":["IsWindowEnabled","IsWindowEnabled_Forwarder"]}
+{"@id":"__imp_load_GrayStringW","symbol_ids":["__imp_load_GrayStringW"]}
+{"@id":"__imp_load_MessageBoxA","symbol_ids":["__imp_load_MessageBoxA"]}

@@ -1,0 +1,4 @@
+{"@id":"IsClientToScreenPresent","symbol_ids":["IsClientToScreenPresent","IsGetCursorPosPresent","IsKillTimerPresent","IsMapWindowPointsPresent","IsScreenToClientPresent","IsSetCoalescableTimerPresent","IsSetCursorPosPresent","IsSetTimerPresent"]}
+{"@id":"RegisterDeviceNotificationA","symbol_ids":["RegisterDeviceNotificationA","RegisterDeviceNotificationA_Forwarder"]}
+{"@id":"__imp_load_SetClassLongA","symbol_ids":["__imp_load_SetClassLongA"]}
+{"@id":"__imp_load_SetThreadDesktop","symbol_ids":["__imp_load_SetThreadDesktop"]}

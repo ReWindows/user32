@@ -1,0 +1,14 @@
+{"/rva":92336,"/size":80,"/vaddr":6442543280,"@id":"GetWindowLongPtrW_Forwarder"}
+{"/rva":85120,"/size":0,"/vaddr":6442536064,"@id":"GetWindowTextW"}
+{"/rva":24480,"/size":0,"/vaddr":6442475424,"@id":"IsAdjustWindowRectPresent"}
+{"/rva":32000,"/size":0,"/vaddr":6442482944,"@id":"IsGetProcessDpiAwarenessInternalPresent"}
+{"/rva":24396,"/size":0,"/vaddr":6442475340,"@id":"IsSetWindowTextWPresent"}
+{"/rva":24480,"/size":84,"/vaddr":6442475424,"@id":"IsWaitMessagePresent"}
+{"/rva":41856,"/size":80,"/vaddr":6442492800,"@id":"MessageBoxIndirectA_Forwarder"}
+{"/rva":208944,"/size":0,"/vaddr":6442659888,"@id":"__imp_ChangeDisplaySettingsA"}
+{"/rva":209512,"/size":0,"/vaddr":6442660456,"@id":"__imp_GetLayeredWindowAttributes"}
+{"/rva":21090,"/size":18,"/vaddr":6442472034,"@id":"__imp_load_GetHimetricScaleFactorFromPixelLocation"}
+{"/rva":9169,"/size":18,"/vaddr":6442460113,"@id":"__imp_load_GetWindowRgnEx"}
+{"/rva":23411,"/size":21,"/vaddr":6442474355,"@id":"__imp_load_MsgWaitForMultipleObjects"}
+{"/rva":116704,"/size":0,"/vaddr":6442567648,"@id":"api-ms-win-core-util-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":136640,"/size":0,"/vaddr":6442587584,"@id":"ext-ms-win-ntuser-dialogbox-l1-1-1_NULL_THUNK_DATA_DLN"}

@@ -1,0 +1,7 @@
+{"@id":"DwmGetDxRgn","symbol_ids":["DwmGetDxRgn","DwmGetDxRgn_Forwarder"]}
+{"@id":"GetCapture","symbol_ids":["GetCapture","GetCapture_Forwarder"]}
+{"@id":"GetParent","symbol_ids":["GetParent","GetParent_Forwarder"]}
+{"@id":"GetWindowRgnEx","symbol_ids":["GetWindowRgnEx","GetWindowRgnEx_Forwarder"]}
+{"@id":"IsGetClassInfoAPresent","symbol_ids":["IsGetClassInfoAPresent","IsGetClassInfoExAPresent","IsGetClassInfoExWPresent","IsGetClassInfoWPresent","IsGetClassNameAPresent","IsGetClassNameWPresent","IsGetWindowLongAPresent","IsGetWindowLongPtrAPresent","IsGetWindowLongPtrWPresent","IsGetWindowLongWPresent","IsRegisterClassAPresent","IsRegisterClassExAPresent","IsRegisterClassExWPresent","IsRegisterClassWPresent","IsSetWindowLongAPresent","IsSetWindowLongPtrAPresent","IsSetWindowLongPtrWPresent","IsSetWindowLongWPresent","IsUnregisterClassAPresent","IsUnregisterClassWPresent"]}
+{"@id":"__imp_load_BringWindowToTop","symbol_ids":["__imp_load_BringWindowToTop"]}
+{"@id":"__imp_load_MoveWindow","symbol_ids":["__imp_load_MoveWindow"]}

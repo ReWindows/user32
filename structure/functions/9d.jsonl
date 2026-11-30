@@ -1,0 +1,7 @@
+{"@id":"GetUpdateRgn","symbol_ids":["GetUpdateRgn","GetUpdateRgn_Forwarder"]}
+{"@id":"RegisterClassA","symbol_ids":["RegisterClassA","RegisterClassA_Forwarder"]}
+{"@id":"RegisterClassExW","symbol_ids":["RegisterClassExW","RegisterClassExW_Forwarder"]}
+{"@id":"SetKeyboardState","symbol_ids":["SetKeyboardState","SetKeyboardState_Forwarder"]}
+{"@id":"UnregisterMessagePumpHook","symbol_ids":["UnregisterMessagePumpHook","UnregisterMessagePumpHook_Forwarder"]}
+{"@id":"WindowFromDC","symbol_ids":["WindowFromDC","WindowFromDC_Forwarder"]}
+{"@id":"__imp_load_MessageBoxW","symbol_ids":["__imp_load_MessageBoxW"]}

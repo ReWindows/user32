@@ -1,0 +1,10 @@
+{"@id":"GetMenuBarInfo","symbol_ids":["GetMenuBarInfo","GetMenuBarInfo_Forwarder"]}
+{"@id":"GetWindowDisplayAffinity","symbol_ids":["GetWindowDisplayAffinity","GetWindowDisplayAffinity_Forwarder"]}
+{"@id":"GetWindowLongW","symbol_ids":["GetWindowLongW","GetWindowLongW_Forwarder"]}
+{"@id":"IsDlgButtonChecked","symbol_ids":["IsDlgButtonChecked","IsDlgButtonChecked_Forwarder"]}
+{"@id":"MessageBoxExW","symbol_ids":["MessageBoxExW","MessageBoxExW_Forwarder"]}
+{"@id":"__imp_load_CreateMenu","symbol_ids":["__imp_load_CreateMenu"]}
+{"@id":"__imp_load_DefDlgProcA","symbol_ids":["__imp_load_DefDlgProcA"]}
+{"@id":"__imp_load_DefWindowProcW","symbol_ids":["__imp_load_DefWindowProcW"]}
+{"@id":"__imp_load_GetAwarenessFromDpiAwarenessContext","symbol_ids":["__imp_load_GetAwarenessFromDpiAwarenessContext"]}
+{"@id":"__imp_load_RegisterTouchWindow","symbol_ids":["__imp_load_RegisterTouchWindow"]}

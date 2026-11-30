@@ -1,0 +1,6 @@
+{"@id":"GetMonitorInfoA","symbol_ids":["GetMonitorInfoA","GetMonitorInfoA_Forwarder"]}
+{"@id":"IsDeferredDesktopRotationPresent","symbol_ids":["IsDeferredDesktopRotationPresent","IsGetAutoRotationStatePresent","IsGetDisplayAutoRotationPreferencesByProcessIdPresent","IsGetDisplayAutoRotationPreferencesPresent","IsSetActiveProcessForMonitorPresent","IsSetDisplayAutoRotationPreferencesPresent"]}
+{"@id":"IsRegisterForTooltipDismissNotificationPresent","symbol_ids":["IsRegisterForTooltipDismissNotificationPresent"]}
+{"@id":"PostMessageW","symbol_ids":["PostMessageW","PostMessageW_Forwarder"]}
+{"@id":"__imp_load_GetClipboardFormatNameW","symbol_ids":["__imp_load_GetClipboardFormatNameW"]}
+{"@id":"__imp_load_LoadAcceleratorsA","symbol_ids":["__imp_load_LoadAcceleratorsA"]}

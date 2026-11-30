@@ -1,0 +1,11 @@
+{"/rva":91776,"/size":0,"/vaddr":6442542720,"@id":"GetClassLongW"}
+{"/rva":28016,"/size":0,"/vaddr":6442478960,"@id":"IsGetWindowLongWPresent"}
+{"/rva":181395,"/size":0,"/vaddr":6442632339,"@id":"RIMAreSiblingDevices"}
+{"/rva":71536,"/size":64,"/vaddr":6442522480,"@id":"RegisterNaturalInputHandler_Forwarder"}
+{"/rva":205800,"/size":0,"/vaddr":6442656744,"@id":"__imp_CopyImage"}
+{"/rva":210496,"/size":0,"/vaddr":6442661440,"@id":"__imp_CreateDesktopW"}
+{"/rva":207320,"/size":0,"/vaddr":6442658264,"@id":"__imp_RegisterTouchWindow"}
+{"/rva":10159,"/size":139,"/vaddr":6442461103,"@id":"__imp_load_LookupIconIdFromDirectory"}
+{"/rva":16713,"/size":18,"/vaddr":6442467657,"@id":"__imp_load_RemoveClipboardFormatListener"}
+{"/rva":126960,"/size":0,"/vaddr":6442577904,"@id":"__sz_ext_ms_win_ntuser_window_l1_1_0_dll"}
+{"/rva":156368,"/size":0,"/vaddr":6442607312,"@id":"ext-ms-win-ntuser-gui-l1-3-0_NULL_THUNK_DATA_DLB"}

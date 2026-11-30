@@ -1,0 +1,8 @@
+{"@id":"IsWinEventHookInstalled","symbol_ids":["IsWinEventHookInstalled","IsWinEventHookInstalled_Forwarder"]}
+{"@id":"NotifyWinEvent","symbol_ids":["NotifyWinEvent","NotifyWinEvent_Forwarder"]}
+{"@id":"TabbedTextOutW","symbol_ids":["TabbedTextOutW","TabbedTextOutW_Forwarder"]}
+{"@id":"__imp_load_BeginLayoutUpdate","symbol_ids":["__imp_load_BeginLayoutUpdate"]}
+{"@id":"__imp_load_DefFrameProcA","symbol_ids":["__imp_load_DefFrameProcA"]}
+{"@id":"__imp_load_GetMenuItemInfoA","symbol_ids":["__imp_load_GetMenuItemInfoA"]}
+{"@id":"__imp_load_SetClipboardViewer","symbol_ids":["__imp_load_SetClipboardViewer"]}
+{"@id":"__raise_securityfailure","symbol_ids":["__raise_securityfailure"]}

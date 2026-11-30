@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":10896,"/size":84,"@id":"IsActivateKeyboardLayoutPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21568,"/size":84,"@id":"IsDefRawInputProcPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100176,"/size":96,"@id":"PackTouchHitTestingProximityEvaluation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73984,"/size":96,"@id":"RegisterRawInputDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88624,"/size":96,"@id":"SetParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90096,"/size":80,"@id":"ShowWindowAsync"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30577,"/size":18,"@id":"__imp_load_CloseWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26908,"/size":18,"@id":"__imp_load_ShowWindow"}

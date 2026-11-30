@@ -1,0 +1,11 @@
+{"/rva":59552,"/size":0,"/vaddr":6442510496,"@id":"AddClipboardFormatListener"}
+{"/rva":76496,"/size":128,"/vaddr":6442527440,"@id":"ChangeDisplaySettingsExA_Forwarder"}
+{"/rva":62928,"/size":0,"/vaddr":6442513872,"@id":"GetScrollInfo"}
+{"/rva":18904,"/size":0,"/vaddr":6442469848,"@id":"IsRegisterMessagePumpHookPresent"}
+{"/rva":66848,"/size":80,"/vaddr":6442517792,"@id":"WaitForInputIdle_Forwarder"}
+{"/rva":135984,"/size":0,"/vaddr":6442586928,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_rim_l1_2_0_dll"}
+{"/rva":207824,"/size":0,"/vaddr":6442658768,"@id":"__imp_HidePointerContactVisualization"}
+{"/rva":210336,"/size":0,"/vaddr":6442661280,"@id":"__imp_SetClassWord"}
+{"/rva":13991,"/size":18,"/vaddr":6442464935,"@id":"__imp_load_LoadMenuW"}
+{"/rva":121168,"/size":0,"/vaddr":6442572112,"@id":"__sz_ext_ms_win_ntuser_dialogbox_l1_1_0_dll"}
+{"/rva":160528,"/size":0,"/vaddr":6442611472,"@id":"ext-ms-win-ntuser-windowclass-l1-1-1_NULL_THUNK_DATA_DLB"}

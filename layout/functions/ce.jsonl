@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":94656,"/size":80,"@id":"CloseDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73424,"/size":96,"@id":"DragDetect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43440,"/size":96,"@id":"EndPaint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42304,"/size":128,"@id":"MessageBoxW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36912,"/size":96,"@id":"OemToCharW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20501,"/size":18,"@id":"__imp_load_CancelShutdown"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17541,"/size":18,"@id":"__imp_load_IsTouchWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17307,"/size":18,"@id":"__imp_load_PrivateExtractIconsW"}

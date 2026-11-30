@@ -1,0 +1,16 @@
+{"/rva":48960,"/size":0,"/vaddr":6442499904,"@id":"GetKeyNameTextW"}
+{"/rva":83984,"/size":0,"/vaddr":6442534928,"@id":"GetProcessDefaultLayout"}
+{"/rva":44144,"/size":96,"/vaddr":6442495088,"@id":"GetWindowRgn_Forwarder"}
+{"/rva":15636,"/size":0,"/vaddr":6442466580,"@id":"IsEnumClipboardFormatsPresent"}
+{"/rva":28184,"/size":0,"/vaddr":6442479128,"@id":"IsGetClassWordPresent"}
+{"/rva":6508,"/size":0,"/vaddr":6442457452,"@id":"IsGetDlgItemPresent"}
+{"/rva":34212,"/size":0,"/vaddr":6442485156,"@id":"IsInitializeInputDeviceInjectionPresent"}
+{"/rva":33832,"/size":0,"/vaddr":6442484776,"@id":"IsPackTouchHitTestingProximityEvaluationPresent"}
+{"/rva":89152,"/size":128,"/vaddr":6442540096,"@id":"SetWindowArrangement_Forwarder"}
+{"/rva":50496,"/size":0,"/vaddr":6442501440,"@id":"ToAsciiEx"}
+{"/rva":190392,"/size":0,"/vaddr":6442641336,"@id":"__hmod__ext_ms_win_ntuser_powermanagement_l1_1_0_dll"}
+{"/rva":207208,"/size":0,"/vaddr":6442658152,"@id":"__imp_SetClipboardData"}
+{"/rva":205968,"/size":0,"/vaddr":6442656912,"@id":"__imp_VkKeyScanW"}
+{"/rva":17343,"/size":18,"/vaddr":6442468287,"@id":"__imp_load_MessageBeep"}
+{"/rva":34764,"/size":18,"/vaddr":6442485708,"@id":"__imp_load_RIMRegisterForInput"}
+{"/rva":25701,"/size":0,"/vaddr":6442476645,"@id":"__tailMerge_ext_ms_win_ntuser_window_l1_1_3_dll"}

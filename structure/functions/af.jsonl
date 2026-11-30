@@ -1,0 +1,10 @@
+{"@id":"CheckMenuItem","symbol_ids":["CheckMenuItem","CheckMenuItem_Forwarder"]}
+{"@id":"FrameRect","symbol_ids":["FrameRect","FrameRect_Forwarder"]}
+{"@id":"InSendMessage","symbol_ids":["InSendMessage","InSendMessage_Forwarder"]}
+{"@id":"IsSetDesktopColorTransformPresent","symbol_ids":["IsSetDesktopColorTransformPresent"]}
+{"@id":"__imp_load_DrawEdge","symbol_ids":["__imp_load_DrawEdge"]}
+{"@id":"__imp_load_EnumWindowStationsA","symbol_ids":["__imp_load_EnumWindowStationsA"]}
+{"@id":"__imp_load_GetMenuStringA","symbol_ids":["__imp_load_GetMenuStringA"]}
+{"@id":"__imp_load_GetUserObjectSecurity","symbol_ids":["__imp_load_GetUserObjectSecurity"]}
+{"@id":"__imp_load_RecordShutdownReason","symbol_ids":["__imp_load_RecordShutdownReason"]}
+{"@id":"__imp_load_SetProcessRestrictionExemption","symbol_ids":["__imp_load_SetProcessRestrictionExemption"]}

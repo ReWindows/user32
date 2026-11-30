@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":61296,"/size":80,"@id":"EnableMouseInPointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40224,"/size":96,"@id":"GetComboBoxInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91008,"/size":80,"@id":"WindowFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7724,"/size":18,"@id":"__imp_load_DialogBoxIndirectParamW"}

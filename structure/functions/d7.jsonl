@@ -1,0 +1,4 @@
+{"@id":"?wvsprintfA_worker@@YAHPEADPEBD0@Z","symbol_ids":["?wvsprintfA_worker@@YAHPEADPEBD0@Z"]}
+{"@id":"IsAddClipboardFormatListenerPresent","symbol_ids":["IsAddClipboardFormatListenerPresent","IsChangeClipboardChainPresent","IsEnumClipboardFormatsPresent","IsGetClipboardSequenceNumberPresent","IsGetClipboardViewerPresent","IsGetPriorityClipboardFormatPresent","IsLockWorkStationPresent","IsPrivateExtractIconsWPresent","IsRemoveClipboardFormatListenerPresent","IsSetClipboardViewerPresent"]}
+{"@id":"LoadAcceleratorsW","symbol_ids":["LoadAcceleratorsW","LoadAcceleratorsW_Forwarder"]}
+{"@id":"__imp_load_RegisterWindowMessageW","symbol_ids":["__imp_load_RegisterWindowMessageW"]}

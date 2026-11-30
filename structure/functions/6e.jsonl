@@ -1,0 +1,5 @@
+{"@id":"#ordinal2512","symbol_ids":["#ordinal2512","GetDisplayAutoRotationPreferencesByProcessId_Forwarder"]}
+{"@id":"GetScrollBarInfo","symbol_ids":["GetScrollBarInfo","GetScrollBarInfo_Forwarder"]}
+{"@id":"GetWindowRgn","symbol_ids":["GetWindowRgn","GetWindowRgn_Forwarder"]}
+{"@id":"__imp_load_RegisterClassW","symbol_ids":["__imp_load_RegisterClassW"]}
+{"@id":"__imp_load_SetWindowArrangement","symbol_ids":["__imp_load_SetWindowArrangement"]}

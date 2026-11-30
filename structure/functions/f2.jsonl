@@ -1,0 +1,7 @@
+{"@id":"EqualRect","symbol_ids":["EqualRect","EqualRect_Forwarder"]}
+{"@id":"LoadImageA","symbol_ids":["LoadImageA","LoadImageA_Forwarder"]}
+{"@id":"TranslateAcceleratorW","symbol_ids":["TranslateAcceleratorW","TranslateAcceleratorW_Forwarder"]}
+{"@id":"UnloadKeyboardLayout","symbol_ids":["UnloadKeyboardLayout","UnloadKeyboardLayout_Forwarder"]}
+{"@id":"__imp_load_GetGUIThreadInfo","symbol_ids":["__imp_load_GetGUIThreadInfo"]}
+{"@id":"__imp_load_IsDialogMessageA","symbol_ids":["__imp_load_IsDialogMessageA"]}
+{"@id":"__imp_load_WinHelpW","symbol_ids":["__imp_load_WinHelpW"]}

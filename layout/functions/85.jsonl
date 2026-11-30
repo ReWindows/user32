@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":83728,"/size":128,"@id":"GetLayeredWindowAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27178,"/size":18,"@id":"__imp_load_CreateWindowExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13577,"/size":18,"@id":"__imp_load_DestroyMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13523,"/size":18,"@id":"__imp_load_EndMenu"}

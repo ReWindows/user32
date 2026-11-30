@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":59728,"/size":96,"@id":"ChangeClipboardChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37104,"/size":160,"@id":"DdeClientTransaction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98752,"/size":112,"@id":"GetPointerDeviceRects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92336,"/size":80,"@id":"GetWindowLongPtrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86640,"/size":96,"@id":"LogicalToPhysicalPointForPerMonitorDPI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13973,"/size":18,"@id":"__imp_load_CheckMenuRadioItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7742,"/size":18,"@id":"__imp_load_MessageBoxIndirectW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35410,"/size":18,"@id":"__imp_load_RIMRegisterForInputEx"}

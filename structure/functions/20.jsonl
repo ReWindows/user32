@@ -1,0 +1,5 @@
+{"@id":"ChangeDisplaySettingsW","symbol_ids":["ChangeDisplaySettingsW","ChangeDisplaySettingsW_Forwarder"]}
+{"@id":"SetWindowRgn","symbol_ids":["SetWindowRgn","SetWindowRgn_Forwarder"]}
+{"@id":"ShowScrollBar","symbol_ids":["ShowScrollBar","ShowScrollBar_Forwarder"]}
+{"@id":"__imp_load_RemoveInjectionDevice","symbol_ids":["__imp_load_RemoveInjectionDevice"]}
+{"@id":"__imp_load_SetWinEventHook","symbol_ids":["__imp_load_SetWinEventHook"]}

@@ -1,0 +1,8 @@
+{"@id":"#ordinal2513","symbol_ids":["#ordinal2513","SetActiveProcessForMonitor_Forwarder"]}
+{"@id":"GetDisplayConfigBufferSizes","symbol_ids":["GetDisplayConfigBufferSizes","GetDisplayConfigBufferSizes_Forwarder"]}
+{"@id":"HungWindowFromGhostWindow","symbol_ids":["HungWindowFromGhostWindow","HungWindowFromGhostWindow_Forwarder"]}
+{"@id":"IsThreadDesktopComposited","symbol_ids":["IsThreadDesktopComposited","IsThreadDesktopComposited_Forwarder"]}
+{"@id":"SetWindowsHookExA","symbol_ids":["SetWindowsHookExA","SetWindowsHookExA_Forwarder"]}
+{"@id":"SwitchDesktopWithFade","symbol_ids":["SwitchDesktopWithFade","SwitchDesktopWithFade_Forwarder"]}
+{"@id":"__imp_load_GetClassLongA","symbol_ids":["__imp_load_GetClassLongA"]}
+{"@id":"__imp_load_GetPriorityClipboardFormat","symbol_ids":["__imp_load_GetPriorityClipboardFormat"]}

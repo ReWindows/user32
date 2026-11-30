@@ -1,0 +1,9 @@
+{"@id":"CreateCaret","symbol_ids":["CreateCaret","CreateCaret_Forwarder"]}
+{"@id":"DrawStateA","symbol_ids":["DrawStateA","DrawStateA_Forwarder"]}
+{"@id":"GetMenuItemRect","symbol_ids":["GetMenuItemRect","GetMenuItemRect_Forwarder"]}
+{"@id":"IsEnumDisplaySettingsAPresent","symbol_ids":["IsEnumDisplaySettingsAPresent","IsEnumDisplaySettingsWPresent","IsGetSystemMetricsPresent","IsSystemParametersInfoAPresent","IsSystemParametersInfoWPresent"]}
+{"@id":"SetDlgItemTextW","symbol_ids":["SetDlgItemTextW","SetDlgItemTextW_Forwarder"]}
+{"@id":"UnhookWinEvent","symbol_ids":["UnhookWinEvent","UnhookWinEvent_Forwarder"]}
+{"@id":"UnregisterPowerSettingNotification","symbol_ids":["UnregisterPowerSettingNotification","UnregisterPowerSettingNotification_Forwarder"]}
+{"@id":"__imp_load_ChangeDisplaySettingsExW","symbol_ids":["__imp_load_ChangeDisplaySettingsExW"]}
+{"@id":"_guard_check_icall_nop","symbol_ids":["_guard_check_icall_nop"]}

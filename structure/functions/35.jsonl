@@ -1,0 +1,4 @@
+{"@id":"IsCopyRectPresent","symbol_ids":["IsCopyRectPresent","IsEqualRectPresent","IsInflateRectPresent","IsIntersectRectPresent","IsIsRectEmptyPresent","IsOffsetRectPresent","IsPtInRectPresent","IsSetRectEmptyPresent","IsSetRectPresent","IsSubtractRectPresent","IsUnionRectPresent"]}
+{"@id":"RIMOnAsyncPnpWorkNotification","symbol_ids":["RIMOnAsyncPnpWorkNotification","RIMOnAsyncPnpWorkNotification_Forwarder"]}
+{"@id":"__imp_load_GetDC","symbol_ids":["__imp_load_GetDC"]}
+{"@id":"__imp_load_GetPropA","symbol_ids":["__imp_load_GetPropA"]}

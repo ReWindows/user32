@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":37984,"/size":128,"@id":"CreateDialogIndirectParamW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85232,"/size":96,"@id":"GetWindowThreadProcessId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87600,"/size":80,"@id":"RemovePropA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93728,"/size":96,"@id":"SetWindowLongPtrW"}

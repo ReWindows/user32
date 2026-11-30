@@ -1,0 +1,4 @@
+{"@id":"OemToCharBuffW","symbol_ids":["OemToCharBuffW","OemToCharBuffW_Forwarder"]}
+{"@id":"ToUnicodeEx","symbol_ids":["ToUnicodeEx","ToUnicodeEx_Forwarder"]}
+{"@id":"__imp_load_CheckDlgButton","symbol_ids":["__imp_load_CheckDlgButton"]}
+{"@id":"__imp_load_GetClassInfoExA","symbol_ids":["__imp_load_GetClassInfoExA"]}

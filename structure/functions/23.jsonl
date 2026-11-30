@@ -1,0 +1,6 @@
+{"@id":"GetSubMenu","symbol_ids":["GetSubMenu","GetSubMenu_Forwarder"]}
+{"@id":"LoadMenuIndirectA","symbol_ids":["LoadMenuIndirectA","LoadMenuIndirectA_Forwarder"]}
+{"@id":"OpenDesktopA","symbol_ids":["OpenDesktopA","OpenDesktopA_Forwarder"]}
+{"@id":"__imp_load_GetWindowThreadProcessId","symbol_ids":["__imp_load_GetWindowThreadProcessId"]}
+{"@id":"__imp_load_MessageBoxExA","symbol_ids":["__imp_load_MessageBoxExA"]}
+{"@id":"__imp_load_UnregisterSuspendResumeNotification","symbol_ids":["__imp_load_UnregisterSuspendResumeNotification"]}

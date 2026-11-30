@@ -1,0 +1,16 @@
+{"/rva":91776,"/size":80,"/vaddr":6442542720,"@id":"GetClassLongW_Forwarder"}
+{"/rva":40992,"/size":112,"/vaddr":6442491936,"@id":"GetNextDlgTabItem_Forwarder"}
+{"/rva":179152,"/size":0,"/vaddr":6442630096,"@id":"IsCharAlphaA"}
+{"/rva":5652,"/size":0,"/vaddr":6442456596,"@id":"IsCreateCaretPresent"}
+{"/rva":55296,"/size":0,"/vaddr":6442506240,"@id":"RemoveMenu"}
+{"/rva":76080,"/size":80,"/vaddr":6442527024,"@id":"UnhookWinEvent_Forwarder"}
+{"/rva":210232,"/size":0,"/vaddr":6442661176,"@id":"__imp_GetClassNameA"}
+{"/rva":208656,"/size":0,"/vaddr":6442659600,"@id":"__imp_GetDisplayAutoRotationPreferencesByProcessId"}
+{"/rva":206280,"/size":0,"/vaddr":6442657224,"@id":"__imp_GetMenuItemInfoA"}
+{"/rva":210904,"/size":0,"/vaddr":6442661848,"@id":"__imp_GetUserObjectSecurity"}
+{"/rva":10581,"/size":19,"/vaddr":6442461525,"@id":"__imp_load_CopyAcceleratorTableA"}
+{"/rva":27106,"/size":18,"/vaddr":6442478050,"@id":"__imp_load_RemovePropW"}
+{"/rva":28883,"/size":18,"/vaddr":6442479827,"@id":"__imp_load_SetClassLongPtrA"}
+{"/rva":122672,"/size":0,"/vaddr":6442573616,"@id":"__sz_ext_ms_win_ntuser_keyboard_l1_3_0_dll"}
+{"/rva":156112,"/size":0,"/vaddr":6442607056,"@id":"ext-ms-win-ntuser-draw-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":206192,"/size":0,"/vaddr":6442657136,"@id":"ext-ms-win-ntuser-keyboard-l1-3-1_NULL_THUNK_DATA_DLA"}

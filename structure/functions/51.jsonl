@@ -1,0 +1,11 @@
+{"@id":"#ordinal2581","symbol_ids":["#ordinal2581","GetWindowTrackInfoAsync_Forwarder"]}
+{"@id":"CharToOemA","symbol_ids":["CharToOemA","CharToOemA_Forwarder"]}
+{"@id":"EnableMenuItem","symbol_ids":["EnableMenuItem","EnableMenuItem_Forwarder"]}
+{"@id":"InjectMouseInput","symbol_ids":["InjectMouseInput","InjectMouseInput_Forwarder"]}
+{"@id":"IntersectRect","symbol_ids":["IntersectRect","IntersectRect_Forwarder"]}
+{"@id":"IsOpenDesktopAPresent","symbol_ids":["IsOpenDesktopAPresent","IsOpenWindowStationAPresent"]}
+{"@id":"__imp_load_DispatchMessageW","symbol_ids":["__imp_load_DispatchMessageW"]}
+{"@id":"__imp_load_GetClipboardSequenceNumber","symbol_ids":["__imp_load_GetClipboardSequenceNumber"]}
+{"@id":"__imp_load_GetProcessWindowStation","symbol_ids":["__imp_load_GetProcessWindowStation"]}
+{"@id":"__imp_load_OpenClipboard","symbol_ids":["__imp_load_OpenClipboard"]}
+{"@id":"__imp_load_VkKeyScanExA","symbol_ids":["__imp_load_VkKeyScanExA"]}

@@ -1,0 +1,5 @@
+{"@id":"IsRIMQueryDevicePathPresent","symbol_ids":["IsRIMQueryDevicePathPresent"]}
+{"@id":"LoadKeyboardLayoutW","symbol_ids":["LoadKeyboardLayoutW","LoadKeyboardLayoutW_Forwarder"]}
+{"@id":"ScrollWindowEx","symbol_ids":["ScrollWindowEx","ScrollWindowEx_Forwarder"]}
+{"@id":"__imp_load_GetWindowInfo","symbol_ids":["__imp_load_GetWindowInfo"]}
+{"@id":"__imp_load_IsWindowUnicode","symbol_ids":["__imp_load_IsWindowUnicode"]}

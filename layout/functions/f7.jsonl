@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":45520,"/size":112,"@id":"ChangeWindowMessageFilterEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98864,"/size":96,"@id":"GetPointerDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43632,"/size":112,"@id":"GetUpdateRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101088,"/size":80,"@id":"InjectKeyboardInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96992,"/size":80,"@id":"SetCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34692,"/size":18,"@id":"__imp_load_InjectMouseInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12551,"/size":21,"@id":"__imp_load_ModifyMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28973,"/size":18,"@id":"__imp_load_SetClassLongW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11576,"/size":139,"@id":"__imp_load_ToAscii"}
