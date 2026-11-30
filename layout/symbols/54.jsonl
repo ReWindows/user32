@@ -19,7 +19,7 @@
 {"/rva":211680,"/size":16,"/vaddr":6442662624,"@id":"ZwUserDestroyInputContext"}
 {"/rva":212464,"/size":16,"/vaddr":6442663408,"@id":"ZwUserGetGestureInfo"}
 {"/rva":202032,"/size":16,"/vaddr":6442652976,"@id":"ZwUserSetMenuDefaultItem"}
-{"/rva":358224,"/size":0,"/vaddr":6442809168,"@id":"__fnPOPTINLPUINT"}
+{"/rva":357936,"/size":0,"/vaddr":6442808880,"@id":"__fnPOPTINLPUINT"}
 {"/rva":568200,"/size":0,"/vaddr":6443019144,"@id":"__imp_RtlDeactivateActivationContextUnsafeFast"}
 {"/rva":663568,"/size":0,"/vaddr":6443114512,"@id":"__security_cookie"}
 {"/rva":579376,"/size":0,"/vaddr":6443030320,"@id":"__sz_api_ms_win_power_setting_l1_1_0_dll"}

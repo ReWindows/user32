@@ -8,6 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":206432,"/size":16,"@id":"NtGdiDdDDISetDisplayPrivateDriverFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215360,"/size":16,"@id":"NtUserSetWindowStationUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201408,"/size":16,"@id":"NtUserTrackMouseEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511760,"/size":12,"@id":"RIMUpdateInputObserverRegistration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511728,"/size":12,"@id":"RIMUpdateInputObserverRegistration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216275,"/size":60,"@id":"_MonitorFromPoint$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197392,"/size":32,"@id":"__imp_load_WinStationGetLoggedOnCount"}

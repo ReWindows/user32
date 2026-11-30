@@ -1,6 +1,6 @@
 {"/rva":211696,"/size":0,"/vaddr":6442662640,"@id":"#ordinal2529"}
 {"/rva":197872,"/size":0,"/vaddr":6442648816,"@id":"#ordinal2559"}
-{"/rva":514208,"/size":496,"/vaddr":6442965152,"@id":"ClRespRequestData"}
+{"/rva":514176,"/size":496,"/vaddr":6442965120,"@id":"ClRespRequestData"}
 {"/rva":389032,"/size":76,"/vaddr":6442839976,"@id":"ECIsDBCSLeadByte"}
 {"/rva":166032,"/size":100,"/vaddr":6442616976,"@id":"GetMenuState"}
 {"/rva":194000,"/size":80,"/vaddr":6442644944,"@id":"GetTaskmanWindow"}

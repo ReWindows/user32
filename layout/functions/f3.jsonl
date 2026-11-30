@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":182276,"/size":88,"@id":"ReadChunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428332,"/size":1124,"@id":"SLKeyDown"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317696,"/size":32,"@id":"SetProcessDefaultLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538224,"/size":112,"@id":"SetWindowTextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538192,"/size":112,"@id":"SetWindowTextA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145184,"/size":128,"@id":"__fnOUTLPCOMBOBOXINFO"}

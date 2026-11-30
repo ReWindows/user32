@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":515128,"/size":588,"@id":"ClSpontAdviseData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515716,"/size":236,"@id":"ClStartAdvise"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515096,"/size":588,"@id":"ClSpontAdviseData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515684,"/size":236,"@id":"ClStartAdvise"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212224,"/size":16,"@id":"GetClipboardAccessToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180272,"/size":16,"@id":"GetRawInputDeviceInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212992,"/size":16,"@id":"GetRawInputDeviceList"}

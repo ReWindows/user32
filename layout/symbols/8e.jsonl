@@ -10,7 +10,7 @@
 {"/rva":201264,"/size":0,"/vaddr":6442652208,"@id":"NtUserEnableMenuItem"}
 {"/rva":200256,"/size":0,"/vaddr":6442651200,"@id":"NtUserGetScrollBarInfo"}
 {"/rva":105472,"/size":748,"/vaddr":6442556416,"@id":"PrivateExtractIconsW"}
-{"/rva":511744,"/size":0,"/vaddr":6442962688,"@id":"RIMDeviceIoControl"}
+{"/rva":511712,"/size":0,"/vaddr":6442962656,"@id":"RIMDeviceIoControl"}
 {"/rva":77480,"/size":152,"/vaddr":6442528424,"@id":"SendMessageToUI"}
 {"/rva":540672,"/size":304,"/vaddr":6442991616,"@id":"SetClassLongPtrA"}
 {"/rva":318208,"/size":32,"/vaddr":6442769152,"@id":"SwapMouseButton"}

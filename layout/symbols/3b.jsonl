@@ -17,7 +17,7 @@
 {"/rva":198576,"/size":16,"/vaddr":6442649520,"@id":"ZwGdiSetDIBitsToDeviceInternal"}
 {"/rva":213120,"/size":16,"/vaddr":6442664064,"@id":"ZwUserGetWindowBand"}
 {"/rva":567728,"/size":0,"/vaddr":6443018672,"@id":"__imp_RtlImageNtHeader"}
-{"/rva":505712,"/size":80,"/vaddr":6442956656,"@id":"fnGESTURE"}
-{"/rva":506400,"/size":160,"/vaddr":6442957344,"@id":"fnINSIZECLIPBRD"}
+{"/rva":505680,"/size":80,"/vaddr":6442956624,"@id":"fnGESTURE"}
+{"/rva":506368,"/size":160,"/vaddr":6442957312,"@id":"fnINSIZECLIPBRD"}
 {"/rva":471060,"/size":276,"/vaddr":6442922004,"@id":"xxxDestroyLBox"}
 {"/rva":712744,"/size":0,"/vaddr":6443163688,"@id":"WINSTA_NULL_THUNK_DATA_DLA"}

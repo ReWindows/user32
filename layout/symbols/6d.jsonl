@@ -2,7 +2,7 @@
 {"/rva":575024,"/size":0,"/vaddr":6443025968,"@id":"??_C@_0BF@LPPABCL@ImmSendIMEMessageExW?$AA@"}
 {"/rva":586312,"/size":0,"/vaddr":6443037256,"@id":"??_C@_0BG@DLJOKLOE@MirrorDrvLoadedNotify?$AA@"}
 {"/rva":578392,"/size":0,"/vaddr":6443029336,"@id":"??_C@_1O@KDKHOMIO@?$AA?$CF?$AA8?$AA?4?$AA8?$AAl?$AAx?$AA?$AA@"}
-{"/rva":538704,"/size":0,"/vaddr":6442989648,"@id":"CallMsgFilter"}
+{"/rva":538672,"/size":0,"/vaddr":6442989616,"@id":"CallMsgFilter"}
 {"/rva":136960,"/size":48,"/vaddr":6442587904,"@id":"GetClassInfoA"}
 {"/rva":315584,"/size":16,"/vaddr":6442766528,"@id":"GetUnpredictedMessagePos"}
 {"/rva":213680,"/size":0,"/vaddr":6442664624,"@id":"IsWindowBroadcastingDpiToChildren"}

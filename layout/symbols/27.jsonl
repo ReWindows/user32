@@ -1,7 +1,7 @@
 {"/rva":295528,"/size":620,"/vaddr":6442746472,"@id":"CliSaveImeHotKey"}
 {"/rva":156048,"/size":160,"/vaddr":6442606992,"@id":"CreateWindowInBandEx"}
 {"/rva":389108,"/size":144,"/vaddr":6442840052,"@id":"ECLock"}
-{"/rva":529352,"/size":88,"/vaddr":6442980296,"@id":"FChildVisible"}
+{"/rva":529320,"/size":88,"/vaddr":6442980264,"@id":"FChildVisible"}
 {"/rva":141812,"/size":716,"/vaddr":6442592756,"@id":"MixRGB"}
 {"/rva":203488,"/size":0,"/vaddr":6442654432,"@id":"NtDCompositionTelemetrySetApplicationId"}
 {"/rva":203664,"/size":0,"/vaddr":6442654608,"@id":"NtGdiAddFontResourceW"}

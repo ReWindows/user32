@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":203760,"/size":16,"@id":"NtGdiBRUSHOBJ_DeleteRbrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214032,"/size":16,"@id":"NtUserPhysicalToLogicalPoint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201248,"/size":16,"@id":"NtUserSetClipboardData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507008,"/size":128,"@id":"OemKeyScan"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506976,"/size":128,"@id":"OemKeyScan"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150064,"/size":112,"@id":"OpenDesktopA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45952,"/size":72,"@id":"RtlInitLargeUnicodeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193408,"/size":72,"@id":"__ClientGetCharsetInfo"}

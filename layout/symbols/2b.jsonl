@@ -17,5 +17,5 @@
 {"/rva":567840,"/size":0,"/vaddr":6443018784,"@id":"__imp_CsrFreeCaptureBuffer"}
 {"/rva":566720,"/size":0,"/vaddr":6443017664,"@id":"__imp_GetModuleFileNameW"}
 {"/rva":566280,"/size":0,"/vaddr":6443017224,"@id":"__imp_GlobalAddAtomA"}
-{"/rva":538528,"/size":176,"/vaddr":6442989472,"@id":"fnHkINLPCWPSTRUCTA"}
+{"/rva":538496,"/size":176,"/vaddr":6442989440,"@id":"fnHkINLPCWPSTRUCTA"}
 {"/rva":669152,"/size":0,"/vaddr":6443120096,"@id":"gpICSProc"}

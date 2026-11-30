@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":369776,"/size":80,"@id":"DefDlgProcA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539024,"/size":272,"@id":"DrawCaptionTempA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538992,"/size":272,"@id":"DrawCaptionTempA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173500,"/size":140,"@id":"MDICheckCascadeRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206256,"/size":16,"@id":"NtGdiDdDDIReclaimAllocations2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208688,"/size":16,"@id":"NtGdiFullscreenControl"}

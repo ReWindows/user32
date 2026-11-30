@@ -3,10 +3,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":127872,"/size":128,"@id":"DispatchHookW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":549964,"/size":352,"@id":"DrawGrip"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134464,"/size":32,"@id":"EnumDisplaySettingsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508300,"/size":92,"@id":"FScrollEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508268,"/size":92,"@id":"FScrollEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26444,"/size":144,"@id":"GetIcoCurWidth"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73456,"/size":1168,"@id":"GetWindowInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537472,"/size":80,"@id":"GetWindowTextLengthA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537440,"/size":80,"@id":"GetWindowTextLengthA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148516,"/size":332,"@id":"InternalEnumProps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61056,"/size":336,"@id":"MonitorFromWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203616,"/size":16,"@id":"NtGdiAbortDoc"}

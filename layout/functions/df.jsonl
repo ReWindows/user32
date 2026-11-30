@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":535936,"/size":48,"@id":"BroadcastSystemMessageExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535904,"/size":48,"@id":"BroadcastSystemMessageExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443312,"/size":144,"@id":"ComboListBoxWndProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537120,"/size":288,"@id":"GetRawInputDeviceInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537088,"/size":288,"@id":"GetRawInputDeviceInfoA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":551680,"/size":64,"@id":"InvertRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185364,"/size":224,"@id":"LoadPreloadKeyboardLayouts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204640,"/size":16,"@id":"NtGdiDdDDICheckMonitorPowerState"}

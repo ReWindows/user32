@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":358976,"/size":80,"@id":"CancelShutdown"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480160,"/size":48,"@id":"CascadeWindows"}
 {"/cfg_edges":[],"/instructions":[],"/rva":387256,"/size":100,"@id":"ECInOutReconversionMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536832,"/size":64,"@id":"GetClassLongA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536800,"/size":64,"@id":"GetClassLongA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":557400,"/size":136,"@id":"GetContextHelpId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175584,"/size":64,"@id":"GetDlgItemTextW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212560,"/size":16,"@id":"GetInternalWindowPos"}

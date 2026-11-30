@@ -7,6 +7,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":197968,"/size":16,"@id":"NtUserGetKeyState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215648,"/size":16,"@id":"NtUserUnregisterUserApiHook"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198272,"/size":16,"@id":"NtUserValidateTimerCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507296,"/size":80,"@id":"OemToCharBuffW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507264,"/size":80,"@id":"OemToCharBuffW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323984,"/size":32,"@id":"SetManipulationInputTarget"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155840,"/size":80,"@id":"ToUnicodeEx"}

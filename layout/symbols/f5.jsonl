@@ -4,10 +4,10 @@
 {"/rva":127872,"/size":128,"/vaddr":6442578816,"@id":"DispatchHookW"}
 {"/rva":549964,"/size":352,"/vaddr":6443000908,"@id":"DrawGrip"}
 {"/rva":134464,"/size":32,"/vaddr":6442585408,"@id":"EnumDisplaySettingsW"}
-{"/rva":508300,"/size":92,"/vaddr":6442959244,"@id":"FScrollEnabled"}
+{"/rva":508268,"/size":92,"/vaddr":6442959212,"@id":"FScrollEnabled"}
 {"/rva":26444,"/size":144,"/vaddr":6442477388,"@id":"GetIcoCurWidth"}
 {"/rva":73456,"/size":1168,"/vaddr":6442524400,"@id":"GetWindowInfo"}
-{"/rva":537472,"/size":80,"/vaddr":6442988416,"@id":"GetWindowTextLengthA"}
+{"/rva":537440,"/size":80,"/vaddr":6442988384,"@id":"GetWindowTextLengthA"}
 {"/rva":148516,"/size":332,"/vaddr":6442599460,"@id":"InternalEnumProps"}
 {"/rva":61056,"/size":336,"/vaddr":6442512000,"@id":"MonitorFromWindow"}
 {"/rva":203616,"/size":0,"/vaddr":6442654560,"@id":"NtGdiAbortDoc"}

@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":202784,"/size":16,"@id":"NtDCompositionDestroyChannel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198608,"/size":16,"@id":"NtGdiGetRandomRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200336,"/size":16,"@id":"NtUserThunkedMenuItemInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511184,"/size":16,"@id":"ReasonCodeNeedsBugID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511152,"/size":16,"@id":"ReasonCodeNeedsBugID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52528,"/size":560,"@id":"RegisterDefaultClass"}
 {"/cfg_edges":[],"/instructions":[],"/rva":371328,"/size":428,"@id":"RepositionDescendants"}

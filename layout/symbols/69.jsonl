@@ -1,7 +1,7 @@
-{"/rva":516416,"/size":236,"/vaddr":6442967360,"@id":"ClStartUnadvise"}
+{"/rva":516384,"/size":236,"/vaddr":6442967328,"@id":"ClStartUnadvise"}
 {"/rva":374152,"/size":528,"/vaddr":6442825096,"@id":"ECCalcMarginForDBCSFont"}
 {"/rva":436544,"/size":528,"/vaddr":6442887488,"@id":"ExtractIconFromBMP"}
-{"/rva":535112,"/size":76,"/vaddr":6442986056,"@id":"GetConvContext"}
+{"/rva":535080,"/size":76,"/vaddr":6442986024,"@id":"GetConvContext"}
 {"/rva":212432,"/size":0,"/vaddr":6442663376,"@id":"GetGestureConfig"}
 {"/rva":213744,"/size":0,"/vaddr":6442664688,"@id":"LockWindowStation"}
 {"/rva":203008,"/size":0,"/vaddr":6442653952,"@id":"NtDCompositionOpenSharedResource"}

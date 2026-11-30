@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":215472,"/size":16,"@id":"NtUserSoundSentry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183496,"/size":56,"@id":"ReadFilePtr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148960,"/size":44,"@id":"RealGetQueueStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504736,"/size":160,"@id":"_CreateWindowEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504704,"/size":160,"@id":"_CreateWindowEx"}

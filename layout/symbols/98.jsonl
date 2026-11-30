@@ -7,7 +7,7 @@
 {"/rva":200240,"/size":0,"/vaddr":6442651184,"@id":"NtUserGetDCEx"}
 {"/rva":197904,"/size":0,"/vaddr":6442648848,"@id":"NtUserSetSensorPresence"}
 {"/rva":215328,"/size":0,"/vaddr":6442666272,"@id":"NtUserSetWindowRgnEx"}
-{"/rva":509120,"/size":1136,"/vaddr":6442960064,"@id":"ReaderWndProc"}
+{"/rva":509088,"/size":1136,"/vaddr":6442960032,"@id":"ReaderWndProc"}
 {"/rva":214416,"/size":0,"/vaddr":6442665360,"@id":"RegisterTouchHitTestingWindow"}
 {"/rva":215600,"/size":0,"/vaddr":6442666544,"@id":"UnlockWindowStation"}
 {"/rva":203888,"/size":16,"/vaddr":6442654832,"@id":"ZwGdiCLIPOBJ_ppoGetPath"}

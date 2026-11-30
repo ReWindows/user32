@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":513248,"/size":384,"@id":"ClRespAdviseAck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513216,"/size":384,"@id":"ClRespAdviseAck"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369328,"/size":116,"@id":"GetCharsetEnumProc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60320,"/size":336,"@id":"GetClassLongW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212416,"/size":16,"@id":"GetDpiMetrics"}
@@ -10,5 +10,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":210512,"/size":16,"@id":"NtGdiUnloadPrinterDriver"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211040,"/size":16,"@id":"NtTokenManagerConfirmOutstandingAnalogToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215824,"/size":16,"@id":"NtUserWaitForInputIdle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511744,"/size":16,"@id":"RIMAreSiblingDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511712,"/size":16,"@id":"RIMAreSiblingDevices"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48124,"/size":820,"@id":"VerNtUserCreateWindowEx"}

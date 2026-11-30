@@ -1,5 +1,5 @@
 {"/rva":213280,"/size":0,"/vaddr":6442664224,"@id":"#ordinal2539"}
-{"/rva":538704,"/size":272,"/vaddr":6442989648,"@id":"CallMsgFilterA"}
+{"/rva":538672,"/size":272,"/vaddr":6442989616,"@id":"CallMsgFilterA"}
 {"/rva":212128,"/size":0,"/vaddr":6442663072,"@id":"FrostCrashedWindow"}
 {"/rva":544480,"/size":16,"/vaddr":6442995424,"@id":"IsCharAlphaWStub"}
 {"/rva":544496,"/size":16,"/vaddr":6442995440,"@id":"IsCharLowerAStub"}
@@ -10,7 +10,7 @@
 {"/rva":211760,"/size":0,"/vaddr":6442662704,"@id":"NtUserDisplayConfigGetDeviceInfo"}
 {"/rva":213184,"/size":0,"/vaddr":6442664128,"@id":"NtUserGetWindowFeedbackSetting"}
 {"/rva":215424,"/size":0,"/vaddr":6442666368,"@id":"NtUserShutdownReasonDestroy"}
-{"/rva":508912,"/size":144,"/vaddr":6442959856,"@id":"ReaderProcInternal"}
+{"/rva":508880,"/size":144,"/vaddr":6442959824,"@id":"ReaderProcInternal"}
 {"/rva":214368,"/size":0,"/vaddr":6442665312,"@id":"RegisterSessionPort"}
 {"/rva":202784,"/size":16,"/vaddr":6442653728,"@id":"ZwDCompositionDestroyChannel"}
 {"/rva":203248,"/size":16,"/vaddr":6442654192,"@id":"ZwDCompositionSetResourceBufferProperty"}

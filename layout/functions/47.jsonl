@@ -5,5 +5,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":214048,"/size":16,"@id":"NtUserPrintWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202016,"/size":16,"@id":"NtUserSetWindowsHookAW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317520,"/size":96,"@id":"ScrollWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538112,"/size":112,"@id":"SetMenuItemInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538080,"/size":112,"@id":"SetMenuItemInfoA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":304660,"/size":248,"@id":"xxxBNInitDC"}

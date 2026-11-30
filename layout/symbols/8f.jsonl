@@ -3,11 +3,11 @@
 {"/rva":545168,"/size":388,"/vaddr":6442996112,"@id":"AlignRects"}
 {"/rva":159600,"/size":140,"/vaddr":6442610544,"@id":"CreateDesktopExW"}
 {"/rva":119604,"/size":76,"/vaddr":6442570548,"@id":"DT_GetLongChar"}
-{"/rva":534448,"/size":528,"/vaddr":6442985392,"@id":"DdeQueryConvInfo"}
+{"/rva":534416,"/size":528,"/vaddr":6442985360,"@id":"DdeQueryConvInfo"}
 {"/rva":77632,"/size":200,"/vaddr":6442528576,"@id":"DefWindowProcA"}
 {"/rva":380644,"/size":880,"/vaddr":6442831588,"@id":"ECSize"}
 {"/rva":150816,"/size":240,"/vaddr":6442601760,"@id":"GetIconInfoExW"}
-{"/rva":537680,"/size":112,"/vaddr":6442988624,"@id":"InsertMenuItemA"}
+{"/rva":537648,"/size":112,"/vaddr":6442988592,"@id":"InsertMenuItemA"}
 {"/rva":203984,"/size":0,"/vaddr":6442654928,"@id":"NtGdiColorCorrectPalette"}
 {"/rva":213168,"/size":0,"/vaddr":6442664112,"@id":"NtUserGetWindowDisplayAffinity"}
 {"/rva":213968,"/size":0,"/vaddr":6442664912,"@id":"NtUserOpenInputDesktop"}

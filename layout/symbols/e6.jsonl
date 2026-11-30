@@ -3,8 +3,8 @@
 {"/rva":213792,"/size":0,"/vaddr":6442664736,"@id":"LogicalToPhysicalPoint"}
 {"/rva":200176,"/size":0,"/vaddr":6442651120,"@id":"NtGdiUnrealizeObject"}
 {"/rva":201648,"/size":0,"/vaddr":6442652592,"@id":"NtUserRealInternalGetMessage"}
-{"/rva":511744,"/size":0,"/vaddr":6442962688,"@id":"RIMGetDevicePreparsedData"}
-{"/rva":511744,"/size":0,"/vaddr":6442962688,"@id":"RIMRegisterForInput"}
+{"/rva":511712,"/size":0,"/vaddr":6442962656,"@id":"RIMGetDevicePreparsedData"}
+{"/rva":511712,"/size":0,"/vaddr":6442962656,"@id":"RIMRegisterForInput"}
 {"/rva":155296,"/size":96,"/vaddr":6442606240,"@id":"RegisterDeviceNotificationWorker"}
 {"/rva":212960,"/size":16,"/vaddr":6442663904,"@id":"ZwUserGetRawInputData"}
 {"/rva":38272,"/size":2080,"/vaddr":6442489216,"@id":"_InitializeImmEntryTable"}

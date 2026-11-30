@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":516416,"/size":236,"@id":"ClStartUnadvise"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516384,"/size":236,"@id":"ClStartUnadvise"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374152,"/size":528,"@id":"ECCalcMarginForDBCSFont"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436544,"/size":528,"@id":"ExtractIconFromBMP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":535112,"/size":76,"@id":"GetConvContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535080,"/size":76,"@id":"GetConvContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212432,"/size":16,"@id":"GetGestureConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213744,"/size":16,"@id":"LockWindowStation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203008,"/size":16,"@id":"NtDCompositionOpenSharedResource"}

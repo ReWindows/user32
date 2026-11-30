@@ -1,6 +1,6 @@
 {"/rva":585464,"/size":0,"/vaddr":6443036408,"@id":"??_C@_1BG@OGMEHFKK@?$AAk?$AAb?$AAd?$AAk?$AAo?$AAr?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
 {"/rva":77888,"/size":176,"/vaddr":6442528832,"@id":"CallMsgFilterW"}
-{"/rva":506800,"/size":96,"/vaddr":6442957744,"@id":"CharToOemBuffW"}
+{"/rva":506768,"/size":96,"/vaddr":6442957712,"@id":"CharToOemBuffW"}
 {"/rva":550620,"/size":264,"/vaddr":6443001564,"@id":"DrawMenuMark"}
 {"/rva":212832,"/size":0,"/vaddr":6442663776,"@id":"GetPointerInputTransform"}
 {"/rva":109024,"/size":64,"/vaddr":6442559968,"@id":"GetSysColor"}
@@ -15,7 +15,7 @@
 {"/rva":208304,"/size":0,"/vaddr":6442659248,"@id":"NtGdiEngPlgBlt"}
 {"/rva":209056,"/size":0,"/vaddr":6442660000,"@id":"NtGdiGetGlyphIndicesW"}
 {"/rva":201184,"/size":0,"/vaddr":6442652128,"@id":"NtUserValidateRect"}
-{"/rva":517312,"/size":80,"/vaddr":6442968256,"@id":"SpontaneousClientMessage"}
+{"/rva":517280,"/size":80,"/vaddr":6442968224,"@id":"SpontaneousClientMessage"}
 {"/rva":541232,"/size":176,"/vaddr":6442992176,"@id":"VkKeyScanExA"}
 {"/rva":205088,"/size":16,"/vaddr":6442656032,"@id":"ZwGdiDdDDIDestroyPagingQueue"}
 {"/rva":355120,"/size":160,"/vaddr":6442806064,"@id":"__ClientRimDevCallback"}

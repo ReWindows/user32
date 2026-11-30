@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":101632,"/size":96,"@id":"OpenWindowStationA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154372,"/size":316,"@id":"ProcessRegistrationMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197472,"/size":22,"@id":"RIMFreeInputBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511200,"/size":16,"@id":"ReasonCodeNeedsComment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511168,"/size":16,"@id":"ReasonCodeNeedsComment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4720,"/size":80,"@id":"StaticWndProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358224,"/size":128,"@id":"__fnINLPHELPINFOSTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357936,"/size":128,"@id":"__fnINLPHELPINFOSTRUCT"}

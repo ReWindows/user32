@@ -15,7 +15,7 @@
 {"/rva":148960,"/size":44,"/vaddr":6442599904,"@id":"RealGetQueueStatus"}
 {"/rva":199104,"/size":16,"/vaddr":6442650048,"@id":"ZwUserEnumDisplayMonitors"}
 {"/rva":215696,"/size":16,"/vaddr":6442666640,"@id":"ZwUserUpdateInstance"}
-{"/rva":504736,"/size":160,"/vaddr":6442955680,"@id":"_CreateWindowEx"}
+{"/rva":504704,"/size":160,"/vaddr":6442955648,"@id":"_CreateWindowEx"}
 {"/rva":567992,"/size":0,"/vaddr":6443018936,"@id":"__imp_RtlResetNtUserPfn"}
 {"/rva":568320,"/size":0,"/vaddr":6443019264,"@id":"__imp_swprintf_s"}
 {"/rva":216064,"/size":0,"/vaddr":6442667008,"@id":"dummyIMPGetIMEW"}

@@ -13,6 +13,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":202208,"/size":16,"@id":"NtUserDdeInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211712,"/size":16,"@id":"NtUserDisableProcessWindowFiltering"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214144,"/size":16,"@id":"NtUserQueryInputContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511728,"/size":16,"@id":"RIMRemoveInputObserver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511696,"/size":16,"@id":"RIMRemoveInputObserver"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160944,"/size":128,"@id":"__fnOUTLPTITLEBARINFOEX"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462608,"/size":352,"@id":"xxxLBoxCtlScroll"}

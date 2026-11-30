@@ -2,7 +2,7 @@
 {"/rva":573608,"/size":0,"/vaddr":6443024552,"@id":"??_C@_1BA@HKANFHOJ@?$AAt?$AAr?$AAu?$AAe?$AA?1?$AAp?$AAm?$AA?$AA@"}
 {"/rva":158640,"/size":256,"/vaddr":6442609584,"@id":"CallWindowServiceCallback"}
 {"/rva":544400,"/size":16,"/vaddr":6442995344,"@id":"CharNextExAStub"}
-{"/rva":516120,"/size":148,"/vaddr":6442967064,"@id":"ClStartPoke"}
+{"/rva":516088,"/size":148,"/vaddr":6442967032,"@id":"ClStartPoke"}
 {"/rva":99872,"/size":120,"/vaddr":6442550816,"@id":"CreateDialogIndirectParamAorW"}
 {"/rva":376576,"/size":432,"/vaddr":6442827520,"@id":"ECImmSetCompositionWindow"}
 {"/rva":366872,"/size":520,"/vaddr":6442817816,"@id":"FixupDdeExecuteIfNecessary"}
@@ -11,11 +11,11 @@
 {"/rva":201472,"/size":0,"/vaddr":6442652416,"@id":"NtUserConsoleControl"}
 {"/rva":197920,"/size":0,"/vaddr":6442648864,"@id":"NtUserGetThreadState"}
 {"/rva":199616,"/size":0,"/vaddr":6442650560,"@id":"NtUserScrollDC"}
-{"/rva":511696,"/size":16,"/vaddr":6442962640,"@id":"RIMGetDevicePreparsedDataLockfree"}
+{"/rva":511664,"/size":16,"/vaddr":6442962608,"@id":"RIMGetDevicePreparsedDataLockfree"}
 {"/rva":180608,"/size":824,"/vaddr":6442631552,"@id":"RecordShutdownReason"}
 {"/rva":425688,"/size":1552,"/vaddr":6442876632,"@id":"SLEditWndProc"}
 {"/procedure_size":49,"/rva":106600,"/size":49,"/vaddr":6442557544,"@id":"StrEqualIW"}
-{"/rva":519540,"/size":540,"/vaddr":6442970484,"@id":"SvSpontUnadvise"}
+{"/rva":519508,"/size":540,"/vaddr":6442970452,"@id":"SvSpontUnadvise"}
 {"/rva":198832,"/size":16,"/vaddr":6442649776,"@id":"ZwGdiSelectFont"}
 {"/rva":147084,"/size":116,"/vaddr":6442598028,"@id":"_SetWindowsHookEx"}
 {"/rva":667576,"/size":0,"/vaddr":6443118520,"@id":"cInstAllocated"}

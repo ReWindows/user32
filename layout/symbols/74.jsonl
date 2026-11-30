@@ -13,7 +13,7 @@
 {"/rva":215088,"/size":16,"/vaddr":6442666032,"@id":"ZwUserSetProcessDpiAwareness"}
 {"/rva":372840,"/size":140,"/vaddr":6442823784,"@id":"_PrevControl"}
 {"/rva":567808,"/size":0,"/vaddr":6443018752,"@id":"__imp_RtlRunEncodeUnicodeString"}
-{"/rva":538336,"/size":192,"/vaddr":6442989280,"@id":"fnHkINLPCWPRETSTRUCTA"}
+{"/rva":538304,"/size":192,"/vaddr":6442989248,"@id":"fnHkINLPCWPRETSTRUCTA"}
 {"/rva":663584,"/size":0,"/vaddr":6443114528,"@id":"gImmApiEntries"}
 {"/rva":578008,"/size":0,"/vaddr":6443028952,"@id":"szRegHKL"}
 {"/rva":450388,"/size":152,"/vaddr":6442901332,"@id":"xxxLBShowHideScrollBars"}

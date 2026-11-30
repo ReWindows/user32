@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":181432,"/size":424,"@id":"CsrTestShutdownPrivilege"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442144,"/size":32,"@id":"DdeCreateStringHandleA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217397,"/size":28,"@id":"EnableScrollBar$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184480,"/size":36,"@id":"GetCursorBitCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184472,"/size":40,"@id":"GetCursorBitCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205568,"/size":16,"@id":"NtGdiDdDDIMapGpuVirtualAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210576,"/size":16,"@id":"NtGdiWidenPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215616,"/size":16,"@id":"NtUserUnregisterHotKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158960,"/size":96,"@id":"SetProcessDPIAware"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37296,"/size":132,"@id":"SetProcessDpiAwarenessInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4800,"/size":924,"@id":"StaticWndProcWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518328,"/size":348,"@id":"SvSpontExecute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518296,"/size":348,"@id":"SvSpontExecute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41824,"/size":56,"@id":"UserClientDllInitialize"}

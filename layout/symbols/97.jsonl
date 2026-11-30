@@ -8,10 +8,10 @@
 {"/rva":155984,"/size":64,"/vaddr":6442606928,"@id":"RtlInitLargeAnsiString"}
 {"/rva":70584,"/size":244,"/vaddr":6442521528,"@id":"ScaleWindowRgn"}
 {"/rva":211744,"/size":0,"/vaddr":6442662688,"@id":"SkipPointerFrameMessages"}
-{"/rva":504704,"/size":32,"/vaddr":6442955648,"@id":"WOWFindWindow"}
+{"/rva":539264,"/size":32,"/vaddr":6442990208,"@id":"WOWFindWindow"}
 {"/rva":208000,"/size":16,"/vaddr":6442658944,"@id":"ZwGdiEngCheckAbort"}
 {"/rva":208144,"/size":16,"/vaddr":6442659088,"@id":"ZwGdiEngDeletePalette"}
-{"/rva":522856,"/size":116,"/vaddr":6442973800,"@id":"_ValidatePointerTargetingInput"}
+{"/rva":522824,"/size":116,"/vaddr":6442973768,"@id":"_ValidatePointerTargetingInput"}
 {"/rva":565696,"/size":0,"/vaddr":6443016640,"@id":"__imp_GdiPrinterThunk"}
 {"/rva":566424,"/size":0,"/vaddr":6443017368,"@id":"__imp_GetLogicalDrives"}
 {"/rva":568152,"/size":0,"/vaddr":6443019096,"@id":"__imp_NtQuerySecurityObject"}
