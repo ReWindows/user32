@@ -1,7 +1,7 @@
-{"/rva":544416,"/size":16,"/vaddr":6442995360,"@id":"CharPrevExAStub"}
+{"/rva":544432,"/size":16,"/vaddr":6442995376,"@id":"CharPrevExAStub"}
 {"/rva":326672,"/size":128,"/vaddr":6442777616,"@id":"CloseTouchInputHandle"}
 {"/rva":138992,"/size":20,"/vaddr":6442589936,"@id":"FindWindowExA"}
-{"/rva":543448,"/size":412,"/vaddr":6442994392,"@id":"ImeRunHelp"}
+{"/rva":543464,"/size":412,"/vaddr":6442994408,"@id":"ImeRunHelp"}
 {"/rva":317056,"/size":32,"/vaddr":6442768000,"@id":"LockSetForegroundWindow"}
 {"/rva":203216,"/size":0,"/vaddr":6442654160,"@id":"NtDCompositionSetDebugCounter"}
 {"/rva":198544,"/size":0,"/vaddr":6442649488,"@id":"NtUserCallHwndParamLock"}
@@ -13,4 +13,4 @@
 {"/rva":210704,"/size":16,"/vaddr":6442661648,"@id":"ZwOpenCompositionSurfaceDirtyRegion"}
 {"/rva":140560,"/size":144,"/vaddr":6442591504,"@id":"__fnINLPUAHDRAWMENUITEM"}
 {"/rva":215948,"/size":0,"/vaddr":6442666892,"@id":"gDispatchTableValues"}
-{"/rva":458876,"/size":120,"/vaddr":6442909820,"@id":"xxxLBSetRedraw"}
+{"/rva":458892,"/size":120,"/vaddr":6442909836,"@id":"xxxLBSetRedraw"}

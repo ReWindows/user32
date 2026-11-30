@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":214080,"/size":16,"@id":"#ordinal2508"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528992,"/size":80,"@id":"AnyPopup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529040,"/size":80,"@id":"AnyPopup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174416,"/size":320,"@id":"ChangeDispSettingsNotificationA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383652,"/size":228,"@id":"ECCalcChangeSelection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160336,"/size":16,"@id":"GetActiveWindow"}
@@ -8,6 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":207200,"/size":16,"@id":"NtGdiDdGetScanLine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208320,"/size":16,"@id":"NtGdiEngStretchBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199584,"/size":16,"@id":"NtGdiMaskBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504560,"/size":80,"@id":"ToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504576,"/size":80,"@id":"ToUnicode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":326640,"/size":32,"@id":"WowServerLoadCreateMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454664,"/size":312,"@id":"xxxAlterHilite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454680,"/size":312,"@id":"xxxAlterHilite"}

@@ -1,10 +1,10 @@
 {"/rva":583216,"/size":0,"/vaddr":6443034160,"@id":"??_C@_19PLOBJMHF@?$AAE?$AAd?$AAi?$AAt?$AA?$AA@"}
-{"/rva":538944,"/size":48,"/vaddr":6442989888,"@id":"ChangeDisplaySettingsA"}
+{"/rva":538992,"/size":48,"/vaddr":6442989936,"@id":"ChangeDisplaySettingsA"}
 {"/rva":363552,"/size":544,"/vaddr":6442814496,"@id":"DDEMLClientWndProc"}
 {"/rva":439568,"/size":304,"/vaddr":6442890512,"@id":"DdeCreateDataHandle"}
 {"/rva":308192,"/size":416,"/vaddr":6442759136,"@id":"DdeEnableCallback"}
 {"/rva":70872,"/size":200,"/vaddr":6442521816,"@id":"HMValidateHandleNoRip"}
-{"/rva":554232,"/size":1480,"/vaddr":6443005176,"@id":"InternalGetRealClientRect"}
+{"/rva":554248,"/size":1480,"/vaddr":6443005192,"@id":"InternalGetRealClientRect"}
 {"/rva":203408,"/size":0,"/vaddr":6442654352,"@id":"NtDCompositionSubmitDWMBatch"}
 {"/rva":206720,"/size":0,"/vaddr":6442657664,"@id":"NtGdiDdDDISubmitCommand"}
 {"/rva":198928,"/size":0,"/vaddr":6442649872,"@id":"NtGdiGetDCDword"}
@@ -12,8 +12,8 @@
 {"/rva":211664,"/size":0,"/vaddr":6442662608,"@id":"NtUserDestroyDCompositionHwndTarget"}
 {"/rva":213568,"/size":0,"/vaddr":6442664512,"@id":"NtUserInternalClipCursor"}
 {"/rva":437072,"/size":144,"/vaddr":6442888016,"@id":"PrivateExtractIconExA"}
-{"/rva":511712,"/size":0,"/vaddr":6442962656,"@id":"RIMGetDeviceProperties"}
-{"/rva":553352,"/size":352,"/vaddr":6443004296,"@id":"UserIsFELineBreakEnd"}
+{"/rva":511760,"/size":0,"/vaddr":6442962704,"@id":"RIMGetDeviceProperties"}
+{"/rva":553368,"/size":352,"/vaddr":6443004312,"@id":"UserIsFELineBreakEnd"}
 {"/rva":206672,"/size":16,"/vaddr":6442657616,"@id":"ZwGdiDdDDISignalSynchronizationObjectFromCpu"}
 {"/rva":207216,"/size":16,"/vaddr":6442658160,"@id":"ZwGdiDdLock"}
 {"/rva":207520,"/size":16,"/vaddr":6442658464,"@id":"ZwGdiDestroyPhysicalMonitor"}

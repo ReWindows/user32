@@ -1,5 +1,5 @@
 {"/rva":76336,"/size":96,"/vaddr":6442527280,"@id":"AdjustWindowRectEx"}
-{"/rva":525696,"/size":3296,"/vaddr":6442976640,"@id":"AnimateWindow"}
+{"/rva":525744,"/size":3296,"/vaddr":6442976688,"@id":"AnimateWindow"}
 {"/rva":192572,"/size":100,"/vaddr":6442643516,"@id":"ExitWindowsWorker"}
 {"/rva":312044,"/size":356,"/vaddr":6442762988,"@id":"ForwardGestureMessage"}
 {"/rva":204160,"/size":0,"/vaddr":6442655104,"@id":"NtGdiCreateServerMetaFile"}

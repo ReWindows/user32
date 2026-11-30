@@ -3,12 +3,12 @@
 {"/rva":163488,"/size":152,"/vaddr":6442614432,"@id":"ChildMinMaxInfo"}
 {"/rva":186068,"/size":284,"/vaddr":6442637012,"@id":"CliImmInitializeHotKeys"}
 {"/rva":211504,"/size":0,"/vaddr":6442662448,"@id":"ClipCursor"}
-{"/rva":481296,"/size":48,"/vaddr":6442932240,"@id":"DefFrameProcA"}
+{"/rva":481312,"/size":48,"/vaddr":6442932256,"@id":"DefFrameProcA"}
 {"/rva":169488,"/size":116,"/vaddr":6442620432,"@id":"DialogBoxIndirectParamAorW"}
 {"/rva":197056,"/size":16,"/vaddr":6442648000,"@id":"GetCharABCWidthsW"}
-{"/rva":475360,"/size":144,"/vaddr":6442926304,"@id":"GetMagnificationDesktopMagnification"}
-{"/rva":447492,"/size":208,"/vaddr":6442898436,"@id":"GrowMem"}
-{"/rva":541488,"/size":80,"/vaddr":6442992432,"@id":"IMPGetIMEW"}
+{"/rva":475376,"/size":144,"/vaddr":6442926320,"@id":"GetMagnificationDesktopMagnification"}
+{"/rva":447508,"/size":208,"/vaddr":6442898452,"@id":"GrowMem"}
+{"/rva":541504,"/size":80,"/vaddr":6442992448,"@id":"IMPGetIMEW"}
 {"/rva":208080,"/size":0,"/vaddr":6442659024,"@id":"NtGdiEngCreateDeviceBitmap"}
 {"/rva":212336,"/size":0,"/vaddr":6442663280,"@id":"NtUserGetDesktopID"}
 {"/rva":215264,"/size":0,"/vaddr":6442666208,"@id":"NtUserSetWindowCompositionAttribute"}

@@ -1,4 +1,4 @@
-{"/rva":529456,"/size":192,"/vaddr":6442980400,"@id":"GetScrollRange"}
+{"/rva":529504,"/size":192,"/vaddr":6442980448,"@id":"GetScrollRange"}
 {"/rva":193952,"/size":48,"/vaddr":6442644896,"@id":"LoadRemoteFonts"}
 {"/rva":128576,"/size":208,"/vaddr":6442579520,"@id":"MsgWaitForMultipleObjects"}
 {"/rva":204320,"/size":0,"/vaddr":6442655264,"@id":"NtGdiDDCCISaveCurrentSettings"}

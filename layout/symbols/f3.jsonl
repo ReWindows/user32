@@ -10,7 +10,7 @@
 {"/rva":182276,"/size":88,"/vaddr":6442633220,"@id":"ReadChunk"}
 {"/rva":428332,"/size":1124,"/vaddr":6442879276,"@id":"SLKeyDown"}
 {"/rva":317696,"/size":32,"/vaddr":6442768640,"@id":"SetProcessDefaultLayout"}
-{"/rva":538192,"/size":112,"/vaddr":6442989136,"@id":"SetWindowTextA"}
+{"/rva":538240,"/size":112,"/vaddr":6442989184,"@id":"SetWindowTextA"}
 {"/rva":203664,"/size":16,"/vaddr":6442654608,"@id":"ZwGdiAddFontResourceW"}
 {"/rva":201600,"/size":16,"/vaddr":6442652544,"@id":"ZwGdiGetRasterizerCaps"}
 {"/rva":202304,"/size":16,"/vaddr":6442653248,"@id":"ZwGdiRemoveFontMemResourceEx"}

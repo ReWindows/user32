@@ -3,8 +3,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":159536,"/size":64,"@id":"CreateDesktopW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112128,"/size":160,"@id":"GetQueueStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36916,"/size":72,"@id":"GetRegistryKeyDWORDValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544528,"/size":16,"@id":"IsCharUpperA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544544,"/size":16,"@id":"IsCharUpperA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202304,"/size":16,"@id":"NtGdiRemoveFontMemResourceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504400,"/size":96,"@id":"SetSystemCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504416,"/size":96,"@id":"SetSystemCursor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97356,"/size":84,"@id":"ValidateCHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455144,"/size":424,"@id":"xxxFindString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455160,"/size":424,"@id":"xxxFindString"}

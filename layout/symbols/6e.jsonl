@@ -1,12 +1,12 @@
 {"/rva":212368,"/size":0,"/vaddr":6442663312,"@id":"#ordinal2512"}
 {"/rva":438032,"/size":64,"/vaddr":6442888976,"@id":"ApplyFreeDataHandle"}
 {"/rva":171376,"/size":512,"/vaddr":6442622320,"@id":"ButtonWndProcWorker"}
-{"/rva":551192,"/size":40,"/vaddr":6443002136,"@id":"DrawScrollArrow"}
+{"/rva":551208,"/size":40,"/vaddr":6443002152,"@id":"DrawScrollArrow"}
 {"/rva":200256,"/size":0,"/vaddr":6442651200,"@id":"GetScrollBarInfo"}
 {"/rva":61488,"/size":432,"/vaddr":6442512432,"@id":"GetWindowRgn"}
 {"/rva":155640,"/size":200,"/vaddr":6442606584,"@id":"LoadAvrt"}
 {"/rva":415248,"/size":864,"/vaddr":6442866192,"@id":"MLMouseMotion"}
-{"/rva":539872,"/size":224,"/vaddr":6442990816,"@id":"MapVirtualKeyExA"}
+{"/rva":539888,"/size":224,"/vaddr":6442990832,"@id":"MapVirtualKeyExA"}
 {"/rva":206304,"/size":0,"/vaddr":6442657248,"@id":"NtGdiDdDDIReleaseProcessVidPnSourceOwners"}
 {"/rva":199440,"/size":0,"/vaddr":6442650384,"@id":"NtUserDrawIconEx"}
 {"/rva":213936,"/size":0,"/vaddr":6442664880,"@id":"NtUserNavigateFocus"}

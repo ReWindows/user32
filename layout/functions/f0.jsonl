@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":529456,"/size":192,"@id":"GetScrollRange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529504,"/size":192,"@id":"GetScrollRange"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193952,"/size":48,"@id":"LoadRemoteFonts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128576,"/size":208,"@id":"MsgWaitForMultipleObjects"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204320,"/size":16,"@id":"NtGdiDDCCISaveCurrentSettings"}

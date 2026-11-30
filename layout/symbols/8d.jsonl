@@ -12,7 +12,7 @@
 {"/rva":319932,"/size":164,"/vaddr":6442770876,"@id":"SetVideoTimeout"}
 {"/rva":181856,"/size":16,"/vaddr":6442632800,"@id":"UnregisterEdgy"}
 {"/rva":199328,"/size":16,"/vaddr":6442650272,"@id":"ZwUserGetKeyboardLayoutList"}
-{"/rva":559928,"/size":140,"/vaddr":6443010872,"@id":"_TTAddLineAndSegmentIntersection"}
+{"/rva":559944,"/size":140,"/vaddr":6443010888,"@id":"_TTAddLineAndSegmentIntersection"}
 {"/rva":567832,"/size":0,"/vaddr":6443018776,"@id":"__imp_RtlNtStatusToDosError"}
 {"/rva":668968,"/size":0,"/vaddr":6443119912,"@id":"gfDManipHook"}
 {"/procedure_size":36,"/rva":341430,"/size":36,"/vaddr":6442792374,"@id":"xxxCBUpdateListBoxWindow$fin$0"}

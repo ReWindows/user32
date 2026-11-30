@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":158960,"/size":96,"@id":"SetProcessDPIAware"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37296,"/size":132,"@id":"SetProcessDpiAwarenessInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4800,"/size":924,"@id":"StaticWndProcWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518296,"/size":348,"@id":"SvSpontExecute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518344,"/size":348,"@id":"SvSpontExecute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41824,"/size":56,"@id":"UserClientDllInitialize"}

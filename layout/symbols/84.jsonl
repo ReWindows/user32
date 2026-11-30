@@ -1,5 +1,5 @@
-{"/rva":481040,"/size":128,"/vaddr":6442931984,"@id":"CreateMDIWindowA"}
-{"/rva":557316,"/size":84,"/vaddr":6443008260,"@id":"EnumPwndDlgChildProc"}
+{"/rva":481056,"/size":128,"/vaddr":6442932000,"@id":"CreateMDIWindowA"}
+{"/rva":557332,"/size":84,"/vaddr":6443008276,"@id":"EnumPwndDlgChildProc"}
 {"/rva":75216,"/size":84,"/vaddr":6442526160,"@id":"GetResizeBorderWidthInternal"}
 {"/rva":206224,"/size":0,"/vaddr":6442657168,"@id":"NtGdiDdDDIQueryVideoMemoryInfo"}
 {"/rva":198592,"/size":0,"/vaddr":6442649536,"@id":"NtUserCallTwoParam"}

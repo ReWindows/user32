@@ -1,6 +1,6 @@
 {"/rva":583632,"/size":0,"/vaddr":6443034576,"@id":"??_C@_1BI@MGHGDDLM@?$AAU?$AAs?$AAe?$AAr?$AAD?$AAe?$AAf?$AAi?$AAn?$AAe?$AAd?$AA?$AA@"}
 {"/rva":212752,"/size":0,"/vaddr":6442663696,"@id":"GetPointerDeviceProperties"}
-{"/rva":453552,"/size":512,"/vaddr":6442904496,"@id":"LBPrintCallback"}
+{"/rva":453568,"/size":512,"/vaddr":6442904512,"@id":"LBPrintCallback"}
 {"/rva":188432,"/size":48,"/vaddr":6442639376,"@id":"LoadKeyboardLayoutW"}
 {"/rva":204752,"/size":0,"/vaddr":6442655696,"@id":"NtGdiDdDDIConfigureSharedResource"}
 {"/rva":208048,"/size":0,"/vaddr":6442658992,"@id":"NtGdiEngCreateBitmap"}
@@ -19,5 +19,5 @@
 {"/rva":210368,"/size":16,"/vaddr":6442661312,"@id":"ZwGdiSetTextJustification"}
 {"/rva":214672,"/size":16,"/vaddr":6442665616,"@id":"ZwUserSetBrokeredForeground"}
 {"/rva":215120,"/size":16,"/vaddr":6442666064,"@id":"ZwUserSetProcessUIAccessZorder"}
-{"/rva":477192,"/size":372,"/vaddr":6442928136,"@id":"xxxInitActivateDlg"}
-{"/rva":457328,"/size":88,"/vaddr":6442908272,"@id":"xxxLBInvalidateRect"}
+{"/rva":477208,"/size":372,"/vaddr":6442928152,"@id":"xxxInitActivateDlg"}
+{"/rva":457344,"/size":88,"/vaddr":6442908288,"@id":"xxxLBInvalidateRect"}

@@ -28,4 +28,4 @@
 {"/rva":568224,"/size":0,"/vaddr":6443019168,"@id":"__imp_RtlMultiByteToUnicodeN"}
 {"/rva":191264,"/size":208,"/vaddr":6442642208,"@id":"__xxxClientExpandStringW"}
 {"/rva":665776,"/size":0,"/vaddr":6443116720,"@id":"ghbrBlack"}
-{"/rva":455740,"/size":316,"/vaddr":6442906684,"@id":"xxxInvertLBItem"}
+{"/rva":455756,"/size":316,"/vaddr":6442906700,"@id":"xxxInvertLBItem"}

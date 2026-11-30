@@ -3,7 +3,7 @@
 {"/rva":575776,"/size":0,"/vaddr":6443026720,"@id":"??_C@_1DE@MIOCIBNF@?$AAf?$AAo?$AAr?$AAc?$AAe?$AAF?$AAo?$AAc?$AAu?$AAs?$AAB?$AAa?$AAs?$AAe?$AAd?$AAM?$AAo?$AAu?$AAs?$AAe?$AAW?$AAh?$AAe?$AAe?$AAl?$AA?$AA@"}
 {"/rva":171216,"/size":160,"/vaddr":6442622160,"@id":"ButtonWndProcW"}
 {"/rva":29424,"/size":208,"/vaddr":6442480368,"@id":"CheckImageSize"}
-{"/rva":551620,"/size":60,"/vaddr":6443002564,"@id":"GetCaptionChar"}
+{"/rva":551636,"/size":60,"/vaddr":6443002580,"@id":"GetCaptionChar"}
 {"/rva":667520,"/size":0,"/vaddr":6443118464,"@id":"ListboxLookaside"}
 {"/rva":203040,"/size":0,"/vaddr":6442653984,"@id":"NtDCompositionReferenceSharedResourceOnDwmChannel"}
 {"/rva":205984,"/size":0,"/vaddr":6442656928,"@id":"NtGdiDdDDIOutputDuplPresent"}
@@ -12,7 +12,7 @@
 {"/rva":371180,"/size":148,"/vaddr":6442822124,"@id":"RectFromDLURect"}
 {"/rva":214288,"/size":0,"/vaddr":6442665232,"@id":"RegisterManipulationThread"}
 {"/rva":202032,"/size":0,"/vaddr":6442652976,"@id":"SetMenuDefaultItem"}
-{"/rva":483280,"/size":260,"/vaddr":6442934224,"@id":"TranslateMDISysAccel"}
+{"/rva":483296,"/size":260,"/vaddr":6442934240,"@id":"TranslateMDISysAccel"}
 {"/rva":203040,"/size":16,"/vaddr":6442653984,"@id":"ZwDCompositionReferenceSharedResourceOnDwmChannel"}
 {"/rva":200752,"/size":16,"/vaddr":6442651696,"@id":"ZwUserGetAncestor"}
 {"/rva":200000,"/size":16,"/vaddr":6442650944,"@id":"ZwUserGetThreadDesktop"}

@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":207536,"/size":16,"@id":"NtGdiDoBanding"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209472,"/size":16,"@id":"NtGdiHLSurfSetInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166280,"/size":140,"@id":"SwitchWindowsMenus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556772,"/size":60,"@id":"_ClientToScreen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556788,"/size":60,"@id":"_ClientToScreen"}

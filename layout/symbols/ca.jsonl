@@ -18,8 +18,8 @@
 {"/rva":210176,"/size":16,"/vaddr":6442661120,"@id":"ZwGdiSetColorSpace"}
 {"/rva":210896,"/size":16,"/vaddr":6442661840,"@id":"ZwRIMGetDevicePreparsedDataLockfree"}
 {"/rva":199616,"/size":16,"/vaddr":6442650560,"@id":"ZwUserScrollDC"}
-{"/rva":556772,"/size":60,"/vaddr":6443007716,"@id":"_ClientToScreen"}
-{"/rva":357936,"/size":0,"/vaddr":6442808880,"@id":"__fnINPGESTURENOTIFYSTRUCT"}
+{"/rva":556788,"/size":60,"/vaddr":6443007732,"@id":"_ClientToScreen"}
+{"/rva":358224,"/size":0,"/vaddr":6442809168,"@id":"__fnINPGESTURENOTIFYSTRUCT"}
 {"/rva":565880,"/size":0,"/vaddr":6443016824,"@id":"__imp_GetRgnBox"}
 {"/rva":566752,"/size":0,"/vaddr":6443017696,"@id":"__imp_LoadLibraryExW"}
 {"/rva":565248,"/size":0,"/vaddr":6443016192,"@id":"__imp_MirrorRgn"}

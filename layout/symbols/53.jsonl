@@ -4,7 +4,7 @@
 {"/rva":323216,"/size":80,"/vaddr":6442774160,"@id":"GetPointerFrameInfo"}
 {"/rva":327168,"/size":276,"/vaddr":6442778112,"@id":"GetTouchInputInfoWorker"}
 {"/rva":185808,"/size":260,"/vaddr":6442636752,"@id":"LoadKeyboardLayoutWorker"}
-{"/rva":476712,"/size":480,"/vaddr":6442927656,"@id":"MDIActivateDlgSize"}
+{"/rva":476728,"/size":480,"/vaddr":6442927672,"@id":"MDIActivateDlgSize"}
 {"/rva":205520,"/size":0,"/vaddr":6442656464,"@id":"NtGdiDdDDILock"}
 {"/rva":209248,"/size":0,"/vaddr":6442660192,"@id":"NtGdiGetPerBandInfo"}
 {"/rva":212112,"/size":0,"/vaddr":6442663056,"@id":"NtUserFlashWindowEx"}
@@ -26,4 +26,4 @@
 {"/rva":568264,"/size":0,"/vaddr":6443019208,"@id":"__imp_NtQueryValueKey"}
 {"/rva":568216,"/size":0,"/vaddr":6443019160,"@id":"__imp_RtlUnicodeToMultiByteN"}
 {"/rva":216064,"/size":0,"/vaddr":6442667008,"@id":"dummyImmGetDefaultIMEWnd"}
-{"/rva":456056,"/size":196,"/vaddr":6442907000,"@id":"xxxLBBlockHilite"}
+{"/rva":456072,"/size":196,"/vaddr":6442907016,"@id":"xxxLBBlockHilite"}

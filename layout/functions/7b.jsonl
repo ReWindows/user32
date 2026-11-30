@@ -5,9 +5,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":203600,"/size":16,"@id":"NtDuplicateCompositionInputSink"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206944,"/size":16,"@id":"NtGdiDdDestroyFullscreenSprite"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198640,"/size":16,"@id":"NtUserNotifyWinEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537888,"/size":64,"@id":"RegisterClassExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537936,"/size":64,"@id":"RegisterClassExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":367712,"/size":192,"@id":"ReuseDDElParam"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504640,"/size":48,"@id":"UnregisterSuspendResumeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504656,"/size":48,"@id":"UnregisterSuspendResumeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354832,"/size":144,"@id":"__ClientNoMemoryPopup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17184,"/size":144,"@id":"__fnCOPYDATA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335500,"/size":348,"@id":"xxxCBHideListBoxWindow"}

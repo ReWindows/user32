@@ -1,14 +1,14 @@
 {"/rva":211632,"/size":0,"/vaddr":6442662576,"@id":"#ordinal2516"}
 {"/rva":574536,"/size":0,"/vaddr":6443025480,"@id":"??_C@_0BI@LCGEKKLJ@ImmSetCompositionWindow?$AA@"}
-{"/rva":544432,"/size":0,"/vaddr":6442995376,"@id":"CharUpperBuffA"}
-{"/rva":550884,"/size":308,"/vaddr":6443001828,"@id":"DrawPushButton"}
+{"/rva":544448,"/size":0,"/vaddr":6442995392,"@id":"CharUpperBuffA"}
+{"/rva":550900,"/size":308,"/vaddr":6443001844,"@id":"DrawPushButton"}
 {"/rva":579568,"/size":0,"/vaddr":6443030512,"@id":"GUID_VIDEO_POWERDOWN_TIMEOUT"}
 {"/rva":154964,"/size":164,"/vaddr":6442605908,"@id":"MakeInstSpecificAtom"}
 {"/rva":203264,"/size":0,"/vaddr":6442654208,"@id":"NtDCompositionSetResourceCallbackId"}
 {"/rva":201088,"/size":0,"/vaddr":6442652032,"@id":"NtGdiGetCharWidthW"}
 {"/rva":212704,"/size":0,"/vaddr":6442663648,"@id":"NtUserGetPointerCursorId"}
 {"/rva":432744,"/size":292,"/vaddr":6442883688,"@id":"SLSetCaretPosition"}
-{"/rva":540976,"/size":160,"/vaddr":6442991920,"@id":"SetPropA"}
+{"/rva":540992,"/size":160,"/vaddr":6442991936,"@id":"SetPropA"}
 {"/rva":402580,"/size":28,"/vaddr":6442853524,"@id":"ULongSub"}
 {"/rva":203328,"/size":16,"/vaddr":6442654272,"@id":"ZwDCompositionSetResourceIntegerProperty"}
 {"/rva":205120,"/size":16,"/vaddr":6442656064,"@id":"ZwGdiDdDDIEnumAdapters"}

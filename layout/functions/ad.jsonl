@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":128000,"/size":288,"@id":"#ordinal2572"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133984,"/size":32,"@id":"EnumDesktopsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551380,"/size":240,"@id":"FlipUserTextOutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551396,"/size":240,"@id":"FlipUserTextOutW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5812,"/size":88,"@id":"IsVisible"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145808,"/size":80,"@id":"IsWindowRedirectedForPrint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418520,"/size":236,"@id":"MLPasteText"}
@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":204656,"/size":16,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208064,"/size":16,"@id":"NtGdiEngCreateClip"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202320,"/size":16,"@id":"NtUserEnumDisplaySettings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541936,"/size":80,"@id":"SendIMEMessageExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502684,"/size":100,"@id":"StringCbPrintfW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541952,"/size":80,"@id":"SendIMEMessageExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502700,"/size":100,"@id":"StringCbPrintfW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81168,"/size":100,"@id":"TranslateMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112480,"/size":208,"@id":"fnHkINLPCWPSTRUCTW"}

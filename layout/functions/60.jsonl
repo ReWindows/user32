@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":359696,"/size":44,"@id":"ExitWindowsThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454452,"/size":80,"@id":"LastFullVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454468,"/size":80,"@id":"LastFullVisible"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206208,"/size":16,"@id":"NtGdiDdDDIQueryVidPnExclusiveOwnership"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200544,"/size":16,"@id":"NtGdiDdDestroySurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207424,"/size":16,"@id":"NtGdiDdUnlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211376,"/size":16,"@id":"NtUserChangeDisplaySettings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188480,"/size":528,"@id":"Scale424"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122192,"/size":112,"@id":"SetMenuItemInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504496,"/size":64,"@id":"SetWindowRgnEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485952,"/size":112,"@id":"mndtDragLeave"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504512,"/size":64,"@id":"SetWindowRgnEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485968,"/size":112,"@id":"mndtDragLeave"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334376,"/size":416,"@id":"xxxCBCompleteEditWindow"}

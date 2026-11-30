@@ -4,7 +4,7 @@
 {"/rva":172528,"/size":96,"/vaddr":6442623472,"@id":"FindWinHelpWindow"}
 {"/rva":99044,"/size":328,"/vaddr":6442549988,"@id":"GetActiveKeyboardName"}
 {"/rva":161152,"/size":32,"/vaddr":6442612096,"@id":"GetCPD"}
-{"/rva":454116,"/size":152,"/vaddr":6442905060,"@id":"LBSetItemData"}
+{"/rva":454132,"/size":152,"/vaddr":6442905076,"@id":"LBSetItemData"}
 {"/rva":53200,"/size":128,"/vaddr":6442504144,"@id":"UpdateWindow"}
 {"/rva":201184,"/size":0,"/vaddr":6442652128,"@id":"ValidateRect"}
 {"/rva":210848,"/size":16,"/vaddr":6442661792,"@id":"ZwQueryCompositionSurfaceRenderingRealization"}

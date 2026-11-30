@@ -6,7 +6,7 @@
 {"/rva":202736,"/size":0,"/vaddr":6442653680,"@id":"NtDCompositionCreateDwmChannel"}
 {"/rva":213888,"/size":0,"/vaddr":6442664832,"@id":"NtUserMenuItemFromPoint"}
 {"/rva":159928,"/size":120,"/vaddr":6442610872,"@id":"StringDuplicateW"}
-{"/rva":553840,"/size":16,"/vaddr":6443004784,"@id":"UserTextOutWInternal"}
+{"/rva":553856,"/size":16,"/vaddr":6443004800,"@id":"UserTextOutWInternal"}
 {"/rva":206960,"/size":16,"/vaddr":6442657904,"@id":"ZwGdiDdDestroyMoComp"}
 {"/rva":209760,"/size":16,"/vaddr":6442660704,"@id":"ZwGdiPATHOBJ_vGetBounds"}
 {"/rva":199728,"/size":16,"/vaddr":6442650672,"@id":"ZwGdiTransformPoints"}
@@ -16,4 +16,4 @@
 {"/rva":215360,"/size":16,"/vaddr":6442666304,"@id":"ZwUserSetWindowStationUser"}
 {"/rva":566240,"/size":0,"/vaddr":6443017184,"@id":"__imp_GetAtomNameW"}
 {"/rva":566864,"/size":0,"/vaddr":6443017808,"@id":"__imp_GetThreadLocale"}
-{"/rva":458180,"/size":436,"/vaddr":6442909124,"@id":"xxxLBSetCaret"}
+{"/rva":458196,"/size":436,"/vaddr":6442909140,"@id":"xxxLBSetCaret"}

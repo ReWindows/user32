@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":107624,"/size":120,"@id":"ApplyFunctionToObjects"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200240,"/size":16,"@id":"GetDCEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554016,"/size":216,"@id":"GetWindowBordersWithCompatFlags2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554032,"/size":216,"@id":"GetWindowBordersWithCompatFlags2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151424,"/size":64,"@id":"IsImmersiveProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":316864,"/size":16,"@id":"IsQueueAttached"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203328,"/size":16,"@id":"NtDCompositionSetResourceIntegerProperty"}

@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":211488,"/size":16,"@id":"#ordinal2563"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507820,"/size":324,"@id":"EnterReaderMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507868,"/size":324,"@id":"EnterReaderMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204288,"/size":16,"@id":"NtGdiDDCCIGetTimingReport"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207392,"/size":16,"@id":"NtGdiDdSetOverlayPosition"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208400,"/size":16,"@id":"NtGdiEngTransparentBlt"}

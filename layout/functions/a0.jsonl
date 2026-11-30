@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":215920,"/size":16,"@id":"NtUserSetClassLongPtr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":91328,"/size":48,"@id":"PowerNotificationCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437216,"/size":176,"@id":"PrivateExtractIconsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473404,"/size":1096,"@id":"xxxLBSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473420,"/size":1096,"@id":"xxxLBSize"}

@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":544416,"/size":16,"@id":"CharPrevExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544432,"/size":16,"@id":"CharPrevExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155452,"/size":188,"@id":"EnableMMCSSForRIT"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493360,"/size":40,"@id":"MB_GetString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493376,"/size":40,"@id":"MB_GetString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216086,"/size":57,"@id":"MonitorFromPoint$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118708,"/size":348,"@id":"NeedsEndEllipsis"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204480,"/size":16,"@id":"NtGdiDdCreateFullscreenSprite"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205264,"/size":16,"@id":"NtGdiDdDDIGetDWMVerticalBlankEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201488,"/size":16,"@id":"NtUserSetActiveWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214800,"/size":16,"@id":"NtUserSetDisplayConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507184,"/size":80,"@id":"OemToCharBuffA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507232,"/size":80,"@id":"OemToCharBuffA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54656,"/size":144,"@id":"RealDefWindowProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517488,"/size":344,"@id":"SvRespAdviseDataAck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517536,"/size":344,"@id":"SvRespAdviseDataAck"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347116,"/size":124,"@id":"xxxCBNcDestroyHandler"}

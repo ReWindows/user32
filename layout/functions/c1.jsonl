@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":452080,"/size":112,"@id":"CItemInWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452096,"/size":112,"@id":"CItemInWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174208,"/size":208,"@id":"ChangeDisplaySettingsExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484208,"/size":160,"@id":"ChangeMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484224,"/size":160,"@id":"ChangeMenuA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198416,"/size":16,"@id":"HideCaret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454316,"/size":136,"@id":"LBoxGetSelItems"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454332,"/size":136,"@id":"LBoxGetSelItems"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203856,"/size":16,"@id":"NtGdiCLIPOBJ_bEnum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207312,"/size":16,"@id":"NtGdiDdReleaseDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207936,"/size":16,"@id":"NtGdiEndPage"}

@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":161344,"/size":96,"@id":"GetRegistryKeyWtoIValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213200,"/size":16,"@id":"GetWindowMinimizeRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9008,"/size":64,"@id":"IsWindowArranged"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491700,"/size":556,"@id":"MB_CopyToClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491716,"/size":556,"@id":"MB_CopyToClipboard"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317120,"/size":32,"@id":"NotifyOverlayWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200736,"/size":16,"@id":"NtGdiCreatePatternBrushInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206112,"/size":16,"@id":"NtGdiDdDDIQueryAllocationResidency"}

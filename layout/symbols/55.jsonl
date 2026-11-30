@@ -1,5 +1,5 @@
 {"/rva":577616,"/size":0,"/vaddr":6443028560,"@id":"??_C@_19BDKLHPGC@?$AA?4?$AAc?$AAm?$AAd?$AA?$AA@"}
-{"/rva":544560,"/size":32,"/vaddr":6442995504,"@id":"DisplayConfigSetDeviceInfo"}
+{"/rva":544576,"/size":32,"/vaddr":6442995520,"@id":"DisplayConfigSetDeviceInfo"}
 {"/rva":144384,"/size":16,"/vaddr":6442595328,"@id":"GetFocus"}
 {"/rva":358944,"/size":32,"/vaddr":6442809888,"@id":"MapVirtualKeyExW"}
 {"/rva":203440,"/size":0,"/vaddr":6442654384,"@id":"NtDCompositionTelemetryAnimationScenarioBegin"}

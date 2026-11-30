@@ -7,4 +7,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":21040,"/size":108,"@id":"LookupIconIdFromDirectoryEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148928,"/size":32,"@id":"MapVirtualKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215504,"/size":16,"@id":"NtUserTestForInteractiveUser"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455568,"/size":172,"@id":"xxxInsureVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455584,"/size":172,"@id":"xxxInsureVisible"}

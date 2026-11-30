@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":212592,"/size":16,"@id":"NtUserGetKeyboardLayoutName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214256,"/size":16,"@id":"NtUserRegisterErrorReportingDialog"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156896,"/size":48,"@id":"QueryDisplayConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560412,"/size":392,"@id":"_TTIntersectSegmentAndLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560428,"/size":392,"@id":"_TTIntersectSegmentAndLine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146480,"/size":156,"@id":"_TlgEnableCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457416,"/size":560,"@id":"xxxLBPaint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457432,"/size":560,"@id":"xxxLBPaint"}

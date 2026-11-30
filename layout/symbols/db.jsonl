@@ -3,7 +3,7 @@
 {"/rva":202240,"/size":0,"/vaddr":6442653184,"@id":"CountClipboardFormats"}
 {"/rva":342176,"/size":160,"/vaddr":6442793120,"@id":"DlgDirSelectComboBoxExA"}
 {"/rva":390220,"/size":92,"/vaddr":6442841164,"@id":"ECNextIch"}
-{"/rva":524496,"/size":144,"/vaddr":6442975440,"@id":"GetCurrentProcessName"}
+{"/rva":524544,"/size":144,"/vaddr":6442975488,"@id":"GetCurrentProcessName"}
 {"/rva":210224,"/size":0,"/vaddr":6442661168,"@id":"NtGdiSetIcmMode"}
 {"/rva":200192,"/size":0,"/vaddr":6442651136,"@id":"NtUserGetTitleBarInfo"}
 {"/rva":201904,"/size":0,"/vaddr":6442652848,"@id":"NtUserRemoveMenu"}

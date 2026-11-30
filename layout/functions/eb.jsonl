@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":88212,"/size":124,"@id":"CtfLoadThreadLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454064,"/size":52,"@id":"LBReleaseDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454080,"/size":52,"@id":"LBReleaseDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199120,"/size":16,"@id":"NtGdiCreateCompatibleBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209552,"/size":16,"@id":"NtGdiInitSpool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202384,"/size":16,"@id":"NtGdiSetFontEnumeration"}
@@ -7,6 +7,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":197968,"/size":16,"@id":"NtUserGetKeyState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215648,"/size":16,"@id":"NtUserUnregisterUserApiHook"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198272,"/size":16,"@id":"NtUserValidateTimerCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507264,"/size":80,"@id":"OemToCharBuffW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507312,"/size":80,"@id":"OemToCharBuffW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323984,"/size":32,"@id":"SetManipulationInputTarget"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155840,"/size":80,"@id":"ToUnicodeEx"}

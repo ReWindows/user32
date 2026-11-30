@@ -13,7 +13,7 @@
 {"/rva":212896,"/size":0,"/vaddr":6442663840,"@id":"NtUserGetProcessDpiAwareness"}
 {"/rva":215168,"/size":0,"/vaddr":6442666112,"@id":"NtUserSetSystemCursor"}
 {"/rva":215344,"/size":0,"/vaddr":6442666288,"@id":"NtUserSetWindowShowState"}
-{"/rva":475872,"/size":112,"/vaddr":6442926816,"@id":"SetMagnificationDesktopMagnification"}
+{"/rva":475888,"/size":112,"/vaddr":6442926832,"@id":"SetMagnificationDesktopMagnification"}
 {"/rva":177920,"/size":32,"/vaddr":6442628864,"@id":"ShowOwnedPopups"}
 {"/rva":205680,"/size":16,"/vaddr":6442656624,"@id":"ZwGdiDdDDINetDispStopMiracastDisplayDevice"}
 {"/rva":200928,"/size":16,"/vaddr":6442651872,"@id":"ZwGdiRectInRegion"}
@@ -21,4 +21,4 @@
 {"/rva":354464,"/size":96,"/vaddr":6442805408,"@id":"__ClientFindMnemChar"}
 {"/rva":566144,"/size":0,"/vaddr":6443017088,"@id":"__imp_DeleteEnhMetaFile"}
 {"/rva":566128,"/size":0,"/vaddr":6443017072,"@id":"__imp_GdiCreateLocalMetaFilePict"}
-{"/rva":512080,"/size":584,"/vaddr":6442963024,"@id":"xxxSetStaticImage"}
+{"/rva":512128,"/size":584,"/vaddr":6442963072,"@id":"xxxSetStaticImage"}

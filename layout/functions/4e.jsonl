@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":410704,"/size":580,"@id":"MLIchToXYPos"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202736,"/size":16,"@id":"NtDCompositionCreateDwmChannel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159928,"/size":120,"@id":"StringDuplicateW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553840,"/size":16,"@id":"UserTextOutWInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458180,"/size":436,"@id":"xxxLBSetCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553856,"/size":16,"@id":"UserTextOutWInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458196,"/size":436,"@id":"xxxLBSetCaret"}

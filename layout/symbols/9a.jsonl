@@ -3,7 +3,7 @@
 {"/rva":177280,"/size":288,"/vaddr":6442628224,"@id":"GetClipboardData"}
 {"/rva":131200,"/size":80,"/vaddr":6442582144,"@id":"GetMessageW"}
 {"/rva":53840,"/size":768,"/vaddr":6442504784,"@id":"ImeWndProcWorker"}
-{"/rva":443104,"/size":148,"/vaddr":6442894048,"@id":"ListBoxWndProcA"}
+{"/rva":443104,"/size":160,"/vaddr":6442894048,"@id":"ListBoxWndProcA"}
 {"/rva":416112,"/size":908,"/vaddr":6442867056,"@id":"MLMouseToIch"}
 {"/rva":206688,"/size":0,"/vaddr":6442657632,"@id":"NtGdiDdDDISignalSynchronizationObjectFromGpu"}
 {"/rva":206928,"/size":0,"/vaddr":6442657872,"@id":"NtGdiDdDestroyD3DBuffer"}

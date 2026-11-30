@@ -1,5 +1,5 @@
-{"/rva":478308,"/size":56,"/vaddr":6442929252,"@id":"ByteOutsetRect"}
-{"/rva":487280,"/size":280,"/vaddr":6442938224,"@id":"MonitorConv"}
+{"/rva":478324,"/size":56,"/vaddr":6442929268,"@id":"ByteOutsetRect"}
+{"/rva":487296,"/size":280,"/vaddr":6442938240,"@id":"MonitorConv"}
 {"/rva":199520,"/size":0,"/vaddr":6442650464,"@id":"NtGdiD3dDrawPrimitives2"}
 {"/rva":206448,"/size":0,"/vaddr":6442657392,"@id":"NtGdiDdDDISetDodIndirectSwapchain"}
 {"/rva":207168,"/size":0,"/vaddr":6442658112,"@id":"NtGdiDdGetMoCompFormats"}

@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":216064,"/size":22,"@id":"DefaultOWP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":384624,"/size":72,"@id":"ECCutText"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212240,"/size":16,"@id":"GetClipboardViewer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539680,"/size":96,"@id":"GetKeyboardLayoutNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539696,"/size":96,"@id":"GetKeyboardLayoutNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161696,"/size":40,"@id":"GetKeyboardLayoutNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323712,"/size":80,"@id":"GetPointerPenInfoHistory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":382552,"/size":356,"@id":"HanjaKeyHandler"}
@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":202704,"/size":16,"@id":"NtDCompositionCreateChannel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202336,"/size":16,"@id":"NtUserPaintDesktop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361256,"/size":312,"@id":"TabTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561424,"/size":36,"@id":"_GetProp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561440,"/size":36,"@id":"_GetProp"}

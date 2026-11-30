@@ -19,7 +19,7 @@
 {"/rva":208832,"/size":16,"/vaddr":6442659776,"@id":"ZwGdiGetCurrentDpiInfo"}
 {"/rva":209040,"/size":16,"/vaddr":6442659984,"@id":"ZwGdiGetFontUnicodeRanges"}
 {"/rva":200464,"/size":16,"/vaddr":6442651408,"@id":"ZwUserOpenWindowStation"}
-{"/rva":358064,"/size":160,"/vaddr":6442809008,"@id":"__fnSENTDDEMSG"}
+{"/rva":357936,"/size":160,"/vaddr":6442808880,"@id":"__fnSENTDDEMSG"}
 {"/rva":567272,"/size":0,"/vaddr":6443018216,"@id":"__imp_CharPrevW"}
 {"/rva":566800,"/size":0,"/vaddr":6443017744,"@id":"__imp_GetUserDefaultLCID"}
 {"/rva":667488,"/size":0,"/vaddr":6443118432,"@id":"szERROR"}

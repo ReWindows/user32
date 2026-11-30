@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":212496,"/size":16,"@id":"NtUserGetHimetricScaleFactorFromPixelLocation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214272,"/size":16,"@id":"NtUserRegisterHotKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192800,"/size":192,"@id":"RegisterDManipHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475664,"/size":208,"@id":"SetMagnificationDesktopColorEffect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475680,"/size":208,"@id":"SetMagnificationDesktopColorEffect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317728,"/size":16,"@id":"SetProgmanWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131808,"/size":32,"@id":"SetRectEmpty"}

@@ -6,7 +6,7 @@
 {"/rva":148848,"/size":80,"/vaddr":6442599792,"@id":"DeferWindowPos"}
 {"/rva":192384,"/size":188,"/vaddr":6442643328,"@id":"ExitWindowsEx"}
 {"/rva":213088,"/size":0,"/vaddr":6442664032,"@id":"GetUpdatedClipboardFormats"}
-{"/rva":453432,"/size":120,"/vaddr":6442904376,"@id":"LBInitDC"}
+{"/rva":453448,"/size":120,"/vaddr":6442904392,"@id":"LBInitDC"}
 {"/rva":167900,"/size":260,"/vaddr":6442618844,"@id":"MakeMenuItem"}
 {"/rva":208656,"/size":0,"/vaddr":6442659600,"@id":"NtGdiForceUFIMapping"}
 {"/rva":214112,"/size":0,"/vaddr":6442665056,"@id":"NtUserQueryDisplayConfig"}
@@ -15,7 +15,7 @@
 {"/rva":148960,"/size":44,"/vaddr":6442599904,"@id":"RealGetQueueStatus"}
 {"/rva":199104,"/size":16,"/vaddr":6442650048,"@id":"ZwUserEnumDisplayMonitors"}
 {"/rva":215696,"/size":16,"/vaddr":6442666640,"@id":"ZwUserUpdateInstance"}
-{"/rva":504704,"/size":160,"/vaddr":6442955648,"@id":"_CreateWindowEx"}
+{"/rva":504752,"/size":160,"/vaddr":6442955696,"@id":"_CreateWindowEx"}
 {"/rva":567992,"/size":0,"/vaddr":6443018936,"@id":"__imp_RtlResetNtUserPfn"}
 {"/rva":568320,"/size":0,"/vaddr":6443019264,"@id":"__imp_swprintf_s"}
 {"/rva":216064,"/size":0,"/vaddr":6442667008,"@id":"dummyIMPGetIMEW"}

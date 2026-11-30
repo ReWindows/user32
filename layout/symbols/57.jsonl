@@ -1,4 +1,4 @@
-{"/rva":511184,"/size":0,"/vaddr":6442962128,"@id":"#ordinal1553"}
+{"/rva":511232,"/size":0,"/vaddr":6442962176,"@id":"#ordinal1553"}
 {"/rva":583228,"/size":0,"/vaddr":6443034172,"@id":"??_C@_04BBNPPDNC@Edit?$AA@"}
 {"/rva":200992,"/size":0,"/vaddr":6442651936,"@id":"GetMenuBarInfo"}
 {"/rva":77296,"/size":184,"/vaddr":6442528240,"@id":"GetWindowDPI"}
@@ -6,7 +6,7 @@
 {"/rva":62192,"/size":624,"/vaddr":6442513136,"@id":"GetWindowLongW"}
 {"/rva":106220,"/size":380,"/vaddr":6442557164,"@id":"HasExtension"}
 {"/rva":370832,"/size":48,"/vaddr":6442821776,"@id":"IsDlgButtonChecked"}
-{"/rva":495200,"/size":48,"/vaddr":6442946144,"@id":"MessageBoxExW"}
+{"/rva":495216,"/size":48,"/vaddr":6442946160,"@id":"MessageBoxExW"}
 {"/rva":20496,"/size":544,"/vaddr":6442471440,"@id":"PrivateEnumProc"}
 {"/rva":203760,"/size":16,"/vaddr":6442654704,"@id":"ZwGdiBRUSHOBJ_DeleteRbrush"}
 {"/rva":204448,"/size":16,"/vaddr":6442655392,"@id":"ZwGdiDdCreateD3DBuffer"}

@@ -3,13 +3,13 @@
 {"/rva":45088,"/size":864,"/vaddr":6442496032,"@id":"CreateWindowInternal"}
 {"/rva":10512,"/size":128,"/vaddr":6442461456,"@id":"FillRect"}
 {"/rva":63568,"/size":720,"/vaddr":6442514512,"@id":"GetWindowData"}
-{"/rva":541408,"/size":80,"/vaddr":6442992352,"@id":"IMPGetIMEA"}
+{"/rva":541424,"/size":80,"/vaddr":6442992368,"@id":"IMPGetIMEA"}
 {"/rva":203792,"/size":0,"/vaddr":6442654736,"@id":"NtGdiBRUSHOBJ_pvAllocRbrush"}
 {"/rva":204256,"/size":0,"/vaddr":6442655200,"@id":"NtGdiDDCCIGetCapabilitiesString"}
 {"/rva":206432,"/size":0,"/vaddr":6442657376,"@id":"NtGdiDdDDISetDisplayPrivateDriverFormat"}
 {"/rva":215360,"/size":0,"/vaddr":6442666304,"@id":"NtUserSetWindowStationUser"}
 {"/rva":201408,"/size":0,"/vaddr":6442652352,"@id":"NtUserTrackMouseEvent"}
-{"/rva":511728,"/size":12,"/vaddr":6442962672,"@id":"RIMUpdateInputObserverRegistration"}
+{"/rva":511776,"/size":12,"/vaddr":6442962720,"@id":"RIMUpdateInputObserverRegistration"}
 {"/rva":207104,"/size":16,"/vaddr":6442658048,"@id":"ZwGdiDdGetDxHandle"}
 {"/rva":198480,"/size":16,"/vaddr":6442649424,"@id":"ZwGdiDeleteObjectApp"}
 {"/rva":213040,"/size":16,"/vaddr":6442663984,"@id":"ZwUserGetTopLevelWindow"}

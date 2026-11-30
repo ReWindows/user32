@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":486732,"/size":276,"@id":"BltColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486748,"/size":276,"@id":"BltColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112688,"/size":344,"@id":"GetPropW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202528,"/size":16,"@id":"NtCreateCompositionInputSink"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205120,"/size":16,"@id":"NtGdiDdDDIEnumAdapters"}

@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":27836,"/size":128,"@id":"SplFreeResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217248,"/size":28,"@id":"SystemParametersInfoW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216816,"/size":57,"@id":"UserCallWinProcCheckWow$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358224,"/size":128,"@id":"__fnTOUCH"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358096,"/size":128,"@id":"__fnTOUCH"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142800,"/size":48,"@id":"wsprintfA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":307572,"/size":620,"@id":"xxxDrawButton"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471336,"/size":1752,"@id":"xxxLBCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471352,"/size":1752,"@id":"xxxLBCreate"}
