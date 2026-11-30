@@ -1,3 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":225024,"/size":304,"@id":"GetUserObjectSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117344,"/size":256,"@id":"SetProcessRestrictionExemption"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27988,"/size":18,"@id":"__imp_load_GetWindowTextLengthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394952,"/size":312,"@id":"?DrawScrollBar@Scrollbar@@YAXPEAUtagWND@@PEAUHDC__@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398788,"/size":272,"@id":"?ECSetMargin@@YAXPEAUtagED@@IJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212728,"/size":304,"@id":"?GetRegistryKeyValue@@YAKPEAG0PEAU_KEY_VALUE_PARTIAL_INFORMATION@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104392,"/size":164,"@id":"?ImeWndCreateHandler@@YAJPEAUtagIMEUI@@PEAUtagCREATESTRUCTW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526072,"/size":196,"@id":"?MLSetHandle@@YAXPEAUtagED@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542312,"/size":92,"@id":"?NtStatusToHr@details@wil@@YAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548912,"/size":40,"@id":"?UninitUser32WndProcWorker@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530480,"/size":128,"@id":"DdeUnaccessData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474880,"/size":16,"@id":"EnableNonClientDpiScaling"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566576,"/size":240,"@id":"GetMagnificationDesktopColorEffect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175968,"/size":64,"@id":"GetUserObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477152,"/size":16,"@id":"NtUserPaintMonitor"}

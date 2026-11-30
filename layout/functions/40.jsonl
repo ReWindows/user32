@@ -1,5 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":130288,"/size":256,"@id":"#ordinal2707"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163920,"/size":272,"@id":"EnumPropsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52896,"/size":288,"@id":"SendDlgItemMessageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8770,"/size":18,"@id":"__imp_load_BeginPaint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27561,"/size":18,"@id":"__imp_load_FindWindowExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60672,"/size":160,"@id":"#ordinal2707"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562148,"/size":460,"@id":"?DlgDirSelectHelper@@YAHPEAGHPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4892,"/size":1000,"@id":"?DrawScrollBarWorker@Scrollbar@@YAXPEAUtagWND@@QEAUtagSBCALC@@PEAUHDC__@@HIH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454564,"/size":860,"@id":"?ImeControlHandler@@YA_JPEAUtagIMEUI@@I_K_JH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408532,"/size":956,"@id":"?MessageBoxWorker@@YAHPEAU_MSGBOXDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471604,"/size":40,"@id":"?UnlinkTransaction@@YAXPEAUtagXACT_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485696,"/size":32,"@id":"EnumPropsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47968,"/size":336,"@id":"GetMonitorRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475968,"/size":16,"@id":"GetProcessUIContextInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477408,"/size":16,"@id":"NtRIMGetDeviceProperties"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398032,"/size":80,"@id":"SendDlgItemMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595888,"/size":168,"@id":"WPP_SF_ddDddddd"}

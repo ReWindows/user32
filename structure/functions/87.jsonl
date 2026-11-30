@@ -1,5 +1,12 @@
-{"@id":"AttachThreadInput","symbol_ids":["AttachThreadInput","AttachThreadInput_Forwarder"]}
-{"@id":"FindWindowA","symbol_ids":["FindWindowA","FindWindowA_Forwarder"]}
-{"@id":"GetPointerInfoHistory","symbol_ids":["GetPointerInfoHistory","GetPointerInfoHistory_Forwarder"]}
-{"@id":"__imp_load_DlgDirSelectComboBoxExW","symbol_ids":["__imp_load_DlgDirSelectComboBoxExW"]}
-{"@id":"__imp_load_RIMGetDeviceProperties","symbol_ids":["__imp_load_RIMGetDeviceProperties"]}
+{"@id":"??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ","symbol_ids":["??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"]}
+{"@id":"?DisableDpiCursorScaling@Cursor@InputTraceLogging@@SAXXZ","symbol_ids":["?DisableDpiCursorScaling@Cursor@InputTraceLogging@@SAXXZ"]}
+{"@id":"?GestureIdToString@InputTraceLogging@@CAPEBDK@Z","symbol_ids":["?GestureIdToString@InputTraceLogging@@CAPEBDK@Z"]}
+{"@id":"AttachThreadInput","symbol_ids":["AttachThreadInput","NtUserAttachThreadInput"]}
+{"@id":"CharNextW","symbol_ids":["CharNextW","CharNextWStub"]}
+{"@id":"DispatchMessageWorker","symbol_ids":["DispatchMessageWorker"]}
+{"@id":"FindWindowA","symbol_ids":["FindWindowA"]}
+{"@id":"GetPointerInfoHistory","symbol_ids":["GetPointerInfoHistory"]}
+{"@id":"TileChildWindows","symbol_ids":["TileChildWindows"]}
+{"@id":"WPP_SF_qddds","symbol_ids":["WPP_SF_qddds"]}
+{"@id":"__ClientEventCallback","symbol_ids":["__ClientEventCallback"]}
+{"@id":"`ReadIconGuts'::`1'::filt$0","symbol_ids":["`ReadIconGuts'::`1'::filt$0"]}
