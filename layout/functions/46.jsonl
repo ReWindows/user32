@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":190912,"/size":144,"@id":"ButtonWndProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34868,"/size":160,"@id":"CheckImageSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583276,"/size":60,"@id":"EdpContextNtStatusToHr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571076,"/size":60,"@id":"GetCaptionChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214752,"/size":32,"@id":"NtDCompositionReferenceSharedResourceOnDwmChannel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220608,"/size":32,"@id":"NtGdiDdDDIOutputDuplPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221024,"/size":32,"@id":"NtGdiDdDDIQueryStatistics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210144,"/size":32,"@id":"NtGdiGetOutlineTextMetricsInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391868,"/size":148,"@id":"RectFromDLURect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504480,"/size":260,"@id":"TranslateMDISysAccel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179468,"/size":368,"@id":"xxxSetFrameTitle"}

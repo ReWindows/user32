@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":532608,"/size":48,"@id":"#ordinal1551"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397820,"/size":124,"@id":"ECIsCharNumeric"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163560,"/size":104,"@id":"GlobalToLocalAtom"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226112,"/size":32,"@id":"NtGdiGetCOPPCompatibleOPMInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227744,"/size":32,"@id":"NtGdiHT_Get8BPPMaskPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207680,"/size":32,"@id":"NtGdiInvertRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207456,"/size":32,"@id":"NtUserPostThreadMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531840,"/size":512,"@id":"ParseReasonCode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463172,"/size":108,"@id":"StringCbCopyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242064,"/size":28,"@id":"SystemParametersInfoA$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17584,"/size":320,"@id":"__ClientLoadLibrary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490288,"/size":624,"@id":"xxxLbDir"}

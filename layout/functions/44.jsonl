@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":488096,"/size":96,"@id":"DlgDirListW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121680,"/size":3520,"@id":"DrawTextExWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344992,"/size":80,"@id":"GetPointerTouchInfoHistory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213504,"/size":32,"@id":"NtGdiCreateColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222496,"/size":32,"@id":"NtGdiDdDeleteDirectDrawObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226784,"/size":32,"@id":"NtGdiGetFontResourceInfoInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210688,"/size":32,"@id":"NtGdiGetNearestPaletteIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210016,"/size":32,"@id":"NtGdiSetPixel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25940,"/size":100,"@id":"ReadFilePtrCopy"}

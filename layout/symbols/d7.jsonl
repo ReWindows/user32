@@ -1,0 +1,14 @@
+{"/rva":198592,"/size":112,"/vaddr":6442649536,"@id":"CreateWindowStationA"}
+{"/rva":154144,"/size":128,"/vaddr":6442605088,"@id":"InitializeLpkHooks"}
+{"/rva":157728,"/size":96,"/vaddr":6442608672,"@id":"LoadAcceleratorsW"}
+{"/rva":176480,"/size":1300,"/vaddr":6442627424,"@id":"MDIClientWndProcWorker"}
+{"/rva":216256,"/size":0,"/vaddr":6442667200,"@id":"NtGdiBRUSHOBJ_pvGetRbrush"}
+{"/rva":220928,"/size":0,"/vaddr":6442671872,"@id":"NtGdiDdDDIQueryRemoteVidPnSourceFromGdiDisplayName"}
+{"/rva":228608,"/size":0,"/vaddr":6442679552,"@id":"NtGdiResizePalette"}
+{"/rva":230528,"/size":0,"/vaddr":6442681472,"@id":"NtRIMGetDevicePreparsedDataLockfree"}
+{"/rva":563744,"/size":144,"/vaddr":6443014688,"@id":"SyncSoftKbdState"}
+{"/rva":104600,"/size":56,"/vaddr":6442555544,"@id":"ValidateHSZ"}
+{"/rva":220704,"/size":32,"/vaddr":6442671648,"@id":"ZwGdiDdDDIPollDisplayChildren"}
+{"/rva":590224,"/size":0,"/vaddr":6443041168,"@id":"__imp_SetBrushOrgEx"}
+{"/rva":592208,"/size":0,"/vaddr":6443043152,"@id":"__imp_WaitForMultipleObjectsEx"}
+{"/rva":592400,"/size":0,"/vaddr":6443043344,"@id":"__imp_wcsncat_s"}

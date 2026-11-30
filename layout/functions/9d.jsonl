@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":566964,"/size":1580,"@id":"DrawDiagonalLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10112,"/size":112,"@id":"GetUpdateRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576044,"/size":96,"@id":"MapClientNeuterToClientPfn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208672,"/size":32,"@id":"NtGdiGetDIBitsInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228640,"/size":32,"@id":"NtGdiRoundRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145600,"/size":128,"@id":"RegisterClassA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42080,"/size":48,"@id":"RegisterClassExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170368,"/size":208,"@id":"UnregisterMessagePumpHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159040,"/size":16,"@id":"WindowFromDC"}

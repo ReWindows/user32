@@ -1,0 +1,14 @@
+{
+  "dependencies": [
+    "GDI32.dll",
+    "KERNELBASE.dll",
+    "ntdll.dll"
+  ],
+  "file": "user32.dll",
+  "machine": "0x8664",
+  "pdb_age": 1,
+  "pdb_guid": "3E4CEC33042046D2BB56085FD096EC50",
+  "pdb_name": "user32.pdb",
+  "sha256": "337e812d765706cd8f75da94651db6a25813e80fca84e9d2ae9fd8adfe0b44ff",
+  "timestamp": "1446171832"
+}

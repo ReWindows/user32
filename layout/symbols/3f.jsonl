@@ -1,0 +1,17 @@
+{"/rva":234464,"/size":0,"/vaddr":6442685408,"@id":"#ordinal2548"}
+{"/rva":335584,"/size":64,"/vaddr":6442786528,"@id":"CloseWindow"}
+{"/rva":496688,"/size":160,"/vaddr":6442947632,"@id":"GetMagnificationInputTransform"}
+{"/rva":218016,"/size":0,"/vaddr":6442668960,"@id":"NtGdiDdDDICheckOcclusion"}
+{"/rva":219232,"/size":0,"/vaddr":6442670176,"@id":"NtGdiDdDDIGetDeviceState"}
+{"/rva":219392,"/size":0,"/vaddr":6442670336,"@id":"NtGdiDdDDIGetPresentQueueEvent"}
+{"/rva":234432,"/size":0,"/vaddr":6442685376,"@id":"NtUserGetPointerType"}
+{"/rva":9232,"/size":32,"/vaddr":6442460176,"@id":"SetModernAppWindow"}
+{"/rva":339808,"/size":128,"/vaddr":6442790752,"@id":"ToAscii"}
+{"/rva":214304,"/size":32,"/vaddr":6442665248,"@id":"ZwDCompositionDiscardFrame"}
+{"/rva":227968,"/size":32,"/vaddr":6442678912,"@id":"ZwGdiMakeObjectXferable"}
+{"/rva":229920,"/size":32,"/vaddr":6442680864,"@id":"ZwGdiXFORMOBJ_bApplyXform"}
+{"/rva":232352,"/size":32,"/vaddr":6442683296,"@id":"ZwUserDoSoundDisconnect"}
+{"/rva":378016,"/size":128,"/vaddr":6442828960,"@id":"__fnINOUTDRAG"}
+{"/rva":202928,"/size":32,"/vaddr":6442653872,"@id":"__imp_load_PowerWriteDCValueIndex"}
+{"/rva":469368,"/size":408,"/vaddr":6442920312,"@id":"xxxLBBinarySearchString"}
+{"/rva":532912,"/size":176,"/vaddr":6442983856,"@id":"xxxNextAniIconStep"}

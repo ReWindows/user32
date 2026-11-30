@@ -1,0 +1,16 @@
+{"/rva":9232,"/size":0,"/vaddr":6442460176,"@id":"#ordinal2568"}
+{"/rva":601096,"/size":0,"/vaddr":6443052040,"@id":"??_C@_0O@OKMLCPNB@ImmLockImeDpi?$AA@"}
+{"/rva":613216,"/size":0,"/vaddr":6443064160,"@id":"??_C@_1CC@HMOCJOFI@?$AAS?$AAh?$AAu?$AAt?$AAd?$AAo?$AAw?$AAn?$AAR?$AAe?$AAa?$AAs?$AAo?$AAn?$AAO?$AAn?$AA?$AA@"}
+{"/rva":698592,"/size":0,"/vaddr":6443149536,"@id":"ButtonLookaside"}
+{"/rva":501392,"/size":832,"/vaddr":6442952336,"@id":"CascadeWindowsEnum"}
+{"/rva":112864,"/size":268,"/vaddr":6442563808,"@id":"CommonOpenWindowStation"}
+{"/rva":502352,"/size":128,"/vaddr":6442953296,"@id":"CreateMDIWindowW"}
+{"/rva":238816,"/size":0,"/vaddr":6442689760,"@id":"NtUserSetMirrorRendering"}
+{"/rva":6800,"/size":80,"/vaddr":6442457744,"@id":"SendDlgItemMessageW"}
+{"/rva":227520,"/size":32,"/vaddr":6442678464,"@id":"ZwGdiGetTextExtentExW"}
+{"/rva":230656,"/size":32,"/vaddr":6442681600,"@id":"ZwSetCompositionSurfaceAnalogExclusive"}
+{"/rva":236320,"/size":32,"/vaddr":6442687264,"@id":"ZwUserLogicalToPhysicalPoint"}
+{"/rva":374848,"/size":128,"/vaddr":6442825792,"@id":"__ClientCopyDDEIn1"}
+{"/rva":375552,"/size":80,"/vaddr":6442826496,"@id":"__ClientGetDDEHookData"}
+{"/rva":202896,"/size":32,"/vaddr":6442653840,"@id":"__imp_load_PowerWriteACValueIndex"}
+{"/rva":359424,"/size":76,"/vaddr":6442810368,"@id":"xxxCBInvertStaticWindow"}

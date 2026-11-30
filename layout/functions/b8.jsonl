@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":231168,"/size":32,"@id":"AddClipboardFormatListener"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545920,"/size":784,"@id":"AnimateBlend"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38192,"/size":384,"@id":"DIBFromBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182280,"/size":696,"@id":"DialogBox2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92000,"/size":556,"@id":"EnumWindowsWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87808,"/size":128,"@id":"GetScrollInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154308,"/size":204,"@id":"InternalFindWindowExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28840,"/size":264,"@id":"LoadImageInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228192,"/size":32,"@id":"NtGdiPATHOBJ_vEnumStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237152,"/size":32,"@id":"NtUserRegisterBSDRWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575828,"/size":216,"@id":"PSMGetTextExtent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171824,"/size":184,"@id":"RegisterUserApiHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377632,"/size":112,"@id":"__fnINLPDELETEITEMSTRUCT"}

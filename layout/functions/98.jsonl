@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":169376,"/size":46,"@id":"DeviceNotificationCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401124,"/size":208,"@id":"ECSetPasswordChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23948,"/size":864,"@id":"LoadAniIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218720,"/size":32,"@id":"NtGdiDdDDIDestroyKeyedMutex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223712,"/size":32,"@id":"NtGdiDestroyPhysicalMonitor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226688,"/size":32,"@id":"NtGdiGetEudcTimeStampEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204416,"/size":32,"@id":"NtUserSetSensorPresence"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239392,"/size":32,"@id":"NtUserSetWindowRgnEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530288,"/size":1136,"@id":"ReaderWndProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588604,"/size":38,"@id":"SrpGetEnterpriseId"}

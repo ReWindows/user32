@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":231392,"/size":32,"@id":"CalculatePopupWindowPosition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127208,"/size":220,"@id":"DT_DrawStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545372,"/size":132,"@id":"DeleteLinkCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170160,"/size":16,"@id":"IsCharAlphaNumericW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338656,"/size":48,"@id":"LoadKeyboardLayoutEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218400,"/size":32,"@id":"NtGdiDdDDICreateOutputDupl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227360,"/size":32,"@id":"NtGdiGetServerMetaFileBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210464,"/size":32,"@id":"NtGdiRectInRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229568,"/size":32,"@id":"NtGdiStartPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206016,"/size":32,"@id":"NtGdiStretchBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211168,"/size":32,"@id":"NtUserAlterWindowStyle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235424,"/size":32,"@id":"NtUserHwndSetRedirectionInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166128,"/size":64,"@id":"RegisterDeviceNotificationA"}

@@ -1,0 +1,15 @@
+{"/rva":340176,"/size":0,"/vaddr":6442791120,"@id":"#ordinal2553"}
+{"/rva":342256,"/size":32,"/vaddr":6442793200,"@id":"DefRawInputProc"}
+{"/rva":92920,"/size":60,"/vaddr":6442543864,"@id":"DestroyIMEUI"}
+{"/rva":156204,"/size":228,"/vaddr":6442607148,"@id":"InitLookaside"}
+{"/rva":219136,"/size":0,"/vaddr":6442670080,"@id":"NtGdiDdDDIGetContextInProcessSchedulingPriority"}
+{"/rva":223808,"/size":0,"/vaddr":6442674752,"@id":"NtGdiDvpAcquireNotification"}
+{"/rva":230176,"/size":0,"/vaddr":6442681120,"@id":"NtOpenCompositionSurfaceSectionInfo"}
+{"/rva":230208,"/size":0,"/vaddr":6442681152,"@id":"NtOpenCompositionSurfaceSwapChainHandleInfo"}
+{"/rva":232672,"/size":0,"/vaddr":6442683616,"@id":"NtUserDwmKernelStartup"}
+{"/rva":525504,"/size":96,"/vaddr":6442976448,"@id":"RegisterSuspendResumeNotification"}
+{"/rva":205344,"/size":32,"/vaddr":6442656288,"@id":"ZwUserBuildHwndList"}
+{"/rva":205984,"/size":32,"/vaddr":6442656928,"@id":"ZwUserSetScrollInfo"}
+{"/rva":591656,"/size":0,"/vaddr":6443042600,"@id":"__imp_TerminateProcess"}
+{"/rva":240736,"/size":0,"/vaddr":6442691680,"@id":"dummyImmIsIME"}
+{"/rva":526064,"/size":640,"/vaddr":6442977008,"@id":"fnCBGETEDITSEL"}

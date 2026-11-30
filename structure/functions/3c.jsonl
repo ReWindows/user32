@@ -1,0 +1,11 @@
+{"@id":"CreateWindowIndirect","symbol_ids":["CreateWindowIndirect"]}
+{"@id":"FreeUMHandleEntry","symbol_ids":["FreeUMHandleEntry"]}
+{"@id":"HMValidateSharedHandle","symbol_ids":["HMValidateSharedHandle"]}
+{"@id":"LoadMenuW","symbol_ids":["LoadMenuW"]}
+{"@id":"MessageBoxWorker","symbol_ids":["MessageBoxWorker"]}
+{"@id":"NtGdiExtEscape","symbol_ids":["NtGdiExtEscape","ZwGdiExtEscape"]}
+{"@id":"NtGdiFONTOBJ_cGetGlyphs","symbol_ids":["NtGdiFONTOBJ_cGetGlyphs","ZwGdiFONTOBJ_cGetGlyphs"]}
+{"@id":"NtUserCreateDesktopEx","symbol_ids":["NtUserCreateDesktopEx","ZwUserCreateDesktopEx"]}
+{"@id":"NtUserToUnicodeEx","symbol_ids":["NtUserToUnicodeEx","ZwUserToUnicodeEx"]}
+{"@id":"ProcessTerminateMsg","symbol_ids":["ProcessTerminateMsg"]}
+{"@id":"ReleaseCapture","symbol_ids":["ReleaseCapture"]}

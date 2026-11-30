@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":94360,"/size":344,"@id":"CreateIMEUI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46448,"/size":864,"@id":"CreateWindowInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12432,"/size":116,"@id":"FillRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64992,"/size":720,"@id":"GetWindowData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560912,"/size":80,"@id":"IMPGetIMEA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216224,"/size":32,"@id":"NtGdiBRUSHOBJ_pvAllocRbrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217152,"/size":32,"@id":"NtGdiDDCCIGetCapabilitiesString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221504,"/size":32,"@id":"NtGdiDdDDISetDisplayPrivateDriverFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239456,"/size":32,"@id":"NtUserSetWindowStationUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211424,"/size":32,"@id":"NtUserTrackMouseEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532736,"/size":12,"@id":"RIMUpdateInputObserverRegistration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241372,"/size":60,"@id":"_MonitorFromPoint$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203888,"/size":32,"@id":"__imp_load_WinStationGetLoggedOnCount"}

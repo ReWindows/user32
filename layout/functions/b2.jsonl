@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":497168,"/size":120,"@id":"#ordinal2001"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563904,"/size":16,"@id":"CharNextExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35296,"/size":584,"@id":"CreateIconIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158260,"/size":48,"@id":"FindAccResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495916,"/size":132,"@id":"LBCalcVarITopScrollAmt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214272,"/size":32,"@id":"NtDCompositionDestroyConnection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213152,"/size":32,"@id":"NtGdiEqualRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229472,"/size":32,"@id":"NtGdiSetTextJustification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328608,"/size":1076,"@id":"xxxButtonDrawCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355628,"/size":36,"@id":"xxxCBCompleteEditWindow$fin$0"}

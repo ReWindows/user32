@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":161968,"/size":48,"@id":"BeginDeferWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363136,"/size":124,"@id":"DlgDirSelectComboBoxExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335968,"/size":64,"@id":"FlashWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210880,"/size":32,"@id":"NtUserSetWindowRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140352,"/size":368,"@id":"RealGetScrollInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145728,"/size":800,"@id":"RegisterClassExWOWA"}

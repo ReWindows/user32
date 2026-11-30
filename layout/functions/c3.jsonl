@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":15424,"/size":176,"@id":"BitBltSysBmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36204,"/size":612,"@id":"ConvertDIBBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341712,"/size":16,"@id":"DispatchLocalSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210112,"/size":32,"@id":"GetAncestor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174416,"/size":32,"@id":"LoadLocalFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221760,"/size":32,"@id":"NtGdiDdDDISetSyncRefreshCountWaitTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227200,"/size":32,"@id":"NtGdiGetPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42656,"/size":128,"@id":"RegisterClassW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484852,"/size":64,"@id":"xxxNotifyOwner"}

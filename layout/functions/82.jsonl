@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":120528,"/size":240,"@id":"DT_BreakAWord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488424,"/size":452,"@id":"DlgDirSelectHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233152,"/size":32,"@id":"GetClipCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235104,"/size":32,"@id":"GetWindowFeedbackSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380428,"/size":292,"@id":"IsSeShutdownNameEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212000,"/size":32,"@id":"NtGdiCreateHalftonePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210656,"/size":32,"@id":"NtGdiDdCreateSurfaceObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223680,"/size":32,"@id":"NtGdiDestroyOPMProtectedOutput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223872,"/size":32,"@id":"NtGdiDvpColorControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225920,"/size":32,"@id":"NtGdiFlattenPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206304,"/size":32,"@id":"NtGdiRestoreDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":232544,"/size":32,"@id":"NtUserDrawMenuBarTemp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385192,"/size":296,"@id":"ProcessAsyncDDEMsg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339328,"/size":16,"@id":"SetPhysicalCursorPos"}

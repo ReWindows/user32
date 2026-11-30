@@ -1,0 +1,11 @@
+{"@id":"ArrangeWindows","symbol_ids":["ArrangeWindows"]}
+{"@id":"CliGetPreloadKeyboardLayouts","symbol_ids":["CliGetPreloadKeyboardLayouts"]}
+{"@id":"FreeLookasideEntry","symbol_ids":["FreeLookasideEntry"]}
+{"@id":"GetClipboardCodePage","symbol_ids":["GetClipboardCodePage"]}
+{"@id":"GetShellWindow","symbol_ids":["GetShellWindow"]}
+{"@id":"NtDCompositionWaitForChannel","symbol_ids":["NtDCompositionWaitForChannel","ZwDCompositionWaitForChannel"]}
+{"@id":"NtUserInitializeClientPfnArrays","symbol_ids":["NtUserInitializeClientPfnArrays","ZwUserInitializeClientPfnArrays"]}
+{"@id":"NtUserQueryInformationThread","symbol_ids":["NtUserQueryInformationThread","ZwUserQueryInformationThread"]}
+{"@id":"NtUserRegisterClassExWOW","symbol_ids":["NtUserRegisterClassExWOW","ZwUserRegisterClassExWOW"]}
+{"@id":"SLInsertText","symbol_ids":["SLInsertText"]}
+{"@id":"_AdjustWindowRectEx","symbol_ids":["_AdjustWindowRectEx"]}

@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":495756,"/size":160,"@id":"CItemInWindowVarOwnerDraw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190256,"/size":16,"@id":"DrawMenuBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143136,"/size":48,"@id":"GetClassNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223776,"/size":32,"@id":"NtGdiDrawEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228224,"/size":32,"@id":"NtGdiPATHOBJ_vEnumStartClipLines"}

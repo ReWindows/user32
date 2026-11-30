@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":170736,"/size":16,"@id":"#ordinal2581"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154064,"/size":80,"@id":"CharToOemA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113264,"/size":112,"@id":"CtxInitUser32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409940,"/size":828,"@id":"ECMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413044,"/size":376,"@id":"ECSetText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186960,"/size":160,"@id":"EnableMenuItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235776,"/size":32,"@id":"InjectMouseInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73616,"/size":120,"@id":"IntersectRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430924,"/size":344,"@id":"MLEnsureCaretVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222208,"/size":32,"@id":"NtGdiDdDDIUnpinDirectFlipResources"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227040,"/size":32,"@id":"NtGdiGetMonitorID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230944,"/size":32,"@id":"NtTokenManagerGetAnalogExclusiveTokenEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231424,"/size":32,"@id":"NtUserCallHwndOpt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240192,"/size":32,"@id":"NtUserUpdatePerUserSystemParameters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48208,"/size":132,"@id":"RtlGetExpWinVer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403596,"/size":280,"@id":"UserGetCharDimensionsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393248,"/size":280,"@id":"_GetNextDlgGroupItem"}

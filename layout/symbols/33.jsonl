@@ -1,0 +1,12 @@
+{"/rva":572016,"/size":488,"/vaddr":6443022960,"@id":"AddPathEllipsis"}
+{"/rva":402280,"/size":48,"/vaddr":6442853224,"@id":"EcImeGetDocFeedMin"}
+{"/rva":159424,"/size":64,"/vaddr":6442610368,"@id":"GetMenuDefaultItem"}
+{"/rva":92980,"/size":444,"/vaddr":6442543924,"@id":"ImeSystemHandler"}
+{"/rva":222432,"/size":0,"/vaddr":6442673376,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent"}
+{"/rva":228800,"/size":0,"/vaddr":6442679744,"@id":"NtGdiSTROBJ_vEnumStart"}
+{"/rva":208896,"/size":0,"/vaddr":6442659840,"@id":"NtUserSetWindowsHookEx"}
+{"/rva":224640,"/size":32,"/vaddr":6442675584,"@id":"ZwGdiEngBitBlt"}
+{"/rva":170576,"/size":64,"/vaddr":6442621520,"@id":"__delayLoadHelper2"}
+{"/rva":590640,"/size":0,"/vaddr":6443041584,"@id":"__imp_CreateBitmap"}
+{"/rva":694160,"/size":0,"/vaddr":6443145104,"@id":"pfnUnlockResource"}
+{"/rva":181144,"/size":76,"/vaddr":6442632088,"@id":"xxxMNCanClose"}

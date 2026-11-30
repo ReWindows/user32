@@ -1,0 +1,17 @@
+{"/rva":161968,"/size":48,"/vaddr":6442612912,"@id":"BeginDeferWindowPos"}
+{"/rva":563888,"/size":16,"/vaddr":6443014832,"@id":"CharLowerBuffAStub"}
+{"/rva":363136,"/size":124,"/vaddr":6442814080,"@id":"DlgDirSelectComboBoxExW"}
+{"/rva":335968,"/size":64,"/vaddr":6442786912,"@id":"FlashWindow"}
+{"/rva":206816,"/size":0,"/vaddr":6442657760,"@id":"NtUserEnumDisplayMonitors"}
+{"/rva":232992,"/size":0,"/vaddr":6442683936,"@id":"NtUserFrostCrashedWindow"}
+{"/rva":234240,"/size":0,"/vaddr":6442685184,"@id":"NtUserGetPointerDeviceProperties"}
+{"/rva":204576,"/size":0,"/vaddr":6442655520,"@id":"NtUserInvalidateRect"}
+{"/rva":236288,"/size":0,"/vaddr":6442687232,"@id":"NtUserLogicalToPerMonitorDPIPhysicalPoint"}
+{"/rva":210880,"/size":0,"/vaddr":6442661824,"@id":"NtUserSetWindowRgn"}
+{"/rva":140352,"/size":368,"/vaddr":6442591296,"@id":"RealGetScrollInfo"}
+{"/rva":145728,"/size":800,"/vaddr":6442596672,"@id":"RegisterClassExWOWA"}
+{"/rva":206112,"/size":32,"/vaddr":6442657056,"@id":"ZwGdiCombineRgn"}
+{"/rva":228736,"/size":32,"/vaddr":6442679680,"@id":"ZwGdiSTROBJ_bGetAdvanceWidths"}
+{"/rva":236608,"/size":32,"/vaddr":6442687552,"@id":"ZwUserNavigateFocus"}
+{"/rva":696668,"/size":0,"/vaddr":6443147612,"@id":"gcWheelDelta"}
+{"/rva":696664,"/size":0,"/vaddr":6443147608,"@id":"gdwRegisteredClasses"}

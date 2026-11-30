@@ -1,0 +1,13 @@
+{"@id":"CloseKeyboardLayoutFile","symbol_ids":["CloseKeyboardLayoutFile"]}
+{"@id":"EdpContextGetProcessUniqueAppIdAttributeValue","symbol_ids":["EdpContextGetProcessUniqueAppIdAttributeValue"]}
+{"@id":"GetMenuInfo","symbol_ids":["GetMenuInfo"]}
+{"@id":"GetTextExtentPointW","symbol_ids":["GetTextExtentPointW"]}
+{"@id":"ModifyMenuA","symbol_ids":["ModifyMenuA"]}
+{"@id":"NtGdiDrawStream","symbol_ids":["NtGdiDrawStream","ZwGdiDrawStream"]}
+{"@id":"NtGdiHT_Get8BPPFormatPalette","symbol_ids":["NtGdiHT_Get8BPPFormatPalette","ZwGdiHT_Get8BPPFormatPalette"]}
+{"@id":"RegisterSystemThread","symbol_ids":["RegisterSystemThread"]}
+{"@id":"SetWinEventHook","symbol_ids":["SetWinEventHook"]}
+{"@id":"_GetMenuState","symbol_ids":["_GetMenuState"]}
+{"@id":"__C_specific_handler","symbol_ids":["__C_specific_handler"]}
+{"@id":"xxxCBKillFocusHelper","symbol_ids":["xxxCBKillFocusHelper"]}
+{"@id":"xxxLBoxCtlHScroll","symbol_ids":["xxxLBoxCtlHScroll"]}

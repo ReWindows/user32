@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":171568,"/size":48,"@id":"BroadcastSystemMessageExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30848,"/size":500,"@id":"GetBestImage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73904,"/size":416,"@id":"GetMonitorInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218976,"/size":32,"@id":"NtGdiDdDDIEvict"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222592,"/size":32,"@id":"NtGdiDdDestroyMoComp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228512,"/size":32,"@id":"NtGdiRemoveFontResourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209536,"/size":32,"@id":"NtUserOpenWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237856,"/size":32,"@id":"NtUserRemoveInjectionDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239104,"/size":32,"@id":"NtUserSetSystemTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103552,"/size":148,"@id":"PostMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550748,"/size":1748,"@id":"SmoothScrollWindowEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356648,"/size":2727,"@id":"xxxCBInternalUpdateEditWindow"}

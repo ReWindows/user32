@@ -1,0 +1,15 @@
+{"/rva":532464,"/size":0,"/vaddr":6442983408,"@id":"#ordinal1550"}
+{"/rva":605456,"/size":0,"/vaddr":6443056400,"@id":"??_C@_08NGGNOKDJ@ComboBox?$AA@"}
+{"/rva":333232,"/size":32,"/vaddr":6442784176,"@id":"EnumPropsExA"}
+{"/procedure_size":57,"/rva":241438,"/size":57,"/vaddr":6442692382,"@id":"MonitorFromRect$filt$0"}
+{"/rva":346896,"/size":208,"/vaddr":6442797840,"@id":"WOWFindResourceExWCover"}
+{"/rva":219904,"/size":32,"/vaddr":6442670848,"@id":"ZwGdiDdDDINetDispQueryMiracastDisplayDeviceStatus"}
+{"/rva":230688,"/size":32,"/vaddr":6442681632,"@id":"ZwSetCompositionSurfaceBufferCompositionModeAndOrientation"}
+{"/rva":213024,"/size":32,"/vaddr":6442663968,"@id":"ZwUserDdeInitialize"}
+{"/rva":235584,"/size":32,"/vaddr":6442686528,"@id":"ZwUserInitializeInputDeviceInjection"}
+{"/rva":235808,"/size":32,"/vaddr":6442686752,"@id":"ZwUserInjectPointerInput"}
+{"/rva":235936,"/size":32,"/vaddr":6442686880,"@id":"ZwUserIsChildWindowDpiMessageEnabled"}
+{"/rva":591568,"/size":0,"/vaddr":6443042512,"@id":"__imp_MapViewOfFileEx"}
+{"/rva":240736,"/size":0,"/vaddr":6442691680,"@id":"dummyIMPGetIMEA"}
+{"/rva":694144,"/size":0,"/vaddr":6443145088,"@id":"pfnGetExpWinVer"}
+{"/rva":113564,"/size":352,"/vaddr":6442564508,"@id":"xxxCheckDefPushButton"}

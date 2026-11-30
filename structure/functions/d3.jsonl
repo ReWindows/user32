@@ -1,0 +1,13 @@
+{"@id":"AddEllipsisAndDrawLine","symbol_ids":["AddEllipsisAndDrawLine"]}
+{"@id":"CreateDlgFont","symbol_ids":["CreateDlgFont"]}
+{"@id":"EdpContextSubscribeEdpIsActiveCache","symbol_ids":["EdpContextSubscribeEdpIsActiveCache"]}
+{"@id":"ImeControlHandler","symbol_ids":["ImeControlHandler"]}
+{"@id":"LookupIconIdFromDirectoryWorker","symbol_ids":["LookupIconIdFromDirectoryWorker"]}
+{"@id":"NtGdiDdDDIDestroyAllocation","symbol_ids":["NtGdiDdDDIDestroyAllocation","ZwGdiDdDDIDestroyAllocation"]}
+{"@id":"NtUserShowCaret","symbol_ids":["NtUserShowCaret","ShowCaret","ZwUserShowCaret"]}
+{"@id":"OpenWindowStationW","symbol_ids":["OpenWindowStationW"]}
+{"@id":"ValidatePositionableWindow","symbol_ids":["ValidatePositionableWindow"]}
+{"@id":"_BeginIfHookedUserApiHook","symbol_ids":["_BeginIfHookedUserApiHook"]}
+{"@id":"_MonitorFromRect$filt$2","symbol_ids":["_MonitorFromRect$filt$2"]}
+{"@id":"__GSHandlerCheckCommon","symbol_ids":["__GSHandlerCheckCommon"]}
+{"@id":"xxxLBSetCount","symbol_ids":["xxxLBSetCount"]}

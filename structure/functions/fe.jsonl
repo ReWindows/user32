@@ -1,0 +1,12 @@
+{"@id":"ByteOutsetRect","symbol_ids":["ByteOutsetRect"]}
+{"@id":"MonitorConv","symbol_ids":["MonitorConv"]}
+{"@id":"NtGdiD3dDrawPrimitives2","symbol_ids":["NtGdiD3dDrawPrimitives2","ZwGdiD3dDrawPrimitives2"]}
+{"@id":"NtGdiDdDDISetDodIndirectSwapchain","symbol_ids":["NtGdiDdDDISetDodIndirectSwapchain","ZwGdiDdDDISetDodIndirectSwapchain"]}
+{"@id":"NtGdiDdGetMoCompFormats","symbol_ids":["NtGdiDdGetMoCompFormats","ZwGdiDdGetMoCompFormats"]}
+{"@id":"NtGdiXLATEOBJ_iXlate","symbol_ids":["NtGdiXLATEOBJ_iXlate","ZwGdiXLATEOBJ_iXlate"]}
+{"@id":"NtUserCallHwndParam","symbol_ids":["NtUserCallHwndParam","ZwUserCallHwndParam"]}
+{"@id":"NtUserCheckMenuItem","symbol_ids":["NtUserCheckMenuItem","ZwUserCheckMenuItem"]}
+{"@id":"NtUserPostMessage","symbol_ids":["NtUserPostMessage","ZwUserPostMessage"]}
+{"@id":"SP_Reverse","symbol_ids":["SP_Reverse"]}
+{"@id":"SrpCreateEnterpriseContext","symbol_ids":["SrpCreateEnterpriseContext"]}
+{"@id":"_MonitorFromRect","symbol_ids":["_MonitorFromRect"]}

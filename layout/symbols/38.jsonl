@@ -1,0 +1,10 @@
+{"/rva":459868,"/size":228,"/vaddr":6442910812,"@id":"CopyPalette"}
+{"/rva":343536,"/size":32,"/vaddr":6442794480,"@id":"MenuWndProcA"}
+{"/rva":216576,"/size":0,"/vaddr":6442667520,"@id":"NtGdiClearBrushAttributes"}
+{"/rva":230752,"/size":0,"/vaddr":6442681696,"@id":"NtSetCompositionSurfaceOutOfFrameDirectFlipNotification"}
+{"/rva":506336,"/size":144,"/vaddr":6442957280,"@id":"SetMenuItemBitmaps"}
+{"/procedure_size":27,"/rva":242180,"/size":27,"/vaddr":6442693124,"@id":"VersionRegisterClass$fin$0"}
+{"/rva":213440,"/size":32,"/vaddr":6442664384,"@id":"ZwUserSetClipboardViewer"}
+{"/rva":590304,"/size":0,"/vaddr":6443041248,"@id":"__imp_GetTextCharset"}
+{"/rva":591816,"/size":0,"/vaddr":6443042760,"@id":"__imp_RegQueryValueExW"}
+{"/rva":598516,"/size":0,"/vaddr":6443049460,"@id":"cMapOemOic"}

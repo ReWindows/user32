@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":174384,"/size":32,"@id":"#ordinal2564"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461056,"/size":304,"@id":"DdeGetData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104080,"/size":416,"@id":"DdeNameService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390912,"/size":608,"@id":"GetDpiScaledSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214624,"/size":32,"@id":"NtDCompositionGetFrameStatistics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206720,"/size":32,"@id":"NtGdiDoPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229024,"/size":32,"@id":"NtGdiSetBrushAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229408,"/size":32,"@id":"NtGdiSetSizeDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204480,"/size":32,"@id":"NtUserPeekMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238656,"/size":32,"@id":"NtUserSetLayeredWindowAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381840,"/size":104,"@id":"PSMTextOut"}

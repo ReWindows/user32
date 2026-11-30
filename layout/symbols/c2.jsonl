@@ -1,0 +1,16 @@
+{"/rva":463568,"/size":36,"/vaddr":6442914512,"@id":"DdeQueryStringW"}
+{"/rva":371988,"/size":668,"/vaddr":6442822932,"@id":"FreeConversationResources"}
+{"/rva":105120,"/size":52,"/vaddr":6442556064,"@id":"InternalEnumChildWindows"}
+{"/rva":146548,"/size":220,"/vaddr":6442597492,"@id":"InternalFindWindowExA"}
+{"/rva":141840,"/size":256,"/vaddr":6442592784,"@id":"IsWinEventHookInstalled"}
+{"/rva":120272,"/size":256,"/vaddr":6442571216,"@id":"NotifyWinEvent"}
+{"/rva":218624,"/size":0,"/vaddr":6442669568,"@id":"NtGdiDdDDIDestroyContext"}
+{"/rva":209856,"/size":0,"/vaddr":6442660800,"@id":"NtGdiDdResetVisrgn"}
+{"/rva":234080,"/size":0,"/vaddr":6442685024,"@id":"NtUserGetMouseMovePointsEx"}
+{"/rva":207328,"/size":0,"/vaddr":6442658272,"@id":"NtUserMapVirtualKeyEx"}
+{"/rva":208000,"/size":0,"/vaddr":6442658944,"@id":"NtUserUnhookWindowsHookEx"}
+{"/rva":382528,"/size":80,"/vaddr":6442833472,"@id":"TabbedTextOutW"}
+{"/rva":216832,"/size":32,"/vaddr":6442667776,"@id":"ZwGdiCreateHatchBrushInternal"}
+{"/rva":232832,"/size":32,"/vaddr":6442683776,"@id":"ZwUserEnableMouseInputForCursorSuppression"}
+{"/rva":233568,"/size":32,"/vaddr":6442684512,"@id":"ZwUserGetDpiSystemMetrics"}
+{"/rva":201908,"/size":60,"/vaddr":6442652852,"@id":"__raise_securityfailure"}

@@ -1,0 +1,17 @@
+{"/rva":7848,"/size":120,"/vaddr":6442458792,"@id":"ApplyFunctionToObjects"}
+{"/rva":662829,"/size":0,"/vaddr":6443113773,"@id":"DefDlgProcW#1"}
+{"/rva":209088,"/size":0,"/vaddr":6442660032,"@id":"GetDCEx"}
+{"/rva":572880,"/size":216,"/vaddr":6443023824,"@id":"GetWindowBordersWithCompatFlags2"}
+{"/rva":160016,"/size":64,"/vaddr":6442610960,"@id":"IsImmersiveProcess"}
+{"/rva":338512,"/size":16,"/vaddr":6442789456,"@id":"IsQueueAttached"}
+{"/rva":215328,"/size":0,"/vaddr":6442666272,"@id":"NtDCompositionSetResourceIntegerProperty"}
+{"/rva":218176,"/size":0,"/vaddr":6442669120,"@id":"NtGdiDdDDICreateAllocation"}
+{"/rva":208736,"/size":0,"/vaddr":6442659680,"@id":"NtGdiDeleteClientObj"}
+{"/rva":225792,"/size":0,"/vaddr":6442676736,"@id":"NtGdiFONTOBJ_pifi"}
+{"/rva":210336,"/size":0,"/vaddr":6442661280,"@id":"NtUserGetClassInfoEx"}
+{"/rva":240576,"/size":0,"/vaddr":6442691520,"@id":"NtVisualCaptureBits"}
+{"/rva":9424,"/size":32,"/vaddr":6442460368,"@id":"SwitchToThisWindow"}
+{"/rva":591336,"/size":0,"/vaddr":6443042280,"@id":"__imp_GetModuleHandleExW"}
+{"/rva":592792,"/size":0,"/vaddr":6443043736,"@id":"__imp_NtQueryInformationProcess"}
+{"/rva":694356,"/size":0,"/vaddr":6443145300,"@id":"fFontAssocStatus"}
+{"/rva":102248,"/size":44,"/vaddr":6442553192,"@id":"wcsncpycch"}

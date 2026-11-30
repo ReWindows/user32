@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":236896,"/size":32,"@id":"#ordinal2508"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550000,"/size":80,"@id":"AnyPopup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186512,"/size":320,"@id":"ChangeDispSettingsNotificationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404340,"/size":228,"@id":"ECCalcChangeSelection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170256,"/size":16,"@id":"GetActiveWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214304,"/size":32,"@id":"NtDCompositionDiscardFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215712,"/size":32,"@id":"NtDCompositionTelemetryTouchInteractionUpdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223072,"/size":32,"@id":"NtGdiDdGetScanLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225312,"/size":32,"@id":"NtGdiEngStretchBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207776,"/size":32,"@id":"NtGdiMaskBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525760,"/size":80,"@id":"ToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347440,"/size":32,"@id":"WowServerLoadCreateMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475848,"/size":312,"@id":"xxxAlterHilite"}

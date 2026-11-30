@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":236608,"/size":32,"@id":"#ordinal2578"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342320,"/size":28,"@id":"DesktopWndProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177844,"/size":524,"@id":"MDISetMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217344,"/size":32,"@id":"NtGdiDdAddAttachedSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220160,"/size":32,"@id":"NtGdiDdDDIOpenAdapterFromLuid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227424,"/size":32,"@id":"NtGdiGetStats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239328,"/size":32,"@id":"NtUserSetWindowDisplayAffinity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538108,"/size":180,"@id":"PackAndPostMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343952,"/size":28,"@id":"ScrollBarWndProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174256,"/size":32,"@id":"ShowCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179836,"/size":104,"@id":"TextCopy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340448,"/size":32,"@id":"UnhookWindowsHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375360,"/size":64,"@id":"__ClientFreeDDEHandle"}

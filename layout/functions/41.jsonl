@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":136464,"/size":32,"@id":"EnumWindowStationsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55072,"/size":32,"@id":"IsMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491660,"/size":200,"@id":"LBGetSetItemHeightHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222176,"/size":32,"@id":"NtGdiDdDDIUnlock2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223104,"/size":32,"@id":"NtGdiDdLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228064,"/size":32,"@id":"NtGdiMoveTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231008,"/size":32,"@id":"NtTokenManagerOpenSectionAndEvents"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231552,"/size":32,"@id":"NtUserCheckAccessForIntegrityLevel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240352,"/size":32,"@id":"NtUserValidateHandleSecure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80488,"/size":24,"@id":"REBASESHAREDPTR"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556128,"/size":80,"@id":"SetConvContext"}

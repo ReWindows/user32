@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":200864,"/size":144,"@id":"ChildWindowFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323308,"/size":48,"@id":"IsPushButton"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216736,"/size":32,"@id":"NtGdiCreateBitmapFromDxSurface2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228768,"/size":32,"@id":"NtGdiSTROBJ_dwGetCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237824,"/size":32,"@id":"NtUserRemoveClipboardFormatListener"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587780,"/size":164,"@id":"QueryEnterpriseIds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149664,"/size":144,"@id":"RemovePropW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":585640,"/size":262,"@id":"SerializerLookupKeyValueStart"}

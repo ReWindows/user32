@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":502224,"/size":128,"@id":"CreateMDIWindowA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576180,"/size":84,"@id":"EnumPwndDlgChildProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80112,"/size":84,"@id":"GetResizeBorderWidthInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221088,"/size":32,"@id":"NtGdiDdDDIQueryVideoMemoryInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205792,"/size":32,"@id":"NtUserCallTwoParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167072,"/size":96,"@id":"__ClientWaitMessageExMPH"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143728,"/size":256,"@id":"__fnINLPCREATESTRUCT"}

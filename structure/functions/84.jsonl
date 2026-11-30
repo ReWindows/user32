@@ -1,0 +1,7 @@
+{"@id":"CreateMDIWindowA","symbol_ids":["CreateMDIWindowA"]}
+{"@id":"EnumPwndDlgChildProc","symbol_ids":["EnumPwndDlgChildProc"]}
+{"@id":"GetResizeBorderWidthInternal","symbol_ids":["GetResizeBorderWidthInternal"]}
+{"@id":"NtGdiDdDDIQueryVideoMemoryInfo","symbol_ids":["NtGdiDdDDIQueryVideoMemoryInfo","ZwGdiDdDDIQueryVideoMemoryInfo"]}
+{"@id":"NtUserCallTwoParam","symbol_ids":["NtUserCallTwoParam","ZwUserCallTwoParam"]}
+{"@id":"__ClientWaitMessageExMPH","symbol_ids":["__ClientWaitMessageExMPH"]}
+{"@id":"__fnINLPCREATESTRUCT","symbol_ids":["__fnINLPCREATESTRUCT"]}

@@ -1,0 +1,15 @@
+{"@id":"CopyEnterpriseIds","symbol_ids":["CopyEnterpriseIds"]}
+{"@id":"CreateIconFromResource","symbol_ids":["CreateIconFromResource"]}
+{"@id":"DwmKernelStartup","symbol_ids":["DwmKernelStartup","NtUserDwmKernelStartup","ZwUserDwmKernelStartup"]}
+{"@id":"EditWndProc","symbol_ids":["EditWndProc"]}
+{"@id":"GetTouchInputInfo","symbol_ids":["GetTouchInputInfo"]}
+{"@id":"GetWindowLongPtrA","symbol_ids":["GetWindowLongPtrA"]}
+{"@id":"NtGdiD3dContextDestroyAll","symbol_ids":["NtGdiD3dContextDestroyAll","ZwGdiD3dContextDestroyAll"]}
+{"@id":"NtGdiDdDDIReleaseSwapChain","symbol_ids":["NtGdiDdDDIReleaseSwapChain","ZwGdiDdDDIReleaseSwapChain"]}
+{"@id":"NtGdiDdDDISetGammaRamp","symbol_ids":["NtGdiDdDDISetGammaRamp","ZwGdiDdDDISetGammaRamp"]}
+{"@id":"NtGdiDvpCreateVideoPort","symbol_ids":["NtGdiDvpCreateVideoPort","ZwGdiDvpCreateVideoPort"]}
+{"@id":"NtGdiSetColorSpace","symbol_ids":["NtGdiSetColorSpace","ZwGdiSetColorSpace"]}
+{"@id":"NtUserInjectGesture","symbol_ids":["NtUserInjectGesture","ZwUserInjectGesture"]}
+{"@id":"SLCalcXOffsetLeft","symbol_ids":["SLCalcXOffsetLeft"]}
+{"@id":"SLKillFocus","symbol_ids":["SLKillFocus"]}
+{"@id":"xxxCBCalcControlRects","symbol_ids":["xxxCBCalcControlRects"]}

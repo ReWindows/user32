@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":234560,"/size":32,"@id":"#ordinal2521"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335920,"/size":16,"@id":"#ordinal2561"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397696,"/size":124,"@id":"ECInitInsert"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509988,"/size":116,"@id":"EndTaskModalDialog"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189656,"/size":72,"@id":"GetDPIServerInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221728,"/size":32,"@id":"NtGdiDdDDISetStereoEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223552,"/size":32,"@id":"NtGdiDdUpdateOverlay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230560,"/size":32,"@id":"NtRIMObserveNextInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233504,"/size":32,"@id":"NtUserGetDisplayConfigBufferSizes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147576,"/size":104,"@id":"StringDuplicateA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21152,"/size":112,"@id":"__ClientLoadMenu"}

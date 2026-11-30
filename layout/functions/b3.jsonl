@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":206816,"/size":32,"@id":"EnumDisplayMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433624,"/size":1888,"@id":"MLKeyDown"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213120,"/size":32,"@id":"NtGdiAddFontMemResourceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218432,"/size":32,"@id":"NtGdiDdDDICreateOverlay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223424,"/size":32,"@id":"NtGdiDdSetGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229152,"/size":32,"@id":"NtGdiSetFontXform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230240,"/size":32,"@id":"NtQueryCompositionInputIsImplicit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207104,"/size":32,"@id":"NtUserGetUpdateRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207360,"/size":32,"@id":"NtUserSetWindowLong"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186064,"/size":48,"@id":"SP_ReverseW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541516,"/size":404,"@id":"TransactionComplete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476252,"/size":76,"@id":"xxxCheckRedraw"}

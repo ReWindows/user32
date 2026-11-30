@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":552752,"/size":64,"@id":"AbandonEnumerateProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211968,"/size":32,"@id":"AttachThreadInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167168,"/size":16,"@id":"CharNextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68336,"/size":848,"@id":"DispatchMessageWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559008,"/size":32,"@id":"FindWindowA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344672,"/size":80,"@id":"GetPointerInfoHistory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188768,"/size":268,"@id":"IsFontNotGood"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455820,"/size":212,"@id":"MLStripCrCrLf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226336,"/size":32,"@id":"NtGdiGetColorAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583492,"/size":76,"@id":"SaveClipboardMetadata"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339760,"/size":48,"@id":"TileChildWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198048,"/size":208,"@id":"__ClientEventCallback"}

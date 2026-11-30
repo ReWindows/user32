@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":108028,"/size":100,"@id":"CliImmSetHotKeyWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121308,"/size":228,"@id":"DT_DrawJustifiedLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9792,"/size":112,"@id":"GetNextDlgTabItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133568,"/size":576,"@id":"MapWindowPoints"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219296,"/size":32,"@id":"NtGdiDdDDIGetMultisampleMethodList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221120,"/size":32,"@id":"NtGdiDdDDIReclaimAllocations"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222848,"/size":32,"@id":"NtGdiDdGetDriverState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207296,"/size":32,"@id":"NtGdiPatBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237632,"/size":32,"@id":"NtUserRegisterUserApiHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82040,"/size":568,"@id":"UserCallDlgProcCheckWow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378864,"/size":160,"@id":"__fnSENTDDEMSG"}

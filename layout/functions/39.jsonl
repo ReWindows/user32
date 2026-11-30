@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":238176,"/size":32,"@id":"#ordinal2005"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231136,"/size":32,"@id":"#ordinal2509"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140720,"/size":288,"@id":"#ordinal2523"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346000,"/size":48,"@id":"DialogBoxIndirectParamA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233440,"/size":32,"@id":"GetDisplayAutoRotationPreferences"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505856,"/size":384,"@id":"GetMenuCheckMarkDimensions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74528,"/size":800,"@id":"GetWindowRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380720,"/size":48,"@id":"NeedsDisplayWarning"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216512,"/size":32,"@id":"NtGdiCheckBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219360,"/size":32,"@id":"NtGdiDdDDIGetPresentHistory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230784,"/size":32,"@id":"NtSetCompositionSurfaceStatistics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206688,"/size":32,"@id":"NtUserRemoveProp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507040,"/size":64,"@id":"__ClientRevokeDragDrop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507632,"/size":176,"@id":"mndtDrop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327932,"/size":256,"@id":"xxxBNOwnerDraw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368232,"/size":676,"@id":"xxxCBSetEditItemHeight"}

@@ -1,0 +1,17 @@
+{"/rva":598384,"/size":0,"/vaddr":6443049328,"@id":"??_C@_19FKLFLPMF@?$AAt?$AAr?$AAu?$AAe?$AA?$AA@"}
+{"/rva":159824,"/size":128,"/vaddr":6442610768,"@id":"CommonOpenDesktop"}
+{"/rva":213088,"/size":0,"/vaddr":6442664032,"@id":"CountClipboardFormats"}
+{"/rva":362976,"/size":160,"/vaddr":6442813920,"@id":"DlgDirSelectComboBoxExA"}
+{"/rva":410908,"/size":92,"/vaddr":6442861852,"@id":"ECNextIch"}
+{"/rva":582568,"/size":184,"/vaddr":6443033512,"@id":"EdpContextSetSourceAppIdForClipboard"}
+{"/rva":545504,"/size":144,"/vaddr":6442996448,"@id":"GetCurrentProcessName"}
+{"/rva":229184,"/size":0,"/vaddr":6442680128,"@id":"NtGdiSetIcmMode"}
+{"/rva":208992,"/size":0,"/vaddr":6442659936,"@id":"NtUserGetTitleBarInfo"}
+{"/rva":212416,"/size":0,"/vaddr":6442663360,"@id":"NtUserRemoveMenu"}
+{"/rva":152656,"/size":0,"/vaddr":6442603600,"@id":"RegisterClipboardFormatW"}
+{"/rva":155088,"/size":28,"/vaddr":6442606032,"@id":"SetWindowsHookExW"}
+{"/rva":213600,"/size":32,"/vaddr":6442664544,"@id":"ZwBindCompositionSurface"}
+{"/rva":221280,"/size":32,"/vaddr":6442672224,"@id":"ZwGdiDdDDIReleaseSwapChain"}
+{"/rva":206464,"/size":32,"/vaddr":6442657408,"@id":"ZwGdiGetDCDword"}
+{"/rva":227616,"/size":32,"/vaddr":6442678560,"@id":"ZwGdiGradientFill"}
+{"/rva":212256,"/size":32,"/vaddr":6442663200,"@id":"ZwGdiQueryFontAssocInfo"}

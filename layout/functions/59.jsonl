@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":235296,"/size":32,"@id":"#ordinal2539"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582376,"/size":192,"@id":"EdpContextSetEnterpriseIdForClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":232992,"/size":32,"@id":"FrostCrashedWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455504,"/size":316,"@id":"MLSetTabStops"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214912,"/size":32,"@id":"NtDCompositionRemoveCrossDeviceVisualChild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226720,"/size":32,"@id":"NtGdiGetFontFileData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211776,"/size":32,"@id":"NtGdiSetVirtualResolution"}
+{"/cfg_edges":[],"/instructions":[],"/rva":232256,"/size":32,"@id":"NtUserDisplayConfigGetDeviceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239584,"/size":32,"@id":"NtUserShutdownReasonDestroy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530080,"/size":144,"@id":"ReaderProcInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203040,"/size":32,"@id":"__imp_load_PowerSettingRegisterNotification"}

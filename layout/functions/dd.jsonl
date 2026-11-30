@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":347472,"/size":128,"@id":"CloseTouchInputHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146528,"/size":20,"@id":"FindWindowExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562952,"/size":412,"@id":"ImeRunHelp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338704,"/size":32,"@id":"LockSetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215104,"/size":32,"@id":"NtDCompositionSetDebugCounter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205696,"/size":32,"@id":"NtUserCallHwndParamLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160976,"/size":240,"@id":"SubtractRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149968,"/size":144,"@id":"__fnINLPUAHDRAWMENUITEM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480060,"/size":120,"@id":"xxxLBSetRedraw"}

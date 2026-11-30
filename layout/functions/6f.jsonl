@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":174704,"/size":16,"@id":"#ordinal2515"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10288,"/size":96,"@id":"AdjustWindowRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198320,"/size":240,"@id":"CreateDesktopExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181776,"/size":48,"@id":"DialogBoxIndirectParamW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241072,"/size":33,"@id":"DispatchClientMessage$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240946,"/size":57,"@id":"MonitorFromWindow$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214528,"/size":32,"@id":"NtDCompositionGetConnectionBatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215392,"/size":32,"@id":"NtDCompositionSetResourceReferenceProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219776,"/size":32,"@id":"NtGdiDdDDIMakeResident"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224352,"/size":32,"@id":"NtGdiDwmCreatedBitmapRemotingOutput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224384,"/size":32,"@id":"NtGdiDxgGenericThunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226464,"/size":32,"@id":"NtGdiGetDeviceCapsAll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228320,"/size":32,"@id":"NtGdiPlgBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66912,"/size":352,"@id":"SendMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377408,"/size":112,"@id":"__fnINDESTROYCLIPBRD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158928,"/size":112,"@id":"__fnOPTOUTLPDWORDOPTOUTLPDWORD"}

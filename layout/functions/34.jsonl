@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":580612,"/size":380,"@id":"EdpContextGetEnterpriseContextByToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96224,"/size":48,"@id":"EnumDesktopWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233120,"/size":32,"@id":"GetCaretPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218368,"/size":32,"@id":"NtGdiDdDDICreateKeyedMutex2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218848,"/size":32,"@id":"NtGdiDdDDIDestroySynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211456,"/size":32,"@id":"NtGdiGetTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210176,"/size":32,"@id":"NtGdiSetBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240160,"/size":32,"@id":"NtUserUpdateLayeredWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193824,"/size":176,"@id":"OpenPoliciesKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85888,"/size":96,"@id":"RealDefWindowProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376080,"/size":112,"@id":"__ClientWOWTask16SchedNotify"}

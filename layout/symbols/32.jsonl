@@ -1,0 +1,17 @@
+{"/rva":335520,"/size":16,"/vaddr":6442786464,"@id":"ArrangeIconicWindows"}
+{"/rva":197296,"/size":160,"/vaddr":6442648240,"@id":"GetClassNameA"}
+{"/rva":73736,"/size":168,"/vaddr":6442524680,"@id":"GetDPIMonitorRect"}
+{"/rva":144576,"/size":48,"/vaddr":6442595520,"@id":"InflateRect"}
+{"/rva":224000,"/size":0,"/vaddr":6442674944,"@id":"NtGdiDvpGetVideoPortBandwidth"}
+{"/rva":224032,"/size":0,"/vaddr":6442674976,"@id":"NtGdiDvpGetVideoPortConnectInfo"}
+{"/rva":204640,"/size":0,"/vaddr":6442655584,"@id":"NtUserGetMessage"}
+{"/rva":169440,"/size":32,"/vaddr":6442620384,"@id":"PostQuitMessage"}
+{"/rva":532656,"/size":16,"/vaddr":6442983600,"@id":"RIMAddInputObserver"}
+{"/rva":174016,"/size":48,"/vaddr":6442624960,"@id":"RegisterLogonProcess"}
+{"/rva":146768,"/size":92,"/vaddr":6442597712,"@id":"RegisterWindowMessageA"}
+{"/rva":577928,"/size":592,"/vaddr":6443028872,"@id":"TouchTargetingRankForRect"}
+{"/rva":225024,"/size":32,"/vaddr":6442675968,"@id":"ZwGdiEngDeleteSurface"}
+{"/rva":236384,"/size":32,"/vaddr":6442687328,"@id":"ZwUserMNDragOver"}
+{"/rva":213472,"/size":32,"/vaddr":6442664416,"@id":"ZwUserShowWindowAsync"}
+{"/rva":592136,"/size":0,"/vaddr":6443043080,"@id":"__imp_CharLowerA"}
+{"/rva":698716,"/size":0,"/vaddr":6443149660,"@id":"cHandlesAllocated"}

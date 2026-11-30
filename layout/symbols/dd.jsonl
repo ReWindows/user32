@@ -1,0 +1,16 @@
+{"/rva":563920,"/size":16,"/vaddr":6443014864,"@id":"CharPrevExAStub"}
+{"/rva":347472,"/size":128,"/vaddr":6442798416,"@id":"CloseTouchInputHandle"}
+{"/rva":146528,"/size":20,"/vaddr":6442597472,"@id":"FindWindowExA"}
+{"/rva":562952,"/size":412,"/vaddr":6443013896,"@id":"ImeRunHelp"}
+{"/rva":338704,"/size":32,"/vaddr":6442789648,"@id":"LockSetForegroundWindow"}
+{"/rva":215104,"/size":0,"/vaddr":6442666048,"@id":"NtDCompositionSetDebugCounter"}
+{"/rva":205696,"/size":0,"/vaddr":6442656640,"@id":"NtUserCallHwndParamLock"}
+{"/rva":160976,"/size":240,"/vaddr":6442611920,"@id":"SubtractRect"}
+{"/rva":215296,"/size":32,"/vaddr":6442666240,"@id":"ZwDCompositionSetResourceHandleProperty"}
+{"/rva":216384,"/size":32,"/vaddr":6442667328,"@id":"ZwGdiCLIPOBJ_cEnumStart"}
+{"/rva":208640,"/size":32,"/vaddr":6442659584,"@id":"ZwGdiCreateRectRgn"}
+{"/rva":227232,"/size":32,"/vaddr":6442678176,"@id":"ZwGdiGetPerBandInfo"}
+{"/rva":230144,"/size":32,"/vaddr":6442681088,"@id":"ZwOpenCompositionSurfaceDirtyRegion"}
+{"/rva":149968,"/size":144,"/vaddr":6442600912,"@id":"__fnINLPUAHDRAWMENUITEM"}
+{"/rva":240664,"/size":0,"/vaddr":6442691608,"@id":"gDispatchTableValues"}
+{"/rva":480060,"/size":120,"/vaddr":6442931004,"@id":"xxxLBSetRedraw"}

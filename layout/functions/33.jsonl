@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":572016,"/size":488,"@id":"AddPathEllipsis"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402280,"/size":48,"@id":"EcImeGetDocFeedMin"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159424,"/size":64,"@id":"GetMenuDefaultItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92980,"/size":444,"@id":"ImeSystemHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222432,"/size":32,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228800,"/size":32,"@id":"NtGdiSTROBJ_vEnumStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208896,"/size":32,"@id":"NtUserSetWindowsHookEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170576,"/size":64,"@id":"__delayLoadHelper2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181144,"/size":76,"@id":"xxxMNCanClose"}

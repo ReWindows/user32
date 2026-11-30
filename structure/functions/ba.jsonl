@@ -1,0 +1,12 @@
+{"@id":"#ordinal2505","symbol_ids":["#ordinal2505","NtUserHandleDelegatedInput","ZwUserHandleDelegatedInput"]}
+{"@id":"ECTabTheTextOut","symbol_ids":["ECTabTheTextOut"]}
+{"@id":"EnterReaderModeHelper","symbol_ids":["EnterReaderModeHelper"]}
+{"@id":"GetDesktopID","symbol_ids":["GetDesktopID","NtUserGetDesktopID","ZwUserGetDesktopID"]}
+{"@id":"GetRemoteInputLanguage","symbol_ids":["GetRemoteInputLanguage"]}
+{"@id":"ImeIsUsableContext","symbol_ids":["ImeIsUsableContext"]}
+{"@id":"NtGdiDdDDICreateDevice","symbol_ids":["NtGdiDdDDICreateDevice","ZwGdiDdDDICreateDevice"]}
+{"@id":"NtUserFindWindowEx","symbol_ids":["NtUserFindWindowEx","ZwUserFindWindowEx"]}
+{"@id":"NtUserSetInformationThread","symbol_ids":["NtUserSetInformationThread","ZwUserSetInformationThread"]}
+{"@id":"VkKeyScanExW","symbol_ids":["VkKeyScanExW"]}
+{"@id":"__imp_load_I_ScUnregisterDeviceNotification","symbol_ids":["__imp_load_I_ScUnregisterDeviceNotification"]}
+{"@id":"mndtDragEnter","symbol_ids":["mndtDragEnter"]}

@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":46304,"/size":144,"@id":"CreateWindowExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150256,"/size":112,"@id":"CtfHookProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":585908,"/size":124,"@id":"EdpContextGetEnterpriseIdForUIEnforcement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556976,"/size":64,"@id":"GetClassLongPtrA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31348,"/size":60,"@id":"GetIcoCurBpp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116336,"/size":320,"@id":"PeekMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197456,"/size":340,"@id":"SetClipboardData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344400,"/size":16,"@id":"SetMessageExtraInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335488,"/size":16,"@id":"SetWindowsHookW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203024,"/size":16,"@id":"SizeofResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33360,"/size":12,"@id":"_LockResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164320,"/size":48,"@id":"wsprintfW"}

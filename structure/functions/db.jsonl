@@ -1,0 +1,10 @@
+{"@id":"CommonOpenDesktop","symbol_ids":["CommonOpenDesktop"]}
+{"@id":"CountClipboardFormats","symbol_ids":["CountClipboardFormats","NtUserCountClipboardFormats","ZwUserCountClipboardFormats"]}
+{"@id":"DlgDirSelectComboBoxExA","symbol_ids":["DlgDirSelectComboBoxExA"]}
+{"@id":"ECNextIch","symbol_ids":["ECNextIch"]}
+{"@id":"EdpContextSetSourceAppIdForClipboard","symbol_ids":["EdpContextSetSourceAppIdForClipboard"]}
+{"@id":"GetCurrentProcessName","symbol_ids":["GetCurrentProcessName"]}
+{"@id":"NtGdiSetIcmMode","symbol_ids":["NtGdiSetIcmMode","ZwGdiSetIcmMode"]}
+{"@id":"NtUserRemoveMenu","symbol_ids":["NtUserRemoveMenu","RemoveMenu","ZwUserRemoveMenu"]}
+{"@id":"RegisterClipboardFormatW","symbol_ids":["RegisterClipboardFormatW","RegisterWindowMessageW"]}
+{"@id":"SetWindowsHookExW","symbol_ids":["SetWindowsHookExW"]}

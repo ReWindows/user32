@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":235232,"/size":32,"@id":"#ordinal2505"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413420,"/size":2888,"@id":"ECTabTheTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529344,"/size":124,"@id":"EnterReaderModeHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233408,"/size":32,"@id":"GetDesktopID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196884,"/size":236,"@id":"GetRemoteInputLanguage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88488,"/size":72,"@id":"ImeIsUsableContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218304,"/size":32,"@id":"NtGdiDdDDICreateDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207936,"/size":32,"@id":"NtUserFindWindowEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211616,"/size":32,"@id":"NtUserSetInformationThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169904,"/size":32,"@id":"VkKeyScanExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203456,"/size":32,"@id":"__imp_load_I_ScUnregisterDeviceNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507104,"/size":48,"@id":"mndtDragEnter"}

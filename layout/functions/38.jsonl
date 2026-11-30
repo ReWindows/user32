@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":459868,"/size":228,"@id":"CopyPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343536,"/size":32,"@id":"MenuWndProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216576,"/size":32,"@id":"NtGdiClearBrushAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230752,"/size":32,"@id":"NtSetCompositionSurfaceOutOfFrameDirectFlipNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506336,"/size":144,"@id":"SetMenuItemBitmaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242180,"/size":27,"@id":"VersionRegisterClass$fin$0"}

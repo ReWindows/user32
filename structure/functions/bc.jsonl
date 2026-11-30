@@ -1,0 +1,11 @@
+{"@id":"CalcWakeMask","symbol_ids":["CalcWakeMask"]}
+{"@id":"DefFrameProcW","symbol_ids":["DefFrameProcW"]}
+{"@id":"DlgDirListA","symbol_ids":["DlgDirListA"]}
+{"@id":"EdpContextBuildEdpEnterpriseContext","symbol_ids":["EdpContextBuildEdpEnterpriseContext"]}
+{"@id":"NtDCompositionSetResourceBufferProperty","symbol_ids":["NtDCompositionSetResourceBufferProperty","ZwDCompositionSetResourceBufferProperty"]}
+{"@id":"NtGdiDdDDICreateContextVirtual","symbol_ids":["NtGdiDdDDICreateContextVirtual","ZwGdiDdDDICreateContextVirtual"]}
+{"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromGpu","symbol_ids":["NtGdiDdDDIWaitForSynchronizationObjectFromGpu","ZwGdiDdDDIWaitForSynchronizationObjectFromGpu"]}
+{"@id":"SLPaint","symbol_ids":["SLPaint"]}
+{"@id":"SendMessageTimeoutWorker","symbol_ids":["SendMessageTimeoutWorker"]}
+{"@id":"StringCchPrintfW","symbol_ids":["StringCchPrintfW"]}
+{"@id":"__fnINOUTLPRECT","symbol_ids":["__fnINOUTLPRECT"]}

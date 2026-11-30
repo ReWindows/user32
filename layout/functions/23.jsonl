@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":407224,"/size":188,"@id":"ECGetControlBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165312,"/size":84,"@id":"GetSubMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216160,"/size":32,"@id":"NtGdiBRUSHOBJ_DeleteRbrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236800,"/size":32,"@id":"NtUserPhysicalToLogicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211104,"/size":32,"@id":"NtUserSetClipboardData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528176,"/size":128,"@id":"OemKeyScan"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159632,"/size":112,"@id":"OpenDesktopA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47312,"/size":72,"@id":"RtlInitLargeUnicodeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172816,"/size":80,"@id":"__ClientGetCharsetInfo"}

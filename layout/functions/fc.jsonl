@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":556704,"/size":80,"@id":"AppendMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174112,"/size":16,"@id":"DestroyCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109316,"/size":64,"@id":"GetNaturalInputHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344752,"/size":80,"@id":"GetPointerPenInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235648,"/size":32,"@id":"InitializeTouchInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215648,"/size":32,"@id":"NtDCompositionTelemetryTouchInteractionBegin"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219008,"/size":32,"@id":"NtGdiDdDDIFlipOverlay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234624,"/size":32,"@id":"NtUserGetRawInputBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47384,"/size":824,"@id":"RegisterClassExWOWW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160704,"/size":128,"@id":"__fnINOUTLPSCROLLINFO"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172176,"/size":80,"@id":"xxxRestoreDlgFocus"}

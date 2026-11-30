@@ -1,0 +1,9 @@
+{"@id":"MessageBoxTimeoutW","symbol_ids":["MessageBoxTimeoutW"]}
+{"@id":"NtGdiDdDDIAdjustFullscreenGamma","symbol_ids":["NtGdiDdDDIAdjustFullscreenGamma","ZwGdiDdDDIAdjustFullscreenGamma"]}
+{"@id":"NtGdiDdDDIQueryClockCalibration","symbol_ids":["NtGdiDdDDIQueryClockCalibration","ZwGdiDdDDIQueryClockCalibration"]}
+{"@id":"NtUserCreateWindowEx","symbol_ids":["NtUserCreateWindowEx","ZwUserCreateWindowEx"]}
+{"@id":"NtUserMNDragLeave","symbol_ids":["NtUserMNDragLeave","ZwUserMNDragLeave"]}
+{"@id":"RegisterPowerSettingNotification","symbol_ids":["RegisterPowerSettingNotification"]}
+{"@id":"SendNotifyMessageW","symbol_ids":["SendNotifyMessageW"]}
+{"@id":"SetScrollInfo","symbol_ids":["SetScrollInfo"]}
+{"@id":"__fnOUTLPRECT","symbol_ids":["__fnOUTLPRECT"]}

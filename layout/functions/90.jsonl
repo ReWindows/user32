@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":234752,"/size":32,"@id":"GetRawPointerDeviceData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221984,"/size":32,"@id":"NtGdiDdDDISignalSynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229120,"/size":32,"@id":"NtGdiSetDeviceGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235488,"/size":32,"@id":"NtUserInitTask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376192,"/size":144,"@id":"__fnCOPYGLOBALDATA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119824,"/size":176,"@id":"__fnHkINLPMSG"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8048,"/size":208,"@id":"__fnINCNTOUTSTRING"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203568,"/size":32,"@id":"__imp_load_AlphaBlend"}

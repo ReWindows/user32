@@ -1,0 +1,15 @@
+{"/rva":605616,"/size":0,"/vaddr":6443056560,"@id":"??_C@_06KJMEDNIB@Static?$AA@"}
+{"/rva":613352,"/size":0,"/vaddr":6443064296,"@id":"??_C@_13MIIMMPPF@?$AAy?$AA?$AA@"}
+{"/rva":550080,"/size":156,"/vaddr":6443001024,"@id":"CreateWindowIndirect"}
+{"/rva":544240,"/size":156,"/vaddr":6442995184,"@id":"FreeUMHandleEntry"}
+{"/rva":74416,"/size":112,"/vaddr":6442525360,"@id":"HMValidateSharedHandle"}
+{"/rva":21968,"/size":112,"/vaddr":6442472912,"@id":"LoadMenuW"}
+{"/rva":517724,"/size":852,"/vaddr":6442968668,"@id":"MessageBoxWorker"}
+{"/rva":213312,"/size":0,"/vaddr":6442664256,"@id":"NtGdiExtEscape"}
+{"/rva":225696,"/size":0,"/vaddr":6442676640,"@id":"NtGdiFONTOBJ_cGetGlyphs"}
+{"/rva":231840,"/size":0,"/vaddr":6442682784,"@id":"NtUserCreateDesktopEx"}
+{"/rva":208288,"/size":0,"/vaddr":6442659232,"@id":"NtUserToUnicodeEx"}
+{"/rva":387500,"/size":60,"/vaddr":6442838444,"@id":"ProcessTerminateMsg"}
+{"/rva":172160,"/size":16,"/vaddr":6442623104,"@id":"ReleaseCapture"}
+{"/rva":221920,"/size":32,"/vaddr":6442672864,"@id":"ZwGdiDdDDISharedPrimaryLockNotification"}
+{"/rva":239136,"/size":32,"/vaddr":6442690080,"@id":"ZwUserSetThreadInputBlocked"}

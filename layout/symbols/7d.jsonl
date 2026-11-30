@@ -1,0 +1,11 @@
+{"/rva":495756,"/size":160,"/vaddr":6442946700,"@id":"CItemInWindowVarOwnerDraw"}
+{"/rva":190256,"/size":16,"/vaddr":6442641200,"@id":"DrawMenuBar"}
+{"/rva":143136,"/size":48,"/vaddr":6442594080,"@id":"GetClassNameW"}
+{"/rva":223776,"/size":0,"/vaddr":6442674720,"@id":"NtGdiDrawEscape"}
+{"/rva":228224,"/size":0,"/vaddr":6442679168,"@id":"NtGdiPATHOBJ_vEnumStartClipLines"}
+{"/rva":205088,"/size":32,"/vaddr":6442656032,"@id":"ZwUserWindowFromPoint"}
+{"/rva":592240,"/size":0,"/vaddr":6443043184,"@id":"__imp_AcquireSRWLockExclusive"}
+{"/rva":592576,"/size":0,"/vaddr":6443043520,"@id":"__imp_RtlRetrieveNtUserPfn"}
+{"/rva":608512,"/size":0,"/vaddr":6443059456,"@id":"gapfnScSendMessage"}
+{"/rva":694416,"/size":0,"/vaddr":6443145360,"@id":"pUserHeap"}
+{"/rva":592064,"/size":0,"/vaddr":6443043008,"@id":"api-ms-win-core-string-l2-1-0_NULL_THUNK_DATA"}

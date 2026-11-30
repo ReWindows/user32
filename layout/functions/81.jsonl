@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":505728,"/size":128,"@id":"DrawMenuBarTemp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187360,"/size":304,"@id":"EndDialog"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211232,"/size":32,"@id":"GetWindowPlacement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217760,"/size":32,"@id":"NtGdiDdDDIAcquireSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219264,"/size":32,"@id":"NtGdiDdDDIGetDisplayModeList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226208,"/size":32,"@id":"NtGdiGetCertificateSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172032,"/size":128,"@id":"SetWindowStationUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153788,"/size":100,"@id":"UninitializeUMHandleList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561520,"/size":80,"@id":"WINNLSEnableIME"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374720,"/size":128,"@id":"__ClientCharToWchar"}

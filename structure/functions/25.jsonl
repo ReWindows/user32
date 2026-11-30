@@ -1,0 +1,11 @@
+{"@id":"#ordinal2503","symbol_ids":["#ordinal2503","NtUserDelegateInput","ZwUserDelegateInput"]}
+{"@id":"IsCharAlphaNumericA","symbol_ids":["IsCharAlphaNumericA","IsCharAlphaNumericAStub"]}
+{"@id":"IsInDesktopWindowBand","symbol_ids":["IsInDesktopWindowBand"]}
+{"@id":"MDIRemoveSysMenu","symbol_ids":["MDIRemoveSysMenu"]}
+{"@id":"MapVirtualKeyA","symbol_ids":["MapVirtualKeyA"]}
+{"@id":"NtDCompositionEnableMMCSS","symbol_ids":["NtDCompositionEnableMMCSS","ZwDCompositionEnableMMCSS"]}
+{"@id":"NtGdiCLIPOBJ_ppoGetPath","symbol_ids":["NtGdiCLIPOBJ_ppoGetPath","ZwGdiCLIPOBJ_ppoGetPath"]}
+{"@id":"NtGdiCloseFigure","symbol_ids":["NtGdiCloseFigure","ZwGdiCloseFigure"]}
+{"@id":"RealDefWindowProcWorker","symbol_ids":["RealDefWindowProcWorker"]}
+{"@id":"SetClassLongW","symbol_ids":["SetClassLongW"]}
+{"@id":"SetMenuItemInfoStruct","symbol_ids":["SetMenuItemInfoStruct"]}

@@ -1,0 +1,14 @@
+{"@id":"CallNaturalInputHandler","symbol_ids":["CallNaturalInputHandler"]}
+{"@id":"CopyAcceleratorTableW","symbol_ids":["CopyAcceleratorTableW","NtUserCopyAcceleratorTable","ZwUserCopyAcceleratorTable"]}
+{"@id":"CreateIcon","symbol_ids":["CreateIcon"]}
+{"@id":"DefMDIChildProcW","symbol_ids":["DefMDIChildProcW"]}
+{"@id":"GetTitleBarInfo","symbol_ids":["GetTitleBarInfo","NtUserGetTitleBarInfo","ZwUserGetTitleBarInfo"]}
+{"@id":"NtDCompositionTelemetryAnimationScenarioReference","symbol_ids":["NtDCompositionTelemetryAnimationScenarioReference","ZwDCompositionTelemetryAnimationScenarioReference"]}
+{"@id":"NtGdiExcludeClipRect","symbol_ids":["NtGdiExcludeClipRect","ZwGdiExcludeClipRect"]}
+{"@id":"NtUserGetImeHotKey","symbol_ids":["NtUserGetImeHotKey","ZwUserGetImeHotKey"]}
+{"@id":"NtUserRemoteRedrawRectangle","symbol_ids":["NtUserRemoteRedrawRectangle","ZwUserRemoteRedrawRectangle"]}
+{"@id":"NtUserSetClassLong","symbol_ids":["NtUserSetClassLong","ZwUserSetClassLong"]}
+{"@id":"NtUserSetImeInfoEx","symbol_ids":["NtUserSetImeInfoEx","ZwUserSetImeInfoEx"]}
+{"@id":"SetVideoTimeout","symbol_ids":["SetVideoTimeout"]}
+{"@id":"_TTAddLineAndSegmentIntersection","symbol_ids":["_TTAddLineAndSegmentIntersection"]}
+{"@id":"xxxCBUpdateListBoxWindow$fin$0","symbol_ids":["xxxCBUpdateListBoxWindow$fin$0"]}

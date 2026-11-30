@@ -1,0 +1,14 @@
+{"/rva":507932,"/size":276,"/vaddr":6442958876,"@id":"BltColor"}
+{"/rva":119344,"/size":352,"/vaddr":6442570288,"@id":"GetPropW"}
+{"/rva":213696,"/size":0,"/vaddr":6442664640,"@id":"NtCreateCompositionInputSink"}
+{"/rva":218880,"/size":0,"/vaddr":6442669824,"@id":"NtGdiDdDDIEnumAdapters"}
+{"/rva":207712,"/size":0,"/vaddr":6442658656,"@id":"NtGdiGetRgnBox"}
+{"/rva":205856,"/size":0,"/vaddr":6442656800,"@id":"NtUserCopyAcceleratorTable"}
+{"/rva":209184,"/size":0,"/vaddr":6442660128,"@id":"NtUserSetWindowFNID"}
+{"/rva":442508,"/size":184,"/vaddr":6442893452,"@id":"SLCalcStringWidth"}
+{"/rva":225216,"/size":32,"/vaddr":6442676160,"@id":"ZwGdiEngMarkBandingSurface"}
+{"/rva":204736,"/size":32,"/vaddr":6442655680,"@id":"ZwGdiGetCharSet"}
+{"/rva":208192,"/size":32,"/vaddr":6442659136,"@id":"ZwUserCreateWindowEx"}
+{"/rva":238336,"/size":32,"/vaddr":6442689280,"@id":"ZwUserSetDisplayAutoRotationPreferences"}
+{"/rva":119696,"/size":64,"/vaddr":6442570640,"@id":"__fnHkINLPMOUSEHOOKSTRUCTEX"}
+{"/rva":590120,"/size":0,"/vaddr":6443041064,"@id":"__imp_CopyMetaFileW"}

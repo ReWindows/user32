@@ -1,0 +1,17 @@
+{"@id":"#ordinal2540","symbol_ids":["#ordinal2540","SetCancelRotationDelayHintWindow"]}
+{"@id":"CascadeChildWindows","symbol_ids":["CascadeChildWindows"]}
+{"@id":"EditWndProcW","symbol_ids":["EditWndProcW"]}
+{"@id":"GetClassInfoW","symbol_ids":["GetClassInfoW"]}
+{"@id":"IsWindowVisible","symbol_ids":["IsWindowVisible"]}
+{"@id":"IsWow64Message","symbol_ids":["IsWow64Message"]}
+{"@id":"LBPage","symbol_ids":["LBPage"]}
+{"@id":"MessageBoxIndirectA","symbol_ids":["MessageBoxIndirectA"]}
+{"@id":"NtDCompositionSetChannelCallbackId","symbol_ids":["NtDCompositionSetChannelCallbackId","ZwDCompositionSetChannelCallbackId"]}
+{"@id":"NtGdiMakeObjectUnXferable","symbol_ids":["NtGdiMakeObjectUnXferable","ZwGdiMakeObjectUnXferable"]}
+{"@id":"NtGdiXLATEOBJ_hGetColorTransform","symbol_ids":["NtGdiXLATEOBJ_hGetColorTransform","ZwGdiXLATEOBJ_hGetColorTransform"]}
+{"@id":"NtUserShowSystemCursor","symbol_ids":["NtUserShowSystemCursor","ShowSystemCursor","ZwUserShowSystemCursor"]}
+{"@id":"SetWindowContextHelpId","symbol_ids":["SetWindowContextHelpId"]}
+{"@id":"SvSpontRequest","symbol_ids":["SvSpontRequest"]}
+{"@id":"TouchTargetingIntersectSegment","symbol_ids":["TouchTargetingIntersectSegment"]}
+{"@id":"ValidateMENUITEMINFO","symbol_ids":["ValidateMENUITEMINFO"]}
+{"@id":"__fnINDEVICECHANGE","symbol_ids":["__fnINDEVICECHANGE"]}

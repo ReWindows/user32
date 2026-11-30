@@ -1,0 +1,7 @@
+{"@id":"BitmapWidth","symbol_ids":["BitmapWidth"]}
+{"@id":"DdeInitializeW","symbol_ids":["DdeInitializeW"]}
+{"@id":"EdpContextGetDataInfoFromClipboard","symbol_ids":["EdpContextGetDataInfoFromClipboard"]}
+{"@id":"NtGdiDdDDIDestroyDCFromMemory","symbol_ids":["NtGdiDdDDIDestroyDCFromMemory","ZwGdiDdDDIDestroyDCFromMemory"]}
+{"@id":"NtGdiDdDDIFlushHeapTransitions","symbol_ids":["NtGdiDdDDIFlushHeapTransitions","ZwGdiDdDDIFlushHeapTransitions"]}
+{"@id":"TabbedTextOutA","symbol_ids":["TabbedTextOutA"]}
+{"@id":"__fnOUTLPSCROLLBARINFO","symbol_ids":["__fnOUTLPSCROLLBARINFO"]}

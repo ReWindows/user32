@@ -1,0 +1,17 @@
+{"@id":"#ordinal2576","symbol_ids":["#ordinal2576","NtUserSetCoreWindowPartner","ZwUserSetCoreWindowPartner"]}
+{"@id":"CancelShutdown","symbol_ids":["CancelShutdown"]}
+{"@id":"CascadeWindows","symbol_ids":["CascadeWindows"]}
+{"@id":"ECInOutReconversionMode","symbol_ids":["ECInOutReconversionMode"]}
+{"@id":"GetClassLongA","symbol_ids":["GetClassLongA"]}
+{"@id":"GetContextHelpId","symbol_ids":["GetContextHelpId"]}
+{"@id":"GetDlgItemTextW","symbol_ids":["GetDlgItemTextW"]}
+{"@id":"GetInternalWindowPos","symbol_ids":["GetInternalWindowPos","NtUserGetInternalWindowPos","ZwUserGetInternalWindowPos"]}
+{"@id":"InvalidateRgn","symbol_ids":["InvalidateRgn","NtUserInvalidateRgn","ZwUserInvalidateRgn"]}
+{"@id":"MB_DlgProc","symbol_ids":["MB_DlgProc"]}
+{"@id":"NtGdiGradientFill","symbol_ids":["NtGdiGradientFill","ZwGdiGradientFill"]}
+{"@id":"NtUserEnumDisplayDevices","symbol_ids":["NtUserEnumDisplayDevices","ZwUserEnumDisplayDevices"]}
+{"@id":"NtUserGetControlColor","symbol_ids":["NtUserGetControlColor","ZwUserGetControlColor"]}
+{"@id":"NtUserSetWindowLongPtr","symbol_ids":["NtUserSetWindowLongPtr","ZwUserSetWindowLongPtr"]}
+{"@id":"PostThreadMessageW","symbol_ids":["PostThreadMessageW"]}
+{"@id":"RealDrawCaption","symbol_ids":["RealDrawCaption"]}
+{"@id":"RepaintButton","symbol_ids":["RepaintButton"]}

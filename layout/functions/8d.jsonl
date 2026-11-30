@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":342108,"/size":148,"@id":"CallNaturalInputHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205856,"/size":32,"@id":"CopyAcceleratorTableW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345776,"/size":176,"@id":"CreateIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175504,"/size":28,"@id":"DefMDIChildProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208992,"/size":32,"@id":"GetTitleBarInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215552,"/size":32,"@id":"NtDCompositionTelemetryAnimationScenarioReference"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209312,"/size":32,"@id":"NtGdiExcludeClipRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233760,"/size":32,"@id":"NtUserGetImeHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237728,"/size":32,"@id":"NtUserRemoteRedrawRectangle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210560,"/size":32,"@id":"NtUserSetClassLong"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238560,"/size":32,"@id":"NtUserSetImeInfoEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341452,"/size":164,"@id":"SetVideoTimeout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578792,"/size":140,"@id":"_TTAddLineAndSegmentIntersection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362230,"/size":36,"@id":"xxxCBUpdateListBoxWindow$fin$0"}

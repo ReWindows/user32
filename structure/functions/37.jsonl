@@ -1,0 +1,17 @@
+{"@id":"ChangeClipboardChain","symbol_ids":["ChangeClipboardChain","NtUserChangeClipboardChain","ZwUserChangeClipboardChain"]}
+{"@id":"ClStartExecute","symbol_ids":["ClStartExecute"]}
+{"@id":"ClearWindowState","symbol_ids":["ClearWindowState"]}
+{"@id":"DdeClientTransaction","symbol_ids":["DdeClientTransaction"]}
+{"@id":"GetPointerDeviceRects","symbol_ids":["GetPointerDeviceRects","NtUserGetPointerDeviceRects","ZwUserGetPointerDeviceRects"]}
+{"@id":"GetWindowLongPtrW","symbol_ids":["GetWindowLongPtrW"]}
+{"@id":"InitHStrings","symbol_ids":["InitHStrings"]}
+{"@id":"LogicalToPhysicalPointForPerMonitorDPI","symbol_ids":["LogicalToPhysicalPointForPerMonitorDPI","NtUserLogicalToPerMonitorDPIPhysicalPoint","ZwUserLogicalToPerMonitorDPIPhysicalPoint"]}
+{"@id":"NtDCompositionAddCrossDeviceVisualChild","symbol_ids":["NtDCompositionAddCrossDeviceVisualChild","ZwDCompositionAddCrossDeviceVisualChild"]}
+{"@id":"NtGdiDdDDIOpenSynchronizationObject","symbol_ids":["NtGdiDdDDIOpenSynchronizationObject","ZwGdiDdDDIOpenSynchronizationObject"]}
+{"@id":"NtGdiDdDDIOutputDuplGetMetaData","symbol_ids":["NtGdiDdDDIOutputDuplGetMetaData","ZwGdiDdDDIOutputDuplGetMetaData"]}
+{"@id":"NtGdiGetDeviceGammaRamp","symbol_ids":["NtGdiGetDeviceGammaRamp","ZwGdiGetDeviceGammaRamp"]}
+{"@id":"NtUserRemoteConnect","symbol_ids":["NtUserRemoteConnect","ZwUserRemoteConnect"]}
+{"@id":"StoreKeyValue","symbol_ids":["StoreKeyValue"]}
+{"@id":"__ClientThreadSetup","symbol_ids":["__ClientThreadSetup"]}
+{"@id":"__fnINSTRINGNULL","symbol_ids":["__fnINSTRINGNULL"]}
+{"@id":"__fnINWPARAMDBCSCHAR","symbol_ids":["__fnINWPARAMDBCSCHAR"]}

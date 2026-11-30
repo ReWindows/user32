@@ -1,0 +1,16 @@
+{"/rva":171168,"/size":0,"/vaddr":6442622112,"@id":"#ordinal2577"}
+{"/rva":613032,"/size":0,"/vaddr":6443063976,"@id":"??_C@_1CE@HFDKHKEM@?$AAU?$AAs?$AAe?$AAr?$AA3?$AA2?$AA_?$AAR?$AAe?$AAa?$AAd?$AAe?$AAr?$AAM?$AAo?$AAd?$AAe?$AA?$AA@"}
+{"/rva":203488,"/size":16,"/vaddr":6442654432,"@id":"FindResourceExA"}
+{"/rva":76208,"/size":64,"/vaddr":6442527152,"@id":"GetSystemMetrics96"}
+{"/rva":219680,"/size":0,"/vaddr":6442670624,"@id":"NtGdiDdDDIInvalidateCache"}
+{"/rva":206368,"/size":0,"/vaddr":6442657312,"@id":"NtUserGetForegroundWindow"}
+{"/rva":159744,"/size":80,"/vaddr":6442610688,"@id":"OpenDesktopW"}
+{"/rva":238304,"/size":0,"/vaddr":6442689248,"@id":"SetCursorContents"}
+{"/rva":221632,"/size":32,"/vaddr":6442672576,"@id":"ZwGdiDdDDISetProcessSchedulingPriorityClass"}
+{"/rva":222272,"/size":32,"/vaddr":6442673216,"@id":"ZwGdiDdDDIUpdateOverlay"}
+{"/rva":225312,"/size":32,"/vaddr":6442676256,"@id":"ZwGdiEngStretchBlt"}
+{"/rva":235968,"/size":32,"/vaddr":6442686912,"@id":"ZwUserIsMouseInPointerEnabled"}
+{"/rva":212416,"/size":32,"/vaddr":6442663360,"@id":"ZwUserRemoveMenu"}
+{"/rva":35880,"/size":152,"/vaddr":6442486824,"@id":"_SetCursorIconData"}
+{"/rva":677664,"/size":0,"/vaddr":6443128608,"@id":"__IMPORT_DESCRIPTOR_GDI32"}
+{"/rva":696696,"/size":0,"/vaddr":6443147640,"@id":"atomMDIActivateProp"}

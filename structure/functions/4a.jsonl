@@ -1,0 +1,5 @@
+{"@id":"BroadcastSystemMessage","symbol_ids":["BroadcastSystemMessage","BroadcastSystemMessageA"]}
+{"@id":"DdeCreateStringHandleW","symbol_ids":["DdeCreateStringHandleW"]}
+{"@id":"DrawTextA","symbol_ids":["DrawTextA"]}
+{"@id":"GetCursorPos","symbol_ids":["GetCursorPos","GetPhysicalCursorPos"]}
+{"@id":"LoadBitmapW","symbol_ids":["LoadBitmapW"]}

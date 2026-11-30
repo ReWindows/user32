@@ -1,0 +1,13 @@
+{"@id":"#ordinal2570","symbol_ids":["#ordinal2570","SetThreadQueueMergeSetting"]}
+{"@id":"AddLink","symbol_ids":["AddLink"]}
+{"@id":"CheckProcessForClipboardAccess","symbol_ids":["CheckProcessForClipboardAccess","NtUserCheckProcessForClipboardAccess","ZwUserCheckProcessForClipboardAccess"]}
+{"@id":"CreateDesktopA","symbol_ids":["CreateDesktopA"]}
+{"@id":"DdeImpersonateClient","symbol_ids":["DdeImpersonateClient"]}
+{"@id":"EnumHwndDlgChildProc","symbol_ids":["EnumHwndDlgChildProc"]}
+{"@id":"GrayStringW","symbol_ids":["GrayStringW"]}
+{"@id":"IsIconic","symbol_ids":["IsIconic"]}
+{"@id":"NtGdiDdWaitForVerticalBlank","symbol_ids":["NtGdiDdWaitForVerticalBlank","ZwGdiDdWaitForVerticalBlank"]}
+{"@id":"NtGdiEngFillPath","symbol_ids":["NtGdiEngFillPath","ZwGdiEngFillPath"]}
+{"@id":"NtGdiGetObjectBitmapHandle","symbol_ids":["NtGdiGetObjectBitmapHandle","ZwGdiGetObjectBitmapHandle"]}
+{"@id":"_ClientGetDDEHookData","symbol_ids":["_ClientGetDDEHookData"]}
+{"@id":"dummyCtfImmTIMActivate","symbol_ids":["dummyCtfImmTIMActivate"]}

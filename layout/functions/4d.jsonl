@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":68320,"/size":16,"@id":"DispatchMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165632,"/size":32,"@id":"DisplayConfigGetDeviceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410768,"/size":140,"@id":"ECMergeUndoInsertInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206368,"/size":32,"@id":"GetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212576,"/size":32,"@id":"GetGUIThreadInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461788,"/size":404,"@id":"InternalCreateDataHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229952,"/size":32,"@id":"NtGdiXFORMOBJ_iGetXform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174560,"/size":32,"@id":"RegisterTouchWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":585400,"/size":234,"@id":"SerializerLookup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375104,"/size":64,"@id":"__ClientCopyDDEOut1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152528,"/size":128,"@id":"__fnINLPUAHDRAWMENU"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16448,"/size":208,"@id":"__xxxClientExpandStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476924,"/size":316,"@id":"xxxInvertLBItem"}

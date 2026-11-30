@@ -1,0 +1,13 @@
+{"@id":"DisconnectConv","symbol_ids":["DisconnectConv"]}
+{"@id":"DwmValidateWindow","symbol_ids":["DwmValidateWindow","NtUserDwmValidateWindow","ZwUserDwmValidateWindow"]}
+{"@id":"GetNextDlgGroupItem","symbol_ids":["GetNextDlgGroupItem"]}
+{"@id":"InternalDdeQueryString","symbol_ids":["InternalDdeQueryString"]}
+{"@id":"LockWindowUpdate","symbol_ids":["LockWindowUpdate","NtUserLockWindowUpdate","ZwUserLockWindowUpdate"]}
+{"@id":"NtGdiCreateOPMProtectedOutputs","symbol_ids":["NtGdiCreateOPMProtectedOutputs","ZwGdiCreateOPMProtectedOutputs"]}
+{"@id":"NtGdiDdDDIAbandonSwapChain","symbol_ids":["NtGdiDdDDIAbandonSwapChain","ZwGdiDdDDIAbandonSwapChain"]}
+{"@id":"NtGdiDdDDIGetSetSwapChainMetadata","symbol_ids":["NtGdiDdDDIGetSetSwapChainMetadata","ZwGdiDdDDIGetSetSwapChainMetadata"]}
+{"@id":"NtGdiDdDDIGetSharedPrimaryHandle","symbol_ids":["NtGdiDdDDIGetSharedPrimaryHandle","ZwGdiDdDDIGetSharedPrimaryHandle"]}
+{"@id":"OpenKeyboardLayoutFile","symbol_ids":["OpenKeyboardLayoutFile"]}
+{"@id":"fnEMGETSEL","symbol_ids":["fnEMGETSEL"]}
+{"@id":"wvsprintfA","symbol_ids":["wvsprintfA"]}
+{"@id":"xxxPressButton","symbol_ids":["xxxPressButton"]}

@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":38576,"/size":60,"@id":"BitmapWidth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167648,"/size":28,"@id":"DdeInitializeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582804,"/size":472,"@id":"EdpContextGetDataInfoFromClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218656,"/size":32,"@id":"NtGdiDdDDIDestroyDCFromMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219040,"/size":32,"@id":"NtGdiDdDDIFlushHeapTransitions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382256,"/size":272,"@id":"TabbedTextOutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186832,"/size":128,"@id":"__fnOUTLPSCROLLBARINFO"}

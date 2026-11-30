@@ -1,0 +1,11 @@
+{"@id":"AppendMenuA","symbol_ids":["AppendMenuA"]}
+{"@id":"DestroyCaret","symbol_ids":["DestroyCaret"]}
+{"@id":"GetNaturalInputHandler","symbol_ids":["GetNaturalInputHandler"]}
+{"@id":"GetPointerPenInfo","symbol_ids":["GetPointerPenInfo"]}
+{"@id":"InitializeTouchInjection","symbol_ids":["InitializeTouchInjection","NtUserInitializeTouchInjection","ZwUserInitializeTouchInjection"]}
+{"@id":"NtDCompositionTelemetryTouchInteractionBegin","symbol_ids":["NtDCompositionTelemetryTouchInteractionBegin","ZwDCompositionTelemetryTouchInteractionBegin"]}
+{"@id":"NtGdiDdDDIFlipOverlay","symbol_ids":["NtGdiDdDDIFlipOverlay","ZwGdiDdDDIFlipOverlay"]}
+{"@id":"NtUserGetRawInputBuffer","symbol_ids":["NtUserGetRawInputBuffer","ZwUserGetRawInputBuffer"]}
+{"@id":"RegisterClassExWOWW","symbol_ids":["RegisterClassExWOWW"]}
+{"@id":"__fnINOUTLPSCROLLINFO","symbol_ids":["__fnINOUTLPSCROLLINFO"]}
+{"@id":"xxxRestoreDlgFocus","symbol_ids":["xxxRestoreDlgFocus"]}

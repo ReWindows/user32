@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":209248,"/size":32,"@id":"CalcMenuBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13080,"/size":416,"@id":"CreateAniIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102292,"/size":128,"@id":"FixupDlgLogFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18264,"/size":428,"@id":"InitUserApiHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194032,"/size":16,"@id":"InternalGetWindowIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62096,"/size":80,"@id":"IsWindowInDestroy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229664,"/size":32,"@id":"NtGdiSwapBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230624,"/size":32,"@id":"NtRIMUpdateInputObserverRegistration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170272,"/size":16,"@id":"SetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464068,"/size":204,"@id":"SetLastDDEMLError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178756,"/size":196,"@id":"ShiftMenuIDs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6880,"/size":240,"@id":"StaticCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202464,"/size":32,"@id":"_DllMainCRTStartupForGS2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138160,"/size":128,"@id":"__ClientCallWinEventProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368040,"/size":104,"@id":"xxxCBPosition"}

@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":231296,"/size":32,"@id":"BlockInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158448,"/size":16,"@id":"CharUpperA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416308,"/size":192,"@id":"ECUnlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542064,"/size":1360,"@id":"EvaluateProximityToPolygon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102420,"/size":176,"@id":"GetDialogMonitor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234656,"/size":32,"@id":"GetRawInputData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150832,"/size":32,"@id":"IsThreadMessageQueueAttached"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491992,"/size":252,"@id":"LBSetTabStops"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219904,"/size":32,"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224224,"/size":32,"@id":"NtGdiDvpGetVideoSignalStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205376,"/size":32,"@id":"NtUserSelectPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238912,"/size":32,"@id":"NtUserSetProcessDpiAwareness"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142096,"/size":144,"@id":"SetScrollRange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577780,"/size":148,"@id":"TouchTargetingRank"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476160,"/size":92,"@id":"xxxCaretDestroy"}

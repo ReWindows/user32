@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":400816,"/size":308,"@id":"ECSetMargin"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80016,"/size":96,"@id":"GetAppCompatFlags2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55920,"/size":112,"@id":"ImeWndProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235616,"/size":32,"@id":"InitializePointerDeviceInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464640,"/size":4036,"@id":"ListBoxWndProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217312,"/size":32,"@id":"NtGdiDDCCISetVCPFeature"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219488,"/size":32,"@id":"NtGdiDdDDIGetRuntimeData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221440,"/size":32,"@id":"NtGdiDdDDISetContextSchedulingPriority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229632,"/size":32,"@id":"NtGdiStrokePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230688,"/size":32,"@id":"NtSetCompositionSurfaceBufferCompositionModeAndOrientation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331952,"/size":384,"@id":"Scale2424"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101032,"/size":328,"@id":"_NextControl"}

@@ -1,0 +1,14 @@
+{"@id":"BroadcastSystemMessageWorker","symbol_ids":["BroadcastSystemMessageWorker"]}
+{"@id":"Compare","symbol_ids":["Compare"]}
+{"@id":"DdeGetLastError","symbol_ids":["DdeGetLastError"]}
+{"@id":"EndDeferWindowPosEx","symbol_ids":["EndDeferWindowPosEx","NtUserEndDeferWindowPosEx","ZwUserEndDeferWindowPosEx"]}
+{"@id":"GetCurrentThreadDesktopHwnd","symbol_ids":["GetCurrentThreadDesktopHwnd","GetDesktopWindow"]}
+{"@id":"GetDPIScreenRect","symbol_ids":["GetDPIScreenRect"]}
+{"@id":"LoadIconA","symbol_ids":["LoadIconA"]}
+{"@id":"MapDialogRect","symbol_ids":["MapDialogRect"]}
+{"@id":"NtGdiDdNotifyFullscreenSpriteUpdate","symbol_ids":["NtGdiDdNotifyFullscreenSpriteUpdate","ZwGdiDdNotifyFullscreenSpriteUpdate"]}
+{"@id":"NtUserSetCursorContents","symbol_ids":["NtUserSetCursorContents","SetCursorContents","ZwUserSetCursorContents"]}
+{"@id":"NtUserThunkedMenuInfo","symbol_ids":["NtUserThunkedMenuInfo","ZwUserThunkedMenuInfo"]}
+{"@id":"RealSystemParametersInfoA","symbol_ids":["RealSystemParametersInfoA"]}
+{"@id":"StringCchCatW","symbol_ids":["StringCchCatW"]}
+{"@id":"fnINPAINTCLIPBRD","symbol_ids":["fnINPAINTCLIPBRD","fnINSIZECLIPBRD"]}

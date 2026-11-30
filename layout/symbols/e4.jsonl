@@ -1,0 +1,16 @@
+{"/rva":174192,"/size":16,"/vaddr":6442625136,"@id":"DisableProcessWindowsGhosting"}
+{"/rva":581360,"/size":264,"/vaddr":6443032304,"@id":"EdpContextGetEnterpriseIdForClipboard"}
+{"/rva":187120,"/size":112,"/vaddr":6442638064,"@id":"GetScrollPos"}
+{"/rva":84560,"/size":64,"/vaddr":6442535504,"@id":"IsShellFrameWindow"}
+{"/rva":231456,"/size":0,"/vaddr":6442682400,"@id":"NtUserCanBrokerForceForeground"}
+{"/rva":237600,"/size":0,"/vaddr":6442688544,"@id":"NtUserRegisterTouchPadCapable"}
+{"/rva":161216,"/size":128,"/vaddr":6442612160,"@id":"PostThreadMessageA"}
+{"/rva":559936,"/size":208,"/vaddr":6443010880,"@id":"SendMessageCallbackA"}
+{"/rva":222944,"/size":32,"/vaddr":6442673888,"@id":"ZwGdiDdGetInternalMoCompInfo"}
+{"/rva":223520,"/size":32,"/vaddr":6442674464,"@id":"ZwGdiDdUnlock"}
+{"/rva":206944,"/size":32,"/vaddr":6442657888,"@id":"ZwUserSBGetParms"}
+{"/rva":156016,"/size":112,"/vaddr":6442606960,"@id":"__fnEMPTY"}
+{"/rva":592656,"/size":0,"/vaddr":6443043600,"@id":"__imp_CsrClientConnectToServer"}
+{"/rva":589992,"/size":0,"/vaddr":6443040936,"@id":"__imp_ExcludeClipRect"}
+{"/rva":699088,"/size":0,"/vaddr":6443150032,"@id":"gdwEMIThreadID"}
+{"/rva":590936,"/size":0,"/vaddr":6443041880,"@id":"api-ms-win-core-delayload-l1-1-1_NULL_THUNK_DATA"}
