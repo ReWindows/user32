@@ -30,3 +30,4 @@
 {"/rva":632816,"/size":0,"/vaddr":6443083760,"@id":"__imp_NtUserSetAdditionalForegroundBoostProcesses"}
 {"/rva":628704,"/size":0,"/vaddr":6443079648,"@id":"__imp_RtlLookupFunctionEntry"}
 {"/rva":777368,"/size":0,"/vaddr":6443228312,"@id":"g_wil_details_internalRecordFeatureUsage"}
+{"/rva":777424,"/size":0,"/vaddr":6443228368,"@id":"g_wil_details_recordFeatureUsage"}

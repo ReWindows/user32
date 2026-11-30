@@ -17,7 +17,7 @@
 {"/rva":225232,"/size":224,"/vaddr":6442676176,"@id":"SetPropA"}
 {"/procedure_size":220,"/rva":141568,"/size":220,"/vaddr":6442592512,"@id":"_PeekMessage"}
 {"/rva":586400,"/size":128,"/vaddr":6443037344,"@id":"__ClientCallDummyCallback"}
-{"/rva":727376,"/size":0,"/vaddr":6443178320,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
+{"/rva":727392,"/size":0,"/vaddr":6443178336,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
 {"/rva":590864,"/size":192,"/vaddr":6443041808,"@id":"__fnINCNTOUTSTRINGNULL"}
 {"/rva":627776,"/size":0,"/vaddr":6443078720,"@id":"__imp_CreateProcessW"}
 {"/rva":626256,"/size":0,"/vaddr":6443077200,"@id":"__imp_GetCurrentObject"}

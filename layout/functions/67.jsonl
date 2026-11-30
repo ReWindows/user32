@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":25540,"/size":142,"@id":"?CheckValidLayoutName@@YAXPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59736,"/size":68,"@id":"?CopyMsgMask@@YAXPEAUtagMSGMASK@@0PEAEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165408,"/size":152,"@id":"?DispatchHookW@@YA_JH_K_JP6A_JH01@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":576740,"/size":172,"@id":"?ReportUsageToService@details@wil@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576748,"/size":172,"@id":"?ReportUsageToService@details@wil@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461784,"/size":208,"@id":"?xxxLBSelRange@@YAXPEAUtagLBIV@@HHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524576,"/size":2012,"@id":"?xxxStaticPaint@@YAXPEAUtagSTAT@@PEAUHDC__@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191312,"/size":16,"@id":"CreateDCompositionHwndTarget"}

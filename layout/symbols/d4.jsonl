@@ -13,7 +13,7 @@
 {"/rva":194288,"/size":16,"/vaddr":6442645232,"@id":"RIMGetDevicePropertiesLockfree"}
 {"/rva":583568,"/size":112,"/vaddr":6443034512,"@id":"ScrollDC"}
 {"/rva":196032,"/size":16,"/vaddr":6442646976,"@id":"ShowWindow"}
-{"/rva":204572,"/size":88,"/vaddr":6442655516,"@id":"WPP_SF_qd"}
+{"/rva":204636,"/size":88,"/vaddr":6442655580,"@id":"WPP_SF_qd"}
 {"/rva":171360,"/size":104,"/vaddr":6442622304,"@id":"__ClientImmProcessKey"}
 {"/rva":588720,"/size":160,"/vaddr":6443039664,"@id":"__ClientPrinterThunk"}
 {"/rva":156912,"/size":120,"/vaddr":6442607856,"@id":"__fnINOUTNCCALCSIZE"}
@@ -23,4 +23,4 @@
 {"/rva":626136,"/size":0,"/vaddr":6443077080,"@id":"__imp_SetLayout"}
 {"/rva":811024,"/size":0,"/vaddr":6443261968,"@id":"__imp_WinStationSendMessageW"}
 {"/rva":629200,"/size":0,"/vaddr":6443080144,"@id":"__imp_isspace"}
-{"/rva":696432,"/size":0,"/vaddr":6443147376,"@id":"api-ms-win-power-base-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":696448,"/size":0,"/vaddr":6443147392,"@id":"api-ms-win-power-base-l1-1-0_NULL_THUNK_DATA_DLB"}

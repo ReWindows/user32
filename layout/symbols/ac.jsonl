@@ -4,7 +4,7 @@
 {"/rva":644512,"/size":0,"/vaddr":6443095456,"@id":"??_C@_1GM@NAACKPOG@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4@"}
 {"/rva":133156,"/size":0,"/vaddr":6442584100,"@id":"?LBEvent@@YAXPEAUtagLBIV@@IH@Z"}
 {"/rva":457012,"/size":116,"/vaddr":6442907956,"@id":"?LBGetScrollFlags@@YAKPEAUtagLBIV@@K@Z"}
-{"/rva":577140,"/size":52,"/vaddr":6443028084,"@id":"?SetWindowState@@YAXPEAUtagWND@@I@Z"}
+{"/rva":577152,"/size":52,"/vaddr":6443028096,"@id":"?SetWindowState@@YAXPEAUtagWND@@I@Z"}
 {"/rva":577808,"/size":16,"/vaddr":6443028752,"@id":"AllowForegroundActivation"}
 {"/rva":494224,"/size":176,"/vaddr":6442945168,"@id":"ChangeMenuW"}
 {"/rva":191904,"/size":0,"/vaddr":6442642848,"@id":"ExcludeUpdateRgn"}

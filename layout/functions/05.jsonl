@@ -7,4 +7,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":196224,"/size":16,"@id":"NtUserUnlockWindowStation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12064,"/size":76,"@id":"SetMenuInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213550,"/size":21,"@id":"`LoadCursorIconFromFileMap'::`1'::filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202444,"/size":164,"@id":"wil_details_NtUpdateWnfStateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202508,"/size":164,"@id":"wil_details_NtUpdateWnfStateData"}

@@ -8,7 +8,7 @@
 {"/rva":189276,"/size":0,"/vaddr":6442640220,"@id":"?SendMessageTimeoutWorker@@YA_JPEAUHWND__@@I_K_JIIPEA_KH@Z"}
 {"/rva":522944,"/size":268,"/vaddr":6442973888,"@id":"?StaticCallback@@YAHPEAUHDC__@@_J_KHH@Z"}
 {"/rva":449000,"/size":688,"/vaddr":6442899944,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
-{"/rva":209020,"/size":60,"/vaddr":6442659964,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_ClipboardCredentialMonitor@@@details@wil@@QEAA_NXZ"}
+{"/rva":209016,"/size":60,"/vaddr":6442659960,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_ClipboardCredentialMonitor@@@details@wil@@QEAA_NXZ"}
 {"/rva":13200,"/size":0,"/vaddr":6442464144,"@id":"?fnEMSETSEL@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
 {"/procedure_size":21,"/rva":212763,"/size":21,"/vaddr":6442663707,"@id":"GetLastActivePopup$filt$0"}
 {"/rva":581952,"/size":96,"/vaddr":6443032896,"@id":"GetProgmanWindow"}

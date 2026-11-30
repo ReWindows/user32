@@ -6,7 +6,7 @@
 {"/rva":40360,"/size":0,"/vaddr":6442491304,"@id":"?GetCurrentThreadCompositedDpiContext@@YAKXZ"}
 {"/rva":421440,"/size":128,"/vaddr":6442872384,"@id":"?PciiFromHandle@@YAPEAUtagCL_INSTANCE_INFO@@PEAX@Z"}
 {"/rva":776688,"/size":0,"/vaddr":6443227632,"@id":"?StaticLookaside@@3U_LOOKASIDE@@A"}
-{"/rva":777808,"/size":0,"/vaddr":6443228752,"@id":"?s_hrErrorLast@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
+{"/rva":777824,"/size":0,"/vaddr":6443228768,"@id":"?s_hrErrorLast@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
 {"/rva":300408,"/size":76,"/vaddr":6442751352,"@id":"?xxxButtonNotifyParent@@YAXPEAUtagWND@@I@Z"}
 {"/procedure_size":570,"/rva":65080,"/size":570,"/vaddr":6442516024,"@id":"ClassNameToVersion"}
 {"/procedure_size":546,"/rva":168704,"/size":546,"/vaddr":6442619648,"@id":"InternalDdeInitialize"}
@@ -17,7 +17,7 @@
 {"/rva":194800,"/size":16,"/vaddr":6442645744,"@id":"RemoveMenu"}
 {"/procedure_size":1465,"/rva":600288,"/size":1465,"/vaddr":6443051232,"@id":"SdcCompat::ConvertDisplayConfigPathToInternalPath"}
 {"/rva":195776,"/size":16,"/vaddr":6442646720,"@id":"SetWindowCompositionTransition"}
-{"/rva":203940,"/size":252,"/vaddr":6442654884,"@id":"WPP_SF_qslsl"}
+{"/rva":204004,"/size":252,"/vaddr":6442654948,"@id":"WPP_SF_qslsl"}
 {"/rva":171072,"/size":96,"/vaddr":6442622016,"@id":"__ClientMonitorEnumProc"}
 {"/rva":631032,"/size":0,"/vaddr":6443081976,"@id":"__imp_NtUserSetWatermarkStrings"}
 {"/rva":632112,"/size":0,"/vaddr":6443083056,"@id":"__imp_NtUserWaitAvailableMessageEx"}

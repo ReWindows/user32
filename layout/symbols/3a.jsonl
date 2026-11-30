@@ -13,7 +13,7 @@
 {"/rva":191536,"/size":16,"/vaddr":6442642480,"@id":"NtUserDragDetect"}
 {"/rva":560976,"/size":208,"/vaddr":6443011920,"@id":"RealGetWindowClassA"}
 {"/rva":196240,"/size":16,"/vaddr":6442647184,"@id":"UnregisterHotKey"}
-{"/rva":203144,"/size":104,"/vaddr":6442654088,"@id":"WPP_SF_Ldq"}
+{"/rva":203208,"/size":104,"/vaddr":6442654152,"@id":"WPP_SF_Ldq"}
 {"/rva":633096,"/size":0,"/vaddr":6443084040,"@id":"__imp_NtRIMQueryDevicePath"}
 {"/rva":630152,"/size":0,"/vaddr":6443081096,"@id":"__imp_NtUserBroadcastImeShowStatusChange"}
 {"/rva":630624,"/size":0,"/vaddr":6443081568,"@id":"__imp_NtUserSwapMouseButton"}

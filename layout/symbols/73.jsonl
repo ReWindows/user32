@@ -5,14 +5,14 @@
 {"/rva":537976,"/size":72,"/vaddr":6442988920,"@id":"?LockUMHandleList@@YAHPEAUtagUMHANDLELIST@@@Z"}
 {"/rva":478968,"/size":316,"/vaddr":6442929912,"@id":"?MakeMenuItem@@YAXPEAGIPEAUtagWND@@@Z"}
 {"/rva":137472,"/size":0,"/vaddr":6442588416,"@id":"?StaticRepaint@@YAXPEAUtagSTAT@@@Z"}
-{"/rva":777864,"/size":0,"/vaddr":6443228808,"@id":"?gpReturnAddr@@3PEAXEA"}
+{"/rva":777880,"/size":0,"/vaddr":6443228824,"@id":"?gpReturnAddr@@3PEAXEA"}
 {"/rva":522368,"/size":80,"/vaddr":6442973312,"@id":"DwmGetRedirSurfacePresentFlags"}
 {"/rva":195792,"/size":0,"/vaddr":6442646736,"@id":"NtUserSetWindowDisplayAffinity"}
 {"/rva":195984,"/size":16,"/vaddr":6442646928,"@id":"ShowCursor"}
 {"/rva":617624,"/size":108,"/vaddr":6443068568,"@id":"TextCopy"}
 {"/rva":585696,"/size":32,"/vaddr":6443036640,"@id":"UnhookWindowsHook"}
 {"/rva":587536,"/size":80,"/vaddr":6443038480,"@id":"__ClientFreeDDEHandle"}
-{"/rva":727796,"/size":0,"/vaddr":6443178740,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-stringansi-l1-1-0"}
+{"/rva":727812,"/size":0,"/vaddr":6443178756,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-stringansi-l1-1-0"}
 {"/rva":625904,"/size":0,"/vaddr":6443076848,"@id":"__imp_GdiGetBitmapBitsSize"}
 {"/rva":628048,"/size":0,"/vaddr":6443078992,"@id":"__imp_IsCharAlphaW"}
 {"/rva":630304,"/size":0,"/vaddr":6443081248,"@id":"__imp_NtUserGetClipboardData"}

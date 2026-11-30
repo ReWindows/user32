@@ -5,7 +5,7 @@
 {"/rva":369256,"/size":56,"/vaddr":6442820200,"@id":"?ECEmptyUndo@@YAXPEAUtagUNDO@@@Z"}
 {"/rva":485796,"/size":96,"/vaddr":6442936740,"@id":"?GetParentArrangeRect@@YAXPEAUtagARRANGEWINDOWSDATA@@PEAUtagMONITOR@@PEAUtagRECT@@@Z"}
 {"/rva":533336,"/size":460,"/vaddr":6442984280,"@id":"?SvSpontRequest@@YAHPEAUtagSVR_CONV_INFO@@_J@Z"}
-{"/rva":577428,"/size":116,"/vaddr":6443028372,"@id":"?TimerProcExceptionFilter@@YAHK_K_JPEBD@Z"}
+{"/rva":577440,"/size":116,"/vaddr":6443028384,"@id":"?TimerProcExceptionFilter@@YAHK_K_JPEBD@Z"}
 {"/rva":328064,"/size":72,"/vaddr":6442779008,"@id":"?xxxCBNotifyParent@@YAXPEAUtagCBox@@F@Z"}
 {"/rva":138500,"/size":0,"/vaddr":6442589444,"@id":"?xxxDestroyLBox@@YAXPEAUtagLBIV@@PEAUtagWND@@@Z"}
 {"/rva":148368,"/size":184,"/vaddr":6442599312,"@id":"DrawTextW"}
@@ -16,7 +16,7 @@
 {"/rva":196336,"/size":0,"/vaddr":6442647280,"@id":"NtUserUserHandleGrantAccess"}
 {"/rva":160960,"/size":0,"/vaddr":6442611904,"@id":"RegisterClipboardFormatA"}
 {"/rva":195216,"/size":16,"/vaddr":6442646160,"@id":"SetDisplayAutoRotationPreferences"}
-{"/rva":727236,"/size":0,"/vaddr":6443178180,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
+{"/rva":727252,"/size":0,"/vaddr":6443178196,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
 {"/rva":152976,"/size":80,"/vaddr":6442603920,"@id":"__fnHkINLPCHARHOOKSTRUCT"}
 {"/rva":626744,"/size":0,"/vaddr":6443077688,"@id":"__imp_GdiTrackHCreate"}
 {"/rva":633104,"/size":0,"/vaddr":6443084048,"@id":"__imp_NtRIMOnTimerNotification"}

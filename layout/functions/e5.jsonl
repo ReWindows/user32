@@ -5,4 +5,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":543264,"/size":5264,"@id":"AnimateWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197768,"/size":84,"@id":"IsQueryWin32SubsystemHostPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165040,"/size":112,"@id":"__fnINOUTLPPOINT5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202608,"/size":136,"@id":"wil_details_RtlRegisterFeatureConfigurationChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202672,"/size":136,"@id":"wil_details_RtlRegisterFeatureConfigurationChangeNotification"}

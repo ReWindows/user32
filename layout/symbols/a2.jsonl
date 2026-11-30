@@ -1,7 +1,7 @@
 {"/rva":166896,"/size":0,"/vaddr":6442617840,"@id":"#ordinal2569"}
 {"/rva":430456,"/size":116,"/vaddr":6442881400,"@id":"??$ReportFailure_Hr@$01@details@wil@@YAXPEAXIPEBD110J@Z"}
 {"/rva":52660,"/size":0,"/vaddr":6442503604,"@id":"??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/rva":649736,"/size":0,"/vaddr":6443100680,"@id":"??_C@_0L@CJAJCDDH@FNID_GHOST@"}
+{"/rva":649720,"/size":0,"/vaddr":6443100664,"@id":"??_C@_0L@CJAJCDDH@FNID_GHOST@"}
 {"/rva":661328,"/size":0,"/vaddr":6443112272,"@id":"??_C@_1CM@DFICJNGJ@?$AAL?$AAo?$AAc?$AAa?$AAl?$AA?2?$AAS?$AAM?$AA0?$AA?3?$AA?$CF?$AAl?$AAu?$AA?3?$AA?$CF@"}
 {"/rva":308208,"/size":0,"/vaddr":6442759152,"@id":"??_E?$CBaseLocalHook@$03@@MEAAPEAXI@Z"}
 {"/rva":410504,"/size":396,"/vaddr":6442861448,"@id":"?SLInsertText@@YAKPEAUtagED@@PEADK@Z"}
@@ -15,5 +15,5 @@
 {"/rva":628224,"/size":0,"/vaddr":6443079168,"@id":"__imp_CharPrevA"}
 {"/rva":630936,"/size":0,"/vaddr":6443081880,"@id":"__imp_NtUserRegisterLogonProcess"}
 {"/rva":630240,"/size":0,"/vaddr":6443081184,"@id":"__imp_NtUserSetClipboardViewer"}
-{"/rva":199748,"/size":144,"/vaddr":6442650692,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}
-{"/rva":200728,"/size":160,"/vaddr":6442651672,"@id":"wil_details_MapReportingKind"}
+{"/rva":199748,"/size":204,"/vaddr":6442650692,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}
+{"/rva":200788,"/size":160,"/vaddr":6442651732,"@id":"wil_details_MapReportingKind"}

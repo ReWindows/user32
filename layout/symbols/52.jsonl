@@ -8,7 +8,7 @@
 {"/rva":97168,"/size":192,"/vaddr":6442548112,"@id":"MapWindowPoints"}
 {"/rva":194480,"/size":0,"/vaddr":6442645424,"@id":"NtRIMSetTestModeStatus"}
 {"/procedure_size":813,"/rva":106324,"/size":813,"/vaddr":6442557268,"@id":"UserCallDlgProcCheckWow"}
-{"/rva":727436,"/size":0,"/vaddr":6443178380,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
+{"/rva":727452,"/size":0,"/vaddr":6443178396,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
 {"/rva":594416,"/size":176,"/vaddr":6443045360,"@id":"__fnSENTDDEMSG"}
 {"/rva":628080,"/size":0,"/vaddr":6443079024,"@id":"__imp_CharPrevW"}
 {"/rva":628632,"/size":0,"/vaddr":6443079576,"@id":"__imp_GetPersistedRegistryLocationW"}

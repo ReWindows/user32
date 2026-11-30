@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":581680,"/size":32,"@id":"GetKBCodePage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210617,"/size":21,"@id":"GetMenu$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116256,"/size":80,"@id":"GetWindowTextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577336,"/size":83,"@id":"StringCopyWorkerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577348,"/size":83,"@id":"StringCopyWorkerW"}

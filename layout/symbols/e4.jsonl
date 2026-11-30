@@ -1,4 +1,4 @@
-{"/rva":649528,"/size":0,"/vaddr":6443100472,"@id":"??_C@_0BA@LINHOBCH@FNID_MESSAGEWND@"}
+{"/rva":649568,"/size":0,"/vaddr":6443100512,"@id":"??_C@_0BA@LINHOBCH@FNID_MESSAGEWND@"}
 {"/rva":775536,"/size":0,"/vaddr":6443226480,"@id":"?ButtonLookaside@@3U_LOOKASIDE@@A"}
 {"/rva":176944,"/size":32,"/vaddr":6442627888,"@id":"?DispatchDefWindowProcW@@YA_JPEAUtagWND@@I_K_J1@Z"}
 {"/rva":361432,"/size":332,"/vaddr":6442812376,"@id":"?ECSetCaretHandler@@YAXPEAUtagED@@@Z"}
@@ -8,7 +8,7 @@
 {"/rva":404372,"/size":32,"/vaddr":6442855316,"@id":"?SLCalcXOffsetLeft@@YAHPEAUtagED@@PEAUHDC__@@K@Z"}
 {"/rva":448204,"/size":176,"/vaddr":6442899148,"@id":"?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
 {"/rva":183440,"/size":32,"/vaddr":6442634384,"@id":"DisableProcessWindowsGhosting"}
-{"/rva":203052,"/size":20,"/vaddr":6442653996,"@id":"Feature_BackportGetActiveWindowInUserMode__private_IsEnabledFallback"}
+{"/rva":203116,"/size":20,"/vaddr":6442654060,"@id":"Feature_BackportGetActiveWindowInUserMode__private_IsEnabledFallback"}
 {"/rva":224400,"/size":336,"/vaddr":6442675344,"@id":"GetScrollPos"}
 {"/rva":107824,"/size":64,"/vaddr":6442558768,"@id":"IsShellFrameWindow"}
 {"/rva":194768,"/size":16,"/vaddr":6442645712,"@id":"NtUserRegisterTouchPadCapable"}

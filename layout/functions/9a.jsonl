@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":353056,"/size":80,"@id":"GetDialogDpiChangeBehavior"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155936,"/size":112,"@id":"GetMessageW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196256,"/size":16,"@id":"NtUserUnregisterSessionPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204660,"/size":144,"@id":"WPP_SF_qqDDDl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202804,"/size":208,"@id":"WPP_SF_qslDD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204724,"/size":144,"@id":"WPP_SF_qqDDDl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202868,"/size":208,"@id":"WPP_SF_qslDD"}
 {"/cfg_edges":[],"/instructions":[],"/rva":587152,"/size":80,"@id":"__ClientCopyDDEOut2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184352,"/size":16,"@id":"dummyImmLoadLayout"}

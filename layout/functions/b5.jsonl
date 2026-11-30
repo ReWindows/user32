@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":369256,"/size":56,"@id":"?ECEmptyUndo@@YAXPEAUtagUNDO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485796,"/size":96,"@id":"?GetParentArrangeRect@@YAXPEAUtagARRANGEWINDOWSDATA@@PEAUtagMONITOR@@PEAUtagRECT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":533336,"/size":460,"@id":"?SvSpontRequest@@YAHPEAUtagSVR_CONV_INFO@@_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577428,"/size":116,"@id":"?TimerProcExceptionFilter@@YAHK_K_JPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577440,"/size":116,"@id":"?TimerProcExceptionFilter@@YAHK_K_JPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328064,"/size":72,"@id":"?xxxCBNotifyParent@@YAXPEAUtagCBox@@F@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138500,"/size":223,"@id":"?xxxDestroyLBox@@YAXPEAUtagLBIV@@PEAUtagWND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148368,"/size":184,"@id":"DrawTextW"}

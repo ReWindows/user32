@@ -1,5 +1,5 @@
 {"/rva":193776,"/size":0,"/vaddr":6442644720,"@id":"#ordinal2538"}
-{"/rva":649224,"/size":0,"/vaddr":6443100168,"@id":"??_C@_07OLKABOCC@SB_HORZ@"}
+{"/rva":649240,"/size":0,"/vaddr":6443100184,"@id":"??_C@_07OLKABOCC@SB_HORZ@"}
 {"/rva":650520,"/size":0,"/vaddr":6443101464,"@id":"??_C@_0BD@HHCPFINJ@DDEMLUnicodeServer@"}
 {"/rva":26932,"/size":988,"/vaddr":6442477876,"@id":"?CliImmInitializeHotKeys@@YAXKPEAUHKL__@@@Z"}
 {"/rva":163640,"/size":200,"/vaddr":6442614584,"@id":"?InternalFindWindowExW@@YAPEAUHWND__@@PEAU1@0PEBG1@Z"}
@@ -15,7 +15,7 @@
 {"/rva":584880,"/size":128,"/vaddr":6443035824,"@id":"SetUserObjectInformationA"}
 {"/rva":196016,"/size":16,"/vaddr":6442646960,"@id":"ShowSystemCursor"}
 {"/rva":562640,"/size":32,"/vaddr":6443013584,"@id":"WINNLSGetEnableStatus"}
-{"/rva":201208,"/size":76,"/vaddr":6442652152,"@id":"WPP_SF_D"}
+{"/rva":201268,"/size":76,"/vaddr":6442652212,"@id":"WPP_SF_D"}
 {"/rva":626120,"/size":0,"/vaddr":6443077064,"@id":"__imp_CreateRectRgn"}
 {"/rva":633048,"/size":0,"/vaddr":6443083992,"@id":"__imp_NtRIMUnregisterForInput"}
 {"/rva":634624,"/size":0,"/vaddr":6443085568,"@id":"__imp_NtUserDelegateCapturePointers"}

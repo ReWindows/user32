@@ -1,8 +1,8 @@
 {"/rva":650556,"/size":0,"/vaddr":6443101500,"@id":"??_C@_05ILIDNFKK@Ghost@"}
-{"/rva":649600,"/size":0,"/vaddr":6443100544,"@id":"??_C@_0BC@OGPDBLGO@FNID_COMBOLISTBOX@"}
+{"/rva":649632,"/size":0,"/vaddr":6443100576,"@id":"??_C@_0BC@OGPDBLGO@FNID_COMBOLISTBOX@"}
 {"/rva":645600,"/size":0,"/vaddr":6443096544,"@id":"??_C@_0BE@HEMDDHKL@ImmTranslateMessage@"}
 {"/rva":343968,"/size":624,"/vaddr":6442794912,"@id":"?DDEMLClientWndProc@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/rva":205696,"/size":412,"/vaddr":6442656640,"@id":"?GetTooltipSizeAndPoint@@YA_NPEAUHFONT__@@PEBGPEAUtagSIZE@@PEAUtagPOINT@@PEA_N@Z"}
+{"/rva":205760,"/size":412,"/vaddr":6442656704,"@id":"?GetTooltipSizeAndPoint@@YA_NPEAUHFONT__@@PEBGPEAUtagSIZE@@PEAUtagPOINT@@PEA_N@Z"}
 {"/rva":775000,"/size":0,"/vaddr":6443225944,"@id":"?cHandlesAllocated@@3HA"}
 {"/rva":777184,"/size":0,"/vaddr":6443228128,"@id":"?gEventSource@@3_KA"}
 {"/procedure_size":21,"/rva":213442,"/size":21,"/vaddr":6442664386,"@id":"GetSubMenu$filt$0"}

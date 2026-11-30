@@ -13,8 +13,8 @@
 {"/rva":194896,"/size":16,"/vaddr":6442645840,"@id":"NtUserSendInteractiveControlHapticsReport"}
 {"/rva":583424,"/size":32,"/vaddr":6443034368,"@id":"RegisterFrostWindow"}
 {"/rva":584576,"/size":32,"/vaddr":6443035520,"@id":"SetDeskWallpaper"}
-{"/rva":778032,"/size":0,"/vaddr":6443228976,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxuxorvmgxlivUdrmwldhUxlivUmgfhviUigoUxorvmgUwzbglmzUlyquivUznwGEUkivxlnkOlyq@userrtl"}
-{"/rva":727416,"/size":0,"/vaddr":6443178360,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
+{"/rva":778048,"/size":0,"/vaddr":6443228992,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxuxorvmgxlivUdrmwldhUxlivUmgfhviUigoUxorvmgUwzbglmzUlyquivUznwGEUkivxlnkOlyq@userrtl"}
+{"/rva":727432,"/size":0,"/vaddr":6443178376,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
 {"/rva":629504,"/size":0,"/vaddr":6443080448,"@id":"__imp_NtQueryValueKey"}
 {"/rva":631848,"/size":0,"/vaddr":6443082792,"@id":"__imp_NtUserCreateMenu"}
 {"/rva":633560,"/size":0,"/vaddr":6443084504,"@id":"__imp_NtUserInjectKeyboardInput"}

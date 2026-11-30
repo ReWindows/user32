@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":194928,"/size":16,"@id":"#ordinal2513"}
 {"/cfg_edges":[],"/instructions":[],"/rva":82936,"/size":85,"@id":"?CreateIcoCur@@YAPEAUHICON__@@PEAUtagCURSORDATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207812,"/size":212,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ClipboardCredentialMonitor@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206384,"/size":52,"@id":"?IsUserSettingEnabled@@YAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207876,"/size":212,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ClipboardCredentialMonitor@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206448,"/size":52,"@id":"?IsUserSettingEnabled@@YAHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16576,"/size":32,"@id":"CharPrevW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167536,"/size":112,"@id":"GetDisplayConfigBufferSizes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":581648,"/size":32,"@id":"GetInputDesktop"}

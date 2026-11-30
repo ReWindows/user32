@@ -13,8 +13,8 @@
 {"/rva":194752,"/size":16,"/vaddr":6442645696,"@id":"RegisterTouchHitTestingWindow"}
 {"/rva":195616,"/size":16,"/vaddr":6442646560,"@id":"SetProcessLaunchForegroundPolicy"}
 {"/rva":196224,"/size":16,"/vaddr":6442647168,"@id":"UnlockWindowStation"}
-{"/rva":727976,"/size":0,"/vaddr":6443178920,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
+{"/rva":727992,"/size":0,"/vaddr":6443178936,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
 {"/rva":634864,"/size":0,"/vaddr":6443085808,"@id":"__imp_NtUserBroadcastThemeChangeEvent"}
 {"/rva":630984,"/size":0,"/vaddr":6443081928,"@id":"__imp_NtUserDisplayConfigGetDeviceInfo"}
 {"/rva":631640,"/size":0,"/vaddr":6443082584,"@id":"__imp_NtUserReleaseDC"}
-{"/rva":696488,"/size":0,"/vaddr":6443147432,"@id":"api-ms-win-service-private-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":696504,"/size":0,"/vaddr":6443147448,"@id":"api-ms-win-service-private-l1-1-0_NULL_THUNK_DATA_DLB"}

@@ -1,11 +1,11 @@
 {"/rva":16144,"/size":0,"/vaddr":6442467088,"@id":"#ordinal2568"}
-{"/rva":663256,"/size":0,"/vaddr":6443114200,"@id":"??_C@_0BF@DFGCGPGM@MS_UIA_IsEdgeCUIHwnd@"}
+{"/rva":663240,"/size":0,"/vaddr":6443114184,"@id":"??_C@_0BF@DFGCGPGM@MS_UIA_IsEdgeCUIHwnd@"}
 {"/rva":646904,"/size":0,"/vaddr":6443097848,"@id":"??_C@_0BN@ENJPGKAD@CsrRegisterClientThreadSetup@"}
-{"/rva":664248,"/size":0,"/vaddr":6443115192,"@id":"??_C@_1BC@OPKBGBJE@?$AAE?$AA0?$AA0?$AA1?$AA0?$AA4?$AA1?$AA2@"}
+{"/rva":664224,"/size":0,"/vaddr":6443115168,"@id":"??_C@_1BC@OPKBGBJE@?$AAE?$AA0?$AA0?$AA1?$AA0?$AA4?$AA1?$AA2@"}
 {"/rva":9152,"/size":48,"/vaddr":6442460096,"@id":"?AdjustQsBits@@YAKK@Z"}
 {"/rva":439916,"/size":332,"/vaddr":6442890860,"@id":"?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z"}
 {"/rva":456376,"/size":128,"/vaddr":6442907320,"@id":"?IsSelected@@YAHPEAUtagLBIV@@HI@Z"}
-{"/rva":777492,"/size":0,"/vaddr":6443228436,"@id":"?gcWheelDelta@@3HA"}
+{"/rva":777500,"/size":0,"/vaddr":6443228444,"@id":"?gcWheelDelta@@3HA"}
 {"/procedure_size":280,"/rva":18884,"/size":280,"/vaddr":6442469828,"@id":"CommonOpenWindowStation"}
 {"/rva":493424,"/size":128,"/vaddr":6442944368,"@id":"CreateMDIWindowW"}
 {"/rva":191008,"/size":16,"/vaddr":6442641952,"@id":"NtUserCanCurrentThreadChangeForeground"}

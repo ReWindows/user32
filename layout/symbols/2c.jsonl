@@ -13,8 +13,8 @@
 {"/rva":196208,"/size":0,"/vaddr":6442647152,"@id":"NtUserUnhookWinEvent"}
 {"/procedure_size":21,"/rva":599812,"/size":21,"/vaddr":6443050756,"@id":"RegisterDeviceNotificationA$filt$0"}
 {"/rva":157684,"/size":188,"/vaddr":6442608628,"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation"}
-{"/rva":200956,"/size":116,"/vaddr":6442651900,"@id":"WPP_SF_qLLL"}
-{"/rva":727496,"/size":0,"/vaddr":6443178440,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-1-0"}
+{"/rva":201016,"/size":116,"/vaddr":6442651960,"@id":"WPP_SF_qLLL"}
+{"/rva":727512,"/size":0,"/vaddr":6443178456,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-1-0"}
 {"/rva":626048,"/size":0,"/vaddr":6443076992,"@id":"__imp_GetNearestColor"}
 {"/rva":633288,"/size":0,"/vaddr":6443084232,"@id":"__imp_NtUserPaintMonitor"}
 {"/rva":630864,"/size":0,"/vaddr":6443081808,"@id":"__imp_NtUserSystemParametersInfoForDpi"}

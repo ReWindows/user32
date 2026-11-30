@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":59228,"/size":44,"@id":"?FixupCallbackPointers@@YAXPEAU_CAPTUREBUF@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205372,"/size":324,"@id":"?GetCursorHeight@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205436,"/size":324,"@id":"?GetCursorHeight@@YAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18816,"/size":68,"@id":"OpenWindowStationW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211123,"/size":87,"@id":"_MonitorFromRect$filt$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210076,"/size":100,"@id":"__GSHandlerCheckCommon"}

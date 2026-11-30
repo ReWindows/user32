@@ -9,7 +9,7 @@
 {"/rva":349760,"/size":176,"/vaddr":6442800704,"@id":"ReuseDDElParam"}
 {"/rva":195088,"/size":16,"/vaddr":6442646032,"@id":"SetCoalescableTimer"}
 {"/rva":517088,"/size":64,"/vaddr":6442968032,"@id":"UnregisterSuspendResumeNotification"}
-{"/rva":201356,"/size":88,"/vaddr":6442652300,"@id":"WPP_SF_dd"}
+{"/rva":201416,"/size":88,"/vaddr":6442652360,"@id":"WPP_SF_dd"}
 {"/rva":588368,"/size":208,"/vaddr":6443039312,"@id":"__ClientNoMemoryPopup"}
 {"/rva":58560,"/size":144,"/vaddr":6442509504,"@id":"__fnCOPYDATA"}
 {"/rva":634632,"/size":0,"/vaddr":6443085576,"@id":"__imp_NtUserDeferWindowDpiChanges"}

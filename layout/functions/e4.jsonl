@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":404372,"/size":32,"@id":"?SLCalcXOffsetLeft@@YAHPEAUtagED@@PEAUHDC__@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448204,"/size":176,"@id":"?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183440,"/size":32,"@id":"DisableProcessWindowsGhosting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203052,"/size":20,"@id":"Feature_BackportGetActiveWindowInUserMode__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203116,"/size":20,"@id":"Feature_BackportGetActiveWindowInUserMode__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":224400,"/size":336,"@id":"GetScrollPos"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9456,"/size":140,"@id":"PostThreadMessageA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561360,"/size":176,"@id":"SendMessageCallbackA"}

@@ -8,6 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":307172,"/size":92,"@id":"?TransferGestureInfo@@YAPEAUHGESTUREINFO__@@PEAU1@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352784,"/size":64,"@id":"CheckDlgButton"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222601,"/size":21,"@id":"GetHimetricScaleFactorFromPixelLocation$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201792,"/size":96,"@id":"WppCleanupUm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201852,"/size":100,"@id":"WppCleanupUm"}
 {"/cfg_edges":[],"/instructions":[],"/rva":592864,"/size":224,"@id":"__fnINPAINTCLIPBRD"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472612,"/size":21,"@id":"`xxxLbDir'::`1'::filt$0"}

@@ -1,7 +1,7 @@
 {"/rva":661168,"/size":0,"/vaddr":6443112112,"@id":"??_C@_0BH@EEDPADAA@RaiseFailFastException@"}
 {"/rva":310332,"/size":276,"/vaddr":6442761276,"@id":"?DesktopWndProcWorker@@YA_JPEAUHWND__@@I_K_JH@Z"}
 {"/rva":438584,"/size":96,"/vaddr":6442889528,"@id":"?GetShared@?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUProcessLocalData@23@XZ"}
-{"/rva":208572,"/size":132,"/vaddr":6442659516,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ClipboardCredentialMonitor@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/rva":208636,"/size":132,"/vaddr":6442659580,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ClipboardCredentialMonitor@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/rva":447252,"/size":268,"/vaddr":6442898196,"@id":"?SetBuffer@RawUsageIndex@details_abi@wil@@QEAAXPEAX_K1@Z"}
 {"/rva":314224,"/size":48,"/vaddr":6442765168,"@id":"?ULongLongSub@@YAJ_K0PEA_K@Z"}
 {"/rva":299672,"/size":616,"/vaddr":6442750616,"@id":"?xxxButtonDrawCheck@@YAXPEAUtagBUTN@@PEAUHDC__@@PEAUHBRUSH__@@@Z"}

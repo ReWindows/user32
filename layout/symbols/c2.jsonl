@@ -8,7 +8,7 @@
 {"/rva":399968,"/size":320,"/vaddr":6442850912,"@id":"?MLMoveSelection@@YAKPEAUtagED@@KH@Z"}
 {"/rva":51516,"/size":0,"/vaddr":6442502460,"@id":"?ParseDpiAwarenessElement@@YA?AW4DPI_MANIFEST_VALUE@@XZ"}
 {"/rva":531516,"/size":132,"/vaddr":6442982460,"@id":"?SpontaneousServerMessage@@YAHPEAUtagSVR_CONV_INFO@@I_J@Z"}
-{"/rva":777484,"/size":0,"/vaddr":6443228428,"@id":"?atomMDIActivateProp@@3GA"}
+{"/rva":777492,"/size":0,"/vaddr":6443228436,"@id":"?atomMDIActivateProp@@3GA"}
 {"/rva":429552,"/size":48,"/vaddr":6442880496,"@id":"DdeQueryStringW"}
 {"/rva":182592,"/size":64,"/vaddr":6442633536,"@id":"InternalEnumChildWindows"}
 {"/rva":154864,"/size":256,"/vaddr":6442605808,"@id":"IsWinEventHookInstalled"}
