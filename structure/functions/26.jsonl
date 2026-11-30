@@ -1,6 +1,10 @@
-{"@id":"CreateWindowInBand","symbol_ids":["CreateWindowInBand","CreateWindowInBand_Forwarder"]}
-{"@id":"DrawTextExW","symbol_ids":["DrawTextExW","DrawTextExW_Forwarder"]}
-{"@id":"SendInput","symbol_ids":["SendInput","SendInput_Forwarder"]}
-{"@id":"SendMessageTimeoutW","symbol_ids":["SendMessageTimeoutW","SendMessageTimeoutW_Forwarder"]}
-{"@id":"__imp_load_GetNextDlgTabItem","symbol_ids":["__imp_load_GetNextDlgTabItem"]}
-{"@id":"__imp_load_RealGetWindowClassA","symbol_ids":["__imp_load_RealGetWindowClassA"]}
+{"@id":"?ExitWindowsWorker@@YAHIH@Z","symbol_ids":["?ExitWindowsWorker@@YAHIH@Z","ExitWindowsWorker"]}
+{"@id":"?LBCalcVarITopScrollAmt@@YAHPEAUtagLBIV@@HH@Z","symbol_ids":["?LBCalcVarITopScrollAmt@@YAHPEAUtagLBIV@@HH@Z"]}
+{"@id":"?MLEnsureCaretVisible@@YAHPEAUtagED@@@Z","symbol_ids":["?MLEnsureCaretVisible@@YAHPEAUtagED@@@Z"]}
+{"@id":"?MLScroll@@YAJPEAUtagED@@HHHH@Z","symbol_ids":["?MLScroll@@YAJPEAUtagED@@HHHH@Z"]}
+{"@id":"CreateWindowInBand","symbol_ids":["CreateWindowInBand"]}
+{"@id":"DrawTextExW","symbol_ids":["DrawTextExW"]}
+{"@id":"MenuItemFromPoint","symbol_ids":["MenuItemFromPoint","NtUserMenuItemFromPoint"]}
+{"@id":"SendMessageTimeoutW","symbol_ids":["SendMessageTimeoutW"]}
+{"@id":"_GetParent","symbol_ids":["_GetParent"]}
+{"@id":"__fnHkINLPKBDLLHOOKSTRUCT","symbol_ids":["__fnHkINLPKBDLLHOOKSTRUCT"]}

@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":208336,"/size":272,"@id":"#ordinal2636"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208080,"/size":256,"@id":"GetAwarenessFromDpiAwarenessContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31992,"/size":84,"@id":"IsGetDpiForMonitorInternalPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34120,"/size":84,"@id":"IsInitializeGenericHidInjectionPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24068,"/size":18,"@id":"__imp_load_EnumDisplaySettingsExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21401,"/size":139,"@id":"__imp_load_GetWindowCompositionAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34702,"/size":18,"@id":"__imp_load_RIMAddInputObserver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362144,"/size":96,"@id":"#ordinal2636"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476816,"/size":16,"@id":"#ordinal2716"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486768,"/size":32,"@id":"?DesktopWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553076,"/size":432,"@id":"?LBGetItemRect@@YAHPEAUtagLBIV@@HPEAUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546000,"/size":48,"@id":"?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65664,"/size":148,"@id":"GetAwarenessFromDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478640,"/size":16,"@id":"NtUserSetWindowMessageCapability"}
+{"/cfg_edges":[],"/instructions":[],"/rva":634919,"/size":12,"@id":"memcmp"}

@@ -1,5 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28092,"/size":84,"@id":"IsGetClassLongAPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88256,"/size":304,"@id":"ModifyMenuW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15453,"/size":18,"@id":"__imp_load_DispatchMessageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33594,"/size":18,"@id":"__imp_load_GetCurrentInputMessageSource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13947,"/size":18,"@id":"__imp_load_GetMenuItemCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59296,"/size":275,"@id":"?ImeBroadCastMsg@@YAHPEAUtagIMEUI@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483056,"/size":108,"@id":"?InitDst8@@YAXPEAUtagBITMAPINFOHEADER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155980,"/size":401,"@id":"?InitInstrument@@YAHPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337644,"/size":228,"@id":"?LoadAvrt@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69728,"/size":192,"@id":"?_EndDManipHook@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504320,"/size":28,"@id":"DdeInitializeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583652,"/size":72,"@id":"GetScrollbarCodeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105648,"/size":160,"@id":"ModifyMenuW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473156,"/size":140,"@id":"__report_securityfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371220,"/size":364,"@id":"xxxLoadSysMenu"}

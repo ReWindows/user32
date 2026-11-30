@@ -1,3 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":65568,"/size":272,"@id":"LoadIconA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50912,"/size":272,"@id":"MapDialogRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14712,"/size":18,"@id":"__imp_load_CallMsgFilterA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601040,"/size":416,"@id":"?ClRespAdviseAck@@YAHPEAUtagXACT_INFO@@I_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223904,"/size":448,"@id":"?ValidateConnectParameters@@YAHPEAXPEAPEAUtagCL_INSTANCE_INFO@@PEAPEAUHSZ__@@PEAU2@PEAGPEAPEAUtagCONVCONTEXT@@PEAPEAUHWND__@@PEAUHCONVLIST__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439680,"/size":336,"@id":"?xxxCBHideListBoxWindow@@YAHPEAUtagCBox@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504064,"/size":96,"@id":"DdeGetLastError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474640,"/size":16,"@id":"EndDeferWindowPosEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624500,"/size":48,"@id":"Feature_HiberbootSessionInputFix__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":638166,"/size":21,"@id":"GetClassLongPtrA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27920,"/size":176,"@id":"GetCurrentThreadDesktopHwnd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412032,"/size":104,"@id":"LoadIconA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401312,"/size":192,"@id":"MapDialogRect"}

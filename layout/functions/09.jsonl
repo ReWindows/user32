@@ -1,4 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":69728,"/size":256,"@id":"DestroyAcceleratorTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64512,"/size":272,"@id":"GetIconInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27260,"/size":18,"@id":"__imp_load_HungWindowFromGhostWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29839,"/size":18,"@id":"__imp_load_OpenWindowStationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536540,"/size":52,"@id":"?Compare@UsageIndexProperty@details_abi@wil@@QEBAHPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522664,"/size":292,"@id":"?MLSetFocus@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548748,"/size":100,"@id":"?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132836,"/size":384,"@id":"?xxxGNM_FindNextMnem@@YAPEAUtagWND@@PEAU1@0G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366224,"/size":156,"@id":"DestroyAcceleratorTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301024,"/size":96,"@id":"GetIconInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476384,"/size":16,"@id":"IsMouseInPointerEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477232,"/size":16,"@id":"NtRIMRemoveInputObserver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478944,"/size":16,"@id":"NtUserDiscardPointerFrameMessages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479248,"/size":16,"@id":"NtUserWaitMessage"}

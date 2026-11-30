@@ -1,5 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":178208,"/size":256,"@id":"OpenIcon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195904,"/size":272,"@id":"SetClassLongPtrW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13461,"/size":18,"@id":"__imp_load_AppendMenuW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27952,"/size":18,"@id":"__imp_load_DeferWindowPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6479,"/size":139,"@id":"__imp_load_OemToCharBuffW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533516,"/size":116,"@id":"??$ReportFailure_GetLastError@$02@details@wil@@YAKPEAXIPEBD110@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166100,"/size":284,"@id":"?AppModelPolicy_GetPolicy_Internal@@YAJPEAXW4AppModelPolicy_Type@@PEAW4AppModelPolicy_PolicyValue@@PEAU_PS_PKG_CLAIM@@PEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586764,"/size":676,"@id":"?DoScrollMenu@Scrollbar@@YAXPEAUtagWND@@0H_JH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9164,"/size":244,"@id":"?GetCascadeWindowPos@@YAXPEBUtagRECT@@HPEAU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342580,"/size":52,"@id":"?IsMetaFile@@YAHPEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229440,"/size":256,"@id":"?UpdateLinkIfChanged@@YAHPEAUtagADVISE_LINK@@PEAUtagXACT_INFO@@PEAUtagCONV_INFO@@0PEAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444928,"/size":80,"@id":"GetPointerFramePenInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":625344,"/size":64,"@id":"OpenIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375744,"/size":272,"@id":"SetClassLongPtrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488100,"/size":76,"@id":"WPP_SF_l"}
