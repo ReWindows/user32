@@ -1,4 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":61632,"/size":80,"@id":"FlashWindowEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101248,"/size":112,"@id":"InjectPointerInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9025,"/size":18,"@id":"__imp_load_LoadBitmapW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8084,"/size":18,"@id":"__imp_load_MessageBoxExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247296,"/size":432,"@id":"?ChangeDibColors@@YAXPEAUtagBITMAPINFOHEADER@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":620108,"/size":620,"@id":"?ClSpontAdviseData@@YAHPEAUtagCL_CONV_INFO@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274380,"/size":559,"@id":"?DrawDiagonalLine@@YAKPEAUHDC__@@PEAUtagRECT@@HHI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181076,"/size":2424,"@id":"?MLEditWndProc@@YA_JPEAUHWND__@@PEAUtagED@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82704,"/size":384,"@id":"?SendMessageInternal@@YA_JPEAUHWND__@@I_K_JH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526516,"/size":68,"@id":"?WilApi_RecordFeatureUsageReports@details@wil@@YAXPEAU__WIL_RTL_FEATURE_USAGE_DATA@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375264,"/size":32,"@id":"CharLowerBuffW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474816,"/size":16,"@id":"FlashWindowEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476304,"/size":16,"@id":"InjectPointerInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":653503,"/size":12,"@id":"__chkstk"}

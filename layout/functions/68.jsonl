@@ -1,5 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":94736,"/size":80,"@id":"CloseWindowStation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51296,"/size":80,"@id":"VkKeyScanA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23167,"/size":21,"@id":"__imp_load_IsWinEventHookInstalled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8814,"/size":18,"@id":"__imp_load_PrintWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32428,"/size":18,"@id":"__imp_load_SetProcessDPIAware"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466808,"/size":72,"@id":"?IsLocalHookInstalled@CLocalHookManager@@SA_NH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219828,"/size":112,"@id":"?MLIchToLine@@YAHPEAUtagED@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473952,"/size":16,"@id":"CloseWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317280,"/size":64,"@id":"GetInputState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578448,"/size":48,"@id":"ScrollChildren"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406304,"/size":112,"@id":"VkKeyScanA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":613564,"/size":104,"@id":"WPP_SF_qll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228336,"/size":84,"@id":"__ClientCopyImage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315952,"/size":144,"@id":"__ClientGetMessageMPH"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479768,"/size":139,"@id":"__imp_load_PowerSetActiveScheme"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656333,"/size":21,"@id":"`SmartStretchDIBits'::`1'::filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655754,"/size":21,"@id":"`ValidateConnectParameters'::`1'::filt$0"}

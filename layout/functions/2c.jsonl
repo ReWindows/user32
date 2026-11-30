@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":329480,"/size":288,"@id":"?InitProcessGdiScaling@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446112,"/size":800,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@AEBUResultStatus@12@PEBG_NPEAG_KPEAD7W4FailureFlags@2@PEAUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157056,"/size":192,"@id":"?MakeInstSpecificAtom@@YAGGPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537408,"/size":224,"@id":"?ParseInstSpecificAtom@@YAPEAUHWND__@@GPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554136,"/size":164,"@id":"?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555820,"/size":16,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13840,"/size":208,"@id":"?fnHkINLPCWPRETSTRUCTA@@YA_JPEAUtagWND@@I_K_J1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478080,"/size":16,"@id":"NtUserSetDesktopColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478464,"/size":16,"@id":"NtUserSetProcessLaunchForegroundPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479104,"/size":16,"@id":"NtUserUnhookWinEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656875,"/size":21,"@id":"RegisterDeviceNotificationA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328884,"/size":200,"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609956,"/size":108,"@id":"WPP_SF_ddq"}

@@ -1,6 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":46176,"/size":80,"@id":"DestroyIcon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53504,"/size":128,"@id":"GetMenuStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63344,"/size":128,"@id":"GetTabbedTextExtentW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74560,"/size":96,"@id":"OffsetRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78528,"/size":112,"@id":"SystemParametersInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17433,"/size":18,"@id":"__imp_load_GetClipboardOwner"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224880,"/size":500,"@id":"?CreateAniIcon@@YAPEAUHICON__@@PEBGPEAGHPEAKHPEAPEAU1@K2K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535156,"/size":340,"@id":"?HFill@@YAPEAUHLP@@PEBDK_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13536,"/size":304,"@id":"?PreprocessTouchInputMessage@@YAHI_KPEA_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561388,"/size":132,"@id":"?SetSelected@@YAXPEAUtagLBIV@@HHI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358084,"/size":312,"@id":"ClientFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116288,"/size":144,"@id":"GetMenuStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136704,"/size":80,"@id":"GetTabbedTextExtentW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281360,"/size":48,"@id":"OffsetRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365152,"/size":192,"@id":"SystemParametersInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":615276,"/size":436,"@id":"WPP_SF_qsDdddddddddddddd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386288,"/size":96,"@id":"__fnINOUTLPMEASUREITEMSTRUCT"}

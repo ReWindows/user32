@@ -1,5 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":76752,"/size":80,"@id":"ChangeDisplaySettingsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45056,"/size":112,"@id":"SetWindowRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66176,"/size":96,"@id":"ShowScrollBar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35114,"/size":18,"@id":"__imp_load_RemoveInjectionDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22839,"/size":21,"@id":"__imp_load_SetWinEventHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477904,"/size":16,"@id":"#ordinal2522"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137860,"/size":100,"@id":"?GetShutdownType@@YAXPEAGHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251024,"/size":388,"@id":"?LazyInitClientDrawing@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413424,"/size":157,"@id":"?fnINWPARAMDBCSCHAR@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":646576,"/size":48,"@id":"ChangeDisplaySettingsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428096,"/size":64,"@id":"GetPointerFramePenInfoHistory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340144,"/size":112,"@id":"GetRawInputBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436176,"/size":80,"@id":"GetWindowModuleFileNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388752,"/size":84,"@id":"GetWindowWord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373712,"/size":176,"@id":"SetWindowRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594736,"/size":520,"@id":"ShowScrollBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482520,"/size":48,"@id":"WPP_SF_"}
