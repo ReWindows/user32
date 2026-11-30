@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":207696,"/size":16,"@id":"#ordinal2538"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113472,"/size":297,"@id":"?CliImmInitializeHotKeys@@YAXKPEAUHKL__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219943,"/size":28,"@id":"DefWindowProcA$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182144,"/size":32,"@id":"EnumDisplaySettingsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220352,"/size":21,"@id":"IsIconic$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516272,"/size":112,"@id":"SetUserObjectInformationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503328,"/size":20,"@id":"WINNLSGetEnableStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85872,"/size":240,"@id":"EnumDisplaySettingsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167196,"/size":84,"@id":"IsCancelShutdownPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70768,"/size":240,"@id":"SetThreadInputBlocked"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174036,"/size":18,"@id":"__imp_load_ChildWindowFromPointEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173100,"/size":18,"@id":"__imp_load_EndDeferWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179640,"/size":18,"@id":"__imp_load_InitializeTouchInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168720,"/size":18,"@id":"__imp_load_SetWindowStationUser"}

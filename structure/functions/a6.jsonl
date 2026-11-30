@@ -1,6 +1,5 @@
-{"@id":"#ordinal2526","symbol_ids":["#ordinal2526","InternalEnumThreadWindows"]}
-{"@id":"#ordinal2574","symbol_ids":["#ordinal2574","IsShellManagedWindow"]}
-{"@id":"#ordinal2635","symbol_ids":["#ordinal2635","IsWindowGdiScaledX"]}
-{"@id":"?ECEnableDisableIME@@YAXPEAUtagED@@@Z","symbol_ids":["?ECEnableDisableIME@@YAXPEAUtagED@@@Z"]}
-{"@id":"GetDpiFromDpiAwarenessContext","symbol_ids":["GetDpiFromDpiAwarenessContext"]}
-{"@id":"NtUserWindowFromDC","symbol_ids":["NtUserWindowFromDC","WindowFromDC"]}
+{"@id":"#ordinal2574","symbol_ids":["#ordinal2574","IsShellManagedWindow_Forwarder"]}
+{"@id":"IsChangeDisplaySettingsAPresent","symbol_ids":["IsChangeDisplaySettingsAPresent","IsChangeDisplaySettingsExAPresent","IsChangeDisplaySettingsExWPresent","IsChangeDisplaySettingsWPresent","IsDisplayConfigGetDeviceInfoPresent","IsDisplayConfigSetDeviceInfoPresent","IsEnumDisplayDevicesAPresent","IsEnumDisplayDevicesWPresent","IsEnumDisplayMonitorsPresent","IsEnumDisplaySettingsExWPresent","IsGetDisplayConfigBufferSizesPresent","IsGetMonitorInfoAPresent","IsGetMonitorInfoWPresent","IsIsProcessDPIAwarePresent","IsMonitorFromPointPresent","IsMonitorFromRectPresent","IsMonitorFromWindowPresent","IsQueryDisplayConfigPresent","IsSetDisplayConfigPresent","IsSetProcessDPIAwarePresent"]}
+{"@id":"__imp_load_GetDpiForSystem","symbol_ids":["__imp_load_GetDpiForSystem"]}
+{"@id":"__imp_load_GetTouchInputInfo","symbol_ids":["__imp_load_GetTouchInputInfo"]}
+{"@id":"__imp_load_ShowScrollBar","symbol_ids":["__imp_load_ShowScrollBar"]}

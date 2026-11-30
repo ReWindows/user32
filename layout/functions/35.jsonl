@@ -1,7 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":113848,"/size":292,"@id":"?CliGetImeHotKeysFromRegistry@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411344,"/size":168,"@id":"?SLKillFocus@@YAXPEAUtagED@@PEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218982,"/size":21,"@id":"GetWindowLongA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209424,"/size":16,"@id":"NtUserSetProcessRestrictionExemption"}
-{"/cfg_edges":[],"/instructions":[],"/rva":419184,"/size":416,"@id":"PrivateExtractIconExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63920,"/size":240,"@id":"User32InitializeImmEntryTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210461,"/size":139,"@id":"__imp_load_PowerRegisterSuspendResumeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169668,"/size":84,"@id":"IsCopyRectPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178232,"/size":18,"@id":"__imp_load_GetDC"}

@@ -1,9 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":120296,"/size":104,"@id":"?FreeLookasideEntry@@YAXPEAU_LOOKASIDE@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126336,"/size":453,"@id":"?GetWindowWorker@@YAPEAUtagWND@@PEAU1@IH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524576,"/size":112,"@id":"?RealDrawCaption@@YAHPEAUHWND__@@PEAUHDC__@@PEBUtagRECT@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343696,"/size":640,"@id":"DisplayExitWindowsWarnings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156112,"/size":208,"@id":"EnumDisplayDevicesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467424,"/size":48,"@id":"MessageBoxExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209936,"/size":16,"@id":"NtUserUnlockWindowStation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5376,"/size":68,"@id":"SetMenuInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217835,"/size":21,"@id":"`LoadCursorIconFromFileMap'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150288,"/size":272,"@id":"DllMain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88432,"/size":256,"@id":"EnumDisplayDevicesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40720,"/size":256,"@id":"SetMenuInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160426,"/size":18,"@id":"__imp_load_GetPhysicalCursorPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172781,"/size":18,"@id":"__imp_load_ScrollWindow"}

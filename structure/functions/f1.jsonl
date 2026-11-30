@@ -1,7 +1,6 @@
-{"@id":"?ConvertMemHandle@@YAPEAXPEAXI@Z","symbol_ids":["?ConvertMemHandle@@YAPEAXPEAXI@Z","ConvertMemHandle"]}
-{"@id":"?LogMessageBox@@YAHPEAU_ERROR_ELEMENT@@@Z","symbol_ids":["?LogMessageBox@@YAHPEAU_ERROR_ELEMENT@@@Z"]}
-{"@id":"DdeConnect","symbol_ids":["DdeConnect"]}
-{"@id":"GetWindowProcessHandle","symbol_ids":["GetWindowProcessHandle","NtUserGetWindowProcessHandle"]}
-{"@id":"MapPointsByVisualIdentifier","symbol_ids":["MapPointsByVisualIdentifier","NtUserMapPointsByVisualIdentifier"]}
-{"@id":"SetDisplayConfig","symbol_ids":["SetDisplayConfig"]}
-{"@id":"SetTimer","symbol_ids":["SetTimer"]}
+{"@id":"RegisterPointerDeviceNotifications","symbol_ids":["RegisterPointerDeviceNotifications","RegisterPointerDeviceNotifications_Forwarder"]}
+{"@id":"SetDisplayConfig","symbol_ids":["SetDisplayConfig","SetDisplayConfig_Forwarder"]}
+{"@id":"SetTimer","symbol_ids":["SetTimer","SetTimer_Forwarder"]}
+{"@id":"WindowFromPhysicalPoint","symbol_ids":["WindowFromPhysicalPoint","WindowFromPhysicalPoint_Forwarder"]}
+{"@id":"__imp_load_GetMessagePos","symbol_ids":["__imp_load_GetMessagePos"]}
+{"@id":"__imp_load_MapDialogRect","symbol_ids":["__imp_load_MapDialogRect"]}
