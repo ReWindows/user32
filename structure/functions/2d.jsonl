@@ -7,6 +7,5 @@
 {"@id":"?SLScrollText@@YAHPEAUtagED@@PEAUHDC__@@@Z","symbol_ids":["?SLScrollText@@YAHPEAUtagED@@PEAUHDC__@@@Z"]}
 {"@id":"DdeDisconnect","symbol_ids":["DdeDisconnect"]}
 {"@id":"DestroyWindow","symbol_ids":["DestroyWindow","NtUserDestroyWindow"]}
-{"@id":"Feature_HiberbootSessionInputFix__private_IsEnabledDeviceUsage","symbol_ids":["Feature_HiberbootSessionInputFix__private_IsEnabledDeviceUsage"]}
 {"@id":"__ClientLpkDrawTextEx","symbol_ids":["__ClientLpkDrawTextEx"]}
 {"@id":"__fnIMECONTROL","symbol_ids":["__fnIMECONTROL"]}
