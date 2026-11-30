@@ -1089,6 +1089,8 @@ extern "C" {
 // Export: SetWindowWord (ABI unverified)
 // Export: NtUserShellMigrateWindow (ABI unverified)
 // Export: ShellMigrateWindow (ABI unverified)
+// Export: NtUserShellRegisterHotKey (ABI unverified)
+// Export: ShellRegisterHotKey (ABI unverified)
 // Export: NtUserShellSetWindowPos (ABI unverified)
 // Export: ShellSetWindowPos (ABI unverified)
 // Export: NtUserShowCursor (ABI unverified)

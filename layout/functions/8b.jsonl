@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":476992,"/size":156,"@id":"?Drop@tagMNIDROPTARGET@@UEAAJPEAUIDataObject@@KU_POINTL@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477008,"/size":156,"@id":"?Drop@tagMNIDROPTARGET@@UEAAJPEAUIDataObject@@KU_POINTL@@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30416,"/size":96,"@id":"?RealAdjustWindowRectEx@@YAHPEAUtagRECT@@KHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130328,"/size":135,"@id":"?xxxLBoxCtlHScroll@@YAXPEAUtagLBIV@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417328,"/size":32,"@id":"DdeCmpStringHandles"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292752,"/size":32,"@id":"EnumPropsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417344,"/size":32,"@id":"DdeCmpStringHandles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292768,"/size":32,"@id":"EnumPropsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105568,"/size":352,"@id":"GetWindowRgnBox"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163968,"/size":64,"@id":"IsGUIThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545424,"/size":144,"@id":"__CleanupClientWindowInfoAndFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545440,"/size":144,"@id":"__CleanupClientWindowInfoAndFree"}

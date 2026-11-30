@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":297968,"/size":16,"@id":"?Call@CMouseHook@@UEAA_JH_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361072,"/size":144,"@id":"?ECMergeUndoInsertInfo@@YAXPEAUtagUNDO@@KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":595828,"/size":84,"@id":"?EnumPwndDlgChildProc@@YAHPEAUtagWND@@_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193828,"/size":332,"@id":"?wil_details_GetCurrentFeatureEnabledState@@YA?ATwil_details_FeatureStateCache@@PEBUwil_details_FeatureDescriptor@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575792,"/size":96,"@id":"AppendMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297984,"/size":16,"@id":"?Call@CMouseHook@@UEAA_JH_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361088,"/size":144,"@id":"?ECMergeUndoInsertInfo@@YAXPEAUtagUNDO@@KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595844,"/size":84,"@id":"?EnumPwndDlgChildProc@@YAHPEAUtagWND@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193844,"/size":332,"@id":"?wil_details_GetCurrentFeatureEnabledState@@YA?ATwil_details_FeatureStateCache@@PEBUwil_details_FeatureDescriptor@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575808,"/size":96,"@id":"AppendMenuA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15632,"/size":32,"@id":"DestroyCaret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207360,"/size":96,"@id":"GetPointerPenInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207376,"/size":96,"@id":"GetPointerPenInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188560,"/size":16,"@id":"InitializeTouchInjection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11488,"/size":112,"@id":"__fnINOUTLPSCROLLINFO"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192520,"/size":139,"@id":"__imp_load_EdpCanCallerAccessWin32Clipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192536,"/size":139,"@id":"__imp_load_EdpCanCallerAccessWin32Clipboard"}

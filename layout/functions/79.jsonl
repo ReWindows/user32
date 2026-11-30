@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":423648,"/size":52,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423664,"/size":52,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130084,"/size":162,"@id":"?xxxNewITopEx@@YAXPEAUtagLBIV@@HK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164384,"/size":80,"@id":"ConsoleControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117632,"/size":116,"@id":"GetDlgItem"}

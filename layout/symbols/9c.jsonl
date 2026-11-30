@@ -1,9 +1,9 @@
-{"/rva":545996,"/size":0,"/vaddr":6442996940,"@id":"??0UserWindowPropMangerClassA@@AEAA@XZ"}
+{"/rva":546012,"/size":0,"/vaddr":6442996956,"@id":"??0UserWindowPropMangerClassA@@AEAA@XZ"}
 {"/rva":626112,"/size":0,"/vaddr":6443077056,"@id":"??_C@_19FKLFLPMF@?$AAt?$AAr?$AAu?$AAe@"}
 {"/rva":86764,"/size":0,"/vaddr":6442537708,"@id":"?GetThreadDefCursorSize@@YAHXZ"}
-{"/rva":586128,"/size":436,"/vaddr":6443037072,"@id":"?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z"}
+{"/rva":586144,"/size":436,"/vaddr":6443037088,"@id":"?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z"}
 {"/rva":26548,"/size":80,"/vaddr":6442477492,"@id":"?SetFeKeyboardFlags@@YAXGPEAUtagFE_KEYBOARDS@@@Z"}
-{"/rva":336788,"/size":300,"/vaddr":6442787732,"@id":"?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z"}
+{"/rva":336804,"/size":300,"/vaddr":6442787748,"@id":"?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z"}
 {"/procedure_size":85,"/rva":80468,"/size":85,"/vaddr":6442531412,"@id":"CreateIcoCur"}
 {"/procedure_size":221,"/rva":114688,"/size":221,"/vaddr":6442565632,"@id":"ImeBroadCastMsg"}
 {"/rva":189696,"/size":16,"/vaddr":6442640640,"@id":"RegisterBSDRWindow"}
@@ -11,8 +11,8 @@
 {"/rva":605952,"/size":0,"/vaddr":6443056896,"@id":"__imp_GetWindowExtEx"}
 {"/rva":606672,"/size":0,"/vaddr":6443057616,"@id":"__imp_GlobalFlags"}
 {"/rva":608656,"/size":0,"/vaddr":6443059600,"@id":"__imp_NtQueryInformationToken"}
-{"/rva":613728,"/size":0,"/vaddr":6443064672,"@id":"__imp_NtUserDwmGetRemoteSessionOcclusionEvent"}
-{"/rva":613192,"/size":0,"/vaddr":6443064136,"@id":"__imp_NtUserGetPointerDeviceInputSpace"}
-{"/rva":611880,"/size":0,"/vaddr":6443062824,"@id":"__imp_NtUserSetFeatureReportResponse"}
-{"/rva":608904,"/size":0,"/vaddr":6443059848,"@id":"__imp_NtUserUpdatePerUserSystemParameters"}
-{"/rva":433652,"/size":0,"/vaddr":6442884596,"@id":"_tlgDefineProvider_annotation__Tlgg_hInputTraceProviderProv"}
+{"/rva":613736,"/size":0,"/vaddr":6443064680,"@id":"__imp_NtUserDwmGetRemoteSessionOcclusionEvent"}
+{"/rva":613200,"/size":0,"/vaddr":6443064144,"@id":"__imp_NtUserGetPointerDeviceInputSpace"}
+{"/rva":611888,"/size":0,"/vaddr":6443062832,"@id":"__imp_NtUserSetFeatureReportResponse"}
+{"/rva":608912,"/size":0,"/vaddr":6443059856,"@id":"__imp_NtUserUpdatePerUserSystemParameters"}
+{"/rva":433668,"/size":0,"/vaddr":6442884612,"@id":"_tlgDefineProvider_annotation__Tlgg_hInputTraceProviderProv"}

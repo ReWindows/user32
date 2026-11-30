@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":187488,"/size":16,"@id":"#ordinal2650"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469700,"/size":412,"@id":"?ScrollMDIChildren@@YAXPEAUHWND__@@HIH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469716,"/size":412,"@id":"?ScrollMDIChildren@@YAXPEAUHWND__@@HIH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180176,"/size":376,"@id":"BuildReasonArray"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208256,"/size":74,"@id":"CharToOemBuffA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208272,"/size":74,"@id":"CharToOemBuffA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25792,"/size":756,"@id":"GetClientRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104864,"/size":96,"@id":"IsZoomed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542208,"/size":12,"@id":"WINNLSGetIMEHotkey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477712,"/size":80,"@id":"__ClientLoadOLE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542224,"/size":12,"@id":"WINNLSGetIMEHotkey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477728,"/size":80,"@id":"__ClientLoadOLE"}

@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":190512,"/size":16,"@id":"#ordinal2586"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417884,"/size":44,"@id":"??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417900,"/size":44,"@id":"??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169896,"/size":412,"@id":"?LoadCursorIconFromFileMap@@YAPEAXPEAU_FILEINFO@@PEAPEAGKKKPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294564,"/size":412,"@id":"?PreprocessGestureMessage@@YAHI_KPEA_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558144,"/size":1600,"@id":"GetClipboardData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341152,"/size":80,"@id":"GetDialogDpiChangeBehavior"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294580,"/size":412,"@id":"?PreprocessGestureMessage@@YAHI_KPEA_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558160,"/size":1600,"@id":"GetClipboardData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341168,"/size":80,"@id":"GetDialogDpiChangeBehavior"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152432,"/size":112,"@id":"GetMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191312,"/size":16,"@id":"NtUserUnregisterSessionPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565296,"/size":80,"@id":"__ClientCopyDDEOut2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191328,"/size":16,"@id":"NtUserUnregisterSessionPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565312,"/size":80,"@id":"__ClientCopyDDEOut2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179488,"/size":16,"@id":"dummyImmLoadLayout"}
