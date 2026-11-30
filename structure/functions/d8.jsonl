@@ -1,6 +1,9 @@
 {"@id":"#ordinal2703","symbol_ids":["#ordinal2703","NtUserIsNonClientDpiScalingEnabled"]}
 {"@id":"?AbandonEnumerateProc@@YAHPEAUHWND__@@_J@Z","symbol_ids":["?AbandonEnumerateProc@@YAHPEAUHWND__@@_J@Z"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_ScrollMenuLifetimeFix@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_ScrollMenuLifetimeFix@@@details@wil@@QEAA_NXZ"]}
 {"@id":"IsDialogMessageW","symbol_ids":["IsDialogMessageW"]}
 {"@id":"LoadKeyboardLayoutA","symbol_ids":["LoadKeyboardLayoutA"]}
 {"@id":"WPP_SF_lddddddddddddddd","symbol_ids":["WPP_SF_lddddddddddddddd"]}
+{"@id":"WPP_SF_qdddq","symbol_ids":["WPP_SF_qdddq"]}
 {"@id":"_AdjustWindowRectEx$fin$0","symbol_ids":["_AdjustWindowRectEx$fin$0"]}
+{"@id":"__xxxClientMNRecomputeBarIfNeeded","symbol_ids":["__xxxClientMNRecomputeBarIfNeeded"]}

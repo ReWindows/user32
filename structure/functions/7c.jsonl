@@ -2,6 +2,7 @@
 {"@id":"?ECGetEditDC@@YAPEAUHDC__@@PEAUtagED@@H@Z","symbol_ids":["?ECGetEditDC@@YAPEAUHDC__@@PEAUtagED@@H@Z"]}
 {"@id":"?EnsureSubscribedToUsageFlush@EnabledStateManager@details@wil@@QEAAXP6AXPEAX@Z@Z","symbol_ids":["?EnsureSubscribedToUsageFlush@EnabledStateManager@details@wil@@QEAAXP6AXPEAX@Z@Z"]}
 {"@id":"?GetUserWindowProp@UserWindowPropMangerClassW@@SAPEAXPEAUtagWND@@PEBG@Z","symbol_ids":["?GetUserWindowProp@UserWindowPropMangerClassW@@SAPEAXPEAUtagWND@@PEBG@Z"]}
+{"@id":"?HiliteMenuItem@Menus@@YA_NPEAUHWND__@@PEAUHMENU__@@II@Z","symbol_ids":["?HiliteMenuItem@Menus@@YA_NPEAUHWND__@@PEAUHMENU__@@II@Z"]}
 {"@id":"?IMEIndicatorGetMenuIDData@@YAHPEAIPEAK@Z","symbol_ids":["?IMEIndicatorGetMenuIDData@@YAHPEAIPEAK@Z"]}
 {"@id":"?ImeIsUsableContext@@YAHPEAUHWND__@@PEAUHIMC__@@@Z","symbol_ids":["?ImeIsUsableContext@@YAHPEAUHWND__@@PEAUHIMC__@@@Z"]}
 {"@id":"?LoadAcc@@YAPEAXPEAUHINSTANCE__@@PEAX@Z","symbol_ids":["?LoadAcc@@YAPEAXPEAUHINSTANCE__@@PEAX@Z"]}

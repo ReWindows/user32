@@ -10,9 +10,10 @@
 {"@id":"?xxxCBSetFontHandler@@YAXPEAUtagCBox@@PEAXH@Z","symbol_ids":["?xxxCBSetFontHandler@@YAXPEAUtagCBox@@PEAXH@Z"]}
 {"@id":"?xxxSetLBScrollParms@@YAHPEAUtagLBIV@@H@Z","symbol_ids":["?xxxSetLBScrollParms@@YAHPEAUtagLBIV@@H@Z","xxxSetLBScrollParms"]}
 {"@id":"FrostCrashedWindow","symbol_ids":["FrostCrashedWindow","NtUserFrostCrashedWindow"]}
+{"@id":"Menus::CleanupAbortedChildPopup","symbol_ids":["Menus::CleanupAbortedChildPopup"]}
 {"@id":"Menus::EnsureMenuItemVisible","symbol_ids":["Menus::EnsureMenuItemVisible"]}
 {"@id":"Menus::UAHDrawMenu","symbol_ids":["Menus::UAHDrawMenu"]}
 {"@id":"NtUserShutdownReasonDestroy","symbol_ids":["NtUserShutdownReasonDestroy","ShutdownBlockReasonDestroy"]}
 {"@id":"SetLastNtError","symbol_ids":["SetLastNtError"]}
-{"@id":"WPP_SF_qDD","symbol_ids":["WPP_SF_qDD"]}
+{"@id":"WPP_SF_qDD","symbol_ids":["WPP_SF_qDD","WPP_SF_qdd"]}
 {"@id":"__imp_load_PowerSettingRegisterNotification","symbol_ids":["__imp_load_PowerSettingRegisterNotification"]}

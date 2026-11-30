@@ -7,6 +7,7 @@
 {"@id":"DialogBoxParamW","symbol_ids":["DialogBoxParamW"]}
 {"@id":"EnumDisplayDevicesA","symbol_ids":["EnumDisplayDevicesA"]}
 {"@id":"GetPointerDeviceCursors","symbol_ids":["GetPointerDeviceCursors","NtUserGetPointerDeviceCursors"]}
+{"@id":"Menus::GetActivePopup","symbol_ids":["Menus::GetActivePopup"]}
 {"@id":"NtUserRegisterTasklist","symbol_ids":["NtUserRegisterTasklist","RegisterTasklist"]}
 {"@id":"RemoveClipboardFormatListener","symbol_ids":["RemoveClipboardFormatListener","RemoveClipboardFormatListenerStub"]}
 {"@id":"TrackPopupMenuEx","symbol_ids":["TrackPopupMenuEx"]}

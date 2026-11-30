@@ -1,5 +1,5 @@
 {"@id":"#ordinal2532","symbol_ids":["#ordinal2532","NtUserSetDisplayMapping"]}
-{"@id":"#ordinal2535","symbol_ids":["#ordinal2535","DeferredDesktopRotation"]}
+{"@id":"#ordinal2535","symbol_ids":["#ordinal2535","#ordinal2659","?DefaultPostDispatchProc@@YAX_JPEBUtagMSG@@1PEAX@Z","?destroy@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXXZ","CheckBannedOneCoreTransformApi","DeferredDesktopRotation","SetDebugErrorLevel","SetOCTBannedApiExemption","_guard_check_icall_nop","dummyCtfImmRestoreToolbarWnd","dummyImmUnlockImeDpi","wil_StagingConfig_LogFeatureProcessUsage"]}
 {"@id":"#ordinal2619","symbol_ids":["#ordinal2619","QueryDisplayConfig2"]}
 {"@id":"#ordinal2705","symbol_ids":["#ordinal2705","NtUserIsChildWindowDpiMessageEnabled"]}
 {"@id":"??$As@UIVisualInternal@Internal@Composition@UI@Windows@@@?$ComPtr@UIVisual@Composition@UI@Windows@@@WRL@Microsoft@@QEBAJV?$ComPtrRef@V?$ComPtr@UIVisualInternal@Internal@Composition@UI@Windows@@@WRL@Microsoft@@@Details@12@@Z","symbol_ids":["??$As@UIVisualInternal@Internal@Composition@UI@Windows@@@?$ComPtr@UIVisual@Composition@UI@Windows@@@WRL@Microsoft@@QEBAJV?$ComPtrRef@V?$ComPtr@UIVisualInternal@Internal@Composition@UI@Windows@@@WRL@Microsoft@@@Details@12@@Z"]}

@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":517312,"/size":52,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":677612,"/size":332,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_GE_EssentialsBundle_Q@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550060,"/size":108,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120788,"/size":273,"@id":"?xxxNewITopEx@@YAXPEAUtagLBIV@@HK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346832,"/size":192,"@id":"ConsoleControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73536,"/size":176,"@id":"GetDlgItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308560,"/size":48,"@id":"InternalGetWindowText"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476304,"/size":16,"@id":"NtUserSetMagnificationDesktopMagnifierOffsetsDWMUpdated"}
-{"/cfg_edges":[],"/instructions":[],"/rva":653880,"/size":208,"@id":"WPP_SF_qqsdl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514640,"/size":52,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547468,"/size":108,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138232,"/size":273,"@id":"?xxxNewITopEx@@YAXPEAUtagLBIV@@HK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343360,"/size":192,"@id":"ConsoleControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280480,"/size":176,"@id":"GetDlgItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307408,"/size":48,"@id":"InternalGetWindowText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474864,"/size":16,"@id":"NtUserSetMagnificationDesktopMagnifierOffsetsDWMUpdated"}
+{"/cfg_edges":[],"/instructions":[],"/rva":694696,"/size":208,"@id":"WPP_SF_qqsdl"}

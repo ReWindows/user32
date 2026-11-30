@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":538384,"/size":132,"@id":"??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172268,"/size":192,"@id":"?GetDialogMonitor@@YAPEAUtagMONITOR@@PEAUHWND__@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609856,"/size":256,"@id":"?SendMenuSelect@Menus@@YAXPEAUHWND__@@0PEAUtagUMENU@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144012,"/size":181,"@id":"?SendOpenStatusNotify@@YAXPEAUtagIMEUI@@PEAUHWND__@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":663732,"/size":412,"@id":"?TransactionComplete@@YAHPEAUtagXACT_INFO@@PEAUHDDEDATA__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507240,"/size":142,"@id":"CallWin32uFunction<int __cdecl(enum COREMESSAGINGK_ENDPOINT_ID,tagMsgRoutingInfo *),&`RegisterCoreMessagingEndPoint'::`2'::exportName,enum COREMESSAGINGK_ENDPOINT_ID,tagMsgRoutingInfo *>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":439824,"/size":32,"@id":"ChangeClipboardChain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":256000,"/size":1712,"@id":"DdeClientTransaction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473600,"/size":16,"@id":"GetPointerDeviceRects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75360,"/size":368,"@id":"GetWindowLongPtrW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474720,"/size":16,"@id":"LogicalToPhysicalPointForPerMonitorDPI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330032,"/size":64,"@id":"__ClientThreadSetup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":392368,"/size":240,"@id":"__fnINWPARAMDBCSCHAR"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478387,"/size":18,"@id":"__imp_load_EdpGetClipboardAccessDeniedData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535220,"/size":132,"@id":"??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113008,"/size":192,"@id":"?GetDialogMonitor@@YAPEAUtagMONITOR@@PEAUHWND__@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582992,"/size":376,"@id":"?InsertMenuItemW@Menus@@YA_NPEAUHMENU__@@I_NPEBUtagMENUITEMINFOW@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160240,"/size":181,"@id":"?SendOpenStatusNotify@@YAXPEAUtagIMEUI@@PEAUHWND__@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":703844,"/size":380,"@id":"?TransactionComplete@@YAHPEAUtagXACT_INFO@@PEAUHDDEDATA__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504700,"/size":142,"@id":"CallWin32uFunction<int __cdecl(enum COREMESSAGINGK_ENDPOINT_ID,tagMsgRoutingInfo *),&`RegisterCoreMessagingEndPoint'::`2'::exportName,enum COREMESSAGINGK_ENDPOINT_ID,tagMsgRoutingInfo *>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428848,"/size":32,"@id":"ChangeClipboardChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252416,"/size":1728,"@id":"DdeClientTransaction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472192,"/size":16,"@id":"GetPointerDeviceRects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76032,"/size":336,"@id":"GetWindowLongPtrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473296,"/size":16,"@id":"LogicalToPhysicalPointForPerMonitorDPI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327952,"/size":64,"@id":"__ClientThreadSetup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386672,"/size":256,"@id":"__fnINWPARAMDBCSCHAR"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476947,"/size":18,"@id":"__imp_load_EdpGetClipboardAccessDeniedData"}

@@ -3,6 +3,7 @@
 {"@id":"?DebugBreak@details@wil@@YAXXZ","symbol_ids":["?DebugBreak@details@wil@@YAXXZ"]}
 {"@id":"?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ","symbol_ids":["?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ"]}
 {"@id":"?GetClientKeyboardType@@YAHPEAU_CLIENTKEYBOARDTYPE@@@Z","symbol_ids":["?GetClientKeyboardType@@YAHPEAU_CLIENTKEYBOARDTYPE@@@Z"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ScrollMenuLifetimeFix@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ScrollMenuLifetimeFix@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?MonitorConv@@YAXPEAUtagCONV_INFO@@H@Z","symbol_ids":["?MonitorConv@@YAXPEAUtagCONV_INFO@@H@Z"]}
 {"@id":"?fnHkINLPCWPRETSTRUCTW@@YA_JPEAUtagWND@@I_K_J1@Z","symbol_ids":["?fnHkINLPCWPRETSTRUCTW@@YA_JPEAUtagWND@@I_K_J1@Z"]}
 {"@id":"?xxxLBoxCtlHScrollMultiColumn@@YAXPEAUtagLBIV@@HH@Z","symbol_ids":["?xxxLBoxCtlHScrollMultiColumn@@YAXPEAUtagLBIV@@HH@Z"]}

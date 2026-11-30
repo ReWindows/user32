@@ -6,6 +6,7 @@
 {"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z","symbol_ids":["?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"]}
 {"@id":"GetGestureExtraArgs","symbol_ids":["GetGestureExtraArgs"]}
 {"@id":"GetWindowFrameMetric","symbol_ids":["GetWindowFrameMetric"]}
+{"@id":"Menus::HideNextHierarchy","symbol_ids":["Menus::HideNextHierarchy"]}
 {"@id":"RegisterClassExA","symbol_ids":["RegisterClassExA"]}
 {"@id":"ReuseDDElParam","symbol_ids":["ReuseDDElParam"]}
 {"@id":"UnregisterSuspendResumeNotification","symbol_ids":["UnregisterSuspendResumeNotification"]}

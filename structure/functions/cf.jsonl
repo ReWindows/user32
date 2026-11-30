@@ -1,7 +1,9 @@
 {"@id":"#ordinal2541","symbol_ids":["#ordinal2541","NtUserGetQueueStatusReadonly"]}
 {"@id":"#ordinal2550","symbol_ids":["#ordinal2550","NtUserCompositionInputSinkLuidFromPoint"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_GE_EssentialsBundle_T@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_GE_EssentialsBundle_T@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxAccOptimization@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxAccOptimization@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?InitiateEnumerationProc@@YAHPEAUHWND__@@PEAUtagINIT_ENUM@@@Z","symbol_ids":["?InitiateEnumerationProc@@YAHPEAUHWND__@@PEAUtagINIT_ENUM@@@Z","InitiateEnumerationProc"]}
+{"@id":"?MenuItemFromPhysicalPoint@Menus@@YAHPEAUHWND__@@PEAUHMENU__@@UtagPOINT@@@Z","symbol_ids":["?MenuItemFromPhysicalPoint@Menus@@YAHPEAUHWND__@@PEAUHMENU__@@UtagPOINT@@@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_GB18030_USER32_EditLimit@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_GB18030_USER32_EditLimit@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?UserCallDlgProcCheckWow@@YAHPEAU_ACTIVATION_CONTEXT@@P6A_JPEAUHWND__@@I_K_J@Z1W4_WM_VALUE@@23PEAXPEA_J@Z","symbol_ids":["?UserCallDlgProcCheckWow@@YAHPEAU_ACTIVATION_CONTEXT@@P6A_JPEAUHWND__@@I_K_J@Z1W4_WM_VALUE@@23PEAXPEA_J@Z"]}
 {"@id":"?xxxLBoxCtlScroll@@YAXPEAUtagLBIV@@HH@Z","symbol_ids":["?xxxLBoxCtlScroll@@YAXPEAUtagLBIV@@HH@Z"]}
@@ -12,3 +14,4 @@
 {"@id":"GetUpdatedClipboardFormats","symbol_ids":["GetUpdatedClipboardFormats","GetUpdatedClipboardFormatsStub"]}
 {"@id":"Menus::LookUpItemWorker","symbol_ids":["Menus::LookUpItemWorker"]}
 {"@id":"NtUserSoundSentry","symbol_ids":["NtUserSoundSentry","SoundSentry"]}
+{"@id":"WPP_SF_qddd","symbol_ids":["WPP_SF_qddd"]}

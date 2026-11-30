@@ -2,9 +2,10 @@
 {"@id":"??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z","symbol_ids":["??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z"]}
 {"@id":"??1UsageIndexes@details_abi@wil@@QEAA@XZ","symbol_ids":["??1UsageIndexes@details_abi@wil@@QEAA@XZ"]}
 {"@id":"?EnableMenuItem@Menus@@YAKPEAUHMENU__@@II@Z","symbol_ids":["?EnableMenuItem@Menus@@YAKPEAUHMENU__@@II@Z"]}
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_GE_EssentialsBundle_Q@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_GE_EssentialsBundle_Q@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
+{"@id":"?NotifyPopupEnd@Menus@@YAXPEAUtagUPOPUPMENU@@@Z","symbol_ids":["?NotifyPopupEnd@Menus@@YAXPEAUtagUPOPUPMENU@@@Z"]}
 {"@id":"GetMenuStringW","symbol_ids":["GetMenuStringW"]}
 {"@id":"InSendMessageEx","symbol_ids":["InSendMessageEx"]}
+{"@id":"Menus::CanSendUAHMenuMessage","symbol_ids":["Menus::CanSendUAHMenuMessage"]}
 {"@id":"MoveWindow","symbol_ids":["MoveWindow","NtUserMoveWindow"]}
 {"@id":"UserLpkTabbedTextOut","symbol_ids":["UserLpkTabbedTextOut"]}
 {"@id":"UserScaleRgn","symbol_ids":["UserScaleRgn"]}

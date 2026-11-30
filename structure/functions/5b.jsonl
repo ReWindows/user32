@@ -5,5 +5,7 @@
 {"@id":"?SendOrCallDefWindowProc@@YA_JPEAUHWND__@@I_K_JH@Z","symbol_ids":["?SendOrCallDefWindowProc@@YA_JPEAUHWND__@@I_K_JH@Z"]}
 {"@id":"?ValidateHwndNoRip@@YAPEAUtagWND@@PEAUHWND__@@@Z","symbol_ids":["?ValidateHwndNoRip@@YAPEAUtagWND@@PEAUHWND__@@@Z"]}
 {"@id":"BroadcastSystemMessageExW","symbol_ids":["BroadcastSystemMessageExW"]}
+{"@id":"ClientMenuBarDraw","symbol_ids":["ClientMenuBarDraw"]}
 {"@id":"GetMonitorInfoA","symbol_ids":["GetMonitorInfoA"]}
+{"@id":"Menus::ApplyNoCloseSystemMenuState","symbol_ids":["Menus::ApplyNoCloseSystemMenuState"]}
 {"@id":"PostMessageW","symbol_ids":["PostMessageW"]}

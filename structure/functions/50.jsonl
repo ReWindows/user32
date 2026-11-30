@@ -2,6 +2,7 @@
 {"@id":"?CreateIcoCur@@YAPEAUHICON__@@PEAUtagCURSORDATA@@@Z","symbol_ids":["?CreateIcoCur@@YAPEAUHICON__@@PEAUtagCURSORDATA@@@Z"]}
 {"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_CustomKeyboardProfiles@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_CustomKeyboardProfiles@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?IsUserSettingEnabled@@YAHK@Z","symbol_ids":["?IsUserSettingEnabled@@YAHK@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_GE_EssentialsBundle_T@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_GE_EssentialsBundle_T@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"CharPrevW","symbol_ids":["CharPrevW","CharPrevWStub"]}
 {"@id":"Feature_KeyboardSettings_InputProfileHotKeys__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_KeyboardSettings_InputProfileHotKeys__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"GetDisplayConfigBufferSizes","symbol_ids":["GetDisplayConfigBufferSizes"]}
@@ -10,6 +11,7 @@
 {"@id":"HungWindowFromGhostWindow","symbol_ids":["HungWindowFromGhostWindow","NtUserHungWindowFromGhostWindow"]}
 {"@id":"IsThreadDesktopComposited","symbol_ids":["IsThreadDesktopComposited"]}
 {"@id":"Menus::DrawMenuBar3DEdge","symbol_ids":["Menus::DrawMenuBar3DEdge"]}
+{"@id":"Menus::UAHRemoveMenu","symbol_ids":["Menus::UAHRemoveMenu"]}
 {"@id":"NtUserPerMonitorDPIPhysicalToLogicalPoint","symbol_ids":["NtUserPerMonitorDPIPhysicalToLogicalPoint","PhysicalToLogicalPointForPerMonitorDPI"]}
 {"@id":"NtUserRemoveVisualIdentifier","symbol_ids":["NtUserRemoveVisualIdentifier","RemoveVisualIdentifier"]}
 {"@id":"NtUserShellForegroundBoostProcess","symbol_ids":["NtUserShellForegroundBoostProcess","ShellForegroundBoostProcess"]}

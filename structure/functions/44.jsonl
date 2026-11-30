@@ -6,4 +6,6 @@
 {"@id":"DlgDirListW","symbol_ids":["DlgDirListW"]}
 {"@id":"DrawTextExWorker","symbol_ids":["DrawTextExWorker"]}
 {"@id":"GetPointerTouchInfoHistory","symbol_ids":["GetPointerTouchInfoHistory"]}
+{"@id":"WPP_SF_qqqds","symbol_ids":["WPP_SF_qqqds"]}
 {"@id":"__xxxClientLoadUMenu","symbol_ids":["__xxxClientLoadUMenu"]}
+{"@id":"__xxxClientMenuBarDraw","symbol_ids":["__xxxClientMenuBarDraw"]}

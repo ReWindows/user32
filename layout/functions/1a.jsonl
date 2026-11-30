@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":665620,"/size":156,"@id":"?DeleteLinkCount@@YAXPEAUtagCL_INSTANCE_INFO@@PEAUtagLINK_COUNT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":257712,"/size":736,"@id":"DdePostAdvise"}
-{"/cfg_edges":[],"/instructions":[],"/rva":696176,"/size":28,"@id":"DefWindowProcW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244624,"/size":312,"@id":"EvaluateProximityToRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":694116,"/size":40,"@id":"FindCharPosition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96592,"/size":88,"@id":"GetWindowTextLengthW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477618,"/size":18,"@id":"__imp_load_PowerGetActiveScheme"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427488,"/size":92,"@id":"keybd_event"}
+{"/cfg_edges":[],"/instructions":[],"/rva":705536,"/size":160,"@id":"?DeleteLinkCount@@YAXPEAUtagCL_INSTANCE_INFO@@PEAUtagLINK_COUNT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":632672,"/size":52,"@id":"?ReleaseMenuCapture@Menus@@YAXPEAUtagUMENUSTATE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254144,"/size":732,"@id":"DdePostAdvise"}
+{"/cfg_edges":[],"/instructions":[],"/rva":735456,"/size":28,"@id":"DefWindowProcW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239504,"/size":324,"@id":"EvaluateProximityToRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733092,"/size":36,"@id":"FindCharPosition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97216,"/size":80,"@id":"GetWindowTextLengthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476178,"/size":18,"@id":"__imp_load_PowerGetActiveScheme"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417856,"/size":92,"@id":"keybd_event"}

@@ -7,4 +7,5 @@
 {"@id":"GetMenuItemInfoW","symbol_ids":["GetMenuItemInfoW"]}
 {"@id":"Menus::GetPopupMenu","symbol_ids":["Menus::GetPopupMenu"]}
 {"@id":"PackDDElParam","symbol_ids":["PackDDElParam"]}
+{"@id":"WPP_SF_qDd","symbol_ids":["WPP_SF_qDd"]}
 {"@id":"`ConvertDIBIcon'::`1'::filt$0","symbol_ids":["`ConvertDIBIcon'::`1'::filt$0"]}

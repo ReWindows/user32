@@ -4,7 +4,7 @@
 {"@id":"?InternalFreeDataHandle@@YAHPEAUHDDEDATA__@@H@Z","symbol_ids":["?InternalFreeDataHandle@@YAHPEAUHDDEDATA__@@H@Z"]}
 {"@id":"?MB_AddPushButtons@@YAPEAEPEAUDLGITEMTEMPLATE@@PEAU_MSGBOXDATA@@II@Z","symbol_ids":["?MB_AddPushButtons@@YAPEAEPEAUDLGITEMTEMPLATE@@PEAU_MSGBOXDATA@@II@Z"]}
 {"@id":"?MLMoveSelectionRestricted@@YAKPEAUtagED@@KH@Z","symbol_ids":["?MLMoveSelectionRestricted@@YAKPEAUtagED@@KH@Z","?SLMoveSelectionRestricted@@YAKPEAUtagED@@KH@Z"]}
-{"@id":"?RegisterDefaultClass@@YAHPEBGH@Z","symbol_ids":["?RegisterDefaultClass@@YAHPEBGH@Z","RegisterDefaultClass"]}
+{"@id":"?RegisterDefaultClass@@YAHPEBGH@Z","symbol_ids":["?RegisterDefaultClass@@YAHPEBGH@Z"]}
 {"@id":"?ServiceMessageBox@@YAHPEBG0IK@Z","symbol_ids":["?ServiceMessageBox@@YAHPEBG0IK@Z","ServiceMessageBox"]}
 {"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_UserModeMenus@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_UserModeMenus@@@details@wil@@QEAA_NXZ"]}
 {"@id":"GetMouseMovePointsEx","symbol_ids":["GetMouseMovePointsEx","NtUserGetMouseMovePointsEx"]}
@@ -13,6 +13,7 @@
 {"@id":"SetLastErrorEx","symbol_ids":["SetLastErrorEx"]}
 {"@id":"SetWindowCompositionAttribute","symbol_ids":["SetWindowCompositionAttribute","SetWindowCompositionAttributeStub"]}
 {"@id":"UserRegisterWowHandlers","symbol_ids":["UserRegisterWowHandlers"]}
+{"@id":"WPP_SF_qDDDdD","symbol_ids":["WPP_SF_qDDDdD"]}
 {"@id":"WPP_SF_qqqs","symbol_ids":["WPP_SF_qqqs"]}
 {"@id":"_UserClientDllInitialize","symbol_ids":["_UserClientDllInitialize"]}
 {"@id":"__imp_load_WinStationQueryInformationW","symbol_ids":["__imp_load_WinStationQueryInformationW"]}

@@ -3,7 +3,6 @@
 {"@id":"?AppendReason@@YAHPEAU_REASONDATA@@PEAU_REASON@@@Z","symbol_ids":["?AppendReason@@YAHPEAU_REASONDATA@@PEAU_REASON@@@Z","AppendReason"]}
 {"@id":"?BuildHwndList@@YAKPEAUHDESK__@@PEAUHWND__@@HHKPEAPEAU_tagHWNDCACHE@@@Z","symbol_ids":["?BuildHwndList@@YAKPEAUHDESK__@@PEAUHWND__@@HHKPEAPEAU_tagHWNDCACHE@@@Z"]}
 {"@id":"?ChildMinMaxInfo@@YAXPEAUtagWND@@PEAUtagMINMAXINFO@@@Z","symbol_ids":["?ChildMinMaxInfo@@YAXPEAUtagWND@@PEAUtagMINMAXINFO@@@Z"]}
-{"@id":"FixupClipboardTextNullTermination","symbol_ids":["FixupClipboardTextNullTermination"]}
 {"@id":"NtUserSetCursorPos","symbol_ids":["NtUserSetCursorPos","SetCursorPos","SetPhysicalCursorPos"]}
 {"@id":"OpenDesktopW","symbol_ids":["OpenDesktopW"]}
-{"@id":"WPP_SF_qDDD","symbol_ids":["WPP_SF_qDDD"]}
+{"@id":"WPP_SF_qDDD","symbol_ids":["WPP_SF_qDDD","WPP_SF_qddD"]}

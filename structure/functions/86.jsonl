@@ -1,5 +1,6 @@
 {"@id":"#ordinal1551","symbol_ids":["#ordinal1551","DwmSetRedirSurfacePresentFlags"]}
 {"@id":"#ordinal2656","symbol_ids":["#ordinal2656","NtUserEnableMouseInPointerForWindow"]}
+{"@id":"<lambda_e5b935d2a8ed075aefdbcdea3576f113>::operator()","symbol_ids":["<lambda_e5b935d2a8ed075aefdbcdea3576f113>::operator()"]}
 {"@id":"?CreateUserWinPropList@UserWinPropList@@SAPEAU1@XZ","symbol_ids":["?CreateUserWinPropList@UserWinPropList@@SAPEAU1@XZ"]}
 {"@id":"?DeleteItemOp@Menus@@YA_NPEAUHMENU__@@IK_N@Z","symbol_ids":["?DeleteItemOp@Menus@@YA_NPEAUHMENU__@@IK_N@Z"]}
 {"@id":"?ECLock@@YAPEADPEAUtagED@@@Z","symbol_ids":["?ECLock@@YAPEADPEAUtagED@@@Z","ECLock"]}

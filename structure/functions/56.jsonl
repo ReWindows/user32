@@ -7,6 +7,7 @@
 {"@id":"CharUpperBuffA","symbol_ids":["CharUpperBuffA","CharUpperBuffAStub"]}
 {"@id":"DrawPushButton","symbol_ids":["DrawPushButton"]}
 {"@id":"SetPropA","symbol_ids":["SetPropA"]}
+{"@id":"WPP_SF_sqD","symbol_ids":["WPP_SF_sqD"]}
 {"@id":"__ClientCallDummyCallback","symbol_ids":["__ClientCallDummyCallback"]}
 {"@id":"__fnINCNTOUTSTRINGNULL","symbol_ids":["__fnINCNTOUTSTRINGNULL"]}
 {"@id":"__xxxClientCallDefaultInputHandler","symbol_ids":["__xxxClientCallDefaultInputHandler"]}

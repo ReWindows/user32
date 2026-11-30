@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":636828,"/size":248,"@id":"?DoScroll@Scrollbar@@YAXPEAUtagWND@@0HHHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171748,"/size":312,"@id":"?FindMnemChar@@YAHPEAGGHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485340,"/size":52,"@id":"?GetHookChainHeadOfType@CLocalHookManager@@CAPEAPEAVILocalHook@@PEAUtagLOCALHOOKCOLLECTION@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445660,"/size":484,"@id":"?InternalCreateDataHandle@@YAPEAUHDDEDATA__@@PEAUtagCL_INSTANCE_INFO@@PEAEKKKGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472832,"/size":16,"@id":"EnumDisplayMonitors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":698507,"/size":21,"@id":"`InnerGrayStringAorW'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":679364,"/size":224,"@id":"?DoScroll@Scrollbar@@YAXPEAUtagWND@@0HHHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183300,"/size":292,"@id":"?FindMnemChar@@YAHPEAGGHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483628,"/size":52,"@id":"?GetHookChainHeadOfType@CLocalHookManager@@CAPEAPEAVILocalHook@@PEAUtagLOCALHOOKCOLLECTION@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435072,"/size":464,"@id":"?InternalCreateDataHandle@@YAPEAUHDDEDATA__@@PEAUtagCL_INSTANCE_INFO@@PEAEKKKGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471424,"/size":16,"@id":"EnumDisplayMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737739,"/size":21,"@id":"`InnerGrayStringAorW'::`1'::filt$0"}

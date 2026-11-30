@@ -1,10 +1,11 @@
 {"@id":"??$ReportFailure_Hr@$00@details@wil@@YAXPEAXIPEBD110JW4FailureFlags@1@@Z","symbol_ids":["??$ReportFailure_Hr@$00@details@wil@@YAXPEAXIPEBD110JW4FailureFlags@1@@Z"]}
-{"@id":"?CreateMDIChild@@YAHPEAUtagSHORTCREATE@@PEAUtagMDICREATESTRUCTW@@KPEAPEAUHMENU__@@PEAUtagWND@@@Z","symbol_ids":["?CreateMDIChild@@YAHPEAUtagSHORTCREATE@@PEAUtagMDICREATESTRUCTW@@KPEAPEAUHMENU__@@PEAUtagWND@@@Z","CreateMDIChild"]}
+{"@id":"?CreateMDIChild@@YAHPEAUtagSHORTCREATE@@PEAUtagMDICREATESTRUCTW@@KPEAPEAUHMENU__@@PEAUtagWND@@@Z","symbol_ids":["?CreateMDIChild@@YAHPEAUtagSHORTCREATE@@PEAUtagMDICREATESTRUCTW@@KPEAPEAUHMENU__@@PEAUtagWND@@@Z"]}
 {"@id":"?FindNextValidItem@Menus@@YAIPEAUtagUMENU@@HHI@Z","symbol_ids":["?FindNextValidItem@Menus@@YAIPEAUtagUMENU@@HHI@Z"]}
+{"@id":"?ItemSize@Menus@@YA_NPEAUtagUMENU@@PEAUHWND__@@PEAUHDC__@@PEAUtagUITEM@@_NIKPEAK5555PEAH64@Z","symbol_ids":["?ItemSize@Menus@@YA_NPEAUtagUMENU@@PEAUHWND__@@PEAUHDC__@@PEAUtagUITEM@@_NIKPEAK5555PEAH64@Z"]}
 {"@id":"?ProcessRegistrationMessage@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?ProcessRegistrationMessage@@YA_JPEAUHWND__@@I_K_J@Z"]}
+{"@id":"?RemoveMenu@Menus@@YA_NPEAUHMENU__@@II@Z","symbol_ids":["?RemoveMenu@Menus@@YA_NPEAUHMENU__@@II@Z"]}
 {"@id":"?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","symbol_ids":["?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"]}
 {"@id":"?UserGetCharDimensionsEx@@YAHPEAUHDC__@@PEAUHFONT__@@PEAUtagTEXTMETRICW@@PEAH@Z","symbol_ids":["?UserGetCharDimensionsEx@@YAHPEAUHDC__@@PEAUHFONT__@@PEAUtagTEXTMETRICW@@PEAH@Z","UserGetCharDimensionsEx"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_GE_EssentialsBundle_Q@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_GE_EssentialsBundle_Q@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"?xxxLBSetCurSel@@YAHPEAUtagLBIV@@H@Z","symbol_ids":["?xxxLBSetCurSel@@YAHPEAUtagLBIV@@H@Z","xxxLBSetCurSel"]}
 {"@id":"CalculateLogicalMonitorRect","symbol_ids":["CalculateLogicalMonitorRect"]}
 {"@id":"DdeFreeStringHandle","symbol_ids":["DdeFreeStringHandle"]}

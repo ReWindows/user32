@@ -3,6 +3,7 @@
 {"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@AEBUResultStatus@12@PEBG_NPEAG_KPEAD7W4FailureFlags@2@PEAUFailureInfo@2@@Z","symbol_ids":["?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@AEBUResultStatus@12@PEBG_NPEAG_KPEAD7W4FailureFlags@2@PEAUFailureInfo@2@@Z"]}
 {"@id":"?MakeInstSpecificAtom@@YAGGPEAUHWND__@@@Z","symbol_ids":["?MakeInstSpecificAtom@@YAGGPEAUHWND__@@@Z"]}
 {"@id":"?ParseInstSpecificAtom@@YAPEAUHWND__@@GPEAG@Z","symbol_ids":["?ParseInstSpecificAtom@@YAPEAUHWND__@@GPEAG@Z"]}
+{"@id":"?SetMenuContextHelpId@Menus@@YA_NPEAUHMENU__@@K@Z","symbol_ids":["?SetMenuContextHelpId@Menus@@YA_NPEAUHMENU__@@K@Z"]}
 {"@id":"?SetMenuLayout@Menus@@YA_NPEAUHMENU__@@KKKKGKKK@Z","symbol_ids":["?SetMenuLayout@Menus@@YA_NPEAUHMENU__@@KKKKGKKK@Z"]}
 {"@id":"?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z","symbol_ids":["?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z"]}
 {"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ","symbol_ids":["?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"]}
@@ -12,4 +13,5 @@
 {"@id":"NtUserUnhookWinEvent","symbol_ids":["NtUserUnhookWinEvent","UnhookWinEvent"]}
 {"@id":"RegisterDeviceNotificationA$filt$0","symbol_ids":["RegisterDeviceNotificationA$filt$0"]}
 {"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation","symbol_ids":["TraceLoggingRegisterEx_EventRegister_EventSetInformation"]}
+{"@id":"WPP_SF_Dq","symbol_ids":["WPP_SF_Dq"]}
 {"@id":"WPP_SF_ddq","symbol_ids":["WPP_SF_ddq"]}

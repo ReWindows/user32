@@ -4,6 +4,7 @@
 {"@id":"#ordinal2814","symbol_ids":["#ordinal2814","SetJobUILimits"]}
 {"@id":"?ECEnableDisableIME@@YAXPEAUtagED@@@Z","symbol_ids":["?ECEnableDisableIME@@YAXPEAUtagED@@@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DpiMetricsInUserMode@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DpiMetricsInUserMode@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
+{"@id":"ClientTrackSystemMenu","symbol_ids":["ClientTrackSystemMenu"]}
 {"@id":"GetDpiFromDpiAwarenessContext","symbol_ids":["GetDpiFromDpiAwarenessContext"]}
 {"@id":"NtUserWindowFromDC","symbol_ids":["NtUserWindowFromDC","WindowFromDC"]}
 {"@id":"SetMaxTouchpadSensitivity","symbol_ids":["SetMaxTouchpadSensitivity"]}

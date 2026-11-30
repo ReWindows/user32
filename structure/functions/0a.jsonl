@@ -1,6 +1,7 @@
 {"@id":"?CallNext@CGetMessageHook@@UEAA_JH_K_J@Z","symbol_ids":["?CallNext@CGetMessageHook@@UEAA_JH_K_J@Z"]}
 {"@id":"?DoCallback@@YAPEAUHDDEDATA__@@PEAUtagCL_INSTANCE_INFO@@GGPEAUHCONV__@@PEAUHSZ__@@2PEAU1@_K4@Z","symbol_ids":["?DoCallback@@YAPEAUHDDEDATA__@@PEAUtagCL_INSTANCE_INFO@@GGPEAUHCONV__@@PEAUHSZ__@@2PEAU1@_K4@Z"]}
 {"@id":"?EnsureCoalescedTimer_SetTimer@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@AEA_N_J@Z","symbol_ids":["?EnsureCoalescedTimer_SetTimer@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@AEA_N_J@Z"]}
+{"@id":"?GetMenuBarInfo@Menus@@YA_NPEAUHWND__@@JJPEAUtagMENUBARINFO@@@Z","symbol_ids":["?GetMenuBarInfo@Menus@@YA_NPEAUHWND__@@JJPEAUtagMENUBARINFO@@@Z"]}
 {"@id":"?ListBoxWndProcA@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?ListBoxWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"]}
 {"@id":"?MLDrawText@@YAXPEAUtagED@@PEAUHDC__@@KKH@Z","symbol_ids":["?MLDrawText@@YAXPEAUtagED@@PEAUHDC__@@KKH@Z"]}
 {"@id":"?SetUserWindowProp@UserWindowPropMangerClassW@@SAHPEAUtagWND@@PEBGPEAX@Z","symbol_ids":["?SetUserWindowProp@UserWindowPropMangerClassW@@SAHPEAUtagWND@@PEBGPEAX@Z"]}

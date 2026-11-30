@@ -16,6 +16,8 @@
 #include "utilities/SHAREDPROP.h"
 #include "utilities/DXGADAPTERSOURCEHASH.h"
 #include "controls/UserWinPropList.h"
+#include "utilities/MenuTraversal.h"
 #include "utilities/CHookFactory.h"
 #include "utilities/ClientWindowInfoClass.h"
 #include "utilities/InputTraceLogging.h"
+#include "utilities/GsFailureOnError.h"

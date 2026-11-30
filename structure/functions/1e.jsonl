@@ -3,7 +3,6 @@
 {"@id":"?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CA@PEAX@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CA@PEAX@Z"]}
 {"@id":"?AllocGestureDataCopy@@YAPEAEPEAUHGESTUREINFO__@@PEAK@Z","symbol_ids":["?AllocGestureDataCopy@@YAPEAEPEAUHGESTUREINFO__@@PEAK@Z"]}
 {"@id":"?GetServerIMEKeyboardLayout@@YAKPEAG@Z","symbol_ids":["?GetServerIMEKeyboardLayout@@YAKPEAG@Z"]}
-{"@id":"CallWin32uFunction<int __cdecl(tagPROCESS_WIN32_CAPABILITIES *,unsigned long),&`SetProcessWin32Capabilities'::`2'::exportName,tagPROCESS_WIN32_CAPABILITIES *,unsigned long>","symbol_ids":["CallWin32uFunction<int __cdecl(tagPROCESS_WIN32_CAPABILITIES *,unsigned long),&`SetProcessWin32Capabilities'::`2'::exportName,tagPROCESS_WIN32_CAPABILITIES *,unsigned long>"]}
 {"@id":"NtUserSetCoveredWindowStates","symbol_ids":["NtUserSetCoveredWindowStates","SetCoveredWindowStates"]}
 {"@id":"NtUserShowWindow","symbol_ids":["NtUserShowWindow","ShowWindow"]}
 {"@id":"NtUserWindowFromPhysicalPoint","symbol_ids":["NtUserWindowFromPhysicalPoint","WindowFromPhysicalPoint"]}

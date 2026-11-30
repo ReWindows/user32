@@ -8,6 +8,7 @@
 {"@id":"GetDCompositionHwndBitmap","symbol_ids":["GetDCompositionHwndBitmap","NtUserGetDCompositionHwndBitmap"]}
 {"@id":"GetTopWindow$filt$0","symbol_ids":["GetTopWindow$filt$0"]}
 {"@id":"GetWindowFeedbackSetting","symbol_ids":["GetWindowFeedbackSetting","NtUserGetWindowFeedbackSetting"]}
+{"@id":"Menus::DrawItemBitmap","symbol_ids":["Menus::DrawItemBitmap"]}
 {"@id":"RtlGetExpWinVer$filt$0","symbol_ids":["RtlGetExpWinVer$filt$0"]}
 {"@id":"__fnINOUTLPSIZE","symbol_ids":["__fnINOUTLPSIZE","__fnINOUTSTYLECHANGE"]}
 {"@id":"wil_RtlStagingConfig_RecordFeatureUsage","symbol_ids":["wil_RtlStagingConfig_RecordFeatureUsage"]}

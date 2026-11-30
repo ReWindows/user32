@@ -1,15 +1,15 @@
 {"@id":"?RepaintButton@@YAXPEAUtagBUTN@@@Z","symbol_ids":["?RepaintButton@@YAXPEAUtagBUTN@@@Z"]}
 {"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ","symbol_ids":["?StringCbPrintfW@@YAJPEAG_KPEBGZZ"]}
-{"@id":"?TestWindowStyle@@YA_NPEAUHWND__@@K@Z","symbol_ids":["?TestWindowStyle@@YA_NPEAUHWND__@@K@Z"]}
 {"@id":"?xxxMDINext@@YAXPEAUtagWND@@0H@Z","symbol_ids":["?xxxMDINext@@YAXPEAUtagWND@@0H@Z"]}
 {"@id":"CreateWindowExA","symbol_ids":["CreateWindowExA"]}
 {"@id":"EnableWindow","symbol_ids":["EnableWindow"]}
 {"@id":"EnumDisplaySettingsExW","symbol_ids":["EnumDisplaySettingsExW"]}
-{"@id":"Menus::RevalidatePopupContext","symbol_ids":["Menus::RevalidatePopupContext"]}
+{"@id":"Menus::InsertAdjustIndex","symbol_ids":["Menus::InsertAdjustIndex"]}
 {"@id":"Menus::SwitchMenuBarDropdown","symbol_ids":["Menus::SwitchMenuBarDropdown"]}
 {"@id":"NtRIMUnregisterForInput","symbol_ids":["NtRIMUnregisterForInput","RIMUnregisterForInput"]}
 {"@id":"NtUserSetThreadInputBlocked","symbol_ids":["NtUserSetThreadInputBlocked","SetThreadInputBlocked"]}
 {"@id":"NtUserSetWindowBand","symbol_ids":["NtUserSetWindowBand","SetWindowBand"]}
 {"@id":"RealDrawFrameControl","symbol_ids":["RealDrawFrameControl"]}
+{"@id":"WPP_SF_qddddd","symbol_ids":["WPP_SF_qddddd"]}
 {"@id":"__ClientLoadImage","symbol_ids":["__ClientLoadImage"]}
 {"@id":"_tlgEnableCallback","symbol_ids":["_tlgEnableCallback"]}

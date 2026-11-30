@@ -9,6 +9,7 @@
 {"@id":"EnableMenuItem","symbol_ids":["EnableMenuItem"]}
 {"@id":"InjectMouseInput","symbol_ids":["InjectMouseInput","NtUserInjectMouseInput"]}
 {"@id":"IntersectRect","symbol_ids":["IntersectRect"]}
+{"@id":"Menus::NotifyPopupEndForWindow","symbol_ids":["Menus::NotifyPopupEndForWindow"]}
 {"@id":"RtlGetExpWinVer","symbol_ids":["RtlGetExpWinVer"]}
 {"@id":"SetDialogDpiChangeBehavior","symbol_ids":["SetDialogDpiChangeBehavior"]}
 {"@id":"__xxxClientBroadcastThemeChange$fin$0","symbol_ids":["__xxxClientBroadcastThemeChange$fin$0"]}

@@ -3,7 +3,7 @@
 {"@id":"?MB_GetMaxButtonSize@@YAGPEAUHDC__@@I@Z","symbol_ids":["?MB_GetMaxButtonSize@@YAGPEAUHDC__@@I@Z"]}
 {"@id":"CharPrevA","symbol_ids":["CharPrevA","CharPrevAStub"]}
 {"@id":"GetListBoxInfo","symbol_ids":["GetListBoxInfo","NtUserGetListBoxInfo"]}
-{"@id":"GetSystemMenu","symbol_ids":["GetSystemMenu","NtUserGetSystemMenu"]}
+{"@id":"GetSystemMenu","symbol_ids":["GetSystemMenu"]}
 {"@id":"Menus::InitUAHMenuItem","symbol_ids":["Menus::InitUAHMenuItem"]}
 {"@id":"Menus::SetThreadMenuState","symbol_ids":["Menus::SetThreadMenuState"]}
 {"@id":"SdcCompat::ConvertDisplayConfigToInternalPaths","symbol_ids":["SdcCompat::ConvertDisplayConfigToInternalPaths"]}
