@@ -1,10 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":185232,"/size":32,"@id":"#ordinal2568"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181472,"/size":48,"@id":"?AdjustQsBits@@YAKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455280,"/size":128,"@id":"?IsSelected@@YAHPEAUtagLBIV@@HI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330336,"/size":208,"@id":"?WowServerLoadCreateCursorIcon@@YAPEAUHICON__@@PEAXPEAGKPEBGK01H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481952,"/size":128,"@id":"CreateMDIWindowW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219280,"/size":16,"@id":"NtUserSetMirrorRendering"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5152,"/size":80,"@id":"SendDlgItemMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553872,"/size":128,"@id":"__ClientCopyDDEIn1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554736,"/size":80,"@id":"__ClientGetDDEHookData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220524,"/size":18,"@id":"__imp_load_PowerWriteACValueIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115400,"/size":18,"@id":"__imp_load_KillTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118978,"/size":18,"@id":"__imp_load_RIMGetDevicePropertiesLockfree"}
