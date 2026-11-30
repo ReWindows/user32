@@ -1,2 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":57520,"/size":272,"@id":"PostMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108498,"/size":18,"@id":"__imp_load_GetClipboardFormatNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488352,"/size":80,"@id":"?DragLeave@tagMNIDROPTARGET@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378960,"/size":492,"@id":"?ECNcCreate@@YAHPEAUtagED@@PEAUtagWND@@PEAUtagCREATESTRUCTW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106728,"/size":193,"@id":"?GetImmFileName@@YAXPEAGI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405100,"/size":264,"@id":"?MLCalcXOffset@@YAHPEAUtagED@@PEAUHDC__@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44392,"/size":48,"@id":"?ValidateHwndNoRip@@YAPEAUtagWND@@PEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456168,"/size":124,"@id":"?wil_details_RtlRegisterFeatureConfigurationChangeNotification@@YAJP6AXPEAX@Z0PEA_KPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558320,"/size":48,"@id":"BroadcastSystemMessageExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187552,"/size":288,"@id":"GetMonitorInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135440,"/size":160,"@id":"PostMessageW"}

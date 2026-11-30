@@ -1,2 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29312,"/size":240,"@id":"AddClipboardFormatListener"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108041,"/size":18,"@id":"__imp_load_LoadMenuW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23456,"/size":1049,"@id":"?ButtonWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188668,"/size":367,"@id":"?DefMDIChildProcWorker@@YA_JPEAUHWND__@@I_K_JH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449680,"/size":244,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458288,"/size":216,"@id":"?xxxLBResetContent@@YAHPEAUtagLBIV@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184080,"/size":32,"@id":"AddClipboardFormatListener"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443306,"/size":21,"@id":"DdeGetData$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165008,"/size":128,"@id":"GetScrollInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215104,"/size":16,"@id":"NtRIMOnTimerNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215280,"/size":16,"@id":"NtUserRegisterBSDRWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584756,"/size":244,"@id":"PSMGetTextExtent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181776,"/size":224,"@id":"RegisterUserApiHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562208,"/size":96,"@id":"__fnINLPDELETEITEMSTRUCT"}

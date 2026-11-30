@@ -1,2 +1,9 @@
-{"@id":"VkKeyScanExW","symbol_ids":["VkKeyScanExW","VkKeyScanExW_Forwarder"]}
-{"@id":"__imp_load_ClientToScreen","symbol_ids":["__imp_load_ClientToScreen"]}
+{"@id":"#ordinal2565","symbol_ids":["#ordinal2565","IsCurrentProcessGdiScaledX"]}
+{"@id":"?GetCursorBitCount@@YAGU_FILEINFO@@IPEAE@Z","symbol_ids":["?GetCursorBitCount@@YAGU_FILEINFO@@IPEAE@Z"]}
+{"@id":"?LB_CreateLBLine@@YAXPEAU_WIN32_FIND_DATAW@@PEAG@Z","symbol_ids":["?LB_CreateLBLine@@YAXPEAU_WIN32_FIND_DATAW@@PEAG@Z"]}
+{"@id":"?LoadICSLibrary@@YAPEAUHINSTANCE__@@XZ","symbol_ids":["?LoadICSLibrary@@YAPEAUHINSTANCE__@@XZ"]}
+{"@id":"?SLIchToLeftXPos@@YAHPEAUtagED@@PEAUHDC__@@K@Z","symbol_ids":["?SLIchToLeftXPos@@YAHPEAUtagED@@PEAUHDC__@@K@Z"]}
+{"@id":"EnterReaderModeHelper","symbol_ids":["EnterReaderModeHelper"]}
+{"@id":"GetDesktopID","symbol_ids":["GetDesktopID","NtUserGetDesktopID"]}
+{"@id":"VkKeyScanExW","symbol_ids":["VkKeyScanExW"]}
+{"@id":"__imp_load_I_ScUnregisterDeviceNotification","symbol_ids":["__imp_load_I_ScUnregisterDeviceNotification"]}

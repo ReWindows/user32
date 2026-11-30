@@ -1,3 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":116205,"/size":18,"@id":"__imp_load_InSendMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118996,"/size":18,"@id":"__imp_load_RIMGetDevicePreparsedData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106661,"/size":18,"@id":"__imp_load_VkKeyScanExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216528,"/size":16,"@id":"#ordinal2579"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15524,"/size":683,"@id":"?CreateDlgFont@@YAPEAUHFONT__@@PEAUHDC__@@PEAPEAGPEAUDLGTEMPLATE2@@KPEAHII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433844,"/size":172,"@id":"?MLGetLine@@YAJPEAUtagED@@KKPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161920,"/size":48,"@id":"?SP_GetFmtValue@@YAPEBDPEBDPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504208,"/size":160,"@id":"?_CreateWindowEx@@YAPEAUHWND__@@KPEBG0KHHHHPEAU1@PEAUHMENU__@@PEAX3W4ZBID@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212288,"/size":16,"@id":"DrawAnimatedRects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542032,"/size":32,"@id":"IMPQueryIMEW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216160,"/size":16,"@id":"NtUserMagSetContextInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341305,"/size":42,"@id":"`xxxCBCompleteEditWindow'::`1'::fin$1"}

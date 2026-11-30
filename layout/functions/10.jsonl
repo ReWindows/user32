@@ -1,3 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":95024,"/size":320,"@id":"InitializeInputDeviceInjection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103396,"/size":236,"@id":"_CRT_INIT"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120085,"/size":16,"@id":"__DllMainCRTStartup$fin$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446972,"/size":48,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168472,"/size":54,"@id":"?DestroyIMEUI@@YAXPEAUtagIMEUI@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391944,"/size":68,"@id":"?ECReleaseEditDC@@YAXPEAUtagED@@PEAUHDC__@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119744,"/size":100,"@id":"?LoadCursorsAndIcons@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112440,"/size":196,"@id":"?OpenKeyboardLayoutFile@@YAPEAXPEAGGPEAI111PEAUtagKBDTABLE_MULT_INTERNAL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489360,"/size":64,"@id":"?Release@tagMNIDROPTARGET@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17984,"/size":152,"@id":"?xxxLBShowHideScrollBars@@YAXPEAUtagLBIV@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177824,"/size":16,"@id":"DispatchMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214096,"/size":16,"@id":"InitializeInputDeviceInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214384,"/size":16,"@id":"IsOneCoreTransformMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203624,"/size":88,"@id":"MapServerToClientPfn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499712,"/size":96,"@id":"MessageBoxA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562784,"/size":112,"@id":"__fnINOUTMENUGETOBJECT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218257,"/size":18,"@id":"__imp_load_EdpClearClipboardMetaData"}
