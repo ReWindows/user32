@@ -1,3 +1,7 @@
-{"@id":"DefRawInputProc","symbol_ids":["DefRawInputProc","DefRawInputProc_Forwarder"]}
-{"@id":"__imp_load_AllowSetForegroundWindow","symbol_ids":["__imp_load_AllowSetForegroundWindow"]}
-{"@id":"__imp_load_ScreenToClient","symbol_ids":["__imp_load_ScreenToClient"]}
+{"@id":"#ordinal2553","symbol_ids":["#ordinal2553","ToUnicodeExNonDestructive"]}
+{"@id":"#ordinal2626","symbol_ids":["#ordinal2626","NtUserRequestMoveSizeOperation"]}
+{"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U2@U2@U2@U2@U?$_tlgWrapSz@G@@U3@U3@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@4444AEBU?$_tlgWrapSz@G@@55@Z","symbol_ids":["??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U2@U2@U2@U2@U?$_tlgWrapSz@G@@U3@U3@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@4444AEBU?$_tlgWrapSz@G@@55@Z"]}
+{"@id":"?CreateLogSource@@YAJXZ","symbol_ids":["?CreateLogSource@@YAJXZ"]}
+{"@id":"DefRawInputProc","symbol_ids":["DefRawInputProc"]}
+{"@id":"MapVisualRelativePoints","symbol_ids":["MapVisualRelativePoints","NtMapVisualRelativePoints"]}
+{"@id":"RegisterSuspendResumeNotification","symbol_ids":["RegisterSuspendResumeNotification"]}

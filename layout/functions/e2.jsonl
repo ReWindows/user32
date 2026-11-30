@@ -1,2 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":80880,"/size":304,"@id":"CreateDesktopW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65520,"/size":224,"@id":"GetQueueStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324720,"/size":464,"@id":"#ordinal2506"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215328,"/size":16,"@id":"#ordinal2647"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547516,"/size":104,"@id":"?FilteredProcessRedirectingWndProcWorker@@YA_JPEAUHWND__@@I_K_JH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9908,"/size":68,"@id":"?InitHStrings@@YAXPEAUtagLBIV@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196760,"/size":98,"@id":"?MDIRedrawFrame@@YAXPEAUHWND__@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316856,"/size":124,"@id":"?StringCbCopyA@@YAJPEAD_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183856,"/size":64,"@id":"CreateDesktopW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136816,"/size":144,"@id":"GetQueueStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543248,"/size":32,"@id":"IsCharUpperA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219696,"/size":16,"@id":"NtSetPointerDeviceInputSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505744,"/size":96,"@id":"SetSystemCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19356,"/size":292,"@id":"_AdjustWindowRectExForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229341,"/size":21,"@id":"`SendRegisterMessageToClass'::`1'::filt$0"}

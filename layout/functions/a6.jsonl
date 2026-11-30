@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":321840,"/size":48,"@id":"#ordinal2526"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71456,"/size":96,"@id":"#ordinal2574"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68848,"/size":160,"@id":"#ordinal2635"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372640,"/size":220,"@id":"?ECEnableDisableIME@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552448,"/size":48,"@id":"GetDpiFromDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220464,"/size":16,"@id":"NtUserWindowFromDC"}

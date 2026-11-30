@@ -1,1 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":38032,"/size":240,"@id":"ClipCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218928,"/size":16,"@id":"#ordinal2546"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525520,"/size":48,"@id":"?AnimDec@@YAHHHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488036,"/size":332,"@id":"?BltColor@@YAXPEAUHDC__@@PEAUHBRUSH__@@0HHHHHHI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360212,"/size":204,"@id":"?CheckForQueuedMessages@@YAHPEAUtagCONV_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363940,"/size":596,"@id":"?FixupDdeExecuteIfNecessary@@YAHPEAPEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542268,"/size":308,"@id":"?ImeSelectHandler@@YAJPEAUtagIMEUI@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548760,"/size":1106,"@id":"?InnerGrayStringAorW@@YAHPEAUHDC__@@PEAUHBRUSH__@@P6AH0_JH@Z2HHHHHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489348,"/size":364,"@id":"?MonitorStringHandle@@YAXPEAUtagCL_INSTANCE_INFO@@PEAUHSZ__@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564472,"/size":168,"@id":"?wil_details_MapReportingKind@@YA?AW4wil_details_ServiceReportingKind@@W4wil_ReportingKind@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469140,"/size":280,"@id":"?xxxResetWorld@@YAXPEAUtagLBIV@@HHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215248,"/size":16,"@id":"ClipCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485504,"/size":48,"@id":"DefFrameProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188528,"/size":116,"@id":"DialogBoxIndirectParamAorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95416,"/size":92,"@id":"GetDpiForCurrentProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477536,"/size":160,"@id":"GetMagnificationDesktopMagnification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540304,"/size":32,"@id":"IMPGetIMEW"}

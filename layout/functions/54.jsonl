@@ -1,3 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":103264,"/size":48,"@id":"EnumPropsExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109459,"/size":18,"@id":"__imp_load_IntersectRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116673,"/size":18,"@id":"__imp_load_SetWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220368,"/size":16,"@id":"#ordinal2585"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441692,"/size":156,"@id":"??0?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAA@$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@2@$$QEAVSemaphoreValue@12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37536,"/size":78,"@id":"?DDEMLMotherWndProc@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382208,"/size":776,"@id":"?ECDeleteText@@YAKPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378344,"/size":544,"@id":"?ECSize@@YAXPEAUtagED@@PEAUtagRECT@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542800,"/size":32,"@id":"CharLowerBuffA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80736,"/size":140,"@id":"EnableScrollBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160864,"/size":20,"@id":"EnumPropsExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399300,"/size":64,"@id":"IS_UI_LANGID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586472,"/size":544,"@id":"TouchTargetingCreateContact"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222830,"/size":21,"@id":"`SmartStretchDIBits'::`1'::filt$2"}

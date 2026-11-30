@@ -1,2 +1,11 @@
-{"@id":"GetRawPointerDeviceData","symbol_ids":["GetRawPointerDeviceData","GetRawPointerDeviceData_Forwarder"]}
-{"@id":"__imp_load_EndPaint","symbol_ids":["__imp_load_EndPaint"]}
+{"@id":"#ordinal2659","symbol_ids":["#ordinal2659","?DefaultPostDispatchProc@@YAX_JPEBUtagMSG@@1PEAX@Z","CheckBannedOneCoreTransformApi","SetDebugErrorLevel","SetOCTBannedApiExemption","dummyCtfImmRestoreToolbarWnd","dummyImmUnlockImeDpi"]}
+{"@id":"?GetIconIdEx@@YAIPEAUHINSTANCE__@@PEAXPEBGKKIPEAK@Z","symbol_ids":["?GetIconIdEx@@YAIPEAUHINSTANCE__@@PEAXPEBGKKIPEAK@Z"]}
+{"@id":"?_TTIntersectSegmentAndLine@@YAHUtagPOINT@@000PEAU1@@Z","symbol_ids":["?_TTIntersectSegmentAndLine@@YAHUtagPOINT@@000PEAU1@@Z"]}
+{"@id":"?wil_details_StagingConfig_AreAnyFeaturesConfigured@@YAHPEAUwil_details_StagingConfig@@@Z","symbol_ids":["?wil_details_StagingConfig_AreAnyFeaturesConfigured@@YAHPEAUwil_details_StagingConfig@@@Z"]}
+{"@id":"GetMenuState$filt$0","symbol_ids":["GetMenuState$filt$0"]}
+{"@id":"GetRawPointerDeviceData","symbol_ids":["GetRawPointerDeviceData","NtUserGetRawPointerDeviceData"]}
+{"@id":"__fnCOPYGLOBALDATA","symbol_ids":["__fnCOPYGLOBALDATA"]}
+{"@id":"__fnHkINLPMSG","symbol_ids":["__fnHkINLPMSG"]}
+{"@id":"__fnINCNTOUTSTRING","symbol_ids":["__fnINCNTOUTSTRING"]}
+{"@id":"__imp_load_AlphaBlend","symbol_ids":["__imp_load_AlphaBlend"]}
+{"@id":"`ConvertDIBBitmap'::`1'::filt$0","symbol_ids":["`ConvertDIBBitmap'::`1'::filt$0"]}
