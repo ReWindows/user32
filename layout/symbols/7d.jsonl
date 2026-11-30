@@ -1,8 +1,8 @@
-{"/rva":353004,"/size":276,"/vaddr":6442803948,"@id":"?_ClientFreeDDEHandle@@YAHPEAXK@Z"}
+{"/rva":352812,"/size":276,"/vaddr":6442803756,"@id":"?_ClientFreeDDEHandle@@YAHPEAXK@Z"}
 {"/rva":686460,"/size":0,"/vaddr":6443137404,"@id":"?g_systemCallFilterId@@3KA"}
-{"/rva":151296,"/size":32,"/vaddr":6442602240,"@id":"DrainThreadCoreMessagingCompletions"}
-{"/rva":199488,"/size":32,"/vaddr":6442650432,"@id":"DrawMenuBar"}
-{"/rva":143424,"/size":48,"/vaddr":6442594368,"@id":"GetClassNameW"}
+{"/rva":151280,"/size":32,"/vaddr":6442602224,"@id":"DrainThreadCoreMessagingCompletions"}
+{"/rva":199440,"/size":32,"/vaddr":6442650384,"@id":"DrawMenuBar"}
+{"/rva":143408,"/size":48,"/vaddr":6442594352,"@id":"GetClassNameW"}
 {"/rva":6168,"/size":60,"/vaddr":6442457112,"@id":"GetResizableBorderWidthForDpi"}
 {"/rva":558384,"/size":0,"/vaddr":6443009328,"@id":"__imp_AcquireSRWLockExclusive"}
 {"/rva":559008,"/size":0,"/vaddr":6443009952,"@id":"__imp_RtlRetrieveNtUserPfn"}
