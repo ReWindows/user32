@@ -1,2 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":67648,"/size":240,"@id":"GetMenuDefaultItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117632,"/size":56,"@id":"__delayLoadHelper2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202352,"/size":16,"@id":"#ordinal2610"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318632,"/size":808,"@id":"?ConnectConv@@YAPEAUtagCL_CONV_INFO@@PEAUtagCL_INSTANCE_INFO@@GGPEAUHWND__@@1PEAUtagCONVCONTEXT@@PEAUHCONVLIST__@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14704,"/size":615,"@id":"?DT_InitDrawTextInfo@@YAHPEAUHDC__@@PEAUtagRECT@@IPEAUDRAWTEXTDATA@@PEAUtagDRAWTEXTPARAMS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82416,"/size":428,"@id":"?Scale3232@@YAXPEAKPEAEJHHHH1JHHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496224,"/size":144,"@id":"?WowGetDefWindowProcBits@@YAGPEAEG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79740,"/size":80,"@id":"?WowGetModuleHandle@@YAPEAUHINSTANCE__@@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419104,"/size":544,"@id":"?xxxLBPaint@@YAXPEAUtagLBIV@@PEAUHDC__@@PEAUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165312,"/size":56,"@id":"GetMenuDefaultItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172096,"/size":64,"@id":"__delayLoadHelper2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184720,"/size":68,"@id":"xxxMNCanClose"}

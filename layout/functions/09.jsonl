@@ -1,3 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":59120,"/size":240,"@id":"DestroyAcceleratorTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52384,"/size":256,"@id":"GetIconInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131369,"/size":12,"@id":"__imp_load_OpenWindowStationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382560,"/size":276,"@id":"?MLSetFocus@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338080,"/size":368,"@id":"?xxxGNM_FindNextMnem@@YAPEAUtagWND@@PEAU1@0G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163296,"/size":144,"@id":"DestroyAcceleratorTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160576,"/size":80,"@id":"GetIconInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204448,"/size":16,"@id":"IsMouseInPointerEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206160,"/size":16,"@id":"NtUserDiscardPointerFrameMessages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206464,"/size":16,"@id":"NtUserWaitMessage"}
