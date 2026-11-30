@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":190080,"/size":16,"@id":"#ordinal2507"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190240,"/size":16,"@id":"#ordinal2639"}
-{"/cfg_edges":[],"/instructions":[],"/rva":420340,"/size":156,"@id":"??0?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAA@$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@2@$$QEAVSemaphoreValue@12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297816,"/size":136,"@id":"?CheckAndRunLocalHooks@@YAXPEAUHWND__@@W4_WM_VALUE@@_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441536,"/size":112,"@id":"?LBCalcAllocNeeded@@YAHPEAUtagLBIV@@HPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198448,"/size":21,"@id":"ClientToScreen$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317472,"/size":256,"@id":"DlgDirListComboBoxA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420276,"/size":156,"@id":"??0?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAA@$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@2@$$QEAVSemaphoreValue@12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297752,"/size":136,"@id":"?CheckAndRunLocalHooks@@YAXPEAUHWND__@@W4_WM_VALUE@@_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441472,"/size":112,"@id":"?LBCalcAllocNeeded@@YAHPEAUtagLBIV@@HPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198384,"/size":21,"@id":"ClientToScreen$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317408,"/size":256,"@id":"DlgDirListComboBoxA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173408,"/size":64,"@id":"GetAppCompatFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":300224,"/size":80,"@id":"GetPointerFrameTouchInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300160,"/size":80,"@id":"GetPointerFrameTouchInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189776,"/size":16,"@id":"NtUserRegisterRawInputDevices"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107260,"/size":116,"@id":"TestWindowProcess"}

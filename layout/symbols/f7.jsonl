@@ -1,12 +1,12 @@
-{"/rva":652300,"/size":0,"/vaddr":6443103244,"@id":"??_C@_05LKGDKHFF@LogNt@"}
-{"/rva":637520,"/size":0,"/vaddr":6443088464,"@id":"??_C@_0O@FPMJGKEC@ImmIMPGetIMEW@"}
-{"/rva":651368,"/size":0,"/vaddr":6443102312,"@id":"??_C@_0P@FFHJMNLM@SendTouchFrame@"}
-{"/rva":760016,"/size":0,"/vaddr":6443210960,"@id":"?DefConvContext@@3UtagCONVCONTEXT@@A"}
-{"/rva":425800,"/size":92,"/vaddr":6442876744,"@id":"?GetLocal@?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUThreadLocalData@23@_N@Z"}
+{"/rva":648204,"/size":0,"/vaddr":6443099148,"@id":"??_C@_05LKGDKHFF@LogNt@"}
+{"/rva":633424,"/size":0,"/vaddr":6443084368,"@id":"??_C@_0O@FPMJGKEC@ImmIMPGetIMEW@"}
+{"/rva":647272,"/size":0,"/vaddr":6443098216,"@id":"??_C@_0P@FFHJMNLM@SendTouchFrame@"}
+{"/rva":755920,"/size":0,"/vaddr":6443206864,"@id":"?DefConvContext@@3UtagCONVCONTEXT@@A"}
+{"/rva":425736,"/size":92,"/vaddr":6442876680,"@id":"?GetLocal@?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUThreadLocalData@23@_N@Z"}
 {"/rva":33188,"/size":100,"/vaddr":6442484132,"@id":"?GetResizeBorderWidthForDpiWithAppCompat2@@YAHIK@Z"}
 {"/rva":78424,"/size":0,"/vaddr":6442529368,"@id":"?HowManyColors@@YAHPEFAUtagBITMAPINFOHEADER@@HPEAPEAEPEAK@Z"}
-{"/rva":284336,"/size":48,"/vaddr":6442735280,"@id":"?IsPushButton@@YAIPEAUtagWND@@@Z"}
-{"/rva":430776,"/size":68,"/vaddr":6442881720,"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ"}
+{"/rva":284272,"/size":48,"/vaddr":6442735216,"@id":"?IsPushButton@@YAIPEAUtagWND@@@Z"}
+{"/rva":430712,"/size":68,"/vaddr":6442881656,"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ"}
 {"/rva":28880,"/size":160,"/vaddr":6442479824,"@id":"?RegisterService@@YAXHGPEAUHWND__@@@Z"}
 {"/rva":186128,"/size":0,"/vaddr":6442637072,"@id":"ChangeWindowMessageFilterEx"}
 {"/rva":186608,"/size":0,"/vaddr":6442637552,"@id":"DoSoundDisconnect"}
@@ -16,4 +16,4 @@
 {"/rva":189712,"/size":16,"/vaddr":6442640656,"@id":"RegisterForCustomDockTargets"}
 {"/rva":170400,"/size":0,"/vaddr":6442621344,"@id":"SetCursor"}
 {"/procedure_size":245,"/rva":134680,"/size":245,"/vaddr":6442585624,"@id":"xxxLBSetFont"}
-{"/rva":798784,"/size":0,"/vaddr":6443249728,"@id":"api-ms-win-power-base-l1-1-0_NULL_THUNK_DATA_DLA"}
+{"/rva":794688,"/size":0,"/vaddr":6443245632,"@id":"api-ms-win-power-base-l1-1-0_NULL_THUNK_DATA_DLA"}
