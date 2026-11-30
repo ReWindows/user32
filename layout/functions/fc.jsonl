@@ -1,3 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":34224,"/size":224,"@id":"DestroyCaret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33024,"/size":240,"@id":"InitializeTouchInjection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133808,"/size":18,"@id":"__imp_load_PostThreadMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316544,"/size":16,"@id":"?Call@CMouseHook@@UEAA_JH_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374292,"/size":148,"@id":"?ECMergeUndoInsertInfo@@YAXPEAUtagUNDO@@KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549972,"/size":84,"@id":"?EnumPwndDlgChildProc@@YAHPEAUtagWND@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532528,"/size":80,"@id":"AppendMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180928,"/size":32,"@id":"DestroyCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320144,"/size":80,"@id":"GetPointerPenInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210576,"/size":16,"@id":"InitializeTouchInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171696,"/size":96,"@id":"__fnINOUTLPSCROLLINFO"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213976,"/size":139,"@id":"__imp_load_EdpCanCallerAccessWin32Clipboard"}

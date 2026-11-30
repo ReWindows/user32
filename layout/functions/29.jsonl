@@ -1,1 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":150665,"/size":18,"@id":"__imp_load_SetThreadDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206204,"/size":409,"@id":"?CsrTestShutdownPrivilege@@YAHPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169376,"/size":131,"@id":"?ImeNotifyHandler@@YA_JPEAUtagIMEUI@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404520,"/size":180,"@id":"?SLCalcStringWidth@@YAHPEAUtagED@@PEAUHDC__@@KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358996,"/size":500,"@id":"?xxxGotoNextMnem@@YAPEAUtagWND@@PEAU1@0G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437024,"/size":464,"@id":"?xxxLBSetSel@@YAJPEAUtagLBIV@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208272,"/size":16,"@id":"CalculatePopupWindowPosition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530604,"/size":21,"@id":"GetClassNameA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202928,"/size":16,"@id":"IsCharAlphaNumericW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517664,"/size":48,"@id":"LoadKeyboardLayoutEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182720,"/size":16,"@id":"MITGetCursorUpdateHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534176,"/size":55,"@id":"RegisterDeviceNotificationA"}

@@ -1,5 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":124912,"/size":240,"@id":"SetFeatureReportResponse"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6416,"/size":240,"@id":"TranslateMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151255,"/size":18,"@id":"__imp_load_GetCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145073,"/size":139,"@id":"__imp_load_RegisterPowerSettingNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137286,"/size":18,"@id":"__imp_load_SendDlgItemMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142624,"/size":272,"@id":"#ordinal2572"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208160,"/size":16,"@id":"#ordinal2588"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339284,"/size":668,"@id":"?FreeConversationResources@@YAXPEAUtagCONV_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161728,"/size":169,"@id":"?InitWinpropManagerInSecondPhase@UserWindowPropMangerClassW@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432188,"/size":156,"@id":"?LBSetItemData@@YAHPEAUtagLBIV@@H_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10704,"/size":20,"@id":"EnumDesktopsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18892,"/size":76,"@id":"IsVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75248,"/size":44,"@id":"IsWindowRedirectedForPrint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505456,"/size":32,"@id":"SendIMEMessageExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139152,"/size":128,"@id":"TranslateMessage"}
