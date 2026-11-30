@@ -1,2 +1,11 @@
-{"@id":"DeferWindowPos","symbol_ids":["DeferWindowPos","DeferWindowPos_Forwarder"]}
-{"@id":"__imp_load_GetPointerInfoHistory","symbol_ids":["__imp_load_GetPointerInfoHistory"]}
+{"@id":"#ordinal2541","symbol_ids":["#ordinal2541","NtUserGetQueueStatusReadonly"]}
+{"@id":"#ordinal2550","symbol_ids":["#ordinal2550","NtUserCompositionInputSinkLuidFromPoint"]}
+{"@id":"?InitiateEnumerationProc@@YAHPEAUHWND__@@PEAUtagINIT_ENUM@@@Z","symbol_ids":["?InitiateEnumerationProc@@YAHPEAUHWND__@@PEAUtagINIT_ENUM@@@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_GB18030_USER32_EditLimit@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_GB18030_USER32_EditLimit@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
+{"@id":"?UserCallDlgProcCheckWow@@YAHPEAU_ACTIVATION_CONTEXT@@P6A_JPEAUHWND__@@I_K_J@Z1W4_WM_VALUE@@23PEAXPEA_J@Z","symbol_ids":["?UserCallDlgProcCheckWow@@YAHPEAU_ACTIVATION_CONTEXT@@P6A_JPEAUHWND__@@I_K_J@Z1W4_WM_VALUE@@23PEAXPEA_J@Z","UserCallDlgProcCheckWow"]}
+{"@id":"?xxxLBoxCtlScroll@@YAXPEAUtagLBIV@@HH@Z","symbol_ids":["?xxxLBoxCtlScroll@@YAXPEAUtagLBIV@@HH@Z"]}
+{"@id":"CloseGestureInfoHandle","symbol_ids":["CloseGestureInfoHandle"]}
+{"@id":"DeferWindowPos","symbol_ids":["DeferWindowPos"]}
+{"@id":"ExitWindowsEx","symbol_ids":["ExitWindowsEx"]}
+{"@id":"GetUpdatedClipboardFormats","symbol_ids":["GetUpdatedClipboardFormats","GetUpdatedClipboardFormatsStub"]}
+{"@id":"NtUserSoundSentry","symbol_ids":["NtUserSoundSentry","SoundSentry"]}

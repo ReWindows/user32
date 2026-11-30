@@ -1,2 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":99084,"/size":184,"@id":"?MBToWCSEx@@YAHGPEBDHPEAPEAGHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16928,"/size":240,"@id":"IsMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380236,"/size":328,"@id":"?ECNcDestroyHandler@@YAXPEAUtagWND@@PEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366704,"/size":1728,"@id":"?ProcessDDEMLInitiate@@YAXPEAUtagCL_INSTANCE_INFO@@PEAUHWND__@@GG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460384,"/size":128,"@id":"?RtlDisownModuleHeapAllocation@details@wil@@YAJPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467336,"/size":828,"@id":"?xxxLBoxCtlDelete@@YAHPEAUtagLBIV@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171696,"/size":32,"@id":"EnumWindowStationsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163648,"/size":48,"@id":"IsMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218144,"/size":16,"@id":"NtRIMGetDevicePropertiesLockfree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237099,"/size":21,"@id":"UnregisterDeviceNotification$filt$0"}

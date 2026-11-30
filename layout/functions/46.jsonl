@@ -1,2 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":23488,"/size":256,"@id":"SetMenuDefaultItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106018,"/size":139,"@id":"__imp_load_GetKeyNameTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442088,"/size":184,"@id":"?ApplyFunctionToObjects@@YAXKKP6AHPEAX@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317524,"/size":108,"@id":"?GetAlignment@@YAGPEAUtagWND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122472,"/size":510,"@id":"?InitOemXlateTables@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221564,"/size":48,"@id":"?Pel4Checked@@YAEPEAEI0PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209216,"/size":32,"@id":"?RealMDIRedrawFrame@@YAXPEAUHWND__@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457304,"/size":32,"@id":"?RecordException@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495760,"/size":272,"@id":"TranslateMDISysAccel"}

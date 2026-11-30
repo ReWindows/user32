@@ -1,4 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":26864,"/size":240,"@id":"GetClipboardSequenceNumber"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115701,"/size":18,"@id":"__imp_load_GetClassNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113616,"/size":18,"@id":"__imp_load_GetDoubleClickTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105102,"/size":18,"@id":"__imp_load_SetCaretPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564064,"/size":32,"@id":"#ordinal2552"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44432,"/size":786,"@id":"?ImeWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438224,"/size":344,"@id":"?MLSetTabStops@@YAHPEAUtagED@@IPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497648,"/size":128,"@id":"?QueryInterface@tagMNIDROPTARGET@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555504,"/size":388,"@id":"?SetUserWindowProp@UserWindowPropMangerClassA@@SAHPEAUtagWND@@PEBDPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531384,"/size":152,"@id":"?UnpackAndFreeDDEMLDataHandle@@YAPEAXPEAUHDDEDATA__@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105628,"/size":2492,"@id":"?_InitializeImmEntryTable@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562176,"/size":96,"@id":"DeferWindowPosAndBand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562272,"/size":48,"@id":"DrawIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184944,"/size":32,"@id":"GetClipboardSequenceNumber"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216912,"/size":16,"@id":"GetWindowBand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79088,"/size":144,"@id":"HMValidateHandleNoSecure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495712,"/size":48,"@id":"TileWindows"}

@@ -1,1 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":108095,"/size":18,"@id":"__imp_load_GetSystemMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148336,"/size":32,"@id":"#ordinal2613"}
+{"/cfg_edges":[],"/instructions":[],"/rva":590912,"/size":496,"@id":"?AddPathEllipsis@@YAHPEAUHDC__@@PEAGHIHHPEAUDRAWTEXTDATA@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490172,"/size":584,"@id":"?ArrangeWindows@@YAGPEAUHWND__@@IPEBUtagRECT@@IPEBQEAU1@P6AHPEAUHMONITOR__@@PEAUHDC__@@PEAU2@_J@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83680,"/size":496,"@id":"?LoadIcoCur@@YAPEAUHICON__@@PEAUHINSTANCE__@@PEBGPEAGKKI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473392,"/size":220,"@id":"?xxxLBGetBrush@@YAPEAUHBRUSH__@@PEAUtagLBIV@@PEAPEAU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":585520,"/size":372,"@id":"AlignRects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183552,"/size":152,"@id":"CreateDesktopExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546624,"/size":520,"@id":"DdeQueryConvInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38208,"/size":168,"@id":"DefWindowProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174384,"/size":240,"@id":"GetIconInfoExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576960,"/size":112,"@id":"InsertMenuItemA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217808,"/size":16,"@id":"NtUserOpenInputDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130040,"/size":40,"@id":"UserIsFullWidth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235245,"/size":75,"@id":"_MonitorFromPoint$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330048,"/size":44,"@id":"_tlgKeywordOn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236414,"/size":21,"@id":"`IconFromBestImage'::`1'::filt$0"}
