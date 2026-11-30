@@ -1,11 +1,11 @@
-{"/rva":511760,"/size":352,"/vaddr":6442962704,"@id":"?CreatePalmRejectionDelayZoneWithViewportClipping@@YAHPEAUIInspectable@@PEBUtagRECT@@01HPEAK@Z"}
+{"/rva":511744,"/size":352,"/vaddr":6442962688,"@id":"?CreatePalmRejectionDelayZoneWithViewportClipping@@YAHPEAUIInspectable@@PEBUtagRECT@@01HPEAK@Z"}
 {"/rva":698960,"/size":0,"/vaddr":6443149904,"@id":"?gpfnGetIMEMenuItemData@@3P6A_JXZEA"}
-{"/rva":93488,"/size":256,"/vaddr":6442544432,"@id":"CallWindowProcW"}
-{"/rva":321312,"/size":128,"/vaddr":6442772256,"@id":"CopyAcceleratorTableA"}
-{"/rva":426928,"/size":32,"/vaddr":6442877872,"@id":"DdeQueryStringA"}
-{"/rva":526496,"/size":224,"/vaddr":6442977440,"@id":"DrawCaptionTempW"}
-{"/rva":74068,"/size":60,"/vaddr":6442525012,"@id":"GetNonChildAncestor"}
-{"/rva":211792,"/size":0,"/vaddr":6442662736,"@id":"NtUserSetTimer"}
+{"/rva":93472,"/size":256,"/vaddr":6442544416,"@id":"CallWindowProcW"}
+{"/rva":321296,"/size":128,"/vaddr":6442772240,"@id":"CopyAcceleratorTableA"}
+{"/rva":426912,"/size":32,"/vaddr":6442877856,"@id":"DdeQueryStringA"}
+{"/rva":526480,"/size":224,"/vaddr":6442977424,"@id":"DrawCaptionTempW"}
+{"/rva":74052,"/size":60,"/vaddr":6442524996,"@id":"GetNonChildAncestor"}
+{"/rva":211776,"/size":0,"/vaddr":6442662720,"@id":"NtUserSetTimer"}
 {"/rva":562560,"/size":0,"/vaddr":6443013504,"@id":"__imp_EventActivityIdControl"}
 {"/rva":560256,"/size":0,"/vaddr":6443011200,"@id":"__imp_GdiLoadType1Fonts"}
 {"/rva":567984,"/size":0,"/vaddr":6443018928,"@id":"__imp_NtUserBeginPaint"}
@@ -13,5 +13,5 @@
 {"/rva":565232,"/size":0,"/vaddr":6443016176,"@id":"__imp_NtUserLinkDpiCursor"}
 {"/rva":566200,"/size":0,"/vaddr":6443017144,"@id":"__imp_NtUserSetCalibrationData"}
 {"/rva":562776,"/size":0,"/vaddr":6443013720,"@id":"__imp_NtVdmControl"}
-{"/rva":182832,"/size":0,"/vaddr":6442633776,"@id":"dummyIMPQueryIMEA"}
-{"/rva":219151,"/size":12,"/vaddr":6442670095,"@id":"memset"}
+{"/rva":182816,"/size":0,"/vaddr":6442633760,"@id":"dummyIMPQueryIMEA"}
+{"/rva":219135,"/size":12,"/vaddr":6442670079,"@id":"memset"}
