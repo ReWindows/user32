@@ -1,7 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":589120,"/size":32,"@id":"AnimInc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179536,"/size":16,"@id":"CharLowerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":632164,"/size":28,"@id":"DrawFrameControl$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":632552,"/size":304,"@id":"DrawIt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607152,"/size":96,"@id":"GrayStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":643684,"/size":80,"@id":"IsHelpParent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554184,"/size":3428,"@id":"MB_UpdateDlgHdr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67664,"/size":16,"@id":"FindWindowExW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72000,"/size":16,"@id":"OpenWindowStationW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50320,"/size":32,"@id":"__imp_load_GetDlgItemInt"}

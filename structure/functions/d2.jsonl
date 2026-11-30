@@ -1,5 +1,8 @@
-{"@id":"MessageBoxTimeoutW","symbol_ids":["MessageBoxTimeoutW"]}
-{"@id":"RegisterPowerSettingNotification","symbol_ids":["RegisterPowerSettingNotification"]}
-{"@id":"SendNotifyMessageW","symbol_ids":["SendNotifyMessageW"]}
-{"@id":"SetScrollInfo","symbol_ids":["SetScrollInfo"]}
-{"@id":"__fnOUTLPRECT","symbol_ids":["__fnOUTLPRECT"]}
+{"@id":"GetProcessDefaultLayout#1","symbol_ids":["GetProcessDefaultLayout"]}
+{"@id":"IsWindow#1","symbol_ids":["IsWindow"]}
+{"@id":"LoadIconW#1","symbol_ids":["LoadIconW"]}
+{"@id":"RegisterPowerSettingNotification","symbol_ids":["RegisterPowerSettingNotification","RegisterPowerSettingNotification_Forwarder"]}
+{"@id":"SendNotifyMessageW","symbol_ids":["SendNotifyMessageW","SendNotifyMessageW_Forwarder"]}
+{"@id":"SetLayeredWindowAttributes","symbol_ids":["SetLayeredWindowAttributes","SetLayeredWindowAttributes_Forwarder"]}
+{"@id":"SetScrollInfo","symbol_ids":["SetScrollInfo","SetScrollInfo_Forwarder"]}
+{"@id":"__imp_load_GetProcessDefaultLayout","symbol_ids":["__imp_load_GetProcessDefaultLayout"]}

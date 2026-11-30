@@ -1,7 +1,2 @@
-{"@id":"GetAwarenessFromDpiAwarenessContext","symbol_ids":["GetAwarenessFromDpiAwarenessContext"]}
-{"@id":"GetParentDialog","symbol_ids":["GetParentDialog"]}
-{"@id":"RealGetSystemMetrics","symbol_ids":["RealGetSystemMetrics"]}
-{"@id":"RegisterIMEClass","symbol_ids":["RegisterIMEClass"]}
-{"@id":"ValidateMENUINFO","symbol_ids":["ValidateMENUINFO"]}
-{"@id":"memcmp","symbol_ids":["memcmp"]}
-{"@id":"xxxMDIDestroy","symbol_ids":["xxxMDIDestroy"]}
+{"@id":"__imp_load_EnumDisplaySettingsExW","symbol_ids":["__imp_load_EnumDisplaySettingsExW"]}
+{"@id":"__imp_load_RIMAddInputObserver","symbol_ids":["__imp_load_RIMAddInputObserver"]}

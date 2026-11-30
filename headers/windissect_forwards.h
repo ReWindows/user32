@@ -8,4 +8,5 @@
 
 // Forward declarations (automatically generated)
 class WindissectOpaque;
+class HCONV__; class HDDEDATA__; class HSZ__; 
 

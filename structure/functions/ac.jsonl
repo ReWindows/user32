@@ -1,6 +1,7 @@
-{"@id":"#ordinal1552","symbol_ids":["#ordinal1552","DwmGetRedirSurfacePresentFlags"]}
-{"@id":"AllowForegroundActivation","symbol_ids":["AllowForegroundActivation"]}
-{"@id":"ChangeMenuW","symbol_ids":["ChangeMenuW"]}
-{"@id":"ExcludeUpdateRgn","symbol_ids":["ExcludeUpdateRgn","NtUserExcludeUpdateRgn"]}
-{"@id":"FindWindowExW","symbol_ids":["FindWindowExW"]}
-{"@id":"xxxCBShowListBoxWindow","symbol_ids":["xxxCBShowListBoxWindow"]}
+{"@id":"FindWindowExW","symbol_ids":["FindWindowExW","FindWindowExW_Forwarder"]}
+{"@id":"GetMenuState#1","symbol_ids":["GetMenuState"]}
+{"@id":"IsCheckRadioButtonPresent","symbol_ids":["IsCheckRadioButtonPresent","IsGetComboBoxInfoPresent","IsGetDialogBaseUnitsPresent","IsGetDlgItemIntPresent","IsGetNextDlgTabItemPresent","IsIsDialogMessageWPresent","IsMapDialogRectPresent","IsSetDlgItemIntPresent"]}
+{"@id":"__imp_load_CreateAcceleratorTableW","symbol_ids":["__imp_load_CreateAcceleratorTableW"]}
+{"@id":"__imp_load_DisplayConfigSetDeviceInfo","symbol_ids":["__imp_load_DisplayConfigSetDeviceInfo"]}
+{"@id":"__imp_load_GetKeyboardType","symbol_ids":["__imp_load_GetKeyboardType"]}
+{"@id":"__imp_load_GetMonitorInfoW","symbol_ids":["__imp_load_GetMonitorInfoW"]}

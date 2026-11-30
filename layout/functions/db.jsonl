@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":165472,"/size":128,"@id":"CommonOpenDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183136,"/size":32,"@id":"CountClipboardFormats"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385872,"/size":160,"@id":"DlgDirSelectComboBoxExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438916,"/size":92,"@id":"ECNextIch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588736,"/size":144,"@id":"GetCurrentProcessName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214320,"/size":16,"@id":"NtUserRemoveMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159056,"/size":64,"@id":"RegisterClipboardFormatW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162176,"/size":28,"@id":"SetWindowsHookExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58256,"/size":16,"@id":"PostMessageA#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25856,"/size":64,"@id":"RegisterClipboardFormatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36144,"/size":112,"@id":"SetWindowsHookExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58688,"/size":32,"@id":"__imp_load_InSendMessageEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56800,"/size":32,"@id":"__imp_load_InsertMenuItemW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62256,"/size":32,"@id":"__imp_load_ReleaseCapture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69296,"/size":32,"@id":"__imp_load_UnregisterClassW"}
