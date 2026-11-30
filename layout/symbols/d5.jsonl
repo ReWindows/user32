@@ -12,4 +12,4 @@
 {"/rva":588816,"/size":0,"/vaddr":6443039760,"@id":"__imp_SelectObject"}
 {"/rva":589024,"/size":0,"/vaddr":6443039968,"@id":"__imp_TextOutA"}
 {"/procedure_size":549,"/rva":197744,"/size":549,"/vaddr":6442648688,"@id":"xxxStaticPaint"}
-{"/rva":652664,"/size":0,"/vaddr":6443103608,"@id":"MSIMG32_NULL_THUNK_DATA_DLN"}
+{"/rva":652672,"/size":0,"/vaddr":6443103616,"@id":"MSIMG32_NULL_THUNK_DATA_DLN"}

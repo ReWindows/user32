@@ -17,7 +17,7 @@
 {"/rva":217664,"/size":16,"/vaddr":6442668608,"@id":"NtUserLogicalToPerMonitorDPIPhysicalPoint"}
 {"/procedure_size":211,"/rva":68528,"/size":211,"/vaddr":6442519472,"@id":"RealGetScrollInfo"}
 {"/procedure_size":760,"/rva":15352,"/size":760,"/vaddr":6442466296,"@id":"RegisterClassExWOWA"}
-{"/rva":620992,"/size":0,"/vaddr":6443071936,"@id":"__ResolveDelayLoadedAPIFlags"}
+{"/rva":621000,"/size":0,"/vaddr":6443071944,"@id":"__ResolveDelayLoadedAPIFlags"}
 {"/rva":592528,"/size":0,"/vaddr":6443043472,"@id":"__imp_NtUserFindWindowEx"}
 {"/rva":593536,"/size":0,"/vaddr":6443044480,"@id":"__imp_NtUserMNDragLeave"}
 {"/rva":595080,"/size":0,"/vaddr":6443046024,"@id":"__imp_NtUserRegisterErrorReportingDialog"}

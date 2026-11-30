@@ -14,6 +14,6 @@
 {"/rva":551152,"/size":32,"/vaddr":6443002096,"@id":"ShowStartGlass"}
 {"/rva":182768,"/size":80,"/vaddr":6442633712,"@id":"UnregisterDeviceNotification"}
 {"/rva":143040,"/size":128,"/vaddr":6442593984,"@id":"__ClientAddFontResourceW"}
-{"/rva":652496,"/size":0,"/vaddr":6443103440,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_service_private_l1_1_0_dll"}
+{"/rva":652504,"/size":0,"/vaddr":6443103448,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_service_private_l1_1_0_dll"}
 {"/rva":595248,"/size":0,"/vaddr":6443046192,"@id":"__imp_NtRIMGetDevicePreparsedData"}
 {"/rva":595472,"/size":0,"/vaddr":6443046416,"@id":"__imp_NtUserLockWindowUpdate"}

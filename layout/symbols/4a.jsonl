@@ -1,6 +1,6 @@
 {"/rva":215024,"/size":0,"/vaddr":6442665968,"@id":"#ordinal2654"}
 {"/rva":611664,"/size":0,"/vaddr":6443062608,"@id":"??_C@_1CG@EEBEBJMH@?$AAD?$AAD?$AAE?$AAM?$AAL?$AAU?$AAn?$AAi?$AAc?$AAo?$AAd?$AAe?$AAC?$AAl?$AAi@"}
-{"/rva":619440,"/size":0,"/vaddr":6443070384,"@id":"??_C@_1HI@GDNOOBBC@?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
+{"/rva":619360,"/size":0,"/vaddr":6443070304,"@id":"??_C@_1HI@GDNOOBBC@?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
 {"/rva":325684,"/size":252,"/vaddr":6442776628,"@id":"?CallWindowProcAorW@@YA_JP6A_JPEAUHWND__@@I_K_J@Z0W4_WM_VALUE@@12H@Z"}
 {"/rva":498592,"/size":48,"/vaddr":6442949536,"@id":"?InitTask@@YAHIKKPEBD0KKKKKKK@Z"}
 {"/rva":504236,"/size":100,"/vaddr":6442955180,"@id":"?ReaderFeedback@@YAXPEAUtagWND@@PEAUtagREADERINFO@@@Z"}
@@ -21,4 +21,4 @@
 {"/procedure_size":21,"/rva":231662,"/size":21,"/vaddr":6442682606,"@id":"`RegisterDeviceNotificationWorker'::`1'::filt$0"}
 {"/rva":187008,"/size":0,"/vaddr":6442637952,"@id":"dummyImmConfigureIMEW"}
 {"/rva":187008,"/size":0,"/vaddr":6442637952,"@id":"dummyImmRegisterClient"}
-{"/rva":652696,"/size":0,"/vaddr":6443103640,"@id":"WINSTA_NULL_THUNK_DATA_DLN"}
+{"/rva":652704,"/size":0,"/vaddr":6443103648,"@id":"WINSTA_NULL_THUNK_DATA_DLN"}
