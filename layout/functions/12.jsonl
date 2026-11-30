@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":5360,"/size":140,"@id":"#ordinal2560"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165152,"/size":16,"@id":"EndDeferWindowPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307360,"/size":128,"@id":"MenuWindowProcA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195872,"/size":32,"@id":"PrivateRegisterICSProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407448,"/size":364,"@id":"_GetWindowWord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165136,"/size":16,"@id":"EndDeferWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307152,"/size":128,"@id":"MenuWindowProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195984,"/size":32,"@id":"PrivateRegisterICSProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407288,"/size":364,"@id":"_GetWindowWord"}

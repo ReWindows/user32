@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":213872,"/size":16,"@id":"#ordinal2615"}
-{"/cfg_edges":[],"/instructions":[],"/rva":446184,"/size":556,"@id":"ArrangeWindows"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116656,"/size":224,"@id":"CliGetPreloadKeyboardLayouts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213984,"/size":16,"@id":"#ordinal2615"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446040,"/size":556,"@id":"ArrangeWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116640,"/size":224,"@id":"CliGetPreloadKeyboardLayouts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21340,"/size":96,"@id":"FreeLookasideEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":494508,"/size":116,"@id":"GetClipboardCodePage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157840,"/size":96,"@id":"GetShellWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397736,"/size":380,"@id":"SLInsertText"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61500,"/size":164,"@id":"_AdjustWindowRectEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494396,"/size":116,"@id":"GetClipboardCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157824,"/size":96,"@id":"GetShellWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397576,"/size":380,"@id":"SLInsertText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61628,"/size":164,"@id":"_AdjustWindowRectEx"}

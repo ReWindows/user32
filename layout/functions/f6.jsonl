@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":171648,"/size":48,"@id":"#ordinal2518"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216256,"/size":16,"@id":"#ordinal2537"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125576,"/size":160,"@id":"AddInstance"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174800,"/size":32,"@id":"SetSysColors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501088,"/size":128,"@id":"__ClientCopyDDEIn2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454400,"/size":40,"@id":"mndtRelease"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171760,"/size":48,"@id":"#ordinal2518"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216368,"/size":16,"@id":"#ordinal2537"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125560,"/size":160,"@id":"AddInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174912,"/size":32,"@id":"SetSysColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500976,"/size":128,"@id":"__ClientCopyDDEIn2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454256,"/size":40,"@id":"mndtRelease"}
