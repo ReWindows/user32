@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":210288,"/size":96,"@id":"#ordinal1554"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371760,"/size":444,"@id":"EditWndProcWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157824,"/size":276,"@id":"GetSizeDialogTemplate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330608,"/size":396,"@id":"InitiateEnumerationProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306320,"/size":32,"@id":"SetWindowsHookA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433488,"/size":452,"@id":"xxxNewITopEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211264,"/size":96,"@id":"#ordinal1554"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371312,"/size":444,"@id":"EditWndProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158784,"/size":276,"@id":"GetSizeDialogTemplate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330160,"/size":396,"@id":"InitiateEnumerationProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305872,"/size":32,"@id":"SetWindowsHookA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432944,"/size":452,"@id":"xxxNewITopEx"}

@@ -1,10 +1,10 @@
 {"/rva":66640,"/size":96,"/vaddr":6442517584,"@id":"AdjustWindowRectEx"}
-{"/rva":479040,"/size":3376,"/vaddr":6442929984,"@id":"AnimateWindow"}
-{"/rva":168820,"/size":92,"/vaddr":6442619764,"@id":"ExitWindowsWorker"}
-{"/rva":304836,"/size":348,"/vaddr":6442755780,"@id":"ForwardGestureMessage"}
-{"/rva":214400,"/size":16,"/vaddr":6442665344,"@id":"RemoveInjectionDevice"}
-{"/rva":499184,"/size":128,"/vaddr":6442950128,"@id":"ToUnicodeExNonDestructive"}
-{"/rva":143712,"/size":0,"/vaddr":6442594656,"@id":"__fnINOUTLPPOINT5"}
+{"/rva":478496,"/size":3376,"/vaddr":6442929440,"@id":"AnimateWindow"}
+{"/rva":169780,"/size":92,"/vaddr":6442620724,"@id":"ExitWindowsWorker"}
+{"/rva":304388,"/size":348,"/vaddr":6442755332,"@id":"ForwardGestureMessage"}
+{"/rva":215376,"/size":16,"/vaddr":6442666320,"@id":"RemoveInjectionDevice"}
+{"/rva":498608,"/size":128,"/vaddr":6442949552,"@id":"ToUnicodeExNonDestructive"}
+{"/rva":144672,"/size":0,"/vaddr":6442595616,"@id":"__fnINOUTLPPOINT5"}
 {"/rva":536608,"/size":0,"/vaddr":6442987552,"@id":"__imp_NtUserSetKeyboardState"}
 {"/rva":534720,"/size":0,"/vaddr":6442985664,"@id":"__imp_gDispatchTableValues"}
 {"/rva":660648,"/size":0,"/vaddr":6443111592,"@id":"gpfnInitUserApi"}

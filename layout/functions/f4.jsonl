@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":449632,"/size":24,"@id":"DefMDIChildProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449088,"/size":24,"@id":"DefMDIChildProcA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38480,"/size":48,"@id":"DefWindowProcWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213408,"/size":16,"@id":"HiliteMenuItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97696,"/size":20,"@id":"LoadImageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506912,"/size":512,"@id":"PaintDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214384,"/size":16,"@id":"HiliteMenuItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98640,"/size":20,"@id":"LoadImageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506336,"/size":512,"@id":"PaintDesktop"}

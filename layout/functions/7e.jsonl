@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":194064,"/size":32,"@id":"CloseClipboard"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328912,"/size":272,"@id":"DdeDisconnectList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195024,"/size":32,"@id":"CloseClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328464,"/size":272,"@id":"DdeDisconnectList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6096,"/size":16,"@id":"GetClipboardFormatNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133024,"/size":128,"@id":"InsertMenuW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464544,"/size":408,"@id":"IsSETEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445304,"/size":228,"@id":"MDIActivateDlgProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133984,"/size":128,"@id":"InsertMenuW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464000,"/size":408,"@id":"IsSETEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444760,"/size":228,"@id":"MDIActivateDlgProcWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60840,"/size":56,"@id":"PtiCurrent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401888,"/size":632,"@id":"SLScrollText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401440,"/size":632,"@id":"SLScrollText"}

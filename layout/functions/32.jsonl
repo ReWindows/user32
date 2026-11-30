@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":494048,"/size":32,"@id":"ArrangeIconicWindows"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206896,"/size":160,"@id":"GetClassNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493472,"/size":32,"@id":"ArrangeIconicWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207856,"/size":160,"@id":"GetClassNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32084,"/size":316,"@id":"GetDPIMonitorRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147024,"/size":48,"@id":"InflateRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167072,"/size":32,"@id":"PostQuitMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465760,"/size":16,"@id":"RIMAddInputObserver"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172192,"/size":48,"@id":"RegisterLogonProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522684,"/size":588,"@id":"TouchTargetingRankForRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147984,"/size":48,"@id":"InflateRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168032,"/size":32,"@id":"PostQuitMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465216,"/size":16,"@id":"RIMAddInputObserver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173152,"/size":48,"@id":"RegisterLogonProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522140,"/size":588,"@id":"TouchTargetingRankForRect"}

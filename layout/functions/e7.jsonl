@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":75264,"/size":320,"@id":"GetImmFileName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118784,"/size":756,"@id":"GetKeyboardDllName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141296,"/size":16,"@id":"RealSetScrollInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159552,"/size":16,"@id":"ReplyMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142432,"/size":32,"@id":"SetRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477232,"/size":44,"@id":"UnlockUMHandleList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311296,"/size":192,"@id":"WowServerLoadCreateCursorIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119728,"/size":756,"@id":"GetKeyboardDllName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142256,"/size":16,"@id":"RealSetScrollInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160512,"/size":16,"@id":"ReplyMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143392,"/size":32,"@id":"SetRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476688,"/size":44,"@id":"UnlockUMHandleList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310848,"/size":192,"@id":"WowServerLoadCreateCursorIcon"}

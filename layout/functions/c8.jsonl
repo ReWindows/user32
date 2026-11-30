@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":77176,"/size":148,"@id":"CliReadRegistryValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488352,"/size":132,"@id":"DdeSetUserHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183680,"/size":320,"@id":"GetDlgItemInt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133344,"/size":108,"@id":"InsertMenuItemW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":387564,"/size":304,"@id":"MLMoveSelection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153748,"/size":156,"@id":"SetWindowsHookExAW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195296,"/size":1860,"@id":"SoftModalMessageBox"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216864,"/size":32,"@id":"__GSHandlerCheck"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508944,"/size":160,"@id":"fnCOPYGLOBALDATA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487808,"/size":132,"@id":"DdeSetUserHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184640,"/size":320,"@id":"GetDlgItemInt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134304,"/size":108,"@id":"InsertMenuItemW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387116,"/size":304,"@id":"MLMoveSelection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154708,"/size":156,"@id":"SetWindowsHookExAW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196256,"/size":1860,"@id":"SoftModalMessageBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217840,"/size":32,"@id":"__GSHandlerCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508400,"/size":160,"@id":"fnCOPYGLOBALDATA"}

@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":217952,"/size":45,"@id":"DispatchMessageWorker$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":494944,"/size":16,"@id":"GetKBCodePage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411536,"/size":124,"@id":"GetNextDlgHelpItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218928,"/size":45,"@id":"DispatchMessageWorker$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494368,"/size":16,"@id":"GetKBCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411088,"/size":124,"@id":"GetNextDlgHelpItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38672,"/size":800,"@id":"GetWindowTextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498540,"/size":74,"@id":"StringCopyWorkerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346280,"/size":368,"@id":"xxxGNM_FindNextMnem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497964,"/size":74,"@id":"StringCopyWorkerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345832,"/size":368,"@id":"xxxGNM_FindNextMnem"}

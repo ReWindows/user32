@@ -1,7 +1,7 @@
-{"/rva":443436,"/size":156,"/vaddr":6442894380,"@id":"CItemInWindowVarOwnerDraw"}
-{"/rva":148704,"/size":16,"/vaddr":6442599648,"@id":"DrainThreadCoreMessagingCompletions"}
-{"/rva":187840,"/size":32,"/vaddr":6442638784,"@id":"DrawMenuBar"}
-{"/rva":147488,"/size":48,"/vaddr":6442598432,"@id":"GetClassNameW"}
+{"/rva":442892,"/size":156,"/vaddr":6442893836,"@id":"CItemInWindowVarOwnerDraw"}
+{"/rva":149664,"/size":16,"/vaddr":6442600608,"@id":"DrainThreadCoreMessagingCompletions"}
+{"/rva":188800,"/size":32,"/vaddr":6442639744,"@id":"DrawMenuBar"}
+{"/rva":148448,"/size":48,"/vaddr":6442599392,"@id":"GetClassNameW"}
 {"/rva":533656,"/size":0,"/vaddr":6442984600,"@id":"__imp_RtlRetrieveNtUserPfn"}
 {"/rva":530464,"/size":0,"/vaddr":6442981408,"@id":"gapfnScSendMessage"}
 {"/rva":661688,"/size":0,"/vaddr":6443112632,"@id":"pUserHeap"}

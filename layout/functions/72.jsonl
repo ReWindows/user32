@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":497136,"/size":32,"@id":"#ordinal2562"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211504,"/size":16,"@id":"CheckProcessSession"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128720,"/size":132,"@id":"GetMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496560,"/size":32,"@id":"#ordinal2562"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212480,"/size":16,"@id":"CheckProcessSession"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129664,"/size":132,"@id":"GetMessageA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33072,"/size":656,"@id":"GetMonitorInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173104,"/size":16,"@id":"MITCoreMsgKOpenConnectionTo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497984,"/size":32,"@id":"SetDoubleClickTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174064,"/size":16,"@id":"MITCoreMsgKOpenConnectionTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497408,"/size":32,"@id":"SetDoubleClickTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11424,"/size":32,"@id":"SetWindowLongPtrA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443372,"/size":64,"@id":"xxxLBoxDoDeleteItems"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442828,"/size":64,"@id":"xxxLBoxDoDeleteItems"}
