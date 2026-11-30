@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":322592,"/size":392,"@id":"?ForwardGestureMessage@@YAHPEAUHWND__@@I_K_JH1KHPEA_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322608,"/size":392,"@id":"?ForwardGestureMessage@@YAHPEAUHWND__@@I_K_JH1KHPEA_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24832,"/size":3695,"@id":"?InternalCreateDialog@@YAPEAUHWND__@@PEAXPEAUDLGTEMPLATE@@KPEAU1@P6A_J2I_K_J@Z4I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76748,"/size":32,"@id":"?IsInsideUserApiHook@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364008,"/size":84,"@id":"?IsValidGlobalHandle@@YAHPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326608,"/size":28,"@id":"?MenuWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132976,"/size":41,"@id":"?RealMsgWaitForMultipleObjectsEx@@YAKKPEBQEAXKKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426800,"/size":284,"@id":"?SLPaint@@YAXPEAUtagED@@PEAUHDC__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470448,"/size":128,"@id":"?xxxLBoxCaretBlinker@@YAXPEAUHWND__@@I_KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365272,"/size":84,"@id":"?IsValidGlobalHandle@@YAHPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326624,"/size":28,"@id":"?MenuWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133040,"/size":41,"@id":"?RealMsgWaitForMultipleObjectsEx@@YAKKPEBQEAXKKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428064,"/size":284,"@id":"?SLPaint@@YAXPEAUtagED@@PEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463552,"/size":128,"@id":"?xxxLBoxCaretBlinker@@YAXPEAUHWND__@@I_KK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":72448,"/size":112,"@id":"GetAppCompatFlags2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213920,"/size":16,"@id":"InitializePointerDeviceInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213968,"/size":16,"@id":"InitializePointerDeviceInjection"}

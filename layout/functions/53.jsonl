@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":182796,"/size":100,"@id":"?InitializeCsrUserPfn@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456776,"/size":104,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156288,"/size":244,"@id":"DrawIconEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212672,"/size":16,"@id":"GetCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328256,"/size":80,"@id":"GetPointerFrameInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558672,"/size":32,"@id":"RegisterFrostWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558896,"/size":32,"@id":"SetDeskWallpaper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182860,"/size":100,"@id":"?InitializeCsrUserPfn@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452128,"/size":104,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156352,"/size":244,"@id":"DrawIconEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212720,"/size":16,"@id":"GetCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328272,"/size":80,"@id":"GetPointerFrameInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551776,"/size":32,"@id":"RegisterFrostWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552000,"/size":32,"@id":"SetDeskWallpaper"}
