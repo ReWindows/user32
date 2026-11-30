@@ -1,15 +1,15 @@
 {"/rva":640180,"/size":0,"/vaddr":6443091124,"@id":"??_C@_13HOIJIPNN@?$AA?5@"}
 {"/rva":70900,"/size":1156,"/vaddr":6442521844,"@id":"?CopyIcoCur@@YAPEAUHICON__@@PEAU1@HHHIH@Z"}
-{"/rva":429500,"/size":44,"/vaddr":6442880444,"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z"}
+{"/rva":429308,"/size":44,"/vaddr":6442880252,"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z"}
 {"/rva":54476,"/size":0,"/vaddr":6442505420,"@id":"?RtlLoadObjectFromDIBFile@@YAPEAXPEBGPEAGKKI@Z"}
-{"/rva":516516,"/size":124,"/vaddr":6442967460,"@id":"?_ValidatePointerTargetingInput@@YAHPEBUtagTOUCH_HIT_TESTING_INPUT@@@Z"}
-{"/rva":752304,"/size":0,"/vaddr":6443203248,"@id":"?s_processLocalData@?1??WilInitialize_Result@wil@@YAXW4WilInitializeCommand@2@@Z@4PAEA"}
+{"/rva":516324,"/size":124,"/vaddr":6442967268,"@id":"?_ValidatePointerTargetingInput@@YAHPEBUtagTOUCH_HIT_TESTING_INPUT@@@Z"}
+{"/rva":752288,"/size":0,"/vaddr":6443203232,"@id":"?s_processLocalData@?1??WilInitialize_Result@wil@@YAXW4WilInitializeCommand@2@@Z@4PAEA"}
 {"/rva":747700,"/size":0,"/vaddr":6443198644,"@id":"?szSLASHSTARDOTSTAR@@3PAGA"}
-{"/rva":134744,"/size":0,"/vaddr":6442585688,"@id":"?xxxLBSetFont@@YAXPEAUtagLBIV@@PEAXH@Z"}
-{"/rva":158960,"/size":80,"/vaddr":6442609904,"@id":"GetKeyboardLayout"}
+{"/rva":134728,"/size":0,"/vaddr":6442585672,"@id":"?xxxLBSetFont@@YAXPEAUtagLBIV@@PEAXH@Z"}
+{"/rva":158944,"/size":80,"/vaddr":6442609888,"@id":"GetKeyboardLayout"}
 {"/rva":85344,"/size":248,"/vaddr":6442536288,"@id":"GetMenuItemInfoW"}
-{"/rva":188400,"/size":16,"/vaddr":6442639344,"@id":"NtUserHandleDelegatedInput"}
-{"/rva":337744,"/size":128,"/vaddr":6442788688,"@id":"PackDDElParam"}
+{"/rva":188384,"/size":16,"/vaddr":6442639328,"@id":"NtUserHandleDelegatedInput"}
+{"/rva":337552,"/size":128,"/vaddr":6442788496,"@id":"PackDDElParam"}
 {"/rva":606904,"/size":0,"/vaddr":6443057848,"@id":"__imp_ConvertDefaultLocale"}
 {"/rva":613464,"/size":0,"/vaddr":6443064408,"@id":"__imp_NtUserGetCurrentInputMessageSource"}
 {"/rva":612600,"/size":0,"/vaddr":6443063544,"@id":"__imp_NtUserLogicalToPhysicalPoint"}
@@ -17,6 +17,6 @@
 {"/rva":609456,"/size":0,"/vaddr":6443060400,"@id":"__imp_NtUserVkKeyScanEx"}
 {"/rva":606488,"/size":0,"/vaddr":6443057432,"@id":"__imp_ReadFile"}
 {"/rva":606080,"/size":0,"/vaddr":6443057024,"@id":"__imp_SetStretchBltMode"}
-{"/procedure_size":21,"/rva":196231,"/size":21,"/vaddr":6442647175,"@id":"`ConvertDIBIcon'::`1'::filt$0"}
-{"/rva":179392,"/size":16,"/vaddr":6442630336,"@id":"dummyImmGetContext"}
+{"/procedure_size":21,"/rva":196055,"/size":21,"/vaddr":6442646999,"@id":"`ConvertDIBIcon'::`1'::filt$0"}
+{"/rva":179376,"/size":16,"/vaddr":6442630320,"@id":"dummyImmGetContext"}
 {"/procedure_size":78,"/rva":51076,"/size":78,"/vaddr":6442502020,"@id":"wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>::~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>"}

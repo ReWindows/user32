@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":328644,"/size":52,"@id":"??0CAutoGdiCallerTelemetry@@QEAA@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":494308,"/size":192,"@id":"?ConvertMemHandle@@YAPEAXPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483548,"/size":404,"@id":"?LogMessageBox@@YAHPEAU_ERROR_ELEMENT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324816,"/size":288,"@id":"DdeConnect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188352,"/size":16,"@id":"GetWindowProcessHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189024,"/size":16,"@id":"MapPointsByVisualIdentifier"}
-{"/cfg_edges":[],"/instructions":[],"/rva":584416,"/size":560,"@id":"SetDisplayConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158640,"/size":48,"@id":"SetTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328452,"/size":52,"@id":"??0CAutoGdiCallerTelemetry@@QEAA@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494116,"/size":192,"@id":"?ConvertMemHandle@@YAPEAXPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483356,"/size":404,"@id":"?LogMessageBox@@YAHPEAU_ERROR_ELEMENT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324624,"/size":288,"@id":"DdeConnect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188336,"/size":16,"@id":"GetWindowProcessHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189008,"/size":16,"@id":"MapPointsByVisualIdentifier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584224,"/size":560,"@id":"SetDisplayConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158624,"/size":48,"@id":"SetTimer"}

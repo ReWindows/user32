@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":58512,"/size":344,"@id":"?CreateIMEUI@@YAPEAUHWND__@@PEAUtagIMEUI@@PEAUHKL__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70724,"/size":169,"@id":"?InternalCopyImage@@YAPEAXPEAXIHHI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132048,"/size":96,"@id":"?StaticWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132032,"/size":96,"@id":"?StaticWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77056,"/size":104,"@id":"?WowGetModuleFileName@@YAHPEAUHINSTANCE__@@PEAGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138304,"/size":656,"@id":"CalcWakeMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474736,"/size":48,"@id":"DefFrameProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453984,"/size":256,"@id":"DlgDirListA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165056,"/size":112,"@id":"__fnINOUTLPRECT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138288,"/size":656,"@id":"CalcWakeMask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474544,"/size":48,"@id":"DefFrameProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453792,"/size":256,"@id":"DlgDirListA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165040,"/size":112,"@id":"__fnINOUTLPRECT"}

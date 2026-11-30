@@ -1,11 +1,11 @@
-{"/rva":176480,"/size":0,"/vaddr":6442627424,"@id":"#ordinal2565"}
+{"/rva":176464,"/size":0,"/vaddr":6442627408,"@id":"#ordinal2565"}
 {"/rva":69432,"/size":40,"/vaddr":6442520376,"@id":"?GetCursorBitCount@@YAGU_FILEINFO@@IPEAE@Z"}
-{"/rva":451428,"/size":172,"/vaddr":6442902372,"@id":"?LB_CreateLBLine@@YAXPEAU_WIN32_FIND_DATAW@@PEAG@Z"}
+{"/rva":451236,"/size":172,"/vaddr":6442902180,"@id":"?LB_CreateLBLine@@YAXPEAU_WIN32_FIND_DATAW@@PEAG@Z"}
 {"/rva":19876,"/size":0,"/vaddr":6442470820,"@id":"?LoadICSLibrary@@YAPEAUHINSTANCE__@@XZ"}
-{"/rva":398196,"/size":420,"/vaddr":6442849140,"@id":"?SLIchToLeftXPos@@YAHPEAUtagED@@PEAUHDC__@@K@Z"}
-{"/rva":752864,"/size":0,"/vaddr":6443203808,"@id":"?lastThread@?1??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4IC"}
-{"/rva":502416,"/size":128,"/vaddr":6442953360,"@id":"EnterReaderModeHelper"}
-{"/rva":187344,"/size":0,"/vaddr":6442638288,"@id":"GetDesktopID"}
+{"/rva":398004,"/size":420,"/vaddr":6442848948,"@id":"?SLIchToLeftXPos@@YAHPEAUtagED@@PEAUHDC__@@K@Z"}
+{"/rva":752848,"/size":0,"/vaddr":6443203792,"@id":"?lastThread@?1??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4IC"}
+{"/rva":502224,"/size":128,"/vaddr":6442953168,"@id":"EnterReaderModeHelper"}
+{"/rva":187328,"/size":0,"/vaddr":6442638272,"@id":"GetDesktopID"}
 {"/rva":13392,"/size":32,"/vaddr":6442464336,"@id":"VkKeyScanExW"}
 {"/rva":605352,"/size":0,"/vaddr":6443056296,"@id":"__imp_GetClipRgn"}
 {"/rva":606864,"/size":0,"/vaddr":6443057808,"@id":"__imp_GetModuleHandleA"}
@@ -13,5 +13,5 @@
 {"/rva":611096,"/size":0,"/vaddr":6443062040,"@id":"__imp_NtUserSetMenuFlagRtoL"}
 {"/rva":609144,"/size":0,"/vaddr":6443060088,"@id":"__imp_NtUserSetThreadDesktop"}
 {"/rva":609920,"/size":0,"/vaddr":6443060864,"@id":"__imp_NtUserShowStartGlass"}
-{"/rva":191978,"/size":139,"/vaddr":6442642922,"@id":"__imp_load_I_ScUnregisterDeviceNotification"}
-{"/rva":179504,"/size":16,"/vaddr":6442630448,"@id":"dummyImmLockIMC"}
+{"/rva":191962,"/size":139,"/vaddr":6442642906,"@id":"__imp_load_I_ScUnregisterDeviceNotification"}
+{"/rva":179488,"/size":16,"/vaddr":6442630432,"@id":"dummyImmLockIMC"}

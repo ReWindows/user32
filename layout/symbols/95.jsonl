@@ -1,19 +1,19 @@
-{"/rva":557200,"/size":0,"/vaddr":6443008144,"@id":"#ordinal2641"}
-{"/rva":186656,"/size":0,"/vaddr":6442637600,"@id":"#ordinal2651"}
-{"/procedure_size":98,"/rva":545584,"/size":98,"/vaddr":6442996528,"@id":"<lambda_d95372074aefd6889307dbcb5ec37323>::operator()<HashTable<void *>,unsigned short &>"}
-{"/rva":521104,"/size":864,"/vaddr":6442972048,"@id":"?AnimateBlend@@YAHPEAUtagWND@@PEAUHDC__@@1KHH@Z"}
-{"/rva":327184,"/size":56,"/vaddr":6442778128,"@id":"?ExitWindowsThread@@YAKPEAX@Z"}
-{"/rva":338240,"/size":128,"/vaddr":6442789184,"@id":"?GetCharsetEnumProc@@YAHPEAUtagLOGFONTW@@PEAUtagTEXTMETRICW@@K_J@Z"}
+{"/rva":557008,"/size":0,"/vaddr":6443007952,"@id":"#ordinal2641"}
+{"/rva":186640,"/size":0,"/vaddr":6442637584,"@id":"#ordinal2651"}
+{"/procedure_size":98,"/rva":545392,"/size":98,"/vaddr":6442996336,"@id":"<lambda_d95372074aefd6889307dbcb5ec37323>::operator()<HashTable<void *>,unsigned short &>"}
+{"/rva":520912,"/size":864,"/vaddr":6442971856,"@id":"?AnimateBlend@@YAHPEAUtagWND@@PEAUHDC__@@1KHH@Z"}
+{"/rva":326992,"/size":56,"/vaddr":6442777936,"@id":"?ExitWindowsThread@@YAKPEAX@Z"}
+{"/rva":338048,"/size":128,"/vaddr":6442788992,"@id":"?GetCharsetEnumProc@@YAHPEAUtagLOGFONTW@@PEAUtagTEXTMETRICW@@K_J@Z"}
 {"/rva":40960,"/size":0,"/vaddr":6442491904,"@id":"?RealGetSystemMetrics@@YAHH@Z"}
-{"/rva":401152,"/size":700,"/vaddr":6442852096,"@id":"?SLMouseToIch@@YAKPEAUtagED@@PEAUHDC__@@PEAUtagPOINT@@@Z"}
-{"/rva":295284,"/size":92,"/vaddr":6442746228,"@id":"?TransferGestureInfo@@YAPEAUHGESTUREINFO__@@PEAU1@_K@Z"}
-{"/rva":340896,"/size":64,"/vaddr":6442791840,"@id":"CheckDlgButton"}
-{"/procedure_size":21,"/rva":207097,"/size":21,"/vaddr":6442658041,"@id":"GetHimetricScaleFactorFromPixelLocation$filt$0"}
-{"/rva":188128,"/size":16,"/vaddr":6442639072,"@id":"NtUserGetThreadDesktop"}
-{"/rva":189456,"/size":16,"/vaddr":6442640400,"@id":"RIMGetSourceProcessId"}
-{"/rva":570976,"/size":224,"/vaddr":6443021920,"@id":"__fnINPAINTCLIPBRD"}
+{"/rva":400960,"/size":700,"/vaddr":6442851904,"@id":"?SLMouseToIch@@YAKPEAUtagED@@PEAUHDC__@@PEAUtagPOINT@@@Z"}
+{"/rva":295092,"/size":92,"/vaddr":6442746036,"@id":"?TransferGestureInfo@@YAPEAUHGESTUREINFO__@@PEAU1@_K@Z"}
+{"/rva":340704,"/size":64,"/vaddr":6442791648,"@id":"CheckDlgButton"}
+{"/procedure_size":21,"/rva":206921,"/size":21,"/vaddr":6442657865,"@id":"GetHimetricScaleFactorFromPixelLocation$filt$0"}
+{"/rva":188112,"/size":16,"/vaddr":6442639056,"@id":"NtUserGetThreadDesktop"}
+{"/rva":189440,"/size":16,"/vaddr":6442640384,"@id":"RIMGetSourceProcessId"}
+{"/rva":570784,"/size":224,"/vaddr":6443021728,"@id":"__fnINPAINTCLIPBRD"}
 {"/rva":612088,"/size":0,"/vaddr":6443063032,"@id":"__imp_NtUserSendInput"}
 {"/rva":611088,"/size":0,"/vaddr":6443062032,"@id":"__imp_NtUserSetMenu"}
 {"/rva":606032,"/size":0,"/vaddr":6443056976,"@id":"__imp_RestoreDC"}
-{"/procedure_size":21,"/rva":453748,"/size":21,"/vaddr":6442904692,"@id":"`xxxLbDir'::`1'::filt$0"}
+{"/procedure_size":21,"/rva":453556,"/size":21,"/vaddr":6442904500,"@id":"`xxxLbDir'::`1'::filt$0"}
 {"/rva":607912,"/size":0,"/vaddr":6443058856,"@id":"api-ms-win-security-base-l1-1-0_NULL_THUNK_DATA"}

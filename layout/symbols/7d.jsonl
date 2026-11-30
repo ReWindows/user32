@@ -1,9 +1,9 @@
-{"/rva":337316,"/size":316,"/vaddr":6442788260,"@id":"?_ClientFreeDDEHandle@@YAHPEAXK@Z"}
+{"/rva":337124,"/size":316,"/vaddr":6442788068,"@id":"?_ClientFreeDDEHandle@@YAHPEAXK@Z"}
 {"/rva":747684,"/size":0,"/vaddr":6443198628,"@id":"?g_systemCallFilterId@@3KA"}
-{"/rva":158448,"/size":32,"/vaddr":6442609392,"@id":"DrainThreadCoreMessagingCompletions"}
-{"/rva":557920,"/size":32,"/vaddr":6443008864,"@id":"DrawMenuBar"}
-{"/rva":672648,"/size":0,"/vaddr":6443123592,"@id":"Feature_Servicing_Restore_gphwndCache_for_EnumWindows__private_descriptor"}
-{"/rva":158256,"/size":64,"/vaddr":6442609200,"@id":"GetClassNameW"}
+{"/rva":158432,"/size":32,"/vaddr":6442609376,"@id":"DrainThreadCoreMessagingCompletions"}
+{"/rva":557728,"/size":32,"/vaddr":6443008672,"@id":"DrawMenuBar"}
+{"/rva":672632,"/size":0,"/vaddr":6443123576,"@id":"Feature_Servicing_Restore_gphwndCache_for_EnumWindows__private_descriptor"}
+{"/rva":158240,"/size":64,"/vaddr":6442609184,"@id":"GetClassNameW"}
 {"/rva":11184,"/size":60,"/vaddr":6442462128,"@id":"GetResizableBorderWidthForDpi"}
 {"/rva":607704,"/size":0,"/vaddr":6443058648,"@id":"__imp_AcquireSRWLockExclusive"}
 {"/rva":611216,"/size":0,"/vaddr":6443062160,"@id":"__imp_NtUserGetClassIcoCur"}

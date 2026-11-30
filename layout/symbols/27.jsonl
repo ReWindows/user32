@@ -1,12 +1,12 @@
 {"/rva":641632,"/size":0,"/vaddr":6443092576,"@id":"??_C@_0BH@KIKEILCJ@CrossProcessParentHWND@"}
-{"/rva":298416,"/size":28,"/vaddr":6442749360,"@id":"?DesktopWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":298224,"/size":28,"/vaddr":6442749168,"@id":"?DesktopWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/rva":750096,"/size":0,"/vaddr":6443201040,"@id":"?gcLoadMPH@@3JA"}
-{"/rva":173008,"/size":176,"/vaddr":6442623952,"@id":"CreateWindowInBandEx"}
-{"/procedure_size":84,"/rva":115416,"/size":84,"/vaddr":6442566360,"@id":"_EndDManipHook"}
+{"/rva":172992,"/size":176,"/vaddr":6442623936,"@id":"CreateWindowInBandEx"}
+{"/procedure_size":84,"/rva":115400,"/size":84,"/vaddr":6442566344,"@id":"_EndDManipHook"}
 {"/rva":607408,"/size":0,"/vaddr":6443058352,"@id":"__imp_CharUpperBuffW"}
 {"/rva":606104,"/size":0,"/vaddr":6443057048,"@id":"__imp_CreateCompatibleBitmap"}
 {"/rva":610712,"/size":0,"/vaddr":6443061656,"@id":"__imp_NtUserGetControlColor"}
 {"/rva":613360,"/size":0,"/vaddr":6443064304,"@id":"__imp_NtUserGetGuiResources"}
 {"/rva":607312,"/size":0,"/vaddr":6443058256,"@id":"__imp_RegCloseKey"}
 {"/rva":607096,"/size":0,"/vaddr":6443058040,"@id":"__imp_SetCurrentDirectoryW"}
-{"/procedure_size":471,"/rva":126740,"/size":471,"/vaddr":6442577684,"@id":"xxxSetLBScrollParms"}
+{"/procedure_size":471,"/rva":126724,"/size":471,"/vaddr":6442577668,"@id":"xxxSetLBScrollParms"}
