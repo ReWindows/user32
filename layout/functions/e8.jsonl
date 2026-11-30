@@ -1,13 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":683024,"/size":416,"@id":"?ClRespAdviseAck@@YAHPEAUtagXACT_INFO@@I_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579736,"/size":164,"@id":"?GetMenuInfo@Menus@@YA_NPEAUHMENU__@@PEAUtagMENUINFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":639388,"/size":304,"@id":"?MDIRemoveSysMenu@Menus@@YA_NPEAUHMENU__@@PEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166224,"/size":448,"@id":"?ValidateConnectParameters@@YAHPEAXPEAPEAUtagCL_INSTANCE_INFO@@PEAPEAUHSZ__@@PEAU2@PEAGPEAPEAUtagCONVCONTEXT@@PEAPEAUHWND__@@PEAUHCONVLIST__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416752,"/size":336,"@id":"?xxxCBHideListBoxWindow@@YAHPEAUtagCBox@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497632,"/size":96,"@id":"DdeGetLastError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467936,"/size":16,"@id":"EndDeferWindowPosEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":724475,"/size":21,"@id":"GetClassLongPtrA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63632,"/size":176,"@id":"GetCurrentThreadDesktopHwnd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":389040,"/size":104,"@id":"LoadIconA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377056,"/size":192,"@id":"MapDialogRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611628,"/size":24,"@id":"Menus::GetSelectedOrFirstValid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606548,"/size":436,"@id":"Menus::UAHDrawMenuItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47248,"/size":96,"@id":"LoadIconA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41408,"/size":96,"@id":"MapDialogRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14648,"/size":18,"@id":"__imp_load_CallMsgFilterA"}

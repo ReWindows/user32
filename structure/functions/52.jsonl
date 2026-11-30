@@ -1,10 +1,4 @@
-{"@id":"?ExpandRectByNonClientSize@@YAXPEBUtagWND@@IPEAUtagRECT@@@Z","symbol_ids":["?ExpandRectByNonClientSize@@YAXPEBUtagWND@@IPEAUtagRECT@@@Z"]}
-{"@id":"?SetLastDDEMLError@@YAXPEAUtagCL_INSTANCE_INFO@@K@Z","symbol_ids":["?SetLastDDEMLError@@YAXPEAUtagCL_INSTANCE_INFO@@K@Z"]}
-{"@id":"?ShiftMenuIDs@@YAXPEAUtagWND@@0@Z","symbol_ids":["?ShiftMenuIDs@@YAXPEAUtagWND@@0@Z"]}
-{"@id":"?StringDuplicateW@@YAPEAGPEBG@Z","symbol_ids":["?StringDuplicateW@@YAPEAGPEBG@Z"]}
-{"@id":"?WndProcWorker@Control@Scrollbar@@YA_JPEAUtagWND@@I_K_JH@Z","symbol_ids":["?WndProcWorker@Control@Scrollbar@@YA_JPEAUtagWND@@I_K_JH@Z"]}
-{"@id":"GetNextDlgTabItem","symbol_ids":["GetNextDlgTabItem"]}
-{"@id":"MapWindowPoints","symbol_ids":["MapWindowPoints"]}
-{"@id":"Menus::SetMenuCaptureState","symbol_ids":["Menus::SetMenuCaptureState"]}
-{"@id":"NtRIMSetTestModeStatus","symbol_ids":["NtRIMSetTestModeStatus","RIMSetTestModeStatus"]}
-{"@id":"__fnSENTDDEMSG","symbol_ids":["__fnSENTDDEMSG"]}
+{"@id":"GetNextDlgTabItem","symbol_ids":["GetNextDlgTabItem","GetNextDlgTabItem_Forwarder"]}
+{"@id":"MapWindowPoints","symbol_ids":["MapWindowPoints","MapWindowPoints_Forwarder"]}
+{"@id":"__imp_load_GetWindowTextA","symbol_ids":["__imp_load_GetWindowTextA"]}
+{"@id":"__imp_load_MonitorFromWindow","symbol_ids":["__imp_load_MonitorFromWindow"]}

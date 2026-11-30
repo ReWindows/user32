@@ -1,17 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":710224,"/size":96,"@id":"#ordinal2570"}
-{"/cfg_edges":[],"/instructions":[],"/rva":696820,"/size":88,"@id":"??EHashTableIter@?$HashTable@_N@@QEAAAEAU01@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":717408,"/size":544,"@id":"?AddNextContiguousRectangle@@YAPEAPEAUtagRECT@@PEAPEAU1@0I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":578368,"/size":36,"@id":"?GetThreadMenuState@Menus@@YAPEAUtagUMENUSTATE@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399036,"/size":372,"@id":"?ISelFromPt@@YAHPEAUtagLBIV@@UtagPOINT@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203072,"/size":512,"@id":"?_GetClassData@@YA_KPEAUtagCLS@@PEAUtagWND@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":695328,"/size":16,"@id":"?dummyCtfImmTIMActivate@@YAJPEAUHKL__@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316928,"/size":240,"@id":"?fnPOWERBROADCAST@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47400,"/size":80,"@id":"?xxxCheckRedraw@@YAXPEAUtagLBIV@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501808,"/size":132,"@id":"CallWin32uFunction<int __cdecl(unsigned short),&`NtUserEnsureDpiServerInfoForDpi'::`2'::exportName,unsigned short>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467056,"/size":16,"@id":"CheckProcessForClipboardAccess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":707568,"/size":64,"@id":"CreateDesktopA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497728,"/size":160,"@id":"DdeImpersonateClient"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709440,"/size":96,"@id":"GrayStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198432,"/size":416,"@id":"IsIconic"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471056,"/size":16,"@id":"NtUserSetCoreWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654292,"/size":133,"@id":"StringVPrintfWorkerW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68256,"/size":80,"@id":"CheckProcessForClipboardAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63872,"/size":176,"@id":"GrayStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86160,"/size":80,"@id":"IsIconic"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26962,"/size":18,"@id":"__imp_load_GetActiveWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27533,"/size":18,"@id":"__imp_load_GetFocus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24094,"/size":18,"@id":"__imp_load_QueryDisplayConfig"}

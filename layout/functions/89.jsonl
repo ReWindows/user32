@@ -1,15 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":483744,"/size":32,"@id":"#ordinal2549"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418352,"/size":32,"@id":"#ordinal2600"}
-{"/cfg_edges":[],"/instructions":[],"/rva":696692,"/size":97,"@id":"<lambda_c3a9ea51112eca2c73c2575dd52bea0e>::operator()<HashTable<void *>,unsigned __int64 &>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529116,"/size":20,"@id":"??$?0PEAXUprocess_heap_deleter@wil@@@?$__compressed_pair@PEAXUprocess_heap_deleter@wil@@@wistd@@QEAA@$$QEAPEAX$$QEAUprocess_heap_deleter@wil@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126952,"/size":336,"@id":"?GetSizeDialogTemplate@@YAKPEAUHINSTANCE__@@PEBUDLGTEMPLATE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":568444,"/size":88,"@id":"?LBGetVariableHeightItemHeight@@YAHPEAUtagLBIV@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":706620,"/size":144,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_KeyboardSettings_60490815@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453808,"/size":292,"@id":"?SLPasteText@@YAKPEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500820,"/size":236,"@id":"?SendMessageFontToDescendants@@YAXPEAUtagWND@@PEAUHFONT__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577032,"/size":136,"@id":"?SetMenuItemBitmapsOld@@YAHPEAUHMENU__@@IIPEAUHBITMAP__@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218688,"/size":172,"@id":"?xxxRemoveDefaultButton@@YAXPEAUtagWND@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337840,"/size":88,"@id":"CreateMenuFromResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":567648,"/size":192,"@id":"DlgDirSelectExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320624,"/size":112,"@id":"GetProcessDpiAwarenessInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337648,"/size":124,"@id":"__fnINLPDRAWITEMSTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69296,"/size":80,"@id":"#ordinal2600"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39904,"/size":128,"@id":"DlgDirSelectExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98064,"/size":96,"@id":"GetProcessDpiAwarenessInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27088,"/size":18,"@id":"__imp_load_ArrangeIconicWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30541,"/size":18,"@id":"__imp_load_CreateDesktopW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27268,"/size":18,"@id":"__imp_load_EnumChildWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28636,"/size":18,"@id":"__imp_load_GetWindowLongPtrA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26926,"/size":18,"@id":"__imp_load_IsWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26530,"/size":18,"@id":"__imp_load_SetWindowPlacement"}
