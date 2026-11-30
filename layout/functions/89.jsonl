@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":190688,"/size":16,"@id":"#ordinal2549"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190592,"/size":16,"@id":"#ordinal2549"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16464,"/size":32,"@id":"#ordinal2600"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545624,"/size":97,"@id":"<lambda_c3a9ea51112eca2c73c2575dd52bea0e>::operator()<HashTable<void *>,unsigned __int64 &>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126108,"/size":256,"@id":"?GetSizeDialogTemplate@@YAKPEAUHINSTANCE__@@PEBUDLGTEMPLATE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455552,"/size":88,"@id":"?LBGetVariableHeightItemHeight@@YAHPEAUtagLBIV@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":402132,"/size":292,"@id":"?SLPasteText@@YAKPEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340472,"/size":232,"@id":"?SendMessageFontToDescendants@@YAXPEAUtagWND@@PEAUHFONT__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124128,"/size":162,"@id":"?xxxRemoveDefaultButton@@YAXPEAUtagWND@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154656,"/size":88,"@id":"CreateMenuFromResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454144,"/size":192,"@id":"DlgDirSelectExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168544,"/size":96,"@id":"GetProcessDpiAwarenessInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210928,"/size":144,"@id":"__fnINLPDRAWITEMSTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542328,"/size":97,"@id":"<lambda_c3a9ea51112eca2c73c2575dd52bea0e>::operator()<HashTable<void *>,unsigned __int64 &>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126012,"/size":256,"@id":"?GetSizeDialogTemplate@@YAKPEAUHINSTANCE__@@PEBUDLGTEMPLATE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452288,"/size":88,"@id":"?LBGetVariableHeightItemHeight@@YAHPEAUtagLBIV@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399508,"/size":292,"@id":"?SLPasteText@@YAKPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337848,"/size":232,"@id":"?SendMessageFontToDescendants@@YAXPEAUtagWND@@PEAUHFONT__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124032,"/size":162,"@id":"?xxxRemoveDefaultButton@@YAXPEAUtagWND@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154560,"/size":88,"@id":"CreateMenuFromResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450880,"/size":192,"@id":"DlgDirSelectExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168448,"/size":96,"@id":"GetProcessDpiAwarenessInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209776,"/size":144,"@id":"__fnINLPDRAWITEMSTRUCT"}

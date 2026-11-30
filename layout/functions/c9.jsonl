@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":188896,"/size":16,"@id":"#ordinal2538"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188800,"/size":16,"@id":"#ordinal2538"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26628,"/size":326,"@id":"?CliImmInitializeHotKeys@@YAXKPEAUHKL__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160120,"/size":200,"@id":"?InternalFindWindowExW@@YAPEAUHWND__@@PEAU1@0PEBG1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428144,"/size":220,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197787,"/size":28,"@id":"DefWindowProcA$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538496,"/size":32,"@id":"EnumDisplaySettingsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197392,"/size":21,"@id":"IsIconic$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562848,"/size":128,"@id":"SetUserObjectInformationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542000,"/size":32,"@id":"WINNLSGetEnableStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160024,"/size":200,"@id":"?InternalFindWindowExW@@YAPEAUHWND__@@PEAU1@0PEBG1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425200,"/size":220,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196635,"/size":28,"@id":"DefWindowProcA$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535200,"/size":32,"@id":"EnumDisplaySettingsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196240,"/size":21,"@id":"IsIconic$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559552,"/size":128,"@id":"SetUserObjectInformationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538704,"/size":32,"@id":"WINNLSGetEnableStatus"}
