@@ -1,11 +1,3 @@
-{"@id":"?ButtonWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z","symbol_ids":["?ButtonWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z","ButtonWndProcWorker"]}
-{"@id":"?DefMDIChildProcWorker@@YA_JPEAUHWND__@@I_K_JH@Z","symbol_ids":["?DefMDIChildProcWorker@@YA_JPEAUHWND__@@I_K_JH@Z","DefMDIChildProcWorker"]}
-{"@id":"?xxxLBResetContent@@YAHPEAUtagLBIV@@@Z","symbol_ids":["?xxxLBResetContent@@YAHPEAUtagLBIV@@@Z"]}
-{"@id":"AddClipboardFormatListener","symbol_ids":["AddClipboardFormatListener","AddClipboardFormatListenerStub"]}
-{"@id":"DdeGetData$filt$0","symbol_ids":["DdeGetData$filt$0"]}
-{"@id":"GetScrollInfo","symbol_ids":["GetScrollInfo"]}
-{"@id":"NtRIMOnTimerNotification","symbol_ids":["NtRIMOnTimerNotification","RIMOnTimerNotification"]}
-{"@id":"NtUserRegisterBSDRWindow","symbol_ids":["NtUserRegisterBSDRWindow","RegisterBSDRWindow"]}
-{"@id":"PSMGetTextExtent","symbol_ids":["PSMGetTextExtent"]}
-{"@id":"RegisterUserApiHook","symbol_ids":["RegisterUserApiHook"]}
-{"@id":"__fnINLPDELETEITEMSTRUCT","symbol_ids":["__fnINLPDELETEITEMSTRUCT"]}
+{"@id":"AddClipboardFormatListener","symbol_ids":["AddClipboardFormatListener","AddClipboardFormatListener_Forwarder"]}
+{"@id":"GetScrollInfo","symbol_ids":["GetScrollInfo","GetScrollInfo_Forwarder"]}
+{"@id":"__imp_load_LoadMenuW","symbol_ids":["__imp_load_LoadMenuW"]}
