@@ -1,10 +1,4 @@
-{"@id":"#ordinal2518","symbol_ids":["#ordinal2518","RegisterNaturalInputHandler"]}
-{"@id":"#ordinal2537","symbol_ids":["#ordinal2537","NtUserSendEventMessage"]}
-{"@id":"?AddObserver@ClientWindowInfoClass@@SA_NAEBUClientWindowInfoObserver@1@@Z","symbol_ids":["?AddObserver@ClientWindowInfoClass@@SA_NAEBUClientWindowInfoObserver@1@@Z"]}
-{"@id":"?InternalDdeCreateStringHandle@@YAPEAUHSZ__@@KPEAXH@Z","symbol_ids":["?InternalDdeCreateStringHandle@@YAPEAUHSZ__@@KPEAXH@Z","InternalDdeCreateStringHandle"]}
-{"@id":"?IsMsgOverride@@YAHIPEAUtagMSGMASK@@@Z","symbol_ids":["?IsMsgOverride@@YAHIPEAUtagMSGMASK@@@Z"]}
-{"@id":"?RepositionRect@@YAXPEAUtagMONITOR@@PEAUtagRECT@@KK@Z","symbol_ids":["?RepositionRect@@YAXPEAUtagMONITOR@@PEAUtagRECT@@KK@Z","RepositionRect"]}
-{"@id":"?xxxLBCreate@@YAJPEAUtagLBIV@@PEAUtagWND@@PEAUtagCREATESTRUCTW@@@Z","symbol_ids":["?xxxLBCreate@@YAJPEAUtagLBIV@@PEAUtagWND@@PEAUtagCREATESTRUCTW@@@Z","xxxLBCreate"]}
-{"@id":"?xxxLBoxDeleteItem@@YAXPEAUtagLBIV@@H@Z","symbol_ids":["?xxxLBoxDeleteItem@@YAXPEAUtagLBIV@@H@Z"]}
-{"@id":"SetSysColors","symbol_ids":["SetSysColors"]}
-{"@id":"__ClientCopyDDEIn2","symbol_ids":["__ClientCopyDDEIn2"]}
+{"@id":"#ordinal2518","symbol_ids":["#ordinal2518","RegisterNaturalInputHandler_Forwarder"]}
+{"@id":"#ordinal2537","symbol_ids":["#ordinal2537","SendEventMessage_Forwarder"]}
+{"@id":"IsAttachThreadInputPresent","symbol_ids":["IsAttachThreadInputPresent","IsCloseClipboardPresent","IsCloseGestureInfoHandlePresent","IsDrawTextExWPresent","IsEmptyClipboardPresent","IsEnableScrollBarPresent","IsGetClipboardDataPresent","IsGetClipboardOwnerPresent","IsGetGestureConfigPresent","IsGetGestureInfoPresent","IsGetScrollBarInfoPresent","IsGetScrollInfoPresent","IsGetScrollPosPresent","IsGetTouchInputInfoPresent","IsIsClipboardFormatAvailablePresent","IsIsTouchWindowPresent","IsOpenClipboardPresent","IsRegisterClipboardFormatAPresent","IsScrollWindowExPresent","IsSetClipboardDataPresent","IsSetScrollInfoPresent","IsSetScrollPosPresent","IsSetScrollRangePresent","IsShowScrollBarPresent"]}
+{"@id":"SetSysColors","symbol_ids":["SetSysColors","SetSysColors_Forwarder"]}

@@ -1,10 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":100256,"/size":176,"@id":"#ordinal2707"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442752,"/size":456,"@id":"?DlgDirSelectHelper@@YAHPEAGHPEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503644,"/size":796,"@id":"?ImeControlHandler@@YA_JPEAUtagIMEUI@@I_K_JH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464588,"/size":896,"@id":"?MessageBoxWorker@@YAHPEAU_MSGBOXDATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496476,"/size":40,"@id":"?UnlinkTransaction@@YAXPEAUtagXACT_INFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311904,"/size":32,"@id":"EnumPropsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43136,"/size":64,"@id":"GetMonitorRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206736,"/size":16,"@id":"GetProcessUIContextInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208208,"/size":16,"@id":"NtRIMGetDeviceProperties"}
-{"/cfg_edges":[],"/instructions":[],"/rva":531680,"/size":80,"@id":"SendDlgItemMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77888,"/size":240,"@id":"#ordinal2707"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11456,"/size":272,"@id":"SendDlgItemMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158798,"/size":18,"@id":"__imp_load_BeginPaint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174396,"/size":18,"@id":"__imp_load_FindWindowExW"}
