@@ -1,4 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":13328,"/size":304,"@id":"SetWindowPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83584,"/size":240,"@id":"ShutdownBlockReasonDestroy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118686,"/size":12,"@id":"__imp_load_GetClientRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119178,"/size":12,"@id":"__imp_load_WindowFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149808,"/size":192,"@id":"?InternalFindWindowExW@@YAPEAUHWND__@@PEAU1@0PEBG1K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34212,"/size":222,"@id":"?PaintRect@@YAHPEAUHWND__@@0PEAUHDC__@@PEAUHBRUSH__@@PEAUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75984,"/size":1038,"@id":"?StaticWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195520,"/size":16,"@id":"NtUserPrintWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499216,"/size":96,"@id":"ScrollWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515104,"/size":112,"@id":"SetMenuItemInfoA"}

@@ -1,2 +1,6 @@
-{"@id":"RegisterTouchHitTestingWindow","symbol_ids":["RegisterTouchHitTestingWindow","RegisterTouchHitTestingWindow_Forwarder"]}
-{"@id":"__imp_load_InjectDeviceInput","symbol_ids":["__imp_load_InjectDeviceInput"]}
+{"@id":"?ECInOutReconversionMode@@YAXPEAUtagED@@H@Z","symbol_ids":["?ECInOutReconversionMode@@YAXPEAUtagED@@H@Z"]}
+{"@id":"?MDIActivateDlgProcWorker@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?MDIActivateDlgProcWorker@@YA_JPEAUHWND__@@I_K_J@Z"]}
+{"@id":"?ShutdownConversation@@YAXPEAUtagCONV_INFO@@H@Z","symbol_ids":["?ShutdownConversation@@YAXPEAUtagCONV_INFO@@H@Z"]}
+{"@id":"?xxxLBSize@@YAXPEAUtagLBIV@@HH@Z","symbol_ids":["?xxxLBSize@@YAXPEAUtagLBIV@@HH@Z"]}
+{"@id":"DeviceNotificationCallback","symbol_ids":["DeviceNotificationCallback"]}
+{"@id":"GetPrimaryMonitorRect","symbol_ids":["GetPrimaryMonitorRect"]}

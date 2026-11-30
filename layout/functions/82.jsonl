@@ -1,5 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":99440,"/size":240,"@id":"GetClipCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47232,"/size":256,"@id":"RedrawWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48496,"/size":240,"@id":"SetPhysicalCursorPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123529,"/size":12,"@id":"__imp_load_DestroyIcon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130783,"/size":133,"@id":"__imp_load_ShowCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193344,"/size":16,"@id":"#ordinal2606"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113532,"/size":272,"@id":"?InitializeNtdllUserPfn@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55788,"/size":902,"@id":"?LoadBmp@@YAPEAUHBITMAP__@@PEAUHINSTANCE__@@PEBGHHI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417580,"/size":80,"@id":"?xxxLBInvalidateRect@@YAHPEAUtagLBIV@@PEAUtagRECT@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204015,"/size":21,"@id":"CreateIconFromResourceEx$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193632,"/size":16,"@id":"GetClipCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205648,"/size":21,"@id":"GetTopWindow$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194624,"/size":16,"@id":"GetWindowFeedbackSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203706,"/size":21,"@id":"RtlGetExpWinVer$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137520,"/size":96,"@id":"__fnINOUTLPSIZE"}

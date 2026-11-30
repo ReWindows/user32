@@ -1,2 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":127372,"/size":12,"@id":"__imp_load_GetTouchInputInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127396,"/size":12,"@id":"__imp_load_ShowScrollBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8256,"/size":48,"@id":"#ordinal2526"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137888,"/size":304,"@id":"#ordinal2574"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25792,"/size":128,"@id":"#ordinal2635"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337268,"/size":208,"@id":"?ECEnableDisableIME@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497760,"/size":32,"@id":"GetDpiFromDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166512,"/size":16,"@id":"MITRegisterManipulationThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197216,"/size":16,"@id":"NtUserWindowFromDC"}

@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":56704,"/size":240,"@id":"GetKeyNameTextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132296,"/size":78,"@id":"IsInitializeInputDeviceInjectionPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54160,"/size":288,"@id":"ToAsciiEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127276,"/size":12,"@id":"__imp_load_MessageBeep"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132675,"/size":12,"@id":"__imp_load_RIMRegisterForInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196592,"/size":16,"@id":"#ordinal2622"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531484,"/size":496,"@id":"?_TTUpdateRankWithSegment@@YAXJJJJPEAUtagPOINT@@PEAGUtagRECT@@PEBUtagTOUCHTARGETINGCONTACT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173164,"/size":365,"@id":"?xxxSetFrameTitle@@YAXPEAUtagWND@@0PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507456,"/size":16,"@id":"GetKeyNameTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165888,"/size":32,"@id":"GetProcessDefaultLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500112,"/size":240,"@id":"ToAsciiEx"}
