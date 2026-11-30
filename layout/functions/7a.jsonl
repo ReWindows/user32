@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":484400,"/size":16,"@id":"#ordinal2540"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191264,"/size":144,"@id":"?ButtonWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205280,"/size":16,"@id":"?Pel8Checked@@YAEPEAEI0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385496,"/size":992,"@id":"?SLDrawLine@@YAXPEAUtagED@@PEAUHDC__@@HHKHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385344,"/size":992,"@id":"?SLDrawLine@@YAXPEAUtagED@@PEAUHDC__@@HHKHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497088,"/size":48,"@id":"CascadeChildWindows"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89472,"/size":80,"@id":"GetClassInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126176,"/size":352,"@id":"IsWindowVisible"}

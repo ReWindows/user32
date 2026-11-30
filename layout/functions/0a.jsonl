@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":165904,"/size":448,"@id":"InitDManipHook"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211904,"/size":28,"@id":"SetScrollInfo$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454800,"/size":184,"@id":"StringExHandleOtherFlagsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504112,"/size":144,"@id":"__fnINLPKDRAWSWITCHWND"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503952,"/size":144,"@id":"__fnINLPKDRAWSWITCHWND"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204418,"/size":12,"@id":"__imp_load_PowerUnregisterSuspendResumeNotification"}

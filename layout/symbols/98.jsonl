@@ -5,7 +5,7 @@
 {"/rva":434732,"/size":580,"/vaddr":6442885676,"@id":"?xxxLBSize@@YAXPEAUtagLBIV@@HH@Z"}
 {"/procedure_size":46,"/rva":169056,"/size":46,"/vaddr":6442620000,"@id":"DeviceNotificationCallback"}
 {"/rva":113860,"/size":92,"/vaddr":6442564804,"@id":"GetPrimaryMonitorRect"}
-{"/procedure_size":876,"/rva":142292,"/size":876,"/vaddr":6442593236,"@id":"LoadAniIcon"}
+{"/procedure_size":876,"/rva":142296,"/size":876,"/vaddr":6442593240,"@id":"LoadAniIcon"}
 {"/rva":200688,"/size":16,"/vaddr":6442651632,"@id":"NtUserGetDCEx"}
 {"/rva":202640,"/size":16,"/vaddr":6442653584,"@id":"RegisterTouchHitTestingWindow"}
 {"/rva":203808,"/size":16,"/vaddr":6442654752,"@id":"UnlockWindowStation"}

@@ -11,7 +11,7 @@
 {"/procedure_size":133,"/rva":179760,"/size":133,"/vaddr":6442630704,"@id":"SwitchWindowsMenus"}
 {"/rva":203840,"/size":16,"/vaddr":6442654784,"@id":"UnregisterSessionPort"}
 {"/rva":528856,"/size":52,"/vaddr":6442979800,"@id":"_ClientToScreen"}
-{"/rva":504944,"/size":0,"/vaddr":6442955888,"@id":"__fnINPGESTURENOTIFYSTRUCT"}
+{"/rva":504784,"/size":0,"/vaddr":6442955728,"@id":"__fnINPGESTURENOTIFYSTRUCT"}
 {"/rva":700640,"/size":0,"/vaddr":6443151584,"@id":"__imp_EdpFreeContext"}
 {"/rva":539520,"/size":0,"/vaddr":6442990464,"@id":"__imp_GetRgnBox"}
 {"/rva":540888,"/size":0,"/vaddr":6442991832,"@id":"__imp_LoadLibraryExW"}

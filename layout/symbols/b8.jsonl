@@ -14,7 +14,7 @@
 {"/rva":203280,"/size":16,"/vaddr":6442654224,"@id":"NtUserSetPrecisionTouchPadConfiguration"}
 {"/rva":528528,"/size":208,"/vaddr":6442979472,"@id":"PSMGetTextExtent"}
 {"/rva":170848,"/size":192,"/vaddr":6442621792,"@id":"RegisterUserApiHook"}
-{"/rva":504032,"/size":80,"/vaddr":6442954976,"@id":"__fnINLPDELETEITEMSTRUCT"}
+{"/rva":503872,"/size":80,"/vaddr":6442954816,"@id":"__fnINLPDELETEITEMSTRUCT"}
 {"/rva":546272,"/size":0,"/vaddr":6442997216,"@id":"__imp_NtUserGetClipCursor"}
 {"/rva":545928,"/size":0,"/vaddr":6442996872,"@id":"__imp_NtUserGetRawInputData"}
 {"/rva":545152,"/size":0,"/vaddr":6442996096,"@id":"__imp_NtUserSetActiveWindow"}

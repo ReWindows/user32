@@ -3,8 +3,8 @@
 {"/rva":343188,"/size":296,"/vaddr":6442794132,"@id":"?ECSetCaretHandler@@YAXPEAUtagED@@@Z"}
 {"/rva":346928,"/size":312,"/vaddr":6442797872,"@id":"?HanjaKeyHandler@@YAHPEAUtagED@@@Z"}
 {"/rva":189084,"/size":0,"/vaddr":6442640028,"@id":"?MDICompleteChildCreation@@YAHPEAUHWND__@@PEAUHMENU__@@HH@Z"}
-{"/rva":382676,"/size":432,"/vaddr":6442833620,"@id":"?MLSetCaretPosition@@YAXPEAUtagED@@PEAUHDC__@@@Z"}
-{"/rva":383892,"/size":24,"/vaddr":6442834836,"@id":"?SLCalcXOffsetLeft@@YAHPEAUtagED@@PEAUHDC__@@K@Z"}
+{"/rva":382524,"/size":432,"/vaddr":6442833468,"@id":"?MLSetCaretPosition@@YAXPEAUtagED@@PEAUHDC__@@@Z"}
+{"/rva":383740,"/size":24,"/vaddr":6442834684,"@id":"?SLCalcXOffsetLeft@@YAHPEAUtagED@@PEAUHDC__@@K@Z"}
 {"/rva":173280,"/size":32,"/vaddr":6442624224,"@id":"DisableProcessWindowsGhosting"}
 {"/rva":188736,"/size":96,"/vaddr":6442639680,"@id":"GetScrollPos"}
 {"/rva":32080,"/size":48,"/vaddr":6442483024,"@id":"IsShellFrameWindow"}

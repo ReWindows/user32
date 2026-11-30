@@ -3,8 +3,8 @@
 {"/rva":286860,"/size":224,"/vaddr":6442737804,"@id":"?BNMultiExtent@@YAXGPEAUHDC__@@PEAUtagRECT@@PEAGHPEAH3@Z"}
 {"/rva":36464,"/size":0,"/vaddr":6442487408,"@id":"?GetWindowData@@YA_KPEAUtagWND@@HH@Z"}
 {"/rva":441008,"/size":76,"/vaddr":6442891952,"@id":"?MDIClientWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/rva":380120,"/size":328,"/vaddr":6442831064,"@id":"?MLPaint@@YAXPEAUtagED@@PEAUHDC__@@PEAUtagRECT@@@Z"}
-{"/rva":389020,"/size":288,"/vaddr":6442839964,"@id":"?SLGetClipRect@@YAXPEAUtagED@@PEAUHDC__@@KHPEAUtagRECT@@@Z"}
+{"/rva":379968,"/size":328,"/vaddr":6442830912,"@id":"?MLPaint@@YAXPEAUtagED@@PEAUHDC__@@PEAUtagRECT@@@Z"}
+{"/rva":388868,"/size":288,"/vaddr":6442839812,"@id":"?SLGetClipRect@@YAXPEAUtagED@@PEAUHDC__@@KHPEAUtagRECT@@@Z"}
 {"/rva":493664,"/size":16,"/vaddr":6442944608,"@id":"CharNextExAStub"}
 {"/rva":161200,"/size":112,"/vaddr":6442612144,"@id":"CreateDialogIndirectParamAorW"}
 {"/rva":49296,"/size":176,"/vaddr":6442500240,"@id":"IsChild"}

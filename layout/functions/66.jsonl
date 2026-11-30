@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":140864,"/size":1428,"@id":"?RtlLoadObjectFromDIBFile@@YAPEAXPEBGPEAGKKI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140864,"/size":1432,"@id":"?RtlLoadObjectFromDIBFile@@YAPEAXPEBGPEAGKKI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473724,"/size":116,"@id":"?_ValidatePointerTargetingInput@@YAHPEBUtagTOUCH_HIT_TESTING_INPUT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434424,"/size":308,"@id":"?xxxLBSetFont@@YAXPEAUtagLBIV@@PEAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154176,"/size":80,"@id":"GetKeyboardLayout"}

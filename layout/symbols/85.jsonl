@@ -5,7 +5,7 @@
 {"/rva":202048,"/size":16,"/vaddr":6442652992,"@id":"NtUserIsTouchWindow"}
 {"/rva":203184,"/size":0,"/vaddr":6442654128,"@id":"NtUserSetKeyboardState"}
 {"/rva":202720,"/size":16,"/vaddr":6442653664,"@id":"ReportInertia"}
-{"/rva":503952,"/size":80,"/vaddr":6442954896,"@id":"__fnINLPCOMPAREITEMSTRUCT"}
+{"/rva":503792,"/size":80,"/vaddr":6442954736,"@id":"__fnINLPCOMPAREITEMSTRUCT"}
 {"/rva":541480,"/size":0,"/vaddr":6442992424,"@id":"__imp_CharUpperW"}
 {"/rva":539904,"/size":0,"/vaddr":6442990848,"@id":"__imp_GetTextExtentPointA"}
 {"/rva":546664,"/size":0,"/vaddr":6442997608,"@id":"__imp_NtUserClipCursor"}
