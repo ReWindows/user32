@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":91892,"/size":76,"@id":"GetParentDialog"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201712,"/size":16,"@id":"NtGdiQueryFontAssocInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213216,"/size":16,"@id":"NtUserHwndQueryRedirectionInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72368,"/size":976,"@id":"RealGetSystemMetrics"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36596,"/size":208,"@id":"RegisterIMEClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320376,"/size":100,"@id":"ValidateMENUINFO"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197696,"/size":12,"@id":"memcmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162632,"/size":344,"@id":"xxxMDIDestroy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92004,"/size":76,"@id":"GetParentDialog"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201824,"/size":16,"@id":"NtGdiQueryFontAssocInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213328,"/size":16,"@id":"NtUserHwndQueryRedirectionInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72480,"/size":976,"@id":"RealGetSystemMetrics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36708,"/size":208,"@id":"RegisterIMEClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320488,"/size":100,"@id":"ValidateMENUINFO"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197808,"/size":12,"@id":"memcmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162744,"/size":344,"@id":"xxxMDIDestroy"}
