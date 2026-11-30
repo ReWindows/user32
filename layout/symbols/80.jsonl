@@ -1,4 +1,4 @@
-{"/rva":124816,"/size":0,"/vaddr":6442575760,"@id":"IsGetKeyboardLayoutNameWPresent"}
+{"/rva":124736,"/size":0,"/vaddr":6442575680,"@id":"IsGetKeyboardLayoutNameWPresent"}
 {"/rva":95552,"/size":0,"/vaddr":6442546496,"@id":"SetProcessDPIAware"}
 {"/rva":113584,"/size":0,"/vaddr":6442564528,"@id":"SetProcessDpiAwarenessInternal"}
 {"/rva":133875,"/size":12,"/vaddr":6442584819,"@id":"__imp_load_SetFeatureReportResponse"}

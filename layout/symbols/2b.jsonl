@@ -2,8 +2,8 @@
 {"/rva":148408,"/size":0,"/vaddr":6442599352,"@id":"??_C@_1CC@PNGIMBMF@?$AAG?$AAe?$AAt?$AAG?$AAU?$AAI?$AAT?$AAh?$AAr?$AAe?$AAa?$AAd?$AAI?$AAn?$AAf?$AAo?$AA?$AA@"}
 {"/rva":150616,"/size":0,"/vaddr":6442601560,"@id":"??_C@_1CI@MKMJBDNC@?$AAS?$AAe?$AAn?$AAd?$AAD?$AAl?$AAg?$AAI?$AAt?$AAe?$AAm?$AAM?$AAe?$AAs?$AAs?$AAa?$AAg?$AAe?$AAW?$AA?$AA@"}
 {"/rva":214346,"/size":0,"/vaddr":6442665290,"@id":"IsCharLowerW"}
-{"/rva":125960,"/size":0,"/vaddr":6442576904,"@id":"IsGetMenuItemInfoAPresent"}
-{"/rva":127476,"/size":0,"/vaddr":6442578420,"@id":"IsGetTouchInputInfoPresent"}
+{"/rva":126040,"/size":0,"/vaddr":6442576984,"@id":"IsGetMenuItemInfoAPresent"}
+{"/rva":127316,"/size":0,"/vaddr":6442578260,"@id":"IsGetTouchInputInfoPresent"}
 {"/rva":119404,"/size":0,"/vaddr":6442570348,"@id":"IsGetWindowThreadProcessIdPresent"}
 {"/rva":108672,"/size":336,"/vaddr":6442559616,"@id":"RIMDeviceIoControl_Forwarder"}
 {"/rva":16864,"/size":0,"/vaddr":6442467808,"@id":"SetActiveWindow"}

@@ -1,5 +1,5 @@
 {"/rva":55984,"/size":240,"/vaddr":6442506928,"@id":"GetKeyState_Forwarder"}
-{"/rva":127316,"/size":0,"/vaddr":6442578260,"@id":"IsGetClipboardFormatNameWPresent"}
+{"/rva":127396,"/size":0,"/vaddr":6442578340,"@id":"IsGetClipboardFormatNameWPresent"}
 {"/rva":130124,"/size":0,"/vaddr":6442581068,"@id":"IsGetMonitorInfoWPresent"}
 {"/rva":120980,"/size":0,"/vaddr":6442571924,"@id":"IsGetPointerDevicesPresent"}
 {"/rva":20064,"/size":240,"/vaddr":6442471008,"@id":"SetCursorPos_Forwarder"}

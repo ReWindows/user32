@@ -3,7 +3,7 @@
 {"/rva":102640,"/size":0,"/vaddr":6442553584,"@id":"GetDC"}
 {"/rva":40192,"/size":0,"/vaddr":6442491136,"@id":"GetDlgCtrlID"}
 {"/rva":119144,"/size":0,"/vaddr":6442570088,"@id":"IsGetRawInputDeviceInfoWPresent"}
-{"/rva":127316,"/size":0,"/vaddr":6442578260,"@id":"IsShutdownBlockReasonDestroyPresent"}
+{"/rva":127396,"/size":0,"/vaddr":6442578340,"@id":"IsShutdownBlockReasonDestroyPresent"}
 {"/rva":16112,"/size":0,"/vaddr":6442467056,"@id":"KillTimer"}
 {"/rva":101408,"/size":256,"/vaddr":6442552352,"@id":"LoadCursorW_Forwarder"}
 {"/rva":43184,"/size":0,"/vaddr":6442494128,"@id":"PrintWindow"}

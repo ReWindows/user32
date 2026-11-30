@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":122996,"/size":78,"@id":"IsLoadBitmapAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122836,"/size":80,"@id":"IsLoadBitmapAPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":109968,"/size":256,"@id":"RIMEnableMonitorMappingForDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133923,"/size":12,"@id":"__imp_load_InitializePointerDeviceInjection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129367,"/size":12,"@id":"__imp_load_SetRectEmpty"}

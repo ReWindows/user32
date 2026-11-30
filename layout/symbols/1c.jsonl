@@ -3,7 +3,7 @@
 {"/rva":146120,"/size":0,"/vaddr":6442597064,"@id":"??_C@_1CA@JGKANIFJ@?$AAI?$AAn?$AAS?$AAe?$AAn?$AAd?$AAM?$AAe?$AAs?$AAs?$AAa?$AAg?$AAe?$AAE?$AAx?$AA?$AA@"}
 {"/rva":161528,"/size":0,"/vaddr":6442612472,"@id":"??_C@_1DE@CJLOJGOJ@?$AAR?$AAI?$AAM?$AAG?$AAe?$AAt?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AAP?$AAr?$AAe?$AAp?$AAa?$AAr?$AAs?$AAe?$AAd?$AAD?$AAa?$AAt?$AAa?$AA?$AA@"}
 {"/rva":81600,"/size":240,"/vaddr":6442532544,"@id":"GetScrollBarInfo_Forwarder"}
-{"/rva":127476,"/size":0,"/vaddr":6442578420,"@id":"IsEmptyClipboardPresent"}
+{"/rva":127316,"/size":0,"/vaddr":6442578260,"@id":"IsEmptyClipboardPresent"}
 {"/rva":12064,"/size":0,"/vaddr":6442463008,"@id":"IsWindow"}
 {"/rva":111040,"/size":240,"/vaddr":6442561984,"@id":"SetFeatureReportResponse_Forwarder"}
 {"/rva":130644,"/size":12,"/vaddr":6442581588,"@id":"__imp_load_IsProcessDPIAware"}

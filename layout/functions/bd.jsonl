@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":127396,"/size":80,"@id":"IsFlashWindowExPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127476,"/size":78,"@id":"IsFlashWindowExPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5664,"/size":240,"@id":"RegisterWindowMessageW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90928,"/size":256,"@id":"SystemParametersInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133935,"/size":12,"@id":"__imp_load_RIMUnregisterForInput"}

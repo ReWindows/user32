@@ -6,7 +6,7 @@
 {"/rva":52896,"/size":0,"/vaddr":6442503840,"@id":"DrawIcon"}
 {"/rva":72432,"/size":0,"/vaddr":6442523376,"@id":"GetClipboardSequenceNumber"}
 {"/rva":113584,"/size":0,"/vaddr":6442564528,"@id":"GetWindowBand"}
-{"/rva":124816,"/size":0,"/vaddr":6442575760,"@id":"IsGetKeyStatePresent"}
+{"/rva":124736,"/size":0,"/vaddr":6442575680,"@id":"IsGetKeyStatePresent"}
 {"/rva":8416,"/size":256,"/vaddr":6442459360,"@id":"PostMessageW_Forwarder"}
 {"/rva":240528,"/size":0,"/vaddr":6442691472,"@id":"__imp_GetSysColor"}
 {"/rva":241096,"/size":0,"/vaddr":6442692040,"@id":"__imp_SetPropW"}

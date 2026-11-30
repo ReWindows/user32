@@ -7,7 +7,7 @@
 {"/rva":64800,"/size":272,"/vaddr":6442515744,"@id":"InsertMenuW_Forwarder"}
 {"/rva":102144,"/size":256,"/vaddr":6442553088,"@id":"InternalClipCursor_Forwarder"}
 {"/rva":119404,"/size":0,"/vaddr":6442570348,"@id":"IsInSendMessageExPresent"}
-{"/rva":124736,"/size":0,"/vaddr":6442575680,"@id":"IsSetKeyboardStatePresent"}
+{"/rva":124816,"/size":0,"/vaddr":6442575760,"@id":"IsSetKeyboardStatePresent"}
 {"/rva":40656,"/size":256,"/vaddr":6442491600,"@id":"MessageBoxA_Forwarder"}
 {"/rva":93248,"/size":0,"/vaddr":6442544192,"@id":"QueryDisplayConfig"}
 {"/rva":109008,"/size":240,"/vaddr":6442559952,"@id":"RIMUnregisterForInput_Forwarder"}

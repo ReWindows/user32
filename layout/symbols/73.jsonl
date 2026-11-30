@@ -1,5 +1,5 @@
 {"/rva":154472,"/size":0,"/vaddr":6442605416,"@id":"??_C@_1CG@IOEAKFJJ@?$AAS?$AAe?$AAt?$AAM?$AAe?$AAn?$AAu?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAI?$AAt?$AAe?$AAm?$AA?$AA@"}
-{"/rva":124816,"/size":0,"/vaddr":6442575760,"@id":"IsGetLastInputInfoPresent"}
+{"/rva":124736,"/size":0,"/vaddr":6442575680,"@id":"IsGetLastInputInfoPresent"}
 {"/rva":119404,"/size":0,"/vaddr":6442570348,"@id":"IsGetMessagePosPresent"}
 {"/rva":133440,"/size":0,"/vaddr":6442584384,"@id":"IsInitializePointerDeviceInjectionExPresent"}
 {"/rva":132220,"/size":0,"/vaddr":6442583164,"@id":"IsLoadCursorWPresent"}

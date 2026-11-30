@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 2465875077U || rva >= image_size) return nullptr;
+if (live_timestamp != 4193589605U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "961c3f7e264aa210892ad0e1455f25788258253276e3b10985b4f1cae68ac2de"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "404f50ec76e3bd531cd77a5e6b78aa0d6b8835c790556bed82298ccaafde0fd9"; }
 
 // RVA 0x1BBB0; ?DdeAbandonTransaction@@YAHKPEAUHCONV__@@K@Z; PE export.
 [[nodiscard]] inline std::int32_t global_DdeAbandonTransaction(std::uint32_t p0, void* p1, std::uint32_t p2) {

@@ -1,6 +1,6 @@
 {"/rva":113376,"/size":0,"/vaddr":6442564320,"@id":"DispatchMessageA"}
 {"/rva":110224,"/size":0,"/vaddr":6442561168,"@id":"InitializeInputDeviceInjection"}
-{"/rva":127396,"/size":0,"/vaddr":6442578340,"@id":"IsGetMenuBarInfoPresent"}
+{"/rva":127476,"/size":0,"/vaddr":6442578420,"@id":"IsGetMenuBarInfoPresent"}
 {"/rva":130124,"/size":0,"/vaddr":6442581068,"@id":"IsGetMonitorInfoAPresent"}
 {"/rva":40656,"/size":0,"/vaddr":6442491600,"@id":"MessageBoxA"}
 {"/rva":17792,"/size":256,"/vaddr":6442468736,"@id":"SetPropW_Forwarder"}

@@ -6,7 +6,7 @@
 {"/rva":100464,"/size":0,"/vaddr":6442551408,"@id":"GetClipCursor"}
 {"/rva":17104,"/size":224,"/vaddr":6442468048,"@id":"GetForegroundWindow_Forwarder"}
 {"/rva":95040,"/size":256,"/vaddr":6442545984,"@id":"GetMonitorInfoW_Forwarder"}
-{"/rva":126120,"/size":0,"/vaddr":6442577064,"@id":"IsInsertMenuWPresent"}
+{"/rva":125960,"/size":0,"/vaddr":6442576904,"@id":"IsInsertMenuWPresent"}
 {"/rva":47232,"/size":0,"/vaddr":6442498176,"@id":"RedrawWindow"}
 {"/rva":74320,"/size":240,"/vaddr":6442525264,"@id":"RegisterClipboardFormatW_Forwarder"}
 {"/rva":48496,"/size":0,"/vaddr":6442499440,"@id":"SetPhysicalCursorPos"}

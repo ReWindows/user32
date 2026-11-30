@@ -2,7 +2,7 @@
 {"/rva":161784,"/size":0,"/vaddr":6442612728,"@id":"??_C@_1CK@JIAABLKO@?$AAR?$AAI?$AAM?$AAO?$AAn?$AAP?$AAn?$AAp?$AAN?$AAo?$AAt?$AAi?$AAf?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":94784,"/size":0,"/vaddr":6442545728,"@id":"GetMonitorInfoA"}
 {"/rva":121928,"/size":0,"/vaddr":6442572872,"@id":"IsGetDlgCtrlIDPresent"}
-{"/rva":122996,"/size":0,"/vaddr":6442573940,"@id":"IsLoadBitmapWPresent"}
+{"/rva":122836,"/size":0,"/vaddr":6442573780,"@id":"IsLoadBitmapWPresent"}
 {"/rva":8416,"/size":0,"/vaddr":6442459360,"@id":"PostMessageW"}
 {"/rva":239400,"/size":0,"/vaddr":6442690344,"@id":"__imp_GetClipboardViewer"}
 {"/rva":240960,"/size":0,"/vaddr":6442691904,"@id":"__imp_GetParent"}

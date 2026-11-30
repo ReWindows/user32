@@ -3,7 +3,7 @@
 {"/rva":76208,"/size":0,"/vaddr":6442527152,"@id":"GetTouchInputInfo"}
 {"/rva":23552,"/size":0,"/vaddr":6442474496,"@id":"GetWindowLongPtrA"}
 {"/rva":122168,"/size":0,"/vaddr":6442573112,"@id":"IsGetNextDlgTabItemPresent"}
-{"/rva":127476,"/size":0,"/vaddr":6442578420,"@id":"IsRegisterClipboardFormatAPresent"}
+{"/rva":127316,"/size":0,"/vaddr":6442578260,"@id":"IsRegisterClipboardFormatAPresent"}
 {"/rva":238488,"/size":0,"/vaddr":6442689432,"@id":"__imp_ToAsciiEx"}
 {"/rva":124034,"/size":133,"/vaddr":6442574978,"@id":"__imp_load_LoadImageW"}
 {"/rva":125493,"/size":12,"/vaddr":6442576437,"@id":"__imp_load_LoadKeyboardLayoutW"}

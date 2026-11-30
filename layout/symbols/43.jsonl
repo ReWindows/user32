@@ -10,7 +10,7 @@
 {"/rva":132876,"/size":0,"/vaddr":6442583820,"@id":"IsGetDCPresent"}
 {"/rva":120980,"/size":0,"/vaddr":6442571924,"@id":"IsInjectTouchInputPresent"}
 {"/rva":127236,"/size":0,"/vaddr":6442578180,"@id":"IsPrivateExtractIconsWPresent"}
-{"/rva":124816,"/size":0,"/vaddr":6442575760,"@id":"IsRegisterHotKeyPresent"}
+{"/rva":124736,"/size":0,"/vaddr":6442575680,"@id":"IsRegisterHotKeyPresent"}
 {"/rva":240432,"/size":0,"/vaddr":6442691376,"@id":"__imp_GetCursorInfo"}
 {"/rva":130716,"/size":12,"/vaddr":6442581660,"@id":"__imp_load_GetSystemMetrics"}
 {"/rva":128456,"/size":0,"/vaddr":6442579400,"@id":"__tailMerge_ext_ms_win_ntuser_mouse_l1_1_0_dll"}

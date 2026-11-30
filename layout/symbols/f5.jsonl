@@ -3,7 +3,7 @@
 {"/rva":90432,"/size":0,"/vaddr":6442541376,"@id":"EnumDisplaySettingsW"}
 {"/rva":27760,"/size":0,"/vaddr":6442478704,"@id":"GetWindowInfo"}
 {"/rva":113584,"/size":0,"/vaddr":6442564528,"@id":"GetWindowTextLengthA"}
-{"/rva":127316,"/size":0,"/vaddr":6442578260,"@id":"IsUnpackDDElParamPresent"}
+{"/rva":127396,"/size":0,"/vaddr":6442578340,"@id":"IsUnpackDDElParamPresent"}
 {"/rva":94528,"/size":0,"/vaddr":6442545472,"@id":"MonitorFromWindow"}
 {"/rva":21312,"/size":256,"/vaddr":6442472256,"@id":"PhysicalToLogicalPoint_Forwarder"}
 {"/rva":80336,"/size":256,"/vaddr":6442531280,"@id":"SetScrollInfo_Forwarder"}

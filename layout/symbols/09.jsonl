@@ -2,7 +2,7 @@
 {"/rva":159552,"/size":0,"/vaddr":6442610496,"@id":"??_C@_1EG@FKAPADLE@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs?$AAe?$AAr?$AA?9?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AAt?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?9@"}
 {"/rva":59120,"/size":0,"/vaddr":6442510064,"@id":"DestroyAcceleratorTable"}
 {"/rva":52384,"/size":0,"/vaddr":6442503328,"@id":"GetIconInfo"}
-{"/rva":127316,"/size":0,"/vaddr":6442578260,"@id":"IsWaitForInputIdlePresent"}
+{"/rva":127396,"/size":0,"/vaddr":6442578340,"@id":"IsWaitForInputIdlePresent"}
 {"/rva":110800,"/size":240,"/vaddr":6442561744,"@id":"RemoveInjectionDevice_Forwarder"}
 {"/rva":136512,"/size":0,"/vaddr":6442587456,"@id":"__imp_GetTickCount"}
 {"/rva":237928,"/size":0,"/vaddr":6442688872,"@id":"__imp_IsDialogMessageA"}

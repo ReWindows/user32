@@ -3,7 +3,7 @@
 {"/rva":155040,"/size":0,"/vaddr":6442605984,"@id":"??_C@_1CC@BCMMAEEP@?$AAW?$AAa?$AAi?$AAt?$AAF?$AAo?$AAr?$AAI?$AAn?$AAp?$AAu?$AAt?$AAI?$AAd?$AAl?$AAe?$AA?$AA@"}
 {"/rva":59120,"/size":240,"/vaddr":6442510064,"@id":"DestroyAcceleratorTable_Forwarder"}
 {"/rva":66624,"/size":256,"/vaddr":6442517568,"@id":"InsertMenuItemW_Forwarder"}
-{"/rva":122996,"/size":0,"/vaddr":6442573940,"@id":"IsLoadBitmapAPresent"}
+{"/rva":122836,"/size":0,"/vaddr":6442573780,"@id":"IsLoadBitmapAPresent"}
 {"/rva":109968,"/size":0,"/vaddr":6442560912,"@id":"RIMEnableMonitorMappingForDevice"}
 {"/rva":5664,"/size":240,"/vaddr":6442456608,"@id":"RegisterWindowMessageW_Forwarder"}
 {"/rva":77888,"/size":320,"/vaddr":6442528832,"@id":"ScrollDC_Forwarder"}

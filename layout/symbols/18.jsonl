@@ -3,7 +3,7 @@
 {"/rva":162272,"/size":0,"/vaddr":6442613216,"@id":"??_C@_1EC@KBBBGMPP@?$AAI?$AAn?$AAi?$AAt?$AAi?$AAa?$AAl?$AAi?$AAz?$AAe?$AAP?$AAo?$AAi?$AAn?$AAt?$AAe?$AAr?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AAI?$AAn?$AAj?$AAe?$AAc?$AAt?$AAi?$AAo?$AAn@"}
 {"/rva":83824,"/size":240,"/vaddr":6442534768,"@id":"FreeDDElParam_Forwarder"}
 {"/rva":129144,"/size":0,"/vaddr":6442580088,"@id":"IsInflateRectPresent"}
-{"/rva":122836,"/size":80,"/vaddr":6442573780,"@id":"IsPrintWindowPresent"}
+{"/rva":122916,"/size":80,"/vaddr":6442573860,"@id":"IsPrintWindowPresent"}
 {"/rva":128592,"/size":0,"/vaddr":6442579536,"@id":"IsSetCapturePresent"}
 {"/rva":97056,"/size":0,"/vaddr":6442548000,"@id":"OpenDesktopW"}
 {"/rva":106400,"/size":240,"/vaddr":6442557344,"@id":"RIMObserveNextInput_Forwarder"}

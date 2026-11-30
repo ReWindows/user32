@@ -5,7 +5,7 @@
 {"/rva":75984,"/size":224,"/vaddr":6442526928,"@id":"EnumClipboardFormats_Forwarder"}
 {"/rva":119404,"/size":0,"/vaddr":6442570348,"@id":"IsEnumChildWindowsPresent"}
 {"/rva":128592,"/size":0,"/vaddr":6442579536,"@id":"IsGetCapturePresent"}
-{"/rva":124816,"/size":0,"/vaddr":6442575760,"@id":"IsLoadAcceleratorsWPresent"}
+{"/rva":124736,"/size":0,"/vaddr":6442575680,"@id":"IsLoadAcceleratorsWPresent"}
 {"/rva":119404,"/size":0,"/vaddr":6442570348,"@id":"IsSetActiveWindowPresent"}
 {"/rva":133100,"/size":78,"/vaddr":6442584044,"@id":"IsSetSysColorsPresent"}
 {"/rva":40912,"/size":256,"/vaddr":6442491856,"@id":"MessageBoxW_Forwarder"}

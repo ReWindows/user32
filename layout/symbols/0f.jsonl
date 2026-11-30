@@ -4,10 +4,10 @@
 {"/rva":134224,"/size":8,"/vaddr":6442585168,"@id":"ApiSetQueryApiSetPresence"}
 {"/rva":91184,"/size":0,"/vaddr":6442542128,"@id":"ChangeDisplaySettingsA"}
 {"/rva":130124,"/size":0,"/vaddr":6442581068,"@id":"IsDisplayConfigSetDeviceInfoPresent"}
-{"/rva":125960,"/size":0,"/vaddr":6442576904,"@id":"IsGetMenuInfoPresent"}
+{"/rva":126040,"/size":0,"/vaddr":6442576984,"@id":"IsGetMenuInfoPresent"}
 {"/rva":131688,"/size":0,"/vaddr":6442582632,"@id":"IsOpenWindowStationWPresent"}
 {"/rva":123956,"/size":78,"/vaddr":6442574900,"@id":"IsSetPhysicalCursorPosPresent"}
-{"/rva":124816,"/size":0,"/vaddr":6442575760,"@id":"IsUnregisterHotKeyPresent"}
+{"/rva":124736,"/size":0,"/vaddr":6442575680,"@id":"IsUnregisterHotKeyPresent"}
 {"/rva":107408,"/size":0,"/vaddr":6442558352,"@id":"RIMGetDeviceProperties"}
 {"/rva":87936,"/size":256,"/vaddr":6442538880,"@id":"SubtractRect_Forwarder"}
 {"/rva":228808,"/size":0,"/vaddr":6442679752,"@id":"__hmod__ext_ms_win_ntuser_keyboard_l1_2_0_dll"}

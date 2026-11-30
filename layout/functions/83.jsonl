@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":124816,"/size":80,"@id":"IsActivateKeyboardLayoutPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124736,"/size":80,"@id":"IsActivateKeyboardLayoutPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104624,"/size":256,"@id":"PackTouchHitTestingProximityEvaluation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5168,"/size":240,"@id":"RegisterRawInputDevices"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24992,"/size":256,"@id":"SetParent"}

@@ -4,7 +4,7 @@
 {"/rva":52144,"/size":240,"/vaddr":6442503088,"@id":"CopyIcon_Forwarder"}
 {"/rva":35248,"/size":0,"/vaddr":6442486192,"@id":"CreateDialogIndirectParamA"}
 {"/rva":102640,"/size":240,"/vaddr":6442553584,"@id":"GetDC_Forwarder"}
-{"/rva":124736,"/size":0,"/vaddr":6442575680,"@id":"IsCopyAcceleratorTableWPresent"}
+{"/rva":124816,"/size":0,"/vaddr":6442575760,"@id":"IsCopyAcceleratorTableWPresent"}
 {"/rva":58128,"/size":0,"/vaddr":6442509072,"@id":"MapVirtualKeyW"}
 {"/rva":98048,"/size":240,"/vaddr":6442548992,"@id":"SetThreadDesktop_Forwarder"}
 {"/rva":184532,"/size":0,"/vaddr":6442635476,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_synch_l1_1_0_dll"}

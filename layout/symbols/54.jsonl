@@ -6,7 +6,7 @@
 {"/rva":79552,"/size":0,"/vaddr":6442530496,"@id":"EnableScrollBar"}
 {"/rva":18784,"/size":0,"/vaddr":6442469728,"@id":"EnumPropsExW"}
 {"/rva":128672,"/size":78,"/vaddr":6442579616,"@id":"IsSetDoubleClickTimePresent"}
-{"/rva":125960,"/size":0,"/vaddr":6442576904,"@id":"IsSetMenuInfoPresent"}
+{"/rva":126040,"/size":0,"/vaddr":6442576984,"@id":"IsSetMenuInfoPresent"}
 {"/rva":41904,"/size":256,"/vaddr":6442492848,"@id":"MapDialogRect_Forwarder"}
 {"/rva":85232,"/size":240,"/vaddr":6442536176,"@id":"SetCapture_Forwarder"}
 {"/rva":241280,"/size":0,"/vaddr":6442692224,"@id":"__imp_UnregisterClassW"}

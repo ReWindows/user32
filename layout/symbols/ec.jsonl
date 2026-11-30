@@ -3,7 +3,7 @@
 {"/rva":54992,"/size":0,"/vaddr":6442505936,"@id":"GetKeyboardLayoutList"}
 {"/rva":127236,"/size":0,"/vaddr":6442578180,"@id":"IsGetPriorityClipboardFormatPresent"}
 {"/rva":130800,"/size":80,"/vaddr":6442581744,"@id":"IsGetUserObjectInformationAPresent"}
-{"/rva":122916,"/size":0,"/vaddr":6442573860,"@id":"IsInvalidateRectPresent"}
+{"/rva":122996,"/size":0,"/vaddr":6442573940,"@id":"IsInvalidateRectPresent"}
 {"/rva":95776,"/size":224,"/vaddr":6442546720,"@id":"IsProcessDPIAware_Forwarder"}
 {"/rva":130204,"/size":78,"/vaddr":6442581148,"@id":"IsSystemParametersInfoWPresent"}
 {"/rva":76464,"/size":0,"/vaddr":6442527408,"@id":"IsTouchWindow"}

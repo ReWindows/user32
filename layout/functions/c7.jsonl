@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":127316,"/size":80,"@id":"IsDrawTextWPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127396,"/size":80,"@id":"IsDrawTextWPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60352,"/size":256,"@id":"LoadKeyboardLayoutW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78208,"/size":320,"@id":"ScrollWindowEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120022,"/size":12,"@id":"__imp_load_GetWindowInfo"}

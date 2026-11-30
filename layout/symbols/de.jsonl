@@ -6,6 +6,6 @@
 {"/rva":123876,"/size":0,"/vaddr":6442574820,"@id":"IsLoadIconAPresent"}
 {"/rva":133520,"/size":0,"/vaddr":6442584464,"@id":"IsRemoveInjectionDevicePresent"}
 {"/rva":119404,"/size":0,"/vaddr":6442570348,"@id":"IsScreenToClientPresent"}
-{"/rva":127316,"/size":80,"/vaddr":6442578260,"@id":"IsWinHelpWPresent"}
+{"/rva":127396,"/size":80,"/vaddr":6442578340,"@id":"IsWinHelpWPresent"}
 {"/rva":119602,"/size":12,"/vaddr":6442570546,"@id":"__imp_load_GetDesktopWindow"}
 {"/rva":186296,"/size":0,"/vaddr":6442637240,"@id":"ext-ms-win-ntuser-menu-l1-1-0_NULL_THUNK_DATA_DLN"}

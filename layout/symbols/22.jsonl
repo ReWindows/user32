@@ -4,7 +4,7 @@
 {"/rva":12304,"/size":0,"/vaddr":6442463248,"@id":"IsChild"}
 {"/rva":122168,"/size":0,"/vaddr":6442573112,"@id":"IsGetDlgItemIntPresent"}
 {"/rva":133520,"/size":0,"/vaddr":6442584464,"@id":"IsRIMGetDevicePropertiesLockfreePresent"}
-{"/rva":127316,"/size":0,"/vaddr":6442578260,"@id":"IsRegisterClipboardFormatWPresent"}
+{"/rva":127396,"/size":0,"/vaddr":6442578340,"@id":"IsRegisterClipboardFormatWPresent"}
 {"/rva":132220,"/size":0,"/vaddr":6442583164,"@id":"IsSetCursorPresent"}
 {"/rva":106640,"/size":0,"/vaddr":6442557584,"@id":"RIMGetDevicePreparsedDataLockfree"}
 {"/rva":181460,"/size":0,"/vaddr":6442632404,"@id":"_TraceLoggingMetadataEnd"}

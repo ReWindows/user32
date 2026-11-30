@@ -1,5 +1,5 @@
 {"/rva":119404,"/size":0,"/vaddr":6442570348,"@id":"IsRegisterClassExWPresent"}
-{"/rva":127476,"/size":0,"/vaddr":6442578420,"@id":"IsScrollWindowExPresent"}
+{"/rva":127316,"/size":0,"/vaddr":6442578260,"@id":"IsScrollWindowExPresent"}
 {"/rva":127236,"/size":0,"/vaddr":6442578180,"@id":"IsTabbedTextOutAPresent"}
 {"/rva":83104,"/size":224,"/vaddr":6442534048,"@id":"LockWorkStation_Forwarder"}
 {"/rva":8928,"/size":0,"/vaddr":6442459872,"@id":"WaitMessage"}

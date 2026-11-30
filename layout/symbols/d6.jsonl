@@ -2,7 +2,7 @@
 {"/rva":11360,"/size":0,"/vaddr":6442462304,"@id":"GetClassInfoExW"}
 {"/rva":57888,"/size":0,"/vaddr":6442508832,"@id":"GetLastInputInfo"}
 {"/rva":119404,"/size":0,"/vaddr":6442570348,"@id":"IsGetClassInfoExWPresent"}
-{"/rva":124816,"/size":0,"/vaddr":6442575760,"@id":"IsMapVirtualKeyWPresent"}
+{"/rva":124736,"/size":0,"/vaddr":6442575680,"@id":"IsMapVirtualKeyWPresent"}
 {"/rva":124896,"/size":0,"/vaddr":6442575840,"@id":"IsToAsciiPresent"}
 {"/rva":79792,"/size":0,"/vaddr":6442530736,"@id":"MessageBeep"}
 {"/rva":107664,"/size":256,"/vaddr":6442558608,"@id":"RIMAreSiblingDevices_Forwarder"}

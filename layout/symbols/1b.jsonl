@@ -1,6 +1,6 @@
 {"/rva":148520,"/size":0,"/vaddr":6442599464,"@id":"??_C@_1CI@BPLICCDP@?$AAU?$AAn?$AAh?$AAo?$AAo?$AAk?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AAH?$AAo?$AAo?$AAk?$AAE?$AAx?$AA?$AA@"}
 {"/rva":153480,"/size":0,"/vaddr":6442604424,"@id":"??_C@_1CI@FOLGNLDB@?$AAL?$AAo?$AAa?$AAd?$AAK?$AAe?$AAy?$AAb?$AAo?$AAa?$AAr?$AAd?$AAL?$AAa?$AAy?$AAo?$AAu?$AAt?$AAW?$AA?$AA@"}
-{"/rva":124816,"/size":0,"/vaddr":6442575760,"@id":"IsVkKeyScanExWPresent"}
+{"/rva":124736,"/size":0,"/vaddr":6442575680,"@id":"IsVkKeyScanExWPresent"}
 {"/rva":29024,"/size":0,"/vaddr":6442479968,"@id":"RealChildWindowFromPoint"}
 {"/rva":113584,"/size":0,"/vaddr":6442564528,"@id":"SetMenuContextHelpId"}
 {"/rva":184948,"/size":0,"/vaddr":6442635892,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_touch_hittest_l1_1_0_dll"}

@@ -3,8 +3,8 @@
 {"/rva":113584,"/size":0,"/vaddr":6442564528,"@id":"DrawMenuBar"}
 {"/rva":26512,"/size":0,"/vaddr":6442477456,"@id":"GetClassNameW"}
 {"/rva":26768,"/size":240,"/vaddr":6442477712,"@id":"GetTopWindow_Forwarder"}
-{"/rva":122836,"/size":0,"/vaddr":6442573780,"@id":"IsGetWindowRgnPresent"}
-{"/rva":127476,"/size":0,"/vaddr":6442578420,"@id":"IsSetScrollPosPresent"}
+{"/rva":122916,"/size":0,"/vaddr":6442573860,"@id":"IsGetWindowRgnPresent"}
+{"/rva":127316,"/size":0,"/vaddr":6442578260,"@id":"IsSetScrollPosPresent"}
 {"/rva":48496,"/size":240,"/vaddr":6442499440,"@id":"SetPhysicalCursorPos_Forwarder"}
 {"/rva":238640,"/size":0,"/vaddr":6442689584,"@id":"__imp_InsertMenuW"}
 {"/rva":128336,"/size":12,"/vaddr":6442579280,"@id":"__imp_load_FreeDDElParam"}

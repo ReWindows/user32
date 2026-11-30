@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":134224,"/size":8,"@id":"ApiSetQueryApiSetPresence"}
 {"/cfg_edges":[],"/instructions":[],"/rva":91184,"/size":256,"@id":"ChangeDisplaySettingsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125960,"/size":80,"@id":"IsGetMenuInfoPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126040,"/size":80,"@id":"IsGetMenuInfoPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107408,"/size":256,"@id":"RIMGetDeviceProperties"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128276,"/size":12,"@id":"__imp_load_CloseGestureInfoHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119962,"/size":12,"@id":"__imp_load_IsChild"}

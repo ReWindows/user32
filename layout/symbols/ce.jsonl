@@ -3,7 +3,7 @@
 {"/rva":98288,"/size":0,"/vaddr":6442549232,"@id":"CloseDesktop"}
 {"/rva":44416,"/size":0,"/vaddr":6442495360,"@id":"EndPaint"}
 {"/rva":10864,"/size":256,"/vaddr":6442461808,"@id":"GetClassInfoW_Forwarder"}
-{"/rva":127316,"/size":0,"/vaddr":6442578260,"@id":"IsFreeDDElParamPresent"}
+{"/rva":127396,"/size":0,"/vaddr":6442578340,"@id":"IsFreeDDElParamPresent"}
 {"/rva":40912,"/size":0,"/vaddr":6442491856,"@id":"MessageBoxW"}
 {"/rva":238936,"/size":0,"/vaddr":6442689880,"@id":"__imp_GetGuiResources"}
 {"/rva":239752,"/size":0,"/vaddr":6442690696,"@id":"__imp_RIMFreeInputBuffer"}

@@ -1,6 +1,6 @@
 {"/rva":154936,"/size":0,"/vaddr":6442605880,"@id":"??_C@_1DK@LMBMBKGN@?$AAU?$AAn?$AAr?$AAe?$AAg?$AAi?$AAs?$AAt?$AAe?$AAr?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AAN?$AAo?$AAt?$AAi?$AAf?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":36064,"/size":272,"/vaddr":6442487008,"@id":"DialogBoxParamW_Forwarder"}
-{"/rva":124816,"/size":0,"/vaddr":6442575760,"@id":"IsGetAsyncKeyStatePresent"}
+{"/rva":124736,"/size":0,"/vaddr":6442575680,"@id":"IsGetAsyncKeyStatePresent"}
 {"/rva":119404,"/size":0,"/vaddr":6442570348,"@id":"IsSetWindowsHookExWPresent"}
 {"/rva":39664,"/size":0,"/vaddr":6442490608,"@id":"SendDlgItemMessageW"}
 {"/rva":184916,"/size":0,"/vaddr":6442635860,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_ntuser_syscolors_l1_1_0_dll"}

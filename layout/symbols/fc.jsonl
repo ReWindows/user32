@@ -8,7 +8,7 @@
 {"/rva":31840,"/size":0,"/vaddr":6442482784,"@id":"InitializeTouchInjection"}
 {"/rva":123876,"/size":0,"/vaddr":6442574820,"@id":"IsLoadImageAPresent"}
 {"/rva":127236,"/size":0,"/vaddr":6442578180,"@id":"IsLockWorkStationPresent"}
-{"/rva":126040,"/size":80,"/vaddr":6442576984,"@id":"IsTrackPopupMenuExPresent"}
+{"/rva":126120,"/size":78,"/vaddr":6442577064,"@id":"IsTrackPopupMenuExPresent"}
 {"/rva":239656,"/size":0,"/vaddr":6442690600,"@id":"__imp_RIMReadInput"}
 {"/rva":239480,"/size":0,"/vaddr":6442690424,"@id":"__imp_UnregisterPowerSettingNotification"}
 {"/rva":119638,"/size":12,"/vaddr":6442570582,"@id":"__imp_load_PostThreadMessageW"}

@@ -1,7 +1,7 @@
 {"/rva":151480,"/size":0,"/vaddr":6442602424,"@id":"??_C@_1CA@NGGPIGOF@?$AAG?$AAe?$AAt?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAR?$AAg?$AAn?$AAB?$AAo?$AAx?$AA?$AA@"}
 {"/rva":81600,"/size":0,"/vaddr":6442532544,"@id":"GetScrollBarInfo"}
 {"/rva":45696,"/size":0,"/vaddr":6442496640,"@id":"GetWindowRgn"}
-{"/rva":127476,"/size":0,"/vaddr":6442578420,"@id":"IsGetClipboardDataPresent"}
+{"/rva":127316,"/size":0,"/vaddr":6442578260,"@id":"IsGetClipboardDataPresent"}
 {"/rva":128592,"/size":0,"/vaddr":6442579536,"@id":"IsReleaseCapturePresent"}
 {"/rva":47488,"/size":240,"/vaddr":6442498432,"@id":"LockWindowUpdate_Forwarder"}
 {"/rva":108176,"/size":240,"/vaddr":6442559120,"@id":"RIMOnPnpNotification_Forwarder"}

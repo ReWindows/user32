@@ -4,9 +4,9 @@
 {"/rva":48976,"/size":256,"/vaddr":6442499920,"@id":"FillRect_Forwarder"}
 {"/rva":15136,"/size":0,"/vaddr":6442466080,"@id":"GetFocus"}
 {"/rva":48736,"/size":240,"/vaddr":6442499680,"@id":"GetPhysicalCursorPos_Forwarder"}
-{"/rva":127476,"/size":0,"/vaddr":6442578420,"@id":"IsGetScrollPosPresent"}
+{"/rva":127316,"/size":0,"/vaddr":6442578260,"@id":"IsGetScrollPosPresent"}
 {"/rva":129144,"/size":0,"/vaddr":6442580088,"@id":"IsIntersectRectPresent"}
-{"/rva":127476,"/size":0,"/vaddr":6442578420,"@id":"IsIsTouchWindowPresent"}
+{"/rva":127316,"/size":0,"/vaddr":6442578260,"@id":"IsIsTouchWindowPresent"}
 {"/rva":128592,"/size":80,"/vaddr":6442579536,"@id":"IsTrackMouseEventPresent"}
 {"/rva":58368,"/size":0,"/vaddr":6442509312,"@id":"MapVirtualKeyExW"}
 {"/rva":109472,"/size":0,"/vaddr":6442560416,"@id":"RIMGetPhysicalDeviceRect"}

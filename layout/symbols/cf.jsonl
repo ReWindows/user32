@@ -8,7 +8,7 @@
 {"/rva":100464,"/size":240,"/vaddr":6442551408,"@id":"GetClipCursor_Forwarder"}
 {"/rva":5408,"/size":256,"/vaddr":6442456352,"@id":"GetRawInputDeviceList_Forwarder"}
 {"/rva":119404,"/size":0,"/vaddr":6442570348,"@id":"IsGetGUIThreadInfoPresent"}
-{"/rva":122996,"/size":78,"/vaddr":6442573940,"@id":"IsWindowFromDCPresent"}
+{"/rva":122836,"/size":80,"/vaddr":6442573780,"@id":"IsWindowFromDCPresent"}
 {"/rva":47232,"/size":256,"/vaddr":6442498176,"@id":"RedrawWindow_Forwarder"}
 {"/rva":184500,"/size":0,"/vaddr":6442635444,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_server_l1_1_1_dll"}
 {"/rva":241000,"/size":0,"/vaddr":6442691944,"@id":"__imp_PostThreadMessageW"}

@@ -4,8 +4,8 @@
 {"/rva":50480,"/size":240,"/vaddr":6442501424,"@id":"DestroyIcon_Forwarder"}
 {"/rva":28768,"/size":256,"/vaddr":6442479712,"@id":"GetAncestor_Forwarder"}
 {"/rva":214286,"/size":0,"/vaddr":6442665230,"@id":"IsCharLowerA"}
-{"/rva":122916,"/size":0,"/vaddr":6442573860,"@id":"IsDrawFocusRectPresent"}
-{"/rva":124816,"/size":0,"/vaddr":6442575760,"@id":"IsGetKeyboardTypePresent"}
+{"/rva":122996,"/size":0,"/vaddr":6442573940,"@id":"IsDrawFocusRectPresent"}
+{"/rva":124736,"/size":0,"/vaddr":6442575680,"@id":"IsGetKeyboardTypePresent"}
 {"/rva":124896,"/size":78,"/vaddr":6442575840,"@id":"Iskeybd_eventPresent"}
 {"/rva":21056,"/size":0,"/vaddr":6442472000,"@id":"LogicalToPhysicalPoint"}
 {"/rva":106896,"/size":0,"/vaddr":6442557840,"@id":"RIMGetDevicePreparsedData"}

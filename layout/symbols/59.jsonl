@@ -4,8 +4,8 @@
 {"/rva":145352,"/size":0,"/vaddr":6442596296,"@id":"??_C@_1CM@FJPPKEIH@?$AAG?$AAe?$AAt?$AAR?$AAa?$AAw?$AAI?$AAn?$AAp?$AAu?$AAt?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AAL?$AAi?$AAs?$AAt?$AA?$AA@"}
 {"/rva":113584,"/size":0,"/vaddr":6442564528,"@id":"CallMsgFilterA"}
 {"/rva":100928,"/size":224,"/vaddr":6442551872,"@id":"GetCursor_Forwarder"}
-{"/rva":124816,"/size":0,"/vaddr":6442575760,"@id":"IsGetKeyboardLayoutListPresent"}
-{"/rva":122916,"/size":0,"/vaddr":6442573860,"@id":"IsGetUpdateRgnPresent"}
+{"/rva":124736,"/size":0,"/vaddr":6442575680,"@id":"IsGetKeyboardLayoutListPresent"}
+{"/rva":122996,"/size":0,"/vaddr":6442573940,"@id":"IsGetUpdateRgnPresent"}
 {"/rva":85696,"/size":224,"/vaddr":6442536640,"@id":"SetDoubleClickTime_Forwarder"}
 {"/rva":103616,"/size":240,"/vaddr":6442554560,"@id":"SetSysColors_Forwarder"}
 {"/rva":184436,"/size":0,"/vaddr":6442635380,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_rectangle_ext_l1_1_0_dll"}

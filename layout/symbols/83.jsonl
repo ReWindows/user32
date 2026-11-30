@@ -1,6 +1,6 @@
 {"/rva":208732,"/size":0,"/vaddr":6442659676,"@id":"CharUpperBuffW"}
 {"/rva":37648,"/size":256,"/vaddr":6442488592,"@id":"GetDlgItemInt_Forwarder"}
-{"/rva":124816,"/size":0,"/vaddr":6442575760,"@id":"IsActivateKeyboardLayoutPresent"}
+{"/rva":124736,"/size":0,"/vaddr":6442575680,"@id":"IsActivateKeyboardLayoutPresent"}
 {"/rva":119404,"/size":0,"/vaddr":6442570348,"@id":"IsWindowFromPhysicalPointPresent"}
 {"/rva":104624,"/size":0,"/vaddr":6442555568,"@id":"PackTouchHitTestingProximityEvaluation"}
 {"/rva":5168,"/size":0,"/vaddr":6442456112,"@id":"RegisterRawInputDevices"}

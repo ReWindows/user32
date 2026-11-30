@@ -7,7 +7,7 @@
 {"/rva":51904,"/size":0,"/vaddr":6442502848,"@id":"CreateIconIndirect"}
 {"/rva":121288,"/size":0,"/vaddr":6442572232,"@id":"IsDestroyCaretPresent"}
 {"/rva":133324,"/size":0,"/vaddr":6442584268,"@id":"IsEvaluateProximityToRectPresent"}
-{"/rva":122916,"/size":0,"/vaddr":6442573860,"@id":"IsGetWindowRgnExPresent"}
+{"/rva":122996,"/size":0,"/vaddr":6442573940,"@id":"IsGetWindowRgnExPresent"}
 {"/rva":81088,"/size":256,"/vaddr":6442532032,"@id":"WinHelpW_Forwarder"}
 {"/rva":162916,"/size":0,"/vaddr":6442613860,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
 {"/rva":238360,"/size":0,"/vaddr":6442689304,"@id":"__imp_ActivateKeyboardLayout"}

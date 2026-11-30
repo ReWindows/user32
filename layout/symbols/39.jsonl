@@ -6,8 +6,8 @@
 {"/rva":19808,"/size":0,"/vaddr":6442470752,"@id":"GetWindowRect"}
 {"/rva":119404,"/size":0,"/vaddr":6442570348,"@id":"IsCallWindowProcWPresent"}
 {"/rva":127236,"/size":0,"/vaddr":6442578180,"@id":"IsGetClipboardSequenceNumberPresent"}
-{"/rva":122836,"/size":0,"/vaddr":6442573780,"@id":"IsLockWindowUpdatePresent"}
-{"/rva":124736,"/size":80,"/vaddr":6442575680,"@id":"IsToAsciiExPresent"}
+{"/rva":122916,"/size":0,"/vaddr":6442573860,"@id":"IsLockWindowUpdatePresent"}
+{"/rva":124816,"/size":80,"/vaddr":6442575760,"@id":"IsToAsciiExPresent"}
 {"/rva":228640,"/size":0,"/vaddr":6442679584,"@id":"__hmod__ext_ms_win_ntuser_dialogbox_l1_1_2_dll"}
 {"/rva":241120,"/size":0,"/vaddr":6442692064,"@id":"__imp_EnumWindows"}
 {"/rva":239832,"/size":0,"/vaddr":6442690776,"@id":"__imp_RIMDeviceIoControl"}

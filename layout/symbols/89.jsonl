@@ -4,7 +4,7 @@
 {"/rva":113584,"/size":0,"/vaddr":6442564528,"@id":"GetProcessDpiAwarenessInternal"}
 {"/rva":133520,"/size":0,"/vaddr":6442584464,"@id":"IsInjectDeviceInputPresent"}
 {"/rva":121928,"/size":0,"/vaddr":6442572872,"@id":"IsMessageBoxAPresent"}
-{"/rva":125960,"/size":80,"/vaddr":6442576904,"@id":"IsSetMenuPresent"}
+{"/rva":126040,"/size":80,"/vaddr":6442576984,"@id":"IsSetMenuPresent"}
 {"/rva":136328,"/size":0,"/vaddr":6442587272,"@id":"__imp_SetLastError"}
 {"/rva":240824,"/size":0,"/vaddr":6442691768,"@id":"__imp_SetMessageExtraInfo"}
 {"/rva":238384,"/size":0,"/vaddr":6442689328,"@id":"__imp_ToUnicodeEx"}

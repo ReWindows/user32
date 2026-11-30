@@ -1,7 +1,7 @@
 {"/rva":152360,"/size":0,"/vaddr":6442603304,"@id":"??_C@_1BC@COJHLBAH@?$AAD?$AAr?$AAa?$AAw?$AAI?$AAc?$AAo?$AAn?$AA?$AA@"}
 {"/rva":155144,"/size":0,"/vaddr":6442606088,"@id":"??_C@_1BO@KGLNFCDK@?$AAC?$AAl?$AAo?$AAs?$AAe?$AAC?$AAl?$AAi?$AAp?$AAb?$AAo?$AAa?$AAr?$AAd?$AA?$AA@"}
 {"/rva":123716,"/size":0,"/vaddr":6442574660,"@id":"IsCopyIconPresent"}
-{"/rva":127476,"/size":0,"/vaddr":6442578420,"@id":"IsDrawTextExWPresent"}
+{"/rva":127316,"/size":0,"/vaddr":6442578260,"@id":"IsDrawTextExWPresent"}
 {"/rva":125880,"/size":0,"/vaddr":6442576824,"@id":"IsGetMenuStatePresent"}
 {"/rva":95776,"/size":0,"/vaddr":6442546720,"@id":"IsProcessDPIAware"}
 {"/rva":133520,"/size":0,"/vaddr":6442584464,"@id":"IsRIMGetDevicePreparsedDataPresent"}

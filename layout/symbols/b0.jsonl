@@ -2,7 +2,7 @@
 {"/rva":157024,"/size":0,"/vaddr":6442607968,"@id":"??_C@_1CA@DGDHOADK@?$AAU?$AAn?$AAp?$AAa?$AAc?$AAk?$AAD?$AAD?$AAE?$AAl?$AAP?$AAa?$AAr?$AAa?$AAm?$AA?$AA@"}
 {"/rva":119404,"/size":0,"/vaddr":6442570348,"@id":"IsCallNextHookExPresent"}
 {"/rva":119404,"/size":0,"/vaddr":6442570348,"@id":"IsGetWindowLongPtrWPresent"}
-{"/rva":127316,"/size":0,"/vaddr":6442578260,"@id":"IsShutdownBlockReasonCreatePresent"}
+{"/rva":127396,"/size":0,"/vaddr":6442578340,"@id":"IsShutdownBlockReasonCreatePresent"}
 {"/rva":100224,"/size":240,"/vaddr":6442551168,"@id":"SetCursor_Forwarder"}
 {"/rva":183828,"/size":0,"/vaddr":6442634772,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_draw_l1_1_1_dll"}
 {"/rva":183540,"/size":0,"/vaddr":6442634484,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_ntuser_wmpointer_l1_1_0_dll"}

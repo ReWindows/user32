@@ -1,6 +1,6 @@
 {"/rva":157720,"/size":0,"/vaddr":6442608664,"@id":"??_C@_1BM@FPAMILG@?$AAI?$AAn?$AAt?$AAe?$AAr?$AAs?$AAe?$AAc?$AAt?$AAR?$AAe?$AAc?$AAt?$AA?$AA@"}
 {"/rva":113584,"/size":0,"/vaddr":6442564528,"@id":"GetDpiForSystem"}
-{"/rva":124736,"/size":0,"/vaddr":6442575680,"@id":"IsGetKeyNameTextWPresent"}
+{"/rva":124816,"/size":0,"/vaddr":6442575760,"@id":"IsGetKeyNameTextWPresent"}
 {"/rva":109472,"/size":240,"/vaddr":6442560416,"@id":"RIMGetPhysicalDeviceRect_Forwarder"}
 {"/rva":55472,"/size":0,"/vaddr":6442506416,"@id":"RegisterHotKey"}
 {"/rva":240776,"/size":0,"/vaddr":6442691720,"@id":"__imp_GetForegroundWindow"}
