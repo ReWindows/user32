@@ -1,9 +1,10 @@
 {"/rva":193008,"/size":0,"/vaddr":6442643952,"@id":"#ordinal2513"}
 {"/rva":558428,"/size":112,"/vaddr":6443009372,"@id":"??0UserWindowPropMangerClassW@@AEAA@XZ"}
-{"/rva":635456,"/size":0,"/vaddr":6443086400,"@id":"??_C@_1DA@POACEFPD@?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw@"}
+{"/rva":635536,"/size":0,"/vaddr":6443086480,"@id":"??_C@_1DA@POACEFPD@?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw@"}
 {"/rva":80364,"/size":0,"/vaddr":6442531308,"@id":"?CreateIcoCur@@YAPEAUHICON__@@PEAUtagCURSORDATA@@@Z"}
 {"/rva":200628,"/size":152,"/vaddr":6442651572,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ClipboardCredentialMonitor@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/rva":16320,"/size":0,"/vaddr":6442467264,"@id":"CharPrevW"}
+{"/rva":762792,"/size":0,"/vaddr":6443213736,"@id":"Feature_UxSettingTest__private_featureState"}
 {"/rva":166896,"/size":112,"/vaddr":6442617840,"@id":"GetDisplayConfigBufferSizes"}
 {"/rva":573568,"/size":32,"/vaddr":6443024512,"@id":"GetInputDesktop"}
 {"/rva":191344,"/size":0,"/vaddr":6442642288,"@id":"HandleDelegatedInput"}
@@ -14,5 +15,5 @@
 {"/rva":214096,"/size":30,"/vaddr":6442665040,"@id":"SetWindowsHookExA"}
 {"/rva":181504,"/size":32,"/vaddr":6442632448,"@id":"SwitchDesktopWithFade"}
 {"/rva":57968,"/size":192,"/vaddr":6442508912,"@id":"__ClientLoadStringW"}
-{"/rva":618448,"/size":0,"/vaddr":6443069392,"@id":"__imp_SetDIBits"}
+{"/rva":618528,"/size":0,"/vaddr":6443069472,"@id":"__imp_SetDIBits"}
 {"/rva":182048,"/size":16,"/vaddr":6442632992,"@id":"dummyCtfImmRestoreToolbarWnd"}

@@ -1,6 +1,6 @@
 {"/rva":334068,"/size":52,"/vaddr":6442785012,"@id":"??0CAutoGdiCallerTelemetry@@QEAA@PEAX@Z"}
-{"/rva":638568,"/size":0,"/vaddr":6443089512,"@id":"??_C@_0BJ@EGGPJDH@ImmGetCompositionStringA@"}
-{"/rva":655008,"/size":0,"/vaddr":6443105952,"@id":"??_C@_1CO@IHCEHBMA@?$AAC?$AAr?$AAo?$AAs?$AAs?$AAP?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs?$AAP?$AAa?$AAr@"}
+{"/rva":638648,"/size":0,"/vaddr":6443089592,"@id":"??_C@_0BJ@EGGPJDH@ImmGetCompositionStringA@"}
+{"/rva":655136,"/size":0,"/vaddr":6443106080,"@id":"??_C@_1CO@IHCEHBMA@?$AAC?$AAr?$AAo?$AAs?$AAs?$AAP?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs?$AAP?$AAa?$AAr@"}
 {"/rva":506724,"/size":192,"/vaddr":6442957668,"@id":"?ConvertMemHandle@@YAPEAXPEAXI@Z"}
 {"/rva":495960,"/size":404,"/vaddr":6442946904,"@id":"?LogMessageBox@@YAHPEAU_ERROR_ELEMENT@@@Z"}
 {"/rva":330240,"/size":288,"/vaddr":6442781184,"@id":"DdeConnect"}
@@ -12,7 +12,7 @@
 {"/rva":598176,"/size":560,"/vaddr":6443049120,"@id":"SetDisplayConfig"}
 {"/rva":161504,"/size":48,"/vaddr":6442612448,"@id":"SetTimer"}
 {"/rva":194496,"/size":16,"/vaddr":6442645440,"@id":"WindowFromPhysicalPoint"}
-{"/rva":617704,"/size":0,"/vaddr":6443068648,"@id":"__imp_GetMapMode"}
-{"/rva":626448,"/size":0,"/vaddr":6443077392,"@id":"__imp_NtUserCheckProcessSession"}
-{"/rva":624688,"/size":0,"/vaddr":6443075632,"@id":"__imp_NtUserRegisterDManipHook"}
-{"/rva":619408,"/size":0,"/vaddr":6443070352,"@id":"__imp_UnmapViewOfFile"}
+{"/rva":617784,"/size":0,"/vaddr":6443068728,"@id":"__imp_GetMapMode"}
+{"/rva":626528,"/size":0,"/vaddr":6443077472,"@id":"__imp_NtUserCheckProcessSession"}
+{"/rva":624768,"/size":0,"/vaddr":6443075712,"@id":"__imp_NtUserRegisterDManipHook"}
+{"/rva":619488,"/size":0,"/vaddr":6443070432,"@id":"__imp_UnmapViewOfFile"}

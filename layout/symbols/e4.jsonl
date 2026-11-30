@@ -1,4 +1,4 @@
-{"/rva":763184,"/size":0,"/vaddr":6443214128,"@id":"?ButtonLookaside@@3U_LOOKASIDE@@A"}
+{"/rva":763248,"/size":0,"/vaddr":6443214192,"@id":"?ButtonLookaside@@3U_LOOKASIDE@@A"}
 {"/rva":176352,"/size":32,"/vaddr":6442627296,"@id":"?DispatchDefWindowProcW@@YA_JPEAUtagWND@@I_K_J1@Z"}
 {"/rva":354968,"/size":332,"/vaddr":6442805912,"@id":"?ECSetCaretHandler@@YAXPEAUtagED@@@Z"}
 {"/rva":358956,"/size":320,"/vaddr":6442809900,"@id":"?HanjaKeyHandler@@YAHPEAUtagED@@@Z"}
@@ -13,13 +13,13 @@
 {"/rva":192848,"/size":16,"/vaddr":6442643792,"@id":"NtUserRegisterTouchPadCapable"}
 {"/rva":9328,"/size":140,"/vaddr":6442460272,"@id":"PostThreadMessageA"}
 {"/rva":553328,"/size":176,"/vaddr":6443004272,"@id":"SendMessageCallbackA"}
-{"/rva":655872,"/size":0,"/vaddr":6443106816,"@id":"_GUID_117e202d_a859_4c89_873b_c2aa566788e3"}
+{"/rva":656000,"/size":0,"/vaddr":6443106944,"@id":"_GUID_117e202d_a859_4c89_873b_c2aa566788e3"}
 {"/rva":179472,"/size":112,"/vaddr":6442630416,"@id":"__fnEMPTY"}
 {"/rva":581216,"/size":96,"/vaddr":6443032160,"@id":"__fnGETWINDOWDATA"}
-{"/rva":620912,"/size":0,"/vaddr":6443071856,"@id":"__imp_CsrClientConnectToServer"}
-{"/rva":617912,"/size":0,"/vaddr":6443068856,"@id":"__imp_ExcludeClipRect"}
-{"/rva":625904,"/size":0,"/vaddr":6443076848,"@id":"__imp_NtUserGetCursor"}
-{"/rva":623712,"/size":0,"/vaddr":6443074656,"@id":"__imp_NtUserGetDC"}
-{"/rva":621496,"/size":0,"/vaddr":6443072440,"@id":"__imp_NtUserSetWindowRgn"}
-{"/rva":620600,"/size":0,"/vaddr":6443071544,"@id":"__imp_RtlInsertEntryHashTable"}
-{"/rva":618784,"/size":0,"/vaddr":6443069728,"@id":"api-ms-win-core-delayload-l1-1-1_NULL_THUNK_DATA"}
+{"/rva":620992,"/size":0,"/vaddr":6443071936,"@id":"__imp_CsrClientConnectToServer"}
+{"/rva":617992,"/size":0,"/vaddr":6443068936,"@id":"__imp_ExcludeClipRect"}
+{"/rva":625984,"/size":0,"/vaddr":6443076928,"@id":"__imp_NtUserGetCursor"}
+{"/rva":623792,"/size":0,"/vaddr":6443074736,"@id":"__imp_NtUserGetDC"}
+{"/rva":621576,"/size":0,"/vaddr":6443072520,"@id":"__imp_NtUserSetWindowRgn"}
+{"/rva":620680,"/size":0,"/vaddr":6443071624,"@id":"__imp_RtlInsertEntryHashTable"}
+{"/rva":618864,"/size":0,"/vaddr":6443069808,"@id":"api-ms-win-core-delayload-l1-1-1_NULL_THUNK_DATA"}

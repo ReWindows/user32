@@ -1,5 +1,5 @@
 {"/rva":423592,"/size":136,"/vaddr":6442874536,"@id":"??$ReportFailure_GetLastError@$02@details@wil@@YAKPEAXIPEBD110@Z"}
-{"/rva":654640,"/size":0,"/vaddr":6443105584,"@id":"??_C@_1CA@NLDIPADL@?$AAU?$AAI?$AAA?$AA_?$AAH?$AAW?$AAN?$AAD?$AAX?$AAO?$AAf?$AAf?$AAs?$AAe?$AAt@"}
+{"/rva":654768,"/size":0,"/vaddr":6443105712,"@id":"??_C@_1CA@NLDIPADL@?$AAU?$AAI?$AAA?$AA_?$AAH?$AAW?$AAN?$AAD?$AAX?$AAO?$AAf?$AAf?$AAs?$AAe?$AAt@"}
 {"/rva":160784,"/size":0,"/vaddr":6442611728,"@id":"?AppModelPolicy_GetPolicy_Internal@@YAJPEAXW4AppModelPolicy_Type@@PEAW4AppModelPolicy_PolicyValue@@PEAU_PS_PKG_CLAIM@@PEA_K@Z"}
 {"/rva":479136,"/size":244,"/vaddr":6442930080,"@id":"?GetCascadeWindowPos@@YAXPEBUtagRECT@@HPEAU1@@Z"}
 {"/rva":162476,"/size":68,"/vaddr":6442613420,"@id":"?IsMetaFile@@YAHPEAUHDC__@@@Z"}
@@ -9,11 +9,11 @@
 {"/rva":188992,"/size":16,"/vaddr":6442639936,"@id":"NtUserBeginLayoutUpdate"}
 {"/rva":575088,"/size":80,"/vaddr":6443026032,"@id":"OpenIcon"}
 {"/rva":180144,"/size":132,"/vaddr":6442631088,"@id":"SetClassLongPtrW"}
-{"/rva":618712,"/size":0,"/vaddr":6443069656,"@id":"__imp_GetAtomNameA"}
-{"/rva":618576,"/size":0,"/vaddr":6443069520,"@id":"__imp_LoadStringBaseExW"}
-{"/rva":626608,"/size":0,"/vaddr":6443077552,"@id":"__imp_NtUserAcquireIAMKey"}
-{"/rva":622344,"/size":0,"/vaddr":6443073288,"@id":"__imp_NtUserAllowSetForegroundWindow"}
-{"/rva":622208,"/size":0,"/vaddr":6443073152,"@id":"__imp_NtUserDrawMenuBar"}
-{"/rva":622840,"/size":0,"/vaddr":6443073784,"@id":"__imp_NtUserMinMaximize"}
-{"/rva":624976,"/size":0,"/vaddr":6443075920,"@id":"__imp_NtUserPaintMenuBar"}
-{"/rva":624104,"/size":0,"/vaddr":6443075048,"@id":"__imp_NtUserSetWindowBand"}
+{"/rva":618792,"/size":0,"/vaddr":6443069736,"@id":"__imp_GetAtomNameA"}
+{"/rva":618656,"/size":0,"/vaddr":6443069600,"@id":"__imp_LoadStringBaseExW"}
+{"/rva":626688,"/size":0,"/vaddr":6443077632,"@id":"__imp_NtUserAcquireIAMKey"}
+{"/rva":622424,"/size":0,"/vaddr":6443073368,"@id":"__imp_NtUserAllowSetForegroundWindow"}
+{"/rva":622288,"/size":0,"/vaddr":6443073232,"@id":"__imp_NtUserDrawMenuBar"}
+{"/rva":622920,"/size":0,"/vaddr":6443073864,"@id":"__imp_NtUserMinMaximize"}
+{"/rva":625056,"/size":0,"/vaddr":6443076000,"@id":"__imp_NtUserPaintMenuBar"}
+{"/rva":624184,"/size":0,"/vaddr":6443075128,"@id":"__imp_NtUserSetWindowBand"}

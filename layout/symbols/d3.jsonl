@@ -1,8 +1,8 @@
-{"/rva":641080,"/size":0,"/vaddr":6443092024,"@id":"??_C@_1BE@ECHJLGKM@?$AAM?$AAD?$AAI?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt@"}
+{"/rva":641168,"/size":0,"/vaddr":6443092112,"@id":"??_C@_1BE@ECHJLGKM@?$AAM?$AAD?$AAI?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt@"}
 {"/rva":58828,"/size":44,"/vaddr":6442509772,"@id":"?FixupCallbackPointers@@YAXPEAU_CAPTUREBUF@@@Z"}
 {"/procedure_size":369,"/rva":149736,"/size":369,"/vaddr":6442600680,"@id":"AddEllipsisAndDrawLine"}
 {"/procedure_size":671,"/rva":127792,"/size":671,"/vaddr":6442578736,"@id":"CreateDlgFont"}
-{"/rva":702276,"/size":0,"/vaddr":6443153220,"@id":"DefWindowProcA#1"}
+{"/rva":702788,"/size":0,"/vaddr":6443153732,"@id":"DefWindowProcA#1"}
 {"/rva":199840,"/size":20,"/vaddr":6442650784,"@id":"Feature_NonBlockingWnfBroadcastSystemMessage__private_IsEnabledFallback"}
 {"/procedure_size":107,"/rva":75956,"/size":107,"/vaddr":6442526900,"@id":"LookupIconIdFromDirectoryWorker"}
 {"/rva":190752,"/size":16,"/vaddr":6442641696,"@id":"NtUserGetPointerDeviceOrientation"}
@@ -11,6 +11,6 @@
 {"/rva":18560,"/size":68,"/vaddr":6442469504,"@id":"OpenWindowStationW"}
 {"/procedure_size":87,"/rva":203139,"/size":87,"/vaddr":6442654083,"@id":"_MonitorFromRect$filt$2"}
 {"/rva":202092,"/size":100,"/vaddr":6442653036,"@id":"__GSHandlerCheckCommon"}
-{"/rva":622512,"/size":0,"/vaddr":6443073456,"@id":"__imp_NtUserEnableMouseInPointerForThread"}
-{"/rva":625840,"/size":0,"/vaddr":6443076784,"@id":"__imp_NtUserGetExtendedPointerDeviceProperty"}
-{"/rva":624192,"/size":0,"/vaddr":6443075136,"@id":"__imp_NtUserSetPrecisionTouchPadConfiguration"}
+{"/rva":622592,"/size":0,"/vaddr":6443073536,"@id":"__imp_NtUserEnableMouseInPointerForThread"}
+{"/rva":625920,"/size":0,"/vaddr":6443076864,"@id":"__imp_NtUserGetExtendedPointerDeviceProperty"}
+{"/rva":624272,"/size":0,"/vaddr":6443075216,"@id":"__imp_NtUserSetPrecisionTouchPadConfiguration"}

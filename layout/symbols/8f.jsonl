@@ -1,6 +1,6 @@
 {"/rva":161312,"/size":0,"/vaddr":6442612256,"@id":"#ordinal2613"}
 {"/rva":616016,"/size":0,"/vaddr":6443066960,"@id":"??_7?$CBaseLocalHook@$02@@6B@"}
-{"/rva":641344,"/size":0,"/vaddr":6443092288,"@id":"??_C@_1CG@NNNJPMPC@?$AAD?$AAD?$AAE?$AAM?$AAL?$AAU?$AAn?$AAi?$AAc?$AAo?$AAd?$AAe?$AAS?$AAe?$AAr@"}
+{"/rva":641432,"/size":0,"/vaddr":6443092376,"@id":"??_C@_1CG@NNNJPMPC@?$AAD?$AAD?$AAE?$AAM?$AAL?$AAU?$AAn?$AAi?$AAc?$AAo?$AAd?$AAe?$AAS?$AAe?$AAr@"}
 {"/rva":606688,"/size":496,"/vaddr":6443057632,"@id":"?AddPathEllipsis@@YAHPEAUHDC__@@PEAGHIHHPEAUDRAWTEXTDATA@@H@Z"}
 {"/rva":474000,"/size":580,"/vaddr":6442924944,"@id":"?ArrangeWindows@@YAGPEAUHWND__@@IPEBUtagRECT@@IPEBQEAU1@P6AHPEAUHMONITOR__@@PEAUHDC__@@PEAU2@_J@Z@Z"}
 {"/rva":88768,"/size":0,"/vaddr":6442539712,"@id":"?LoadIcoCur@@YAPEAUHICON__@@PEAUHINSTANCE__@@PEBGPEAGKKI@Z"}
@@ -17,9 +17,9 @@
 {"/rva":192048,"/size":0,"/vaddr":6442642992,"@id":"NtUserOpenInputDesktop"}
 {"/rva":147372,"/size":124,"/vaddr":6442598316,"@id":"UserIsFullWidth"}
 {"/procedure_size":75,"/rva":203319,"/size":75,"/vaddr":6442654263,"@id":"_MonitorFromPoint$filt$0"}
-{"/rva":626168,"/size":0,"/vaddr":6443077112,"@id":"__imp_NtUserDwmKernelShutdown"}
-{"/rva":622712,"/size":0,"/vaddr":6443073656,"@id":"__imp_NtUserEnableMenuItem"}
-{"/rva":623032,"/size":0,"/vaddr":6443073976,"@id":"__imp_NtUserGetRawInputBuffer"}
-{"/rva":623552,"/size":0,"/vaddr":6443074496,"@id":"__imp_NtUserUnhookWindowsHookEx"}
-{"/rva":620368,"/size":0,"/vaddr":6443071312,"@id":"__imp_wcscmp"}
+{"/rva":626248,"/size":0,"/vaddr":6443077192,"@id":"__imp_NtUserDwmKernelShutdown"}
+{"/rva":622792,"/size":0,"/vaddr":6443073736,"@id":"__imp_NtUserEnableMenuItem"}
+{"/rva":623112,"/size":0,"/vaddr":6443074056,"@id":"__imp_NtUserGetRawInputBuffer"}
+{"/rva":623632,"/size":0,"/vaddr":6443074576,"@id":"__imp_NtUserUnhookWindowsHookEx"}
+{"/rva":620448,"/size":0,"/vaddr":6443071392,"@id":"__imp_wcscmp"}
 {"/procedure_size":21,"/rva":203631,"/size":21,"/vaddr":6442654575,"@id":"`IconFromBestImage'::`1'::filt$0"}

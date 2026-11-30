@@ -1,4 +1,4 @@
-{"/rva":635504,"/size":0,"/vaddr":6443086448,"@id":"??_C@_1DA@FKJDDCGN@?$AAK?$AAe?$AAy?$AAb?$AAo?$AAa?$AAr?$AAd?$AA?5?$AAL?$AAa?$AAy?$AAo?$AAu?$AAt@"}
+{"/rva":635584,"/size":0,"/vaddr":6443086528,"@id":"??_C@_1DA@FKJDDCGN@?$AAK?$AAe?$AAy?$AAb?$AAo?$AAa?$AAr?$AAd?$AA?5?$AAL?$AAa?$AAy?$AAo?$AAu?$AAt@"}
 {"/rva":469716,"/size":340,"/vaddr":6442920660,"@id":"?AppendToWindowsMenu@@YAHPEAUtagWND@@0@Z"}
 {"/rva":18628,"/size":0,"/vaddr":6442469572,"@id":"?CommonOpenWindowStation@@YAPEAUHWINSTA__@@PEBU_UNICODE_STRING@@HK@Z"}
 {"/rva":532564,"/size":172,"/vaddr":6442983508,"@id":"?GetCurrentProcessName@@YAHPEAGH@Z"}
@@ -6,12 +6,13 @@
 {"/rva":497856,"/size":944,"/vaddr":6442948800,"@id":"?MB_DlgProc@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/rva":568840,"/size":232,"/vaddr":6443019784,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z"}
 {"/procedure_size":63,"/rva":86832,"/size":63,"/vaddr":6442537776,"@id":"AcquireGlobalGdiResources"}
+{"/rva":762840,"/size":0,"/vaddr":6443213784,"@id":"Feature_Servicing_Dcr_24_04_NonSec__private_featureState"}
 {"/rva":31120,"/size":144,"/vaddr":6442482064,"@id":"GetDesktopWindow"}
 {"/rva":191456,"/size":16,"/vaddr":6442642400,"@id":"NtUserInitializeInputDeviceInjection"}
 {"/rva":192672,"/size":0,"/vaddr":6442643616,"@id":"NtUserRegisterErrorReportingDialog"}
 {"/rva":41040,"/size":456,"/vaddr":6442491984,"@id":"QueryDisplayConfig"}
 {"/rva":11312,"/size":0,"/vaddr":6442462256,"@id":"ShowCaret"}
 {"/procedure_size":141,"/rva":10168,"/size":141,"/vaddr":6442461112,"@id":"_ClientEventCallback"}
-{"/rva":618064,"/size":0,"/vaddr":6443069008,"@id":"__imp_CreateSolidBrush"}
-{"/rva":625832,"/size":0,"/vaddr":6443076776,"@id":"__imp_NtUserGetForegroundWindow"}
-{"/rva":623232,"/size":0,"/vaddr":6443074176,"@id":"__imp_NtUserSetDialogPointer"}
+{"/rva":618144,"/size":0,"/vaddr":6443069088,"@id":"__imp_CreateSolidBrush"}
+{"/rva":625912,"/size":0,"/vaddr":6443076856,"@id":"__imp_NtUserGetForegroundWindow"}
+{"/rva":623312,"/size":0,"/vaddr":6443074256,"@id":"__imp_NtUserSetDialogPointer"}

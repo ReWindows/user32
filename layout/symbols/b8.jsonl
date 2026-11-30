@@ -7,6 +7,7 @@
 {"/procedure_size":421,"/rva":82188,"/size":421,"/vaddr":6442533132,"@id":"DIBFromBitmap"}
 {"/procedure_size":21,"/rva":418874,"/size":21,"/vaddr":6442869818,"@id":"DdeGetData$filt$0"}
 {"/procedure_size":816,"/rva":5460,"/size":816,"/vaddr":6442456404,"@id":"DialogBox2"}
+{"/rva":764832,"/size":0,"/vaddr":6443215776,"@id":"Feature_NiWin32kReliabilityJune2024__private_reporting"}
 {"/rva":115808,"/size":136,"/vaddr":6442566752,"@id":"GetScrollInfo"}
 {"/procedure_size":210,"/rva":74824,"/size":210,"/vaddr":6442525768,"@id":"LoadImageInternal"}
 {"/rva":192464,"/size":0,"/vaddr":6442643408,"@id":"NtRIMOnTimerNotification"}
@@ -16,8 +17,8 @@
 {"/rva":608908,"/size":244,"/vaddr":6443059852,"@id":"PSMGetTextExtent"}
 {"/rva":178880,"/size":224,"/vaddr":6442629824,"@id":"RegisterUserApiHook"}
 {"/rva":583152,"/size":112,"/vaddr":6443034096,"@id":"__fnINLPDELETEITEMSTRUCT"}
-{"/rva":624760,"/size":0,"/vaddr":6443075704,"@id":"__imp_NtRIMRegisterForInputEx"}
-{"/rva":625944,"/size":0,"/vaddr":6443076888,"@id":"__imp_NtUserGetClipCursor"}
-{"/rva":625544,"/size":0,"/vaddr":6443076488,"@id":"__imp_NtUserGetRawInputData"}
-{"/rva":624504,"/size":0,"/vaddr":6443075448,"@id":"__imp_NtUserSetActiveWindow"}
-{"/rva":624168,"/size":0,"/vaddr":6443075112,"@id":"__imp_NtUserSetProcessMousewheelRoutingMode"}
+{"/rva":624840,"/size":0,"/vaddr":6443075784,"@id":"__imp_NtRIMRegisterForInputEx"}
+{"/rva":626024,"/size":0,"/vaddr":6443076968,"@id":"__imp_NtUserGetClipCursor"}
+{"/rva":625624,"/size":0,"/vaddr":6443076568,"@id":"__imp_NtUserGetRawInputData"}
+{"/rva":624584,"/size":0,"/vaddr":6443075528,"@id":"__imp_NtUserSetActiveWindow"}
+{"/rva":624248,"/size":0,"/vaddr":6443075192,"@id":"__imp_NtUserSetProcessMousewheelRoutingMode"}

@@ -1,7 +1,7 @@
 {"/rva":559884,"/size":300,"/vaddr":6443010828,"@id":"?GetUserWindowProp@UserWindowPropMangerClassA@@SAPEAXPEAUtagWND@@PEBD@Z"}
 {"/rva":410828,"/size":264,"/vaddr":6442861772,"@id":"?MLSetSelection@@YAXPEAUtagED@@HKK@Z"}
 {"/rva":129252,"/size":44,"/vaddr":6442580196,"@id":"?SkipIDorString@@YAPEAEPEAE@Z"}
-{"/rva":763504,"/size":0,"/vaddr":6443214448,"@id":"?gcsUserApiHook@@3U_RTL_CRITICAL_SECTION@@A"}
+{"/rva":763568,"/size":0,"/vaddr":6443214512,"@id":"?gcsUserApiHook@@3U_RTL_CRITICAL_SECTION@@A"}
 {"/rva":445064,"/size":200,"/vaddr":6442896008,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/rva":16464,"/size":32,"/vaddr":6442467408,"@id":"ForceEnableNumpadTranslation"}
 {"/rva":300976,"/size":48,"/vaddr":6442751920,"@id":"GetGestureExtraArgs"}
@@ -11,9 +11,9 @@
 {"/rva":510672,"/size":64,"/vaddr":6442961616,"@id":"UnregisterSuspendResumeNotification"}
 {"/rva":580288,"/size":160,"/vaddr":6443031232,"@id":"__ClientNoMemoryPopup"}
 {"/rva":58160,"/size":144,"/vaddr":6442509104,"@id":"__fnCOPYDATA"}
-{"/rva":626312,"/size":0,"/vaddr":6443077256,"@id":"__imp_NtUserDeferWindowDpiChanges"}
-{"/rva":623256,"/size":0,"/vaddr":6443074200,"@id":"__imp_NtUserSetDialogSystemMenu"}
-{"/rva":622600,"/size":0,"/vaddr":6443073544,"@id":"__imp_NtUserSetTSFEventState"}
-{"/rva":624088,"/size":0,"/vaddr":6443075032,"@id":"__imp_NtUserSetWindowDisplayAffinity"}
-{"/rva":639888,"/size":0,"/vaddr":6443090832,"@id":"__sz_ext_ms_win_edputil_policy_l1_1_0_dll"}
+{"/rva":626392,"/size":0,"/vaddr":6443077336,"@id":"__imp_NtUserDeferWindowDpiChanges"}
+{"/rva":623336,"/size":0,"/vaddr":6443074280,"@id":"__imp_NtUserSetDialogSystemMenu"}
+{"/rva":622680,"/size":0,"/vaddr":6443073624,"@id":"__imp_NtUserSetTSFEventState"}
+{"/rva":624168,"/size":0,"/vaddr":6443075112,"@id":"__imp_NtUserSetWindowDisplayAffinity"}
+{"/rva":639968,"/size":0,"/vaddr":6443090912,"@id":"__sz_ext_ms_win_edputil_policy_l1_1_0_dll"}
 {"/procedure_size":27,"/rva":203754,"/size":27,"/vaddr":6442654698,"@id":"`ScaleDIB'::`1'::filt$0"}

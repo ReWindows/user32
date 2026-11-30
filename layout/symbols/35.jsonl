@@ -1,5 +1,6 @@
 {"/rva":36584,"/size":332,"/vaddr":6442487528,"@id":"?CliGetImeHotKeysFromRegistry@@YAHXZ"}
 {"/rva":405664,"/size":176,"/vaddr":6442856608,"@id":"?SLKillFocus@@YAXPEAUtagED@@PEAUHWND__@@@Z"}
+{"/rva":762824,"/size":0,"/vaddr":6443213768,"@id":"Feature_Servicing_Dcr_24_06_NonSec__private_featureState"}
 {"/procedure_size":21,"/rva":202579,"/size":21,"/vaddr":6442653523,"@id":"GetWindowLongA$filt$0"}
 {"/rva":191584,"/size":0,"/vaddr":6442642528,"@id":"InjectSyntheticPointerInput"}
 {"/rva":188960,"/size":16,"/vaddr":6442639904,"@id":"NtUserAddVisualIdentifier"}
@@ -7,12 +8,12 @@
 {"/rva":413888,"/size":416,"/vaddr":6442864832,"@id":"PrivateExtractIconExW"}
 {"/rva":192432,"/size":16,"/vaddr":6442643376,"@id":"RIMOnAsyncPnpWorkNotification"}
 {"/rva":52528,"/size":264,"/vaddr":6442503472,"@id":"User32InitializeImmEntryTable"}
-{"/rva":618816,"/size":0,"/vaddr":6443069760,"@id":"__imp_GetLastError"}
-{"/rva":619080,"/size":0,"/vaddr":6443070024,"@id":"__imp_GlobalHandle"}
-{"/rva":619832,"/size":0,"/vaddr":6443070776,"@id":"__imp_IsCharUpperW"}
-{"/rva":626176,"/size":0,"/vaddr":6443077120,"@id":"__imp_NtUserDwmGetRemoteSessionOcclusionState"}
-{"/rva":621632,"/size":0,"/vaddr":6443072576,"@id":"__imp_NtUserHwndSetRedirectionInfo"}
-{"/rva":623072,"/size":0,"/vaddr":6443074016,"@id":"__imp_NtUserSetCaretPos"}
+{"/rva":618896,"/size":0,"/vaddr":6443069840,"@id":"__imp_GetLastError"}
+{"/rva":619160,"/size":0,"/vaddr":6443070104,"@id":"__imp_GlobalHandle"}
+{"/rva":619912,"/size":0,"/vaddr":6443070856,"@id":"__imp_IsCharUpperW"}
+{"/rva":626256,"/size":0,"/vaddr":6443077200,"@id":"__imp_NtUserDwmGetRemoteSessionOcclusionState"}
+{"/rva":621712,"/size":0,"/vaddr":6443072656,"@id":"__imp_NtUserHwndSetRedirectionInfo"}
+{"/rva":623152,"/size":0,"/vaddr":6443074096,"@id":"__imp_NtUserSetCaretPos"}
 {"/rva":194741,"/size":139,"/vaddr":6442645685,"@id":"__imp_load_PowerRegisterSuspendResumeNotification"}
 {"/rva":182272,"/size":0,"/vaddr":6442633216,"@id":"dummyImmGetCompositionFontW"}
 {"/rva":762384,"/size":0,"/vaddr":6443213328,"@id":"gpsi"}

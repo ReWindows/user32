@@ -1,5 +1,5 @@
 {"/rva":191008,"/size":0,"/vaddr":6442641952,"@id":"#ordinal2614"}
-{"/rva":654880,"/size":0,"/vaddr":6443105824,"@id":"??_C@_1EO@MMGIPOHP@?$AA?$HL?$AA5?$AA1?$AAB?$AA7?$AA6?$AA2?$AA1?$AA0?$AA?9?$AA7?$AA9?$AA1?$AA2?$AA?9@"}
+{"/rva":655008,"/size":0,"/vaddr":6443105952,"@id":"??_C@_1EO@MMGIPOHP@?$AA?$HL?$AA5?$AA1?$AAB?$AA7?$AA6?$AA2?$AA1?$AA0?$AA?9?$AA7?$AA9?$AA1?$AA2?$AA?9@"}
 {"/rva":182800,"/size":80,"/vaddr":6442633744,"@id":"?CompareReasons@@YAHPEBX0@Z"}
 {"/rva":429024,"/size":20,"/vaddr":6442879968,"@id":"?DebugBreak@details@wil@@YAXXZ"}
 {"/rva":429192,"/size":216,"/vaddr":6442880136,"@id":"?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ"}
@@ -18,7 +18,7 @@
 {"/rva":177312,"/size":96,"/vaddr":6442628256,"@id":"WaitForInputIdle"}
 {"/procedure_size":239,"/rva":89988,"/size":239,"/vaddr":6442540932,"@id":"_GetClassData"}
 {"/rva":609384,"/size":72,"/vaddr":6443060328,"@id":"_IsWindowVisible"}
-{"/rva":622432,"/size":0,"/vaddr":6443073376,"@id":"__imp_NtUserGetKeyboardLayout"}
-{"/rva":618424,"/size":0,"/vaddr":6443069368,"@id":"__imp_SaveDC"}
+{"/rva":622512,"/size":0,"/vaddr":6443073456,"@id":"__imp_NtUserGetKeyboardLayout"}
+{"/rva":618504,"/size":0,"/vaddr":6443069448,"@id":"__imp_SaveDC"}
 {"/rva":176480,"/size":160,"/vaddr":6442627424,"@id":"__xxxClientBroadcastThemeChange"}
-{"/rva":619720,"/size":0,"/vaddr":6443070664,"@id":"api-ms-win-core-sidebyside-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":619800,"/size":0,"/vaddr":6443070744,"@id":"api-ms-win-core-sidebyside-l1-1-0_NULL_THUNK_DATA"}

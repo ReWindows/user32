@@ -1,8 +1,8 @@
 {"/rva":214592,"/size":0,"/vaddr":6442665536,"@id":"#ordinal2560"}
 {"/rva":294224,"/size":0,"/vaddr":6442745168,"@id":"#ordinal2714"}
-{"/rva":652632,"/size":0,"/vaddr":6443103576,"@id":"??_C@_1BC@HOGHCIFF@?$AA?$CF?$AAh?$AAs?$AA?$CB?$AA?$CF?$AAp?$AA?3?$AA?5@"}
-{"/rva":636160,"/size":0,"/vaddr":6443087104,"@id":"??_C@_1HA@DFEGABBL@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
-{"/rva":652848,"/size":0,"/vaddr":6443103792,"@id":"??_C@_1O@PJKHPDBK@?$AA?$FL?$AA?$CF?$AAh?$AAs?$AA?$FN?$AA?6@"}
+{"/rva":652600,"/size":0,"/vaddr":6443103544,"@id":"??_C@_1BC@HOGHCIFF@?$AA?$CF?$AAh?$AAs?$AA?$CB?$AA?$CF?$AAp?$AA?3?$AA?5@"}
+{"/rva":636240,"/size":0,"/vaddr":6443087184,"@id":"??_C@_1HA@DFEGABBL@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":652816,"/size":0,"/vaddr":6443103760,"@id":"??_C@_1O@PJKHPDBK@?$AA?$FL?$AA?$CF?$AAh?$AAs?$AA?$FN?$AA?6@"}
 {"/rva":437348,"/size":272,"/vaddr":6442888292,"@id":"?Record@UsageIndexes@details_abi@wil@@QEAAXXZ"}
 {"/rva":303096,"/size":128,"/vaddr":6442754040,"@id":"?RemoveHook@CLocalHookManager@@SA_NPEAUHHOOK__@@@Z"}
 {"/rva":291708,"/size":252,"/vaddr":6442742652,"@id":"?xxxBNOwnerDraw@@YAXPEAUtagBUTN@@PEAUHDC__@@I@Z"}
@@ -13,5 +13,5 @@
 {"/rva":180800,"/size":48,"/vaddr":6442631744,"@id":"PrivateRegisterICSProc"}
 {"/rva":74432,"/size":236,"/vaddr":6442525376,"@id":"SetWindowServicesDestroyCallback"}
 {"/rva":112464,"/size":52,"/vaddr":6442563408,"@id":"_HANDLEENTRY_FROM_INDEX"}
-{"/rva":622280,"/size":0,"/vaddr":6443073224,"@id":"__imp_NtUserSetShellChangeNotifyHWND"}
-{"/rva":623816,"/size":0,"/vaddr":6443074760,"@id":"__imp_NtUserUserHandleGrantAccess"}
+{"/rva":622360,"/size":0,"/vaddr":6443073304,"@id":"__imp_NtUserSetShellChangeNotifyHWND"}
+{"/rva":623896,"/size":0,"/vaddr":6443074840,"@id":"__imp_NtUserUserHandleGrantAccess"}

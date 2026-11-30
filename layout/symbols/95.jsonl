@@ -12,8 +12,8 @@
 {"/rva":191072,"/size":16,"/vaddr":6442642016,"@id":"NtUserGetThreadDesktop"}
 {"/rva":192400,"/size":16,"/vaddr":6442643344,"@id":"RIMGetSourceProcessId"}
 {"/rva":584736,"/size":224,"/vaddr":6443035680,"@id":"__fnINPAINTCLIPBRD"}
-{"/rva":624536,"/size":0,"/vaddr":6443075480,"@id":"__imp_NtUserSendInput"}
-{"/rva":623512,"/size":0,"/vaddr":6443074456,"@id":"__imp_NtUserSetMenu"}
-{"/rva":618408,"/size":0,"/vaddr":6443069352,"@id":"__imp_RestoreDC"}
+{"/rva":624616,"/size":0,"/vaddr":6443075560,"@id":"__imp_NtUserSendInput"}
+{"/rva":623592,"/size":0,"/vaddr":6443074536,"@id":"__imp_NtUserSetMenu"}
+{"/rva":618488,"/size":0,"/vaddr":6443069432,"@id":"__imp_RestoreDC"}
 {"/procedure_size":21,"/rva":466196,"/size":21,"/vaddr":6442917140,"@id":"`xxxLbDir'::`1'::filt$0"}
-{"/rva":620328,"/size":0,"/vaddr":6443071272,"@id":"api-ms-win-security-base-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":620408,"/size":0,"/vaddr":6443071352,"@id":"api-ms-win-security-base-l1-1-0_NULL_THUNK_DATA"}

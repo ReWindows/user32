@@ -1,5 +1,5 @@
-{"/rva":653928,"/size":0,"/vaddr":6443104872,"@id":"??_C@_0CA@CEDGAADP@AvRevertMmThreadCharacteristics@"}
-{"/rva":638800,"/size":0,"/vaddr":6443089744,"@id":"??_C@_1BA@HKANFHOJ@?$AAt?$AAr?$AAu?$AAe?$AA?1?$AAp?$AAm@"}
+{"/rva":654056,"/size":0,"/vaddr":6443105000,"@id":"??_C@_0CA@CEDGAADP@AvRevertMmThreadCharacteristics@"}
+{"/rva":638880,"/size":0,"/vaddr":6443089824,"@id":"??_C@_1BA@HKANFHOJ@?$AAt?$AAr?$AAu?$AAe?$AA?1?$AAp?$AAm@"}
 {"/rva":214126,"/size":146,"/vaddr":6442665070,"@id":"?CallNaturalInputHandler@@YA_JPEAUHWND__@@I_K_JH@Z"}
 {"/rva":177408,"/size":32,"/vaddr":6442628352,"@id":"?RealSetScrollInfo@@YAHPEAUHWND__@@HPEBUtagSCROLLINFO@@H@Z"}
 {"/rva":407560,"/size":188,"/vaddr":6442858504,"@id":"?SLPaste@@YAXPEAUtagED@@@Z"}
@@ -13,5 +13,5 @@
 {"/rva":193120,"/size":16,"/vaddr":6442644064,"@id":"SetCapture"}
 {"/rva":510736,"/size":32,"/vaddr":6442961680,"@id":"UnregisterTouchWindow"}
 {"/rva":581312,"/size":96,"/vaddr":6443032256,"@id":"__fnHkINLPCBTACTIVATESTRUCT"}
-{"/rva":621144,"/size":0,"/vaddr":6443072088,"@id":"__imp_RtlActivateActivationContextUnsafeFast"}
+{"/rva":621224,"/size":0,"/vaddr":6443072168,"@id":"__imp_RtlActivateActivationContextUnsafeFast"}
 {"/rva":182160,"/size":16,"/vaddr":6442633104,"@id":"dummyImmAssociateContext"}

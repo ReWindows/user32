@@ -1,8 +1,8 @@
 {"/rva":423456,"/size":12,"/vaddr":6442874400,"@id":"?<lambda_invoker_cdecl>@<lambda_fee8cea507d2413a58be13acfb66740a>@@CA@PEAX@Z"}
-{"/rva":651180,"/size":0,"/vaddr":6443102124,"@id":"??_C@_03DBKJMAGF@End@"}
-{"/rva":652180,"/size":0,"/vaddr":6443103124,"@id":"??_C@_05ONDIOBI@?$CI?$CF?$CDp?$CJ@"}
-{"/rva":638160,"/size":0,"/vaddr":6443089104,"@id":"??_C@_0BF@LPPABCL@ImmSendIMEMessageExW@"}
-{"/rva":639088,"/size":0,"/vaddr":6443090032,"@id":"??_C@_1EA@ILBLIGH@?$AAS?$AAh?$AAu?$AAt?$AAd?$AAo?$AAw?$AAn?$AAI?$AAg?$AAn?$AAo?$AAr?$AAe?$AAP@"}
+{"/rva":651308,"/size":0,"/vaddr":6443102252,"@id":"??_C@_03DBKJMAGF@End@"}
+{"/rva":652308,"/size":0,"/vaddr":6443103252,"@id":"??_C@_05ONDIOBI@?$CI?$CF?$CDp?$CJ@"}
+{"/rva":638240,"/size":0,"/vaddr":6443089184,"@id":"??_C@_0BF@LPPABCL@ImmSendIMEMessageExW@"}
+{"/rva":639168,"/size":0,"/vaddr":6443090112,"@id":"??_C@_1EA@ILBLIGH@?$AAS?$AAh?$AAu?$AAt?$AAd?$AAo?$AAw?$AAn?$AAI?$AAg?$AAn?$AAo?$AAr?$AAe?$AAP@"}
 {"/rva":86832,"/size":0,"/vaddr":6442537776,"@id":"?AcquireGlobalGdiResources@@YAHXZ"}
 {"/rva":183788,"/size":0,"/vaddr":6442634732,"@id":"?AppendReason@@YAHPEAU_REASONDATA@@PEAU_REASON@@@Z"}
 {"/rva":119944,"/size":408,"/vaddr":6442570888,"@id":"?BuildHwndList@@YAKPEAUHDESK__@@PEAUHWND__@@HHKPEAPEAU_tagHWNDCACHE@@@Z"}
@@ -13,7 +13,7 @@
 {"/rva":193232,"/size":0,"/vaddr":6442644176,"@id":"NtUserSetCursorPos"}
 {"/rva":176128,"/size":84,"/vaddr":6442627072,"@id":"OpenDesktopW"}
 {"/rva":288560,"/size":12,"/vaddr":6442739504,"@id":"SetCursorContents"}
-{"/rva":719052,"/size":0,"/vaddr":6443169996,"@id":"__IMPORT_DESCRIPTOR_GDI32"}
-{"/rva":626272,"/size":0,"/vaddr":6443077216,"@id":"__imp_NtUserDestroyDCompositionHwndTarget"}
-{"/rva":622672,"/size":0,"/vaddr":6443073616,"@id":"__imp_NtUserGetHDevName"}
-{"/rva":620720,"/size":0,"/vaddr":6443071664,"@id":"__imp_VerSetConditionMask"}
+{"/rva":719564,"/size":0,"/vaddr":6443170508,"@id":"__IMPORT_DESCRIPTOR_GDI32"}
+{"/rva":626352,"/size":0,"/vaddr":6443077296,"@id":"__imp_NtUserDestroyDCompositionHwndTarget"}
+{"/rva":622752,"/size":0,"/vaddr":6443073696,"@id":"__imp_NtUserGetHDevName"}
+{"/rva":620800,"/size":0,"/vaddr":6443071744,"@id":"__imp_VerSetConditionMask"}

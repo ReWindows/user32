@@ -1,6 +1,6 @@
 {"/rva":516192,"/size":0,"/vaddr":6442967136,"@id":"#ordinal1551"}
 {"/rva":189776,"/size":0,"/vaddr":6442640720,"@id":"#ordinal2656"}
-{"/rva":652980,"/size":0,"/vaddr":6443103924,"@id":"??_C@_13OHNMPHJM@?$AA?$FN@"}
+{"/rva":653108,"/size":0,"/vaddr":6443104052,"@id":"??_C@_13OHNMPHJM@?$AA?$FN@"}
 {"/rva":365436,"/size":140,"/vaddr":6442816380,"@id":"?ECLock@@YAPEADPEAUtagED@@@Z"}
 {"/rva":338596,"/size":304,"/vaddr":6442789540,"@id":"?ProcessAsyncDDEMsg@@YAXPEAUtagCONV_INFO@@IPEAUHWND__@@_J@Z"}
 {"/rva":221200,"/size":176,"/vaddr":6442672144,"@id":"?fnHkINLPCWPSTRUCTA@@YA_JPEAUtagWND@@I_K_J1@Z"}
@@ -9,10 +9,10 @@
 {"/rva":44228,"/size":192,"/vaddr":6442495172,"@id":"GetScreenRectForDpi"}
 {"/procedure_size":28,"/rva":202464,"/size":28,"/vaddr":6442653408,"@id":"SystemParametersInfoA$fin$0"}
 {"/rva":58432,"/size":396,"/vaddr":6442509376,"@id":"__ClientLoadLibrary"}
-{"/rva":618688,"/size":0,"/vaddr":6443069632,"@id":"__imp_GlobalAddAtomW"}
-{"/rva":618936,"/size":0,"/vaddr":6443069880,"@id":"__imp_HeapFree"}
-{"/rva":621992,"/size":0,"/vaddr":6443072936,"@id":"__imp_NtUserGetClipboardSequenceNumber"}
-{"/rva":625272,"/size":0,"/vaddr":6443076216,"@id":"__imp_NtUserInitializePointerDeviceInjectionEx"}
-{"/rva":625096,"/size":0,"/vaddr":6443076040,"@id":"__imp_NtUserKillTimer"}
-{"/rva":621392,"/size":0,"/vaddr":6443072336,"@id":"__imp_NtUserSetWindowsHookEx"}
-{"/rva":618600,"/size":0,"/vaddr":6443069544,"@id":"api-ms-win-core-apiquery-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":618768,"/size":0,"/vaddr":6443069712,"@id":"__imp_GlobalAddAtomW"}
+{"/rva":619016,"/size":0,"/vaddr":6443069960,"@id":"__imp_HeapFree"}
+{"/rva":622072,"/size":0,"/vaddr":6443073016,"@id":"__imp_NtUserGetClipboardSequenceNumber"}
+{"/rva":625352,"/size":0,"/vaddr":6443076296,"@id":"__imp_NtUserInitializePointerDeviceInjectionEx"}
+{"/rva":625176,"/size":0,"/vaddr":6443076120,"@id":"__imp_NtUserKillTimer"}
+{"/rva":621472,"/size":0,"/vaddr":6443072416,"@id":"__imp_NtUserSetWindowsHookEx"}
+{"/rva":618680,"/size":0,"/vaddr":6443069624,"@id":"api-ms-win-core-apiquery-l1-1-0_NULL_THUNK_DATA"}

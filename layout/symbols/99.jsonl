@@ -1,6 +1,6 @@
 {"/rva":423136,"/size":48,"/vaddr":6442874080,"@id":"?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CA@PEAX@Z"}
-{"/rva":652984,"/size":0,"/vaddr":6443103928,"@id":"??_C@_0O@CBKGIDNG@OleInitialize@"}
-{"/rva":638856,"/size":0,"/vaddr":6443089800,"@id":"??_C@_1BA@PICGEGJB@?$AAD?$AAI?$AAS?$AAP?$AAL?$AAA?$AAY@"}
+{"/rva":653112,"/size":0,"/vaddr":6443104056,"@id":"??_C@_0O@CBKGIDNG@OleInitialize@"}
+{"/rva":638936,"/size":0,"/vaddr":6443089880,"@id":"??_C@_1BA@PICGEGJB@?$AAD?$AAI?$AAS?$AAP?$AAL?$AAA?$AAY@"}
 {"/rva":602900,"/size":328,"/vaddr":6443053844,"@id":"?DrawIt@@YAHPEAUHDC__@@PEAUtagRECT@@IG@Z"}
 {"/rva":422248,"/size":316,"/vaddr":6442873192,"@id":"?InternalDdeQueryString@@YAKKPEAUHSZ__@@PEAXKH@Z"}
 {"/rva":177440,"/size":32,"/vaddr":6442628384,"@id":"AllowSetForegroundWindow"}
@@ -11,7 +11,7 @@
 {"/rva":156832,"/size":192,"/vaddr":6442607776,"@id":"SetPropW"}
 {"/rva":102480,"/size":16,"/vaddr":6442553424,"@id":"SetWindowLongW"}
 {"/rva":14128,"/size":112,"/vaddr":6442465072,"@id":"__fnDWORDOPTINLPMSG"}
-{"/rva":618624,"/size":0,"/vaddr":6443069568,"@id":"__imp_AddAtomA"}
-{"/rva":624888,"/size":0,"/vaddr":6443075832,"@id":"__imp_NtRIMAreSiblingDevices"}
-{"/rva":623040,"/size":0,"/vaddr":6443073984,"@id":"__imp_NtUserScrollDC"}
-{"/rva":639568,"/size":0,"/vaddr":6443090512,"@id":"__sz_WINSTA_dll"}
+{"/rva":618704,"/size":0,"/vaddr":6443069648,"@id":"__imp_AddAtomA"}
+{"/rva":624968,"/size":0,"/vaddr":6443075912,"@id":"__imp_NtRIMAreSiblingDevices"}
+{"/rva":623120,"/size":0,"/vaddr":6443074064,"@id":"__imp_NtUserScrollDC"}
+{"/rva":639648,"/size":0,"/vaddr":6443090592,"@id":"__sz_WINSTA_dll"}

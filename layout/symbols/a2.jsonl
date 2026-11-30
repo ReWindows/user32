@@ -1,7 +1,7 @@
 {"/rva":166256,"/size":0,"/vaddr":6442617200,"@id":"#ordinal2569"}
 {"/rva":423992,"/size":116,"/vaddr":6442874936,"@id":"??$ReportFailure_Hr@$01@details@wil@@YAXPEAXIPEBD110J@Z"}
 {"/rva":52228,"/size":0,"/vaddr":6442503172,"@id":"??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/rva":652352,"/size":0,"/vaddr":6443103296,"@id":"??_C@_1CM@DFICJNGJ@?$AAL?$AAo?$AAc?$AAa?$AAl?$AA?2?$AAS?$AAM?$AA0?$AA?3?$AA?$CF?$AAl?$AAu?$AA?3?$AA?$CF@"}
+{"/rva":652320,"/size":0,"/vaddr":6443103264,"@id":"??_C@_1CM@DFICJNGJ@?$AAL?$AAo?$AAc?$AAa?$AAl?$AA?2?$AAS?$AAM?$AA0?$AA?3?$AA?$CF?$AAl?$AAu?$AA?3?$AA?$CF@"}
 {"/rva":301776,"/size":0,"/vaddr":6442752720,"@id":"??_E?$CBaseLocalHook@$03@@MEAAPEAXI@Z"}
 {"/rva":404040,"/size":396,"/vaddr":6442854984,"@id":"?SLInsertText@@YAKPEAUtagED@@PEADK@Z"}
 {"/procedure_size":53,"/rva":136120,"/size":53,"/vaddr":6442587064,"@id":"DlgSetFocus"}
@@ -11,8 +11,8 @@
 {"/rva":192304,"/size":16,"/vaddr":6442643248,"@id":"RIMFreeInputBuffer"}
 {"/rva":515712,"/size":32,"/vaddr":6442966656,"@id":"ReasonCodeNeedsComment"}
 {"/rva":583264,"/size":128,"/vaddr":6443034208,"@id":"__fnINLPHELPINFOSTRUCT"}
-{"/rva":619944,"/size":0,"/vaddr":6443070888,"@id":"__imp_CharPrevA"}
-{"/rva":622688,"/size":0,"/vaddr":6443073632,"@id":"__imp_NtUserRegisterLogonProcess"}
-{"/rva":622008,"/size":0,"/vaddr":6443072952,"@id":"__imp_NtUserSetClipboardViewer"}
+{"/rva":620024,"/size":0,"/vaddr":6443070968,"@id":"__imp_CharPrevA"}
+{"/rva":622768,"/size":0,"/vaddr":6443073712,"@id":"__imp_NtUserRegisterLogonProcess"}
+{"/rva":622088,"/size":0,"/vaddr":6443073032,"@id":"__imp_NtUserSetClipboardViewer"}
 {"/rva":197756,"/size":204,"/vaddr":6442648700,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}
 {"/rva":198796,"/size":160,"/vaddr":6442649740,"@id":"wil_details_MapReportingKind"}

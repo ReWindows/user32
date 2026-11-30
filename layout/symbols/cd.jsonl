@@ -1,4 +1,4 @@
-{"/rva":651196,"/size":0,"/vaddr":6443102140,"@id":"??_C@_06OLMBOMJH@Rotate@"}
+{"/rva":651324,"/size":0,"/vaddr":6443102268,"@id":"??_C@_06OLMBOMJH@Rotate@"}
 {"/rva":344016,"/size":92,"/vaddr":6442794960,"@id":"?CvtDec@@YAXHPEAPEAG@Z"}
 {"/rva":167428,"/size":0,"/vaddr":6442618372,"@id":"?InternalEnumProps@@YAHPEAUHWND__@@P6AH0PEBGPEAX@Z_JI@Z"}
 {"/rva":30160,"/size":0,"/vaddr":6442481104,"@id":"?SendRegisterMessageToClass@@YAXGIGPEAUHWND__@@H@Z"}
@@ -6,7 +6,7 @@
 {"/rva":332592,"/size":16,"/vaddr":6442783536,"@id":"DdeSetQualityOfService"}
 {"/rva":190352,"/size":0,"/vaddr":6442641296,"@id":"GetExtendedPointerDeviceProperty"}
 {"/rva":156144,"/size":128,"/vaddr":6442607088,"@id":"RemovePropW"}
-{"/rva":619560,"/size":0,"/vaddr":6443070504,"@id":"__imp_GetCurrentThreadId"}
-{"/rva":625208,"/size":0,"/vaddr":6443076152,"@id":"__imp_NtInputSpaceRegionFromPoint"}
-{"/rva":625080,"/size":0,"/vaddr":6443076024,"@id":"__imp_NtUserLockWindowStation"}
-{"/rva":624056,"/size":0,"/vaddr":6443075000,"@id":"__imp_NtUserSetWindowShowState"}
+{"/rva":619640,"/size":0,"/vaddr":6443070584,"@id":"__imp_GetCurrentThreadId"}
+{"/rva":625288,"/size":0,"/vaddr":6443076232,"@id":"__imp_NtInputSpaceRegionFromPoint"}
+{"/rva":625160,"/size":0,"/vaddr":6443076104,"@id":"__imp_NtUserLockWindowStation"}
+{"/rva":624136,"/size":0,"/vaddr":6443075080,"@id":"__imp_NtUserSetWindowShowState"}

@@ -1,5 +1,5 @@
-{"/rva":639280,"/size":0,"/vaddr":6443090224,"@id":"??_C@_15CMBHNMLL@?$AA?5?$AA?$CI@"}
-{"/rva":655496,"/size":0,"/vaddr":6443106440,"@id":"??_C@_1CG@ECHCOIBH@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":639360,"/size":0,"/vaddr":6443090304,"@id":"??_C@_15CMBHNMLL@?$AA?5?$AA?$CI@"}
+{"/rva":655624,"/size":0,"/vaddr":6443106568,"@id":"??_C@_1CG@ECHCOIBH@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":289296,"/size":196,"/vaddr":6442740240,"@id":"?BNMultiDraw@@YAHPEAUHDC__@@_J_KHH@Z"}
 {"/rva":449452,"/size":140,"/vaddr":6442900396,"@id":"?Compare@@YAHPEBG0K@Z"}
 {"/rva":471240,"/size":524,"/vaddr":6442922184,"@id":"?MDIAddSysMenu@@YAHPEAUHMENU__@@PEAUHWND__@@@Z"}
@@ -13,5 +13,5 @@
 {"/procedure_size":362,"/rva":170824,"/size":362,"/vaddr":6442621768,"@id":"VersionRegisterClass"}
 {"/rva":172016,"/size":336,"/vaddr":6442622960,"@id":"WCSToMBEx"}
 {"/rva":219152,"/size":128,"/vaddr":6442670096,"@id":"__fnINSTRING"}
-{"/rva":622448,"/size":0,"/vaddr":6443073392,"@id":"__imp_NtUserSetProcessDefaultLayout"}
-{"/rva":618840,"/size":0,"/vaddr":6443069784,"@id":"api-ms-win-core-errorhandling-l1-1-2_NULL_THUNK_DATA"}
+{"/rva":622528,"/size":0,"/vaddr":6443073472,"@id":"__imp_NtUserSetProcessDefaultLayout"}
+{"/rva":618920,"/size":0,"/vaddr":6443069864,"@id":"api-ms-win-core-errorhandling-l1-1-2_NULL_THUNK_DATA"}

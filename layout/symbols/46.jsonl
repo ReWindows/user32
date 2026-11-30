@@ -1,5 +1,5 @@
-{"/rva":617512,"/size":0,"/vaddr":6443068456,"@id":"??_7?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@6B@"}
-{"/rva":640440,"/size":0,"/vaddr":6443091384,"@id":"??_C@_0BE@KACOKPLP@NtQueryWnfStateData@"}
+{"/rva":617592,"/size":0,"/vaddr":6443068536,"@id":"??_7?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@6B@"}
+{"/rva":640272,"/size":0,"/vaddr":6443091216,"@id":"??_C@_0BE@KACOKPLP@NtQueryWnfStateData@"}
 {"/rva":427296,"/size":0,"/vaddr":6442878240,"@id":"??_G?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z"}
 {"/rva":301776,"/size":0,"/vaddr":6442752720,"@id":"??_GCGetMessageHook@@UEAAPEAXI@Z"}
 {"/rva":8652,"/size":0,"/vaddr":6442459596,"@id":"?ApplyFunctionToObjects@@YAXKKP6AHPEAX@Z@Z"}
@@ -9,12 +9,13 @@
 {"/rva":305056,"/size":32,"/vaddr":6442756000,"@id":"?RealMDIRedrawFrame@@YAXPEAUHWND__@@H@Z"}
 {"/rva":437620,"/size":32,"/vaddr":6442888564,"@id":"?RecordException@details@wil@@YAHJ@Z"}
 {"/rva":441760,"/size":28,"/vaddr":6442892704,"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@details@wil@@YAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"}
+{"/rva":686304,"/size":0,"/vaddr":6443137248,"@id":"Feature_UxSettingTest__private_descriptor"}
 {"/rva":193600,"/size":16,"/vaddr":6442644544,"@id":"SetMenuDefaultItem"}
 {"/rva":350160,"/size":148,"/vaddr":6442801104,"@id":"TransformPoint"}
 {"/rva":487360,"/size":272,"/vaddr":6442938304,"@id":"TranslateMDISysAccel"}
-{"/rva":619912,"/size":0,"/vaddr":6443070856,"@id":"__imp_IsCharLowerA"}
-{"/rva":624744,"/size":0,"/vaddr":6443075688,"@id":"__imp_NtRIMSetExtendedDeviceProperty"}
-{"/rva":625512,"/size":0,"/vaddr":6443076456,"@id":"__imp_NtUserGetResizeDCompositionSynchronizationObject"}
-{"/rva":621416,"/size":0,"/vaddr":6443072360,"@id":"__imp_NtUserRegisterUserApiHook"}
+{"/rva":619992,"/size":0,"/vaddr":6443070936,"@id":"__imp_IsCharLowerA"}
+{"/rva":624824,"/size":0,"/vaddr":6443075768,"@id":"__imp_NtRIMSetExtendedDeviceProperty"}
+{"/rva":625592,"/size":0,"/vaddr":6443076536,"@id":"__imp_NtUserGetResizeDCompositionSynchronizationObject"}
+{"/rva":621496,"/size":0,"/vaddr":6443072440,"@id":"__imp_NtUserRegisterUserApiHook"}
 {"/rva":798832,"/size":0,"/vaddr":6443249776,"@id":"__imp_PowerGetActiveScheme"}
-{"/rva":618264,"/size":0,"/vaddr":6443069208,"@id":"__imp_TranslateCharsetInfo"}
+{"/rva":618344,"/size":0,"/vaddr":6443069288,"@id":"__imp_TranslateCharsetInfo"}

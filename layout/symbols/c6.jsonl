@@ -8,6 +8,7 @@
 {"/rva":610604,"/size":316,"/vaddr":6443061548,"@id":"?_TTIntersectLine@@YAHUtagPOINT@@0PEBUtagTOUCHTARGETINGCONTACT@@PEAU1@2@Z"}
 {"/rva":324648,"/size":1000,"/vaddr":6442775592,"@id":"?xxxCBCreateHandler@@YA_JPEAUtagCBox@@PEAUtagWND@@@Z"}
 {"/procedure_size":510,"/rva":146428,"/size":510,"/vaddr":6442597372,"@id":"DT_GetLineBreak"}
+{"/rva":616960,"/size":0,"/vaddr":6443067904,"@id":"Feature_PerfTestCen2__private_requiresFeatures"}
 {"/rva":189392,"/size":16,"/vaddr":6442640336,"@id":"NtUserCreateDCompositionHwndTarget"}
 {"/rva":194432,"/size":16,"/vaddr":6442645376,"@id":"NtUserWaitAvailableMessageEx"}
 {"/rva":177136,"/size":32,"/vaddr":6442628080,"@id":"SetParentStub"}

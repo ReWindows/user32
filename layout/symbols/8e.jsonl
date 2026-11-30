@@ -2,7 +2,7 @@
 {"/rva":474632,"/size":984,"/vaddr":6442925576,"@id":"?CalcClientScrolling@@YAXPEAUHWND__@@IH@Z"}
 {"/rva":25564,"/size":0,"/vaddr":6442476508,"@id":"?HasExtension@@YAKPEAG@Z"}
 {"/rva":412244,"/size":224,"/vaddr":6442863188,"@id":"?SLCreate@@YAJPEAUtagED@@PEAUtagCREATESTRUCTW@@@Z"}
-{"/rva":764680,"/size":0,"/vaddr":6443215624,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_ClipboardCredentialMonitor@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_ClipboardCredentialMonitor@@@details@3@XZ@4V453@A"}
+{"/rva":764744,"/size":0,"/vaddr":6443215688,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_ClipboardCredentialMonitor@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_ClipboardCredentialMonitor@@@details@3@XZ@4V453@A"}
 {"/rva":321484,"/size":116,"/vaddr":6442772428,"@id":"?xxxCBMessageItemHandler@@YA_JPEAUtagCBox@@IPEAX@Z"}
 {"/rva":131120,"/size":0,"/vaddr":6442582064,"@id":"?xxxLBInsertItem@@YAHPEAUtagLBIV@@PEAGHI@Z"}
 {"/rva":605216,"/size":182,"/vaddr":6443056160,"@id":"DrawFrameControl"}
@@ -12,8 +12,8 @@
 {"/rva":553680,"/size":320,"/vaddr":6443004624,"@id":"SetClassLongPtrA"}
 {"/rva":52080,"/size":148,"/vaddr":6442503024,"@id":"SetProcessDpiAwarenessContext"}
 {"/rva":576992,"/size":32,"/vaddr":6443027936,"@id":"SwapMouseButton"}
-{"/rva":718952,"/size":0,"/vaddr":6443169896,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-private-l1-1-0"}
-{"/rva":718452,"/size":0,"/vaddr":6443169396,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
-{"/rva":626288,"/size":0,"/vaddr":6443077232,"@id":"__imp_NtUserDeleteMenu"}
-{"/rva":624632,"/size":0,"/vaddr":6443075576,"@id":"__imp_NtUserRegisterServicesProcess"}
-{"/rva":623152,"/size":0,"/vaddr":6443074096,"@id":"__imp_NtUserTransformPoint"}
+{"/rva":719464,"/size":0,"/vaddr":6443170408,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-private-l1-1-0"}
+{"/rva":718964,"/size":0,"/vaddr":6443169908,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
+{"/rva":626368,"/size":0,"/vaddr":6443077312,"@id":"__imp_NtUserDeleteMenu"}
+{"/rva":624712,"/size":0,"/vaddr":6443075656,"@id":"__imp_NtUserRegisterServicesProcess"}
+{"/rva":623232,"/size":0,"/vaddr":6443074176,"@id":"__imp_NtUserTransformPoint"}

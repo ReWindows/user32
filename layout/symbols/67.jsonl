@@ -1,5 +1,5 @@
 {"/rva":117728,"/size":0,"/vaddr":6442568672,"@id":"#ordinal2534"}
-{"/rva":639936,"/size":0,"/vaddr":6443090880,"@id":"??_C@_1EI@GIJEHBGM@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA3?$AA2?$AA?9?$AAs?$AAu@"}
+{"/rva":640016,"/size":0,"/vaddr":6443090960,"@id":"??_C@_1EI@GIJEHBGM@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA3?$AA2?$AA?9?$AAs?$AAu@"}
 {"/rva":26288,"/size":0,"/vaddr":6442477232,"@id":"?CheckValidLayoutName@@YAXPEAG@Z"}
 {"/rva":59336,"/size":68,"/vaddr":6442510280,"@id":"?CopyMsgMask@@YAXPEAUtagMSGMASK@@0PEAEK@Z"}
 {"/rva":164768,"/size":0,"/vaddr":6442615712,"@id":"?DispatchHookW@@YA_JH_K_JP6A_JH01@Z@Z"}
@@ -15,12 +15,12 @@
 {"/rva":591808,"/size":64,"/vaddr":6443042752,"@id":"SetDlgItemTextA"}
 {"/rva":511776,"/size":392,"/vaddr":6442962720,"@id":"SetSysColorsTemp"}
 {"/rva":181088,"/size":48,"/vaddr":6442632032,"@id":"__ClientLoadLocalT1Fonts"}
-{"/rva":618664,"/size":0,"/vaddr":6443069608,"@id":"__imp_DeleteAtom"}
-{"/rva":617952,"/size":0,"/vaddr":6443068896,"@id":"__imp_GdiTrackHDelete"}
-{"/rva":626008,"/size":0,"/vaddr":6443076952,"@id":"__imp_NtUserForceWindowToDpiForTest"}
-{"/rva":623352,"/size":0,"/vaddr":6443074296,"@id":"__imp_NtUserGetTouchInputInfo"}
-{"/rva":625120,"/size":0,"/vaddr":6443076064,"@id":"__imp_NtUserIsTouchWindow"}
-{"/rva":619576,"/size":0,"/vaddr":6443070520,"@id":"__imp_ProcessIdToSessionId"}
-{"/rva":620608,"/size":0,"/vaddr":6443071552,"@id":"__imp_RtlInitEnumerationHashTable"}
+{"/rva":618744,"/size":0,"/vaddr":6443069688,"@id":"__imp_DeleteAtom"}
+{"/rva":618032,"/size":0,"/vaddr":6443068976,"@id":"__imp_GdiTrackHDelete"}
+{"/rva":626088,"/size":0,"/vaddr":6443077032,"@id":"__imp_NtUserForceWindowToDpiForTest"}
+{"/rva":623432,"/size":0,"/vaddr":6443074376,"@id":"__imp_NtUserGetTouchInputInfo"}
+{"/rva":625200,"/size":0,"/vaddr":6443076144,"@id":"__imp_NtUserIsTouchWindow"}
+{"/rva":619656,"/size":0,"/vaddr":6443070600,"@id":"__imp_ProcessIdToSessionId"}
+{"/rva":620688,"/size":0,"/vaddr":6443071632,"@id":"__imp_RtlInitEnumerationHashTable"}
 {"/rva":586960,"/size":96,"/vaddr":6443037904,"@id":"__xxxClientCallMinTouchHitTestingCallback"}
 {"/rva":798864,"/size":0,"/vaddr":6443249808,"@id":"api-ms-win-service-private-l1-1-0_NULL_THUNK_DATA_DLA"}

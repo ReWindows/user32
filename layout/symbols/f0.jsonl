@@ -11,7 +11,7 @@
 {"/rva":193952,"/size":0,"/vaddr":6442644896,"@id":"NtUserShellHandwritingDelegateInput"}
 {"/rva":194112,"/size":0,"/vaddr":6442645056,"@id":"NtUserShowWindowAsync"}
 {"/rva":171712,"/size":112,"/vaddr":6442622656,"@id":"ShutdownBlockReasonCreate"}
-{"/rva":621576,"/size":0,"/vaddr":6443072520,"@id":"__imp_NtUserModifyWindowTouchCapability"}
-{"/rva":621784,"/size":0,"/vaddr":6443072728,"@id":"__imp_NtUserRegisterWindowMessage"}
-{"/rva":618728,"/size":0,"/vaddr":6443069672,"@id":"__imp_OutputDebugStringW"}
+{"/rva":621656,"/size":0,"/vaddr":6443072600,"@id":"__imp_NtUserModifyWindowTouchCapability"}
+{"/rva":621864,"/size":0,"/vaddr":6443072808,"@id":"__imp_NtUserRegisterWindowMessage"}
+{"/rva":618808,"/size":0,"/vaddr":6443069752,"@id":"__imp_OutputDebugStringW"}
 {"/rva":798840,"/size":0,"/vaddr":6443249784,"@id":"api-ms-win-power-setting-l1-1-0_NULL_THUNK_DATA_DLA"}

@@ -1,5 +1,5 @@
 {"/rva":523720,"/size":152,"/vaddr":6442974664,"@id":"?ClStartRequest@@YAHPEAUtagXACT_INFO@@@Z"}
-{"/rva":763992,"/size":0,"/vaddr":6443214936,"@id":"?gcsAccelCache@@3U_RTL_CRITICAL_SECTION@@A"}
+{"/rva":764056,"/size":0,"/vaddr":6443215000,"@id":"?gcsAccelCache@@3U_RTL_CRITICAL_SECTION@@A"}
 {"/rva":448116,"/size":400,"/vaddr":6442899060,"@id":"?xxxLBSetCount@@YAHPEAUtagLBIV@@H@Z"}
 {"/rva":557104,"/size":0,"/vaddr":6443008048,"@id":"CharLowerW"}
 {"/procedure_size":28,"/rva":605398,"/size":28,"/vaddr":6443056342,"@id":"DrawFrameControl$fin$0"}
@@ -8,9 +8,9 @@
 {"/rva":574512,"/size":96,"/vaddr":6443025456,"@id":"GrayStringA"}
 {"/rva":192256,"/size":0,"/vaddr":6442643200,"@id":"NtRIMAreSiblingDevices"}
 {"/rva":192480,"/size":0,"/vaddr":6442643424,"@id":"NtRIMQueryDevicePath"}
-{"/rva":619552,"/size":0,"/vaddr":6443070496,"@id":"__imp_GetCurrentProcess"}
-{"/rva":622464,"/size":0,"/vaddr":6443073408,"@id":"__imp_NtUserDisableProcessWindowsGhosting"}
-{"/rva":618416,"/size":0,"/vaddr":6443069360,"@id":"__imp_OffsetWindowOrgEx"}
-{"/rva":620224,"/size":0,"/vaddr":6443071168,"@id":"__imp_SetThreadpoolTimer"}
-{"/rva":620624,"/size":0,"/vaddr":6443071568,"@id":"__imp_strncmp"}
+{"/rva":619632,"/size":0,"/vaddr":6443070576,"@id":"__imp_GetCurrentProcess"}
+{"/rva":622544,"/size":0,"/vaddr":6443073488,"@id":"__imp_NtUserDisableProcessWindowsGhosting"}
+{"/rva":618496,"/size":0,"/vaddr":6443069440,"@id":"__imp_OffsetWindowOrgEx"}
+{"/rva":620304,"/size":0,"/vaddr":6443071248,"@id":"__imp_SetThreadpoolTimer"}
+{"/rva":620704,"/size":0,"/vaddr":6443071648,"@id":"__imp_strncmp"}
 {"/rva":197612,"/size":144,"/vaddr":6442648556,"@id":"wil_details_FeatureReporting_ReportUsageToService"}

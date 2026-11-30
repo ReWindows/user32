@@ -1,5 +1,5 @@
-{"/rva":638600,"/size":0,"/vaddr":6443089544,"@id":"??_C@_0BJ@JKKENIAP@ImmWINNLSGetEnableStatus@"}
-{"/rva":651208,"/size":0,"/vaddr":6443102152,"@id":"??_C@_0N@LLDMADLH@TwoFingerTap@"}
+{"/rva":638680,"/size":0,"/vaddr":6443089624,"@id":"??_C@_0BJ@JKKENIAP@ImmWINNLSGetEnableStatus@"}
+{"/rva":651336,"/size":0,"/vaddr":6443102280,"@id":"??_C@_0N@LLDMADLH@TwoFingerTap@"}
 {"/rva":29388,"/size":620,"/vaddr":6442480332,"@id":"?BroadcastSystemMessageWorker@@YAJKPEAKI_K_JPEAUBSMINFO@@H@Z"}
 {"/rva":371748,"/size":152,"/vaddr":6442822692,"@id":"?ECUnlock@@YAXPEAUtagED@@@Z"}
 {"/rva":373680,"/size":652,"/vaddr":6442824624,"@id":"?GetActualNegA@@YAIPEAUHDC__@@PEAUtagED@@HPEADKHPEAUSTRIPINFO@@@Z"}
@@ -10,7 +10,7 @@
 {"/procedure_size":21,"/rva":202606,"/size":21,"/vaddr":6442653550,"@id":"IsWindowEnabled$filt$0"}
 {"/rva":191872,"/size":0,"/vaddr":6442642816,"@id":"LockWindowStation"}
 {"/rva":152912,"/size":768,"/vaddr":6442603856,"@id":"UnregisterClassW"}
-{"/rva":617624,"/size":0,"/vaddr":6443068568,"@id":"__imp_GetTextAlign"}
-{"/rva":626344,"/size":0,"/vaddr":6443077288,"@id":"__imp_NtUserCopyAcceleratorTable"}
-{"/rva":621752,"/size":0,"/vaddr":6443072696,"@id":"__imp_NtUserRegisterClassExWOW"}
-{"/rva":617920,"/size":0,"/vaddr":6443068864,"@id":"__imp_StretchBlt"}
+{"/rva":617704,"/size":0,"/vaddr":6443068648,"@id":"__imp_GetTextAlign"}
+{"/rva":626424,"/size":0,"/vaddr":6443077368,"@id":"__imp_NtUserCopyAcceleratorTable"}
+{"/rva":621832,"/size":0,"/vaddr":6443072776,"@id":"__imp_NtUserRegisterClassExWOW"}
+{"/rva":618000,"/size":0,"/vaddr":6443068944,"@id":"__imp_StretchBlt"}

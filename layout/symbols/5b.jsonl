@@ -1,4 +1,4 @@
-{"/rva":652400,"/size":0,"/vaddr":6443103344,"@id":"??_C@_17ONNCDEJM@?$AA_?$AAp?$AA0@"}
+{"/rva":652368,"/size":0,"/vaddr":6443103312,"@id":"??_C@_17ONNCDEJM@?$AA_?$AAp?$AA0@"}
 {"/rva":488960,"/size":112,"/vaddr":6442939904,"@id":"?DragLeave@tagMNIDROPTARGET@@UEAAJXZ"}
 {"/rva":353808,"/size":480,"/vaddr":6442804752,"@id":"?ECNcCreate@@YAHPEAUtagED@@PEAUtagWND@@PEAUtagCREATESTRUCTW@@@Z"}
 {"/rva":55284,"/size":0,"/vaddr":6442506228,"@id":"?GetImmFileName@@YAXPEAGI@Z"}
@@ -12,5 +12,5 @@
 {"/rva":217520,"/size":18,"/vaddr":6442668464,"@id":"IsCharUpperWStub"}
 {"/rva":189520,"/size":0,"/vaddr":6442640464,"@id":"NtUserRemoveInjectionDevice"}
 {"/rva":31264,"/size":152,"/vaddr":6442482208,"@id":"PostMessageW"}
-{"/rva":619760,"/size":0,"/vaddr":6443070704,"@id":"__imp_FoldStringW"}
-{"/rva":622888,"/size":0,"/vaddr":6443073832,"@id":"__imp_NtUserCheckAccessForIntegrityLevel"}
+{"/rva":619840,"/size":0,"/vaddr":6443070784,"@id":"__imp_FoldStringW"}
+{"/rva":622968,"/size":0,"/vaddr":6443073912,"@id":"__imp_NtUserCheckAccessForIntegrityLevel"}

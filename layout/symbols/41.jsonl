@@ -2,7 +2,7 @@
 {"/rva":338900,"/size":1732,"/vaddr":6442789844,"@id":"?ProcessDDEMLInitiate@@YAXPEAUtagCL_INSTANCE_INFO@@PEAUHWND__@@GG@Z"}
 {"/rva":440160,"/size":128,"/vaddr":6442891104,"@id":"?RtlDisownModuleHeapAllocation@details@wil@@YAJPEAX0@Z"}
 {"/rva":138752,"/size":0,"/vaddr":6442589696,"@id":"?Scale3232@@YAXPEAKPEAEJ1JHHHH1JHHJJ@Z"}
-{"/rva":765248,"/size":0,"/vaddr":6443216192,"@id":"?gpOriginalRGBs@@3PEAKEA"}
+{"/rva":765360,"/size":0,"/vaddr":6443216304,"@id":"?gpOriginalRGBs@@3PEAKEA"}
 {"/rva":448516,"/size":820,"/vaddr":6442899460,"@id":"?xxxLBoxCtlDelete@@YAHPEAUtagLBIV@@H@Z"}
 {"/rva":157024,"/size":20,"/vaddr":6442607968,"@id":"CharUpperWStub"}
 {"/rva":298320,"/size":32,"/vaddr":6442749264,"@id":"EnumWindowStationsA"}
@@ -10,8 +10,8 @@
 {"/rva":540976,"/size":48,"/vaddr":6442991920,"@id":"IsMenu"}
 {"/rva":192368,"/size":0,"/vaddr":6442643312,"@id":"NtRIMGetDevicePropertiesLockfree"}
 {"/procedure_size":21,"/rva":205728,"/size":21,"/vaddr":6442656672,"@id":"UnregisterDeviceNotification$filt$0"}
-{"/rva":620504,"/size":0,"/vaddr":6443071448,"@id":"__imp_NtSetSecurityObject"}
-{"/rva":624904,"/size":0,"/vaddr":6443075848,"@id":"__imp_NtUserQuerySendMessage"}
-{"/rva":622072,"/size":0,"/vaddr":6443073016,"@id":"__imp_NtUserSetClipboardData"}
-{"/rva":623888,"/size":0,"/vaddr":6443074832,"@id":"__imp_NtUserUndelegateInput"}
+{"/rva":620584,"/size":0,"/vaddr":6443071528,"@id":"__imp_NtSetSecurityObject"}
+{"/rva":624984,"/size":0,"/vaddr":6443075928,"@id":"__imp_NtUserQuerySendMessage"}
+{"/rva":622152,"/size":0,"/vaddr":6443073096,"@id":"__imp_NtUserSetClipboardData"}
+{"/rva":623968,"/size":0,"/vaddr":6443074912,"@id":"__imp_NtUserUndelegateInput"}
 {"/rva":759880,"/size":0,"/vaddr":6443210824,"@id":"__security_cookie_complement"}

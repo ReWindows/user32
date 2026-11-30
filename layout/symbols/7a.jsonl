@@ -1,5 +1,5 @@
 {"/rva":541024,"/size":0,"/vaddr":6442991968,"@id":"#ordinal2540"}
-{"/rva":635560,"/size":0,"/vaddr":6443086504,"@id":"??_C@_1BE@NENIPJFA@?$AAk?$AAb?$AAd?$AAu?$AAs?$AA?4?$AAd?$AAl?$AAl@"}
+{"/rva":635640,"/size":0,"/vaddr":6443086584,"@id":"??_C@_1BE@NENIPJFA@?$AAk?$AAb?$AAd?$AAu?$AAs?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":121520,"/size":144,"/vaddr":6442572464,"@id":"?ButtonWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/rva":399580,"/size":1044,"/vaddr":6442850524,"@id":"?SLDrawLine@@YAXPEAUtagED@@PEAUHDC__@@HHKHH@Z"}
 {"/rva":569840,"/size":64,"/vaddr":6443020784,"@id":"CascadeChildWindows"}
@@ -14,6 +14,6 @@
 {"/rva":612604,"/size":424,"/vaddr":6443063548,"@id":"TouchTargetingIntersectSegment"}
 {"/procedure_size":441,"/rva":87496,"/size":441,"/vaddr":6442538440,"@id":"ValidateMENUITEMINFO"}
 {"/rva":57136,"/size":288,"/vaddr":6442508080,"@id":"__fnINDEVICECHANGE"}
-{"/rva":626656,"/size":0,"/vaddr":6443077600,"@id":"__guard_xfg_table_dispatch_icall_fptr"}
+{"/rva":626736,"/size":0,"/vaddr":6443077680,"@id":"__guard_xfg_table_dispatch_icall_fptr"}
 {"/procedure_size":42,"/rva":318563,"/size":42,"/vaddr":6442769507,"@id":"`xxxCBCompleteEditWindow'::`1'::fin$0"}
 {"/rva":182032,"/size":16,"/vaddr":6442632976,"@id":"dummyCtfImmNotify"}
