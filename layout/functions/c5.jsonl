@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":453136,"/size":176,"@id":"#ordinal2002"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189296,"/size":16,"@id":"NtUserSetClassWord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412352,"/size":1008,"@id":"WinHelpA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":567456,"/size":112,"@id":"__fnINOUTNEXTMENU"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194224,"/size":27,"@id":"`BitmapFromDIB'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464640,"/size":176,"@id":"#ordinal2002"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189600,"/size":16,"@id":"NtUserSetClassWord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416832,"/size":1008,"@id":"WinHelpA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578960,"/size":112,"@id":"__fnINOUTNEXTMENU"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195264,"/size":27,"@id":"`BitmapFromDIB'::`1'::filt$0"}

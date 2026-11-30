@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":418220,"/size":132,"@id":"??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185120,"/size":16,"@id":"AttachThreadInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170768,"/size":32,"@id":"CharNextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96816,"/size":848,"@id":"DispatchMessageWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207168,"/size":32,"@id":"FindWindowA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298064,"/size":80,"@id":"GetPointerInfoHistory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559856,"/size":64,"@id":"TileChildWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422944,"/size":132,"@id":"??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185424,"/size":16,"@id":"AttachThreadInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171040,"/size":32,"@id":"CharNextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97088,"/size":848,"@id":"DispatchMessageWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208208,"/size":32,"@id":"FindWindowA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298832,"/size":80,"@id":"GetPointerInfoHistory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571360,"/size":64,"@id":"TileChildWindows"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10080,"/size":88,"@id":"__ClientEventCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193850,"/size":21,"@id":"`ReadIconGuts'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194890,"/size":21,"@id":"`ReadIconGuts'::`1'::filt$0"}
