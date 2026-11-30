@@ -1,6 +1,11 @@
-{"@id":"AppendMenuW","symbol_ids":["AppendMenuW","AppendMenuW_Forwarder"]}
-{"@id":"EnumThreadWindows","symbol_ids":["EnumThreadWindows","EnumThreadWindows_Forwarder"]}
-{"@id":"GetMenuItemCount","symbol_ids":["GetMenuItemCount","GetMenuItemCount_Forwarder"]}
-{"@id":"IsCompositionInputSinkLuidFromPointPresent","symbol_ids":["IsCompositionInputSinkLuidFromPointPresent"]}
-{"@id":"IsGetKeyboardLayoutNameAPresent","symbol_ids":["IsGetKeyboardLayoutNameAPresent","IsLoadKeyboardLayoutAPresent","IsLoadKeyboardLayoutWPresent","IsMapVirtualKeyAPresent","IsToAsciiPresent","IsToUnicodePresent","IsUnloadKeyboardLayoutPresent","IsVkKeyScanAPresent","Iskeybd_eventPresent"]}
-{"@id":"__imp_load_GetDesktopWindow","symbol_ids":["__imp_load_GetDesktopWindow"]}
+{"@id":"?ClStartPoke@@YAHPEAUtagXACT_INFO@@@Z","symbol_ids":["?ClStartPoke@@YAHPEAUtagXACT_INFO@@@Z"]}
+{"@id":"?ECTabTheTextOut@@YAIPEAUHDC__@@HHHHPEADHKPEAUtagED@@HHPEAUSTRIPINFO@@@Z","symbol_ids":["?ECTabTheTextOut@@YAIPEAUHDC__@@HHHHPEADHKPEAUtagED@@HHPEAUSTRIPINFO@@@Z"]}
+{"@id":"?FindExistingCursorIcon@@YAPEAUHICON__@@PEAGPEBGPEAUtagCURSORFIND@@@Z","symbol_ids":["?FindExistingCursorIcon@@YAPEAUHICON__@@PEAGPEBGPEAUtagCURSORFIND@@@Z"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxLabTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxLabTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
+{"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ","symbol_ids":["?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"]}
+{"@id":"?TakeWindowSnapshot@@YAPEAUHBITMAP__@@PEAUHWND__@@PEAUHDC__@@1@Z","symbol_ids":["?TakeWindowSnapshot@@YAPEAUHBITMAP__@@PEAUHWND__@@PEAUHDC__@@1@Z"]}
+{"@id":"AppendMenuW","symbol_ids":["AppendMenuW"]}
+{"@id":"EnumThreadWindows","symbol_ids":["EnumThreadWindows"]}
+{"@id":"GetMenuItemCount","symbol_ids":["GetMenuItemCount"]}
+{"@id":"RemoveThreadTSFEventAwareness","symbol_ids":["RemoveThreadTSFEventAwareness"]}
+{"@id":"SdcCompat::SetDisplayConfigValidateParamsUserMode","symbol_ids":["SdcCompat::SetDisplayConfigValidateParamsUserMode"]}

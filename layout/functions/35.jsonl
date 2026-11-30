@@ -1,4 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":22080,"/size":205,"@id":"IsCopyRectPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223440,"/size":256,"@id":"RIMOnAsyncPnpWorkNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31992,"/size":139,"@id":"__imp_load_GetDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26580,"/size":18,"@id":"__imp_load_GetPropA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472384,"/size":16,"@id":"#ordinal2803"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235836,"/size":372,"@id":"?CliGetImeHotKeysFromRegistry@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425672,"/size":184,"@id":"?SLKillFocus@@YAXPEAUtagED@@PEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603480,"/size":1072,"@id":"?SetScrollBar@NonClient@Scrollbar@@YAJPEAUtagWND@@HPEAUtagSCROLLINFO@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":632896,"/size":64,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_UxAccOptimization@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657128,"/size":21,"@id":"GetWindowLongA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474560,"/size":16,"@id":"NtUserSetProcessRestrictionExemption"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311888,"/size":416,"@id":"PrivateExtractIconExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214848,"/size":256,"@id":"User32InitializeImmEntryTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610940,"/size":152,"@id":"WPP_SF_ldddddd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612352,"/size":268,"@id":"WPP_SF_qddddddddddddd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475758,"/size":18,"@id":"__imp_load_PowerRegisterSuspendResumeNotification"}
