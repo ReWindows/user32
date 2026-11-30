@@ -1,4 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":34416,"/size":272,"@id":"EqualRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14880,"/size":256,"@id":"TranslateAcceleratorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15888,"/size":240,"@id":"UnloadKeyboardLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115202,"/size":18,"@id":"__imp_load_GetGUIThreadInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469396,"/size":152,"@id":"?LBoxGetSelItems@@YAHPEAUtagLBIV@@HHPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311348,"/size":60,"@id":"?NumToHexAscii@@YAXKPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146624,"/size":48,"@id":"EqualRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82124,"/size":116,"@id":"GetMonitorRectForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196944,"/size":96,"@id":"LoadImageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155888,"/size":64,"@id":"TranslateAcceleratorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564544,"/size":64,"@id":"UnloadKeyboardLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534192,"/size":224,"@id":"_UserTestTokenForInteractive"}
