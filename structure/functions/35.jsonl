@@ -1,8 +1,2 @@
-{"@id":"?CliGetImeHotKeysFromRegistry@@YAHXZ","symbol_ids":["?CliGetImeHotKeysFromRegistry@@YAHXZ"]}
-{"@id":"?SLKillFocus@@YAXPEAUtagED@@PEAUHWND__@@@Z","symbol_ids":["?SLKillFocus@@YAXPEAUtagED@@PEAUHWND__@@@Z"]}
-{"@id":"GetWindowLongA$filt$0","symbol_ids":["GetWindowLongA$filt$0"]}
-{"@id":"MITSetManipulationInputTarget","symbol_ids":["MITSetManipulationInputTarget"]}
-{"@id":"NtUserSetProcessRestrictionExemption","symbol_ids":["NtUserSetProcessRestrictionExemption","SetProcessRestrictionExemption"]}
-{"@id":"PrivateExtractIconExW","symbol_ids":["PrivateExtractIconExW"]}
-{"@id":"User32InitializeImmEntryTable","symbol_ids":["User32InitializeImmEntryTable"]}
-{"@id":"__imp_load_PowerRegisterSuspendResumeNotification","symbol_ids":["__imp_load_PowerRegisterSuspendResumeNotification"]}
+{"@id":"IsCopyRectPresent","symbol_ids":["IsCopyRectPresent","IsEqualRectPresent","IsInflateRectPresent","IsIntersectRectPresent","IsIsRectEmptyPresent","IsOffsetRectPresent","IsPtInRectPresent","IsSetRectEmptyPresent","IsSetRectPresent","IsSubtractRectPresent","IsUnionRectPresent"]}
+{"@id":"__imp_load_GetDC","symbol_ids":["__imp_load_GetDC"]}

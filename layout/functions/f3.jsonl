@@ -1,10 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":193248,"/size":16,"@id":"#ordinal2510"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474300,"/size":456,"@id":"?AddLink@@YAHPEAUtagCONV_INFO@@GGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5660,"/size":36,"@id":"?SP_Reverse@@YAXPEAD0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":288708,"/size":124,"@id":"?_GetClassLong@@YAKPEAUtagWND@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423200,"/size":240,"@id":"?xxxLBoxDrawItem@@YAXPEAUtagLBIV@@HIIPEAUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157408,"/size":144,"@id":"CheckRadioButton"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148320,"/size":56,"@id":"GetClassLongPtrW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499376,"/size":32,"@id":"SetProcessDefaultLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515216,"/size":92,"@id":"SetWindowTextA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146800,"/size":80,"@id":"__fnOUTLPCOMBOBOXINFO"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38880,"/size":256,"@id":"CheckRadioButton"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124541,"/size":12,"@id":"__imp_load_GetKeyboardLayoutList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125524,"/size":12,"@id":"__imp_load_GetMenuInfo"}

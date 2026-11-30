@@ -1,3 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":326368,"/size":592,"@id":"?DDEMLClientWndProc@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205578,"/size":21,"@id":"GetSubMenu$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492688,"/size":16,"@id":"IsCharLowerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16864,"/size":240,"@id":"SetActiveWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119634,"/size":133,"@id":"__imp_load_UnhookWinEvent"}

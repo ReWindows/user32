@@ -1,8 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":397532,"/size":100,"@id":"?BestSetLastDDEMLError@@YAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351304,"/size":284,"@id":"?ECPrevIch@@YAKPEAUtagED@@PEADK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490320,"/size":208,"@id":"?GetSystemModulePath@@YAIKPEAGKPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":393060,"/size":152,"@id":"?MLLineLength@@YAKPEAUtagED@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42080,"/size":52,"@id":"?ReadFilePtr@@YAHPEAU_FILEINFO@@PEAPEAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":290336,"/size":352,"@id":"?Scale824@@YAXPEAKPEAEJHHHH1JHHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488800,"/size":176,"@id":"RealGetWindowClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153808,"/size":144,"@id":"RtlWCSMessageWParamCharToMB"}

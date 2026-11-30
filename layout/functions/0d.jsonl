@@ -1,5 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":121808,"/size":224,"@id":"?CliGetPreloadKeyboardLayouts@@YAXPEAUtagFE_KEYBOARDS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23964,"/size":84,"@id":"?_GetChildControl@@YAPEAUtagWND@@PEAU1@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416528,"/size":392,"@id":"?xxxLBButtonUp@@YAXPEAUtagLBIV@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182048,"/size":80,"@id":"DrawFocusRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149296,"/size":64,"@id":"IsServerSideWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47728,"/size":256,"@id":"DrawFocusRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124589,"/size":12,"@id":"__imp_load_VkKeyScanW"}

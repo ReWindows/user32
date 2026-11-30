@@ -1,8 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":165920,"/size":32,"@id":"#ordinal2561"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192608,"/size":16,"@id":"#ordinal2708"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188716,"/size":404,"@id":"?BuildUserDefinedReasonArray@@YAHPEAU_REASONDATA@@PEAUHKEY__@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348748,"/size":1084,"@id":"?ECInsertText@@YAHPEAUtagED@@PEADPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429576,"/size":200,"@id":"?xxxLbInsertFile@@YAHPEAUtagLBIV@@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23036,"/size":124,"@id":"GetDPIServerInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":461744,"/size":16,"@id":"RIMEnableMonitorMappingForDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145376,"/size":112,"@id":"__ClientLoadMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121860,"/size":80,"@id":"IsLoadBitmapAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108944,"/size":256,"@id":"RIMEnableMonitorMappingForDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132699,"/size":12,"@id":"__imp_load_InitializePointerDeviceInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128391,"/size":12,"@id":"__imp_load_SetRectEmpty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130542,"/size":12,"@id":"__imp_load_SwitchDesktop"}

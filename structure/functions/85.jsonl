@@ -1,5 +1,3 @@
-{"@id":"?ErrorMessageInst@@YAHPEAU_MSGBOXDATA@@@Z","symbol_ids":["?ErrorMessageInst@@YAHPEAU_MSGBOXDATA@@@Z"]}
-{"@id":"?GetACPCharSet@@YAIXZ","symbol_ids":["?GetACPCharSet@@YAIXZ"]}
-{"@id":"GetLayeredWindowAttributes","symbol_ids":["GetLayeredWindowAttributes","NtUserGetLayeredWindowAttributes"]}
-{"@id":"NtUserSetKeyboardState","symbol_ids":["NtUserSetKeyboardState","SetKeyboardState"]}
-{"@id":"__fnINLPCOMPAREITEMSTRUCT","symbol_ids":["__fnINLPCOMPAREITEMSTRUCT","__fnSHELLWINDOWMANAGEMENTNOTIFY"]}
+{"@id":"__imp_load_CreateWindowExW","symbol_ids":["__imp_load_CreateWindowExW"]}
+{"@id":"__imp_load_DestroyMenu","symbol_ids":["__imp_load_DestroyMenu"]}
+{"@id":"__imp_load_EndMenu","symbol_ids":["__imp_load_EndMenu"]}
