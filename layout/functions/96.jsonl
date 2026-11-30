@@ -1,9 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":528312,"/size":304,"@id":"?AllocUMHandle@@YAPEAUtagUMHANDLEENTRY@@PEAUtagUMHANDLELIST@@_KIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":494992,"/size":376,"@id":"?DrawCommandRectangle@@YAXPEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450256,"/size":32,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21316,"/size":345,"@id":"?_NextControl@@YAPEAUtagWND@@PEAU1@0I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474520,"/size":2200,"@id":"?xxxTrackMouse@@YAXPEAUtagLBIV@@IUtagPOINT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212224,"/size":16,"@id":"DwmValidateWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370224,"/size":128,"@id":"GetNextDlgGroupItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214384,"/size":16,"@id":"LockWindowUpdate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160768,"/size":960,"@id":"wvsprintfA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117192,"/size":84,"@id":"IsCloseDesktopPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114204,"/size":139,"@id":"__imp_load_SetDisplayConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103040,"/size":16,"@id":"wvsprintfA"}
