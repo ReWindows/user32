@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":98044,"/size":52,"@id":"??1HashTableIter@?$HashTable@_N@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451288,"/size":508,"@id":"?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425632,"/size":712,"@id":"?SLMouseMotion@@YAXPEAUtagED@@IIPEAUtagPOINT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440024,"/size":100,"@id":"?SendWinHelpMessage@@YA_JPEAUHWND__@@_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86480,"/size":36,"@id":"CopyImage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227503,"/size":21,"@id":"GetClassLongPtrW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173024,"/size":128,"@id":"GetMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204064,"/size":64,"@id":"LoadBitmapA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214384,"/size":16,"@id":"LockWorkStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483152,"/size":128,"@id":"SetMagnificationDesktopMagnification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205968,"/size":32,"@id":"ShowOwnedPopups"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562800,"/size":96,"@id":"__ClientFindMnemChar"}

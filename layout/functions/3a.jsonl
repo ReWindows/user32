@@ -1,4 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":49152,"/size":240,"@id":"GetSystemMetrics"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10848,"/size":256,"@id":"UnregisterHotKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108306,"/size":18,"@id":"__imp_load_IsClipboardFormatAvailable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106175,"/size":18,"@id":"__imp_load_UnloadKeyboardLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214288,"/size":16,"@id":"#ordinal2706"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414304,"/size":296,"@id":"?MLPasteText@@YAKPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138968,"/size":418,"@id":"?MenuLoadWinTemplates@@YAPEAEPEAEPEAPEAUHMENU__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178592,"/size":39,"@id":"?RealGetQueueStatus@@YAKI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176480,"/size":32,"@id":"ChangeWindowMessageFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310512,"/size":168,"@id":"CliImmSetHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509729,"/size":28,"@id":"DrawCaption$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11072,"/size":520,"@id":"GetClassInfoExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134736,"/size":352,"@id":"GetSystemMetrics"}

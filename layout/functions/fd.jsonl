@@ -1,3 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":111596,"/size":84,"@id":"IsAreDpiAwarenessContextsEqualPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37008,"/size":272,"@id":"LoadCursorA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109549,"/size":18,"@id":"__imp_load_EqualRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388132,"/size":816,"@id":"?ECSetIMEMenu@@YAHPEAUHMENU__@@PEAUHWND__@@UEditMenuItemState@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14504,"/size":68,"@id":"?LBSetCItemFullMax@@YAXPEAUtagLBIV@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452628,"/size":104,"@id":"?RetrieveUsageUnderLock@FeatureStateData@details_abi@wil@@AEAAXAEAUUsageIndexes@23@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568256,"/size":48,"@id":"GetAltTabInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171376,"/size":64,"@id":"LoadCursorA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176080,"/size":112,"@id":"MakeThreadTSFEventAware"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39296,"/size":368,"@id":"PeekMessageA"}

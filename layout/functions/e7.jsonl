@@ -1,3 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":32112,"/size":272,"@id":"SetRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106211,"/size":18,"@id":"__imp_load_LoadKeyboardLayoutA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106301,"/size":18,"@id":"__imp_load_RegisterHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326220,"/size":260,"@id":"?DesktopWndProcWorker@@YA_JPEAUHWND__@@I_K_JH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453152,"/size":264,"@id":"?SetBuffer@RawUsageIndex@details_abi@wil@@QEAAXPEAX_K1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223112,"/size":40,"@id":"?ULongLongSub@@YAJ_K0PEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315124,"/size":620,"@id":"?xxxButtonDrawCheck@@YAXPEAUtagBUTN@@PEAUHDC__@@PEAUHBRUSH__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344956,"/size":323,"@id":"?xxxCBUpdateListBoxWindow@@YAXPEAUtagCBox@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466784,"/size":344,"@id":"?xxxInvertLBItem@@YAXPEAUtagLBIV@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63376,"/size":160,"@id":"FilteredProcessRedirectingWndProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169920,"/size":32,"@id":"ReplyMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145824,"/size":48,"@id":"SetRect"}
