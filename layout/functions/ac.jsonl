@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":465040,"/size":80,"@id":"#ordinal1552"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493552,"/size":32,"@id":"AllowForegroundActivation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452112,"/size":160,"@id":"ChangeMenuW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211440,"/size":16,"@id":"ExcludeUpdateRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136240,"/size":176,"@id":"FindWindowExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321948,"/size":952,"@id":"xxxCBShowListBoxWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465504,"/size":80,"@id":"#ordinal1552"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494016,"/size":32,"@id":"AllowForegroundActivation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452576,"/size":160,"@id":"ChangeMenuW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212208,"/size":16,"@id":"ExcludeUpdateRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136608,"/size":176,"@id":"FindWindowExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322396,"/size":952,"@id":"xxxCBShowListBoxWindow"}

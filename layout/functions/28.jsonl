@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":94976,"/size":572,"@id":"ClassNameToVersion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193040,"/size":144,"@id":"ConvertMemHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407568,"/size":56,"@id":"GetFullUserHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123380,"/size":500,"@id":"InternalDdeInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493328,"/size":16,"@id":"IsCharAlphaA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400804,"/size":256,"@id":"SLPasteText"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153648,"/size":80,"@id":"__ClientMonitorEnumProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95168,"/size":572,"@id":"ClassNameToVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193408,"/size":144,"@id":"ConvertMemHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408016,"/size":56,"@id":"GetFullUserHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123572,"/size":500,"@id":"InternalDdeInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493792,"/size":16,"@id":"IsCharAlphaA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401252,"/size":256,"@id":"SLPasteText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154016,"/size":80,"@id":"__ClientMonitorEnumProc"}

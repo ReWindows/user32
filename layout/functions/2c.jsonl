@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":109120,"/size":268,"@id":"Convert1BppToMonoBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118060,"/size":532,"@id":"LoadNaturalInputHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214672,"/size":16,"@id":"NtUserUnhookWinEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109312,"/size":268,"@id":"Convert1BppToMonoBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118252,"/size":532,"@id":"LoadNaturalInputHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215440,"/size":16,"@id":"NtUserUnhookWinEvent"}

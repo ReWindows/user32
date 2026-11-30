@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":4960,"/size":112,"@id":"#ordinal2558"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298160,"/size":144,"@id":"ButtonWndProcA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142368,"/size":32,"@id":"CopyRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358808,"/size":60,"@id":"ECGetModKeys"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374844,"/size":272,"@id":"MLChangeSelection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458496,"/size":336,"@id":"MessageBoxTimeoutA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214176,"/size":16,"@id":"NtUserSetMenuDefaultItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476572,"/size":152,"@id":"TransferUMHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298608,"/size":144,"@id":"ButtonWndProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142736,"/size":32,"@id":"CopyRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359256,"/size":60,"@id":"ECGetModKeys"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375292,"/size":272,"@id":"MLChangeSelection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458960,"/size":336,"@id":"MessageBoxTimeoutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214944,"/size":16,"@id":"NtUserSetMenuDefaultItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477036,"/size":152,"@id":"TransferUMHandle"}

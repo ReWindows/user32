@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":329464,"/size":36,"@id":"DisconnectConv"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211216,"/size":16,"@id":"DwmValidateWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345008,"/size":124,"@id":"GetNextDlgGroupItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412400,"/size":284,"@id":"InternalDdeQueryString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213120,"/size":16,"@id":"LockWindowUpdate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116032,"/size":188,"@id":"OpenKeyboardLayoutFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329912,"/size":36,"@id":"DisconnectConv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211984,"/size":16,"@id":"DwmValidateWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345456,"/size":124,"@id":"GetNextDlgGroupItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412848,"/size":284,"@id":"InternalDdeQueryString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213888,"/size":16,"@id":"LockWindowUpdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116224,"/size":188,"@id":"OpenKeyboardLayoutFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12624,"/size":160,"@id":"fnEMGETSEL"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147216,"/size":976,"@id":"wvsprintfA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323248,"/size":192,"@id":"xxxPressButton"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147584,"/size":976,"@id":"wvsprintfA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323696,"/size":192,"@id":"xxxPressButton"}
