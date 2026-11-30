@@ -1,10 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":211712,"/size":16,"@id":"#ordinal2592"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316464,"/size":64,"@id":"??_E?$CBaseLocalHook@$02@@MEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304048,"/size":148,"@id":"?ButtonWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177100,"/size":68,"@id":"?GetParentDialog@@YAPEAUtagWND@@PEAU1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425656,"/size":144,"@id":"?HelpMenu@@YAIPEAUHWND__@@PEAUtagPOINT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132304,"/size":48,"@id":"EnumDesktopWindows"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208992,"/size":16,"@id":"GetCaretPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176672,"/size":64,"@id":"RegisterDeviceNotificationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523216,"/size":96,"@id":"__ClientWOWTask16SchedNotify"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213831,"/size":18,"@id":"__imp_load_EdpGetContextForWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111424,"/size":256,"@id":"EnumDesktopWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35168,"/size":240,"@id":"GetCaretPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72192,"/size":256,"@id":"RegisterDeviceNotificationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139956,"/size":18,"@id":"__imp_load_CopyImage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135032,"/size":18,"@id":"__imp_load_GetWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138490,"/size":18,"@id":"__imp_load_GetWindowDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144693,"/size":19,"@id":"__imp_load_SetCapture"}

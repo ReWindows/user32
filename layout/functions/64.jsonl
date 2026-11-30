@@ -1,11 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":543820,"/size":188,"@id":"?DrawDiagonal@@YAHPEAUHDC__@@PEAUtagRECT@@PEAUHBRUSH__@@2I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101268,"/size":76,"@id":"?GetLocalCollection@CLocalHookManager@@CAPEAUtagLOCALHOOKCOLLECTION@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15904,"/size":784,"@id":"?ListBoxWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83584,"/size":3405,"@id":"?RealDefWindowProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330752,"/size":416,"@id":"?xxxCBCompleteEditWindow@@YAXPEAUtagCBox@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125600,"/size":864,"@id":"ClientThreadSetup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167776,"/size":20,"@id":"DestroyCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20048,"/size":16,"@id":"EnumDesktopsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209088,"/size":16,"@id":"GetCursorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":549064,"/size":68,"@id":"GetWindowBorders"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177168,"/size":32,"@id":"SetCaretPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115536,"/size":240,"@id":"DestroyCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115776,"/size":240,"@id":"GetCursorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34928,"/size":240,"@id":"SetCaretPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153216,"/size":18,"@id":"__imp_load_RIMGetPhysicalDeviceRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133880,"/size":18,"@id":"__imp_load_SetWindowsHookExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143358,"/size":18,"@id":"__imp_load_ShutdownBlockReasonDestroy"}
