@@ -1,11 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":466912,"/size":420,"@id":"?ClRespUnadviseAck@@YAHPEAUtagXACT_INFO@@I_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":329508,"/size":212,"@id":"?DumpDDEMessage@@YAXHI_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23800,"/size":104,"@id":"?ImeSetImc@@YAXPEAUtagIMEUI@@PEAUHIMC__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95464,"/size":248,"@id":"?LoadPreloadKeyboardLayouts@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180256,"/size":1306,"@id":"?MDIClientWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373576,"/size":64,"@id":"?MLIchToYPos@@YAHPEAUtagED@@KH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325552,"/size":304,"@id":"?TabTextOut@@YAJPEAUHDC__@@HHPEBGHHPEBHHHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203584,"/size":16,"@id":"GetPointerDeviceProperties"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176016,"/size":32,"@id":"LoadKeyboardLayoutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204912,"/size":16,"@id":"NtUserRealChildWindowFromPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158032,"/size":32,"@id":"ScrollWindowEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127316,"/size":80,"@id":"IsDrawTextWPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60352,"/size":256,"@id":"LoadKeyboardLayoutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78208,"/size":320,"@id":"ScrollWindowEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120022,"/size":12,"@id":"__imp_load_GetWindowInfo"}

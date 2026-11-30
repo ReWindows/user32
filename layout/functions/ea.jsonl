@@ -1,9 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":175648,"/size":64,"@id":"#ordinal2525"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197708,"/size":116,"@id":"?LogCodePointPacket@@YAXW4_DXGK_DIAG_CODE_POINT_TYPE@@III@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87600,"/size":830,"@id":"?ReadIconGuts@@YAPEAUtagCURSORRESOURCE@@PEAU_FILEINFO@@PEAKPEAUtagNEWHEADER@@HPEAPEAGHHK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55028,"/size":80,"@id":"GetDpiDependentMetric"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204032,"/size":16,"@id":"GetWindowMinimizeRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143376,"/size":336,"@id":"IsWindowArranged"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497936,"/size":32,"@id":"NotifyOverlayWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190480,"/size":96,"@id":"__ClientGetTextExtentPointW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502576,"/size":80,"@id":"__fnHkINLPRECT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120980,"/size":78,"@id":"IsGetCurrentInputMessageSourcePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123364,"/size":12,"@id":"__imp_load_DrawFrameControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127078,"/size":133,"@id":"__imp_load_GetGestureInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131778,"/size":12,"@id":"__imp_load_GetUserObjectInformationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132298,"/size":12,"@id":"__imp_load_SetCursor"}

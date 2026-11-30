@@ -1,7 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":45952,"/size":304,"@id":"CallWindowProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301760,"/size":128,"@id":"CopyAcceleratorTableA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":404608,"/size":32,"@id":"DdeQueryStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505760,"/size":224,"@id":"DrawCaptionTempW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26104,"/size":56,"@id":"GetNonChildAncestor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205408,"/size":16,"@id":"NtUserSetTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207949,"/size":6,"@id":"memset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9632,"/size":272,"@id":"CallWindowProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128264,"/size":12,"@id":"__imp_load_WaitForInputIdle"}

@@ -1,9 +1,3 @@
-{"@id":"#ordinal2512","symbol_ids":["#ordinal2512","NtUserGetDisplayAutoRotationPreferencesByProcessId"]}
-{"@id":"?FixupDlgLogFont@@YAHPEAUHDC__@@PEAUtagLOGFONTW@@PEAUDLGTEMPLATE2@@EPEAE@Z","symbol_ids":["?FixupDlgLogFont@@YAHPEAUHDC__@@PEAUtagLOGFONTW@@PEAUDLGTEMPLATE2@@EPEAE@Z","FixupDlgLogFont"]}
-{"@id":"?SLUndo@@YAHPEAUtagED@@@Z","symbol_ids":["?SLUndo@@YAHPEAUtagED@@@Z"]}
-{"@id":"GetScrollBarInfo","symbol_ids":["GetScrollBarInfo","NtUserGetScrollBarInfo"]}
-{"@id":"GetWindowBordersForDpiWithCompatFlags2","symbol_ids":["GetWindowBordersForDpiWithCompatFlags2"]}
-{"@id":"GetWindowRgn","symbol_ids":["GetWindowRgn"]}
-{"@id":"MapVirtualKeyExA","symbol_ids":["MapVirtualKeyExA"]}
-{"@id":"NtUserSignalRedirectionStartComplete","symbol_ids":["NtUserSignalRedirectionStartComplete","SignalRedirectionStartComplete"]}
-{"@id":"_MonitorFromRect$filt$0","symbol_ids":["_MonitorFromRect$filt$0"]}
+{"@id":"GetScrollBarInfo","symbol_ids":["GetScrollBarInfo","GetScrollBarInfo_Forwarder"]}
+{"@id":"GetWindowRgn","symbol_ids":["GetWindowRgn","GetWindowRgn_Forwarder"]}
+{"@id":"__imp_load_RegisterClassW","symbol_ids":["__imp_load_RegisterClassW"]}
