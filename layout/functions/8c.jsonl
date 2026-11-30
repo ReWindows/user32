@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":498832,"/size":128,"@id":"#ordinal2553"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306512,"/size":16,"@id":"DefRawInputProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498720,"/size":128,"@id":"#ordinal2553"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306448,"/size":16,"@id":"DefRawInputProc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21692,"/size":56,"@id":"DestroyIMEUI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23248,"/size":224,"@id":"InitLookaside"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507360,"/size":96,"@id":"RegisterSuspendResumeNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507920,"/size":672,"@id":"fnCBGETEDITSEL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507248,"/size":96,"@id":"RegisterSuspendResumeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507840,"/size":672,"@id":"fnCBGETEDITSEL"}

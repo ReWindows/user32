@@ -5,7 +5,7 @@
 {"/rva":115280,"/size":48,"/vaddr":6442566224,"@id":"LoadAcceleratorsW"}
 {"/rva":176752,"/size":1308,"/vaddr":6442627696,"@id":"MDIClientWndProcWorker"}
 {"/rva":54916,"/size":116,"/vaddr":6442505860,"@id":"SetThreadDpiAwarenessContextFromWindow"}
-{"/rva":493216,"/size":112,"/vaddr":6442944160,"@id":"SyncSoftKbdState"}
+{"/rva":493104,"/size":112,"/vaddr":6442944048,"@id":"SyncSoftKbdState"}
 {"/rva":10352,"/size":44,"/vaddr":6442461296,"@id":"ValidateHSZ"}
 {"/rva":535000,"/size":0,"/vaddr":6442985944,"@id":"__imp_NtUserCallNextHookEx"}
 {"/rva":531688,"/size":0,"/vaddr":6442982632,"@id":"__imp_SetBrushOrgEx"}

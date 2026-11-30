@@ -3,11 +3,11 @@
 {"/rva":123676,"/size":100,"/vaddr":6442574620,"@id":"GetACPCharSet"}
 {"/rva":166032,"/size":272,"/vaddr":6442616976,"@id":"MBToWCSEx"}
 {"/rva":213248,"/size":16,"/vaddr":6442664192,"@id":"NtUserAttachThreadInput"}
-{"/rva":330856,"/size":200,"/vaddr":6442781800,"@id":"ShutdownConversation"}
+{"/rva":330792,"/size":200,"/vaddr":6442781736,"@id":"ShutdownConversation"}
 {"/rva":104548,"/size":96,"/vaddr":6442555492,"@id":"SplFreeResource"}
-{"/procedure_size":28,"/rva":220472,"/size":28,"/vaddr":6442671416,"@id":"SystemParametersInfoForDpi$fin$0"}
-{"/procedure_size":28,"/rva":220288,"/size":28,"/vaddr":6442671232,"@id":"SystemParametersInfoW$fin$0"}
-{"/procedure_size":71,"/rva":219952,"/size":71,"/vaddr":6442670896,"@id":"UserCallWinProcCheckWow$fin$0"}
+{"/procedure_size":28,"/rva":220504,"/size":28,"/vaddr":6442671448,"@id":"SystemParametersInfoForDpi$fin$0"}
+{"/procedure_size":28,"/rva":220320,"/size":28,"/vaddr":6442671264,"@id":"SystemParametersInfoW$fin$0"}
+{"/procedure_size":71,"/rva":219984,"/size":71,"/vaddr":6442670928,"@id":"UserCallWinProcCheckWow$fin$0"}
 {"/rva":504576,"/size":112,"/vaddr":6442955520,"@id":"__fnTOUCH"}
 {"/rva":531672,"/size":0,"/vaddr":6442982616,"@id":"__imp_GetCharABCWidthsW"}
 {"/rva":535168,"/size":0,"/vaddr":6442986112,"@id":"__imp_NtUserSetClassLongPtr"}
@@ -17,4 +17,4 @@
 {"/rva":660120,"/size":0,"/vaddr":6443111064,"@id":"pfn16GlobalFree"}
 {"/rva":149040,"/size":48,"/vaddr":6442599984,"@id":"wsprintfA"}
 {"/rva":201680,"/size":252,"/vaddr":6442652624,"@id":"xxxDrawButton"}
-{"/rva":441168,"/size":948,"/vaddr":6442892112,"@id":"xxxLBCreate"}
+{"/rva":441088,"/size":948,"/vaddr":6442892032,"@id":"xxxLBCreate"}

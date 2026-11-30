@@ -1,7 +1,7 @@
 {"/rva":547768,"/size":0,"/vaddr":6442998712,"@id":"??_C@_0BH@FLLDEODD@ImmSetCompositionFontW?$AA@"}
 {"/rva":547024,"/size":0,"/vaddr":6442997968,"@id":"??_C@_0BM@EBPEEMIC@CtfImmDispatchDefImeMessage?$AA@"}
 {"/rva":175072,"/size":0,"/vaddr":6442626016,"@id":"AddClipboardFormatListener"}
-{"/rva":477896,"/size":792,"/vaddr":6442928840,"@id":"AnimateBlend"}
+{"/rva":477816,"/size":792,"/vaddr":6442928760,"@id":"AnimateBlend"}
 {"/rva":109952,"/size":460,"/vaddr":6442560896,"@id":"DIBFromBitmap"}
 {"/rva":190908,"/size":692,"/vaddr":6442641852,"@id":"DialogBox2"}
 {"/rva":67568,"/size":560,"/vaddr":6442518512,"@id":"EnumWindowsWorker"}
@@ -13,7 +13,7 @@
 {"/rva":216880,"/size":16,"/vaddr":6442667824,"@id":"NtUserSetPrecisionTouchPadConfiguration"}
 {"/rva":202652,"/size":180,"/vaddr":6442653596,"@id":"PSMGetTextExtent"}
 {"/rva":171536,"/size":192,"/vaddr":6442622480,"@id":"RegisterUserApiHook"}
-{"/rva":503280,"/size":80,"/vaddr":6442954224,"@id":"__fnINLPDELETEITEMSTRUCT"}
+{"/rva":503168,"/size":80,"/vaddr":6442954112,"@id":"__fnINLPDELETEITEMSTRUCT"}
 {"/rva":537872,"/size":0,"/vaddr":6442988816,"@id":"__imp_NtUserGetClipCursor"}
 {"/rva":537528,"/size":0,"/vaddr":6442988472,"@id":"__imp_NtUserGetRawInputData"}
 {"/rva":536768,"/size":0,"/vaddr":6442987712,"@id":"__imp_NtUserSetActiveWindow"}

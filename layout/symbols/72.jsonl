@@ -1,10 +1,10 @@
-{"/rva":496784,"/size":0,"/vaddr":6442947728,"@id":"#ordinal2562"}
+{"/rva":496672,"/size":0,"/vaddr":6442947616,"@id":"#ordinal2562"}
 {"/rva":213408,"/size":0,"/vaddr":6442664352,"@id":"CheckProcessSession"}
 {"/rva":130208,"/size":132,"/vaddr":6442581152,"@id":"GetMessageA"}
 {"/rva":33200,"/size":656,"/vaddr":6442484144,"@id":"GetMonitorInfoW"}
 {"/rva":174992,"/size":16,"/vaddr":6442625936,"@id":"MITCoreMsgKOpenConnectionTo"}
-{"/rva":497632,"/size":32,"/vaddr":6442948576,"@id":"SetDoubleClickTime"}
+{"/rva":497520,"/size":32,"/vaddr":6442948464,"@id":"SetDoubleClickTime"}
 {"/rva":11424,"/size":32,"/vaddr":6442462368,"@id":"SetWindowLongPtrA"}
 {"/rva":533768,"/size":0,"/vaddr":6442984712,"@id":"__imp_wcstoul"}
 {"/rva":660944,"/size":0,"/vaddr":6443111888,"@id":"ghinstOLE"}
-{"/rva":443004,"/size":64,"/vaddr":6442893948,"@id":"xxxLBoxDoDeleteItems"}
+{"/rva":442924,"/size":64,"/vaddr":6442893868,"@id":"xxxLBoxDoDeleteItems"}

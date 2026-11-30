@@ -2,4 +2,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":57888,"/size":80,"@id":"DefDlgProcW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214976,"/size":16,"@id":"GetRegisteredRawInputDevices"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189912,"/size":420,"@id":"LoadICSLibrary"}
-{"/cfg_edges":[],"/instructions":[],"/rva":381676,"/size":1348,"@id":"MLInsertText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381612,"/size":1348,"@id":"MLInsertText"}

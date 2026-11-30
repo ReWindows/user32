@@ -2,5 +2,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":79468,"/size":132,"@id":"GetWindowStationName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215344,"/size":16,"@id":"ImpersonateDdeClientWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28160,"/size":288,"@id":"IsWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411524,"/size":528,"@id":"LaunchHelp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403008,"/size":580,"@id":"MLInsertCrCrLf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411460,"/size":528,"@id":"LaunchHelp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402944,"/size":580,"@id":"MLInsertCrCrLf"}

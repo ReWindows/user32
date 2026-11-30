@@ -1,8 +1,8 @@
 {"/rva":548000,"/size":0,"/vaddr":6442998944,"@id":"??_C@_0BJ@EGGPJDH@ImmGetCompositionStringA?$AA@"}
 {"/rva":550224,"/size":0,"/vaddr":6443001168,"@id":"??_C@_1M@PIGKLJLL@?$AA?$CF?$AAs?$AA?2?$AA?$CF?$AAd?$AA?$AA@"}
-{"/rva":466152,"/size":248,"/vaddr":6442917096,"@id":"AllocAndSetDDEData"}
+{"/rva":466072,"/size":248,"/vaddr":6442917016,"@id":"AllocAndSetDDEData"}
 {"/rva":557184,"/size":0,"/vaddr":6443008128,"@id":"AveCharWidthData"}
-{"/rva":515164,"/size":188,"/vaddr":6442966108,"@id":"DrawDiagonal"}
+{"/rva":515084,"/size":188,"/vaddr":6442966028,"@id":"DrawDiagonal"}
 {"/rva":213856,"/size":0,"/vaddr":6442664800,"@id":"DwmKernelShutdown"}
 {"/rva":127340,"/size":468,"/vaddr":6442578284,"@id":"InitOemXlateTables"}
 {"/rva":155088,"/size":32,"/vaddr":6442606032,"@id":"LoadStringW"}

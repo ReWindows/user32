@@ -1,12 +1,12 @@
 {"/rva":213280,"/size":0,"/vaddr":6442664224,"@id":"BeginPaint"}
-{"/rva":350500,"/size":292,"/vaddr":6442801444,"@id":"ECResultStrHandler"}
+{"/rva":350436,"/size":292,"/vaddr":6442801380,"@id":"ECResultStrHandler"}
 {"/rva":92272,"/size":512,"/vaddr":6442543216,"@id":"GetClassInfoExW"}
 {"/rva":150768,"/size":48,"/vaddr":6442601712,"@id":"GetLastInputInfo"}
-{"/rva":491072,"/size":32,"/vaddr":6442942016,"@id":"IMPSetIMEA"}
-{"/rva":465696,"/size":16,"/vaddr":6442916640,"@id":"MITCoreMsgKGetConnectionHandle"}
-{"/rva":497104,"/size":32,"/vaddr":6442948048,"@id":"MessageBeep"}
+{"/rva":490960,"/size":32,"/vaddr":6442941904,"@id":"IMPSetIMEA"}
+{"/rva":465616,"/size":16,"/vaddr":6442916560,"@id":"MITCoreMsgKGetConnectionHandle"}
+{"/rva":496992,"/size":32,"/vaddr":6442947936,"@id":"MessageBeep"}
 {"/rva":215232,"/size":16,"/vaddr":6442666176,"@id":"NtUserGetWindowPlacement"}
-{"/rva":310620,"/size":36,"/vaddr":6442761564,"@id":"ULongLongAdd"}
+{"/rva":310556,"/size":36,"/vaddr":6442761500,"@id":"ULongLongAdd"}
 {"/rva":217328,"/size":16,"/vaddr":6442668272,"@id":"UndelegateInput"}
 {"/rva":187312,"/size":112,"/vaddr":6442638256,"@id":"__fnINLPMDICREATESTRUCT"}
 {"/rva":150640,"/size":128,"/vaddr":6442601584,"@id":"__fnNCDESTROY"}

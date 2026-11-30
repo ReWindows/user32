@@ -5,7 +5,7 @@
 {"/rva":559368,"/size":0,"/vaddr":6443010312,"@id":"GUID_VIDEO_POWERDOWN_TIMEOUT"}
 {"/rva":9268,"/size":160,"/vaddr":6442460212,"@id":"MakeInstSpecificAtom"}
 {"/rva":214720,"/size":16,"/vaddr":6442665664,"@id":"NtUserGetPointerCursorId"}
-{"/rva":402256,"/size":232,"/vaddr":6442853200,"@id":"SLSetCaretPosition"}
+{"/rva":402192,"/size":232,"/vaddr":6442853136,"@id":"SLSetCaretPosition"}
 {"/rva":188448,"/size":144,"/vaddr":6442639392,"@id":"SetPropA"}
 {"/rva":129168,"/size":176,"/vaddr":6442580112,"@id":"_PeekMessage"}
 {"/rva":504272,"/size":0,"/vaddr":6442955216,"@id":"__fnINCNTOUTSTRINGNULL"}
@@ -14,6 +14,6 @@
 {"/rva":535376,"/size":0,"/vaddr":6442986320,"@id":"__imp_NtMITActivateInputProcessing"}
 {"/rva":536656,"/size":0,"/vaddr":6442987600,"@id":"__imp_NtUserSetFallbackForeground"}
 {"/rva":531368,"/size":0,"/vaddr":6442982312,"@id":"__imp_SetRectRgn"}
-{"/rva":504800,"/size":80,"/vaddr":6442955744,"@id":"__xxxClientCallDefaultInputHandler"}
-{"/rva":219072,"/size":32,"/vaddr":6442670016,"@id":"_guard_dispatch_icall_nop"}
-{"/rva":175168,"/size":0,"/vaddr":6442626112,"@id":"dummyImmGetCompositionStringAW"}
+{"/rva":504688,"/size":80,"/vaddr":6442955632,"@id":"__xxxClientCallDefaultInputHandler"}
+{"/rva":219104,"/size":32,"/vaddr":6442670048,"@id":"_guard_dispatch_icall_nop"}
+{"/rva":175104,"/size":0,"/vaddr":6442626048,"@id":"dummyImmGetCompositionStringAW"}

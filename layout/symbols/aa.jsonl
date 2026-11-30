@@ -11,5 +11,5 @@
 {"/rva":535368,"/size":0,"/vaddr":6442986312,"@id":"__imp_NtMITWaitForMultipleObjectsEx"}
 {"/rva":535104,"/size":0,"/vaddr":6442986048,"@id":"__imp_NtUserRemoveProp"}
 {"/rva":217825,"/size":12,"/vaddr":6442668769,"@id":"__imp_load_PowerSettingUnregisterNotification"}
-{"/rva":219032,"/size":6,"/vaddr":6442669976,"@id":"memcpy"}
-{"/rva":418652,"/size":212,"/vaddr":6442869596,"@id":"xxxLBInitStorage"}
+{"/rva":219064,"/size":6,"/vaddr":6442670008,"@id":"memcpy"}
+{"/rva":418572,"/size":212,"/vaddr":6442869516,"@id":"xxxLBInitStorage"}

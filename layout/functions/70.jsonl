@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":214192,"/size":16,"@id":"GetCIMSSM"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304880,"/size":172,"@id":"GetGestureInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493136,"/size":80,"@id":"ImeWndProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304816,"/size":172,"@id":"GetGestureInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493024,"/size":80,"@id":"ImeWndProcA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11496,"/size":376,"@id":"InternalEnumObjects"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200120,"/size":712,"@id":"MB_CalcDialogSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130640,"/size":128,"@id":"MsgWaitForMultipleObjectsEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465600,"/size":16,"@id":"RIMOnTimerNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341360,"/size":480,"@id":"_ClientCopyDDEIn1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465520,"/size":16,"@id":"RIMOnTimerNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341296,"/size":480,"@id":"_ClientCopyDDEIn1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61580,"/size":48,"@id":"_GetWindowRect"}

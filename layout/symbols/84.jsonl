@@ -1,7 +1,7 @@
-{"/rva":448960,"/size":128,"/vaddr":6442899904,"@id":"CreateMDIWindowA"}
-{"/rva":520652,"/size":80,"/vaddr":6442971596,"@id":"EnumPwndDlgChildProc"}
+{"/rva":448880,"/size":128,"/vaddr":6442899824,"@id":"CreateMDIWindowA"}
+{"/rva":520572,"/size":80,"/vaddr":6442971516,"@id":"EnumPwndDlgChildProc"}
 {"/rva":66552,"/size":104,"/vaddr":6442517496,"@id":"GetResizeBorderWidthInternal"}
-{"/rva":175168,"/size":0,"/vaddr":6442626112,"@id":"VTagOutput"}
+{"/rva":175104,"/size":0,"/vaddr":6442626048,"@id":"VTagOutput"}
 {"/rva":217552,"/size":16,"/vaddr":6442668496,"@id":"WaitMessage"}
 {"/rva":166352,"/size":80,"/vaddr":6442617296,"@id":"__ClientWaitMessageExMPH"}
 {"/rva":143968,"/size":240,"/vaddr":6442594912,"@id":"__fnINLPCREATESTRUCT"}

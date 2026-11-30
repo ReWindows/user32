@@ -2,5 +2,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":213424,"/size":16,"@id":"CheckWindowThreadDesktop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215152,"/size":16,"@id":"GetWindowCompositionInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218420,"/size":78,"@id":"IsEdpUtilGetEnterpriseContextByProcessPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475776,"/size":96,"@id":"PackTouchHitTestingProximityEvaluation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475696,"/size":96,"@id":"PackTouchHitTestingProximityEvaluation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172304,"/size":16,"@id":"SetParent"}

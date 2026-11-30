@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":164244,"/size":192,"@id":"BitBltSysBmp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107648,"/size":624,"@id":"ConvertDIBBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500704,"/size":16,"@id":"DispatchLocalSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500592,"/size":16,"@id":"DispatchLocalSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214160,"/size":16,"@id":"GetAncestor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174848,"/size":32,"@id":"LoadLocalFonts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":92832,"/size":128,"@id":"RegisterClassW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497952,"/size":16,"@id":"SetUserObjectInformationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433572,"/size":56,"@id":"xxxNotifyOwner"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497840,"/size":16,"@id":"SetUserObjectInformationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433492,"/size":56,"@id":"xxxNotifyOwner"}

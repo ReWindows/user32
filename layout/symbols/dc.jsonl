@@ -1,5 +1,5 @@
 {"/rva":115040,"/size":80,"/vaddr":6442565984,"@id":"CopyIcon"}
-{"/rva":356568,"/size":772,"/vaddr":6442807512,"@id":"ECDeleteText"}
+{"/rva":356504,"/size":772,"/vaddr":6442807448,"@id":"ECDeleteText"}
 {"/rva":66296,"/size":168,"/vaddr":6442517240,"@id":"GetAppCompatFlags2WithDPIAware"}
 {"/rva":214800,"/size":0,"/vaddr":6442665744,"@id":"GetPointerDevices"}
 {"/rva":214848,"/size":0,"/vaddr":6442665792,"@id":"GetPointerType"}
@@ -14,4 +14,4 @@
 {"/rva":536136,"/size":0,"/vaddr":6442987080,"@id":"__imp_NtUserBitBltSysBmp"}
 {"/rva":536456,"/size":0,"/vaddr":6442987400,"@id":"__imp_NtUserSetWindowPlacement"}
 {"/rva":659656,"/size":0,"/vaddr":6443110600,"@id":"gfSystemInitialized"}
-{"/rva":219044,"/size":28,"/vaddr":6442669988,"@id":"wcscmp"}
+{"/rva":219076,"/size":28,"/vaddr":6442670020,"@id":"wcscmp"}

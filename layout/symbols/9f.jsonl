@@ -1,9 +1,9 @@
 {"/rva":213552,"/size":0,"/vaddr":6442664496,"@id":"#ordinal2621"}
 {"/rva":550240,"/size":0,"/vaddr":6443001184,"@id":"??_C@_1BA@HAGKAIOE@?$AAC?$AAa?$AAp?$AAt?$AAu?$AAr?$AAe?$AA?$AA@"}
-{"/rva":303864,"/size":216,"/vaddr":6442754808,"@id":"AllocGestureDataCopy"}
+{"/rva":303800,"/size":216,"/vaddr":6442754744,"@id":"AllocGestureDataCopy"}
 {"/rva":71540,"/size":76,"/vaddr":6442522484,"@id":"CheckForGdiScalingIFEO"}
 {"/rva":13728,"/size":576,"/vaddr":6442464672,"@id":"DrawStateW"}
-{"/rva":491008,"/size":32,"/vaddr":6442941952,"@id":"IMPQueryIMEA"}
+{"/rva":490896,"/size":32,"/vaddr":6442941840,"@id":"IMPQueryIMEA"}
 {"/rva":28528,"/size":820,"/vaddr":6442479472,"@id":"ImeSetContextHandler"}
 {"/rva":217600,"/size":16,"/vaddr":6442668544,"@id":"NtUserMessageCall"}
 {"/rva":216208,"/size":0,"/vaddr":6442667152,"@id":"NtUserRegisterSessionPort"}
@@ -20,6 +20,6 @@
 {"/rva":537792,"/size":0,"/vaddr":6442988736,"@id":"__imp_NtUserGetDoubleClickTime"}
 {"/rva":536056,"/size":0,"/vaddr":6442987000,"@id":"__imp_NtUserGetGestureExtArgs"}
 {"/rva":534648,"/size":0,"/vaddr":6442985592,"@id":"__imp_NtUserGetProcessDpiAwarenessContext"}
-{"/rva":175168,"/size":0,"/vaddr":6442626112,"@id":"dummyImmGetCandidateWindow"}
+{"/rva":175104,"/size":0,"/vaddr":6442626048,"@id":"dummyImmGetCandidateWindow"}
 {"/rva":557360,"/size":0,"/vaddr":6443008304,"@id":"szMS_POPUPHELP"}
 {"/rva":532040,"/size":0,"/vaddr":6442982984,"@id":"GDI32_NULL_THUNK_DATA"}

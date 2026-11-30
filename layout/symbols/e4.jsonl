@@ -1,10 +1,10 @@
 {"/rva":174352,"/size":16,"/vaddr":6442625296,"@id":"DisableProcessWindowsGhosting"}
-{"/rva":482352,"/size":128,"/vaddr":6442933296,"@id":"GetScrollPos"}
+{"/rva":482272,"/size":128,"/vaddr":6442933216,"@id":"GetScrollPos"}
 {"/rva":56576,"/size":48,"/vaddr":6442507520,"@id":"IsShellFrameWindow"}
 {"/rva":213360,"/size":16,"/vaddr":6442664304,"@id":"NtUserCanBrokerForceForeground"}
 {"/rva":216272,"/size":16,"/vaddr":6442667216,"@id":"NtUserRegisterTouchPadCapable"}
 {"/rva":160096,"/size":128,"/vaddr":6442611040,"@id":"PostThreadMessageA"}
-{"/rva":490112,"/size":144,"/vaddr":6442941056,"@id":"SendMessageCallbackA"}
+{"/rva":490000,"/size":144,"/vaddr":6442940944,"@id":"SendMessageCallbackA"}
 {"/rva":151584,"/size":0,"/vaddr":6442602528,"@id":"__fnEMPTY"}
 {"/rva":151584,"/size":96,"/vaddr":6442602528,"@id":"__fnGETWINDOWDATA"}
 {"/rva":533720,"/size":0,"/vaddr":6442984664,"@id":"__imp_CsrClientConnectToServer"}

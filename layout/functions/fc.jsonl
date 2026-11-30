@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":509744,"/size":80,"@id":"AppendMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509664,"/size":80,"@id":"AppendMenuA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172880,"/size":12,"@id":"DestroyCaret"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56512,"/size":64,"@id":"GetNaturalInputHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308592,"/size":80,"@id":"GetPointerPenInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308528,"/size":80,"@id":"GetPointerPenInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215440,"/size":16,"@id":"InitializeTouchInjection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94348,"/size":772,"@id":"RegisterClassExWOWW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159712,"/size":96,"@id":"__fnINOUTLPSCROLLINFO"}

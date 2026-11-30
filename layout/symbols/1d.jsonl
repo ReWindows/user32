@@ -1,9 +1,9 @@
 {"/rva":547792,"/size":0,"/vaddr":6442998736,"@id":"??_C@_0BH@OJAALLJI@ImmGetCompositionFontA?$AA@"}
 {"/rva":547816,"/size":0,"/vaddr":6442998760,"@id":"??_C@_0BH@PFJIAOEP@ImmGetCompositionFontW?$AA@"}
 {"/rva":117512,"/size":52,"/vaddr":6442568456,"@id":"CloseKeyboardLayoutFile"}
-{"/rva":175168,"/size":0,"/vaddr":6442626112,"@id":"DefaultPreDispatchProc"}
-{"/rva":306064,"/size":160,"/vaddr":6442757008,"@id":"GetMenuInfo"}
-{"/rva":511648,"/size":128,"/vaddr":6442962592,"@id":"ModifyMenuA"}
+{"/rva":175104,"/size":0,"/vaddr":6442626048,"@id":"DefaultPreDispatchProc"}
+{"/rva":306000,"/size":160,"/vaddr":6442756944,"@id":"GetMenuInfo"}
+{"/rva":511568,"/size":128,"/vaddr":6442962512,"@id":"ModifyMenuA"}
 {"/rva":213904,"/size":16,"/vaddr":6442664848,"@id":"NtUserEnableChildWindowDpiMessage"}
 {"/rva":189664,"/size":32,"/vaddr":6442640608,"@id":"RegisterSystemThread"}
 {"/rva":104528,"/size":0,"/vaddr":6442555472,"@id":"SetMessageQueue"}
@@ -13,5 +13,5 @@
 {"/rva":535528,"/size":0,"/vaddr":6442986472,"@id":"__imp_NtRIMRegisterForInput"}
 {"/rva":536360,"/size":0,"/vaddr":6442987304,"@id":"__imp_NtUserSlicerControl"}
 {"/rva":659208,"/size":0,"/vaddr":6443110152,"@id":"gcOriginalRGBs"}
-{"/rva":321432,"/size":216,"/vaddr":6442772376,"@id":"xxxCBKillFocusHelper"}
-{"/rva":430292,"/size":468,"/vaddr":6442881236,"@id":"xxxLBoxCtlHScroll"}
+{"/rva":321368,"/size":216,"/vaddr":6442772312,"@id":"xxxCBKillFocusHelper"}
+{"/rva":430212,"/size":468,"/vaddr":6442881156,"@id":"xxxLBoxCtlHScroll"}

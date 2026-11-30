@@ -4,11 +4,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":184028,"/size":516,"@id":"GetCascadeWindowPos"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154000,"/size":48,"@id":"GetDpiForMonitorInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152816,"/size":48,"@id":"RealGetWindowClassW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308944,"/size":32,"@id":"RegisterPointerInputTargetEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450160,"/size":928,"@id":"TileWindowsEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308880,"/size":32,"@id":"RegisterPointerInputTargetEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450080,"/size":928,"@id":"TileWindowsEnum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150320,"/size":80,"@id":"TranslateMessageEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":332032,"/size":352,"@id":"WaitForZombieTerminate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331968,"/size":352,"@id":"WaitForZombieTerminate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218643,"/size":12,"@id":"__imp_load_EdpIsUIPolicyEvaluationEnabledForThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212988,"/size":228,"@id":"__security_init_cookie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426644,"/size":472,"@id":"xxxLBDrawLBItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430760,"/size":1776,"@id":"xxxLBoxCtlKeyInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426564,"/size":472,"@id":"xxxLBDrawLBItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430680,"/size":1776,"@id":"xxxLBoxCtlKeyInput"}

@@ -4,11 +4,11 @@
 {"/rva":216128,"/size":0,"/vaddr":6442667072,"@id":"NtUserRegisterErrorReportingDialog"}
 {"/rva":161680,"/size":64,"/vaddr":6442612624,"@id":"QueryDisplayConfig"}
 {"/rva":157920,"/size":0,"/vaddr":6442608864,"@id":"ShowCaret"}
-{"/rva":523636,"/size":368,"/vaddr":6442974580,"@id":"_TTIntersectSegmentAndLine"}
+{"/rva":523556,"/size":368,"/vaddr":6442974500,"@id":"_TTIntersectSegmentAndLine"}
 {"/rva":153440,"/size":88,"/vaddr":6442604384,"@id":"_TlgEnableCallback"}
 {"/rva":538440,"/size":0,"/vaddr":6442989384,"@id":"__guard_ss_verify_sp_fptr"}
 {"/rva":531464,"/size":0,"/vaddr":6442982408,"@id":"__imp_CreateSolidBrush"}
 {"/rva":537784,"/size":0,"/vaddr":6442988728,"@id":"__imp_NtUserGetForegroundWindow"}
 {"/rva":662160,"/size":0,"/vaddr":6443113104,"@id":"gatomReaderMode"}
 {"/rva":549000,"/size":0,"/vaddr":6442999944,"@id":"szKLFile"}
-{"/rva":427396,"/size":548,"/vaddr":6442878340,"@id":"xxxLBPaint"}
+{"/rva":427316,"/size":548,"/vaddr":6442878260,"@id":"xxxLBPaint"}

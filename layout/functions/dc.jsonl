@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":115040,"/size":80,"@id":"CopyIcon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356568,"/size":772,"@id":"ECDeleteText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356504,"/size":772,"@id":"ECDeleteText"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66296,"/size":168,"@id":"GetAppCompatFlags2WithDPIAware"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214800,"/size":16,"@id":"GetPointerDevices"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214848,"/size":16,"@id":"GetPointerType"}
@@ -7,4 +7,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":174160,"/size":32,"@id":"SetMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76048,"/size":192,"@id":"SetThreadDpiAwarenessContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182304,"/size":176,"@id":"WinHelpW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219044,"/size":28,"@id":"wcscmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219076,"/size":28,"@id":"wcscmp"}

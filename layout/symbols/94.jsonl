@@ -1,9 +1,9 @@
 {"/rva":213264,"/size":0,"/vaddr":6442664208,"@id":"#ordinal2616"}
 {"/rva":161232,"/size":32,"/vaddr":6442612176,"@id":"BeginDeferWindowPos"}
-{"/rva":493328,"/size":16,"/vaddr":6442944272,"@id":"CharLowerBuffAStub"}
-{"/rva":324112,"/size":124,"/vaddr":6442775056,"@id":"DlgDirSelectComboBoxExW"}
-{"/rva":494016,"/size":64,"/vaddr":6442944960,"@id":"FlashWindow"}
-{"/rva":465712,"/size":16,"/vaddr":6442916656,"@id":"MITCoreMsgKSend"}
+{"/rva":493216,"/size":16,"/vaddr":6442944160,"@id":"CharLowerBuffAStub"}
+{"/rva":324048,"/size":124,"/vaddr":6442774992,"@id":"DlgDirSelectComboBoxExW"}
+{"/rva":493904,"/size":64,"/vaddr":6442944848,"@id":"FlashWindow"}
+{"/rva":465632,"/size":16,"/vaddr":6442916576,"@id":"MITCoreMsgKSend"}
 {"/rva":214096,"/size":16,"/vaddr":6442665040,"@id":"NtUserEnumDisplayMonitors"}
 {"/rva":214144,"/size":16,"/vaddr":6442665088,"@id":"NtUserFrostCrashedWindow"}
 {"/rva":214768,"/size":16,"/vaddr":6442665712,"@id":"NtUserGetPointerDeviceProperties"}

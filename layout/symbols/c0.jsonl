@@ -2,7 +2,7 @@
 {"/rva":57888,"/size":80,"/vaddr":6442508832,"@id":"DefDlgProcW"}
 {"/rva":214976,"/size":0,"/vaddr":6442665920,"@id":"GetRegisteredRawInputDevices"}
 {"/rva":189912,"/size":420,"/vaddr":6442640856,"@id":"LoadICSLibrary"}
-{"/rva":381676,"/size":1348,"/vaddr":6442832620,"@id":"MLInsertText"}
+{"/rva":381612,"/size":1348,"/vaddr":6442832556,"@id":"MLInsertText"}
 {"/rva":216416,"/size":16,"/vaddr":6442667360,"@id":"NtUserSetActivationFilter"}
 {"/rva":532160,"/size":0,"/vaddr":6442983104,"@id":"__imp_GlobalFindAtomW"}
 {"/rva":660152,"/size":0,"/vaddr":6443111096,"@id":"pfnWOWTellWOWThehDlg"}

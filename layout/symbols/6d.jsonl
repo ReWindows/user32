@@ -2,16 +2,16 @@
 {"/rva":548208,"/size":0,"/vaddr":6442999152,"@id":"??_C@_0BF@LPPABCL@ImmSendIMEMessageExW?$AA@"}
 {"/rva":558584,"/size":0,"/vaddr":6443009528,"@id":"??_C@_0BG@DLJOKLOE@MirrorDrvLoadedNotify?$AA@"}
 {"/rva":549480,"/size":0,"/vaddr":6443000424,"@id":"??_C@_1O@KDKHOMIO@?$AA?$CF?$AA8?$AA?4?$AA8?$AAl?$AAx?$AA?$AA@"}
-{"/rva":488720,"/size":0,"/vaddr":6442939664,"@id":"CallMsgFilter"}
+{"/rva":488640,"/size":0,"/vaddr":6442939584,"@id":"CallMsgFilter"}
 {"/rva":123392,"/size":124,"/vaddr":6442574336,"@id":"FixupDlgFaceName"}
 {"/rva":146144,"/size":48,"/vaddr":6442597088,"@id":"GetClassInfoA"}
-{"/rva":495488,"/size":32,"/vaddr":6442946432,"@id":"GetUnpredictedMessagePos"}
-{"/rva":391280,"/size":136,"/vaddr":6442842224,"@id":"MLSize"}
+{"/rva":495376,"/size":32,"/vaddr":6442946320,"@id":"GetUnpredictedMessagePos"}
+{"/rva":391064,"/size":136,"/vaddr":6442842008,"@id":"MLSize"}
 {"/rva":217024,"/size":0,"/vaddr":6442667968,"@id":"NtUserSetWindowCompositionTransition"}
 {"/rva":217456,"/size":0,"/vaddr":6442668400,"@id":"NtUserUpdateWindowInputSinkHints"}
 {"/rva":117444,"/size":68,"/vaddr":6442568388,"@id":"SetFeKeyboardFlags"}
-{"/rva":591248,"/size":0,"/vaddr":6443042192,"@id":"__DELAY_IMPORT_DESCRIPTOR_MSIMG32_dll"}
-{"/rva":621968,"/size":0,"/vaddr":6443072912,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sidebyside-l1-1-0"}
+{"/rva":591232,"/size":0,"/vaddr":6443042176,"@id":"__DELAY_IMPORT_DESCRIPTOR_MSIMG32_dll"}
+{"/rva":621952,"/size":0,"/vaddr":6443072896,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sidebyside-l1-1-0"}
 {"/rva":531712,"/size":0,"/vaddr":6442982656,"@id":"__imp_CreateFontIndirectW"}
 {"/rva":533208,"/size":0,"/vaddr":6442984152,"@id":"__imp_IsCharAlphaNumericW"}
 {"/rva":534840,"/size":0,"/vaddr":6442985784,"@id":"__imp_NtUserGetAsyncKeyState"}
@@ -19,4 +19,4 @@
 {"/rva":553088,"/size":0,"/vaddr":6443004032,"@id":"aASCII_Latin1_EndBreak"}
 {"/rva":662128,"/size":0,"/vaddr":6443113072,"@id":"g_hMirrorDrvCompatHelperA"}
 {"/rva":557328,"/size":0,"/vaddr":6443008272,"@id":"szMS_TCARDHELP"}
-{"/rva":433900,"/size":112,"/vaddr":6442884844,"@id":"xxxSetISelBase"}
+{"/rva":433820,"/size":112,"/vaddr":6442884764,"@id":"xxxSetISelBase"}

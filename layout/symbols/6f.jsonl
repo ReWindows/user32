@@ -1,10 +1,10 @@
 {"/rva":175008,"/size":0,"/vaddr":6442625952,"@id":"#ordinal2515"}
 {"/rva":548688,"/size":0,"/vaddr":6442999632,"@id":"??_C@_19CDGLJBOD@?$AA?4?$AAc?$AAo?$AAm?$AA?$AA@"}
-{"/rva":493568,"/size":96,"/vaddr":6442944512,"@id":"AdjustWindowRect"}
+{"/rva":493456,"/size":96,"/vaddr":6442944400,"@id":"AdjustWindowRect"}
 {"/rva":209440,"/size":240,"/vaddr":6442660384,"@id":"CreateDesktopExA"}
 {"/rva":188736,"/size":48,"/vaddr":6442639680,"@id":"DialogBoxIndirectParamW"}
-{"/procedure_size":41,"/rva":219904,"/size":41,"/vaddr":6442670848,"@id":"DispatchClientMessage$filt$0"}
-{"/procedure_size":57,"/rva":219753,"/size":57,"/vaddr":6442670697,"@id":"MonitorFromWindow$filt$0"}
+{"/procedure_size":41,"/rva":219936,"/size":41,"/vaddr":6442670880,"@id":"DispatchClientMessage$filt$0"}
+{"/procedure_size":57,"/rva":219785,"/size":57,"/vaddr":6442670729,"@id":"MonitorFromWindow$filt$0"}
 {"/rva":44656,"/size":336,"/vaddr":6442495600,"@id":"SendMessageW"}
 {"/rva":189088,"/size":96,"/vaddr":6442640032,"@id":"__fnINDESTROYCLIPBRD"}
 {"/rva":158256,"/size":0,"/vaddr":6442609200,"@id":"__fnOPTOUTLPDWORDOPTOUTLPDWORD"}

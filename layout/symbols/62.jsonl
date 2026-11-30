@@ -1,10 +1,10 @@
 {"/rva":214528,"/size":0,"/vaddr":6442665472,"@id":"#ordinal2609"}
 {"/rva":7284,"/size":124,"/vaddr":6442458228,"@id":"ApplyFunctionToObjects"}
-{"/rva":606227,"/size":0,"/vaddr":6443057171,"@id":"DefDlgProcW#1"}
+{"/rva":606211,"/size":0,"/vaddr":6443057155,"@id":"DefDlgProcW#1"}
 {"/rva":214336,"/size":0,"/vaddr":6442665280,"@id":"GetDCEx"}
-{"/rva":519128,"/size":220,"/vaddr":6442970072,"@id":"GetWindowBordersWithCompatFlags2"}
+{"/rva":519048,"/size":220,"/vaddr":6442969992,"@id":"GetWindowBordersWithCompatFlags2"}
 {"/rva":159840,"/size":64,"/vaddr":6442610784,"@id":"IsImmersiveProcess"}
-{"/rva":496816,"/size":32,"/vaddr":6442947760,"@id":"IsQueueAttached"}
+{"/rva":496704,"/size":32,"/vaddr":6442947648,"@id":"IsQueueAttached"}
 {"/rva":5328,"/size":32,"/vaddr":6442456272,"@id":"SwitchToThisWindow"}
 {"/rva":532632,"/size":0,"/vaddr":6442983576,"@id":"__imp_GetModuleHandleExW"}
 {"/rva":533824,"/size":0,"/vaddr":6442984768,"@id":"__imp_NtQueryInformationProcess"}

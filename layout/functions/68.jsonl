@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":213504,"/size":16,"@id":"CloseWindowStation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356172,"/size":72,"@id":"ECClearText"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482304,"/size":48,"@id":"GetInputState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449472,"/size":36,"@id":"ScrollChildren"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490656,"/size":96,"@id":"VkKeyScanA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356108,"/size":72,"@id":"ECClearText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482224,"/size":48,"@id":"GetInputState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449392,"/size":36,"@id":"ScrollChildren"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490544,"/size":96,"@id":"VkKeyScanA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115200,"/size":80,"@id":"__ClientCopyImage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150944,"/size":104,"@id":"__ClientGetMessageMPH"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217801,"/size":12,"@id":"__imp_load_PowerSetActiveScheme"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453744,"/size":320,"@id":"mndtDragOver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453664,"/size":320,"@id":"mndtDragOver"}

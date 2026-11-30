@@ -1,4 +1,5 @@
 {"@id":"BroadcastSystemMessageW","symbol_ids":["BroadcastSystemMessageW"]}
+{"@id":"CheckBitmapBitsFitInMemoryBounds","symbol_ids":["CheckBitmapBitsFitInMemoryBounds"]}
 {"@id":"CliGetImeHotKeysFromRegistry","symbol_ids":["CliGetImeHotKeysFromRegistry"]}
 {"@id":"EnableEnumProc","symbol_ids":["EnableEnumProc"]}
 {"@id":"GetMenuItemID","symbol_ids":["GetMenuItemID"]}

@@ -1,9 +1,9 @@
-{"/rva":348952,"/size":176,"/vaddr":6442799896,"@id":"ECImmSetCompositionFont"}
-{"/rva":333472,"/size":192,"/vaddr":6442784416,"@id":"EndTask"}
+{"/rva":348888,"/size":176,"/vaddr":6442799832,"@id":"ECImmSetCompositionFont"}
+{"/rva":333408,"/size":192,"/vaddr":6442784352,"@id":"EndTask"}
 {"/rva":144912,"/size":240,"/vaddr":6442595856,"@id":"GetAsyncKeyState"}
 {"/rva":56144,"/size":64,"/vaddr":6442507088,"@id":"IsWindowEnabled"}
-{"/rva":175168,"/size":0,"/vaddr":6442626112,"@id":"MITSetForegroundRoutingInfo"}
-{"/rva":372596,"/size":308,"/vaddr":6442823540,"@id":"NextWordCallBack"}
+{"/rva":175104,"/size":0,"/vaddr":6442626048,"@id":"MITSetForegroundRoutingInfo"}
+{"/rva":372532,"/size":308,"/vaddr":6442823476,"@id":"NextWordCallBack"}
 {"/rva":216064,"/size":0,"/vaddr":6442667008,"@id":"NtUserQuerySendMessage"}
 {"/rva":216672,"/size":16,"/vaddr":6442667616,"@id":"NtUserSetFallbackForeground"}
 {"/rva":217072,"/size":0,"/vaddr":6442668016,"@id":"NtUserSetWindowPlacement"}
@@ -12,4 +12,4 @@
 {"/rva":538096,"/size":0,"/vaddr":6442989040,"@id":"__imp_NtUserDragObject"}
 {"/rva":535232,"/size":0,"/vaddr":6442986176,"@id":"__imp_NtUserTransformRect"}
 {"/rva":661848,"/size":0,"/vaddr":6443112792,"@id":"g_pfnImeWndProcW"}
-{"/rva":418864,"/size":1076,"/vaddr":6442869808,"@id":"xxxLBInsertItem"}
+{"/rva":418784,"/size":1076,"/vaddr":6442869728,"@id":"xxxLBInsertItem"}

@@ -1,12 +1,12 @@
 {"/rva":552291,"/size":0,"/vaddr":6443003235,"@id":"??_C@_00CNPNBAHC@?$AA@"}
 {"/rva":547568,"/size":0,"/vaddr":6442998512,"@id":"??_C@_0BG@CBDHANEM@ImmGetCandidateWindow?$AA@"}
 {"/rva":552488,"/size":0,"/vaddr":6443003432,"@id":"??_C@_1O@ECDFCEKO@?$AAS?$AAt?$AAa?$AAt?$AAi?$AAc?$AA?$AA@"}
-{"/rva":355768,"/size":404,"/vaddr":6442806712,"@id":"ECCchInWidth"}
+{"/rva":355704,"/size":404,"/vaddr":6442806648,"@id":"ECCchInWidth"}
 {"/rva":213936,"/size":0,"/vaddr":6442664880,"@id":"EnableMouseInPointer"}
-{"/rva":469752,"/size":84,"/vaddr":6442920696,"@id":"ExtractDDEDataInfo"}
-{"/rva":506400,"/size":128,"/vaddr":6442957344,"@id":"GetClassWOWWords"}
+{"/rva":469672,"/size":84,"/vaddr":6442920616,"@id":"ExtractDDEDataInfo"}
+{"/rva":506288,"/size":128,"/vaddr":6442957232,"@id":"GetClassWOWWords"}
 {"/rva":214272,"/size":0,"/vaddr":6442665216,"@id":"GetComboBoxInfo"}
-{"/procedure_size":28,"/rva":220224,"/size":28,"/vaddr":6442671168,"@id":"GetSystemMetricsForDpi$fin$0"}
+{"/procedure_size":28,"/rva":220256,"/size":28,"/vaddr":6442671200,"@id":"GetSystemMetricsForDpi$fin$0"}
 {"/rva":215360,"/size":0,"/vaddr":6442666304,"@id":"InheritWindowMonitor"}
 {"/rva":190604,"/size":304,"/vaddr":6442641548,"@id":"InternalDialogBox"}
 {"/rva":215680,"/size":0,"/vaddr":6442666624,"@id":"IsTopLevelWindow"}
@@ -14,8 +14,8 @@
 {"/rva":216384,"/size":0,"/vaddr":6442667328,"@id":"NtUserSendInput"}
 {"/rva":216704,"/size":0,"/vaddr":6442667648,"@id":"NtUserSetFocus"}
 {"/rva":91340,"/size":816,"/vaddr":6442542284,"@id":"ReadIconGuts"}
-{"/rva":459156,"/size":492,"/vaddr":6442910100,"@id":"ServiceMessageBox"}
-{"/rva":519840,"/size":172,"/vaddr":6442970784,"@id":"SizeBoxHwnd"}
+{"/rva":459076,"/size":492,"/vaddr":6442910020,"@id":"ServiceMessageBox"}
+{"/rva":519760,"/size":172,"/vaddr":6442970704,"@id":"SizeBoxHwnd"}
 {"/rva":217584,"/size":16,"/vaddr":6442668528,"@id":"WindowFromPoint"}
 {"/rva":156916,"/size":112,"/vaddr":6442607860,"@id":"_FindDlgItem"}
 {"/rva":534704,"/size":0,"/vaddr":6442985648,"@id":"__imp_NtUserDrawCaptionTemp"}

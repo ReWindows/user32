@@ -4,8 +4,8 @@
 {"/rva":21436,"/size":256,"/vaddr":6442472380,"@id":"ImeBroadCastMsg"}
 {"/rva":216112,"/size":16,"/vaddr":6442667056,"@id":"RegisterBSDRWindow"}
 {"/rva":659136,"/size":0,"/vaddr":6443110080,"@id":"StaticLookaside"}
-{"/rva":473120,"/size":452,"/vaddr":6442924064,"@id":"SvStartAdviseUpdate"}
-{"/rva":312600,"/size":84,"/vaddr":6442763544,"@id":"TransferTouchInput"}
+{"/rva":473040,"/size":452,"/vaddr":6442923984,"@id":"SvStartAdviseUpdate"}
+{"/rva":312536,"/size":84,"/vaddr":6442763480,"@id":"TransferTouchInput"}
 {"/rva":532624,"/size":0,"/vaddr":6442983568,"@id":"__imp_DisableThreadLibraryCalls"}
 {"/rva":531784,"/size":0,"/vaddr":6442982728,"@id":"__imp_GetWindowExtEx"}
 {"/rva":532488,"/size":0,"/vaddr":6442983432,"@id":"__imp_GlobalFlags"}

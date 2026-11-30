@@ -1,6 +1,6 @@
-{"/rva":465152,"/size":0,"/vaddr":6442916096,"@id":"#ordinal1552"}
-{"/rva":493664,"/size":32,"/vaddr":6442944608,"@id":"AllowForegroundActivation"}
-{"/rva":452224,"/size":160,"/vaddr":6442903168,"@id":"ChangeMenuW"}
+{"/rva":465072,"/size":0,"/vaddr":6442916016,"@id":"#ordinal1552"}
+{"/rva":493552,"/size":32,"/vaddr":6442944496,"@id":"AllowForegroundActivation"}
+{"/rva":452144,"/size":160,"/vaddr":6442903088,"@id":"ChangeMenuW"}
 {"/rva":214112,"/size":0,"/vaddr":6442665056,"@id":"ExcludeUpdateRgn"}
 {"/rva":138112,"/size":176,"/vaddr":6442589056,"@id":"FindWindowExW"}
 {"/rva":214160,"/size":16,"/vaddr":6442665104,"@id":"NtUserGetAncestor"}
@@ -9,4 +9,4 @@
 {"/rva":535120,"/size":0,"/vaddr":6442986064,"@id":"__imp_NtUserGetClassInfoEx"}
 {"/rva":536128,"/size":0,"/vaddr":6442987072,"@id":"__imp_NtUserSetWindowLongPtr"}
 {"/rva":660872,"/size":0,"/vaddr":6443111816,"@id":"gfMessagePumpHook"}
-{"/rva":322124,"/size":952,"/vaddr":6442773068,"@id":"xxxCBShowListBoxWindow"}
+{"/rva":322060,"/size":952,"/vaddr":6442773004,"@id":"xxxCBShowListBoxWindow"}

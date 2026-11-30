@@ -4,13 +4,13 @@
 {"/rva":14816,"/size":152,"/vaddr":6442465760,"@id":"DT_AdjustBreakForSurrogatesAndVariationSelectors"}
 {"/rva":189420,"/size":116,"/vaddr":6442640364,"@id":"DeleteClientClipboardHandle"}
 {"/rva":27232,"/size":560,"/vaddr":6442478176,"@id":"IsDialogMessageW"}
-{"/rva":496880,"/size":144,"/vaddr":6442947824,"@id":"LoadKeyboardLayoutA"}
+{"/rva":496768,"/size":144,"/vaddr":6442947712,"@id":"LoadKeyboardLayoutA"}
 {"/rva":216464,"/size":16,"/vaddr":6442667408,"@id":"NtUserSetAutoRotation"}
-{"/procedure_size":28,"/rva":220162,"/size":28,"/vaddr":6442671106,"@id":"_AdjustWindowRectEx$fin$0"}
+{"/procedure_size":28,"/rva":220194,"/size":28,"/vaddr":6442671138,"@id":"_AdjustWindowRectEx$fin$0"}
 {"/rva":658992,"/size":0,"/vaddr":6443109936,"@id":"__hmod__WINSTA_dll"}
 {"/rva":533512,"/size":0,"/vaddr":6442984456,"@id":"__imp_EventSetInformation"}
 {"/rva":531640,"/size":0,"/vaddr":6442982584,"@id":"__imp_GetCharWidthInfo"}
 {"/rva":537344,"/size":0,"/vaddr":6442988288,"@id":"__imp_NtUserHidePointerContactVisualization"}
 {"/rva":535240,"/size":0,"/vaddr":6442986184,"@id":"__imp_NtUserTestForInteractiveUser"}
 {"/rva":532832,"/size":0,"/vaddr":6442983776,"@id":"__imp_WritePrivateProfileStringW"}
-{"/rva":175168,"/size":0,"/vaddr":6442626112,"@id":"dummyImmGetProperty"}
+{"/rva":175104,"/size":0,"/vaddr":6442626048,"@id":"dummyImmGetProperty"}

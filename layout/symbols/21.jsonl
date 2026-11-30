@@ -1,8 +1,8 @@
 {"/rva":209840,"/size":0,"/vaddr":6442660784,"@id":"CharPrevA"}
 {"/rva":88480,"/size":144,"/vaddr":6442539424,"@id":"CommonLoadMenu"}
-{"/rva":500672,"/size":16,"/vaddr":6442951616,"@id":"DispatchLocalLock"}
+{"/rva":500560,"/size":16,"/vaddr":6442951504,"@id":"DispatchLocalLock"}
 {"/rva":214608,"/size":0,"/vaddr":6442665552,"@id":"GetListBoxInfo"}
-{"/rva":494752,"/size":736,"/vaddr":6442945696,"@id":"GetServerIMEKeyboardLayout"}
+{"/rva":494640,"/size":736,"/vaddr":6442945584,"@id":"GetServerIMEKeyboardLayout"}
 {"/rva":215024,"/size":0,"/vaddr":6442665968,"@id":"GetSystemMenu"}
 {"/rva":124840,"/size":132,"/vaddr":6442575784,"@id":"LoadAndSendWatermarkStrings"}
 {"/rva":215216,"/size":16,"/vaddr":6442666160,"@id":"NtUserGetWindowMinimizeRect"}
@@ -20,4 +20,4 @@
 {"/rva":659104,"/size":0,"/vaddr":6443110048,"@id":"gpfnAvRevertMmThreadCharacteristics"}
 {"/rva":661880,"/size":0,"/vaddr":6443112824,"@id":"gphn"}
 {"/rva":529440,"/size":0,"/vaddr":6442980384,"@id":"pfnClientA"}
-{"/rva":591440,"/size":0,"/vaddr":6443042384,"@id":"api-ms-win-power-base-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":591424,"/size":0,"/vaddr":6443042368,"@id":"api-ms-win-power-base-l1-1-0_NULL_THUNK_DATA_DLN"}

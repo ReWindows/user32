@@ -2,14 +2,14 @@
 {"/rva":151048,"/size":184,"/vaddr":6442601992,"@id":"AppModelPolicy_GetPolicy_Internal"}
 {"/rva":93296,"/size":140,"/vaddr":6442544240,"@id":"CreateWindowExW"}
 {"/rva":148256,"/size":48,"/vaddr":6442599200,"@id":"CtfHookProcWorker"}
-{"/rva":510016,"/size":64,"/vaddr":6442960960,"@id":"GetClassLongPtrA"}
+{"/rva":509936,"/size":64,"/vaddr":6442960880,"@id":"GetClassLongPtrA"}
 {"/rva":102536,"/size":56,"/vaddr":6442553480,"@id":"GetIcoCurBpp"}
 {"/rva":189808,"/size":16,"/vaddr":6442640752,"@id":"GetOpenClipboardWindowStub"}
 {"/rva":128832,"/size":336,"/vaddr":6442579776,"@id":"PeekMessageW"}
 {"/rva":173904,"/size":16,"/vaddr":6442624848,"@id":"RIMReadInput"}
 {"/rva":194816,"/size":480,"/vaddr":6442645760,"@id":"SetClipboardData"}
-{"/rva":308128,"/size":32,"/vaddr":6442759072,"@id":"SetMessageExtraInfo"}
-{"/rva":306048,"/size":16,"/vaddr":6442756992,"@id":"SetWindowsHookW"}
+{"/rva":308064,"/size":32,"/vaddr":6442759008,"@id":"SetMessageExtraInfo"}
+{"/rva":305984,"/size":16,"/vaddr":6442756928,"@id":"SetWindowsHookW"}
 {"/rva":104544,"/size":4,"/vaddr":6442555488,"@id":"_LockResource"}
 {"/rva":537320,"/size":0,"/vaddr":6442988264,"@id":"__imp_NtUserImpersonateDdeClientWindow"}
 {"/rva":534128,"/size":0,"/vaddr":6442985072,"@id":"__imp_RtlAllocateAndInitializeSid"}

@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":488720,"/size":272,"@id":"CallMsgFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488640,"/size":272,"@id":"CallMsgFilter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123392,"/size":124,"@id":"FixupDlgFaceName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146144,"/size":48,"@id":"GetClassInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495488,"/size":32,"@id":"GetUnpredictedMessagePos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":391280,"/size":136,"@id":"MLSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495376,"/size":32,"@id":"GetUnpredictedMessagePos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391064,"/size":136,"@id":"MLSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217024,"/size":16,"@id":"NtUserSetWindowCompositionTransition"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217456,"/size":16,"@id":"NtUserUpdateWindowInputSinkHints"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117444,"/size":68,"@id":"SetFeKeyboardFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433900,"/size":112,"@id":"xxxSetISelBase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433820,"/size":112,"@id":"xxxSetISelBase"}

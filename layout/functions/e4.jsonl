@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":174352,"/size":16,"@id":"DisableProcessWindowsGhosting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482352,"/size":128,"@id":"GetScrollPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482272,"/size":128,"@id":"GetScrollPos"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160096,"/size":128,"@id":"PostThreadMessageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490112,"/size":144,"@id":"SendMessageCallbackA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490000,"/size":144,"@id":"SendMessageCallbackA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151584,"/size":96,"@id":"__fnEMPTY"}

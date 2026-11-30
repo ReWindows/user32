@@ -1,6 +1,6 @@
 {"/rva":547328,"/size":0,"/vaddr":6442998272,"@id":"??_C@_0BE@HEMDDHKL@ImmTranslateMessage?$AA@"}
 {"/rva":134768,"/size":80,"/vaddr":6442585712,"@id":"AppendMenuW"}
-{"/rva":361992,"/size":276,"/vaddr":6442812936,"@id":"ECResetTextInfo"}
+{"/rva":361928,"/size":276,"/vaddr":6442812872,"@id":"ECResetTextInfo"}
 {"/rva":78032,"/size":48,"/vaddr":6442528976,"@id":"EnumThreadWindows"}
 {"/rva":53232,"/size":56,"/vaddr":6442504176,"@id":"GetMenuItemCount"}
 {"/rva":550432,"/size":0,"/vaddr":6443001376,"@id":"IID_IUnknown"}

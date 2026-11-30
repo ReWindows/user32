@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":134768,"/size":80,"@id":"AppendMenuW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361992,"/size":276,"@id":"ECResetTextInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361928,"/size":276,"@id":"ECResetTextInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78032,"/size":48,"@id":"EnumThreadWindows"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53232,"/size":56,"@id":"GetMenuItemCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90448,"/size":800,"@id":"IconFromBestImage"}
