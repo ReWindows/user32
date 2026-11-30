@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":211424,"/size":16,"@id":"#ordinal2531"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325888,"/size":4572,"@id":"?ComboBoxWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318716,"/size":300,"@id":"?ScrollBarWndProcWorker@@YA_JPEAUHWND__@@I_K_JH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":420972,"/size":388,"@id":"?_GetWindowWord@@YAGPEAUtagWND@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326336,"/size":4572,"@id":"?ComboBoxWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319164,"/size":300,"@id":"?ScrollBarWndProcWorker@@YA_JPEAUHWND__@@I_K_JH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421580,"/size":388,"@id":"?_GetWindowWord@@YAGPEAUtagWND@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118528,"/size":324,"@id":"GetActiveKeyboardName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97104,"/size":128,"@id":"UpdateWindow"}

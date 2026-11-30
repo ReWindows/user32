@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":211376,"/size":16,"@id":"#ordinal2507"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211552,"/size":16,"@id":"#ordinal2639"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427964,"/size":144,"@id":"?LBCalcAllocNeeded@@YAHPEAUtagLBIV@@HPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":222112,"/size":21,"@id":"ClientToScreen$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335760,"/size":240,"@id":"DlgDirListComboBoxA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428572,"/size":144,"@id":"?LBCalcAllocNeeded@@YAHPEAUtagLBIV@@HPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222560,"/size":21,"@id":"ClientToScreen$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336208,"/size":240,"@id":"DlgDirListComboBoxA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172304,"/size":64,"@id":"GetAppCompatFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320176,"/size":80,"@id":"GetPointerFrameTouchInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320624,"/size":80,"@id":"GetPointerFrameTouchInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211072,"/size":16,"@id":"NtUserRegisterRawInputDevices"}
 {"/cfg_edges":[],"/instructions":[],"/rva":80644,"/size":156,"@id":"TestWindowProcess"}

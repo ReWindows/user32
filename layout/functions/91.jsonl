@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":511632,"/size":216,"@id":"#ordinal2640"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482896,"/size":236,"@id":"?ClStartUnadvise@@YAHPEAUtagXACT_INFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451336,"/size":392,"@id":"?xxxInitActivateDlg@@YAXPEAUHWND__@@PEAUtagWND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512240,"/size":216,"@id":"#ordinal2640"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483504,"/size":236,"@id":"?ClStartUnadvise@@YAHPEAUtagXACT_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451944,"/size":392,"@id":"?xxxInitActivateDlg@@YAXPEAUHWND__@@PEAUtagWND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":181024,"/size":16,"@id":"ActivateKeyboardLayout"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120864,"/size":224,"@id":"CreateDialogParamW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427008,"/size":192,"@id":"DdeKeepStringHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427616,"/size":192,"@id":"DdeKeepStringHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132720,"/size":48,"@id":"EnumWindows"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354608,"/size":112,"@id":"FreeDDElParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355056,"/size":112,"@id":"FreeDDElParam"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209344,"/size":16,"@id":"GetKeyboardState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210288,"/size":16,"@id":"InjectGenericHidInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458160,"/size":48,"@id":"TrackPopupMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458768,"/size":48,"@id":"TrackPopupMenu"}

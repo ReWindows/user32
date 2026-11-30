@@ -7,8 +7,8 @@
 {"/rva":111400,"/size":200,"/vaddr":6442562344,"@id":"RtlMBMessageWParamCharToWCS"}
 {"/rva":110672,"/size":148,"/vaddr":6442561616,"@id":"_GetMenuDefaultItem"}
 {"/procedure_size":258,"/rva":90096,"/size":258,"/vaddr":6442541040,"@id":"_GetWindowLong"}
-{"/rva":560488,"/size":0,"/vaddr":6443011432,"@id":"__imp_GetViewportOrgEx"}
-{"/rva":567360,"/size":0,"/vaddr":6443018304,"@id":"__imp_NtUserGetDisplayAutoRotationPreferencesByProcessId"}
-{"/rva":567136,"/size":0,"/vaddr":6443018080,"@id":"__imp_NtUserGetPointerInputTransform"}
-{"/rva":565704,"/size":0,"/vaddr":6443016648,"@id":"__imp_NtUserUnregisterUserApiHook"}
+{"/rva":560504,"/size":0,"/vaddr":6443011448,"@id":"__imp_GetViewportOrgEx"}
+{"/rva":567376,"/size":0,"/vaddr":6443018320,"@id":"__imp_NtUserGetDisplayAutoRotationPreferencesByProcessId"}
+{"/rva":567152,"/size":0,"/vaddr":6443018096,"@id":"__imp_NtUserGetPointerInputTransform"}
+{"/rva":565720,"/size":0,"/vaddr":6443016664,"@id":"__imp_NtUserUnregisterUserApiHook"}
 {"/rva":213885,"/size":18,"/vaddr":6442664829,"@id":"__imp_load_EdpGetAppLockerUniqueAppIdentifier"}

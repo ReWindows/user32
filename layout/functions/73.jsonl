@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":210752,"/size":16,"@id":"#ordinal2578"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216976,"/size":829,"@id":"?CopyDibHdr@@YAPEAUtagBITMAPINFOHEADER@@PEFAU1@KPEAPEADPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490160,"/size":52,"@id":"?LockUMHandleList@@YAHPEAUtagUMHANDLELIST@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490768,"/size":52,"@id":"?LockUMHandleList@@YAHPEAUtagUMHANDLELIST@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189116,"/size":261,"@id":"?MakeMenuItem@@YAXPEAGIPEAUtagWND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203348,"/size":92,"@id":"?StaticRepaint@@YAXPEAUtagSTAT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515488,"/size":32,"@id":"?WOWModuleUnload@@YAHPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516096,"/size":32,"@id":"?WOWModuleUnload@@YAHPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212064,"/size":16,"@id":"NtUserSetWindowDisplayAffinity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190616,"/size":108,"@id":"TextCopy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519824,"/size":32,"@id":"UnhookWindowsHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522224,"/size":64,"@id":"__ClientFreeDDEHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520432,"/size":32,"@id":"UnhookWindowsHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522832,"/size":64,"@id":"__ClientFreeDDEHandle"}

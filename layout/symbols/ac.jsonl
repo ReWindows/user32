@@ -1,15 +1,15 @@
-{"/rva":477344,"/size":0,"/vaddr":6442928288,"@id":"#ordinal1552"}
-{"/procedure_size":98,"/rva":508304,"/size":98,"/vaddr":6442959248,"@id":"<lambda_94ee80dd41248b4659e5fe804cb9b186>::operator()<HashTable<void * __ptr64>,unsigned __int64 & __ptr64>"}
+{"/rva":477952,"/size":0,"/vaddr":6442928896,"@id":"#ordinal1552"}
+{"/procedure_size":98,"/rva":508912,"/size":98,"/vaddr":6442959856,"@id":"<lambda_94ee80dd41248b4659e5fe804cb9b186>::operator()<HashTable<void * __ptr64>,unsigned __int64 & __ptr64>"}
 {"/rva":153120,"/size":40,"/vaddr":6442604064,"@id":"??$DisplayDelete@UDISPLAYCONFIG_PATH_INFO_INTERNAL@@@@YAXPEAUDISPLAYCONFIG_PATH_INFO_INTERNAL@@@Z"}
 {"/rva":19192,"/size":0,"/vaddr":6442470136,"@id":"?LBEvent@@YAXPEAUtagLBIV@@IH@Z"}
-{"/rva":431788,"/size":112,"/vaddr":6442882732,"@id":"?LBGetScrollFlags@@YAKPEAUtagLBIV@@K@Z"}
-{"/rva":514848,"/size":56,"/vaddr":6442965792,"@id":"?SetWindowState@@YAXPEAUtagWND@@I@Z"}
-{"/rva":515776,"/size":32,"/vaddr":6442966720,"@id":"AllowForegroundActivation"}
-{"/rva":457536,"/size":160,"/vaddr":6442908480,"@id":"ChangeMenuW"}
+{"/rva":432396,"/size":112,"/vaddr":6442883340,"@id":"?LBGetScrollFlags@@YAKPEAUtagLBIV@@K@Z"}
+{"/rva":515456,"/size":56,"/vaddr":6442966400,"@id":"?SetWindowState@@YAXPEAUtagWND@@I@Z"}
+{"/rva":516384,"/size":32,"/vaddr":6442967328,"@id":"AllowForegroundActivation"}
+{"/rva":458144,"/size":160,"/vaddr":6442909088,"@id":"ChangeMenuW"}
 {"/rva":208848,"/size":0,"/vaddr":6442659792,"@id":"ExcludeUpdateRgn"}
 {"/rva":157776,"/size":192,"/vaddr":6442608720,"@id":"FindWindowExW"}
 {"/rva":208928,"/size":16,"/vaddr":6442659872,"@id":"NtUserGetAncestor"}
 {"/rva":159760,"/size":32,"/vaddr":6442610704,"@id":"ScheduleDispatchNotification"}
-{"/rva":560464,"/size":0,"/vaddr":6443011408,"@id":"__imp_CreateBrushIndirect"}
-{"/rva":563600,"/size":0,"/vaddr":6443014544,"@id":"__imp_NtUserGetClassInfoEx"}
-{"/rva":564976,"/size":0,"/vaddr":6443015920,"@id":"__imp_NtUserSetWindowLongPtr"}
+{"/rva":560480,"/size":0,"/vaddr":6443011424,"@id":"__imp_CreateBrushIndirect"}
+{"/rva":563616,"/size":0,"/vaddr":6443014560,"@id":"__imp_NtUserGetClassInfoEx"}
+{"/rva":564992,"/size":0,"/vaddr":6443015936,"@id":"__imp_NtUserSetWindowLongPtr"}

@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":132412,"/size":252,"@id":"?ImeBroadCastMsg@@YAHPEAUtagIMEUI@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310336,"/size":100,"@id":"?InitDst8@@YAXPEAUtagBITMAPINFOHEADER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310784,"/size":100,"@id":"?InitDst8@@YAXPEAUtagBITMAPINFOHEADER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67284,"/size":148,"@id":"?InitInstrument@@YAHPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492660,"/size":184,"@id":"?LoadAvrt@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493268,"/size":184,"@id":"?LoadAvrt@@YAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5560,"/size":71,"@id":"?_EndDManipHook@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348816,"/size":32,"@id":"DdeInitializeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349264,"/size":32,"@id":"DdeInitializeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201280,"/size":128,"@id":"ModifyMenuW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207432,"/size":140,"@id":"__report_securityfailure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194580,"/size":296,"@id":"xxxLoadSysMenu"}
