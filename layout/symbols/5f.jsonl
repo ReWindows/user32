@@ -6,7 +6,7 @@
 {"/rva":526008,"/size":360,"/vaddr":6442976952,"@id":"?UserIsFELineBreakEnd@@YAHG@Z"}
 {"/rva":177328,"/size":144,"/vaddr":6442628272,"@id":"DialogBoxParamW"}
 {"/rva":143760,"/size":448,"/vaddr":6442594704,"@id":"EnumDisplayDevicesA"}
-{"/procedure_size":889,"/rva":135616,"/size":889,"/vaddr":6442586560,"@id":"GetMenuItemInfoInternalW"}
+{"/procedure_size":886,"/rva":135616,"/size":886,"/vaddr":6442586560,"@id":"GetMenuItemInfoInternalW"}
 {"/rva":203568,"/size":0,"/vaddr":6442654512,"@id":"GetPointerDeviceCursors"}
 {"/rva":205088,"/size":0,"/vaddr":6442656032,"@id":"NtUserRegisterTasklist"}
 {"/rva":493328,"/size":0,"/vaddr":6442944272,"@id":"RemoveClipboardFormatListener"}

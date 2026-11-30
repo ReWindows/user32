@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 1678500658U || rva >= image_size) return nullptr;
+if (live_timestamp != 4136648272U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "530262e89be3e29102ed3c9c2089e2774d976f091ac2b75c3d53772dd9c56beb"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "985c991b985764b1dc5d8e9dbda8564edc507a3f248f9a513aeee62f1e9737a7"; }
 
 // RVA 0x1100; ?CvtDec@@YAXHPEAPEAG@Z; PDB internal.
 inline void global_CvtDec(std::int32_t p0, void* p1) {
