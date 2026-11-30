@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":417616,"/size":12,"@id":"?<lambda_invoker_cdecl>@<lambda_fee8cea507d2413a58be13acfb66740a>@@CA@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417568,"/size":12,"@id":"?<lambda_invoker_cdecl>@<lambda_fee8cea507d2413a58be13acfb66740a>@@CA@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84940,"/size":63,"@id":"?AcquireGlobalGdiResources@@YAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180812,"/size":108,"@id":"?AppendReason@@YAHPEAU_REASONDATA@@PEAU_REASON@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117032,"/size":408,"@id":"?BuildHwndList@@YAKPEAUHDESK__@@PEAUHWND__@@HHKPEAPEAU_tagHWNDCACHE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471224,"/size":152,"@id":"?ChildMinMaxInfo@@YAXPEAUtagWND@@PEAUtagMINMAXINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471176,"/size":152,"@id":"?ChildMinMaxInfo@@YAXPEAUtagWND@@PEAUtagMINMAXINFO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76148,"/size":107,"@id":"?LookupIconIdFromDirectoryWorker@@YAHPEAEHHHKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190256,"/size":16,"@id":"NtUserSetCursorPos"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173152,"/size":84,"@id":"OpenDesktopW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":282768,"/size":12,"@id":"SetCursorContents"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282720,"/size":12,"@id":"SetCursorContents"}
