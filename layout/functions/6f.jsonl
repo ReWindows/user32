@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":154640,"/size":272,"@id":"AdjustWindowRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44144,"/size":304,"@id":"DialogBoxIndirectParamW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155168,"/size":272,"@id":"AdjustWindowRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44176,"/size":304,"@id":"DialogBoxIndirectParamW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12888,"/size":205,"@id":"IsInsertMenuItemAPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18408,"/size":84,"@id":"IsRegisterPowerSettingNotificationPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98640,"/size":288,"@id":"SendMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34540,"/size":18,"@id":"__imp_load_RIMFreeInputBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27862,"/size":18,"@id":"__imp_load_RegisterForTooltipDismissNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26972,"/size":18,"@id":"__imp_load_WaitMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98672,"/size":288,"@id":"SendMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34576,"/size":18,"@id":"__imp_load_RIMFreeInputBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27898,"/size":18,"@id":"__imp_load_RegisterForTooltipDismissNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27008,"/size":18,"@id":"__imp_load_WaitMessage"}

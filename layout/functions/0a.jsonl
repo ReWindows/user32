@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":126816,"/size":256,"@id":"DwmGetRemoteSessionOcclusionState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70784,"/size":256,"@id":"GetKeyState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65040,"/size":256,"@id":"GetSysColorBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173472,"/size":256,"@id":"GhostWindowFromHungWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31908,"/size":84,"@id":"IsGetCurrentDpiInfoForWindowPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230412,"/size":18,"@id":"__DllMainCRTStartup$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126848,"/size":256,"@id":"DwmGetRemoteSessionOcclusionState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70816,"/size":256,"@id":"GetKeyState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65072,"/size":256,"@id":"GetSysColorBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174000,"/size":256,"@id":"GhostWindowFromHungWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31944,"/size":84,"@id":"IsGetCurrentDpiInfoForWindowPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230940,"/size":18,"@id":"__DllMainCRTStartup$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15062,"/size":18,"@id":"__imp_load_GetQueueStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17281,"/size":18,"@id":"__imp_load_RegisterDeviceNotificationW"}

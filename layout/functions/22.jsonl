@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":174240,"/size":272,"@id":"IsChild"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219840,"/size":272,"@id":"RIMGetDevicePreparsedDataLockfree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133360,"/size":256,"@id":"RecordShutdownReason"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174768,"/size":272,"@id":"IsChild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220368,"/size":272,"@id":"RIMGetDevicePreparsedDataLockfree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133888,"/size":256,"@id":"RecordShutdownReason"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18251,"/size":139,"@id":"__imp_load_GetCapture"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28983,"/size":18,"@id":"__imp_load_GetClassInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33666,"/size":139,"@id":"__imp_load_GetPointerDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29019,"/size":18,"@id":"__imp_load_GetClassInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33702,"/size":139,"@id":"__imp_load_GetPointerDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6076,"/size":18,"@id":"__imp_load_SetCaretBlinkTime"}

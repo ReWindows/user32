@@ -1,4 +1,3 @@
-{"@id":"IsRegisterTouchpadCapableThreadPresent","symbol_ids":["IsRegisterTouchpadCapableThreadPresent","IsRegisterTouchpadCapableWindowPresent"]}
 {"@id":"WaitMessage","symbol_ids":["WaitMessage","WaitMessage_Forwarder"]}
 {"@id":"__imp_load_EnumDisplayDevicesA","symbol_ids":["__imp_load_EnumDisplayDevicesA"]}
 {"@id":"__imp_load_IsResizeLayoutSynchronizationEnabled","symbol_ids":["__imp_load_IsResizeLayoutSynchronizationEnabled"]}

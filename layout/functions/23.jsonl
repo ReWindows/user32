@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":84624,"/size":272,"@id":"GetSubMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87168,"/size":256,"@id":"LoadMenuIndirectA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199200,"/size":288,"@id":"OpenDesktopA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27988,"/size":20,"@id":"__imp_load_GetWindowThreadProcessId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84656,"/size":272,"@id":"GetSubMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87200,"/size":256,"@id":"LoadMenuIndirectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199728,"/size":288,"@id":"OpenDesktopA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28024,"/size":20,"@id":"__imp_load_GetWindowThreadProcessId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7342,"/size":18,"@id":"__imp_load_MessageBoxExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18528,"/size":20,"@id":"__imp_load_UnregisterSuspendResumeNotification"}

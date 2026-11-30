@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":168192,"/size":288,"@id":"GetLayeredWindowAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27170,"/size":18,"@id":"__imp_load_CreateWindowExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168720,"/size":288,"@id":"GetLayeredWindowAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27206,"/size":18,"@id":"__imp_load_CreateWindowExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13641,"/size":18,"@id":"__imp_load_DestroyMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13587,"/size":18,"@id":"__imp_load_EndMenu"}

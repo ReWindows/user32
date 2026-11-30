@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":148496,"/size":304,"@id":"ChangeDisplaySettingsExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121840,"/size":240,"@id":"GetDoubleClickTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109392,"/size":272,"@id":"GetPriorityClipboardFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215008,"/size":272,"@id":"InjectTouchInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149024,"/size":304,"@id":"ChangeDisplaySettingsExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121872,"/size":240,"@id":"GetDoubleClickTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109424,"/size":272,"@id":"GetPriorityClipboardFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215536,"/size":272,"@id":"InjectTouchInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12720,"/size":84,"@id":"IsCreateMenuPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6656,"/size":84,"@id":"IsDdeAbandonTransactionPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17317,"/size":18,"@id":"__imp_load_GetGestureConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9215,"/size":18,"@id":"__imp_load_InvalidateRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29507,"/size":139,"@id":"__imp_load_OpenWindowStationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29543,"/size":139,"@id":"__imp_load_OpenWindowStationA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14284,"/size":20,"@id":"__imp_load_SendMessageCallbackW"}

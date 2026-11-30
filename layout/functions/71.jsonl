@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":161760,"/size":272,"@id":"#ordinal2567"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79760,"/size":256,"@id":"CreatePopupMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":229760,"/size":48,"@id":"DelegateInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54560,"/size":288,"@id":"DrawEdge"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174768,"/size":256,"@id":"IsHungAppWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52336,"/size":256,"@id":"MessageBoxIndirectW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138672,"/size":256,"@id":"UpdatePerUserSystemParameters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162288,"/size":272,"@id":"#ordinal2567"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79792,"/size":256,"@id":"CreatePopupMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230288,"/size":48,"@id":"DelegateInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54592,"/size":288,"@id":"DrawEdge"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175296,"/size":256,"@id":"IsHungAppWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52368,"/size":256,"@id":"MessageBoxIndirectW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139200,"/size":256,"@id":"UpdatePerUserSystemParameters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10452,"/size":18,"@id":"__imp_load_InvertRect"}

@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":37872,"/size":272,"@id":"CharToOemBuffA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166112,"/size":272,"@id":"GetClientRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176304,"/size":256,"@id":"IsZoomed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28417,"/size":139,"@id":"__imp_load_GetClassInfoExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37904,"/size":272,"@id":"CharToOemBuffA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166640,"/size":272,"@id":"GetClientRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176832,"/size":256,"@id":"IsZoomed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28453,"/size":139,"@id":"__imp_load_GetClassInfoExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17335,"/size":18,"@id":"__imp_load_GetMenuBarInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25537,"/size":18,"@id":"__imp_load_PhysicalToLogicalPointForPerMonitorDPI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25573,"/size":18,"@id":"__imp_load_PhysicalToLogicalPointForPerMonitorDPI"}

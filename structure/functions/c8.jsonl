@@ -1,3 +1,4 @@
+{"@id":"#ordinal2810","symbol_ids":["#ordinal2810","GetPointerIdForPromotion_Forwarder"]}
 {"@id":"GetDlgItemInt","symbol_ids":["GetDlgItemInt","GetDlgItemInt_Forwarder"]}
 {"@id":"InsertMenuItemW","symbol_ids":["InsertMenuItemW","InsertMenuItemW_Forwarder"]}
 {"@id":"IsCreateCursorPresent","symbol_ids":["IsCreateCursorPresent","IsCreateIconFromResourcePresent","IsDestroyIconPresent","IsDrawIconExPresent","IsFillRectPresent","IsGetIconInfoExWPresent","IsGetIconInfoPresent","IsLoadIconAPresent","IsLoadIconWPresent","IsLoadImageAPresent","IsLoadImageWPresent","IsLookupIconIdFromDirectoryPresent"]}

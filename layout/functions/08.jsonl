@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":134128,"/size":256,"@id":"#ordinal2688"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196720,"/size":272,"@id":"SetWindowLongA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26216,"/size":18,"@id":"__imp_load_EnumWindows"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25411,"/size":18,"@id":"__imp_load_SetCursorPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134656,"/size":256,"@id":"#ordinal2688"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197248,"/size":272,"@id":"SetWindowLongA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26252,"/size":18,"@id":"__imp_load_EnumWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25447,"/size":18,"@id":"__imp_load_SetCursorPos"}

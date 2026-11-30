@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":93056,"/size":256,"@id":"GetMessageTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212816,"/size":288,"@id":"GetPointerFrameInfoHistory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93088,"/size":256,"@id":"GetMessageTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213344,"/size":288,"@id":"GetPointerFrameInfoHistory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18548,"/size":84,"@id":"IsBeginLayoutUpdatePresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34288,"/size":84,"@id":"IsRIMOnAsyncPnpWorkNotificationPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36816,"/size":256,"@id":"SetCaretBlinkTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26540,"/size":18,"@id":"__imp_load_EnumPropsExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25447,"/size":18,"@id":"__imp_load_GetAncestor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34324,"/size":84,"@id":"IsRIMOnAsyncPnpWorkNotificationPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36848,"/size":256,"@id":"SetCaretBlinkTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26576,"/size":18,"@id":"__imp_load_EnumPropsExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25483,"/size":18,"@id":"__imp_load_GetAncestor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16386,"/size":18,"@id":"__imp_load_ReleaseDwmHitTestWaiters"}

@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":84896,"/size":272,"@id":"GetSystemMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203072,"/size":288,"@id":"OpenThreadDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84928,"/size":272,"@id":"GetSystemMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203600,"/size":288,"@id":"OpenThreadDesktop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13911,"/size":18,"@id":"__imp_load_CreatePopupMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25519,"/size":18,"@id":"__imp_load_GetWindowTextLengthA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25555,"/size":18,"@id":"__imp_load_GetWindowTextLengthA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17101,"/size":18,"@id":"__imp_load_RegisterDeviceNotificationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26630,"/size":18,"@id":"__imp_load_SetWindowsHookExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26666,"/size":18,"@id":"__imp_load_SetWindowsHookExA"}

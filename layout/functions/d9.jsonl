@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":126032,"/size":256,"@id":"#ordinal2529"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83520,"/size":272,"@id":"GetMenuState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19052,"/size":84,"@id":"IsIsThreadMessageQueueAttachedPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188032,"/size":256,"@id":"UnhookWindowsHookEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230466,"/size":18,"@id":"__DllMainCRTStartup$filt$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126064,"/size":256,"@id":"#ordinal2529"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83552,"/size":272,"@id":"GetMenuState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19136,"/size":84,"@id":"IsIsThreadMessageQueueAttachedPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188560,"/size":256,"@id":"UnhookWindowsHookEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230994,"/size":18,"@id":"__DllMainCRTStartup$filt$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19582,"/size":139,"@id":"__imp_load_GetClipboardAccessToken"}
