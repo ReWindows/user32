@@ -1,10 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":216256,"/size":16,"@id":"#ordinal2595"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9452,"/size":163,"@id":"?GrowMem@@YAHPEAUtagLBIV@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433708,"/size":136,"@id":"?SLSetSelection@@YAXPEAUtagED@@KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55056,"/size":2352,"@id":"?SendMessageWorker@@YA_JPEAUtagWND@@I_K_JH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213776,"/size":16,"@id":"GetUserObjectInformationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555616,"/size":32,"@id":"RegisterGhostWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166176,"/size":64,"@id":"__ClientWOWGetProcModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141808,"/size":192,"@id":"__fnOUTSTRING"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217259,"/size":18,"@id":"__imp_load_PowerSettingUnregisterNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225619,"/size":12,"@id":"memcpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81920,"/size":288,"@id":"GetUserObjectInformationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105415,"/size":18,"@id":"__imp_load_CharToOemA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114631,"/size":141,"@id":"__imp_load_SetUserObjectSecurity"}

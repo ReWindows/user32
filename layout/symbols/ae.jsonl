@@ -1,9 +1,8 @@
-{"/rva":623852,"/size":0,"/vaddr":6443074796,"@id":"??_C@_05ONJLGLMB@MSAA_@"}
-{"/rva":344052,"/size":224,"/vaddr":6442794996,"@id":"?xxxCBKillFocusHelper@@YAXPEAUtagCBox@@@Z"}
-{"/rva":625208,"/size":0,"/vaddr":6443076152,"@id":"GUID_VIDEO_SUBGROUP"}
-{"/rva":213248,"/size":16,"/vaddr":6442664192,"@id":"NtUserGetMenuItemRect"}
-{"/procedure_size":644,"/rva":102704,"/size":644,"/vaddr":6442553648,"@id":"ParseDpiAwarenessElement"}
-{"/rva":76840,"/size":68,"/vaddr":6442527784,"@id":"SetValidatedThreadDpiAwarenessContext"}
-{"/rva":600080,"/size":0,"/vaddr":6443051024,"@id":"__imp_NtUserGetPrecisionTouchPadConfiguration"}
-{"/rva":596824,"/size":0,"/vaddr":6443047768,"@id":"__imp_NtUserUpdateInputContext"}
-{"/rva":729800,"/size":0,"/vaddr":6443180744,"@id":"fpLpkDrawTextEx"}
+{"/rva":132200,"/size":0,"/vaddr":6442583144,"@id":"??_C@_1BG@GHLBMPDO@?$AAV?$AAk?$AAK?$AAe?$AAy?$AAS?$AAc?$AAa?$AAn?$AAA@"}
+{"/rva":85296,"/size":256,"/vaddr":6442536240,"@id":"GetPointerFrameTouchInfo_Forwarder"}
+{"/rva":117544,"/size":0,"/vaddr":6442568488,"@id":"IsGetPointerInfoPresent"}
+{"/rva":105656,"/size":0,"/vaddr":6442556600,"@id":"IsLoadKeyboardLayoutWPresent"}
+{"/rva":115016,"/size":0,"/vaddr":6442565960,"@id":"IsSetForegroundWindowPresent"}
+{"/rva":218760,"/size":0,"/vaddr":6442669704,"@id":"__imp_GetClipboardFormatNameA"}
+{"/rva":106499,"/size":18,"/vaddr":6442557443,"@id":"__imp_load_CopyAcceleratorTableW"}
+{"/rva":118376,"/size":18,"/vaddr":6442569320,"@id":"__imp_load_PackTouchHitTestingProximityEvaluation"}
