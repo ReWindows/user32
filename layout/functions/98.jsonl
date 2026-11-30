@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":167952,"/size":46,"@id":"DeviceNotificationCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352724,"/size":200,"@id":"ECSetPasswordChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89256,"/size":876,"@id":"LoadAniIcon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462960,"/size":1152,"@id":"ReaderWndProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168464,"/size":46,"@id":"DeviceNotificationCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353284,"/size":200,"@id":"ECSetPasswordChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97944,"/size":876,"@id":"LoadAniIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219164,"/size":20,"@id":"Pel32Checked"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463648,"/size":1152,"@id":"ReaderWndProc"}

@@ -1,10 +1,10 @@
-{"/rva":11456,"/size":32,"/vaddr":6442462400,"@id":"EnumWindowStationsW"}
-{"/rva":489232,"/size":0,"/vaddr":6442940176,"@id":"GetAltTabInfo"}
-{"/rva":215808,"/size":16,"/vaddr":6442666752,"@id":"NtUserLockWorkStation"}
-{"/rva":465040,"/size":16,"/vaddr":6442915984,"@id":"ReasonCodeNeedsBugID"}
-{"/rva":96816,"/size":580,"/vaddr":6442547760,"@id":"RegisterDefaultClass"}
-{"/rva":343828,"/size":460,"/vaddr":6442794772,"@id":"RepositionDescendants"}
+{"/rva":11360,"/size":32,"/vaddr":6442462304,"@id":"EnumWindowStationsW"}
+{"/rva":489952,"/size":0,"/vaddr":6442940896,"@id":"GetAltTabInfo"}
+{"/rva":216192,"/size":16,"/vaddr":6442667136,"@id":"NtUserLockWorkStation"}
+{"/rva":465728,"/size":16,"/vaddr":6442916672,"@id":"ReasonCodeNeedsBugID"}
+{"/rva":105504,"/size":580,"/vaddr":6442556448,"@id":"RegisterDefaultClass"}
+{"/rva":344388,"/size":460,"/vaddr":6442795332,"@id":"RepositionDescendants"}
 {"/rva":534968,"/size":0,"/vaddr":6442985912,"@id":"__imp_NtUserLoadKeyboardLayoutEx"}
 {"/rva":535096,"/size":0,"/vaddr":6442986040,"@id":"__imp_NtUserUnregisterClass"}
-{"/rva":175104,"/size":0,"/vaddr":6442626048,"@id":"dummyImmSetOpenStatus"}
+{"/rva":175552,"/size":0,"/vaddr":6442626496,"@id":"dummyImmSetOpenStatus"}
 {"/rva":533520,"/size":0,"/vaddr":6442984464,"@id":"api-ms-win-eventing-provider-l1-1-0_NULL_THUNK_DATA"}

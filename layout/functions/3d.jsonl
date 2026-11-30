@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":187776,"/size":220,"@id":"CreateCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187996,"/size":452,"@id":"CreateIcoCurIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199044,"/size":412,"@id":"MB_UpdateDlgItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217632,"/size":6,"@id":"NtUserRealWaitMessageEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499184,"/size":32,"@id":"UserRealizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188160,"/size":220,"@id":"CreateCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188380,"/size":452,"@id":"CreateIcoCurIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199428,"/size":412,"@id":"MB_UpdateDlgItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218016,"/size":6,"@id":"NtUserRealWaitMessageEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499904,"/size":32,"@id":"UserRealizePalette"}

@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":310000,"/size":32,"@id":"#ordinal2598"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213824,"/size":16,"@id":"DwmGetRemoteSessionOcclusionEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61204,"/size":44,"@id":"GetWindowDpiLastNotify"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71616,"/size":272,"@id":"InitializeNtdllUserPfn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":380968,"/size":580,"@id":"MLIchToXYPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165776,"/size":128,"@id":"StringDuplicateW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518944,"/size":8,"@id":"UserTextOutWInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428064,"/size":424,"@id":"xxxLBSetCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310496,"/size":32,"@id":"#ordinal2598"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214208,"/size":16,"@id":"DwmGetRemoteSessionOcclusionEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60788,"/size":44,"@id":"GetWindowDpiLastNotify"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71200,"/size":272,"@id":"InitializeNtdllUserPfn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381552,"/size":580,"@id":"MLIchToXYPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166960,"/size":128,"@id":"StringDuplicateW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519632,"/size":8,"@id":"UserTextOutWInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428752,"/size":424,"@id":"xxxLBSetCaret"}

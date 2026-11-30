@@ -1,10 +1,10 @@
-{"/rva":213904,"/size":0,"/vaddr":6442664848,"@id":"#ordinal2704"}
-{"/rva":454216,"/size":280,"/vaddr":6442905160,"@id":"BltColor"}
-{"/rva":133024,"/size":336,"/vaddr":6442583968,"@id":"GetPropW"}
-{"/rva":213584,"/size":16,"/vaddr":6442664528,"@id":"NtUserCopyAcceleratorTable"}
-{"/rva":391376,"/size":172,"/vaddr":6442842320,"@id":"SLCalcStringWidth"}
-{"/rva":157920,"/size":32,"/vaddr":6442608864,"@id":"ShowCaretStub"}
-{"/rva":133360,"/size":64,"/vaddr":6442584304,"@id":"__fnHkINLPMOUSEHOOKSTRUCTEX"}
+{"/rva":214288,"/size":0,"/vaddr":6442665232,"@id":"#ordinal2704"}
+{"/rva":454904,"/size":280,"/vaddr":6442905848,"@id":"BltColor"}
+{"/rva":138512,"/size":336,"/vaddr":6442589456,"@id":"GetPropW"}
+{"/rva":213968,"/size":16,"/vaddr":6442664912,"@id":"NtUserCopyAcceleratorTable"}
+{"/rva":391960,"/size":172,"/vaddr":6442842904,"@id":"SLCalcStringWidth"}
+{"/rva":161040,"/size":32,"/vaddr":6442611984,"@id":"ShowCaretStub"}
+{"/rva":138848,"/size":64,"/vaddr":6442589792,"@id":"__fnHkINLPMOUSEHOOKSTRUCTEX"}
 {"/rva":531560,"/size":0,"/vaddr":6442982504,"@id":"__imp_CopyMetaFileW"}
 {"/rva":537904,"/size":0,"/vaddr":6442988848,"@id":"__imp_NtUserGetAutoRotationState"}
 {"/rva":536856,"/size":0,"/vaddr":6442987800,"@id":"__imp_NtUserRegisterTouchPadCapable"}

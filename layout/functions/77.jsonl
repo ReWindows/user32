@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":216464,"/size":16,"@id":"#ordinal2507"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323552,"/size":240,"@id":"DlgDirListComboBoxA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166688,"/size":44,"@id":"GetAppCompatFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308304,"/size":80,"@id":"GetPointerFrameTouchInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216176,"/size":16,"@id":"NtUserRegisterRawInputDevices"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130768,"/size":608,"@id":"RealMsgWaitForMultipleObjectsEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60984,"/size":80,"@id":"TestWindowProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12432,"/size":192,"@id":"fnINDEVICECHANGE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216848,"/size":16,"@id":"#ordinal2507"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324112,"/size":240,"@id":"DlgDirListComboBoxA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167872,"/size":44,"@id":"GetAppCompatFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308800,"/size":80,"@id":"GetPointerFrameTouchInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216560,"/size":16,"@id":"NtUserRegisterRawInputDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136256,"/size":608,"@id":"RealMsgWaitForMultipleObjectsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60568,"/size":80,"@id":"TestWindowProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12336,"/size":192,"@id":"fnINDEVICECHANGE"}

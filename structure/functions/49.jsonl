@@ -6,3 +6,4 @@
 {"@id":"MessageBoxTimeoutA","symbol_ids":["MessageBoxTimeoutA"]}
 {"@id":"NtUserSetMenuDefaultItem","symbol_ids":["NtUserSetMenuDefaultItem","SetMenuDefaultItem"]}
 {"@id":"TransferUMHandle","symbol_ids":["TransferUMHandle"]}
+{"@id":"ULongAdd","symbol_ids":["ULongAdd"]}

@@ -4,6 +4,7 @@
 {"@id":"MakeInstSpecificAtom","symbol_ids":["MakeInstSpecificAtom"]}
 {"@id":"SLSetCaretPosition","symbol_ids":["SLSetCaretPosition"]}
 {"@id":"SetPropA","symbol_ids":["SetPropA"]}
+{"@id":"ULongSub","symbol_ids":["ULongSub"]}
 {"@id":"_PeekMessage","symbol_ids":["_PeekMessage"]}
 {"@id":"__fnINCNTOUTSTRINGNULL","symbol_ids":["__fnINCNTOUTSTRINGNULL","__fnPOUTLPINT"]}
 {"@id":"__xxxClientCallDefaultInputHandler","symbol_ids":["__xxxClientCallDefaultInputHandler"]}

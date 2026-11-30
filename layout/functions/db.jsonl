@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":76664,"/size":136,"@id":"CommonOpenDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170864,"/size":32,"@id":"CountClipboardFormats"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323888,"/size":160,"@id":"DlgDirSelectComboBoxExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361496,"/size":92,"@id":"ECNextIch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477420,"/size":148,"@id":"GetCurrentProcessName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216320,"/size":16,"@id":"NtUserRemoveMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151520,"/size":64,"@id":"RegisterClipboardFormatW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155232,"/size":20,"@id":"SetWindowsHookExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76248,"/size":136,"@id":"CommonOpenDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170768,"/size":32,"@id":"CountClipboardFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324448,"/size":160,"@id":"DlgDirSelectComboBoxExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362056,"/size":92,"@id":"ECNextIch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478108,"/size":148,"@id":"GetCurrentProcessName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216704,"/size":16,"@id":"NtUserRemoveMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157008,"/size":64,"@id":"RegisterClipboardFormatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159984,"/size":20,"@id":"SetWindowsHookExW"}
