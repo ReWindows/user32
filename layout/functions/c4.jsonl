@@ -1,6 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":22304,"/size":256,"@id":"ChildWindowFromPointEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105136,"/size":240,"@id":"RIMRemoveInputObserver"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129515,"/size":12,"@id":"__imp_load_EnumDisplayMonitors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132202,"/size":14,"@id":"__imp_load_EvaluateProximityToRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118294,"/size":134,"@id":"__imp_load_GetWindowTextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120166,"/size":133,"@id":"__imp_load_ShowCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464560,"/size":496,"@id":"?ClRespRequestData@@YAHPEAUtagXACT_INFO@@I_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321432,"/size":284,"@id":"?IsSeShutdownNameEnabled@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377784,"/size":216,"@id":"?MLReplaceSel@@YAXPEAUtagED@@PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460540,"/size":500,"@id":"?ParseReasonCode@@YAHPEAGPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10788,"/size":726,"@id":"?RegisterClassExWOWA@@YAGPEAUtagWNDCLASSEXA@@PEAUtagWOWCLS@@GKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308296,"/size":148,"@id":"?xxxCBGetFocusHelper@@YAXPEAUtagCBox@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192784,"/size":16,"@id":"ChildWindowFromPointEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461872,"/size":16,"@id":"DWMSetCursorOrientation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497984,"/size":32,"@id":"GetSendMessageReceiver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461776,"/size":16,"@id":"RIMRemoveInputObserver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161184,"/size":96,"@id":"__fnOUTLPTITLEBARINFOEX"}

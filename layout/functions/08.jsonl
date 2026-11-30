@@ -1,3 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":23072,"/size":240,"@id":"SetWindowLongA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118842,"/size":12,"@id":"__imp_load_EnumWindows"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118542,"/size":12,"@id":"__imp_load_SetCursorPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395920,"/size":192,"@id":"?ExtractIconFromICO@@YAIPEAGHHHPEAPEAUHICON__@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108824,"/size":519,"@id":"?LoadNaturalInputHandler@@YAP6A_JPEAUHWND__@@I_K_J@ZXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498176,"/size":32,"@id":"GetWinStationInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6736,"/size":12,"@id":"SetWindowLongA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130672,"/size":96,"@id":"__fnDWORD"}

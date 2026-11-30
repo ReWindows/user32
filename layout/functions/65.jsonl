@@ -1,5 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":59872,"/size":224,"@id":"BlockInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103344,"/size":256,"@id":"EvaluateProximityToPolygon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4384,"/size":272,"@id":"GetRawInputData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79040,"/size":272,"@id":"SetScrollRange"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119334,"/size":12,"@id":"__imp_load_SetWindowLongPtrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152152,"/size":269,"@id":"?ChangeDispSettingsNotificationW@@YAXPEAU_UNICODE_STRING@@PEAU_devicemodeW@@KJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330904,"/size":188,"@id":"?_ClientCopyDDEOut2@@YAHPEAUtagINTDDEINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420900,"/size":1816,"@id":"?xxxLBoxCtlKeyInput@@YAXPEAUtagLBIV@@II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192640,"/size":16,"@id":"BlockInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157712,"/size":16,"@id":"CharUpperA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471472,"/size":1344,"@id":"EvaluateProximityToPolygon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194384,"/size":16,"@id":"GetRawInputData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144752,"/size":16,"@id":"IsThreadMessageQueueAttached"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183488,"/size":144,"@id":"SetScrollRange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532840,"/size":136,"@id":"TouchTargetingRank"}

@@ -1,3 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":37136,"/size":256,"@id":"GetDlgItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125813,"/size":12,"@id":"__imp_load_GetSubMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119406,"/size":12,"@id":"__imp_load_IsWindowVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423296,"/size":448,"@id":"?xxxNewITopEx@@YAXPEAUtagLBIV@@HK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149680,"/size":160,"@id":"ConsoleControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134432,"/size":384,"@id":"GetDlgItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151280,"/size":48,"@id":"InternalGetWindowText"}
