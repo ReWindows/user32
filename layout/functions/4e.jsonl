@@ -1,12 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":331712,"/size":128,"@id":"#ordinal2598"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162728,"/size":152,"@id":"?AddAccResource@@YAXPEAUHACCEL__@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":582260,"/size":400,"@id":"?DrawGrip@@YAHPEAUHDC__@@PEAUtagRECT@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384224,"/size":68,"@id":"?ECGetModKeys@@YAHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84684,"/size":280,"@id":"?GetBestImage@@YAIPEAUtagRESDIR@@IHHIH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417652,"/size":244,"@id":"?SLCalcXOffsetSpecial@@YAHPEAUtagED@@PEAUHDC__@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171260,"/size":40,"@id":"?SP_ReverseW@@YAXPEAG0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522952,"/size":488,"@id":"?SvSpontAdvise@@YAHPEAUtagSVR_CONV_INFO@@_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9624,"/size":192,"@id":"?xxxRestoreDlgFocus@@YAHPEAUtagWND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212112,"/size":16,"@id":"DwmGetRemoteSessionOcclusionEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225408,"/size":21,"@id":"GetWindowLongPtrW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":224687,"/size":12,"@id":"memmove"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109688,"/size":84,"@id":"IsNotifyWinEventPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117916,"/size":18,"@id":"__imp_load_EnableMouseInPointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118024,"/size":18,"@id":"__imp_load_GetPointerDeviceRects"}
