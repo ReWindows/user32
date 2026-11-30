@@ -1,2 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":118078,"/size":18,"@id":"__imp_load_GetPointerDeviceProperties"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106643,"/size":18,"@id":"__imp_load_MapVirtualKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167884,"/size":112,"@id":"??0UserWindowPropMangerClassA@@AEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443824,"/size":32,"@id":"?DispatchLocalReAlloc@@YAPEAXPEAXII0PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579632,"/size":448,"@id":"?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112296,"/size":80,"@id":"?SetFeKeyboardFlags@@YAXGPEAUtagFE_KEYBOARDS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364668,"/size":300,"@id":"?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z"}

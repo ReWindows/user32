@@ -1,1 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35760,"/size":288,"@id":"MsgWaitForMultipleObjectsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184080,"/size":16,"@id":"?AddRef@tagMNIDROPTARGET@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552272,"/size":28,"@id":"?DirectedYield@@YAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444404,"/size":200,"@id":"?EnsureSubscribedToStateChangesUnderLock@FeatureStateManager@details@wil@@CAJAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU__WIL__WNF_USER_SUBSCRIPTION@@P6AXPEAU1@@Z$1?UnsubscribeWilWnf@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@U__WIL__WNF_STATE_NAME@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445104,"/size":68,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483960,"/size":496,"@id":"?MDIActivateDlgSize@@YAXPEAUHWND__@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525176,"/size":508,"@id":"?SvStartAdviseUpdate@@YAHPEAUtagXACT_INFO@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174760,"/size":39,"@id":"?ValidateHSZ@@YAKPEAUHSZ__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177332,"/size":152,"@id":"EdpGetEdpEnforcementLevel2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212560,"/size":16,"@id":"GetCIMSSM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324064,"/size":192,"@id":"GetGestureInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132848,"/size":128,"@id":"MsgWaitForMultipleObjectsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37004,"/size":52,"@id":"_GetWindowRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222262,"/size":21,"@id":"`CopyDibHdr'::`1'::filt$0"}
