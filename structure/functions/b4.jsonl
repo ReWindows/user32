@@ -1,8 +1,0 @@
-{"@id":"#ordinal2629","symbol_ids":["#ordinal2629","NtUserDeleteWindowGroup"]}
-{"@id":"?CloseTransaction@@YAXPEAUtagCONV_INFO@@G@Z","symbol_ids":["?CloseTransaction@@YAXPEAUtagCONV_INFO@@G@Z"]}
-{"@id":"?ECInvalidateClient@@YAXPEAUtagED@@H@Z","symbol_ids":["?ECInvalidateClient@@YAXPEAUtagED@@H@Z"]}
-{"@id":"?EcImeGetDocFeedMax@@YAKPEAUtagED@@PEAD@Z","symbol_ids":["?EcImeGetDocFeedMax@@YAKPEAUtagED@@PEAD@Z"]}
-{"@id":"?IsActiveSessionCountLimited@@YA_NXZ","symbol_ids":["?IsActiveSessionCountLimited@@YA_NXZ"]}
-{"@id":"?UnInitDManipHook@@YAHXZ","symbol_ids":["?UnInitDManipHook@@YAHXZ"]}
-{"@id":"?xxxCBNcDestroyHandler@@YAXPEAUtagWND@@PEAUtagCBox@@@Z","symbol_ids":["?xxxCBNcDestroyHandler@@YAXPEAUtagWND@@PEAUtagCBox@@@Z"]}
-{"@id":"NtUserRegisterDManipHook","symbol_ids":["NtUserRegisterDManipHook","RegisterDManipHook"]}
