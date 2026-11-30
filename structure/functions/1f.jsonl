@@ -14,3 +14,4 @@
 {"@id":"SetProgmanWindow","symbol_ids":["SetProgmanWindow"]}
 {"@id":"SetRectEmpty","symbol_ids":["SetRectEmpty"]}
 {"@id":"__fnINOUTLPWINDOWPOS","symbol_ids":["__fnINOUTLPWINDOWPOS"]}
+{"@id":"wil_QueryFeatureState","symbol_ids":["wil_QueryFeatureState"]}

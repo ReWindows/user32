@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":564644,"/size":48,"@id":"?ClearWindowState@@YAXPEAUtagWND@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564964,"/size":48,"@id":"?ClearWindowState@@YAXPEAUtagWND@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":82188,"/size":421,"@id":"?DIBFromBitmap@@YAPEAXPEAUHBITMAP__@@PEAUHDC__@@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16288,"/size":32,"@id":"CountClipboardFormats"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322784,"/size":176,"@id":"DlgDirSelectComboBoxExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323680,"/size":176,"@id":"DlgDirSelectComboBoxExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192880,"/size":16,"@id":"NtUserRemoveMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161232,"/size":80,"@id":"RegisterClipboardFormatW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161552,"/size":32,"@id":"SetWindowsHookExW"}

@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":132408,"/size":99,"@id":"?CItemInWindow@@YAHPEAUtagLBIV@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71236,"/size":180,"@id":"?CopyImageFromRes@@YAPEAUHICON__@@PEAG0PEAUtagCURSORFIND@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555760,"/size":448,"@id":"?ImeRunHelp@@YAXPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466712,"/size":124,"@id":"?LBCalcItemRowsAndColumns@@YAXPEAUtagLBIV@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588224,"/size":160,"@id":"ChangeDisplaySettingsExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556080,"/size":448,"@id":"?ImeRunHelp@@YAXPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467032,"/size":124,"@id":"?LBCalcItemRowsAndColumns@@YAXPEAUtagLBIV@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588208,"/size":160,"@id":"ChangeDisplaySettingsExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190336,"/size":16,"@id":"GetDoubleClickTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556976,"/size":32,"@id":"GetPriorityClipboardFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557296,"/size":32,"@id":"GetPriorityClipboardFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191600,"/size":16,"@id":"InjectTouchInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192512,"/size":16,"@id":"NtRIMRegisterForInputEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192768,"/size":16,"@id":"NtUserRegisterServicesProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201316,"/size":21,"@id":"`IconFromBestImage'::`1'::filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203652,"/size":21,"@id":"`IconFromBestImage'::`1'::filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182400,"/size":16,"@id":"dummyImmGetOpenStatus"}

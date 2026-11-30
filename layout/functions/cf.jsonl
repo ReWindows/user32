@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":190928,"/size":16,"@id":"#ordinal2541"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189248,"/size":16,"@id":"#ordinal2550"}
-{"/cfg_edges":[],"/instructions":[],"/rva":327216,"/size":420,"@id":"?InitiateEnumerationProc@@YAHPEAUHWND__@@PEAUtagINIT_ENUM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328112,"/size":420,"@id":"?InitiateEnumerationProc@@YAHPEAUHWND__@@PEAUtagINIT_ENUM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105428,"/size":813,"@id":"?UserCallDlgProcCheckWow@@YAHPEAU_ACTIVATION_CONTEXT@@P6A_JPEAUHWND__@@I_K_J@Z1W4_WM_VALUE@@23PEAXPEA_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459392,"/size":356,"@id":"?xxxLBoxCtlScroll@@YAXPEAUtagLBIV@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":299936,"/size":144,"@id":"CloseGestureInfoHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459712,"/size":356,"@id":"?xxxLBoxCtlScroll@@YAXPEAUtagLBIV@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300832,"/size":144,"@id":"CloseGestureInfoHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164304,"/size":96,"@id":"DeferWindowPos"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177808,"/size":192,"@id":"ExitWindowsEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557008,"/size":32,"@id":"GetUpdatedClipboardFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557328,"/size":32,"@id":"GetUpdatedClipboardFormats"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194208,"/size":16,"@id":"NtUserSoundSentry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182096,"/size":16,"@id":"dummyIMPGetIMEW"}

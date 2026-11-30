@@ -5,3 +5,4 @@
 {"@id":"AnimateWindow","symbol_ids":["AnimateWindow"]}
 {"@id":"IsQueryWin32SubsystemHostPresent","symbol_ids":["IsQueryWin32SubsystemHostPresent"]}
 {"@id":"__fnINOUTLPPOINT5","symbol_ids":["__fnINOUTLPPOINT5"]}
+{"@id":"wil_details_RtlRegisterFeatureConfigurationChangeNotification","symbol_ids":["wil_details_RtlRegisterFeatureConfigurationChangeNotification"]}

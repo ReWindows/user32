@@ -4,3 +4,4 @@
 {"@id":"PaintDesktop","symbol_ids":["PaintDesktop"]}
 {"@id":"__fnTOUCHHITTESTING","symbol_ids":["__fnTOUCHHITTESTING"]}
 {"@id":"`_GetChildControl'::`1'::filt$0","symbol_ids":["`_GetChildControl'::`1'::filt$0"]}
+{"@id":"wil_details_IsEnabledFallback","symbol_ids":["wil_details_IsEnabledFallback"]}

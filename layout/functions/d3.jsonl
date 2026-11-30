@@ -1,4 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":58828,"/size":44,"@id":"?FixupCallbackPointers@@YAXPEAU_CAPTUREBUF@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199840,"/size":20,"@id":"Feature_NonBlockingWnfBroadcastSystemMessage__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18560,"/size":68,"@id":"OpenWindowStationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200803,"/size":87,"@id":"_MonitorFromRect$filt$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199756,"/size":100,"@id":"__GSHandlerCheckCommon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203139,"/size":87,"@id":"_MonitorFromRect$filt$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202092,"/size":100,"@id":"__GSHandlerCheckCommon"}

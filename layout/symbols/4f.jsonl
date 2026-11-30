@@ -1,13 +1,13 @@
 {"/rva":637520,"/size":0,"/vaddr":6443088464,"@id":"??_C@_0N@PDIACEGP@ImmUnlockIMC@"}
-{"/rva":654656,"/size":0,"/vaddr":6443105600,"@id":"??_C@_1BM@LEKCJPPD@?$AAU?$AAI?$AAA?$AA_?$AAH?$AAW?$AAN?$AAD?$AAW?$AAi?$AAd?$AAt?$AAh@"}
+{"/rva":654608,"/size":0,"/vaddr":6443105552,"@id":"??_C@_1BM@LEKCJPPD@?$AAU?$AAI?$AAA?$AA_?$AAH?$AAW?$AAN?$AAD?$AAW?$AAi?$AAd?$AAt?$AAh@"}
 {"/rva":116576,"/size":0,"/vaddr":6442567520,"@id":"?ImeBroadCastMsg@@YAHPEAUtagIMEUI@@I_K_J@Z"}
-{"/rva":293072,"/size":100,"/vaddr":6442744016,"@id":"?InitDst8@@YAXPEAUtagBITMAPINFOHEADER@@@Z"}
+{"/rva":295408,"/size":100,"/vaddr":6442746352,"@id":"?InitDst8@@YAXPEAUtagBITMAPINFOHEADER@@@Z"}
 {"/rva":46660,"/size":0,"/vaddr":6442497604,"@id":"?InitInstrument@@YAHPEAK@Z"}
-{"/rva":214064,"/size":224,"/vaddr":6442665008,"@id":"?LoadAvrt@@YAHXZ"}
+{"/rva":216400,"/size":224,"/vaddr":6442667344,"@id":"?LoadAvrt@@YAHXZ"}
 {"/rva":117304,"/size":0,"/vaddr":6442568248,"@id":"?_EndDManipHook@@YAXXZ"}
-{"/rva":336368,"/size":28,"/vaddr":6442787312,"@id":"DdeInitializeA"}
+{"/rva":337264,"/size":28,"/vaddr":6442788208,"@id":"DdeInitializeA"}
 {"/rva":181408,"/size":32,"/vaddr":6442632352,"@id":"GetClipboardOwnerStub"}
-{"/rva":578096,"/size":128,"/vaddr":6443029040,"@id":"ModifyMenuW"}
+{"/rva":578080,"/size":128,"/vaddr":6443029024,"@id":"ModifyMenuW"}
 {"/rva":190528,"/size":16,"/vaddr":6442641472,"@id":"NtUserGetKeyboardLayoutList"}
 {"/rva":626048,"/size":0,"/vaddr":6443076992,"@id":"__imp_NtUserEndMenu"}
 {"/rva":622784,"/size":0,"/vaddr":6443073728,"@id":"__imp_NtUserGetMessagePos"}
@@ -19,4 +19,4 @@
 {"/rva":798744,"/size":0,"/vaddr":6443249688,"@id":"__imp_WinStationGetLoggedOnCount"}
 {"/rva":188536,"/size":140,"/vaddr":6442639480,"@id":"__report_securityfailure"}
 {"/rva":182064,"/size":16,"/vaddr":6442633008,"@id":"dummyCtfImmSetDefaultRemoteKeyboardLayout"}
-{"/rva":609868,"/size":324,"/vaddr":6443060812,"@id":"xxxLoadSysMenu"}
+{"/rva":609852,"/size":324,"/vaddr":6443060796,"@id":"xxxLoadSysMenu"}

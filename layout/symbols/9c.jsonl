@@ -1,11 +1,11 @@
-{"/rva":422336,"/size":128,"/vaddr":6442873280,"@id":"?<lambda_invoker_cdecl>@<lambda_5035b992506f4af81a770c5842624510>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
-{"/rva":558108,"/size":0,"/vaddr":6443009052,"@id":"??0UserWindowPropMangerClassA@@AEAA@XZ"}
+{"/rva":423232,"/size":128,"/vaddr":6442874176,"@id":"?<lambda_invoker_cdecl>@<lambda_5035b992506f4af81a770c5842624510>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
+{"/rva":558428,"/size":0,"/vaddr":6443009372,"@id":"??0UserWindowPropMangerClassA@@AEAA@XZ"}
 {"/rva":638784,"/size":0,"/vaddr":6443089728,"@id":"??_C@_19FKLFLPMF@?$AAt?$AAr?$AAu?$AAe@"}
 {"/rva":88668,"/size":0,"/vaddr":6442539612,"@id":"?GetThreadDefCursorSize@@YAHXZ"}
-{"/rva":599920,"/size":436,"/vaddr":6443050864,"@id":"?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z"}
+{"/rva":599904,"/size":436,"/vaddr":6443050848,"@id":"?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z"}
 {"/rva":27604,"/size":80,"/vaddr":6442478548,"@id":"?SetFeKeyboardFlags@@YAXGPEAUtagFE_KEYBOARDS@@@Z"}
-{"/rva":443000,"/size":56,"/vaddr":6442893944,"@id":"?WilApi_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
-{"/rva":341332,"/size":300,"/vaddr":6442792276,"@id":"?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z"}
+{"/rva":443896,"/size":56,"/vaddr":6442894840,"@id":"?WilApi_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
+{"/rva":342228,"/size":300,"/vaddr":6442793172,"@id":"?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z"}
 {"/procedure_size":85,"/rva":80364,"/size":85,"/vaddr":6442531308,"@id":"CreateIcoCur"}
 {"/procedure_size":221,"/rva":116576,"/size":221,"/vaddr":6442567520,"@id":"ImeBroadCastMsg"}
 {"/rva":192640,"/size":16,"/vaddr":6442643584,"@id":"RegisterBSDRWindow"}
@@ -17,4 +17,4 @@
 {"/rva":625648,"/size":0,"/vaddr":6443076592,"@id":"__imp_NtUserGetPointerDeviceInputSpace"}
 {"/rva":624336,"/size":0,"/vaddr":6443075280,"@id":"__imp_NtUserSetFeatureReportResponse"}
 {"/rva":621360,"/size":0,"/vaddr":6443072304,"@id":"__imp_NtUserUpdatePerUserSystemParameters"}
-{"/rva":445804,"/size":0,"/vaddr":6442896748,"@id":"_tlgDefineProvider_annotation__Tlgg_hInputTraceProviderProv"}
+{"/rva":446124,"/size":0,"/vaddr":6442897068,"@id":"_tlgDefineProvider_annotation__Tlgg_hInputTraceProviderProv"}
