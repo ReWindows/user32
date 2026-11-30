@@ -1,6 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":60704,"/size":128,"@id":"DrawTextA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83312,"/size":80,"@id":"GetCursorPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44576,"/size":96,"@id":"LoadBitmapW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8549,"/size":139,"@id":"__imp_load_GetWindowRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20928,"/size":18,"@id":"__imp_load_SendGesture"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13703,"/size":18,"@id":"__imp_load_SetMenuItemInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610080,"/size":232,"@id":"?DestroyMenu@Menus@@YA_NPEAUHMENU__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":658108,"/size":100,"@id":"?ReaderFeedback@@YAXPEAUtagWND@@PEAUtagREADERINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":687668,"/size":416,"@id":"?SvSpontPoke@@YAHPEAUtagSVR_CONV_INFO@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":716032,"/size":48,"@id":"BroadcastSystemMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395920,"/size":28,"@id":"DdeCreateStringHandleW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144448,"/size":144,"@id":"DrawTextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306720,"/size":32,"@id":"GetCursorPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44844,"/size":88,"@id":"GetMaxTrackSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469552,"/size":16,"@id":"IsInterceptWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125184,"/size":32,"@id":"LoadBitmapW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724670,"/size":21,"@id":"`RegisterDeviceNotificationWorker'::`1'::filt$0"}

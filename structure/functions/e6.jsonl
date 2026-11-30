@@ -1,4 +1,14 @@
-{"@id":"LogicalToPhysicalPoint","symbol_ids":["LogicalToPhysicalPoint","LogicalToPhysicalPoint_Forwarder"]}
-{"@id":"RIMGetDevicePreparsedData","symbol_ids":["RIMGetDevicePreparsedData","RIMGetDevicePreparsedData_Forwarder"]}
-{"@id":"RIMRegisterForInput","symbol_ids":["RIMRegisterForInput","RIMRegisterForInput_Forwarder"]}
-{"@id":"__imp_load_SetTimer","symbol_ids":["__imp_load_SetTimer"]}
+{"@id":"#ordinal2700","symbol_ids":["#ordinal2700","GetDialogBaseUnits96"]}
+{"@id":"?PromoteToTouch@Pointer@InputTraceLogging@@SAXPEAUHWND__@@IPEBUtagTOUCHINPUT@@@Z","symbol_ids":["?PromoteToTouch@Pointer@InputTraceLogging@@SAXPEAUHWND__@@IPEBUtagTOUCHINPUT@@@Z","InputTraceLogging::Pointer::PromoteToTouch"]}
+{"@id":"?SendMenuModeSetCursor@Menus@@YAXPEAUHWND__@@@Z","symbol_ids":["?SendMenuModeSetCursor@Menus@@YAXPEAUHWND__@@@Z"]}
+{"@id":"?SwitchWindowsMenus@@YAHPEAUHMENU__@@00@Z","symbol_ids":["?SwitchWindowsMenus@@YAHPEAUHMENU__@@00@Z"]}
+{"@id":"?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","symbol_ids":["?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"]}
+{"@id":"GetMonitorWorkRectForDpi","symbol_ids":["GetMonitorWorkRectForDpi"]}
+{"@id":"IsCharLowerA","symbol_ids":["IsCharLowerA","IsCharLowerAStub"]}
+{"@id":"LogicalToPhysicalPoint","symbol_ids":["LogicalToPhysicalPoint","NtUserLogicalToPhysicalPoint"]}
+{"@id":"Menus::GetMenuOriginWindow","symbol_ids":["Menus::GetMenuOriginWindow"]}
+{"@id":"NtRIMFreeInputBuffer","symbol_ids":["NtRIMFreeInputBuffer","RIMFreeInputBuffer"]}
+{"@id":"NtUserRealInternalGetMessage","symbol_ids":["NtUserRealInternalGetMessage"]}
+{"@id":"RIMRegisterForInput","symbol_ids":["RIMRegisterForInput"]}
+{"@id":"__fnOUTDWORDINDWORD","symbol_ids":["__fnOUTDWORDINDWORD"]}
+{"@id":"`anonymous namespace'::SetWindowServicesFlag","symbol_ids":["`anonymous namespace'::SetWindowServicesFlag"]}

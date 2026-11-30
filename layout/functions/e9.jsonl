@@ -1,3 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":91872,"/size":80,"@id":"GetClassLongW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10159,"/size":139,"@id":"__imp_load_LookupIconIdFromDirectory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16713,"/size":18,"@id":"__imp_load_RemoveClipboardFormatListener"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471216,"/size":16,"@id":"#ordinal2661"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581008,"/size":128,"@id":"?AdjustShownMenuForDelete@Menus@@YAXPEAUHMENU__@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523616,"/size":76,"@id":"?ApplyFreeDataHandle@@YAHPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525952,"/size":100,"@id":"?EnumHwndDlgChildProc@@YAHPEAUHWND__@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202400,"/size":160,"@id":"GetClassLongW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724893,"/size":28,"@id":"`MDIRedrawFrame'::`1'::fin$0"}

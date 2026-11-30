@@ -1,3 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":95392,"/size":96,"@id":"EnumWindowStationsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18904,"/size":84,"@id":"IsGetModernAppWindowPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14081,"/size":139,"@id":"__imp_load_GetMenuItemInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467328,"/size":16,"@id":"#ordinal2633"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611164,"/size":256,"@id":"?FindItemInColumn@Menus@@YAIPEAUtagUMENU@@IH_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":715364,"/size":68,"@id":"?GetMenuItemCountOld@@YAHPEAUHMENU__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304996,"/size":140,"@id":"?ParseGdiScalingElement@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465384,"/size":92,"@id":"?UpdatePerUserImmEnabling@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313376,"/size":108,"@id":"?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550984,"/size":40,"@id":"?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408736,"/size":24,"@id":"EnumWindowStationsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451808,"/size":48,"@id":"GetAltTabInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206936,"/size":44,"@id":"QdcCompat::GetNextModeArrayEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659168,"/size":16,"@id":"ReasonCodeNeedsBugID"}
