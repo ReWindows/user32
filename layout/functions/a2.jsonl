@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":162496,"/size":32,"@id":"#ordinal2569"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162528,"/size":32,"@id":"#ordinal2569"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4768,"/size":64,"@id":"??_E?$CBaseLocalHook@$03@@MEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423732,"/size":436,"@id":"?SLInsertText@@YAKPEAUtagED@@PEADK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431240,"/size":508,"@id":"?SLInsertText@@YAKPEAUtagED@@PEADK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81308,"/size":292,"@id":"FindNCHit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44240,"/size":64,"@id":"GetCurrentThreadDesktopWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117408,"/size":100,"@id":"OpenWindowStationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507456,"/size":16,"@id":"ReasonCodeNeedsComment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557040,"/size":112,"@id":"__fnINLPHELPINFOSTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117440,"/size":100,"@id":"OpenWindowStationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521136,"/size":16,"@id":"ReasonCodeNeedsComment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570720,"/size":112,"@id":"__fnINLPHELPINFOSTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228328,"/size":160,"@id":"wil_details_MapReportingKind"}
