@@ -1,9 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":118288,"/size":656,"@id":"?CreateIMEUI@@YAPEAUHWND__@@PEAUtagIMEUI@@PEAUHKL__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":281224,"/size":552,"@id":"?InitPSBCalc@Scrollbar@@YAXPEAUtagWND@@PEAUtagSBCALC@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13544,"/size":236,"@id":"?InternalCopyImage@@YAPEAXPEAXIHHI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340048,"/size":96,"@id":"?StaticWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45760,"/size":1040,"@id":"CalcWakeMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77552,"/size":40,"@id":"DefFrameProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572160,"/size":256,"@id":"DlgDirListA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":594576,"/size":80,"@id":"GetScrollbarTypeString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355568,"/size":96,"@id":"__fnINOUTLPRECT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80688,"/size":128,"@id":"DefFrameProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39104,"/size":128,"@id":"DlgDirListA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33132,"/size":84,"@id":"IsGetUserObjectSecurityPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31205,"/size":139,"@id":"__imp_load_LoadCursorA"}

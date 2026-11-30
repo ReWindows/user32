@@ -1,10 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":423648,"/size":48,"@id":"#ordinal2527"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114444,"/size":144,"@id":"?AllocLookasideEntry@@YAPEAXPEAU_LOOKASIDE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547476,"/size":204,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197944,"/size":1768,"@id":"?SLEditWndProc@@YA_JPEAUHWND__@@PEAUtagED@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555536,"/size":108,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":461064,"/size":48,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73856,"/size":560,"@id":"DefWindowProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477232,"/size":16,"@id":"NtRIMGetPhysicalDeviceRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150080,"/size":208,"@id":"__ClientGetListboxString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":646112,"/size":176,"@id":"__fnINSIZECLIPBRD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81152,"/size":112,"@id":"DefWindowProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8138,"/size":18,"@id":"__imp_load_DlgDirListW"}

@@ -6,14 +6,14 @@
     "binary": "structure:value",
     "capabilities": "structure:records",
     "claims": "build:records",
-    "classes": "structure:records",
-    "conflicts": "build:records",
+    "classes": "structure:value",
+    "conflicts": "build:value",
     "enums": "structure:value",
     "evidence": "build:records",
     "functions": "structure:records",
     "pdb_records": "structure:value",
     "proofs": "build:records",
-    "properties": "structure:records",
+    "properties": "structure:value",
     "recovery_jobs": "build:value",
     "reference_candidates": "structure:value",
     "schema": "structure:value",
@@ -21,7 +21,7 @@
     "symbols": "structure:records",
     "type_recovery": "structure:value",
     "types": "structure:value",
-    "vtables": "structure:records"
+    "vtables": "structure:value"
   },
   "tool": "windissect 1.5.0 (goblin, msvc-demangler, pdb)"
 }

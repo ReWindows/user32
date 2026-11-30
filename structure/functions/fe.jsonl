@@ -1,6 +1,4 @@
-{"@id":"??_GUserWinPropList@@QEAAPEAXI@Z","symbol_ids":["??_GUserWinPropList@@QEAAPEAXI@Z"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ValAccTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ValAccTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
-{"@id":"?GetNextFilePtr@@YAPEAEQEAU_FILEINFO@@K@Z","symbol_ids":["?GetNextFilePtr@@YAPEAEQEAU_FILEINFO@@K@Z"]}
-{"@id":"?RealSystemParametersInfoA@@YAHIIPEAXI@Z","symbol_ids":["?RealSystemParametersInfoA@@YAHIIPEAXI@Z","RealSystemParametersInfoA"]}
-{"@id":"?xxxLBDrawLBItem@@YAXPEAUtagLBIV@@HPEAUtagRECT@@HPEAUHBRUSH__@@@Z","symbol_ids":["?xxxLBDrawLBItem@@YAXPEAUtagLBIV@@HPEAUtagRECT@@HPEAUHBRUSH__@@@Z","xxxLBDrawLBItem"]}
-{"@id":"_MonitorFromRect","symbol_ids":["_MonitorFromRect"]}
+{"@id":"TrackMouseEvent","symbol_ids":["TrackMouseEvent","TrackMouseEvent_Forwarder"]}
+{"@id":"__imp_load_AnimateWindow","symbol_ids":["__imp_load_AnimateWindow"]}
+{"@id":"__imp_load_DwmGetDxRgn","symbol_ids":["__imp_load_DwmGetDxRgn"]}
+{"@id":"__imp_load_GetWindowRect","symbol_ids":["__imp_load_GetWindowRect"]}

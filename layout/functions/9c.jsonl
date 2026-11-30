@@ -1,8 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":538848,"/size":112,"@id":"?<lambda_invoker_cdecl>@<lambda_5035b992506f4af81a770c5842624510>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654288,"/size":116,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Ten2Loc@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26692,"/size":88,"@id":"?GetThreadDefCursorSize@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":650208,"/size":464,"@id":"?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655292,"/size":132,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_04_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347820,"/size":80,"@id":"?SetFeKeyboardFlags@@YAXGPEAUtagFE_KEYBOARDS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440784,"/size":304,"@id":"?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":595844,"/size":224,"@id":"WPP_SF_qsls"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6676,"/size":84,"@id":"IsDialogBoxParamAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16551,"/size":18,"@id":"__imp_load_GetTabbedTextExtentW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12358,"/size":18,"@id":"__imp_load_MapVirtualKeyW"}

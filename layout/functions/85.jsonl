@@ -1,9 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":581872,"/size":756,"@id":"?ErrorMessageInst@@YAHPEAU_MSGBOXDATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421892,"/size":140,"@id":"?GetACPCharSet@@YAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527680,"/size":84,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475440,"/size":16,"@id":"GetLayeredWindowAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475616,"/size":16,"@id":"GetPointerDeviceInputSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478400,"/size":16,"@id":"NtUserSetKeyboardState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":381744,"/size":48,"@id":"ReportInertia"}
-{"/cfg_edges":[],"/instructions":[],"/rva":616956,"/size":260,"@id":"WPP_SF_sdddds"}
-{"/cfg_edges":[],"/instructions":[],"/rva":381136,"/size":96,"@id":"__fnINLPCOMPAREITEMSTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83728,"/size":128,"@id":"GetLayeredWindowAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27178,"/size":18,"@id":"__imp_load_CreateWindowExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13577,"/size":18,"@id":"__imp_load_DestroyMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13523,"/size":18,"@id":"__imp_load_EndMenu"}
