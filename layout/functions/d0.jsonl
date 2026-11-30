@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":449008,"/size":68,"@id":"??1?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135576,"/size":116,"@id":"?CliImmSetHotKeyWorker@@YAHKIIPEAUHKL__@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194632,"/size":32,"@id":"?SP_GetFmtValueW@@YAPEBGPEBGPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144424,"/size":53,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536008,"/size":496,"@id":"?SvSpontUnadvise@@YAHPEAUtagSVR_CONV_INFO@@_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205584,"/size":16,"@id":"DwmKernelShutdown"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168240,"/size":48,"@id":"LoadStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447056,"/size":68,"@id":"??1?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135544,"/size":116,"@id":"?CliImmSetHotKeyWorker@@YAHKIIPEAUHKL__@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194040,"/size":32,"@id":"?SP_GetFmtValueW@@YAPEBGPEBGPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144364,"/size":53,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534168,"/size":496,"@id":"?SvSpontUnadvise@@YAHPEAUtagSVR_CONV_INFO@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204992,"/size":16,"@id":"DwmKernelShutdown"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168176,"/size":48,"@id":"LoadStringW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42044,"/size":60,"@id":"_IsChild"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183616,"/size":32,"@id":"dummyImmGetCompositionWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183024,"/size":32,"@id":"dummyImmGetCompositionWindow"}
