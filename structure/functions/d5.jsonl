@@ -1,4 +1,5 @@
-{"@id":"#ordinal2584","symbol_ids":["#ordinal2584","EnableModernAppWindowKeyboardIntercept"]}
-{"@id":"?InitClsMenuNameW@@YAHPEAUtagCLSMENUNAME@@PEBGPEAU_IN_STRING@@@Z","symbol_ids":["?InitClsMenuNameW@@YAHPEAUtagCLSMENUNAME@@PEBGPEAU_IN_STRING@@@Z"]}
-{"@id":"?MB_CalcDialogSize@@YAXPEAUtagMONITOR@@PEAUHDC__@@PEAU_MSGBOXDATA@@HHHHPEAH333@Z","symbol_ids":["?MB_CalcDialogSize@@YAXPEAUtagMONITOR@@PEAUHDC__@@PEAU_MSGBOXDATA@@HHHHPEAH333@Z"]}
-{"@id":"NtUserUndelegateInput","symbol_ids":["NtUserUndelegateInput","UndelegateInput"]}
+{"@id":"IsCheckDlgButtonPresent","symbol_ids":["IsCheckDlgButtonPresent","IsCreateDialogIndirectParamAPresent","IsCreateDialogIndirectParamWPresent","IsCreateDialogParamAPresent","IsCreateDialogParamWPresent","IsDialogBoxIndirectParamAPresent","IsDialogBoxIndirectParamWPresent","IsDialogBoxParamWPresent","IsEndDialogPresent","IsGetDlgCtrlIDPresent","IsGetDlgItemPresent","IsGetDlgItemTextWPresent","IsIsDlgButtonCheckedPresent","IsMessageBoxAPresent","IsMessageBoxIndirectAPresent","IsMessageBoxIndirectWPresent","IsMessageBoxWPresent","IsSendDlgItemMessageAPresent","IsSendDlgItemMessageWPresent","IsSetDlgItemTextAPresent","IsSetDlgItemTextWPresent"]}
+{"@id":"IsDestroyCursorPresent","symbol_ids":["IsDestroyCursorPresent","IsGetClipCursorPresent","IsGetCursorInfoPresent","IsGetCursorPresent","IsInternalClipCursorPresent","IsLoadCursorAPresent","IsLoadCursorWPresent","IsSetCursorPresent","IsShowCursorPresent"]}
+{"@id":"__DllMainCRTStartup","symbol_ids":["__DllMainCRTStartup"]}
+{"@id":"__imp_load_DrawFocusRect","symbol_ids":["__imp_load_DrawFocusRect"]}
+{"@id":"__imp_load_ReleaseDC","symbol_ids":["__imp_load_ReleaseDC"]}

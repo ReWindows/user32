@@ -1,12 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":103840,"/size":176,"@id":"?GetDialogMonitor@@YAPEAUtagMONITOR@@PEAUHWND__@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22936,"/size":81,"@id":"?SendOpenStatusNotify@@YAXPEAUtagIMEUI@@PEAUHWND__@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472676,"/size":396,"@id":"?TransactionComplete@@YAHPEAUtagXACT_INFO@@PEAUHDDEDATA__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193600,"/size":32,"@id":"ChangeClipboardChain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484784,"/size":1584,"@id":"DdeClientTransaction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203616,"/size":16,"@id":"GetPointerDeviceRects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36576,"/size":304,"@id":"GetWindowLongPtrW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204672,"/size":16,"@id":"LogicalToPhysicalPointForPerMonitorDPI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153104,"/size":48,"@id":"__ClientThreadSetup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125376,"/size":112,"@id":"__fnINSTRINGNULL"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175536,"/size":128,"@id":"__fnINWPARAMDBCSCHAR"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207559,"/size":12,"@id":"__imp_load_EdpGetClipboardAccessDeniedData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73344,"/size":256,"@id":"ChangeClipboardChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23808,"/size":256,"@id":"GetWindowLongPtrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126873,"/size":12,"@id":"__imp_load_CheckMenuRadioItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122426,"/size":12,"@id":"__imp_load_MessageBoxIndirectW"}

@@ -1,6 +1,3 @@
-{"@id":"?GlobalToLocalAtom@@YAGG@Z","symbol_ids":["?GlobalToLocalAtom@@YAGG@Z"]}
-{"@id":"?RealGetScrollInfo@@YAHPEAUHWND__@@HPEAUtagSCROLLINFO@@@Z","symbol_ids":["?RealGetScrollInfo@@YAHPEAUHWND__@@HPEAUtagSCROLLINFO@@@Z","RealGetScrollInfo"]}
-{"@id":"?StaticNotifyParent@@YA_JPEAUtagWND@@0H@Z","symbol_ids":["?StaticNotifyParent@@YA_JPEAUtagWND@@0H@Z"]}
-{"@id":"ControlMagnification","symbol_ids":["ControlMagnification","NtUserMagControl"]}
-{"@id":"DdeQueryNextServer","symbol_ids":["DdeQueryNextServer"]}
-{"@id":"GetUserObjectInformationA","symbol_ids":["GetUserObjectInformationA"]}
+{"@id":"GetUserObjectInformationA","symbol_ids":["GetUserObjectInformationA","GetUserObjectInformationA_Forwarder"]}
+{"@id":"__imp_load_BlockInput","symbol_ids":["__imp_load_BlockInput"]}
+{"@id":"__imp_load_GetThreadDesktop","symbol_ids":["__imp_load_GetThreadDesktop"]}
