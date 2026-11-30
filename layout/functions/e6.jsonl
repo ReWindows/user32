@@ -1,10 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":516112,"/size":48,"@id":"#ordinal2700"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323432,"/size":248,"@id":"?PromoteToTouch@Pointer@InputTraceLogging@@SAXPEAUHWND__@@IPEBUtagTOUCHINPUT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190796,"/size":133,"@id":"?SwitchWindowsMenus@@YAHPEAUHMENU__@@00@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72944,"/size":188,"@id":"GetMonitorWorkRectForDpi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507440,"/size":16,"@id":"IsCharLowerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213728,"/size":16,"@id":"LogicalToPhysicalPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215728,"/size":16,"@id":"NtUserRealInternalGetMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476928,"/size":16,"@id":"RIMGetDevicePreparsedData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184128,"/size":96,"@id":"RIMRegisterForInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524928,"/size":96,"@id":"__fnOUTDWORDINDWORD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21760,"/size":256,"@id":"LogicalToPhysicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120768,"/size":256,"@id":"RIMGetDevicePreparsedData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118752,"/size":400,"@id":"RIMRegisterForInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134420,"/size":18,"@id":"__imp_load_SetTimer"}

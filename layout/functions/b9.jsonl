@@ -1,6 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14976,"/size":44,"@id":"#ordinal2527"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27628,"/size":124,"@id":"?AllocLookasideEntry@@YAPEAXPEAU_LOOKASIDE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407928,"/size":1552,"@id":"?SLEditWndProc@@YA_JPEAUHWND__@@PEAUtagED@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39184,"/size":768,"@id":"DefWindowProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199808,"/size":208,"@id":"__ClientGetListboxString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524672,"/size":160,"@id":"__fnINSIZECLIPBRD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9856,"/size":256,"@id":"DefWindowProcW"}
