@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":368820,"/size":228,"@id":"?ECCalcChangeSelection@@YAHPEAUtagED@@KKPEAUtagBLOCK@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368852,"/size":228,"@id":"?ECCalcChangeSelection@@YAHPEAUtagED@@KKPEAUtagBLOCK@@1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161248,"/size":36,"@id":"FindWindowW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167120,"/size":160,"@id":"GetClassWord"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210272,"/size":16,"@id":"InitializeGenericHidInjection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508400,"/size":16,"@id":"IsCharUpperW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508432,"/size":16,"@id":"IsCharUpperW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211008,"/size":16,"@id":"NtUserQueryBSDRWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477888,"/size":16,"@id":"RIMGetDevicePropertiesLockfree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477920,"/size":16,"@id":"RIMGetDevicePropertiesLockfree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162384,"/size":48,"@id":"ScrollDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168256,"/size":88,"@id":"__ClientImmProcessKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169312,"/size":128,"@id":"__ClientPrinterThunk"}

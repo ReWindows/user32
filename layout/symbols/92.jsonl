@@ -1,8 +1,8 @@
 {"/rva":211504,"/size":0,"/vaddr":6442662448,"@id":"#ordinal2531"}
-{"/rva":326064,"/size":4572,"/vaddr":6442777008,"@id":"?ComboBoxWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
-{"/rva":318924,"/size":300,"/vaddr":6442769868,"@id":"?ScrollBarWndProcWorker@@YA_JPEAUHWND__@@I_K_JH@Z"}
-{"/rva":421100,"/size":388,"/vaddr":6442872044,"@id":"?_GetWindowWord@@YAGPEAUtagWND@@H@Z"}
-{"/rva":529200,"/size":144,"/vaddr":6442980144,"@id":"?fnINSIZECLIPBRD@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
+{"/rva":326096,"/size":4572,"/vaddr":6442777040,"@id":"?ComboBoxWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
+{"/rva":318956,"/size":300,"/vaddr":6442769900,"@id":"?ScrollBarWndProcWorker@@YA_JPEAUHWND__@@I_K_JH@Z"}
+{"/rva":421132,"/size":388,"/vaddr":6442872076,"@id":"?_GetWindowWord@@YAGPEAUtagWND@@H@Z"}
+{"/rva":529232,"/size":144,"/vaddr":6442980176,"@id":"?fnINSIZECLIPBRD@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
 {"/procedure_size":90,"/rva":196352,"/size":90,"/vaddr":6442647296,"@id":"FindWinHelpWindow"}
 {"/rva":118384,"/size":324,"/vaddr":6442569328,"@id":"GetActiveKeyboardName"}
 {"/rva":96960,"/size":128,"/vaddr":6442547904,"@id":"UpdateWindow"}

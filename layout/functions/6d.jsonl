@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":141824,"/size":80,"@id":"?CallHookWithSEH@@YA_KPEAU_GENERICHOOKHEADER@@PEAXPEAK_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123516,"/size":132,"@id":"?GetWindowStationName@@YAXPEAG_KPEAU_UNICODE_STRING@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29292,"/size":428,"@id":"?InitUserApiHook@@YAHPEAUHINSTANCE__@@P6AHKPEAX@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475088,"/size":80,"@id":"?ReaderSetCursor@@YAXPEAUtagREADERINFO@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318896,"/size":28,"@id":"?ScrollBarWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502976,"/size":272,"@id":"CallMsgFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475120,"/size":80,"@id":"?ReaderSetCursor@@YAXPEAUtagREADERINFO@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318928,"/size":28,"@id":"?ScrollBarWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503008,"/size":272,"@id":"CallMsgFilter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10896,"/size":40,"@id":"GetClassInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517344,"/size":32,"@id":"GetUnpredictedMessagePos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517376,"/size":32,"@id":"GetUnpredictedMessagePos"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212128,"/size":16,"@id":"NtUserSetWindowCompositionTransition"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212576,"/size":16,"@id":"NtUserUpdateWindowInputSinkHints"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316280,"/size":44,"@id":"TraceLoggingProviderEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316312,"/size":44,"@id":"TraceLoggingProviderEnabled"}

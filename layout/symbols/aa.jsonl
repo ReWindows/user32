@@ -1,14 +1,14 @@
 {"/rva":211968,"/size":0,"/vaddr":6442662912,"@id":"#ordinal2595"}
 {"/rva":9460,"/size":0,"/vaddr":6442460404,"@id":"?GrowMem@@YAHPEAUtagLBIV@@H@Z"}
-{"/rva":416324,"/size":136,"/vaddr":6442867268,"@id":"?SLSetSelection@@YAXPEAUtagED@@KK@Z"}
+{"/rva":416356,"/size":136,"/vaddr":6442867300,"@id":"?SLSetSelection@@YAXPEAUtagED@@KK@Z"}
 {"/rva":92288,"/size":0,"/vaddr":6442543232,"@id":"?SendMessageWorker@@YA_JPEAUtagWND@@I_K_JH@Z"}
 {"/rva":209968,"/size":0,"/vaddr":6442660912,"@id":"GetUserObjectInformationW"}
 {"/rva":210496,"/size":16,"/vaddr":6442661440,"@id":"NtUserIsChildWindowDpiMessageEnabled"}
-{"/rva":518432,"/size":32,"/vaddr":6442969376,"@id":"RegisterGhostWindow"}
+{"/rva":518464,"/size":32,"/vaddr":6442969408,"@id":"RegisterGhostWindow"}
 {"/rva":163600,"/size":48,"/vaddr":6442614544,"@id":"__ClientWOWGetProcModule"}
 {"/rva":29072,"/size":176,"/vaddr":6442480016,"@id":"__fnOUTSTRING"}
 {"/rva":562000,"/size":0,"/vaddr":6443012944,"@id":"__imp_GetProcessMitigationPolicy"}
 {"/rva":564664,"/size":0,"/vaddr":6443015608,"@id":"__imp_NtMITWaitForMultipleObjectsEx"}
 {"/rva":563648,"/size":0,"/vaddr":6443014592,"@id":"__imp_NtUserRemoveProp"}
 {"/rva":213003,"/size":18,"/vaddr":6442663947,"@id":"__imp_load_PowerSettingUnregisterNotification"}
-{"/rva":219543,"/size":12,"/vaddr":6442670487,"@id":"memcpy"}
+{"/rva":219575,"/size":12,"/vaddr":6442670519,"@id":"memcpy"}

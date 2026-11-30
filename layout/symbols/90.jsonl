@@ -1,15 +1,15 @@
 {"/rva":53656,"/size":188,"/vaddr":6442504600,"@id":"?GetIconIdEx@@YAIPEAUHINSTANCE__@@PEAXPEBGKKIPEAK@Z"}
-{"/rva":551136,"/size":372,"/vaddr":6443002080,"@id":"?_TTIntersectSegmentAndLine@@YAHUtagPOINT@@000PEAU1@@Z"}
+{"/rva":551168,"/size":372,"/vaddr":6443002112,"@id":"?_TTIntersectSegmentAndLine@@YAHUtagPOINT@@000PEAU1@@Z"}
 {"/rva":698536,"/size":0,"/vaddr":6443149480,"@id":"?g_hMirrorDrvCompatHelperW@@3PEAUHINSTANCE__@@EA"}
 {"/rva":699012,"/size":0,"/vaddr":6443149956,"@id":"?gcOriginalRGBs@@3IA"}
 {"/rva":698688,"/size":0,"/vaddr":6443149632,"@id":"?pfn16GlobalAlloc@@3P6AGIK@ZEA"}
-{"/procedure_size":21,"/rva":222651,"/size":21,"/vaddr":6442673595,"@id":"GetMenuState$filt$0"}
+{"/procedure_size":21,"/rva":222683,"/size":21,"/vaddr":6442673627,"@id":"GetMenuState$filt$0"}
 {"/rva":209808,"/size":0,"/vaddr":6442660752,"@id":"GetRawPointerDeviceData"}
 {"/rva":208768,"/size":16,"/vaddr":6442659712,"@id":"NtUserEnableResizeLayoutSynchronization"}
 {"/rva":209952,"/size":16,"/vaddr":6442660896,"@id":"NtUserGetTouchValidationStatus"}
-{"/rva":523264,"/size":144,"/vaddr":6442974208,"@id":"__fnCOPYGLOBALDATA"}
+{"/rva":523296,"/size":144,"/vaddr":6442974240,"@id":"__fnCOPYGLOBALDATA"}
 {"/rva":141664,"/size":160,"/vaddr":6442592608,"@id":"__fnHkINLPMSG"}
-{"/rva":524368,"/size":192,"/vaddr":6442975312,"@id":"__fnINCNTOUTSTRING"}
+{"/rva":524400,"/size":192,"/vaddr":6442975344,"@id":"__fnINCNTOUTSTRING"}
 {"/rva":696144,"/size":0,"/vaddr":6443147088,"@id":"__hmod__api_ms_win_power_setting_l1_1_0_dll"}
 {"/rva":562584,"/size":0,"/vaddr":6443013528,"@id":"__imp_EventWriteTransfer"}
 {"/rva":560728,"/size":0,"/vaddr":6443011672,"@id":"__imp_GetDCDpiScaleValue"}
@@ -18,4 +18,4 @@
 {"/rva":564008,"/size":0,"/vaddr":6443014952,"@id":"__imp_NtUserUnloadKeyboardLayout"}
 {"/rva":213335,"/size":139,"/vaddr":6442664279,"@id":"__imp_load_AlphaBlend"}
 {"/rva":563032,"/size":0,"/vaddr":6443013976,"@id":"__imp_qsort"}
-{"/procedure_size":21,"/rva":216648,"/size":21,"/vaddr":6442667592,"@id":"`ConvertDIBBitmap'::`1'::filt$0"}
+{"/procedure_size":21,"/rva":216676,"/size":21,"/vaddr":6442667620,"@id":"`ConvertDIBBitmap'::`1'::filt$0"}

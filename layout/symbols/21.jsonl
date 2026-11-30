@@ -1,6 +1,6 @@
-{"/rva":480224,"/size":272,"/vaddr":6442931168,"@id":"?ClRespExecuteAck@@YAHPEAUtagXACT_INFO@@I_J@Z"}
+{"/rva":480256,"/size":272,"/vaddr":6442931200,"@id":"?ClRespExecuteAck@@YAHPEAUtagXACT_INFO@@I_J@Z"}
 {"/rva":49844,"/size":0,"/vaddr":6442500788,"@id":"?GetWindowFrameMetricForDpiWithCompatFlags2@@YAHHIK@Z"}
-{"/rva":465476,"/size":200,"/vaddr":6442916420,"@id":"?MB_GetMaxButtonSize@@YAGPEAUHDC__@@I@Z"}
+{"/rva":465508,"/size":200,"/vaddr":6442916452,"@id":"?MB_GetMaxButtonSize@@YAGPEAUHDC__@@I@Z"}
 {"/rva":698760,"/size":0,"/vaddr":6443149704,"@id":"?pfnWowTask16SchedNotify@@3P6AKKK@ZEA"}
 {"/rva":8880,"/size":0,"/vaddr":6442459824,"@id":"CharPrevA"}
 {"/rva":209456,"/size":0,"/vaddr":6442660400,"@id":"GetListBoxInfo"}
@@ -8,8 +8,8 @@
 {"/procedure_size":129,"/rva":124884,"/size":129,"/vaddr":6442575828,"@id":"LoadAndSendWatermarkStrings"}
 {"/rva":210096,"/size":16,"/vaddr":6442661040,"@id":"NtUserGetWindowMinimizeRect"}
 {"/rva":210864,"/size":16,"/vaddr":6442661808,"@id":"OpenThreadDesktop"}
-{"/procedure_size":501,"/rva":536160,"/size":501,"/vaddr":6442987104,"@id":"SdcCompat::ConvertDisplayConfigToInternalPaths"}
-{"/rva":525744,"/size":96,"/vaddr":6442976688,"@id":"__fnKEYBOARDCORRECTIONCALLOUT"}
+{"/procedure_size":501,"/rva":536192,"/size":501,"/vaddr":6442987136,"@id":"SdcCompat::ConvertDisplayConfigToInternalPaths"}
+{"/rva":525776,"/size":96,"/vaddr":6442976720,"@id":"__fnKEYBOARDCORRECTIONCALLOUT"}
 {"/rva":561136,"/size":0,"/vaddr":6443012080,"@id":"__imp_AddAtomW"}
 {"/rva":561368,"/size":0,"/vaddr":6443012312,"@id":"__imp_CloseHandle"}
 {"/rva":562560,"/size":0,"/vaddr":6443013504,"@id":"__imp_EventWrite"}

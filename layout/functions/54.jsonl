@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":212592,"/size":16,"@id":"#ordinal2585"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172304,"/size":77,"@id":"?DDEMLMotherWndProc@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369868,"/size":776,"@id":"?ECDeleteText@@YAKPEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366192,"/size":532,"@id":"?ECSize@@YAXPEAUtagED@@PEAUtagRECT@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508128,"/size":16,"@id":"CharLowerBuffA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369900,"/size":776,"@id":"?ECDeleteText@@YAKPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366224,"/size":532,"@id":"?ECSize@@YAXPEAUtagED@@PEAUtagRECT@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508160,"/size":16,"@id":"CharLowerBuffA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155792,"/size":240,"@id":"EnableScrollBar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162512,"/size":20,"@id":"EnumPropsExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":386576,"/size":60,"@id":"IS_UI_LANGID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552016,"/size":608,"@id":"TouchTargetingCreateContact"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386608,"/size":60,"@id":"IS_UI_LANGID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552048,"/size":608,"@id":"TouchTargetingCreateContact"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214845,"/size":21,"@id":"`SmartStretchDIBits'::`1'::filt$2"}

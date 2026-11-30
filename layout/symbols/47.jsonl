@@ -9,8 +9,8 @@
 {"/procedure_size":490,"/rva":65136,"/size":490,"/vaddr":6442516080,"@id":"InitProcessGdiScaling"}
 {"/rva":210960,"/size":0,"/vaddr":6442661904,"@id":"NtUserPrintWindow"}
 {"/rva":212400,"/size":16,"/vaddr":6442663344,"@id":"NtUserSlicerControl"}
-{"/rva":518528,"/size":96,"/vaddr":6442969472,"@id":"ScrollWindow"}
-{"/rva":534864,"/size":112,"/vaddr":6442985808,"@id":"SetMenuItemInfoA"}
+{"/rva":518560,"/size":96,"/vaddr":6442969504,"@id":"ScrollWindow"}
+{"/rva":534896,"/size":112,"/vaddr":6442985840,"@id":"SetMenuItemInfoA"}
 {"/rva":212208,"/size":16,"/vaddr":6442663152,"@id":"SetWindowPos"}
 {"/rva":212336,"/size":16,"/vaddr":6442663280,"@id":"ShutdownBlockReasonDestroy"}
 {"/rva":565376,"/size":0,"/vaddr":6443016320,"@id":"__imp_NtUserCallHwndLock"}

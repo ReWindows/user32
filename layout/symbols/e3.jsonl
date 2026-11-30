@@ -1,7 +1,7 @@
 {"/rva":208720,"/size":0,"/vaddr":6442659664,"@id":"#ordinal2519"}
 {"/rva":583600,"/size":0,"/vaddr":6443034544,"@id":"??_C@_1EO@LCIMAHK@?$AA?$HL?$AA7?$AAB?$AA0?$AA5?$AA1?$AA6?$AA4?$AA8?$AA?9?$AAD?$AA9?$AA9?$AA6?$AA?9?$AA4?$AA6?$AA6?$AAB?$AA?9?$AA8?$AA1?$AAC?$AA5?$AA?9?$AA4?$AA7?$AAE?$AA0?$AA3?$AA2?$AAD@"}
 {"/rva":166724,"/size":76,"/vaddr":6442617668,"@id":"?BitmapSize@@YAHJJJPEAJ@Z"}
-{"/rva":366792,"/size":40,"/vaddr":6442817736,"@id":"?EcImeGetDocFeedMin@@YAKPEAUtagED@@PEAD@Z"}
+{"/rva":366824,"/size":40,"/vaddr":6442817768,"@id":"?EcImeGetDocFeedMin@@YAKPEAUtagED@@PEAD@Z"}
 {"/rva":174420,"/size":104,"/vaddr":6442625364,"@id":"?IncLocalAtomCount@@YAGG@Z"}
 {"/rva":694712,"/size":0,"/vaddr":6443145656,"@id":"?szDefaultHelpFileA@@3PADA"}
 {"/rva":10724,"/size":0,"/vaddr":6442461668,"@id":"?xxxBNGetDC@@YAPEAUHDC__@@PEAUtagBUTN@@PEAPEAUHBRUSH__@@@Z"}
@@ -19,11 +19,11 @@
 {"/rva":212352,"/size":0,"/vaddr":6442663296,"@id":"NtUserShutdownBlockReasonQuery"}
 {"/rva":150432,"/size":96,"/vaddr":6442601376,"@id":"ReleaseDC"}
 {"/procedure_size":1035,"/rva":92288,"/size":1035,"/vaddr":6442543232,"@id":"SendMessageWorker"}
-{"/procedure_size":75,"/rva":220326,"/size":75,"/vaddr":6442671270,"@id":"_MonitorFromRect$filt$1"}
+{"/procedure_size":75,"/rva":220358,"/size":75,"/vaddr":6442671302,"@id":"_MonitorFromRect$filt$1"}
 {"/rva":658796,"/size":0,"/vaddr":6443109740,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-atoms-l1-1-0"}
 {"/rva":560296,"/size":0,"/vaddr":6443011240,"@id":"__imp_ExtCreateRegion"}
 {"/rva":567840,"/size":0,"/vaddr":6443018784,"@id":"__imp_NtUserConfirmResizeCommit"}
 {"/rva":566936,"/size":0,"/vaddr":6443017880,"@id":"__imp_NtUserGetWindowFeedbackSetting"}
 {"/rva":563936,"/size":0,"/vaddr":6443014880,"@id":"__imp_NtUserSetObjectInformation"}
 {"/rva":213486,"/size":0,"/vaddr":6442664430,"@id":"__tailMerge_winsta_dll"}
-{"/procedure_size":21,"/rva":220717,"/size":21,"/vaddr":6442671661,"@id":"`RtlGetIdFromDirectory'::`1'::filt$0"}
+{"/procedure_size":21,"/rva":220749,"/size":21,"/vaddr":6442671693,"@id":"`RtlGetIdFromDirectory'::`1'::filt$0"}

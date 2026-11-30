@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":209360,"/size":16,"@id":"#ordinal2589"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210448,"/size":16,"@id":"#ordinal2593"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208352,"/size":16,"@id":"#ordinal2644"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216068,"/size":559,"@id":"?ConvertDIBBitmap@@YAPEAUHBITMAP__@@PEFAUtagBITMAPINFOHEADER@@KKKIPEAPEAU2@PEAPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369460,"/size":76,"@id":"?ECClearText@@YAXPEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362696,"/size":112,"@id":"?ECInitInsert@@YAXPEAUtagED@@PEAUHKL__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216096,"/size":559,"@id":"?ConvertDIBBitmap@@YAPEAUHBITMAP__@@PEFAUtagBITMAPINFOHEADER@@KKKIPEAPEAU2@PEAPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369492,"/size":76,"@id":"?ECClearText@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362728,"/size":112,"@id":"?ECInitInsert@@YAXPEAUtagED@@PEAUHKL__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78568,"/size":136,"@id":"?SendMessageToUI@@YA_JPEAUtagIMEUI@@I_K_JH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516656,"/size":112,"@id":"CreateWindowStationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516688,"/size":112,"@id":"CreateWindowStationA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162256,"/size":128,"@id":"InitializeLpkHooks"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164240,"/size":56,"@id":"LoadAcceleratorsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521488,"/size":112,"@id":"__ClientCallLocalMouseHooks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521520,"/size":112,"@id":"__ClientCallLocalMouseHooks"}

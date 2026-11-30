@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":208048,"/size":16,"@id":"#ordinal2533"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418216,"/size":216,"@id":"?MLStripCrCrLf@@YAXPEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318864,"/size":32,"@id":"?ScrollBarWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418248,"/size":216,"@id":"?MLStripCrCrLf@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318896,"/size":32,"@id":"?ScrollBarWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208400,"/size":16,"@id":"DeleteMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209408,"/size":16,"@id":"GetKeyboardLayoutList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51984,"/size":256,"@id":"GetSystemMetricsForDpi"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210608,"/size":16,"@id":"IsTouchWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212208,"/size":16,"@id":"NtUserSetWindowPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477936,"/size":16,"@id":"RIMObserveNextInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478000,"/size":16,"@id":"RIMUnregisterForInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477968,"/size":16,"@id":"RIMObserveNextInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478032,"/size":16,"@id":"RIMUnregisterForInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202576,"/size":32,"@id":"SetClipboardViewer"}

@@ -1,14 +1,14 @@
 {"/rva":211408,"/size":0,"/vaddr":6442662352,"@id":"#ordinal2556"}
-{"/rva":313476,"/size":212,"/vaddr":6442764420,"@id":"??1PerfRegion@InputTraceLogging@@QEAA@XZ"}
+{"/rva":313508,"/size":212,"/vaddr":6442764452,"@id":"??1PerfRegion@InputTraceLogging@@QEAA@XZ"}
 {"/rva":590096,"/size":0,"/vaddr":6443041040,"@id":"??_C@_0BG@ENBOCIEO@AvSetMmThreadPriority?$AA@"}
 {"/rva":579536,"/size":0,"/vaddr":6443030480,"@id":"??_C@_1BG@LNIDPFMN@?$AAc?$AAs?$AAr?$AAs?$AAr?$AAv?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
-{"/rva":362808,"/size":124,"/vaddr":6442813752,"@id":"?ECIsCharNumeric@@YAHPEAUtagED@@K@Z"}
+{"/rva":362840,"/size":124,"/vaddr":6442813784,"@id":"?ECIsCharNumeric@@YAHPEAUtagED@@K@Z"}
 {"/rva":697040,"/size":0,"/vaddr":6443147984,"@id":"?ghImm32@@3PEAUHINSTANCE__@@EA"}
 {"/rva":208432,"/size":0,"/vaddr":6442659376,"@id":"DestroyDCompositionHwndTarget"}
 {"/rva":163168,"/size":48,"/vaddr":6442614112,"@id":"GetDpiForMonitorInternal"}
 {"/rva":159936,"/size":48,"/vaddr":6442610880,"@id":"RealGetWindowClassW"}
-{"/rva":321072,"/size":0,"/vaddr":6442772016,"@id":"RegisterPointerInputTargetEx"}
-{"/procedure_size":53,"/rva":536672,"/size":53,"/vaddr":6442987616,"@id":"SdcCompat::DisplayConfigModeSortSdcv1"}
+{"/rva":321104,"/size":0,"/vaddr":6442772048,"@id":"RegisterPointerInputTargetEx"}
+{"/procedure_size":53,"/rva":536704,"/size":53,"/vaddr":6442987648,"@id":"SdcCompat::DisplayConfigModeSortSdcv1"}
 {"/rva":162176,"/size":80,"/vaddr":6442613120,"@id":"TranslateMessageEx"}
 {"/rva":212656,"/size":16,"/vaddr":6442663600,"@id":"WaitForRedirectionStartComplete"}
 {"/rva":560968,"/size":0,"/vaddr":6443011912,"@id":"__imp_CreateDIBitmap"}
@@ -18,5 +18,5 @@
 {"/rva":562040,"/size":0,"/vaddr":6443012984,"@id":"__imp_RegDeleteKeyExW"}
 {"/rva":213893,"/size":18,"/vaddr":6442664837,"@id":"__imp_load_EdpIsUIPolicyEvaluationEnabledForThread"}
 {"/rva":207684,"/size":220,"/vaddr":6442658628,"@id":"__security_init_cookie"}
-{"/procedure_size":21,"/rva":219821,"/size":21,"/vaddr":6442670765,"@id":"`ReadFilePtrCopy'::`1'::filt$0"}
+{"/procedure_size":21,"/rva":219853,"/size":21,"/vaddr":6442670797,"@id":"`ReadFilePtrCopy'::`1'::filt$0"}
 {"/rva":562112,"/size":0,"/vaddr":6443013056,"@id":"api-ms-win-core-registry-l1-1-0_NULL_THUNK_DATA"}

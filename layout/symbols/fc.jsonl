@@ -1,9 +1,9 @@
-{"/rva":317088,"/size":16,"/vaddr":6442768032,"@id":"?Call@CMouseHook@@UEAA_JH_K_J@Z"}
-{"/rva":374804,"/size":148,"/vaddr":6442825748,"@id":"?ECMergeUndoInsertInfo@@YAXPEAUtagUNDO@@KK@Z"}
-{"/rva":550436,"/size":84,"/vaddr":6443001380,"@id":"?EnumPwndDlgChildProc@@YAHPEAUtagWND@@_J@Z"}
-{"/rva":532992,"/size":80,"/vaddr":6442983936,"@id":"AppendMenuA"}
+{"/rva":317120,"/size":16,"/vaddr":6442768064,"@id":"?Call@CMouseHook@@UEAA_JH_K_J@Z"}
+{"/rva":374836,"/size":148,"/vaddr":6442825780,"@id":"?ECMergeUndoInsertInfo@@YAXPEAUtagUNDO@@KK@Z"}
+{"/rva":550468,"/size":84,"/vaddr":6443001412,"@id":"?EnumPwndDlgChildProc@@YAHPEAUtagWND@@_J@Z"}
+{"/rva":533024,"/size":80,"/vaddr":6442983968,"@id":"AppendMenuA"}
 {"/rva":180688,"/size":32,"/vaddr":6442631632,"@id":"DestroyCaret"}
-{"/rva":320688,"/size":80,"/vaddr":6442771632,"@id":"GetPointerPenInfo"}
+{"/rva":320720,"/size":80,"/vaddr":6442771664,"@id":"GetPointerPenInfo"}
 {"/rva":210336,"/size":0,"/vaddr":6442661280,"@id":"InitializeTouchInjection"}
 {"/rva":209472,"/size":16,"/vaddr":6442660416,"@id":"NtUserMagGetContextInformation"}
 {"/procedure_size":1208,"/rva":34688,"/size":1208,"/vaddr":6442485632,"@id":"RegisterClassExWOWW"}

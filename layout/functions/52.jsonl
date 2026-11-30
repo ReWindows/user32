@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":13284,"/size":202,"@id":"?InternalFindWindowExA@@YAPEAUHWND__@@PEAU1@0PEBD1K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427504,"/size":208,"@id":"?SetLastDDEMLError@@YAXPEAUtagCL_INSTANCE_INFO@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427536,"/size":208,"@id":"?SetLastDDEMLError@@YAXPEAUtagCL_INSTANCE_INFO@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187960,"/size":167,"@id":"?ShiftMenuIDs@@YAXPEAUtagWND@@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30388,"/size":124,"@id":"?StringDuplicateW@@YAPEAGPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8736,"/size":112,"@id":"GetNextDlgTabItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88048,"/size":384,"@id":"MapWindowPoints"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525936,"/size":144,"@id":"__fnSENTDDEMSG"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525968,"/size":144,"@id":"__fnSENTDDEMSG"}

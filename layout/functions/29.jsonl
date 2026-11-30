@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":205964,"/size":409,"@id":"?CsrTestShutdownPrivilege@@YAHPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169136,"/size":131,"@id":"?ImeNotifyHandler@@YA_JPEAUtagIMEUI@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405000,"/size":180,"@id":"?SLCalcStringWidth@@YAHPEAUtagED@@PEAUHDC__@@KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359508,"/size":500,"@id":"?xxxGotoNextMnem@@YAPEAUtagWND@@PEAU1@0G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437488,"/size":464,"@id":"?xxxLBSetSel@@YAJPEAUtagLBIV@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405032,"/size":180,"@id":"?SLCalcStringWidth@@YAHPEAUtagED@@PEAUHDC__@@KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359540,"/size":500,"@id":"?xxxGotoNextMnem@@YAPEAUtagWND@@PEAU1@0G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437520,"/size":464,"@id":"?xxxLBSetSel@@YAJPEAUtagLBIV@@HH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208032,"/size":16,"@id":"CalculatePopupWindowPosition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":531068,"/size":21,"@id":"GetClassNameA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531100,"/size":21,"@id":"GetClassNameA$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202688,"/size":16,"@id":"IsCharAlphaNumericW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518128,"/size":48,"@id":"LoadKeyboardLayoutEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518160,"/size":48,"@id":"LoadKeyboardLayoutEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182480,"/size":16,"@id":"MITGetCursorUpdateHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534640,"/size":55,"@id":"RegisterDeviceNotificationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534672,"/size":55,"@id":"RegisterDeviceNotificationA"}

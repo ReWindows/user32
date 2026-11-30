@@ -5,14 +5,14 @@
 {"/rva":29728,"/size":68,"/vaddr":6442480672,"@id":"?CopyMsgMask@@YAXPEAUtagMSGMASK@@0PEAEK@Z"}
 {"/rva":148640,"/size":288,"/vaddr":6442599584,"@id":"?DispatchHookW@@YA_JH_K_JP6A_JH01@Z@Z"}
 {"/rva":696856,"/size":0,"/vaddr":6443147800,"@id":"?gcLoadUserApiHook@@3JA"}
-{"/rva":436428,"/size":208,"/vaddr":6442887372,"@id":"?xxxLBSelRange@@YAXPEAUtagLBIV@@HHH@Z"}
+{"/rva":436460,"/size":208,"/vaddr":6442887404,"@id":"?xxxLBSelRange@@YAXPEAUtagLBIV@@HHH@Z"}
 {"/rva":191828,"/size":0,"/vaddr":6442642772,"@id":"?xxxStaticPaint@@YAXPEAUtagSTAT@@PEAUHDC__@@H@Z"}
 {"/rva":208320,"/size":0,"/vaddr":6442659264,"@id":"CreateDCompositionHwndTarget"}
-{"/rva":302832,"/size":112,"/vaddr":6442753776,"@id":"LoadCursorFromFileA"}
+{"/rva":302864,"/size":112,"/vaddr":6442753808,"@id":"LoadCursorFromFileA"}
 {"/rva":209760,"/size":16,"/vaddr":6442660704,"@id":"NtUserGetQueueStatusReadonly"}
 {"/rva":211328,"/size":0,"/vaddr":6442662272,"@id":"NtUserResolveDesktopForWOW"}
-{"/rva":534816,"/size":48,"/vaddr":6442985760,"@id":"SetDlgItemTextA"}
-{"/rva":473664,"/size":360,"/vaddr":6442924608,"@id":"SetSysColorsTemp"}
+{"/rva":534848,"/size":48,"/vaddr":6442985792,"@id":"SetDlgItemTextA"}
+{"/rva":473696,"/size":360,"/vaddr":6442924640,"@id":"SetSysColorsTemp"}
 {"/rva":181808,"/size":48,"/vaddr":6442632752,"@id":"__ClientLoadLocalT1Fonts"}
 {"/rva":561208,"/size":0,"/vaddr":6443012152,"@id":"__imp_DeleteAtom"}
 {"/rva":560248,"/size":0,"/vaddr":6443011192,"@id":"__imp_GdiTrackHDelete"}
@@ -21,6 +21,6 @@
 {"/rva":566664,"/size":0,"/vaddr":6443017608,"@id":"__imp_NtUserIsTouchWindow"}
 {"/rva":561960,"/size":0,"/vaddr":6443012904,"@id":"__imp_ProcessIdToSessionId"}
 {"/rva":562928,"/size":0,"/vaddr":6443013872,"@id":"__imp_RtlInitEnumerationHashTable"}
-{"/rva":526400,"/size":96,"/vaddr":6442977344,"@id":"__xxxClientCallMinTouchHitTestingCallback"}
+{"/rva":526432,"/size":96,"/vaddr":6442977376,"@id":"__xxxClientCallMinTouchHitTestingCallback"}
 {"/procedure_size":285,"/rva":185380,"/size":285,"/vaddr":6442636324,"@id":"xxxChildResize"}
 {"/rva":733328,"/size":0,"/vaddr":6443184272,"@id":"api-ms-win-service-private-l1-1-0_NULL_THUNK_DATA_DLA"}
