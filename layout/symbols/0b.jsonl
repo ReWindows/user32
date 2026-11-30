@@ -1,8 +1,8 @@
 {"/rva":670064,"/size":0,"/vaddr":6443121008,"@id":"?gpfnGetIMEMenuItemData@@3P6A_JXZEA"}
 {"/rva":45376,"/size":304,"/vaddr":6442496320,"@id":"CallWindowProcW"}
-{"/rva":302592,"/size":128,"/vaddr":6442753536,"@id":"CopyAcceleratorTableA"}
-{"/rva":405552,"/size":32,"/vaddr":6442856496,"@id":"DdeQueryStringA"}
-{"/rva":506912,"/size":224,"/vaddr":6442957856,"@id":"DrawCaptionTempW"}
+{"/rva":302704,"/size":128,"/vaddr":6442753648,"@id":"CopyAcceleratorTableA"}
+{"/rva":405568,"/size":32,"/vaddr":6442856512,"@id":"DdeQueryStringA"}
+{"/rva":506928,"/size":224,"/vaddr":6442957872,"@id":"DrawCaptionTempW"}
 {"/rva":25576,"/size":56,"/vaddr":6442476520,"@id":"GetNonChildAncestor"}
 {"/rva":202976,"/size":0,"/vaddr":6442653920,"@id":"NtUserSetTimer"}
 {"/rva":539504,"/size":0,"/vaddr":6442990448,"@id":"__imp_GdiLoadType1Fonts"}
@@ -10,5 +10,5 @@
 {"/rva":544232,"/size":0,"/vaddr":6442995176,"@id":"__imp_NtUserLinkDpiCursor"}
 {"/rva":545152,"/size":0,"/vaddr":6442996096,"@id":"__imp_NtUserSetCalibrationData"}
 {"/rva":542048,"/size":0,"/vaddr":6442992992,"@id":"__imp_NtVdmControl"}
-{"/rva":174000,"/size":0,"/vaddr":6442624944,"@id":"dummyIMPQueryIMEA"}
-{"/rva":210125,"/size":6,"/vaddr":6442661069,"@id":"memset"}
+{"/rva":173936,"/size":0,"/vaddr":6442624880,"@id":"dummyIMPQueryIMEA"}
+{"/rva":210141,"/size":6,"/vaddr":6442661085,"@id":"memset"}

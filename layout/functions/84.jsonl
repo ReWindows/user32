@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":469104,"/size":164,"@id":"?ClStartExecute@@YAHPEAUtagXACT_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469120,"/size":164,"@id":"?ClStartExecute@@YAHPEAUtagXACT_INFO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147296,"/size":48,"@id":"?CtfHookProcWorker@@YA_JH_K_J0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383976,"/size":176,"@id":"?MLUpdateiCaretLine@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384088,"/size":176,"@id":"?MLUpdateiCaretLine@@YAXPEAUtagED@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36224,"/size":419,"@id":"?_GetWindowLongPtr@@YA_KPEAUtagWND@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443600,"/size":128,"@id":"CreateMDIWindowA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529624,"/size":80,"@id":"EnumPwndDlgChildProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211063,"/size":21,"@id":"GetMenuItemCount$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443616,"/size":128,"@id":"CreateMDIWindowA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529640,"/size":80,"@id":"EnumPwndDlgChildProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211079,"/size":21,"@id":"GetMenuItemCount$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183760,"/size":80,"@id":"__ClientWaitMessageExMPH"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141584,"/size":240,"@id":"__fnINLPCREATESTRUCT"}

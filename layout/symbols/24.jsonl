@@ -1,4 +1,4 @@
-{"/rva":499024,"/size":0,"/vaddr":6442949968,"@id":"#ordinal2554"}
+{"/rva":499040,"/size":0,"/vaddr":6442949984,"@id":"#ordinal2554"}
 {"/rva":555712,"/size":0,"/vaddr":6443006656,"@id":"??_C@_0BE@IKABLEIG@ImmEnumInputContext?$AA@"}
 {"/rva":557128,"/size":0,"/vaddr":6443008072,"@id":"??_C@_19DOGDICKI@?$AA?4?$AAe?$AAx?$AAe?$AA?$AA@"}
 {"/rva":79452,"/size":292,"/vaddr":6442530396,"@id":"?ResetUserApiHook@@YAXPEAUtagUSERAPIHOOK@@@Z"}
@@ -6,13 +6,13 @@
 {"/rva":158108,"/size":68,"/vaddr":6442609052,"@id":"?_GetDlgItem@@YAPEAUtagWND@@PEAU1@H@Z"}
 {"/rva":669752,"/size":0,"/vaddr":6443120696,"@id":"?pfnWowEditNextWord@@3P6AHPEADHHHK@ZEA"}
 {"/rva":167504,"/size":16,"/vaddr":6442618448,"@id":"CharNextWStub"}
-{"/rva":464240,"/size":96,"/vaddr":6442915184,"@id":"DwmHintDxUpdate"}
+{"/rva":464256,"/size":96,"/vaddr":6442915200,"@id":"DwmHintDxUpdate"}
 {"/rva":200864,"/size":0,"/vaddr":6442651808,"@id":"GetInputLocaleInfo"}
-{"/rva":301680,"/size":80,"/vaddr":6442752624,"@id":"GetPointerTouchInfo"}
+{"/rva":301792,"/size":80,"/vaddr":6442752736,"@id":"GetPointerTouchInfo"}
 {"/rva":53840,"/size":36,"/vaddr":6442504784,"@id":"LoadCursorW"}
 {"/rva":200880,"/size":16,"/vaddr":6442651824,"@id":"NtUserGetInteractiveControlDeviceInfo"}
-{"/rva":459888,"/size":80,"/vaddr":6442910832,"@id":"OemToCharA"}
-{"/procedure_size":297,"/rva":519176,"/size":297,"/vaddr":6442970120,"@id":"SdcCompat::ValidateSDCv1ModeInfoArray"}
+{"/rva":459904,"/size":80,"/vaddr":6442910848,"@id":"OemToCharA"}
+{"/procedure_size":297,"/rva":519192,"/size":297,"/vaddr":6442970136,"@id":"SdcCompat::ValidateSDCv1ModeInfoArray"}
 {"/rva":540584,"/size":0,"/vaddr":6442991528,"@id":"__imp_FindNextFileW"}
 {"/rva":539928,"/size":0,"/vaddr":6442990872,"@id":"__imp_GetTextFaceW"}
 {"/rva":540768,"/size":0,"/vaddr":6442991712,"@id":"__imp_MulDiv"}

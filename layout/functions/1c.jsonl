@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":355176,"/size":184,"@id":"?ECSetEditClip@@YAXPEAUtagED@@PEAUHDC__@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304608,"/size":284,"@id":"?GetTouchInputInfoWorker@@YAHPEAUHTOUCHINPUT__@@IPEAUtagTOUCHINPUT@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355288,"/size":184,"@id":"?ECSetEditClip@@YAXPEAUtagED@@PEAUHDC__@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304720,"/size":284,"@id":"?GetTouchInputInfoWorker@@YAHPEAUHTOUCHINPUT__@@IPEAUtagTOUCHINPUT@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179132,"/size":64,"@id":"?RecalculateScrollRanges@@YAXPEAUtagWND@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476916,"/size":44,"@id":"?UnlockUMHandleList@@YAHPEAUtagUMHANDLELIST@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292352,"/size":112,"@id":"?xxxButtonDrawNewState@@YAXPEAUtagBUTN@@PEAUHDC__@@PEAUHBRUSH__@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476932,"/size":44,"@id":"?UnlockUMHandleList@@YAHPEAUtagUMHANDLELIST@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292368,"/size":112,"@id":"?xxxButtonDrawNewState@@YAXPEAUtagBUTN@@PEAUHDC__@@PEAUHBRUSH__@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201728,"/size":16,"@id":"ImpersonateDdeClientWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26080,"/size":288,"@id":"IsWindow"}

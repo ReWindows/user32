@@ -3,13 +3,13 @@
 {"/rva":197872,"/size":0,"/vaddr":6442648816,"@id":"CharPrevW"}
 {"/procedure_size":369,"/rva":176820,"/size":369,"/vaddr":6442627764,"@id":"DefMDIChildProcWorker"}
 {"/rva":160144,"/size":112,"/vaddr":6442611088,"@id":"GetDisplayConfigBufferSizes"}
-{"/rva":498096,"/size":32,"/vaddr":6442949040,"@id":"GetInputDesktop"}
+{"/rva":498112,"/size":32,"/vaddr":6442949056,"@id":"GetInputDesktop"}
 {"/rva":201664,"/size":0,"/vaddr":6442652608,"@id":"HandleDelegatedInput"}
 {"/rva":201712,"/size":0,"/vaddr":6442652656,"@id":"HungWindowFromGhostWindow"}
 {"/rva":124480,"/size":64,"/vaddr":6442575424,"@id":"IsThreadDesktopComposited"}
 {"/rva":202384,"/size":0,"/vaddr":6442653328,"@id":"NtUserPerMonitorDPIPhysicalToLogicalPoint"}
-{"/rva":298544,"/size":32,"/vaddr":6442749488,"@id":"SetWindowsHookExA"}
+{"/rva":298656,"/size":32,"/vaddr":6442749600,"@id":"SetWindowsHookExA"}
 {"/rva":173904,"/size":16,"/vaddr":6442624848,"@id":"SwitchDesktopWithFade"}
 {"/rva":79744,"/size":176,"/vaddr":6442530688,"@id":"__ClientLoadStringW"}
 {"/rva":540160,"/size":0,"/vaddr":6442991104,"@id":"__imp_SetDIBits"}
-{"/rva":173936,"/size":0,"/vaddr":6442624880,"@id":"dummyCtfImmRestoreToolbarWnd"}
+{"/rva":174000,"/size":0,"/vaddr":6442624944,"@id":"dummyCtfImmRestoreToolbarWnd"}

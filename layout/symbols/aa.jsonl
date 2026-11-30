@@ -1,6 +1,6 @@
 {"/rva":203328,"/size":0,"/vaddr":6442654272,"@id":"#ordinal2595"}
-{"/rva":410208,"/size":240,"/vaddr":6442861152,"@id":"?GrowMem@@YAHPEAUtagLBIV@@H@Z"}
-{"/rva":395280,"/size":128,"/vaddr":6442846224,"@id":"?SLSetSelection@@YAXPEAUtagED@@KK@Z"}
+{"/rva":410224,"/size":240,"/vaddr":6442861168,"@id":"?GrowMem@@YAHPEAUtagLBIV@@H@Z"}
+{"/rva":395392,"/size":128,"/vaddr":6442846336,"@id":"?SLSetSelection@@YAXPEAUtagED@@KK@Z"}
 {"/rva":43408,"/size":0,"/vaddr":6442494352,"@id":"?SendMessageWorker@@YA_JPEAUtagWND@@I_K_JH@Z"}
 {"/rva":201488,"/size":0,"/vaddr":6442652432,"@id":"GetUserObjectInformationW"}
 {"/rva":201984,"/size":16,"/vaddr":6442652928,"@id":"NtUserIsChildWindowDpiMessageEnabled"}
@@ -11,4 +11,4 @@
 {"/rva":543704,"/size":0,"/vaddr":6442994648,"@id":"__imp_NtMITWaitForMultipleObjectsEx"}
 {"/rva":542656,"/size":0,"/vaddr":6442993600,"@id":"__imp_NtUserRemoveProp"}
 {"/rva":204305,"/size":12,"/vaddr":6442655249,"@id":"__imp_load_PowerSettingUnregisterNotification"}
-{"/rva":210119,"/size":6,"/vaddr":6442661063,"@id":"memcpy"}
+{"/rva":210135,"/size":6,"/vaddr":6442661079,"@id":"memcpy"}

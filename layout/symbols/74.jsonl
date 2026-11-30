@@ -2,8 +2,8 @@
 {"/rva":184756,"/size":0,"/vaddr":6442635700,"@id":"?SendMessageTimeoutWorker@@YA_JPEAUHWND__@@I_K_JIIPEA_KH@Z"}
 {"/rva":10960,"/size":0,"/vaddr":6442461904,"@id":"?StaticCallback@@YAHPEAUHDC__@@_J_KHH@Z"}
 {"/rva":18496,"/size":0,"/vaddr":6442469440,"@id":"?fnEMSETSEL@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
-{"/procedure_size":21,"/rva":210391,"/size":21,"/vaddr":6442661335,"@id":"GetLastActivePopup$filt$0"}
-{"/rva":498144,"/size":96,"/vaddr":6442949088,"@id":"GetProgmanWindow"}
+{"/procedure_size":21,"/rva":210407,"/size":21,"/vaddr":6442661351,"@id":"GetLastActivePopup$filt$0"}
+{"/rva":498160,"/size":96,"/vaddr":6442949104,"@id":"GetProgmanWindow"}
 {"/rva":135600,"/size":48,"/vaddr":6442586544,"@id":"IsRectEmpty"}
 {"/rva":142816,"/size":240,"/vaddr":6442593760,"@id":"UnionRect"}
 {"/rva":542784,"/size":0,"/vaddr":6442993728,"@id":"__imp_NtUserGetClipboardOwner"}

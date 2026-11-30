@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":306368,"/size":176,"@id":"?ComboBoxWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400836,"/size":388,"@id":"?CopyDDEData@@YAPEAXPEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306480,"/size":176,"@id":"?ComboBoxWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400948,"/size":388,"@id":"?CopyDDEData@@YAPEAXPEAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63172,"/size":48,"@id":"?GetIcoCurBpp@@YAKI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182340,"/size":69,"@id":"?MDIRemoveSysMenu@@YAHPEAUHMENU__@@PEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368696,"/size":684,"@id":"?MLDeleteText@@YAKPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368808,"/size":684,"@id":"?MLDeleteText@@YAKPEAUtagED@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124956,"/size":204,"@id":"?ScaleDPIRect@@YAXPEAUtagRECT@@0GGUtagPOINT@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316272,"/size":192,"@id":"?xxxPressButton@@YAXPEAUtagCBox@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316384,"/size":192,"@id":"?xxxPressButton@@YAXPEAUtagCBox@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203392,"/size":16,"@id":"NtUserSetSystemMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135648,"/size":320,"@id":"SystemParametersInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52404,"/size":96,"@id":"_GetClientRect"}

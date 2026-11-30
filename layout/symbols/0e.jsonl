@@ -6,4 +6,4 @@
 {"/rva":540640,"/size":0,"/vaddr":6442991584,"@id":"__imp_LocalReAlloc"}
 {"/rva":546376,"/size":0,"/vaddr":6442997320,"@id":"__imp_NtUserEnumDisplayMonitors"}
 {"/rva":544944,"/size":0,"/vaddr":6442995888,"@id":"__imp_NtUserSetProcessInteractionFlags"}
-{"/rva":174000,"/size":0,"/vaddr":6442624944,"@id":"dummyImmSetCompositionStringAW"}
+{"/rva":173936,"/size":0,"/vaddr":6442624880,"@id":"dummyImmSetCompositionStringAW"}

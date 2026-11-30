@@ -1,6 +1,6 @@
 {"/rva":555416,"/size":0,"/vaddr":6443006360,"@id":"??_C@_1BG@JEHLEJDO@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAl?$AAd?$AA?$CF?$AAw?$AAs?$AA?$AA@"}
-{"/rva":488676,"/size":252,"/vaddr":6442939620,"@id":"?InternalFindWindowExA@@YAPEAUHWND__@@PEAU1@0PEBD1K@Z"}
-{"/rva":405616,"/size":200,"/vaddr":6442856560,"@id":"?SetLastDDEMLError@@YAXPEAUtagCL_INSTANCE_INFO@@K@Z"}
+{"/rva":488692,"/size":252,"/vaddr":6442939636,"@id":"?InternalFindWindowExA@@YAPEAUHWND__@@PEAU1@0PEBD1K@Z"}
+{"/rva":405632,"/size":208,"/vaddr":6442856576,"@id":"?SetLastDDEMLError@@YAXPEAUtagCL_INSTANCE_INFO@@K@Z"}
 {"/rva":179928,"/size":192,"/vaddr":6442630872,"@id":"?ShiftMenuIDs@@YAXPEAUtagWND@@0@Z"}
 {"/rva":101920,"/size":128,"/vaddr":6442552864,"@id":"?StringDuplicateW@@YAPEAGPEBG@Z"}
 {"/rva":664336,"/size":0,"/vaddr":6443115280,"@id":"?gDefaultClasses@@3PAUtagDEFAULTCLASS@@A"}
@@ -11,7 +11,7 @@
 {"/rva":133680,"/size":544,"/vaddr":6442584624,"@id":"MapWindowPoints"}
 {"/procedure_size":537,"/rva":29556,"/size":537,"/vaddr":6442480500,"@id":"UserCallDlgProcCheckWow"}
 {"/rva":631880,"/size":0,"/vaddr":6443082824,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
-{"/rva":505648,"/size":144,"/vaddr":6442956592,"@id":"__fnSENTDDEMSG"}
+{"/rva":505664,"/size":144,"/vaddr":6442956608,"@id":"__fnSENTDDEMSG"}
 {"/rva":541472,"/size":0,"/vaddr":6442992416,"@id":"__imp_CharPrevW"}
 {"/rva":540928,"/size":0,"/vaddr":6442991872,"@id":"__imp_GetUserDefaultLCID"}
 {"/rva":545904,"/size":0,"/vaddr":6442996848,"@id":"__imp_NtUserGetSystemMenu"}

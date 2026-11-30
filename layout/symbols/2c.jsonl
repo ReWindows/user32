@@ -1,14 +1,14 @@
 {"/rva":565744,"/size":0,"/vaddr":6443016688,"@id":"??_C@_1HI@GDNOOBBC@?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAN?$AAT?$AA?2?$AAC?$AAu@"}
 {"/rva":70816,"/size":0,"/vaddr":6442521760,"@id":"?InitProcessGdiScaling@@YAXXZ"}
 {"/rva":164012,"/size":160,"/vaddr":6442614956,"@id":"?MakeInstSpecificAtom@@YAGGPEAUHWND__@@@Z"}
-{"/rva":405120,"/size":176,"/vaddr":6442856064,"@id":"?ParseInstSpecificAtom@@YAPEAUHWND__@@GPEAG@Z"}
-{"/rva":512224,"/size":192,"/vaddr":6442963168,"@id":"?fnHkINLPCWPRETSTRUCTA@@YA_JPEAUtagWND@@I_K_J1@Z"}
+{"/rva":405128,"/size":184,"/vaddr":6442856072,"@id":"?ParseInstSpecificAtom@@YAPEAUHWND__@@GPEAG@Z"}
+{"/rva":512240,"/size":192,"/vaddr":6442963184,"@id":"?fnHkINLPCWPRETSTRUCTA@@YA_JPEAUtagWND@@I_K_J1@Z"}
 {"/rva":665296,"/size":0,"/vaddr":6443116240,"@id":"?gmph@@3UtagMESSAGEPUMPHOOK@@A"}
 {"/procedure_size":519,"/rva":111072,"/size":519,"/vaddr":6442562016,"@id":"LoadNaturalInputHandler"}
 {"/rva":200672,"/size":16,"/vaddr":6442651616,"@id":"NtUserGetCurrentInputMessageSource"}
 {"/rva":203040,"/size":0,"/vaddr":6442653984,"@id":"NtUserSetDesktopColorTransform"}
 {"/rva":203808,"/size":0,"/vaddr":6442654752,"@id":"NtUserUnhookWinEvent"}
-{"/procedure_size":21,"/rva":212755,"/size":21,"/vaddr":6442663699,"@id":"RegisterDeviceNotificationA$filt$0"}
+{"/procedure_size":21,"/rva":212771,"/size":21,"/vaddr":6442663715,"@id":"RegisterDeviceNotificationA$filt$0"}
 {"/rva":631940,"/size":0,"/vaddr":6443082884,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-1-0"}
 {"/rva":545432,"/size":0,"/vaddr":6442996376,"@id":"__imp_NtUserPaintMonitor"}
 {"/rva":543064,"/size":0,"/vaddr":6442994008,"@id":"__imp_NtUserSystemParametersInfoForDpi"}

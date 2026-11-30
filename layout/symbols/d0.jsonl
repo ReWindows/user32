@@ -3,7 +3,7 @@
 {"/rva":77544,"/size":100,"/vaddr":6442528488,"@id":"?CliImmSetHotKeyWorker@@YAHKIIPEAUHKL__@@K@Z"}
 {"/rva":165284,"/size":0,"/vaddr":6442616228,"@id":"?SP_GetFmtValueW@@YAPEBGPEBGPEAH@Z"}
 {"/rva":72836,"/size":0,"/vaddr":6442523780,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
-{"/rva":472624,"/size":544,"/vaddr":6442923568,"@id":"?SvSpontUnadvise@@YAHPEAUtagSVR_CONV_INFO@@_J@Z"}
+{"/rva":472640,"/size":544,"/vaddr":6442923584,"@id":"?SvSpontUnadvise@@YAHPEAUtagSVR_CONV_INFO@@_J@Z"}
 {"/rva":669040,"/size":0,"/vaddr":6443119984,"@id":"?gcsHdc@@3U_RTL_CRITICAL_SECTION@@A"}
 {"/rva":200224,"/size":0,"/vaddr":6442651168,"@id":"DwmKernelShutdown"}
 {"/procedure_size":456,"/rva":117172,"/size":456,"/vaddr":6442568116,"@id":"InitOemXlateTables"}

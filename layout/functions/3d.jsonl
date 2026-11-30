@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":66764,"/size":185,"@id":"?CopyBmp@@YAPEAUHBITMAP__@@PEAU1@HHI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488928,"/size":112,"@id":"?StringDuplicateA@@YAPEADPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488944,"/size":112,"@id":"?StringDuplicateA@@YAPEADPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189328,"/size":248,"@id":"CreateCursor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204112,"/size":6,"@id":"NtUserRealWaitMessageEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190400,"/size":16,"@id":"UserRealizePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211625,"/size":21,"@id":"`LoadCursorIconFromFileMap'::`1'::filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211641,"/size":21,"@id":"`LoadCursorIconFromFileMap'::`1'::filt$1"}

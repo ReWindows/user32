@@ -3,14 +3,14 @@
 {"/rva":554192,"/size":0,"/vaddr":6443005136,"@id":"??_C@_1BA@MLFFE@?$AAu?$AAn?$AAa?$AAw?$AAa?$AAr?$AAe?$AA?$AA@"}
 {"/rva":564896,"/size":0,"/vaddr":6443015840,"@id":"??_C@_1M@DBIHLLOK@?$AA?$AN?$AA?6?$AA?$CF?$AAs?$AA?$AA?$AA?$AA@"}
 {"/rva":155024,"/size":192,"/vaddr":6442605968,"@id":"?InternalFindWindowExW@@YAPEAUHWND__@@PEAU1@0PEBG1K@Z"}
-{"/rva":406016,"/size":144,"/vaddr":6442856960,"@id":"?ListBoxWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":405840,"/size":140,"/vaddr":6442856784,"@id":"?ListBoxWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/rva":22044,"/size":0,"/vaddr":6442472988,"@id":"?PaintRect@@YAHPEAUHWND__@@0PEAUHDC__@@PEAUHBRUSH__@@PEAUtagRECT@@@Z"}
 {"/rva":32400,"/size":0,"/vaddr":6442483344,"@id":"?StaticWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
 {"/procedure_size":441,"/rva":70816,"/size":441,"/vaddr":6442521760,"@id":"InitProcessGdiScaling"}
 {"/rva":202400,"/size":0,"/vaddr":6442653344,"@id":"NtUserPrintWindow"}
 {"/rva":203728,"/size":16,"/vaddr":6442654672,"@id":"NtUserSlicerControl"}
-{"/rva":499168,"/size":96,"/vaddr":6442950112,"@id":"ScrollWindow"}
-{"/rva":514336,"/size":112,"/vaddr":6442965280,"@id":"SetMenuItemInfoA"}
+{"/rva":499184,"/size":96,"/vaddr":6442950128,"@id":"ScrollWindow"}
+{"/rva":514352,"/size":112,"/vaddr":6442965296,"@id":"SetMenuItemInfoA"}
 {"/rva":203536,"/size":16,"/vaddr":6442654480,"@id":"SetWindowPos"}
 {"/rva":203664,"/size":16,"/vaddr":6442654608,"@id":"ShutdownBlockReasonDestroy"}
 {"/rva":544352,"/size":0,"/vaddr":6442995296,"@id":"__imp_NtUserCallHwndLock"}

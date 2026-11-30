@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":298096,"/size":416,"@id":"#ordinal2506"}
-{"/cfg_edges":[],"/instructions":[],"/rva":432892,"/size":56,"@id":"?InitHStrings@@YAXPEAUtagLBIV@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298208,"/size":416,"@id":"#ordinal2506"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432908,"/size":56,"@id":"?InitHStrings@@YAXPEAUtagLBIV@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182152,"/size":97,"@id":"?MDIRedrawFrame@@YAXPEAUHWND__@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":404732,"/size":104,"@id":"?StringCbCopyA@@YAJPEAD_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293160,"/size":104,"@id":"?StringCbCopyA@@YAJPEAD_KPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168368,"/size":64,"@id":"CreateDesktopW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137056,"/size":128,"@id":"GetQueueStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":494288,"/size":16,"@id":"IsCharUpperA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510352,"/size":96,"@id":"SetSystemCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494304,"/size":16,"@id":"IsCharUpperA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510368,"/size":96,"@id":"SetSystemCursor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55036,"/size":452,"@id":"_AdjustWindowRectExForDpi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210246,"/size":21,"@id":"`SendRegisterMessageToClass'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210262,"/size":21,"@id":"`SendRegisterMessageToClass'::`1'::filt$0"}

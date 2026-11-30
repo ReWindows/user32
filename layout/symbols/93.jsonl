@@ -1,14 +1,14 @@
 {"/rva":200384,"/size":0,"/vaddr":6442651328,"@id":"#ordinal2709"}
 {"/rva":556528,"/size":0,"/vaddr":6443007472,"@id":"??_C@_0BJ@BIPOEMOA@ImmGetCompositionStringW?$AA@"}
 {"/rva":566480,"/size":0,"/vaddr":6443017424,"@id":"??_C@_1FE@FJLDELP@?$AAL?$AAo?$AAc?$AAa?$AAl?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?9?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?9?$AAD?$AAe?$AAs?$AAk?$AAt?$AAo?$AAp?$AAB@"}
-{"/rva":524308,"/size":256,"/vaddr":6442975252,"@id":"?DrawMenuMark@@YAHPEAUHDC__@@PEAUtagRECT@@II@Z"}
-{"/rva":524564,"/size":44,"/vaddr":6442975508,"@id":"?DrawScrollArrow@@YAHPEAUHDC__@@PEAUtagRECT@@I@Z"}
-{"/rva":325444,"/size":44,"/vaddr":6442776388,"@id":"?NeedsDisplayWarning@@YAHIII@Z"}
+{"/rva":524324,"/size":256,"/vaddr":6442975268,"@id":"?DrawMenuMark@@YAHPEAUHDC__@@PEAUtagRECT@@II@Z"}
+{"/rva":524580,"/size":44,"/vaddr":6442975524,"@id":"?DrawScrollArrow@@YAHPEAUHDC__@@PEAUtagRECT@@I@Z"}
+{"/rva":325556,"/size":44,"/vaddr":6442776500,"@id":"?NeedsDisplayWarning@@YAHIII@Z"}
 {"/rva":669784,"/size":0,"/vaddr":6443120728,"@id":"?gfDMREnable@@3HA"}
-{"/rva":420776,"/size":444,"/vaddr":6442871720,"@id":"?xxxLBSetCaret@@YAXPEAUtagLBIV@@H@Z"}
+{"/rva":420792,"/size":444,"/vaddr":6442871736,"@id":"?xxxLBSetCaret@@YAXPEAUtagLBIV@@H@Z"}
 {"/procedure_size":764,"/rva":106880,"/size":764,"/vaddr":6442557824,"@id":"CommonCreateWindowStation"}
 {"/rva":147136,"/size":128,"/vaddr":6442598080,"@id":"GetThreadDpiAwarenessContext"}
-{"/procedure_size":21,"/rva":211712,"/size":21,"/vaddr":6442662656,"@id":"GetWindowRect$filt$0"}
+{"/procedure_size":21,"/rva":211728,"/size":21,"/vaddr":6442662672,"@id":"GetWindowRect$filt$0"}
 {"/rva":201552,"/size":16,"/vaddr":6442652496,"@id":"NtUserGetWindowDC"}
 {"/rva":173136,"/size":0,"/vaddr":6442624080,"@id":"SetCursorPos"}
 {"/rva":172464,"/size":128,"/vaddr":6442623408,"@id":"__ClientImmLoadLayout"}
@@ -17,4 +17,4 @@
 {"/rva":546256,"/size":0,"/vaddr":6442997200,"@id":"__imp_NtUserGetCursorInfo"}
 {"/rva":545400,"/size":0,"/vaddr":6442996344,"@id":"__imp_NtUserProcessInkFeedbackCommand"}
 {"/rva":205159,"/size":12,"/vaddr":6442656103,"@id":"__imp_load_EdpSetEnterpriseIdForClipboard"}
-{"/rva":174000,"/size":0,"/vaddr":6442624944,"@id":"dummyImmGetImeInfoEx"}
+{"/rva":173936,"/size":0,"/vaddr":6442624880,"@id":"dummyImmGetImeInfoEx"}

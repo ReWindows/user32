@@ -1,12 +1,12 @@
 {"/rva":555768,"/size":0,"/vaddr":6443006712,"@id":"??_C@_0BJ@PBDACAHG@ImmSetCompositionStringA?$AA@"}
-{"/rva":466432,"/size":368,"/vaddr":6442917376,"@id":"?ClRespAdviseAck@@YAHPEAUtagXACT_INFO@@I_J@Z"}
+{"/rva":466448,"/size":368,"/vaddr":6442917392,"@id":"?ClRespAdviseAck@@YAHPEAUtagXACT_INFO@@I_J@Z"}
 {"/rva":669936,"/size":0,"/vaddr":6443120880,"@id":"?ListboxLookaside@@3U_LOOKASIDE@@A"}
-{"/rva":322204,"/size":420,"/vaddr":6442773148,"@id":"?ValidateConnectParameters@@YAHPEAXPEAPEAUtagCL_INSTANCE_INFO@@PEAPEAUHSZ__@@PEAU2@PEAGPEAPEAUtagCONVCONTEXT@@PEAPEAUHWND__@@PEAUHCONVLIST__@@@Z"}
-{"/rva":312608,"/size":352,"/vaddr":6442763552,"@id":"?xxxCBHideListBoxWindow@@YAHPEAUtagCBox@@HH@Z"}
+{"/rva":322316,"/size":420,"/vaddr":6442773260,"@id":"?ValidateConnectParameters@@YAHPEAXPEAPEAUtagCL_INSTANCE_INFO@@PEAPEAUHSZ__@@PEAU2@PEAGPEAPEAUtagCONVCONTEXT@@PEAPEAUHWND__@@PEAUHCONVLIST__@@@Z"}
+{"/rva":312720,"/size":352,"/vaddr":6442763664,"@id":"?xxxCBHideListBoxWindow@@YAHPEAUtagCBox@@HH@Z"}
 {"/procedure_size":449,"/rva":18036,"/size":449,"/vaddr":6442468980,"@id":"BroadcastSystemMessageWorker"}
-{"/rva":329120,"/size":80,"/vaddr":6442780064,"@id":"DdeGetLastError"}
+{"/rva":329232,"/size":80,"/vaddr":6442780176,"@id":"DdeGetLastError"}
 {"/rva":200416,"/size":0,"/vaddr":6442651360,"@id":"EndDeferWindowPosEx"}
-{"/procedure_size":21,"/rva":512903,"/size":21,"/vaddr":6442963847,"@id":"GetClassLongPtrA$filt$0"}
+{"/procedure_size":21,"/rva":512919,"/size":21,"/vaddr":6442963863,"@id":"GetClassLongPtrA$filt$0"}
 {"/rva":19712,"/size":0,"/vaddr":6442470656,"@id":"GetCurrentThreadDesktopHwnd"}
 {"/rva":173216,"/size":64,"/vaddr":6442624160,"@id":"LoadIconA"}
 {"/rva":188496,"/size":188,"/vaddr":6442639440,"@id":"MapDialogRect"}
@@ -19,4 +19,4 @@
 {"/rva":5488,"/size":144,"/vaddr":6442456432,"@id":"TransformRect"}
 {"/rva":546552,"/size":0,"/vaddr":6442997496,"@id":"__imp_NtUserDoSoundConnect"}
 {"/rva":539328,"/size":0,"/vaddr":6442990272,"@id":"__imp_SetBkMode"}
-{"/rva":174000,"/size":0,"/vaddr":6442624944,"@id":"dummyImmSetCompositionFontA"}
+{"/rva":173936,"/size":0,"/vaddr":6442624880,"@id":"dummyImmSetCompositionFontA"}

@@ -1,9 +1,9 @@
 {"/rva":555888,"/size":0,"/vaddr":6443006832,"@id":"??_C@_0BE@HEMDDHKL@ImmTranslateMessage?$AA@"}
-{"/rva":469268,"/size":140,"/vaddr":6442920212,"@id":"?ClStartPoke@@YAHPEAUtagXACT_INFO@@@Z"}
-{"/rva":174000,"/size":0,"/vaddr":6442624944,"@id":"?DefaultPreDispatchProc@@YAHPEAUtagMSG@@PEA_JPEAPEAX@Z"}
-{"/rva":356472,"/size":2808,"/vaddr":6442807416,"@id":"?ECTabTheTextOut@@YAIPEAUHDC__@@HHHHPEADHKPEAUtagED@@HHPEAUSTRIPINFO@@@Z"}
+{"/rva":469284,"/size":140,"/vaddr":6442920228,"@id":"?ClStartPoke@@YAHPEAUtagXACT_INFO@@@Z"}
+{"/rva":173936,"/size":0,"/vaddr":6442624880,"@id":"?DefaultPreDispatchProc@@YAHPEAUtagMSG@@PEA_JPEAPEAX@Z"}
+{"/rva":356584,"/size":2808,"/vaddr":6442807528,"@id":"?ECTabTheTextOut@@YAIPEAUHDC__@@HHHHPEADHKPEAUtagED@@HHPEAUSTRIPINFO@@@Z"}
 {"/rva":68336,"/size":0,"/vaddr":6442519280,"@id":"?FindExistingCursorIcon@@YAPEAUHICON__@@PEAGPEBGPEAUtagCURSORFIND@@@Z"}
-{"/rva":480540,"/size":260,"/vaddr":6442931484,"@id":"?TakeWindowSnapshot@@YAPEAUHBITMAP__@@PEAUHWND__@@PEAUHDC__@@1@Z"}
+{"/rva":480556,"/size":260,"/vaddr":6442931500,"@id":"?TakeWindowSnapshot@@YAPEAUHBITMAP__@@PEAUHWND__@@PEAUHDC__@@1@Z"}
 {"/rva":665680,"/size":0,"/vaddr":6443116624,"@id":"?szUSER32@@3PAGA"}
 {"/rva":129392,"/size":80,"/vaddr":6442580336,"@id":"AppendMenuW"}
 {"/rva":167520,"/size":48,"/vaddr":6442618464,"@id":"EnumThreadWindows"}
@@ -12,6 +12,6 @@
 {"/procedure_size":809,"/rva":97408,"/size":809,"/vaddr":6442548352,"@id":"IconFromBestImage"}
 {"/rva":173776,"/size":16,"/vaddr":6442624720,"@id":"MITUpdateInputGlobals"}
 {"/rva":200448,"/size":16,"/vaddr":6442651392,"@id":"NtUserEndPaint"}
-{"/procedure_size":2756,"/rva":516228,"/size":2756,"/vaddr":6442967172,"@id":"SdcCompat::SetDisplayConfigValidateParamsUserMode"}
+{"/procedure_size":2756,"/rva":516244,"/size":2756,"/vaddr":6442967188,"@id":"SdcCompat::SetDisplayConfigValidateParamsUserMode"}
 {"/rva":541848,"/size":0,"/vaddr":6442992792,"@id":"__imp_NlsAnsiCodePage"}
 {"/rva":545136,"/size":0,"/vaddr":6442996080,"@id":"__imp_NtUserSetChildWindowNoActivate"}

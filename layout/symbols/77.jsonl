@@ -1,10 +1,10 @@
 {"/rva":202880,"/size":0,"/vaddr":6442653824,"@id":"#ordinal2507"}
 {"/rva":555464,"/size":0,"/vaddr":6443006408,"@id":"??_C@_1BE@CJMCDJKK@?$AAI?$AAM?$AAM?$AA3?$AA2?$AA?4?$AAD?$AAL?$AAL?$AA?$AA@"}
-{"/rva":410448,"/size":128,"/vaddr":6442861392,"@id":"?LBCalcAllocNeeded@@YAHPEAUtagLBIV@@HPEAI@Z"}
-{"/procedure_size":21,"/rva":210672,"/size":21,"/vaddr":6442661616,"@id":"ClientToScreen$filt$0"}
-{"/rva":316464,"/size":240,"/vaddr":6442767408,"@id":"DlgDirListComboBoxA"}
+{"/rva":410464,"/size":128,"/vaddr":6442861408,"@id":"?LBCalcAllocNeeded@@YAHPEAUtagLBIV@@HPEAI@Z"}
+{"/procedure_size":21,"/rva":210688,"/size":21,"/vaddr":6442661632,"@id":"ClientToScreen$filt$0"}
+{"/rva":316576,"/size":240,"/vaddr":6442767520,"@id":"DlgDirListComboBoxA"}
 {"/rva":166960,"/size":48,"/vaddr":6442617904,"@id":"GetAppCompatFlags"}
-{"/rva":301296,"/size":80,"/vaddr":6442752240,"@id":"GetPointerFrameTouchInfo"}
+{"/rva":301408,"/size":80,"/vaddr":6442752352,"@id":"GetPointerFrameTouchInfo"}
 {"/rva":202240,"/size":16,"/vaddr":6442653184,"@id":"NtMITGetCursorUpdateHandle"}
 {"/rva":202592,"/size":0,"/vaddr":6442653536,"@id":"NtUserRegisterRawInputDevices"}
 {"/rva":202848,"/size":16,"/vaddr":6442653792,"@id":"NtUserSetActiveProcessForMonitor"}

@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":171200,"/size":32,"@id":"#ordinal2581"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115632,"/size":160,"@id":"?AddInstance@@YAPEAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401224,"/size":216,"@id":"?CopyPalette@@YAPEAUHPALETTE__@@PEAU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401336,"/size":216,"@id":"?CopyPalette@@YAPEAUHPALETTE__@@PEAU1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15520,"/size":573,"@id":"?GetNextWordbreak@@YAPEBGKPEBG0KPEAUDRAWTEXTDATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416240,"/size":504,"@id":"?LBPrintCallback@@YAHPEAUHDC__@@_J_KHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416256,"/size":504,"@id":"?LBPrintCallback@@YAHPEAUHDC__@@_J_KHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154512,"/size":64,"@id":"CharToOemA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114848,"/size":80,"@id":"CtxInitUser32"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188976,"/size":140,"@id":"EnableMenuItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201888,"/size":16,"@id":"InjectMouseInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133120,"/size":128,"@id":"IntersectRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94000,"/size":128,"@id":"RtlGetExpWinVer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337456,"/size":160,"@id":"SetDialogDpiChangeBehavior"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212818,"/size":28,"@id":"__xxxClientBroadcastThemeChange$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337568,"/size":160,"@id":"SetDialogDpiChangeBehavior"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212834,"/size":28,"@id":"__xxxClientBroadcastThemeChange$fin$0"}

@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":186768,"/size":80,"@id":"GetMenuStringW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146688,"/size":48,"@id":"InSendMessageEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202272,"/size":16,"@id":"MoveWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328496,"/size":624,"@id":"UserLpkTabbedTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496928,"/size":233,"@id":"UserScaleRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328608,"/size":624,"@id":"UserLpkTabbedTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496944,"/size":233,"@id":"UserScaleRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160096,"/size":48,"@id":"__xxxClientFreeWindowClassExtraBytes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211276,"/size":21,"@id":"`ObjectFromDIBResource'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211292,"/size":21,"@id":"`ObjectFromDIBResource'::`1'::filt$0"}

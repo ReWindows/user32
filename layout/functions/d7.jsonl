@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":200896,"/size":16,"@id":"#ordinal2589"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201936,"/size":16,"@id":"#ordinal2593"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207004,"/size":545,"@id":"?ConvertDIBBitmap@@YAPEAUHBITMAP__@@PEFAUtagBITMAPINFOHEADER@@KKKIPEAPEAU2@PEAPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349048,"/size":72,"@id":"?ECClearText@@YAXPEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342376,"/size":104,"@id":"?ECInitInsert@@YAXPEAUtagED@@PEAUHKL__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207032,"/size":545,"@id":"?ConvertDIBBitmap@@YAPEAUHBITMAP__@@PEFAUtagBITMAPINFOHEADER@@KKKIPEAPEAU2@PEAPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349160,"/size":72,"@id":"?ECClearText@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342488,"/size":104,"@id":"?ECInitInsert@@YAXPEAUtagED@@PEAUHKL__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27464,"/size":132,"@id":"?SendMessageToUI@@YA_JPEAUtagIMEUI@@I_K_JH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198448,"/size":112,"@id":"CreateWindowStationA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154384,"/size":128,"@id":"InitializeLpkHooks"}
