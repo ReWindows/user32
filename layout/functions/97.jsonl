@@ -1,6 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":650336,"/size":380,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_05_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14784,"/size":816,"@id":"?PrivateEnumProc@@YAHPEAUHINSTANCE__@@PEBG1_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":664996,"/size":124,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_NiwTest@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":669096,"/size":124,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ValConf@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":446800,"/size":20,"@id":"DwmLockScreenUpdates"}
-{"/cfg_edges":[],"/instructions":[],"/rva":635300,"/size":28,"@id":"Feature_HiberbootSessionInputFix__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127072,"/size":256,"@id":"DwmLockScreenUpdates"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29181,"/size":19,"@id":"__imp_load_GetWindowLongW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26936,"/size":18,"@id":"__imp_load_GetWindowPlacement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12368,"/size":18,"@id":"__imp_load_ToAsciiEx"}

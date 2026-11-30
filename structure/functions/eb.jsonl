@@ -1,10 +1,4 @@
-{"@id":"?AddInputSinkToVisual@@YAJPEAUIVisualInternal@Internal@Composition@UI@Windows@@PEAPEAX@Z","symbol_ids":["?AddInputSinkToVisual@@YAJPEAUIVisualInternal@Internal@Composition@UI@Windows@@PEAPEAX@Z"]}
-{"@id":"?FreeDDEData@@YAXPEAXHH@Z","symbol_ids":["?FreeDDEData@@YAXPEAXHH@Z"]}
-{"@id":"?GestureIDFromWParam@@YAK_K@Z","symbol_ids":["?GestureIDFromWParam@@YAK_K@Z"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_05_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_05_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
-{"@id":"?xxxLbDir@@YAHPEAUtagLBIV@@IPEAG@Z","symbol_ids":["?xxxLbDir@@YAHPEAUtagLBIV@@IPEAG@Z"]}
-{"@id":"GetDialogControlDpiChangeBehavior","symbol_ids":["GetDialogControlDpiChangeBehavior"]}
-{"@id":"NtUserShellMigrateWindow","symbol_ids":["NtUserShellMigrateWindow","ShellMigrateWindow"]}
-{"@id":"NtUserUnregisterUserApiHook","symbol_ids":["NtUserUnregisterUserApiHook","UnregisterUserApiHook"]}
-{"@id":"OemToCharBuffW","symbol_ids":["OemToCharBuffW"]}
-{"@id":"ToUnicodeEx","symbol_ids":["ToUnicodeEx"]}
+{"@id":"OemToCharBuffW","symbol_ids":["OemToCharBuffW","OemToCharBuffW_Forwarder"]}
+{"@id":"ToUnicodeEx","symbol_ids":["ToUnicodeEx","ToUnicodeEx_Forwarder"]}
+{"@id":"__imp_load_CheckDlgButton","symbol_ids":["__imp_load_CheckDlgButton"]}
+{"@id":"__imp_load_GetClassInfoExA","symbol_ids":["__imp_load_GetClassInfoExA"]}

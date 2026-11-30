@@ -1,8 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":514444,"/size":84,"@id":"?ECInOutReconversionMode@@YAXPEAUtagED@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":652236,"/size":380,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655276,"/size":380,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxSettingTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":627096,"/size":40,"@id":"?Init@?$HashTable@_N@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":567676,"/size":236,"@id":"?MDIActivateDlgProcWorker@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423912,"/size":216,"@id":"?ShutdownConversation@@YAXPEAUtagCONV_INFO@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113608,"/size":678,"@id":"?xxxLBSize@@YAXPEAUtagLBIV@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333312,"/size":64,"@id":"DeviceNotificationCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216384,"/size":272,"@id":"RegisterTouchHitTestingWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138160,"/size":256,"@id":"UnlockWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29163,"/size":18,"@id":"__imp_load_GetClassWord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26198,"/size":18,"@id":"__imp_load_GetTitleBarInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35438,"/size":18,"@id":"__imp_load_InjectDeviceInput"}

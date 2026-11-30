@@ -1,7 +1,3 @@
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_BugFix_ConvertLegacyTargetId@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_BugFix_ConvertLegacyTargetId@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
-{"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z","symbol_ids":["?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"]}
-{"@id":"?StringDuplicateA@@YAPEADPEBD@Z","symbol_ids":["?StringDuplicateA@@YAPEADPEBD@Z"]}
-{"@id":"CreateCursor","symbol_ids":["CreateCursor"]}
-{"@id":"NtUserRealWaitMessageEx","symbol_ids":["NtUserRealWaitMessageEx"]}
-{"@id":"UserRealizePalette","symbol_ids":["UserRealizePalette"]}
-{"@id":"`LoadCursorIconFromFileMap'::`1'::filt$1","symbol_ids":["`LoadCursorIconFromFileMap'::`1'::filt$1"]}
+{"@id":"CreateCursor","symbol_ids":["CreateCursor","CreateCursor_Forwarder"]}
+{"@id":"__imp_load_ChildWindowFromPoint","symbol_ids":["__imp_load_ChildWindowFromPoint"]}
+{"@id":"__imp_load_InsertMenuA","symbol_ids":["__imp_load_InsertMenuA"]}

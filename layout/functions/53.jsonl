@@ -1,8 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":625640,"/size":24,"@id":"??0_SHAREDPROP@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430124,"/size":100,"@id":"?InitializeCsrUserPfn@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112656,"/size":900,"@id":"DrawIconEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474816,"/size":16,"@id":"GetCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343600,"/size":80,"@id":"GetPointerFrameInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":636336,"/size":32,"@id":"RegisterFrostWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":636432,"/size":32,"@id":"SetDeskWallpaper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323560,"/size":39,"@id":"`QdcCompat::ConvertPathModalityToDisplayConfig'::`2'::AUTO::~AUTO"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63040,"/size":368,"@id":"DrawIconEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205424,"/size":256,"@id":"GetCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213104,"/size":272,"@id":"GetPointerFrameInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27898,"/size":18,"@id":"__imp_load_CloseWindow"}
