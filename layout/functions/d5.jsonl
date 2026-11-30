@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":121112,"/size":80,"@id":"IsCheckDlgButtonPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130996,"/size":78,"@id":"IsDestroyCursorPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116992,"/size":304,"@id":"__DllMainCRTStartup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122617,"/size":12,"@id":"__imp_load_DrawFocusRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131303,"/size":133,"@id":"__imp_load_ReleaseDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497936,"/size":16,"@id":"#ordinal2584"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168704,"/size":16,"@id":"?GetNextHook@?$CBaseLocalHook@$02@@UEBAPEAVILocalHook@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21696,"/size":192,"@id":"?InitClsMenuNameW@@YAHPEAUtagCLSMENUNAME@@PEBGPEAU_IN_STRING@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447928,"/size":608,"@id":"?MB_CalcDialogSize@@YAXPEAUtagMONITOR@@PEAUHDC__@@PEAU_MSGBOXDATA@@HHHHPEAH333@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198752,"/size":16,"@id":"NtUserUndelegateInput"}

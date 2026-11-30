@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14192,"/size":240,"@id":"EndDeferWindowPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129383,"/size":12,"@id":"__imp_load_EnumDisplaySettingsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125801,"/size":12,"@id":"__imp_load_GetMenuDefaultItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124601,"/size":12,"@id":"__imp_load_MapVirtualKeyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129551,"/size":12,"@id":"__imp_load_MonitorFromPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123493,"/size":12,"@id":"__imp_load_SetPhysicalCursorPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7664,"/size":140,"@id":"#ordinal2560"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187680,"/size":32,"@id":"#ordinal2714"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294256,"/size":112,"@id":"?RemoveHook@CLocalHookManager@@SA_NPEAUHHOOK__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284324,"/size":248,"@id":"?xxxBNOwnerDraw@@YAXPEAUtagBUTN@@PEAUHDC__@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160832,"/size":16,"@id":"EndDeferWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296928,"/size":128,"@id":"MenuWindowProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301040,"/size":32,"@id":"PrivateRegisterICSProc"}

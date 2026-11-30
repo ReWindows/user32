@@ -1,3 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":82880,"/size":224,"@id":"ReleaseDwmHitTestWaiters"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80832,"/size":256,"@id":"WinHelpA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119010,"/size":12,"@id":"__imp_load_PeekMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434960,"/size":160,"@id":"#ordinal2002"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110324,"/size":108,"@id":"?_SetWindowsHookEx@@YAPEAUHHOOK__@@PEAXPEAGKHP6A_JXZK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197872,"/size":16,"@id":"NtUserSetClassWord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181296,"/size":344,"@id":"WinHelpA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203792,"/size":21,"@id":"`BitmapFromDIB'::`1'::filt$0"}

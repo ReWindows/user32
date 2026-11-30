@@ -1,2 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8928,"/size":224,"@id":"WaitMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129407,"/size":12,"@id":"__imp_load_SystemParametersInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466800,"/size":164,"@id":"?ClStartExecute@@YAHPEAUtagXACT_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146128,"/size":64,"@id":"?CtfHookProcWorker@@YA_JH_K_J0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381024,"/size":172,"@id":"?MLUpdateiCaretLine@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90032,"/size":534,"@id":"?_GetWindowLongPtr@@YA_KPEAUtagWND@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441632,"/size":128,"@id":"CreateMDIWindowA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205205,"/size":21,"@id":"GetMenuItemCount$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180752,"/size":80,"@id":"__ClientWaitMessageExMPH"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144784,"/size":240,"@id":"__fnINLPCREATESTRUCT"}

@@ -1,5 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":95504,"/size":240,"@id":"OpenWindowStationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106896,"/size":256,"@id":"RIMFreeInputBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123698,"/size":12,"@id":"__imp_load_CopyIcon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121667,"/size":12,"@id":"__imp_load_DialogBoxIndirectParamA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131255,"/size":12,"@id":"__imp_load_GetCursorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153376,"/size":32,"@id":"#ordinal2569"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293728,"/size":64,"@id":"??_E?$CBaseLocalHook@$03@@MEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387204,"/size":416,"@id":"?SLInsertText@@YAKPEAUtagED@@PEADK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77992,"/size":328,"@id":"FindNCHit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74680,"/size":56,"@id":"GetCurrentThreadDesktopWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122464,"/size":80,"@id":"OpenWindowStationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462128,"/size":16,"@id":"RIMFreeInputBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461568,"/size":16,"@id":"ReasonCodeNeedsComment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507120,"/size":112,"@id":"__fnINLPHELPINFOSTRUCT"}

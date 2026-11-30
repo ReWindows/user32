@@ -1,3 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36336,"/size":272,"@id":"DialogBoxIndirectParamA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19808,"/size":256,"@id":"GetWindowRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118506,"/size":12,"@id":"__imp_load_EnableWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197856,"/size":16,"@id":"#ordinal2005"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194272,"/size":16,"@id":"#ordinal2509"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4304,"/size":288,"@id":"#ordinal2523"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113672,"/size":136,"@id":"?CommonOpenDesktop@@YAPEAUHDESK__@@PEAU_UNICODE_STRING@@KHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40864,"/size":306,"@id":"?DT_GetExtentMinusPrefixes@@YAHPEAUHDC__@@PEBGHIHPEAUDRAWTEXTDATA@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61028,"/size":92,"@id":"?ExpandMonitorSpaceVertex@@YA?AUtagPOINT@@GGU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108700,"/size":228,"@id":"?SetMenuItemInfoStruct@@YAXPEAUHMENU__@@I_KPEAGPEAUtagMENUITEMINFOW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300160,"/size":48,"@id":"DialogBoxIndirectParamA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195520,"/size":16,"@id":"GetDisplayAutoRotationPreferences"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442816,"/size":64,"@id":"GetMenuCheckMarkDimensions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46720,"/size":576,"@id":"GetWindowRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444400,"/size":40,"@id":"__ClientRevokeDragDrop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200127,"/size":12,"@id":"__imp_load_EdpSetSourceAppIdForClipboard"}
