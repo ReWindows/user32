@@ -1,3 +1,10 @@
-{"@id":"DrawFrameControl","symbol_ids":["DrawFrameControl","DrawFrameControl_Forwarder"]}
-{"@id":"SetProcessDpiAwarenessContext","symbol_ids":["SetProcessDpiAwarenessContext","SetProcessDpiAwarenessContext_Forwarder"]}
-{"@id":"__imp_load_IsWindowEnabled","symbol_ids":["__imp_load_IsWindowEnabled"]}
+{"@id":"?CalcClientScrolling@@YAXPEAUHWND__@@IH@Z","symbol_ids":["?CalcClientScrolling@@YAXPEAUHWND__@@IH@Z"]}
+{"@id":"?HasExtension@@YAKPEAG@Z","symbol_ids":["?HasExtension@@YAKPEAG@Z","HasExtension"]}
+{"@id":"?SLCreate@@YAJPEAUtagED@@PEAUtagCREATESTRUCTW@@@Z","symbol_ids":["?SLCreate@@YAJPEAUtagED@@PEAUtagCREATESTRUCTW@@@Z"]}
+{"@id":"?xxxCBMessageItemHandler@@YA_JPEAUtagCBox@@IPEAX@Z","symbol_ids":["?xxxCBMessageItemHandler@@YA_JPEAUtagCBox@@IPEAX@Z"]}
+{"@id":"?xxxLBInsertItem@@YAHPEAUtagLBIV@@PEAGHI@Z","symbol_ids":["?xxxLBInsertItem@@YAHPEAUtagLBIV@@PEAGHI@Z","xxxLBInsertItem"]}
+{"@id":"DrawFrameControl","symbol_ids":["DrawFrameControl"]}
+{"@id":"PrivateExtractIconsW","symbol_ids":["PrivateExtractIconsW"]}
+{"@id":"SetClassLongPtrA","symbol_ids":["SetClassLongPtrA"]}
+{"@id":"SetProcessDpiAwarenessContext","symbol_ids":["SetProcessDpiAwarenessContext"]}
+{"@id":"SwapMouseButton","symbol_ids":["SwapMouseButton"]}
