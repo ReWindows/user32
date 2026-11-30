@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":147748,"/size":348,"@id":"ChangeDispSettingsNotificationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546592,"/size":732,"@id":"DrawBox"}
-{"/cfg_edges":[],"/instructions":[],"/rva":375196,"/size":128,"@id":"ECGetText"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551248,"/size":148,"@id":"FillTriangle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546608,"/size":732,"@id":"DrawBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375212,"/size":128,"@id":"ECGetText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551264,"/size":148,"@id":"FillTriangle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202992,"/size":16,"@id":"NtDCompositionGetFrameSurfaceUpdates"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211152,"/size":16,"@id":"NtTokenManagerThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212640,"/size":16,"@id":"NtUserGetMenuIndex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215104,"/size":16,"@id":"NtUserSetProcessRestrictionExemption"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211168,"/size":16,"@id":"NtTokenManagerThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212656,"/size":16,"@id":"NtUserGetMenuIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215120,"/size":16,"@id":"NtUserSetProcessRestrictionExemption"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102304,"/size":252,"@id":"PrivateExtractIconExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37920,"/size":224,"@id":"User32InitializeImmEntryTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196608,"/size":32,"@id":"__imp_load_PowerRegisterSuspendResumeNotification"}

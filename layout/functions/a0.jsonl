@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":327712,"/size":316,"@id":"#ordinal1502"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327728,"/size":316,"@id":"#ordinal1502"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161952,"/size":16,"@id":"CharLowerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324208,"/size":128,"@id":"CreateAcceleratorTableA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325536,"/size":96,"@id":"LoadAcceleratorsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324224,"/size":128,"@id":"CreateAcceleratorTableA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325552,"/size":96,"@id":"LoadAcceleratorsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201344,"/size":16,"@id":"NtGdiGetFontData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215920,"/size":16,"@id":"NtUserSetClassLongPtr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215936,"/size":16,"@id":"NtUserSetClassLongPtr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":91328,"/size":48,"@id":"PowerNotificationCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437216,"/size":176,"@id":"PrivateExtractIconsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473420,"/size":1096,"@id":"xxxLBSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437232,"/size":176,"@id":"PrivateExtractIconsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473436,"/size":1096,"@id":"xxxLBSize"}

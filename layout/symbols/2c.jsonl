@@ -2,11 +2,11 @@
 {"/rva":34444,"/size":276,"/vaddr":6442485388,"@id":"Convert1BppToMonoBitmap"}
 {"/rva":104196,"/size":528,"/vaddr":6442555140,"@id":"LoadNaturalInputHandler"}
 {"/rva":202672,"/size":0,"/vaddr":6442653616,"@id":"NtDCompositionConnectPipe"}
-{"/rva":205936,"/size":0,"/vaddr":6442656880,"@id":"NtGdiDdDDIOutputDuplGetFrameInfo"}
-{"/rva":208000,"/size":0,"/vaddr":6442658944,"@id":"NtGdiEngCheckAbort"}
-{"/rva":210400,"/size":0,"/vaddr":6442661344,"@id":"NtGdiStartDoc"}
-{"/rva":212272,"/size":0,"/vaddr":6442663216,"@id":"NtUserGetCurrentInputMessageSource"}
+{"/rva":205952,"/size":0,"/vaddr":6442656896,"@id":"NtGdiDdDDIOutputDuplGetFrameInfo"}
+{"/rva":208016,"/size":0,"/vaddr":6442658960,"@id":"NtGdiEngCheckAbort"}
+{"/rva":210416,"/size":0,"/vaddr":6442661360,"@id":"NtGdiStartDoc"}
+{"/rva":212288,"/size":0,"/vaddr":6442663232,"@id":"NtUserGetCurrentInputMessageSource"}
 {"/rva":202080,"/size":0,"/vaddr":6442653024,"@id":"NtUserUnhookWinEvent"}
 {"/rva":202864,"/size":16,"/vaddr":6442653808,"@id":"ZwDCompositionEnableDDASupport"}
-{"/rva":208048,"/size":16,"/vaddr":6442658992,"@id":"ZwGdiEngCreateBitmap"}
-{"/rva":210064,"/size":16,"/vaddr":6442661008,"@id":"ZwGdiScaleWindowExtEx"}
+{"/rva":208064,"/size":16,"/vaddr":6442659008,"@id":"ZwGdiEngCreateBitmap"}
+{"/rva":210080,"/size":16,"/vaddr":6442661024,"@id":"ZwGdiScaleWindowExtEx"}

@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":529120,"/size":160,"@id":"CreateWindowIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523280,"/size":156,"@id":"FreeUMHandleEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529136,"/size":160,"@id":"CreateWindowIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523296,"/size":156,"@id":"FreeUMHandleEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51628,"/size":116,"@id":"HMValidateSharedHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20080,"/size":112,"@id":"LoadMenuW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496540,"/size":852,"@id":"MessageBoxWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496556,"/size":852,"@id":"MessageBoxWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202352,"/size":16,"@id":"NtGdiExtEscape"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208512,"/size":16,"@id":"NtGdiFONTOBJ_cGetGlyphs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211552,"/size":16,"@id":"NtUserCreateDesktopEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208528,"/size":16,"@id":"NtGdiFONTOBJ_cGetGlyphs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211568,"/size":16,"@id":"NtUserCreateDesktopEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199840,"/size":16,"@id":"NtUserToUnicodeEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366812,"/size":60,"@id":"ProcessTerminateMsg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366828,"/size":60,"@id":"ProcessTerminateMsg"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161184,"/size":16,"@id":"ReleaseCapture"}

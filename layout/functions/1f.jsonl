@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":212480,"/size":16,"@id":"GetGuiResources"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212496,"/size":16,"@id":"GetGuiResources"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174012,"/size":112,"@id":"GetRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203904,"/size":16,"@id":"NtGdiCancelDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209680,"/size":16,"@id":"NtGdiOffsetClipRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212496,"/size":16,"@id":"NtUserGetHimetricScaleFactorFromPixelLocation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214272,"/size":16,"@id":"NtUserRegisterHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203920,"/size":16,"@id":"NtGdiCancelDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209696,"/size":16,"@id":"NtGdiOffsetClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212512,"/size":16,"@id":"NtUserGetHimetricScaleFactorFromPixelLocation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214288,"/size":16,"@id":"NtUserRegisterHotKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192800,"/size":192,"@id":"RegisterDManipHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475680,"/size":208,"@id":"SetMagnificationDesktopColorEffect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317728,"/size":16,"@id":"SetProgmanWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475696,"/size":208,"@id":"SetMagnificationDesktopColorEffect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317744,"/size":16,"@id":"SetProgmanWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131808,"/size":32,"@id":"SetRectEmpty"}

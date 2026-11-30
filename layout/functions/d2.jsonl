@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":496224,"/size":224,"@id":"MessageBoxTimeoutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204576,"/size":16,"@id":"NtGdiDdDDIAdjustFullscreenGamma"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205664,"/size":16,"@id":"NtGdiDdDDINetDispStartMiracastDisplayDeviceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206128,"/size":16,"@id":"NtGdiDdDDIQueryClockCalibration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496240,"/size":224,"@id":"MessageBoxTimeoutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204592,"/size":16,"@id":"NtGdiDdDDIAdjustFullscreenGamma"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205680,"/size":16,"@id":"NtGdiDdDDINetDispStartMiracastDisplayDeviceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206144,"/size":16,"@id":"NtGdiDdDDIQueryClockCalibration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199792,"/size":16,"@id":"NtUserCreateWindowEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213808,"/size":16,"@id":"NtUserMNDragLeave"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213824,"/size":16,"@id":"NtUserMNDragLeave"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157968,"/size":88,"@id":"RegisterPowerSettingNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":91376,"/size":176,"@id":"SendNotifyMessageW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130896,"/size":288,"@id":"SetScrollInfo"}

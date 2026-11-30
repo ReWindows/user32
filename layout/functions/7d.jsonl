@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":474588,"/size":160,"@id":"CItemInWindowVarOwnerDraw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474604,"/size":160,"@id":"CItemInWindowVarOwnerDraw"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178016,"/size":16,"@id":"DrawMenuBar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131280,"/size":48,"@id":"GetClassNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207552,"/size":16,"@id":"NtGdiDrawEscape"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209744,"/size":16,"@id":"NtGdiPATHOBJ_vEnumStartClipLines"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207568,"/size":16,"@id":"NtGdiDrawEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209760,"/size":16,"@id":"NtGdiPATHOBJ_vEnumStartClipLines"}

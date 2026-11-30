@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":376368,"/size":208,"@id":"ECImmSetCompositionFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360080,"/size":192,"@id":"EndTask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376384,"/size":208,"@id":"ECImmSetCompositionFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360096,"/size":192,"@id":"EndTask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140320,"/size":240,"@id":"GetAsyncKeyState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61392,"/size":96,"@id":"IsWindowEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":402036,"/size":356,"@id":"NextWordCallBack"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402052,"/size":356,"@id":"NextWordCallBack"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200496,"/size":16,"@id":"NtGdiDdCanCreateSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198768,"/size":16,"@id":"NtGdiGetDCObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214160,"/size":16,"@id":"NtUserQuerySendMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214176,"/size":16,"@id":"NtUserQuerySendMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201520,"/size":16,"@id":"NtUserSetWindowPlacement"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69596,"/size":60,"@id":"_EndUserApiHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448792,"/size":1036,"@id":"xxxLBInsertItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448808,"/size":1036,"@id":"xxxLBInsertItem"}

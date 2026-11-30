@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":342460,"/size":112,"@id":"CBNcCreateHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342476,"/size":112,"@id":"CBNcCreateHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129712,"/size":48,"@id":"EqualRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196496,"/size":16,"@id":"FindResourceExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19264,"/size":96,"@id":"LoadImageA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141760,"/size":52,"@id":"TranslateAcceleratorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318960,"/size":48,"@id":"UnloadKeyboardLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524688,"/size":192,"@id":"_UserTestTokenForInteractive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318976,"/size":48,"@id":"UnloadKeyboardLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524704,"/size":192,"@id":"_UserTestTokenForInteractive"}

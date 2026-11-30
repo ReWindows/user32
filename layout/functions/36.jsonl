@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":477580,"/size":744,"@id":"ArrangeWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477596,"/size":744,"@id":"ArrangeWindows"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185588,"/size":220,"@id":"CliGetPreloadKeyboardLayouts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152700,"/size":116,"@id":"FreeLookasideEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314636,"/size":116,"@id":"GetClipboardCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314652,"/size":116,"@id":"GetClipboardCodePage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":149536,"/size":96,"@id":"GetShellWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203568,"/size":16,"@id":"NtDCompositionWaitForChannel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213408,"/size":16,"@id":"NtUserInitializeClientPfnArrays"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214128,"/size":16,"@id":"NtUserQueryInformationThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203584,"/size":16,"@id":"NtDCompositionWaitForChannel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213424,"/size":16,"@id":"NtUserInitializeClientPfnArrays"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214144,"/size":16,"@id":"NtUserQueryInformationThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200720,"/size":16,"@id":"NtUserRegisterClassExWOW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427940,"/size":392,"@id":"SLInsertText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427956,"/size":392,"@id":"SLInsertText"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76100,"/size":204,"@id":"_AdjustWindowRectEx"}

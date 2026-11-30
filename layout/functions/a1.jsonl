@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":189776,"/size":64,"@id":"CompareReasons"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213840,"/size":16,"@id":"ControlMagnification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350416,"/size":336,"@id":"DdeQueryNextServer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314256,"/size":32,"@id":"DirectedYield"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364288,"/size":216,"@id":"DumpDDEMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213856,"/size":16,"@id":"ControlMagnification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350432,"/size":336,"@id":"DdeQueryNextServer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314272,"/size":32,"@id":"DirectedYield"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364304,"/size":216,"@id":"DumpDDEMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160352,"/size":96,"@id":"GetUserObjectInformationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210880,"/size":16,"@id":"NtRIMAddInputObserver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210896,"/size":16,"@id":"NtRIMAddInputObserver"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201376,"/size":16,"@id":"NtUserSetThreadState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18404,"/size":256,"@id":"ResetUserApiHook"}
