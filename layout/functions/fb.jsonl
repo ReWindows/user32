@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":193792,"/size":16,"@id":"#ordinal2622"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297168,"/size":448,"@id":"?Scale824@@YAXPEAKPEAEJ1JHHHH1JHHJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":486356,"/size":476,"@id":"?xxxSetFrameTitle@@YAXPEAUtagWND@@0PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179584,"/size":32,"@id":"GetKeyNameTextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573840,"/size":32,"@id":"GetProcessDefaultLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577216,"/size":256,"@id":"ToAsciiEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198316,"/size":336,"@id":"wil_details_GetCurrentFeatureEnabledState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190976,"/size":16,"@id":"#ordinal2622"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294784,"/size":448,"@id":"?Scale824@@YAXPEAKPEAEJ1JHHHH1JHHJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483972,"/size":476,"@id":"?xxxSetFrameTitle@@YAXPEAUtagWND@@0PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176768,"/size":32,"@id":"GetKeyNameTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571456,"/size":32,"@id":"GetProcessDefaultLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574832,"/size":256,"@id":"ToAsciiEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196208,"/size":336,"@id":"wil_details_GetCurrentFeatureEnabledState"}

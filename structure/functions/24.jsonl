@@ -4,7 +4,6 @@
 {"@id":"?ResetUserApiHook@@YAXPEAUtagUSERAPIHOOK@@@Z","symbol_ids":["?ResetUserApiHook@@YAXPEAUtagUSERAPIHOOK@@@Z"]}
 {"@id":"?RtlGetIdFromDirectory@@YAHPEAEHHHKPEAK@Z","symbol_ids":["?RtlGetIdFromDirectory@@YAHPEAEHHHKPEAK@Z"]}
 {"@id":"?_GetDlgItem@@YAPEAUtagWND@@PEAU1@H@Z","symbol_ids":["?_GetDlgItem@@YAPEAUtagWND@@PEAU1@H@Z"]}
-{"@id":"Feature_Servicing_TopDownDIB__private_IsEnabledDeviceUsage","symbol_ids":["Feature_Servicing_TopDownDIB__private_IsEnabledDeviceUsage"]}
 {"@id":"GetInputLocaleInfo","symbol_ids":["GetInputLocaleInfo","NtUserGetInputLocaleInfo"]}
 {"@id":"GetPointerTouchInfo","symbol_ids":["GetPointerTouchInfo"]}
 {"@id":"LoadCursorW","symbol_ids":["LoadCursorW"]}
