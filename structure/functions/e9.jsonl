@@ -1,7 +1,3 @@
-{"@id":"#ordinal2661","symbol_ids":["#ordinal2661","NtUserSetDpiForWindow"]}
-{"@id":"?AdjustShownMenuForDelete@Menus@@YAXPEAUHMENU__@@I@Z","symbol_ids":["?AdjustShownMenuForDelete@Menus@@YAXPEAUHMENU__@@I@Z"]}
-{"@id":"?ApplyFreeDataHandle@@YAHPEAX@Z","symbol_ids":["?ApplyFreeDataHandle@@YAHPEAX@Z"]}
-{"@id":"?EnumHwndDlgChildProc@@YAHPEAUHWND__@@_J@Z","symbol_ids":["?EnumHwndDlgChildProc@@YAHPEAUHWND__@@_J@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ConfAccImp@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ConfAccImp@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
-{"@id":"GetClassLongW","symbol_ids":["GetClassLongW"]}
-{"@id":"`MDIRedrawFrame'::`1'::fin$0","symbol_ids":["`MDIRedrawFrame'::`1'::fin$0"]}
+{"@id":"GetClassLongW","symbol_ids":["GetClassLongW","GetClassLongW_Forwarder"]}
+{"@id":"__imp_load_LookupIconIdFromDirectory","symbol_ids":["__imp_load_LookupIconIdFromDirectory"]}
+{"@id":"__imp_load_RemoveClipboardFormatListener","symbol_ids":["__imp_load_RemoveClipboardFormatListener"]}

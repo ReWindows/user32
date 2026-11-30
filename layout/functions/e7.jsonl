@@ -1,13 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":585868,"/size":132,"@id":"?AdjustShownMenuForInsert@Menus@@YAXPEAUHMENU__@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481372,"/size":244,"@id":"?DesktopWndProcWorker@@YA_JPEAUHWND__@@I_K_JH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309412,"/size":156,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ClipboardCredentialMonitor@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545416,"/size":268,"@id":"?SetBuffer@RawUsageIndex@details_abi@wil@@QEAAXPEAX_K1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301884,"/size":52,"@id":"?ULongLongSub@@YAJ_K0PEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220424,"/size":632,"@id":"?xxxButtonDrawCheck@@YAXPEAUtagBUTN@@PEAUHDC__@@PEAUHBRUSH__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":489248,"/size":320,"@id":"?xxxCBUpdateListBoxWindow@@YAXPEAUtagCBox@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459056,"/size":324,"@id":"?xxxInvertLBItem@@YAXPEAUtagLBIV@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":731904,"/size":32,"@id":"FilteredProcessRedirectingWndProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":586452,"/size":19,"@id":"Menus::DeleteAdjustIndex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359248,"/size":32,"@id":"ReplyMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272624,"/size":48,"@id":"SetRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406016,"/size":108,"@id":"__xxxClientHitTestScrollBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58272,"/size":80,"@id":"ReplyMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75008,"/size":128,"@id":"SetRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11787,"/size":18,"@id":"__imp_load_LoadKeyboardLayoutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11877,"/size":18,"@id":"__imp_load_RegisterHotKey"}

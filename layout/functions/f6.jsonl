@@ -1,10 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":179024,"/size":80,"@id":"#ordinal2518"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470000,"/size":16,"@id":"#ordinal2537"}
-{"/cfg_edges":[],"/instructions":[],"/rva":717312,"/size":88,"@id":"?AddObserver@ClientWindowInfoClass@@SA_NAEBUClientWindowInfoObserver@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173060,"/size":252,"@id":"?InternalDdeCreateStringHandle@@YAPEAUHSZ__@@KPEAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541604,"/size":200,"@id":"?RecordFeatureUsage@FeatureStateData@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358692,"/size":252,"@id":"?RepositionRect@@YAXPEAUtagMONITOR@@PEAUtagRECT@@KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330308,"/size":962,"@id":"?xxxLBCreate@@YAJPEAUtagLBIV@@PEAUtagWND@@PEAUtagCREATESTRUCTW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330072,"/size":120,"@id":"?xxxLBoxDeleteItem@@YAXPEAUtagLBIV@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408048,"/size":32,"@id":"SetSysColors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422496,"/size":176,"@id":"__ClientCopyDDEIn2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71632,"/size":64,"@id":"#ordinal2518"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58352,"/size":112,"@id":"#ordinal2537"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15720,"/size":84,"@id":"IsAttachThreadInputPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98752,"/size":96,"@id":"SetSysColors"}

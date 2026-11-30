@@ -1,12 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":580832,"/size":136,"@id":"?DrawMenuBarTempOld@@YAHPEAUHWND__@@PEAUHDC__@@PEBUtagRECT@@PEAUHMENU__@@PEAUHFONT__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504392,"/size":320,"@id":"?ECNcDestroyHandler@@YAXPEAUtagWND@@PEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191628,"/size":1736,"@id":"?ProcessDDEMLInitiate@@YAXPEAUtagCL_INSTANCE_INFO@@PEAUHWND__@@GG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158208,"/size":672,"@id":"?Scale3232@@YAXPEAKPEAEJ1JHHHH1JHHJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551996,"/size":784,"@id":"?xxxLBoxCtlDelete@@YAHPEAUtagLBIV@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479712,"/size":32,"@id":"EnumWindowStationsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441856,"/size":112,"@id":"IsMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":623692,"/size":175,"@id":"Menus::ItemHasMnemonic"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469408,"/size":16,"@id":"NtRIMGetDevicePropertiesLockfree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":747606,"/size":21,"@id":"UnregisterDeviceNotification$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":699232,"/size":88,"@id":"WPP_SF_ql"}
-{"/cfg_edges":[],"/instructions":[],"/rva":643932,"/size":116,"@id":"WPP_SF_qqdd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103980,"/size":200,"@id":"?MBToWCSEx@@YAHGPEBDHPEAPEAGHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94400,"/size":96,"@id":"EnumWindowStationsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54640,"/size":80,"@id":"IsMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13685,"/size":18,"@id":"__imp_load_GetMenuContextHelpId"}

@@ -1,8 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":377584,"/size":176,"@id":"#ordinal2002"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580388,"/size":444,"@id":"?CheckMenuRadioItemOld@@YAHPEAUHMENU__@@IIII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":566608,"/size":308,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Magnifier_PerMonitorScale@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":695736,"/size":300,"@id":"GetFnidString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470224,"/size":16,"@id":"NtUserSetClassWord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":670960,"/size":152,"@id":"UMenuWndProcWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526512,"/size":1168,"@id":"WinHelpA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":744812,"/size":27,"@id":"`BitmapFromDIB'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65072,"/size":64,"@id":"ReleaseDwmHitTestWaiters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66960,"/size":128,"@id":"WinHelpA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15034,"/size":18,"@id":"__imp_load_PeekMessageW"}
