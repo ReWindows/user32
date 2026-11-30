@@ -1,0 +1,14 @@
+{"/rva":443792,"/size":0,"/vaddr":6442894736,"@id":"#ordinal2702"}
+{"/rva":558768,"/size":0,"/vaddr":6443009712,"@id":"??_C@_1BM@HCDPHNJP@?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AA?5?$AAP?$AAa?$AAn?$AAe?$AAl?$AA?$AA@"}
+{"/rva":65760,"/size":0,"/vaddr":6442516704,"@id":"?ChangeDibColors@@YAXPEAUtagBITMAPINFOHEADER@@I@Z"}
+{"/rva":467332,"/size":584,"/vaddr":6442918276,"@id":"?ClSpontAdviseData@@YAHPEAUtagCL_CONV_INFO@@_J@Z"}
+{"/rva":521928,"/size":600,"/vaddr":6442972872,"@id":"?DrawDiagonalLine@@YAKPEAUHDC__@@PEAUtagRECT@@HHI@Z"}
+{"/rva":370164,"/size":2372,"/vaddr":6442821108,"@id":"?MLEditWndProc@@YA_JPEAUHWND__@@PEAUtagED@@I_K_J@Z"}
+{"/procedure_size":107,"/rva":199064,"/size":107,"/vaddr":6442650008,"@id":"AppendReason"}
+{"/rva":196064,"/size":0,"/vaddr":6442647008,"@id":"CharLowerBuffW"}
+{"/procedure_size":222,"/rva":162552,"/size":222,"/vaddr":6442613496,"@id":"CreateDpiCursors"}
+{"/rva":202928,"/size":0,"/vaddr":6442653872,"@id":"FlashWindowEx"}
+{"/rva":203632,"/size":0,"/vaddr":6442654576,"@id":"GetPointerFrameArrivalTimes"}
+{"/procedure_size":121,"/rva":107324,"/size":121,"/vaddr":6442558268,"@id":"InitClsMenuNameA"}
+{"/rva":204336,"/size":0,"/vaddr":6442655280,"@id":"InjectPointerInput"}
+{"/rva":540872,"/size":0,"/vaddr":6442991816,"@id":"__imp_NtUserSetMenuContextHelpId"}

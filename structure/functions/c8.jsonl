@@ -1,0 +1,9 @@
+{"@id":"?GetRemoteKeyboardLayoutFromConfigData@@YAKXZ","symbol_ids":["?GetRemoteKeyboardLayoutFromConfigData@@YAKXZ"]}
+{"@id":"?ValidatePositionableWindow@@YAPEAUtagWND@@PEAUHWND__@@PEAU1@1KPEAUtagMONITOR@@PEAK@Z","symbol_ids":["?ValidatePositionableWindow@@YAPEAUtagWND@@PEAUHWND__@@PEAU1@1KPEAUtagMONITOR@@PEAK@Z"]}
+{"@id":"?xxxNextAniIconStep@@YAXPEAUtagSTAT@@@Z","symbol_ids":["?xxxNextAniIconStep@@YAXPEAUtagSTAT@@@Z"]}
+{"@id":"DdeSetUserHandle","symbol_ids":["DdeSetUserHandle"]}
+{"@id":"GetClassLongA$filt$0","symbol_ids":["GetClassLongA$filt$0"]}
+{"@id":"GetDlgItemInt","symbol_ids":["GetDlgItemInt"]}
+{"@id":"InsertMenuItemW","symbol_ids":["InsertMenuItemW"]}
+{"@id":"SoftModalMessageBox","symbol_ids":["SoftModalMessageBox"]}
+{"@id":"__GSHandlerCheck","symbol_ids":["__GSHandlerCheck"]}

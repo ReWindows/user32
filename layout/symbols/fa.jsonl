@@ -1,0 +1,10 @@
+{"/rva":202704,"/size":0,"/vaddr":6442653648,"@id":"#ordinal2704"}
+{"/rva":483948,"/size":32,"/vaddr":6442934892,"@id":"?AbandonTransaction@@YAXPEAUtagCONV_INFO@@PEAUtagXACT_INFO@@@Z"}
+{"/rva":320832,"/size":540,"/vaddr":6442771776,"@id":"?UnlinkConvFromOthers@@YAXPEAUtagCONV_INFO@@H@Z"}
+{"/rva":133248,"/size":320,"/vaddr":6442584192,"@id":"GetPropW"}
+{"/rva":202384,"/size":16,"/vaddr":6442653328,"@id":"NtUserCopyAcceleratorTable"}
+{"/rva":164256,"/size":32,"/vaddr":6442615200,"@id":"ShowCaretStub"}
+{"/rva":133568,"/size":64,"/vaddr":6442584512,"@id":"__fnHkINLPMOUSEHOOKSTRUCTEX"}
+{"/rva":535712,"/size":0,"/vaddr":6442986656,"@id":"__imp_CopyMetaFileW"}
+{"/rva":542224,"/size":0,"/vaddr":6442993168,"@id":"__imp_NtUserGetAutoRotationState"}
+{"/rva":541160,"/size":0,"/vaddr":6442992104,"@id":"__imp_NtUserRegisterTouchPadCapable"}

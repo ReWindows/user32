@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":500608,"/size":16,"@id":"?DispatchLocalReAlloc@@YAPEAXPEAXII0PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520052,"/size":420,"@id":"?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90116,"/size":76,"@id":"?SetFeKeyboardFlags@@YAXGPEAUtagFE_KEYBOARDS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333084,"/size":248,"@id":"?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z"}

@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":202160,"/size":16,"@id":"#ordinal2533"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396244,"/size":220,"@id":"?MLStripCrCrLf@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299328,"/size":32,"@id":"?ScrollBarWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202464,"/size":16,"@id":"DeleteMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203376,"/size":16,"@id":"GetKeyboardLayoutList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59696,"/size":276,"@id":"GetSystemMetricsForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204512,"/size":16,"@id":"IsTouchWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205968,"/size":16,"@id":"NtUserSetWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463600,"/size":16,"@id":"RIMObserveNextInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463680,"/size":16,"@id":"RIMUnregisterForInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193616,"/size":16,"@id":"SetClipboardViewer"}

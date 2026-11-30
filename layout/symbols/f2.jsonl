@@ -1,0 +1,15 @@
+{"/rva":560496,"/size":0,"/vaddr":6443011440,"@id":"??_C@_0P@FHGLBJLH@RevokeDragDrop?$AA@"}
+{"/rva":415996,"/size":144,"/vaddr":6442866940,"@id":"?LBoxGetSelItems@@YAHPEAUtagLBIV@@HHPEAH@Z"}
+{"/rva":284244,"/size":60,"/vaddr":6442735188,"@id":"?NumToHexAscii@@YAXKPEAG@Z"}
+{"/rva":665200,"/size":0,"/vaddr":6443116144,"@id":"?g_pMirrorLoadedNotifyW@@3P6AXPEBG@ZEA"}
+{"/rva":143712,"/size":48,"/vaddr":6442594656,"@id":"EqualRect"}
+{"/rva":102352,"/size":284,"/vaddr":6442553296,"@id":"GetMonitorRectForDpi"}
+{"/rva":185600,"/size":80,"/vaddr":6442636544,"@id":"LoadImageA"}
+{"/rva":156496,"/size":64,"/vaddr":6442607440,"@id":"TranslateAcceleratorW"}
+{"/rva":499456,"/size":48,"/vaddr":6442950400,"@id":"UnloadKeyboardLayout"}
+{"/rva":476720,"/size":192,"/vaddr":6442927664,"@id":"_UserTestTokenForInteractive"}
+{"/rva":540544,"/size":0,"/vaddr":6442991488,"@id":"__imp_NtUserUpdateWindowInputSinkHints"}
+{"/rva":535296,"/size":0,"/vaddr":6442986240,"@id":"__imp_SetTextColor"}
+{"/rva":538152,"/size":0,"/vaddr":6442989096,"@id":"__imp_strrchr"}
+{"/rva":176912,"/size":0,"/vaddr":6442627856,"@id":"dummyImmTranslateMessage"}
+{"/rva":538512,"/size":0,"/vaddr":6442989456,"@id":"ntdll_NULL_THUNK_DATA"}

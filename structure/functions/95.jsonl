@@ -1,0 +1,10 @@
+{"@id":"?AnimateBlend@@YAHPEAUtagWND@@PEAUHDC__@@1KHH@Z","symbol_ids":["?AnimateBlend@@YAHPEAUtagWND@@PEAUHDC__@@1KHH@Z"]}
+{"@id":"?ExitWindowsThread@@YAKPEAX@Z","symbol_ids":["?ExitWindowsThread@@YAKPEAX@Z"]}
+{"@id":"?GetCharsetEnumProc@@YAHPEAUtagLOGFONTW@@PEAUtagTEXTMETRICW@@K_J@Z","symbol_ids":["?GetCharsetEnumProc@@YAHPEAUtagLOGFONTW@@PEAUtagTEXTMETRICW@@K_J@Z"]}
+{"@id":"?RealGetSystemMetrics@@YAHH@Z","symbol_ids":["?RealGetSystemMetrics@@YAHH@Z","RealGetSystemMetrics"]}
+{"@id":"?SLMouseToIch@@YAKPEAUtagED@@PEAUHDC__@@PEAUtagPOINT@@@Z","symbol_ids":["?SLMouseToIch@@YAKPEAUtagED@@PEAUHDC__@@PEAUtagPOINT@@@Z"]}
+{"@id":"CheckDlgButton","symbol_ids":["CheckDlgButton"]}
+{"@id":"GetHimetricScaleFactorFromPixelLocation$filt$0","symbol_ids":["GetHimetricScaleFactorFromPixelLocation$filt$0"]}
+{"@id":"RIMGetSourceProcessId","symbol_ids":["RIMGetSourceProcessId"]}
+{"@id":"__fnINPAINTCLIPBRD","symbol_ids":["__fnINPAINTCLIPBRD"]}
+{"@id":"`xxxLbDir'::`1'::filt$0","symbol_ids":["`xxxLbDir'::`1'::filt$0"]}

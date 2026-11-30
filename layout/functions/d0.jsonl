@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":80872,"/size":100,"@id":"?CliImmSetHotKeyWorker@@YAHKIIPEAUHKL__@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169204,"/size":29,"@id":"?SP_GetFmtValueW@@YAPEBGPEBGPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76164,"/size":115,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471664,"/size":544,"@id":"?SvSpontUnadvise@@YAHPEAUtagSVR_CONV_INFO@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202656,"/size":16,"@id":"DwmKernelShutdown"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162368,"/size":32,"@id":"LoadStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176832,"/size":16,"@id":"MITSetInputCallbacks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52752,"/size":56,"@id":"_IsChild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176928,"/size":32,"@id":"dummyImmGetCompositionWindow"}

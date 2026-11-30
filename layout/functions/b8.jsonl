@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":193872,"/size":916,"@id":"?ButtonWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179252,"/size":369,"@id":"?DefMDIChildProcWorker@@YA_JPEAUHWND__@@I_K_JH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411688,"/size":192,"@id":"?xxxLBResetContent@@YAHPEAUtagLBIV@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201152,"/size":32,"@id":"AddClipboardFormatListener"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402824,"/size":21,"@id":"DdeGetData$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25984,"/size":120,"@id":"GetScrollInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204944,"/size":16,"@id":"NtUserRegisterBSDRWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527984,"/size":208,"@id":"PSMGetTextExtent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173568,"/size":192,"@id":"RegisterUserApiHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503312,"/size":80,"@id":"__fnINLPDELETEITEMSTRUCT"}

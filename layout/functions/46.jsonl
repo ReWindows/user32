@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":4820,"/size":109,"@id":"?ApplyFunctionToObjects@@YAXKKP6AHPEAX@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286992,"/size":100,"@id":"?GetAlignment@@YAGPEAUtagWND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154100,"/size":456,"@id":"?InitOemXlateTables@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193632,"/size":32,"@id":"?RealMDIRedrawFrame@@YAXPEAUHWND__@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463920,"/size":16,"@id":"MITSynthesizeMouseWheel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443072,"/size":272,"@id":"TranslateMDISysAccel"}

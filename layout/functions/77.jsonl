@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":205312,"/size":16,"@id":"#ordinal2507"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68328,"/size":381,"@id":"?DIBFromBitmap@@YAPEAXPEAUHBITMAP__@@PEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409504,"/size":128,"@id":"?LBCalcAllocNeeded@@YAHPEAUtagLBIV@@HPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208496,"/size":21,"@id":"ClientToScreen$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315632,"/size":240,"@id":"DlgDirListComboBoxA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170400,"/size":64,"@id":"GetAppCompatFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300384,"/size":80,"@id":"GetPointerFrameTouchInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205024,"/size":16,"@id":"NtUserRegisterRawInputDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29672,"/size":80,"@id":"TestWindowProcess"}

@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":403268,"/size":528,"@id":"?LaunchHelp@@YAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331680,"/size":308,"@id":"?ProcessSyncDDEMessage@@YAHPEAUtagCONV_INFO@@I_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121776,"/size":796,"@id":"?VerNtUserCreateWindowEx@@YAPEAUHWND__@@KPEAU_LARGE_STRING@@0KHHHHPEAU1@PEAUHMENU__@@PEAX3W4ZBID@@KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410388,"/size":224,"@id":"?xxxLBInitStorage@@YAJPEAUtagLBIV@@HHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425276,"/size":56,"@id":"?xxxNotifyOwner@@YAXPEAUtagLBIV@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202288,"/size":16,"@id":"CloseDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202576,"/size":16,"@id":"DragDetect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202592,"/size":16,"@id":"DragObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202880,"/size":16,"@id":"EndPaint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300464,"/size":64,"@id":"GetPointerFrameTouchInfoHistory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209040,"/size":21,"@id":"GetWindowInfo$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456240,"/size":96,"@id":"MessageBoxW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459168,"/size":80,"@id":"OemToCharW"}

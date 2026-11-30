@@ -1,0 +1,15 @@
+{"/rva":552000,"/size":0,"/vaddr":6443002944,"@id":"??_C@_0BB@BPOEGBEM@ImmSetOpenStatus?$AA@"}
+{"/rva":298384,"/size":32,"/vaddr":6442749328,"@id":"?DesktopWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":414652,"/size":420,"/vaddr":6442865596,"@id":"?LBGetItemRect@@YAHPEAUtagLBIV@@HPEAUtagRECT@@@Z"}
+{"/rva":293648,"/size":448,"/vaddr":6442744592,"@id":"?Scale424@@YAXPEAKPEAEJHHHH1JHHJ@Z"}
+{"/rva":497024,"/size":32,"/vaddr":6442947968,"@id":"GetAwarenessFromDpiAwarenessContext"}
+{"/procedure_size":1935,"/rva":55952,"/size":1935,"/vaddr":6442506896,"@id":"RealGetSystemMetrics"}
+{"/rva":539520,"/size":0,"/vaddr":6442990464,"@id":"__imp_NtMITBindInputTypeToMonitors"}
+{"/rva":537864,"/size":0,"/vaddr":6442988808,"@id":"__imp_NtQuerySystemInformation"}
+{"/rva":537928,"/size":0,"/vaddr":6442988872,"@id":"__imp_NtSetValueKey"}
+{"/rva":540360,"/size":0,"/vaddr":6442991304,"@id":"__imp_NtUserGetAtomName"}
+{"/rva":542144,"/size":0,"/vaddr":6442993088,"@id":"__imp_NtUserGetDCEx"}
+{"/rva":539328,"/size":0,"/vaddr":6442990272,"@id":"__imp_NtUserQueryDisplayConfig"}
+{"/rva":505088,"/size":224,"/vaddr":6442956032,"@id":"__xxxClientCallNonMinUserCallback"}
+{"/rva":207937,"/size":6,"/vaddr":6442658881,"@id":"memcmp"}
+{"/procedure_size":337,"/rva":178884,"/size":337,"/vaddr":6442629828,"@id":"xxxMDIDestroy"}

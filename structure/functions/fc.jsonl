@@ -1,0 +1,7 @@
+{"@id":"?ECMergeUndoInsertInfo@@YAXPEAUtagUNDO@@KK@Z","symbol_ids":["?ECMergeUndoInsertInfo@@YAXPEAUtagUNDO@@KK@Z"]}
+{"@id":"AppendMenuA","symbol_ids":["AppendMenuA"]}
+{"@id":"DestroyCaret","symbol_ids":["DestroyCaret"]}
+{"@id":"GetPointerPenInfo","symbol_ids":["GetPointerPenInfo"]}
+{"@id":"InitializeTouchInjection","symbol_ids":["InitializeTouchInjection","NtUserInitializeTouchInjection"]}
+{"@id":"__fnINOUTLPSCROLLINFO","symbol_ids":["__fnINOUTLPSCROLLINFO"]}
+{"@id":"__imp_load_EdpCanCallerAccessWin32Clipboard","symbol_ids":["__imp_load_EdpCanCallerAccessWin32Clipboard"]}

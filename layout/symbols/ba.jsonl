@@ -1,0 +1,15 @@
+{"/rva":146112,"/size":0,"/vaddr":6442597056,"@id":"#ordinal2565"}
+{"/rva":88432,"/size":32,"/vaddr":6442539376,"@id":"?GetCursorBitCount@@YAGU_FILEINFO@@IPEAE@Z"}
+{"/rva":428660,"/size":124,"/vaddr":6442879604,"@id":"?LB_CreateLBLine@@YAXPEAU_WIN32_FIND_DATAW@@PEAG@Z"}
+{"/rva":199880,"/size":0,"/vaddr":6442650824,"@id":"?LoadICSLibrary@@YAPEAUHINSTANCE__@@XZ"}
+{"/rva":388744,"/size":392,"/vaddr":6442839688,"@id":"?SLIchToLeftXPos@@YAHPEAUtagED@@PEAUHDC__@@K@Z"}
+{"/rva":461888,"/size":120,"/vaddr":6442912832,"@id":"EnterReaderModeHelper"}
+{"/rva":203168,"/size":0,"/vaddr":6442654112,"@id":"GetDesktopID"}
+{"/rva":5264,"/size":32,"/vaddr":6442456208,"@id":"VkKeyScanExW"}
+{"/rva":535344,"/size":0,"/vaddr":6442986288,"@id":"__imp_GetClipRgn"}
+{"/rva":536736,"/size":0,"/vaddr":6442987680,"@id":"__imp_GetModuleHandleA"}
+{"/rva":539840,"/size":0,"/vaddr":6442990784,"@id":"__imp_NtUserCallHwnd"}
+{"/rva":540264,"/size":0,"/vaddr":6442991208,"@id":"__imp_NtUserSetMenuFlagRtoL"}
+{"/rva":539816,"/size":0,"/vaddr":6442990760,"@id":"__imp_NtUserSetThreadDesktop"}
+{"/rva":207027,"/size":12,"/vaddr":6442657971,"@id":"__imp_load_I_ScUnregisterDeviceNotification"}
+{"/rva":176912,"/size":0,"/vaddr":6442627856,"@id":"dummyImmLockIMC"}

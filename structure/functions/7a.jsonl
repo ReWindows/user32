@@ -1,0 +1,13 @@
+{"@id":"#ordinal2540","symbol_ids":["#ordinal2540","SetCancelRotationDelayHintWindow"]}
+{"@id":"?ButtonWndProcW@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?ButtonWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"]}
+{"@id":"?SLDrawLine@@YAXPEAUtagED@@PEAUHDC__@@HHKHH@Z","symbol_ids":["?SLDrawLine@@YAXPEAUtagED@@PEAUHDC__@@HHKHH@Z"]}
+{"@id":"CascadeChildWindows","symbol_ids":["CascadeChildWindows"]}
+{"@id":"GetClassInfoW","symbol_ids":["GetClassInfoW"]}
+{"@id":"IsWindowVisible","symbol_ids":["IsWindowVisible"]}
+{"@id":"IsWow64Message","symbol_ids":["IsWow64Message"]}
+{"@id":"MessageBoxIndirectA","symbol_ids":["MessageBoxIndirectA"]}
+{"@id":"NtUserShowSystemCursor","symbol_ids":["NtUserShowSystemCursor","ShowSystemCursor"]}
+{"@id":"SetWindowContextHelpId","symbol_ids":["SetWindowContextHelpId"]}
+{"@id":"TouchTargetingIntersectSegment","symbol_ids":["TouchTargetingIntersectSegment"]}
+{"@id":"__fnINDEVICECHANGE","symbol_ids":["__fnINDEVICECHANGE"]}
+{"@id":"`xxxCBCompleteEditWindow'::`1'::fin$0","symbol_ids":["`xxxCBCompleteEditWindow'::`1'::fin$0"]}

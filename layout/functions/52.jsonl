@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":487716,"/size":252,"@id":"?InternalFindWindowExA@@YAPEAUHWND__@@PEAU1@0PEBD1K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404672,"/size":200,"@id":"?SetLastDDEMLError@@YAXPEAUtagCL_INSTANCE_INFO@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182360,"/size":192,"@id":"?ShiftMenuIDs@@YAXPEAUtagWND@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127648,"/size":128,"@id":"?StringDuplicateW@@YAPEAGPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7136,"/size":112,"@id":"GetNextDlgTabItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139184,"/size":544,"@id":"MapWindowPoints"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504384,"/size":144,"@id":"__fnSENTDDEMSG"}

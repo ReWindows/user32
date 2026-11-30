@@ -1,0 +1,7 @@
+{"/rva":334744,"/size":148,"/vaddr":6442785688,"@id":"?DLURectFromRect@@YA?AUtagRECT@@U1@UtagSIZE@@@Z"}
+{"/rva":446248,"/size":324,"/vaddr":6442897192,"@id":"?MonitorLink@@YAXPEAUtagCL_INSTANCE_INFO@@HHGGGGHPEAUHCONV__@@1@Z"}
+{"/rva":663952,"/size":0,"/vaddr":6443114896,"@id":"?g_pfnImeWndProcW@@3P6A_JPEAUHWND__@@I_K_J@ZEA"}
+{"/rva":663940,"/size":0,"/vaddr":6443114884,"@id":"?gfSentMixedModeTelemetry@@3HA"}
+{"/rva":443984,"/size":144,"/vaddr":6442894928,"@id":"SetMenuItemBitmaps"}
+{"/rva":535976,"/size":0,"/vaddr":6442986920,"@id":"__imp_GetTextCharset"}
+{"/rva":537240,"/size":0,"/vaddr":6442988184,"@id":"__imp_RegQueryValueExW"}

@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":284696,"/size":1608,"@id":"?BNCalcRect@@YAXPEAUtagWND@@PEAUHDC__@@PEAUtagRECT@@HI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347148,"/size":132,"@id":"?DbcsCombine@@YAGPEAUHWND__@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74784,"/size":263,"@id":"?InitProcessDpiAwareness@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415180,"/size":116,"@id":"?LBInitDC@@YAXPEAUtagLBIV@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18656,"/size":36,"@id":"BroadcastSystemMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169904,"/size":128,"@id":"GetMenuItemID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300928,"/size":32,"@id":"RegisterPointerInputTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176240,"/size":32,"@id":"SetTaskmanWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209191,"/size":21,"@id":"`ConvertDIBIcon'::`1'::filt$1"}

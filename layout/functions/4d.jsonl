@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":476944,"/size":24,"@id":"?AnimInc@@YAHHHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304924,"/size":248,"@id":"?ComboBoxDBCharHandler@@YA_JPEAUtagCBox@@PEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377272,"/size":200,"@id":"?MLLine@@YAKPEAUtagED@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178608,"/size":273,"@id":"?ModifyMenuItem@@YAXPEAUtagWND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284472,"/size":72,"@id":"?SkipChunk@@YAHPEAU_FILEINFO@@PEAU_RTAG@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45120,"/size":16,"@id":"DispatchMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165792,"/size":32,"@id":"DisplayConfigGetDeviceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203232,"/size":16,"@id":"GetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203248,"/size":16,"@id":"GetGUIThreadInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208021,"/size":21,"@id":"IsInDesktopWindowBand$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463824,"/size":16,"@id":"MITDisableMouseIntercept"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176560,"/size":32,"@id":"RegisterTouchWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501056,"/size":64,"@id":"__ClientCopyDDEOut1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157712,"/size":80,"@id":"__fnINLPUAHDRAWMENU"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123680,"/size":192,"@id":"__xxxClientExpandStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208688,"/size":71,"@id":"`UserCallWinProcCheckWow'::`1'::fin$0"}

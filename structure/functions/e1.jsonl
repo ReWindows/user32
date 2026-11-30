@@ -1,0 +1,9 @@
+{"@id":"?StringCbCatNW@@YAJPEAG_KPEBG1@Z","symbol_ids":["?StringCbCatNW@@YAJPEAG_KPEBG1@Z"]}
+{"@id":"CreateWindowInternal","symbol_ids":["CreateWindowInternal"]}
+{"@id":"DWMCommitInputSystemOutputConfig","symbol_ids":["DWMCommitInputSystemOutputConfig"]}
+{"@id":"FillRect","symbol_ids":["FillRect"]}
+{"@id":"IMPGetIMEA","symbol_ids":["IMPGetIMEA"]}
+{"@id":"NtUserTrackMouseEvent","symbol_ids":["NtUserTrackMouseEvent","TrackMouseEvent"]}
+{"@id":"RIMUpdateInputObserverRegistration","symbol_ids":["RIMUpdateInputObserverRegistration"]}
+{"@id":"_MonitorFromPoint$filt$1","symbol_ids":["_MonitorFromPoint$filt$1"]}
+{"@id":"__imp_load_WinStationGetLoggedOnCount","symbol_ids":["__imp_load_WinStationGetLoggedOnCount"]}

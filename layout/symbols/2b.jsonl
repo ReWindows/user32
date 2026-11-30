@@ -1,0 +1,14 @@
+{"/rva":560256,"/size":0,"/vaddr":6443011200,"@id":"??_C@_1BC@LJHJGOKJ@?$AA?$CF?$AAw?$AAs?$AA?5?$AA?9?$AA?$CF?$AAw?$AAc?$AA?$AA@"}
+{"/rva":328720,"/size":576,"/vaddr":6442779664,"@id":"?DDEMLClientWndProc@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":663924,"/size":0,"/vaddr":6443114868,"@id":"?cHandlesAllocated@@3HA"}
+{"/rva":665416,"/size":0,"/vaddr":6443116360,"@id":"?gEventSource@@3_KA"}
+{"/procedure_size":21,"/rva":210716,"/size":21,"/vaddr":6442661660,"@id":"GetSubMenu$filt$0"}
+{"/rva":493280,"/size":0,"/vaddr":6442944224,"@id":"IsCharLowerW"}
+{"/procedure_size":460,"/rva":107448,"/size":460,"/vaddr":6442558392,"@id":"MenuLoadChicagoTemplates"}
+{"/procedure_size":1287,"/rva":84096,"/size":1287,"/vaddr":6442535040,"@id":"RtlLoadObjectFromDIBFile"}
+{"/rva":205296,"/size":16,"/vaddr":6442656240,"@id":"SetActiveWindow"}
+{"/rva":61904,"/size":16,"/vaddr":6442512848,"@id":"_UnlockResource"}
+{"/rva":538240,"/size":0,"/vaddr":6442989184,"@id":"__imp_CsrFreeCaptureBuffer"}
+{"/rva":536776,"/size":0,"/vaddr":6442987720,"@id":"__imp_GetModuleFileNameW"}
+{"/rva":536288,"/size":0,"/vaddr":6442987232,"@id":"__imp_GlobalAddAtomA"}
+{"/rva":540960,"/size":0,"/vaddr":6442991904,"@id":"__imp_NtUserSetDisplayMapping"}

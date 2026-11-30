@@ -1,0 +1,14 @@
+{"/rva":175504,"/size":0,"/vaddr":6442626448,"@id":"#ordinal2577"}
+{"/rva":561112,"/size":0,"/vaddr":6443012056,"@id":"??_C@_1CE@HFDKHKEM@?$AAU?$AAs?$AAe?$AAr?$AA3?$AA2?$AA_?$AAR?$AAe?$AAa?$AAd?$AAe?$AAr?$AAM?$AAo?$AAd?$AAe?$AA?$AA@"}
+{"/rva":68712,"/size":0,"/vaddr":6442519656,"@id":"?AcquireGlobalGdiResources@@YAHXZ"}
+{"/rva":199064,"/size":0,"/vaddr":6442650008,"@id":"?AppendReason@@YAHPEAU_REASONDATA@@PEAU_REASON@@@Z"}
+{"/rva":51496,"/size":376,"/vaddr":6442502440,"@id":"?BuildHwndList@@YAKPEAUHDESK__@@PEAUHWND__@@HHKPEAPEAU_tagHWNDCACHE@@@Z"}
+{"/rva":179624,"/size":0,"/vaddr":6442630568,"@id":"?ChildMinMaxInfo@@YAXPEAUtagWND@@PEAUtagMINMAXINFO@@@Z"}
+{"/rva":62548,"/size":0,"/vaddr":6442513492,"@id":"?LookupIconIdFromDirectoryWorker@@YAHPEAEHHHKPEAK@Z"}
+{"/rva":176624,"/size":32,"/vaddr":6442627568,"@id":"EnableMouseInPointerForThread"}
+{"/rva":203232,"/size":16,"/vaddr":6442654176,"@id":"NtUserGetForegroundWindow"}
+{"/rva":81584,"/size":72,"/vaddr":6442532528,"@id":"OpenDesktopW"}
+{"/rva":205456,"/size":16,"/vaddr":6442656400,"@id":"SetCursorContents"}
+{"/rva":628132,"/size":0,"/vaddr":6443079076,"@id":"__IMPORT_DESCRIPTOR_GDI32"}
+{"/rva":542480,"/size":0,"/vaddr":6442993424,"@id":"__imp_NtUserDestroyDCompositionHwndTarget"}
+{"/rva":538992,"/size":0,"/vaddr":6442989936,"@id":"__imp_NtUserGetHDevName"}

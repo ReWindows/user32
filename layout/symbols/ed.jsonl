@@ -1,0 +1,17 @@
+{"/rva":205440,"/size":0,"/vaddr":6442656384,"@id":"#ordinal2576"}
+{"/rva":554200,"/size":0,"/vaddr":6443005144,"@id":"??_C@_19CKPLGOEL@?$AA?5?$AA?9?$AA?5?$AA?$FL?$AA?$AA@"}
+{"/rva":182160,"/size":64,"/vaddr":6442633104,"@id":"?FindPwndChild@@YAPEAUtagWND@@PEAU1@I@Z"}
+{"/rva":120384,"/size":0,"/vaddr":6442571328,"@id":"?RegisterClassExWOWW@@YAGPEAUtagWNDCLASSEXW@@PEAUtagWOWCLS@@GKH@Z"}
+{"/rva":665216,"/size":0,"/vaddr":6443116160,"@id":"?gcsAvrt@@3U_RTL_CRITICAL_SECTION@@A"}
+{"/rva":311296,"/size":359,"/vaddr":6442762240,"@id":"?xxxCBGetTextHelper@@YAJPEAUtagCBox@@HPEAGH@Z"}
+{"/rva":324656,"/size":80,"/vaddr":6442775600,"@id":"CancelShutdown"}
+{"/rva":442592,"/size":48,"/vaddr":6442893536,"@id":"CascadeWindows"}
+{"/rva":496992,"/size":32,"/vaddr":6442947936,"@id":"ForceFocusBasedMouseWheelRouting"}
+{"/rva":511616,"/size":55,"/vaddr":6442962560,"@id":"GetClassLongA"}
+{"/rva":528568,"/size":132,"/vaddr":6442979512,"@id":"GetContextHelpId"}
+{"/rva":189600,"/size":64,"/vaddr":6442640544,"@id":"GetDlgItemTextW"}
+{"/rva":203360,"/size":0,"/vaddr":6442654304,"@id":"GetInternalWindowPos"}
+{"/rva":204400,"/size":0,"/vaddr":6442655344,"@id":"InvalidateRgn"}
+{"/rva":52032,"/size":48,"/vaddr":6442502976,"@id":"PostThreadMessageW"}
+{"/procedure_size":43,"/rva":197900,"/size":43,"/vaddr":6442648844,"@id":"RepaintButton"}
+{"/rva":696456,"/size":0,"/vaddr":6443147400,"@id":"__imp_I_ScUnregisterDeviceNotification"}

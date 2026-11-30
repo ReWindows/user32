@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":466416,"/size":496,"@id":"?ClRespRequestData@@YAHPEAUtagXACT_INFO@@I_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324328,"/size":284,"@id":"?IsSeShutdownNameEnabled@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380136,"/size":216,"@id":"?MLReplaceSel@@YAXPEAUtagED@@PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462008,"/size":520,"@id":"?ParseReasonCode@@YAHPEAGPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109004,"/size":739,"@id":"?RegisterClassExWOWA@@YAGPEAUtagWNDCLASSEXA@@PEAUtagWOWCLS@@GKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311152,"/size":144,"@id":"?xxxCBGetFocusHelper@@YAXPEAUtagCBox@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202240,"/size":16,"@id":"ChildWindowFromPointEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463744,"/size":16,"@id":"DWMSetCursorOrientation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55108,"/size":108,"@id":"GetDpiDepSysMetCachePlateauSlot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497248,"/size":32,"@id":"GetSendMessageReceiver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463648,"/size":16,"@id":"RIMRemoveInputObserver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172192,"/size":96,"@id":"__fnOUTLPTITLEBARINFOEX"}

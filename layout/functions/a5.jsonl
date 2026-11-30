@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":176624,"/size":32,"@id":"#ordinal2561"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202112,"/size":16,"@id":"#ordinal2708"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198396,"/size":404,"@id":"?BuildUserDefinedReasonArray@@YAHPEAU_REASONDATA@@PEAUHKEY__@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351148,"/size":1088,"@id":"?ECInsertText@@YAHPEAUtagED@@PEADPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430832,"/size":192,"@id":"?xxxLbInsertFile@@YAHPEAUtagLBIV@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106872,"/size":136,"@id":"GetDPIServerInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463472,"/size":16,"@id":"RIMEnableMonitorMappingForDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109744,"/size":112,"@id":"__ClientLoadMenu"}

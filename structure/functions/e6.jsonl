@@ -1,0 +1,9 @@
+{"@id":"#ordinal2700","symbol_ids":["#ordinal2700","GetDialogBaseUnits96"]}
+{"@id":"?SwitchWindowsMenus@@YAHPEAUHMENU__@@00@Z","symbol_ids":["?SwitchWindowsMenus@@YAHPEAUHMENU__@@00@Z","SwitchWindowsMenus"]}
+{"@id":"GetMonitorWorkRectForDpi","symbol_ids":["GetMonitorWorkRectForDpi"]}
+{"@id":"IsCharLowerA","symbol_ids":["IsCharLowerA","IsCharLowerAStub"]}
+{"@id":"LogicalToPhysicalPoint","symbol_ids":["LogicalToPhysicalPoint","NtUserLogicalToPhysicalPoint"]}
+{"@id":"NtUserRealInternalGetMessage","symbol_ids":["NtUserRealInternalGetMessage"]}
+{"@id":"RIMGetDevicePreparsedData","symbol_ids":["RIMGetDevicePreparsedData"]}
+{"@id":"RIMRegisterForInput","symbol_ids":["RIMRegisterForInput"]}
+{"@id":"__fnOUTDWORDINDWORD","symbol_ids":["__fnOUTDWORDINDWORD"]}

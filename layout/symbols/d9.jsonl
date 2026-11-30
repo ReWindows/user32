@@ -1,0 +1,12 @@
+{"/rva":202528,"/size":0,"/vaddr":6442653472,"@id":"#ordinal2529"}
+{"/rva":203504,"/size":0,"/vaddr":6442654448,"@id":"#ordinal2559"}
+{"/rva":434864,"/size":156,"/vaddr":6442885808,"@id":"?CItemInWindowVarOwnerDraw@@YAHPEAUtagLBIV@@H@Z"}
+{"/rva":152224,"/size":0,"/vaddr":6442603168,"@id":"?CommonCreateWindowStation@@YAPEAUHWINSTA__@@PEAU_UNICODE_STRING@@KKPEAU_SECURITY_ATTRIBUTES@@@Z"}
+{"/rva":199292,"/size":228,"/vaddr":6442650236,"@id":"?GetRemoteInputLanguage@@YAHPEAG0@Z"}
+{"/rva":134480,"/size":92,"/vaddr":6442585424,"@id":"GetMenuState"}
+{"/rva":176416,"/size":80,"/vaddr":6442627360,"@id":"GetTaskmanWindow"}
+{"/rva":518448,"/size":48,"/vaddr":6442969392,"@id":"QueryDisplayConfig2"}
+{"/procedure_size":222,"/rva":108780,"/size":222,"/vaddr":6442559724,"@id":"RtlCaptureAnsiString"}
+{"/rva":206256,"/size":16,"/vaddr":6442657200,"@id":"UnhookWindowsHookEx"}
+{"/rva":540752,"/size":0,"/vaddr":6442991696,"@id":"__imp_NtUserSetWindowFeedbackSetting"}
+{"/rva":537736,"/size":0,"/vaddr":6442988680,"@id":"__imp_memcmp"}

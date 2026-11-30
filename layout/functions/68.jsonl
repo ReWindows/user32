@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":372900,"/size":96,"@id":"?MLIchToLine@@YAHPEAUtagED@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202304,"/size":16,"@id":"CloseWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483536,"/size":48,"@id":"GetInputState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442976,"/size":48,"@id":"ScrollChildren"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490416,"/size":96,"@id":"VkKeyScanA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169248,"/size":80,"@id":"__ClientCopyImage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158464,"/size":112,"@id":"__ClientGetMessageMPH"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206713,"/size":12,"@id":"__imp_load_PowerSetActiveScheme"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209369,"/size":21,"@id":"`SmartStretchDIBits'::`1'::filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321792,"/size":21,"@id":"`ValidateConnectParameters'::`1'::filt$0"}

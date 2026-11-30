@@ -1,0 +1,8 @@
+{"@id":"?_DefSetText@@YAHPEAUHWND__@@PEBGH@Z","symbol_ids":["?_DefSetText@@YAHPEAUHWND__@@PEBGH@Z"]}
+{"@id":"?_TTAddLineAndSegmentIntersection@@YAXUtagPOINT@@0JJJJPEAU1@PEAH@Z","symbol_ids":["?_TTAddLineAndSegmentIntersection@@YAXUtagPOINT@@0JJJJPEAU1@PEAH@Z"]}
+{"@id":"AdjustWindowRectExForDpi","symbol_ids":["AdjustWindowRectExForDpi"]}
+{"@id":"CreateSystemThreads","symbol_ids":["CreateSystemThreads"]}
+{"@id":"NtUserSetShellWindowEx","symbol_ids":["NtUserSetShellWindowEx","SetShellWindowEx"]}
+{"@id":"NtUserWaitForRedirectionStartComplete","symbol_ids":["NtUserWaitForRedirectionStartComplete","WaitForRedirectionStartComplete"]}
+{"@id":"TranslateAccelerator","symbol_ids":["TranslateAccelerator","TranslateAcceleratorA"]}
+{"@id":"__xxxClientCallDelegateThread","symbol_ids":["__xxxClientCallDelegateThread"]}

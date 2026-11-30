@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":197900,"/size":43,"@id":"?RepaintButton@@YAXPEAUtagBUTN@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454180,"/size":92,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496176,"/size":16,"@id":"?WOWCleanup@@YAHPEAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184844,"/size":165,"@id":"?xxxMDINext@@YAXPEAUtagWND@@0H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107056,"/size":144,"@id":"CreateWindowExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171120,"/size":16,"@id":"EnableWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127360,"/size":288,"@id":"EnumDisplaySettingsExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175904,"/size":16,"@id":"MITDeactivateInputProcessing"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204768,"/size":16,"@id":"NtUserPaintMenuBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205856,"/size":16,"@id":"NtUserSetThreadInputBlocked"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205888,"/size":16,"@id":"NtUserSetWindowBand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524704,"/size":816,"@id":"RealDrawFrameControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116192,"/size":208,"@id":"__ClientLoadImage"}

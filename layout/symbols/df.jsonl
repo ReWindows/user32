@@ -1,0 +1,14 @@
+{"/rva":298012,"/size":124,"/vaddr":6442748956,"@id":"?CallNaturalInputHandler@@YA_JPEAUHWND__@@I_K_JH@Z"}
+{"/rva":145904,"/size":16,"/vaddr":6442596848,"@id":"?RealSetScrollInfo@@YAHPEAUHWND__@@HPEBUtagSCROLLINFO@@H@Z"}
+{"/rva":392520,"/size":184,"/vaddr":6442843464,"@id":"?SLPaste@@YAXPEAUtagED@@@Z"}
+{"/rva":663820,"/size":0,"/vaddr":6443114764,"@id":"?gdwRegisteredClasses@@3KA"}
+{"/rva":511568,"/size":48,"/vaddr":6442962512,"@id":"BroadcastSystemMessageExA"}
+{"/rva":512208,"/size":288,"/vaddr":6442963152,"@id":"GetRawInputDeviceInfoA"}
+{"/rva":160240,"/size":48,"/vaddr":6442611184,"@id":"InvertRect"}
+{"/rva":194800,"/size":32,"/vaddr":6442645744,"@id":"IsClipboardFormatAvailableStub"}
+{"/rva":202592,"/size":16,"/vaddr":6442653536,"@id":"NtUserDragObject"}
+{"/rva":205360,"/size":16,"/vaddr":6442656304,"@id":"SetCapture"}
+{"/rva":509488,"/size":16,"/vaddr":6442960432,"@id":"UnregisterTouchWindow"}
+{"/rva":172544,"/size":80,"/vaddr":6442623488,"@id":"__fnHkINLPCBTACTIVATESTRUCT"}
+{"/rva":538360,"/size":0,"/vaddr":6442989304,"@id":"__imp_RtlActivateActivationContextUnsafeFast"}
+{"/rva":176912,"/size":0,"/vaddr":6442627856,"@id":"dummyImmAssociateContext"}

@@ -1,0 +1,16 @@
+{"/rva":351080,"/size":68,"/vaddr":6442802024,"@id":"?ECInOutReconversionMode@@YAXPEAUtagED@@H@Z"}
+{"/rva":436888,"/size":228,"/vaddr":6442887832,"@id":"?MDIActivateDlgProcWorker@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":320632,"/size":200,"/vaddr":6442771576,"@id":"?ShutdownConversation@@YAXPEAUtagCONV_INFO@@H@Z"}
+{"/rva":663744,"/size":0,"/vaddr":6443114688,"@id":"?gcyGray@@3HA"}
+{"/rva":434220,"/size":580,"/vaddr":6442885164,"@id":"?xxxLBSize@@YAXPEAUtagLBIV@@HH@Z"}
+{"/procedure_size":46,"/rva":171968,"/size":46,"/vaddr":6442622912,"@id":"DeviceNotificationCallback"}
+{"/rva":98020,"/size":92,"/vaddr":6442548964,"@id":"GetPrimaryMonitorRect"}
+{"/procedure_size":876,"/rva":85504,"/size":876,"/vaddr":6442536448,"@id":"LoadAniIcon"}
+{"/rva":203152,"/size":16,"/vaddr":6442654096,"@id":"NtUserGetDCEx"}
+{"/rva":205104,"/size":16,"/vaddr":6442656048,"@id":"RegisterTouchHitTestingWindow"}
+{"/rva":206272,"/size":16,"/vaddr":6442657216,"@id":"UnlockWindowStation"}
+{"/rva":628152,"/size":0,"/vaddr":6443079096,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
+{"/rva":542680,"/size":0,"/vaddr":6442993624,"@id":"__imp_NtUserBroadcastThemeChangeEvent"}
+{"/rva":539304,"/size":0,"/vaddr":6442990248,"@id":"__imp_NtUserDisplayConfigGetDeviceInfo"}
+{"/rva":540088,"/size":0,"/vaddr":6442991032,"@id":"__imp_NtUserReleaseDC"}
+{"/rva":598112,"/size":0,"/vaddr":6443049056,"@id":"api-ms-win-service-private-l1-1-0_NULL_THUNK_DATA_DLB"}

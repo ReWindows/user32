@@ -1,0 +1,8 @@
+{"@id":"#ordinal2592","symbol_ids":["#ordinal2592","NtUserSetInteractiveControlFocus"]}
+{"@id":"?ButtonWndProcA@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?ButtonWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"]}
+{"@id":"?GetParentDialog@@YAPEAUtagWND@@PEAU1@@Z","symbol_ids":["?GetParentDialog@@YAPEAUtagWND@@PEAU1@@Z"]}
+{"@id":"?HelpMenu@@YAIPEAUHWND__@@PEAUtagPOINT@@@Z","symbol_ids":["?HelpMenu@@YAIPEAUHWND__@@PEAUtagPOINT@@@Z"]}
+{"@id":"EnumDesktopWindows","symbol_ids":["EnumDesktopWindows"]}
+{"@id":"GetCaretPos","symbol_ids":["GetCaretPos","NtUserGetCaretPos"]}
+{"@id":"__ClientWOWTask16SchedNotify","symbol_ids":["__ClientWOWTask16SchedNotify"]}
+{"@id":"__imp_load_EdpGetContextForWindow","symbol_ids":["__imp_load_EdpGetContextForWindow"]}

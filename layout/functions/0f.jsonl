@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":103272,"/size":48,"@id":"?DlgSetFocus@@YAXPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493616,"/size":108,"@id":"?GetClipboardCodePage@@YAIKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63524,"/size":30,"@id":"?GetIcoCurWidth@@YAKKHIK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492896,"/size":80,"@id":"?ImeWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492976,"/size":112,"@id":"?SyncSoftKbdState@@YAHPEAUHIMC__@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50128,"/size":1142,"@id":"?UserCallWinProc@@YA_JPEAU_ACTIVATION_CONTEXT@@P6A_JPEAUtagWND@@I_K_J@ZPEAUHWND__@@W4_WM_VALUE@@23@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506528,"/size":672,"@id":"?fnCBGETEDITSEL@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207664,"/size":16,"@id":"ApiSetQueryApiSetPresence"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488352,"/size":48,"@id":"ChangeDisplaySettingsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402080,"/size":336,"@id":"DdeCreateDataHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292480,"/size":404,"@id":"DdeEnableCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28984,"/size":176,"@id":"HMValidateHandleNoRip"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527152,"/size":324,"@id":"InternalGetRealClientRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398192,"/size":144,"@id":"PrivateExtractIconExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463536,"/size":16,"@id":"RIMGetDeviceProperties"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197824,"/size":76,"@id":"__xxxClientCallDevCallbackSimple"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208282,"/size":71,"@id":"`UserCallDlgProcCheckWow'::`1'::fin$0"}

@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":19780,"/size":53,"@id":"?DestroyIMEUI@@YAXPEAUtagIMEUI@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353972,"/size":56,"@id":"?ECReleaseEditDC@@YAXPEAUtagED@@PEAUHDC__@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154556,"/size":88,"@id":"?LoadCursorsAndIcons@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91632,"/size":188,"@id":"?OpenKeyboardLayoutFile@@YAPEAXPEAGGPEAI111PEAUtagKBDTABLE_MULT_INTERNAL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445152,"/size":48,"@id":"?Release@tagMNIDROPTARGET@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412276,"/size":148,"@id":"?xxxLBShowHideScrollBars@@YAXPEAUtagLBIV@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171040,"/size":16,"@id":"DispatchMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204208,"/size":16,"@id":"InitializeInputDeviceInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191116,"/size":84,"@id":"MapServerToClientPfn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454640,"/size":96,"@id":"MessageBoxA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503616,"/size":96,"@id":"__fnINOUTMENUGETOBJECT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207579,"/size":12,"@id":"__imp_load_EdpClearClipboardMetaData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504832,"/size":96,"@id":"__xxxClientCallManipulationThread"}

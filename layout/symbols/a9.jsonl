@@ -1,0 +1,11 @@
+{"/rva":468448,"/size":140,"/vaddr":6442919392,"@id":"?ClStartRequest@@YAHPEAUtagXACT_INFO@@@Z"}
+{"/rva":664776,"/size":0,"/vaddr":6443115720,"@id":"?gcsAccelCache@@3U_RTL_CRITICAL_SECTION@@A"}
+{"/rva":411880,"/size":396,"/vaddr":6442862824,"@id":"?xxxLBSetCount@@YAHPEAUtagLBIV@@H@Z"}
+{"/rva":173392,"/size":0,"/vaddr":6442624336,"@id":"CharLowerW"}
+{"/procedure_size":28,"/rva":524372,"/size":28,"/vaddr":6442975316,"@id":"DrawFrameControl$fin$0"}
+{"/rva":488672,"/size":48,"/vaddr":6442939616,"@id":"GetAltTabInfoA"}
+{"/rva":526384,"/size":220,"/vaddr":6442977328,"@id":"GetPrefixCount"}
+{"/rva":497440,"/size":96,"/vaddr":6442948384,"@id":"GrayStringA"}
+{"/rva":528700,"/size":72,"/vaddr":6442979644,"@id":"IsHelpParent"}
+{"/rva":537136,"/size":0,"/vaddr":6442988080,"@id":"__imp_GetCurrentProcess"}
+{"/rva":536016,"/size":0,"/vaddr":6442986960,"@id":"__imp_OffsetWindowOrgEx"}

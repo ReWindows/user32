@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":451720,"/size":364,"@id":"?MB_UpdateDlgItem@@YAPEAEPEAUDLGITEMTEMPLATE@@PEAU_MSGBOXDATA@@HJJHHHHPEAGIH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86380,"/size":264,"@id":"?ReadIconFromFileMap@@YAPEAUHICON__@@PEAU_FILEINFO@@HKKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61904,"/size":16,"@id":"DdeGetQualityOfService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462976,"/size":96,"@id":"DwmGetDxRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162176,"/size":48,"@id":"GetCapture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133936,"/size":416,"@id":"GetParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204064,"/size":16,"@id":"GetWindowRgnEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205632,"/size":16,"@id":"NtUserSetInternalWindowPos"}

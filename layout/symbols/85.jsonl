@@ -1,0 +1,14 @@
+{"/rva":447572,"/size":672,"/vaddr":6442898516,"@id":"?ErrorMessageInst@@YAHPEAU_MSGBOXDATA@@@Z"}
+{"/rva":103320,"/size":96,"/vaddr":6442554264,"@id":"?GetACPCharSet@@YAIXZ"}
+{"/rva":203408,"/size":0,"/vaddr":6442654352,"@id":"GetLayeredWindowAttributes"}
+{"/rva":173888,"/size":32,"/vaddr":6442624832,"@id":"GetWindowTrackInfoAsync"}
+{"/rva":204512,"/size":16,"/vaddr":6442655456,"@id":"NtUserIsTouchWindow"}
+{"/rva":205648,"/size":0,"/vaddr":6442656592,"@id":"NtUserSetKeyboardState"}
+{"/rva":205184,"/size":16,"/vaddr":6442656128,"@id":"ReportInertia"}
+{"/rva":503232,"/size":80,"/vaddr":6442954176,"@id":"__fnINLPCOMPAREITEMSTRUCT"}
+{"/rva":537392,"/size":0,"/vaddr":6442988336,"@id":"__imp_CharUpperW"}
+{"/rva":535808,"/size":0,"/vaddr":6442986752,"@id":"__imp_GetTextExtentPointA"}
+{"/rva":542584,"/size":0,"/vaddr":6442993528,"@id":"__imp_NtUserClipCursor"}
+{"/rva":538464,"/size":0,"/vaddr":6442989408,"@id":"__imp_RtlUnicodeStringToInteger"}
+{"/rva":538400,"/size":0,"/vaddr":6442989344,"@id":"__imp___C_specific_handler"}
+{"/rva":537656,"/size":0,"/vaddr":6442988600,"@id":"api-ms-win-core-sysinfo-l1-1-0_NULL_THUNK_DATA"}

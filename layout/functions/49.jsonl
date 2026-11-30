@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":5296,"/size":144,"@id":"#ordinal2558"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519580,"/size":164,"@id":"?CenterRectangles@@YAXPEAUtagRECT@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405072,"/size":144,"@id":"?ComboListBoxWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339948,"/size":1032,"@id":"?ECImeComposition@@YA_JPEAUtagED@@_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441880,"/size":360,"@id":"?UnmaximizeChildWindows@@YAHPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147360,"/size":32,"@id":"CopyRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210320,"/size":21,"@id":"GetParent$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455440,"/size":336,"@id":"MessageBoxTimeoutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205712,"/size":16,"@id":"NtUserSetMenuDefaultItem"}

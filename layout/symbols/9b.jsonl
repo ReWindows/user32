@@ -1,0 +1,16 @@
+{"/rva":390760,"/size":696,"/vaddr":6442841704,"@id":"?SLMouseMotion@@YAXPEAUtagED@@IIPEAUtagPOINT@@@Z"}
+{"/rva":403796,"/size":88,"/vaddr":6442854740,"@id":"?SendWinHelpMessage@@YA_JPEAUHWND__@@_K_J@Z"}
+{"/rva":71296,"/size":28,"/vaddr":6442522240,"@id":"CopyImage"}
+{"/procedure_size":21,"/rva":208261,"/size":21,"/vaddr":6442659205,"@id":"GetClassLongPtrW$filt$0"}
+{"/rva":170592,"/size":128,"/vaddr":6442621536,"@id":"GetMenu"}
+{"/procedure_size":148,"/rva":75048,"/size":148,"/vaddr":6442525992,"@id":"InitInstrument"}
+{"/rva":192768,"/size":64,"/vaddr":6442643712,"@id":"LoadBitmapA"}
+{"/rva":204624,"/size":0,"/vaddr":6442655568,"@id":"LockWorkStation"}
+{"/rva":205984,"/size":16,"/vaddr":6442656928,"@id":"NtUserSetWindowShowState"}
+{"/rva":436240,"/size":112,"/vaddr":6442887184,"@id":"SetMagnificationDesktopMagnification"}
+{"/rva":193136,"/size":32,"/vaddr":6442644080,"@id":"ShowOwnedPopups"}
+{"/rva":501200,"/size":96,"/vaddr":6442952144,"@id":"__ClientFindMnemChar"}
+{"/rva":535744,"/size":0,"/vaddr":6442986688,"@id":"__imp_DeleteEnhMetaFile"}
+{"/rva":535896,"/size":0,"/vaddr":6442986840,"@id":"__imp_GdiCreateLocalMetaFilePict"}
+{"/rva":539992,"/size":0,"/vaddr":6442990936,"@id":"__imp_NtUserHideCaret"}
+{"/rva":540216,"/size":0,"/vaddr":6442991160,"@id":"__imp_NtUserValidateTimerCallback"}

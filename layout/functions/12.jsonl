@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":6400,"/size":160,"@id":"#ordinal2560"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288596,"/size":268,"@id":"?xxxBNOwnerDraw@@YAXPEAUtagBUTN@@PEAUHDC__@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170304,"/size":16,"@id":"EndDeferWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204672,"/size":16,"@id":"MITGetCursorUpdateHandlee"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299824,"/size":128,"@id":"MenuWindowProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201040,"/size":32,"@id":"PrivateRegisterICSProc"}

@@ -1,0 +1,15 @@
+{"/rva":553072,"/size":0,"/vaddr":6443004016,"@id":"??_C@_19BEHMAPDG@?$AA?4?$AAl?$AAn?$AAk?$AA?$AA@"}
+{"/rva":177632,"/size":0,"/vaddr":6442628576,"@id":"?InternalDialogBox@@YA_JPEAXPEAUDLGTEMPLATE@@PEAUHWND__@@P6A_J2I_K_J@Z4I@Z"}
+{"/rva":506080,"/size":176,"/vaddr":6442957024,"@id":"?PowerSuspendResumeCallback@@YAKPEAXK0@Z"}
+{"/rva":453548,"/size":188,"/vaddr":6442904492,"@id":"?StartTaskModalDialog@@YAXPEAUHWND__@@@Z"}
+{"/rva":33968,"/size":0,"/vaddr":6442484912,"@id":"?ValidateHwnd@@YAPEAUtagWND@@PEAUHWND__@@@Z"}
+{"/rva":663936,"/size":0,"/vaddr":6443114880,"@id":"?bImmInitializing@@3HA"}
+{"/rva":312128,"/size":1418,"/vaddr":6442763072,"@id":"?xxxCBInternalUpdateEditWindow@@YAXPEAUtagCBox@@PEAUHDC__@@@Z"}
+{"/rva":169568,"/size":16,"/vaddr":6442620512,"@id":"GetMessageTime"}
+{"/rva":300176,"/size":64,"/vaddr":6442751120,"@id":"GetPointerFrameInfoHistory"}
+{"/rva":202368,"/size":16,"/vaddr":6442653312,"@id":"NtUserMagControl"}
+{"/rva":175056,"/size":32,"/vaddr":6442626000,"@id":"SetCaretBlinkTime"}
+{"/rva":540536,"/size":0,"/vaddr":6442991480,"@id":"__imp_NtUserUpdateWindowTrackingInfo"}
+{"/rva":538168,"/size":0,"/vaddr":6442989112,"@id":"__imp_RtlSizeHeap"}
+{"/procedure_size":36,"/rva":311655,"/size":36,"/vaddr":6442762599,"@id":"`xxxCBGetTextHelper'::`1'::fin$0"}
+{"/procedure_size":55,"/rva":197944,"/size":55,"/vaddr":6442648888,"@id":"xxxBNGetDC"}

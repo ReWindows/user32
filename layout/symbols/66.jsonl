@@ -1,0 +1,17 @@
+{"/rva":84096,"/size":0,"/vaddr":6442535040,"@id":"?RtlLoadObjectFromDIBFile@@YAPEAXPEBGPEAGKKI@Z"}
+{"/rva":473196,"/size":116,"/vaddr":6442924140,"@id":"?_ValidatePointerTargetingInput@@YAHPEBUtagTOUCH_HIT_TESTING_INPUT@@@Z"}
+{"/rva":661476,"/size":0,"/vaddr":6443112420,"@id":"?szSLASHSTARDOTSTAR@@3PAGA"}
+{"/rva":433912,"/size":308,"/vaddr":6442884856,"@id":"?xxxLBSetFont@@YAXPEAUtagLBIV@@PEAXH@Z"}
+{"/rva":160400,"/size":80,"/vaddr":6442611344,"@id":"GetKeyboardLayout"}
+{"/rva":135376,"/size":240,"/vaddr":6442586320,"@id":"GetMenuItemInfoW"}
+{"/rva":204096,"/size":16,"/vaddr":6442655040,"@id":"NtUserHandleDelegatedInput"}
+{"/rva":333920,"/size":128,"/vaddr":6442784864,"@id":"PackDDElParam"}
+{"/rva":536880,"/size":0,"/vaddr":6442987824,"@id":"__imp_ConvertDefaultLocale"}
+{"/rva":542168,"/size":0,"/vaddr":6442993112,"@id":"__imp_NtUserGetCurrentInputMessageSource"}
+{"/rva":541400,"/size":0,"/vaddr":6442992344,"@id":"__imp_NtUserLogicalToPhysicalPoint"}
+{"/rva":541096,"/size":0,"/vaddr":6442992040,"@id":"__imp_NtUserSendInteractiveControlHapticsReport"}
+{"/rva":538632,"/size":0,"/vaddr":6442989576,"@id":"__imp_NtUserVkKeyScanEx"}
+{"/rva":536448,"/size":0,"/vaddr":6442987392,"@id":"__imp_ReadFile"}
+{"/rva":536056,"/size":0,"/vaddr":6442987000,"@id":"__imp_SetStretchBltMode"}
+{"/procedure_size":21,"/rva":209170,"/size":21,"/vaddr":6442660114,"@id":"`ConvertDIBIcon'::`1'::filt$0"}
+{"/rva":176912,"/size":0,"/vaddr":6442627856,"@id":"dummyImmGetContext"}

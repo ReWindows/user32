@@ -1,0 +1,15 @@
+{"/rva":552024,"/size":0,"/vaddr":6443002968,"@id":"??_C@_0L@PMONEPC@ImmLoadIME?$AA@"}
+{"/rva":342236,"/size":292,"/vaddr":6442793180,"@id":"?ECNcDestroyHandler@@YAXPEAUtagWND@@PEAUtagED@@@Z"}
+{"/rva":330008,"/size":1672,"/vaddr":6442780952,"@id":"?ProcessDDEMLInitiate@@YAXPEAUtagCL_INSTANCE_INFO@@PEAUHWND__@@GG@Z"}
+{"/rva":665776,"/size":0,"/vaddr":6443116720,"@id":"?gpOriginalRGBs@@3PEAKEA"}
+{"/rva":412424,"/size":824,"/vaddr":6442863368,"@id":"?xxxLBoxCtlDelete@@YAHPEAUtagLBIV@@H@Z"}
+{"/rva":157920,"/size":16,"/vaddr":6442608864,"@id":"CharUpperWStub"}
+{"/rva":129904,"/size":32,"/vaddr":6442580848,"@id":"EnumWindowStationsA"}
+{"/rva":518384,"/size":64,"/vaddr":6442969328,"@id":"FunctionalizeDisplayConfig"}
+{"/rva":52000,"/size":32,"/vaddr":6442502944,"@id":"IsMenu"}
+{"/procedure_size":21,"/rva":210849,"/size":21,"/vaddr":6442661793,"@id":"UnregisterDeviceNotification$filt$0"}
+{"/rva":537984,"/size":0,"/vaddr":6442988928,"@id":"__imp_NtSetSecurityObject"}
+{"/rva":541272,"/size":0,"/vaddr":6442992216,"@id":"__imp_NtUserQuerySendMessage"}
+{"/rva":538784,"/size":0,"/vaddr":6442989728,"@id":"__imp_NtUserSetClipboardData"}
+{"/rva":540608,"/size":0,"/vaddr":6442991552,"@id":"__imp_NtUserUndelegateInput"}
+{"/rva":661400,"/size":0,"/vaddr":6443112344,"@id":"__security_cookie_complement"}

@@ -1,0 +1,11 @@
+{"/rva":298416,"/size":20,"/vaddr":6442749360,"@id":"?DesktopWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":663664,"/size":0,"/vaddr":6443114608,"@id":"?gcLoadMPH@@3JA"}
+{"/rva":110928,"/size":152,"/vaddr":6442561872,"@id":"CreateWindowInBandEx"}
+{"/procedure_size":238,"/rva":22572,"/size":238,"/vaddr":6442473516,"@id":"PaintRect"}
+{"/procedure_size":71,"/rva":53020,"/size":71,"/vaddr":6442503964,"@id":"_EndDManipHook"}
+{"/rva":537424,"/size":0,"/vaddr":6442988368,"@id":"__imp_CharUpperBuffW"}
+{"/rva":536080,"/size":0,"/vaddr":6442987024,"@id":"__imp_CreateCompatibleBitmap"}
+{"/rva":540000,"/size":0,"/vaddr":6442990944,"@id":"__imp_NtUserGetControlColor"}
+{"/rva":542080,"/size":0,"/vaddr":6442993024,"@id":"__imp_NtUserGetGuiResources"}
+{"/rva":537208,"/size":0,"/vaddr":6442988152,"@id":"__imp_RegCloseKey"}
+{"/rva":537032,"/size":0,"/vaddr":6442987976,"@id":"__imp_SetCurrentDirectoryW"}

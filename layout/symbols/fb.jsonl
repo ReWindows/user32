@@ -1,0 +1,14 @@
+{"/rva":205840,"/size":0,"/vaddr":6442656784,"@id":"#ordinal2622"}
+{"/rva":550816,"/size":0,"/vaddr":6443001760,"@id":"??_C@_1CO@GNIBFJNI@?$AAd?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAF?$AAi?$AAl?$AAt?$AAe?$AAr?$AAi?$AAn?$AAg?$AA?$AA@"}
+{"/rva":529580,"/size":500,"/vaddr":6442980524,"@id":"?_TTUpdateRankWithSegment@@YAXJJJJPEAUtagPOINT@@PEAGUtagRECT@@PEBUtagTOUCHTARGETINGCONTACT@@@Z"}
+{"/rva":183084,"/size":0,"/vaddr":6442634028,"@id":"?xxxSetFrameTitle@@YAXPEAUtagWND@@0PEAG@Z"}
+{"/rva":506032,"/size":16,"/vaddr":6442956976,"@id":"GetKeyNameTextW"}
+{"/rva":176688,"/size":32,"/vaddr":6442627632,"@id":"GetProcessDefaultLayout"}
+{"/rva":193664,"/size":16,"/vaddr":6442644608,"@id":"IsCharAlphaNumericWStub"}
+{"/rva":204864,"/size":16,"/vaddr":6442655808,"@id":"NtUserPromotePointer"}
+{"/rva":498912,"/size":240,"/vaddr":6442949856,"@id":"ToAsciiEx"}
+{"/rva":536184,"/size":0,"/vaddr":6442987128,"@id":"__imp_GetLayout"}
+{"/rva":538432,"/size":0,"/vaddr":6442989376,"@id":"__imp_NtEnumerateKey"}
+{"/rva":539080,"/size":0,"/vaddr":6442990024,"@id":"__imp_NtUserCreateLocalMemHandle"}
+{"/rva":537456,"/size":0,"/vaddr":6442988400,"@id":"__imp_lstrlenA"}
+{"/procedure_size":165,"/rva":184844,"/size":165,"/vaddr":6442635788,"@id":"xxxMDINext"}

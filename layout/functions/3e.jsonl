@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":205520,"/size":16,"@id":"#ordinal2532"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483440,"/size":96,"@id":"#ordinal2535"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518448,"/size":48,"@id":"#ordinal2619"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204416,"/size":16,"@id":"#ordinal2705"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377472,"/size":852,"@id":"?MLMouseMotion@@YAXPEAUtagED@@IIPEAUtagPOINT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105924,"/size":32,"@id":"?SkipSz@@YAPEAEPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21856,"/size":384,"@id":"CallNextHookEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193040,"/size":16,"@id":"CreateMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48352,"/size":256,"@id":"EnumChildWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203536,"/size":16,"@id":"GetPointerCursorId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205008,"/size":16,"@id":"NtUserRegisterPointerDeviceNotifications"}

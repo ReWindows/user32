@@ -1,0 +1,14 @@
+{"/rva":382544,"/size":276,"/vaddr":6442833488,"@id":"?MLSetFocus@@YAXPEAUtagED@@@Z"}
+{"/rva":338064,"/size":368,"/vaddr":6442789008,"@id":"?xxxGNM_FindNextMnem@@YAPEAUtagWND@@PEAU1@0G@Z"}
+{"/procedure_size":292,"/rva":183548,"/size":292,"/vaddr":6442634492,"@id":"AppendToWindowsMenu"}
+{"/rva":163280,"/size":144,"/vaddr":6442614224,"@id":"DestroyAcceleratorTable"}
+{"/rva":160560,"/size":80,"/vaddr":6442611504,"@id":"GetIconInfo"}
+{"/rva":204432,"/size":0,"/vaddr":6442655376,"@id":"IsMouseInPointerEnabled"}
+{"/rva":206144,"/size":0,"/vaddr":6442657088,"@id":"NtUserDiscardPointerFrameMessages"}
+{"/rva":206448,"/size":0,"/vaddr":6442657392,"@id":"NtUserWaitMessage"}
+{"/procedure_size":285,"/rva":135084,"/size":285,"/vaddr":6442586028,"@id":"ThunkedMenuItemInfo"}
+{"/rva":535968,"/size":0,"/vaddr":6442986912,"@id":"__imp_GdiGetCharDimensions"}
+{"/rva":537616,"/size":0,"/vaddr":6442988560,"@id":"__imp_GetTickCount"}
+{"/rva":538656,"/size":0,"/vaddr":6442989600,"@id":"__imp_NtUserNotifyIMEStatus"}
+{"/rva":541208,"/size":0,"/vaddr":6442992152,"@id":"__imp_NtUserRegisterRawInputDevices"}
+{"/rva":538176,"/size":0,"/vaddr":6442989120,"@id":"__imp_memmove"}

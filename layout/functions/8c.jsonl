@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":499152,"/size":128,"@id":"#ordinal2553"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446892,"/size":264,"@id":"?CreateLogSource@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299760,"/size":32,"@id":"DefRawInputProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509104,"/size":96,"@id":"RegisterSuspendResumeNotification"}

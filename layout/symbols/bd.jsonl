@@ -1,0 +1,15 @@
+{"/rva":305536,"/size":176,"/vaddr":6442756480,"@id":"?ComboBoxWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":399988,"/size":388,"/vaddr":6442850932,"@id":"?CopyDDEData@@YAPEAXPEAXH@Z"}
+{"/rva":63444,"/size":48,"/vaddr":6442514388,"@id":"?GetIcoCurBpp@@YAKI@Z"}
+{"/rva":184772,"/size":0,"/vaddr":6442635716,"@id":"?MDIRemoveSysMenu@@YAHPEAUHMENU__@@PEAUHWND__@@@Z"}
+{"/rva":367860,"/size":684,"/vaddr":6442818804,"@id":"?MLDeleteText@@YAKPEAUtagED@@@Z"}
+{"/rva":102764,"/size":204,"/vaddr":6442553708,"@id":"?ScaleDPIRect@@YAXPEAUtagRECT@@0GGUtagPOINT@@1@Z"}
+{"/rva":663640,"/size":0,"/vaddr":6443114584,"@id":"?gfLogonProcess@@3HA"}
+{"/rva":315440,"/size":192,"/vaddr":6442766384,"@id":"?xxxPressButton@@YAXPEAUtagCBox@@H@Z"}
+{"/rva":205824,"/size":0,"/vaddr":6442656768,"@id":"NtUserSetSystemMenu"}
+{"/rva":158928,"/size":64,"/vaddr":6442609872,"@id":"RegisterWindowMessageW"}
+{"/rva":141152,"/size":320,"/vaddr":6442592096,"@id":"SystemParametersInfoW"}
+{"/rva":52868,"/size":96,"/vaddr":6442503812,"@id":"_GetClientRect"}
+{"/rva":627712,"/size":0,"/vaddr":6443078656,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
+{"/rva":535360,"/size":0,"/vaddr":6442986304,"@id":"__imp_GetDCOrgEx"}
+{"/rva":532960,"/size":0,"/vaddr":6442983904,"@id":"apfnDispatch"}

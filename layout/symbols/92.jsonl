@@ -1,0 +1,15 @@
+{"/rva":205344,"/size":0,"/vaddr":6442656288,"@id":"#ordinal2531"}
+{"/rva":305712,"/size":4664,"/vaddr":6442756656,"@id":"?ComboBoxWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
+{"/rva":299380,"/size":332,"/vaddr":6442750324,"@id":"?ScrollBarWndProcWorker@@YA_JPEAUHWND__@@I_K_JH@Z"}
+{"/rva":398916,"/size":364,"/vaddr":6442849860,"@id":"?_GetWindowWord@@YAGPEAUtagWND@@H@Z"}
+{"/rva":508048,"/size":144,"/vaddr":6442958992,"@id":"?fnINSIZECLIPBRD@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
+{"/procedure_size":90,"/rva":186744,"/size":90,"/vaddr":6442637688,"@id":"FindWinHelpWindow"}
+{"/procedure_size":324,"/rva":104816,"/size":324,"/vaddr":6442555760,"@id":"GetActiveKeyboardName"}
+{"/rva":51872,"/size":128,"/vaddr":6442502816,"@id":"UpdateWindow"}
+{"/rva":206400,"/size":16,"/vaddr":6442657344,"@id":"ValidateRect"}
+{"/rva":537560,"/size":0,"/vaddr":6442988504,"@id":"__imp_IsCharAlphaNumericA"}
+{"/rva":540168,"/size":0,"/vaddr":6442991112,"@id":"__imp_NtUserGetHimetricScaleFactorFromPixelLocation"}
+{"/rva":541448,"/size":0,"/vaddr":6442992392,"@id":"__imp_NtUserIsWindowGDIScaledDpiMessageEnabled"}
+{"/rva":541152,"/size":0,"/vaddr":6442992096,"@id":"__imp_NtUserReleaseDwmHitTestWaiters"}
+{"/rva":536072,"/size":0,"/vaddr":6442987016,"@id":"__imp_PatBlt"}
+{"/rva":176912,"/size":0,"/vaddr":6442627856,"@id":"dummyIMPSetIMEW"}

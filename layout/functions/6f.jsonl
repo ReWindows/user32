@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":176768,"/size":16,"@id":"#ordinal2515"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360128,"/size":144,"@id":"?EditWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61504,"/size":393,"@id":"?LoadDIB@@YAPEAXPEAUHINSTANCE__@@PEBGPEAGKKIPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61072,"/size":429,"@id":"?ObjectFromDIBResource@@YAPEAXPEAUHINSTANCE__@@PEBGPEAGKKI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496352,"/size":112,"@id":"AdjustWindowRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200384,"/size":240,"@id":"CreateDesktopExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177472,"/size":48,"@id":"DialogBoxIndirectParamW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208640,"/size":41,"@id":"DispatchClientMessage$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210496,"/size":57,"@id":"MonitorFromWindow$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43664,"/size":336,"@id":"SendMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192848,"/size":96,"@id":"__fnINDESTROYCLIPBRD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164608,"/size":96,"@id":"__fnOPTOUTLPDWORDOPTOUTLPDWORD"}

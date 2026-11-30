@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":298384,"/size":32,"@id":"?DesktopWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414652,"/size":420,"@id":"?LBGetItemRect@@YAHPEAUtagLBIV@@HPEAUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293648,"/size":448,"@id":"?Scale424@@YAXPEAKPEAEJHHHH1JHHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497024,"/size":32,"@id":"GetAwarenessFromDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505088,"/size":224,"@id":"__xxxClientCallNonMinUserCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207937,"/size":6,"@id":"memcmp"}

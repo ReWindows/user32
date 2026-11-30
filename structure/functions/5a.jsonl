@@ -1,0 +1,9 @@
+{"@id":"?InternalDialogBox@@YA_JPEAXPEAUDLGTEMPLATE@@PEAUHWND__@@P6A_J2I_K_J@Z4I@Z","symbol_ids":["?InternalDialogBox@@YA_JPEAXPEAUDLGTEMPLATE@@PEAUHWND__@@P6A_J2I_K_J@Z4I@Z","InternalDialogBox"]}
+{"@id":"?PowerSuspendResumeCallback@@YAKPEAXK0@Z","symbol_ids":["?PowerSuspendResumeCallback@@YAKPEAXK0@Z"]}
+{"@id":"?StartTaskModalDialog@@YAXPEAUHWND__@@@Z","symbol_ids":["?StartTaskModalDialog@@YAXPEAUHWND__@@@Z"]}
+{"@id":"?ValidateHwnd@@YAPEAUtagWND@@PEAUHWND__@@@Z","symbol_ids":["?ValidateHwnd@@YAPEAUtagWND@@PEAUHWND__@@@Z","ValidateHwnd"]}
+{"@id":"?xxxCBInternalUpdateEditWindow@@YAXPEAUtagCBox@@PEAUHDC__@@@Z","symbol_ids":["?xxxCBInternalUpdateEditWindow@@YAXPEAUtagCBox@@PEAUHDC__@@@Z"]}
+{"@id":"GetMessageTime","symbol_ids":["GetMessageTime"]}
+{"@id":"GetPointerFrameInfoHistory","symbol_ids":["GetPointerFrameInfoHistory"]}
+{"@id":"SetCaretBlinkTime","symbol_ids":["SetCaretBlinkTime"]}
+{"@id":"`xxxCBGetTextHelper'::`1'::fin$0","symbol_ids":["`xxxCBGetTextHelper'::`1'::fin$0"]}

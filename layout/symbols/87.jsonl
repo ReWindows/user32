@@ -1,0 +1,10 @@
+{"/rva":202048,"/size":0,"/vaddr":6442652992,"@id":"AttachThreadInput"}
+{"/rva":170768,"/size":0,"/vaddr":6442621712,"@id":"CharNextW"}
+{"/rva":45136,"/size":816,"/vaddr":6442496080,"@id":"DispatchMessageWorker"}
+{"/rva":509504,"/size":0,"/vaddr":6442960448,"@id":"FindWindowA"}
+{"/rva":300528,"/size":80,"/vaddr":6442751472,"@id":"GetPointerInfoHistory"}
+{"/procedure_size":131,"/rva":192452,"/size":131,"/vaddr":6442643396,"@id":"IsFontNotGood"}
+{"/rva":498736,"/size":48,"/vaddr":6442949680,"@id":"TileChildWindows"}
+{"/rva":200624,"/size":180,"/vaddr":6442651568,"@id":"__ClientEventCallback"}
+{"/rva":535488,"/size":0,"/vaddr":6442986432,"@id":"__imp_GetClipBox"}
+{"/procedure_size":21,"/rva":209495,"/size":21,"/vaddr":6442660439,"@id":"`ReadIconGuts'::`1'::filt$0"}

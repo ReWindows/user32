@@ -1,0 +1,14 @@
+{"/rva":552296,"/size":0,"/vaddr":6443003240,"@id":"??_C@_0O@KCHCFLMC@ImmGetContext?$AA@"}
+{"/rva":447156,"/size":304,"/vaddr":6442898100,"@id":"?DrawCommandRectangle@@YAXPEAUHWND__@@@Z"}
+{"/rva":106456,"/size":0,"/vaddr":6442557400,"@id":"?_NextControl@@YAPEAUtagWND@@PEAU1@0I@Z"}
+{"/rva":425716,"/size":2068,"/vaddr":6442876660,"@id":"?xxxTrackMouse@@YAXPEAUtagLBIV@@IUtagPOINT@@@Z"}
+{"/rva":202688,"/size":0,"/vaddr":6442653632,"@id":"DwmValidateWindow"}
+{"/rva":337648,"/size":124,"/vaddr":6442788592,"@id":"GetNextDlgGroupItem"}
+{"/rva":204608,"/size":0,"/vaddr":6442655552,"@id":"LockWindowUpdate"}
+{"/rva":202992,"/size":16,"/vaddr":6442653936,"@id":"NtUserGetAutoRotationState"}
+{"/rva":541672,"/size":0,"/vaddr":6442992616,"@id":"__imp_NtUserHandleDelegatedInput"}
+{"/rva":538384,"/size":0,"/vaddr":6442989328,"@id":"__imp_RtlEnterCriticalSection"}
+{"/rva":538472,"/size":0,"/vaddr":6442989416,"@id":"__imp_RtlInitUnicodeString"}
+{"/procedure_size":158,"/rva":23440,"/size":158,"/vaddr":6442474384,"@id":"fnEMGETSEL"}
+{"/rva":156688,"/size":952,"/vaddr":6442607632,"@id":"wvsprintfA"}
+{"/rva":536704,"/size":0,"/vaddr":6442987648,"@id":"api-ms-win-core-kernel32-private-l1-1-0_NULL_THUNK_DATA"}

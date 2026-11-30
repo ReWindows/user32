@@ -1,0 +1,15 @@
+{"/rva":171088,"/size":0,"/vaddr":6442622032,"@id":"#ordinal2586"}
+{"/rva":552400,"/size":0,"/vaddr":6443003344,"@id":"??_C@_0L@PGFOMHLI@ImmEscapeW?$AA@"}
+{"/rva":90740,"/size":0,"/vaddr":6442541684,"@id":"?LoadCursorIconFromFileMap@@YAPEAXPEAU_FILEINFO@@PEAPEAGKKKPEAH@Z"}
+{"/rva":296356,"/size":404,"/vaddr":6442747300,"@id":"?PreprocessGestureMessage@@YAHI_KPEA_J@Z"}
+{"/rva":301344,"/size":176,"/vaddr":6442752288,"@id":"?WOWLoadBitmapA@@YAPEAUHBITMAP__@@PEAUHINSTANCE__@@PEBDPEAEK@Z"}
+{"/rva":188624,"/size":460,"/vaddr":6442639568,"@id":"GetClipboardData"}
+{"/rva":336544,"/size":80,"/vaddr":6442787488,"@id":"GetDialogDpiChangeBehavior"}
+{"/rva":147264,"/size":96,"/vaddr":6442598208,"@id":"GetMessageW"}
+{"/procedure_size":755,"/rva":35136,"/size":755,"/vaddr":6442486080,"@id":"ImeWndProcWorker"}
+{"/rva":202144,"/size":16,"/vaddr":6442653088,"@id":"NtUserCalculatePopupWindowPosition"}
+{"/rva":206304,"/size":0,"/vaddr":6442657248,"@id":"NtUserUnregisterSessionPort"}
+{"/rva":501120,"/size":64,"/vaddr":6442952064,"@id":"__ClientCopyDDEOut2"}
+{"/rva":535560,"/size":0,"/vaddr":6442986504,"@id":"__imp_PlayEnhMetaFile"}
+{"/rva":538328,"/size":0,"/vaddr":6442989272,"@id":"__imp_RtlIsThreadWithinLoaderCallout"}
+{"/rva":176912,"/size":0,"/vaddr":6442627856,"@id":"dummyImmLoadLayout"}

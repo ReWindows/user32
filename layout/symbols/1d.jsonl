@@ -1,0 +1,16 @@
+{"/rva":552160,"/size":0,"/vaddr":6443003104,"@id":"??_C@_0BH@OJAALLJI@ImmGetCompositionFontA?$AA@"}
+{"/rva":552184,"/size":0,"/vaddr":6443003128,"@id":"??_C@_0BH@PFJIAOEP@ImmGetCompositionFontW?$AA@"}
+{"/rva":403008,"/size":124,"/vaddr":6442853952,"@id":"?GetNextDlgHelpItem@@YAPEAUtagWND@@PEAU1@0@Z"}
+{"/rva":392960,"/size":380,"/vaddr":6442843904,"@id":"?SLReplaceSel@@YAXPEAUtagED@@PEAD@Z"}
+{"/rva":665800,"/size":0,"/vaddr":6443116744,"@id":"?gatomReaderMode@@3GA"}
+{"/procedure_size":50,"/rva":91432,"/size":50,"/vaddr":6442542376,"@id":"CloseKeyboardLayoutFile"}
+{"/rva":297792,"/size":160,"/vaddr":6442748736,"@id":"GetMenuInfo"}
+{"/rva":512880,"/size":128,"/vaddr":6442963824,"@id":"ModifyMenuA"}
+{"/rva":202704,"/size":16,"/vaddr":6442653648,"@id":"NtUserEnableChildWindowDpiMessage"}
+{"/rva":193392,"/size":32,"/vaddr":6442644336,"@id":"RegisterSystemThread"}
+{"/rva":61904,"/size":0,"/vaddr":6442512848,"@id":"SetMessageQueue"}
+{"/rva":162784,"/size":208,"/vaddr":6442613728,"@id":"SetWinEventHook"}
+{"/rva":134572,"/size":84,"/vaddr":6442585516,"@id":"_GetMenuState"}
+{"/rva":206550,"/size":6,"/vaddr":6442657494,"@id":"__C_specific_handler"}
+{"/rva":539768,"/size":0,"/vaddr":6442990712,"@id":"__imp_NtRIMRegisterForInput"}
+{"/rva":540640,"/size":0,"/vaddr":6442991584,"@id":"__imp_NtUserSlicerControl"}

@@ -1,0 +1,12 @@
+{"/rva":74588,"/size":120,"/vaddr":6442525532,"@id":"?ParseGdiScalingElement@@YAHXZ"}
+{"/rva":65584,"/size":176,"/vaddr":6442516528,"@id":"?_SetCursorIconData@@YAHPEAUHICON__@@PEAUtagCURSORDATA@@@Z"}
+{"/rva":127776,"/size":32,"/vaddr":6442578720,"@id":"EnumWindowStationsW"}
+{"/rva":488672,"/size":0,"/vaddr":6442939616,"@id":"GetAltTabInfo"}
+{"/rva":204624,"/size":16,"/vaddr":6442655568,"@id":"NtUserLockWorkStation"}
+{"/procedure_size":42,"/rva":150892,"/size":42,"/vaddr":6442601836,"@id":"QdcCompat::GetNextModeArrayEntry"}
+{"/rva":462944,"/size":16,"/vaddr":6442913888,"@id":"ReasonCodeNeedsBugID"}
+{"/procedure_size":576,"/rva":123104,"/size":576,"/vaddr":6442574048,"@id":"RegisterDefaultClass"}
+{"/rva":539256,"/size":0,"/vaddr":6442990200,"@id":"__imp_NtUserLoadKeyboardLayoutEx"}
+{"/rva":538568,"/size":0,"/vaddr":6442989512,"@id":"__imp_NtUserUnregisterClass"}
+{"/rva":176912,"/size":0,"/vaddr":6442627856,"@id":"dummyImmSetOpenStatus"}
+{"/rva":537696,"/size":0,"/vaddr":6442988640,"@id":"api-ms-win-eventing-provider-l1-1-0_NULL_THUNK_DATA"}

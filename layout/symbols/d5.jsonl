@@ -1,0 +1,11 @@
+{"/rva":496896,"/size":0,"/vaddr":6442947840,"@id":"#ordinal2584"}
+{"/rva":505520,"/size":192,"/vaddr":6442956464,"@id":"?InitClsMenuNameW@@YAHPEAUtagCLSMENUNAME@@PEBGPEAU_IN_STRING@@@Z"}
+{"/rva":448920,"/size":608,"/vaddr":6442899864,"@id":"?MB_CalcDialogSize@@YAXPEAUtagMONITOR@@PEAUHDC__@@PEAU_MSGBOXDATA@@HHHHPEAH333@Z"}
+{"/procedure_size":241,"/rva":18240,"/size":241,"/vaddr":6442469184,"@id":"DT_GetExtentMinusPrefixes"}
+{"/rva":205216,"/size":16,"/vaddr":6442656160,"@id":"NtUserSendEventMessage"}
+{"/rva":206224,"/size":0,"/vaddr":6442657168,"@id":"NtUserUndelegateInput"}
+{"/rva":538232,"/size":0,"/vaddr":6442989176,"@id":"__imp_RtlGetActiveConsoleId"}
+{"/rva":535248,"/size":0,"/vaddr":6442986192,"@id":"__imp_SelectObject"}
+{"/rva":535456,"/size":0,"/vaddr":6442986400,"@id":"__imp_TextOutA"}
+{"/procedure_size":522,"/rva":19836,"/size":522,"/vaddr":6442470780,"@id":"xxxStaticPaint"}
+{"/rva":597032,"/size":0,"/vaddr":6443047976,"@id":"MSIMG32_NULL_THUNK_DATA_DLN"}

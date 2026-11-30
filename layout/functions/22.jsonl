@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":295472,"/size":40,"@id":"#ordinal2524"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286508,"/size":224,"@id":"?BNMultiExtent@@YAXGPEAUHDC__@@PEAUtagRECT@@PEAGHPEAH3@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37312,"/size":744,"@id":"?GetWindowData@@YA_KPEAUtagWND@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440496,"/size":76,"@id":"?MDIClientWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379556,"/size":328,"@id":"?MLPaint@@YAXPEAUtagED@@PEAUHDC__@@PEAUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388456,"/size":288,"@id":"?SLGetClipRect@@YAXPEAUtagED@@PEAUHDC__@@KHPEAUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103728,"/size":112,"@id":"CreateDialogIndirectParamAorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49952,"/size":176,"@id":"IsChild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463520,"/size":16,"@id":"RIMGetDevicePreparsedDataLockfree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196480,"/size":816,"@id":"RecordShutdownReason"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93448,"/size":49,"@id":"StrEqualIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168320,"/size":884,"@id":"wvsprintfW"}

@@ -1,0 +1,14 @@
+{"/rva":665840,"/size":0,"/vaddr":6443116784,"@id":"?gpfnGetIMEMenuItemData@@3P6A_JXZEA"}
+{"/rva":45952,"/size":304,"/vaddr":6442496896,"@id":"CallWindowProcW"}
+{"/rva":301760,"/size":128,"/vaddr":6442752704,"@id":"CopyAcceleratorTableA"}
+{"/rva":404608,"/size":32,"/vaddr":6442855552,"@id":"DdeQueryStringA"}
+{"/rva":505760,"/size":224,"/vaddr":6442956704,"@id":"DrawCaptionTempW"}
+{"/rva":26104,"/size":56,"/vaddr":6442477048,"@id":"GetNonChildAncestor"}
+{"/rva":205408,"/size":0,"/vaddr":6442656352,"@id":"NtUserSetTimer"}
+{"/rva":535392,"/size":0,"/vaddr":6442986336,"@id":"__imp_GdiLoadType1Fonts"}
+{"/rva":542696,"/size":0,"/vaddr":6442993640,"@id":"__imp_NtUserBeginPaint"}
+{"/rva":540128,"/size":0,"/vaddr":6442991072,"@id":"__imp_NtUserLinkDpiCursor"}
+{"/rva":541048,"/size":0,"/vaddr":6442991992,"@id":"__imp_NtUserSetCalibrationData"}
+{"/rva":537952,"/size":0,"/vaddr":6442988896,"@id":"__imp_NtVdmControl"}
+{"/rva":176912,"/size":0,"/vaddr":6442627856,"@id":"dummyIMPQueryIMEA"}
+{"/rva":207949,"/size":6,"/vaddr":6442658893,"@id":"memset"}

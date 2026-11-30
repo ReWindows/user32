@@ -1,0 +1,12 @@
+{"/rva":6400,"/size":0,"/vaddr":6442457344,"@id":"#ordinal2560"}
+{"/rva":561152,"/size":0,"/vaddr":6443012096,"@id":"??_C@_1GG@FCJPCINB@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi?$AAe?$AAs?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd@"}
+{"/rva":288596,"/size":268,"/vaddr":6442739540,"@id":"?xxxBNOwnerDraw@@YAXPEAUtagBUTN@@PEAUHDC__@@I@Z"}
+{"/rva":170304,"/size":16,"/vaddr":6442621248,"@id":"EndDeferWindowPos"}
+{"/rva":204672,"/size":0,"/vaddr":6442655616,"@id":"MITGetCursorUpdateHandlee"}
+{"/rva":299824,"/size":128,"/vaddr":6442750768,"@id":"MenuWindowProcA"}
+{"/rva":202208,"/size":16,"/vaddr":6442653152,"@id":"NtUserCheckProcessSession"}
+{"/rva":202640,"/size":16,"/vaddr":6442653584,"@id":"NtUserDwmGetRemoteSessionOcclusionState"}
+{"/rva":201040,"/size":32,"/vaddr":6442651984,"@id":"PrivateRegisterICSProc"}
+{"/rva":21040,"/size":188,"/vaddr":6442471984,"@id":"SetWindowServicesDestroyCallback"}
+{"/rva":540528,"/size":0,"/vaddr":6442991472,"@id":"__imp_NtUserUserHandleGrantAccess"}
+{"/rva":207051,"/size":0,"/vaddr":6442657995,"@id":"__tailMerge_MSIMG32_dll"}

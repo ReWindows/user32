@@ -1,0 +1,10 @@
+{"@id":"#ordinal2618","symbol_ids":["#ordinal2618","SetDisplayConfig2"]}
+{"@id":"?Scale88@@YAXPEAKPEAEJHHHH1JHHJ@Z","symbol_ids":["?Scale88@@YAXPEAKPEAEJHHHH1JHHJ@Z"]}
+{"@id":"?SvRespAdviseDataAck@@YAHPEAUtagXACT_INFO@@I_J@Z","symbol_ids":["?SvRespAdviseDataAck@@YAHPEAUtagXACT_INFO@@I_J@Z"]}
+{"@id":"?xxxMDIDestroy@@YAXPEAUtagWND@@PEAUHWND__@@@Z","symbol_ids":["?xxxMDIDestroy@@YAXPEAUtagWND@@PEAUHWND__@@@Z","xxxMDIDestroy"]}
+{"@id":"GetMenuBarInfo","symbol_ids":["GetMenuBarInfo","NtUserGetMenuBarInfo"]}
+{"@id":"GetWindowDisplayAffinity","symbol_ids":["GetWindowDisplayAffinity","NtUserGetWindowDisplayAffinity"]}
+{"@id":"GetWindowLongW","symbol_ids":["GetWindowLongW"]}
+{"@id":"IsDlgButtonChecked","symbol_ids":["IsDlgButtonChecked"]}
+{"@id":"MessageBoxExW","symbol_ids":["MessageBoxExW"]}
+{"@id":"__ClientDeliverUserApc","symbol_ids":["__ClientDeliverUserApc"]}

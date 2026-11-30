@@ -1,0 +1,16 @@
+{"/rva":552864,"/size":0,"/vaddr":6443003808,"@id":"??_C@_1DA@POACEFPD@?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAS?$AAt?$AAa?$AAt?$AAi?$AAo?$AAn?$AAs?$AA?$AA@"}
+{"/rva":185908,"/size":0,"/vaddr":6442636852,"@id":"?BitBltSysBmp@@YAHPEAUHDC__@@HHI@Z"}
+{"/rva":451368,"/size":352,"/vaddr":6442902312,"@id":"?MB_UpdateDlgHdr@@YAPEAEPEAUDLGTEMPLATE@@PEAU_MSGBOXDATA@@JJEHHHHPEAGI@Z"}
+{"/procedure_size":191,"/rva":185908,"/size":191,"/vaddr":6442636852,"@id":"BitBltSysBmp"}
+{"/rva":202976,"/size":0,"/vaddr":6442653920,"@id":"GetAncestor"}
+{"/rva":176352,"/size":32,"/vaddr":6442627296,"@id":"LoadLocalFonts"}
+{"/rva":119200,"/size":128,"/vaddr":6442570144,"@id":"RegisterClassW"}
+{"/rva":304608,"/size":316,"/vaddr":6442755552,"@id":"SendTouchFrame"}
+{"/rva":498624,"/size":16,"/vaddr":6442949568,"@id":"SetUserObjectInformationW"}
+{"/rva":627992,"/size":0,"/vaddr":6443078936,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-obsolete-l1-2-0"}
+{"/rva":535856,"/size":0,"/vaddr":6442986800,"@id":"__imp_GetTextFaceAliasW"}
+{"/rva":535256,"/size":0,"/vaddr":6442986200,"@id":"__imp_IntersectClipRect"}
+{"/rva":540376,"/size":0,"/vaddr":6442991320,"@id":"__imp_NtUserAlterWindowStyle"}
+{"/rva":542072,"/size":0,"/vaddr":6442993016,"@id":"__imp_NtUserGetInputLocaleInfo"}
+{"/rva":539192,"/size":0,"/vaddr":6442990136,"@id":"__imp_NtUserInternalGetWindowText"}
+{"/rva":541304,"/size":0,"/vaddr":6442992248,"@id":"__imp_NtUserPrintWindow"}

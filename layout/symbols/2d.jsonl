@@ -1,0 +1,16 @@
+{"/rva":554344,"/size":0,"/vaddr":6443005288,"@id":"??_C@_1BC@DLDEEDCF@?$AAa?$AAv?$AAr?$AAt?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
+{"/rva":91432,"/size":0,"/vaddr":6442542376,"@id":"?CloseKeyboardLayoutFile@@YAXPEAXPEAUtagKBDTABLE_MULT_INTERNAL@@@Z"}
+{"/rva":358788,"/size":1340,"/vaddr":6442809732,"@id":"?ECWord@@YAXPEAUtagED@@KHPEAK1@Z"}
+{"/rva":26492,"/size":0,"/vaddr":6442477436,"@id":"?FocusSetIMCContext@@YAXPEAUHWND__@@H@Z"}
+{"/rva":469288,"/size":172,"/vaddr":6442920232,"@id":"?PackAndPostMessage@@YAKPEAUHWND__@@II0_J_K2@Z"}
+{"/rva":393340,"/size":632,"/vaddr":6442844284,"@id":"?SLScrollText@@YAHPEAUtagED@@PEAUHDC__@@@Z"}
+{"/procedure_size":516,"/rva":68768,"/size":516,"/vaddr":6442519712,"@id":"CreateScreenBitmap"}
+{"/rva":323120,"/size":160,"/vaddr":6442774064,"@id":"DdeDisconnect"}
+{"/rva":202512,"/size":0,"/vaddr":6442653456,"@id":"DestroyWindow"}
+{"/rva":204224,"/size":16,"/vaddr":6442655168,"@id":"NtUserInitializePointerDeviceInjection"}
+{"/rva":463664,"/size":16,"/vaddr":6442914608,"@id":"RIMSetTestModeStatus"}
+{"/rva":501536,"/size":160,"/vaddr":6442952480,"@id":"__ClientLpkDrawTextEx"}
+{"/rva":502848,"/size":208,"/vaddr":6442953792,"@id":"__fnIMECONTROL"}
+{"/rva":536296,"/size":0,"/vaddr":6442987240,"@id":"__imp_GlobalDeleteAtom"}
+{"/rva":539944,"/size":0,"/vaddr":6442990888,"@id":"__imp_NtUserSetSystemTimer"}
+{"/rva":207184,"/size":0,"/vaddr":6442658128,"@id":"__tailMerge_WINSTA_dll"}
