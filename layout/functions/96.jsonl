@@ -1,11 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":175040,"/size":352,"@id":"?AllocUMHandle@@YAPEAUtagUMHANDLEENTRY@@PEAUtagUMHANDLELIST@@_KIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418984,"/size":408,"@id":"?DrawCommandRectangle@@YAXPEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539820,"/size":32,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135100,"/size":292,"@id":"?_NextControl@@YAPEAUtagWND@@PEAU1@0I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555028,"/size":2204,"@id":"?xxxTrackMouse@@YAXPEAUtagLBIV@@IUtagPOINT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472448,"/size":16,"@id":"DwmValidateWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503664,"/size":128,"@id":"GetNextDlgGroupItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474608,"/size":16,"@id":"LockWindowUpdate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476784,"/size":16,"@id":"NtUserShellHandwritingUndelegateInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469516,"/size":236,"@id":"WPP_SF_qdDddddddddd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":295488,"/size":2400,"@id":"wvsprintfA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49568,"/size":272,"@id":"GetNextDlgGroupItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30032,"/size":84,"@id":"IsCloseDesktopPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58672,"/size":256,"@id":"LockWindowUpdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8057,"/size":18,"@id":"__imp_load_IsDialogMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23713,"/size":139,"@id":"__imp_load_SetDisplayConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230256,"/size":16,"@id":"wvsprintfA"}

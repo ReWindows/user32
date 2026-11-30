@@ -1,11 +1,6 @@
-{"@id":"#ordinal2525","symbol_ids":["#ordinal2525","InternalEnumChildWindows"]}
-{"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z","symbol_ids":["?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"]}
-{"@id":"?LogCodePointPacket@@YAXW4_DXGK_DIAG_CODE_POINT_TYPE@@III@Z","symbol_ids":["?LogCodePointPacket@@YAXW4_DXGK_DIAG_CODE_POINT_TYPE@@III@Z"]}
-{"@id":"?ReadIconGuts@@YAPEAUtagCURSORRESOURCE@@PEAU_FILEINFO@@PEAKPEAUtagNEWHEADER@@HPEAPEAGHHK@Z","symbol_ids":["?ReadIconGuts@@YAPEAUtagCURSORRESOURCE@@PEAU_FILEINFO@@PEAKPEAUtagNEWHEADER@@HPEAPEAGHHK@Z"]}
-{"@id":"?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z","symbol_ids":["?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z"]}
-{"@id":"GetDpiDependentMetric","symbol_ids":["GetDpiDependentMetric"]}
-{"@id":"GetWindowMinimizeRect","symbol_ids":["GetWindowMinimizeRect","NtUserGetWindowMinimizeRect"]}
-{"@id":"IsWindowArranged","symbol_ids":["IsWindowArranged"]}
-{"@id":"NotifyOverlayWindow","symbol_ids":["NotifyOverlayWindow"]}
-{"@id":"__ClientGetTextExtentPointW","symbol_ids":["__ClientGetTextExtentPointW"]}
-{"@id":"__fnHkINLPRECT","symbol_ids":["__fnHkINLPRECT"]}
+{"@id":"IsGetCurrentInputMessageSourcePresent","symbol_ids":["IsGetCurrentInputMessageSourcePresent","IsGetPointerDevicePresent","IsGetPointerDeviceRectsPresent","IsGetPointerDevicesPresent","IsGetPointerFrameInfoHistoryPresent","IsGetPointerFrameInfoPresent","IsGetPointerFrameTouchInfoPresent","IsGetPointerInfoHistoryPresent","IsGetPointerInfoPresent","IsGetPointerInputTransformPresent","IsGetPointerTypePresent","IsInitializeTouchInjectionPresent","IsInjectTouchInputPresent","IsRegisterPointerDeviceNotificationsPresent"]}
+{"@id":"__imp_load_DrawFrameControl","symbol_ids":["__imp_load_DrawFrameControl"]}
+{"@id":"__imp_load_GetGestureInfo","symbol_ids":["__imp_load_GetGestureInfo"]}
+{"@id":"__imp_load_GetUserObjectInformationW","symbol_ids":["__imp_load_GetUserObjectInformationW"]}
+{"@id":"__imp_load_PaintDesktop","symbol_ids":["__imp_load_PaintDesktop"]}
+{"@id":"__imp_load_SetCursor","symbol_ids":["__imp_load_SetCursor"]}
