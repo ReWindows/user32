@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":149672,"/size":369,"@id":"?AddEllipsisAndDrawLine@@YAHPEAUHDC__@@HPEAGHKPEAUDRAWTEXTDATA@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149736,"/size":369,"@id":"?AddEllipsisAndDrawLine@@YAHPEAUHDC__@@HPEAGHKPEAUDRAWTEXTDATA@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357072,"/size":720,"@id":"?EcImeRequestHandler@@YA_JPEAUtagED@@_K_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":291952,"/size":156,"@id":"?EnableEnumProc@@YAHPEAUHWND__@@PEAUtagENABLE_ENUM_STRUCT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309472,"/size":356,"@id":"?ForwardTouchMessage@@YAHPEAUHWND__@@I_K_JH1KHPEA_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40392,"/size":118,"@id":"?GetCurrentThreadCompositedDpiContext@@YAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40456,"/size":118,"@id":"?GetCurrentThreadCompositedDpiContext@@YAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":414080,"/size":128,"@id":"?PciiFromHandle@@YAPEAUtagCL_INSTANCE_INFO@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":291544,"/size":76,"@id":"?xxxButtonNotifyParent@@YAXPEAUtagWND@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214944,"/size":32,"@id":"IsCharAlphaA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":591968,"/size":1465,"@id":"SdcCompat::ConvertDisplayConfigPathToInternalPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170368,"/size":96,"@id":"__ClientMonitorEnumProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215088,"/size":32,"@id":"IsCharAlphaA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592176,"/size":1465,"@id":"SdcCompat::ConvertDisplayConfigPathToInternalPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170432,"/size":96,"@id":"__ClientMonitorEnumProc"}

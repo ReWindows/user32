@@ -1,15 +1,15 @@
-{"/rva":636256,"/size":0,"/vaddr":6443087200,"@id":"??_C@_0M@BENCEGID@WilError_03@"}
-{"/rva":429164,"/size":68,"/vaddr":6442880108,"@id":"?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ"}
-{"/rva":559760,"/size":124,"/vaddr":6443010704,"@id":"?InitWinpropManagerInSecondPhase@UserWindowPropMangerClassA@@AEAAXXZ"}
+{"/rva":636272,"/size":0,"/vaddr":6443087216,"@id":"??_C@_0M@BENCEGID@WilError_03@"}
+{"/rva":429276,"/size":68,"/vaddr":6442880220,"@id":"?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ"}
+{"/rva":559952,"/size":124,"/vaddr":6443010896,"@id":"?InitWinpropManagerInSecondPhase@UserWindowPropMangerClassA@@AEAAXXZ"}
 {"/rva":16644,"/size":156,"/vaddr":6442467588,"@id":"?LoadIcons@@YAHXZ"}
 {"/rva":316892,"/size":292,"/vaddr":6442767836,"@id":"?xxxCBCommandHandler@@YAJPEAUtagCBox@@KPEAUHWND__@@@Z"}
-{"/rva":556656,"/size":32,"/vaddr":6443007600,"@id":"CharPrevExAStub"}
+{"/rva":556848,"/size":32,"/vaddr":6443007792,"@id":"CharPrevExAStub"}
 {"/rva":310752,"/size":144,"/vaddr":6442761696,"@id":"CloseTouchInputHandle"}
-{"/rva":551200,"/size":16,"/vaddr":6443002144,"@id":"FindWindowExA"}
-{"/rva":215600,"/size":32,"/vaddr":6442666544,"@id":"LockSetForegroundWindow"}
-{"/rva":37488,"/size":256,"/vaddr":6442488432,"@id":"SubtractRect"}
-{"/rva":583728,"/size":144,"/vaddr":6443034672,"@id":"__fnINLPUAHDRAWMENUITEM"}
-{"/rva":626576,"/size":0,"/vaddr":6443077520,"@id":"__imp_NtUserAcquireInteractiveControlBackgroundAccess"}
-{"/rva":622064,"/size":0,"/vaddr":6443073008,"@id":"__imp_NtUserDrawIconEx"}
-{"/procedure_size":348,"/rva":186264,"/size":348,"/vaddr":6442637208,"@id":"_tlgWriteTemplate<long __cdecl(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,unsigned int,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer,_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapSz<unsigned short>,_tlgWrapSz<unsigned short>,_tlgWrapSz<unsigned short> >"}
-{"/rva":618752,"/size":0,"/vaddr":6443069696,"@id":"api-ms-win-core-delayload-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":551392,"/size":16,"/vaddr":6443002336,"@id":"FindWindowExA"}
+{"/rva":215744,"/size":32,"/vaddr":6442666688,"@id":"LockSetForegroundWindow"}
+{"/rva":37552,"/size":256,"/vaddr":6442488496,"@id":"SubtractRect"}
+{"/rva":583936,"/size":144,"/vaddr":6443034880,"@id":"__fnINLPUAHDRAWMENUITEM"}
+{"/rva":626592,"/size":0,"/vaddr":6443077536,"@id":"__imp_NtUserAcquireInteractiveControlBackgroundAccess"}
+{"/rva":622080,"/size":0,"/vaddr":6443073024,"@id":"__imp_NtUserDrawIconEx"}
+{"/procedure_size":348,"/rva":186328,"/size":348,"/vaddr":6442637272,"@id":"_tlgWriteTemplate<long __cdecl(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,unsigned int,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer,_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapSz<unsigned short>,_tlgWrapSz<unsigned short>,_tlgWrapSz<unsigned short> >"}
+{"/rva":618768,"/size":0,"/vaddr":6443069712,"@id":"api-ms-win-core-delayload-l1-1-0_NULL_THUNK_DATA"}
