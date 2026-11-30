@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":534992,"/size":48,"@id":"BroadcastSystemMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96480,"/size":24,"@id":"DdeCreateStringHandleW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359296,"/size":128,"@id":"DrawTextA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145792,"/size":32,"@id":"GetCursorPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534960,"/size":48,"@id":"BroadcastSystemMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96496,"/size":24,"@id":"DdeCreateStringHandleW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359264,"/size":128,"@id":"DrawTextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145808,"/size":32,"@id":"GetCursorPos"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13824,"/size":32,"@id":"LoadBitmapW"}

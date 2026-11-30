@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":160096,"/size":32,"@id":"#ordinal2577"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196352,"/size":16,"@id":"FindResourceExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204864,"/size":16,"@id":"NtGdiDdDDIInvalidateCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149568,"/size":80,"@id":"OpenDesktopW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160112,"/size":32,"@id":"#ordinal2577"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196368,"/size":16,"@id":"FindResourceExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204880,"/size":16,"@id":"NtGdiDdDDIInvalidateCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149584,"/size":80,"@id":"OpenDesktopW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30200,"/size":152,"@id":"_SetCursorIconData"}

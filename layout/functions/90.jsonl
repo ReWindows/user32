@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":212368,"/size":16,"@id":"GetRawPointerDeviceData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206016,"/size":16,"@id":"NtGdiDdDDISignalSynchronizationObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209552,"/size":16,"@id":"NtGdiSetDeviceGammaRamp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212736,"/size":16,"@id":"NtUserInitTask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354416,"/size":144,"@id":"__fnCOPYGLOBALDATA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119584,"/size":176,"@id":"__fnHkINLPMSG"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212384,"/size":16,"@id":"GetRawPointerDeviceData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206032,"/size":16,"@id":"NtGdiDdDDISignalSynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209568,"/size":16,"@id":"NtGdiSetDeviceGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212752,"/size":16,"@id":"NtUserInitTask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354384,"/size":144,"@id":"__fnCOPYGLOBALDATA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119600,"/size":176,"@id":"__fnHkINLPMSG"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8992,"/size":208,"@id":"__fnINCNTOUTSTRING"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196432,"/size":32,"@id":"__imp_load_AlphaBlend"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196448,"/size":32,"@id":"__imp_load_AlphaBlend"}
