@@ -1,4 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":156452,"/size":84,"@id":"IsCreateCaretPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37392,"/size":240,"@id":"RemoveMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174090,"/size":18,"@id":"__imp_load_RemovePropW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175551,"/size":18,"@id":"__imp_load_SetClassLongPtrA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132440,"/size":369,"@id":"?AddEllipsisAndDrawLine@@YAHPEAUHDC__@@HPEAGHKPEAUDRAWTEXTDATA@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363344,"/size":688,"@id":"?EcImeRequestHandler@@YA_JPEAUtagED@@_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304560,"/size":164,"@id":"?EnableEnumProc@@YAHPEAUHWND__@@PEAUtagENABLE_ENUM_STRUCT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319672,"/size":312,"@id":"?ForwardTouchMessage@@YAHPEAUHWND__@@I_K_JH1KHPEA_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49728,"/size":123,"@id":"?GetCurrentThreadCompositedDpiContext@@YAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418124,"/size":116,"@id":"?PciiFromHandle@@YAPEAUtagCL_INSTANCE_INFO@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304224,"/size":76,"@id":"?xxxButtonNotifyParent@@YAXPEAUtagWND@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503200,"/size":16,"@id":"IsCharAlphaA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529688,"/size":1057,"@id":"SdcCompat::ConvertDisplayConfigPathToInternalPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164896,"/size":80,"@id":"__ClientMonitorEnumProc"}

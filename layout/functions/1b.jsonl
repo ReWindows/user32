@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":118976,"/size":256,"@id":"RealChildWindowFromPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166116,"/size":18,"@id":"__imp_load_GetGuiResources"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174522,"/size":18,"@id":"__imp_load_GetMessageExtraInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180385,"/size":18,"@id":"__imp_load_InitializeInputDeviceInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181024,"/size":16,"@id":"#ordinal1554"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506856,"/size":184,"@id":"?CreatePalmRejectionDelayZoneInternal@@YAJPEAUIVisualPartner2@Composition@UI@Windows@@PEBUtagRECT@@01HPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382528,"/size":480,"@id":"EditWndProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543728,"/size":80,"@id":"GetWindowBordersForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312912,"/size":32,"@id":"SetWindowsHookA"}

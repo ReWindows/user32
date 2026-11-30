@@ -1,3 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":22032,"/size":256,"@id":"LoadIconA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13968,"/size":256,"@id":"MapDialogRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163637,"/size":18,"@id":"__imp_load_CallMsgFilterA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475184,"/size":384,"@id":"?ClRespAdviseAck@@YAHPEAUtagXACT_INFO@@I_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337856,"/size":416,"@id":"?ValidateConnectParameters@@YAHPEAXPEAPEAUtagCL_INSTANCE_INFO@@PEAPEAUHSZ__@@PEAU2@PEAGPEAPEAUtagCONVCONTEXT@@PEAPEAUHWND__@@PEAUHCONVLIST__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328196,"/size":344,"@id":"?xxxCBHideListBoxWindow@@YAHPEAUtagCBox@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344848,"/size":80,"@id":"DdeGetLastError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208384,"/size":16,"@id":"EndDeferWindowPosEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528007,"/size":21,"@id":"GetClassLongPtrA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131792,"/size":128,"@id":"GetCurrentThreadDesktopHwnd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180032,"/size":64,"@id":"LoadIconA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199936,"/size":192,"@id":"MapDialogRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211584,"/size":16,"@id":"NtUserSetCursorContents"}
