@@ -1,4 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":50736,"/size":272,"@id":"SetDisplayConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65744,"/size":272,"@id":"SetTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71952,"/size":240,"@id":"WindowFromPhysicalPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116889,"/size":18,"@id":"__imp_load_GetMessagePos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196880,"/size":174,"@id":"?ConvertMemHandle@@YAPEAXPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496244,"/size":404,"@id":"?LogMessageBox@@YAHPEAU_ERROR_ELEMENT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352480,"/size":272,"@id":"DdeConnect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213792,"/size":16,"@id":"GetWindowProcessHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214464,"/size":16,"@id":"MapPointsByVisualIdentifier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578112,"/size":560,"@id":"SetDisplayConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146336,"/size":48,"@id":"SetTimer"}

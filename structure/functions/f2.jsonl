@@ -1,4 +1,8 @@
-{"@id":"EqualRect","symbol_ids":["EqualRect","EqualRect_Forwarder"]}
-{"@id":"TranslateAcceleratorW","symbol_ids":["TranslateAcceleratorW","TranslateAcceleratorW_Forwarder"]}
-{"@id":"UnloadKeyboardLayout","symbol_ids":["UnloadKeyboardLayout","UnloadKeyboardLayout_Forwarder"]}
-{"@id":"__imp_load_GetGUIThreadInfo","symbol_ids":["__imp_load_GetGUIThreadInfo"]}
+{"@id":"?LBoxGetSelItems@@YAHPEAUtagLBIV@@HHPEAH@Z","symbol_ids":["?LBoxGetSelItems@@YAHPEAUtagLBIV@@HHPEAH@Z"]}
+{"@id":"?NumToHexAscii@@YAXKPEAG@Z","symbol_ids":["?NumToHexAscii@@YAXKPEAG@Z"]}
+{"@id":"EqualRect","symbol_ids":["EqualRect"]}
+{"@id":"GetMonitorRectForDpi","symbol_ids":["GetMonitorRectForDpi"]}
+{"@id":"LoadImageA","symbol_ids":["LoadImageA"]}
+{"@id":"TranslateAcceleratorW","symbol_ids":["TranslateAcceleratorW"]}
+{"@id":"UnloadKeyboardLayout","symbol_ids":["UnloadKeyboardLayout"]}
+{"@id":"_UserTestTokenForInteractive","symbol_ids":["_UserTestTokenForInteractive"]}
