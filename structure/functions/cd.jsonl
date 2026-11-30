@@ -1,5 +1,8 @@
-{"@id":"ChildWindowFromPoint","symbol_ids":["ChildWindowFromPoint","ChildWindowFromPoint_Forwarder"]}
-{"@id":"IsGetCapturePresent","symbol_ids":["IsGetCapturePresent","IsGetDoubleClickTimePresent","IsReleaseCapturePresent","IsSetCapturePresent","IsTrackMouseEventPresent"]}
-{"@id":"RemovePropW","symbol_ids":["RemovePropW","RemovePropW_Forwarder"]}
-{"@id":"__imp_load_DefMDIChildProcW","symbol_ids":["__imp_load_DefMDIChildProcW"]}
-{"@id":"__imp_load_GetQueueStatusReadonly","symbol_ids":["__imp_load_GetQueueStatusReadonly"]}
+{"@id":"ChildWindowFromPoint","symbol_ids":["ChildWindowFromPoint"]}
+{"@id":"GetExtendedPointerDeviceProperty","symbol_ids":["GetExtendedPointerDeviceProperty"]}
+{"@id":"RemovePropW","symbol_ids":["RemovePropW"]}
+{"@id":"sub_00007CC8","symbol_ids":["sub_00007CC8"]}
+{"@id":"sub_00024B50","symbol_ids":["sub_00024B50"]}
+{"@id":"sub_00070004","symbol_ids":["sub_00070004"]}
+{"@id":"sub_00096B04","symbol_ids":["sub_00096B04"]}
+{"@id":"sub_0009C3FC","symbol_ids":["sub_0009C3FC"]}

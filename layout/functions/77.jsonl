@@ -1,7 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":75584,"/size":80,"@id":"#ordinal2507"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39232,"/size":128,"@id":"DlgDirListComboBoxA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99264,"/size":96,"@id":"GetPointerFrameTouchInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30523,"/size":18,"@id":"__imp_load_CloseDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23393,"/size":18,"@id":"__imp_load_MsgWaitForMultipleObjectsEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35482,"/size":18,"@id":"__imp_load_RIMOnPnpNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16129,"/size":18,"@id":"__imp_load_RegisterClipboardFormatA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478016,"/size":6,"@id":"#ordinal2507"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478192,"/size":6,"@id":"#ordinal2639"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496624,"/size":239,"@id":"DlgDirListComboBoxA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350000,"/size":65,"@id":"GetAppCompatFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429504,"/size":66,"@id":"GetPointerFrameTouchInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322076,"/size":304,"@id":"sub_0004EA1C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536852,"/size":91,"@id":"sub_00083114"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659570,"/size":21,"@id":"sub_000A1072"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660704,"/size":28,"@id":"sub_000A14E0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":662404,"/size":21,"@id":"sub_000A1B84"}

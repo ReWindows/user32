@@ -1,4 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9244,"/size":84,"@id":"IsChangeWindowMessageFilterExPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33620,"/size":18,"@id":"__imp_load_GetPointerDevices"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21355,"/size":18,"@id":"__imp_load_GetResizeDCompositionSynchronizationObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26368,"/size":18,"@id":"__imp_load_GetTopWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589392,"/size":41,"@id":"#ordinal1551"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474704,"/size":6,"@id":"#ordinal2656"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154848,"/size":170,"@id":"sub_00025CE0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289216,"/size":1166,"@id":"sub_000469C0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348512,"/size":1014,"@id":"sub_00055160"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600032,"/size":88,"@id":"sub_000927E0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659920,"/size":77,"@id":"sub_000A11D0"}

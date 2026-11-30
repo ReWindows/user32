@@ -1,4 +1,9 @@
-{"@id":"UpdateWindow","symbol_ids":["UpdateWindow","UpdateWindow_Forwarder"]}
-{"@id":"ValidateRect","symbol_ids":["ValidateRect","ValidateRect_Forwarder"]}
-{"@id":"__imp_load_GetLayeredWindowAttributes","symbol_ids":["__imp_load_GetLayeredWindowAttributes"]}
-{"@id":"__imp_load_UnregisterHotKey","symbol_ids":["__imp_load_UnregisterHotKey"]}
+{"@id":"#ordinal2531","symbol_ids":["#ordinal2531"]}
+{"@id":"ConvertPrimaryPointerToMouseDrag","symbol_ids":["ConvertPrimaryPointerToMouseDrag"]}
+{"@id":"UpdateWindow","symbol_ids":["UpdateWindow"]}
+{"@id":"ValidateRect","symbol_ids":["ValidateRect"]}
+{"@id":"sub_00024864","symbol_ids":["sub_00024864"]}
+{"@id":"sub_000273E0","symbol_ids":["sub_000273E0"]}
+{"@id":"sub_00073248","symbol_ids":["sub_00073248"]}
+{"@id":"sub_0007ED40","symbol_ids":["sub_0007ED40"]}
+{"@id":"sub_00092A2C","symbol_ids":["sub_00092A2C"]}

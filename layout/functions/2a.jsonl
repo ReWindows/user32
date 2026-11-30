@@ -1,5 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":87072,"/size":80,"@id":"OpenIcon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93232,"/size":96,"@id":"SetClassLongPtrW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13397,"/size":18,"@id":"__imp_load_AppendMenuW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27960,"/size":18,"@id":"__imp_load_DeferWindowPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6175,"/size":139,"@id":"__imp_load_OemToCharBuffW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441808,"/size":66,"@id":"GetPointerFramePenInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642752,"/size":57,"@id":"OpenIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365104,"/size":263,"@id":"SetClassLongPtrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142804,"/size":224,"@id":"sub_00022DD4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143632,"/size":21,"@id":"sub_00023110"}
+{"/cfg_edges":[],"/instructions":[],"/rva":613132,"/size":196,"@id":"sub_00095B0C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":644112,"/size":132,"@id":"sub_0009D410"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656668,"/size":125,"@id":"sub_000A051C"}

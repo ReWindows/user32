@@ -1,1 +1,13 @@
-{"@id":"GetClassInfoA","symbol_ids":["GetClassInfoA","GetClassInfoA_Forwarder"]}
+{"@id":"CallMsgFilter","symbol_ids":["CallMsgFilter","CallMsgFilterA"]}
+{"@id":"GetClassInfoA","symbol_ids":["GetClassInfoA"]}
+{"@id":"GetUnpredictedMessagePos","symbol_ids":["GetUnpredictedMessagePos"]}
+{"@id":"SetPointerDeviceInputSpace","symbol_ids":["SetPointerDeviceInputSpace"]}
+{"@id":"sub_0004733C","symbol_ids":["sub_0004733C"]}
+{"@id":"sub_0004C110","symbol_ids":["sub_0004C110"]}
+{"@id":"sub_00052658","symbol_ids":["sub_00052658"]}
+{"@id":"sub_00079298","symbol_ids":["sub_00079298"]}
+{"@id":"sub_0007DBD4","symbol_ids":["sub_0007DBD4"]}
+{"@id":"sub_000862A0","symbol_ids":["sub_000862A0"]}
+{"@id":"sub_0009F01C","symbol_ids":["sub_0009F01C"]}
+{"@id":"sub_000A151D","symbol_ids":["sub_000A151D"]}
+{"@id":"sub_000A1D8B","symbol_ids":["sub_000A1D8B"]}

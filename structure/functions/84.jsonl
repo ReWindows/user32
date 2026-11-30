@@ -1,4 +1,9 @@
-{"@id":"WaitMessage","symbol_ids":["WaitMessage","WaitMessage_Forwarder"]}
-{"@id":"__imp_load_EnumDisplayDevicesA","symbol_ids":["__imp_load_EnumDisplayDevicesA"]}
-{"@id":"__imp_load_IsResizeLayoutSynchronizationEnabled","symbol_ids":["__imp_load_IsResizeLayoutSynchronizationEnabled"]}
-{"@id":"__imp_load_SystemParametersInfoA","symbol_ids":["__imp_load_SystemParametersInfoA"]}
+{"@id":"CreateMDIWindowA","symbol_ids":["CreateMDIWindowA"]}
+{"@id":"WaitMessage","symbol_ids":["WaitMessage"]}
+{"@id":"sub_0000FC30","symbol_ids":["sub_0000FC30"]}
+{"@id":"sub_00011B60","symbol_ids":["sub_00011B60"]}
+{"@id":"sub_00034608","symbol_ids":["sub_00034608"]}
+{"@id":"sub_00094F80","symbol_ids":["sub_00094F80"]}
+{"@id":"sub_00095FB8","symbol_ids":["sub_00095FB8"]}
+{"@id":"sub_0009B03C","symbol_ids":["sub_0009B03C"]}
+{"@id":"sub_000A18E3","symbol_ids":["sub_000A18E3"]}

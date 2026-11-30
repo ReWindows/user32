@@ -1,6 +1,8 @@
-{"@id":"DrawTextA","symbol_ids":["DrawTextA","DrawTextA_Forwarder"]}
-{"@id":"GetCursorPos","symbol_ids":["GetCursorPos","GetCursorPos_Forwarder"]}
-{"@id":"LoadBitmapW","symbol_ids":["LoadBitmapW","LoadBitmapW_Forwarder"]}
-{"@id":"__imp_load_GetWindowRgn","symbol_ids":["__imp_load_GetWindowRgn"]}
-{"@id":"__imp_load_SendGesture","symbol_ids":["__imp_load_SendGesture"]}
-{"@id":"__imp_load_SetMenuItemInfoW","symbol_ids":["__imp_load_SetMenuItemInfoW"]}
+{"@id":"BroadcastSystemMessage","symbol_ids":["BroadcastSystemMessage","BroadcastSystemMessageA"]}
+{"@id":"DdeCreateStringHandleW","symbol_ids":["DdeCreateStringHandleW"]}
+{"@id":"DrawTextA","symbol_ids":["DrawTextA"]}
+{"@id":"GetCursorPos","symbol_ids":["GetCursorPos","GetPhysicalCursorPos"]}
+{"@id":"IsInterceptWindow","symbol_ids":["IsInterceptWindow"]}
+{"@id":"LoadBitmapW","symbol_ids":["LoadBitmapW"]}
+{"@id":"sub_00021D08","symbol_ids":["sub_00021D08"]}
+{"@id":"sub_0003DEF8","symbol_ids":["sub_0003DEF8"]}

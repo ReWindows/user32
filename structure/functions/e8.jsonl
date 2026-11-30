@@ -1,3 +1,11 @@
-{"@id":"LoadIconA","symbol_ids":["LoadIconA","LoadIconA_Forwarder"]}
-{"@id":"MapDialogRect","symbol_ids":["MapDialogRect","MapDialogRect_Forwarder"]}
-{"@id":"__imp_load_CallMsgFilterA","symbol_ids":["__imp_load_CallMsgFilterA"]}
+{"@id":"DdeGetLastError","symbol_ids":["DdeGetLastError"]}
+{"@id":"EndDeferWindowPosEx","symbol_ids":["EndDeferWindowPosEx"]}
+{"@id":"LoadIconA","symbol_ids":["LoadIconA"]}
+{"@id":"MapDialogRect","symbol_ids":["MapDialogRect"]}
+{"@id":"SetSystemMenu","symbol_ids":["SetSystemMenu"]}
+{"@id":"sub_0000F930","symbol_ids":["sub_0000F930"]}
+{"@id":"sub_0004E500","symbol_ids":["sub_0004E500"]}
+{"@id":"sub_0007ECF8","symbol_ids":["sub_0007ECF8"]}
+{"@id":"sub_00084C4C","symbol_ids":["sub_00084C4C"]}
+{"@id":"sub_000851EC","symbol_ids":["sub_000851EC"]}
+{"@id":"sub_000A1AEF","symbol_ids":["sub_000A1AEF"]}

@@ -1,6 +1,11 @@
-{"@id":"GetMonitorInfoA","symbol_ids":["GetMonitorInfoA","GetMonitorInfoA_Forwarder"]}
-{"@id":"IsDeferredDesktopRotationPresent","symbol_ids":["IsDeferredDesktopRotationPresent","IsGetAutoRotationStatePresent","IsGetDisplayAutoRotationPreferencesByProcessIdPresent","IsGetDisplayAutoRotationPreferencesPresent","IsSetActiveProcessForMonitorPresent","IsSetDisplayAutoRotationPreferencesPresent"]}
-{"@id":"IsRegisterForTooltipDismissNotificationPresent","symbol_ids":["IsRegisterForTooltipDismissNotificationPresent"]}
-{"@id":"PostMessageW","symbol_ids":["PostMessageW","PostMessageW_Forwarder"]}
-{"@id":"__imp_load_GetClipboardFormatNameW","symbol_ids":["__imp_load_GetClipboardFormatNameW"]}
-{"@id":"__imp_load_LoadAcceleratorsA","symbol_ids":["__imp_load_LoadAcceleratorsA"]}
+{"@id":"BroadcastSystemMessageExW","symbol_ids":["BroadcastSystemMessageExW"]}
+{"@id":"GetMonitorInfoA","symbol_ids":["GetMonitorInfoA"]}
+{"@id":"PostMessageW","symbol_ids":["PostMessageW"]}
+{"@id":"sub_00049DB8","symbol_ids":["sub_00049DB8"]}
+{"@id":"sub_00055B8C","symbol_ids":["sub_00055B8C"]}
+{"@id":"sub_00065EA0","symbol_ids":["sub_00065EA0"]}
+{"@id":"sub_00067DB0","symbol_ids":["sub_00067DB0"]}
+{"@id":"sub_0009BB70","symbol_ids":["sub_0009BB70"]}
+{"@id":"sub_0009F670","symbol_ids":["sub_0009F670"]}
+{"@id":"sub_000A1260","symbol_ids":["sub_000A1260"]}
+{"@id":"sub_000A168A","symbol_ids":["sub_000A168A"]}

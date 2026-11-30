@@ -1,5 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":70624,"/size":80,"@id":"#ordinal2539"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56400,"/size":80,"@id":"CallMsgFilterA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8048,"/size":18,"@id":"__imp_load_DialogBoxParamA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10424,"/size":18,"@id":"__imp_load_LoadImageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16947,"/size":18,"@id":"__imp_load_ShutdownBlockReasonCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476224,"/size":6,"@id":"#ordinal2539"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474992,"/size":6,"@id":"FrostCrashedWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477728,"/size":6,"@id":"RegisterSessionPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339220,"/size":312,"@id":"sub_00052D14"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495256,"/size":291,"@id":"sub_00078E98"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518808,"/size":298,"@id":"sub_0007EA98"}
+{"/cfg_edges":[],"/instructions":[],"/rva":662751,"/size":28,"@id":"sub_000A1CDF"}

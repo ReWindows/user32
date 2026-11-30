@@ -1,7 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":87856,"/size":128,"@id":"ScrollWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55792,"/size":112,"@id":"SetMenuItemInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89456,"/size":144,"@id":"SetWindowPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66368,"/size":80,"@id":"ShutdownBlockReasonDestroy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16803,"/size":18,"@id":"__imp_load_DrawTextExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25846,"/size":18,"@id":"__imp_load_GetClientRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26962,"/size":18,"@id":"__imp_load_WindowFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474352,"/size":6,"@id":"#ordinal2648"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390368,"/size":83,"@id":"ScrollWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477984,"/size":6,"@id":"SetAdditionalForegroundBoostProcesses"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126528,"/size":136,"@id":"SetMenuItemInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478864,"/size":6,"@id":"SetWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478992,"/size":6,"@id":"ShellRegisterHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479088,"/size":6,"@id":"ShutdownBlockReasonDestroy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389392,"/size":722,"@id":"sub_0005F110"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451272,"/size":543,"@id":"sub_0006E2C8"}

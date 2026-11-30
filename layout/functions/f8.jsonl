@@ -1,3 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9412,"/size":84,"@id":"IsDrawIconPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19639,"/size":18,"@id":"__imp_load_PromotePointer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33934,"/size":18,"@id":"__imp_load_RegisterTouchHitTestingWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474048,"/size":6,"@id":"#ordinal2563"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477648,"/size":6,"@id":"RegisterForTooltipDismissNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478512,"/size":6,"@id":"SetMagnificationLensCtxInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93896,"/size":83,"@id":"sub_00016EC8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311232,"/size":327,"@id":"sub_0004BFC0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351768,"/size":139,"@id":"sub_00055E18"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395068,"/size":196,"@id":"sub_0006073C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550172,"/size":101,"@id":"sub_0008651C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566036,"/size":241,"@id":"sub_0008A314"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595524,"/size":202,"@id":"sub_00091644"}
+{"/cfg_edges":[],"/instructions":[],"/rva":639852,"/size":135,"@id":"sub_0009C36C"}

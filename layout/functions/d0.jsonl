@@ -1,2 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":96080,"/size":80,"@id":"SetProcessWindowStation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16875,"/size":18,"@id":"__imp_load_TabbedTextOutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474608,"/size":6,"@id":"DwmKernelShutdown"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337824,"/size":29,"@id":"LoadStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478656,"/size":6,"@id":"SetProcessWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79104,"/size":76,"@id":"sub_00013500"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260048,"/size":66,"@id":"sub_0003F7D0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274752,"/size":480,"@id":"sub_00043140"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466536,"/size":84,"@id":"sub_00071E68"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543172,"/size":316,"@id":"sub_000849C4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552336,"/size":60,"@id":"sub_00086D90"}
+{"/cfg_edges":[],"/instructions":[],"/rva":597364,"/size":663,"@id":"sub_00091D74"}
+{"/cfg_edges":[],"/instructions":[],"/rva":644416,"/size":59,"@id":"sub_0009D540"}

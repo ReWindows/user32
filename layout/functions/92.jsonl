@@ -1,4 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":45168,"/size":80,"@id":"UpdateWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45248,"/size":96,"@id":"ValidateRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26602,"/size":18,"@id":"__imp_load_GetLayeredWindowAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12412,"/size":139,"@id":"__imp_load_UnregisterHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478064,"/size":6,"@id":"#ordinal2531"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509728,"/size":127,"@id":"ConvertPrimaryPointerToMouseDrag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342560,"/size":81,"@id":"UpdateWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479376,"/size":6,"@id":"ValidateRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149604,"/size":209,"@id":"sub_00024864"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160736,"/size":354,"@id":"sub_000273E0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471624,"/size":489,"@id":"sub_00073248"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519488,"/size":46,"@id":"sub_0007ED40"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600620,"/size":274,"@id":"sub_00092A2C"}

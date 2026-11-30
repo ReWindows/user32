@@ -1,6 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":68528,"/size":224,"@id":"CreateWindowInBand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60960,"/size":144,"@id":"DrawTextExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50320,"/size":96,"@id":"SendInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58832,"/size":144,"@id":"SendMessageTimeoutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7104,"/size":139,"@id":"__imp_load_GetNextDlgTabItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28564,"/size":18,"@id":"__imp_load_RealGetWindowClassA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160576,"/size":146,"@id":"CreateWindowInBand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224544,"/size":41,"@id":"DrawTextExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476912,"/size":6,"@id":"MenuItemFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477904,"/size":6,"@id":"SendInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298512,"/size":429,"@id":"SendMessageTimeoutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136444,"/size":186,"@id":"sub_000214FC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143828,"/size":237,"@id":"sub_000231D4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":585568,"/size":181,"@id":"sub_0008EF60"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663133,"/size":42,"@id":"sub_000A1E5D"}

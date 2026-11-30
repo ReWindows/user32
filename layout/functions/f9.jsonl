@@ -1,7 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":61232,"/size":64,"@id":"EmptyClipboard"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52496,"/size":64,"@id":"EndMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54128,"/size":128,"@id":"InsertMenuA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96240,"/size":80,"@id":"SwitchDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12286,"/size":18,"@id":"__imp_load_GetKeyboardLayoutNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7472,"/size":18,"@id":"__imp_load_GetNextDlgGroupItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108672,"/size":12,"@id":"_guard_xfg_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535536,"/size":118,"@id":"DdeFreeDataHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424480,"/size":15,"@id":"EmptyClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474880,"/size":6,"@id":"EndMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417024,"/size":146,"@id":"InsertMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414912,"/size":12,"@id":"SwitchDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352736,"/size":114,"@id":"UpdateLayeredWindowIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7668,"/size":79,"@id":"sub_00001DF4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165828,"/size":128,"@id":"sub_000287C4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304048,"/size":1069,"@id":"sub_0004A3B0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609352,"/size":149,"@id":"sub_00094C48"}

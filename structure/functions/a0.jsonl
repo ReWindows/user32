@@ -1,4 +1,11 @@
-{"@id":"#ordinal1502","symbol_ids":["#ordinal1502","SendTouchFrame_Forwarder"]}
-{"@id":"CreateAcceleratorTableA","symbol_ids":["CreateAcceleratorTableA","CreateAcceleratorTableA_Forwarder"]}
-{"@id":"GetWindowDpiAwarenessContext","symbol_ids":["GetWindowDpiAwarenessContext","GetWindowDpiAwarenessContext_Forwarder"]}
-{"@id":"LoadAcceleratorsA","symbol_ids":["LoadAcceleratorsA","LoadAcceleratorsA_Forwarder"]}
+{"@id":"#ordinal1502","symbol_ids":["#ordinal1502"]}
+{"@id":"CharLowerA","symbol_ids":["CharLowerA"]}
+{"@id":"CreateAcceleratorTableA","symbol_ids":["CreateAcceleratorTableA"]}
+{"@id":"GetWindowDpiAwarenessContext","symbol_ids":["GetWindowDpiAwarenessContext"]}
+{"@id":"LoadAcceleratorsA","symbol_ids":["LoadAcceleratorsA"]}
+{"@id":"PrivateExtractIconsA","symbol_ids":["PrivateExtractIconsA"]}
+{"@id":"sub_0000BA40","symbol_ids":["sub_0000BA40"]}
+{"@id":"sub_0001C740","symbol_ids":["sub_0001C740"]}
+{"@id":"sub_000204E0","symbol_ids":["sub_000204E0"]}
+{"@id":"sub_0002312C","symbol_ids":["sub_0002312C"]}
+{"@id":"sub_0006B930","symbol_ids":["sub_0006B930"]}

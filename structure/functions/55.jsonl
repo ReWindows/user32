@@ -1,5 +1,12 @@
-{"@id":"DisplayConfigSetDeviceInfo","symbol_ids":["DisplayConfigSetDeviceInfo","DisplayConfigSetDeviceInfo_Forwarder"]}
-{"@id":"GetFocus","symbol_ids":["GetFocus","GetFocus_Forwarder"]}
-{"@id":"MapVirtualKeyExW","symbol_ids":["MapVirtualKeyExW","MapVirtualKeyExW_Forwarder"]}
-{"@id":"UpdateLayeredWindow","symbol_ids":["UpdateLayeredWindow","UpdateLayeredWindow_Forwarder"]}
-{"@id":"__imp_load_SetSysColors","symbol_ids":["__imp_load_SetSysColors"]}
+{"@id":"DisplayConfigSetDeviceInfo","symbol_ids":["DisplayConfigSetDeviceInfo"]}
+{"@id":"GetFocus","symbol_ids":["GetFocus"]}
+{"@id":"MapVirtualKeyExW","symbol_ids":["MapVirtualKeyExW"]}
+{"@id":"RIMGetPhysicalDeviceRect","symbol_ids":["RIMGetPhysicalDeviceRect"]}
+{"@id":"RegisterShellHookWindow","symbol_ids":["RegisterShellHookWindow"]}
+{"@id":"UpdateLayeredWindow","symbol_ids":["UpdateLayeredWindow"]}
+{"@id":"sub_000186FC","symbol_ids":["sub_000186FC"]}
+{"@id":"sub_00059570","symbol_ids":["sub_00059570"]}
+{"@id":"sub_00060AD8","symbol_ids":["sub_00060AD8"]}
+{"@id":"sub_00087B70","symbol_ids":["sub_00087B70"]}
+{"@id":"sub_0009BA4C","symbol_ids":["sub_0009BA4C"]}
+{"@id":"sub_000A1D2B","symbol_ids":["sub_000A1D2B"]}

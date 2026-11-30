@@ -1,3 +1,7 @@
-{"@id":"EnumDisplayMonitors","symbol_ids":["EnumDisplayMonitors","EnumDisplayMonitors_Forwarder"]}
-{"@id":"__imp_load_CallMsgFilterW","symbol_ids":["__imp_load_CallMsgFilterW"]}
-{"@id":"__imp_load_PostMessageW","symbol_ids":["__imp_load_PostMessageW"]}
+{"@id":"EnumDisplayMonitors","symbol_ids":["EnumDisplayMonitors"]}
+{"@id":"sub_00005790","symbol_ids":["sub_00005790"]}
+{"@id":"sub_0002C65C","symbol_ids":["sub_0002C65C"]}
+{"@id":"sub_000348C8","symbol_ids":["sub_000348C8"]}
+{"@id":"sub_00056C60","symbol_ids":["sub_00056C60"]}
+{"@id":"sub_00080AE4","symbol_ids":["sub_00080AE4"]}
+{"@id":"sub_0009FF74","symbol_ids":["sub_0009FF74"]}

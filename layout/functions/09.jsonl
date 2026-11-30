@@ -1,4 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":48704,"/size":80,"@id":"DestroyAcceleratorTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46864,"/size":96,"@id":"GetIconInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27268,"/size":18,"@id":"__imp_load_HungWindowFromGhostWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29847,"/size":18,"@id":"__imp_load_OpenWindowStationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353280,"/size":147,"@id":"DestroyAcceleratorTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277088,"/size":96,"@id":"GetIconInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476592,"/size":6,"@id":"IsMouseInPointerEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478976,"/size":6,"@id":"ShellMigrateWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313384,"/size":2788,"@id":"sub_0004C828"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317704,"/size":132,"@id":"sub_0004D908"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436176,"/size":569,"@id":"sub_0006A7D0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465420,"/size":54,"@id":"sub_00071A0C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470144,"/size":145,"@id":"sub_00072C80"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552156,"/size":96,"@id":"sub_00086CDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":634344,"/size":207,"@id":"sub_0009ADE8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":658676,"/size":2,"@id":"sub_000A0CF4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":662336,"/size":28,"@id":"sub_000A1B40"}

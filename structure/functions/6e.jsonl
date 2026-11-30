@@ -1,5 +1,11 @@
-{"@id":"#ordinal2512","symbol_ids":["#ordinal2512","GetDisplayAutoRotationPreferencesByProcessId_Forwarder"]}
-{"@id":"GetScrollBarInfo","symbol_ids":["GetScrollBarInfo","GetScrollBarInfo_Forwarder"]}
-{"@id":"GetWindowRgn","symbol_ids":["GetWindowRgn","GetWindowRgn_Forwarder"]}
-{"@id":"__imp_load_RegisterClassW","symbol_ids":["__imp_load_RegisterClassW"]}
-{"@id":"__imp_load_SetWindowArrangement","symbol_ids":["__imp_load_SetWindowArrangement"]}
+{"@id":"#ordinal2512","symbol_ids":["#ordinal2512"]}
+{"@id":"GetScrollBarInfo","symbol_ids":["GetScrollBarInfo"]}
+{"@id":"GetSystemDpiForProcess","symbol_ids":["GetSystemDpiForProcess"]}
+{"@id":"GetWindowRgn","symbol_ids":["GetWindowRgn"]}
+{"@id":"MapVirtualKeyExA","symbol_ids":["MapVirtualKeyExA"]}
+{"@id":"sub_00024E30","symbol_ids":["sub_00024E30"]}
+{"@id":"sub_0004FA34","symbol_ids":["sub_0004FA34"]}
+{"@id":"sub_0006DDD8","symbol_ids":["sub_0006DDD8"]}
+{"@id":"sub_0007A084","symbol_ids":["sub_0007A084"]}
+{"@id":"sub_0008EEE0","symbol_ids":["sub_0008EEE0"]}
+{"@id":"sub_00094AE4","symbol_ids":["sub_00094AE4"]}

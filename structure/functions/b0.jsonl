@@ -1,2 +1,9 @@
-{"@id":"#ordinal2564","symbol_ids":["#ordinal2564","RegisterWindowArrangementCallout_Forwarder"]}
-{"@id":"__imp_load_SetMenuDefaultItem","symbol_ids":["__imp_load_SetMenuDefaultItem"]}
+{"@id":"#ordinal2564","symbol_ids":["#ordinal2564"]}
+{"@id":"DdeGetData","symbol_ids":["DdeGetData"]}
+{"@id":"DdeNameService","symbol_ids":["DdeNameService"]}
+{"@id":"GetPointerFrameTouchpadInfoHistory","symbol_ids":["GetPointerFrameTouchpadInfoHistory"]}
+{"@id":"IsValidDpiAwarenessContext","symbol_ids":["IsValidDpiAwarenessContext"]}
+{"@id":"sub_0001BF9C","symbol_ids":["sub_0001BF9C"]}
+{"@id":"sub_00073094","symbol_ids":["sub_00073094"]}
+{"@id":"sub_00083A58","symbol_ids":["sub_00083A58"]}
+{"@id":"sub_0009756C","symbol_ids":["sub_0009756C"]}

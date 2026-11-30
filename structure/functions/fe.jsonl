@@ -1,4 +1,9 @@
-{"@id":"TrackMouseEvent","symbol_ids":["TrackMouseEvent","TrackMouseEvent_Forwarder"]}
-{"@id":"__imp_load_AnimateWindow","symbol_ids":["__imp_load_AnimateWindow"]}
-{"@id":"__imp_load_DwmGetDxRgn","symbol_ids":["__imp_load_DwmGetDxRgn"]}
-{"@id":"__imp_load_GetWindowRect","symbol_ids":["__imp_load_GetWindowRect"]}
+{"@id":"TrackMouseEvent","symbol_ids":["TrackMouseEvent"]}
+{"@id":"sub_0001BD74","symbol_ids":["sub_0001BD74"]}
+{"@id":"sub_00021770","symbol_ids":["sub_00021770"]}
+{"@id":"sub_00062D74","symbol_ids":["sub_00062D74"]}
+{"@id":"sub_00070708","symbol_ids":["sub_00070708"]}
+{"@id":"sub_000804D4","symbol_ids":["sub_000804D4"]}
+{"@id":"sub_0008B178","symbol_ids":["sub_0008B178"]}
+{"@id":"sub_000A1350","symbol_ids":["sub_000A1350"]}
+{"@id":"sub_000A1480","symbol_ids":["sub_000A1480"]}

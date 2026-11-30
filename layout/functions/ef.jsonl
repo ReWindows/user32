@@ -1,3 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":95296,"/size":96,"@id":"EnumWindowStationsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18904,"/size":84,"@id":"IsGetModernAppWindowPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14081,"/size":139,"@id":"__imp_load_GetMenuItemInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474256,"/size":6,"@id":"#ordinal2633"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343472,"/size":16,"@id":"EnumWindowStationsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457440,"/size":29,"@id":"GetAltTabInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589136,"/size":9,"@id":"ReasonCodeNeedsBugID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57840,"/size":364,"@id":"sub_0000E1F0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89064,"/size":531,"@id":"sub_00015BE8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145380,"/size":35,"@id":"sub_000237E4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259584,"/size":66,"@id":"sub_0003F600"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467236,"/size":146,"@id":"sub_00072124"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488688,"/size":7,"@id":"sub_000774F0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508544,"/size":132,"@id":"sub_0007C280"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621936,"/size":491,"@id":"sub_00097D70"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656396,"/size":125,"@id":"sub_000A040C"}

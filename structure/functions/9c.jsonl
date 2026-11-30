@@ -1,3 +1,10 @@
-{"@id":"IsDialogBoxParamAPresent","symbol_ids":["IsDialogBoxParamAPresent","IsDialogBoxParamWPresent"]}
-{"@id":"__imp_load_GetTabbedTextExtentW","symbol_ids":["__imp_load_GetTabbedTextExtentW"]}
-{"@id":"__imp_load_MapVirtualKeyW","symbol_ids":["__imp_load_MapVirtualKeyW"]}
+{"@id":"RegisterBSDRWindow","symbol_ids":["RegisterBSDRWindow"]}
+{"@id":"sub_00022EBC","symbol_ids":["sub_00022EBC"]}
+{"@id":"sub_000235B0","symbol_ids":["sub_000235B0"]}
+{"@id":"sub_0003F5B0","symbol_ids":["sub_0003F5B0"]}
+{"@id":"sub_0005B63C","symbol_ids":["sub_0005B63C"]}
+{"@id":"sub_00063410","symbol_ids":["sub_00063410"]}
+{"@id":"sub_00078260","symbol_ids":["sub_00078260"]}
+{"@id":"sub_00087488","symbol_ids":["sub_00087488"]}
+{"@id":"sub_0008C910","symbol_ids":["sub_0008C910"]}
+{"@id":"sub_000A1F00","symbol_ids":["sub_000A1F00"]}

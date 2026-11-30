@@ -1,4 +1,13 @@
-{"@id":"IsWindow","symbol_ids":["IsWindow","IsWindow_Forwarder"]}
-{"@id":"__imp_load_IsProcessDPIAware","symbol_ids":["__imp_load_IsProcessDPIAware"]}
-{"@id":"__imp_load_UnhookWindowsHookEx","symbol_ids":["__imp_load_UnhookWindowsHookEx"]}
-{"@id":"__imp_load_WindowFromPhysicalPoint","symbol_ids":["__imp_load_WindowFromPhysicalPoint"]}
+{"@id":"ImpersonateDdeClientWindow","symbol_ids":["ImpersonateDdeClientWindow"]}
+{"@id":"IsWindow","symbol_ids":["IsWindow"]}
+{"@id":"QuerySendMessage","symbol_ids":["QuerySendMessage"]}
+{"@id":"sub_00016900","symbol_ids":["sub_00016900"]}
+{"@id":"sub_00020D64","symbol_ids":["sub_00020D64"]}
+{"@id":"sub_00022FA0","symbol_ids":["sub_00022FA0"]}
+{"@id":"sub_00024C70","symbol_ids":["sub_00024C70"]}
+{"@id":"sub_0002C028","symbol_ids":["sub_0002C028"]}
+{"@id":"sub_000367E4","symbol_ids":["sub_000367E4"]}
+{"@id":"sub_0004F970","symbol_ids":["sub_0004F970"]}
+{"@id":"sub_00056638","symbol_ids":["sub_00056638"]}
+{"@id":"sub_0007DA28","symbol_ids":["sub_0007DA28"]}
+{"@id":"sub_000A1C12","symbol_ids":["sub_000A1C12"]}

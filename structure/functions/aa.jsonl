@@ -1,4 +1,11 @@
-{"@id":"GetUserObjectInformationW","symbol_ids":["GetUserObjectInformationW","GetUserObjectInformationW_Forwarder"]}
-{"@id":"__imp_load_CharToOemA","symbol_ids":["__imp_load_CharToOemA"]}
-{"@id":"__imp_load_DefDlgProcW","symbol_ids":["__imp_load_DefDlgProcW"]}
-{"@id":"__imp_load_SetUserObjectSecurity","symbol_ids":["__imp_load_SetUserObjectSecurity"]}
+{"@id":"#ordinal2595","symbol_ids":["#ordinal2595"]}
+{"@id":"GetUserObjectInformationW","symbol_ids":["GetUserObjectInformationW"]}
+{"@id":"RegisterGhostWindow","symbol_ids":["RegisterGhostWindow"]}
+{"@id":"sub_00035A00","symbol_ids":["sub_00035A00"]}
+{"@id":"sub_000752B4","symbol_ids":["sub_000752B4"]}
+{"@id":"sub_000780B0","symbol_ids":["sub_000780B0"]}
+{"@id":"sub_0007C684","symbol_ids":["sub_0007C684"]}
+{"@id":"sub_000957D8","symbol_ids":["sub_000957D8"]}
+{"@id":"sub_0009AD58","symbol_ids":["sub_0009AD58"]}
+{"@id":"sub_0009B9FC","symbol_ids":["sub_0009B9FC"]}
+{"@id":"sub_0009FE28","symbol_ids":["sub_0009FE28"]}

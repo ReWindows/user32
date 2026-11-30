@@ -1,8 +1,5 @@
-{"@id":"SendNotifyMessageA","symbol_ids":["SendNotifyMessageA","SendNotifyMessageA_Forwarder"]}
-{"@id":"__imp_load_GetWindowTrackInfoAsync","symbol_ids":["__imp_load_GetWindowTrackInfoAsync"]}
-{"@id":"__imp_load_GrayStringA","symbol_ids":["__imp_load_GrayStringA"]}
-{"@id":"__imp_load_IsShellManagedWindow","symbol_ids":["__imp_load_IsShellManagedWindow"]}
-{"@id":"__imp_load_LoadCursorW","symbol_ids":["__imp_load_LoadCursorW"]}
-{"@id":"__imp_load_PeekMessageA","symbol_ids":["__imp_load_PeekMessageA"]}
-{"@id":"__imp_load_UnregisterDeviceNotification","symbol_ids":["__imp_load_UnregisterDeviceNotification"]}
-{"@id":"__security_check_cookie","symbol_ids":["__security_check_cookie"]}
+{"@id":"SendNotifyMessageA","symbol_ids":["SendNotifyMessageA"]}
+{"@id":"UnregisterPointerInputTarget","symbol_ids":["UnregisterPointerInputTarget"]}
+{"@id":"sub_0001B0A0","symbol_ids":["sub_0001B0A0"]}
+{"@id":"sub_000A0304","symbol_ids":["sub_000A0304"]}
+{"@id":"sub_000A1A4B","symbol_ids":["sub_000A1A4B"]}

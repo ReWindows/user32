@@ -1,5 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":100272,"/size":80,"@id":"RegisterTouchHitTestingWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73040,"/size":80,"@id":"UnlockWindowStation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29171,"/size":18,"@id":"__imp_load_GetClassWord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26206,"/size":18,"@id":"__imp_load_GetTitleBarInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35446,"/size":18,"@id":"__imp_load_InjectDeviceInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477760,"/size":6,"@id":"RegisterTouchHitTestingWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478608,"/size":6,"@id":"SetProcessLaunchForegroundPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479264,"/size":6,"@id":"UnlockWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246016,"/size":2921,"@id":"sub_0003C100"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294376,"/size":18,"@id":"sub_00047DE8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302420,"/size":94,"@id":"sub_00049D54"}
+{"/cfg_edges":[],"/instructions":[],"/rva":596208,"/size":354,"@id":"sub_000918F0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661280,"/size":79,"@id":"sub_000A1720"}

@@ -1,2 +1,10 @@
-{"@id":"SetThreadDesktop","symbol_ids":["SetThreadDesktop","SetThreadDesktop_Forwarder"]}
-{"@id":"__imp_load_DestroyCaret","symbol_ids":["__imp_load_DestroyCaret"]}
+{"@id":"SetThreadDesktop","symbol_ids":["SetThreadDesktop"]}
+{"@id":"sub_00006C10","symbol_ids":["sub_00006C10"]}
+{"@id":"sub_00013560","symbol_ids":["sub_00013560"]}
+{"@id":"sub_000422B4","symbol_ids":["sub_000422B4"]}
+{"@id":"sub_0004E400","symbol_ids":["sub_0004E400"]}
+{"@id":"sub_00062F94","symbol_ids":["sub_00062F94"]}
+{"@id":"sub_00070258","symbol_ids":["sub_00070258"]}
+{"@id":"sub_00081C0C","symbol_ids":["sub_00081C0C"]}
+{"@id":"sub_0009A0A0","symbol_ids":["sub_0009A0A0"]}
+{"@id":"sub_0009DDD0","symbol_ids":["sub_0009DDD0"]}

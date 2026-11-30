@@ -1,4 +1,11 @@
-{"@id":"CallWindowProcW","symbol_ids":["CallWindowProcW","CallWindowProcW_Forwarder"]}
-{"@id":"CopyAcceleratorTableA","symbol_ids":["CopyAcceleratorTableA","CopyAcceleratorTableA_Forwarder"]}
-{"@id":"__imp_load_GetClassLongW","symbol_ids":["__imp_load_GetClassLongW"]}
-{"@id":"__imp_load_WaitForInputIdle","symbol_ids":["__imp_load_WaitForInputIdle"]}
+{"@id":"CallWindowProcW","symbol_ids":["CallWindowProcW"]}
+{"@id":"CopyAcceleratorTableA","symbol_ids":["CopyAcceleratorTableA"]}
+{"@id":"DdeQueryStringA","symbol_ids":["DdeQueryStringA"]}
+{"@id":"DrawCaptionTempW","symbol_ids":["DrawCaptionTempW"]}
+{"@id":"sub_0003D77C","symbol_ids":["sub_0003D77C"]}
+{"@id":"sub_0003E360","symbol_ids":["sub_0003E360"]}
+{"@id":"sub_000438F8","symbol_ids":["sub_000438F8"]}
+{"@id":"sub_0005D610","symbol_ids":["sub_0005D610"]}
+{"@id":"sub_0007EBC8","symbol_ids":["sub_0007EBC8"]}
+{"@id":"sub_000825C4","symbol_ids":["sub_000825C4"]}
+{"@id":"sub_0008870C","symbol_ids":["sub_0008870C"]}
