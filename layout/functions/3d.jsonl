@@ -1,6 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":459724,"/size":116,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450488,"/size":120,"@id":"?StringDuplicateA@@YAPEADPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394048,"/size":240,"@id":"CreateCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477376,"/size":12,"@id":"NtUserRealWaitMessageEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426112,"/size":32,"@id":"UserRealizePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":631461,"/size":21,"@id":"`LoadCursorIconFromFileMap'::`1'::filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61920,"/size":336,"@id":"CreateCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25393,"/size":18,"@id":"__imp_load_ChildWindowFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13965,"/size":18,"@id":"__imp_load_InsertMenuA"}

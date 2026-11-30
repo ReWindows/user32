@@ -1,10 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":66796,"/size":76,"@id":"?IsDpiValid@@YA_NI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":616412,"/size":144,"@id":"?StringCbCatNW@@YAJPEAG_KPEBG1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421544,"/size":1332,"@id":"?_ClientEventCallback@@YAKPEAUtagCL_INSTANCE_INFO@@PEAUtagEVENT_PACKET@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458824,"/size":104,"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115668,"/size":1056,"@id":"CreateWindowInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28800,"/size":128,"@id":"FillRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608016,"/size":32,"@id":"IMPGetIMEA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477040,"/size":16,"@id":"NtUserTrackMouseEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":630142,"/size":87,"@id":"_MonitorFromPoint$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478203,"/size":18,"@id":"__imp_load_WinStationGetLoggedOnCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63712,"/size":272,"@id":"FillRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224208,"/size":288,"@id":"RIMUpdateInputObserverRegistration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5937,"/size":19,"@id":"__imp_load_GetCaretBlinkTime"}
