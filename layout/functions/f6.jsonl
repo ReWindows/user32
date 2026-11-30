@@ -1,10 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":113392,"/size":48,"@id":"#ordinal2518"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211360,"/size":16,"@id":"#ordinal2537"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167444,"/size":104,"@id":"?AddObserver@ClientWindowInfoClass@@SA_NAEBUClientWindowInfoObserver@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174604,"/size":162,"@id":"?InternalDdeCreateStringHandle@@YAPEAUHSZ__@@KPEAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98616,"/size":48,"@id":"?IsMsgOverride@@YAHIPEAUtagMSGMASK@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116436,"/size":176,"@id":"?RepositionRect@@YAXPEAUtagMONITOR@@PEAUtagRECT@@KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9708,"/size":631,"@id":"?xxxLBCreate@@YAJPEAUtagLBIV@@PEAUtagWND@@PEAUtagCREATESTRUCTW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430700,"/size":116,"@id":"?xxxLBoxDeleteItem@@YAXPEAUtagLBIV@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182096,"/size":32,"@id":"SetSysColors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521888,"/size":128,"@id":"__ClientCopyDDEIn2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95696,"/size":224,"@id":"#ordinal2518"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143088,"/size":84,"@id":"IsAttachThreadInputPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117488,"/size":240,"@id":"SetSysColors"}

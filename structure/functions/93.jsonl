@@ -1,10 +1,1 @@
-{"@id":"#ordinal2709","symbol_ids":["#ordinal2709","NtUserEnableWindowGDIScaledDpiMessage"]}
-{"@id":"?DrawMenuMark@@YAHPEAUHDC__@@PEAUtagRECT@@II@Z","symbol_ids":["?DrawMenuMark@@YAHPEAUHDC__@@PEAUtagRECT@@II@Z"]}
-{"@id":"?DrawScrollArrow@@YAHPEAUHDC__@@PEAUtagRECT@@I@Z","symbol_ids":["?DrawScrollArrow@@YAHPEAUHDC__@@PEAUtagRECT@@I@Z"]}
-{"@id":"?NeedsDisplayWarning@@YAHIII@Z","symbol_ids":["?NeedsDisplayWarning@@YAHIII@Z"]}
-{"@id":"?xxxLBSetCaret@@YAXPEAUtagLBIV@@H@Z","symbol_ids":["?xxxLBSetCaret@@YAXPEAUtagLBIV@@H@Z"]}
-{"@id":"GetThreadDpiAwarenessContext","symbol_ids":["GetThreadDpiAwarenessContext"]}
-{"@id":"GetWindowRect$filt$0","symbol_ids":["GetWindowRect$filt$0"]}
-{"@id":"SetCursorPos","symbol_ids":["SetCursorPos","SetPhysicalCursorPos"]}
-{"@id":"__ClientImmLoadLayout","symbol_ids":["__ClientImmLoadLayout"]}
-{"@id":"__imp_load_EdpSetEnterpriseIdForClipboard","symbol_ids":["__imp_load_EdpSetEnterpriseIdForClipboard"]}
+{"@id":"SetCursorPos","symbol_ids":["SetCursorPos","SetCursorPos_Forwarder"]}
