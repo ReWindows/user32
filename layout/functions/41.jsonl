@@ -1,4 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":227900,"/size":200,"@id":"?MBToWCSEx@@YAHGPEBDHPEAPEAGHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200864,"/size":272,"@id":"EnumWindowStationsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87584,"/size":256,"@id":"IsMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13989,"/size":18,"@id":"__imp_load_GetMenuContextHelpId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507576,"/size":320,"@id":"?ECNcDestroyHandler@@YAXPEAUtagWND@@PEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259724,"/size":1736,"@id":"?ProcessDDEMLInitiate@@YAXPEAUtagCL_INSTANCE_INFO@@PEAUHWND__@@GG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205808,"/size":672,"@id":"?Scale3232@@YAXPEAKPEAEJ1JHHHH1JHHJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562240,"/size":784,"@id":"?xxxLBoxCtlDelete@@YAHPEAUtagLBIV@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483456,"/size":32,"@id":"EnumWindowStationsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654404,"/size":20,"@id":"Feature_FHLfDwmThread__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110848,"/size":48,"@id":"IsMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473184,"/size":16,"@id":"NtRIMGetDevicePropertiesLockfree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":658754,"/size":21,"@id":"UnregisterDeviceNotification$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":613100,"/size":88,"@id":"WPP_SF_ql"}

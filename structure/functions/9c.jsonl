@@ -1,3 +1,7 @@
-{"@id":"IsDialogBoxParamAPresent","symbol_ids":["IsDialogBoxParamAPresent","IsDialogBoxParamWPresent"]}
-{"@id":"__imp_load_GetTabbedTextExtentW","symbol_ids":["__imp_load_GetTabbedTextExtentW"]}
-{"@id":"__imp_load_MapVirtualKeyW","symbol_ids":["__imp_load_MapVirtualKeyW"]}
+{"@id":"?<lambda_invoker_cdecl>@<lambda_5035b992506f4af81a770c5842624510>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_5035b992506f4af81a770c5842624510>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxPerfImp@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxPerfImp@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
+{"@id":"?GetThreadDefCursorSize@@YAHXZ","symbol_ids":["?GetThreadDefCursorSize@@YAHXZ"]}
+{"@id":"?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z","symbol_ids":["?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z"]}
+{"@id":"?SetFeKeyboardFlags@@YAXGPEAUtagFE_KEYBOARDS@@@Z","symbol_ids":["?SetFeKeyboardFlags@@YAXGPEAUtagFE_KEYBOARDS@@@Z"]}
+{"@id":"?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z","symbol_ids":["?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z"]}
+{"@id":"WPP_SF_qsls","symbol_ids":["WPP_SF_qsls"]}
