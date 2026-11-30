@@ -1,5 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":85216,"/size":112,"@id":"GetWindowTextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24496,"/size":84,"@id":"IsAdjustWindowRectPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21108,"/size":18,"@id":"__imp_load_GetHimetricScaleFactorFromPixelLocation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9169,"/size":18,"@id":"__imp_load_GetWindowRgnEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23427,"/size":21,"@id":"__imp_load_MsgWaitForMultipleObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94740,"/size":92,"@id":"?ComputeMaxTrackSize@@YA?AUtagSIZE@@UtagRECT@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115760,"/size":188,"@id":"?ECGetControlBrush@@YAPEAUHBRUSH__@@PEAUtagED@@PEAUHDC__@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544152,"/size":464,"@id":"?HrToNtStatus@details@wil@@YAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574180,"/size":396,"@id":"?MDIActivateDlgInit@@YAXPEAUHWND__@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654480,"/size":45,"@id":"DispatchMessageWorker$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":641728,"/size":32,"@id":"GetKBCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656946,"/size":21,"@id":"GetMenu$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57664,"/size":176,"@id":"GetWindowTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":639812,"/size":83,"@id":"StringCopyWorkerW"}
