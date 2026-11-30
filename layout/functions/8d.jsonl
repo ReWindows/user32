@@ -1,9 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":466128,"/size":304,"@id":"?ClRespPokeAck@@YAHPEAUtagXACT_INFO@@I_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464032,"/size":76,"@id":"?StaticWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453752,"/size":444,"@id":"?StringCbPrintfExW@@YAJPEAG_KPEAPEAGPEA_KKPEBGZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202400,"/size":16,"@id":"CopyAcceleratorTableW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":302320,"/size":208,"@id":"CreateIcon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179248,"/size":20,"@id":"DefMDIChildProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32704,"/size":96,"@id":"GetDpiForWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203888,"/size":16,"@id":"GetTitleBarInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514980,"/size":127,"@id":"SdcCompat::EnforceSDCCloneSourceIndexCoherency"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59360,"/size":256,"@id":"CopyAcceleratorTableW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128240,"/size":12,"@id":"__imp_load_GetScrollInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125613,"/size":12,"@id":"__imp_load_LoadAcceleratorsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131935,"/size":12,"@id":"__imp_load_SetProcessWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118328,"/size":12,"@id":"_encoded_null"}

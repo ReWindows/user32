@@ -1,11 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":203696,"/size":16,"@id":"#ordinal2548"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205264,"/size":16,"@id":"#ordinal2591"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350568,"/size":364,"@id":"?ECGetDBCSVector@@YAHPEAUtagED@@PEAUHDC__@@E@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339836,"/size":128,"@id":"?ECGetText@@YAKPEAUtagED@@KPEADH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":414604,"/size":64,"@id":"?LBGetDC@@YAHPEAUtagLBIV@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484060,"/size":40,"@id":"?LinkTransaction@@YAXPEAUtagXACT_INFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318096,"/size":84,"@id":"?xxxCBSetDroppedSize@@YAXPEAUtagCBox@@PEAUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496752,"/size":64,"@id":"CloseWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498800,"/size":128,"@id":"ToAscii"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503552,"/size":80,"@id":"__fnINOUTDRAG"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206717,"/size":12,"@id":"__imp_load_PowerWriteDCValueIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53408,"/size":272,"@id":"ToAscii"}

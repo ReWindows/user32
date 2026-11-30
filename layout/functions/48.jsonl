@@ -1,13 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":498432,"/size":96,"@id":"#ordinal2570"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519076,"/size":520,"@id":"?AddNextContiguousRectangle@@YAPEAPEAUtagRECT@@PEAPEAU1@0I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":414128,"/size":364,"@id":"?ISelFromPt@@YAHPEAUtagLBIV@@UtagPOINT@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27280,"/size":244,"@id":"?_GetClassData@@YA_KPEAUtagCLS@@PEAUtagWND@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176912,"/size":16,"@id":"?dummyCtfImmTIMActivate@@YAJPEAUHKL__@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19472,"/size":212,"@id":"?fnPOWERBROADCAST@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416780,"/size":68,"@id":"?xxxCheckRedraw@@YAXPEAUtagLBIV@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202208,"/size":16,"@id":"CheckProcessForClipboardAccess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200336,"/size":64,"@id":"CreateDesktopA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328384,"/size":144,"@id":"DdeImpersonateClient"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497552,"/size":80,"@id":"GrayStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138896,"/size":304,"@id":"IsIconic"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205440,"/size":16,"@id":"NtUserSetCoreWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120142,"/size":12,"@id":"__imp_load_GetActiveWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120406,"/size":12,"@id":"__imp_load_GetFocus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130668,"/size":12,"@id":"__imp_load_QueryDisplayConfig"}

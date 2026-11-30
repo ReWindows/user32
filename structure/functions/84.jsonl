@@ -1,9 +1,3 @@
-{"@id":"?ClStartExecute@@YAHPEAUtagXACT_INFO@@@Z","symbol_ids":["?ClStartExecute@@YAHPEAUtagXACT_INFO@@@Z"]}
-{"@id":"?CtfHookProcWorker@@YA_JH_K_J0@Z","symbol_ids":["?CtfHookProcWorker@@YA_JH_K_J0@Z"]}
-{"@id":"?MLUpdateiCaretLine@@YAXPEAUtagED@@@Z","symbol_ids":["?MLUpdateiCaretLine@@YAXPEAUtagED@@@Z"]}
-{"@id":"?_GetWindowLongPtr@@YA_KPEAUtagWND@@HH@Z","symbol_ids":["?_GetWindowLongPtr@@YA_KPEAUtagWND@@HH@Z","_GetWindowLongPtr"]}
-{"@id":"CreateMDIWindowA","symbol_ids":["CreateMDIWindowA"]}
-{"@id":"EnumPwndDlgChildProc","symbol_ids":["EnumPwndDlgChildProc"]}
-{"@id":"GetMenuItemCount$filt$0","symbol_ids":["GetMenuItemCount$filt$0"]}
-{"@id":"__ClientWaitMessageExMPH","symbol_ids":["__ClientWaitMessageExMPH"]}
-{"@id":"__fnINLPCREATESTRUCT","symbol_ids":["__fnINLPCREATESTRUCT"]}
+{"@id":"WaitMessage","symbol_ids":["WaitMessage","WaitMessage_Forwarder"]}
+{"@id":"__imp_load_EnumDisplayDevicesA","symbol_ids":["__imp_load_EnumDisplayDevicesA"]}
+{"@id":"__imp_load_SystemParametersInfoA","symbol_ids":["__imp_load_SystemParametersInfoA"]}

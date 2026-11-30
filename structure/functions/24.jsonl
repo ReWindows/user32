@@ -1,9 +1,3 @@
-{"@id":"#ordinal2554","symbol_ids":["#ordinal2554","PostUIActions"]}
-{"@id":"?ResetUserApiHook@@YAXPEAUtagUSERAPIHOOK@@@Z","symbol_ids":["?ResetUserApiHook@@YAXPEAUtagUSERAPIHOOK@@@Z"]}
-{"@id":"?RtlGetIdFromDirectory@@YAHPEAEHHHKPEAK@Z","symbol_ids":["?RtlGetIdFromDirectory@@YAHPEAEHHHKPEAK@Z"]}
-{"@id":"?_GetDlgItem@@YAPEAUtagWND@@PEAU1@H@Z","symbol_ids":["?_GetDlgItem@@YAPEAUtagWND@@PEAU1@H@Z"]}
-{"@id":"GetInputLocaleInfo","symbol_ids":["GetInputLocaleInfo","NtUserGetInputLocaleInfo"]}
-{"@id":"GetPointerTouchInfo","symbol_ids":["GetPointerTouchInfo"]}
-{"@id":"LoadCursorW","symbol_ids":["LoadCursorW"]}
-{"@id":"OemToCharA","symbol_ids":["OemToCharA"]}
-{"@id":"SdcCompat::ValidateSDCv1ModeInfoArray","symbol_ids":["SdcCompat::ValidateSDCv1ModeInfoArray"]}
+{"@id":"LoadCursorW","symbol_ids":["LoadCursorW","LoadCursorW_Forwarder"]}
+{"@id":"__imp_load_RIMReadInput","symbol_ids":["__imp_load_RIMReadInput"]}
+{"@id":"__imp_load_TranslateAcceleratorW","symbol_ids":["__imp_load_TranslateAcceleratorW"]}

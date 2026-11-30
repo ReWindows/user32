@@ -1,9 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":203920,"/size":16,"@id":"#ordinal2517"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68264,"/size":64,"@id":"?BitmapWidth@@YAHJJPEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519760,"/size":308,"@id":"?RemoveGaps@@YAXPEAUtagRECT@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383604,"/size":552,"@id":"?SLChangeSelection@@YAXPEAUtagED@@PEAUHDC__@@KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507216,"/size":160,"@id":"?fnCOPYGLOBALDATA@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431552,"/size":48,"@id":"DlgDirSelectExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203120,"/size":16,"@id":"GetCurrentInputMessageSource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151152,"/size":48,"@id":"PtInRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527940,"/size":60,"@id":"_IsDescendant"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30336,"/size":240,"@id":"GetCurrentInputMessageSource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88928,"/size":256,"@id":"PtInRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132310,"/size":133,"@id":"__imp_load_ClipCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123352,"/size":12,"@id":"__imp_load_InvalidateRect"}
