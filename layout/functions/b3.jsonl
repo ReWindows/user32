@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":214592,"/size":16,"@id":"EnumDisplayMonitors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383908,"/size":1868,"@id":"MLKeyDown"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186020,"/size":44,"@id":"SP_ReverseW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474308,"/size":396,"@id":"TransactionComplete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425824,"/size":68,"@id":"xxxCheckRedraw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337772,"/size":292,"@id":"?FindMnemChar@@YAHPEAGGHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400916,"/size":428,"@id":"?InternalCreateDataHandle@@YAPEAUHDDEDATA__@@PEAUtagCL_INSTANCE_INFO@@PEAEKKKGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202896,"/size":16,"@id":"EnumDisplayMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210737,"/size":21,"@id":"GetMenuItemID$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495405,"/size":21,"@id":"`InnerGrayStringAorW'::`1'::filt$0"}

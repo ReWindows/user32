@@ -1,6 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":212688,"/size":96,"@id":"#ordinal1554"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372096,"/size":444,"@id":"EditWndProcWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128240,"/size":276,"@id":"GetSizeDialogTemplate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330944,"/size":396,"@id":"InitiateEnumerationProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306528,"/size":32,"@id":"SetWindowsHookA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433856,"/size":452,"@id":"xxxNewITopEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463280,"/size":96,"@id":"#ordinal1554"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364592,"/size":440,"@id":"EditWndProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526860,"/size":72,"@id":"GetWindowBordersForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297616,"/size":32,"@id":"SetWindowsHookA"}

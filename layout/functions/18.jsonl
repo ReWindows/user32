@@ -1,3 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":174368,"/size":32,"@id":"#ordinal2577"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76384,"/size":72,"@id":"OpenDesktopW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117260,"/size":176,"@id":"_SetCursorIconData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175504,"/size":16,"@id":"#ordinal2577"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68712,"/size":56,"@id":"?AcquireGlobalGdiResources@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199064,"/size":107,"@id":"?AppendReason@@YAHPEAU_REASONDATA@@PEAU_REASON@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51496,"/size":376,"@id":"?BuildHwndList@@YAKPEAUHDESK__@@PEAUHWND__@@HHKPEAPEAU_tagHWNDCACHE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179624,"/size":139,"@id":"?ChildMinMaxInfo@@YAXPEAUtagWND@@PEAUtagMINMAXINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62548,"/size":106,"@id":"?LookupIconIdFromDirectoryWorker@@YAHPEAEHHHKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81584,"/size":72,"@id":"OpenDesktopW"}

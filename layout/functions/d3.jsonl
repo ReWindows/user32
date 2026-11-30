@@ -1,11 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14872,"/size":312,"@id":"AddEllipsisAndDrawLine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83980,"/size":672,"@id":"CreateDlgFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343636,"/size":712,"@id":"GetDialogDpiScaledSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492368,"/size":808,"@id":"ImeControlHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":111516,"/size":116,"@id":"LookupIconIdFromDirectoryWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77840,"/size":64,"@id":"OpenWindowStationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452440,"/size":360,"@id":"ValidatePositionableWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60216,"/size":44,"@id":"_BeginIfHookedUserApiHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220261,"/size":69,"@id":"_MonitorFromRect$filt$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219440,"/size":92,"@id":"__GSHandlerCheckCommon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":420868,"/size":396,"@id":"xxxLBSetCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125648,"/size":36,"@id":"?FixupCallbackPointers@@YAXPEAU_CAPTUREBUF@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89456,"/size":56,"@id":"OpenWindowStationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209819,"/size":75,"@id":"_MonitorFromRect$filt$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207712,"/size":92,"@id":"__GSHandlerCheckCommon"}

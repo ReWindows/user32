@@ -1,8 +1,10 @@
-{"@id":"CopyIcoCur","symbol_ids":["CopyIcoCur"]}
+{"@id":"?DispatchLocalAlloc@@YAPEAXIIPEAX@Z","symbol_ids":["?DispatchLocalAlloc@@YAPEAXIIPEAX@Z"]}
+{"@id":"?MLSetSelection@@YAXPEAUtagED@@HKK@Z","symbol_ids":["?MLSetSelection@@YAXPEAUtagED@@HKK@Z"]}
+{"@id":"?SkipIDorString@@YAPEAEPEAE@Z","symbol_ids":["?SkipIDorString@@YAPEAEPEAE@Z"]}
 {"@id":"GetGestureExtraArgs","symbol_ids":["GetGestureExtraArgs"]}
 {"@id":"RegisterClassExA","symbol_ids":["RegisterClassExA"]}
 {"@id":"ReuseDDElParam","symbol_ids":["ReuseDDElParam"]}
 {"@id":"UnregisterSuspendResumeNotification","symbol_ids":["UnregisterSuspendResumeNotification"]}
 {"@id":"__ClientNoMemoryPopup","symbol_ids":["__ClientNoMemoryPopup"]}
 {"@id":"__fnCOPYDATA","symbol_ids":["__fnCOPYDATA"]}
-{"@id":"xxxCBHideListBoxWindow","symbol_ids":["xxxCBHideListBoxWindow"]}
+{"@id":"`ScaleDIB'::`1'::filt$0","symbol_ids":["`ScaleDIB'::`1'::filt$0"]}

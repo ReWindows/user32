@@ -1,4 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":496320,"/size":32,"@id":"GetWinStationInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65152,"/size":464,"@id":"GetWindowFrameMetricInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171280,"/size":12,"@id":"SetWindowLongA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142944,"/size":96,"@id":"__fnDWORD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75780,"/size":73,"@id":"?CheckForDpiAwarenessIFEO@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6972,"/size":151,"@id":"?ExtractIconFromICO@@YAIPEAGHHHPEAPEAUHICON__@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93632,"/size":519,"@id":"?LoadNaturalInputHandler@@YAP6A_JPEAUHWND__@@I_K_J@ZXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296760,"/size":104,"@id":"?TransferGestureInfo@@YAPEAUHGESTUREINFO__@@PEAU1@PEAUtagTHREADINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497376,"/size":32,"@id":"GetWinStationInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173408,"/size":12,"@id":"SetWindowLongA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137600,"/size":96,"@id":"__fnDWORD"}

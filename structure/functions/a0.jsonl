@@ -1,8 +1,7 @@
 {"@id":"#ordinal1502","symbol_ids":["#ordinal1502","SendTouchFrame"]}
+{"@id":"?fnTOUCH@@YA_JPEAUHWND__@@I_K_J1KH@Z","symbol_ids":["?fnTOUCH@@YA_JPEAUHWND__@@I_K_J1KH@Z"]}
 {"@id":"CharLowerA","symbol_ids":["CharLowerA","CharLowerAStub"]}
 {"@id":"CreateAcceleratorTableA","symbol_ids":["CreateAcceleratorTableA"]}
 {"@id":"GetWindowDpiAwarenessContext","symbol_ids":["GetWindowDpiAwarenessContext"]}
 {"@id":"LoadAcceleratorsA","symbol_ids":["LoadAcceleratorsA"]}
-{"@id":"PowerNotificationCallback","symbol_ids":["PowerNotificationCallback"]}
 {"@id":"PrivateExtractIconsA","symbol_ids":["PrivateExtractIconsA"]}
-{"@id":"xxxLBSize","symbol_ids":["xxxLBSize"]}

@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":501424,"/size":16,"@id":"DispatchLocalReAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170032,"/size":80,"@id":"DrawFocusRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367184,"/size":176,"@id":"ECUpdateFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301792,"/size":80,"@id":"InitDst8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156272,"/size":80,"@id":"IsServerSideWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11776,"/size":160,"@id":"fnEMSETSEL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95248,"/size":216,"@id":"?CliGetPreloadKeyboardLayouts@@YAXPEAUtagFE_KEYBOARDS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106788,"/size":84,"@id":"?_GetChildControl@@YAPEAUtagWND@@PEAU1@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417948,"/size":392,"@id":"?xxxLBButtonUp@@YAXPEAUtagLBIV@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5904,"/size":80,"@id":"DrawFocusRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159072,"/size":80,"@id":"IsServerSideWindow"}

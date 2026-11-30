@@ -1,8 +1,9 @@
 {"@id":"#ordinal2525","symbol_ids":["#ordinal2525","InternalEnumChildWindows"]}
-{"@id":"GetRegistryKeyWtoIValue","symbol_ids":["GetRegistryKeyWtoIValue"]}
+{"@id":"?LogCodePointPacket@@YAXW4_DXGK_DIAG_CODE_POINT_TYPE@@III@Z","symbol_ids":["?LogCodePointPacket@@YAXW4_DXGK_DIAG_CODE_POINT_TYPE@@III@Z"]}
+{"@id":"?ReadIconGuts@@YAPEAUtagCURSORRESOURCE@@PEAU_FILEINFO@@PEAKPEAUtagNEWHEADER@@HPEAPEAGHHK@Z","symbol_ids":["?ReadIconGuts@@YAPEAUtagCURSORRESOURCE@@PEAU_FILEINFO@@PEAKPEAUtagNEWHEADER@@HPEAPEAGHHK@Z","ReadIconGuts"]}
+{"@id":"GetDpiDependentMetric","symbol_ids":["GetDpiDependentMetric"]}
 {"@id":"GetWindowMinimizeRect","symbol_ids":["GetWindowMinimizeRect","NtUserGetWindowMinimizeRect"]}
 {"@id":"IsWindowArranged","symbol_ids":["IsWindowArranged"]}
-{"@id":"MB_CopyToClipboard","symbol_ids":["MB_CopyToClipboard"]}
 {"@id":"NotifyOverlayWindow","symbol_ids":["NotifyOverlayWindow"]}
 {"@id":"__ClientGetTextExtentPointW","symbol_ids":["__ClientGetTextExtentPointW"]}
 {"@id":"__fnHkINLPRECT","symbol_ids":["__fnHkINLPRECT"]}

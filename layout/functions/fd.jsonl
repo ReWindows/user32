@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":506848,"/size":48,"@id":"GetAltTabInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107584,"/size":64,"@id":"LoadCursorA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385776,"/size":180,"@id":"MLKillFocus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133984,"/size":304,"@id":"PeekMessageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66600,"/size":64,"@id":"_GetClassLongPtr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354528,"/size":776,"@id":"?ECSetIMEMenu@@YAHPEAUHMENU__@@PEAUHWND__@@UEditMenuItemState@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432292,"/size":144,"@id":"?LBSetCItemFullMax@@YAXPEAUtagLBIV@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505984,"/size":48,"@id":"GetAltTabInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168208,"/size":64,"@id":"LoadCursorA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131120,"/size":304,"@id":"PeekMessageA"}

@@ -1,9 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":346324,"/size":292,"@id":"FindMnemChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512000,"/size":64,"@id":"GetWindowModuleFileName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131456,"/size":348,"@id":"InitClientDrawing"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440948,"/size":88,"@id":"LBEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10300,"/size":116,"@id":"LocalToGlobalAtom"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221223,"/size":28,"@id":"MDIRedrawFrame$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335840,"/size":528,"@id":"UserLpkPSMTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":489244,"/size":212,"@id":"ValidateTransaction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429304,"/size":256,"@id":"xxxLBSetCurSel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305360,"/size":176,"@id":"?ComboBoxWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18000,"/size":240,"@id":"?DT_BreakAWord@@YAPEBGPEAUHDC__@@PEBGHHIHPEAUDRAWTEXTDATA@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141472,"/size":810,"@id":"?RealSystemParametersInfoW@@YAHIIPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394204,"/size":232,"@id":"?SLSetFocus@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160288,"/size":93,"@id":"?UninitializeUMHandleList@@YAXPEAUtagUMHANDLELIST@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512496,"/size":64,"@id":"GetWindowModuleFileName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327136,"/size":528,"@id":"UserLpkPSMTextOut"}

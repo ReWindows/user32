@@ -1,5 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":174848,"/size":16,"@id":"DisableProcessWindowsGhosting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483088,"/size":128,"@id":"GetScrollPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162448,"/size":128,"@id":"PostThreadMessageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490848,"/size":144,"@id":"SendMessageCallbackA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157040,"/size":96,"@id":"__fnEMPTY"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171136,"/size":24,"@id":"?DispatchDefWindowProcW@@YA_JPEAUtagWND@@I_K_J1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342820,"/size":296,"@id":"?ECSetCaretHandler@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346560,"/size":312,"@id":"?HanjaKeyHandler@@YAHPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191548,"/size":202,"@id":"?MDICompleteChildCreation@@YAHPEAUHWND__@@PEAUHMENU__@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382112,"/size":432,"@id":"?MLSetCaretPosition@@YAXPEAUtagED@@PEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383328,"/size":24,"@id":"?SLCalcXOffsetLeft@@YAHPEAUtagED@@PEAUHDC__@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176208,"/size":32,"@id":"DisableProcessWindowsGhosting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191200,"/size":96,"@id":"GetScrollPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166176,"/size":144,"@id":"PostThreadMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489808,"/size":144,"@id":"SendMessageCallbackA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159344,"/size":96,"@id":"__fnEMPTY"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502400,"/size":80,"@id":"__fnGETWINDOWDATA"}

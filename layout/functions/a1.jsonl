@@ -1,7 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":207600,"/size":64,"@id":"CompareReasons"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214064,"/size":16,"@id":"ControlMagnification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":329520,"/size":336,"@id":"DdeQueryNextServer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":494656,"/size":32,"@id":"DirectedYield"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338228,"/size":212,"@id":"DumpDDEMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169936,"/size":96,"@id":"GetUserObjectInformationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90876,"/size":284,"@id":"ResetUserApiHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168092,"/size":116,"@id":"?GlobalToLocalAtom@@YAGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144512,"/size":362,"@id":"?RealGetScrollInfo@@YAHPEAUHWND__@@HPEAUtagSCROLLINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463944,"/size":72,"@id":"?StaticNotifyParent@@YA_JPEAUtagWND@@0H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202368,"/size":16,"@id":"ControlMagnification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323552,"/size":336,"@id":"DdeQueryNextServer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172688,"/size":96,"@id":"GetUserObjectInformationA"}

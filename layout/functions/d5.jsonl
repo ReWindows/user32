@@ -1,6 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":494720,"/size":32,"@id":"#ordinal2584"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20416,"/size":268,"@id":"DT_GetExtentMinusPrefixes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455848,"/size":324,"@id":"MonitorLink"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217824,"/size":16,"@id":"NtUserUndelegateInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150080,"/size":16,"@id":"RealEnableScrollBar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21840,"/size":768,"@id":"xxxStaticPaint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496896,"/size":32,"@id":"#ordinal2584"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505520,"/size":192,"@id":"?InitClsMenuNameW@@YAHPEAUtagCLSMENUNAME@@PEBGPEAU_IN_STRING@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448920,"/size":608,"@id":"?MB_CalcDialogSize@@YAXPEAUtagMONITOR@@PEAUHDC__@@PEAU_MSGBOXDATA@@HHHHPEAH333@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206224,"/size":16,"@id":"NtUserUndelegateInput"}

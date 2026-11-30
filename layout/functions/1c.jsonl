@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":209120,"/size":160,"@id":"GetRemoteKeyboardLayoutFromConfigData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77704,"/size":136,"@id":"GetWindowStationName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215840,"/size":16,"@id":"ImpersonateDdeClientWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27744,"/size":288,"@id":"IsWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412164,"/size":528,"@id":"LaunchHelp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403640,"/size":580,"@id":"MLInsertCrCrLf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354344,"/size":184,"@id":"?ECSetEditClip@@YAXPEAUtagED@@PEAUHDC__@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303776,"/size":284,"@id":"?GetTouchInputInfoWorker@@YAHPEAUHTOUCHINPUT__@@IPEAUtagTOUCHINPUT@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181564,"/size":64,"@id":"?RecalculateScrollRanges@@YAXPEAUtagWND@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475956,"/size":44,"@id":"?UnlockUMHandleList@@YAHPEAUtagUMHANDLELIST@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291360,"/size":112,"@id":"?xxxButtonDrawNewState@@YAXPEAUtagBUTN@@PEAUHDC__@@PEAUHBRUSH__@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204160,"/size":16,"@id":"ImpersonateDdeClientWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26608,"/size":288,"@id":"IsWindow"}

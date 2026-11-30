@@ -1,5 +1,5 @@
 {"@id":"DefMDIChildProcA","symbol_ids":["DefMDIChildProcA"]}
-{"@id":"DefWindowProcWorker","symbol_ids":["DefWindowProcWorker"]}
 {"@id":"HiliteMenuItem","symbol_ids":["HiliteMenuItem","NtUserHiliteMenuItem"]}
 {"@id":"LoadImageW","symbol_ids":["LoadImageW"]}
 {"@id":"PaintDesktop","symbol_ids":["PaintDesktop"]}
+{"@id":"`_GetChildControl'::`1'::filt$0","symbol_ids":["`_GetChildControl'::`1'::filt$0"]}

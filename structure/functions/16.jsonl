@@ -1,5 +1,3 @@
-{"@id":"CallWindowProcAorW","symbol_ids":["CallWindowProcAorW"]}
-{"@id":"CvtDec","symbol_ids":["CvtDec"]}
-{"@id":"GetWindowWorker","symbol_ids":["GetWindowWorker"]}
-{"@id":"PowerSuspendResumeCallback","symbol_ids":["PowerSuspendResumeCallback"]}
+{"@id":"?ECIsAncestorActive@@YAHPEAUtagWND@@@Z","symbol_ids":["?ECIsAncestorActive@@YAHPEAUtagWND@@@Z"]}
+{"@id":"?_BeginIfHookedDManipHook@@YAHXZ","symbol_ids":["?_BeginIfHookedDManipHook@@YAHXZ","_BeginIfHookedDManipHook"]}
 {"@id":"__fnHkINLPMSLLHOOKSTRUCT","symbol_ids":["__fnHkINLPMSLLHOOKSTRUCT"]}

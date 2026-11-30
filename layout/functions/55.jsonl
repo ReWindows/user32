@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":512976,"/size":32,"@id":"DisplayConfigSetDeviceInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157824,"/size":16,"@id":"GetFocus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4304,"/size":32,"@id":"MapVirtualKeyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466272,"/size":16,"@id":"RIMGetPhysicalDeviceRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174416,"/size":32,"@id":"RegisterShellHookWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298024,"/size":72,"@id":"SkipChunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185296,"/size":112,"@id":"UpdateLayeredWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460512,"/size":136,"@id":"?ReaderProcInternal@@YAJ_JHHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313588,"/size":56,"@id":"?xxxCBInvertStaticWindow@@YAXPEAUtagCBox@@HPEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518352,"/size":32,"@id":"DisplayConfigSetDeviceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160224,"/size":16,"@id":"GetFocus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171056,"/size":32,"@id":"MapVirtualKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463568,"/size":16,"@id":"RIMGetPhysicalDeviceRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175728,"/size":32,"@id":"RegisterShellHookWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187392,"/size":96,"@id":"UpdateLayeredWindow"}

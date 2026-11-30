@@ -1,8 +1,8 @@
 {"@id":"#ordinal2615","symbol_ids":["#ordinal2615","NtUserEnableResizeLayoutSynchronization"]}
-{"@id":"ArrangeWindows","symbol_ids":["ArrangeWindows"]}
-{"@id":"CliGetPreloadKeyboardLayouts","symbol_ids":["CliGetPreloadKeyboardLayouts"]}
-{"@id":"FreeLookasideEntry","symbol_ids":["FreeLookasideEntry"]}
-{"@id":"GetClipboardCodePage","symbol_ids":["GetClipboardCodePage"]}
+{"@id":"?CBNcCreateHandler@@YAJPEAUtagCBox@@PEAUtagWND@@@Z","symbol_ids":["?CBNcCreateHandler@@YAJPEAUtagCBox@@PEAUtagWND@@@Z"]}
+{"@id":"?LBTermDC@@YAXPEAUtagLBIV@@@Z","symbol_ids":["?LBTermDC@@YAXPEAUtagLBIV@@@Z"]}
+{"@id":"?xxxLBoxDoDeleteItems@@YAXPEAUtagLBIV@@@Z","symbol_ids":["?xxxLBoxDoDeleteItems@@YAXPEAUtagLBIV@@@Z"]}
+{"@id":"GetPrimaryMonitorWorkRect","symbol_ids":["GetPrimaryMonitorWorkRect"]}
 {"@id":"GetShellWindow","symbol_ids":["GetShellWindow"]}
-{"@id":"SLInsertText","symbol_ids":["SLInsertText"]}
 {"@id":"_AdjustWindowRectEx","symbol_ids":["_AdjustWindowRectEx"]}
+{"@id":"`SmartStretchDIBits'::`1'::filt$0","symbol_ids":["`SmartStretchDIBits'::`1'::filt$0"]}

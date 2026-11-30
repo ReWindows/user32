@@ -1,8 +1,5 @@
 {"@id":"#ordinal2002","symbol_ids":["#ordinal2002","GetMagnificationInputTransform"]}
-{"@id":"DefFrameProcWorker","symbol_ids":["DefFrameProcWorker"]}
-{"@id":"IncGlobalAtomCount","symbol_ids":["IncGlobalAtomCount"]}
-{"@id":"MenuLoadWinTemplates","symbol_ids":["MenuLoadWinTemplates"]}
+{"@id":"?_SetWindowsHookEx@@YAPEAUHHOOK__@@PEAXPEAGKHP6A_JXZK@Z","symbol_ids":["?_SetWindowsHookEx@@YAPEAUHHOOK__@@PEAXPEAGKHP6A_JXZK@Z"]}
 {"@id":"NtUserSetClassWord","symbol_ids":["NtUserSetClassWord","SetClassWord"]}
-{"@id":"OpenKeyboardLayoutFileWorker","symbol_ids":["OpenKeyboardLayoutFileWorker"]}
-{"@id":"ValidateHwndNoRip","symbol_ids":["ValidateHwndNoRip"]}
 {"@id":"WinHelpA","symbol_ids":["WinHelpA"]}
+{"@id":"`BitmapFromDIB'::`1'::filt$0","symbol_ids":["`BitmapFromDIB'::`1'::filt$0"]}

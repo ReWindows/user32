@@ -1,6 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":297192,"/size":616,"@id":"CliSaveImeHotKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88096,"/size":160,"@id":"CreateWindowInBandEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361056,"/size":136,"@id":"ECLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21340,"/size":244,"@id":"PaintRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60388,"/size":92,"@id":"_EndDManipHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422348,"/size":540,"@id":"xxxSetLBScrollParms"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298416,"/size":20,"@id":"?DesktopWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110928,"/size":152,"@id":"CreateWindowInBandEx"}

@@ -1,5 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":409308,"/size":228,"@id":"CopyPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307936,"/size":32,"@id":"MenuWndProcA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167488,"/size":16,"@id":"RealSystemParametersInfoForDpi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453648,"/size":144,"@id":"SetMenuItemBitmaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221168,"/size":27,"@id":"VersionRegisterClass$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334744,"/size":148,"@id":"?DLURectFromRect@@YA?AUtagRECT@@U1@UtagSIZE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446248,"/size":324,"@id":"?MonitorLink@@YAXPEAUtagCL_INSTANCE_INFO@@HHGGGGHPEAUHCONV__@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443984,"/size":144,"@id":"SetMenuItemBitmaps"}

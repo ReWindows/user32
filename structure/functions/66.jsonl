@@ -1,5 +1,7 @@
-{"@id":"BNMultiExtent","symbol_ids":["BNMultiExtent"]}
+{"@id":"?RtlLoadObjectFromDIBFile@@YAPEAXPEBGPEAGKKI@Z","symbol_ids":["?RtlLoadObjectFromDIBFile@@YAPEAXPEBGPEAGKKI@Z","RtlLoadObjectFromDIBFile"]}
+{"@id":"?_ValidatePointerTargetingInput@@YAHPEBUtagTOUCH_HIT_TESTING_INPUT@@@Z","symbol_ids":["?_ValidatePointerTargetingInput@@YAHPEBUtagTOUCH_HIT_TESTING_INPUT@@@Z"]}
+{"@id":"?xxxLBSetFont@@YAXPEAUtagLBIV@@PEAXH@Z","symbol_ids":["?xxxLBSetFont@@YAXPEAUtagLBIV@@PEAXH@Z"]}
 {"@id":"GetKeyboardLayout","symbol_ids":["GetKeyboardLayout"]}
 {"@id":"GetMenuItemInfoW","symbol_ids":["GetMenuItemInfoW"]}
-{"@id":"GetSystemModulePath","symbol_ids":["GetSystemModulePath"]}
 {"@id":"PackDDElParam","symbol_ids":["PackDDElParam"]}
+{"@id":"`ConvertDIBIcon'::`1'::filt$0","symbol_ids":["`ConvertDIBIcon'::`1'::filt$0"]}

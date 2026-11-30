@@ -1,6 +1,9 @@
 {"@id":"#ordinal1552","symbol_ids":["#ordinal1552","DwmGetRedirSurfacePresentFlags"]}
+{"@id":"??$DisplayDelete@UDISPLAYCONFIG_PATH_INFO_INTERNAL@@@@YAXPEAUDISPLAYCONFIG_PATH_INFO_INTERNAL@@@Z","symbol_ids":["??$DisplayDelete@UDISPLAYCONFIG_PATH_INFO_INTERNAL@@@@YAXPEAUDISPLAYCONFIG_PATH_INFO_INTERNAL@@@Z"]}
+{"@id":"?LBEvent@@YAXPEAUtagLBIV@@IH@Z","symbol_ids":["?LBEvent@@YAXPEAUtagLBIV@@IH@Z"]}
+{"@id":"?LBGetScrollFlags@@YAKPEAUtagLBIV@@K@Z","symbol_ids":["?LBGetScrollFlags@@YAKPEAUtagLBIV@@K@Z"]}
+{"@id":"?SetWindowState@@YAXPEAUtagWND@@I@Z","symbol_ids":["?SetWindowState@@YAXPEAUtagWND@@I@Z"]}
 {"@id":"AllowForegroundActivation","symbol_ids":["AllowForegroundActivation"]}
 {"@id":"ChangeMenuW","symbol_ids":["ChangeMenuW"]}
 {"@id":"ExcludeUpdateRgn","symbol_ids":["ExcludeUpdateRgn","NtUserExcludeUpdateRgn"]}
 {"@id":"FindWindowExW","symbol_ids":["FindWindowExW"]}
-{"@id":"xxxCBShowListBoxWindow","symbol_ids":["xxxCBShowListBoxWindow"]}

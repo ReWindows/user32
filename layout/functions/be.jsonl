@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":510896,"/size":236,"@id":"GetMenuItemInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148352,"/size":256,"@id":"IsWindowUnicode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181084,"/size":492,"@id":"MDIAddSysMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385956,"/size":208,"@id":"MLLine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408440,"/size":120,"@id":"PciiFromHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158768,"/size":144,"@id":"SendMessageCallbackW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219211,"/size":12,"@id":"__imp_load_EdpSetSourceIsEnlightenedForClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17360,"/size":578,"@id":"?NeedsEndEllipsis@@YAHPEAUHDC__@@PEBGPEAHPEAUDRAWTEXTDATA@@I3H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87508,"/size":92,"@id":"?ReadFilePtrCopy@@YAHPEAU_FILEINFO@@PEAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36288,"/size":274,"@id":"?_GetWindowLong@@YAKPEAUtagWND@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511888,"/size":240,"@id":"GetMenuItemInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146192,"/size":256,"@id":"IsWindowUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161104,"/size":144,"@id":"SendMessageCallbackW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207627,"/size":12,"@id":"__imp_load_EdpSetSourceIsEnlightenedForClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495426,"/size":21,"@id":"`InnerGrayStringAorW'::`1'::filt$1"}

@@ -1,10 +1,11 @@
 {"@id":"#ordinal2555","symbol_ids":["#ordinal2555","GetPrefixCount"]}
 {"@id":"#ordinal2573","symbol_ids":["#ordinal2573","IsShellFrameWindow"]}
-{"@id":"ConvertPNGToDIBIcon","symbol_ids":["ConvertPNGToDIBIcon"]}
+{"@id":"?GetCurrentThreadCompositedDpi@@YAGXZ","symbol_ids":["?GetCurrentThreadCompositedDpi@@YAGXZ","GetCurrentThreadCompositedDpi"]}
+{"@id":"?IconFromBestImage@@YAPEAUHICON__@@U_FILEINFO@@PEAUtagICONFILEHEADER@@PEAUtagNEWHEADER@@HHI@Z","symbol_ids":["?IconFromBestImage@@YAPEAUHICON__@@U_FILEINFO@@PEAUtagICONFILEHEADER@@PEAUtagNEWHEADER@@HHI@Z","IconFromBestImage"]}
+{"@id":"?fnGESTURE@@YA_JPEAUHWND__@@I_K_J1KH@Z","symbol_ids":["?fnGESTURE@@YA_JPEAUHWND__@@I_K_J1KH@Z"]}
 {"@id":"GetTabbedTextExtentA","symbol_ids":["GetTabbedTextExtentA"]}
 {"@id":"GetTopLevelWindow","symbol_ids":["GetTopLevelWindow","NtUserGetTopLevelWindow"]}
 {"@id":"Local_NtUserCallNoParam","symbol_ids":["Local_NtUserCallNoParam"]}
-{"@id":"MLPaint","symbol_ids":["MLPaint"]}
 {"@id":"ScreenToClient","symbol_ids":["ScreenToClient"]}
 {"@id":"SendIMEMessageExA","symbol_ids":["SendIMEMessageExA"]}
 {"@id":"TextAlloc","symbol_ids":["TextAlloc"]}

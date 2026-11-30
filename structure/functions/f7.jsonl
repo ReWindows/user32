@@ -1,11 +1,10 @@
+{"@id":"?GetResizeBorderWidthForDpiWithAppCompat2@@YAHIK@Z","symbol_ids":["?GetResizeBorderWidthForDpiWithAppCompat2@@YAHIK@Z","GetResizeBorderWidthForDpiWithAppCompat2"]}
+{"@id":"?HowManyColors@@YAHPEFAUtagBITMAPINFOHEADER@@HPEAPEAEPEAK@Z","symbol_ids":["?HowManyColors@@YAHPEFAUtagBITMAPINFOHEADER@@HPEAPEAEPEAK@Z","HowManyColors"]}
+{"@id":"?IsPushButton@@YAIPEAUtagWND@@@Z","symbol_ids":["?IsPushButton@@YAIPEAUtagWND@@@Z"]}
+{"@id":"?RegisterService@@YAXHGPEAUHWND__@@@Z","symbol_ids":["?RegisterService@@YAXHGPEAUHWND__@@@Z"]}
 {"@id":"ChangeWindowMessageFilterEx","symbol_ids":["ChangeWindowMessageFilterEx","NtUserChangeWindowMessageFilterEx"]}
-{"@id":"DispatchLocalUnlock","symbol_ids":["DispatchLocalUnlock"]}
 {"@id":"DoSoundDisconnect","symbol_ids":["DoSoundDisconnect","NtUserDoSoundDisconnect"]}
 {"@id":"GetPointerDevice","symbol_ids":["GetPointerDevice","NtUserGetPointerDevice"]}
 {"@id":"GetUpdateRect","symbol_ids":["GetUpdateRect"]}
-{"@id":"ImeSelectHandler","symbol_ids":["ImeSelectHandler"]}
 {"@id":"InjectKeyboardInput","symbol_ids":["InjectKeyboardInput","NtUserInjectKeyboardInput"]}
-{"@id":"LB_CreateLBLine","symbol_ids":["LB_CreateLBLine"]}
-{"@id":"RtlGetIdFromDirectory","symbol_ids":["RtlGetIdFromDirectory"]}
 {"@id":"SetCursor","symbol_ids":["SetCursor","SetCursorStub"]}
-{"@id":"xxxLBSetFont","symbol_ids":["xxxLBSetFont"]}

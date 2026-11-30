@@ -1,7 +1,6 @@
-{"@id":"ChangeDispSettingsNotificationW","symbol_ids":["ChangeDispSettingsNotificationW"]}
-{"@id":"DrawBox","symbol_ids":["DrawBox"]}
-{"@id":"ECGetText","symbol_ids":["ECGetText"]}
-{"@id":"FillTriangle","symbol_ids":["FillTriangle"]}
+{"@id":"?CliGetImeHotKeysFromRegistry@@YAHXZ","symbol_ids":["?CliGetImeHotKeysFromRegistry@@YAHXZ"]}
+{"@id":"?SLKillFocus@@YAXPEAUtagED@@PEAUHWND__@@@Z","symbol_ids":["?SLKillFocus@@YAXPEAUtagED@@PEAUHWND__@@@Z"]}
+{"@id":"GetWindowLongA$filt$0","symbol_ids":["GetWindowLongA$filt$0"]}
 {"@id":"MITSetManipulationInputTarget","symbol_ids":["MITSetManipulationInputTarget"]}
 {"@id":"NtUserSetProcessRestrictionExemption","symbol_ids":["NtUserSetProcessRestrictionExemption","SetProcessRestrictionExemption"]}
 {"@id":"PrivateExtractIconExW","symbol_ids":["PrivateExtractIconExW"]}

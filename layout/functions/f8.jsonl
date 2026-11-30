@@ -1,4 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":213952,"/size":16,"@id":"#ordinal2563"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462548,"/size":348,"@id":"EnterReaderMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217632,"/size":16,"@id":"NtUserShowScrollBar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165536,"/size":172,"@id":"__ClientFreeLibrary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202256,"/size":16,"@id":"#ordinal2563"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180176,"/size":80,"@id":"?MDIClientWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396464,"/size":264,"@id":"?MLUndo@@YAHPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169328,"/size":64,"@id":"?RealSetWindowRgn@@YAHPEAUHWND__@@PEAUHRGN__@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93500,"/size":132,"@id":"?StringCchCopyNW@@YAJPEAG_KPEBG1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10064,"/size":82,"@id":"?ValidateCHandle@@YA_KPEAXKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206032,"/size":16,"@id":"NtUserShowScrollBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169584,"/size":176,"@id":"__ClientFreeLibrary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208816,"/size":71,"@id":"`UserCallWinProc'::`1'::fin$0"}

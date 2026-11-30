@@ -1,5 +1,4 @@
-{"@id":"AdjustWindowRectExInternal","symbol_ids":["AdjustWindowRectExInternal"]}
-{"@id":"CreateIcoCur","symbol_ids":["CreateIcoCur"]}
-{"@id":"ImeBroadCastMsg","symbol_ids":["ImeBroadCastMsg"]}
-{"@id":"SvStartAdviseUpdate","symbol_ids":["SvStartAdviseUpdate"]}
-{"@id":"TransferTouchInput","symbol_ids":["TransferTouchInput"]}
+{"@id":"?DispatchLocalReAlloc@@YAPEAXPEAXII0PEAPEAX@Z","symbol_ids":["?DispatchLocalReAlloc@@YAPEAXPEAXII0PEAPEAX@Z"]}
+{"@id":"?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z","symbol_ids":["?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z"]}
+{"@id":"?SetFeKeyboardFlags@@YAXGPEAUtagFE_KEYBOARDS@@@Z","symbol_ids":["?SetFeKeyboardFlags@@YAXGPEAUtagFE_KEYBOARDS@@@Z"]}
+{"@id":"?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z","symbol_ids":["?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z"]}

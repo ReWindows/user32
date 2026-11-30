@@ -1,9 +1,4 @@
+{"@id":"?xxxNewITopEx@@YAXPEAUtagLBIV@@HK@Z","symbol_ids":["?xxxNewITopEx@@YAXPEAUtagLBIV@@HK@Z"]}
 {"@id":"ConsoleControl","symbol_ids":["ConsoleControl"]}
-{"@id":"CreateMDIChild","symbol_ids":["CreateMDIChild"]}
-{"@id":"ECIsAncestorActive","symbol_ids":["ECIsAncestorActive"]}
 {"@id":"GetDlgItem","symbol_ids":["GetDlgItem"]}
-{"@id":"InternalCreateDialog","symbol_ids":["InternalCreateDialog"]}
 {"@id":"InternalGetWindowText","symbol_ids":["InternalGetWindowText"]}
-{"@id":"LBGetItemData","symbol_ids":["LBGetItemData"]}
-{"@id":"LoadBmp","symbol_ids":["LoadBmp"]}
-{"@id":"_ClientCopyDDEOut1","symbol_ids":["_ClientCopyDDEOut1"]}

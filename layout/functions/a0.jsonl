@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":312896,"/size":312,"@id":"#ordinal1502"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174400,"/size":16,"@id":"CharLowerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309680,"/size":128,"@id":"CreateAcceleratorTableA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54432,"/size":68,"@id":"GetWindowDpiAwarenessContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310960,"/size":48,"@id":"LoadAcceleratorsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12688,"/size":48,"@id":"PowerNotificationCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407664,"/size":176,"@id":"PrivateExtractIconsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443164,"/size":576,"@id":"xxxLBSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304608,"/size":316,"@id":"#ordinal1502"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508192,"/size":80,"@id":"?fnTOUCH@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175712,"/size":16,"@id":"CharLowerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301888,"/size":128,"@id":"CreateAcceleratorTableA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52080,"/size":80,"@id":"GetWindowDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303200,"/size":64,"@id":"LoadAcceleratorsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398752,"/size":164,"@id":"PrivateExtractIconsA"}

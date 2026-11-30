@@ -1,12 +1,11 @@
-{"@id":"ChopText","symbol_ids":["ChopText"]}
+{"@id":"?ECCalcChangeSelection@@YAHPEAUtagED@@KKPEAUtagBLOCK@@1@Z","symbol_ids":["?ECCalcChangeSelection@@YAHPEAUtagED@@KKPEAUtagBLOCK@@1@Z"]}
+{"@id":"?GetRegistryKeyDWORDValue@@YAKPEAG0@Z","symbol_ids":["?GetRegistryKeyDWORDValue@@YAKPEAG0@Z"]}
 {"@id":"FindWindowW","symbol_ids":["FindWindowW"]}
 {"@id":"GetClassWord","symbol_ids":["GetClassWord"]}
 {"@id":"InitializeGenericHidInjection","symbol_ids":["InitializeGenericHidInjection","NtUserInitializeGenericHidInjection"]}
 {"@id":"IsCharUpperW","symbol_ids":["IsCharUpperW","IsCharUpperWStub"]}
-{"@id":"LBTermDC","symbol_ids":["LBTermDC"]}
 {"@id":"NtUserQueryBSDRWindow","symbol_ids":["NtUserQueryBSDRWindow","QueryBSDRWindow"]}
 {"@id":"RIMGetDevicePropertiesLockfree","symbol_ids":["RIMGetDevicePropertiesLockfree"]}
-{"@id":"RemoveGaps","symbol_ids":["RemoveGaps"]}
 {"@id":"ScrollDC","symbol_ids":["ScrollDC"]}
 {"@id":"__ClientImmProcessKey","symbol_ids":["__ClientImmProcessKey"]}
 {"@id":"__ClientPrinterThunk","symbol_ids":["__ClientPrinterThunk"]}

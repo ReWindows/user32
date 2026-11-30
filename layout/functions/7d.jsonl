@@ -1,3 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":443804,"/size":156,"@id":"CItemInWindowVarOwnerDraw"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190224,"/size":32,"@id":"DrawMenuBar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154448,"/size":48,"@id":"GetClassNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333536,"/size":272,"@id":"?_ClientFreeDDEHandle@@YAHPEAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193488,"/size":32,"@id":"DrawMenuBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155968,"/size":40,"@id":"GetClassNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5100,"/size":52,"@id":"GetResizableBorderWidthForDpi"}

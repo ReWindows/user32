@@ -1,3 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":190368,"/size":32,"@id":"RealMDIRedrawFrame"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169168,"/size":16,"@id":"SetThreadDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438376,"/size":1320,"@id":"xxxDlgDirListHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80492,"/size":224,"@id":"?CliSetSingleHotKey@@YAHPEAU_KEY_BASIC_INFORMATION@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172064,"/size":16,"@id":"SetThreadDesktop"}

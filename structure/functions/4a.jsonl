@@ -1,6 +1,13 @@
+{"@id":"?CallWindowProcAorW@@YA_JP6A_JPEAUHWND__@@I_K_J@Z0W4_WM_VALUE@@12H@Z","symbol_ids":["?CallWindowProcAorW@@YA_JP6A_JPEAUHWND__@@I_K_J@Z0W4_WM_VALUE@@12H@Z"]}
+{"@id":"?InitTask@@YAHIKKPEBD0KKKKKKK@Z","symbol_ids":["?InitTask@@YAHIKKPEBD0KKKKKKK@Z"]}
+{"@id":"?ReaderFeedback@@YAXPEAUtagWND@@PEAUtagREADERINFO@@@Z","symbol_ids":["?ReaderFeedback@@YAXPEAUtagWND@@PEAUtagREADERINFO@@@Z"]}
+{"@id":"?SvSpontPoke@@YAHPEAUtagSVR_CONV_INFO@@_J@Z","symbol_ids":["?SvSpontPoke@@YAHPEAUtagSVR_CONV_INFO@@_J@Z"]}
+{"@id":"?ValidateDpiAwarenessContext@@YAKPEAUDPI_AWARENESS_CONTEXT__@@@Z","symbol_ids":["?ValidateDpiAwarenessContext@@YAKPEAUDPI_AWARENESS_CONTEXT__@@@Z","ValidateDpiAwarenessContext"]}
 {"@id":"BroadcastSystemMessage","symbol_ids":["BroadcastSystemMessage","BroadcastSystemMessageA"]}
 {"@id":"DdeCreateStringHandleW","symbol_ids":["DdeCreateStringHandleW"]}
 {"@id":"DrawTextA","symbol_ids":["DrawTextA"]}
 {"@id":"GetCursorPos","symbol_ids":["GetCursorPos","GetPhysicalCursorPos"]}
+{"@id":"GetMaxTrackSize","symbol_ids":["GetMaxTrackSize"]}
 {"@id":"LoadBitmapW","symbol_ids":["LoadBitmapW"]}
 {"@id":"MITActivateInputProcessing","symbol_ids":["MITActivateInputProcessing"]}
+{"@id":"`RegisterDeviceNotificationWorker'::`1'::filt$0","symbol_ids":["`RegisterDeviceNotificationWorker'::`1'::filt$0"]}

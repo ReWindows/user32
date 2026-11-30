@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":72468,"/size":76,"@id":"CheckForDpiAwarenessIFEO"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76828,"/size":100,"@id":"CliImmSetHotKeyWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19076,"/size":220,"@id":"DT_DrawJustifiedLine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5920,"/size":112,"@id":"GetNextDlgTabItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43200,"/size":368,"@id":"MapWindowPoints"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59680,"/size":536,"@id":"UserCallDlgProcCheckWow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505280,"/size":144,"@id":"__fnSENTDDEMSG"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487716,"/size":252,"@id":"?InternalFindWindowExA@@YAPEAUHWND__@@PEAU1@0PEBD1K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404672,"/size":200,"@id":"?SetLastDDEMLError@@YAXPEAUtagCL_INSTANCE_INFO@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182360,"/size":192,"@id":"?ShiftMenuIDs@@YAXPEAUtagWND@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127648,"/size":128,"@id":"?StringDuplicateW@@YAPEAGPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7136,"/size":112,"@id":"GetNextDlgTabItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139184,"/size":544,"@id":"MapWindowPoints"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504384,"/size":144,"@id":"__fnSENTDDEMSG"}

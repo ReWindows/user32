@@ -1,11 +1,8 @@
 {"@id":"#ordinal2538","symbol_ids":["#ordinal2538","NtUserLayoutCompleted"]}
-{"@id":"AddAccResource","symbol_ids":["AddAccResource"]}
-{"@id":"CallHookWithSEH","symbol_ids":["CallHookWithSEH"]}
+{"@id":"?CliImmInitializeHotKeys@@YAXKPEAUHKL__@@@Z","symbol_ids":["?CliImmInitializeHotKeys@@YAXKPEAUHKL__@@@Z","CliImmInitializeHotKeys"]}
+{"@id":"DWMSetInputSystemOutputConfig","symbol_ids":["DWMSetInputSystemOutputConfig"]}
 {"@id":"DefWindowProcA$fin$0","symbol_ids":["DefWindowProcA$fin$0"]}
 {"@id":"EnumDisplaySettingsA","symbol_ids":["EnumDisplaySettingsA"]}
-{"@id":"ForceResetUserApiHook","symbol_ids":["ForceResetUserApiHook"]}
-{"@id":"ScrollBarWndProcWorker","symbol_ids":["ScrollBarWndProcWorker"]}
-{"@id":"SendMessageFontToDescendants","symbol_ids":["SendMessageFontToDescendants"]}
+{"@id":"IsIconic$filt$0","symbol_ids":["IsIconic$filt$0"]}
 {"@id":"SetUserObjectInformationA","symbol_ids":["SetUserObjectInformationA"]}
 {"@id":"WINNLSGetEnableStatus","symbol_ids":["WINNLSGetEnableStatus"]}
-{"@id":"xxxButtonNotifyParent","symbol_ids":["xxxButtonNotifyParent"]}

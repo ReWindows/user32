@@ -1,7 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":164240,"/size":32,"@id":"GetMessageTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308704,"/size":64,"@id":"GetPointerFrameInfoHistory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340404,"/size":308,"@id":"ProcessSyncDDEMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172944,"/size":16,"@id":"SetCaretBlinkTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301264,"/size":184,"@id":"SetEnableState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498800,"/size":124,"@id":"StringCbCatNW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206480,"/size":56,"@id":"xxxBNGetDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177632,"/size":319,"@id":"?InternalDialogBox@@YA_JPEAXPEAUDLGTEMPLATE@@PEAUHWND__@@P6A_J2I_K_J@Z4I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506080,"/size":176,"@id":"?PowerSuspendResumeCallback@@YAKPEAXK0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453548,"/size":188,"@id":"?StartTaskModalDialog@@YAXPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33968,"/size":247,"@id":"?ValidateHwnd@@YAPEAUtagWND@@PEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312128,"/size":1418,"@id":"?xxxCBInternalUpdateEditWindow@@YAXPEAUtagCBox@@PEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169568,"/size":16,"@id":"GetMessageTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300176,"/size":64,"@id":"GetPointerFrameInfoHistory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175056,"/size":32,"@id":"SetCaretBlinkTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311655,"/size":36,"@id":"`xxxCBGetTextHelper'::`1'::fin$0"}

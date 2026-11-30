@@ -1,5 +1,7 @@
-{"@id":"CBNcCreateHandler","symbol_ids":["CBNcCreateHandler"]}
+{"@id":"?LBoxGetSelItems@@YAHPEAUtagLBIV@@HHPEAH@Z","symbol_ids":["?LBoxGetSelItems@@YAHPEAUtagLBIV@@HHPEAH@Z"]}
+{"@id":"?NumToHexAscii@@YAXKPEAG@Z","symbol_ids":["?NumToHexAscii@@YAXKPEAG@Z"]}
 {"@id":"EqualRect","symbol_ids":["EqualRect"]}
+{"@id":"GetMonitorRectForDpi","symbol_ids":["GetMonitorRectForDpi"]}
 {"@id":"LoadImageA","symbol_ids":["LoadImageA"]}
 {"@id":"TranslateAcceleratorW","symbol_ids":["TranslateAcceleratorW"]}
 {"@id":"UnloadKeyboardLayout","symbol_ids":["UnloadKeyboardLayout"]}

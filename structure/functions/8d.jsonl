@@ -1,9 +1,9 @@
-{"@id":"CallNaturalInputHandler","symbol_ids":["CallNaturalInputHandler"]}
+{"@id":"?ClRespPokeAck@@YAHPEAUtagXACT_INFO@@I_J@Z","symbol_ids":["?ClRespPokeAck@@YAHPEAUtagXACT_INFO@@I_J@Z"]}
+{"@id":"?StaticWndProcA@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?StaticWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"]}
+{"@id":"?StringCbPrintfExW@@YAJPEAG_KPEAPEAGPEA_KKPEBGZZ","symbol_ids":["?StringCbPrintfExW@@YAJPEAG_KPEAPEAGPEA_KKPEBGZZ"]}
 {"@id":"CopyAcceleratorTableW","symbol_ids":["CopyAcceleratorTableW","NtUserCopyAcceleratorTable"]}
 {"@id":"CreateIcon","symbol_ids":["CreateIcon"]}
 {"@id":"DefMDIChildProcW","symbol_ids":["DefMDIChildProcW"]}
 {"@id":"GetDpiForWindow","symbol_ids":["GetDpiForWindow"]}
 {"@id":"GetTitleBarInfo","symbol_ids":["GetTitleBarInfo","NtUserGetTitleBarInfo"]}
-{"@id":"SetVideoTimeout","symbol_ids":["SetVideoTimeout"]}
-{"@id":"_TTAddLineAndSegmentIntersection","symbol_ids":["_TTAddLineAndSegmentIntersection"]}
-{"@id":"xxxCBUpdateListBoxWindow$fin$0","symbol_ids":["xxxCBUpdateListBoxWindow$fin$0"]}
+{"@id":"SdcCompat::EnforceSDCCloneSourceIndexCoherency","symbol_ids":["SdcCompat::EnforceSDCCloneSourceIndexCoherency"]}

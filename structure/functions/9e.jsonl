@@ -1,7 +1,10 @@
-{"@id":"ECSetMargin","symbol_ids":["ECSetMargin"]}
+{"@id":"?ForwardGestureMessage@@YAHPEAUHWND__@@I_K_JH1KHPEA_J@Z","symbol_ids":["?ForwardGestureMessage@@YAHPEAUHWND__@@I_K_JH1KHPEA_J@Z"]}
+{"@id":"?InternalCreateDialog@@YAPEAUHWND__@@PEAXPEAUDLGTEMPLATE@@KPEAU1@P6A_J2I_K_J@Z4I@Z","symbol_ids":["?InternalCreateDialog@@YAPEAUHWND__@@PEAXPEAUDLGTEMPLATE@@KPEAU1@P6A_J2I_K_J@Z4I@Z"]}
+{"@id":"?IsInsideUserApiHook@@YAHXZ","symbol_ids":["?IsInsideUserApiHook@@YAHXZ"]}
+{"@id":"?IsValidGlobalHandle@@YAHPEAX@Z","symbol_ids":["?IsValidGlobalHandle@@YAHPEAX@Z"]}
+{"@id":"?MenuWndProcW@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?MenuWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"]}
+{"@id":"?RealMsgWaitForMultipleObjectsEx@@YAKKPEBQEAXKKK@Z","symbol_ids":["?RealMsgWaitForMultipleObjectsEx@@YAKKPEBQEAXKKK@Z","RealMsgWaitForMultipleObjectsEx"]}
+{"@id":"?SLPaint@@YAXPEAUtagED@@PEAUHDC__@@@Z","symbol_ids":["?SLPaint@@YAXPEAUtagED@@PEAUHDC__@@@Z"]}
+{"@id":"?xxxLBoxCaretBlinker@@YAXPEAUHWND__@@I_KK@Z","symbol_ids":["?xxxLBoxCaretBlinker@@YAXPEAUHWND__@@I_KK@Z"]}
 {"@id":"GetAppCompatFlags2","symbol_ids":["GetAppCompatFlags2"]}
-{"@id":"ImeWndProcW","symbol_ids":["ImeWndProcW"]}
 {"@id":"InitializePointerDeviceInjection","symbol_ids":["InitializePointerDeviceInjection","NtUserInitializePointerDeviceInjection"]}
-{"@id":"ListBoxWndProcWorker","symbol_ids":["ListBoxWndProcWorker"]}
-{"@id":"Scale2424","symbol_ids":["Scale2424"]}
-{"@id":"_NextControl","symbol_ids":["_NextControl"]}

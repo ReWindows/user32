@@ -1,8 +1,9 @@
-{"@id":"DT_BreakAWord","symbol_ids":["DT_BreakAWord"]}
-{"@id":"DlgDirSelectHelper","symbol_ids":["DlgDirSelectHelper"]}
+{"@id":"?InitializeNtdllUserPfn@@YAHXZ","symbol_ids":["?InitializeNtdllUserPfn@@YAHXZ","InitializeNtdllUserPfn"]}
+{"@id":"?LoadBmp@@YAPEAUHBITMAP__@@PEAUHINSTANCE__@@PEBGHHI@Z","symbol_ids":["?LoadBmp@@YAPEAUHBITMAP__@@PEAUHINSTANCE__@@PEBGHHI@Z","LoadBmp"]}
+{"@id":"?xxxLBInvalidateRect@@YAHPEAUtagLBIV@@PEAUtagRECT@@H@Z","symbol_ids":["?xxxLBInvalidateRect@@YAHPEAUtagLBIV@@PEAUtagRECT@@H@Z"]}
+{"@id":"CreateIconFromResourceEx$filt$0","symbol_ids":["CreateIconFromResourceEx$filt$0"]}
 {"@id":"GetClipCursor","symbol_ids":["GetClipCursor","NtUserGetClipCursor"]}
+{"@id":"GetTopWindow$filt$0","symbol_ids":["GetTopWindow$filt$0"]}
 {"@id":"GetWindowFeedbackSetting","symbol_ids":["GetWindowFeedbackSetting","NtUserGetWindowFeedbackSetting"]}
-{"@id":"IsSeShutdownNameEnabled","symbol_ids":["IsSeShutdownNameEnabled"]}
-{"@id":"ProcessAsyncDDEMsg","symbol_ids":["ProcessAsyncDDEMsg"]}
-{"@id":"UnInitDManipHook","symbol_ids":["UnInitDManipHook"]}
+{"@id":"RtlGetExpWinVer$filt$0","symbol_ids":["RtlGetExpWinVer$filt$0"]}
 {"@id":"__fnINOUTLPSIZE","symbol_ids":["__fnINOUTLPSIZE","__fnINOUTSTYLECHANGE"]}

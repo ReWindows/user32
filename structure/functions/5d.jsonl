@@ -1,9 +1,9 @@
+{"@id":"?BNCalcRect@@YAXPEAUtagWND@@PEAUHDC__@@PEAUtagRECT@@HI@Z","symbol_ids":["?BNCalcRect@@YAXPEAUtagWND@@PEAUHDC__@@PEAUtagRECT@@HI@Z"]}
+{"@id":"?DbcsCombine@@YAGPEAUHWND__@@G@Z","symbol_ids":["?DbcsCombine@@YAGPEAUHWND__@@G@Z"]}
+{"@id":"?InitProcessDpiAwareness@@YAXXZ","symbol_ids":["?InitProcessDpiAwareness@@YAXXZ","InitProcessDpiAwareness"]}
+{"@id":"?LBInitDC@@YAXPEAUtagLBIV@@@Z","symbol_ids":["?LBInitDC@@YAXPEAUtagLBIV@@@Z"]}
 {"@id":"BroadcastSystemMessageW","symbol_ids":["BroadcastSystemMessageW"]}
-{"@id":"CheckBitmapBitsFitInMemoryBounds","symbol_ids":["CheckBitmapBitsFitInMemoryBounds"]}
-{"@id":"CliGetImeHotKeysFromRegistry","symbol_ids":["CliGetImeHotKeysFromRegistry"]}
-{"@id":"EnableEnumProc","symbol_ids":["EnableEnumProc"]}
 {"@id":"GetMenuItemID","symbol_ids":["GetMenuItemID"]}
 {"@id":"RegisterPointerInputTarget","symbol_ids":["RegisterPointerInputTarget"]}
 {"@id":"SetTaskmanWindow","symbol_ids":["SetTaskmanWindow"]}
-{"@id":"WOWLoadBitmapA","symbol_ids":["WOWLoadBitmapA"]}
-{"@id":"xxxSaveDlgFocus","symbol_ids":["xxxSaveDlgFocus"]}
+{"@id":"`ConvertDIBIcon'::`1'::filt$1","symbol_ids":["`ConvertDIBIcon'::`1'::filt$1"]}

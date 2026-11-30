@@ -1,9 +1,5 @@
-{"@id":"ForwardTouchMessage","symbol_ids":["ForwardTouchMessage"]}
+{"@id":"?ErrorMessageInst@@YAHPEAU_MSGBOXDATA@@@Z","symbol_ids":["?ErrorMessageInst@@YAHPEAU_MSGBOXDATA@@@Z"]}
+{"@id":"?GetACPCharSet@@YAIXZ","symbol_ids":["?GetACPCharSet@@YAIXZ"]}
 {"@id":"GetLayeredWindowAttributes","symbol_ids":["GetLayeredWindowAttributes","NtUserGetLayeredWindowAttributes"]}
 {"@id":"NtUserSetKeyboardState","symbol_ids":["NtUserSetKeyboardState","SetKeyboardState"]}
-{"@id":"UpdateLinkIfChanged","symbol_ids":["UpdateLinkIfChanged"]}
-{"@id":"_ClientFreeDDEHandle","symbol_ids":["_ClientFreeDDEHandle"]}
-{"@id":"_TTIntersectLine","symbol_ids":["_TTIntersectLine"]}
 {"@id":"__fnINLPCOMPAREITEMSTRUCT","symbol_ids":["__fnINLPCOMPAREITEMSTRUCT"]}
-{"@id":"xxxCBNotifyParent","symbol_ids":["xxxCBNotifyParent"]}
-{"@id":"xxxGotoNextMnem","symbol_ids":["xxxGotoNextMnem"]}

@@ -1,5 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":173844,"/size":252,"@id":"CallWindowProcAorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4496,"/size":80,"@id":"CvtDec"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133264,"/size":672,"@id":"GetWindowWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507808,"/size":176,"@id":"PowerSuspendResumeCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163504,"/size":80,"@id":"__fnHkINLPMSLLHOOKSTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352356,"/size":68,"@id":"?ECIsAncestorActive@@YAHPEAUtagWND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30028,"/size":55,"@id":"?_BeginIfHookedDManipHook@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167008,"/size":80,"@id":"__fnHkINLPMSLLHOOKSTRUCT"}

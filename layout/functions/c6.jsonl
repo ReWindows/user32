@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":18316,"/size":700,"@id":"DT_GetLineBreak"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307072,"/size":32,"@id":"DesktopWndProcA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423480,"/size":112,"@id":"IsSelected"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418508,"/size":116,"@id":"LBCalcAllocNeeded"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399676,"/size":696,"@id":"SLMouseMotion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221140,"/size":28,"@id":"SetWindowRgn$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163616,"/size":96,"@id":"__fnINOUTLPUAHMEASUREMENUITEM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347812,"/size":404,"@id":"?ECCchInWidth@@YAKPEAUtagED@@PEAUHDC__@@PEADKHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181628,"/size":532,"@id":"?MDISetMenu@@YAPEAUHMENU__@@PEAUtagWND@@HPEAU1@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38704,"/size":137,"@id":"?RealDefWindowProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484356,"/size":204,"@id":"?ValidateTransaction@@YAHPEAUHCONV__@@PEAXPEAPEAUtagCONV_INFO@@PEAPEAUtagXACT_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528908,"/size":304,"@id":"?_TTIntersectLine@@YAHUtagPOINT@@0PEBUtagTOUCHTARGETINGCONTACT@@PEAU1@2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316864,"/size":992,"@id":"?xxxCBCreateHandler@@YA_JPEAUtagCBox@@PEAUtagWND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208042,"/size":28,"@id":"SetWindowRgn$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167088,"/size":96,"@id":"__fnINOUTLPUAHMEASUREMENUITEM"}

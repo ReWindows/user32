@@ -1,7 +1,12 @@
 {"@id":"#ordinal2549","symbol_ids":["#ordinal2549","NtUserSetPrecisionTouchPadConfiguration"]}
 {"@id":"#ordinal2600","symbol_ids":["#ordinal2600","ForceEnableNumpadTranslation"]}
+{"@id":"?GetSizeDialogTemplate@@YAKPEAUHINSTANCE__@@PEBUDLGTEMPLATE@@@Z","symbol_ids":["?GetSizeDialogTemplate@@YAKPEAUHINSTANCE__@@PEBUDLGTEMPLATE@@@Z","GetSizeDialogTemplate"]}
+{"@id":"?LBGetVariableHeightItemHeight@@YAHPEAUtagLBIV@@H@Z","symbol_ids":["?LBGetVariableHeightItemHeight@@YAHPEAUtagLBIV@@H@Z"]}
+{"@id":"?SLPasteText@@YAKPEAUtagED@@@Z","symbol_ids":["?SLPasteText@@YAKPEAUtagED@@@Z"]}
+{"@id":"?SendMessageFontToDescendants@@YAXPEAUtagWND@@PEAUHFONT__@@@Z","symbol_ids":["?SendMessageFontToDescendants@@YAXPEAUtagWND@@PEAUHFONT__@@@Z"]}
+{"@id":"?WOWFindResourceExWCover@@YAPEAXPEAXPEBG1G@Z","symbol_ids":["?WOWFindResourceExWCover@@YAPEAXPEAXPEBG1G@Z"]}
+{"@id":"?xxxRemoveDefaultButton@@YAXPEAUtagWND@@0@Z","symbol_ids":["?xxxRemoveDefaultButton@@YAXPEAUtagWND@@0@Z"]}
 {"@id":"CreateMenuFromResource","symbol_ids":["CreateMenuFromResource","LoadMenuIndirectA","LoadMenuIndirectW"]}
 {"@id":"DlgDirSelectExA","symbol_ids":["DlgDirSelectExA"]}
-{"@id":"ECNcDestroyHandler","symbol_ids":["ECNcDestroyHandler"]}
 {"@id":"GetProcessDpiAwarenessInternal","symbol_ids":["GetProcessDpiAwarenessInternal"]}
 {"@id":"__fnINLPDRAWITEMSTRUCT","symbol_ids":["__fnINLPDRAWITEMSTRUCT"]}

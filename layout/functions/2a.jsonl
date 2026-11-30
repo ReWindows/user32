@@ -1,9 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":298520,"/size":120,"@id":"BNReleaseDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":327324,"/size":820,"@id":"ConnectConv"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23376,"/size":80,"@id":"DDEMLMotherWndProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348540,"/size":1020,"@id":"ECImeComposition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308768,"/size":80,"@id":"GetPointerFramePenInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":389232,"/size":1796,"@id":"MLScroll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497904,"/size":64,"@id":"OpenIcon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338728,"/size":1676,"@id":"ProcessDDEMLInitiate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172656,"/size":128,"@id":"SetClassLongPtrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158064,"/size":192,"@id":"?AppModelPolicy_GetPolicy_Internal@@YAJPEAXW4AppModelPolicy_Type@@PEAW4AppModelPolicy_PolicyValue@@PEAU_PS_PKG_CLAIM@@PEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188168,"/size":232,"@id":"?GetCascadeWindowPos@@YAXPEBUtagRECT@@HPEAU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160168,"/size":56,"@id":"?IsMetaFile@@YAHPEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484120,"/size":236,"@id":"?UpdateLinkIfChanged@@YAHPEAUtagADVISE_LINK@@PEAUtagXACT_INFO@@PEAUtagCONV_INFO@@0PEAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300240,"/size":80,"@id":"GetPointerFramePenInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497968,"/size":64,"@id":"OpenIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174672,"/size":128,"@id":"SetClassLongPtrW"}

@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":168432,"/size":46,"@id":"DeviceNotificationCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353396,"/size":200,"@id":"ECSetPasswordChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99192,"/size":876,"@id":"LoadAniIcon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219276,"/size":20,"@id":"Pel32Checked"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463776,"/size":1152,"@id":"ReaderWndProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351080,"/size":68,"@id":"?ECInOutReconversionMode@@YAXPEAUtagED@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436888,"/size":228,"@id":"?MDIActivateDlgProcWorker@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320632,"/size":200,"@id":"?ShutdownConversation@@YAXPEAUtagCONV_INFO@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434220,"/size":580,"@id":"?xxxLBSize@@YAXPEAUtagLBIV@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171968,"/size":46,"@id":"DeviceNotificationCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98020,"/size":92,"@id":"GetPrimaryMonitorRect"}

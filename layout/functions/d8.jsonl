@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":216144,"/size":16,"@id":"#ordinal2703"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14720,"/size":152,"@id":"DT_AdjustBreakForSurrogatesAndVariationSelectors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189916,"/size":116,"@id":"DeleteClientClipboardHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26816,"/size":560,"@id":"IsDialogMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497616,"/size":144,"@id":"LoadKeyboardLayoutA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220802,"/size":28,"@id":"_AdjustWindowRectEx$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204464,"/size":16,"@id":"#ordinal2703"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483888,"/size":60,"@id":"?AbandonEnumerateProc@@YAHPEAUHWND__@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18484,"/size":92,"@id":"?DT_AdjustWhiteSpaces@@YAPEBGPEBGPEAHI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25264,"/size":560,"@id":"IsDialogMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497680,"/size":144,"@id":"LoadKeyboardLayoutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208965,"/size":28,"@id":"_AdjustWindowRectEx$fin$0"}

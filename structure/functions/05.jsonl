@@ -1,10 +1,9 @@
-{"@id":"AnimDec","symbol_ids":["AnimDec"]}
+{"@id":"?FreeLookasideEntry@@YAXPEAU_LOOKASIDE@@PEAX@Z","symbol_ids":["?FreeLookasideEntry@@YAXPEAU_LOOKASIDE@@PEAX@Z"]}
+{"@id":"?GetWindowWorker@@YAPEAUtagWND@@PEAU1@IH@Z","symbol_ids":["?GetWindowWorker@@YAPEAUtagWND@@PEAU1@IH@Z","GetWindowWorker"]}
+{"@id":"?RealDrawCaption@@YAHPEAUHWND__@@PEAUHDC__@@PEBUtagRECT@@I@Z","symbol_ids":["?RealDrawCaption@@YAHPEAUHWND__@@PEAUHDC__@@PEBUtagRECT@@I@Z"]}
 {"@id":"DisplayExitWindowsWarnings","symbol_ids":["DisplayExitWindowsWarnings"]}
 {"@id":"EnumDisplayDevicesW","symbol_ids":["EnumDisplayDevicesW"]}
-{"@id":"ImeMarkUsedContext","symbol_ids":["ImeMarkUsedContext"]}
-{"@id":"MLSetCaretPosition","symbol_ids":["MLSetCaretPosition"]}
 {"@id":"MessageBoxExA","symbol_ids":["MessageBoxExA"]}
 {"@id":"NtUserUnlockWindowStation","symbol_ids":["NtUserUnlockWindowStation","UnlockWindowStation"]}
-{"@id":"RegisterClassWOWA","symbol_ids":["RegisterClassWOWA"]}
 {"@id":"SetMenuInfo","symbol_ids":["SetMenuInfo"]}
-{"@id":"_GetNextDlgTabItem","symbol_ids":["_GetNextDlgTabItem"]}
+{"@id":"`LoadCursorIconFromFileMap'::`1'::filt$0","symbol_ids":["`LoadCursorIconFromFileMap'::`1'::filt$0"]}

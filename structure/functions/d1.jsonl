@@ -1,6 +1,7 @@
-{"@id":"ClRespPokeAck","symbol_ids":["ClRespPokeAck"]}
+{"@id":"?PowerNotificationCallback@@YAKPEAXK0@Z","symbol_ids":["?PowerNotificationCallback@@YAKPEAXK0@Z"]}
+{"@id":"?ReadChunk@@YAHPEAU_FILEINFO@@PEAU_RTAG@@PEAX@Z","symbol_ids":["?ReadChunk@@YAHPEAU_FILEINFO@@PEAU_RTAG@@PEAX@Z"]}
 {"@id":"CreateIconFromResourceEx","symbol_ids":["CreateIconFromResourceEx"]}
 {"@id":"GetCaretBlinkTime","symbol_ids":["GetCaretBlinkTime","NtUserGetCaretBlinkTime"]}
+{"@id":"GetWindowLongW$filt$0","symbol_ids":["GetWindowLongW$filt$0"]}
+{"@id":"IsWindow$filt$0","symbol_ids":["IsWindow$filt$0"]}
 {"@id":"LookupIconIdFromDirectory","symbol_ids":["LookupIconIdFromDirectory"]}
-{"@id":"UMHandleActiveEntryFromHandle","symbol_ids":["UMHandleActiveEntryFromHandle"]}
-{"@id":"xxxLBoxDrawItem","symbol_ids":["xxxLBoxDrawItem"]}

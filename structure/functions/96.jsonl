@@ -1,9 +1,7 @@
-{"@id":"DisconnectConv","symbol_ids":["DisconnectConv"]}
+{"@id":"?DrawCommandRectangle@@YAXPEAUHWND__@@@Z","symbol_ids":["?DrawCommandRectangle@@YAXPEAUHWND__@@@Z"]}
+{"@id":"?_NextControl@@YAPEAUtagWND@@PEAU1@0I@Z","symbol_ids":["?_NextControl@@YAPEAUtagWND@@PEAU1@0I@Z","_NextControl"]}
+{"@id":"?xxxTrackMouse@@YAXPEAUtagLBIV@@IUtagPOINT@@@Z","symbol_ids":["?xxxTrackMouse@@YAXPEAUtagLBIV@@IUtagPOINT@@@Z"]}
 {"@id":"DwmValidateWindow","symbol_ids":["DwmValidateWindow","NtUserDwmValidateWindow"]}
 {"@id":"GetNextDlgGroupItem","symbol_ids":["GetNextDlgGroupItem"]}
-{"@id":"InternalDdeQueryString","symbol_ids":["InternalDdeQueryString"]}
 {"@id":"LockWindowUpdate","symbol_ids":["LockWindowUpdate","NtUserLockWindowUpdate"]}
-{"@id":"OpenKeyboardLayoutFile","symbol_ids":["OpenKeyboardLayoutFile"]}
-{"@id":"fnEMGETSEL","symbol_ids":["fnEMGETSEL"]}
 {"@id":"wvsprintfA","symbol_ids":["wvsprintfA"]}
-{"@id":"xxxPressButton","symbol_ids":["xxxPressButton"]}

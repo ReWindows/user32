@@ -1,10 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":180540,"/size":292,"@id":"AppendToWindowsMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307124,"/size":252,"@id":"DesktopWndProcWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126144,"/size":136,"@id":"DestroyAcceleratorTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124080,"/size":80,"@id":"GetIconInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216112,"/size":16,"@id":"IsMouseInPointerEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":375924,"/size":596,"@id":"MLChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217744,"/size":16,"@id":"NtUserDiscardPointerFrameMessages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218048,"/size":16,"@id":"NtUserWaitMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140412,"/size":292,"@id":"ThunkedMenuItemInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488972,"/size":36,"@id":"UnlinkTransaction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382544,"/size":276,"@id":"?MLSetFocus@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338064,"/size":368,"@id":"?xxxGNM_FindNextMnem@@YAPEAUtagWND@@PEAU1@0G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163280,"/size":144,"@id":"DestroyAcceleratorTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160560,"/size":80,"@id":"GetIconInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204432,"/size":16,"@id":"IsMouseInPointerEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206144,"/size":16,"@id":"NtUserDiscardPointerFrameMessages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206448,"/size":16,"@id":"NtUserWaitMessage"}

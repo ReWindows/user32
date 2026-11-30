@@ -1,5 +1,5 @@
+{"@id":"?FindMnemChar@@YAHPEAGGHH@Z","symbol_ids":["?FindMnemChar@@YAHPEAGGHH@Z"]}
+{"@id":"?InternalCreateDataHandle@@YAPEAUHDDEDATA__@@PEAUtagCL_INSTANCE_INFO@@PEAEKKKGG@Z","symbol_ids":["?InternalCreateDataHandle@@YAPEAUHDDEDATA__@@PEAUtagCL_INSTANCE_INFO@@PEAEKKKGG@Z"]}
 {"@id":"EnumDisplayMonitors","symbol_ids":["EnumDisplayMonitors","NtUserEnumDisplayMonitors"]}
-{"@id":"MLKeyDown","symbol_ids":["MLKeyDown"]}
-{"@id":"SP_ReverseW","symbol_ids":["SP_ReverseW"]}
-{"@id":"TransactionComplete","symbol_ids":["TransactionComplete"]}
-{"@id":"xxxCheckRedraw","symbol_ids":["xxxCheckRedraw"]}
+{"@id":"GetMenuItemID$filt$0","symbol_ids":["GetMenuItemID$filt$0"]}
+{"@id":"`InnerGrayStringAorW'::`1'::filt$0","symbol_ids":["`InnerGrayStringAorW'::`1'::filt$0"]}

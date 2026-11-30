@@ -1,9 +1,7 @@
+{"@id":"?ECMergeUndoInsertInfo@@YAXPEAUtagUNDO@@KK@Z","symbol_ids":["?ECMergeUndoInsertInfo@@YAXPEAUtagUNDO@@KK@Z"]}
 {"@id":"AppendMenuA","symbol_ids":["AppendMenuA"]}
 {"@id":"DestroyCaret","symbol_ids":["DestroyCaret"]}
-{"@id":"GetNaturalInputHandler","symbol_ids":["GetNaturalInputHandler"]}
 {"@id":"GetPointerPenInfo","symbol_ids":["GetPointerPenInfo"]}
 {"@id":"InitializeTouchInjection","symbol_ids":["InitializeTouchInjection","NtUserInitializeTouchInjection"]}
-{"@id":"RegisterClassExWOWW","symbol_ids":["RegisterClassExWOWW"]}
 {"@id":"__fnINOUTLPSCROLLINFO","symbol_ids":["__fnINOUTLPSCROLLINFO"]}
 {"@id":"__imp_load_EdpCanCallerAccessWin32Clipboard","symbol_ids":["__imp_load_EdpCanCallerAccessWin32Clipboard"]}
-{"@id":"xxxRestoreDlgFocus","symbol_ids":["xxxRestoreDlgFocus"]}

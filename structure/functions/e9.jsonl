@@ -1,6 +1,5 @@
-{"@id":"ClRespAdviseAck","symbol_ids":["ClRespAdviseAck"]}
-{"@id":"GetCharsetEnumProc","symbol_ids":["GetCharsetEnumProc"]}
+{"@id":"?ApplyFreeDataHandle@@YAHPEAX@Z","symbol_ids":["?ApplyFreeDataHandle@@YAHPEAX@Z"]}
+{"@id":"?EnumHwndDlgChildProc@@YAHPEAUHWND__@@_J@Z","symbol_ids":["?EnumHwndDlgChildProc@@YAHPEAUHWND__@@_J@Z"]}
 {"@id":"GetClassLongW","symbol_ids":["GetClassLongW"]}
-{"@id":"MDIClientWndProcW","symbol_ids":["MDIClientWndProcW"]}
 {"@id":"RIMAreSiblingDevices","symbol_ids":["RIMAreSiblingDevices"]}
-{"@id":"VerNtUserCreateWindowEx","symbol_ids":["VerNtUserCreateWindowEx"]}
+{"@id":"`MDIRedrawFrame'::`1'::fin$0","symbol_ids":["`MDIRedrawFrame'::`1'::fin$0"]}

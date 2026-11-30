@@ -1,15 +1,12 @@
 {"@id":"#ordinal2536","symbol_ids":["#ordinal2536","SetWindowServicesDestroyCallback"]}
 {"@id":"#ordinal2567","symbol_ids":["#ordinal2567","EnableShellWindowManagementBehavior"]}
+{"@id":"?ECMenu@@YAXPEAUHWND__@@PEAUtagED@@PEAUtagPOINT@@@Z","symbol_ids":["?ECMenu@@YAXPEAUHWND__@@PEAUtagED@@PEAUtagPOINT@@@Z"]}
 {"@id":"CreatePopupMenu","symbol_ids":["CreatePopupMenu"]}
 {"@id":"DelegateInput","symbol_ids":["DelegateInput","NtUserDelegateInput"]}
 {"@id":"DrawCaption","symbol_ids":["DrawCaption"]}
 {"@id":"DrawEdge","symbol_ids":["DrawEdge"]}
-{"@id":"ECFindXORblks","symbol_ids":["ECFindXORblks"]}
-{"@id":"EcImeGetDocFeedMax","symbol_ids":["EcImeGetDocFeedMax"]}
+{"@id":"GetClassWord$filt$0","symbol_ids":["GetClassWord$filt$0"]}
 {"@id":"IsHungAppWindow","symbol_ids":["IsHungAppWindow"]}
-{"@id":"IsMsgOverride","symbol_ids":["IsMsgOverride"]}
 {"@id":"LoadCursorFromFileW","symbol_ids":["LoadCursorFromFileW"]}
-{"@id":"LoadCursorsAndIcons","symbol_ids":["LoadCursorsAndIcons"]}
 {"@id":"MessageBoxIndirectW","symbol_ids":["MessageBoxIndirectW"]}
 {"@id":"UpdatePerUserSystemParameters","symbol_ids":["UpdatePerUserSystemParameters"]}
-{"@id":"_GetClassLong","symbol_ids":["_GetClassLong"]}

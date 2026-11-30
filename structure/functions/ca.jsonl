@@ -1,9 +1,8 @@
-{"@id":"CommonCreateDesktop","symbol_ids":["CommonCreateDesktop"]}
-{"@id":"ConvertDIBIcon","symbol_ids":["ConvertDIBIcon"]}
+{"@id":"?ECFindXORblks@@YAXPEAUtagBLOCK@@000@Z","symbol_ids":["?ECFindXORblks@@YAXPEAUtagBLOCK@@000@Z"]}
+{"@id":"?InitClsMenuNameA@@YAHPEAUtagCLSMENUNAME@@PEBDPEAU_IN_STRING@@@Z","symbol_ids":["?InitClsMenuNameA@@YAHPEAUtagCLSMENUNAME@@PEBDPEAU_IN_STRING@@@Z","InitClsMenuNameA"]}
 {"@id":"EnableSessionForMMCSS","symbol_ids":["EnableSessionForMMCSS"]}
 {"@id":"GetReasonTitleFromReasonCode","symbol_ids":["GetReasonTitleFromReasonCode"]}
 {"@id":"GetThreadDesktop","symbol_ids":["GetThreadDesktop","NtUserGetThreadDesktop"]}
 {"@id":"GetWindowTextA","symbol_ids":["GetWindowTextA"]}
 {"@id":"LoadMenuA","symbol_ids":["LoadMenuA"]}
-{"@id":"SwitchWindowsMenus","symbol_ids":["SwitchWindowsMenus"]}
 {"@id":"_ClientToScreen","symbol_ids":["_ClientToScreen"]}

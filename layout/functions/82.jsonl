@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14488,"/size":232,"@id":"DT_BreakAWord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437824,"/size":444,"@id":"DlgDirSelectHelper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214736,"/size":16,"@id":"GetClipCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215696,"/size":16,"@id":"GetWindowFeedbackSetting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333752,"/size":284,"@id":"IsSeShutdownNameEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338440,"/size":288,"@id":"ProcessAsyncDDEMsg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5500,"/size":164,"@id":"UnInitDManipHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144960,"/size":96,"@id":"__fnINOUTLPSIZE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73868,"/size":272,"@id":"?InitializeNtdllUserPfn@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116656,"/size":1658,"@id":"?LoadBmp@@YAPEAUHBITMAP__@@PEAUHINSTANCE__@@PEBGHHI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419008,"/size":80,"@id":"?xxxLBInvalidateRect@@YAHPEAUtagLBIV@@PEAUtagRECT@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209537,"/size":21,"@id":"CreateIconFromResourceEx$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203056,"/size":16,"@id":"GetClipCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210368,"/size":21,"@id":"GetTopWindow$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204016,"/size":16,"@id":"GetWindowFeedbackSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210226,"/size":21,"@id":"RtlGetExpWinVer$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142688,"/size":96,"@id":"__fnINOUTLPSIZE"}

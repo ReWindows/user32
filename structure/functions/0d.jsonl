@@ -1,6 +1,5 @@
-{"@id":"DispatchLocalReAlloc","symbol_ids":["DispatchLocalReAlloc"]}
+{"@id":"?CliGetPreloadKeyboardLayouts@@YAXPEAUtagFE_KEYBOARDS@@@Z","symbol_ids":["?CliGetPreloadKeyboardLayouts@@YAXPEAUtagFE_KEYBOARDS@@@Z"]}
+{"@id":"?_GetChildControl@@YAPEAUtagWND@@PEAU1@0@Z","symbol_ids":["?_GetChildControl@@YAPEAUtagWND@@PEAU1@0@Z"]}
+{"@id":"?xxxLBButtonUp@@YAXPEAUtagLBIV@@I@Z","symbol_ids":["?xxxLBButtonUp@@YAXPEAUtagLBIV@@I@Z"]}
 {"@id":"DrawFocusRect","symbol_ids":["DrawFocusRect"]}
-{"@id":"ECUpdateFormat","symbol_ids":["ECUpdateFormat"]}
-{"@id":"InitDst8","symbol_ids":["InitDst8"]}
 {"@id":"IsServerSideWindow","symbol_ids":["IsServerSideWindow"]}
-{"@id":"fnEMSETSEL","symbol_ids":["fnEMSETSEL"]}

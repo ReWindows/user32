@@ -1,9 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":220960,"/size":26,"@id":"CallHookWithSEH$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4608,"/size":352,"@id":"CheckMenuRadioItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8784,"/size":196,"@id":"CsrBroadcastSystemMessageExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113136,"/size":152,"@id":"GetIcoCurHeight"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166816,"/size":32,"@id":"GetMessagePos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162752,"/size":208,"@id":"RtlMBMessageWParamCharToWCS"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161624,"/size":152,"@id":"_GetMenuDefaultItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50016,"/size":272,"@id":"_GetWindowLong"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219187,"/size":12,"@id":"__imp_load_EdpGetAppLockerUniqueAppIdentifier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5440,"/size":352,"@id":"CheckMenuRadioItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9504,"/size":196,"@id":"CsrBroadcastSystemMessageExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170720,"/size":32,"@id":"GetMessagePos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166496,"/size":192,"@id":"RtlMBMessageWParamCharToWCS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165352,"/size":152,"@id":"_GetMenuDefaultItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207603,"/size":12,"@id":"__imp_load_EdpGetAppLockerUniqueAppIdentifier"}

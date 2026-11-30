@@ -1,3 +1,4 @@
-{"@id":"CItemInWindowVarOwnerDraw","symbol_ids":["CItemInWindowVarOwnerDraw"]}
+{"@id":"?_ClientFreeDDEHandle@@YAHPEAXK@Z","symbol_ids":["?_ClientFreeDDEHandle@@YAHPEAXK@Z"]}
 {"@id":"DrawMenuBar","symbol_ids":["DrawMenuBar"]}
 {"@id":"GetClassNameW","symbol_ids":["GetClassNameW"]}
+{"@id":"GetResizableBorderWidthForDpi","symbol_ids":["GetResizableBorderWidthForDpi"]}
