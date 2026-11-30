@@ -4,7 +4,6 @@
 {"@id":"?GetParentArrangeRect@@YAXPEAUtagARRANGEWINDOWSDATA@@PEAUtagMONITOR@@PEAUtagRECT@@@Z","symbol_ids":["?GetParentArrangeRect@@YAXPEAUtagARRANGEWINDOWSDATA@@PEAUtagMONITOR@@PEAUtagRECT@@@Z"]}
 {"@id":"?SvSpontRequest@@YAHPEAUtagSVR_CONV_INFO@@_J@Z","symbol_ids":["?SvSpontRequest@@YAHPEAUtagSVR_CONV_INFO@@_J@Z"]}
 {"@id":"?TimerProcExceptionFilter@@YAHK_K_JPEBD@Z","symbol_ids":["?TimerProcExceptionFilter@@YAHK_K_JPEBD@Z"]}
-{"@id":"?WilInitialize_Result@wil@@YAXW4WilInitializeCommand@1@@Z","symbol_ids":["?WilInitialize_Result@wil@@YAXW4WilInitializeCommand@1@@Z"]}
 {"@id":"?xxxCBNotifyParent@@YAXPEAUtagCBox@@F@Z","symbol_ids":["?xxxCBNotifyParent@@YAXPEAUtagCBox@@F@Z"]}
 {"@id":"?xxxDestroyLBox@@YAXPEAUtagLBIV@@PEAUtagWND@@@Z","symbol_ids":["?xxxDestroyLBox@@YAXPEAUtagLBIV@@PEAUtagWND@@@Z","xxxDestroyLBox"]}
 {"@id":"DrawTextW","symbol_ids":["DrawTextW"]}
@@ -12,3 +11,4 @@
 {"@id":"GetKeyNameTextA","symbol_ids":["GetKeyNameTextA"]}
 {"@id":"NtUserUserHandleGrantAccess","symbol_ids":["NtUserUserHandleGrantAccess","UserHandleGrantAccess"]}
 {"@id":"RegisterClipboardFormatA","symbol_ids":["RegisterClipboardFormatA","RegisterWindowMessageA"]}
+{"@id":"__fnHkINLPCHARHOOKSTRUCT","symbol_ids":["__fnHkINLPCHARHOOKSTRUCT"]}

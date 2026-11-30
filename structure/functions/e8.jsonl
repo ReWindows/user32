@@ -7,4 +7,3 @@
 {"@id":"GetCurrentThreadDesktopHwnd","symbol_ids":["GetCurrentThreadDesktopHwnd","GetDesktopWindow"]}
 {"@id":"LoadIconA","symbol_ids":["LoadIconA"]}
 {"@id":"MapDialogRect","symbol_ids":["MapDialogRect"]}
-{"@id":"NtUserSetCursorContents","symbol_ids":["NtUserSetCursorContents","SetCursorContents"]}

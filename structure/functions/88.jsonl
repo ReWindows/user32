@@ -11,5 +11,4 @@
 {"@id":"SetWindowCompositionAttribute","symbol_ids":["SetWindowCompositionAttribute","SetWindowCompositionAttributeStub"]}
 {"@id":"UserRegisterWowHandlers","symbol_ids":["UserRegisterWowHandlers"]}
 {"@id":"_UserClientDllInitialize","symbol_ids":["_UserClientDllInitialize"]}
-{"@id":"__imp_load_InitiateShutdownW","symbol_ids":["__imp_load_InitiateShutdownW"]}
 {"@id":"__imp_load_WinStationQueryInformationW","symbol_ids":["__imp_load_WinStationQueryInformationW"]}

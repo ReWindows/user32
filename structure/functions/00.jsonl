@@ -1,4 +1,4 @@
-{"@id":"?AppendToWindowsMenu@@YAHPEAUtagWND@@0@Z","symbol_ids":["?AppendToWindowsMenu@@YAHPEAUtagWND@@0@Z","AppendToWindowsMenu"]}
+{"@id":"?AppendToWindowsMenu@@YAHPEAUtagWND@@0@Z","symbol_ids":["?AppendToWindowsMenu@@YAHPEAUtagWND@@0@Z"]}
 {"@id":"?CommonOpenWindowStation@@YAPEAUHWINSTA__@@PEBU_UNICODE_STRING@@HK@Z","symbol_ids":["?CommonOpenWindowStation@@YAPEAUHWINSTA__@@PEBU_UNICODE_STRING@@HK@Z","CommonOpenWindowStation"]}
 {"@id":"?GetCurrentProcessName@@YAHPEAGH@Z","symbol_ids":["?GetCurrentProcessName@@YAHPEAGH@Z"]}
 {"@id":"?LocalToGlobalAtom@@YAGG@Z","symbol_ids":["?LocalToGlobalAtom@@YAGG@Z"]}

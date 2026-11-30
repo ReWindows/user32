@@ -3,7 +3,6 @@
 {"@id":"?TransferTouchInput@@YAPEAUHTOUCHINPUT__@@PEAU1@_K@Z","symbol_ids":["?TransferTouchInput@@YAPEAUHTOUCHINPUT__@@PEAU1@_K@Z"]}
 {"@id":"?_MonitorFromWindowInternal@@YAPEAUtagMONITOR@@PEAUtagWND@@KH@Z","symbol_ids":["?_MonitorFromWindowInternal@@YAPEAUtagMONITOR@@PEAUtagWND@@KH@Z","_MonitorFromWindowInternal"]}
 {"@id":"EnableMouseInPointer","symbol_ids":["EnableMouseInPointer","NtUserEnableMouseInPointer"]}
-{"@id":"GetClassWOWWords","symbol_ids":["GetClassWOWWords"]}
 {"@id":"GetComboBoxInfo","symbol_ids":["GetComboBoxInfo","NtUserGetComboBoxInfo"]}
 {"@id":"GetSystemMetricsForDpi$fin$0","symbol_ids":["GetSystemMetricsForDpi$fin$0"]}
 {"@id":"InheritWindowMonitor","symbol_ids":["InheritWindowMonitor","NtUserInheritWindowMonitor"]}

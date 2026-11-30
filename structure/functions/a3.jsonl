@@ -6,5 +6,6 @@
 {"@id":"CharPrevExA","symbol_ids":["CharPrevExA","CharPrevExAStub"]}
 {"@id":"MB_GetString","symbol_ids":["MB_GetString"]}
 {"@id":"MonitorFromPoint$filt$0","symbol_ids":["MonitorFromPoint$filt$0"]}
+{"@id":"NtUserRegisterForCustomDockTargets","symbol_ids":["NtUserRegisterForCustomDockTargets","RegisterForCustomDockTargets"]}
 {"@id":"NtUserSetActiveWindow","symbol_ids":["NtUserSetActiveWindow","SetActiveWindow"]}
 {"@id":"OemToCharBuffA","symbol_ids":["OemToCharBuffA"]}

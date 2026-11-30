@@ -6,4 +6,5 @@
 {"@id":"GetPointerFrameInfo","symbol_ids":["GetPointerFrameInfo"]}
 {"@id":"RegisterFrostWindow","symbol_ids":["RegisterFrostWindow"]}
 {"@id":"SetDeskWallpaper","symbol_ids":["SetDeskWallpaper"]}
+{"@id":"`QdcCompat::ConvertPathModalityToDisplayConfig'::`2'::AUTO::~AUTO","symbol_ids":["`QdcCompat::ConvertPathModalityToDisplayConfig'::`2'::AUTO::~AUTO"]}
 {"@id":"dummyImmGetDefaultIMEWnd","symbol_ids":["dummyImmGetDefaultIMEWnd"]}
