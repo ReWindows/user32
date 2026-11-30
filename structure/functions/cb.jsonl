@@ -7,4 +7,3 @@
 {"@id":"GetMenu$filt$0","symbol_ids":["GetMenu$filt$0"]}
 {"@id":"GetWindowTextW","symbol_ids":["GetWindowTextW"]}
 {"@id":"StringCopyWorkerW","symbol_ids":["StringCopyWorkerW"]}
-{"@id":"UserSetLastError","symbol_ids":["UserSetLastError"]}
