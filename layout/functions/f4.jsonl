@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":213440,"/size":32,"@id":"DefMDIChildProcA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191312,"/size":16,"@id":"HiliteMenuItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74736,"/size":24,"@id":"LoadImageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509392,"/size":592,"@id":"PaintDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":586528,"/size":128,"@id":"__fnTOUCHHITTESTING"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202677,"/size":13,"@id":"`_GetChildControl'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213584,"/size":32,"@id":"DefMDIChildProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191376,"/size":16,"@id":"HiliteMenuItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74800,"/size":24,"@id":"LoadImageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509584,"/size":592,"@id":"PaintDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586736,"/size":128,"@id":"__fnTOUCHHITTESTING"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202821,"/size":13,"@id":"`_GetChildControl'::`1'::filt$0"}

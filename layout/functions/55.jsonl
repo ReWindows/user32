@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":559008,"/size":288,"@id":"?CreateAndSetSharedWindowProp@UserWindowPropMangerClassA@@AEAAPEAU_SHAREDPROP@@PEAUtagCLIENTWNDINFO@@GPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512752,"/size":148,"@id":"?ReaderProcInternal@@YAJ_JHHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560544,"/size":128,"@id":"?RemoveSharedWindowProp@UserWindowPropMangerClassA@@AEAAPEAXPEAUtagWND@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559200,"/size":288,"@id":"?CreateAndSetSharedWindowProp@UserWindowPropMangerClassA@@AEAAPEAU_SHAREDPROP@@PEAUtagCLIENTWNDINFO@@GPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512944,"/size":148,"@id":"?ReaderProcInternal@@YAJ_JHHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560736,"/size":128,"@id":"?RemoveSharedWindowProp@UserWindowPropMangerClassA@@AEAAPEAXPEAUtagWND@@G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320300,"/size":64,"@id":"?xxxCBInvertStaticWindow@@YAXPEAUtagCBox@@HPEAUHDC__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":597872,"/size":48,"@id":"DisplayConfigSetDeviceInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138256,"/size":48,"@id":"GetFocus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176576,"/size":32,"@id":"MapVirtualKeyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181152,"/size":32,"@id":"RegisterShellHookWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179040,"/size":112,"@id":"UpdateLayeredWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":598080,"/size":48,"@id":"DisplayConfigSetDeviceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138320,"/size":48,"@id":"GetFocus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176640,"/size":32,"@id":"MapVirtualKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181216,"/size":32,"@id":"RegisterShellHookWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179104,"/size":112,"@id":"UpdateLayeredWindow"}

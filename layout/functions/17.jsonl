@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":311776,"/size":176,"@id":"?ComboBoxWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606992,"/size":240,"@id":"?DT_BreakAWord@@YAPEBGPEAUHDC__@@PEBGHHIHPEAUDRAWTEXTDATA@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607200,"/size":240,"@id":"?DT_BreakAWord@@YAPEBGPEAUHDC__@@PEBGHHIHPEAUDRAWTEXTDATA@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309828,"/size":36,"@id":"?GetTouchInputDataSize@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151472,"/size":786,"@id":"?RealSystemParametersInfoW@@YAHIIPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151536,"/size":786,"@id":"?RealSystemParametersInfoW@@YAHIIPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408440,"/size":260,"@id":"?SLSetFocus@@YAXPEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163340,"/size":106,"@id":"?UninitializeUMHandleList@@YAXPEAUtagUMHANDLELIST@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":590736,"/size":80,"@id":"GetWindowModuleFileName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163404,"/size":106,"@id":"?UninitializeUMHandleList@@YAXPEAUtagUMHANDLELIST@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":590944,"/size":80,"@id":"GetWindowModuleFileName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334848,"/size":592,"@id":"UserLpkPSMTextOut"}
