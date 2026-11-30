@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":99760,"/size":44,"@id":"#ordinal2527"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57872,"/size":720,"@id":"DefWindowProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215936,"/size":32,"@id":"NtGdiAddEmbFontToDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219936,"/size":32,"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceSupport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":222464,"/size":32,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":229056,"/size":32,"@id":"NtGdiSetColorAdjustment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":229504,"/size":32,"@id":"NtGdiSetUMPDSandboxState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230304,"/size":32,"@id":"NtQueryCompositionInputSink"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216544,"/size":32,"@id":"NtGdiAddEmbFontToDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220544,"/size":32,"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceSupport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223072,"/size":32,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229664,"/size":32,"@id":"NtGdiSetColorAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230112,"/size":32,"@id":"NtGdiSetUMPDSandboxState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230912,"/size":32,"@id":"NtQueryCompositionInputSink"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14096,"/size":252,"@id":"__ClientGetListboxString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378464,"/size":160,"@id":"__fnINSIZECLIPBRD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378800,"/size":160,"@id":"__fnINSIZECLIPBRD"}
