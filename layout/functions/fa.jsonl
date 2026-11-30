@@ -1,1 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":84240,"/size":80,"@id":"GetPropW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467872,"/size":16,"@id":"#ordinal2704"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616496,"/size":40,"@id":"?AbandonTransaction@@YAXPEAUtagCONV_INFO@@PEAUtagXACT_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624360,"/size":160,"@id":"?Insert@?$HashTable@PEAX@@QEAA_N_KPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541564,"/size":56,"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$01@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248244,"/size":554,"@id":"?UnlinkConvFromOthers@@YAXPEAUtagCONV_INFO@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264788,"/size":620,"@id":"?_TTUpdateRankWithSegment@@YAXJJJJ_NPEAUtagPOINT@@PEAGUtagRECT@@3PEBUtagTOUCHTARGETINGCONTACT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250400,"/size":656,"@id":"GetPropW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150752,"/size":80,"@id":"__fnHkINLPMOUSEHOOKSTRUCTEX"}

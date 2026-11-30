@@ -1,4 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":95632,"/size":128,"@id":"GetUserObjectInformationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6103,"/size":18,"@id":"__imp_load_CharToOemA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7940,"/size":18,"@id":"__imp_load_DefDlgProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33127,"/size":21,"@id":"__imp_load_SetUserObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471792,"/size":16,"@id":"#ordinal2595"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589024,"/size":136,"@id":"?GetDisableFlags@NonClient@Scrollbar@@YAIPEAUtagWND@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396628,"/size":216,"@id":"?GrowMem@@YAHPEAUtagLBIV@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438392,"/size":168,"@id":"?SLSetSelection@@YAXPEAUtagED@@KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46208,"/size":1426,"@id":"?SendMessageWorker@@YA_JPEAUtagWND@@I_K_JH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469248,"/size":16,"@id":"GetUserObjectInformationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434096,"/size":20,"@id":"RegisterGhostWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149392,"/size":184,"@id":"__fnOUTSTRING"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472899,"/size":139,"@id":"__imp_load_PowerSettingUnregisterNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":645331,"/size":12,"@id":"memcpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438560,"/size":240,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}

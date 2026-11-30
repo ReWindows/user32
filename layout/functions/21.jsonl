@@ -1,6 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":53936,"/size":80,"@id":"GetSystemMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95968,"/size":112,"@id":"OpenThreadDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13847,"/size":18,"@id":"__imp_load_CreatePopupMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25543,"/size":18,"@id":"__imp_load_GetWindowTextLengthA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17037,"/size":18,"@id":"__imp_load_RegisterDeviceNotificationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26654,"/size":18,"@id":"__imp_load_SetWindowsHookExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469232,"/size":16,"@id":"#ordinal2652"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420832,"/size":288,"@id":"?ClRespExecuteAck@@YAHPEAUtagXACT_INFO@@I_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213744,"/size":204,"@id":"?MB_GetMaxButtonSize@@YAGPEAUHDC__@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404944,"/size":32,"@id":"CharPrevA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468704,"/size":16,"@id":"GetListBoxInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469152,"/size":16,"@id":"GetSystemMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361424,"/size":669,"@id":"SdcCompat::ConvertDisplayConfigToInternalPaths"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603184,"/size":132,"@id":"WPP_SF_qqldd"}
