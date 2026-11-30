@@ -1,11 +1,11 @@
 {"/rva":193564,"/size":168,"/vaddr":6442644508,"@id":"?EnableMMCSSForRIT@@YAXH@Z"}
 {"/rva":689080,"/size":0,"/vaddr":6443140024,"@id":"?gpfnAvSetMmThreadCharacteristics@@3P6APEAXPEBGPEAK@ZEA"}
-{"/rva":306220,"/size":260,"/vaddr":6442757164,"@id":"?xxxDrawButton@@YAXPEAUtagBUTN@@PEAUHDC__@@I@Z"}
-{"/rva":317776,"/size":48,"/vaddr":6442768720,"@id":"CallWindowProcA"}
+{"/rva":306236,"/size":260,"/vaddr":6442757180,"@id":"?xxxDrawButton@@YAXPEAUtagBUTN@@PEAUHDC__@@I@Z"}
+{"/rva":317792,"/size":48,"/vaddr":6442768736,"@id":"CallWindowProcA"}
 {"/rva":205152,"/size":0,"/vaddr":6442656096,"@id":"CreateAcceleratorTableW"}
-{"/rva":496880,"/size":208,"/vaddr":6442947824,"@id":"DdeAbandonTransaction"}
-{"/rva":543040,"/size":304,"/vaddr":6442993984,"@id":"DrawFrame"}
-{"/rva":514704,"/size":32,"/vaddr":6442965648,"@id":"GetWindowContextHelpId"}
+{"/rva":496896,"/size":208,"/vaddr":6442947840,"@id":"DdeAbandonTransaction"}
+{"/rva":543056,"/size":304,"/vaddr":6442994000,"@id":"DrawFrame"}
+{"/rva":514720,"/size":32,"/vaddr":6442965664,"@id":"GetWindowContextHelpId"}
 {"/rva":207328,"/size":0,"/vaddr":6442658272,"@id":"InjectDeviceInput"}
 {"/rva":205648,"/size":16,"/vaddr":6442656592,"@id":"NtEnableOneCoreTransformMode"}
 {"/rva":204816,"/size":16,"/vaddr":6442655760,"@id":"NtUserBlockInput"}

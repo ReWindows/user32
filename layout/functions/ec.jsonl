@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":204880,"/size":16,"@id":"#ordinal2533"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416688,"/size":216,"@id":"?MLStripCrCrLf@@YAXPEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317248,"/size":32,"@id":"?ScrollBarWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416704,"/size":216,"@id":"?MLStripCrCrLf@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317264,"/size":32,"@id":"?ScrollBarWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205264,"/size":16,"@id":"DeleteMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206336,"/size":16,"@id":"GetKeyboardLayoutList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48720,"/size":256,"@id":"GetSystemMetricsForDpi"}

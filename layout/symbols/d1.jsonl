@@ -6,7 +6,7 @@
 {"/rva":205952,"/size":0,"/vaddr":6442656896,"@id":"GetCaretBlinkTime"}
 {"/procedure_size":21,"/rva":218912,"/size":21,"/vaddr":6442669856,"@id":"GetWindowLongW$filt$0"}
 {"/procedure_size":21,"/rva":218736,"/size":21,"/vaddr":6442669680,"@id":"IsWindow$filt$0"}
-{"/rva":321872,"/size":32,"/vaddr":6442772816,"@id":"LookupIconIdFromDirectory"}
+{"/rva":321888,"/size":32,"/vaddr":6442772832,"@id":"LookupIconIdFromDirectory"}
 {"/rva":208272,"/size":0,"/vaddr":6442659216,"@id":"NtRIMReadInput"}
 {"/rva":206592,"/size":16,"/vaddr":6442657536,"@id":"NtUserGetPointerDevices"}
 {"/rva":208016,"/size":16,"/vaddr":6442658960,"@id":"QueryBSDRWindow"}

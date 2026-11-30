@@ -1,4 +1,4 @@
-{"/rva":515424,"/size":0,"/vaddr":6442966368,"@id":"#ordinal2554"}
+{"/rva":515440,"/size":0,"/vaddr":6442966384,"@id":"#ordinal2554"}
 {"/rva":21816,"/size":292,"/vaddr":6442472760,"@id":"?ResetUserApiHook@@YAXPEAUtagUSERAPIHOOK@@@Z"}
 {"/rva":39716,"/size":320,"/vaddr":6442490660,"@id":"?RtlGetIdFromDirectory@@YAHPEAEHHHKPEAK@Z"}
 {"/rva":12552,"/size":52,"/vaddr":6442463496,"@id":"?_GetDlgItem@@YAPEAUtagWND@@PEAU1@H@Z"}
@@ -6,11 +6,11 @@
 {"/rva":173296,"/size":16,"/vaddr":6442624240,"@id":"CharNextWStub"}
 {"/rva":178048,"/size":0,"/vaddr":6442628992,"@id":"DwmHintDxUpdate"}
 {"/rva":206256,"/size":0,"/vaddr":6442657200,"@id":"GetInputLocaleInfo"}
-{"/rva":319264,"/size":80,"/vaddr":6442770208,"@id":"GetPointerTouchInfo"}
+{"/rva":319280,"/size":80,"/vaddr":6442770224,"@id":"GetPointerTouchInfo"}
 {"/rva":40560,"/size":40,"/vaddr":6442491504,"@id":"LoadCursorW"}
 {"/rva":206272,"/size":16,"/vaddr":6442657216,"@id":"NtUserGetInteractiveControlDeviceInfo"}
-{"/rva":471424,"/size":80,"/vaddr":6442922368,"@id":"OemToCharA"}
-{"/procedure_size":305,"/rva":537004,"/size":305,"/vaddr":6442987948,"@id":"SdcCompat::ValidateSDCv1ModeInfoArray"}
+{"/rva":471440,"/size":80,"/vaddr":6442922384,"@id":"OemToCharA"}
+{"/procedure_size":305,"/rva":537020,"/size":305,"/vaddr":6442987964,"@id":"SdcCompat::ValidateSDCv1ModeInfoArray"}
 {"/rva":557248,"/size":0,"/vaddr":6443008192,"@id":"__imp_FindNextFileW"}
 {"/rva":556616,"/size":0,"/vaddr":6443007560,"@id":"__imp_GetTextFaceW"}
 {"/rva":557456,"/size":0,"/vaddr":6443008400,"@id":"__imp_MulDiv"}

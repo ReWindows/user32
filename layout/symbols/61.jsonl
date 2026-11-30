@@ -1,9 +1,9 @@
 {"/rva":573440,"/size":0,"/vaddr":6443024384,"@id":"??_C@_0BJ@BIPOEMOA@ImmGetCompositionStringW@"}
-{"/rva":526176,"/size":0,"/vaddr":6442977120,"@id":"?fnINPAINTCLIPBRD@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
+{"/rva":526192,"/size":0,"/vaddr":6442977136,"@id":"?fnINPAINTCLIPBRD@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
 {"/rva":690392,"/size":0,"/vaddr":6443141336,"@id":"?gcsMPH@@3U_RTL_CRITICAL_SECTION@@A"}
 {"/rva":95920,"/size":1784,"/vaddr":6442546864,"@id":"DefDlgProcWorker"}
 {"/rva":200816,"/size":128,"/vaddr":6442651760,"@id":"DestroyReasons"}
-{"/rva":320976,"/size":240,"/vaddr":6442771920,"@id":"DialogBoxParamA"}
+{"/rva":320992,"/size":240,"/vaddr":6442771936,"@id":"DialogBoxParamA"}
 {"/rva":153440,"/size":32,"/vaddr":6442604384,"@id":"GetDC"}
 {"/rva":143792,"/size":240,"/vaddr":6442594736,"@id":"GetDlgCtrlID"}
 {"/procedure_size":83,"/rva":24080,"/size":83,"/vaddr":6442475024,"@id":"GetResizeBorderWidthForDpiWithAppCompat2"}

@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":205104,"/size":16,"@id":"#ordinal2621"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66756,"/size":44,"@id":"??0HashTableIter@?$HashTable@_N@@AEAA@PEAU_RTL_DYNAMIC_HASH_TABLE_ENTRY@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13812,"/size":124,"@id":"?CommonLoadMenu@@YAPEAUHMENU__@@PEAUHINSTANCE__@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410060,"/size":1092,"@id":"?SLKeyDown@@YAXPEAUtagED@@KH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465388,"/size":132,"@id":"?SendHelpMessage@@YAXPEAUHWND__@@HHPEAXKP6AXPEAUtagHELPINFO@@@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410076,"/size":1092,"@id":"?SLKeyDown@@YAXPEAUtagED@@KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465404,"/size":132,"@id":"?SendHelpMessage@@YAXPEAUHWND__@@HHPEAXKP6AXPEAUtagHELPINFO@@@Z@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160032,"/size":448,"@id":"DrawStateW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502912,"/size":32,"@id":"IMPQueryIMEA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502928,"/size":32,"@id":"IMPQueryIMEA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210128,"/size":16,"@id":"NtUserMessageCall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208528,"/size":16,"@id":"NtUserRegisterSessionPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448512,"/size":64,"@id":"SetMagnificationDesktopSamplingMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448528,"/size":64,"@id":"SetMagnificationDesktopSamplingMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167076,"/size":76,"@id":"_GetSubMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155360,"/size":116,"@id":"__AllocAndInitClientWindowInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151760,"/size":96,"@id":"__fnINLPWINDOWPOS"}

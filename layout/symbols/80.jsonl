@@ -1,7 +1,7 @@
-{"/rva":542588,"/size":148,"/vaddr":6442993532,"@id":"?FillTriangle@@YAHPEAUHDC__@@PEAUtagRECT@@PEAUHBRUSH__@@I@Z"}
+{"/rva":542604,"/size":148,"/vaddr":6442993548,"@id":"?FillTriangle@@YAHPEAUHDC__@@PEAUtagRECT@@PEAUHBRUSH__@@I@Z"}
 {"/rva":158280,"/size":40,"/vaddr":6442609224,"@id":"?InitializeUMHandleList@@YAJPEAUtagUMHANDLELIST@@@Z"}
 {"/procedure_size":409,"/rva":202940,"/size":409,"/vaddr":6442653884,"@id":"CsrTestShutdownPrivilege"}
-{"/rva":425344,"/size":32,"/vaddr":6442876288,"@id":"DdeCreateStringHandleA"}
+{"/rva":425360,"/size":32,"/vaddr":6442876304,"@id":"DdeCreateStringHandleA"}
 {"/procedure_size":28,"/rva":219480,"/size":28,"/vaddr":6442670424,"@id":"EnableScrollBar$fin$0"}
 {"/procedure_size":408,"/rva":133448,"/size":408,"/vaddr":6442584392,"@id":"GetNextWordbreak"}
 {"/rva":207200,"/size":16,"/vaddr":6442658144,"@id":"NtUserHungWindowFromGhostWindow"}

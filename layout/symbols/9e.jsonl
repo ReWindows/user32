@@ -1,12 +1,12 @@
-{"/rva":312884,"/size":376,"/vaddr":6442763828,"@id":"?ForwardGestureMessage@@YAHPEAUHWND__@@I_K_JH1KHPEA_J@Z"}
+{"/rva":312900,"/size":376,"/vaddr":6442763844,"@id":"?ForwardGestureMessage@@YAHPEAUHWND__@@I_K_JH1KHPEA_J@Z"}
 {"/rva":24592,"/size":0,"/vaddr":6442475536,"@id":"?InternalCreateDialog@@YAPEAUHWND__@@PEAXPEAUDLGTEMPLATE@@KPEAU1@P6A_J2I_K_J@Z4I@Z"}
 {"/rva":98744,"/size":32,"/vaddr":6442549688,"@id":"?IsInsideUserApiHook@@YAHXZ"}
-{"/rva":351836,"/size":72,"/vaddr":6442802780,"@id":"?IsValidGlobalHandle@@YAHPEAX@Z"}
-{"/rva":316912,"/size":28,"/vaddr":6442767856,"@id":"?MenuWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":351852,"/size":72,"/vaddr":6442802796,"@id":"?IsValidGlobalHandle@@YAHPEAX@Z"}
+{"/rva":316928,"/size":28,"/vaddr":6442767872,"@id":"?MenuWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/rva":138384,"/size":0,"/vaddr":6442589328,"@id":"?RealMsgWaitForMultipleObjectsEx@@YAKKPEBQEAXKKK@Z"}
-{"/rva":412676,"/size":260,"/vaddr":6442863620,"@id":"?SLPaint@@YAXPEAUtagED@@PEAUHDC__@@@Z"}
+{"/rva":412692,"/size":260,"/vaddr":6442863636,"@id":"?SLPaint@@YAXPEAUtagED@@PEAUHDC__@@@Z"}
 {"/rva":688936,"/size":0,"/vaddr":6443139880,"@id":"?iFirstFree@@3HA"}
-{"/rva":436304,"/size":112,"/vaddr":6442887248,"@id":"?xxxLBoxCaretBlinker@@YAXPEAUHWND__@@I_KK@Z"}
+{"/rva":436320,"/size":112,"/vaddr":6442887264,"@id":"?xxxLBoxCaretBlinker@@YAXPEAUHWND__@@I_KK@Z"}
 {"/rva":48976,"/size":96,"/vaddr":6442499920,"@id":"GetAppCompatFlags2"}
 {"/rva":207280,"/size":0,"/vaddr":6442658224,"@id":"InitializePointerDeviceInjection"}
 {"/procedure_size":784,"/rva":115872,"/size":784,"/vaddr":6442566816,"@id":"ListBoxWndProcWorker"}

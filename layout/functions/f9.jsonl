@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":387536,"/size":600,"@id":"?MLChar@@YAXPEAUtagED@@KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387552,"/size":600,"@id":"?MLChar@@YAXPEAUtagED@@KH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94640,"/size":164,"@id":"?_SetWindowLong@@YAJPEAUHWND__@@HJH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70608,"/size":785,"@id":"?_SetWindowLongPtr@@YA_JPEAUHWND__@@H_JH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423328,"/size":112,"@id":"DdeFreeDataHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423344,"/size":112,"@id":"DdeFreeDataHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199664,"/size":32,"@id":"EmptyClipboard"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205776,"/size":16,"@id":"EndMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":531152,"/size":128,"@id":"InsertMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531168,"/size":128,"@id":"InsertMenuA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177120,"/size":32,"@id":"SwitchDesktop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188688,"/size":112,"@id":"UpdateLayeredWindowIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519312,"/size":128,"@id":"__ClientGetDDEFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520848,"/size":208,"@id":"__fnHkOPTINLPEVENTMSG"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519328,"/size":128,"@id":"__ClientGetDDEFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520864,"/size":208,"@id":"__fnHkOPTINLPEVENTMSG"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217860,"/size":27,"@id":"`VersionRegisterClass'::`1'::fin$0"}

@@ -1,10 +1,10 @@
 {"/rva":581600,"/size":0,"/vaddr":6443032544,"@id":"??_C@_1BM@HCDPHNJP@?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AA?5?$AAP?$AAa?$AAn?$AAe?$AAl@"}
-{"/rva":480312,"/size":148,"/vaddr":6442931256,"@id":"?ClStartPoke@@YAHPEAUtagXACT_INFO@@@Z"}
+{"/rva":480328,"/size":148,"/vaddr":6442931272,"@id":"?ClStartPoke@@YAHPEAUtagXACT_INFO@@@Z"}
 {"/rva":178048,"/size":0,"/vaddr":6442628992,"@id":"?DefaultPreDispatchProc@@YAHPEAUtagMSG@@PEA_JPEAPEAX@Z"}
-{"/rva":375760,"/size":2832,"/vaddr":6442826704,"@id":"?ECTabTheTextOut@@YAIPEAUHDC__@@HHHHPEADHKPEAUtagED@@HHPEAUSTRIPINFO@@@Z"}
+{"/rva":375776,"/size":2832,"/vaddr":6442826720,"@id":"?ECTabTheTextOut@@YAIPEAUHDC__@@HHHHPEADHKPEAUtagED@@HHPEAUSTRIPINFO@@@Z"}
 {"/rva":50224,"/size":156,"/vaddr":6442501168,"@id":"?FindExistingCursorIcon@@YAPEAUHICON__@@PEAGPEBGPEAUtagCURSORFIND@@@Z"}
 {"/rva":173616,"/size":0,"/vaddr":6442624560,"@id":"?InsertIntoChain@?$CBaseLocalHook@$03@@UEAAXPEAXPEAPEAVILocalHook@@_N@Z"}
-{"/rva":491956,"/size":252,"/vaddr":6442942900,"@id":"?TakeWindowSnapshot@@YAPEAUHBITMAP__@@PEAUHWND__@@PEAUHDC__@@1@Z"}
+{"/rva":491972,"/size":252,"/vaddr":6442942916,"@id":"?TakeWindowSnapshot@@YAPEAUHBITMAP__@@PEAUHWND__@@PEAUHDC__@@1@Z"}
 {"/rva":686416,"/size":0,"/vaddr":6443137360,"@id":"?szUSER32@@3PAGA"}
 {"/rva":135232,"/size":80,"/vaddr":6442586176,"@id":"AppendMenuW"}
 {"/rva":106400,"/size":48,"/vaddr":6442557344,"@id":"EnumThreadWindows"}
@@ -13,6 +13,6 @@
 {"/procedure_size":815,"/rva":17572,"/size":815,"/vaddr":6442468516,"@id":"IconFromBestImage"}
 {"/rva":205792,"/size":16,"/vaddr":6442656736,"@id":"NtUserEndPaint"}
 {"/rva":7552,"/size":96,"/vaddr":6442458496,"@id":"RemoveThreadTSFEventAwareness"}
-{"/procedure_size":2783,"/rva":534004,"/size":2783,"/vaddr":6442984948,"@id":"SdcCompat::SetDisplayConfigValidateParamsUserMode"}
+{"/procedure_size":2783,"/rva":534020,"/size":2783,"/vaddr":6442984964,"@id":"SdcCompat::SetDisplayConfigValidateParamsUserMode"}
 {"/rva":558600,"/size":0,"/vaddr":6443009544,"@id":"__imp_NlsAnsiCodePage"}
 {"/rva":561856,"/size":0,"/vaddr":6443012800,"@id":"__imp_NtUserSetChildWindowNoActivate"}

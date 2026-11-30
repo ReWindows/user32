@@ -1,14 +1,14 @@
 {"/rva":583104,"/size":0,"/vaddr":6443034048,"@id":"??_C@_1CO@DPPCKBPK@?$AAG?$AAl?$AAo?$AAb?$AAa?$AAl?$AA?2?$AAU?$AAS?$AAO?$AAR?$AAe?$AAb?$AAo?$AAo@"}
-{"/rva":506036,"/size":128,"/vaddr":6442956980,"@id":"?Cleanup@?$HashTable@_N@@QEAAXXZ"}
+{"/rva":506052,"/size":128,"/vaddr":6442956996,"@id":"?Cleanup@?$HashTable@_N@@QEAAXXZ"}
 {"/rva":4396,"/size":0,"/vaddr":6442455340,"@id":"?IsLocalHookInstalled@CLocalHookManager@@SA_NH@Z"}
-{"/rva":393192,"/size":108,"/vaddr":6442844136,"@id":"?MLIchToLine@@YAHPEAUtagED@@K@Z"}
+{"/rva":393208,"/size":108,"/vaddr":6442844152,"@id":"?MLIchToLine@@YAHPEAUtagED@@K@Z"}
 {"/rva":205024,"/size":0,"/vaddr":6442655968,"@id":"CloseWindowStation"}
-{"/rva":495792,"/size":48,"/vaddr":6442946736,"@id":"GetInputState"}
+{"/rva":495808,"/size":48,"/vaddr":6442946752,"@id":"GetInputState"}
 {"/rva":157072,"/size":32,"/vaddr":6442608016,"@id":"GetModernAppWindow"}
 {"/rva":207344,"/size":16,"/vaddr":6442658288,"@id":"NtUserInjectGenericHidInput"}
 {"/rva":207456,"/size":16,"/vaddr":6442658400,"@id":"NtUserInvalidateRgn"}
-{"/rva":455456,"/size":48,"/vaddr":6442906400,"@id":"ScrollChildren"}
-{"/rva":502576,"/size":96,"/vaddr":6442953520,"@id":"VkKeyScanA"}
+{"/rva":455472,"/size":48,"/vaddr":6442906416,"@id":"ScrollChildren"}
+{"/rva":502592,"/size":96,"/vaddr":6442953536,"@id":"VkKeyScanA"}
 {"/rva":217220,"/size":20,"/vaddr":6442668164,"@id":"_TlgDefineProvider_annotation__Tlgmtaum_hTelemetryAssertProv"}
 {"/rva":24176,"/size":80,"/vaddr":6442475120,"@id":"__ClientCopyImage"}
 {"/rva":148144,"/size":112,"/vaddr":6442599088,"@id":"__ClientGetMessageMPH"}
@@ -18,6 +18,6 @@
 {"/rva":721000,"/size":0,"/vaddr":6443171944,"@id":"__imp_PowerWriteACValueIndex"}
 {"/rva":210359,"/size":18,"/vaddr":6442661303,"@id":"__imp_load_PowerSetActiveScheme"}
 {"/procedure_size":21,"/rva":212423,"/size":21,"/vaddr":6442663367,"@id":"`SmartStretchDIBits'::`1'::filt$1"}
-{"/procedure_size":21,"/rva":340512,"/size":21,"/vaddr":6442791456,"@id":"`ValidateConnectParameters'::`1'::filt$0"}
+{"/procedure_size":21,"/rva":340528,"/size":21,"/vaddr":6442791472,"@id":"`ValidateConnectParameters'::`1'::filt$0"}
 {"/rva":178048,"/size":0,"/vaddr":6442628992,"@id":"dummyImmGetCompositionFontA"}
 {"/rva":178032,"/size":16,"/vaddr":6442628976,"@id":"dummyImmUnlockImeDpi"}

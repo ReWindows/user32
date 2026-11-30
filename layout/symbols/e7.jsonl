@@ -1,8 +1,8 @@
-{"/rva":316316,"/size":260,"/vaddr":6442767260,"@id":"?DesktopWndProcWorker@@YA_JPEAUHWND__@@I_K_JH@Z"}
+{"/rva":316332,"/size":260,"/vaddr":6442767276,"@id":"?DesktopWndProcWorker@@YA_JPEAUHWND__@@I_K_JH@Z"}
 {"/rva":216020,"/size":40,"/vaddr":6442666964,"@id":"?ULongLongSub@@YAJ_K0PEA_K@Z"}
-{"/rva":305468,"/size":560,"/vaddr":6442756412,"@id":"?xxxButtonDrawCheck@@YAXPEAUtagBUTN@@PEAUHDC__@@PEAUHBRUSH__@@@Z"}
-{"/rva":333764,"/size":310,"/vaddr":6442784708,"@id":"?xxxCBUpdateListBoxWindow@@YAXPEAUtagCBox@@H@Z"}
-{"/rva":432632,"/size":336,"/vaddr":6442883576,"@id":"?xxxInvertLBItem@@YAXPEAUtagLBIV@@HH@Z"}
+{"/rva":305484,"/size":560,"/vaddr":6442756428,"@id":"?xxxButtonDrawCheck@@YAXPEAUtagBUTN@@PEAUHDC__@@PEAUHBRUSH__@@@Z"}
+{"/rva":333780,"/size":310,"/vaddr":6442784724,"@id":"?xxxCBUpdateListBoxWindow@@YAXPEAUtagCBox@@H@Z"}
+{"/rva":432648,"/size":336,"/vaddr":6442883592,"@id":"?xxxInvertLBItem@@YAXPEAUtagLBIV@@HH@Z"}
 {"/rva":176624,"/size":32,"/vaddr":6442627568,"@id":"CloseClipboardStub"}
 {"/rva":177808,"/size":32,"/vaddr":6442628752,"@id":"EnableShellWindowManagementBehavior"}
 {"/rva":77168,"/size":144,"/vaddr":6442528112,"@id":"FilteredProcessRedirectingWndProcW"}

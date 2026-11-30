@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":24080,"/size":83,"@id":"?GetResizeBorderWidthForDpiWithAppCompat2@@YAHIK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54572,"/size":108,"@id":"?HowManyColors@@YAHPEFAUtagBITMAPINFOHEADER@@HPEAPEAEPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":302960,"/size":48,"@id":"?IsPushButton@@YAIPEAUtagWND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302976,"/size":48,"@id":"?IsPushButton@@YAIPEAUtagWND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169956,"/size":152,"@id":"?RegisterService@@YAXHGPEAUHWND__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204896,"/size":16,"@id":"ChangeWindowMessageFilterEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205408,"/size":16,"@id":"DoSoundDisconnect"}
@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":172432,"/size":96,"@id":"GetUpdateRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207360,"/size":16,"@id":"InjectKeyboardInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171200,"/size":16,"@id":"SetCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314996,"/size":56,"@id":"_TlgCreateSz"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315012,"/size":56,"@id":"_TlgCreateSz"}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":526176,"/size":144,"@id":"?fnINPAINTCLIPBRD@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526192,"/size":144,"@id":"?fnINPAINTCLIPBRD@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95920,"/size":1784,"@id":"DefDlgProcWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200816,"/size":128,"@id":"DestroyReasons"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320976,"/size":240,"@id":"DialogBoxParamA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320992,"/size":240,"@id":"DialogBoxParamA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153440,"/size":32,"@id":"GetDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143792,"/size":240,"@id":"GetDlgCtrlID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207632,"/size":16,"@id":"KillTimer"}

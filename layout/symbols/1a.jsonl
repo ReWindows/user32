@@ -1,13 +1,13 @@
-{"/rva":488616,"/size":132,"/vaddr":6442939560,"@id":"?DeleteLinkCount@@YAXPEAUtagCL_INSTANCE_INFO@@PEAUtagLINK_COUNT@@@Z"}
+{"/rva":488632,"/size":132,"/vaddr":6442939576,"@id":"?DeleteLinkCount@@YAXPEAUtagCL_INSTANCE_INFO@@PEAUtagLINK_COUNT@@@Z"}
 {"/rva":51568,"/size":100,"/vaddr":6442502512,"@id":"?SplFreeResource@@YAXPEAXPEAUHINSTANCE__@@I@Z"}
 {"/rva":9128,"/size":52,"/vaddr":6442460072,"@id":"?ValidateAnih@@YAHU_ANIHEADER@@@Z"}
 {"/rva":137040,"/size":0,"/vaddr":6442587984,"@id":"?ValidateMENUITEMINFO@@YAHPEAUtagMENUITEMINFOW@@0K@Z"}
 {"/rva":689664,"/size":0,"/vaddr":6443140608,"@id":"?grgbDwpLiteHookMsg@@3PAEA"}
 {"/procedure_size":499,"/rva":132512,"/size":499,"/vaddr":6442583456,"@id":"DT_InitDrawTextInfo"}
-{"/rva":498656,"/size":688,"/vaddr":6442949600,"@id":"DdePostAdvise"}
+{"/rva":498672,"/size":688,"/vaddr":6442949616,"@id":"DdePostAdvise"}
 {"/procedure_size":28,"/rva":219008,"/size":28,"/vaddr":6442669952,"@id":"DefWindowProcW$fin$0"}
-{"/rva":486768,"/size":304,"/vaddr":6442937712,"@id":"EvaluateProximityToRect"}
-{"/rva":547120,"/size":40,"/vaddr":6442998064,"@id":"FindCharPosition"}
+{"/rva":486784,"/size":304,"/vaddr":6442937728,"@id":"EvaluateProximityToRect"}
+{"/rva":547136,"/size":40,"/vaddr":6442998080,"@id":"FindCharPosition"}
 {"/rva":72656,"/size":76,"/vaddr":6442523600,"@id":"GetWindowTextLengthW"}
 {"/rva":558600,"/size":0,"/vaddr":6443009544,"@id":"NlsAnsiCodePage"}
 {"/rva":558456,"/size":0,"/vaddr":6443009400,"@id":"__imp_GetSystemWindowsDirectoryW"}
@@ -16,5 +16,5 @@
 {"/rva":560376,"/size":0,"/vaddr":6443011320,"@id":"__imp_NtUserDisplayConfigSetDeviceInfo"}
 {"/rva":561776,"/size":0,"/vaddr":6443012720,"@id":"__imp_NtUserSetDisplayAutoRotationPreferences"}
 {"/rva":210184,"/size":139,"/vaddr":6442661128,"@id":"__imp_load_PowerGetActiveScheme"}
-{"/rva":527712,"/size":76,"/vaddr":6442978656,"@id":"keybd_event"}
+{"/rva":527728,"/size":76,"/vaddr":6442978672,"@id":"keybd_event"}
 {"/procedure_size":337,"/rva":186292,"/size":337,"/vaddr":6442637236,"@id":"xxxMDIActivate"}

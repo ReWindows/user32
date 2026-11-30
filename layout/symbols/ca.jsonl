@@ -1,6 +1,6 @@
 {"/rva":577696,"/size":0,"/vaddr":6443028640,"@id":"??_C@_0BA@MHFGGMCE@UIA_HWNDYOffset@"}
-{"/rva":505996,"/size":40,"/vaddr":6442956940,"@id":"??_H@YAXPEAX_K1P6APEAX0@Z@Z"}
-{"/rva":370144,"/size":96,"/vaddr":6442821088,"@id":"?ECFindXORblks@@YAXPEAUtagBLOCK@@000@Z"}
+{"/rva":506012,"/size":40,"/vaddr":6442956956,"@id":"??_H@YAXPEAX_K1P6APEAX0@Z@Z"}
+{"/rva":370160,"/size":96,"/vaddr":6442821104,"@id":"?ECFindXORblks@@YAXPEAUtagBLOCK@@000@Z"}
 {"/rva":151156,"/size":0,"/vaddr":6442602100,"@id":"?InitClsMenuNameA@@YAHPEAUtagCLSMENUNAME@@PEBDPEAU_IN_STRING@@@Z"}
 {"/rva":66568,"/size":132,"/vaddr":6442517512,"@id":"?begin@?$HashTable@_N@@QEAA?AUHashTableIter@1@XZ"}
 {"/procedure_size":168,"/rva":174140,"/size":168,"/vaddr":6442625084,"@id":"CommonCreateDesktop"}
@@ -8,13 +8,13 @@
 {"/rva":200592,"/size":224,"/vaddr":6442651536,"@id":"GetReasonTitleFromReasonCode"}
 {"/rva":206864,"/size":0,"/vaddr":6442657808,"@id":"GetThreadDesktop"}
 {"/rva":164800,"/size":144,"/vaddr":6442615744,"@id":"GetWindowTextA"}
-{"/rva":315936,"/size":68,"/vaddr":6442766880,"@id":"LoadMenuA"}
+{"/rva":315952,"/size":68,"/vaddr":6442766896,"@id":"LoadMenuA"}
 {"/rva":207920,"/size":16,"/vaddr":6442658864,"@id":"PhysicalToLogicalPoint"}
 {"/rva":209024,"/size":16,"/vaddr":6442659968,"@id":"SetDialogControlDpiChangeBehavior"}
 {"/procedure_size":133,"/rva":185972,"/size":133,"/vaddr":6442636916,"@id":"SwitchWindowsMenus"}
 {"/rva":209920,"/size":16,"/vaddr":6442660864,"@id":"UnregisterSessionPort"}
-{"/rva":547160,"/size":52,"/vaddr":6442998104,"@id":"_ClientToScreen"}
-{"/rva":521744,"/size":0,"/vaddr":6442972688,"@id":"__fnINPGESTURENOTIFYSTRUCT"}
+{"/rva":547176,"/size":52,"/vaddr":6442998120,"@id":"_ClientToScreen"}
+{"/rva":521760,"/size":0,"/vaddr":6442972704,"@id":"__fnINPGESTURENOTIFYSTRUCT"}
 {"/rva":721120,"/size":0,"/vaddr":6443172064,"@id":"__imp_EdpFreeContext"}
 {"/rva":556208,"/size":0,"/vaddr":6443007152,"@id":"__imp_GetRgnBox"}
 {"/rva":557576,"/size":0,"/vaddr":6443008520,"@id":"__imp_LoadLibraryExW"}

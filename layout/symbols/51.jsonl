@@ -1,11 +1,11 @@
 {"/rva":175312,"/size":0,"/vaddr":6442626256,"@id":"#ordinal2581"}
 {"/rva":205728,"/size":0,"/vaddr":6442656672,"@id":"#ordinal2631"}
 {"/rva":121276,"/size":0,"/vaddr":6442572220,"@id":"?AddInstance@@YAPEAXPEAX@Z"}
-{"/rva":506164,"/size":264,"/vaddr":6442957108,"@id":"?CleanupWinpropManager@UserWindowPropMangerClassA@@SAXXZ"}
-{"/rva":421288,"/size":232,"/vaddr":6442872232,"@id":"?CopyPalette@@YAPEAUHPALETTE__@@PEAU1@@Z"}
-{"/rva":508896,"/size":216,"/vaddr":6442959840,"@id":"?CreatePalmRejectionDelayZone@@YAJPEAUIInspectable@@PEBUtagRECT@@HPEAK@Z"}
+{"/rva":506180,"/size":264,"/vaddr":6442957124,"@id":"?CleanupWinpropManager@UserWindowPropMangerClassA@@SAXXZ"}
+{"/rva":421304,"/size":232,"/vaddr":6442872248,"@id":"?CopyPalette@@YAPEAUHPALETTE__@@PEAU1@@Z"}
+{"/rva":508912,"/size":216,"/vaddr":6442959856,"@id":"?CreatePalmRejectionDelayZone@@YAJPEAUIInspectable@@PEBUtagRECT@@HPEAK@Z"}
 {"/rva":133448,"/size":0,"/vaddr":6442584392,"@id":"?GetNextWordbreak@@YAPEBGKPEBG0KPEAUDRAWTEXTDATA@@@Z"}
-{"/rva":430512,"/size":508,"/vaddr":6442881456,"@id":"?LBPrintCallback@@YAHPEAUHDC__@@_J_KHH@Z"}
+{"/rva":430528,"/size":508,"/vaddr":6442881472,"@id":"?LBPrintCallback@@YAHPEAUHDC__@@_J_KHH@Z"}
 {"/rva":162992,"/size":80,"/vaddr":6442613936,"@id":"CharToOemA"}
 {"/rva":123296,"/size":80,"/vaddr":6442574240,"@id":"CtxInitUser32"}
 {"/rva":134672,"/size":144,"/vaddr":6442585616,"@id":"EnableMenuItem"}
@@ -14,7 +14,7 @@
 {"/rva":204720,"/size":16,"/vaddr":6442655664,"@id":"NtUserAcquireIAMKey"}
 {"/rva":206576,"/size":16,"/vaddr":6442657520,"@id":"NtUserGetPointerDeviceRects"}
 {"/rva":148560,"/size":144,"/vaddr":6442599504,"@id":"RtlGetExpWinVer"}
-{"/rva":356352,"/size":176,"/vaddr":6442807296,"@id":"SetDialogDpiChangeBehavior"}
+{"/rva":356368,"/size":176,"/vaddr":6442807312,"@id":"SetDialogDpiChangeBehavior"}
 {"/rva":209136,"/size":16,"/vaddr":6442660080,"@id":"SetGestureConfig"}
 {"/rva":563976,"/size":0,"/vaddr":6443014920,"@id":"__guard_check_icall_fptr"}
 {"/rva":561096,"/size":0,"/vaddr":6443012040,"@id":"__imp_NtUserBuildNameList"}

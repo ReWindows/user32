@@ -1,9 +1,9 @@
 {"/rva":690016,"/size":0,"/vaddr":6443140960,"@id":"?DialogLookaside@@3U_LOOKASIDE@@A"}
-{"/rva":374388,"/size":48,"/vaddr":6442825332,"@id":"?ECSaveUndo@@YAXPEAUtagUNDO@@0H@Z"}
-{"/rva":517728,"/size":160,"/vaddr":6442968672,"@id":"?SetVideoTimeout@@YAHK@Z"}
-{"/rva":512976,"/size":32,"/vaddr":6442963920,"@id":"ArrangeIconicWindows"}
-{"/rva":527888,"/size":156,"/vaddr":6442978832,"@id":"GetClassNameA"}
-{"/procedure_size":175,"/rva":533716,"/size":175,"/vaddr":6442984660,"@id":"GetTargetVirtualization"}
+{"/rva":374404,"/size":48,"/vaddr":6442825348,"@id":"?ECSaveUndo@@YAXPEAUtagUNDO@@0H@Z"}
+{"/rva":517744,"/size":160,"/vaddr":6442968688,"@id":"?SetVideoTimeout@@YAHK@Z"}
+{"/rva":512992,"/size":32,"/vaddr":6442963936,"@id":"ArrangeIconicWindows"}
+{"/rva":527904,"/size":156,"/vaddr":6442978848,"@id":"GetClassNameA"}
+{"/procedure_size":175,"/rva":533732,"/size":175,"/vaddr":6442984676,"@id":"GetTargetVirtualization"}
 {"/rva":28240,"/size":36,"/vaddr":6442479184,"@id":"InflateRect"}
 {"/procedure_size":21,"/rva":219568,"/size":21,"/vaddr":6442670512,"@id":"IsZoomed$filt$0"}
 {"/rva":205104,"/size":16,"/vaddr":6442656048,"@id":"NtUserConfirmResizeCommit"}
@@ -11,7 +11,7 @@
 {"/rva":208048,"/size":16,"/vaddr":6442658992,"@id":"RIMAddInputObserver"}
 {"/rva":176880,"/size":48,"/vaddr":6442627824,"@id":"RegisterLogonProcess"}
 {"/rva":150832,"/size":92,"/vaddr":6442601776,"@id":"RegisterWindowMessageA"}
-{"/rva":550052,"/size":580,"/vaddr":6443000996,"@id":"TouchTargetingRankForRect"}
+{"/rva":550068,"/size":580,"/vaddr":6443001012,"@id":"TouchTargetingRankForRect"}
 {"/rva":558248,"/size":0,"/vaddr":6443009192,"@id":"__imp_CharLowerA"}
 {"/rva":563848,"/size":0,"/vaddr":6443014792,"@id":"__imp_NtUserGetDpiForCurrentProcess"}
 {"/rva":563088,"/size":0,"/vaddr":6443014032,"@id":"__imp_NtUserGetMenuBarInfo"}

@@ -1,9 +1,9 @@
-{"/rva":311840,"/size":0,"/vaddr":6442762784,"@id":"#ordinal2526"}
+{"/rva":311856,"/size":0,"/vaddr":6442762800,"@id":"#ordinal2526"}
 {"/rva":74640,"/size":0,"/vaddr":6442525584,"@id":"#ordinal2574"}
 {"/rva":74224,"/size":0,"/vaddr":6442525168,"@id":"#ordinal2635"}
-{"/rva":359492,"/size":212,"/vaddr":6442810436,"@id":"?ECEnableDisableIME@@YAXPEAUtagED@@@Z"}
+{"/rva":359508,"/size":212,"/vaddr":6442810452,"@id":"?ECEnableDisableIME@@YAXPEAUtagED@@@Z"}
 {"/rva":689800,"/size":0,"/vaddr":6443140744,"@id":"?gdwEMIControl@@3KA"}
-{"/rva":514160,"/size":32,"/vaddr":6442965104,"@id":"GetDpiFromDpiAwarenessContext"}
+{"/rva":514176,"/size":32,"/vaddr":6442965120,"@id":"GetDpiFromDpiAwarenessContext"}
 {"/rva":205264,"/size":16,"/vaddr":6442656208,"@id":"NtUserDeleteMenu"}
 {"/rva":206320,"/size":16,"/vaddr":6442657264,"@id":"NtUserGetInternalWindowPos"}
 {"/rva":210080,"/size":0,"/vaddr":6442661024,"@id":"NtUserWindowFromDC"}

@@ -1,6 +1,6 @@
 {"/rva":575128,"/size":0,"/vaddr":6443026072,"@id":"??_C@_1BA@KEBPLKBI@?$AA?$CG?$AA?$CF?$AAd?$AA?5?$AA?$CF?$AAw?$AAs@"}
-{"/rva":420512,"/size":64,"/vaddr":6442871456,"@id":"?ApplyFreeDataHandle@@YAHPEAX@Z"}
-{"/rva":423872,"/size":52,"/vaddr":6442874816,"@id":"?EnumHwndDlgChildProc@@YAHPEAUHWND__@@_J@Z"}
+{"/rva":420528,"/size":64,"/vaddr":6442871472,"@id":"?ApplyFreeDataHandle@@YAHPEAX@Z"}
+{"/rva":423888,"/size":52,"/vaddr":6442874832,"@id":"?EnumHwndDlgChildProc@@YAHPEAUHWND__@@_J@Z"}
 {"/rva":94960,"/size":196,"/vaddr":6442545904,"@id":"GetClassLongW"}
 {"/rva":208064,"/size":16,"/vaddr":6442659008,"@id":"RIMAreSiblingDevices"}
 {"/procedure_size":806,"/rva":31664,"/size":806,"/vaddr":6442482608,"@id":"VerNtUserCreateWindowEx"}

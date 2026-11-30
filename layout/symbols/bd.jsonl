@@ -1,15 +1,15 @@
-{"/procedure_size":98,"/rva":505568,"/size":98,"/vaddr":6442956512,"@id":"<lambda_9043e73a5c93de4afc6ba695ae3fa9a2>::operator()<HashTable<void *>,unsigned __int64 &>"}
+{"/procedure_size":98,"/rva":505584,"/size":98,"/vaddr":6442956528,"@id":"<lambda_9043e73a5c93de4afc6ba695ae3fa9a2>::operator()<HashTable<void *>,unsigned __int64 &>"}
 {"/rva":572648,"/size":0,"/vaddr":6443023592,"@id":"??_C@_0BJ@ONKIJFKB@ImmSetCompositionStringW@"}
 {"/rva":576464,"/size":0,"/vaddr":6443027408,"@id":"??_C@_1DE@MIOCIBNF@?$AAf?$AAo?$AAr?$AAc?$AAe?$AAF?$AAo?$AAc?$AAu?$AAs?$AAB?$AAa?$AAs?$AAe?$AAd@"}
-{"/rva":324272,"/size":176,"/vaddr":6442775216,"@id":"?ComboBoxWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/rva":420888,"/size":400,"/vaddr":6442871832,"@id":"?CopyDDEData@@YAPEAXPEAXH@Z"}
+{"/rva":324288,"/size":176,"/vaddr":6442775232,"@id":"?ComboBoxWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":420904,"/size":400,"/vaddr":6442871848,"@id":"?CopyDDEData@@YAPEAXPEAXH@Z"}
 {"/rva":40504,"/size":56,"/vaddr":6442491448,"@id":"?GetIcoCurBpp@@YAKI@Z"}
 {"/rva":187932,"/size":0,"/vaddr":6442638876,"@id":"?MDIRemoveSysMenu@@YAHPEAUHMENU__@@PEAUHWND__@@@Z"}
-{"/rva":388136,"/size":692,"/vaddr":6442839080,"@id":"?MLDeleteText@@YAKPEAUtagED@@@Z"}
-{"/rva":315600,"/size":144,"/vaddr":6442766544,"@id":"?Remove@?$CBaseLocalHook@$06@@UEAA_NPEAPEAVILocalHook@@@Z"}
+{"/rva":388152,"/size":692,"/vaddr":6442839096,"@id":"?MLDeleteText@@YAKPEAUtagED@@@Z"}
+{"/rva":315616,"/size":144,"/vaddr":6442766560,"@id":"?Remove@?$CBaseLocalHook@$06@@UEAA_NPEAPEAVILocalHook@@@Z"}
 {"/rva":49928,"/size":212,"/vaddr":6442500872,"@id":"?ScaleDPIRect@@YAXPEAUtagRECT@@0GGUtagPOINT@@1@Z"}
 {"/rva":688656,"/size":0,"/vaddr":6443139600,"@id":"?gfLogonProcess@@3HA"}
-{"/rva":334116,"/size":188,"/vaddr":6442785060,"@id":"?xxxPressButton@@YAXPEAUtagCBox@@H@Z"}
+{"/rva":334132,"/size":188,"/vaddr":6442785076,"@id":"?xxxPressButton@@YAXPEAUtagCBox@@H@Z"}
 {"/rva":208128,"/size":0,"/vaddr":6442659072,"@id":"NtRIMGetDevicePreparsedData"}
 {"/rva":209440,"/size":0,"/vaddr":6442660384,"@id":"NtUserSetSystemMenu"}
 {"/rva":154496,"/size":64,"/vaddr":6442605440,"@id":"RegisterWindowMessageW"}
