@@ -1,12 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":217120,"/size":16,"@id":"#ordinal2539"}
-{"/cfg_edges":[],"/instructions":[],"/rva":327152,"/size":188,"@id":"??0PerfRegion@InputTraceLogging@@QEAA@PEBDPEBU01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378900,"/size":196,"@id":"?ECImmSetCompositionFont@@YAXPEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379096,"/size":396,"@id":"?ECImmSetCompositionWindow@@YAXPEAUtagED@@JJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13792,"/size":124,"@id":"?FixupDlgFaceName@@YAXPEAUtagLOGFONTW@@EEPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415128,"/size":276,"@id":"?MLInsertchLine@@YAHPEAUtagED@@KKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518016,"/size":416,"@id":"?ReaderMouseMove@@YAXPEAUtagWND@@PEAUtagREADERINFO@@_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353688,"/size":152,"@id":"?xxxCBSetFontHandler@@YAXPEAUtagCBox@@PEAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17832,"/size":480,"@id":"?xxxSetLBScrollParms@@YAHPEAUtagLBIV@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215808,"/size":16,"@id":"FrostCrashedWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219760,"/size":16,"@id":"NtUserShutdownReasonDestroy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220240,"/size":139,"@id":"__imp_load_PowerSettingRegisterNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118042,"/size":18,"@id":"__imp_load_SkipPointerFrameMessages"}

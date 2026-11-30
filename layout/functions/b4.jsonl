@@ -1,8 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":215200,"/size":16,"@id":"#ordinal2629"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526736,"/size":148,"@id":"?CloseTransaction@@YAXPEAUtagCONV_INFO@@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390880,"/size":132,"@id":"?ECInvalidateClient@@YAXPEAUtagED@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383752,"/size":72,"@id":"?EcImeGetDocFeedMax@@YAKPEAUtagED@@PEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":232272,"/size":208,"@id":"?IsActiveSessionCountLimited@@YA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":332676,"/size":188,"@id":"?UnInitDManipHook@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352996,"/size":140,"@id":"?xxxCBNcDestroyHandler@@YAXPEAUtagWND@@PEAUtagCBox@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218416,"/size":16,"@id":"NtUserRegisterDManipHook"}

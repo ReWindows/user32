@@ -1,9 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":215120,"/size":16,"@id":"#ordinal2628"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185152,"/size":32,"@id":"#ordinal2713"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448752,"/size":118,"@id":"<lambda_5035b992506f4af81a770c5842624510>::<lambda_invoker_cdecl>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180172,"/size":121,"@id":"?CreateLocalMemHandle@@YAPEAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423792,"/size":112,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120192,"/size":32,"@id":"DdeInitializeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219680,"/size":16,"@id":"NtUserShowCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362656,"/size":304,"@id":"TabbedTextOutA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":571904,"/size":96,"@id":"__fnOUTLPSCROLLBARINFO"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108606,"/size":18,"@id":"__imp_load_RegisterClipboardFormatW"}

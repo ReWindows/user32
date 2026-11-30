@@ -1,9 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":521232,"/size":144,"@id":"#ordinal1550"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217936,"/size":16,"@id":"#ordinal2608"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334700,"/size":52,"@id":"?InitializeIcs@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95976,"/size":60,"@id":"?LookUp@?$HashTable@PEAX@@QEAA?AUHashTableIter@1@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536864,"/size":1852,"@id":"?SmoothScrollWindowEx@@YAHPEAUHWND__@@HHPEBUtagRECT@@1PEAUHRGN__@@PEAU2@KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317680,"/size":1264,"@id":"?xxxBNDrawText@@YAXPEAUtagBUTN@@PEAUHDC__@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522508,"/size":384,"@id":"?xxxStaticLoadImage@@YAXPEAUtagSTAT@@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326640,"/size":32,"@id":"EnumPropsExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":235476,"/size":69,"@id":"MonitorFromRect$filt$0"}
