@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":215328,"/size":16,"@id":"NtUserRegisterErrorReportingDialog"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161248,"/size":64,"@id":"QueryDisplayConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157488,"/size":32,"@id":"ShowCaret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523636,"/size":368,"@id":"_TTIntersectSegmentAndLine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153008,"/size":88,"@id":"_TlgEnableCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427396,"/size":548,"@id":"xxxLBPaint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216016,"/size":16,"@id":"NtUserRegisterErrorReportingDialog"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161696,"/size":64,"@id":"QueryDisplayConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157936,"/size":32,"@id":"ShowCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523780,"/size":368,"@id":"_TTIntersectSegmentAndLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153456,"/size":88,"@id":"_TlgEnableCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427540,"/size":548,"@id":"xxxLBPaint"}

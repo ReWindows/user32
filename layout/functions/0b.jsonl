@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":46976,"/size":304,"@id":"CallWindowProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309072,"/size":128,"@id":"CopyAcceleratorTableA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412416,"/size":32,"@id":"DdeQueryStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505856,"/size":224,"@id":"DrawCaptionTempW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309216,"/size":128,"@id":"CopyAcceleratorTableA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412576,"/size":32,"@id":"DdeQueryStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506000,"/size":224,"@id":"DrawCaptionTempW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26260,"/size":48,"@id":"GetNonChildAncestor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443348,"/size":72,"@id":"LBGetVariableHeightItemHeight"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215760,"/size":16,"@id":"NtUserSetTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405260,"/size":212,"@id":"SLCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218238,"/size":6,"@id":"memset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443492,"/size":72,"@id":"LBGetVariableHeightItemHeight"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216448,"/size":16,"@id":"NtUserSetTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405420,"/size":212,"@id":"SLCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218926,"/size":6,"@id":"memset"}

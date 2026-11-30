@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":512272,"/size":64,"@id":"#ordinal2620"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452384,"/size":128,"@id":"DrawMenuBarTemp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185616,"/size":332,"@id":"EndDialog"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214432,"/size":16,"@id":"GetWindowPlacement"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171040,"/size":128,"@id":"SetWindowStationUser"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152100,"/size":108,"@id":"UninitializeUMHandleList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491168,"/size":32,"@id":"WINNLSEnableIME"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500704,"/size":128,"@id":"__ClientCharToWchar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512416,"/size":64,"@id":"#ordinal2620"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452528,"/size":128,"@id":"DrawMenuBarTemp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186304,"/size":332,"@id":"EndDialog"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215120,"/size":16,"@id":"GetWindowPlacement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171728,"/size":128,"@id":"SetWindowStationUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152548,"/size":108,"@id":"UninitializeUMHandleList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491312,"/size":32,"@id":"WINNLSEnableIME"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500848,"/size":128,"@id":"__ClientCharToWchar"}

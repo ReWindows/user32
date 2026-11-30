@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":336624,"/size":20,"@id":"DdeInitializeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488196,"/size":40,"@id":"LinkTransaction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188112,"/size":128,"@id":"ModifyMenuW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212028,"/size":136,"@id":"__report_securityfailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427944,"/size":200,"@id":"xxxLBSelRange"}
-{"/cfg_edges":[],"/instructions":[],"/rva":439880,"/size":276,"@id":"xxxLBoxCtlHScrollMultiColumn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182796,"/size":292,"@id":"xxxLoadSysMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336784,"/size":20,"@id":"DdeInitializeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488340,"/size":40,"@id":"LinkTransaction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188800,"/size":128,"@id":"ModifyMenuW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212716,"/size":136,"@id":"__report_securityfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428088,"/size":200,"@id":"xxxLBSelRange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440024,"/size":276,"@id":"xxxLBoxCtlHScrollMultiColumn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183484,"/size":292,"@id":"xxxLoadSysMenu"}
