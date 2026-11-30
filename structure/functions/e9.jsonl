@@ -1,2 +1,5 @@
-{"@id":"RIMAreSiblingDevices","symbol_ids":["RIMAreSiblingDevices","RIMAreSiblingDevices_Forwarder"]}
-{"@id":"__imp_load_RemoveClipboardFormatListener","symbol_ids":["__imp_load_RemoveClipboardFormatListener"]}
+{"@id":"?ApplyFreeDataHandle@@YAHPEAX@Z","symbol_ids":["?ApplyFreeDataHandle@@YAHPEAX@Z"]}
+{"@id":"?EnumHwndDlgChildProc@@YAHPEAUHWND__@@_J@Z","symbol_ids":["?EnumHwndDlgChildProc@@YAHPEAUHWND__@@_J@Z"]}
+{"@id":"GetClassLongW","symbol_ids":["GetClassLongW"]}
+{"@id":"RIMAreSiblingDevices","symbol_ids":["RIMAreSiblingDevices"]}
+{"@id":"`MDIRedrawFrame'::`1'::fin$0","symbol_ids":["`MDIRedrawFrame'::`1'::fin$0"]}
