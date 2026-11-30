@@ -1,10 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":508048,"/size":144,"@id":"?fnINPAINTCLIPBRD@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30784,"/size":1772,"@id":"DefDlgProcWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199184,"/size":108,"@id":"DestroyReasons"}
-{"/cfg_edges":[],"/instructions":[],"/rva":302608,"/size":240,"@id":"DialogBoxParamA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155312,"/size":32,"@id":"GetDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146448,"/size":240,"@id":"GetDlgCtrlID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204560,"/size":16,"@id":"KillTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206208,"/size":16,"@id":"NtUserTrackPopupMenuEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25104,"/size":160,"@id":"SystemParametersInfoForDpi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157792,"/size":128,"@id":"__xxxClientCallDitThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35792,"/size":272,"@id":"DialogBoxParamA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102640,"/size":240,"@id":"GetDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40192,"/size":240,"@id":"GetDlgCtrlID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16112,"/size":256,"@id":"KillTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43184,"/size":256,"@id":"PrintWindow"}

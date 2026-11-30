@@ -1,6 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":346328,"/size":44,"@id":"?GetCharABCWidthsAorW@@YAXPEAUtagED@@PEAUHDC__@@IIPEAU_ABC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373640,"/size":1324,"@id":"?MLInsertText@@YAKPEAUtagED@@PEADKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205584,"/size":16,"@id":"NtUserSetGestureConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206496,"/size":16,"@id":"NtUserWindowFromPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4192,"/size":160,"@id":"SetDlgItemInt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160832,"/size":96,"@id":"__fnGETTEXTLENGTHS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37392,"/size":256,"@id":"SetDlgItemInt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128144,"/size":12,"@id":"__imp_load_ChangeClipboardChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125481,"/size":12,"@id":"__imp_load_MapVirtualKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133791,"/size":12,"@id":"__imp_load_RIMGetSourceProcessId"}
