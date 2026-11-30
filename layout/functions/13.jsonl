@@ -1,11 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":39604,"/size":249,"@id":"?CreateDpiCursors@@YAXPEAUHICON__@@PEAUHINSTANCE__@@PEBGKKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":420148,"/size":516,"@id":"?ExtractIconFromBMP@@YAIPEAGHHHPEAPEAUHICON__@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":531308,"/size":100,"@id":"?GetRegistryKeyWtoIValue@@YAKPEAG0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308436,"/size":192,"@id":"?SetEnableState@@YAHPEAUtagCONV_INFO@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163216,"/size":16,"@id":"CharUpperW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":222224,"/size":21,"@id":"GetClientRect$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155936,"/size":148,"@id":"QdcCompat::FilterQdcPaths"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182000,"/size":16,"@id":"RIMOnPnpNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22512,"/size":380,"@id":"UnregisterClassA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220831,"/size":63,"@id":"_MonitorFromPoint$filt$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28320,"/size":256,"@id":"__fnPOWERBROADCAST"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122048,"/size":240,"@id":"RIMOnPnpNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151430,"/size":142,"@id":"__imp_load_GetDCEx"}

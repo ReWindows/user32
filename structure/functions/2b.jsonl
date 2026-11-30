@@ -1,3 +1,2 @@
-{"@id":"?DDEMLClientWndProc@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?DDEMLClientWndProc@@YA_JPEAUHWND__@@I_K_J@Z"]}
-{"@id":"GetSubMenu$filt$0","symbol_ids":["GetSubMenu$filt$0"]}
-{"@id":"IsCharLowerW","symbol_ids":["IsCharLowerW","IsCharLowerWStub"]}
+{"@id":"SetActiveWindow","symbol_ids":["SetActiveWindow","SetActiveWindow_Forwarder"]}
+{"@id":"__imp_load_UnhookWinEvent","symbol_ids":["__imp_load_UnhookWinEvent"]}

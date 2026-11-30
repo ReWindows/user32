@@ -1,7 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":169936,"/size":80,"@id":"#ordinal2636"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210832,"/size":16,"@id":"#ordinal2716"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318112,"/size":32,"@id":"?DesktopWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431968,"/size":428,"@id":"?LBGetItemRect@@YAHPEAUtagLBIV@@HPEAUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311488,"/size":448,"@id":"?Scale424@@YAXPEAKPEAEJHHHH1JHHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71456,"/size":32,"@id":"GetAwarenessFromDpiAwarenessContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219883,"/size":12,"@id":"memcmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152284,"/size":84,"@id":"IsInitializeGenericHidInjectionPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149188,"/size":18,"@id":"__imp_load_EnumDisplaySettingsExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147428,"/size":20,"@id":"__imp_load_GetWindowCompositionAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152789,"/size":18,"@id":"__imp_load_RIMAddInputObserver"}
