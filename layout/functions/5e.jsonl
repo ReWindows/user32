@@ -1,5 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":40848,"/size":272,"@id":"SendDlgItemMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144050,"/size":18,"@id":"__imp_load_ExitWindowsEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133790,"/size":18,"@id":"__imp_load_KillTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146767,"/size":18,"@id":"__imp_load_LockWindowStation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152663,"/size":18,"@id":"__imp_load_RIMGetDevicePropertiesLockfree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8496,"/size":32,"@id":"#ordinal2568"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177120,"/size":48,"@id":"?AdjustQsBits@@YAKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430884,"/size":120,"@id":"?IsSelected@@YAHPEAUtagLBIV@@HI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321056,"/size":240,"@id":"?WowServerLoadCreateCursorIcon@@YAPEAUHICON__@@PEAXPEAGKPEBGK01H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456528,"/size":128,"@id":"CreateMDIWindowW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212128,"/size":16,"@id":"NtUserSetMirrorRendering"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5728,"/size":80,"@id":"SendDlgItemMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521328,"/size":128,"@id":"__ClientCopyDDEIn1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522128,"/size":80,"@id":"__ClientGetDDEHookData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213139,"/size":18,"@id":"__imp_load_PowerWriteACValueIndex"}

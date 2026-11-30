@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":75776,"/size":240,"@id":"RegisterClipboardFormatW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29200,"/size":256,"@id":"SetWindowsHookExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134546,"/size":18,"@id":"__imp_load_InSendMessageEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142527,"/size":18,"@id":"__imp_load_InsertMenuItemW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144554,"/size":139,"@id":"__imp_load_ReleaseCapture"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134708,"/size":18,"@id":"__imp_load_UnregisterClassW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189868,"/size":19,"@id":"?ClearWindowState@@YAXPEAUtagWND@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218120,"/size":496,"@id":"?DIBFromBitmap@@YAPEAXPEAUHBITMAP__@@PEAUHDC__@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178320,"/size":24,"@id":"CountClipboardFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335824,"/size":160,"@id":"DlgDirSelectComboBoxExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211488,"/size":16,"@id":"NtUserRemoveMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160160,"/size":64,"@id":"RegisterClipboardFormatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175744,"/size":32,"@id":"SetWindowsHookExW"}

@@ -1,6 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":108912,"/size":256,"@id":"GetMonitorInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87152,"/size":224,"@id":"SetDoubleClickTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25024,"/size":240,"@id":"SetWindowLongPtrA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137412,"/size":18,"@id":"__imp_load_GetDlgItemTextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143852,"/size":18,"@id":"__imp_load_ScrollWindowEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142118,"/size":139,"@id":"__imp_load_TrackPopupMenuEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374960,"/size":284,"@id":"?ECResetTextInfo@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382088,"/size":320,"@id":"?NextWordCallBack@@YAXPEAUtagED@@KHPEAK1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356260,"/size":464,"@id":"?RepositionDescendants@@YAPEAXPEAXPEAUtagWND@@UtagSIZE@@2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208304,"/size":16,"@id":"CheckProcessSession"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166160,"/size":152,"@id":"GetMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40400,"/size":736,"@id":"GetMonitorInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182016,"/size":16,"@id":"MITCoreMsgKOpenConnectionTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518256,"/size":32,"@id":"SetDoubleClickTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181440,"/size":32,"@id":"SetWindowLongPtrA"}

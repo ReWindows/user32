@@ -1,3 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":82800,"/size":256,"@id":"GetGuiResources"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126176,"/size":288,"@id":"InitializePointerDeviceInjectionEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100560,"/size":240,"@id":"SetRectEmpty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159940,"/size":76,"@id":"?InitializeClientWndInfo@ClientWindowInfoClass@@SA_NPEAUtagCLIENTWNDINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416208,"/size":620,"@id":"?MLInsertCrCrLf@@YAHPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548096,"/size":16,"@id":"?UserTextOutWInternal@@YAHPEAUHDC__@@HHPEBGIK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336224,"/size":520,"@id":"?xxxCBCalcControlRects@@YAXPEAUtagCBox@@PEAUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433700,"/size":168,"@id":"?xxxInsureVisible@@YAXPEAUtagLBIV@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209520,"/size":16,"@id":"GetGuiResources"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195136,"/size":160,"@id":"GetRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220400,"/size":21,"@id":"GetWindow$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210528,"/size":16,"@id":"InitializePointerDeviceInjectionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211328,"/size":16,"@id":"NtUserRegisterHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449456,"/size":208,"@id":"SetMagnificationDesktopColorEffect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518320,"/size":32,"@id":"SetProgmanWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147520,"/size":32,"@id":"SetRectEmpty"}

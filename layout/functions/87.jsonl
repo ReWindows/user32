@@ -1,2 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":72688,"/size":240,"@id":"AttachThreadInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152735,"/size":18,"@id":"__imp_load_RIMGetDeviceProperties"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208144,"/size":16,"@id":"AttachThreadInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177168,"/size":16,"@id":"CharNextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93744,"/size":800,"@id":"DispatchMessageWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503168,"/size":32,"@id":"FindWindowA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320128,"/size":80,"@id":"GetPointerInfoHistory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518848,"/size":48,"@id":"TileChildWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521744,"/size":96,"@id":"__ClientEventCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219416,"/size":21,"@id":"`ReadIconGuts'::`1'::filt$0"}

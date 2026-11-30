@@ -1,2 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":94992,"/size":224,"@id":"#ordinal2546"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116272,"/size":240,"@id":"ClipCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211456,"/size":16,"@id":"#ordinal2546"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491120,"/size":48,"@id":"?AnimDec@@YAHHHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459260,"/size":276,"@id":"?BltColor@@YAXPEAUHDC__@@PEAUHBRUSH__@@0HHHHHHI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349012,"/size":188,"@id":"?CheckForQueuedMessages@@YAHPEAUtagCONV_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352560,"/size":508,"@id":"?FixupDdeExecuteIfNecessary@@YAHPEAPEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507204,"/size":300,"@id":"?ImeSelectHandler@@YAJPEAUtagIMEUI@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513356,"/size":961,"@id":"?InnerGrayStringAorW@@YAHPEAUHDC__@@PEAUHBRUSH__@@P6AH0_JH@Z2HHHHHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460416,"/size":324,"@id":"?MonitorStringHandle@@YAXPEAUtagCL_INSTANCE_INFO@@PEAUHSZ__@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440944,"/size":280,"@id":"?xxxResetWorld@@YAXPEAUtagLBIV@@HHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208368,"/size":16,"@id":"ClipCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456656,"/size":48,"@id":"DefFrameProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190928,"/size":116,"@id":"DialogBoxIndirectParamAorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449072,"/size":144,"@id":"GetMagnificationDesktopMagnification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505328,"/size":32,"@id":"IMPGetIMEW"}

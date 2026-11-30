@@ -1,2 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":53088,"/size":240,"@id":"CreateIconIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135508,"/size":139,"@id":"__imp_load_RegisterPointerDeviceNotifications"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449840,"/size":120,"@id":"#ordinal2001"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81776,"/size":48,"@id":"?DefWindowProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374504,"/size":100,"@id":"?ECNextIch@@YAKPEAUtagED@@PEADK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317776,"/size":240,"@id":"?GetMouseKeyState@@YAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407432,"/size":1008,"@id":"?SLDrawText@@YAXPEAUtagED@@PEAUHDC__@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507744,"/size":16,"@id":"CharNextExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57936,"/size":588,"@id":"CreateIconIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7224,"/size":60,"@id":"GetResizableBorderHeightForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335246,"/size":36,"@id":"`xxxCBUpdateListBoxWindow'::`1'::fin$0"}

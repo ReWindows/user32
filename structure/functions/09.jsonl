@@ -1,3 +1,7 @@
-{"@id":"DestroyAcceleratorTable","symbol_ids":["DestroyAcceleratorTable","DestroyAcceleratorTable_Forwarder"]}
-{"@id":"GetIconInfo","symbol_ids":["GetIconInfo","GetIconInfo_Forwarder"]}
-{"@id":"__imp_load_OpenWindowStationW","symbol_ids":["__imp_load_OpenWindowStationW"]}
+{"@id":"?MLSetFocus@@YAXPEAUtagED@@@Z","symbol_ids":["?MLSetFocus@@YAXPEAUtagED@@@Z"]}
+{"@id":"?xxxGNM_FindNextMnem@@YAPEAUtagWND@@PEAU1@0G@Z","symbol_ids":["?xxxGNM_FindNextMnem@@YAPEAUtagWND@@PEAU1@0G@Z"]}
+{"@id":"DestroyAcceleratorTable","symbol_ids":["DestroyAcceleratorTable"]}
+{"@id":"GetIconInfo","symbol_ids":["GetIconInfo"]}
+{"@id":"IsMouseInPointerEnabled","symbol_ids":["IsMouseInPointerEnabled","NtUserIsMouseInPointerEnabled"]}
+{"@id":"NtUserDiscardPointerFrameMessages","symbol_ids":["NtUserDiscardPointerFrameMessages","SkipPointerFrameMessages"]}
+{"@id":"NtUserWaitMessage","symbol_ids":["NtUserWaitMessage","WaitMessage"]}
