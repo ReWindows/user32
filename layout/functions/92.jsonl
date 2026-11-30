@@ -1,7 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":215872,"/size":16,"@id":"#ordinal2531"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339584,"/size":4716,"@id":"?ComboBoxWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328684,"/size":312,"@id":"?ScrollBarWndProcWorker@@YA_JPEAUHWND__@@I_K_JH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438976,"/size":400,"@id":"?_GetWindowWord@@YAGPEAUtagWND@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116100,"/size":364,"@id":"GetActiveKeyboardName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77948,"/size":372,"@id":"GetMonitorRectForDpiContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78320,"/size":96,"@id":"UpdateWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45312,"/size":240,"@id":"UpdateWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45552,"/size":272,"@id":"ValidateRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106697,"/size":18,"@id":"__imp_load_UnregisterHotKey"}

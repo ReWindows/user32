@@ -1,5 +1,2 @@
-{"@id":"DefMDIChildProcA","symbol_ids":["DefMDIChildProcA"]}
-{"@id":"HiliteMenuItem","symbol_ids":["HiliteMenuItem","NtUserHiliteMenuItem"]}
-{"@id":"LoadImageW","symbol_ids":["LoadImageW"]}
-{"@id":"PaintDesktop","symbol_ids":["PaintDesktop"]}
-{"@id":"`_GetChildControl'::`1'::filt$0","symbol_ids":["`_GetChildControl'::`1'::filt$0"]}
+{"@id":"__imp_load_GetPointerInfo","symbol_ids":["__imp_load_GetPointerInfo"]}
+{"@id":"__imp_load_TranslateMessage","symbol_ids":["__imp_load_TranslateMessage"]}
