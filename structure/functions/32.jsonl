@@ -2,6 +2,7 @@
 {"@id":"?SetVideoTimeout@@YAHK@Z","symbol_ids":["?SetVideoTimeout@@YAHK@Z"]}
 {"@id":"?WilApi_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z","symbol_ids":["?WilApi_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"]}
 {"@id":"ArrangeIconicWindows","symbol_ids":["ArrangeIconicWindows"]}
+{"@id":"Feature_Backport_ScrollbarApiCallsOnServerWindows__private_IsEnabledFallback","symbol_ids":["Feature_Backport_ScrollbarApiCallsOnServerWindows__private_IsEnabledFallback"]}
 {"@id":"GetClassNameA","symbol_ids":["GetClassNameA"]}
 {"@id":"GetTargetVirtualization","symbol_ids":["GetTargetVirtualization"]}
 {"@id":"InflateRect","symbol_ids":["InflateRect"]}

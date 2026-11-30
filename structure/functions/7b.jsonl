@@ -6,6 +6,7 @@
 {"@id":"RegisterClassExA","symbol_ids":["RegisterClassExA"]}
 {"@id":"ReuseDDElParam","symbol_ids":["ReuseDDElParam"]}
 {"@id":"UnregisterSuspendResumeNotification","symbol_ids":["UnregisterSuspendResumeNotification"]}
+{"@id":"WPP_SF_dd","symbol_ids":["WPP_SF_dd"]}
 {"@id":"__ClientNoMemoryPopup","symbol_ids":["__ClientNoMemoryPopup"]}
 {"@id":"__fnCOPYDATA","symbol_ids":["__fnCOPYDATA"]}
 {"@id":"`ScaleDIB'::`1'::filt$0","symbol_ids":["`ScaleDIB'::`1'::filt$0"]}
