@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":366252,"/size":324,"@id":"?_ClientFreeDDEHandle@@YAHPEAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207168,"/size":32,"@id":"DrawMenuBar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139344,"/size":64,"@id":"GetClassNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366332,"/size":324,"@id":"?_ClientFreeDDEHandle@@YAHPEAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205936,"/size":32,"@id":"DrawMenuBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138480,"/size":64,"@id":"GetClassNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6352,"/size":64,"@id":"GetResizableBorderWidthForDpi"}
