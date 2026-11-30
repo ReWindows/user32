@@ -1,6 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16669,"/size":18,"@id":"__imp_load_EnableScrollBar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6389,"/size":18,"@id":"__imp_load_OemToCharA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6461,"/size":18,"@id":"__imp_load_OemToCharBuffA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29091,"/size":18,"@id":"__imp_load_RegisterClassExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20866,"/size":18,"@id":"__imp_load_RegisterNaturalInputHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21100,"/size":18,"@id":"__imp_load_UpdatePerUserSystemParameters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360944,"/size":176,"@id":"?ComboBoxWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205316,"/size":604,"@id":"?DT_BreakAWord@@YAPEBGPEAUHDC__@@PEBGHHIHPEAUDRAWTEXTDATA@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227736,"/size":40,"@id":"?GetTouchInputDataSize@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306800,"/size":1130,"@id":"?RealSystemParametersInfoW@@YAHIIPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525408,"/size":236,"@id":"?SLSetFocus@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347220,"/size":130,"@id":"?UninitializeUMHandleList@@YAXPEAUtagUMHANDLELIST@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581920,"/size":20,"@id":"Feature_UserModeNonClientScrollBars2__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":641648,"/size":80,"@id":"GetWindowModuleFileName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502496,"/size":608,"@id":"UserLpkPSMTextOut"}
