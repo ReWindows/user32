@@ -1,6 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":41104,"/size":96,"@id":"IsDialogMessageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71968,"/size":64,"@id":"SetDesktopColorTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55904,"/size":112,"@id":"SetMenuItemInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72112,"/size":80,"@id":"SetShellChangeNotifyWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22145,"/size":19,"@id":"__imp_load_SubtractRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11841,"/size":18,"@id":"__imp_load_ToUnicodeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361312,"/size":20,"@id":"#ordinal2597"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540564,"/size":44,"@id":"??0?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAA@$$QEAV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487024,"/size":112,"@id":"?Call@?$CBaseLocalHook@$02@@UEAA_JH_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514576,"/size":120,"@id":"?ECAnsiPrev@@YAPEADPEAUtagED@@PEAD1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90128,"/size":48,"@id":"?GetPrimaryMonitor@@YAPEAUtagMONITOR@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":639856,"/size":44,"@id":"?InternalRelease@?$ComPtr@UIVisual@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521840,"/size":632,"@id":"?MLIchToXYPos@@YAXPEAUtagED@@PEAUHDC__@@KHPEAUtagPOINT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120064,"/size":144,"@id":"SetMenuItemInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448016,"/size":32,"@id":"SetShellChangeNotifyWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586944,"/size":80,"@id":"SetWindowRgnEx"}

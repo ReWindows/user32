@@ -1,4 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":40800,"/size":80,"@id":"GetDlgItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24816,"/size":84,"@id":"IsGetLastActivePopupPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13793,"/size":18,"@id":"__imp_load_GetSubMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27461,"/size":18,"@id":"__imp_load_IsWindowVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519584,"/size":52,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550268,"/size":108,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97044,"/size":273,"@id":"?xxxNewITopEx@@YAXPEAUtagLBIV@@HK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352032,"/size":192,"@id":"ConsoleControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50672,"/size":176,"@id":"GetDlgItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326720,"/size":48,"@id":"InternalGetWindowText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478432,"/size":16,"@id":"NtUserSetMagnificationDesktopMagnifierOffsetsDWMUpdated"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614440,"/size":208,"@id":"WPP_SF_qqsdl"}
