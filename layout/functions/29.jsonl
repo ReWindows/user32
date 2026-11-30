@@ -1,13 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":594276,"/size":356,"@id":"?CalcTrackDragRect@Scrollbar@@YAXPEAUtagSBTRACK@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":594736,"/size":456,"@id":"?ContScroll@Scrollbar@@YAXPEAUtagWND@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74732,"/size":328,"@id":"?ImeNotifyHandler@@YA_JPEAUtagIMEUI@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519228,"/size":188,"@id":"?SLCalcStringWidth@@YAHPEAUtagED@@PEAUHDC__@@KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430744,"/size":536,"@id":"?xxxGotoNextMnem@@YAPEAUtagWND@@PEAU1@0G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562712,"/size":472,"@id":"?xxxLBSetSel@@YAJPEAUtagLBIV@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467712,"/size":16,"@id":"CalculatePopupWindowPosition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654531,"/size":21,"@id":"GetClassNameA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396224,"/size":32,"@id":"IsCharAlphaNumericW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":642288,"/size":48,"@id":"LoadKeyboardLayoutEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431568,"/size":20,"@id":"MITGetCursorUpdateHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356064,"/size":80,"@id":"RegisterDeviceNotificationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477232,"/size":272,"@id":"wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24580,"/size":84,"@id":"IsClientToScreenPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64752,"/size":112,"@id":"RegisterDeviceNotificationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28791,"/size":18,"@id":"__imp_load_SetClassLongA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30575,"/size":18,"@id":"__imp_load_SetThreadDesktop"}

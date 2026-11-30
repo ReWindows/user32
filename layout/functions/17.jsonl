@@ -1,10 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":474992,"/size":432,"@id":"?CliGetKeyboardHotKeysFromRegistry@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356192,"/size":176,"@id":"?ComboBoxWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":224768,"/size":604,"@id":"?DT_BreakAWord@@YAPEBGPEAUHDC__@@PEBGHHIHPEAUDRAWTEXTDATA@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153400,"/size":40,"@id":"?GetTouchInputDataSize@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":277696,"/size":1130,"@id":"?RealSystemParametersInfoW@@YAHIIPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521500,"/size":236,"@id":"?SLSetFocus@@YAXPEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339652,"/size":130,"@id":"?UninitializeUMHandleList@@YAXPEAUtagUMHANDLELIST@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588384,"/size":20,"@id":"Feature_UserModeNonClientScrollBars2__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":647376,"/size":80,"@id":"GetWindowModuleFileName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497152,"/size":608,"@id":"UserLpkPSMTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16605,"/size":18,"@id":"__imp_load_EnableScrollBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6085,"/size":18,"@id":"__imp_load_OemToCharA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6157,"/size":18,"@id":"__imp_load_OemToCharBuffA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29043,"/size":18,"@id":"__imp_load_RegisterClassExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20820,"/size":18,"@id":"__imp_load_RegisterNaturalInputHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21054,"/size":18,"@id":"__imp_load_UpdatePerUserSystemParameters"}

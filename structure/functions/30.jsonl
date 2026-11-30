@@ -1,10 +1,1 @@
-{"@id":"#ordinal2670","symbol_ids":["#ordinal2670","NtUserDrainThreadCoreMessagingCompletions2"]}
-{"@id":"?BestSetLastDDEMLError@@YAXK@Z","symbol_ids":["?BestSetLastDDEMLError@@YAXK@Z"]}
-{"@id":"?ECPrevIch@@YAKPEAUtagED@@PEADK@Z","symbol_ids":["?ECPrevIch@@YAKPEAUtagED@@PEADK@Z"]}
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UexTest7@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UexTest7@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
-{"@id":"?MLLineLength@@YAKPEAUtagED@@K@Z","symbol_ids":["?MLLineLength@@YAKPEAUtagED@@K@Z"]}
-{"@id":"?ReadFilePtr@@YAHPEAU_FILEINFO@@PEAPEAXK@Z","symbol_ids":["?ReadFilePtr@@YAHPEAU_FILEINFO@@PEAPEAXK@Z"]}
-{"@id":"Logon","symbol_ids":["Logon"]}
-{"@id":"RealGetWindowClass","symbol_ids":["RealGetWindowClass","RealGetWindowClassA"]}
-{"@id":"RtlWCSMessageWParamCharToMB","symbol_ids":["RtlWCSMessageWParamCharToMB"]}
-{"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache","symbol_ids":["wil_details_FeatureReporting_IncrementOpportunityInCache"]}
+{"@id":"__imp_load_SetWindowDisplayAffinity","symbol_ids":["__imp_load_SetWindowDisplayAffinity"]}
