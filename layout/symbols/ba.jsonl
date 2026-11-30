@@ -9,11 +9,11 @@
 {"/rva":616920,"/size":0,"/vaddr":6443067864,"@id":"Feature_DiscardSuspendedDeviceChangeMsg__private_requiresFeatures"}
 {"/rva":187744,"/size":0,"/vaddr":6442638688,"@id":"GetDesktopID"}
 {"/rva":13520,"/size":32,"/vaddr":6442464464,"@id":"VkKeyScanExW"}
-{"/rva":617840,"/size":0,"/vaddr":6443068784,"@id":"__imp_GetClipRgn"}
-{"/rva":619352,"/size":0,"/vaddr":6443070296,"@id":"__imp_GetModuleHandleA"}
-{"/rva":622448,"/size":0,"/vaddr":6443073392,"@id":"__imp_NtUserSetCaretBlinkTime"}
-{"/rva":623640,"/size":0,"/vaddr":6443074584,"@id":"__imp_NtUserSetMenuFlagRtoL"}
-{"/rva":621704,"/size":0,"/vaddr":6443072648,"@id":"__imp_NtUserSetThreadDesktop"}
-{"/rva":622488,"/size":0,"/vaddr":6443073432,"@id":"__imp_NtUserShowStartGlass"}
+{"/rva":617856,"/size":0,"/vaddr":6443068800,"@id":"__imp_GetClipRgn"}
+{"/rva":619368,"/size":0,"/vaddr":6443070312,"@id":"__imp_GetModuleHandleA"}
+{"/rva":622464,"/size":0,"/vaddr":6443073408,"@id":"__imp_NtUserSetCaretBlinkTime"}
+{"/rva":623656,"/size":0,"/vaddr":6443074600,"@id":"__imp_NtUserSetMenuFlagRtoL"}
+{"/rva":621720,"/size":0,"/vaddr":6443072664,"@id":"__imp_NtUserSetThreadDesktop"}
+{"/rva":622504,"/size":0,"/vaddr":6443073448,"@id":"__imp_NtUserShowStartGlass"}
 {"/rva":192426,"/size":139,"/vaddr":6442643370,"@id":"__imp_load_I_ScUnregisterDeviceNotification"}
 {"/rva":179904,"/size":16,"/vaddr":6442630848,"@id":"dummyImmLockIMC"}

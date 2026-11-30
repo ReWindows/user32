@@ -1,5 +1,5 @@
 {"/rva":652828,"/size":0,"/vaddr":6443103772,"@id":"??_C@_05LKGDKHFF@LogNt@"}
-{"/rva":637664,"/size":0,"/vaddr":6443088608,"@id":"??_C@_0O@FPMJGKEC@ImmIMPGetIMEW@"}
+{"/rva":637680,"/size":0,"/vaddr":6443088624,"@id":"??_C@_0O@FPMJGKEC@ImmIMPGetIMEW@"}
 {"/rva":651944,"/size":0,"/vaddr":6443102888,"@id":"??_C@_0P@FFHJMNLM@SendTouchFrame@"}
 {"/rva":760016,"/size":0,"/vaddr":6443210960,"@id":"?DefConvContext@@3UtagCONVCONTEXT@@A"}
 {"/rva":429640,"/size":92,"/vaddr":6442880584,"@id":"?GetLocal@?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUThreadLocalData@23@_N@Z"}
@@ -10,7 +10,7 @@
 {"/rva":29480,"/size":152,"/vaddr":6442480424,"@id":"?RegisterService@@YAXHGPEAUHWND__@@@Z"}
 {"/rva":186560,"/size":0,"/vaddr":6442637504,"@id":"ChangeWindowMessageFilterEx"}
 {"/rva":187040,"/size":0,"/vaddr":6442637984,"@id":"DoSoundDisconnect"}
-{"/rva":641100,"/size":0,"/vaddr":6443092044,"@id":"Feature_HiberbootSessionInputFix_logged_traits"}
+{"/rva":641116,"/size":0,"/vaddr":6443092060,"@id":"Feature_HiberbootSessionInputFix_logged_traits"}
 {"/rva":188160,"/size":0,"/vaddr":6442639104,"@id":"GetPointerDevice"}
 {"/rva":118304,"/size":96,"/vaddr":6442569248,"@id":"GetUpdateRect"}
 {"/rva":189008,"/size":0,"/vaddr":6442639952,"@id":"InjectKeyboardInput"}

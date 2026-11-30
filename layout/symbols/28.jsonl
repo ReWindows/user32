@@ -18,6 +18,6 @@
 {"/procedure_size":1465,"/rva":590128,"/size":1465,"/vaddr":6443041072,"@id":"SdcCompat::ConvertDisplayConfigPathToInternalPath"}
 {"/rva":191296,"/size":16,"/vaddr":6442642240,"@id":"SetWindowCompositionTransition"}
 {"/rva":167936,"/size":96,"/vaddr":6442618880,"@id":"__ClientMonitorEnumProc"}
-{"/rva":621464,"/size":0,"/vaddr":6443072408,"@id":"__imp_NtUserSetWatermarkStrings"}
-{"/rva":623920,"/size":0,"/vaddr":6443074864,"@id":"__imp_NtUserWaitAvailableMessageEx"}
+{"/rva":621480,"/size":0,"/vaddr":6443072424,"@id":"__imp_NtUserSetWatermarkStrings"}
+{"/rva":623936,"/size":0,"/vaddr":6443074880,"@id":"__imp_NtUserWaitAvailableMessageEx"}
 {"/rva":193384,"/size":0,"/vaddr":6442644328,"@id":"__tailMerge_ext_ms_win32_subsystem_query_l1_1_0_dll"}

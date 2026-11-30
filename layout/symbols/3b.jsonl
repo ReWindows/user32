@@ -2,7 +2,7 @@
 {"/rva":424912,"/size":88,"/vaddr":6442875856,"@id":"??1UsageIndexes@details_abi@wil@@QEAA@XZ"}
 {"/rva":147840,"/size":0,"/vaddr":6442598784,"@id":"?DT_DrawStr@@YAHPEAUHDC__@@HHPEBGHHIPEAUDRAWTEXTDATA@@H@Z"}
 {"/rva":762400,"/size":0,"/vaddr":6443213344,"@id":"?gpICSProc@@3P6APEAXPEAEKPEAKK@ZEA"}
-{"/rva":686784,"/size":0,"/vaddr":6443137728,"@id":"Feature_Standalone_24_07_NonSec__private_descriptor"}
+{"/rva":762840,"/size":0,"/vaddr":6443213784,"@id":"Feature_Standalone_24_10_NonSec__private_featureState"}
 {"/rva":14624,"/size":80,"/vaddr":6442465568,"@id":"GetMenuStringW"}
 {"/rva":153264,"/size":64,"/vaddr":6442604208,"@id":"InSendMessageEx"}
 {"/rva":296224,"/size":48,"/vaddr":6442747168,"@id":"InternalEnumWindows"}
@@ -10,12 +10,12 @@
 {"/rva":574624,"/size":96,"/vaddr":6443025568,"@id":"SetThreadQueueMergeSetting"}
 {"/rva":334192,"/size":672,"/vaddr":6442785136,"@id":"UserLpkTabbedTextOut"}
 {"/procedure_size":297,"/rva":215042,"/size":297,"/vaddr":6442665986,"@id":"UserScaleRgn"}
-{"/rva":626632,"/size":0,"/vaddr":6443077576,"@id":"__imp_NtUserChangeWindowMessageFilterEx"}
-{"/rva":626592,"/size":0,"/vaddr":6443077536,"@id":"__imp_NtUserEnsureDpiDepSysMetCacheForPlateau"}
-{"/rva":625936,"/size":0,"/vaddr":6443076880,"@id":"__imp_NtUserGetGestureConfig"}
-{"/rva":625800,"/size":0,"/vaddr":6443076744,"@id":"__imp_NtUserGetPhysicalDeviceRect"}
-{"/rva":623904,"/size":0,"/vaddr":6443074848,"@id":"__imp_NtUserWaitMessage"}
-{"/rva":620864,"/size":0,"/vaddr":6443071808,"@id":"__imp_RtlImageNtHeader"}
+{"/rva":626648,"/size":0,"/vaddr":6443077592,"@id":"__imp_NtUserChangeWindowMessageFilterEx"}
+{"/rva":626608,"/size":0,"/vaddr":6443077552,"@id":"__imp_NtUserEnsureDpiDepSysMetCacheForPlateau"}
+{"/rva":625952,"/size":0,"/vaddr":6443076896,"@id":"__imp_NtUserGetGestureConfig"}
+{"/rva":625816,"/size":0,"/vaddr":6443076760,"@id":"__imp_NtUserGetPhysicalDeviceRect"}
+{"/rva":623920,"/size":0,"/vaddr":6443074864,"@id":"__imp_NtUserWaitMessage"}
+{"/rva":620880,"/size":0,"/vaddr":6443071824,"@id":"__imp_RtlImageNtHeader"}
 {"/rva":163792,"/size":64,"/vaddr":6442614736,"@id":"__xxxClientFreeWindowClassExtraBytes"}
 {"/procedure_size":21,"/rva":201494,"/size":21,"/vaddr":6442652438,"@id":"`ObjectFromDIBResource'::`1'::filt$0"}
 {"/procedure_size":223,"/rva":135364,"/size":223,"/vaddr":6442586308,"@id":"xxxDestroyLBox"}

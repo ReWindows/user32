@@ -11,9 +11,9 @@
 {"/rva":190816,"/size":16,"/vaddr":6442641760,"@id":"SetFeatureReportResponse"}
 {"/rva":191664,"/size":16,"/vaddr":6442642608,"@id":"SoundSentry"}
 {"/rva":107232,"/size":112,"/vaddr":6442558176,"@id":"TranslateMessage"}
-{"/rva":618408,"/size":0,"/vaddr":6443069352,"@id":"__imp_GdiConvertMetaFilePict"}
-{"/rva":618264,"/size":0,"/vaddr":6443069208,"@id":"__imp_GetTextCharsetInfo"}
-{"/rva":626488,"/size":0,"/vaddr":6443077432,"@id":"__imp_NtConfigureInputSpace"}
-{"/rva":624912,"/size":0,"/vaddr":6443075856,"@id":"__imp_NtRIMOnPnpNotification"}
+{"/rva":618424,"/size":0,"/vaddr":6443069368,"@id":"__imp_GdiConvertMetaFilePict"}
+{"/rva":618280,"/size":0,"/vaddr":6443069224,"@id":"__imp_GetTextCharsetInfo"}
+{"/rva":626504,"/size":0,"/vaddr":6443077448,"@id":"__imp_NtConfigureInputSpace"}
+{"/rva":624928,"/size":0,"/vaddr":6443075872,"@id":"__imp_NtRIMOnPnpNotification"}
 {"/procedure_size":306,"/rva":142096,"/size":306,"/vaddr":6442593040,"@id":"fnHkINLPCWPSTRUCTW"}
 {"/rva":763320,"/size":0,"/vaddr":6443214264,"@id":"gfServerProcess"}

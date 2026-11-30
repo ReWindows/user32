@@ -11,13 +11,13 @@
 {"/rva":186656,"/size":0,"/vaddr":6442637600,"@id":"ClipCursor"}
 {"/rva":485056,"/size":48,"/vaddr":6442936000,"@id":"DefFrameProcA"}
 {"/rva":5008,"/size":116,"/vaddr":6442455952,"@id":"DialogBoxIndirectParamAorW"}
-{"/rva":686336,"/size":0,"/vaddr":6443137280,"@id":"Feature_UxAccOptimization__private_descriptor"}
+{"/rva":641116,"/size":0,"/vaddr":6443092060,"@id":"Feature_TestConfVar_logged_traits"}
 {"/rva":36928,"/size":96,"/vaddr":6442487872,"@id":"GetDpiForCurrentProcess"}
 {"/rva":466640,"/size":160,"/vaddr":6442917584,"@id":"GetMagnificationDesktopMagnification"}
 {"/procedure_size":163,"/rva":134164,"/size":163,"/vaddr":6442585108,"@id":"GrowMem"}
 {"/rva":552272,"/size":32,"/vaddr":6443003216,"@id":"IMPGetIMEW"}
 {"/rva":187744,"/size":16,"/vaddr":6442638688,"@id":"NtUserGetDesktopID"}
-{"/rva":621728,"/size":0,"/vaddr":6443072672,"@id":"__imp_NtUserEnableIAMAccess"}
-{"/rva":625736,"/size":0,"/vaddr":6443076680,"@id":"__imp_NtUserGetPointerDevices"}
-{"/rva":625384,"/size":0,"/vaddr":6443076328,"@id":"__imp_NtUserInitializeTouchInjection"}
+{"/rva":621744,"/size":0,"/vaddr":6443072688,"@id":"__imp_NtUserEnableIAMAccess"}
+{"/rva":625752,"/size":0,"/vaddr":6443076696,"@id":"__imp_NtUserGetPointerDevices"}
+{"/rva":625400,"/size":0,"/vaddr":6443076344,"@id":"__imp_NtUserInitializeTouchInjection"}
 {"/rva":761736,"/size":0,"/vaddr":6443212680,"@id":"g_wil_details_pfnRtlQueryFeatureConfiguration"}

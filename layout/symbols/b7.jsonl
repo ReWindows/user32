@@ -1,6 +1,6 @@
 {"/rva":189648,"/size":0,"/vaddr":6442640592,"@id":"#ordinal2508"}
 {"/rva":574592,"/size":0,"/vaddr":6443025536,"@id":"#ordinal2634"}
-{"/rva":635096,"/size":0,"/vaddr":6443086040,"@id":"??_C@_01IDAFKMJL@_@"}
+{"/rva":635112,"/size":0,"/vaddr":6443086056,"@id":"??_C@_01IDAFKMJL@_@"}
 {"/rva":560380,"/size":284,"/vaddr":6443011324,"@id":"?CleanupWinpropManager@UserWindowPropMangerClassW@@SAXXZ"}
 {"/rva":496720,"/size":236,"/vaddr":6442947664,"@id":"?MB_FindDlgTemplateSize@@YAIPEAU_MSGBOXDATA@@@Z"}
 {"/rva":142096,"/size":0,"/vaddr":6442593040,"@id":"?fnHkINLPCWPSTRUCTW@@YA_JPEAUtagWND@@I_K_J1@Z"}
@@ -14,11 +14,11 @@
 {"/rva":188352,"/size":16,"/vaddr":6442639296,"@id":"NtUserGetProcessUIContextInformation"}
 {"/rva":188464,"/size":16,"/vaddr":6442639408,"@id":"NtUserGetResizeDCompositionSynchronizationObject"}
 {"/rva":213488,"/size":80,"/vaddr":6442664432,"@id":"ToUnicode"}
-{"/rva":622952,"/size":0,"/vaddr":6443073896,"@id":"__imp_NtUserCheckMenuItem"}
-{"/rva":626160,"/size":0,"/vaddr":6443077104,"@id":"__imp_NtUserEndPaint"}
-{"/rva":621992,"/size":0,"/vaddr":6443072936,"@id":"__imp_NtUserGetKeyboardLayoutName"}
-{"/rva":623616,"/size":0,"/vaddr":6443074560,"@id":"__imp_NtUserRedrawFrame"}
-{"/rva":622008,"/size":0,"/vaddr":6443072952,"@id":"__imp_NtUserSetProp"}
-{"/rva":622504,"/size":0,"/vaddr":6443073448,"@id":"__imp_NtUserUnhookWindowsHook"}
-{"/rva":621208,"/size":0,"/vaddr":6443072152,"@id":"__imp__vsnwprintf"}
+{"/rva":622968,"/size":0,"/vaddr":6443073912,"@id":"__imp_NtUserCheckMenuItem"}
+{"/rva":626176,"/size":0,"/vaddr":6443077120,"@id":"__imp_NtUserEndPaint"}
+{"/rva":622008,"/size":0,"/vaddr":6443072952,"@id":"__imp_NtUserGetKeyboardLayoutName"}
+{"/rva":623632,"/size":0,"/vaddr":6443074576,"@id":"__imp_NtUserRedrawFrame"}
+{"/rva":622024,"/size":0,"/vaddr":6443072968,"@id":"__imp_NtUserSetProp"}
+{"/rva":622520,"/size":0,"/vaddr":6443073464,"@id":"__imp_NtUserUnhookWindowsHook"}
+{"/rva":621224,"/size":0,"/vaddr":6443072168,"@id":"__imp__vsnwprintf"}
 {"/rva":763624,"/size":0,"/vaddr":6443214568,"@id":"gcCallUserApiHook"}

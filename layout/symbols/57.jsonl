@@ -14,10 +14,10 @@
 {"/rva":500800,"/size":48,"/vaddr":6442951744,"@id":"MessageBoxExW"}
 {"/procedure_size":604,"/rva":6368,"/size":604,"/vaddr":6442457312,"@id":"PrivateEnumProc"}
 {"/rva":577072,"/size":32,"/vaddr":6443028016,"@id":"__ClientDeliverUserApc"}
-{"/rva":623392,"/size":0,"/vaddr":6443074336,"@id":"__imp_NtUserCsDdeUninitialize"}
-{"/rva":623848,"/size":0,"/vaddr":6443074792,"@id":"__imp_NtUserDestroyCursor"}
-{"/rva":622768,"/size":0,"/vaddr":6443073712,"@id":"__imp_NtUserDestroyPalmRejectionDelayZone"}
-{"/rva":623168,"/size":0,"/vaddr":6443074112,"@id":"__imp_NtUserKillSystemTimer"}
-{"/rva":622984,"/size":0,"/vaddr":6443073928,"@id":"__imp_NtUserSetVisible"}
+{"/rva":623408,"/size":0,"/vaddr":6443074352,"@id":"__imp_NtUserCsDdeUninitialize"}
+{"/rva":623864,"/size":0,"/vaddr":6443074808,"@id":"__imp_NtUserDestroyCursor"}
+{"/rva":622784,"/size":0,"/vaddr":6443073728,"@id":"__imp_NtUserDestroyPalmRejectionDelayZone"}
+{"/rva":623184,"/size":0,"/vaddr":6443074128,"@id":"__imp_NtUserKillSystemTimer"}
+{"/rva":623000,"/size":0,"/vaddr":6443073944,"@id":"__imp_NtUserSetVisible"}
 {"/rva":179584,"/size":16,"/vaddr":6442630528,"@id":"dummyIMPQueryIMEW"}
-{"/rva":620112,"/size":0,"/vaddr":6443071056,"@id":"api-ms-win-core-stringansi-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":620128,"/size":0,"/vaddr":6443071072,"@id":"api-ms-win-core-stringansi-l1-1-0_NULL_THUNK_DATA"}

@@ -17,11 +17,11 @@
 {"/rva":190224,"/size":0,"/vaddr":6442641168,"@id":"NtUserRegisterServicesProcess"}
 {"/procedure_size":617,"/rva":64848,"/size":617,"/vaddr":6442515792,"@id":"ScaleDIB"}
 {"/rva":719228,"/size":0,"/vaddr":6443170172,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l2-1-0"}
-{"/rva":625616,"/size":0,"/vaddr":6443076560,"@id":"__imp_NtUserGetSystemDpiForProcess"}
-{"/rva":621456,"/size":0,"/vaddr":6443072400,"@id":"__imp_NtUserUpdatePerUserImmEnabling"}
-{"/rva":626616,"/size":0,"/vaddr":6443077560,"@id":"__imp_NtUserValidateHandleSecure"}
+{"/rva":625632,"/size":0,"/vaddr":6443076576,"@id":"__imp_NtUserGetSystemDpiForProcess"}
+{"/rva":621472,"/size":0,"/vaddr":6443072416,"@id":"__imp_NtUserUpdatePerUserImmEnabling"}
+{"/rva":626632,"/size":0,"/vaddr":6443077576,"@id":"__imp_NtUserValidateHandleSecure"}
 {"/rva":798808,"/size":0,"/vaddr":6443249752,"@id":"__imp_PowerSettingUnregisterNotification"}
-{"/rva":621392,"/size":0,"/vaddr":6443072336,"@id":"__imp_RtlAllocateHeap"}
+{"/rva":621408,"/size":0,"/vaddr":6443072352,"@id":"__imp_RtlAllocateHeap"}
 {"/procedure_size":21,"/rva":201209,"/size":21,"/vaddr":6442652153,"@id":"`IconFromBestImage'::`1'::filt$1"}
 {"/rva":179856,"/size":0,"/vaddr":6442630800,"@id":"dummyImmGetOpenStatus"}
-{"/rva":620456,"/size":0,"/vaddr":6443071400,"@id":"api-ms-win-stateseparation-helpers-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":620472,"/size":0,"/vaddr":6443071416,"@id":"api-ms-win-stateseparation-helpers-l1-1-0_NULL_THUNK_DATA"}

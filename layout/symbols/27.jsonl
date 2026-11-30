@@ -4,10 +4,10 @@
 {"/rva":762432,"/size":0,"/vaddr":6443213376,"@id":"?gcLoadMPH@@3JA"}
 {"/rva":173376,"/size":176,"/vaddr":6442624320,"@id":"CreateWindowInBandEx"}
 {"/procedure_size":84,"/rva":115848,"/size":84,"/vaddr":6442566792,"@id":"_EndDManipHook"}
-{"/rva":619896,"/size":0,"/vaddr":6443070840,"@id":"__imp_CharUpperBuffW"}
-{"/rva":618592,"/size":0,"/vaddr":6443069536,"@id":"__imp_CreateCompatibleBitmap"}
-{"/rva":623256,"/size":0,"/vaddr":6443074200,"@id":"__imp_NtUserGetControlColor"}
-{"/rva":625928,"/size":0,"/vaddr":6443076872,"@id":"__imp_NtUserGetGuiResources"}
-{"/rva":619800,"/size":0,"/vaddr":6443070744,"@id":"__imp_RegCloseKey"}
-{"/rva":619584,"/size":0,"/vaddr":6443070528,"@id":"__imp_SetCurrentDirectoryW"}
+{"/rva":619912,"/size":0,"/vaddr":6443070856,"@id":"__imp_CharUpperBuffW"}
+{"/rva":618608,"/size":0,"/vaddr":6443069552,"@id":"__imp_CreateCompatibleBitmap"}
+{"/rva":623272,"/size":0,"/vaddr":6443074216,"@id":"__imp_NtUserGetControlColor"}
+{"/rva":625944,"/size":0,"/vaddr":6443076888,"@id":"__imp_NtUserGetGuiResources"}
+{"/rva":619816,"/size":0,"/vaddr":6443070760,"@id":"__imp_RegCloseKey"}
+{"/rva":619600,"/size":0,"/vaddr":6443070544,"@id":"__imp_SetCurrentDirectoryW"}
 {"/procedure_size":471,"/rva":127108,"/size":471,"/vaddr":6442578052,"@id":"xxxSetLBScrollParms"}

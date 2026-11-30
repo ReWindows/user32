@@ -5,6 +5,7 @@
 {"/rva":357840,"/size":136,"/vaddr":6442808784,"@id":"?ECAnsiPrev@@YAPEADPEAUtagED@@PEAD1@Z"}
 {"/rva":565848,"/size":0,"/vaddr":6443016792,"@id":"?InternalRelease@?$ComPtr@UIVisual@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":385016,"/size":616,"/vaddr":6442835960,"@id":"?MLIchToXYPos@@YAXPEAUtagED@@PEAUHDC__@@KHPEAUtagPOINT@@@Z"}
+{"/rva":641132,"/size":0,"/vaddr":6443092076,"@id":"Feature_Standalone_24_11_NonSec_logged_traits"}
 {"/procedure_size":118,"/rva":39928,"/size":118,"/vaddr":6442490872,"@id":"GetCurrentThreadCompositedDpiContext"}
 {"/rva":7200,"/size":144,"/vaddr":6442458144,"@id":"InternalGetWindow"}
 {"/rva":345200,"/size":472,"/vaddr":6442796144,"@id":"IsDialogMessageA"}
@@ -14,9 +15,9 @@
 {"/rva":179152,"/size":32,"/vaddr":6442630096,"@id":"SetShellChangeNotifyWindow"}
 {"/rva":508512,"/size":80,"/vaddr":6442959456,"@id":"SetWindowRgnEx"}
 {"/rva":798888,"/size":0,"/vaddr":6443249832,"@id":"__imp_EdpGetClipboardAccessDeniedData"}
-{"/rva":618480,"/size":0,"/vaddr":6443069424,"@id":"__imp_GditPopCallerInfo"}
-{"/rva":621792,"/size":0,"/vaddr":6443072736,"@id":"__imp_NtUserGetClassName"}
-{"/rva":622608,"/size":0,"/vaddr":6443073552,"@id":"__imp_NtUserGetDpiForMonitor"}
-{"/rva":625336,"/size":0,"/vaddr":6443076280,"@id":"__imp_NtUserInjectTouchInput"}
-{"/rva":621648,"/size":0,"/vaddr":6443072592,"@id":"__imp_NtUserSetSystemCursor"}
-{"/rva":624112,"/size":0,"/vaddr":6443075056,"@id":"__imp_NtUserShowCursor"}
+{"/rva":618496,"/size":0,"/vaddr":6443069440,"@id":"__imp_GditPopCallerInfo"}
+{"/rva":621808,"/size":0,"/vaddr":6443072752,"@id":"__imp_NtUserGetClassName"}
+{"/rva":622624,"/size":0,"/vaddr":6443073568,"@id":"__imp_NtUserGetDpiForMonitor"}
+{"/rva":625352,"/size":0,"/vaddr":6443076296,"@id":"__imp_NtUserInjectTouchInput"}
+{"/rva":621664,"/size":0,"/vaddr":6443072608,"@id":"__imp_NtUserSetSystemCursor"}
+{"/rva":624128,"/size":0,"/vaddr":6443075072,"@id":"__imp_NtUserShowCursor"}

@@ -14,7 +14,7 @@
 {"/rva":189296,"/size":16,"/vaddr":6442640240,"@id":"NtUserKillTimer"}
 {"/rva":190640,"/size":0,"/vaddr":6442641584,"@id":"NtUserSetCoreWindow"}
 {"/procedure_size":96,"/rva":51896,"/size":96,"/vaddr":6442502840,"@id":"StringVPrintfWorkerW#1"}
-{"/rva":624952,"/size":0,"/vaddr":6443075896,"@id":"__imp_NtRIMGetDevicePropertiesLockfree"}
-{"/rva":625880,"/size":0,"/vaddr":6443076824,"@id":"__imp_NtUserGetInternalWindowPos"}
-{"/rva":625672,"/size":0,"/vaddr":6443076616,"@id":"__imp_NtUserGetQueueStatusReadonly"}
-{"/rva":624168,"/size":0,"/vaddr":6443075112,"@id":"__imp_NtUserSetWindowWord"}
+{"/rva":624968,"/size":0,"/vaddr":6443075912,"@id":"__imp_NtRIMGetDevicePropertiesLockfree"}
+{"/rva":625896,"/size":0,"/vaddr":6443076840,"@id":"__imp_NtUserGetInternalWindowPos"}
+{"/rva":625688,"/size":0,"/vaddr":6443076632,"@id":"__imp_NtUserGetQueueStatusReadonly"}
+{"/rva":624184,"/size":0,"/vaddr":6443075128,"@id":"__imp_NtUserSetWindowWord"}

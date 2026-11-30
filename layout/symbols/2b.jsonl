@@ -1,5 +1,5 @@
-{"/rva":641620,"/size":0,"/vaddr":6443092564,"@id":"??_C@_05ILIDNFKK@Ghost@"}
-{"/rva":638000,"/size":0,"/vaddr":6443088944,"@id":"??_C@_0BE@HEMDDHKL@ImmTranslateMessage@"}
+{"/rva":641636,"/size":0,"/vaddr":6443092580,"@id":"??_C@_05ILIDNFKK@Ghost@"}
+{"/rva":638016,"/size":0,"/vaddr":6443088960,"@id":"??_C@_0BE@HEMDDHKL@ImmTranslateMessage@"}
 {"/rva":335360,"/size":624,"/vaddr":6442786304,"@id":"?DDEMLClientWndProc@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/rva":762680,"/size":0,"/vaddr":6443213624,"@id":"?cHandlesAllocated@@3HA"}
 {"/rva":764816,"/size":0,"/vaddr":6443215760,"@id":"?gEventSource@@3_KA"}
@@ -8,8 +8,8 @@
 {"/procedure_size":515,"/rva":155552,"/size":515,"/vaddr":6442606496,"@id":"MenuLoadChicagoTemplates"}
 {"/procedure_size":1497,"/rva":55100,"/size":1497,"/vaddr":6442506044,"@id":"RtlLoadObjectFromDIBFile"}
 {"/rva":190480,"/size":16,"/vaddr":6442641424,"@id":"SetActiveWindow"}
-{"/rva":621120,"/size":0,"/vaddr":6443072064,"@id":"__imp_CsrFreeCaptureBuffer"}
-{"/rva":619304,"/size":0,"/vaddr":6443070248,"@id":"__imp_GetModuleFileNameW"}
-{"/rva":618752,"/size":0,"/vaddr":6443069696,"@id":"__imp_GlobalAddAtomA"}
-{"/rva":624480,"/size":0,"/vaddr":6443075424,"@id":"__imp_NtUserSetDisplayMapping"}
-{"/rva":620248,"/size":0,"/vaddr":6443071192,"@id":"__imp_OpenEventW"}
+{"/rva":621136,"/size":0,"/vaddr":6443072080,"@id":"__imp_CsrFreeCaptureBuffer"}
+{"/rva":619320,"/size":0,"/vaddr":6443070264,"@id":"__imp_GetModuleFileNameW"}
+{"/rva":618768,"/size":0,"/vaddr":6443069712,"@id":"__imp_GlobalAddAtomA"}
+{"/rva":624496,"/size":0,"/vaddr":6443075440,"@id":"__imp_NtUserSetDisplayMapping"}
+{"/rva":620264,"/size":0,"/vaddr":6443071208,"@id":"__imp_OpenEventW"}

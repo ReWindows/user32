@@ -13,6 +13,6 @@
 {"/rva":111312,"/size":36,"/vaddr":6442562256,"@id":"OffsetRect"}
 {"/rva":4688,"/size":272,"/vaddr":6442455632,"@id":"SystemParametersInfoA"}
 {"/rva":13792,"/size":112,"/vaddr":6442464736,"@id":"__fnINOUTLPMEASUREITEMSTRUCT"}
-{"/rva":620208,"/size":0,"/vaddr":6443071152,"@id":"__imp_AcquireSRWLockShared"}
-{"/rva":625416,"/size":0,"/vaddr":6443076360,"@id":"__imp_NtUserInitializeGenericHidInjection"}
-{"/rva":625112,"/size":0,"/vaddr":6443076056,"@id":"__imp_NtUserOpenInputDesktop"}
+{"/rva":620224,"/size":0,"/vaddr":6443071168,"@id":"__imp_AcquireSRWLockShared"}
+{"/rva":625432,"/size":0,"/vaddr":6443076376,"@id":"__imp_NtUserInitializeGenericHidInjection"}
+{"/rva":625128,"/size":0,"/vaddr":6443076072,"@id":"__imp_NtUserOpenInputDesktop"}

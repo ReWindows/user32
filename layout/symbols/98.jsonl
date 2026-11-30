@@ -14,7 +14,7 @@
 {"/rva":191136,"/size":16,"/vaddr":6442642080,"@id":"SetProcessLaunchForegroundPolicy"}
 {"/rva":191744,"/size":16,"/vaddr":6442642688,"@id":"UnlockWindowStation"}
 {"/rva":719748,"/size":0,"/vaddr":6443170692,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
-{"/rva":626664,"/size":0,"/vaddr":6443077608,"@id":"__imp_NtUserBroadcastThemeChangeEvent"}
-{"/rva":622856,"/size":0,"/vaddr":6443073800,"@id":"__imp_NtUserDisplayConfigGetDeviceInfo"}
-{"/rva":623448,"/size":0,"/vaddr":6443074392,"@id":"__imp_NtUserReleaseDC"}
+{"/rva":626680,"/size":0,"/vaddr":6443077624,"@id":"__imp_NtUserBroadcastThemeChangeEvent"}
+{"/rva":622872,"/size":0,"/vaddr":6443073816,"@id":"__imp_NtUserDisplayConfigGetDeviceInfo"}
+{"/rva":623464,"/size":0,"/vaddr":6443074408,"@id":"__imp_NtUserReleaseDC"}
 {"/rva":688296,"/size":0,"/vaddr":6443139240,"@id":"api-ms-win-service-private-l1-1-0_NULL_THUNK_DATA_DLB"}

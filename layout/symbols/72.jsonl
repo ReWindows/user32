@@ -1,4 +1,4 @@
-{"/rva":637384,"/size":0,"/vaddr":6443088328,"@id":"??_C@_1BE@CJMCDJKK@?$AAI?$AAM?$AAM?$AA3?$AA2?$AA?4?$AAD?$AAL?$AAL@"}
+{"/rva":637400,"/size":0,"/vaddr":6443088344,"@id":"??_C@_1BE@CJMCDJKK@?$AAI?$AAM?$AAM?$AA3?$AA2?$AA?4?$AAD?$AAL?$AAL@"}
 {"/rva":364976,"/size":284,"/vaddr":6442815920,"@id":"?ECResetTextInfo@@YAXPEAUtagED@@@Z"}
 {"/rva":428096,"/size":96,"/vaddr":6442879040,"@id":"?FormatNtStatusMsg@details@wil@@YAXJPEAGK@Z"}
 {"/rva":468432,"/size":12,"/vaddr":6442919376,"@id":"?MDIActivateDlgProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
@@ -14,5 +14,5 @@
 {"/rva":191472,"/size":0,"/vaddr":6442642416,"@id":"NtUserShellRegisterHotKey"}
 {"/rva":574448,"/size":32,"/vaddr":6443025392,"@id":"SetDoubleClickTime"}
 {"/rva":589968,"/size":32,"/vaddr":6443040912,"@id":"SetWindowLongPtrA"}
-{"/rva":620584,"/size":0,"/vaddr":6443071528,"@id":"__imp_wcstoul"}
+{"/rva":620600,"/size":0,"/vaddr":6443071544,"@id":"__imp_wcstoul"}
 {"/procedure_size":35,"/rva":135596,"/size":35,"/vaddr":6442586540,"@id":"xxxLBoxDoDeleteItems"}

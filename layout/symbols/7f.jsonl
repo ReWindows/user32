@@ -1,6 +1,6 @@
 {"/rva":605424,"/size":0,"/vaddr":6443056368,"@id":"#ordinal2555"}
 {"/rva":105472,"/size":0,"/vaddr":6442556416,"@id":"#ordinal2573"}
-{"/rva":634800,"/size":0,"/vaddr":6443085744,"@id":"??_C@_1M@LPEEOHMF@?$AAI?$AAd?$AAe?$AAn?$AAt@"}
+{"/rva":634816,"/size":0,"/vaddr":6443085760,"@id":"??_C@_1M@LPEEOHMF@?$AAI?$AAd?$AAe?$AAn?$AAt@"}
 {"/rva":62984,"/size":0,"/vaddr":6442513928,"@id":"?IconFromBestImage@@YAPEAUHICON__@@U_FILEINFO@@PEAUtagICONFILEHEADER@@PEAUtagNEWHEADER@@HHI@Z"}
 {"/rva":305380,"/size":156,"/vaddr":6442756324,"@id":"?LoadCursorIconFromResource@@YAPEAXPEAEKPEBGHHI@Z"}
 {"/rva":506272,"/size":96,"/vaddr":6442957216,"@id":"?fnGESTURE@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
@@ -18,11 +18,11 @@
 {"/rva":107172,"/size":60,"/vaddr":6442558116,"@id":"_ScreenToClient"}
 {"/rva":488176,"/size":144,"/vaddr":6442939120,"@id":"__ClientRegisterDragDrop"}
 {"/rva":718948,"/size":0,"/vaddr":6443169892,"@id":"__IMPORT_DESCRIPTOR_win32u"}
-{"/rva":626368,"/size":0,"/vaddr":6443077312,"@id":"__imp_NtUserDestroyWindow"}
-{"/rva":625824,"/size":0,"/vaddr":6443076768,"@id":"__imp_NtUserGetMenuItemRect"}
-{"/rva":623704,"/size":0,"/vaddr":6443074648,"@id":"__imp_NtUserInjectGesture"}
-{"/rva":626608,"/size":0,"/vaddr":6443077552,"@id":"__imp_NtUserMapDesktopObject"}
-{"/rva":621800,"/size":0,"/vaddr":6443072744,"@id":"__imp_NtUserSetScrollInfo"}
-{"/rva":621096,"/size":0,"/vaddr":6443072040,"@id":"__imp_RtlReAllocateHeap"}
-{"/rva":639648,"/size":0,"/vaddr":6443090592,"@id":"__sz_MSIMG32_dll"}
+{"/rva":626384,"/size":0,"/vaddr":6443077328,"@id":"__imp_NtUserDestroyWindow"}
+{"/rva":625840,"/size":0,"/vaddr":6443076784,"@id":"__imp_NtUserGetMenuItemRect"}
+{"/rva":623720,"/size":0,"/vaddr":6443074664,"@id":"__imp_NtUserInjectGesture"}
+{"/rva":626624,"/size":0,"/vaddr":6443077568,"@id":"__imp_NtUserMapDesktopObject"}
+{"/rva":621816,"/size":0,"/vaddr":6443072760,"@id":"__imp_NtUserSetScrollInfo"}
+{"/rva":621112,"/size":0,"/vaddr":6443072056,"@id":"__imp_RtlReAllocateHeap"}
+{"/rva":639664,"/size":0,"/vaddr":6443090608,"@id":"__sz_MSIMG32_dll"}
 {"/rva":508784,"/size":96,"/vaddr":6442959728,"@id":"mouse_event"}

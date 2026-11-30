@@ -1,5 +1,5 @@
 {"/rva":179088,"/size":0,"/vaddr":6442630032,"@id":"#ordinal2564"}
-{"/rva":641216,"/size":0,"/vaddr":6443092160,"@id":"??_C@_09EMDEGKGL@ComboLBox@"}
+{"/rva":641232,"/size":0,"/vaddr":6443092176,"@id":"??_C@_09EMDEGKGL@ComboLBox@"}
 {"/rva":406944,"/size":248,"/vaddr":6442857888,"@id":"?SLSetCaretPosition@@YAXPEAUtagED@@PEAUHDC__@@@Z"}
 {"/rva":763456,"/size":0,"/vaddr":6443214400,"@id":"?grgbWndDManipHookMsg@@3PAEA"}
 {"/rva":133684,"/size":0,"/vaddr":6442584628,"@id":"?xxxCheckDefPushButton@@YAXPEAUtagWND@@PEAUHWND__@@1@Z"}
@@ -9,7 +9,7 @@
 {"/rva":213168,"/size":48,"/vaddr":6442664112,"@id":"IsValidDpiAwarenessContext"}
 {"/rva":190992,"/size":0,"/vaddr":6442641936,"@id":"NtUserSetLayeredWindowAttributes"}
 {"/rva":333136,"/size":64,"/vaddr":6442784080,"@id":"PSMTextOut"}
-{"/rva":619432,"/size":0,"/vaddr":6443070376,"@id":"__imp_GetOEMCP"}
-{"/rva":623736,"/size":0,"/vaddr":6443074680,"@id":"__imp_NtUserBuildPropList"}
-{"/rva":624736,"/size":0,"/vaddr":6443075680,"@id":"__imp_NtUserRegisterShellPTPListener"}
-{"/rva":620648,"/size":0,"/vaddr":6443071592,"@id":"__imp_ZwQueryWnfStateData"}
+{"/rva":619448,"/size":0,"/vaddr":6443070392,"@id":"__imp_GetOEMCP"}
+{"/rva":623752,"/size":0,"/vaddr":6443074696,"@id":"__imp_NtUserBuildPropList"}
+{"/rva":624752,"/size":0,"/vaddr":6443075696,"@id":"__imp_NtUserRegisterShellPTPListener"}
+{"/rva":620664,"/size":0,"/vaddr":6443071608,"@id":"__imp_ZwQueryWnfStateData"}

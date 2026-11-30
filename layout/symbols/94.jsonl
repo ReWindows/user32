@@ -1,6 +1,6 @@
 {"/rva":186448,"/size":0,"/vaddr":6442637392,"@id":"#ordinal2616"}
 {"/rva":656176,"/size":0,"/vaddr":6443107120,"@id":"??_C@_13MIIMMPPF@?$AAy@"}
-{"/rva":638872,"/size":0,"/vaddr":6443089816,"@id":"??_C@_19NAAHMDDH@?$AA?4?$AAp?$AAi?$AAf@"}
+{"/rva":638888,"/size":0,"/vaddr":6443089832,"@id":"??_C@_19NAAHMDDH@?$AA?4?$AAp?$AAi?$AAf@"}
 {"/rva":556992,"/size":0,"/vaddr":6443007936,"@id":"?Cleanup@?$HashTable@PEAX@@QEAAXXZ"}
 {"/rva":444304,"/size":0,"/vaddr":6442895248,"@id":"?ComboListBoxWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/rva":356604,"/size":208,"/vaddr":6442807548,"@id":"?GetNegABCwidthInfo@@YAHPEAUtagED@@PEAUHDC__@@@Z"}
@@ -20,7 +20,7 @@
 {"/procedure_size":167,"/rva":113936,"/size":167,"/vaddr":6442564880,"@id":"RealGetScrollInfo"}
 {"/procedure_size":718,"/rva":156976,"/size":718,"/vaddr":6442607920,"@id":"RegisterClassExWOWA"}
 {"/rva":656680,"/size":0,"/vaddr":6443107624,"@id":"__ResolveDelayLoadedAPIFlags"}
-{"/rva":621856,"/size":0,"/vaddr":6443072800,"@id":"__imp_NtUserFindWindowEx"}
-{"/rva":622912,"/size":0,"/vaddr":6443073856,"@id":"__imp_NtUserMNDragLeave"}
-{"/rva":624800,"/size":0,"/vaddr":6443075744,"@id":"__imp_NtUserRegisterErrorReportingDialog"}
-{"/rva":620256,"/size":0,"/vaddr":6443071200,"@id":"api-ms-win-core-synch-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":621872,"/size":0,"/vaddr":6443072816,"@id":"__imp_NtUserFindWindowEx"}
+{"/rva":622928,"/size":0,"/vaddr":6443073872,"@id":"__imp_NtUserMNDragLeave"}
+{"/rva":624816,"/size":0,"/vaddr":6443075760,"@id":"__imp_NtUserRegisterErrorReportingDialog"}
+{"/rva":620272,"/size":0,"/vaddr":6443071216,"@id":"api-ms-win-core-synch-l1-1-0_NULL_THUNK_DATA"}

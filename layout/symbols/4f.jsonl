@@ -1,4 +1,4 @@
-{"/rva":637504,"/size":0,"/vaddr":6443088448,"@id":"??_C@_0N@PDIACEGP@ImmUnlockIMC@"}
+{"/rva":637520,"/size":0,"/vaddr":6443088464,"@id":"??_C@_0N@PDIACEGP@ImmUnlockIMC@"}
 {"/rva":654912,"/size":0,"/vaddr":6443105856,"@id":"??_C@_1BM@LEKCJPPD@?$AAU?$AAI?$AAA?$AA_?$AAH?$AAW?$AAN?$AAD?$AAW?$AAi?$AAd?$AAt?$AAh@"}
 {"/rva":115120,"/size":0,"/vaddr":6442566064,"@id":"?ImeBroadCastMsg@@YAHPEAUtagIMEUI@@I_K_J@Z"}
 {"/rva":293328,"/size":100,"/vaddr":6442744272,"@id":"?InitDst8@@YAXPEAUtagBITMAPINFOHEADER@@@Z"}
@@ -9,13 +9,13 @@
 {"/rva":178864,"/size":32,"/vaddr":6442629808,"@id":"GetClipboardOwnerStub"}
 {"/rva":576000,"/size":128,"/vaddr":6443026944,"@id":"ModifyMenuW"}
 {"/rva":187984,"/size":16,"/vaddr":6442638928,"@id":"NtUserGetKeyboardLayoutList"}
-{"/rva":626168,"/size":0,"/vaddr":6443077112,"@id":"__imp_NtUserEndMenu"}
-{"/rva":622904,"/size":0,"/vaddr":6443073848,"@id":"__imp_NtUserGetMessagePos"}
-{"/rva":624072,"/size":0,"/vaddr":6443075016,"@id":"__imp_NtUserShutdownReasonDestroy"}
-{"/rva":619792,"/size":0,"/vaddr":6443070736,"@id":"__imp_RegSetValueExW"}
-{"/rva":618888,"/size":0,"/vaddr":6443069832,"@id":"__imp_ResolveDelayLoadedAPI"}
-{"/rva":617752,"/size":0,"/vaddr":6443068696,"@id":"__imp_SetBkColor"}
-{"/rva":617728,"/size":0,"/vaddr":6443068672,"@id":"__imp_SetTextAlign"}
+{"/rva":626184,"/size":0,"/vaddr":6443077128,"@id":"__imp_NtUserEndMenu"}
+{"/rva":622920,"/size":0,"/vaddr":6443073864,"@id":"__imp_NtUserGetMessagePos"}
+{"/rva":624088,"/size":0,"/vaddr":6443075032,"@id":"__imp_NtUserShutdownReasonDestroy"}
+{"/rva":619808,"/size":0,"/vaddr":6443070752,"@id":"__imp_RegSetValueExW"}
+{"/rva":618904,"/size":0,"/vaddr":6443069848,"@id":"__imp_ResolveDelayLoadedAPI"}
+{"/rva":617768,"/size":0,"/vaddr":6443068712,"@id":"__imp_SetBkColor"}
+{"/rva":617744,"/size":0,"/vaddr":6443068688,"@id":"__imp_SetTextAlign"}
 {"/rva":798744,"/size":0,"/vaddr":6443249688,"@id":"__imp_WinStationGetLoggedOnCount"}
 {"/rva":185992,"/size":140,"/vaddr":6442636936,"@id":"__report_securityfailure"}
 {"/rva":179520,"/size":16,"/vaddr":6442630464,"@id":"dummyCtfImmSetDefaultRemoteKeyboardLayout"}

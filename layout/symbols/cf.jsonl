@@ -1,6 +1,6 @@
 {"/rva":188384,"/size":0,"/vaddr":6442639328,"@id":"#ordinal2541"}
 {"/rva":186704,"/size":0,"/vaddr":6442637648,"@id":"#ordinal2550"}
-{"/rva":635648,"/size":0,"/vaddr":6443086592,"@id":"??_C@_13JGCMLPCH@?$AA1@"}
+{"/rva":635664,"/size":0,"/vaddr":6443086608,"@id":"??_C@_13JGCMLPCH@?$AA1@"}
 {"/rva":655480,"/size":0,"/vaddr":6443106424,"@id":"??_C@_1BG@OGMEHFKK@?$AAk?$AAb?$AAd?$AAk?$AAo?$AAr?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":325968,"/size":420,"/vaddr":6442776912,"@id":"?InitiateEnumerationProc@@YAHPEAUHWND__@@PEAUtagINIT_ENUM@@@Z"}
 {"/rva":103972,"/size":0,"/vaddr":6442554916,"@id":"?UserCallDlgProcCheckWow@@YAHPEAU_ACTIVATION_CONTEXT@@P6A_JPEAUHWND__@@I_K_J@Z1W4_WM_VALUE@@23PEAXPEA_J@Z"}
@@ -13,12 +13,12 @@
 {"/rva":191664,"/size":0,"/vaddr":6442642608,"@id":"NtUserSoundSentry"}
 {"/procedure_size":39,"/rva":9104,"/size":39,"/vaddr":6442460048,"@id":"RealGetQueueStatus"}
 {"/rva":305536,"/size":80,"/vaddr":6442756480,"@id":"SetThreadCursorCreationScaling"}
-{"/rva":626784,"/size":0,"/vaddr":6443077728,"@id":"__castguard_check_failure_os_handled_fptr"}
-{"/rva":625120,"/size":0,"/vaddr":6443076064,"@id":"__imp_NtUserNavigateFocus"}
-{"/rva":623528,"/size":0,"/vaddr":6443074472,"@id":"__imp_NtUserReportInertia"}
-{"/rva":624128,"/size":0,"/vaddr":6443075072,"@id":"__imp_NtUserShellRegisterHotKey"}
-{"/rva":620944,"/size":0,"/vaddr":6443071888,"@id":"__imp_RtlResetNtUserPfn"}
-{"/rva":621376,"/size":0,"/vaddr":6443072320,"@id":"__imp_swprintf_s"}
+{"/rva":626800,"/size":0,"/vaddr":6443077744,"@id":"__castguard_check_failure_os_handled_fptr"}
+{"/rva":625136,"/size":0,"/vaddr":6443076080,"@id":"__imp_NtUserNavigateFocus"}
+{"/rva":623544,"/size":0,"/vaddr":6443074488,"@id":"__imp_NtUserReportInertia"}
+{"/rva":624144,"/size":0,"/vaddr":6443075088,"@id":"__imp_NtUserShellRegisterHotKey"}
+{"/rva":620960,"/size":0,"/vaddr":6443071904,"@id":"__imp_RtlResetNtUserPfn"}
+{"/rva":621392,"/size":0,"/vaddr":6443072336,"@id":"__imp_swprintf_s"}
 {"/rva":179552,"/size":0,"/vaddr":6442630496,"@id":"dummyIMPGetIMEW"}
 {"/rva":758048,"/size":0,"/vaddr":6443208992,"@id":"fpLpkTabbedTextOut"}
-{"/rva":619200,"/size":0,"/vaddr":6443070144,"@id":"api-ms-win-core-heap-obsolete-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":619216,"/size":0,"/vaddr":6443070160,"@id":"api-ms-win-core-heap-obsolete-l1-1-0_NULL_THUNK_DATA"}

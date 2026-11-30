@@ -7,7 +7,7 @@
 {"/procedure_size":421,"/rva":82056,"/size":421,"/vaddr":6442533000,"@id":"DIBFromBitmap"}
 {"/procedure_size":21,"/rva":416730,"/size":21,"/vaddr":6442867674,"@id":"DdeGetData$filt$0"}
 {"/procedure_size":816,"/rva":5532,"/size":816,"/vaddr":6442456476,"@id":"DialogBox2"}
-{"/rva":762800,"/size":0,"/vaddr":6443213744,"@id":"Feature_SettingsDel__private_featureState"}
+{"/rva":762808,"/size":0,"/vaddr":6443213752,"@id":"Feature_SettingsDel__private_featureState"}
 {"/rva":114352,"/size":136,"/vaddr":6442565296,"@id":"GetScrollInfo"}
 {"/procedure_size":210,"/rva":75528,"/size":210,"/vaddr":6442526472,"@id":"LoadImageInternal"}
 {"/rva":189920,"/size":0,"/vaddr":6442640864,"@id":"NtRIMOnTimerNotification"}
@@ -17,8 +17,8 @@
 {"/rva":606876,"/size":244,"/vaddr":6443057820,"@id":"PSMGetTextExtent"}
 {"/rva":176336,"/size":224,"/vaddr":6442627280,"@id":"RegisterUserApiHook"}
 {"/rva":581120,"/size":112,"/vaddr":6443032064,"@id":"__fnINLPDELETEITEMSTRUCT"}
-{"/rva":624880,"/size":0,"/vaddr":6443075824,"@id":"__imp_NtRIMRegisterForInputEx"}
-{"/rva":626064,"/size":0,"/vaddr":6443077008,"@id":"__imp_NtUserGetClipCursor"}
-{"/rva":625664,"/size":0,"/vaddr":6443076608,"@id":"__imp_NtUserGetRawInputData"}
-{"/rva":624624,"/size":0,"/vaddr":6443075568,"@id":"__imp_NtUserSetActiveWindow"}
-{"/rva":624288,"/size":0,"/vaddr":6443075232,"@id":"__imp_NtUserSetProcessMousewheelRoutingMode"}
+{"/rva":624896,"/size":0,"/vaddr":6443075840,"@id":"__imp_NtRIMRegisterForInputEx"}
+{"/rva":626080,"/size":0,"/vaddr":6443077024,"@id":"__imp_NtUserGetClipCursor"}
+{"/rva":625680,"/size":0,"/vaddr":6443076624,"@id":"__imp_NtUserGetRawInputData"}
+{"/rva":624640,"/size":0,"/vaddr":6443075584,"@id":"__imp_NtUserSetActiveWindow"}
+{"/rva":624304,"/size":0,"/vaddr":6443075248,"@id":"__imp_NtUserSetProcessMousewheelRoutingMode"}

@@ -13,8 +13,8 @@
 {"/rva":175216,"/size":48,"/vaddr":6442626160,"@id":"SetUserObjectSecurity"}
 {"/procedure_size":1954,"/rva":98592,"/size":1954,"/vaddr":6442549536,"@id":"UserCallWinProcCheckWow"}
 {"/rva":579856,"/size":80,"/vaddr":6443030800,"@id":"__fnHkINLPNOTIFYSTRUCT"}
-{"/rva":626272,"/size":0,"/vaddr":6443077216,"@id":"__imp_NtUserDwmValidateWindow"}
-{"/rva":622416,"/size":0,"/vaddr":6443073360,"@id":"__imp_NtUserSetTaskmanWindow"}
-{"/rva":622232,"/size":0,"/vaddr":6443073176,"@id":"__imp_NtUserWaitForInputIdle"}
-{"/rva":621352,"/size":0,"/vaddr":6443072296,"@id":"__imp_RtlOpenCurrentUser"}
+{"/rva":626288,"/size":0,"/vaddr":6443077232,"@id":"__imp_NtUserDwmValidateWindow"}
+{"/rva":622432,"/size":0,"/vaddr":6443073376,"@id":"__imp_NtUserSetTaskmanWindow"}
+{"/rva":622248,"/size":0,"/vaddr":6443073192,"@id":"__imp_NtUserWaitForInputIdle"}
+{"/rva":621368,"/size":0,"/vaddr":6443072312,"@id":"__imp_RtlOpenCurrentUser"}
 {"/rva":192861,"/size":18,"/vaddr":6442643805,"@id":"__imp_load_WinStationSendMessageW"}

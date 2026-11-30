@@ -14,10 +14,10 @@
 {"/rva":191424,"/size":16,"/vaddr":6442642368,"@id":"ShellHandwritingHandleDelegatedInput"}
 {"/rva":154800,"/size":112,"/vaddr":6442605744,"@id":"__ClientLoadMenu"}
 {"/rva":719128,"/size":0,"/vaddr":6443170072,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l1-1-0"}
-{"/rva":621752,"/size":0,"/vaddr":6443072696,"@id":"__imp_NtMITSynthesizeTouchInput"}
-{"/rva":625344,"/size":0,"/vaddr":6443076288,"@id":"__imp_NtUserInjectPointerInput"}
-{"/rva":623104,"/size":0,"/vaddr":6443074048,"@id":"__imp_NtUserProcessConnect"}
-{"/rva":619600,"/size":0,"/vaddr":6443070544,"@id":"__imp_SearchPathW"}
+{"/rva":621768,"/size":0,"/vaddr":6443072712,"@id":"__imp_NtMITSynthesizeTouchInput"}
+{"/rva":625360,"/size":0,"/vaddr":6443076304,"@id":"__imp_NtUserInjectPointerInput"}
+{"/rva":623120,"/size":0,"/vaddr":6443074064,"@id":"__imp_NtUserProcessConnect"}
+{"/rva":619616,"/size":0,"/vaddr":6443070560,"@id":"__imp_SearchPathW"}
 {"/rva":761744,"/size":0,"/vaddr":6443212688,"@id":"g_wil_details_pfnRtlRegisterFeatureConfigurationChangeNotification"}
 {"/rva":757808,"/size":0,"/vaddr":6443208752,"@id":"guah"}
 {"/rva":759944,"/size":0,"/vaddr":6443210888,"@id":"szDummyGlobalForZeroPadding"}

@@ -1,7 +1,7 @@
 {"/procedure_size":98,"/rva":555920,"/size":98,"/vaddr":6443006864,"@id":"<lambda_c3a9ea51112eca2c73c2575dd52bea0e>::operator()<HashTable<void *>,unsigned short &>"}
 {"/rva":424192,"/size":132,"/vaddr":6442875136,"@id":"??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z"}
-{"/rva":640648,"/size":0,"/vaddr":6443091592,"@id":"??_C@_0BG@IPOPCEK@LogStagedFeatureUsage@"}
-{"/rva":637440,"/size":0,"/vaddr":6443088384,"@id":"??_C@_0L@JGAMEFKO@ImmLockIMC@"}
+{"/rva":640664,"/size":0,"/vaddr":6443091608,"@id":"??_C@_0BG@IPOPCEK@LogStagedFeatureUsage@"}
+{"/rva":637456,"/size":0,"/vaddr":6443088400,"@id":"??_C@_0L@JGAMEFKO@ImmLockIMC@"}
 {"/rva":125100,"/size":0,"/vaddr":6442576044,"@id":"?GetDialogMonitor@@YAPEAUtagMONITOR@@PEAUHWND__@@K@Z"}
 {"/rva":114252,"/size":0,"/vaddr":6442565196,"@id":"?SendOpenStatusNotify@@YAXPEAUtagIMEUI@@PEAUHWND__@@H@Z"}
 {"/rva":526296,"/size":404,"/vaddr":6442977240,"@id":"?TransactionComplete@@YAHPEAUtagXACT_INFO@@PEAUHDDEDATA__@@@Z"}
@@ -15,11 +15,11 @@
 {"/rva":17056,"/size":64,"/vaddr":6442468000,"@id":"__ClientThreadSetup"}
 {"/rva":153376,"/size":160,"/vaddr":6442604320,"@id":"__fnINSTRINGNULL"}
 {"/rva":583248,"/size":352,"/vaddr":6443034192,"@id":"__fnINWPARAMDBCSCHAR"}
-{"/rva":617744,"/size":0,"/vaddr":6443068688,"@id":"__imp_GetStockObject"}
-{"/rva":620288,"/size":0,"/vaddr":6443071232,"@id":"__imp_GetSystemTimeAsFileTime"}
-{"/rva":622728,"/size":0,"/vaddr":6443073672,"@id":"__imp_NtUserForceEnableNumpadTranslation"}
-{"/rva":623776,"/size":0,"/vaddr":6443074720,"@id":"__imp_NtUserSetWindowFNID"}
-{"/rva":619776,"/size":0,"/vaddr":6443070720,"@id":"__imp_RegQueryInfoKeyW"}
-{"/rva":618680,"/size":0,"/vaddr":6443069624,"@id":"__imp_WTSGetServiceSessionId"}
+{"/rva":617760,"/size":0,"/vaddr":6443068704,"@id":"__imp_GetStockObject"}
+{"/rva":620304,"/size":0,"/vaddr":6443071248,"@id":"__imp_GetSystemTimeAsFileTime"}
+{"/rva":622744,"/size":0,"/vaddr":6443073688,"@id":"__imp_NtUserForceEnableNumpadTranslation"}
+{"/rva":623792,"/size":0,"/vaddr":6443074736,"@id":"__imp_NtUserSetWindowFNID"}
+{"/rva":619792,"/size":0,"/vaddr":6443070736,"@id":"__imp_RegQueryInfoKeyW"}
+{"/rva":618696,"/size":0,"/vaddr":6443069640,"@id":"__imp_WTSGetServiceSessionId"}
 {"/rva":193123,"/size":18,"/vaddr":6442644067,"@id":"__imp_load_EdpGetClipboardAccessDeniedData"}
 {"/rva":180032,"/size":16,"/vaddr":6442630976,"@id":"dummyImmSetCandidateWindow"}

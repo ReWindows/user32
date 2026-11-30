@@ -1,4 +1,4 @@
-{"/rva":636272,"/size":0,"/vaddr":6443087216,"@id":"??_C@_1BC@HIBBLOLI@?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs@"}
+{"/rva":636288,"/size":0,"/vaddr":6443087232,"@id":"??_C@_1BC@HIBBLOLI@?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs@"}
 {"/rva":425600,"/size":384,"/vaddr":6442876544,"@id":"?Acquire@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
 {"/rva":5124,"/size":408,"/vaddr":6442456068,"@id":"?InternalDialogBox@@YA_JPEAXPEAUDLGTEMPLATE@@PEAUHWND__@@P6A_J2I_K_J@Z4I@Z"}
 {"/rva":504976,"/size":176,"/vaddr":6442955920,"@id":"?PowerSuspendResumeCallback@@YAKPEAXK0@Z"}
@@ -10,8 +10,8 @@
 {"/rva":212512,"/size":64,"/vaddr":6442663456,"@id":"GetPointerFrameInfoHistory"}
 {"/rva":186784,"/size":16,"/vaddr":6442637728,"@id":"NtUserMagControl"}
 {"/rva":176272,"/size":32,"/vaddr":6442627216,"@id":"SetCaretBlinkTime"}
-{"/rva":620432,"/size":0,"/vaddr":6443071376,"@id":"__imp_GetTokenInformation"}
-{"/rva":623944,"/size":0,"/vaddr":6443074888,"@id":"__imp_NtUserUpdateWindowTrackingInfo"}
-{"/rva":621056,"/size":0,"/vaddr":6443072000,"@id":"__imp_RtlSizeHeap"}
+{"/rva":620448,"/size":0,"/vaddr":6443071392,"@id":"__imp_GetTokenInformation"}
+{"/rva":623960,"/size":0,"/vaddr":6443074904,"@id":"__imp_NtUserUpdateWindowTrackingInfo"}
+{"/rva":621072,"/size":0,"/vaddr":6443072016,"@id":"__imp_RtlSizeHeap"}
 {"/procedure_size":42,"/rva":316983,"/size":42,"/vaddr":6442767927,"@id":"`xxxCBGetTextHelper'::`1'::fin$0"}
 {"/procedure_size":56,"/rva":130892,"/size":56,"/vaddr":6442581836,"@id":"xxxBNGetDC"}

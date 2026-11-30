@@ -12,5 +12,5 @@
 {"/rva":215024,"/size":18,"/vaddr":6442665968,"@id":"IsCharUpperWStub"}
 {"/rva":186976,"/size":0,"/vaddr":6442637920,"@id":"NtUserRemoveInjectionDevice"}
 {"/rva":30736,"/size":152,"/vaddr":6442481680,"@id":"PostMessageW"}
-{"/rva":619864,"/size":0,"/vaddr":6443070808,"@id":"__imp_FoldStringW"}
-{"/rva":623008,"/size":0,"/vaddr":6443073952,"@id":"__imp_NtUserCheckAccessForIntegrityLevel"}
+{"/rva":619880,"/size":0,"/vaddr":6443070824,"@id":"__imp_FoldStringW"}
+{"/rva":623024,"/size":0,"/vaddr":6443073968,"@id":"__imp_NtUserCheckAccessForIntegrityLevel"}

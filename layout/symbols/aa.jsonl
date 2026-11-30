@@ -1,6 +1,6 @@
 {"/rva":191120,"/size":0,"/vaddr":6442642064,"@id":"#ordinal2595"}
 {"/rva":424792,"/size":32,"/vaddr":6442875736,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
-{"/rva":638240,"/size":0,"/vaddr":6443089184,"@id":"??_C@_0BH@MCPHEKIJ@ImmSetConversionStatus@"}
+{"/rva":638256,"/size":0,"/vaddr":6443089200,"@id":"??_C@_0BH@MCPHEKIJ@ImmSetConversionStatus@"}
 {"/rva":134164,"/size":0,"/vaddr":6442585108,"@id":"?GrowMem@@YAHPEAUtagLBIV@@H@Z"}
 {"/rva":407452,"/size":144,"/vaddr":6442858396,"@id":"?SLSetSelection@@YAXPEAUtagED@@KK@Z"}
 {"/rva":96064,"/size":0,"/vaddr":6442547008,"@id":"?SendMessageWorker@@YA_JPEAUtagWND@@I_K_JH@Z"}
@@ -10,10 +10,10 @@
 {"/rva":189136,"/size":16,"/vaddr":6442640080,"@id":"NtUserIsChildWindowDpiMessageEnabled"}
 {"/rva":573296,"/size":32,"/vaddr":6443024240,"@id":"RegisterGhostWindow"}
 {"/rva":172080,"/size":192,"/vaddr":6442623024,"@id":"__fnOUTSTRING"}
-{"/rva":619704,"/size":0,"/vaddr":6443070648,"@id":"__imp_GetProcessMitigationPolicy"}
-{"/rva":622744,"/size":0,"/vaddr":6443073688,"@id":"__imp_NtUserCitSetInfo"}
-{"/rva":623320,"/size":0,"/vaddr":6443074264,"@id":"__imp_NtUserMessageBeep"}
-{"/rva":621944,"/size":0,"/vaddr":6443072888,"@id":"__imp_NtUserRemoveProp"}
+{"/rva":619720,"/size":0,"/vaddr":6443070664,"@id":"__imp_GetProcessMitigationPolicy"}
+{"/rva":622760,"/size":0,"/vaddr":6443073704,"@id":"__imp_NtUserCitSetInfo"}
+{"/rva":623336,"/size":0,"/vaddr":6443074280,"@id":"__imp_NtUserMessageBeep"}
+{"/rva":621960,"/size":0,"/vaddr":6443072904,"@id":"__imp_NtUserRemoveProp"}
 {"/rva":192179,"/size":18,"/vaddr":6442643123,"@id":"__imp_load_PowerSettingUnregisterNotification"}
 {"/rva":199939,"/size":12,"/vaddr":6442650883,"@id":"memcpy"}
 {"/rva":195144,"/size":252,"/vaddr":6442646088,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}

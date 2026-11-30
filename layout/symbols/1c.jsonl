@@ -1,4 +1,4 @@
-{"/rva":637712,"/size":0,"/vaddr":6443088656,"@id":"??_C@_0BA@LMHEKCC@ImmGetImeInfoEx@"}
+{"/rva":637728,"/size":0,"/vaddr":6443088672,"@id":"??_C@_0BA@LMHEKCC@ImmGetImeInfoEx@"}
 {"/rva":365300,"/size":200,"/vaddr":6442816244,"@id":"?ECSetEditClip@@YAXPEAUtagED@@PEAUHDC__@@H@Z"}
 {"/rva":308616,"/size":276,"/vaddr":6442759560,"@id":"?GetTouchInputInfoWorker@@YAHPEAUHTOUCHINPUT__@@IPEAUtagTOUCHINPUT@@H@Z"}
 {"/rva":480016,"/size":68,"/vaddr":6442930960,"@id":"?RecalculateScrollRanges@@YAXPEAUtagWND@@H@Z"}
@@ -11,6 +11,6 @@
 {"/rva":187680,"/size":16,"/vaddr":6442638624,"@id":"NtUserGetCursor"}
 {"/rva":189680,"/size":16,"/vaddr":6442640624,"@id":"QuerySendMessage"}
 {"/rva":719628,"/size":0,"/vaddr":6443170572,"@id":"__IMPORT_DESCRIPTOR_KERNELBASE"}
-{"/rva":619080,"/size":0,"/vaddr":6443070024,"@id":"__imp_GlobalAlloc"}
-{"/rva":619104,"/size":0,"/vaddr":6443070048,"@id":"__imp_LocalUnlock"}
-{"/rva":625064,"/size":0,"/vaddr":6443076008,"@id":"__imp_NtUserPerMonitorDPIPhysicalToLogicalPoint"}
+{"/rva":619096,"/size":0,"/vaddr":6443070040,"@id":"__imp_GlobalAlloc"}
+{"/rva":619120,"/size":0,"/vaddr":6443070064,"@id":"__imp_LocalUnlock"}
+{"/rva":625080,"/size":0,"/vaddr":6443076024,"@id":"__imp_NtUserPerMonitorDPIPhysicalToLogicalPoint"}

@@ -9,12 +9,12 @@
 {"/rva":759928,"/size":0,"/vaddr":6443210872,"@id":"?szUSER32@@3PAGA"}
 {"/rva":60672,"/size":96,"/vaddr":6442511616,"@id":"AppendMenuW"}
 {"/rva":117936,"/size":64,"/vaddr":6442568880,"@id":"EnumThreadWindows"}
-{"/rva":686504,"/size":0,"/vaddr":6443137448,"@id":"Feature_ValConf__private_descriptor"}
+{"/rva":686560,"/size":0,"/vaddr":6443137504,"@id":"Feature_ValConf__private_descriptor"}
 {"/rva":102144,"/size":80,"/vaddr":6442553088,"@id":"GetMenuItemCount"}
-{"/rva":639680,"/size":0,"/vaddr":6443090624,"@id":"IID_IUnknown"}
+{"/rva":639696,"/size":0,"/vaddr":6443090640,"@id":"IID_IUnknown"}
 {"/procedure_size":847,"/rva":62984,"/size":847,"/vaddr":6442513928,"@id":"IconFromBestImage"}
 {"/rva":187408,"/size":16,"/vaddr":6442638352,"@id":"NtUserEndPaint"}
 {"/rva":531264,"/size":96,"/vaddr":6442982208,"@id":"RemoveThreadTSFEventAwareness"}
 {"/procedure_size":2839,"/rva":592628,"/size":2839,"/vaddr":6443043572,"@id":"SdcCompat::SetDisplayConfigValidateParamsUserMode"}
-{"/rva":620504,"/size":0,"/vaddr":6443071448,"@id":"__imp_NlsAnsiCodePage"}
-{"/rva":624568,"/size":0,"/vaddr":6443075512,"@id":"__imp_NtUserSetChildWindowNoActivate"}
+{"/rva":620520,"/size":0,"/vaddr":6443071464,"@id":"__imp_NlsAnsiCodePage"}
+{"/rva":624584,"/size":0,"/vaddr":6443075528,"@id":"__imp_NtUserSetChildWindowNoActivate"}

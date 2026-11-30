@@ -9,6 +9,6 @@
 {"/rva":186528,"/size":16,"/vaddr":6442637472,"@id":"NtUserCalculatePopupWindowPosition"}
 {"/rva":191776,"/size":0,"/vaddr":6442642720,"@id":"NtUserUnregisterSessionPort"}
 {"/rva":576992,"/size":80,"/vaddr":6443027936,"@id":"__ClientCopyDDEOut2"}
-{"/rva":618016,"/size":0,"/vaddr":6443068960,"@id":"__imp_PlayEnhMetaFile"}
-{"/rva":621224,"/size":0,"/vaddr":6443072168,"@id":"__imp_RtlIsThreadWithinLoaderCallout"}
+{"/rva":618032,"/size":0,"/vaddr":6443068976,"@id":"__imp_PlayEnhMetaFile"}
+{"/rva":621240,"/size":0,"/vaddr":6443072184,"@id":"__imp_RtlIsThreadWithinLoaderCallout"}
 {"/rva":179888,"/size":16,"/vaddr":6442630832,"@id":"dummyImmLoadLayout"}

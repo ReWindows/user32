@@ -12,11 +12,11 @@
 {"/rva":186480,"/size":16,"/vaddr":6442637424,"@id":"NtUserBlockInput"}
 {"/rva":191328,"/size":0,"/vaddr":6442642272,"@id":"NtUserSetWindowFeedbackSetting"}
 {"/rva":583600,"/size":112,"/vaddr":6443034544,"@id":"__fnOUTDWORDDWORD"}
-{"/rva":626240,"/size":0,"/vaddr":6443077184,"@id":"__imp_NtUserEnableMouseInputForCursorSuppression"}
-{"/rva":625504,"/size":0,"/vaddr":6443076448,"@id":"__imp_NtUserGetWindowMinimizeRect"}
-{"/rva":622704,"/size":0,"/vaddr":6443073648,"@id":"__imp_NtUserInitThreadCoreMessagingIocp"}
-{"/rva":624784,"/size":0,"/vaddr":6443075728,"@id":"__imp_NtUserRegisterForTooltipDismissNotification"}
-{"/rva":622696,"/size":0,"/vaddr":6443073640,"@id":"__imp_NtUserScheduleDispatchNotification"}
-{"/rva":620848,"/size":0,"/vaddr":6443071792,"@id":"__imp_RtlMultiByteToUnicodeSize"}
+{"/rva":626256,"/size":0,"/vaddr":6443077200,"@id":"__imp_NtUserEnableMouseInputForCursorSuppression"}
+{"/rva":625520,"/size":0,"/vaddr":6443076464,"@id":"__imp_NtUserGetWindowMinimizeRect"}
+{"/rva":622720,"/size":0,"/vaddr":6443073664,"@id":"__imp_NtUserInitThreadCoreMessagingIocp"}
+{"/rva":624800,"/size":0,"/vaddr":6443075744,"@id":"__imp_NtUserRegisterForTooltipDismissNotification"}
+{"/rva":622712,"/size":0,"/vaddr":6443073656,"@id":"__imp_NtUserScheduleDispatchNotification"}
+{"/rva":620864,"/size":0,"/vaddr":6443071808,"@id":"__imp_RtlMultiByteToUnicodeSize"}
 {"/procedure_size":21,"/rva":201284,"/size":21,"/vaddr":6442652228,"@id":"`ReadIconGuts'::`1'::filt$1"}
 {"/rva":762552,"/size":0,"/vaddr":6443213496,"@id":"gHighestUserAddress"}

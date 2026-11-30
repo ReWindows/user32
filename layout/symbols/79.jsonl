@@ -1,5 +1,5 @@
 {"/rva":653264,"/size":0,"/vaddr":6443104208,"@id":"??_C@_19CKPLGOEL@?$AA?5?$AA?9?$AA?5?$AA?$FL@"}
-{"/rva":634816,"/size":0,"/vaddr":6443085760,"@id":"??_C@_1JE@KLMCAJI@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":634832,"/size":0,"/vaddr":6443085776,"@id":"??_C@_1JE@KLMCAJI@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":653416,"/size":0,"/vaddr":6443104360,"@id":"??_C@_1M@DBIHLLOK@?$AA?$AN?$AA?6?$AA?$CF?$AAs?$AA?$AA@"}
 {"/rva":428192,"/size":52,"/vaddr":6442879136,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
 {"/rva":436140,"/size":108,"/vaddr":6442887084,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
@@ -12,10 +12,10 @@
 {"/procedure_size":154,"/rva":74092,"/size":154,"/vaddr":6442525036,"@id":"LoadBmp"}
 {"/rva":191008,"/size":0,"/vaddr":6442641952,"@id":"NtUserSetMagnificationDesktopMagnifierOffsetsDWMUpdated"}
 {"/rva":555408,"/size":28,"/vaddr":6443006352,"@id":"SetClipboardViewerStub"}
-{"/rva":625264,"/size":0,"/vaddr":6443076208,"@id":"__imp_NtIsOneCoreTransformMode"}
-{"/rva":624320,"/size":0,"/vaddr":6443075264,"@id":"__imp_NtSetPointerDeviceInputSpace"}
-{"/rva":623624,"/size":0,"/vaddr":6443074568,"@id":"__imp_NtUserLoadUserApiHook"}
-{"/rva":621232,"/size":0,"/vaddr":6443072176,"@id":"__imp_RtlReleaseActivationContext"}
-{"/rva":621080,"/size":0,"/vaddr":6443072024,"@id":"__imp_RtlRunDecodeUnicodeString"}
+{"/rva":625280,"/size":0,"/vaddr":6443076224,"@id":"__imp_NtIsOneCoreTransformMode"}
+{"/rva":624336,"/size":0,"/vaddr":6443075280,"@id":"__imp_NtSetPointerDeviceInputSpace"}
+{"/rva":623640,"/size":0,"/vaddr":6443074584,"@id":"__imp_NtUserLoadUserApiHook"}
+{"/rva":621248,"/size":0,"/vaddr":6443072192,"@id":"__imp_RtlReleaseActivationContext"}
+{"/rva":621096,"/size":0,"/vaddr":6443072040,"@id":"__imp_RtlRunDecodeUnicodeString"}
 {"/rva":444036,"/size":12,"/vaddr":6442894980,"@id":"_tlgDefineProvider_annotation__Tlgg_hOCTLoggingProviderProv"}
 {"/rva":179456,"/size":16,"/vaddr":6442630400,"@id":"dummyCtfImmGetCompatibleKeyboardLayout"}

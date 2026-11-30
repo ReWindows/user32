@@ -16,9 +16,9 @@
 {"/rva":95648,"/size":416,"/vaddr":6442546592,"@id":"SendMessageW"}
 {"/rva":580896,"/size":112,"/vaddr":6443031840,"@id":"__fnINDESTROYCLIPBRD"}
 {"/rva":14992,"/size":112,"/vaddr":6442465936,"@id":"__fnOPTOUTLPDWORDOPTOUTLPDWORD"}
-{"/rva":617832,"/size":0,"/vaddr":6443068776,"@id":"__imp_ExtSelectClipRgn"}
-{"/rva":621336,"/size":0,"/vaddr":6443072280,"@id":"__imp_NtClose"}
-{"/rva":622424,"/size":0,"/vaddr":6443073368,"@id":"__imp_NtUserPostQuitMessage"}
-{"/rva":623424,"/size":0,"/vaddr":6443074368,"@id":"__imp_NtUserSetInformationThread"}
+{"/rva":617848,"/size":0,"/vaddr":6443068792,"@id":"__imp_ExtSelectClipRgn"}
+{"/rva":621352,"/size":0,"/vaddr":6443072296,"@id":"__imp_NtClose"}
+{"/rva":622440,"/size":0,"/vaddr":6443073384,"@id":"__imp_NtUserPostQuitMessage"}
+{"/rva":623440,"/size":0,"/vaddr":6443074384,"@id":"__imp_NtUserSetInformationThread"}
 {"/rva":759892,"/size":0,"/vaddr":6443210836,"@id":"gDefaultDpiContext"}
 {"/rva":687360,"/size":0,"/vaddr":6443138304,"@id":"ext-ms-win-edputil-policy-l1-1-0_NULL_THUNK_DATA_DLN"}

@@ -1,4 +1,4 @@
-{"/rva":638520,"/size":0,"/vaddr":6443089464,"@id":"??_C@_0BJ@BIPOEMOA@ImmGetCompositionStringW@"}
+{"/rva":638536,"/size":0,"/vaddr":6443089480,"@id":"??_C@_0BJ@BIPOEMOA@ImmGetCompositionStringW@"}
 {"/rva":428244,"/size":220,"/vaddr":6442879188,"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z"}
 {"/rva":506992,"/size":0,"/vaddr":6442957936,"@id":"?fnINPAINTCLIPBRD@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
 {"/rva":763368,"/size":0,"/vaddr":6443214312,"@id":"?gcsMPH@@3U_RTL_CRITICAL_SECTION@@A"}
@@ -13,9 +13,9 @@
 {"/rva":189616,"/size":16,"/vaddr":6442640560,"@id":"PrintWindow"}
 {"/procedure_size":21,"/rva":203096,"/size":21,"/vaddr":6442654040,"@id":"RegisterDeviceNotificationW$filt$0"}
 {"/rva":106368,"/size":176,"/vaddr":6442557312,"@id":"SystemParametersInfoForDpi"}
-{"/rva":624928,"/size":0,"/vaddr":6443075872,"@id":"__imp_NtRIMObserveNextInput"}
-{"/rva":625040,"/size":0,"/vaddr":6443075984,"@id":"__imp_NtUserPromotePointer"}
-{"/rva":620216,"/size":0,"/vaddr":6443071160,"@id":"__imp_ReleaseSRWLockShared"}
-{"/rva":620512,"/size":0,"/vaddr":6443071456,"@id":"__imp_RtlVirtualUnwind"}
-{"/rva":617848,"/size":0,"/vaddr":6443068792,"@id":"__imp_SetGraphicsMode"}
+{"/rva":624944,"/size":0,"/vaddr":6443075888,"@id":"__imp_NtRIMObserveNextInput"}
+{"/rva":625056,"/size":0,"/vaddr":6443076000,"@id":"__imp_NtUserPromotePointer"}
+{"/rva":620232,"/size":0,"/vaddr":6443071176,"@id":"__imp_ReleaseSRWLockShared"}
+{"/rva":620528,"/size":0,"/vaddr":6443071472,"@id":"__imp_RtlVirtualUnwind"}
+{"/rva":617864,"/size":0,"/vaddr":6443068808,"@id":"__imp_SetGraphicsMode"}
 {"/rva":161136,"/size":96,"/vaddr":6442612080,"@id":"__xxxClientCallDitThread"}

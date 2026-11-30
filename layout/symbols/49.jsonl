@@ -11,10 +11,10 @@
 {"/rva":191056,"/size":0,"/vaddr":6442642000,"@id":"NtUserSetMenuDefaultItem"}
 {"/rva":189504,"/size":16,"/vaddr":6442640448,"@id":"OpenInputDesktop"}
 {"/rva":719108,"/size":0,"/vaddr":6443170052,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-1-0"}
-{"/rva":627220,"/size":0,"/vaddr":6443078164,"@id":"__guard_fids_table"}
-{"/rva":621672,"/size":0,"/vaddr":6443072616,"@id":"__imp_NtUserDefSetText"}
-{"/rva":622928,"/size":0,"/vaddr":6443073872,"@id":"__imp_NtUserDrawMenuBarTemp"}
-{"/rva":621656,"/size":0,"/vaddr":6443072600,"@id":"__imp_NtUserFindExistingCursorIcon"}
-{"/rva":626376,"/size":0,"/vaddr":6443077320,"@id":"__imp_NtUserRemoveInjectionDevice"}
-{"/rva":619784,"/size":0,"/vaddr":6443070728,"@id":"__imp_RegOpenKeyExW"}
+{"/rva":627236,"/size":0,"/vaddr":6443078180,"@id":"__guard_fids_table"}
+{"/rva":621688,"/size":0,"/vaddr":6443072632,"@id":"__imp_NtUserDefSetText"}
+{"/rva":622944,"/size":0,"/vaddr":6443073888,"@id":"__imp_NtUserDrawMenuBarTemp"}
+{"/rva":621672,"/size":0,"/vaddr":6443072616,"@id":"__imp_NtUserFindExistingCursorIcon"}
+{"/rva":626392,"/size":0,"/vaddr":6443077336,"@id":"__imp_NtUserRemoveInjectionDevice"}
+{"/rva":619800,"/size":0,"/vaddr":6443070744,"@id":"__imp_RegOpenKeyExW"}
 {"/rva":180064,"/size":16,"/vaddr":6442631008,"@id":"dummyImmSetCompositionWindow"}

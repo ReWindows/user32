@@ -1,6 +1,6 @@
 {"/rva":296224,"/size":0,"/vaddr":6442747168,"@id":"#ordinal2524"}
-{"/rva":637568,"/size":0,"/vaddr":6443088512,"@id":"??_C@_0O@OKMLCPNB@ImmLockImeDpi@"}
-{"/rva":635240,"/size":0,"/vaddr":6443086184,"@id":"??_C@_1DG@DLFNOJEI@?$AAI?$AAg?$AAn?$AAo?$AAr?$AAe?$AAR?$AAe?$AAm?$AAo?$AAt?$AAe?$AAK?$AAe?$AAy@"}
+{"/rva":637584,"/size":0,"/vaddr":6443088528,"@id":"??_C@_0O@OKMLCPNB@ImmLockImeDpi@"}
+{"/rva":635256,"/size":0,"/vaddr":6443086200,"@id":"??_C@_1DG@DLFNOJEI@?$AAI?$AAg?$AAn?$AAo?$AAr?$AAe?$AAR?$AAe?$AAm?$AAo?$AAt?$AAe?$AAK?$AAe?$AAy@"}
 {"/rva":287412,"/size":232,"/vaddr":6442738356,"@id":"?BNMultiExtent@@YAXGPEAUHDC__@@PEAUtagRECT@@PEAGHPEAH3@Z"}
 {"/rva":110032,"/size":0,"/vaddr":6442560976,"@id":"?GetWindowData@@YA_KPEAUtagWND@@HH@Z"}
 {"/rva":213328,"/size":96,"/vaddr":6442664272,"@id":"?MDIClientWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
@@ -14,11 +14,11 @@
 {"/rva":181952,"/size":1332,"/vaddr":6442632896,"@id":"RecordShutdownReason"}
 {"/procedure_size":56,"/rva":60520,"/size":56,"/vaddr":6442511464,"@id":"StrEqualIW"}
 {"/rva":650352,"/size":0,"/vaddr":6443101296,"@id":"_TraceLoggingMetadataEnd"}
-{"/rva":619448,"/size":0,"/vaddr":6443070392,"@id":"__imp_FormatMessageW"}
-{"/rva":621712,"/size":0,"/vaddr":6443072656,"@id":"__imp_NtUserActivateKeyboardLayout"}
-{"/rva":623744,"/size":0,"/vaddr":6443074688,"@id":"__imp_NtUserBuildHwndList"}
-{"/rva":626512,"/size":0,"/vaddr":6443077456,"@id":"__imp_NtUserCompositionInputSinkLuidFromPoint"}
-{"/rva":625544,"/size":0,"/vaddr":6443076488,"@id":"__imp_NtUserGetWindowCompositionAttribute"}
-{"/rva":623312,"/size":0,"/vaddr":6443074256,"@id":"__imp_NtUserSetCursor"}
-{"/rva":624000,"/size":0,"/vaddr":6443074944,"@id":"__imp_NtUserUnhookWinEvent"}
+{"/rva":619464,"/size":0,"/vaddr":6443070408,"@id":"__imp_FormatMessageW"}
+{"/rva":621728,"/size":0,"/vaddr":6443072672,"@id":"__imp_NtUserActivateKeyboardLayout"}
+{"/rva":623760,"/size":0,"/vaddr":6443074704,"@id":"__imp_NtUserBuildHwndList"}
+{"/rva":626528,"/size":0,"/vaddr":6443077472,"@id":"__imp_NtUserCompositionInputSinkLuidFromPoint"}
+{"/rva":625560,"/size":0,"/vaddr":6443076504,"@id":"__imp_NtUserGetWindowCompositionAttribute"}
+{"/rva":623328,"/size":0,"/vaddr":6443074272,"@id":"__imp_NtUserSetCursor"}
+{"/rva":624016,"/size":0,"/vaddr":6443074960,"@id":"__imp_NtUserUnhookWinEvent"}
 {"/rva":540944,"/size":1904,"/vaddr":6442991888,"@id":"wvsprintfW"}

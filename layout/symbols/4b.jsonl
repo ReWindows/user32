@@ -1,6 +1,6 @@
 {"/rva":573328,"/size":0,"/vaddr":6443024272,"@id":"#ordinal2552"}
 {"/rva":422780,"/size":772,"/vaddr":6442873724,"@id":"??$ReportFailure_Return@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
-{"/rva":641244,"/size":0,"/vaddr":6443092188,"@id":"??_C@_04BBNPPDNC@Edit@"}
+{"/rva":641260,"/size":0,"/vaddr":6443092204,"@id":"??_C@_04BBNPPDNC@Edit@"}
 {"/rva":89840,"/size":0,"/vaddr":6442540784,"@id":"?ImeWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
 {"/rva":408948,"/size":344,"/vaddr":6442859892,"@id":"?MLSetTabStops@@YAHPEAUtagED@@IPEAH@Z"}
 {"/rva":487888,"/size":128,"/vaddr":6442938832,"@id":"?QueryInterface@tagMNIDROPTARGET@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
@@ -15,9 +15,9 @@
 {"/rva":105124,"/size":188,"/vaddr":6442556068,"@id":"HMValidateHandleNoSecure"}
 {"/rva":190864,"/size":16,"/vaddr":6442641808,"@id":"NtUserSetForegroundWindowForApplication"}
 {"/rva":485232,"/size":48,"/vaddr":6442936176,"@id":"TileWindows"}
-{"/rva":617904,"/size":0,"/vaddr":6443068848,"@id":"__imp_EnableEUDC"}
-{"/rva":619920,"/size":0,"/vaddr":6443070864,"@id":"__imp_IsCharLowerW"}
-{"/rva":626328,"/size":0,"/vaddr":6443077272,"@id":"__imp_NtUserDragDetect"}
-{"/rva":621960,"/size":0,"/vaddr":6443072904,"@id":"__imp_NtUserEnumDisplaySettings"}
-{"/rva":624120,"/size":0,"/vaddr":6443075064,"@id":"__imp_NtUserShellSetWindowPos"}
-{"/rva":619536,"/size":0,"/vaddr":6443070480,"@id":"__imp_SetProcessValidCallTargets"}
+{"/rva":617920,"/size":0,"/vaddr":6443068864,"@id":"__imp_EnableEUDC"}
+{"/rva":619936,"/size":0,"/vaddr":6443070880,"@id":"__imp_IsCharLowerW"}
+{"/rva":626344,"/size":0,"/vaddr":6443077288,"@id":"__imp_NtUserDragDetect"}
+{"/rva":621976,"/size":0,"/vaddr":6443072920,"@id":"__imp_NtUserEnumDisplaySettings"}
+{"/rva":624136,"/size":0,"/vaddr":6443075080,"@id":"__imp_NtUserShellSetWindowPos"}
+{"/rva":619552,"/size":0,"/vaddr":6443070496,"@id":"__imp_SetProcessValidCallTargets"}

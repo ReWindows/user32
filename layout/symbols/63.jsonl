@@ -1,5 +1,5 @@
 {"/rva":653144,"/size":0,"/vaddr":6443104088,"@id":"??_C@_1BO@MFOKJHPK@?$AAk?$AAe?$AAr?$AAn?$AAe?$AAl?$AAb?$AAa?$AAs?$AAe?$AA?4?$AAd?$AAl?$AAl@"}
-{"/rva":640752,"/size":0,"/vaddr":6443091696,"@id":"??_C@_1O@EMLLFJNI@?$AAA?$AAc?$AAt?$AAi?$AAv?$AAe@"}
+{"/rva":640768,"/size":0,"/vaddr":6443091712,"@id":"??_C@_1O@EMLLFJNI@?$AAA?$AAc?$AAt?$AAi?$AAv?$AAe@"}
 {"/rva":299808,"/size":0,"/vaddr":6442750752,"@id":"?Call@?$CBaseLocalHook@$03@@UEAA_JH_K_J@Z"}
 {"/rva":78876,"/size":0,"/vaddr":6442529820,"@id":"?ChangeDibColors@@YAXPEAUtagBITMAPINFOHEADER@@I@Z"}
 {"/rva":520428,"/size":640,"/vaddr":6442971372,"@id":"?ClSpontAdviseData@@YAHPEAUtagCL_CONV_INFO@@_J@Z"}
@@ -14,5 +14,5 @@
 {"/procedure_size":112,"/rva":157700,"/size":112,"/vaddr":6442608644,"@id":"InitClsMenuNameA"}
 {"/rva":189040,"/size":0,"/vaddr":6442639984,"@id":"InjectPointerInput"}
 {"/rva":199915,"/size":12,"/vaddr":6442650859,"@id":"__chkstk"}
-{"/rva":624344,"/size":0,"/vaddr":6443075288,"@id":"__imp_NtUserSetMenuContextHelpId"}
-{"/rva":620128,"/size":0,"/vaddr":6443071072,"@id":"__imp_OpenSemaphoreW"}
+{"/rva":624360,"/size":0,"/vaddr":6443075304,"@id":"__imp_NtUserSetMenuContextHelpId"}
+{"/rva":620144,"/size":0,"/vaddr":6443071088,"@id":"__imp_OpenSemaphoreW"}

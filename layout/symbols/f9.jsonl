@@ -13,7 +13,7 @@
 {"/rva":215824,"/size":128,"/vaddr":6442666768,"@id":"UpdateLayeredWindowIndirect"}
 {"/rva":577456,"/size":144,"/vaddr":6443028400,"@id":"__ClientGetDDEFlags"}
 {"/rva":580032,"/size":224,"/vaddr":6443030976,"@id":"__fnHkOPTINLPEVENTMSG"}
-{"/rva":626088,"/size":0,"/vaddr":6443077032,"@id":"__imp_NtUserGetCIMSSM"}
-{"/rva":619880,"/size":0,"/vaddr":6443070824,"@id":"__imp_WideCharToMultiByte"}
+{"/rva":626104,"/size":0,"/vaddr":6443077048,"@id":"__imp_NtUserGetCIMSSM"}
+{"/rva":619896,"/size":0,"/vaddr":6443070840,"@id":"__imp_WideCharToMultiByte"}
 {"/rva":200032,"/size":16,"/vaddr":6442650976,"@id":"_guard_xfg_dispatch_icall_nop"}
 {"/procedure_size":33,"/rva":203003,"/size":33,"/vaddr":6442653947,"@id":"`VersionRegisterClass'::`1'::fin$0"}
