@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":153920,"/size":288,"@id":"ChangeDispSettingsNotificationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514428,"/size":736,"@id":"DrawBox"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347804,"/size":128,"@id":"ECGetText"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517088,"/size":140,"@id":"FillTriangle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465776,"/size":16,"@id":"MITSetManipulationInputTarget"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216112,"/size":16,"@id":"NtUserSetProcessRestrictionExemption"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406608,"/size":416,"@id":"PrivateExtractIconExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154368,"/size":288,"@id":"ChangeDispSettingsNotificationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514572,"/size":736,"@id":"DrawBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347964,"/size":128,"@id":"ECGetText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517232,"/size":140,"@id":"FillTriangle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465920,"/size":16,"@id":"MITSetManipulationInputTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216800,"/size":16,"@id":"NtUserSetProcessRestrictionExemption"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406768,"/size":416,"@id":"PrivateExtractIconExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69008,"/size":240,"@id":"User32InitializeImmEntryTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217037,"/size":133,"@id":"__imp_load_PowerRegisterSuspendResumeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217725,"/size":133,"@id":"__imp_load_PowerRegisterSuspendResumeNotification"}

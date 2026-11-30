@@ -1,9 +1,9 @@
-{"/rva":408668,"/size":228,"/vaddr":6442859612,"@id":"CopyPalette"}
-{"/rva":307456,"/size":32,"/vaddr":6442758400,"@id":"MenuWndProcA"}
-{"/rva":165712,"/size":16,"/vaddr":6442616656,"@id":"RealSystemParametersInfoForDpi"}
-{"/rva":452912,"/size":144,"/vaddr":6442903856,"@id":"SetMenuItemBitmaps"}
-{"/procedure_size":27,"/rva":219728,"/size":27,"/vaddr":6442670672,"@id":"VersionRegisterClass$fin$0"}
+{"/rva":408828,"/size":228,"/vaddr":6442859772,"@id":"CopyPalette"}
+{"/rva":307600,"/size":32,"/vaddr":6442758544,"@id":"MenuWndProcA"}
+{"/rva":166352,"/size":16,"/vaddr":6442617296,"@id":"RealSystemParametersInfoForDpi"}
+{"/rva":453056,"/size":144,"/vaddr":6442904000,"@id":"SetMenuItemBitmaps"}
+{"/procedure_size":27,"/rva":220416,"/size":27,"/vaddr":6442671360,"@id":"VersionRegisterClass$fin$0"}
 {"/rva":531808,"/size":0,"/vaddr":6442982752,"@id":"__imp_GetTextCharset"}
-{"/rva":533048,"/size":0,"/vaddr":6442983992,"@id":"__imp_RegQueryValueExW"}
+{"/rva":533040,"/size":0,"/vaddr":6442983984,"@id":"__imp_RegQueryValueExW"}
 {"/rva":550608,"/size":0,"/vaddr":6443001552,"@id":"__sz_ext_ms_win_edputil_policy_l1_1_1_dll"}
 {"/rva":548580,"/size":0,"/vaddr":6442999524,"@id":"cMapOemOic"}

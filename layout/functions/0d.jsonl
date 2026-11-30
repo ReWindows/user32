@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":500656,"/size":16,"@id":"DispatchLocalReAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169264,"/size":80,"@id":"DrawFocusRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366576,"/size":176,"@id":"ECUpdateFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301488,"/size":80,"@id":"InitDst8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150384,"/size":80,"@id":"IsServerSideWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500800,"/size":16,"@id":"DispatchLocalReAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169904,"/size":80,"@id":"DrawFocusRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366736,"/size":176,"@id":"ECUpdateFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301632,"/size":80,"@id":"InitDst8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150832,"/size":80,"@id":"IsServerSideWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11872,"/size":160,"@id":"fnEMSETSEL"}

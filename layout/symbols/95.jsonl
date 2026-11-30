@@ -1,10 +1,10 @@
 {"/rva":25224,"/size":120,"/vaddr":6442476168,"@id":"AllocLookasideEntry"}
-{"/rva":141488,"/size":64,"/vaddr":6442592432,"@id":"CheckDlgButton"}
-{"/rva":214240,"/size":16,"/vaddr":6442665184,"@id":"NtUserGetThreadDesktop"}
-{"/rva":465552,"/size":16,"/vaddr":6442916496,"@id":"RIMGetSourceProcessId"}
-{"/procedure_size":68,"/rva":219223,"/size":68,"/vaddr":6442670167,"@id":"UserCallWinProc$fin$0"}
-{"/rva":503808,"/size":176,"/vaddr":6442954752,"@id":"__fnINPAINTCLIPBRD"}
-{"/rva":536816,"/size":0,"/vaddr":6442987760,"@id":"__imp_NtUserSendInput"}
-{"/rva":536008,"/size":0,"/vaddr":6442986952,"@id":"__imp_NtUserSetMenu"}
+{"/rva":141936,"/size":64,"/vaddr":6442592880,"@id":"CheckDlgButton"}
+{"/rva":214928,"/size":16,"/vaddr":6442665872,"@id":"NtUserGetThreadDesktop"}
+{"/rva":465696,"/size":16,"/vaddr":6442916640,"@id":"RIMGetSourceProcessId"}
+{"/procedure_size":68,"/rva":219911,"/size":68,"/vaddr":6442670855,"@id":"UserCallWinProc$fin$0"}
+{"/rva":503792,"/size":176,"/vaddr":6442954736,"@id":"__fnINPAINTCLIPBRD"}
+{"/rva":536824,"/size":0,"/vaddr":6442987768,"@id":"__imp_NtUserSendInput"}
+{"/rva":536016,"/size":0,"/vaddr":6442986960,"@id":"__imp_NtUserSetMenu"}
 {"/rva":531840,"/size":0,"/vaddr":6442982784,"@id":"__imp_RestoreDC"}
 {"/rva":555920,"/size":0,"/vaddr":6443006864,"@id":"szOneChar"}

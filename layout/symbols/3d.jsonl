@@ -1,9 +1,9 @@
-{"/rva":186976,"/size":220,"/vaddr":6442637920,"@id":"CreateCursor"}
-{"/rva":187196,"/size":452,"/vaddr":6442638140,"@id":"CreateIcoCurIndirect"}
-{"/rva":465232,"/size":128,"/vaddr":6442916176,"@id":"DwmGetRedirSurfaceUpdateId"}
-{"/rva":198244,"/size":412,"/vaddr":6442649188,"@id":"MB_UpdateDlgItem"}
-{"/rva":212528,"/size":16,"/vaddr":6442663472,"@id":"NtUserCalcMenuBar"}
-{"/rva":216832,"/size":6,"/vaddr":6442667776,"@id":"NtUserRealWaitMessageEx"}
-{"/rva":499264,"/size":32,"/vaddr":6442950208,"@id":"UserRealizePalette"}
-{"/rva":621960,"/size":0,"/vaddr":6443072904,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
+{"/rva":187664,"/size":220,"/vaddr":6442638608,"@id":"CreateCursor"}
+{"/rva":187884,"/size":452,"/vaddr":6442638828,"@id":"CreateIcoCurIndirect"}
+{"/rva":465376,"/size":128,"/vaddr":6442916320,"@id":"DwmGetRedirSurfaceUpdateId"}
+{"/rva":198932,"/size":412,"/vaddr":6442649876,"@id":"MB_UpdateDlgItem"}
+{"/rva":213216,"/size":16,"/vaddr":6442664160,"@id":"NtUserCalcMenuBar"}
+{"/rva":217520,"/size":6,"/vaddr":6442668464,"@id":"NtUserRealWaitMessageEx"}
+{"/rva":499408,"/size":32,"/vaddr":6442950352,"@id":"UserRealizePalette"}
+{"/rva":621816,"/size":0,"/vaddr":6443072760,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
 {"/rva":531720,"/size":0,"/vaddr":6442982664,"@id":"__imp_GdiCreateLocalEnhMetaFile"}

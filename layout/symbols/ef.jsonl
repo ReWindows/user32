@@ -1,10 +1,10 @@
 {"/rva":11456,"/size":32,"/vaddr":6442462400,"@id":"EnumWindowStationsW"}
-{"/rva":489312,"/size":0,"/vaddr":6442940256,"@id":"GetAltTabInfo"}
-{"/rva":215008,"/size":16,"/vaddr":6442665952,"@id":"NtUserLockWorkStation"}
-{"/rva":465120,"/size":16,"/vaddr":6442916064,"@id":"ReasonCodeNeedsBugID"}
-{"/rva":96992,"/size":580,"/vaddr":6442547936,"@id":"RegisterDefaultClass"}
-{"/rva":343892,"/size":460,"/vaddr":6442794836,"@id":"RepositionDescendants"}
+{"/rva":489456,"/size":0,"/vaddr":6442940400,"@id":"GetAltTabInfo"}
+{"/rva":215696,"/size":16,"/vaddr":6442666640,"@id":"NtUserLockWorkStation"}
+{"/rva":465264,"/size":16,"/vaddr":6442916208,"@id":"ReasonCodeNeedsBugID"}
+{"/rva":97008,"/size":580,"/vaddr":6442547952,"@id":"RegisterDefaultClass"}
+{"/rva":344052,"/size":460,"/vaddr":6442794996,"@id":"RepositionDescendants"}
 {"/rva":534968,"/size":0,"/vaddr":6442985912,"@id":"__imp_NtUserLoadKeyboardLayoutEx"}
-{"/rva":535112,"/size":0,"/vaddr":6442986056,"@id":"__imp_NtUserUnregisterClass"}
-{"/rva":174336,"/size":0,"/vaddr":6442625280,"@id":"dummyImmSetOpenStatus"}
+{"/rva":535120,"/size":0,"/vaddr":6442986064,"@id":"__imp_NtUserUnregisterClass"}
+{"/rva":175008,"/size":0,"/vaddr":6442625952,"@id":"dummyImmSetOpenStatus"}
 {"/rva":533544,"/size":0,"/vaddr":6442984488,"@id":"api-ms-win-eventing-provider-l1-1-0_NULL_THUNK_DATA"}
