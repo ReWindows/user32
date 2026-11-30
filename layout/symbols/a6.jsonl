@@ -2,7 +2,7 @@
 {"/rva":148784,"/size":0,"/vaddr":6442599728,"@id":"#ordinal2574"}
 {"/rva":546872,"/size":0,"/vaddr":6442997816,"@id":"??_C@_0BB@MOANCPGI@ImmSystemHandler?$AA@"}
 {"/rva":559284,"/size":0,"/vaddr":6443010228,"@id":"??_C@_13HADAKIJA@?$AAx?$AA?$AA@"}
-{"/rva":494860,"/size":256,"/vaddr":6442945804,"@id":"GetClientKeyboardType"}
+{"/rva":494876,"/size":256,"/vaddr":6442945820,"@id":"GetClientKeyboardType"}
 {"/rva":175552,"/size":16,"/vaddr":6442626496,"@id":"MITRegisterManipulationThread"}
 {"/rva":169108,"/size":60,"/vaddr":6442620052,"@id":"MonitorDpiFromDpiAwarenessContext"}
 {"/rva":214160,"/size":16,"/vaddr":6442665104,"@id":"NtUserDeleteMenu"}

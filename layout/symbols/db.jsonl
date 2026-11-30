@@ -4,7 +4,7 @@
 {"/rva":170880,"/size":0,"/vaddr":6442621824,"@id":"CountClipboardFormats"}
 {"/rva":324560,"/size":160,"/vaddr":6442775504,"@id":"DlgDirSelectComboBoxExA"}
 {"/rva":362168,"/size":92,"/vaddr":6442813112,"@id":"ECNextIch"}
-{"/rva":478220,"/size":148,"/vaddr":6442929164,"@id":"GetCurrentProcessName"}
+{"/rva":478236,"/size":148,"/vaddr":6442929180,"@id":"GetCurrentProcessName"}
 {"/rva":215552,"/size":16,"/vaddr":6442666496,"@id":"NtUserGetTitleBarInfo"}
 {"/rva":216816,"/size":0,"/vaddr":6442667760,"@id":"NtUserRemoveMenu"}
 {"/rva":156976,"/size":0,"/vaddr":6442607920,"@id":"RegisterClipboardFormatW"}

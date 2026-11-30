@@ -2,4 +2,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":188492,"/size":452,"@id":"CreateIcoCurIndirect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199540,"/size":412,"@id":"MB_UpdateDlgItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218128,"/size":6,"@id":"NtUserRealWaitMessageEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500016,"/size":32,"@id":"UserRealizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500032,"/size":32,"@id":"UserRealizePalette"}

@@ -10,7 +10,7 @@
 {"/rva":113880,"/size":568,"/vaddr":6442564824,"@id":"LoadDIB"}
 {"/rva":216176,"/size":16,"/vaddr":6442667120,"@id":"NtUserIsTopLevelWindow"}
 {"/rva":401876,"/size":380,"/vaddr":6442852820,"@id":"SLReplaceSel"}
-{"/rva":453776,"/size":32,"/vaddr":6442904720,"@id":"TrackPopupMenu"}
+{"/rva":453792,"/size":32,"/vaddr":6442904736,"@id":"TrackPopupMenu"}
 {"/rva":533104,"/size":0,"/vaddr":6442984048,"@id":"__imp_CompareStringOrdinal"}
 {"/rva":535392,"/size":0,"/vaddr":6442986336,"@id":"__imp_NtRIMGetPhysicalDeviceRect"}
 {"/rva":537112,"/size":0,"/vaddr":6442988056,"@id":"__imp_NtUserLayoutCompleted"}

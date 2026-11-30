@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":217152,"/size":16,"@id":"#ordinal2532"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206928,"/size":60,"@id":"#ordinal2535"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513056,"/size":64,"@id":"#ordinal2619"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513072,"/size":64,"@id":"#ordinal2619"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216096,"/size":16,"@id":"#ordinal2705"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11936,"/size":400,"@id":"CallNextHookEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174752,"/size":16,"@id":"CreateMenu"}
@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":215216,"/size":16,"@id":"GetPointerCursorId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216656,"/size":16,"@id":"NtUserRegisterPointerDeviceNotifications"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392268,"/size":236,"@id":"SLCalcXOffsetSpecial"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485336,"/size":248,"@id":"TakeWindowSnapshot"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426972,"/size":392,"@id":"xxxLBButtonUp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485352,"/size":248,"@id":"TakeWindowSnapshot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426988,"/size":392,"@id":"xxxLBButtonUp"}

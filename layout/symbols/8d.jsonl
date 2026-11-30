@@ -5,9 +5,9 @@
 {"/rva":60704,"/size":84,"/vaddr":6442511648,"@id":"GetDpiForWindow"}
 {"/rva":215552,"/size":0,"/vaddr":6442666496,"@id":"GetTitleBarInfo"}
 {"/rva":214464,"/size":16,"/vaddr":6442665408,"@id":"NtUserEnableNonClientDpiScaling"}
-{"/rva":501176,"/size":152,"/vaddr":6442952120,"@id":"SetVideoTimeout"}
+{"/rva":501192,"/size":152,"/vaddr":6442952136,"@id":"SetVideoTimeout"}
 {"/rva":175504,"/size":16,"/vaddr":6442626448,"@id":"UnregisterEdgy"}
-{"/rva":523904,"/size":136,"/vaddr":6442974848,"@id":"_TTAddLineAndSegmentIntersection"}
+{"/rva":523920,"/size":136,"/vaddr":6442974864,"@id":"_TTAddLineAndSegmentIntersection"}
 {"/rva":538056,"/size":0,"/vaddr":6442989000,"@id":"__imp_NtUserDwmKernelStartup"}
 {"/rva":537072,"/size":0,"/vaddr":6442988016,"@id":"__imp_NtUserLogicalToPerMonitorDPIPhysicalPoint"}
 {"/rva":534048,"/size":0,"/vaddr":6442984992,"@id":"__imp_RtlNtStatusToDosError"}

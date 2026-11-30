@@ -13,4 +13,4 @@
 {"/rva":531584,"/size":0,"/vaddr":6442982528,"@id":"__imp_GetPaletteEntries"}
 {"/rva":537376,"/size":0,"/vaddr":6442988320,"@id":"__imp_NtUserGetWindowPlacement"}
 {"/rva":219006,"/size":0,"/vaddr":6442669950,"@id":"__tailMerge_ext_ms_win_edputil_policy_l1_1_1_dll"}
-{"/rva":443148,"/size":576,"/vaddr":6442894092,"@id":"xxxLBSize"}
+{"/rva":443164,"/size":576,"/vaddr":6442894108,"@id":"xxxLBSize"}

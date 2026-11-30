@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":175568,"/size":16,"@id":"AddClipboardFormatListener"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478616,"/size":792,"@id":"AnimateBlend"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478632,"/size":792,"@id":"AnimateBlend"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120260,"/size":460,"@id":"DIBFromBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190924,"/size":692,"@id":"DialogBox2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67152,"/size":560,"@id":"EnumWindowsWorker"}
@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":216608,"/size":16,"@id":"NtUserRegisterBSDRWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203148,"/size":180,"@id":"PSMGetTextExtent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171632,"/size":192,"@id":"RegisterUserApiHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504000,"/size":80,"@id":"__fnINLPDELETEITEMSTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504016,"/size":80,"@id":"__fnINLPDELETEITEMSTRUCT"}

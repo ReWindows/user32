@@ -4,7 +4,7 @@
 {"/rva":14720,"/size":152,"/vaddr":6442465664,"@id":"DT_AdjustBreakForSurrogatesAndVariationSelectors"}
 {"/rva":189916,"/size":116,"/vaddr":6442640860,"@id":"DeleteClientClipboardHandle"}
 {"/rva":26816,"/size":560,"/vaddr":6442477760,"@id":"IsDialogMessageW"}
-{"/rva":497600,"/size":144,"/vaddr":6442948544,"@id":"LoadKeyboardLayoutA"}
+{"/rva":497616,"/size":144,"/vaddr":6442948560,"@id":"LoadKeyboardLayoutA"}
 {"/rva":216960,"/size":16,"/vaddr":6442667904,"@id":"NtUserSetAutoRotation"}
 {"/procedure_size":28,"/rva":220802,"/size":28,"/vaddr":6442671746,"@id":"_AdjustWindowRectEx$fin$0"}
 {"/rva":658992,"/size":0,"/vaddr":6443109936,"@id":"__hmod__WINSTA_dll"}

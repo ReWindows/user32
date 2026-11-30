@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":61472,"/size":112,"@id":"AdjustWindowRectExForDpi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501328,"/size":32,"@id":"CreateSystemThreads"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501344,"/size":32,"@id":"CreateSystemThreads"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25128,"/size":156,"@id":"ImeWndCreateHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112548,"/size":588,"@id":"LoadIcoCur"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217440,"/size":16,"@id":"NtUserSetShellWindowEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218032,"/size":16,"@id":"NtUserWaitForRedirectionStartComplete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499680,"/size":144,"@id":"TranslateAccelerator"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499696,"/size":144,"@id":"TranslateAccelerator"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182464,"/size":240,"@id":"__xxxClientCallDelegateThread"}

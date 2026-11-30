@@ -1,9 +1,9 @@
 {"/rva":46688,"/size":304,"/vaddr":6442497632,"@id":"CallWindowProcW"}
 {"/rva":309552,"/size":128,"/vaddr":6442760496,"@id":"CopyAcceleratorTableA"}
 {"/rva":413152,"/size":32,"/vaddr":6442864096,"@id":"DdeQueryStringA"}
-{"/rva":506608,"/size":224,"/vaddr":6442957552,"@id":"DrawCaptionTempW"}
+{"/rva":506624,"/size":224,"/vaddr":6442957568,"@id":"DrawCaptionTempW"}
 {"/rva":25972,"/size":48,"/vaddr":6442476916,"@id":"GetNonChildAncestor"}
-{"/rva":444068,"/size":72,"/vaddr":6442895012,"@id":"LBGetVariableHeightItemHeight"}
+{"/rva":444084,"/size":72,"/vaddr":6442895028,"@id":"LBGetVariableHeightItemHeight"}
 {"/rva":217056,"/size":0,"/vaddr":6442668000,"@id":"NtUserSetTimer"}
 {"/rva":555312,"/size":0,"/vaddr":6443006256,"@id":"SEBbuttons"}
 {"/rva":405892,"/size":212,"/vaddr":6442856836,"@id":"SLCreate"}

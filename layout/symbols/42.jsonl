@@ -1,12 +1,12 @@
 {"/rva":158944,"/size":128,"/vaddr":6442609888,"@id":"ChangeDisplaySettingsExW"}
 {"/rva":171824,"/size":32,"/vaddr":6442622768,"@id":"CreateCaretStub"}
 {"/rva":214896,"/size":0,"/vaddr":6442665840,"@id":"GetDoubleClickTime"}
-{"/rva":494128,"/size":0,"/vaddr":6442945072,"@id":"GetPriorityClipboardFormat"}
+{"/rva":494144,"/size":0,"/vaddr":6442945088,"@id":"GetPriorityClipboardFormat"}
 {"/rva":216032,"/size":0,"/vaddr":6442666976,"@id":"InjectTouchInput"}
 {"/rva":175684,"/size":276,"/vaddr":6442626628,"@id":"ModifyMenuItem"}
 {"/rva":213984,"/size":16,"/vaddr":6442664928,"@id":"NtUserCloseDesktop"}
 {"/rva":216688,"/size":0,"/vaddr":6442667632,"@id":"NtUserRegisterServicesProcess"}
-{"/rva":515016,"/size":132,"/vaddr":6442965960,"@id":"RemoveOverlaps"}
+{"/rva":515032,"/size":132,"/vaddr":6442965976,"@id":"RemoveOverlaps"}
 {"/rva":107988,"/size":540,"/vaddr":6442558932,"@id":"ScaleDIB"}
 {"/rva":621536,"/size":0,"/vaddr":6443072480,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l2-1-0"}
 {"/rva":538312,"/size":0,"/vaddr":6442989256,"@id":"__imp_NtUserValidateHandleSecure"}

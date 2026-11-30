@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":461584,"/size":112,"@id":"CharToOemW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461600,"/size":112,"@id":"CharToOemW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":313728,"/size":176,"@id":"ComboBoxWndProcA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117436,"/size":188,"@id":"CopyBmp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408920,"/size":388,"@id":"CopyDDEData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334400,"/size":416,"@id":"DrawTextExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354224,"/size":684,"@id":"EcImeRequestHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490112,"/size":160,"@id":"GetClipboardFormatNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490128,"/size":160,"@id":"GetClipboardFormatNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196080,"/size":40,"@id":"OpenClipboard"}
-{"/cfg_edges":[],"/instructions":[],"/rva":461276,"/size":126,"@id":"StringVPrintfWorkerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502608,"/size":112,"@id":"__ClientPSMTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461292,"/size":126,"@id":"StringVPrintfWorkerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502624,"/size":112,"@id":"__ClientPSMTextOut"}

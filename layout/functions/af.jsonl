@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":214496,"/size":16,"@id":"#ordinal2544"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139600,"/size":128,"@id":"CheckMenuItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501360,"/size":16,"@id":"DispatchLocalAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501376,"/size":16,"@id":"DispatchLocalAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190032,"/size":48,"@id":"FrameRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160432,"/size":80,"@id":"InSendMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":413500,"/size":172,"@id":"ParseInstSpecificAtom"}
 {"/cfg_edges":[],"/instructions":[],"/rva":82524,"/size":148,"@id":"_LoadKeyboardLayoutEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506480,"/size":80,"@id":"__xxxClientUpdateDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506496,"/size":80,"@id":"__xxxClientUpdateDpi"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323684,"/size":310,"@id":"xxxCBUpdateListBoxWindow"}

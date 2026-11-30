@@ -3,13 +3,13 @@
 {"/rva":190320,"/size":32,"/vaddr":6442641264,"@id":"ChangeClipboardChainStub"}
 {"/rva":39104,"/size":704,"/vaddr":6442490048,"@id":"DefWindowProcW"}
 {"/rva":172896,"/size":48,"/vaddr":6442623840,"@id":"InternalEnumDesktopWindows"}
-{"/rva":494224,"/size":16,"/vaddr":6442945168,"@id":"IsCharUpperAStub"}
+{"/rva":494240,"/size":16,"/vaddr":6442945184,"@id":"IsCharUpperAStub"}
 {"/rva":215024,"/size":16,"/vaddr":6442665968,"@id":"NtUserGetInteractiveCtrlSupportedWaveforms"}
 {"/rva":216112,"/size":16,"/vaddr":6442667056,"@id":"NtUserIsMouseInPointerEnabled"}
-{"/rva":499068,"/size":116,"/vaddr":6442950012,"@id":"TimerProcExceptionFilter"}
+{"/rva":499084,"/size":116,"/vaddr":6442950028,"@id":"TimerProcExceptionFilter"}
 {"/rva":86768,"/size":188,"/vaddr":6442537712,"@id":"__ClientGetListboxString"}
 {"/rva":155680,"/size":0,"/vaddr":6442606624,"@id":"__fnINLPUAHNCPAINTMENUPOPUP"}
-{"/rva":504576,"/size":144,"/vaddr":6442955520,"@id":"__fnINSIZECLIPBRD"}
+{"/rva":504592,"/size":144,"/vaddr":6442955536,"@id":"__fnINSIZECLIPBRD"}
 {"/rva":533320,"/size":0,"/vaddr":6442984264,"@id":"__imp_CharNextA"}
 {"/rva":531824,"/size":0,"/vaddr":6442982768,"@id":"__imp_GdiGetCodePage"}
 {"/rva":661796,"/size":0,"/vaddr":6443112740,"@id":"gfDpiAwarenessInitialized"}

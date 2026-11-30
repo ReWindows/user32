@@ -2,11 +2,11 @@
 {"/rva":110456,"/size":876,"/vaddr":6442561400,"@id":"CopyIcoCur"}
 {"/rva":6032,"/size":32,"/vaddr":6442456976,"@id":"ForceEnableNumpadTranslation"}
 {"/rva":305392,"/size":32,"/vaddr":6442756336,"@id":"GetGestureExtraArgs"}
-{"/rva":512496,"/size":64,"/vaddr":6442963440,"@id":"RegisterClassExA"}
+{"/rva":512512,"/size":64,"/vaddr":6442963456,"@id":"RegisterClassExA"}
 {"/rva":341584,"/size":192,"/vaddr":6442792528,"@id":"ReuseDDElParam"}
 {"/rva":217056,"/size":16,"/vaddr":6442668000,"@id":"SetCoalescableTimer"}
-{"/rva":508416,"/size":48,"/vaddr":6442959360,"@id":"UnregisterSuspendResumeNotification"}
-{"/rva":502464,"/size":144,"/vaddr":6442953408,"@id":"__ClientNoMemoryPopup"}
+{"/rva":508432,"/size":48,"/vaddr":6442959376,"@id":"UnregisterSuspendResumeNotification"}
+{"/rva":502480,"/size":144,"/vaddr":6442953424,"@id":"__ClientNoMemoryPopup"}
 {"/rva":88896,"/size":112,"/vaddr":6442539840,"@id":"__fnCOPYDATA"}
 {"/rva":536472,"/size":0,"/vaddr":6442987416,"@id":"__imp_NtUserSetWindowDisplayAffinity"}
 {"/rva":320152,"/size":352,"/vaddr":6442771096,"@id":"xxxCBHideListBoxWindow"}

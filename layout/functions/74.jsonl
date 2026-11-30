@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":495360,"/size":96,"@id":"GetProgmanWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495376,"/size":96,"@id":"GetProgmanWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143520,"/size":48,"@id":"IsRectEmpty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200388,"/size":228,"@id":"MB_FindDlgTemplateSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":404372,"/size":212,"@id":"MLSetHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155856,"/size":208,"@id":"UnionRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346192,"/size":132,"@id":"_PrevControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210560,"/size":176,"@id":"fnHkINLPCWPRETSTRUCTA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421248,"/size":148,"@id":"xxxLBShowHideScrollBars"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421264,"/size":148,"@id":"xxxLBShowHideScrollBars"}

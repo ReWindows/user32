@@ -1,4 +1,4 @@
-{"/rva":510880,"/size":236,"/vaddr":6442961824,"@id":"GetMenuItemInfoA"}
+{"/rva":510896,"/size":236,"/vaddr":6442961840,"@id":"GetMenuItemInfoA"}
 {"/rva":148352,"/size":256,"/vaddr":6442599296,"@id":"IsWindowUnicode"}
 {"/rva":181084,"/size":492,"/vaddr":6442632028,"@id":"MDIAddSysMenu"}
 {"/rva":385956,"/size":208,"/vaddr":6442836900,"@id":"MLLine"}

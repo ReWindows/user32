@@ -1,5 +1,5 @@
 {"/rva":207996,"/size":404,"/vaddr":6442658940,"@id":"BuildUserDefinedReasonArray"}
-{"/rva":414156,"/size":52,"/vaddr":6442865100,"@id":"GetLpszItem"}
+{"/rva":413872,"/size":64,"/vaddr":6442864816,"@id":"GetLpszItem"}
 {"/rva":403480,"/size":160,"/vaddr":6442854424,"@id":"MLGetLine"}
 {"/rva":217216,"/size":0,"/vaddr":6442668160,"@id":"NtUserSetGestureConfig"}
 {"/rva":217488,"/size":16,"/vaddr":6442668432,"@id":"NtUserSetWindowArrangement"}

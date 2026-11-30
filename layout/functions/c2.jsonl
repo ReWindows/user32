@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":330284,"/size":660,"@id":"FreeConversationResources"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153152,"/size":204,"@id":"InternalFindWindowExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150896,"/size":72,"@id":"IsWinEventHookInstalled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466544,"/size":8,"@id":"MITSynthesizeTouchInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466560,"/size":8,"@id":"MITSynthesizeTouchInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146416,"/size":304,"@id":"NotifyWinEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217856,"/size":16,"@id":"NtUserUnhookWindowsHookEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335760,"/size":80,"@id":"TabbedTextOutW"}

@@ -1,9 +1,9 @@
 {"/rva":548760,"/size":0,"/vaddr":6442999704,"@id":"??_C@_19PINKOIBI@?$AA?4?$AAb?$AAa?$AAt?$AA?$AA@"}
-{"/rva":422872,"/size":104,"/vaddr":6442873816,"@id":"CItemInWindow"}
+{"/rva":422888,"/size":104,"/vaddr":6442873832,"@id":"CItemInWindow"}
 {"/rva":186448,"/size":204,"/vaddr":6442637392,"@id":"ChangeDisplaySettingsExA"}
-{"/rva":452784,"/size":160,"/vaddr":6442903728,"@id":"ChangeMenuA"}
+{"/rva":452800,"/size":160,"/vaddr":6442903744,"@id":"ChangeMenuA"}
 {"/rva":161040,"/size":0,"/vaddr":6442611984,"@id":"HideCaret"}
-{"/rva":425052,"/size":144,"/vaddr":6442875996,"@id":"LBoxGetSelItems"}
+{"/rva":425068,"/size":144,"/vaddr":6442876012,"@id":"LBoxGetSelItems"}
 {"/rva":216592,"/size":0,"/vaddr":6442667536,"@id":"NtUserRedrawWindow"}
 {"/rva":217424,"/size":0,"/vaddr":6442668368,"@id":"NtUserSetProcessWindowStation"}
 {"/rva":162576,"/size":176,"/vaddr":6442613520,"@id":"PostMessageA"}

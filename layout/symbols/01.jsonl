@@ -8,7 +8,7 @@
 {"/procedure_size":28,"/rva":221112,"/size":28,"/vaddr":6442672056,"@id":"SystemParametersInfoForDpi$fin$0"}
 {"/procedure_size":28,"/rva":220928,"/size":28,"/vaddr":6442671872,"@id":"SystemParametersInfoW$fin$0"}
 {"/procedure_size":71,"/rva":220592,"/size":71,"/vaddr":6442671536,"@id":"UserCallWinProcCheckWow$fin$0"}
-{"/rva":505408,"/size":112,"/vaddr":6442956352,"@id":"__fnTOUCH"}
+{"/rva":505424,"/size":112,"/vaddr":6442956368,"@id":"__fnTOUCH"}
 {"/rva":531672,"/size":0,"/vaddr":6442982616,"@id":"__imp_GetCharABCWidthsW"}
 {"/rva":535168,"/size":0,"/vaddr":6442986112,"@id":"__imp_NtUserSetClassLongPtr"}
 {"/rva":536408,"/size":0,"/vaddr":6442987352,"@id":"__imp_NtUserShowWindow"}
@@ -17,4 +17,4 @@
 {"/rva":660120,"/size":0,"/vaddr":6443111064,"@id":"pfn16GlobalFree"}
 {"/rva":154496,"/size":48,"/vaddr":6442605440,"@id":"wsprintfA"}
 {"/rva":202176,"/size":252,"/vaddr":6442653120,"@id":"xxxDrawButton"}
-{"/rva":441888,"/size":948,"/vaddr":6442892832,"@id":"xxxLBCreate"}
+{"/rva":441904,"/size":948,"/vaddr":6442892848,"@id":"xxxLBCreate"}

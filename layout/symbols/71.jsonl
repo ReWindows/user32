@@ -3,7 +3,7 @@
 {"/rva":175536,"/size":16,"/vaddr":6442626480,"@id":"ActivateKeyboardLayoutStub"}
 {"/rva":173456,"/size":12,"/vaddr":6442624400,"@id":"CreatePopupMenu"}
 {"/rva":214144,"/size":0,"/vaddr":6442665088,"@id":"DelegateInput"}
-{"/rva":506928,"/size":164,"/vaddr":6442957872,"@id":"DrawCaption"}
+{"/rva":506944,"/size":164,"/vaddr":6442957888,"@id":"DrawCaption"}
 {"/rva":7536,"/size":752,"/vaddr":6442458480,"@id":"DrawEdge"}
 {"/rva":358688,"/size":96,"/vaddr":6442809632,"@id":"ECFindXORblks"}
 {"/rva":354120,"/size":64,"/vaddr":6442805064,"@id":"EcImeGetDocFeedMax"}
@@ -11,7 +11,7 @@
 {"/rva":55460,"/size":44,"/vaddr":6442506404,"@id":"IsMsgOverride"}
 {"/rva":297984,"/size":40,"/vaddr":6442748928,"@id":"LoadCursorFromFileW"}
 {"/rva":129460,"/size":88,"/vaddr":6442580404,"@id":"LoadCursorsAndIcons"}
-{"/rva":459136,"/size":192,"/vaddr":6442910080,"@id":"MessageBoxIndirectW"}
+{"/rva":459152,"/size":192,"/vaddr":6442910096,"@id":"MessageBoxIndirectW"}
 {"/rva":214384,"/size":16,"/vaddr":6442665328,"@id":"NtUserDwmValidateWindow"}
 {"/rva":128560,"/size":320,"/vaddr":6442579504,"@id":"UpdatePerUserSystemParameters"}
 {"/rva":301664,"/size":128,"/vaddr":6442752608,"@id":"_GetClassLong"}

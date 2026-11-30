@@ -3,7 +3,7 @@
 {"/rva":99192,"/size":876,"/vaddr":6442550136,"@id":"LoadAniIcon"}
 {"/rva":214832,"/size":16,"/vaddr":6442665776,"@id":"NtUserGetDCEx"}
 {"/rva":219276,"/size":20,"/vaddr":6442670220,"@id":"Pel32Checked"}
-{"/rva":463760,"/size":1152,"/vaddr":6442914704,"@id":"ReaderWndProc"}
+{"/rva":463776,"/size":1152,"/vaddr":6442914720,"@id":"ReaderWndProc"}
 {"/rva":216752,"/size":16,"/vaddr":6442667696,"@id":"RegisterTouchHitTestingWindow"}
 {"/rva":217872,"/size":16,"/vaddr":6442668816,"@id":"UnlockWindowStation"}
 {"/rva":621976,"/size":0,"/vaddr":6443072920,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}

@@ -2,8 +2,8 @@
 {"/rva":545576,"/size":0,"/vaddr":6442996520,"@id":"??_C@_1BC@HIBBLOLI@?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?$AA@"}
 {"/rva":410832,"/size":96,"/vaddr":6442861776,"@id":"DdeUnaccessData"}
 {"/rva":214464,"/size":0,"/vaddr":6442665408,"@id":"EnableNonClientDpiScaling"}
-{"/rva":444336,"/size":224,"/vaddr":6442895280,"@id":"GetMagnificationDesktopColorEffect"}
-{"/rva":496240,"/size":64,"/vaddr":6442947184,"@id":"GetUserObjectSecurity"}
+{"/rva":444352,"/size":224,"/vaddr":6442895296,"@id":"GetMagnificationDesktopColorEffect"}
+{"/rva":496256,"/size":64,"/vaddr":6442947200,"@id":"GetUserObjectSecurity"}
 {"/rva":160368,"/size":32,"/vaddr":6442611312,"@id":"HasDeferredKeyboardInput"}
 {"/rva":214240,"/size":16,"/vaddr":6442665184,"@id":"NtUserDoSoundConnect"}
 {"/rva":216448,"/size":0,"/vaddr":6442667392,"@id":"NtUserPaintMonitor"}

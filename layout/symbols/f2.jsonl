@@ -3,8 +3,8 @@
 {"/rva":145056,"/size":48,"/vaddr":6442596000,"@id":"EqualRect"}
 {"/rva":96560,"/size":80,"/vaddr":6442547504,"@id":"LoadImageA"}
 {"/rva":155600,"/size":64,"/vaddr":6442606544,"@id":"TranslateAcceleratorW"}
-{"/rva":499856,"/size":48,"/vaddr":6442950800,"@id":"UnloadKeyboardLayout"}
-{"/rva":478368,"/size":192,"/vaddr":6442929312,"@id":"_UserTestTokenForInteractive"}
+{"/rva":499872,"/size":48,"/vaddr":6442950816,"@id":"UnloadKeyboardLayout"}
+{"/rva":478384,"/size":192,"/vaddr":6442929328,"@id":"_UserTestTokenForInteractive"}
 {"/rva":536264,"/size":0,"/vaddr":6442987208,"@id":"__imp_NtUserUpdateWindowInputSinkHints"}
 {"/rva":531152,"/size":0,"/vaddr":6442982096,"@id":"__imp_SetTextColor"}
 {"/rva":533976,"/size":0,"/vaddr":6442984920,"@id":"__imp_strrchr"}

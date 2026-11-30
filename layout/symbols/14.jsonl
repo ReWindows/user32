@@ -2,7 +2,7 @@
 {"/rva":156504,"/size":184,"/vaddr":6442607448,"@id":"AppModelPolicy_GetPolicy_Internal"}
 {"/rva":103248,"/size":140,"/vaddr":6442554192,"@id":"CreateWindowExW"}
 {"/rva":153712,"/size":48,"/vaddr":6442604656,"@id":"CtfHookProcWorker"}
-{"/rva":510736,"/size":64,"/vaddr":6442961680,"@id":"GetClassLongPtrA"}
+{"/rva":510752,"/size":64,"/vaddr":6442961696,"@id":"GetClassLongPtrA"}
 {"/rva":112456,"/size":56,"/vaddr":6442563400,"@id":"GetIcoCurBpp"}
 {"/rva":190304,"/size":16,"/vaddr":6442641248,"@id":"GetOpenClipboardWindowStub"}
 {"/rva":134288,"/size":336,"/vaddr":6442585232,"@id":"PeekMessageW"}

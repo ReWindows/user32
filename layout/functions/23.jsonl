@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":358944,"/size":180,"@id":"ECGetControlBrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164096,"/size":80,"@id":"GetSubMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216464,"/size":16,"@id":"NtUserPhysicalToLogicalPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":461696,"/size":128,"@id":"OemKeyScan"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461712,"/size":128,"@id":"OemKeyScan"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77952,"/size":96,"@id":"OpenDesktopA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104236,"/size":64,"@id":"RtlInitLargeUnicodeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172784,"/size":80,"@id":"__ClientGetCharsetInfo"}

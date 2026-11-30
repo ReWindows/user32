@@ -3,12 +3,12 @@
 {"/rva":329088,"/size":160,"/vaddr":6442780032,"@id":"DdeDisconnect"}
 {"/rva":214208,"/size":0,"/vaddr":6442665152,"@id":"DestroyWindow"}
 {"/rva":215904,"/size":16,"/vaddr":6442666848,"@id":"NtUserInitializePointerDeviceInjection"}
-{"/rva":466352,"/size":16,"/vaddr":6442917296,"@id":"RIMSetTestModeStatus"}
-{"/rva":502304,"/size":160,"/vaddr":6442953248,"@id":"__ClientLpkDrawTextEx"}
-{"/rva":503536,"/size":208,"/vaddr":6442954480,"@id":"__fnIMECONTROL"}
+{"/rva":466368,"/size":16,"/vaddr":6442917312,"@id":"RIMSetTestModeStatus"}
+{"/rva":502320,"/size":160,"/vaddr":6442953264,"@id":"__ClientLpkDrawTextEx"}
+{"/rva":503552,"/size":208,"/vaddr":6442954496,"@id":"__fnIMECONTROL"}
 {"/rva":532152,"/size":0,"/vaddr":6442983096,"@id":"__imp_GlobalDeleteAtom"}
 {"/rva":535704,"/size":0,"/vaddr":6442986648,"@id":"__imp_NtUserSetSystemTimer"}
 {"/rva":550352,"/size":0,"/vaddr":6443001296,"@id":"__sz_api_ms_win_service_private_l1_1_1_dll"}
 {"/rva":218768,"/size":0,"/vaddr":6442669712,"@id":"__tailMerge_WINSTA_dll"}
-{"/rva":506080,"/size":256,"/vaddr":6442957024,"@id":"__xxxClientCallPostPointerInputMessage"}
+{"/rva":506096,"/size":256,"/vaddr":6442957040,"@id":"__xxxClientCallPostPointerInputMessage"}
 {"/rva":529632,"/size":0,"/vaddr":6442980576,"@id":"pfnClientW"}

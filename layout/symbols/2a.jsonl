@@ -7,7 +7,7 @@
 {"/rva":308768,"/size":80,"/vaddr":6442759712,"@id":"GetPointerFramePenInfo"}
 {"/rva":389232,"/size":1796,"/vaddr":6442840176,"@id":"MLScroll"}
 {"/rva":213760,"/size":16,"/vaddr":6442664704,"@id":"NtUserBeginLayoutUpdate"}
-{"/rva":497888,"/size":64,"/vaddr":6442948832,"@id":"OpenIcon"}
+{"/rva":497904,"/size":64,"/vaddr":6442948848,"@id":"OpenIcon"}
 {"/rva":338728,"/size":1676,"/vaddr":6442789672,"@id":"ProcessDDEMLInitiate"}
 {"/rva":172656,"/size":128,"/vaddr":6442623600,"@id":"SetClassLongPtrW"}
 {"/rva":532168,"/size":0,"/vaddr":6442983112,"@id":"__imp_GetAtomNameA"}

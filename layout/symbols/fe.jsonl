@@ -1,5 +1,5 @@
-{"/rva":447316,"/size":52,"/vaddr":6442898260,"@id":"ByteOutsetRect"}
-{"/rva":455560,"/size":272,"/vaddr":6442906504,"@id":"MonitorConv"}
+{"/rva":447332,"/size":52,"/vaddr":6442898276,"@id":"ByteOutsetRect"}
+{"/rva":455576,"/size":272,"/vaddr":6442906520,"@id":"MonitorConv"}
 {"/rva":216048,"/size":16,"/vaddr":6442666992,"@id":"NtUserInteractiveControlQueryUsage"}
 {"/rva":155560,"/size":40,"/vaddr":6442606504,"@id":"SP_Reverse"}
 {"/rva":217792,"/size":16,"/vaddr":6442668736,"@id":"TrackMouseEvent"}

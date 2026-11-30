@@ -3,7 +3,7 @@
 {"/rva":356024,"/size":116,"/vaddr":6442806968,"@id":"ECAnsiPrev"}
 {"/rva":183332,"/size":92,"/vaddr":6442634276,"@id":"FindWinHelpWindow"}
 {"/rva":82672,"/size":324,"/vaddr":6442533616,"@id":"GetActiveKeyboardName"}
-{"/rva":424856,"/size":144,"/vaddr":6442875800,"@id":"LBSetItemData"}
+{"/rva":424872,"/size":144,"/vaddr":6442875816,"@id":"LBSetItemData"}
 {"/rva":53600,"/size":128,"/vaddr":6442504544,"@id":"UpdateWindow"}
 {"/rva":218000,"/size":16,"/vaddr":6442668944,"@id":"ValidateRect"}
 {"/rva":533288,"/size":0,"/vaddr":6442984232,"@id":"__imp_IsCharAlphaNumericA"}

@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":356024,"/size":116,"@id":"ECAnsiPrev"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183332,"/size":92,"@id":"FindWinHelpWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":82672,"/size":324,"@id":"GetActiveKeyboardName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424856,"/size":144,"@id":"LBSetItemData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424872,"/size":144,"@id":"LBSetItemData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53600,"/size":128,"@id":"UpdateWindow"}

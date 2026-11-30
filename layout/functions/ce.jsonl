@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":214288,"/size":16,"@id":"DragObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214576,"/size":16,"@id":"EndPaint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":308992,"/size":64,"@id":"GetPointerFrameTouchInfoHistory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477360,"/size":44,"@id":"LockUMHandleList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459664,"/size":84,"@id":"MessageBoxW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462064,"/size":80,"@id":"OemToCharW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477376,"/size":44,"@id":"LockUMHandleList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459680,"/size":84,"@id":"MessageBoxW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462080,"/size":80,"@id":"OemToCharW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175600,"/size":16,"@id":"mndtAddRef"}

@@ -1,9 +1,9 @@
 {"/rva":545400,"/size":0,"/vaddr":6442996344,"@id":"??_C@_1O@KFLILLAF@?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?$AA@"}
 {"/rva":159072,"/size":288,"/vaddr":6442610016,"@id":"ChangeDispSettingsNotificationW"}
-{"/rva":515148,"/size":736,"/vaddr":6442966092,"@id":"DrawBox"}
+{"/rva":515164,"/size":736,"/vaddr":6442966108,"@id":"DrawBox"}
 {"/rva":348412,"/size":128,"/vaddr":6442799356,"@id":"ECGetText"}
-{"/rva":517808,"/size":140,"/vaddr":6442968752,"@id":"FillTriangle"}
-{"/rva":466496,"/size":16,"/vaddr":6442917440,"@id":"MITSetManipulationInputTarget"}
+{"/rva":517824,"/size":140,"/vaddr":6442968768,"@id":"FillTriangle"}
+{"/rva":466512,"/size":16,"/vaddr":6442917456,"@id":"MITSetManipulationInputTarget"}
 {"/rva":217408,"/size":0,"/vaddr":6442668352,"@id":"NtUserSetProcessRestrictionExemption"}
 {"/rva":407248,"/size":416,"/vaddr":6442858192,"@id":"PrivateExtractIconExW"}
 {"/rva":68720,"/size":240,"/vaddr":6442519664,"@id":"User32InitializeImmEntryTable"}

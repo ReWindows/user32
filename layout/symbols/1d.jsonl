@@ -3,7 +3,7 @@
 {"/rva":82472,"/size":52,"/vaddr":6442533416,"@id":"CloseKeyboardLayoutFile"}
 {"/rva":175664,"/size":0,"/vaddr":6442626608,"@id":"DefaultPreDispatchProc"}
 {"/rva":306608,"/size":160,"/vaddr":6442757552,"@id":"GetMenuInfo"}
-{"/rva":512368,"/size":128,"/vaddr":6442963312,"@id":"ModifyMenuA"}
+{"/rva":512384,"/size":128,"/vaddr":6442963328,"@id":"ModifyMenuA"}
 {"/rva":214400,"/size":16,"/vaddr":6442665344,"@id":"NtUserEnableChildWindowDpiMessage"}
 {"/rva":190160,"/size":32,"/vaddr":6442641104,"@id":"RegisterSystemThread"}
 {"/rva":114448,"/size":0,"/vaddr":6442565392,"@id":"SetMessageQueue"}
@@ -14,4 +14,4 @@
 {"/rva":536360,"/size":0,"/vaddr":6442987304,"@id":"__imp_NtUserSlicerControl"}
 {"/rva":659208,"/size":0,"/vaddr":6443110152,"@id":"gcOriginalRGBs"}
 {"/rva":322040,"/size":216,"/vaddr":6442772984,"@id":"xxxCBKillFocusHelper"}
-{"/rva":431012,"/size":468,"/vaddr":6442881956,"@id":"xxxLBoxCtlHScroll"}
+{"/rva":431028,"/size":468,"/vaddr":6442881972,"@id":"xxxLBoxCtlHScroll"}

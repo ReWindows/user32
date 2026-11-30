@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":498464,"/size":96,"@id":"#ordinal2570"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477644,"/size":452,"@id":"AddLink"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498480,"/size":96,"@id":"#ordinal2570"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477660,"/size":452,"@id":"AddLink"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213888,"/size":16,"@id":"CheckProcessForClipboardAccess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209872,"/size":64,"@id":"CreateDesktopA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337088,"/size":144,"@id":"DdeImpersonateClient"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411856,"/size":48,"@id":"EnumHwndDlgChildProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496464,"/size":76,"@id":"GrayStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496480,"/size":76,"@id":"GrayStringW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145104,"/size":288,"@id":"IsIconic"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217072,"/size":16,"@id":"NtUserSetCoreWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":301448,"/size":216,"@id":"_ClientGetDDEHookData"}

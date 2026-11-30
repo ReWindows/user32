@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":149696,"/size":32,"@id":"CopyRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359592,"/size":60,"@id":"ECGetModKeys"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375652,"/size":272,"@id":"MLChangeSelection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459328,"/size":336,"@id":"MessageBoxTimeoutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459344,"/size":336,"@id":"MessageBoxTimeoutA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217344,"/size":16,"@id":"NtUserSetMenuDefaultItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477404,"/size":152,"@id":"TransferUMHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477420,"/size":152,"@id":"TransferUMHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88856,"/size":40,"@id":"ULongAdd"}

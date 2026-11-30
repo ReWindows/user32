@@ -2,9 +2,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":176696,"/size":140,"@id":"ChildMinMaxInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79456,"/size":292,"@id":"CliImmInitializeHotKeys"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213968,"/size":16,"@id":"ClipCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449936,"/size":48,"@id":"DefFrameProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449952,"/size":48,"@id":"DefFrameProcA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189280,"/size":128,"@id":"DialogBoxIndirectParamAorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444560,"/size":144,"@id":"GetMagnificationDesktopMagnification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418264,"/size":228,"@id":"GrowMem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491696,"/size":32,"@id":"IMPGetIMEW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444576,"/size":144,"@id":"GetMagnificationDesktopMagnification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418280,"/size":228,"@id":"GrowMem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491712,"/size":32,"@id":"IMPGetIMEW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":219376,"/size":32,"@id":"ULongLongSub"}

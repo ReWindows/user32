@@ -1,9 +1,9 @@
 {"/rva":216224,"/size":0,"/vaddr":6442667168,"@id":"#ordinal2710"}
 {"/rva":549752,"/size":0,"/vaddr":6443000696,"@id":"??_C@_0BN@ENJPGKAD@CsrRegisterClientThreadSetup?$AA@"}
 {"/rva":343440,"/size":80,"/vaddr":6442794384,"@id":"DefDlgProcA"}
-{"/rva":489760,"/size":272,"/vaddr":6442940704,"@id":"DrawCaptionTempA"}
+{"/rva":489776,"/size":272,"/vaddr":6442940720,"@id":"DrawCaptionTempA"}
 {"/rva":144560,"/size":272,"/vaddr":6442595504,"@id":"IsCoreWindow"}
-{"/rva":414016,"/size":140,"/vaddr":6442864960,"@id":"ListBoxWndProcW"}
+{"/rva":414080,"/size":144,"/vaddr":6442865024,"@id":"ListBoxWndProcW"}
 {"/rva":184384,"/size":140,"/vaddr":6442635328,"@id":"MDICheckCascadeRect"}
 {"/rva":214128,"/size":16,"/vaddr":6442665072,"@id":"NtUserDelegateCapturePointers"}
 {"/rva":217008,"/size":0,"/vaddr":6442667952,"@id":"NtUserSetCapture"}

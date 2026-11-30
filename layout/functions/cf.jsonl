@@ -4,9 +4,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":159872,"/size":80,"@id":"DeferWindowPos"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170480,"/size":180,"@id":"ExitWindowsEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210384,"/size":16,"@id":"GetUpdatedClipboardFormats"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424180,"/size":124,"@id":"LBInitDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424196,"/size":124,"@id":"LBInitDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180832,"/size":252,"@id":"MakeMenuItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217776,"/size":16,"@id":"NtUserSoundSentry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100332,"/size":52,"@id":"ReadFilePtr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163424,"/size":40,"@id":"RealGetQueueStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508480,"/size":160,"@id":"_CreateWindowEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508496,"/size":160,"@id":"_CreateWindowEx"}

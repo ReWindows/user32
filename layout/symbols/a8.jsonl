@@ -17,4 +17,4 @@
 {"/rva":537160,"/size":0,"/vaddr":6442988104,"@id":"__imp_NtUserIsResizeLayoutSynchronizationEnabled"}
 {"/rva":533832,"/size":0,"/vaddr":6442984776,"@id":"__imp_wcstol"}
 {"/rva":175664,"/size":0,"/vaddr":6442626608,"@id":"dummyImmWINNLSGetEnableStatus"}
-{"/rva":426304,"/size":164,"/vaddr":6442877248,"@id":"xxxInsureVisible"}
+{"/rva":426320,"/size":164,"/vaddr":6442877264,"@id":"xxxInsureVisible"}

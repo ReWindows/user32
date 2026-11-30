@@ -6,7 +6,7 @@
 {"/rva":340404,"/size":308,"/vaddr":6442791348,"@id":"ProcessSyncDDEMessage"}
 {"/rva":172944,"/size":16,"/vaddr":6442623888,"@id":"SetCaretBlinkTime"}
 {"/rva":301264,"/size":184,"/vaddr":6442752208,"@id":"SetEnableState"}
-{"/rva":498784,"/size":124,"/vaddr":6442949728,"@id":"StringCbCatNW"}
+{"/rva":498800,"/size":124,"/vaddr":6442949744,"@id":"StringCbCatNW"}
 {"/rva":536256,"/size":0,"/vaddr":6442987200,"@id":"__imp_NtUserUpdateWindowTrackingInfo"}
 {"/rva":533992,"/size":0,"/vaddr":6442984936,"@id":"__imp_RtlSizeHeap"}
 {"/rva":206480,"/size":56,"/vaddr":6442657424,"@id":"xxxBNGetDC"}

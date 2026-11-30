@@ -1,8 +1,8 @@
-{"/rva":453232,"/size":0,"/vaddr":6442904176,"@id":"#ordinal2702"}
+{"/rva":453248,"/size":0,"/vaddr":6442904192,"@id":"#ordinal2702"}
 {"/rva":555912,"/size":0,"/vaddr":6443006856,"@id":"??_C@_1BM@HCDPHNJP@?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AA?5?$AAP?$AAa?$AAn?$AAe?$AAl?$AA?$AA@"}
 {"/rva":208664,"/size":120,"/vaddr":6442659608,"@id":"AppendReason"}
 {"/rva":167584,"/size":0,"/vaddr":6442618528,"@id":"CharLowerBuffW"}
-{"/rva":470104,"/size":140,"/vaddr":6442921048,"@id":"ClStartRequest"}
+{"/rva":470120,"/size":140,"/vaddr":6442921064,"@id":"ClStartRequest"}
 {"/rva":123760,"/size":240,"/vaddr":6442574704,"@id":"CreateDpiCursors"}
 {"/rva":214624,"/size":0,"/vaddr":6442665568,"@id":"FlashWindowEx"}
 {"/rva":215312,"/size":0,"/vaddr":6442666256,"@id":"GetPointerFrameArrivalTimes"}

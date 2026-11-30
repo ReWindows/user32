@@ -1,7 +1,7 @@
 {"/rva":409308,"/size":228,"/vaddr":6442860252,"@id":"CopyPalette"}
 {"/rva":307936,"/size":32,"/vaddr":6442758880,"@id":"MenuWndProcA"}
 {"/rva":167488,"/size":16,"/vaddr":6442618432,"@id":"RealSystemParametersInfoForDpi"}
-{"/rva":453632,"/size":144,"/vaddr":6442904576,"@id":"SetMenuItemBitmaps"}
+{"/rva":453648,"/size":144,"/vaddr":6442904592,"@id":"SetMenuItemBitmaps"}
 {"/procedure_size":27,"/rva":221168,"/size":27,"/vaddr":6442672112,"@id":"VersionRegisterClass$fin$0"}
 {"/rva":531816,"/size":0,"/vaddr":6442982760,"@id":"__imp_GetTextCharset"}
 {"/rva":533064,"/size":0,"/vaddr":6442984008,"@id":"__imp_RegQueryValueExW"}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":496304,"/size":32,"@id":"GetWinStationInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496320,"/size":32,"@id":"GetWinStationInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65152,"/size":464,"@id":"GetWindowFrameMetricInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171280,"/size":12,"@id":"SetWindowLongA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142944,"/size":96,"@id":"__fnDWORD"}

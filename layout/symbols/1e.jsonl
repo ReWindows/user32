@@ -8,13 +8,13 @@
 {"/rva":355936,"/size":88,"/vaddr":6442806880,"@id":"ECAdjustIchNext"}
 {"/rva":356852,"/size":256,"/vaddr":6442807796,"@id":"ECCopy"}
 {"/rva":362544,"/size":56,"/vaddr":6442813488,"@id":"ECReleaseEditDC"}
-{"/rva":466512,"/size":16,"/vaddr":6442917456,"@id":"MITSynthesizeMouseInput"}
+{"/rva":466528,"/size":16,"/vaddr":6442917472,"@id":"MITSynthesizeMouseInput"}
 {"/rva":214544,"/size":16,"/vaddr":6442665488,"@id":"NtUserEndDeferWindowPosEx"}
 {"/rva":217664,"/size":0,"/vaddr":6442668608,"@id":"NtUserShowWindow"}
 {"/rva":218064,"/size":0,"/vaddr":6442669008,"@id":"NtUserWindowFromPhysicalPoint"}
 {"/rva":219328,"/size":16,"/vaddr":6442670272,"@id":"Pel8Checked"}
 {"/rva":217200,"/size":16,"/vaddr":6442668144,"@id":"SetFocus"}
-{"/rva":525224,"/size":112,"/vaddr":6442976168,"@id":"_FindProp"}
+{"/rva":525240,"/size":112,"/vaddr":6442976184,"@id":"_FindProp"}
 {"/rva":43568,"/size":672,"/vaddr":6442494512,"@id":"_MapWindowPoints"}
 {"/rva":25472,"/size":368,"/vaddr":6442476416,"@id":"_SetWindowLongPtr"}
 {"/rva":659020,"/size":0,"/vaddr":6443109964,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxudrmwldhUxlivUmgfhviUigoUxorvmgUwzbglmzUlyquivUznwGEUkivxlnkOlyq@userrtl"}

@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":514124,"/size":164,"@id":"CenterRectangles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514140,"/size":164,"@id":"CenterRectangles"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412896,"/size":32,"@id":"DdeCmpStringHandles"}
 {"/cfg_edges":[],"/instructions":[],"/rva":304272,"/size":32,"@id":"EnumPropsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60832,"/size":332,"@id":"GetWindowRgnBox"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161968,"/size":64,"@id":"IsGUIThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341384,"/size":72,"@id":"IsValidGlobalHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305596,"/size":420,"@id":"PreprocessGestureMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429676,"/size":452,"@id":"xxxLBSetSel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422224,"/size":108,"@id":"xxxLBoxDeleteItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429692,"/size":452,"@id":"xxxLBSetSel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422240,"/size":108,"@id":"xxxLBoxDeleteItem"}

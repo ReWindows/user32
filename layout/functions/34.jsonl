@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":214720,"/size":16,"@id":"GetCaretPos"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28032,"/size":80,"@id":"RealDefWindowProcA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166320,"/size":56,"@id":"RegisterDeviceNotificationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502832,"/size":80,"@id":"__ClientWOWTask16SchedNotify"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502848,"/size":80,"@id":"__ClientWOWTask16SchedNotify"}
 {"/cfg_edges":[],"/instructions":[],"/rva":219151,"/size":12,"@id":"__imp_load_EdpGetContextForWindow"}

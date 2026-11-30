@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":9940,"/size":164,"@id":"InternalDdeCreateStringHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107648,"/size":112,"@id":"LookupIconIdFromDirectoryEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158912,"/size":32,"@id":"MapVirtualKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426304,"/size":164,"@id":"xxxInsureVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426320,"/size":164,"@id":"xxxInsureVisible"}

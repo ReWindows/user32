@@ -1,10 +1,10 @@
 {"/rva":214480,"/size":0,"/vaddr":6442665424,"@id":"#ordinal2615"}
 {"/rva":548856,"/size":0,"/vaddr":6442999800,"@id":"??_C@_1BI@CMEFKPBA@?$AAS?$AAu?$AAb?$AAs?$AAt?$AAi?$AAt?$AAu?$AAt?$AAe?$AAs?$AA?$AA@"}
 {"/rva":551280,"/size":0,"/vaddr":6443002224,"@id":"?AppModelPolicy_PolicyValue_Table@?1??AppModelPolicy_GetPolicy_Internal@@9@9"}
-{"/rva":446760,"/size":556,"/vaddr":6442897704,"@id":"ArrangeWindows"}
+{"/rva":446776,"/size":556,"/vaddr":6442897720,"@id":"ArrangeWindows"}
 {"/rva":127436,"/size":216,"/vaddr":6442578380,"@id":"CliGetPreloadKeyboardLayouts"}
 {"/rva":20932,"/size":96,"/vaddr":6442471876,"@id":"FreeLookasideEntry"}
-{"/rva":495116,"/size":116,"/vaddr":6442946060,"@id":"GetClipboardCodePage"}
+{"/rva":495132,"/size":116,"/vaddr":6442946076,"@id":"GetClipboardCodePage"}
 {"/rva":160912,"/size":96,"/vaddr":6442611856,"@id":"GetShellWindow"}
 {"/rva":216992,"/size":16,"/vaddr":6442667936,"@id":"NtUserSetCalibrationData"}
 {"/rva":216480,"/size":16,"/vaddr":6442667424,"@id":"PhysicalToLogicalPointForPerMonitorDPI"}

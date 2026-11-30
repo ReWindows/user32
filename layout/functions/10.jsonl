@@ -4,10 +4,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":25840,"/size":132,"@id":"ImeNotifyHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215888,"/size":16,"@id":"InitializeInputDeviceInjection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187724,"/size":84,"@id":"MapServerToClientPfn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458528,"/size":96,"@id":"MessageBoxA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458544,"/size":96,"@id":"MessageBoxA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":303792,"/size":480,"@id":"Scale88"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425272,"/size":136,"@id":"SetSelected"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504304,"/size":96,"@id":"__fnINOUTMENUGETOBJECT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425288,"/size":136,"@id":"SetSelected"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504320,"/size":96,"@id":"__fnINOUTMENUGETOBJECT"}
 {"/cfg_edges":[],"/instructions":[],"/rva":219163,"/size":12,"@id":"__imp_load_EdpClearClipboardMetaData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505600,"/size":96,"@id":"__xxxClientCallFireViewHitTestCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505616,"/size":96,"@id":"__xxxClientCallFireViewHitTestCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212512,"/size":96,"@id":"__xxxClientCallManipulationThread"}

@@ -4,11 +4,11 @@
 {"/rva":310320,"/size":48,"/vaddr":6442761264,"@id":"DialogBoxIndirectParamA"}
 {"/rva":189776,"/size":32,"/vaddr":6442640720,"@id":"GetClipboardSequenceNumberStub"}
 {"/rva":214864,"/size":0,"/vaddr":6442665808,"@id":"GetDisplayAutoRotationPreferences"}
-{"/rva":453264,"/size":272,"/vaddr":6442904208,"@id":"GetMenuCheckMarkDimensions"}
+{"/rva":453280,"/size":272,"/vaddr":6442904224,"@id":"GetMenuCheckMarkDimensions"}
 {"/rva":29696,"/size":660,"/vaddr":6442480640,"@id":"GetWindowRect"}
 {"/rva":334036,"/size":44,"/vaddr":6442784980,"@id":"NeedsDisplayWarning"}
 {"/rva":71004,"/size":120,"/vaddr":6442521948,"@id":"ParseGdiScalingElement"}
-{"/rva":454288,"/size":48,"/vaddr":6442905232,"@id":"__ClientRevokeDragDrop"}
+{"/rva":454304,"/size":48,"/vaddr":6442905248,"@id":"__ClientRevokeDragDrop"}
 {"/rva":532560,"/size":0,"/vaddr":6442983504,"@id":"__imp_LoadResource"}
 {"/rva":534096,"/size":0,"/vaddr":6442985040,"@id":"__imp_NtOpenProcessToken"}
 {"/rva":538280,"/size":0,"/vaddr":6442989224,"@id":"__imp_NtUserCheckWindowThreadDesktop"}
@@ -18,6 +18,6 @@
 {"/rva":219199,"/size":12,"/vaddr":6442670143,"@id":"__imp_load_EdpSetSourceAppIdForClipboard"}
 {"/rva":175664,"/size":0,"/vaddr":6442626608,"@id":"dummyImmSetConversionStatus"}
 {"/rva":660584,"/size":0,"/vaddr":6443111528,"@id":"gfUserApiHook"}
-{"/rva":454784,"/size":112,"/vaddr":6442905728,"@id":"mndtDrop"}
+{"/rva":454800,"/size":112,"/vaddr":6442905744,"@id":"mndtDrop"}
 {"/rva":298784,"/size":264,"/vaddr":6442749728,"@id":"xxxBNOwnerDraw"}
 {"/rva":326872,"/size":316,"/vaddr":6442777816,"@id":"xxxCBSetEditItemHeight"}

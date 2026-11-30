@@ -5,7 +5,7 @@
 {"/rva":147440,"/size":400,"/vaddr":6442598384,"@id":"GetDlgItem"}
 {"/rva":91232,"/size":4544,"/vaddr":6442542176,"@id":"InternalCreateDialog"}
 {"/rva":159648,"/size":48,"/vaddr":6442610592,"@id":"InternalGetWindowText"}
-{"/rva":418608,"/size":100,"/vaddr":6442869552,"@id":"LBGetItemData"}
+{"/rva":418624,"/size":100,"/vaddr":6442869568,"@id":"LBGetItemData"}
 {"/rva":108784,"/size":1672,"/vaddr":6442559728,"@id":"LoadBmp"}
 {"/rva":190352,"/size":16,"/vaddr":6442641296,"@id":"SetClipboardViewerStub"}
 {"/rva":342448,"/size":248,"/vaddr":6442793392,"@id":"_ClientCopyDDEOut1"}

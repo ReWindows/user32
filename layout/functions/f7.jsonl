@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":213872,"/size":16,"@id":"ChangeWindowMessageFilterEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501440,"/size":16,"@id":"DispatchLocalUnlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501456,"/size":16,"@id":"DispatchLocalUnlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214256,"/size":16,"@id":"DoSoundDisconnect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215232,"/size":16,"@id":"GetPointerDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167072,"/size":112,"@id":"GetUpdateRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493564,"/size":292,"@id":"ImeSelectHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493580,"/size":292,"@id":"ImeSelectHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215984,"/size":16,"@id":"InjectKeyboardInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438252,"/size":108,"@id":"LB_CreateLBLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438268,"/size":108,"@id":"LB_CreateLBLine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111668,"/size":316,"@id":"RtlGetIdFromDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166592,"/size":16,"@id":"SetCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442836,"/size":312,"@id":"xxxLBSetFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442852,"/size":312,"@id":"xxxLBSetFont"}

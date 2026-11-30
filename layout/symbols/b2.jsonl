@@ -1,10 +1,10 @@
-{"/rva":445184,"/size":0,"/vaddr":6442896128,"@id":"#ordinal2001"}
+{"/rva":445200,"/size":0,"/vaddr":6442896144,"@id":"#ordinal2001"}
 {"/rva":547120,"/size":0,"/vaddr":6442998064,"@id":"??_C@_0BB@GAPKNCDL@ImmGetOpenStatus?$AA@"}
-{"/rva":494064,"/size":0,"/vaddr":6442945008,"@id":"CharNextExA"}
+{"/rva":494080,"/size":0,"/vaddr":6442945024,"@id":"CharNextExA"}
 {"/rva":116688,"/size":572,"/vaddr":6442567632,"@id":"CreateIconIndirect"}
 {"/rva":657472,"/size":0,"/vaddr":6443108416,"@id":"DefConvContext"}
 {"/rva":126280,"/size":44,"/vaddr":6442577224,"@id":"FindAccResource"}
-{"/rva":443944,"/size":124,"/vaddr":6442894888,"@id":"LBCalcVarITopScrollAmt"}
+{"/rva":443960,"/size":124,"/vaddr":6442894904,"@id":"LBCalcVarITopScrollAmt"}
 {"/rva":214896,"/size":16,"/vaddr":6442665840,"@id":"NtUserGetDoubleClickTime"}
 {"/rva":309520,"/size":32,"/vaddr":6442760464,"@id":"UnregisterPointerInputTargetEx"}
 {"/rva":559384,"/size":0,"/vaddr":6443010328,"@id":"__DefaultResolveDelayLoadedAPIFlags"}

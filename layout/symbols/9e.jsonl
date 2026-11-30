@@ -2,7 +2,7 @@
 {"/rva":66048,"/size":88,"/vaddr":6442516992,"@id":"GetAppCompatFlags2"}
 {"/rva":36512,"/size":112,"/vaddr":6442487456,"@id":"ImeWndProcW"}
 {"/rva":215904,"/size":0,"/vaddr":6442666848,"@id":"InitializePointerDeviceInjection"}
-{"/rva":414208,"/size":4056,"/vaddr":6442865152,"@id":"ListBoxWndProcWorker"}
+{"/rva":414224,"/size":4056,"/vaddr":6442865168,"@id":"ListBoxWndProcWorker"}
 {"/rva":214880,"/size":16,"/vaddr":6442665824,"@id":"NtUserGetDisplayAutoRotationPreferencesByProcessId"}
 {"/rva":302032,"/size":416,"/vaddr":6442752976,"@id":"Scale2424"}
 {"/rva":85696,"/size":320,"/vaddr":6442536640,"@id":"_NextControl"}
