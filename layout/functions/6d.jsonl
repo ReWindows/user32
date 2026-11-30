@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":124944,"/size":76,"@id":"?CallHookWithSEH@@YA_KPEAU_GENERICHOOKHEADER@@PEAXPEAK_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112212,"/size":136,"@id":"?GetWindowStationName@@YAXPEAG_KPEAU_UNICODE_STRING@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144016,"/size":447,"@id":"?InitUserApiHook@@YAHPEAUHINSTANCE__@@P6AHKPEAX@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578632,"/size":80,"@id":"?IsDynamicDpiEnabled@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505076,"/size":92,"@id":"?ReaderSetCursor@@YAXPEAUtagREADERINFO@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326960,"/size":28,"@id":"?ScrollBarWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533936,"/size":288,"@id":"CallMsgFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12032,"/size":40,"@id":"GetClassInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549344,"/size":32,"@id":"GetUnpredictedMessagePos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219504,"/size":16,"@id":"NtUserSetWindowCompositionTransition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219952,"/size":16,"@id":"NtUserUpdateWindowInputSinkHints"}
