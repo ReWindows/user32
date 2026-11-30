@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":103828,"/size":40,"@id":"DllMain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103860,"/size":40,"@id":"DllMain"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77200,"/size":112,"@id":"EnumDisplayDevicesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41616,"/size":128,"@id":"MessageBoxExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55584,"/size":96,"@id":"SetMenuInfo"}

@@ -16,5 +16,5 @@
 {"/rva":20357,"/size":18,"/vaddr":6442471301,"@id":"__imp_load_RegisterTouchpadCapableThread"}
 {"/rva":23737,"/size":139,"/vaddr":6442474681,"@id":"__imp_load_SetDisplayConfig"}
 {"/rva":126336,"/size":0,"/vaddr":6442577280,"@id":"__sz_ext_ms_win_ntuser_rotationmanager_l1_1_2_dll"}
-{"/rva":108192,"/size":16,"/vaddr":6442559136,"@id":"wvsprintfA"}
+{"/rva":108224,"/size":16,"/vaddr":6442559168,"@id":"wvsprintfA"}
 {"/rva":161144,"/size":0,"/vaddr":6442612088,"@id":"ext-ms-win-rtcore-ntuser-dpi-l1-2-0_NULL_THUNK_DATA_DLB"}

@@ -11,4 +11,4 @@
 {"/rva":12003,"/size":18,"/vaddr":6442462947,"@id":"__imp_load_GetKeyboardType"}
 {"/rva":24110,"/size":18,"/vaddr":6442475054,"@id":"__imp_load_GetMonitorInfoW"}
 {"/rva":13757,"/size":18,"/vaddr":6442464701,"@id":"__imp_load_SetMenuItemInfoA"}
-{"/rva":108512,"/size":48,"/vaddr":6442559456,"@id":"_guard_dispatch_icall"}
+{"/rva":108544,"/size":48,"/vaddr":6442559488,"@id":"_guard_dispatch_icall"}

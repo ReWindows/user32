@@ -6,5 +6,5 @@
 {"/rva":210544,"/size":0,"/vaddr":6442661488,"@id":"__imp_EnumWindowStationsW"}
 {"/rva":207560,"/size":0,"/vaddr":6442658504,"@id":"__imp_GetDoubleClickTime"}
 {"/rva":13721,"/size":18,"/vaddr":6442464665,"@id":"__imp_load_IsMenu"}
-{"/rva":108096,"/size":48,"/vaddr":6442559040,"@id":"wsprintfA"}
+{"/rva":108128,"/size":48,"/vaddr":6442559072,"@id":"wsprintfA"}
 {"/rva":141736,"/size":0,"/vaddr":6442592680,"@id":"ext-ms-win-ntuser-windowstation-ansi-l1-1-0_NULL_THUNK_DATA_DLN"}

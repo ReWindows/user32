@@ -1,4 +1,4 @@
-{"/rva":103600,"/size":0,"/vaddr":6442554544,"@id":"GetUserObjectSecurity"}
+{"/rva":103632,"/size":0,"/vaddr":6442554576,"@id":"GetUserObjectSecurity"}
 {"/rva":88720,"/size":96,"/vaddr":6442539664,"@id":"SetParent_Forwarder"}
 {"/rva":65680,"/size":0,"/vaddr":6442516624,"@id":"SetProcessRestrictionExemption"}
 {"/rva":207344,"/size":0,"/vaddr":6442658288,"@id":"__imp_GetOpenClipboardWindow"}

@@ -10,7 +10,7 @@
 {"/rva":49968,"/size":80,"/vaddr":6442500912,"@id":"MapVirtualKeyA_Forwarder"}
 {"/rva":57328,"/size":128,"/vaddr":6442508272,"@id":"PeekMessageA_Forwarder"}
 {"/rva":65984,"/size":128,"/vaddr":6442516928,"@id":"SetScrollRange_Forwarder"}
-{"/procedure_size":18,"/rva":108620,"/size":18,"/vaddr":6442559564,"@id":"__DllMainCRTStartup$filt$0"}
+{"/procedure_size":18,"/rva":108652,"/size":18,"/vaddr":6442559596,"@id":"__DllMainCRTStartup$filt$0"}
 {"/rva":205488,"/size":0,"/vaddr":6442656432,"@id":"__imp_PaintDesktop"}
 {"/rva":204840,"/size":0,"/vaddr":6442655784,"@id":"__imp_SetCaretBlinkTime"}
 {"/rva":14998,"/size":18,"/vaddr":6442465942,"@id":"__imp_load_GetQueueStatus"}

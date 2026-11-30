@@ -4,7 +4,7 @@
 {"/rva":34228,"/size":0,"/vaddr":6442485172,"@id":"IsRIMUnregisterForInputPresent"}
 {"/rva":15804,"/size":0,"/vaddr":6442466748,"@id":"IsTabbedTextOutWPresent"}
 {"/rva":87168,"/size":0,"/vaddr":6442538112,"@id":"OpenIcon"}
-{"/rva":102832,"/size":192,"/vaddr":6442553776,"@id":"RIMRegisterForInput_Forwarder"}
+{"/rva":102848,"/size":192,"/vaddr":6442553792,"@id":"RIMRegisterForInput_Forwarder"}
 {"/rva":93328,"/size":0,"/vaddr":6442544272,"@id":"SetClassLongPtrW"}
 {"/rva":93520,"/size":112,"/vaddr":6442544464,"@id":"SetClassWord_Forwarder"}
 {"/rva":190296,"/size":0,"/vaddr":6442641240,"@id":"__hmod__ext_ms_win_ntuser_message_l1_1_1_dll"}

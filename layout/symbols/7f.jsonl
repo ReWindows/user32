@@ -3,7 +3,7 @@
 {"/rva":122936,"/size":0,"/vaddr":6442573880,"@id":"??_C@_1DM@LGEACFNC@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
 {"/rva":125168,"/size":0,"/vaddr":6442576112,"@id":"??_C@_1EC@MPKDMDEM@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
 {"/rva":130368,"/size":0,"/vaddr":6442581312,"@id":"??_C@_1EO@PKJBOPIP@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
-{"/rva":106068,"/size":1900,"/vaddr":6442557012,"@id":"?wvsprintfW_worker@@YAHPEAGPEBGPEAD@Z"}
+{"/rva":106100,"/size":1900,"/vaddr":6442557044,"@id":"?wvsprintfW_worker@@YAHPEAGPEBGPEAD@Z"}
 {"/rva":63232,"/size":0,"/vaddr":6442514176,"@id":"GetTabbedTextExtentA"}
 {"/rva":30040,"/size":0,"/vaddr":6442480984,"@id":"IsCloseWindowStationPresent"}
 {"/rva":30040,"/size":0,"/vaddr":6442480984,"@id":"IsGetThreadDesktopPresent"}

@@ -1,6 +1,6 @@
 {"/rva":81664,"/size":0,"/vaddr":6442532608,"@id":"#ordinal2567"}
 {"/rva":52176,"/size":0,"/vaddr":6442503120,"@id":"CreatePopupMenu"}
-{"/rva":107968,"/size":0,"/vaddr":6442558912,"@id":"DelegateInput"}
+{"/rva":108000,"/size":0,"/vaddr":6442558944,"@id":"DelegateInput"}
 {"/rva":43104,"/size":0,"/vaddr":6442494048,"@id":"DrawEdge"}
 {"/rva":100544,"/size":160,"/vaddr":6442551488,"@id":"InitializeInputDeviceInjection_Forwarder"}
 {"/rva":41120,"/size":96,"/vaddr":6442492064,"@id":"IsDialogMessageA_Forwarder"}

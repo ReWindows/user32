@@ -11,7 +11,7 @@
 {"/rva":24832,"/size":0,"/vaddr":6442475776,"@id":"IsSetWindowTextAPresent"}
 {"/rva":57808,"/size":0,"/vaddr":6442508752,"@id":"PostQuitMessage"}
 {"/rva":101456,"/size":0,"/vaddr":6442552400,"@id":"RIMAddInputObserver"}
-{"/rva":103024,"/size":80,"/vaddr":6442553968,"@id":"RIMRemoveInputObserver_Forwarder"}
+{"/rva":103040,"/size":80,"/vaddr":6442553984,"@id":"RIMRemoveInputObserver_Forwarder"}
 {"/rva":58096,"/size":0,"/vaddr":6442509040,"@id":"RegisterWindowMessageA"}
 {"/rva":208880,"/size":0,"/vaddr":6442659824,"@id":"__imp_ChangeDisplaySettingsExW"}
 {"/rva":208296,"/size":0,"/vaddr":6442659240,"@id":"__imp_InflateRect"}

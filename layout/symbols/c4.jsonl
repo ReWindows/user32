@@ -8,7 +8,7 @@
 {"/rva":12572,"/size":0,"/vaddr":6442463516,"@id":"IsSetMenuContextHelpIdPresent"}
 {"/rva":8176,"/size":0,"/vaddr":6442459120,"@id":"IsValidateRectPresent"}
 {"/rva":71168,"/size":64,"/vaddr":6442522112,"@id":"LoadRemoteFonts_Forwarder"}
-{"/rva":103024,"/size":0,"/vaddr":6442553968,"@id":"RIMRemoveInputObserver"}
+{"/rva":103040,"/size":0,"/vaddr":6442553984,"@id":"RIMRemoveInputObserver"}
 {"/rva":24164,"/size":18,"/vaddr":6442475108,"@id":"__imp_load_EnumDisplayMonitors"}
 {"/rva":33968,"/size":139,"/vaddr":6442484912,"@id":"__imp_load_EvaluateProximityToRect"}
 {"/rva":26690,"/size":18,"/vaddr":6442477634,"@id":"__imp_load_FindWindowExA"}

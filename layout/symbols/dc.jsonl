@@ -6,7 +6,7 @@
 {"/rva":12572,"/size":0,"/vaddr":6442463516,"@id":"IsDestroyMenuPresent"}
 {"/rva":8260,"/size":0,"/vaddr":6442459204,"@id":"IsDrawEdgePresent"}
 {"/rva":86832,"/size":96,"/vaddr":6442537776,"@id":"LogicalToPhysicalPoint_Forwarder"}
-{"/rva":103104,"/size":0,"/vaddr":6442554048,"@id":"RIMSetExtendedDeviceProperty"}
+{"/rva":103120,"/size":0,"/vaddr":6442554064,"@id":"RIMSetExtendedDeviceProperty"}
 {"/rva":56032,"/size":0,"/vaddr":6442506976,"@id":"SetMenu"}
 {"/rva":98512,"/size":0,"/vaddr":6442549456,"@id":"SetThreadDpiAwarenessContext"}
 {"/rva":72288,"/size":0,"/vaddr":6442523232,"@id":"SetWindowBand"}

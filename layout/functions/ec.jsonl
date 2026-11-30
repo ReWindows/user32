@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":70224,"/size":80,"@id":"GetSystemMetricsForDpi"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64112,"/size":96,"@id":"IsTouchWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102144,"/size":80,"@id":"RIMObserveNextInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103216,"/size":80,"@id":"RIMUnregisterForInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103232,"/size":80,"@id":"RIMUnregisterForInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65600,"/size":80,"@id":"SetClipboardViewer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33582,"/size":18,"@id":"__imp_load_GetPointerFrameInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34690,"/size":18,"@id":"__imp_load_RIMRemoveInputObserver"}

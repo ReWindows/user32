@@ -6,7 +6,7 @@
 {"/rva":10980,"/size":0,"/vaddr":6442461924,"@id":"IsSetKeyboardStatePresent"}
 {"/rva":41488,"/size":128,"/vaddr":6442492432,"@id":"MessageBoxA_Forwarder"}
 {"/rva":78352,"/size":0,"/vaddr":6442529296,"@id":"QueryDisplayConfig"}
-{"/rva":103216,"/size":80,"/vaddr":6442554160,"@id":"RIMUnregisterForInput_Forwarder"}
+{"/rva":103232,"/size":80,"/vaddr":6442554176,"@id":"RIMUnregisterForInput_Forwarder"}
 {"/rva":92976,"/size":80,"/vaddr":6442543920,"@id":"RegisterClassExW_Forwarder"}
 {"/rva":55584,"/size":96,"/vaddr":6442506528,"@id":"SetMenuInfo_Forwarder"}
 {"/rva":36112,"/size":0,"/vaddr":6442487056,"@id":"ShowCaret"}

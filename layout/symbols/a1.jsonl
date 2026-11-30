@@ -3,8 +3,8 @@
 {"/rva":96656,"/size":80,"/vaddr":6442547600,"@id":"GetCursorInfo_Forwarder"}
 {"/rva":94416,"/size":0,"/vaddr":6442545360,"@id":"GetUserObjectInformationA"}
 {"/rva":18568,"/size":0,"/vaddr":6442469512,"@id":"IsDisableImmersiveOwnerPresent"}
-{"/rva":107968,"/size":0,"/vaddr":6442558912,"@id":"SetCoreWindow"}
-{"/rva":103728,"/size":100,"/vaddr":6442554672,"@id":"SetUserObjectSecurity_Forwarder"}
+{"/rva":108000,"/size":0,"/vaddr":6442558944,"@id":"SetCoreWindow"}
+{"/rva":103760,"/size":100,"/vaddr":6442554704,"@id":"SetUserObjectSecurity_Forwarder"}
 {"/rva":90352,"/size":64,"/vaddr":6442541296,"@id":"SoundSentry_Forwarder"}
 {"/rva":135088,"/size":0,"/vaddr":6442586032,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_window_l1_1_4_dll"}
 {"/rva":209104,"/size":0,"/vaddr":6442660048,"@id":"__imp_FindWindowW"}

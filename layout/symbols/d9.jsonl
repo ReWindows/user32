@@ -6,7 +6,7 @@
 {"/rva":19072,"/size":0,"/vaddr":6442470016,"@id":"IsIsThreadMessageQueueAttachedPresent"}
 {"/rva":10896,"/size":0,"/vaddr":6442461840,"@id":"IsMapVirtualKeyExWPresent"}
 {"/rva":90592,"/size":0,"/vaddr":6442541536,"@id":"UnhookWindowsHookEx"}
-{"/procedure_size":18,"/rva":108674,"/size":18,"/vaddr":6442559618,"@id":"__DllMainCRTStartup$filt$3"}
+{"/procedure_size":18,"/rva":108706,"/size":18,"/vaddr":6442559650,"@id":"__DllMainCRTStartup$filt$3"}
 {"/rva":210552,"/size":0,"/vaddr":6442661496,"@id":"__imp_GetProcessWindowStation"}
 {"/rva":207024,"/size":0,"/vaddr":6442657968,"@id":"__imp_MessageBeep"}
 {"/rva":19657,"/size":139,"/vaddr":6442470601,"@id":"__imp_load_GetClipboardAccessToken"}

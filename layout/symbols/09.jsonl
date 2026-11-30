@@ -5,7 +5,7 @@
 {"/rva":12572,"/size":0,"/vaddr":6442463516,"@id":"IsGetMenuContextHelpIdPresent"}
 {"/rva":15804,"/size":0,"/vaddr":6442466748,"@id":"IsWaitForInputIdlePresent"}
 {"/rva":42032,"/size":144,"/vaddr":6442492976,"@id":"MessageBoxTimeoutA_Forwarder"}
-{"/rva":103408,"/size":80,"/vaddr":6442554352,"@id":"RemoveInjectionDevice_Forwarder"}
+{"/rva":103440,"/size":80,"/vaddr":6442554384,"@id":"RemoveInjectionDevice_Forwarder"}
 {"/rva":116672,"/size":0,"/vaddr":6442567616,"@id":"__imp_GetTickCount"}
 {"/rva":205352,"/size":0,"/vaddr":6442656296,"@id":"__imp_IsDialogMessageA"}
 {"/rva":206688,"/size":0,"/vaddr":6442657632,"@id":"__imp_TranslateMessage"}

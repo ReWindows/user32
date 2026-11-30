@@ -1,7 +1,7 @@
 {"/rva":124928,"/size":0,"/vaddr":6442575872,"@id":"??_C@_1EC@JFPGGCMG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
 {"/rva":79840,"/size":112,"/vaddr":6442530784,"@id":"ChildWindowFromPointEx_Forwarder"}
 {"/rva":84240,"/size":0,"/vaddr":6442535184,"@id":"GetPropW"}
-{"/rva":103600,"/size":128,"/vaddr":6442554544,"@id":"GetUserObjectSecurity_Forwarder"}
+{"/rva":103632,"/size":128,"/vaddr":6442554576,"@id":"GetUserObjectSecurity_Forwarder"}
 {"/rva":15720,"/size":0,"/vaddr":6442466664,"@id":"IsGetClipboardOwnerPresent"}
 {"/rva":22180,"/size":0,"/vaddr":6442473124,"@id":"IsGetDisplayAutoRotationPreferencesByProcessIdPresent"}
 {"/rva":41952,"/size":80,"/vaddr":6442492896,"@id":"MessageBoxIndirectW_Forwarder"}

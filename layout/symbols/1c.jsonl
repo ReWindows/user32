@@ -1,7 +1,7 @@
 {"/rva":62848,"/size":96,"/vaddr":6442513792,"@id":"GetScrollBarInfo_Forwarder"}
 {"/rva":15720,"/size":0,"/vaddr":6442466664,"@id":"IsEmptyClipboardPresent"}
 {"/rva":86400,"/size":0,"/vaddr":6442537344,"@id":"IsWindow"}
-{"/rva":103488,"/size":112,"/vaddr":6442554432,"@id":"SetFeatureReportResponse_Forwarder"}
+{"/rva":103520,"/size":112,"/vaddr":6442554464,"@id":"SetFeatureReportResponse_Forwarder"}
 {"/rva":211032,"/size":0,"/vaddr":6442661976,"@id":"__imp_GetPointerInfoHistory"}
 {"/rva":207712,"/size":0,"/vaddr":6442658656,"@id":"__imp_SwitchDesktopWithFade"}
 {"/rva":32534,"/size":18,"/vaddr":6442483478,"@id":"__imp_load_IsProcessDPIAware"}

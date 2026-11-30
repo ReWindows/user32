@@ -8,7 +8,7 @@
 {"/rva":76384,"/size":128,"/vaddr":6442527328,"@id":"MsgWaitForMultipleObjects_Forwarder"}
 {"/rva":96080,"/size":0,"/vaddr":6442547024,"@id":"OpenWindowStationW"}
 {"/rva":135120,"/size":0,"/vaddr":6442586064,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_window_l1_1_1_dll"}
-{"/rva":108312,"/size":136,"/vaddr":6442559256,"@id":"__GSHandlerCheckCommon"}
+{"/rva":108344,"/size":136,"/vaddr":6442559288,"@id":"__GSHandlerCheckCommon"}
 {"/rva":205808,"/size":0,"/vaddr":6442656752,"@id":"__imp_CreateIconIndirect"}
 {"/rva":206896,"/size":0,"/vaddr":6442657840,"@id":"__imp_SendNotifyMessageA"}
 {"/rva":27302,"/size":139,"/vaddr":6442478246,"@id":"__imp_load_GetPropW"}

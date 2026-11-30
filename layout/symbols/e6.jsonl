@@ -8,7 +8,7 @@
 {"/rva":11148,"/size":84,"/vaddr":6442462092,"@id":"Iskeybd_eventPresent"}
 {"/rva":86832,"/size":0,"/vaddr":6442537776,"@id":"LogicalToPhysicalPoint"}
 {"/rva":101808,"/size":0,"/vaddr":6442552752,"@id":"RIMGetDevicePreparsedData"}
-{"/rva":102832,"/size":0,"/vaddr":6442553776,"@id":"RIMRegisterForInput"}
+{"/rva":102848,"/size":0,"/vaddr":6442553792,"@id":"RIMRegisterForInput"}
 {"/rva":209552,"/size":0,"/vaddr":6442660496,"@id":"__imp_LogicalToPhysicalPoint"}
 {"/rva":206768,"/size":0,"/vaddr":6442657712,"@id":"__imp_PostThreadMessageA"}
 {"/rva":209512,"/size":0,"/vaddr":6442660456,"@id":"__imp_WindowFromPoint"}

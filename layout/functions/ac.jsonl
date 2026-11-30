@@ -7,4 +7,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":12003,"/size":18,"@id":"__imp_load_GetKeyboardType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24110,"/size":18,"@id":"__imp_load_GetMonitorInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13757,"/size":18,"@id":"__imp_load_SetMenuItemInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108512,"/size":48,"@id":"_guard_dispatch_icall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108544,"/size":48,"@id":"_guard_dispatch_icall"}

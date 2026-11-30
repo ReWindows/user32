@@ -1,5 +1,5 @@
 {"/rva":35680,"/size":64,"/vaddr":6442486624,"@id":"DestroyCaret_Forwarder"}
-{"/rva":103828,"/size":40,"/vaddr":6442554772,"@id":"DllMain"}
+{"/rva":103860,"/size":40,"/vaddr":6442554804,"@id":"DllMain"}
 {"/rva":61392,"/size":96,"/vaddr":6442512336,"@id":"EnableScrollBar_Forwarder"}
 {"/rva":77200,"/size":0,"/vaddr":6442528144,"@id":"EnumDisplayDevicesW"}
 {"/rva":53424,"/size":96,"/vaddr":6442504368,"@id":"GetMenuState_Forwarder"}

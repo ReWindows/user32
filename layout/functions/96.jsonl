@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":7994,"/size":18,"@id":"__imp_load_IsDialogMessageW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20357,"/size":18,"@id":"__imp_load_RegisterTouchpadCapableThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23737,"/size":139,"@id":"__imp_load_SetDisplayConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108192,"/size":16,"@id":"wvsprintfA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108224,"/size":16,"@id":"wvsprintfA"}

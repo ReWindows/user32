@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":70800,"/size":80,"@id":"#ordinal2573"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106068,"/size":1900,"@id":"?wvsprintfW_worker@@YAHPEAGPEBGPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106100,"/size":1900,"@id":"?wvsprintfW_worker@@YAHPEAGPEBGPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63232,"/size":128,"@id":"GetTabbedTextExtentA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87856,"/size":96,"@id":"ScreenToClient"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21686,"/size":18,"@id":"__imp_load_DragDetect"}
