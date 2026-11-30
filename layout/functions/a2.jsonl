@@ -1,8 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":160304,"/size":32,"@id":"#ordinal2569"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4384,"/size":64,"@id":"??_E?$CBaseLocalHook@$03@@MEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423300,"/size":436,"@id":"?SLInsertText@@YAKPEAUtagED@@PEADK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78984,"/size":280,"@id":"FindNCHit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44372,"/size":76,"@id":"GetCurrentThreadDesktopWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115600,"/size":100,"@id":"OpenWindowStationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515392,"/size":16,"@id":"ReasonCodeNeedsComment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":564976,"/size":112,"@id":"__fnINLPHELPINFOSTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94288,"/size":256,"@id":"RIMFreeInputBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110833,"/size":18,"@id":"__imp_load_GetCursorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117952,"/size":18,"@id":"__imp_load_GetPointerPenInfo"}

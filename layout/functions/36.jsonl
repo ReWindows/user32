@@ -1,11 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":211168,"/size":16,"@id":"#ordinal2615"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345544,"/size":112,"@id":"?CBNcCreateHandler@@YAJPEAUtagCBox@@PEAUtagWND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464668,"/size":72,"@id":"?LBTermDC@@YAXPEAUtagLBIV@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448380,"/size":248,"@id":"?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451792,"/size":140,"@id":"?ReportFailure_GetLastErrorHr@details@wil@@YAJPEAXIPEBD110W4FailureType@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4968,"/size":106,"@id":"?TSFRangeFromEvent@@YAKKW4TSFLocality@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8540,"/size":35,"@id":"?xxxLBoxDoDeleteItems@@YAXPEAUtagLBIV@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":586472,"/size":72,"@id":"GetPrimaryMonitorWorkRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163776,"/size":96,"@id":"GetShellWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":91064,"/size":152,"@id":"_AdjustWindowRectEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218067,"/size":21,"@id":"`SmartStretchDIBits'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113263,"/size":18,"@id":"__imp_load_DrawIconEx"}

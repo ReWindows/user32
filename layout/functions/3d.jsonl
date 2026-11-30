@@ -1,8 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":88832,"/size":203,"@id":"?CopyBmp@@YAPEAUHBITMAP__@@PEAU1@HHI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445352,"/size":116,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541588,"/size":108,"@id":"?StringDuplicateA@@YAPEADPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202384,"/size":256,"@id":"CreateCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177456,"/size":32,"@id":"MITSetInputDelegationMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215760,"/size":12,"@id":"NtUserRealWaitMessageEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196016,"/size":32,"@id":"UserRealizePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226120,"/size":21,"@id":"`LoadCursorIconFromFileMap'::`1'::filt$1"}

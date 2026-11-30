@@ -1,4 +1,2 @@
-{"@id":"?_ClientFreeDDEHandle@@YAHPEAXK@Z","symbol_ids":["?_ClientFreeDDEHandle@@YAHPEAXK@Z"]}
-{"@id":"DrawMenuBar","symbol_ids":["DrawMenuBar"]}
-{"@id":"GetClassNameW","symbol_ids":["GetClassNameW"]}
-{"@id":"GetResizableBorderWidthForDpi","symbol_ids":["GetResizableBorderWidthForDpi"]}
+{"@id":"GetClassNameW","symbol_ids":["GetClassNameW","GetClassNameW_Forwarder"]}
+{"@id":"__imp_load_GetWindowLongA","symbol_ids":["__imp_load_GetWindowLongA"]}
