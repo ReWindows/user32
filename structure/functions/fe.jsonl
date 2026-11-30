@@ -1,4 +1,2 @@
-{"@id":"??_GUserWinPropList@@QEAAPEAXI@Z","symbol_ids":["??_GUserWinPropList@@QEAAPEAXI@Z"]}
-{"@id":"?RealSystemParametersInfoA@@YAHIIPEAXI@Z","symbol_ids":["?RealSystemParametersInfoA@@YAHIIPEAXI@Z","RealSystemParametersInfoA"]}
-{"@id":"?xxxLBDrawLBItem@@YAXPEAUtagLBIV@@HPEAUtagRECT@@HPEAUHBRUSH__@@@Z","symbol_ids":["?xxxLBDrawLBItem@@YAXPEAUtagLBIV@@HPEAUtagRECT@@HPEAUHBRUSH__@@@Z"]}
-{"@id":"_MonitorFromRect","symbol_ids":["_MonitorFromRect"]}
+{"@id":"TrackMouseEvent","symbol_ids":["TrackMouseEvent","TrackMouseEvent_Forwarder"]}
+{"@id":"__imp_load_GetWindowRect","symbol_ids":["__imp_load_GetWindowRect"]}

@@ -1,7 +1,5 @@
-{"@id":"?ECSetEditClip@@YAXPEAUtagED@@PEAUHDC__@@H@Z","symbol_ids":["?ECSetEditClip@@YAXPEAUtagED@@PEAUHDC__@@H@Z"]}
-{"@id":"?GetTouchInputInfoWorker@@YAHPEAUHTOUCHINPUT__@@IPEAUtagTOUCHINPUT@@H@Z","symbol_ids":["?GetTouchInputInfoWorker@@YAHPEAUHTOUCHINPUT__@@IPEAUtagTOUCHINPUT@@H@Z"]}
-{"@id":"?RecalculateScrollRanges@@YAXPEAUtagWND@@H@Z","symbol_ids":["?RecalculateScrollRanges@@YAXPEAUtagWND@@H@Z"]}
-{"@id":"?UnlockUMHandleList@@YAHPEAUtagUMHANDLELIST@@@Z","symbol_ids":["?UnlockUMHandleList@@YAHPEAUtagUMHANDLELIST@@@Z"]}
-{"@id":"?xxxButtonDrawNewState@@YAXPEAUtagBUTN@@PEAUHDC__@@PEAUHBRUSH__@@I@Z","symbol_ids":["?xxxButtonDrawNewState@@YAXPEAUtagBUTN@@PEAUHDC__@@PEAUHBRUSH__@@I@Z"]}
-{"@id":"ImpersonateDdeClientWindow","symbol_ids":["ImpersonateDdeClientWindow","NtUserImpersonateDdeClientWindow"]}
-{"@id":"IsWindow","symbol_ids":["IsWindow"]}
+{"@id":"IsWindow","symbol_ids":["IsWindow","IsWindow_Forwarder"]}
+{"@id":"__imp_load_IsProcessDPIAware","symbol_ids":["__imp_load_IsProcessDPIAware"]}
+{"@id":"__imp_load_SetPrecisionTouchPadConfiguration","symbol_ids":["__imp_load_SetPrecisionTouchPadConfiguration"]}
+{"@id":"__imp_load_UnhookWindowsHookEx","symbol_ids":["__imp_load_UnhookWindowsHookEx"]}
+{"@id":"__imp_load_WindowFromPhysicalPoint","symbol_ids":["__imp_load_WindowFromPhysicalPoint"]}
