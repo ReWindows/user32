@@ -1,4 +1,7 @@
-{"@id":"FrameRect#1","symbol_ids":["FrameRect"]}
-{"@id":"MessageBoxW#1","symbol_ids":["MessageBoxW"]}
-{"@id":"SetCoalescableTimer#1","symbol_ids":["SetCoalescableTimer"]}
-{"@id":"__imp_load_SetWindowDisplayAffinity","symbol_ids":["__imp_load_SetWindowDisplayAffinity"]}
+{"@id":"CreateLocalMemHandle","symbol_ids":["CreateLocalMemHandle"]}
+{"@id":"HFill","symbol_ids":["HFill"]}
+{"@id":"NumToHexAscii","symbol_ids":["NumToHexAscii"]}
+{"@id":"RealGetWindowClass","symbol_ids":["RealGetWindowClass","RealGetWindowClassA"]}
+{"@id":"RtlWCSMessageWParamCharToMB","symbol_ids":["RtlWCSMessageWParamCharToMB"]}
+{"@id":"SendRegisterMessageToClass","symbol_ids":["SendRegisterMessageToClass"]}
+{"@id":"xxxCBCompleteEditWindow$fin$1","symbol_ids":["xxxCBCompleteEditWindow$fin$1"]}

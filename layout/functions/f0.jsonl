@@ -1,4 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29296,"/size":96,"@id":"MsgWaitForMultipleObjects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27088,"/size":80,"@id":"ShutdownBlockReasonCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68144,"/size":16,"@id":"SoundSentry#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65376,"/size":32,"@id":"__imp_load_IsIconic"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593584,"/size":192,"@id":"GetScrollRange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182544,"/size":48,"@id":"LoadRemoteFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146992,"/size":160,"@id":"MsgWaitForMultipleObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215168,"/size":16,"@id":"NtUserShowWindowAsync"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157832,"/size":48,"@id":"SP_GetFmtValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169392,"/size":96,"@id":"ShutdownBlockReasonCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372520,"/size":152,"@id":"xxxCBGetFocusHelper"}

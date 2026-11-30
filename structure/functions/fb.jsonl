@@ -1,8 +1,6 @@
-{"@id":"CreateWindowExW#1","symbol_ids":["CreateWindowExW"]}
-{"@id":"GetKeyNameTextW","symbol_ids":["GetKeyNameTextW","GetKeyNameTextW_Forwarder"]}
-{"@id":"GetProcessDefaultLayout","symbol_ids":["GetProcessDefaultLayout","GetProcessDefaultLayout_Forwarder"]}
-{"@id":"GetSystemMenu#1","symbol_ids":["GetSystemMenu"]}
-{"@id":"IsInitializeInputDeviceInjectionPresent","symbol_ids":["IsInitializeInputDeviceInjectionPresent","IsInitializePointerDeviceInjectionPresent","IsInjectDeviceInputPresent","IsInjectKeyboardInputPresent","IsInjectMouseInputPresent","IsInjectPointerInputPresent","IsRIMAddInputObserverPresent","IsRIMAreSiblingDevicesPresent","IsRIMDeviceIoControlPresent","IsRIMFreeInputBufferPresent","IsRIMGetDevicePreparsedDataLockfreePresent","IsRIMGetDevicePreparsedDataPresent","IsRIMGetDevicePropertiesPresent","IsRIMGetPhysicalDeviceRectPresent","IsRIMGetSourceProcessIdPresent","IsRIMObserveNextInputPresent","IsRIMOnPnpNotificationPresent","IsRIMOnTimerNotificationPresent","IsRIMReadInputPresent","IsRIMRegisterForInputPresent","IsRIMRemoveInputObserverPresent","IsRIMSetTestModeStatusPresent","IsRIMUnregisterForInputPresent","IsRIMUpdateInputObserverRegistrationPresent","IsRemoveInjectionDevicePresent","IsSetFeatureReportResponsePresent"]}
-{"@id":"ToAsciiEx","symbol_ids":["ToAsciiEx","ToAsciiEx_Forwarder"]}
-{"@id":"__imp_load_MessageBeep","symbol_ids":["__imp_load_MessageBeep"]}
-{"@id":"__imp_load_RIMRegisterForInput","symbol_ids":["__imp_load_RIMRegisterForInput"]}
+{"@id":"GetKeyNameTextW","symbol_ids":["GetKeyNameTextW"]}
+{"@id":"GetProcessDefaultLayout","symbol_ids":["GetProcessDefaultLayout"]}
+{"@id":"MLInsertchLine","symbol_ids":["MLInsertchLine"]}
+{"@id":"SLIchToLeftXPos","symbol_ids":["SLIchToLeftXPos"]}
+{"@id":"ToAsciiEx","symbol_ids":["ToAsciiEx"]}
+{"@id":"xxxMDINext","symbol_ids":["xxxMDINext"]}

@@ -1,8 +1,7 @@
-{"@id":"CheckRadioButton#1","symbol_ids":["CheckRadioButton"]}
-{"@id":"MoveWindow#1","symbol_ids":["MoveWindow"]}
-{"@id":"PhysicalToLogicalPointForPerMonitorDPI#1","symbol_ids":["PhysicalToLogicalPointForPerMonitorDPI"]}
-{"@id":"SendEventMessage#1","symbol_ids":["SendEventMessage"]}
-{"@id":"__imp_load_GetComboBoxInfo","symbol_ids":["__imp_load_GetComboBoxInfo"]}
-{"@id":"__imp_load_InSendMessage","symbol_ids":["__imp_load_InSendMessage"]}
-{"@id":"__imp_load_RIMGetDevicePreparsedData","symbol_ids":["__imp_load_RIMGetDevicePreparsedData"]}
-{"@id":"__imp_load_VkKeyScanExW","symbol_ids":["__imp_load_VkKeyScanExW"]}
+{"@id":"#ordinal2579","symbol_ids":["#ordinal2579","NtUserSetWindowShowState"]}
+{"@id":"DrawAnimatedRects","symbol_ids":["DrawAnimatedRects","NtUserDrawAnimatedRects"]}
+{"@id":"IMPQueryIMEW","symbol_ids":["IMPQueryIMEW"]}
+{"@id":"NtUserMagSetContextInformation","symbol_ids":["NtUserMagSetContextInformation","SetMagnificationLensCtxInformation"]}
+{"@id":"Scale824","symbol_ids":["Scale824"]}
+{"@id":"__tailMerge_api_ms_win_power_base_l1_1_0_dll","symbol_ids":["__tailMerge_api_ms_win_power_base_l1_1_0_dll"]}
+{"@id":"fnIMECONTROL","symbol_ids":["fnIMECONTROL"]}

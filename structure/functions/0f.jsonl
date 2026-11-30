@@ -1,7 +1,10 @@
 {"@id":"ApiSetQueryApiSetPresence","symbol_ids":["ApiSetQueryApiSetPresence"]}
-{"@id":"ClientToScreen#1","symbol_ids":["ClientToScreen"]}
-{"@id":"EnumDisplaySettingsW#1","symbol_ids":["EnumDisplaySettingsW"]}
-{"@id":"RIMGetDeviceProperties","symbol_ids":["RIMGetDeviceProperties","RIMGetDeviceProperties_Forwarder"]}
-{"@id":"__imp_load_CloseGestureInfoHandle","symbol_ids":["__imp_load_CloseGestureInfoHandle"]}
-{"@id":"__imp_load_IsChild","symbol_ids":["__imp_load_IsChild"]}
-{"@id":"__imp_load_UnionRect","symbol_ids":["__imp_load_UnionRect"]}
+{"@id":"ChangeDisplaySettingsA","symbol_ids":["ChangeDisplaySettingsA"]}
+{"@id":"DDEMLClientWndProc","symbol_ids":["DDEMLClientWndProc"]}
+{"@id":"DdeCreateDataHandle","symbol_ids":["DdeCreateDataHandle"]}
+{"@id":"DdeEnableCallback","symbol_ids":["DdeEnableCallback"]}
+{"@id":"HMValidateHandleNoRip","symbol_ids":["HMValidateHandleNoRip"]}
+{"@id":"InternalGetRealClientRect","symbol_ids":["InternalGetRealClientRect"]}
+{"@id":"PrivateExtractIconExA","symbol_ids":["PrivateExtractIconExA"]}
+{"@id":"RtlStringCchCopyW","symbol_ids":["RtlStringCchCopyW"]}
+{"@id":"UserIsFELineBreakEnd","symbol_ids":["UserIsFELineBreakEnd"]}

@@ -1,6 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":39888,"/size":96,"@id":"OpenWindowStationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45616,"/size":80,"@id":"RIMFreeInputBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69472,"/size":16,"@id":"RegisterClassExW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53776,"/size":32,"@id":"__imp_load_CopyIcon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49952,"/size":32,"@id":"__imp_load_DialogBoxIndirectParamA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72864,"/size":32,"@id":"__imp_load_GetCursorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606224,"/size":32,"@id":"#ordinal2569"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115536,"/size":232,"@id":"CliSetSingleHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180400,"/size":64,"@id":"DlgSetFocus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58840,"/size":344,"@id":"FindNCHit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58776,"/size":64,"@id":"GetCurrentThreadDesktopWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358320,"/size":192,"@id":"GetMouseKeyState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121584,"/size":96,"@id":"OpenWindowStationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170436,"/size":316,"@id":"ProcessRegistrationMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575584,"/size":16,"@id":"ReasonCodeNeedsComment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4416,"/size":80,"@id":"StaticWndProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":617088,"/size":112,"@id":"__fnINLPHELPINFOSTRUCT"}
