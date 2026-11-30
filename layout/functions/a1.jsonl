@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":206992,"/size":64,"@id":"CompareReasons"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213456,"/size":16,"@id":"ControlMagnification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":329072,"/size":336,"@id":"DdeQueryNextServer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":494032,"/size":32,"@id":"DirectedYield"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337780,"/size":212,"@id":"DumpDDEMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169808,"/size":96,"@id":"GetUserObjectInformationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82540,"/size":284,"@id":"ResetUserApiHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207104,"/size":64,"@id":"CompareReasons"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213568,"/size":16,"@id":"ControlMagnification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328912,"/size":336,"@id":"DdeQueryNextServer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493920,"/size":32,"@id":"DirectedYield"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337620,"/size":212,"@id":"DumpDDEMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169920,"/size":96,"@id":"GetUserObjectInformationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82348,"/size":284,"@id":"ResetUserApiHook"}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":134784,"/size":80,"@id":"AppendMenuW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362152,"/size":276,"@id":"ECResetTextInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78224,"/size":48,"@id":"EnumThreadWindows"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53104,"/size":56,"@id":"GetMenuItemCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90640,"/size":800,"@id":"IconFromBestImage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134768,"/size":80,"@id":"AppendMenuW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361992,"/size":276,"@id":"ECResetTextInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78032,"/size":48,"@id":"EnumThreadWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53232,"/size":56,"@id":"GetMenuItemCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90448,"/size":800,"@id":"IconFromBestImage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9076,"/size":96,"@id":"IncLocalAtomCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174864,"/size":16,"@id":"MITUpdateInputGlobals"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174976,"/size":16,"@id":"MITUpdateInputGlobals"}

@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":100696,"/size":876,"@id":"CopyIcoCur"}
-{"/cfg_edges":[],"/instructions":[],"/rva":305056,"/size":32,"@id":"GetGestureExtraArgs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511920,"/size":64,"@id":"RegisterClassExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341136,"/size":192,"@id":"ReuseDDElParam"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507808,"/size":48,"@id":"UnregisterSuspendResumeNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501856,"/size":144,"@id":"__ClientNoMemoryPopup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80560,"/size":112,"@id":"__fnCOPYDATA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319704,"/size":352,"@id":"xxxCBHideListBoxWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100536,"/size":876,"@id":"CopyIcoCur"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304848,"/size":32,"@id":"GetGestureExtraArgs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511776,"/size":64,"@id":"RegisterClassExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340976,"/size":192,"@id":"ReuseDDElParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507696,"/size":48,"@id":"UnregisterSuspendResumeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501744,"/size":144,"@id":"__ClientNoMemoryPopup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80368,"/size":112,"@id":"__fnCOPYDATA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319544,"/size":352,"@id":"xxxCBHideListBoxWindow"}

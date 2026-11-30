@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":62376,"/size":424,"@id":"AdjustWindowRectExInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106656,"/size":76,"@id":"CreateIcoCur"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62504,"/size":424,"@id":"AdjustWindowRectExInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106576,"/size":76,"@id":"CreateIcoCur"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21436,"/size":256,"@id":"ImeBroadCastMsg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473264,"/size":452,"@id":"SvStartAdviseUpdate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312760,"/size":84,"@id":"TransferTouchInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473120,"/size":452,"@id":"SvStartAdviseUpdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312600,"/size":84,"@id":"TransferTouchInput"}

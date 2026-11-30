@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":216112,"/size":16,"@id":"#ordinal2542"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344896,"/size":448,"@id":"IsDialogMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137952,"/size":128,"@id":"IsProcessDPIAware"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164452,"/size":396,"@id":"LoadCursorIconFromFileMap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216176,"/size":16,"@id":"NtUserReleaseDwmHitTestWaiters"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217870,"/size":133,"@id":"__imp_load_I_ScRegisterDeviceNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216224,"/size":16,"@id":"#ordinal2542"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344736,"/size":448,"@id":"IsDialogMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137936,"/size":128,"@id":"IsProcessDPIAware"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164436,"/size":396,"@id":"LoadCursorIconFromFileMap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216288,"/size":16,"@id":"NtUserReleaseDwmHitTestWaiters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217982,"/size":133,"@id":"__imp_load_I_ScRegisterDeviceNotification"}

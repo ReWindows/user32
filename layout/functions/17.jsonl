@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":345876,"/size":292,"@id":"FindMnemChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511408,"/size":64,"@id":"GetWindowModuleFileName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127008,"/size":348,"@id":"InitClientDrawing"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440356,"/size":88,"@id":"LBEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345716,"/size":292,"@id":"FindMnemChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511264,"/size":64,"@id":"GetWindowModuleFileName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126992,"/size":348,"@id":"InitClientDrawing"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440212,"/size":88,"@id":"LBEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10396,"/size":116,"@id":"LocalToGlobalAtom"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220471,"/size":28,"@id":"MDIRedrawFrame$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335392,"/size":528,"@id":"UserLpkPSMTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488652,"/size":212,"@id":"ValidateTransaction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428712,"/size":256,"@id":"xxxLBSetCurSel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220583,"/size":28,"@id":"MDIRedrawFrame$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335232,"/size":528,"@id":"UserLpkPSMTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488508,"/size":212,"@id":"ValidateTransaction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428568,"/size":256,"@id":"xxxLBSetCurSel"}
