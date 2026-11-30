@@ -11,5 +11,6 @@
 {"@id":"SetShellWindow","symbol_ids":["SetShellWindow"]}
 {"@id":"SetWindowTextW","symbol_ids":["SetWindowTextW"]}
 {"@id":"ShowStartGlass","symbol_ids":["ShowStartGlass"]}
+{"@id":"TraceLoggingRegisterEx","symbol_ids":["TraceLoggingRegisterEx"]}
 {"@id":"UnregisterDeviceNotification","symbol_ids":["UnregisterDeviceNotification"]}
 {"@id":"__ClientAddFontResourceW","symbol_ids":["__ClientAddFontResourceW"]}

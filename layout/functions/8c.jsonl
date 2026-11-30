@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":499168,"/size":128,"@id":"#ordinal2553"}
-{"/cfg_edges":[],"/instructions":[],"/rva":446908,"/size":264,"@id":"?CreateLogSource@@YAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":299776,"/size":32,"@id":"DefRawInputProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509120,"/size":96,"@id":"RegisterSuspendResumeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500496,"/size":128,"@id":"#ordinal2553"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448204,"/size":264,"@id":"?CreateLogSource@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301008,"/size":32,"@id":"DefRawInputProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510608,"/size":96,"@id":"RegisterSuspendResumeNotification"}

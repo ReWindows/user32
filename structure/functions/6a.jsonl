@@ -6,5 +6,6 @@
 {"@id":"DestroyMenu","symbol_ids":["DestroyMenu","NtUserDestroyMenu"]}
 {"@id":"GetPointerInfo","symbol_ids":["GetPointerInfo"]}
 {"@id":"GetWindowCompositionAttribute","symbol_ids":["GetWindowCompositionAttribute","NtUserGetWindowCompositionAttribute"]}
+{"@id":"MicrosoftTelemetryAssertTriggeredNoArgs","symbol_ids":["MicrosoftTelemetryAssertTriggeredNoArgs"]}
 {"@id":"SendMessageA","symbol_ids":["SendMessageA"]}
 {"@id":"VkKeyScanW","symbol_ids":["VkKeyScanW"]}

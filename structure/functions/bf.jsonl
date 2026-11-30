@@ -8,6 +8,7 @@
 {"@id":"GetClipboardAccessToken","symbol_ids":["GetClipboardAccessToken","NtUserGetClipboardAccessToken"]}
 {"@id":"GetRawInputDeviceInfoW","symbol_ids":["GetRawInputDeviceInfoW"]}
 {"@id":"GetRawInputDeviceList","symbol_ids":["GetRawInputDeviceList","NtUserGetRawInputDeviceList"]}
+{"@id":"MicrosoftTelemetryAssertTriggeredWorker","symbol_ids":["MicrosoftTelemetryAssertTriggeredWorker"]}
 {"@id":"NtUserSetDisplayAutoRotationPreferences","symbol_ids":["NtUserSetDisplayAutoRotationPreferences","SetDisplayAutoRotationPreferences"]}
 {"@id":"SetClassLongA","symbol_ids":["SetClassLongA"]}
 {"@id":"TouchTargetingSnapToSegment","symbol_ids":["TouchTargetingSnapToSegment"]}
