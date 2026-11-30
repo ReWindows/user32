@@ -1,4 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":24480,"/size":80,"@id":"GetGuiResources"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57968,"/size":16,"@id":"GetMessagePos#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71616,"/size":16,"@id":"OpenDesktopW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28736,"/size":64,"@id":"SetRectEmpty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212560,"/size":16,"@id":"GetGuiResources"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193700,"/size":124,"@id":"GetRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214128,"/size":16,"@id":"NtUserRegisterHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179552,"/size":192,"@id":"RegisterDManipHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529920,"/size":208,"@id":"SetMagnificationDesktopColorEffect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609360,"/size":32,"@id":"SetProgmanWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150800,"/size":32,"@id":"SetRectEmpty"}

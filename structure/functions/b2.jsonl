@@ -1,2 +1,7 @@
-{"@id":"CanBrokerForceForeground#1","symbol_ids":["CanBrokerForceForeground"]}
-{"@id":"CreateIconIndirect","symbol_ids":["CreateIconIndirect","CreateIconIndirect_Forwarder"]}
+{"@id":"#ordinal2001","symbol_ids":["#ordinal2001","SetMagnificationInputTransform"]}
+{"@id":"CharNextExA","symbol_ids":["CharNextExA","CharNextExAStub"]}
+{"@id":"CreateIconIndirect","symbol_ids":["CreateIconIndirect"]}
+{"@id":"FindAccResource","symbol_ids":["FindAccResource"]}
+{"@id":"LBCalcVarITopScrollAmt","symbol_ids":["LBCalcVarITopScrollAmt"]}
+{"@id":"xxxButtonDrawCheck","symbol_ids":["xxxButtonDrawCheck"]}
+{"@id":"xxxCBCompleteEditWindow$fin$0","symbol_ids":["xxxCBCompleteEditWindow$fin$0"]}

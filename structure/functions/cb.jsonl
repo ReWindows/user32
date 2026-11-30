@@ -1,5 +1,6 @@
-{"@id":"BeginPaint#1","symbol_ids":["BeginPaint"]}
-{"@id":"EnumDisplayMonitors#1","symbol_ids":["EnumDisplayMonitors"]}
-{"@id":"GetWindowTextW","symbol_ids":["GetWindowTextW","GetWindowTextW_Forwarder"]}
-{"@id":"__imp_load_GetWindowRgnEx","symbol_ids":["__imp_load_GetWindowRgnEx"]}
-{"@id":"__imp_load_MsgWaitForMultipleObjects","symbol_ids":["__imp_load_MsgWaitForMultipleObjects"]}
+{"@id":"DispatchMessageWorker$filt$0","symbol_ids":["DispatchMessageWorker$filt$0"]}
+{"@id":"GetKBCodePage","symbol_ids":["GetKBCodePage"]}
+{"@id":"GetNextDlgHelpItem","symbol_ids":["GetNextDlgHelpItem"]}
+{"@id":"GetWindowTextW","symbol_ids":["GetWindowTextW"]}
+{"@id":"StringCopyWorkerW","symbol_ids":["StringCopyWorkerW"]}
+{"@id":"xxxGNM_FindNextMnem","symbol_ids":["xxxGNM_FindNextMnem"]}

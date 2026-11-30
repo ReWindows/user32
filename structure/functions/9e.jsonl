@@ -1,5 +1,7 @@
-{"@id":"GetClientRect#1","symbol_ids":["GetClientRect"]}
-{"@id":"InitializePointerDeviceInjection","symbol_ids":["InitializePointerDeviceInjection","InitializePointerDeviceInjection_Forwarder"]}
-{"@id":"IsEvaluateProximityToPolygonPresent","symbol_ids":["IsEvaluateProximityToPolygonPresent","IsEvaluateProximityToRectPresent","IsPackTouchHitTestingProximityEvaluationPresent","IsRegisterTouchHitTestingWindowPresent"]}
-{"@id":"__imp_load_GetCaretPos","symbol_ids":["__imp_load_GetCaretPos"]}
-{"@id":"__imp_load_GetUpdateRect","symbol_ids":["__imp_load_GetUpdateRect"]}
+{"@id":"ECSetMargin","symbol_ids":["ECSetMargin"]}
+{"@id":"GetAppCompatFlags2","symbol_ids":["GetAppCompatFlags2"]}
+{"@id":"ImeWndProcW","symbol_ids":["ImeWndProcW"]}
+{"@id":"InitializePointerDeviceInjection","symbol_ids":["InitializePointerDeviceInjection","NtUserInitializePointerDeviceInjection"]}
+{"@id":"ListBoxWndProcWorker","symbol_ids":["ListBoxWndProcWorker"]}
+{"@id":"Scale2424","symbol_ids":["Scale2424"]}
+{"@id":"_NextControl","symbol_ids":["_NextControl"]}
