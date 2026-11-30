@@ -1,9 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":171904,"/size":144,"@id":"#ordinal2558"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541448,"/size":168,"@id":"?CenterRectangles@@YAXPEAUtagRECT@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427760,"/size":144,"@id":"?ComboListBoxWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360920,"/size":1028,"@id":"?ECImeComposition@@YA_JPEAUtagED@@_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455584,"/size":352,"@id":"?UnmaximizeChildWindows@@YAHPEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150464,"/size":32,"@id":"CopyRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221808,"/size":21,"@id":"GetParent$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469712,"/size":336,"@id":"MessageBoxTimeoutA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211824,"/size":16,"@id":"NtUserSetMenuDefaultItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89328,"/size":256,"@id":"#ordinal2558"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100800,"/size":256,"@id":"CopyRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111184,"/size":240,"@id":"OpenInputDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140895,"/size":18,"@id":"__imp_load_GetKeyboardLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146430,"/size":18,"@id":"__imp_load_IsThreadDesktopComposited"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134690,"/size":18,"@id":"__imp_load_SetWindowTextW"}

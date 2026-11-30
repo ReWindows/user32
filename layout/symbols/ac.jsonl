@@ -1,15 +1,10 @@
-{"/rva":477344,"/size":0,"/vaddr":6442928288,"@id":"#ordinal1552"}
-{"/procedure_size":98,"/rva":508304,"/size":98,"/vaddr":6442959248,"@id":"<lambda_94ee80dd41248b4659e5fe804cb9b186>::operator()<HashTable<void * __ptr64>,unsigned __int64 & __ptr64>"}
-{"/rva":153120,"/size":40,"/vaddr":6442604064,"@id":"??$DisplayDelete@UDISPLAYCONFIG_PATH_INFO_INTERNAL@@@@YAXPEAUDISPLAYCONFIG_PATH_INFO_INTERNAL@@@Z"}
-{"/rva":19192,"/size":0,"/vaddr":6442470136,"@id":"?LBEvent@@YAXPEAUtagLBIV@@IH@Z"}
-{"/rva":431788,"/size":112,"/vaddr":6442882732,"@id":"?LBGetScrollFlags@@YAKPEAUtagLBIV@@K@Z"}
-{"/rva":514848,"/size":56,"/vaddr":6442965792,"@id":"?SetWindowState@@YAXPEAUtagWND@@I@Z"}
-{"/rva":515776,"/size":32,"/vaddr":6442966720,"@id":"AllowForegroundActivation"}
-{"/rva":457536,"/size":160,"/vaddr":6442908480,"@id":"ChangeMenuW"}
-{"/rva":208848,"/size":0,"/vaddr":6442659792,"@id":"ExcludeUpdateRgn"}
-{"/rva":157776,"/size":192,"/vaddr":6442608720,"@id":"FindWindowExW"}
-{"/rva":208928,"/size":16,"/vaddr":6442659872,"@id":"NtUserGetAncestor"}
-{"/rva":159760,"/size":32,"/vaddr":6442610704,"@id":"ScheduleDispatchNotification"}
-{"/rva":560464,"/size":0,"/vaddr":6443011408,"@id":"__imp_CreateBrushIndirect"}
-{"/rva":563600,"/size":0,"/vaddr":6443014544,"@id":"__imp_NtUserGetClassInfoEx"}
-{"/rva":564976,"/size":0,"/vaddr":6443015920,"@id":"__imp_NtUserSetWindowLongPtr"}
+{"/rva":127456,"/size":0,"/vaddr":6442578400,"@id":"ExcludeUpdateRgn"}
+{"/rva":26720,"/size":0,"/vaddr":6442477664,"@id":"FindWindowExW"}
+{"/rva":136836,"/size":0,"/vaddr":6442587780,"@id":"IsCheckRadioButtonPresent"}
+{"/rva":150840,"/size":84,"/vaddr":6442601784,"@id":"IsClipCursorPresent"}
+{"/rva":152284,"/size":84,"/vaddr":6442603228,"@id":"IsInjectGenericHidInputPresent"}
+{"/rva":272424,"/size":0,"/vaddr":6442723368,"@id":"__imp_IsThreadDesktopComposited"}
+{"/rva":140787,"/size":18,"/vaddr":6442591731,"@id":"__imp_load_CreateAcceleratorTableW"}
+{"/rva":149062,"/size":18,"/vaddr":6442600006,"@id":"__imp_load_DisplayConfigSetDeviceInfo"}
+{"/rva":140967,"/size":18,"/vaddr":6442591911,"@id":"__imp_load_GetKeyboardType"}
+{"/rva":149206,"/size":18,"/vaddr":6442600150,"@id":"__imp_load_GetMonitorInfoW"}
