@@ -1,12 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":476416,"/size":16,"@id":"#ordinal2803"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347180,"/size":372,"@id":"?CliGetImeHotKeysFromRegistry@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433188,"/size":176,"@id":"?SLKillFocus@@YAXPEAUtagED@@PEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":602608,"/size":1096,"@id":"?SetScrollBar@NonClient@Scrollbar@@YAJPEAUtagWND@@HPEAUtagSCROLLINFO@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":630992,"/size":64,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_UxAccOptimization@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":658813,"/size":21,"@id":"GetWindowLongA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478576,"/size":16,"@id":"NtUserSetProcessRestrictionExemption"}
-{"/cfg_edges":[],"/instructions":[],"/rva":276224,"/size":440,"@id":"PrivateExtractIconExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307088,"/size":264,"@id":"User32InitializeImmEntryTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610132,"/size":156,"@id":"WPP_SF_ldddddd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611572,"/size":272,"@id":"WPP_SF_qddddddddddddd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479758,"/size":18,"@id":"__imp_load_PowerRegisterSuspendResumeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21760,"/size":205,"@id":"IsCopyRectPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102128,"/size":80,"@id":"RIMOnAsyncPnpWorkNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31672,"/size":139,"@id":"__imp_load_GetDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26260,"/size":18,"@id":"__imp_load_GetPropA"}

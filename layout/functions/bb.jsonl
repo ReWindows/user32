@@ -1,7 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":391136,"/size":32,"@id":"#ordinal2713"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143412,"/size":156,"@id":"?CreateLocalMemHandle@@YAPEAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526672,"/size":192,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434528,"/size":32,"@id":"DdeInitializeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478960,"/size":16,"@id":"NtUserShowCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":238144,"/size":320,"@id":"TabbedTextOutA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378128,"/size":96,"@id":"__fnOUTLPSCROLLBARINFO"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66448,"/size":160,"@id":"TabbedTextOutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23986,"/size":18,"@id":"__imp_load_EnumDisplaySettingsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17613,"/size":18,"@id":"__imp_load_RegisterClipboardFormatW"}

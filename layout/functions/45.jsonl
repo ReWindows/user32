@@ -1,9 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":478608,"/size":16,"@id":"#ordinal2637"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341380,"/size":120,"@id":"?_DefSetText@@YAHPEAUHWND__@@PEBGH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":257004,"/size":264,"@id":"?_TTAddLineAndSegmentIntersection@@YAXUtagPOINT@@0JJJJPEAU1@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336640,"/size":156,"@id":"AdjustWindowRectExForDpi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":643888,"/size":32,"@id":"CreateSystemThreads"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478624,"/size":16,"@id":"NtUserSetShellWindowEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479344,"/size":16,"@id":"NtUserWaitForRedirectionStartComplete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321392,"/size":144,"@id":"TranslateAccelerator"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328672,"/size":148,"@id":"__xxxClientCallDelegateThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20483,"/size":18,"@id":"__imp_load_CompositionInputSinkViewInstanceIdFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13865,"/size":18,"@id":"__imp_load_DeleteMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33530,"/size":18,"@id":"__imp_load_GetPointerFrameTouchInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16641,"/size":18,"@id":"__imp_load_SetClipboardData"}
