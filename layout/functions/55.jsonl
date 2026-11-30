@@ -1,5 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":149344,"/size":256,"@id":"DisplayConfigSetDeviceInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167424,"/size":256,"@id":"GetFocus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73952,"/size":272,"@id":"MapVirtualKeyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188560,"/size":384,"@id":"UpdateLayeredWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32980,"/size":139,"@id":"__imp_load_SetSysColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536064,"/size":48,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435244,"/size":236,"@id":"?CreateAndSetSharedWindowProp@UserWindowPropMangerClassA@@AEAAPEAU_SHAREDPROP@@PEAUtagCLIENTWNDINFO@@GPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589816,"/size":256,"@id":"?InvertScrollHilite@Scrollbar@@YAXPEAUtagWND@@PEAUtagSBTRACK@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581248,"/size":160,"@id":"?ReaderProcInternal@@YAJ_JHHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495424,"/size":68,"@id":"?xxxCBInvertStaticWindow@@YAXPEAUtagCBox@@HPEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445248,"/size":48,"@id":"DisplayConfigSetDeviceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132032,"/size":48,"@id":"GetFocus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374000,"/size":32,"@id":"MapVirtualKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434688,"/size":32,"@id":"RegisterShellHookWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359056,"/size":112,"@id":"UpdateLayeredWindow"}

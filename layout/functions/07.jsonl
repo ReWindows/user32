@@ -1,3 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":43280,"/size":288,"@id":"DefDlgProcA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225328,"/size":272,"@id":"SetUserObjectSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7895,"/size":18,"@id":"__imp_load_DlgDirSelectExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476880,"/size":16,"@id":"#ordinal2710"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475152,"/size":16,"@id":"#ordinal2711"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368240,"/size":56,"@id":"?FindAccResource@@YAPEAPEAUtagACCELCACHE@@PEAUHACCEL__@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365228,"/size":148,"@id":"?GetSignFromMappingMode@@YAHPEAUHDC__@@PEAUtagPOINT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521256,"/size":184,"@id":"?MLKillFocus@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109460,"/size":108,"@id":"?PathFindExtension@@YAPEAGPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544092,"/size":240,"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554920,"/size":108,"@id":"?xxxCaretDestroy@@YAXPEAUtagLBIV@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61024,"/size":96,"@id":"DefDlgProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611952,"/size":288,"@id":"DrawCaptionTempA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478208,"/size":16,"@id":"NtUserSetCapture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579888,"/size":80,"@id":"RegisterPrecisionTouchpadThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176256,"/size":64,"@id":"SetUserObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480541,"/size":18,"@id":"__imp_load_WinStationSendMessageW"}

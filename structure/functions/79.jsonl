@@ -1,4 +1,7 @@
-{"@id":"GetDlgItem","symbol_ids":["GetDlgItem","GetDlgItem_Forwarder"]}
-{"@id":"IsGetLastActivePopupPresent","symbol_ids":["IsGetLastActivePopupPresent","IsGetProcessDefaultLayoutPresent","IsGetTitleBarInfoPresent","IsIsHungAppWindowPresent","IsIsZoomedPresent","IsLockSetForegroundWindowPresent","IsSetProcessDefaultLayoutPresent","IsSetWindowPlacementPresent","IsSetWindowTextAPresent","IsShowOwnedPopupsPresent"]}
-{"@id":"__imp_load_GetSubMenu","symbol_ids":["__imp_load_GetSubMenu"]}
-{"@id":"__imp_load_IsWindowVisible","symbol_ids":["__imp_load_IsWindowVisible"]}
+{"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z","symbol_ids":["?FreeProcessHeap@details@wil@@YAXPEAX@Z"]}
+{"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ","symbol_ids":["?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"]}
+{"@id":"?xxxNewITopEx@@YAXPEAUtagLBIV@@HK@Z","symbol_ids":["?xxxNewITopEx@@YAXPEAUtagLBIV@@HK@Z","xxxNewITopEx"]}
+{"@id":"ConsoleControl","symbol_ids":["ConsoleControl"]}
+{"@id":"GetDlgItem","symbol_ids":["GetDlgItem"]}
+{"@id":"InternalGetWindowText","symbol_ids":["InternalGetWindowText"]}
+{"@id":"NtUserSetMagnificationDesktopMagnifierOffsetsDWMUpdated","symbol_ids":["NtUserSetMagnificationDesktopMagnifierOffsetsDWMUpdated","SetMagnificationDesktopMagnifierOffsetsDWMUpdated"]}

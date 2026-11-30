@@ -1,2 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":54864,"/size":272,"@id":"DrawFocusRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12085,"/size":18,"@id":"__imp_load_VkKeyScanW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307904,"/size":268,"@id":"?CliGetPreloadKeyboardLayouts@@YAXPEAUtagFE_KEYBOARDS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546480,"/size":80,"@id":"?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423556,"/size":136,"@id":"?VerifyScrollBarCode@@YA_NHQEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133872,"/size":88,"@id":"?_GetChildControl@@YAPEAUtagWND@@PEAU1@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555232,"/size":380,"@id":"?xxxLBButtonUp@@YAXPEAUtagLBIV@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364832,"/size":84,"@id":"DrawFocusRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52912,"/size":28,"@id":"GetLogicalDpiFromMonitor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358608,"/size":48,"@id":"IsServerSideWindow"}
