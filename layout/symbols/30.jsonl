@@ -1,4 +1,4 @@
-{"/rva":668696,"/size":0,"/vaddr":6443119640,"@id":"??_C@_1BE@ECHJLGKM@?$AAM?$AAD?$AAI?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt?$AA?$AA@"}
+{"/rva":668792,"/size":0,"/vaddr":6443119736,"@id":"??_C@_1BE@ECHJLGKM@?$AAM?$AAD?$AAI?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt?$AA?$AA@"}
 {"/rva":197140,"/size":108,"/vaddr":6442648084,"@id":"CreateLocalMemHandle"}
 {"/rva":192916,"/size":220,"/vaddr":6442643860,"@id":"HFill"}
 {"/rva":324408,"/size":56,"/vaddr":6442775352,"@id":"NumToHexAscii"}
@@ -13,5 +13,5 @@
 {"/rva":655448,"/size":0,"/vaddr":6443106392,"@id":"__imp_NtUserRegisterPointerDeviceNotifications"}
 {"/rva":652832,"/size":0,"/vaddr":6443103776,"@id":"__imp__wcsicmp"}
 {"/rva":216224,"/size":0,"/vaddr":6442667168,"@id":"dummyImmWINNLSEnableIME"}
-{"/rva":673420,"/size":0,"/vaddr":6443124364,"@id":"mpTypeIich"}
+{"/rva":673516,"/size":0,"/vaddr":6443124460,"@id":"mpTypeIich"}
 {"/procedure_size":36,"/rva":371368,"/size":36,"/vaddr":6442822312,"@id":"xxxCBCompleteEditWindow$fin$1"}

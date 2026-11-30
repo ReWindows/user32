@@ -7,4 +7,4 @@
 {"/rva":655336,"/size":0,"/vaddr":6443106280,"@id":"__imp_NtUserSendInput"}
 {"/rva":654528,"/size":0,"/vaddr":6443105472,"@id":"__imp_NtUserSetMenu"}
 {"/rva":650656,"/size":0,"/vaddr":6443101600,"@id":"__imp_RestoreDC"}
-{"/rva":673312,"/size":0,"/vaddr":6443124256,"@id":"szOneChar"}
+{"/rva":673408,"/size":0,"/vaddr":6443124352,"@id":"szOneChar"}

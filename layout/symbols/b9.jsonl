@@ -1,5 +1,5 @@
 {"/rva":111200,"/size":0,"/vaddr":6442562144,"@id":"#ordinal2527"}
-{"/rva":674072,"/size":0,"/vaddr":6443125016,"@id":"??_C@_0O@CBKGIDNG@OleInitialize?$AA@"}
+{"/rva":674168,"/size":0,"/vaddr":6443125112,"@id":"??_C@_0O@CBKGIDNG@OleInitialize?$AA@"}
 {"/rva":197728,"/size":32,"/vaddr":6442648672,"@id":"ChangeClipboardChainStub"}
 {"/rva":59840,"/size":720,"/vaddr":6442510784,"@id":"DefWindowProcW"}
 {"/rva":111200,"/size":44,"/vaddr":6442562144,"@id":"InternalEnumDesktopWindows"}

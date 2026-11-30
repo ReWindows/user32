@@ -1,7 +1,7 @@
 {"/rva":663672,"/size":0,"/vaddr":6443114616,"@id":"??_C@_0BF@BHGHLEPM@ImmSendIMEMessageExA?$AA@"}
 {"/rva":210768,"/size":0,"/vaddr":6442661712,"@id":"GetCIMSSM"}
 {"/rva":355456,"/size":176,"/vaddr":6442806400,"@id":"GetGestureInfo"}
-{"/rva":676008,"/size":0,"/vaddr":6443126952,"@id":"IID_IDropTarget"}
+{"/rva":676104,"/size":0,"/vaddr":6443127048,"@id":"IID_IDropTarget"}
 {"/rva":603680,"/size":80,"/vaddr":6443054624,"@id":"ImeWndProcA"}
 {"/rva":142432,"/size":384,"/vaddr":6442593376,"@id":"InternalEnumObjects"}
 {"/rva":548000,"/size":3536,"/vaddr":6442998944,"@id":"MB_CalcDialogSize"}

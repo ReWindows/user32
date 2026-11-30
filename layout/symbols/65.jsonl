@@ -16,4 +16,4 @@
 {"/rva":651072,"/size":0,"/vaddr":6443102016,"@id":"__imp_SetFileTime"}
 {"/rva":772744,"/size":0,"/vaddr":6443223688,"@id":"gpfnGetIMEMenuItemData"}
 {"/rva":505080,"/size":92,"/vaddr":6442956024,"@id":"xxxCaretDestroy"}
-{"/rva":708032,"/size":0,"/vaddr":6443158976,"@id":"ext-ms-win-edputil-policy-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":708128,"/size":0,"/vaddr":6443159072,"@id":"ext-ms-win-edputil-policy-l1-1-0_NULL_THUNK_DATA_DLB"}

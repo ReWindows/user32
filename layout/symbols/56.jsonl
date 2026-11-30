@@ -2,7 +2,7 @@
 {"/rva":663208,"/size":0,"/vaddr":6443114152,"@id":"??_C@_0BI@LCGEKKLJ@ImmSetCompositionWindow?$AA@"}
 {"/rva":208976,"/size":0,"/vaddr":6442659920,"@id":"CharUpperBuffA"}
 {"/rva":632176,"/size":308,"/vaddr":6443083120,"@id":"DrawPushButton"}
-{"/rva":676040,"/size":0,"/vaddr":6443126984,"@id":"GUID_VIDEO_POWERDOWN_TIMEOUT"}
+{"/rva":676136,"/size":0,"/vaddr":6443127080,"@id":"GUID_VIDEO_POWERDOWN_TIMEOUT"}
 {"/rva":169736,"/size":164,"/vaddr":6442620680,"@id":"MakeInstSpecificAtom"}
 {"/rva":211280,"/size":16,"/vaddr":6442662224,"@id":"NtUserGetPointerCursorId"}
 {"/rva":482348,"/size":264,"/vaddr":6442933292,"@id":"SLSetCaretPosition"}

@@ -7,7 +7,7 @@
 {"/rva":158772,"/size":108,"/vaddr":6442609716,"@id":"UninitializeUMHandleList"}
 {"/rva":601712,"/size":32,"/vaddr":6443052656,"@id":"WINNLSEnableIME"}
 {"/rva":612016,"/size":128,"/vaddr":6443062960,"@id":"__ClientCharToWchar"}
-{"/rva":736116,"/size":0,"/vaddr":6443187060,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-2-1"}
+{"/rva":736212,"/size":0,"/vaddr":6443187156,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-2-1"}
 {"/rva":157312,"/size":0,"/vaddr":6442608256,"@id":"__fnINLPUAHINITMENU"}
 {"/rva":651096,"/size":0,"/vaddr":6443102040,"@id":"__imp_CreateFileW"}
 {"/rva":655800,"/size":0,"/vaddr":6443106744,"@id":"__imp_NtUserInitializePointerDeviceInjection"}

@@ -19,4 +19,4 @@
 {"/rva":769848,"/size":0,"/vaddr":6443220792,"@id":"gpfnAvRevertMmThreadCharacteristics"}
 {"/rva":772448,"/size":0,"/vaddr":6443223392,"@id":"gphn"}
 {"/rva":648128,"/size":0,"/vaddr":6443099072,"@id":"pfnClientA"}
-{"/rva":706936,"/size":0,"/vaddr":6443157880,"@id":"api-ms-win-power-base-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":707032,"/size":0,"/vaddr":6443157976,"@id":"api-ms-win-power-base-l1-1-0_NULL_THUNK_DATA_DLN"}

@@ -5,7 +5,7 @@
 {"/rva":423880,"/size":296,"/vaddr":6442874824,"@id":"ECNcDestroyHandler"}
 {"/rva":157712,"/size":80,"/vaddr":6442608656,"@id":"GetProcessDpiAwarenessInternal"}
 {"/rva":213072,"/size":16,"/vaddr":6442664016,"@id":"NtUserSetCoreWindowPartner"}
-{"/rva":736156,"/size":0,"/vaddr":6443187100,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-2"}
+{"/rva":736252,"/size":0,"/vaddr":6443187196,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-2"}
 {"/rva":172480,"/size":112,"/vaddr":6442623424,"@id":"__fnINLPDRAWITEMSTRUCT"}
 {"/rva":651552,"/size":0,"/vaddr":6443102496,"@id":"__imp_GetStringTypeA"}
 {"/rva":651296,"/size":0,"/vaddr":6443102240,"@id":"__imp_GlobalLock"}

@@ -1,5 +1,5 @@
-{"/rva":668752,"/size":0,"/vaddr":6443119696,"@id":"??_C@_06KJMEDNIB@Static?$AA@"}
-{"/rva":675928,"/size":0,"/vaddr":6443126872,"@id":"??_C@_13MIIMMPPF@?$AAy?$AA?$AA@"}
+{"/rva":668848,"/size":0,"/vaddr":6443119792,"@id":"??_C@_06KJMEDNIB@Static?$AA@"}
+{"/rva":676024,"/size":0,"/vaddr":6443126968,"@id":"??_C@_13MIIMMPPF@?$AAy?$AA?$AA@"}
 {"/rva":592336,"/size":156,"/vaddr":6443043280,"@id":"CreateWindowIndirect"}
 {"/rva":586528,"/size":156,"/vaddr":6443037472,"@id":"FreeUMHandleEntry"}
 {"/rva":77452,"/size":116,"/vaddr":6442528396,"@id":"HMValidateSharedHandle"}

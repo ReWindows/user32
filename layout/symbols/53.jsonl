@@ -1,4 +1,4 @@
-{"/rva":673576,"/size":0,"/vaddr":6443124520,"@id":"??_C@_1BK@PMLGONKE@?$AAN?$AAe?$AAt?$AAD?$AAD?$AAE?$AA?5?$AAA?$AAg?$AAe?$AAn?$AAt?$AA?$AA@"}
+{"/rva":673672,"/size":0,"/vaddr":6443124616,"@id":"??_C@_1BK@PMLGONKE@?$AAN?$AAe?$AAt?$AAD?$AAD?$AAE?$AA?5?$AAA?$AAg?$AAe?$AAn?$AAt?$AA?$AA@"}
 {"/rva":360736,"/size":32,"/vaddr":6442811680,"@id":"DisableDpiCursorScalingForProcess"}
 {"/rva":157856,"/size":728,"/vaddr":6442608800,"@id":"DrawIconEx"}
 {"/rva":7120,"/size":32,"/vaddr":6442458064,"@id":"GetCursor"}
@@ -14,7 +14,7 @@
 {"/rva":482852,"/size":136,"/vaddr":6442933796,"@id":"SLSetSelection"}
 {"/rva":403616,"/size":128,"/vaddr":6442854560,"@id":"SetCommonStateFlags"}
 {"/rva":608336,"/size":32,"/vaddr":6443059280,"@id":"SetDeskWallpaper"}
-{"/rva":736256,"/size":0,"/vaddr":6443187200,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
+{"/rva":736352,"/size":0,"/vaddr":6443187296,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
 {"/rva":653040,"/size":0,"/vaddr":6443103984,"@id":"__imp_NtQueryValueKey"}
 {"/rva":654712,"/size":0,"/vaddr":6443105656,"@id":"__imp_NtUserCallOneParam"}
 {"/rva":655776,"/size":0,"/vaddr":6443106720,"@id":"__imp_NtUserInjectKeyboardInput"}

@@ -1,6 +1,6 @@
 {"/rva":608096,"/size":0,"/vaddr":6443059040,"@id":"#ordinal2552"}
 {"/rva":666440,"/size":0,"/vaddr":6443117384,"@id":"??_C@_1BA@KEBPLKBI@?$AA?$CG?$AA?$CF?$AAd?$AA?5?$AA?$CF?$AAw?$AAs?$AA?$AA@"}
-{"/rva":668608,"/size":0,"/vaddr":6443119552,"@id":"??_C@_1BE@MEKGIFPH@?$AAC?$AAo?$AAm?$AAb?$AAo?$AAL?$AAB?$AAo?$AAx?$AA?$AA@"}
+{"/rva":668704,"/size":0,"/vaddr":6443119648,"@id":"??_C@_1BE@MEKGIFPH@?$AAC?$AAo?$AAm?$AAb?$AAo?$AAL?$AAB?$AAo?$AAx?$AA?$AA@"}
 {"/rva":410400,"/size":216,"/vaddr":6442861344,"@id":"DDEMLServerWndProc"}
 {"/rva":604416,"/size":84,"/vaddr":6443055360,"@id":"DeferWindowPosAndBand"}
 {"/rva":197616,"/size":48,"/vaddr":6442648560,"@id":"DrawIcon"}
@@ -15,6 +15,6 @@
 {"/rva":651952,"/size":0,"/vaddr":6443102896,"@id":"__imp_IsCharLowerW"}
 {"/rva":656568,"/size":0,"/vaddr":6443107512,"@id":"__imp_NtUserDragDetect"}
 {"/rva":653864,"/size":0,"/vaddr":6443104808,"@id":"__imp_NtUserEnumDisplaySettings"}
-{"/rva":672800,"/size":0,"/vaddr":6443123744,"@id":"gmap"}
-{"/rva":673752,"/size":0,"/vaddr":6443124696,"@id":"szEDITCLASS"}
+{"/rva":672896,"/size":0,"/vaddr":6443123840,"@id":"gmap"}
+{"/rva":673848,"/size":0,"/vaddr":6443124792,"@id":"szEDITCLASS"}
 {"/rva":802960,"/size":0,"/vaddr":6443253904,"@id":"api-ms-win-service-private-l1-1-1_NULL_THUNK_DATA_DLA"}

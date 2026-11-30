@@ -16,7 +16,7 @@
 {"/rva":40320,"/size":60,"/vaddr":6442491264,"@id":"ReleaseDC"}
 {"/rva":69712,"/size":704,"/vaddr":6442520656,"@id":"SendMessageWorker"}
 {"/procedure_size":63,"/rva":217044,"/size":63,"/vaddr":6442667988,"@id":"_MonitorFromRect$filt$1"}
-{"/rva":736376,"/size":0,"/vaddr":6443187320,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-atoms-l1-1-0"}
+{"/rva":736472,"/size":0,"/vaddr":6443187416,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-atoms-l1-1-0"}
 {"/rva":650088,"/size":0,"/vaddr":6443101032,"@id":"__imp_ExtCreateRegion"}
 {"/rva":655896,"/size":0,"/vaddr":6443106840,"@id":"__imp_NtUserGetWindowFeedbackSetting"}
 {"/rva":653616,"/size":0,"/vaddr":6443104560,"@id":"__imp_NtUserSetObjectInformation"}

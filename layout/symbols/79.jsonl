@@ -12,4 +12,4 @@
 {"/rva":652824,"/size":0,"/vaddr":6443103768,"@id":"__imp_RtlRunDecodeUnicodeString"}
 {"/rva":216224,"/size":0,"/vaddr":6442667168,"@id":"dummyCtfImmGetCompatibleKeyboardLayout"}
 {"/rva":769840,"/size":0,"/vaddr":6443220784,"@id":"gpfnAvSetMmThreadCharacteristics"}
-{"/rva":673056,"/size":0,"/vaddr":6443124000,"@id":"rmap"}
+{"/rva":673152,"/size":0,"/vaddr":6443124096,"@id":"rmap"}

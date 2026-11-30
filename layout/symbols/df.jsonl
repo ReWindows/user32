@@ -11,5 +11,5 @@
 {"/rva":176688,"/size":76,"/vaddr":6442627632,"@id":"__fnHkINLPCBTACTIVATESTRUCT"}
 {"/rva":652984,"/size":0,"/vaddr":6443103928,"@id":"__imp_RtlActivateActivationContextUnsafeFast"}
 {"/rva":216224,"/size":0,"/vaddr":6442667168,"@id":"dummyImmAssociateContext"}
-{"/rva":674408,"/size":0,"/vaddr":6443125352,"@id":"szEventMsgFile"}
+{"/rva":674504,"/size":0,"/vaddr":6443125448,"@id":"szEventMsgFile"}
 {"/rva":519856,"/size":188,"/vaddr":6442970800,"@id":"xxxLbInsertFile"}

@@ -19,4 +19,4 @@
 {"/rva":655512,"/size":0,"/vaddr":6443106456,"@id":"__imp_NtUserQueryBSDRWindow"}
 {"/rva":653392,"/size":0,"/vaddr":6443104336,"@id":"__imp_NtUserToUnicodeEx"}
 {"/rva":378660,"/size":116,"/vaddr":6442829604,"@id":"xxxCBMessageItemHandler"}
-{"/rva":707960,"/size":0,"/vaddr":6443158904,"@id":"api-ms-win-service-private-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":708056,"/size":0,"/vaddr":6443159000,"@id":"api-ms-win-service-private-l1-1-1_NULL_THUNK_DATA_DLB"}

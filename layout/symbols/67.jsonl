@@ -14,6 +14,6 @@
 {"/rva":654384,"/size":0,"/vaddr":6443105328,"@id":"__imp_NtUserGetTouchInputInfo"}
 {"/rva":655672,"/size":0,"/vaddr":6443106616,"@id":"__imp_NtUserIsTouchWindow"}
 {"/rva":651696,"/size":0,"/vaddr":6443102640,"@id":"__imp_ProcessIdToSessionId"}
-{"/rva":674360,"/size":0,"/vaddr":6443125304,"@id":"aidReturn"}
-{"/rva":675976,"/size":0,"/vaddr":6443126920,"@id":"szRadio"}
+{"/rva":674456,"/size":0,"/vaddr":6443125400,"@id":"aidReturn"}
+{"/rva":676072,"/size":0,"/vaddr":6443127016,"@id":"szRadio"}
 {"/rva":183016,"/size":376,"/vaddr":6442633960,"@id":"xxxChildResize"}

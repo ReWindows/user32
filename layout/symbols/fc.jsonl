@@ -5,7 +5,7 @@
 {"/rva":211952,"/size":0,"/vaddr":6442662896,"@id":"InitializeTouchInjection"}
 {"/rva":211184,"/size":16,"/vaddr":6442662128,"@id":"NtUserMagGetContextInformation"}
 {"/rva":51492,"/size":796,"/vaddr":6442502436,"@id":"RegisterClassExWOWW"}
-{"/rva":736176,"/size":0,"/vaddr":6443187120,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-1"}
+{"/rva":736272,"/size":0,"/vaddr":6443187216,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-1"}
 {"/rva":166256,"/size":96,"/vaddr":6442617200,"@id":"__fnINOUTLPSCROLLINFO"}
 {"/rva":769720,"/size":0,"/vaddr":6443220664,"@id":"__hmod__MSIMG32_dll"}
 {"/rva":650808,"/size":0,"/vaddr":6443101752,"@id":"__imp_GetDeviceCaps"}

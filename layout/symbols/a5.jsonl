@@ -6,9 +6,9 @@
 {"/rva":135352,"/size":232,"/vaddr":6442586296,"@id":"GetDPIServerInfo"}
 {"/rva":154040,"/size":104,"/vaddr":6442604984,"@id":"StringDuplicateA"}
 {"/rva":17504,"/size":100,"/vaddr":6442468448,"@id":"__ClientLoadMenu"}
-{"/rva":736096,"/size":0,"/vaddr":6443187040,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l1-1-0"}
+{"/rva":736192,"/size":0,"/vaddr":6443187136,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l1-1-0"}
 {"/rva":655760,"/size":0,"/vaddr":6443106704,"@id":"__imp_NtUserInjectPointerInput"}
 {"/rva":653208,"/size":0,"/vaddr":6443104152,"@id":"__imp_NtUserProcessConnect"}
 {"/rva":651656,"/size":0,"/vaddr":6443102600,"@id":"__imp_SearchPathW"}
 {"/rva":767456,"/size":0,"/vaddr":6443218400,"@id":"guah"}
-{"/rva":707880,"/size":0,"/vaddr":6443158824,"@id":"api-ms-win-power-setting-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":707976,"/size":0,"/vaddr":6443158920,"@id":"api-ms-win-power-setting-l1-1-0_NULL_THUNK_DATA_DLB"}

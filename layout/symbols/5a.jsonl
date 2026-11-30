@@ -1,5 +1,5 @@
 {"/rva":665072,"/size":0,"/vaddr":6443116016,"@id":"??_C@_19BEHMAPDG@?$AA?4?$AAl?$AAn?$AAk?$AA?$AA@"}
-{"/rva":672320,"/size":0,"/vaddr":6443123264,"@id":"DefaultHotKeyTableC"}
+{"/rva":672416,"/size":0,"/vaddr":6443123360,"@id":"DefaultHotKeyTableC"}
 {"/rva":168208,"/size":32,"/vaddr":6442619152,"@id":"GetMessageTime"}
 {"/rva":358800,"/size":64,"/vaddr":6442809744,"@id":"GetPointerFrameInfoHistory"}
 {"/rva":210192,"/size":16,"/vaddr":6442661136,"@id":"NtUserMagControl"}

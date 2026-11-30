@@ -7,4 +7,4 @@
 {"/rva":212896,"/size":16,"/vaddr":6442663840,"@id":"NtUserSetActivationFilter"}
 {"/rva":650968,"/size":0,"/vaddr":6443101912,"@id":"__imp_GlobalFindAtomW"}
 {"/rva":770760,"/size":0,"/vaddr":6443221704,"@id":"pfnWOWTellWOWThehDlg"}
-{"/rva":673436,"/size":0,"/vaddr":6443124380,"@id":"szNull"}
+{"/rva":673532,"/size":0,"/vaddr":6443124476,"@id":"szNull"}

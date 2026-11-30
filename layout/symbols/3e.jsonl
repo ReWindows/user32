@@ -4,7 +4,7 @@
 {"/rva":99856,"/size":480,"/vaddr":6442550800,"@id":"CallNextHookEx"}
 {"/rva":181616,"/size":32,"/vaddr":6442632560,"@id":"CountClipboardFormatsStub"}
 {"/rva":180736,"/size":16,"/vaddr":6442631680,"@id":"CreateMenu"}
-{"/rva":721488,"/size":0,"/vaddr":6443172432,"@id":"DefDlgProcA#1"}
+{"/rva":721584,"/size":0,"/vaddr":6443172528,"@id":"DefDlgProcA#1"}
 {"/rva":101584,"/size":64,"/vaddr":6442552528,"@id":"EnumChildWindows"}
 {"/rva":160176,"/size":32,"/vaddr":6442611120,"@id":"GetPhysicalCursorPos"}
 {"/rva":211280,"/size":0,"/vaddr":6442662224,"@id":"GetPointerCursorId"}

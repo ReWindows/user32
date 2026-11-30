@@ -11,4 +11,4 @@
 {"/rva":653280,"/size":0,"/vaddr":6443104224,"@id":"__imp_NtUserNotifyWinEvent"}
 {"/rva":652688,"/size":0,"/vaddr":6443103632,"@id":"__imp_RtlInitializeCriticalSection"}
 {"/rva":652176,"/size":0,"/vaddr":6443103120,"@id":"__imp_Sleep"}
-{"/rva":674696,"/size":0,"/vaddr":6443125640,"@id":"szEMIEnable"}
+{"/rva":674792,"/size":0,"/vaddr":6443125736,"@id":"szEMIEnable"}

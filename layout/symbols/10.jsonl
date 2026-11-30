@@ -11,6 +11,6 @@
 {"/rva":650408,"/size":0,"/vaddr":6443101352,"@id":"__imp_DeleteMetaFile"}
 {"/rva":656128,"/size":0,"/vaddr":6443107072,"@id":"__imp_NtUserGetPointerCursorId"}
 {"/rva":215552,"/size":32,"/vaddr":6442666496,"@id":"__imp_load_EdpClearClipboardMetaData"}
-{"/rva":676064,"/size":0,"/vaddr":6443127008,"@id":"__pfnDliFailureHook2"}
+{"/rva":676160,"/size":0,"/vaddr":6443127104,"@id":"__pfnDliFailureHook2"}
 {"/rva":208608,"/size":96,"/vaddr":6442659552,"@id":"__xxxClientCallManipulationThread"}
 {"/rva":651640,"/size":0,"/vaddr":6443102584,"@id":"api-ms-win-core-privateprofile-l1-1-1_NULL_THUNK_DATA"}
