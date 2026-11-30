@@ -1,3 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":65040,"/size":240,"@id":"GetActiveWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16640,"/size":288,"@id":"ToUnicode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117862,"/size":18,"@id":"__imp_load_UnregisterPointerInputTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217904,"/size":16,"@id":"#ordinal2508"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550704,"/size":32,"@id":"#ordinal2634"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542212,"/size":284,"@id":"?CleanupWinpropManager@UserWindowPropMangerClassW@@SAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490508,"/size":236,"@id":"?MB_FindDlgTemplateSize@@YAIPEAU_MSGBOXDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123744,"/size":378,"@id":"?fnHkINLPCWPSTRUCTW@@YA_JPEAUtagWND@@I_K_J1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457616,"/size":440,"@id":"?xxxFindString@@YAHPEAUtagLBIV@@PEAGHHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528832,"/size":80,"@id":"AnyPopup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179344,"/size":32,"@id":"GetActiveWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474096,"/size":96,"@id":"GetMagnificationDesktopSamplingMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228784,"/size":21,"@id":"GetWindowTextA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502320,"/size":80,"@id":"ToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332416,"/size":24,"@id":"WowServerLoadCreateMenu"}
