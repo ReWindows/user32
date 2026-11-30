@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":208864,"/size":16,"@id":"#ordinal2595"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208720,"/size":16,"@id":"#ordinal2595"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102640,"/size":163,"@id":"?GrowMem@@YAHPEAUtagLBIV@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429544,"/size":136,"@id":"?SLSetSelection@@YAXPEAUtagED@@KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430072,"/size":136,"@id":"?SLSetSelection@@YAXPEAUtagED@@KK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67488,"/size":1091,"@id":"?SendMessageWorker@@YA_JPEAUtagWND@@I_K_JH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206368,"/size":16,"@id":"GetUserObjectInformationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572640,"/size":32,"@id":"RegisterGhostWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166032,"/size":64,"@id":"__ClientWOWGetProcModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206224,"/size":16,"@id":"GetUserObjectInformationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572224,"/size":32,"@id":"RegisterGhostWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166048,"/size":64,"@id":"__ClientWOWGetProcModule"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18304,"/size":196,"@id":"__fnOUTSTRING"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209998,"/size":18,"@id":"__imp_load_PowerSettingUnregisterNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211683,"/size":12,"@id":"memcpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209854,"/size":18,"@id":"__imp_load_PowerSettingUnregisterNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212467,"/size":12,"@id":"memcpy"}
