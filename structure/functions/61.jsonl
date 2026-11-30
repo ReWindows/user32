@@ -1,5 +1,11 @@
-{"@id":"GetDC","symbol_ids":["GetDC","GetDC_Forwarder"]}
-{"@id":"IsEnableMouseInPointerPresent","symbol_ids":["IsEnableMouseInPointerPresent","IsGetCurrentInputMessageSourcePresent","IsGetPointerCursorIdPresent","IsGetPointerDevicePresent","IsGetPointerDevicePropertiesPresent","IsGetPointerDeviceRectsPresent","IsGetPointerDevicesPresent","IsGetPointerFrameInfoHistoryPresent","IsGetPointerFrameInfoPresent","IsGetPointerFramePenInfoPresent","IsGetPointerFrameTimesPresent","IsGetPointerFrameTouchInfoHistoryPresent","IsGetPointerFrameTouchInfoPresent","IsGetPointerInfoHistoryPresent","IsGetPointerInfoPresent","IsGetPointerInputTransformPresent","IsGetPointerPenInfoHistoryPresent","IsGetPointerPenInfoPresent","IsGetPointerTouchInfoHistoryPresent","IsGetPointerTouchInfoPresent","IsGetPointerTypePresent","IsGetRawPointerDeviceDataPresent","IsGetWindowFeedbackSettingPresent","IsInitializeTouchInjectionPresent","IsInjectTouchInputPresent","IsIsMouseInPointerEnabledPresent","IsRegisterPointerInputTargetExPresent","IsRegisterPointerInputTargetPresent","IsSetWindowFeedbackSettingPresent","IsSkipPointerFrameMessagesPresent","IsUnregisterPointerInputTargetExPresent","IsUnregisterPointerInputTargetPresent"]}
-{"@id":"IsSetProcessDpiAwarenessContextPresent","symbol_ids":["IsSetProcessDpiAwarenessContextPresent"]}
-{"@id":"KillTimer","symbol_ids":["KillTimer","KillTimer_Forwarder"]}
-{"@id":"PrintWindow","symbol_ids":["PrintWindow","PrintWindow_Forwarder"]}
+{"@id":"?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CAXPEAX@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CAXPEAX@Z"]}
+{"@id":"?fnINPAINTCLIPBRD@@YA_JPEAUHWND__@@I_K_J1KH@Z","symbol_ids":["?fnINPAINTCLIPBRD@@YA_JPEAUHWND__@@I_K_J1KH@Z","?fnINSIZECLIPBRD@@YA_JPEAUHWND__@@I_K_J1KH@Z"]}
+{"@id":"DefDlgProcWorker","symbol_ids":["DefDlgProcWorker"]}
+{"@id":"DestroyReasons","symbol_ids":["DestroyReasons"]}
+{"@id":"DialogBoxParamA","symbol_ids":["DialogBoxParamA"]}
+{"@id":"GetDC","symbol_ids":["GetDC"]}
+{"@id":"GetDlgCtrlID","symbol_ids":["GetDlgCtrlID"]}
+{"@id":"KillTimer","symbol_ids":["KillTimer","NtUserKillTimer"]}
+{"@id":"NtUserTrackPopupMenuEx","symbol_ids":["NtUserTrackPopupMenuEx","TrackPopupMenuEx"]}
+{"@id":"SystemParametersInfoForDpi","symbol_ids":["SystemParametersInfoForDpi"]}
+{"@id":"__xxxClientCallDitThread","symbol_ids":["__xxxClientCallDitThread"]}
