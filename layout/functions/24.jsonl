@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":572128,"/size":64,"@id":"#ordinal2554"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443984,"/size":12,"@id":"??$ReportFailure_Base@$00$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574160,"/size":64,"@id":"#ordinal2554"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446128,"/size":12,"@id":"??$ReportFailure_Base@$00$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21852,"/size":292,"@id":"?ResetUserApiHook@@YAXPEAUtagUSERAPIHOOK@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42008,"/size":320,"@id":"?RtlGetIdFromDirectory@@YAHPEAEHHHKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10644,"/size":52,"@id":"?_GetDlgItem@@YAPEAUtagWND@@PEAU1@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205520,"/size":16,"@id":"GetInputLocaleInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323232,"/size":96,"@id":"GetPointerTouchInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206224,"/size":16,"@id":"GetInputLocaleInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324816,"/size":96,"@id":"GetPointerTouchInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45328,"/size":44,"@id":"LoadCursorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517984,"/size":80,"@id":"OemToCharA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":594428,"/size":314,"@id":"SdcCompat::ValidateSDCv1ModeInfoArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520016,"/size":80,"@id":"OemToCharA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":596460,"/size":314,"@id":"SdcCompat::ValidateSDCv1ModeInfoArray"}

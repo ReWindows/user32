@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":164768,"/size":32,"@id":"#ordinal2569"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444508,"/size":116,"@id":"??$ReportFailure_Hr@$01@details@wil@@YAXPEAXIPEBD110J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147296,"/size":78,"@id":"??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424632,"/size":436,"@id":"?SLInsertText@@YAKPEAUtagED@@PEADK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164944,"/size":32,"@id":"#ordinal2569"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446652,"/size":116,"@id":"??$ReportFailure_Hr@$01@details@wil@@YAXPEAXIPEBD110J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147468,"/size":78,"@id":"??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426776,"/size":436,"@id":"?SLInsertText@@YAKPEAUtagED@@PEADK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87384,"/size":280,"@id":"FindNCHit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54256,"/size":80,"@id":"GetCurrentThreadDesktopWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127072,"/size":100,"@id":"OpenWindowStationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522624,"/size":32,"@id":"ReasonCodeNeedsComment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580496,"/size":128,"@id":"__fnINLPHELPINFOSTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127216,"/size":100,"@id":"OpenWindowStationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524656,"/size":32,"@id":"ReasonCodeNeedsComment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582528,"/size":128,"@id":"__fnINLPHELPINFOSTRUCT"}
