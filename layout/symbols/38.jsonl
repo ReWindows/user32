@@ -1,10 +1,10 @@
-{"/rva":437788,"/size":228,"/vaddr":6442888732,"@id":"CopyPalette"}
-{"/rva":321520,"/size":32,"/vaddr":6442772464,"@id":"MenuWndProcA"}
-{"/rva":203328,"/size":0,"/vaddr":6442654272,"@id":"NtGdiClearBrushAttributes"}
-{"/rva":210368,"/size":0,"/vaddr":6442661312,"@id":"NtSetCompositionSurfaceOutOfFrameDirectFlipNotification"}
-{"/rva":484240,"/size":144,"/vaddr":6442935184,"@id":"SetMenuItemBitmaps"}
-{"/procedure_size":27,"/rva":216690,"/size":27,"/vaddr":6442667634,"@id":"VersionRegisterClass$fin$0"}
-{"/rva":201776,"/size":16,"/vaddr":6442652720,"@id":"ZwUserSetClipboardViewer"}
+{"/rva":437756,"/size":228,"/vaddr":6442888700,"@id":"CopyPalette"}
+{"/rva":321440,"/size":32,"/vaddr":6442772384,"@id":"MenuWndProcA"}
+{"/rva":203344,"/size":0,"/vaddr":6442654288,"@id":"NtGdiClearBrushAttributes"}
+{"/rva":210384,"/size":0,"/vaddr":6442661328,"@id":"NtSetCompositionSurfaceOutOfFrameDirectFlipNotification"}
+{"/rva":484208,"/size":144,"/vaddr":6442935152,"@id":"SetMenuItemBitmaps"}
+{"/procedure_size":27,"/rva":216706,"/size":27,"/vaddr":6442667650,"@id":"VersionRegisterClass$fin$0"}
+{"/rva":201792,"/size":16,"/vaddr":6442652736,"@id":"ZwUserSetClipboardViewer"}
 {"/rva":561584,"/size":0,"/vaddr":6443012528,"@id":"__imp_GetTextCharset"}
 {"/rva":563048,"/size":0,"/vaddr":6443013992,"@id":"__imp_RegQueryValueExW"}
 {"/rva":569580,"/size":0,"/vaddr":6443020524,"@id":"cMapOemOic"}

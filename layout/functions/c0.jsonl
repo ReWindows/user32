@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":214896,"/size":16,"@id":"#ordinal2557"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77552,"/size":80,"@id":"DefDlgProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212384,"/size":16,"@id":"GetRegisteredRawInputDevices"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177504,"/size":424,"@id":"LoadICSLibrary"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410348,"/size":1352,"@id":"MLInsertText"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202560,"/size":16,"@id":"NtDCompositionSetChannelCommitCompletionEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207648,"/size":16,"@id":"NtGdiEngPaint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199520,"/size":16,"@id":"NtUserNotifyProcessCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214912,"/size":16,"@id":"#ordinal2557"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77568,"/size":80,"@id":"DefDlgProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212400,"/size":16,"@id":"GetRegisteredRawInputDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177520,"/size":424,"@id":"LoadICSLibrary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410316,"/size":1352,"@id":"MLInsertText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202576,"/size":16,"@id":"NtDCompositionSetChannelCommitCompletionEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207664,"/size":16,"@id":"NtGdiEngPaint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199536,"/size":16,"@id":"NtUserNotifyProcessCreate"}
