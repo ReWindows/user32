@@ -1,9 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":49448,"/size":184,"@id":"?GetIconIdEx@@YAIPEAUHINSTANCE__@@PEAXPEBGKKIPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":531116,"/size":368,"@id":"?_TTIntersectSegmentAndLine@@YAHUtagPOINT@@000PEAU1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206330,"/size":21,"@id":"GetMenuState$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194368,"/size":16,"@id":"GetRawPointerDeviceData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504128,"/size":144,"@id":"__fnCOPYGLOBALDATA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133520,"/size":160,"@id":"__fnHkINLPMSG"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505072,"/size":192,"@id":"__fnINCNTOUTSTRING"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197791,"/size":133,"@id":"__imp_load_AlphaBlend"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201008,"/size":21,"@id":"`ConvertDIBBitmap'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122231,"/size":133,"@id":"__imp_load_EndPaint"}

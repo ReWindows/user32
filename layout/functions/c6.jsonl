@@ -1,9 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":196704,"/size":16,"@id":"#ordinal2632"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345400,"/size":404,"@id":"?ECCchInWidth@@YAKPEAUtagED@@PEAUHDC__@@PEADKHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171540,"/size":567,"@id":"?MDISetMenu@@YAPEAUHMENU__@@PEAUtagWND@@HPEAU1@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80224,"/size":137,"@id":"?RealDefWindowProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483012,"/size":204,"@id":"?ValidateTransaction@@YAHPEAUHCONV__@@PEAXPEAPEAUtagCONV_INFO@@PEAPEAUtagXACT_INFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530812,"/size":304,"@id":"?_TTIntersectLine@@YAHUtagPOINT@@0PEBUtagTOUCHTARGETINGCONTACT@@PEAU1@2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314056,"/size":992,"@id":"?xxxCBCreateHandler@@YA_JPEAUtagCBox@@PEAUtagWND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203987,"/size":28,"@id":"SetWindowRgn$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162816,"/size":96,"@id":"__fnINOUTLPUAHMEASUREMENUITEM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127156,"/size":12,"@id":"__imp_load_CloseClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125933,"/size":12,"@id":"__imp_load_GetMenuState"}

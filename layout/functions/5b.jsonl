@@ -1,9 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":442832,"/size":80,"@id":"?DragLeave@tagMNIDROPTARGET@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339420,"/size":472,"@id":"?ECNcCreate@@YAHPEAUtagED@@PEAUtagWND@@PEAUtagCREATESTRUCTW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117600,"/size":290,"@id":"?GetImmFileName@@YAXPEAGI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364492,"/size":260,"@id":"?MLCalcXOffset@@YAHPEAUtagED@@PEAUHDC__@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71056,"/size":40,"@id":"?ValidateHwndNoRip@@YAPEAUtagWND@@PEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501840,"/size":48,"@id":"BroadcastSystemMessageExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179072,"/size":192,"@id":"GetMonitorInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195840,"/size":16,"@id":"NtUserRemoveInjectionDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29408,"/size":160,"@id":"PostMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8416,"/size":256,"@id":"PostMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127024,"/size":12,"@id":"__imp_load_GetClipboardFormatNameW"}

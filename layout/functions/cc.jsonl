@@ -1,11 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":492752,"/size":16,"@id":"??1?$ComPtr@UIDCompositionVisualPartner2@@@WRL@Microsoft@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476128,"/size":164,"@id":"?EnableMMCSSForRIT@@YAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":286192,"/size":256,"@id":"?xxxDrawButton@@YAXPEAUtagBUTN@@PEAUHDC__@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":296544,"/size":48,"@id":"CallWindowProcA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192896,"/size":16,"@id":"CreateAcceleratorTableW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483216,"/size":208,"@id":"DdeAbandonTransaction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526128,"/size":304,"@id":"DrawFrame"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498352,"/size":32,"@id":"GetWindowContextHelpId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194912,"/size":16,"@id":"InjectDeviceInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196688,"/size":16,"@id":"NtUserSetWindowFeedbackSetting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203945,"/size":21,"@id":"`ReadIconGuts'::`1'::filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58864,"/size":256,"@id":"CreateAcceleratorTableW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110256,"/size":256,"@id":"InjectDeviceInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118270,"/size":12,"@id":"__imp_load_GetRawInputData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123998,"/size":133,"@id":"__imp_load_SendInput"}

@@ -1,10 +1,3 @@
-{"@id":"?CloseKeyboardLayoutFile@@YAXPEAXPEAUtagKBDTABLE_MULT_INTERNAL@@@Z","symbol_ids":["?CloseKeyboardLayoutFile@@YAXPEAXPEAUtagKBDTABLE_MULT_INTERNAL@@@Z","CloseKeyboardLayoutFile"]}
-{"@id":"?ECWord@@YAXPEAUtagED@@KHPEAK1@Z","symbol_ids":["?ECWord@@YAXPEAUtagED@@KHPEAK1@Z"]}
-{"@id":"?FocusSetIMCContext@@YAXPEAUHWND__@@H@Z","symbol_ids":["?FocusSetIMCContext@@YAXPEAUHWND__@@H@Z","FocusSetIMCContext"]}
-{"@id":"?PackAndPostMessage@@YAKPEAUHWND__@@II0_J_K2@Z","symbol_ids":["?PackAndPostMessage@@YAKPEAUHWND__@@II0_J_K2@Z"]}
-{"@id":"?SLScrollText@@YAHPEAUtagED@@PEAUHDC__@@@Z","symbol_ids":["?SLScrollText@@YAHPEAUtagED@@PEAUHDC__@@@Z"]}
-{"@id":"DdeDisconnect","symbol_ids":["DdeDisconnect"]}
-{"@id":"DestroyWindow","symbol_ids":["DestroyWindow","NtUserDestroyWindow"]}
-{"@id":"RIMSetTestModeStatus","symbol_ids":["RIMSetTestModeStatus"]}
-{"@id":"__ClientLpkDrawTextEx","symbol_ids":["__ClientLpkDrawTextEx"]}
-{"@id":"__fnIMECONTROL","symbol_ids":["__fnIMECONTROL"]}
+{"@id":"DestroyWindow","symbol_ids":["DestroyWindow","DestroyWindow_Forwarder"]}
+{"@id":"RIMSetTestModeStatus","symbol_ids":["RIMSetTestModeStatus","RIMSetTestModeStatus_Forwarder"]}
+{"@id":"__imp_load_MapWindowPoints","symbol_ids":["__imp_load_MapWindowPoints"]}

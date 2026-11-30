@@ -1,9 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":193056,"/size":16,"@id":"#ordinal2529"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194096,"/size":16,"@id":"#ordinal2559"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433576,"/size":160,"@id":"?CItemInWindowVarOwnerDraw@@YAHPEAUtagLBIV@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97888,"/size":24,"@id":"?CallNext@?$CBaseLocalHook@$03@@UEAA_JH_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125168,"/size":609,"@id":"?CommonCreateWindowStation@@YAPEAUHWINSTA__@@PEAU_UNICODE_STRING@@KKPEAU_SECURITY_ATTRIBUTES@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191120,"/size":228,"@id":"?GetRemoteInputLanguage@@YAHPEAG0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172128,"/size":92,"@id":"GetMenuState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165952,"/size":80,"@id":"GetTaskmanWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160592,"/size":48,"@id":"UnhookWindowsHookEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62384,"/size":240,"@id":"GetMenuState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28272,"/size":240,"@id":"UnhookWindowsHookEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133272,"/size":34,"@id":"__DllMainCRTStartup$filt$3"}
