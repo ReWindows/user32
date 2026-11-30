@@ -1,3 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":119526,"/size":12,"@id":"__imp_load_AllowSetForegroundWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121824,"/size":12,"@id":"__imp_load_CheckRadioButton"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119310,"/size":12,"@id":"__imp_load_ScreenToClient"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500784,"/size":128,"@id":"#ordinal2553"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197456,"/size":16,"@id":"#ordinal2626"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445932,"/size":264,"@id":"?CreateLogSource@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296896,"/size":32,"@id":"DefRawInputProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196912,"/size":16,"@id":"MapVisualRelativePoints"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511008,"/size":96,"@id":"RegisterSuspendResumeNotification"}

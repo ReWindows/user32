@@ -1,2 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":97024,"/size":240,"@id":"SetThreadDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120390,"/size":12,"@id":"__imp_load_DestroyCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112608,"/size":224,"@id":"?CliSetSingleHotKey@@YAHPEAU_KEY_BASIC_INFORMATION@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163824,"/size":16,"@id":"SetThreadDesktop"}

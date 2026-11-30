@@ -1,2 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":126940,"/size":12,"@id":"__imp_load_EnableScrollBar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119190,"/size":12,"@id":"__imp_load_RegisterClassExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303056,"/size":176,"@id":"?ComboBoxWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35320,"/size":232,"@id":"?DT_BreakAWord@@YAPEBGPEAUHDC__@@PEBGHHIHPEAUDRAWTEXTDATA@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133680,"/size":698,"@id":"?RealSystemParametersInfoW@@YAHIIPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":392324,"/size":232,"@id":"?SLSetFocus@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151424,"/size":92,"@id":"?UninitializeUMHandleList@@YAXPEAUtagUMHANDLELIST@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202072,"/size":159,"@id":"GetImageTuple"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514720,"/size":64,"@id":"GetWindowModuleFileName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324720,"/size":528,"@id":"UserLpkPSMTextOut"}
