@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":286492,"/size":724,"@id":"?BNCalcRect@@YAXPEAUtagWND@@PEAUHDC__@@PEAUtagRECT@@HI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357444,"/size":156,"@id":"?DbcsCombine@@YAGPEAUHWND__@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286508,"/size":724,"@id":"?BNCalcRect@@YAXPEAUtagWND@@PEAUHDC__@@PEAUtagRECT@@HI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357460,"/size":156,"@id":"?DbcsCombine@@YAGPEAUHWND__@@G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50276,"/size":275,"@id":"?InitProcessDpiAwareness@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448632,"/size":152,"@id":"?LBInitDC@@YAXPEAUtagLBIV@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448648,"/size":152,"@id":"?LBInitDC@@YAXPEAUtagLBIV@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28816,"/size":44,"@id":"BroadcastSystemMessageW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169024,"/size":144,"@id":"GetMenuItemID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514288,"/size":32,"@id":"MITSetLastInputRecipient"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304336,"/size":32,"@id":"RegisterPointerInputTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514304,"/size":32,"@id":"MITSetLastInputRecipient"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304352,"/size":32,"@id":"RegisterPointerInputTarget"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178736,"/size":32,"@id":"SetTaskmanWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201542,"/size":21,"@id":"`ConvertDIBIcon'::`1'::filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201558,"/size":21,"@id":"`ConvertDIBIcon'::`1'::filt$1"}

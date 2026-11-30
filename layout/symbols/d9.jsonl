@@ -1,9 +1,9 @@
 {"/rva":187008,"/size":0,"/vaddr":6442637952,"@id":"#ordinal2529"}
-{"/rva":188112,"/size":0,"/vaddr":6442639056,"@id":"#ordinal2559"}
-{"/rva":638704,"/size":0,"/vaddr":6443089648,"@id":"??_C@_0CC@BKDADGDH@CtfImmGetCompatibleKeyboardLayo@"}
-{"/rva":652680,"/size":0,"/vaddr":6443103624,"@id":"??_C@_13CACJPPAP@?$AAh@"}
-{"/rva":465820,"/size":160,"/vaddr":6442916764,"@id":"?CItemInWindowVarOwnerDraw@@YAHPEAUtagLBIV@@H@Z"}
-{"/rva":299936,"/size":0,"/vaddr":6442750880,"@id":"?CallNext@?$CBaseLocalHook@$03@@UEAA_JH_K_J@Z"}
+{"/rva":188128,"/size":0,"/vaddr":6442639072,"@id":"#ordinal2559"}
+{"/rva":638688,"/size":0,"/vaddr":6443089632,"@id":"??_C@_0CC@BKDADGDH@CtfImmGetCompatibleKeyboardLayo@"}
+{"/rva":652552,"/size":0,"/vaddr":6443103496,"@id":"??_C@_13CACJPPAP@?$AAh@"}
+{"/rva":465836,"/size":160,"/vaddr":6442916780,"@id":"?CItemInWindowVarOwnerDraw@@YAHPEAUtagLBIV@@H@Z"}
+{"/rva":299952,"/size":0,"/vaddr":6442750896,"@id":"?CallNext@?$CBaseLocalHook@$03@@UEAA_JH_K_J@Z"}
 {"/rva":22484,"/size":980,"/vaddr":6442473428,"@id":"?CommonCreateWindowStation@@YAPEAUHWINSTA__@@PEAU_UNICODE_STRING@@KKPEAU_SECURITY_ATTRIBUTES@@@Z"}
 {"/rva":184484,"/size":268,"/vaddr":6442635428,"@id":"?GetRemoteInputLanguage@@YAHPEAG0@Z"}
 {"/rva":7664,"/size":104,"/vaddr":6442458608,"@id":"GetMenuState"}
@@ -11,6 +11,6 @@
 {"/rva":175712,"/size":64,"/vaddr":6442626656,"@id":"QueryDisplayConfig2"}
 {"/procedure_size":224,"/rva":157932,"/size":224,"/vaddr":6442608876,"@id":"RtlCaptureAnsiString"}
 {"/rva":168704,"/size":48,"/vaddr":6442619648,"@id":"UnhookWindowsHookEx"}
-{"/rva":622064,"/size":0,"/vaddr":6443073008,"@id":"__imp_NtUserCheckImeShowStatusInThread"}
-{"/rva":624216,"/size":0,"/vaddr":6443075160,"@id":"__imp_NtUserSetWindowFeedbackSetting"}
-{"/rva":620488,"/size":0,"/vaddr":6443071432,"@id":"__imp_memcmp"}
+{"/rva":622040,"/size":0,"/vaddr":6443072984,"@id":"__imp_NtUserCheckImeShowStatusInThread"}
+{"/rva":624184,"/size":0,"/vaddr":6443075128,"@id":"__imp_NtUserSetWindowFeedbackSetting"}
+{"/rva":620456,"/size":0,"/vaddr":6443071400,"@id":"__imp_memcmp"}

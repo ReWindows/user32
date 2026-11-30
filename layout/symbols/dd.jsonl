@@ -1,15 +1,15 @@
-{"/rva":636272,"/size":0,"/vaddr":6443087216,"@id":"??_C@_0M@BENCEGID@WilError_03@"}
-{"/rva":428012,"/size":84,"/vaddr":6442878956,"@id":"?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ"}
-{"/rva":558192,"/size":124,"/vaddr":6443009136,"@id":"?InitWinpropManagerInSecondPhase@UserWindowPropMangerClassA@@AEAAXXZ"}
+{"/rva":636256,"/size":0,"/vaddr":6443087200,"@id":"??_C@_0M@BENCEGID@WilError_03@"}
+{"/rva":428028,"/size":84,"/vaddr":6442878972,"@id":"?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ"}
+{"/rva":558208,"/size":124,"/vaddr":6443009152,"@id":"?InitWinpropManagerInSecondPhase@UserWindowPropMangerClassA@@AEAAXXZ"}
 {"/rva":16900,"/size":156,"/vaddr":6442467844,"@id":"?LoadIcons@@YAHXZ"}
-{"/rva":315644,"/size":292,"/vaddr":6442766588,"@id":"?xxxCBCommandHandler@@YAJPEAUtagCBox@@KPEAUHWND__@@@Z"}
-{"/rva":555088,"/size":32,"/vaddr":6443006032,"@id":"CharPrevExAStub"}
-{"/rva":309504,"/size":144,"/vaddr":6442760448,"@id":"CloseTouchInputHandle"}
-{"/rva":549632,"/size":16,"/vaddr":6443000576,"@id":"FindWindowExA"}
-{"/rva":215584,"/size":32,"/vaddr":6442666528,"@id":"LockSetForegroundWindow"}
+{"/rva":315660,"/size":292,"/vaddr":6442766604,"@id":"?xxxCBCommandHandler@@YAJPEAUtagCBox@@KPEAUHWND__@@@Z"}
+{"/rva":555104,"/size":32,"/vaddr":6443006048,"@id":"CharPrevExAStub"}
+{"/rva":309520,"/size":144,"/vaddr":6442760464,"@id":"CloseTouchInputHandle"}
+{"/rva":549648,"/size":16,"/vaddr":6443000592,"@id":"FindWindowExA"}
+{"/rva":215600,"/size":32,"/vaddr":6442666544,"@id":"LockSetForegroundWindow"}
 {"/rva":37024,"/size":256,"/vaddr":6442487968,"@id":"SubtractRect"}
-{"/rva":581888,"/size":144,"/vaddr":6443032832,"@id":"__fnINLPUAHDRAWMENUITEM"}
-{"/rva":626728,"/size":0,"/vaddr":6443077672,"@id":"__imp_NtUserAcquireInteractiveControlBackgroundAccess"}
-{"/rva":622208,"/size":0,"/vaddr":6443073152,"@id":"__imp_NtUserDrawIconEx"}
+{"/rva":581904,"/size":144,"/vaddr":6443032848,"@id":"__fnINLPUAHDRAWMENUITEM"}
+{"/rva":626704,"/size":0,"/vaddr":6443077648,"@id":"__imp_NtUserAcquireInteractiveControlBackgroundAccess"}
+{"/rva":622184,"/size":0,"/vaddr":6443073128,"@id":"__imp_NtUserDrawIconEx"}
 {"/procedure_size":348,"/rva":183784,"/size":348,"/vaddr":6442634728,"@id":"_tlgWriteTemplate<long __cdecl(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,unsigned int,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer,_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapSz<unsigned short>,_tlgWrapSz<unsigned short>,_tlgWrapSz<unsigned short> >"}
-{"/rva":618896,"/size":0,"/vaddr":6443069840,"@id":"api-ms-win-core-delayload-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":618864,"/size":0,"/vaddr":6443069808,"@id":"api-ms-win-core-delayload-l1-1-0_NULL_THUNK_DATA"}
