@@ -2,6 +2,9 @@
 #![allow(non_camel_case_types)]
 
 #[repr(C)]
+pub struct CAutoGdiCallerTelemetry { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct CBaseLocalHook_3 { _opaque: [u8; 0] }
 
 #[repr(C)]

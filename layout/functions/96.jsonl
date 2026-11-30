@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":493672,"/size":292,"@id":"?AllocUMHandle@@YAPEAUtagUMHANDLEENTRY@@PEAUtagUMHANDLELIST@@_KIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465488,"/size":312,"@id":"?DrawCommandRectangle@@YAXPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490024,"/size":292,"@id":"?AllocUMHandle@@YAPEAUtagUMHANDLEENTRY@@PEAUtagUMHANDLELIST@@_KIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461840,"/size":312,"@id":"?DrawCommandRectangle@@YAXPEAUHWND__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114416,"/size":344,"@id":"?_NextControl@@YAPEAUtagWND@@PEAU1@0I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445820,"/size":2132,"@id":"?xxxTrackMouse@@YAXPEAUtagLBIV@@IUtagPOINT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208592,"/size":16,"@id":"DwmValidateWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362720,"/size":128,"@id":"GetNextDlgGroupItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210640,"/size":16,"@id":"LockWindowUpdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442172,"/size":2132,"@id":"?xxxTrackMouse@@YAXPEAUtagLBIV@@IUtagPOINT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208608,"/size":16,"@id":"DwmValidateWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359072,"/size":128,"@id":"GetNextDlgGroupItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210656,"/size":16,"@id":"LockWindowUpdate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4448,"/size":968,"@id":"wvsprintfA"}

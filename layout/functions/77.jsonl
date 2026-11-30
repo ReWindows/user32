@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":211392,"/size":16,"@id":"#ordinal2507"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211568,"/size":16,"@id":"#ordinal2639"}
-{"/cfg_edges":[],"/instructions":[],"/rva":432156,"/size":144,"@id":"?LBCalcAllocNeeded@@YAHPEAUtagLBIV@@HPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223984,"/size":21,"@id":"ClientToScreen$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337632,"/size":240,"@id":"DlgDirListComboBoxA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172320,"/size":64,"@id":"GetAppCompatFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322048,"/size":80,"@id":"GetPointerFrameTouchInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211088,"/size":16,"@id":"NtUserRegisterRawInputDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211408,"/size":16,"@id":"#ordinal2507"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211584,"/size":16,"@id":"#ordinal2639"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428508,"/size":144,"@id":"?LBCalcAllocNeeded@@YAHPEAUtagLBIV@@HPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222592,"/size":21,"@id":"ClientToScreen$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336240,"/size":240,"@id":"DlgDirListComboBoxA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172336,"/size":64,"@id":"GetAppCompatFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320656,"/size":80,"@id":"GetPointerFrameTouchInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211104,"/size":16,"@id":"NtUserRegisterRawInputDevices"}
 {"/cfg_edges":[],"/instructions":[],"/rva":80644,"/size":156,"@id":"TestWindowProcess"}

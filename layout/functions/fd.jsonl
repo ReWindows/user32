@@ -1,7 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":219104,"/size":5,"@id":"<lambda_42ed7cb8e6cd03c5242b9a63c40e80d6>::<lambda_invoker_cdecl>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379964,"/size":792,"@id":"?ECSetIMEMenu@@YAHPEAUHMENU__@@PEAUHWND__@@UEditMenuItemState@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376316,"/size":792,"@id":"?ECSetIMEMenu@@YAHPEAUHMENU__@@PEAUHWND__@@UEditMenuItemState@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14480,"/size":67,"@id":"?LBSetCItemFullMax@@YAXPEAUtagLBIV@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":531184,"/size":48,"@id":"GetAltTabInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527536,"/size":48,"@id":"GetAltTabInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39872,"/size":60,"@id":"LoadCursorA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175312,"/size":112,"@id":"MakeThreadTSFEventAware"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175328,"/size":112,"@id":"MakeThreadTSFEventAware"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104224,"/size":384,"@id":"PeekMessageA"}

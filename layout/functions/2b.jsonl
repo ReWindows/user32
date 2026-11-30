@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":353680,"/size":592,"@id":"?DDEMLClientWndProc@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223533,"/size":21,"@id":"GetSubMenu$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512448,"/size":16,"@id":"IsCharLowerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350032,"/size":592,"@id":"?DDEMLClientWndProc@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222141,"/size":21,"@id":"GetSubMenu$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508800,"/size":16,"@id":"IsCharLowerW"}
