@@ -1,8 +1,8 @@
 {"/rva":575240,"/size":0,"/vaddr":6443026184,"@id":"??_C@_0BO@INDCFIDG@AvSetMmThreadCharacteristicsW@"}
 {"/rva":203456,"/size":0,"/vaddr":6442654400,"@id":"?RepaintButton@@YAXPEAUtagBUTN@@@Z"}
-{"/rva":465624,"/size":100,"/vaddr":6442916568,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
-{"/rva":511600,"/size":16,"/vaddr":6442962544,"@id":"?WOWCleanup@@YAHPEAXK@Z"}
-{"/rva":453632,"/size":400,"/vaddr":6442904576,"@id":"?xxxMDINext@@YAXPEAUtagWND@@0H@Z"}
+{"/rva":465656,"/size":100,"/vaddr":6442916600,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/rva":511632,"/size":16,"/vaddr":6442962576,"@id":"?WOWCleanup@@YAHPEAXK@Z"}
+{"/rva":453664,"/size":400,"/vaddr":6442904608,"@id":"?xxxMDINext@@YAXPEAUtagWND@@0H@Z"}
 {"/rva":174080,"/size":144,"/vaddr":6442625024,"@id":"CreateWindowExA"}
 {"/rva":170944,"/size":32,"/vaddr":6442621888,"@id":"EnableWindow"}
 {"/rva":117248,"/size":288,"/vaddr":6442568192,"@id":"EnumDisplaySettingsExW"}
@@ -13,7 +13,7 @@
 {"/rva":207584,"/size":0,"/vaddr":6442658528,"@id":"NtUserPaintMenuBar"}
 {"/rva":209184,"/size":0,"/vaddr":6442660128,"@id":"NtUserSetThreadInputBlocked"}
 {"/rva":209216,"/size":0,"/vaddr":6442660160,"@id":"NtUserSetWindowBand"}
-{"/rva":542816,"/size":820,"/vaddr":6442993760,"@id":"RealDrawFrameControl"}
+{"/rva":542848,"/size":820,"/vaddr":6442993792,"@id":"RealDrawFrameControl"}
 {"/procedure_size":164,"/rva":11416,"/size":164,"/vaddr":6442462360,"@id":"RepositionRect"}
 {"/rva":209296,"/size":16,"/vaddr":6442660240,"@id":"SetWindowPlacement"}
 {"/procedure_size":124,"/rva":107812,"/size":124,"/vaddr":6442558756,"@id":"StringCchCopyW"}

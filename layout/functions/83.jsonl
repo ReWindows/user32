@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":135968,"/size":902,"@id":"?GetMenuItemInfoInternalW@@YAHPEAUHMENU__@@IHPEAUtagMENUITEMINFOW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11728,"/size":375,"@id":"?InternalEnumObjects@@YAHPEAUHWINSTA__@@P6AHPEAG_J@Z2H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":380520,"/size":184,"@id":"?NextWordLpkCallBack@@YAXPEAUtagED@@KHPEAK1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475192,"/size":576,"@id":"?xxxSetStaticImage@@YAPEAXPEAUtagSTAT@@PEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380552,"/size":184,"@id":"?NextWordLpkCallBack@@YAXPEAUtagED@@KHPEAK1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475224,"/size":576,"@id":"?xxxSetStaticImage@@YAPEAXPEAUtagSTAT@@PEAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4464,"/size":16,"@id":"CharUpperBuffW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204656,"/size":16,"@id":"CheckWindowThreadDesktop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206704,"/size":16,"@id":"GetWindowCompositionInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210756,"/size":84,"@id":"IsEdpUtilGetEnterpriseContextByProcessPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":486032,"/size":104,"@id":"PackTouchHitTestingProximityEvaluation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486064,"/size":104,"@id":"PackTouchHitTestingProximityEvaluation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175040,"/size":32,"@id":"SetParent"}

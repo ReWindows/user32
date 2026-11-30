@@ -1,5 +1,5 @@
 {"/rva":584780,"/size":0,"/vaddr":6443035724,"@id":"??_C@_05ONJLGLMB@MSAA_@"}
-{"/rva":331292,"/size":224,"/vaddr":6442782236,"@id":"?xxxCBKillFocusHelper@@YAXPEAUtagCBox@@@Z"}
+{"/rva":331324,"/size":224,"/vaddr":6442782268,"@id":"?xxxCBKillFocusHelper@@YAXPEAUtagCBox@@@Z"}
 {"/rva":586392,"/size":0,"/vaddr":6443037336,"@id":"GUID_VIDEO_SUBGROUP"}
 {"/rva":206144,"/size":16,"/vaddr":6442657088,"@id":"NtUserGetMenuItemRect"}
 {"/procedure_size":594,"/rva":62540,"/size":594,"/vaddr":6442513484,"@id":"ParseDpiAwarenessElement"}

@@ -1,13 +1,13 @@
 {"/rva":205408,"/size":0,"/vaddr":6442656352,"@id":"#ordinal2544"}
 {"/rva":577392,"/size":0,"/vaddr":6443028336,"@id":"??_C@_0BA@OGCJNMIN@DDEMLAnsiClient@"}
-{"/rva":366352,"/size":92,"/vaddr":6442817296,"@id":"?ECAdjustIchNext@@YAKPEAUtagED@@PEADK@Z"}
+{"/rva":366384,"/size":92,"/vaddr":6442817328,"@id":"?ECAdjustIchNext@@YAKPEAUtagED@@PEADK@Z"}
 {"/rva":121816,"/size":0,"/vaddr":6442572760,"@id":"?LoadAndSendWatermarkStrings@@YAHXZ"}
-{"/rva":315888,"/size":32,"/vaddr":6442766832,"@id":"?MenuWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":315920,"/size":32,"/vaddr":6442766864,"@id":"?MenuWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/rva":161704,"/size":0,"/vaddr":6442612648,"@id":"?ScaleDIB@@YAHPEAUtagBITMAPINFOHEADER@@PEAX01J@Z"}
-{"/rva":306180,"/size":120,"/vaddr":6442757124,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
+{"/rva":306212,"/size":120,"/vaddr":6442757156,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
 {"/rva":582900,"/size":0,"/vaddr":6443033844,"@id":"?mpTypeCcmd@@3QBEB"}
-{"/rva":304044,"/size":692,"/vaddr":6442754988,"@id":"?xxxBNPaint@@YAXPEAUtagBUTN@@PEAUHDC__@@@Z"}
-{"/rva":331704,"/size":308,"/vaddr":6442782648,"@id":"?xxxCBPaint@@YAXPEAUtagCBox@@PEAUHDC__@@@Z"}
+{"/rva":304076,"/size":692,"/vaddr":6442755020,"@id":"?xxxBNPaint@@YAXPEAUtagBUTN@@PEAUHDC__@@@Z"}
+{"/rva":331736,"/size":308,"/vaddr":6442782680,"@id":"?xxxCBPaint@@YAXPEAUtagCBox@@PEAUHDC__@@@Z"}
 {"/rva":134656,"/size":128,"/vaddr":6442585600,"@id":"CheckMenuItem"}
 {"/rva":192528,"/size":48,"/vaddr":6442643472,"@id":"FrameRect"}
 {"/rva":159696,"/size":80,"/vaddr":6442610640,"@id":"InSendMessage"}
@@ -20,6 +20,6 @@
 {"/rva":562008,"/size":0,"/vaddr":6443012952,"@id":"__imp_NtUserRegisterTouchHitTestingWindow"}
 {"/rva":561248,"/size":0,"/vaddr":6443012192,"@id":"__imp_NtUserWindowFromDC"}
 {"/rva":209908,"/size":0,"/vaddr":6442660852,"@id":"__tailMerge_api_ms_win_power_setting_l1_1_0_dll"}
-{"/rva":522560,"/size":80,"/vaddr":6442973504,"@id":"__xxxClientUpdateDpi"}
+{"/rva":522592,"/size":80,"/vaddr":6442973536,"@id":"__xxxClientUpdateDpi"}
 {"/rva":177744,"/size":0,"/vaddr":6442628688,"@id":"dummyImmSetCompositionFontW"}
 {"/rva":688704,"/size":0,"/vaddr":6443139648,"@id":"ghmodUserApiHook"}

@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":162928,"/size":108,"@id":"??0UserWindowPropMangerClassA@@AEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424864,"/size":16,"@id":"?DispatchLocalReAlloc@@YAPEAXPEAXII0PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538036,"/size":448,"@id":"?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424896,"/size":16,"@id":"?DispatchLocalReAlloc@@YAPEAXPEAXII0PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538068,"/size":448,"@id":"?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113600,"/size":72,"@id":"?SetFeKeyboardFlags@@YAXGPEAUtagFE_KEYBOARDS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351364,"/size":248,"@id":"?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351396,"/size":248,"@id":"?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z"}

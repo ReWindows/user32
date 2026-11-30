@@ -1,7 +1,7 @@
 {"/rva":205088,"/size":0,"/vaddr":6442656032,"@id":"#ordinal2529"}
 {"/rva":206176,"/size":0,"/vaddr":6442657120,"@id":"#ordinal2559"}
 {"/rva":572400,"/size":0,"/vaddr":6443023344,"@id":"??_C@_0CC@BKDADGDH@CtfImmGetCompatibleKeyboardLayo@"}
-{"/rva":445956,"/size":168,"/vaddr":6442896900,"@id":"?CItemInWindowVarOwnerDraw@@YAHPEAUtagLBIV@@H@Z"}
+{"/rva":445988,"/size":168,"/vaddr":6442896932,"@id":"?CItemInWindowVarOwnerDraw@@YAHPEAUtagLBIV@@H@Z"}
 {"/rva":166656,"/size":0,"/vaddr":6442617600,"@id":"?CallNext@?$CBaseLocalHook@$03@@UEAA_JH_K_J@Z"}
 {"/rva":121952,"/size":0,"/vaddr":6442572896,"@id":"?CommonCreateWindowStation@@YAPEAUHWINSTA__@@PEAU_UNICODE_STRING@@KKPEAU_SECURITY_ATTRIBUTES@@@Z"}
 {"/rva":203068,"/size":232,"/vaddr":6442654012,"@id":"?GetRemoteInputLanguage@@YAHPEAG0@Z"}

@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":193276,"/size":168,"@id":"?EnableMMCSSForRIT@@YAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":305564,"/size":260,"@id":"?xxxDrawButton@@YAXPEAUtagBUTN@@PEAUHDC__@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316784,"/size":48,"@id":"CallWindowProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305596,"/size":260,"@id":"?xxxDrawButton@@YAXPEAUtagBUTN@@PEAUHDC__@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316816,"/size":48,"@id":"CallWindowProcA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204864,"/size":16,"@id":"CreateAcceleratorTableW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495840,"/size":208,"@id":"DdeAbandonTransaction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542000,"/size":304,"@id":"DrawFrame"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513664,"/size":32,"@id":"GetWindowContextHelpId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495872,"/size":208,"@id":"DdeAbandonTransaction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542032,"/size":304,"@id":"DrawFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513696,"/size":32,"@id":"GetWindowContextHelpId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207040,"/size":16,"@id":"InjectDeviceInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209264,"/size":16,"@id":"NtUserSetWindowFeedbackSetting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217097,"/size":21,"@id":"`ReadIconGuts'::`1'::filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217129,"/size":21,"@id":"`ReadIconGuts'::`1'::filt$1"}

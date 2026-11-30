@@ -2,7 +2,7 @@
 {"/rva":686496,"/size":0,"/vaddr":6443137440,"@id":"?DefConvContext@@3UtagCONVCONTEXT@@A"}
 {"/rva":23984,"/size":0,"/vaddr":6442474928,"@id":"?GetResizeBorderWidthForDpiWithAppCompat2@@YAHIK@Z"}
 {"/rva":54440,"/size":0,"/vaddr":6442505384,"@id":"?HowManyColors@@YAHPEFAUtagBITMAPINFOHEADER@@HPEAPEAEPEAK@Z"}
-{"/rva":302304,"/size":48,"/vaddr":6442753248,"@id":"?IsPushButton@@YAIPEAUtagWND@@@Z"}
+{"/rva":302336,"/size":48,"/vaddr":6442753280,"@id":"?IsPushButton@@YAIPEAUtagWND@@@Z"}
 {"/rva":169652,"/size":152,"/vaddr":6442620596,"@id":"?RegisterService@@YAXHGPEAUHWND__@@@Z"}
 {"/rva":204608,"/size":0,"/vaddr":6442655552,"@id":"ChangeWindowMessageFilterEx"}
 {"/rva":205120,"/size":0,"/vaddr":6442656064,"@id":"DoSoundDisconnect"}
@@ -10,6 +10,6 @@
 {"/rva":172128,"/size":96,"/vaddr":6442623072,"@id":"GetUpdateRect"}
 {"/rva":207072,"/size":0,"/vaddr":6442658016,"@id":"InjectKeyboardInput"}
 {"/rva":170896,"/size":0,"/vaddr":6442621840,"@id":"SetCursor"}
-{"/rva":314004,"/size":56,"/vaddr":6442764948,"@id":"_TlgCreateSz"}
+{"/rva":314036,"/size":56,"/vaddr":6442764980,"@id":"_TlgCreateSz"}
 {"/procedure_size":214,"/rva":123988,"/size":214,"/vaddr":6442574932,"@id":"xxxLBSetFont"}
 {"/rva":720960,"/size":0,"/vaddr":6443171904,"@id":"api-ms-win-power-base-l1-1-0_NULL_THUNK_DATA_DLA"}

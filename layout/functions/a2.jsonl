@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":156816,"/size":32,"@id":"#ordinal2569"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7392,"/size":60,"@id":"??_E?$CBaseLocalHook@$03@@MEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408600,"/size":420,"@id":"?SLInsertText@@YAKPEAUtagED@@PEADK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408632,"/size":420,"@id":"?SLInsertText@@YAKPEAUtagED@@PEADK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73292,"/size":304,"@id":"FindNCHit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73900,"/size":68,"@id":"GetCurrentThreadDesktopWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122576,"/size":96,"@id":"OpenWindowStationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474496,"/size":16,"@id":"ReasonCodeNeedsComment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314060,"/size":40,"@id":"_TlgKeywordOn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520704,"/size":112,"@id":"__fnINLPHELPINFOSTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474528,"/size":16,"@id":"ReasonCodeNeedsComment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314092,"/size":40,"@id":"_TlgKeywordOn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520736,"/size":112,"@id":"__fnINLPHELPINFOSTRUCT"}

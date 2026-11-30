@@ -1,6 +1,6 @@
 {"/rva":204592,"/size":0,"/vaddr":6442655536,"@id":"#ordinal2533"}
-{"/rva":415648,"/size":216,"/vaddr":6442866592,"@id":"?MLStripCrCrLf@@YAXPEAUtagED@@@Z"}
-{"/rva":316256,"/size":32,"/vaddr":6442767200,"@id":"?ScrollBarWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":415680,"/size":216,"/vaddr":6442866624,"@id":"?MLStripCrCrLf@@YAXPEAUtagED@@@Z"}
+{"/rva":316288,"/size":32,"/vaddr":6442767232,"@id":"?ScrollBarWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/rva":204976,"/size":0,"/vaddr":6442655920,"@id":"DeleteMenu"}
 {"/rva":206048,"/size":0,"/vaddr":6442656992,"@id":"GetKeyboardLayoutList"}
 {"/rva":48640,"/size":256,"/vaddr":6442499584,"@id":"GetSystemMetricsForDpi"}

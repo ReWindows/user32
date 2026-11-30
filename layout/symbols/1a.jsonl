@@ -1,13 +1,13 @@
-{"/rva":487576,"/size":132,"/vaddr":6442938520,"@id":"?DeleteLinkCount@@YAXPEAUtagCL_INSTANCE_INFO@@PEAUtagLINK_COUNT@@@Z"}
+{"/rva":487608,"/size":132,"/vaddr":6442938552,"@id":"?DeleteLinkCount@@YAXPEAUtagCL_INSTANCE_INFO@@PEAUtagLINK_COUNT@@@Z"}
 {"/rva":51484,"/size":100,"/vaddr":6442502428,"@id":"?SplFreeResource@@YAXPEAXPEAUHINSTANCE__@@I@Z"}
 {"/rva":9128,"/size":52,"/vaddr":6442460072,"@id":"?ValidateAnih@@YAHU_ANIHEADER@@@Z"}
 {"/rva":136880,"/size":0,"/vaddr":6442587824,"@id":"?ValidateMENUITEMINFO@@YAHPEAUtagMENUITEMINFOW@@0K@Z"}
 {"/rva":689664,"/size":0,"/vaddr":6443140608,"@id":"?grgbDwpLiteHookMsg@@3PAEA"}
 {"/procedure_size":499,"/rva":132352,"/size":499,"/vaddr":6442583296,"@id":"DT_InitDrawTextInfo"}
-{"/rva":497616,"/size":688,"/vaddr":6442948560,"@id":"DdePostAdvise"}
-{"/procedure_size":28,"/rva":218272,"/size":28,"/vaddr":6442669216,"@id":"DefWindowProcW$fin$0"}
-{"/rva":485728,"/size":304,"/vaddr":6442936672,"@id":"EvaluateProximityToRect"}
-{"/rva":546080,"/size":40,"/vaddr":6442997024,"@id":"FindCharPosition"}
+{"/rva":497648,"/size":688,"/vaddr":6442948592,"@id":"DdePostAdvise"}
+{"/procedure_size":28,"/rva":218304,"/size":28,"/vaddr":6442669248,"@id":"DefWindowProcW$fin$0"}
+{"/rva":485760,"/size":304,"/vaddr":6442936704,"@id":"EvaluateProximityToRect"}
+{"/rva":546112,"/size":40,"/vaddr":6442997056,"@id":"FindCharPosition"}
 {"/rva":72496,"/size":76,"/vaddr":6442523440,"@id":"GetWindowTextLengthW"}
 {"/rva":558600,"/size":0,"/vaddr":6443009544,"@id":"NlsAnsiCodePage"}
 {"/rva":558456,"/size":0,"/vaddr":6443009400,"@id":"__imp_GetSystemWindowsDirectoryW"}
@@ -16,5 +16,5 @@
 {"/rva":560376,"/size":0,"/vaddr":6443011320,"@id":"__imp_NtUserDisplayConfigSetDeviceInfo"}
 {"/rva":561776,"/size":0,"/vaddr":6443012720,"@id":"__imp_NtUserSetDisplayAutoRotationPreferences"}
 {"/rva":209896,"/size":139,"/vaddr":6442660840,"@id":"__imp_load_PowerGetActiveScheme"}
-{"/rva":526672,"/size":76,"/vaddr":6442977616,"@id":"keybd_event"}
+{"/rva":526704,"/size":76,"/vaddr":6442977648,"@id":"keybd_event"}
 {"/procedure_size":337,"/rva":186004,"/size":337,"/vaddr":6442636948,"@id":"xxxMDIActivate"}

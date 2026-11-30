@@ -1,5 +1,5 @@
 {"/rva":150372,"/size":0,"/vaddr":6442601316,"@id":"?InternalFindWindowExA@@YAPEAUHWND__@@PEAU1@0PEBD1K@Z"}
-{"/rva":424912,"/size":208,"/vaddr":6442875856,"@id":"?SetLastDDEMLError@@YAXPEAUtagCL_INSTANCE_INFO@@K@Z"}
+{"/rva":424944,"/size":208,"/vaddr":6442875888,"@id":"?SetLastDDEMLError@@YAXPEAUtagCL_INSTANCE_INFO@@K@Z"}
 {"/rva":185824,"/size":0,"/vaddr":6442636768,"@id":"?ShiftMenuIDs@@YAXPEAUtagWND@@0@Z"}
 {"/rva":22012,"/size":132,"/vaddr":6442472956,"@id":"?StringDuplicateW@@YAPEAGPEBG@Z"}
 {"/rva":684336,"/size":0,"/vaddr":6443135280,"@id":"?gDefaultClasses@@3PAUtagDEFAULTCLASS@@A"}
@@ -10,7 +10,7 @@
 {"/rva":208048,"/size":0,"/vaddr":6442658992,"@id":"NtRIMSetTestModeStatus"}
 {"/procedure_size":892,"/rva":97684,"/size":892,"/vaddr":6442548628,"@id":"UserCallDlgProcCheckWow"}
 {"/rva":650252,"/size":0,"/vaddr":6443101196,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
-{"/rva":521904,"/size":144,"/vaddr":6442972848,"@id":"__fnSENTDDEMSG"}
+{"/rva":521936,"/size":144,"/vaddr":6442972880,"@id":"__fnSENTDDEMSG"}
 {"/rva":558184,"/size":0,"/vaddr":6443009128,"@id":"__imp_CharPrevW"}
 {"/rva":557656,"/size":0,"/vaddr":6443008600,"@id":"__imp_GetUserDefaultLCID"}
 {"/rva":562872,"/size":0,"/vaddr":6443013816,"@id":"__imp_NtUserGetSystemMenu"}

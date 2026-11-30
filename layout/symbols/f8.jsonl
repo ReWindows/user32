@@ -1,7 +1,7 @@
 {"/rva":204688,"/size":0,"/vaddr":6442655632,"@id":"#ordinal2563"}
 {"/rva":583576,"/size":0,"/vaddr":6443034520,"@id":"??_C@_19NBBJLDHC@?$AAM?$AAD?$AAI?$AAA@"}
 {"/rva":183712,"/size":80,"/vaddr":6442634656,"@id":"?MDIClientWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/rva":415864,"/size":268,"/vaddr":6442866808,"@id":"?MLUndo@@YAHPEAUtagED@@@Z"}
+{"/rva":415896,"/size":268,"/vaddr":6442866840,"@id":"?MLUndo@@YAHPEAUtagED@@@Z"}
 {"/rva":160896,"/size":64,"/vaddr":6442611840,"@id":"?RealSetWindowRgn@@YAHPEAUHWND__@@PEAUHRGN__@@H@Z"}
 {"/rva":112640,"/size":0,"/vaddr":6442563584,"@id":"?StringCchCopyNW@@YAJPEAG_KPEBG1@Z"}
 {"/rva":170336,"/size":0,"/vaddr":6442621280,"@id":"?ValidateCHandle@@YA_KPEAXKK@Z"}
@@ -16,4 +16,4 @@
 {"/rva":560144,"/size":0,"/vaddr":6443011088,"@id":"__imp_NtUserNotifyWinEvent"}
 {"/rva":559080,"/size":0,"/vaddr":6443010024,"@id":"__imp_RtlInitializeCriticalSection"}
 {"/rva":558416,"/size":0,"/vaddr":6443009360,"@id":"__imp_Sleep"}
-{"/procedure_size":71,"/rva":218512,"/size":71,"/vaddr":6442669456,"@id":"`UserCallWinProc'::`1'::fin$0"}
+{"/procedure_size":71,"/rva":218544,"/size":71,"/vaddr":6442669488,"@id":"`UserCallWinProc'::`1'::fin$0"}

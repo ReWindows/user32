@@ -2,11 +2,11 @@
 {"/rva":124548,"/size":156,"/vaddr":6442575492,"@id":"?LoadIcons@@YAHXZ"}
 {"/rva":12604,"/size":120,"/vaddr":6442463548,"@id":"?_FindDlgItem@@YAPEAUtagWND@@PEAU1@K@Z"}
 {"/rva":690600,"/size":0,"/vaddr":6443141544,"@id":"?pfnWowMsgBoxIndirectCallback@@3P6AXKPEAUtagHELPINFO@@@ZEA"}
-{"/rva":328012,"/size":292,"/vaddr":6442778956,"@id":"?xxxCBCommandHandler@@YAJPEAUtagCBox@@KPEAUHWND__@@@Z"}
-{"/rva":504272,"/size":16,"/vaddr":6442955216,"@id":"CharPrevExAStub"}
-{"/rva":322112,"/size":128,"/vaddr":6442773056,"@id":"CloseTouchInputHandle"}
+{"/rva":328044,"/size":292,"/vaddr":6442778988,"@id":"?xxxCBCommandHandler@@YAJPEAUtagCBox@@KPEAUHWND__@@@Z"}
+{"/rva":504304,"/size":16,"/vaddr":6442955248,"@id":"CharPrevExAStub"}
+{"/rva":322144,"/size":128,"/vaddr":6442773088,"@id":"CloseTouchInputHandle"}
 {"/rva":150352,"/size":20,"/vaddr":6442601296,"@id":"FindWindowExA"}
-{"/rva":514224,"/size":32,"/vaddr":6442965168,"@id":"LockSetForegroundWindow"}
+{"/rva":514256,"/size":32,"/vaddr":6442965200,"@id":"LockSetForegroundWindow"}
 {"/rva":167568,"/size":240,"/vaddr":6442618512,"@id":"SubtractRect"}
 {"/rva":151392,"/size":112,"/vaddr":6442602336,"@id":"__fnINLPUAHDRAWMENUITEM"}
 {"/rva":563944,"/size":0,"/vaddr":6443014888,"@id":"__imp_NtUserAcquireInteractiveControlBackgroundAccess"}

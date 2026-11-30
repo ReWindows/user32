@@ -1,7 +1,7 @@
 {"/rva":205456,"/size":0,"/vaddr":6442656400,"@id":"#ordinal2611"}
 {"/rva":577168,"/size":0,"/vaddr":6443028112,"@id":"??_C@_1BE@MEKGIFPH@?$AAC?$AAo?$AAm?$AAb?$AAo?$AAL?$AAB?$AAo?$AAx@"}
 {"/rva":40152,"/size":0,"/vaddr":6442491096,"@id":"?MatchImage@@YAIPEAUtagRESDIR@@PEAH1IH@Z"}
-{"/rva":355992,"/size":288,"/vaddr":6442806936,"@id":"?_GetNextDlgGroupItem@@YAPEAUtagWND@@PEAU1@0H@Z"}
+{"/rva":356024,"/size":288,"/vaddr":6442806968,"@id":"?_GetNextDlgGroupItem@@YAPEAUtagWND@@PEAU1@0H@Z"}
 {"/rva":686328,"/size":0,"/vaddr":6443137272,"@id":"?pfnLocalReAlloc@@3P6APEAXPEAXII0PEAPEAX@ZEA"}
 {"/rva":690616,"/size":0,"/vaddr":6443141560,"@id":"?pfnWowGetProcModule@@3P6AGK@ZEA"}
 {"/rva":143504,"/size":32,"/vaddr":6442594448,"@id":"CheckDBCSEnabledExt"}
@@ -9,8 +9,8 @@
 {"/procedure_size":200,"/rva":144912,"/size":200,"/vaddr":6442595856,"@id":"DispatchHookW"}
 {"/rva":117216,"/size":32,"/vaddr":6442568160,"@id":"EnumDisplaySettingsW"}
 {"/rva":47136,"/size":1504,"/vaddr":6442498080,"@id":"GetWindowInfo"}
-{"/rva":530032,"/size":80,"/vaddr":6442980976,"@id":"GetWindowTextLengthA"}
-{"/procedure_size":21,"/rva":218240,"/size":21,"/vaddr":6442669184,"@id":"GetWindowTextW$filt$0"}
+{"/rva":530064,"/size":80,"/vaddr":6442981008,"@id":"GetWindowTextLengthA"}
+{"/procedure_size":21,"/rva":218272,"/size":21,"/vaddr":6442669216,"@id":"GetWindowTextW$filt$0"}
 {"/procedure_size":327,"/rva":156468,"/size":327,"/vaddr":6442607412,"@id":"InternalEnumProps"}
 {"/rva":139312,"/size":336,"/vaddr":6442590256,"@id":"MonitorFromWindow"}
 {"/rva":208800,"/size":0,"/vaddr":6442659744,"@id":"NtUserSetFeatureReportResponse"}

@@ -1,11 +1,11 @@
 {"/rva":177728,"/size":0,"/vaddr":6442628672,"@id":"?DefaultPostDispatchProc@@YAX_JPEBUtagMSG@@1PEAX@Z"}
-{"/rva":420480,"/size":332,"/vaddr":6442871424,"@id":"?FreeDDEData@@YAXPEAXHH@Z"}
-{"/rva":443692,"/size":624,"/vaddr":6442894636,"@id":"?xxxLbDir@@YAHPEAUtagLBIV@@IPEAG@Z"}
-{"/rva":494656,"/size":96,"/vaddr":6442945600,"@id":"DeferredDesktopRotation"}
-{"/rva":354800,"/size":48,"/vaddr":6442805744,"@id":"GetDialogControlDpiChangeBehavior"}
+{"/rva":420512,"/size":332,"/vaddr":6442871456,"@id":"?FreeDDEData@@YAXPEAXHH@Z"}
+{"/rva":443724,"/size":624,"/vaddr":6442894668,"@id":"?xxxLbDir@@YAHPEAUtagLBIV@@IPEAG@Z"}
+{"/rva":494688,"/size":96,"/vaddr":6442945632,"@id":"DeferredDesktopRotation"}
+{"/rva":354832,"/size":48,"/vaddr":6442805776,"@id":"GetDialogControlDpiChangeBehavior"}
 {"/rva":206560,"/size":16,"/vaddr":6442657504,"@id":"NtUserGetSystemMenu"}
 {"/rva":209648,"/size":0,"/vaddr":6442660592,"@id":"NtUserUnregisterUserApiHook"}
-{"/rva":470544,"/size":80,"/vaddr":6442921488,"@id":"OemToCharBuffW"}
+{"/rva":470576,"/size":80,"/vaddr":6442921520,"@id":"OemToCharBuffW"}
 {"/rva":161248,"/size":80,"/vaddr":6442612192,"@id":"ToUnicodeEx"}
 {"/rva":557088,"/size":0,"/vaddr":6443008032,"@id":"__imp_GlobalFindAtomA"}
 {"/rva":563816,"/size":0,"/vaddr":6443014760,"@id":"__imp_NtUserChildWindowFromPointEx"}

@@ -1,8 +1,8 @@
-{"/rva":541548,"/size":148,"/vaddr":6442992492,"@id":"?FillTriangle@@YAHPEAUHDC__@@PEAUtagRECT@@PEAUHBRUSH__@@I@Z"}
+{"/rva":541580,"/size":148,"/vaddr":6442992524,"@id":"?FillTriangle@@YAHPEAUHDC__@@PEAUtagRECT@@PEAUHBRUSH__@@I@Z"}
 {"/rva":158024,"/size":40,"/vaddr":6442608968,"@id":"?InitializeUMHandleList@@YAJPEAUtagUMHANDLELIST@@@Z"}
 {"/procedure_size":409,"/rva":202652,"/size":409,"/vaddr":6442653596,"@id":"CsrTestShutdownPrivilege"}
-{"/rva":424304,"/size":32,"/vaddr":6442875248,"@id":"DdeCreateStringHandleA"}
-{"/procedure_size":28,"/rva":218744,"/size":28,"/vaddr":6442669688,"@id":"EnableScrollBar$fin$0"}
+{"/rva":424336,"/size":32,"/vaddr":6442875280,"@id":"DdeCreateStringHandleA"}
+{"/procedure_size":28,"/rva":218776,"/size":28,"/vaddr":6442669720,"@id":"EnableScrollBar$fin$0"}
 {"/procedure_size":408,"/rva":133288,"/size":408,"/vaddr":6442584232,"@id":"GetNextWordbreak"}
 {"/rva":206912,"/size":16,"/vaddr":6442657856,"@id":"NtUserHungWindowFromGhostWindow"}
 {"/rva":207088,"/size":16,"/vaddr":6442658032,"@id":"NtUserInjectMouseInput"}
