@@ -1,9 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":138576,"/size":48,"@id":"#ordinal2527"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37660,"/size":144,"@id":"?AllocLookasideEntry@@YAPEAXPEAU_LOOKASIDE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421516,"/size":1584,"@id":"?SLEditWndProc@@YA_JPEAUHWND__@@PEAUtagED@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450304,"/size":108,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450764,"/size":48,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50880,"/size":800,"@id":"DefWindowProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218112,"/size":16,"@id":"NtRIMGetPhysicalDeviceRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200288,"/size":208,"@id":"__ClientGetListboxString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558016,"/size":176,"@id":"__fnINSIZECLIPBRD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58304,"/size":272,"@id":"DefWindowProcW"}
