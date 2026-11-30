@@ -1,2 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":182240,"/size":256,"@id":"SetForegroundWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28628,"/size":139,"@id":"__imp_load_SetWindowLongW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182768,"/size":256,"@id":"SetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28664,"/size":139,"@id":"__imp_load_SetWindowLongW"}

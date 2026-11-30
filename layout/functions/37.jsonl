@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":100800,"/size":272,"@id":"ChangeClipboardChain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40048,"/size":352,"@id":"DdeClientTransaction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212000,"/size":272,"@id":"GetPointerDeviceRects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193248,"/size":272,"@id":"GetWindowLongPtrW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177088,"/size":272,"@id":"LogicalToPhysicalPointForPerMonitorDPI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100832,"/size":272,"@id":"ChangeClipboardChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40080,"/size":352,"@id":"DdeClientTransaction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212528,"/size":272,"@id":"GetPointerDeviceRects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193776,"/size":272,"@id":"GetWindowLongPtrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177616,"/size":272,"@id":"LogicalToPhysicalPointForPerMonitorDPI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14037,"/size":18,"@id":"__imp_load_CheckMenuRadioItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7823,"/size":18,"@id":"__imp_load_MessageBoxIndirectW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35402,"/size":18,"@id":"__imp_load_RIMRegisterForInputEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35438,"/size":18,"@id":"__imp_load_RIMRegisterForInputEx"}

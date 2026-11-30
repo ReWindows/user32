@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":128128,"/size":288,"@id":"#ordinal2560"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162304,"/size":256,"@id":"EndDeferWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128160,"/size":288,"@id":"#ordinal2560"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162832,"/size":256,"@id":"EndDeferWindowPos"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14472,"/size":84,"@id":"IsReplyMessagePresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23870,"/size":18,"@id":"__imp_load_EnumDisplaySettingsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23906,"/size":18,"@id":"__imp_load_EnumDisplaySettingsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13839,"/size":18,"@id":"__imp_load_GetMenuDefaultItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26990,"/size":18,"@id":"__imp_load_GetShellWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27026,"/size":18,"@id":"__imp_load_GetShellWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12103,"/size":18,"@id":"__imp_load_MapVirtualKeyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24212,"/size":18,"@id":"__imp_load_MonitorFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24248,"/size":18,"@id":"__imp_load_MonitorFromPoint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10133,"/size":18,"@id":"__imp_load_SetPhysicalCursorPos"}

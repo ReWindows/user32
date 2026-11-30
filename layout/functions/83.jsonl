@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":10960,"/size":84,"@id":"IsActivateKeyboardLayoutPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21560,"/size":84,"@id":"IsDefRawInputProcPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216112,"/size":272,"@id":"PackTouchHitTestingProximityEvaluation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141136,"/size":272,"@id":"RegisterRawInputDevices"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182784,"/size":272,"@id":"SetParent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186688,"/size":272,"@id":"ShowWindowAsync"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30569,"/size":18,"@id":"__imp_load_CloseWindowStation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26900,"/size":18,"@id":"__imp_load_ShowWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21596,"/size":84,"@id":"IsDefRawInputProcPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216640,"/size":272,"@id":"PackTouchHitTestingProximityEvaluation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141664,"/size":272,"@id":"RegisterRawInputDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183312,"/size":272,"@id":"SetParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187216,"/size":272,"@id":"ShowWindowAsync"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30605,"/size":18,"@id":"__imp_load_CloseWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26936,"/size":18,"@id":"__imp_load_ShowWindow"}

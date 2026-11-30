@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":33384,"/size":84,"@id":"IsGetCurrentInputMessageSourcePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33420,"/size":84,"@id":"IsGetCurrentInputMessageSourcePresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8806,"/size":18,"@id":"__imp_load_DrawFrameControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16157,"/size":18,"@id":"__imp_load_GetGestureInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30286,"/size":18,"@id":"__imp_load_GetUserObjectInformationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30322,"/size":18,"@id":"__imp_load_GetUserObjectInformationW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9179,"/size":18,"@id":"__imp_load_PaintDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30932,"/size":139,"@id":"__imp_load_SetCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30968,"/size":139,"@id":"__imp_load_SetCursor"}

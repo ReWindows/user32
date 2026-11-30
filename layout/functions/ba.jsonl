@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":24640,"/size":84,"@id":"IsFindWindowExAPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77568,"/size":272,"@id":"VkKeyScanExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26702,"/size":18,"@id":"__imp_load_ClientToScreen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24676,"/size":84,"@id":"IsFindWindowExAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77600,"/size":272,"@id":"VkKeyScanExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26738,"/size":18,"@id":"__imp_load_ClientToScreen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7535,"/size":18,"@id":"__imp_load_CreateDialogIndirectParamW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25982,"/size":18,"@id":"__imp_load_IsGUIThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26018,"/size":18,"@id":"__imp_load_IsGUIThread"}

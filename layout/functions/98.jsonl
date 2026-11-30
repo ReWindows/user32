@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":216384,"/size":272,"@id":"RegisterTouchHitTestingWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138160,"/size":256,"@id":"UnlockWindowStation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29163,"/size":18,"@id":"__imp_load_GetClassWord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26198,"/size":18,"@id":"__imp_load_GetTitleBarInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35438,"/size":18,"@id":"__imp_load_InjectDeviceInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216912,"/size":272,"@id":"RegisterTouchHitTestingWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138688,"/size":256,"@id":"UnlockWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29199,"/size":18,"@id":"__imp_load_GetClassWord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26234,"/size":18,"@id":"__imp_load_GetTitleBarInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35474,"/size":18,"@id":"__imp_load_InjectDeviceInput"}

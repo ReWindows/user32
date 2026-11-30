@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":126560,"/size":256,"@id":"DwmGetRemoteSessionOcclusionEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22936,"/size":84,"@id":"IsNotifyWinEventPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126592,"/size":256,"@id":"DwmGetRemoteSessionOcclusionEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22972,"/size":84,"@id":"IsNotifyWinEventPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17245,"/size":18,"@id":"__imp_load_EnableMouseInPointer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33630,"/size":18,"@id":"__imp_load_GetPointerDeviceRects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33666,"/size":18,"@id":"__imp_load_GetPointerDeviceRects"}

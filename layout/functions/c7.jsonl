@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":34372,"/size":84,"@id":"IsRIMQueryDevicePathPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73392,"/size":272,"@id":"LoadKeyboardLayoutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116448,"/size":352,"@id":"ScrollWindowEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26738,"/size":18,"@id":"__imp_load_GetWindowInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25573,"/size":18,"@id":"__imp_load_IsWindowUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34408,"/size":84,"@id":"IsRIMQueryDevicePathPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73424,"/size":272,"@id":"LoadKeyboardLayoutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116480,"/size":352,"@id":"ScrollWindowEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26774,"/size":18,"@id":"__imp_load_GetWindowInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25609,"/size":18,"@id":"__imp_load_IsWindowUnicode"}

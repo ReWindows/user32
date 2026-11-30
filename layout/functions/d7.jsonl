@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":226132,"/size":1728,"@id":"?wvsprintfA_worker@@YAHPEADPEBD0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226660,"/size":1728,"@id":"?wvsprintfA_worker@@YAHPEADPEBD0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15700,"/size":84,"@id":"IsAddClipboardFormatListenerPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72848,"/size":272,"@id":"LoadAcceleratorsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72880,"/size":272,"@id":"LoadAcceleratorsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14640,"/size":18,"@id":"__imp_load_RegisterWindowMessageW"}
