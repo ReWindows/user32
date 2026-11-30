@@ -1,12 +1,5 @@
-{"@id":"?CopyIcoCur@@YAPEAUHICON__@@PEAU1@HHHI@Z","symbol_ids":["?CopyIcoCur@@YAPEAUHICON__@@PEAU1@HHHI@Z"]}
-{"@id":"?MLShiftchLines@@YAXPEAUtagED@@KH@Z","symbol_ids":["?MLShiftchLines@@YAXPEAUtagED@@KH@Z"]}
-{"@id":"?SetCommonStateFlags@@YAXPEAUHWND__@@0PEAG@Z","symbol_ids":["?SetCommonStateFlags@@YAXPEAUHWND__@@0PEAG@Z"]}
-{"@id":"?ThunkedMenuItemInfo@@YAHPEAUHMENU__@@IHHPEAUtagMENUITEMINFOW@@H@Z","symbol_ids":["?ThunkedMenuItemInfo@@YAHPEAUHMENU__@@IHHPEAUtagMENUITEMINFOW@@H@Z","ThunkedMenuItemInfo"]}
-{"@id":"CopyIcon","symbol_ids":["CopyIcon"]}
-{"@id":"GetPointerDevices","symbol_ids":["GetPointerDevices","NtUserGetPointerDevices"]}
-{"@id":"GetPointerType","symbol_ids":["GetPointerType","NtUserGetPointerType"]}
-{"@id":"IsNonImmersiveBand","symbol_ids":["IsNonImmersiveBand"]}
-{"@id":"SetMenu","symbol_ids":["SetMenu"]}
-{"@id":"SetThreadDpiAwarenessContext","symbol_ids":["SetThreadDpiAwarenessContext"]}
-{"@id":"WinHelpW","symbol_ids":["WinHelpW"]}
-{"@id":"wcscmp","symbol_ids":["wcscmp"]}
+{"@id":"GetPointerDevices","symbol_ids":["GetPointerDevices","GetPointerDevices_Forwarder"]}
+{"@id":"GetPointerType","symbol_ids":["GetPointerType","GetPointerType_Forwarder"]}
+{"@id":"RIMSetExtendedDeviceProperty","symbol_ids":["RIMSetExtendedDeviceProperty","RIMSetExtendedDeviceProperty_Forwarder"]}
+{"@id":"SetMenu","symbol_ids":["SetMenu","SetMenu_Forwarder"]}
+{"@id":"SetThreadDpiAwarenessContext","symbol_ids":["SetThreadDpiAwarenessContext","SetThreadDpiAwarenessContext_Forwarder"]}

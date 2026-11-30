@@ -1,12 +1,2 @@
-{"@id":"#ordinal2512","symbol_ids":["#ordinal2512","NtUserGetDisplayAutoRotationPreferencesByProcessId"]}
-{"@id":"?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ","symbol_ids":["?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ"]}
-{"@id":"?FixupDlgLogFont@@YAHPEAUHDC__@@PEAUtagLOGFONTW@@PEAUDLGTEMPLATE2@@EPEAE@Z","symbol_ids":["?FixupDlgLogFont@@YAHPEAUHDC__@@PEAUtagLOGFONTW@@PEAUDLGTEMPLATE2@@EPEAE@Z","FixupDlgLogFont"]}
-{"@id":"?SLUndo@@YAHPEAUtagED@@@Z","symbol_ids":["?SLUndo@@YAHPEAUtagED@@@Z"]}
-{"@id":"?wil_details_FeatureReporting_IncrementUsageInCache@@YAXPEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@IPEAUwil_details_RecordUsageResult@@@Z","symbol_ids":["?wil_details_FeatureReporting_IncrementUsageInCache@@YAXPEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@IPEAUwil_details_RecordUsageResult@@@Z"]}
-{"@id":"GetScrollBarInfo","symbol_ids":["GetScrollBarInfo","NtUserGetScrollBarInfo"]}
-{"@id":"GetSystemDpiForProcess","symbol_ids":["GetSystemDpiForProcess","NtUserGetSystemDpiForProcess"]}
-{"@id":"GetWindowBordersForDpiWithCompatFlags2","symbol_ids":["GetWindowBordersForDpiWithCompatFlags2"]}
-{"@id":"GetWindowRgn","symbol_ids":["GetWindowRgn"]}
-{"@id":"MapVirtualKeyExA","symbol_ids":["MapVirtualKeyExA"]}
-{"@id":"NtUserSignalRedirectionStartComplete","symbol_ids":["NtUserSignalRedirectionStartComplete","SignalRedirectionStartComplete"]}
-{"@id":"_MonitorFromRect$filt$0","symbol_ids":["_MonitorFromRect$filt$0"]}
+{"@id":"GetWindowRgn","symbol_ids":["GetWindowRgn","GetWindowRgn_Forwarder"]}
+{"@id":"__imp_load_RegisterClassW","symbol_ids":["__imp_load_RegisterClassW"]}

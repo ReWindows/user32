@@ -1,14 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":11296,"/size":176,"@id":"#ordinal2534"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118208,"/size":142,"@id":"?CheckValidLayoutName@@YAXPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144840,"/size":68,"@id":"?CopyMsgMask@@YAXPEAUtagMSGMASK@@0PEAEK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136240,"/size":213,"@id":"?DispatchHookW@@YA_JH_K_JP6A_JH01@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464096,"/size":208,"@id":"?xxxLBSelRange@@YAXPEAUtagLBIV@@HHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198144,"/size":549,"@id":"?xxxStaticPaint@@YAXPEAUtagSTAT@@PEAUHDC__@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215456,"/size":16,"@id":"CreateDCompositionHwndTarget"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216848,"/size":16,"@id":"GetPointerDeviceOrientation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311024,"/size":112,"@id":"LoadCursorFromFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219008,"/size":16,"@id":"NtUserResolveDesktopForWOW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":568576,"/size":48,"@id":"SetDlgItemTextA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507024,"/size":392,"@id":"SetSysColorsTemp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186992,"/size":48,"@id":"__ClientLoadLocalT1Fonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562640,"/size":96,"@id":"__xxxClientCallMinTouchHitTestingCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106157,"/size":18,"@id":"__imp_load_ActivateKeyboardLayout"}
