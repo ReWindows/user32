@@ -1,4 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":371708,"/size":324,"@id":"?_ClientFreeDDEHandle@@YAHPEAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210928,"/size":32,"@id":"DrawMenuBar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141328,"/size":64,"@id":"GetClassNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6352,"/size":64,"@id":"GetResizableBorderWidthForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76784,"/size":256,"@id":"GetClassNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116007,"/size":18,"@id":"__imp_load_GetWindowLongA"}

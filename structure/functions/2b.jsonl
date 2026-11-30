@@ -1,4 +1,1 @@
-{"@id":"?DDEMLClientWndProc@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?DDEMLClientWndProc@@YA_JPEAUHWND__@@I_K_J@Z"]}
-{"@id":"Feature_Servicing_TopDownDIB__private_IsEnabledFallback","symbol_ids":["Feature_Servicing_TopDownDIB__private_IsEnabledFallback"]}
-{"@id":"GetSubMenu$filt$0","symbol_ids":["GetSubMenu$filt$0"]}
-{"@id":"IsCharLowerW","symbol_ids":["IsCharLowerW","IsCharLowerWStub"]}
+{"@id":"SetActiveWindow","symbol_ids":["SetActiveWindow","SetActiveWindow_Forwarder"]}

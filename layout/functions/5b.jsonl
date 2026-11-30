@@ -1,8 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":490160,"/size":80,"@id":"?DragLeave@tagMNIDROPTARGET@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":380912,"/size":492,"@id":"?ECNcCreate@@YAHPEAUtagED@@PEAUtagWND@@PEAUtagCREATESTRUCTW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109480,"/size":193,"@id":"?GetImmFileName@@YAXPEAGI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407052,"/size":264,"@id":"?MLCalcXOffset@@YAHPEAUtagED@@PEAUHDC__@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43736,"/size":48,"@id":"?ValidateHwndNoRip@@YAPEAUtagWND@@PEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560128,"/size":48,"@id":"BroadcastSystemMessageExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192448,"/size":288,"@id":"GetMonitorInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138000,"/size":160,"@id":"PostMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57520,"/size":272,"@id":"PostMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108498,"/size":18,"@id":"__imp_load_GetClipboardFormatNameW"}
