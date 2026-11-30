@@ -3,8 +3,9 @@
 {"@id":"?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CA@PEAX@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CA@PEAX@Z"]}
 {"@id":"?AllocGestureDataCopy@@YAPEAEPEAUHGESTUREINFO__@@PEAK@Z","symbol_ids":["?AllocGestureDataCopy@@YAPEAEPEAUHGESTUREINFO__@@PEAK@Z"]}
 {"@id":"?GetServerIMEKeyboardLayout@@YAKPEAG@Z","symbol_ids":["?GetServerIMEKeyboardLayout@@YAKPEAG@Z"]}
+{"@id":"GetScrollbarObjectIdString","symbol_ids":["GetScrollbarObjectIdString"]}
+{"@id":"NtUserSetCoveredWindowStates","symbol_ids":["NtUserSetCoveredWindowStates","SetCoveredWindowStates"]}
 {"@id":"NtUserShowWindow","symbol_ids":["NtUserShowWindow","ShowWindow"]}
 {"@id":"NtUserWindowFromPhysicalPoint","symbol_ids":["NtUserWindowFromPhysicalPoint","WindowFromPhysicalPoint"]}
 {"@id":"_MapWindowPoints","symbol_ids":["_MapWindowPoints"]}
-{"@id":"dummyImmEnumInputContext","symbol_ids":["dummyImmEnumInputContext"]}
 {"@id":"wil_details_FeatureReporting_RecordUsageInCache","symbol_ids":["wil_details_FeatureReporting_RecordUsageInCache"]}

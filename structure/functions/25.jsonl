@@ -1,6 +1,6 @@
 {"@id":"?ChangeDispSettingsNotificationA@@YAXPEAU_UNICODE_STRING@@PEAU_devicemodeW@@KJ@Z","symbol_ids":["?ChangeDispSettingsNotificationA@@YAXPEAU_UNICODE_STRING@@PEAU_devicemodeW@@KJ@Z"]}
-{"@id":"?ConvertDIBIcon@@YAPEAUHICON__@@PEAUtagBITMAPINFOHEADER@@KPEAUHINSTANCE__@@PEBGHKKI@Z","symbol_ids":["?ConvertDIBIcon@@YAPEAUHICON__@@PEAUtagBITMAPINFOHEADER@@KPEAUHINSTANCE__@@PEBGHKKI@Z","ConvertDIBIcon"]}
-{"@id":"?RealGetSystemMetricsForDpi@@YAHHI@Z","symbol_ids":["?RealGetSystemMetricsForDpi@@YAHHI@Z","RealGetSystemMetricsForDpi"]}
+{"@id":"?ConvertDIBIcon@@YAPEAUHICON__@@PEAUtagBITMAPINFOHEADER@@KPEAUHINSTANCE__@@PEBGHKKI@Z","symbol_ids":["?ConvertDIBIcon@@YAPEAUHICON__@@PEAUtagBITMAPINFOHEADER@@KPEAUHINSTANCE__@@PEBGHKKI@Z"]}
+{"@id":"?RealGetSystemMetricsForDpi@@YAHHI@Z","symbol_ids":["?RealGetSystemMetricsForDpi@@YAHHI@Z"]}
 {"@id":"?ValidateInstance@@YAPEAUtagCL_INSTANCE_INFO@@PEAX@Z","symbol_ids":["?ValidateInstance@@YAPEAUtagCL_INSTANCE_INFO@@PEAX@Z"]}
 {"@id":"?xxxBNSetCapture@@YAHPEAUtagBUTN@@I@Z","symbol_ids":["?xxxBNSetCapture@@YAHPEAUtagBUTN@@I@Z"]}
 {"@id":"GetPointerFrameTimes","symbol_ids":["GetPointerFrameTimes","NtUserGetPointerFrameTimes"]}
@@ -8,4 +8,3 @@
 {"@id":"IsInDesktopWindowBand","symbol_ids":["IsInDesktopWindowBand"]}
 {"@id":"MapVirtualKeyA","symbol_ids":["MapVirtualKeyA"]}
 {"@id":"SetClassLongW","symbol_ids":["SetClassLongW"]}
-{"@id":"dummyImmPutImeMenuItemsIntoMappedFile","symbol_ids":["dummyImmPutImeMenuItemsIntoMappedFile"]}

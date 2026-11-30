@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from user32.dll by Windissect. 10 member(s).
+// Reconstructed from user32.dll by Windissect. 8 member(s).
 class UserWindowPropMangerClassA {
 public:
     // Category: Method | Source: PDB Internal
@@ -10,6 +10,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetUserWindowProp@UserWindowPropMangerClassA@@SAPEAXPEAUtagWND@@PEBD@Z
     static void * GetUserWindowProp(tagWND *, char const *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?InitWinpropManager@UserWindowPropMangerClassA@@SAXXZ
+    static void InitWinpropManager();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?RemoveUserWindowProp@UserWindowPropMangerClassA@@SAPEAXPEAUtagWND@@PEBD@Z
     static void * RemoveUserWindowProp(tagWND *, char const *);
@@ -23,16 +26,7 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?InitPropListForWnd@UserWindowPropMangerClassA@@CA_NPEAUtagCLIENTWNDINFO@@@Z
     static bool InitPropListForWnd(tagCLIENTWNDINFO *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?InitWinpropManagerInSecondPhase@UserWindowPropMangerClassA@@AEAAXXZ
-    void InitWinpropManagerInSecondPhase();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsSharedProp@UserWindowPropMangerClassA@@AEAAGPEBD@Z
     unsigned short IsSharedProp(char const *);
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?RemoveSharedWindowProp@UserWindowPropMangerClassA@@AEAAPEAXPEAUtagWND@@G@Z
-    void * RemoveSharedWindowProp(tagWND *, unsigned short);
-    // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0UserWindowPropMangerClassA@@AEAA@XZ
-    UserWindowPropMangerClassA();
 };

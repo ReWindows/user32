@@ -5,4 +5,5 @@
 {"@id":"GetPointerDeviceInputSpace","symbol_ids":["GetPointerDeviceInputSpace","NtUserGetPointerDeviceInputSpace"]}
 {"@id":"NtUserSetKeyboardState","symbol_ids":["NtUserSetKeyboardState","SetKeyboardState"]}
 {"@id":"ReportInertia","symbol_ids":["ReportInertia"]}
+{"@id":"WPP_SF_sdddds","symbol_ids":["WPP_SF_sdddds"]}
 {"@id":"__fnINLPCOMPAREITEMSTRUCT","symbol_ids":["__fnINLPCOMPAREITEMSTRUCT"]}

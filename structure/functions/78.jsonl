@@ -8,7 +8,6 @@
 {"@id":"GetDpiForMonitorInternal","symbol_ids":["GetDpiForMonitorInternal"]}
 {"@id":"NtUserSetFullscreenMagnifierOffsetsDWMUpdated","symbol_ids":["NtUserSetFullscreenMagnifierOffsetsDWMUpdated","SetFullscreenMagnifierOffsetsDWMUpdated"]}
 {"@id":"RealGetWindowClassW","symbol_ids":["RealGetWindowClassW"]}
-{"@id":"RegisterPointerInputTargetEx","symbol_ids":["RegisterPointerInputTargetEx"]}
 {"@id":"SdcCompat::DisplayConfigModeSortSdcv1","symbol_ids":["SdcCompat::DisplayConfigModeSortSdcv1"]}
 {"@id":"TranslateMessageEx","symbol_ids":["TranslateMessageEx"]}
 {"@id":"__imp_load_EdpIsUIPolicyEvaluationEnabledForThread","symbol_ids":["__imp_load_EdpIsUIPolicyEvaluationEnabledForThread"]}

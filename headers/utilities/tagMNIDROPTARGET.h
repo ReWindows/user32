@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from user32.dll by Windissect. 7 member(s).
+// Reconstructed from user32.dll by Windissect. 8 member(s).
 class tagMNIDROPTARGET {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -25,4 +25,7 @@ public:
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?Release@tagMNIDROPTARGET@@UEAAKXZ
     virtual unsigned long Release();
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0tagMNIDROPTARGET@@QEAA@XZ
+    tagMNIDROPTARGET();
 };

@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":581632,"/size":48,"@id":"#ordinal2700"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317664,"/size":248,"@id":"?PromoteToTouch@Pointer@InputTraceLogging@@SAXPEAUHWND__@@IPEBUtagTOUCHINPUT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479768,"/size":260,"@id":"?SwitchWindowsMenus@@YAHPEAUHMENU__@@00@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450192,"/size":64,"@id":"?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25320,"/size":136,"@id":"GetMonitorWorkRectForDpi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565536,"/size":32,"@id":"IsCharLowerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194416,"/size":16,"@id":"LogicalToPhysicalPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194784,"/size":16,"@id":"NtRIMFreeInputBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197040,"/size":16,"@id":"NtUserRealInternalGetMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522768,"/size":48,"@id":"RIMRegisterForInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":593904,"/size":112,"@id":"__fnOUTDWORDINDWORD"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65436,"/size":120,"@id":"`anonymous namespace'::SetWindowServicesFlag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426192,"/size":48,"@id":"#ordinal2700"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178744,"/size":37,"@id":"?PromoteToTouch@Pointer@InputTraceLogging@@SAXPEAUHWND__@@IPEBUtagTOUCHINPUT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107248,"/size":148,"@id":"?SwitchWindowsMenus@@YAHPEAUHMENU__@@00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544880,"/size":64,"@id":"?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298988,"/size":356,"@id":"GetMonitorWorkRectForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470672,"/size":32,"@id":"IsCharLowerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474656,"/size":16,"@id":"LogicalToPhysicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475024,"/size":16,"@id":"NtRIMFreeInputBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477360,"/size":16,"@id":"NtUserRealInternalGetMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578080,"/size":48,"@id":"RIMRegisterForInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388960,"/size":112,"@id":"__fnOUTDWORDINDWORD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96672,"/size":120,"@id":"`anonymous namespace'::SetWindowServicesFlag"}

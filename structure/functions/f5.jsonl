@@ -7,4 +7,3 @@
 {"@id":"GetWindowTextW$filt$0","symbol_ids":["GetWindowTextW$filt$0"]}
 {"@id":"MonitorFromWindow","symbol_ids":["MonitorFromWindow"]}
 {"@id":"NtUserSetFeatureReportResponse","symbol_ids":["NtUserSetFeatureReportResponse","SetFeatureReportResponse"]}
-{"@id":"__fnINOUTSTYLECHANGE","symbol_ids":["__fnINOUTSTYLECHANGE"]}

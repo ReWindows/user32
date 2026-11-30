@@ -1,10 +1,9 @@
 {"@id":"?CopyIcoCur@@YAPEAUHICON__@@PEAU1@HHHIH@Z","symbol_ids":["?CopyIcoCur@@YAPEAUHICON__@@PEAU1@HHHIH@Z"]}
 {"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z","symbol_ids":["?ResultStringSize@details@wil@@YA_KPEBD@Z"]}
-{"@id":"?RtlLoadObjectFromDIBFile@@YAPEAXPEBGPEAGKKI@Z","symbol_ids":["?RtlLoadObjectFromDIBFile@@YAPEAXPEBGPEAGKKI@Z","RtlLoadObjectFromDIBFile"]}
+{"@id":"?RtlLoadObjectFromDIBFile@@YAPEAXPEBGPEAGKKI@Z","symbol_ids":["?RtlLoadObjectFromDIBFile@@YAPEAXPEBGPEAGKKI@Z"]}
 {"@id":"?_ValidatePointerTargetingInput@@YAHPEBUtagTOUCH_HIT_TESTING_INPUT@@@Z","symbol_ids":["?_ValidatePointerTargetingInput@@YAHPEBUtagTOUCH_HIT_TESTING_INPUT@@@Z"]}
-{"@id":"?xxxLBSetFont@@YAXPEAUtagLBIV@@PEAXH@Z","symbol_ids":["?xxxLBSetFont@@YAXPEAUtagLBIV@@PEAXH@Z","xxxLBSetFont"]}
+{"@id":"?xxxLBSetFont@@YAXPEAUtagLBIV@@PEAXH@Z","symbol_ids":["?xxxLBSetFont@@YAXPEAUtagLBIV@@PEAXH@Z"]}
 {"@id":"GetKeyboardLayout","symbol_ids":["GetKeyboardLayout"]}
 {"@id":"GetMenuItemInfoW","symbol_ids":["GetMenuItemInfoW"]}
 {"@id":"PackDDElParam","symbol_ids":["PackDDElParam"]}
 {"@id":"`ConvertDIBIcon'::`1'::filt$0","symbol_ids":["`ConvertDIBIcon'::`1'::filt$0"]}
-{"@id":"dummyImmGetContext","symbol_ids":["dummyImmGetContext"]}

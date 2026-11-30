@@ -1,11 +1,11 @@
 {"@id":"#ordinal2565","symbol_ids":["#ordinal2565","IsCurrentProcessGdiScaledX"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx15@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx15@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
-{"@id":"?GetCursorBitCount@@YAGU_FILEINFO@@IPEAE@Z","symbol_ids":["?GetCursorBitCount@@YAGU_FILEINFO@@IPEAE@Z"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx15@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx15@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","wil::details::FeatureImpl<__WilFeatureTraits_Feature_MTestUx15>::GetCachedFeatureEnabledState"]}
+{"@id":"?InitPSBCalcWorker@Scrollbar@@YAXPEAUtagSBCALC@@QEAUtagRECT@@QEAUtagSBDATA@@H@Z","symbol_ids":["?InitPSBCalcWorker@Scrollbar@@YAXPEAUtagSBCALC@@QEAUtagRECT@@QEAUtagSBDATA@@H@Z","Scrollbar::InitPSBCalcWorker"]}
 {"@id":"?LB_CreateLBLine@@YAXPEAU_WIN32_FIND_DATAW@@PEAG@Z","symbol_ids":["?LB_CreateLBLine@@YAXPEAU_WIN32_FIND_DATAW@@PEAG@Z"]}
-{"@id":"?LoadICSLibrary@@YAPEAUHINSTANCE__@@XZ","symbol_ids":["?LoadICSLibrary@@YAPEAUHINSTANCE__@@XZ","LoadICSLibrary"]}
-{"@id":"?SLIchToLeftXPos@@YAHPEAUtagED@@PEAUHDC__@@K@Z","symbol_ids":["?SLIchToLeftXPos@@YAHPEAUtagED@@PEAUHDC__@@K@Z"]}
+{"@id":"?LoadICSLibrary@@YAPEAUHINSTANCE__@@XZ","symbol_ids":["?LoadICSLibrary@@YAPEAUHINSTANCE__@@XZ"]}
+{"@id":"?SLIchToLeftXPos@@YAHPEAUtagED@@PEAUHDC__@@K@Z","symbol_ids":["?SLIchToLeftXPos@@YAHPEAUtagED@@PEAUHDC__@@K@Z","SLIchToLeftXPos"]}
+{"@id":"?_NextSibblingOrAncestor@@YAPEAUtagWND@@PEAU1@0@Z","symbol_ids":["?_NextSibblingOrAncestor@@YAPEAUtagWND@@PEAU1@0@Z"]}
 {"@id":"EnterReaderModeHelper","symbol_ids":["EnterReaderModeHelper"]}
 {"@id":"GetDesktopID","symbol_ids":["GetDesktopID","NtUserGetDesktopID"]}
 {"@id":"VkKeyScanExW","symbol_ids":["VkKeyScanExW"]}
 {"@id":"__imp_load_I_ScUnregisterDeviceNotification","symbol_ids":["__imp_load_I_ScUnregisterDeviceNotification"]}
-{"@id":"dummyImmLockIMC","symbol_ids":["dummyImmLockIMC"]}

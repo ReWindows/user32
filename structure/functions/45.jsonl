@@ -7,4 +7,3 @@
 {"@id":"NtUserWaitForRedirectionStartComplete","symbol_ids":["NtUserWaitForRedirectionStartComplete","WaitForRedirectionStartComplete"]}
 {"@id":"TranslateAccelerator","symbol_ids":["TranslateAccelerator","TranslateAcceleratorA"]}
 {"@id":"__xxxClientCallDelegateThread","symbol_ids":["__xxxClientCallDelegateThread"]}
-{"@id":"dummyImmProcessKey","symbol_ids":["dummyImmProcessKey"]}

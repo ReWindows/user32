@@ -5,4 +5,3 @@
 {"@id":"PrivateExtractIconExW","symbol_ids":["PrivateExtractIconExW"]}
 {"@id":"User32InitializeImmEntryTable","symbol_ids":["User32InitializeImmEntryTable"]}
 {"@id":"__imp_load_PowerRegisterSuspendResumeNotification","symbol_ids":["__imp_load_PowerRegisterSuspendResumeNotification"]}
-{"@id":"dummyImmGetCompositionFontW","symbol_ids":["dummyImmGetCompositionFontW","dummyImmSetCompositionFontW"]}

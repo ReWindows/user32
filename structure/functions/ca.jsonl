@@ -1,13 +1,13 @@
-{"@id":"#ordinal2806","symbol_ids":["#ordinal2806","NtUserSetMaxTouchpadSensitivity"]}
 {"@id":"??_H@YAXPEAX_K1P6APEAX0@Z@Z","symbol_ids":["??_H@YAXPEAX_K1P6APEAX0@Z@Z"]}
 {"@id":"?ECFindXORblks@@YAXPEAUtagBLOCK@@000@Z","symbol_ids":["?ECFindXORblks@@YAXPEAUtagBLOCK@@000@Z"]}
-{"@id":"?InitClsMenuNameA@@YAHPEAUtagCLSMENUNAME@@PEBDPEAU_IN_STRING@@@Z","symbol_ids":["?InitClsMenuNameA@@YAHPEAUtagCLSMENUNAME@@PEBDPEAU_IN_STRING@@@Z","InitClsMenuNameA"]}
+{"@id":"?InitClsMenuNameA@@YAHPEAUtagCLSMENUNAME@@PEBDPEAU_IN_STRING@@@Z","symbol_ids":["?InitClsMenuNameA@@YAHPEAUtagCLSMENUNAME@@PEBDPEAU_IN_STRING@@@Z"]}
 {"@id":"?RecordReturn@details@wil@@YAHJ@Z","symbol_ids":["?RecordReturn@details@wil@@YAHJ@Z"]}
 {"@id":"?begin@?$HashTable@_N@@QEAA?AUHashTableIter@1@XZ","symbol_ids":["?begin@?$HashTable@_N@@QEAA?AUHashTableIter@1@XZ"]}
+{"@id":"?wil_details_GetNtDllProcedureAddress@@YAP6A_JXZPEBD@Z","symbol_ids":["?wil_details_GetNtDllProcedureAddress@@YAP6A_JXZPEBD@Z"]}
 {"@id":"EnableSessionForMMCSS","symbol_ids":["EnableSessionForMMCSS"]}
 {"@id":"GetReasonTitleFromReasonCode","symbol_ids":["GetReasonTitleFromReasonCode"]}
 {"@id":"GetThreadDesktop","symbol_ids":["GetThreadDesktop","NtUserGetThreadDesktop"]}
 {"@id":"GetWindowTextA","symbol_ids":["GetWindowTextA"]}
 {"@id":"LoadMenuA","symbol_ids":["LoadMenuA"]}
 {"@id":"_ClientToScreen","symbol_ids":["_ClientToScreen"]}
-{"@id":"__fnINPGESTURENOTIFYSTRUCT","symbol_ids":["__fnINPGESTURENOTIFYSTRUCT"]}
+{"@id":"__xxxClientTrackInit","symbol_ids":["__xxxClientTrackInit"]}

@@ -1,5 +1,4 @@
 {"@id":"?DesktopWndProcWorker@@YA_JPEAUHWND__@@I_K_JH@Z","symbol_ids":["?DesktopWndProcWorker@@YA_JPEAUHWND__@@I_K_JH@Z"]}
-{"@id":"?GetShared@?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUProcessLocalData@23@XZ","symbol_ids":["?GetShared@?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUProcessLocalData@23@XZ"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ClipboardCredentialMonitor@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ClipboardCredentialMonitor@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?SetBuffer@RawUsageIndex@details_abi@wil@@QEAAXPEAX_K1@Z","symbol_ids":["?SetBuffer@RawUsageIndex@details_abi@wil@@QEAAXPEAX_K1@Z"]}
 {"@id":"?ULongLongSub@@YAJ_K0PEA_K@Z","symbol_ids":["?ULongLongSub@@YAJ_K0PEA_K@Z"]}
@@ -9,3 +8,4 @@
 {"@id":"FilteredProcessRedirectingWndProcW","symbol_ids":["FilteredProcessRedirectingWndProcW"]}
 {"@id":"ReplyMessage","symbol_ids":["ReplyMessage"]}
 {"@id":"SetRect","symbol_ids":["SetRect"]}
+{"@id":"__xxxClientHitTestScrollBar","symbol_ids":["__xxxClientHitTestScrollBar"]}

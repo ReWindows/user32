@@ -1,12 +1,10 @@
 {"@id":"#ordinal2586","symbol_ids":["#ordinal2586","NtUserSetInputServiceState"]}
 {"@id":"??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z","symbol_ids":["??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"]}
+{"@id":"?IsDisplaySettingsGroupPolicyFlagSet@@YAHPEBG@Z","symbol_ids":["?IsDisplaySettingsGroupPolicyFlagSet@@YAHPEBG@Z","IsDisplaySettingsGroupPolicyFlagSet"]}
 {"@id":"?LoadCursorIconFromFileMap@@YAPEAXPEAU_FILEINFO@@PEAPEAGKKKPEAH@Z","symbol_ids":["?LoadCursorIconFromFileMap@@YAPEAXPEAU_FILEINFO@@PEAPEAGKKKPEAH@Z","LoadCursorIconFromFileMap"]}
 {"@id":"?PreprocessGestureMessage@@YAHI_KPEA_J@Z","symbol_ids":["?PreprocessGestureMessage@@YAHI_KPEA_J@Z"]}
 {"@id":"GetClipboardData","symbol_ids":["GetClipboardData"]}
 {"@id":"GetDialogDpiChangeBehavior","symbol_ids":["GetDialogDpiChangeBehavior"]}
 {"@id":"GetMessageW","symbol_ids":["GetMessageW"]}
 {"@id":"NtUserUnregisterSessionPort","symbol_ids":["NtUserUnregisterSessionPort","UnregisterSessionPort"]}
-{"@id":"WPP_SF_qqDDDl","symbol_ids":["WPP_SF_qqDDDl"]}
-{"@id":"WPP_SF_qslDD","symbol_ids":["WPP_SF_qslDD"]}
 {"@id":"__ClientCopyDDEOut2","symbol_ids":["__ClientCopyDDEOut2"]}
-{"@id":"dummyImmLoadLayout","symbol_ids":["dummyImmLoadLayout"]}

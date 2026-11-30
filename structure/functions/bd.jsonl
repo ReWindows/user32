@@ -4,7 +4,6 @@
 {"@id":"?GetIcoCurBpp@@YAKI@Z","symbol_ids":["?GetIcoCurBpp@@YAKI@Z"]}
 {"@id":"?MDIRemoveSysMenu@@YAHPEAUHMENU__@@PEAUHWND__@@@Z","symbol_ids":["?MDIRemoveSysMenu@@YAHPEAUHMENU__@@PEAUHWND__@@@Z"]}
 {"@id":"?MLDeleteText@@YAKPEAUtagED@@@Z","symbol_ids":["?MLDeleteText@@YAKPEAUtagED@@@Z"]}
-{"@id":"?ScaleDPIRect@@YAXPEAUtagRECT@@0GGUtagPOINT@@1@Z","symbol_ids":["?ScaleDPIRect@@YAXPEAUtagRECT@@0GGUtagPOINT@@1@Z"]}
 {"@id":"?xxxPressButton@@YAXPEAUtagCBox@@H@Z","symbol_ids":["?xxxPressButton@@YAXPEAUtagCBox@@H@Z"]}
 {"@id":"NtRIMGetDevicePreparsedData","symbol_ids":["NtRIMGetDevicePreparsedData","RIMGetDevicePreparsedData"]}
 {"@id":"NtUserSetSystemMenu","symbol_ids":["NtUserSetSystemMenu","SetSystemMenu"]}

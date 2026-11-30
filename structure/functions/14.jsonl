@@ -1,9 +1,8 @@
-{"@id":"?BuildPredefinedReasonArray@@YAHPEAU_REASONDATA@@HH@Z","symbol_ids":["?BuildPredefinedReasonArray@@YAHPEAU_REASONDATA@@HH@Z","BuildPredefinedReasonArray"]}
+{"@id":"?BuildPredefinedReasonArray@@YAHPEAU_REASONDATA@@HH@Z","symbol_ids":["?BuildPredefinedReasonArray@@YAHPEAU_REASONDATA@@HH@Z"]}
 {"@id":"?CtfLoadThreadLayout@@YAXPEAUtagIMEUI@@@Z","symbol_ids":["?CtfLoadThreadLayout@@YAXPEAUtagIMEUI@@@Z"]}
 {"@id":"?GetKeyboardDllName@@YAPEAGPEAG0GPEAI1@Z","symbol_ids":["?GetKeyboardDllName@@YAPEAGPEAG0GPEAI1@Z","GetKeyboardDllName"]}
-{"@id":"?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z","symbol_ids":["?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z"]}
 {"@id":"?Insert@?$HashTable@_N@@QEAA_N_K_N@Z","symbol_ids":["?Insert@?$HashTable@_N@@QEAA_N_K_N@Z"]}
-{"@id":"?InternalDdeInitialize@@YAIPEAKP6APEAUHDDEDATA__@@IIPEAUHCONV__@@PEAUHSZ__@@2PEAU1@_K4@ZKH@Z","symbol_ids":["?InternalDdeInitialize@@YAIPEAKP6APEAUHDDEDATA__@@IIPEAUHCONV__@@PEAUHSZ__@@2PEAU1@_K4@ZKH@Z","InternalDdeInitialize"]}
+{"@id":"?InternalDdeInitialize@@YAIPEAKP6APEAUHDDEDATA__@@IIPEAUHCONV__@@PEAUHSZ__@@2PEAU1@_K4@ZKH@Z","symbol_ids":["?InternalDdeInitialize@@YAIPEAKP6APEAUHDDEDATA__@@IIPEAUHCONV__@@PEAUHSZ__@@2PEAU1@_K4@ZKH@Z"]}
 {"@id":"?InternalFindWindowExA@@YAPEAUHWND__@@PEAU1@0PEBD1@Z","symbol_ids":["?InternalFindWindowExA@@YAPEAUHWND__@@PEAU1@0PEBD1@Z"]}
 {"@id":"?OnDpiChanged@@YAXPEAUtagWND@@IPEAUtagRECT@@@Z","symbol_ids":["?OnDpiChanged@@YAXPEAUtagWND@@IPEAUtagRECT@@@Z"]}
 {"@id":"?RealSystemParametersInfoForDpi@@YAHIIPEAXII@Z","symbol_ids":["?RealSystemParametersInfoForDpi@@YAHIIPEAXII@Z"]}
@@ -12,8 +11,10 @@
 {"@id":"EnableMenuItem$filt$0","symbol_ids":["EnableMenuItem$filt$0"]}
 {"@id":"GetClassLongPtrA","symbol_ids":["GetClassLongPtrA"]}
 {"@id":"NtRIMGetSourceProcessId","symbol_ids":["NtRIMGetSourceProcessId","RIMGetSourceProcessId"]}
+{"@id":"NtUserRegisterPrecisionTouchpadWindow","symbol_ids":["NtUserRegisterPrecisionTouchpadWindow","RegisterPrecisionTouchpadWindow"]}
 {"@id":"PeekMessageW","symbol_ids":["PeekMessageW"]}
 {"@id":"SetClipboardData","symbol_ids":["SetClipboardData"]}
 {"@id":"SetMessageExtraInfo","symbol_ids":["SetMessageExtraInfo"]}
 {"@id":"SetWindowsHookW","symbol_ids":["SetWindowsHookW"]}
+{"@id":"_guard_check_icall_$fo_default$","symbol_ids":["_guard_check_icall_$fo_default$"]}
 {"@id":"wsprintfW","symbol_ids":["wsprintfW"]}

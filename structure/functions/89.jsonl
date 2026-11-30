@@ -1,11 +1,11 @@
-{"@id":"#ordinal2549","symbol_ids":["#ordinal2549","NtUserSetPrecisionTouchPadConfiguration"]}
+{"@id":"#ordinal2549","symbol_ids":["#ordinal2549","?SetPrecisionTouchPadConfiguration@@YAHPEAUTOUCHPAD_PARAMETERS@@@Z"]}
 {"@id":"#ordinal2600","symbol_ids":["#ordinal2600","ForceEnableNumpadTranslation"]}
-{"@id":"<lambda_c3a9ea51112eca2c73c2575dd52bea0e>::operator()<HashTable<void *>,unsigned __int64 &>","symbol_ids":["<lambda_c3a9ea51112eca2c73c2575dd52bea0e>::operator()<HashTable<void *>,unsigned __int64 &>","<lambda_d95372074aefd6889307dbcb5ec37323>::operator()<HashTable<void *>,unsigned __int64 &>"]}
-{"@id":"?GetSizeDialogTemplate@@YAKPEAUHINSTANCE__@@PEBUDLGTEMPLATE@@@Z","symbol_ids":["?GetSizeDialogTemplate@@YAKPEAUHINSTANCE__@@PEBUDLGTEMPLATE@@@Z","GetSizeDialogTemplate"]}
+{"@id":"??$?0PEAXUprocess_heap_deleter@wil@@@?$__compressed_pair@PEAXUprocess_heap_deleter@wil@@@wistd@@QEAA@$$QEAPEAX$$QEAUprocess_heap_deleter@wil@@@Z","symbol_ids":["??$?0PEAXUprocess_heap_deleter@wil@@@?$__compressed_pair@PEAXUprocess_heap_deleter@wil@@@wistd@@QEAA@$$QEAPEAX$$QEAUprocess_heap_deleter@wil@@@Z"]}
+{"@id":"?GetSizeDialogTemplate@@YAKPEAUHINSTANCE__@@PEBUDLGTEMPLATE@@@Z","symbol_ids":["?GetSizeDialogTemplate@@YAKPEAUHINSTANCE__@@PEBUDLGTEMPLATE@@@Z"]}
 {"@id":"?LBGetVariableHeightItemHeight@@YAHPEAUtagLBIV@@H@Z","symbol_ids":["?LBGetVariableHeightItemHeight@@YAHPEAUtagLBIV@@H@Z"]}
 {"@id":"?SLPasteText@@YAKPEAUtagED@@@Z","symbol_ids":["?SLPasteText@@YAKPEAUtagED@@@Z"]}
 {"@id":"?SendMessageFontToDescendants@@YAXPEAUtagWND@@PEAUHFONT__@@@Z","symbol_ids":["?SendMessageFontToDescendants@@YAXPEAUtagWND@@PEAUHFONT__@@@Z"]}
-{"@id":"?xxxRemoveDefaultButton@@YAXPEAUtagWND@@0@Z","symbol_ids":["?xxxRemoveDefaultButton@@YAXPEAUtagWND@@0@Z","xxxRemoveDefaultButton"]}
+{"@id":"?xxxRemoveDefaultButton@@YAXPEAUtagWND@@0@Z","symbol_ids":["?xxxRemoveDefaultButton@@YAXPEAUtagWND@@0@Z"]}
 {"@id":"CreateMenuFromResource","symbol_ids":["CreateMenuFromResource","LoadMenuIndirectA","LoadMenuIndirectW"]}
 {"@id":"DlgDirSelectExA","symbol_ids":["DlgDirSelectExA"]}
 {"@id":"GetProcessDpiAwarenessInternal","symbol_ids":["GetProcessDpiAwarenessInternal"]}

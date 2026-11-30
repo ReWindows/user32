@@ -7,5 +7,4 @@
 {"@id":"DefWindowProcW","symbol_ids":["DefWindowProcW"]}
 {"@id":"NtRIMGetPhysicalDeviceRect","symbol_ids":["NtRIMGetPhysicalDeviceRect","RIMGetPhysicalDeviceRect"]}
 {"@id":"__ClientGetListboxString","symbol_ids":["__ClientGetListboxString"]}
-{"@id":"__fnINLPUAHNCPAINTMENUPOPUP","symbol_ids":["__fnINLPUAHNCPAINTMENUPOPUP"]}
 {"@id":"__fnINSIZECLIPBRD","symbol_ids":["__fnINSIZECLIPBRD"]}

@@ -11,5 +11,5 @@
 {"@id":"SetWindowTextW","symbol_ids":["SetWindowTextW"]}
 {"@id":"ShowStartGlass","symbol_ids":["ShowStartGlass"]}
 {"@id":"UnregisterDeviceNotification","symbol_ids":["UnregisterDeviceNotification"]}
-{"@id":"WPP_INIT_CONTROL_ARRAY","symbol_ids":["WPP_INIT_CONTROL_ARRAY"]}
+{"@id":"WPP_SF_qs","symbol_ids":["WPP_SF_qs"]}
 {"@id":"__ClientAddFontResourceW","symbol_ids":["__ClientAddFontResourceW"]}

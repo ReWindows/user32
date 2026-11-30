@@ -2,6 +2,7 @@
 {"@id":"#ordinal2712","symbol_ids":["#ordinal2712","GetRealWindowOwner"]}
 {"@id":"?ECSetPasswordChar@@YAXPEAUtagED@@I@Z","symbol_ids":["?ECSetPasswordChar@@YAXPEAUtagED@@I@Z"]}
 {"@id":"?MDIActivateDlgProcA@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?MDIActivateDlgProcA@@YA_JPEAUHWND__@@I_K_J@Z","?MDIActivateDlgProcW@@YA_JPEAUHWND__@@I_K_J@Z"]}
+{"@id":"?TrackInit@Scrollbar@@YAXPEAUtagWND@@_JHIH@Z","symbol_ids":["?TrackInit@Scrollbar@@YAXPEAUtagWND@@_JHIH@Z"]}
 {"@id":"?xxxAlterHilite@@YAXPEAUtagLBIV@@HHHHH@Z","symbol_ids":["?xxxAlterHilite@@YAXPEAUtagLBIV@@HHHHH@Z"]}
 {"@id":"?xxxSaveDlgFocus@@YAHPEAUtagWND@@@Z","symbol_ids":["?xxxSaveDlgFocus@@YAHPEAUtagWND@@@Z"]}
 {"@id":"CreateDialogIndirectParamW","symbol_ids":["CreateDialogIndirectParamW"]}

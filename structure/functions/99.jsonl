@@ -1,5 +1,5 @@
 {"@id":"?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CA@PEAX@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CA@PEAX@Z"]}
-{"@id":"?DrawIt@@YAHPEAUHDC__@@PEAUtagRECT@@IG@Z","symbol_ids":["?DrawIt@@YAHPEAUHDC__@@PEAUtagRECT@@IG@Z"]}
+{"@id":"?DrawIt@@YAHPEAUHDC__@@PEAUtagRECT@@IG@Z","symbol_ids":["?DrawIt@@YAHPEAUHDC__@@PEAUtagRECT@@IG@Z","DrawIt"]}
 {"@id":"?InternalDdeQueryString@@YAKKPEAUHSZ__@@PEAXKH@Z","symbol_ids":["?InternalDdeQueryString@@YAKKPEAUHSZ__@@PEAXKH@Z"]}
 {"@id":"AllowSetForegroundWindow","symbol_ids":["AllowSetForegroundWindow"]}
 {"@id":"DdeAddData","symbol_ids":["DdeAddData"]}

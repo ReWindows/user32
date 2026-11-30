@@ -2,9 +2,6 @@
 #![allow(non_camel_case_types)]
 
 #[repr(C)]
-pub struct CAutoGdiCallerTelemetry { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct CBaseLocalHook_3 { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -44,6 +41,12 @@ pub struct HashTable_void { _opaque: [u8; 0] }
 pub struct HashTable_void____HashTableIter { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct InputTraceLogging { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct InputTraceLogging_Cursor { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct InputTraceLogging_PerfRegion { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -56,7 +59,19 @@ pub struct Microsoft_WRL_ComPtr_struct_Windows__UI__Composition__IVisual { _opaq
 pub struct Microsoft_WRL_ComPtr_struct_Windows__UI__Composition__Internal__IVisualInternal { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct QdcCompat_DXGADAPTERSOURCEHASH { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct SHAREDPROP { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Scrollbar { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Scrollbar_Control { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Scrollbar_NonClient { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct UserWinPropList { _opaque: [u8; 0] }

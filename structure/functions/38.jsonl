@@ -1,4 +1,3 @@
-{"@id":"?CallNextHookInChain@CLocalHookManager@@SA_JPEAUHHOOK__@@H_K_J@Z","symbol_ids":["?CallNextHookInChain@CLocalHookManager@@SA_JPEAUHHOOK__@@H_K_J@Z"]}
 {"@id":"?DLURectFromRect@@YA?AUtagRECT@@U1@UtagSIZE@@@Z","symbol_ids":["?DLURectFromRect@@YA?AUtagRECT@@U1@UtagSIZE@@@Z"]}
 {"@id":"?MonitorLink@@YAXPEAUtagCL_INSTANCE_INFO@@HHGGGGHPEAUHCONV__@@1@Z","symbol_ids":["?MonitorLink@@YAXPEAUtagCL_INSTANCE_INFO@@HHGGGGHPEAUHCONV__@@1@Z"]}
 {"@id":"NtUserShellSetWindowPos","symbol_ids":["NtUserShellSetWindowPos","ShellSetWindowPos"]}

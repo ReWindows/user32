@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":209044,"/size":152,"@id":"?OnPastingData@@YAXQEAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":327628,"/size":224,"@id":"?xxxCBKillFocusHelper@@YAXPEAUtagCBox@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97216,"/size":72,"@id":"SetValidatedThreadDpiAwarenessContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202920,"/size":148,"@id":"wil_details_NtQueryWnfStateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353664,"/size":148,"@id":"?OnPastingData@@YAXQEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586732,"/size":164,"@id":"?SetCaretPosition@Control@Scrollbar@@YAXPEAUtagSBWND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490980,"/size":224,"@id":"?xxxCBKillFocusHelper@@YAXPEAUtagCBox@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245408,"/size":80,"@id":"SetValidatedThreadDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546520,"/size":120,"@id":"wil_details_NtQueryWnfStateData"}

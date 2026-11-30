@@ -1,10 +1,8 @@
 {"@id":"#ordinal2581","symbol_ids":["#ordinal2581","GetWindowTrackInfoAsync"]}
-{"@id":"?AddInstance@@YAPEAXPEAX@Z","symbol_ids":["?AddInstance@@YAPEAXPEAX@Z","AddInstance"]}
+{"@id":"?AddInstance@@YAPEAXPEAX@Z","symbol_ids":["?AddInstance@@YAPEAXPEAX@Z"]}
 {"@id":"?CleanupWinpropManager@UserWindowPropMangerClassA@@SAXXZ","symbol_ids":["?CleanupWinpropManager@UserWindowPropMangerClassA@@SAXXZ"]}
 {"@id":"?CopyPalette@@YAPEAUHPALETTE__@@PEAU1@@Z","symbol_ids":["?CopyPalette@@YAPEAUHPALETTE__@@PEAU1@@Z"]}
-{"@id":"?GetNextWordbreak@@YAPEBGKPEBG0KPEAUDRAWTEXTDATA@@@Z","symbol_ids":["?GetNextWordbreak@@YAPEBGKPEBG0KPEAUDRAWTEXTDATA@@@Z","GetNextWordbreak"]}
 {"@id":"?LBPrintCallback@@YAHPEAUHDC__@@_J_KHH@Z","symbol_ids":["?LBPrintCallback@@YAHPEAUHDC__@@_J_KHH@Z"]}
-{"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z","symbol_ids":["?SubscribeFeatureStateCacheToConfigurationChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"]}
 {"@id":"CharToOemA","symbol_ids":["CharToOemA"]}
 {"@id":"CtxInitUser32","symbol_ids":["CtxInitUser32"]}
 {"@id":"EnableMenuItem","symbol_ids":["EnableMenuItem"]}

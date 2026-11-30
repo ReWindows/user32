@@ -1,11 +1,10 @@
 {"@id":"#ordinal2569","symbol_ids":["#ordinal2569","GetModernAppWindow"]}
 {"@id":"??$ReportFailure_Hr@$01@details@wil@@YAXPEAXIPEBD110J@Z","symbol_ids":["??$ReportFailure_Hr@$01@details@wil@@YAXPEAXIPEBD110J@Z"]}
-{"@id":"??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ","symbol_ids":["??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ","wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>::~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>"]}
+{"@id":"??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ","symbol_ids":["??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ"]}
 {"@id":"?SLInsertText@@YAKPEAUtagED@@PEADK@Z","symbol_ids":["?SLInsertText@@YAKPEAUtagED@@PEADK@Z"]}
 {"@id":"FindNCHit","symbol_ids":["FindNCHit"]}
 {"@id":"GetCurrentThreadDesktopWindow","symbol_ids":["GetCurrentThreadDesktopWindow"]}
 {"@id":"OpenWindowStationA","symbol_ids":["OpenWindowStationA"]}
 {"@id":"ReasonCodeNeedsComment","symbol_ids":["ReasonCodeNeedsComment"]}
-{"@id":"__fnINLPHELPINFOSTRUCT","symbol_ids":["__fnINLPHELPINFOSTRUCT"]}
-{"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect","symbol_ids":["wil_details_FeatureReporting_ReportUsageToServiceDirect"]}
+{"@id":"__fnINLPHELPINFOSTRUCT","symbol_ids":["__fnINLPHELPINFOSTRUCT","__fnINLPHLPSTRUCT","__fnINPGESTURENOTIFYSTRUCT","__fnPOPTINLPUINT","__fnTOUCHHITTESTING"]}
 {"@id":"wil_details_MapReportingKind","symbol_ids":["wil_details_MapReportingKind"]}

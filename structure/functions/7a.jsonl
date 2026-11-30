@@ -9,6 +9,6 @@
 {"@id":"NtUserShowSystemCursor","symbol_ids":["NtUserShowSystemCursor","ShowSystemCursor"]}
 {"@id":"SetWindowContextHelpId","symbol_ids":["SetWindowContextHelpId"]}
 {"@id":"TouchTargetingIntersectSegment","symbol_ids":["TouchTargetingIntersectSegment"]}
+{"@id":"_FChildVisible","symbol_ids":["_FChildVisible"]}
 {"@id":"__fnINDEVICECHANGE","symbol_ids":["__fnINDEVICECHANGE"]}
 {"@id":"`xxxCBCompleteEditWindow'::`1'::fin$0","symbol_ids":["`xxxCBCompleteEditWindow'::`1'::fin$0"]}
-{"@id":"dummyCtfImmNotify","symbol_ids":["dummyCtfImmNotify"]}

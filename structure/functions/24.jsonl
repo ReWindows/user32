@@ -9,3 +9,4 @@
 {"@id":"LoadCursorW","symbol_ids":["LoadCursorW"]}
 {"@id":"OemToCharA","symbol_ids":["OemToCharA"]}
 {"@id":"SdcCompat::ValidateSDCv1ModeInfoArray","symbol_ids":["SdcCompat::ValidateSDCv1ModeInfoArray"]}
+{"@id":"WPP_SF_Ld","symbol_ids":["WPP_SF_Ld","WPP_SF_dd"]}

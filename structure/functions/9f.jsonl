@@ -11,4 +11,3 @@
 {"@id":"_GetSubMenu","symbol_ids":["_GetSubMenu"]}
 {"@id":"__AllocAndInitClientWindowInfo","symbol_ids":["__AllocAndInitClientWindowInfo"]}
 {"@id":"__fnINLPWINDOWPOS","symbol_ids":["__fnINLPWINDOWPOS"]}
-{"@id":"dummyImmGetCandidateWindow","symbol_ids":["dummyImmGetCandidateWindow"]}

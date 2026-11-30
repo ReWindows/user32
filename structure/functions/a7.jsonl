@@ -4,4 +4,5 @@
 {"@id":"DlgDirSelectExW","symbol_ids":["DlgDirSelectExW"]}
 {"@id":"GetCurrentInputMessageSource","symbol_ids":["GetCurrentInputMessageSource","NtUserGetCurrentInputMessageSource"]}
 {"@id":"PtInRect","symbol_ids":["PtInRect"]}
+{"@id":"WPP_SF_qsds","symbol_ids":["WPP_SF_qsds"]}
 {"@id":"_IsDescendant","symbol_ids":["_IsDescendant"]}

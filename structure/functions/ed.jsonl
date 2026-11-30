@@ -1,6 +1,6 @@
 {"@id":"#ordinal2576","symbol_ids":["#ordinal2576","NtUserSetCoreWindowPartner"]}
 {"@id":"?FindPwndChild@@YAPEAUtagWND@@PEAU1@I@Z","symbol_ids":["?FindPwndChild@@YAPEAUtagWND@@PEAU1@I@Z"]}
-{"@id":"?RegisterClassExWOWW@@YAGPEAUtagWNDCLASSEXW@@PEAUtagWOWCLS@@GKH@Z","symbol_ids":["?RegisterClassExWOWW@@YAGPEAUtagWNDCLASSEXW@@PEAUtagWOWCLS@@GKH@Z","RegisterClassExWOWW"]}
+{"@id":"?RegisterClassExWOWW@@YAGPEAUtagWNDCLASSEXW@@PEAUtagWOWCLS@@GKH@Z","symbol_ids":["?RegisterClassExWOWW@@YAGPEAUtagWNDCLASSEXW@@PEAUtagWOWCLS@@GKH@Z"]}
 {"@id":"?xxxCBGetTextHelper@@YAJPEAUtagCBox@@HPEAGH@Z","symbol_ids":["?xxxCBGetTextHelper@@YAJPEAUtagCBox@@HPEAGH@Z"]}
 {"@id":"CancelShutdown","symbol_ids":["CancelShutdown"]}
 {"@id":"CascadeWindows","symbol_ids":["CascadeWindows"]}
@@ -8,7 +8,7 @@
 {"@id":"GetContextHelpId","symbol_ids":["GetContextHelpId"]}
 {"@id":"GetDlgItemTextW","symbol_ids":["GetDlgItemTextW"]}
 {"@id":"GetDpiDepSysMetCacheMetricSlot","symbol_ids":["GetDpiDepSysMetCacheMetricSlot"]}
-{"@id":"GetInternalWindowPos","symbol_ids":["GetInternalWindowPos","NtUserGetInternalWindowPos"]}
+{"@id":"GetInternalWindowPos","symbol_ids":["GetInternalWindowPos"]}
 {"@id":"InvalidateRgn","symbol_ids":["InvalidateRgn","NtUserInvalidateRgn"]}
 {"@id":"NtRIMDeviceIoControl","symbol_ids":["NtRIMDeviceIoControl","RIMDeviceIoControl"]}
 {"@id":"PostThreadMessageW","symbol_ids":["PostThreadMessageW"]}

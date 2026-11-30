@@ -1,6 +1,7 @@
 {"@id":"#ordinal2564","symbol_ids":["#ordinal2564","RegisterWindowArrangementCallout"]}
+{"@id":"?LBReleaseDC@@YAXPEAUtagLBIV@@@Z","symbol_ids":["?LBReleaseDC@@YAXPEAUtagLBIV@@@Z"]}
 {"@id":"?SLSetCaretPosition@@YAXPEAUtagED@@PEAUHDC__@@@Z","symbol_ids":["?SLSetCaretPosition@@YAXPEAUtagED@@PEAUHDC__@@@Z"]}
-{"@id":"?xxxCheckDefPushButton@@YAXPEAUtagWND@@PEAUHWND__@@1@Z","symbol_ids":["?xxxCheckDefPushButton@@YAXPEAUtagWND@@PEAUHWND__@@1@Z","xxxCheckDefPushButton"]}
+{"@id":"?xxxCheckDefPushButton@@YAXPEAUtagWND@@PEAUHWND__@@1@Z","symbol_ids":["?xxxCheckDefPushButton@@YAXPEAUtagWND@@PEAUHWND__@@1@Z"]}
 {"@id":"?xxxDlgDirListHelper@@YAHPEAUtagWND@@PEAGPEAEHHIH@Z","symbol_ids":["?xxxDlgDirListHelper@@YAHPEAUtagWND@@PEAGPEAEHHIH@Z"]}
 {"@id":"DdeGetData","symbol_ids":["DdeGetData"]}
 {"@id":"DdeNameService","symbol_ids":["DdeNameService"]}

@@ -1,10 +1,11 @@
 {"@id":"#ordinal2592","symbol_ids":["#ordinal2592","NtUserSetInteractiveControlFocus"]}
 {"@id":"??_E?$CBaseLocalHook@$02@@MEAAPEAXI@Z","symbol_ids":["??_E?$CBaseLocalHook@$02@@MEAAPEAXI@Z","??_E?$CBaseLocalHook@$03@@MEAAPEAXI@Z","??_E?$CBaseLocalHook@$06@@MEAAPEAXI@Z","??_ECCallWndProcHook@@UEAAPEAXI@Z","??_ECGetMessageHook@@UEAAPEAXI@Z","??_ECMouseHook@@UEAAPEAXI@Z","??_G?$CBaseLocalHook@$02@@MEAAPEAXI@Z","??_G?$CBaseLocalHook@$03@@MEAAPEAXI@Z","??_G?$CBaseLocalHook@$06@@MEAAPEAXI@Z","??_GCCallWndProcHook@@UEAAPEAXI@Z","??_GCGetMessageHook@@UEAAPEAXI@Z","??_GCMouseHook@@UEAAPEAXI@Z"]}
 {"@id":"?ButtonWndProcA@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?ButtonWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"]}
-{"@id":"?GetParentDialog@@YAPEAUtagWND@@PEAU1@@Z","symbol_ids":["?GetParentDialog@@YAPEAUtagWND@@PEAU1@@Z","GetParentDialog"]}
+{"@id":"?GetParentDialog@@YAPEAUtagWND@@PEAU1@@Z","symbol_ids":["?GetParentDialog@@YAPEAUtagWND@@PEAU1@@Z"]}
 {"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ","symbol_ids":["?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"]}
 {"@id":"?HelpMenu@@YAIPEAUHWND__@@PEAUtagPOINT@@@Z","symbol_ids":["?HelpMenu@@YAIPEAUHWND__@@PEAUtagPOINT@@@Z"]}
 {"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z","symbol_ids":["?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"]}
+{"@id":"EnableWindowShellWindowManagementBehavior","symbol_ids":["EnableWindowShellWindowManagementBehavior","NtUserEnableWindowShellWindowManagementBehavior"]}
 {"@id":"EnumDesktopWindows","symbol_ids":["EnumDesktopWindows"]}
 {"@id":"GetCaretPos","symbol_ids":["GetCaretPos","NtUserGetCaretPos"]}
 {"@id":"NtUserSetAdditionalForegroundBoostProcesses","symbol_ids":["NtUserSetAdditionalForegroundBoostProcesses","SetAdditionalForegroundBoostProcesses"]}

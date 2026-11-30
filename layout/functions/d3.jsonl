@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":50524,"/size":44,"@id":"?FixupCallbackPointers@@YAXPEAU_CAPTUREBUF@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205996,"/size":324,"@id":"?GetCursorHeight@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132656,"/size":68,"@id":"OpenWindowStationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211747,"/size":87,"@id":"_MonitorFromRect$filt$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210700,"/size":100,"@id":"__GSHandlerCheckCommon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168840,"/size":44,"@id":"?FixupCallbackPointers@@YAXPEAU_CAPTUREBUF@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321096,"/size":376,"@id":"?GetCursorHeight@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181856,"/size":76,"@id":"OpenWindowStationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":629735,"/size":87,"@id":"_MonitorFromRect$filt$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":628732,"/size":100,"@id":"__GSHandlerCheckCommon"}

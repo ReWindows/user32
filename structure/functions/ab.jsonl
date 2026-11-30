@@ -6,7 +6,7 @@
 {"@id":"?ImeSelectHandler@@YAJPEAUtagIMEUI@@I_K_J@Z","symbol_ids":["?ImeSelectHandler@@YAJPEAUtagIMEUI@@I_K_J@Z"]}
 {"@id":"?InnerGrayStringAorW@@YAHPEAUHDC__@@PEAUHBRUSH__@@P6AH0_JH@Z2HHHHHH@Z","symbol_ids":["?InnerGrayStringAorW@@YAHPEAUHDC__@@PEAUHBRUSH__@@P6AH0_JH@Z2HHHHHH@Z"]}
 {"@id":"?MonitorStringHandle@@YAXPEAUtagCL_INSTANCE_INFO@@PEAUHSZ__@@K@Z","symbol_ids":["?MonitorStringHandle@@YAXPEAUtagCL_INSTANCE_INFO@@PEAUHSZ__@@K@Z"]}
-{"@id":"?xxxResetWorld@@YAXPEAUtagLBIV@@HHH@Z","symbol_ids":["?xxxResetWorld@@YAXPEAUtagLBIV@@HHH@Z"]}
+{"@id":"?xxxResetWorld@@YAXPEAUtagLBIV@@HHH@Z","symbol_ids":["?xxxResetWorld@@YAXPEAUtagLBIV@@HHH@Z","xxxResetWorld"]}
 {"@id":"ClipCursor","symbol_ids":["ClipCursor","NtUserClipCursor"]}
 {"@id":"DefFrameProcA","symbol_ids":["DefFrameProcA"]}
 {"@id":"DialogBoxIndirectParamAorW","symbol_ids":["DialogBoxIndirectParamAorW"]}

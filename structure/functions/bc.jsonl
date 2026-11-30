@@ -1,9 +1,9 @@
-{"@id":"?CreateIMEUI@@YAPEAUHWND__@@PEAUtagIMEUI@@PEAUHKL__@@@Z","symbol_ids":["?CreateIMEUI@@YAPEAUHWND__@@PEAUtagIMEUI@@PEAUHKL__@@@Z","CreateIMEUI"]}
-{"@id":"?InternalCopyImage@@YAPEAXPEAXIHHI@Z","symbol_ids":["?InternalCopyImage@@YAPEAXPEAXIHHI@Z","InternalCopyImage"]}
-{"@id":"?RecordFeatureUsage@UsageIndexes@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z","symbol_ids":["?RecordFeatureUsage@UsageIndexes@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z"]}
+{"@id":"?CreateIMEUI@@YAPEAUHWND__@@PEAUtagIMEUI@@PEAUHKL__@@@Z","symbol_ids":["?CreateIMEUI@@YAPEAUHWND__@@PEAUtagIMEUI@@PEAUHKL__@@@Z"]}
+{"@id":"?InitPSBCalc@Scrollbar@@YAXPEAUtagWND@@PEAUtagSBCALC@@H@Z","symbol_ids":["?InitPSBCalc@Scrollbar@@YAXPEAUtagWND@@PEAUtagSBCALC@@H@Z","Scrollbar::InitPSBCalc"]}
+{"@id":"?InternalCopyImage@@YAPEAXPEAXIHHI@Z","symbol_ids":["?InternalCopyImage@@YAPEAXPEAXIHHI@Z"]}
 {"@id":"?StaticWndProcW@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?StaticWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"]}
-{"@id":"?WowGetModuleFileName@@YAHPEAUHINSTANCE__@@PEAGK@Z","symbol_ids":["?WowGetModuleFileName@@YAHPEAUHINSTANCE__@@PEAGK@Z"]}
 {"@id":"CalcWakeMask","symbol_ids":["CalcWakeMask"]}
 {"@id":"DefFrameProcW","symbol_ids":["DefFrameProcW"]}
 {"@id":"DlgDirListA","symbol_ids":["DlgDirListA"]}
+{"@id":"GetScrollbarTypeString","symbol_ids":["GetScrollbarTypeString"]}
 {"@id":"__fnINOUTLPRECT","symbol_ids":["__fnINOUTLPRECT"]}

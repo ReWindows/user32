@@ -1,6 +1,5 @@
 {"@id":"?IsLocalHookInstalled@CLocalHookManager@@SA_NH@Z","symbol_ids":["?IsLocalHookInstalled@CLocalHookManager@@SA_NH@Z"]}
 {"@id":"?MLIchToLine@@YAHPEAUtagED@@K@Z","symbol_ids":["?MLIchToLine@@YAHPEAUtagED@@K@Z"]}
-{"@id":"?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z","symbol_ids":["?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z"]}
 {"@id":"CloseWindowStation","symbol_ids":["CloseWindowStation","NtUserCloseWindowStation"]}
 {"@id":"GetInputState","symbol_ids":["GetInputState"]}
 {"@id":"ScrollChildren","symbol_ids":["ScrollChildren"]}
@@ -10,5 +9,3 @@
 {"@id":"__imp_load_PowerSetActiveScheme","symbol_ids":["__imp_load_PowerSetActiveScheme"]}
 {"@id":"`SmartStretchDIBits'::`1'::filt$1","symbol_ids":["`SmartStretchDIBits'::`1'::filt$1"]}
 {"@id":"`ValidateConnectParameters'::`1'::filt$0","symbol_ids":["`ValidateConnectParameters'::`1'::filt$0"]}
-{"@id":"dummyImmGetCompositionFontA","symbol_ids":["dummyImmGetCompositionFontA","dummyImmSetCompositionFontA"]}
-{"@id":"dummyImmUnlockImeDpi","symbol_ids":["dummyImmUnlockImeDpi"]}
