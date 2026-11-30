@@ -1,13 +1,4 @@
-{"@id":"?CalcTrackDragRect@Scrollbar@@YAXPEAUtagSBTRACK@@@Z","symbol_ids":["?CalcTrackDragRect@Scrollbar@@YAXPEAUtagSBTRACK@@@Z"]}
-{"@id":"?ContScroll@Scrollbar@@YAXPEAUtagWND@@H@Z","symbol_ids":["?ContScroll@Scrollbar@@YAXPEAUtagWND@@H@Z"]}
-{"@id":"?ImeNotifyHandler@@YA_JPEAUtagIMEUI@@I_K_J@Z","symbol_ids":["?ImeNotifyHandler@@YA_JPEAUtagIMEUI@@I_K_J@Z"]}
-{"@id":"?SLCalcStringWidth@@YAHPEAUtagED@@PEAUHDC__@@KK@Z","symbol_ids":["?SLCalcStringWidth@@YAHPEAUtagED@@PEAUHDC__@@KK@Z"]}
-{"@id":"?xxxGotoNextMnem@@YAPEAUtagWND@@PEAU1@0G@Z","symbol_ids":["?xxxGotoNextMnem@@YAPEAUtagWND@@PEAU1@0G@Z"]}
-{"@id":"?xxxLBSetSel@@YAJPEAUtagLBIV@@HH@Z","symbol_ids":["?xxxLBSetSel@@YAJPEAUtagLBIV@@HH@Z"]}
-{"@id":"CalculatePopupWindowPosition","symbol_ids":["CalculatePopupWindowPosition","NtUserCalculatePopupWindowPosition"]}
-{"@id":"GetClassNameA$filt$0","symbol_ids":["GetClassNameA$filt$0"]}
-{"@id":"IsCharAlphaNumericW","symbol_ids":["IsCharAlphaNumericW","IsCharAlphaNumericWStub"]}
-{"@id":"LoadKeyboardLayoutEx","symbol_ids":["LoadKeyboardLayoutEx"]}
-{"@id":"MITGetCursorUpdateHandle","symbol_ids":["MITGetCursorUpdateHandle"]}
-{"@id":"RegisterDeviceNotificationA","symbol_ids":["RegisterDeviceNotificationA"]}
-{"@id":"wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState","symbol_ids":["wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState"]}
+{"@id":"IsClientToScreenPresent","symbol_ids":["IsClientToScreenPresent","IsGetCursorPosPresent","IsKillTimerPresent","IsMapWindowPointsPresent","IsScreenToClientPresent","IsSetCoalescableTimerPresent","IsSetCursorPosPresent","IsSetTimerPresent"]}
+{"@id":"RegisterDeviceNotificationA","symbol_ids":["RegisterDeviceNotificationA","RegisterDeviceNotificationA_Forwarder"]}
+{"@id":"__imp_load_SetClassLongA","symbol_ids":["__imp_load_SetClassLongA"]}
+{"@id":"__imp_load_SetThreadDesktop","symbol_ids":["__imp_load_SetThreadDesktop"]}

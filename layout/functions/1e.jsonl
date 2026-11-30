@@ -1,11 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":479568,"/size":16,"@id":"#ordinal2530"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374720,"/size":32,"@id":"#ordinal2587"}
-{"/cfg_edges":[],"/instructions":[],"/rva":533456,"/size":48,"@id":"?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CA@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411716,"/size":300,"@id":"?AllocGestureDataCopy@@YAPEAEPEAUHGESTUREINFO__@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431752,"/size":744,"@id":"?GetServerIMEKeyboardLayout@@YAKPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":584076,"/size":68,"@id":"GetScrollbarObjectIdString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478304,"/size":16,"@id":"NtUserSetCoveredWindowStates"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479216,"/size":16,"@id":"NtUserShowWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479632,"/size":16,"@id":"NtUserWindowFromPhysicalPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":289296,"/size":688,"@id":"_MapWindowPoints"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319204,"/size":328,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182256,"/size":256,"@id":"SetFocus"}

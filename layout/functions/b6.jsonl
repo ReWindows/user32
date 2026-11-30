@@ -1,10 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":471204,"/size":92,"@id":"?IsHelpParent@@YAHPEAUtagWND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452964,"/size":380,"@id":"?MB_UpdateDlgItem@@YAPEAEPEAUDLGITEMTEMPLATE@@PEAU_MSGBOXDATA@@HJJHHHHPEAGIH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184132,"/size":276,"@id":"?ReadIconFromFileMap@@YAPEAUHICON__@@PEAU_FILEINFO@@HKKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367104,"/size":560,"@id":"?SetScrollBarParameters@Scrollbar@@YAHPEAUtagSBDATA@@PEAUtagSCROLLINFO@@PEAHPEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":582528,"/size":96,"@id":"CreateSyntheticPointerDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502016,"/size":16,"@id":"DdeGetQualityOfService"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28240,"/size":44,"@id":"GetCapture"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214960,"/size":576,"@id":"GetParent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476336,"/size":16,"@id":"GetWindowRgnEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478608,"/size":16,"@id":"NtUserSetInternalWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126304,"/size":272,"@id":"DwmGetDxRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121600,"/size":256,"@id":"GetCapture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169008,"/size":240,"@id":"GetParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57040,"/size":272,"@id":"GetWindowRgnEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28024,"/size":84,"@id":"IsGetClassInfoAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26108,"/size":18,"@id":"__imp_load_BringWindowToTop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26324,"/size":18,"@id":"__imp_load_MoveWindow"}

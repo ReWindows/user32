@@ -1,10 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":474512,"/size":16,"@id":"#ordinal2648"}
-{"/cfg_edges":[],"/instructions":[],"/rva":533616,"/size":96,"@id":"?<lambda_invoker_cdecl>@<lambda_d51448ba32f8ef42e59400edd4566183>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12704,"/size":144,"@id":"?ListBoxWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27656,"/size":280,"@id":"?PaintRect@@YAHPEAUHWND__@@0PEAUHDC__@@PEAUHBRUSH__@@PEAUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359488,"/size":1005,"@id":"?StaticWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477216,"/size":16,"@id":"NtUserPrintWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400800,"/size":96,"@id":"ScrollWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106272,"/size":144,"@id":"SetMenuItemInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":597568,"/size":156,"@id":"WPP_SF_qdddddd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":486800,"/size":16,"@id":"_purecall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180880,"/size":304,"@id":"ScrollWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89968,"/size":288,"@id":"SetMenuItemInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185248,"/size":320,"@id":"SetWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119280,"/size":256,"@id":"ShutdownBlockReasonDestroy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16867,"/size":18,"@id":"__imp_load_DrawTextExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25838,"/size":18,"@id":"__imp_load_GetClientRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26972,"/size":18,"@id":"__imp_load_WindowFromPoint"}
