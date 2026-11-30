@@ -1,10 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":177792,"/size":16,"@id":"?AddRef@tagMNIDROPTARGET@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508672,"/size":20,"@id":"?DirectedYield@@YAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448312,"/size":464,"@id":"?MDIActivateDlgSize@@YAXPEAUHWND__@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483288,"/size":476,"@id":"?SvStartAdviseUpdate@@YAHPEAUtagXACT_INFO@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170012,"/size":37,"@id":"?ValidateHSZ@@YAKPEAUHSZ__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205648,"/size":16,"@id":"GetCIMSSM"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313360,"/size":176,"@id":"GetGestureInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138096,"/size":128,"@id":"MsgWaitForMultipleObjectsEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166484,"/size":60,"@id":"_GetWindowRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214590,"/size":21,"@id":"`CopyDibHdr'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62128,"/size":256,"@id":"GetGestureInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85376,"/size":272,"@id":"MsgWaitForMultipleObjectsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145344,"/size":256,"@id":"RIMOnTimerNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173784,"/size":18,"@id":"__imp_load_EnableShellWindowManagementBehavior"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169134,"/size":18,"@id":"__imp_load_SendTouchFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173136,"/size":18,"@id":"__imp_load_SoundSentry"}

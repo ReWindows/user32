@@ -1,8 +1,3 @@
-{"@id":"AttachThreadInput","symbol_ids":["AttachThreadInput","NtUserAttachThreadInput"]}
-{"@id":"CharNextW","symbol_ids":["CharNextW","CharNextWStub"]}
-{"@id":"DispatchMessageWorker","symbol_ids":["DispatchMessageWorker"]}
-{"@id":"FindWindowA","symbol_ids":["FindWindowA","WOWFindWindow"]}
-{"@id":"GetPointerInfoHistory","symbol_ids":["GetPointerInfoHistory"]}
-{"@id":"TileChildWindows","symbol_ids":["TileChildWindows"]}
-{"@id":"__ClientEventCallback","symbol_ids":["__ClientEventCallback"]}
-{"@id":"`ReadIconGuts'::`1'::filt$0","symbol_ids":["`ReadIconGuts'::`1'::filt$0"]}
+{"@id":"AttachThreadInput","symbol_ids":["AttachThreadInput","AttachThreadInput_Forwarder"]}
+{"@id":"FindWindowA","symbol_ids":["FindWindowA","FindWindowA_Forwarder"]}
+{"@id":"__imp_load_RIMGetDeviceProperties","symbol_ids":["__imp_load_RIMGetDeviceProperties"]}

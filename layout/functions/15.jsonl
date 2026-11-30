@@ -1,9 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":209328,"/size":16,"@id":"#ordinal2579"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10236,"/size":646,"@id":"?CreateDlgFont@@YAPEAUHFONT__@@PEAUHDC__@@PEAPEAGPEAUDLGTEMPLATE2@@KPEAHII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413996,"/size":164,"@id":"?MLGetLine@@YAJPEAUtagED@@KKPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157912,"/size":48,"@id":"?SP_GetFmtValue@@YAPEBDPEBDPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523488,"/size":160,"@id":"?_CreateWindowEx@@YAPEAUHWND__@@KPEBG0KHHHHPEAU1@PEAUHMENU__@@PEAX3W4ZBID@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205184,"/size":16,"@id":"DrawAnimatedRects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501936,"/size":32,"@id":"IMPQueryIMEW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208960,"/size":16,"@id":"NtUserMagSetContextInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328752,"/size":36,"@id":"`xxxCBCompleteEditWindow'::`1'::fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78128,"/size":256,"@id":"#ordinal2579"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157594,"/size":18,"@id":"__imp_load_GetComboBoxInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164113,"/size":18,"@id":"__imp_load_InSendMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180439,"/size":18,"@id":"__imp_load_RIMGetDevicePreparsedData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161617,"/size":18,"@id":"__imp_load_VkKeyScanExW"}
