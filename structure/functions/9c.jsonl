@@ -1,2 +1,7 @@
-{"@id":"IsDialogBoxParamAPresent","symbol_ids":["IsDialogBoxParamAPresent"]}
-{"@id":"__imp_load_MapVirtualKeyW","symbol_ids":["__imp_load_MapVirtualKeyW"]}
+{"@id":"<lambda_7e6bba2a811224aef299adbb422d8192>::operator()<HashTable<void * __ptr64>,unsigned __int64 & __ptr64>","symbol_ids":["<lambda_7e6bba2a811224aef299adbb422d8192>::operator()<HashTable<void * __ptr64>,unsigned __int64 & __ptr64>","<lambda_94ee80dd41248b4659e5fe804cb9b186>::operator()<HashTable<void * __ptr64>,unsigned __int64 & __ptr64>"]}
+{"@id":"??0UserWindowPropMangerClassA@@AEAA@XZ","symbol_ids":["??0UserWindowPropMangerClassA@@AEAA@XZ","??0UserWindowPropMangerClassW@@AEAA@XZ"]}
+{"@id":"?DispatchLocalReAlloc@@YAPEAXPEAXII0PEAPEAX@Z","symbol_ids":["?DispatchLocalReAlloc@@YAPEAXPEAXII0PEAPEAX@Z"]}
+{"@id":"?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z","symbol_ids":["?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z"]}
+{"@id":"?SetFeKeyboardFlags@@YAXGPEAUtagFE_KEYBOARDS@@@Z","symbol_ids":["?SetFeKeyboardFlags@@YAXGPEAUtagFE_KEYBOARDS@@@Z"]}
+{"@id":"?WilApi_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","symbol_ids":["?WilApi_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"]}
+{"@id":"?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z","symbol_ids":["?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z"]}

@@ -1,2 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":86000,"/size":240,"@id":"TrackMouseEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134996,"/size":18,"@id":"__imp_load_GetWindowRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166152,"/size":152,"@id":"??_GUserWinPropList@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143024,"/size":805,"@id":"?RealSystemParametersInfoA@@YAHIIPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439284,"/size":476,"@id":"?xxxLBDrawLBItem@@YAXPEAUtagLBIV@@HPEAUtagRECT@@HPEAUHBRUSH__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47568,"/size":1424,"@id":"_MonitorFromRect"}

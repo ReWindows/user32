@@ -1,4 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":31520,"/size":240,"@id":"GetCurrentInputMessageSource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102800,"/size":256,"@id":"PtInRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151026,"/size":139,"@id":"__imp_load_ClipCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138400,"/size":18,"@id":"__imp_load_InvalidateRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209888,"/size":16,"@id":"#ordinal2517"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60168,"/size":68,"@id":"?BitmapWidth@@YAHJJPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545808,"/size":320,"@id":"?RemoveGaps@@YAXPEAUtagRECT@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409520,"/size":564,"@id":"?SLChangeSelection@@YAXPEAUtagED@@PEAUHDC__@@KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347980,"/size":156,"@id":"?SubscribeFeaturePropertyCacheToEnabledStateChanges@details@wil@@YAXPEATwil_details_FeaturePropertyCache@@W4wil_FeatureChangeTime@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532400,"/size":176,"@id":"?fnCOPYGLOBALDATA@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451824,"/size":56,"@id":"DlgDirSelectExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209072,"/size":16,"@id":"GetCurrentInputMessageSource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149248,"/size":48,"@id":"PtInRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553920,"/size":60,"@id":"_IsDescendant"}

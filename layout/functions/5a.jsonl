@@ -1,7 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7392,"/size":224,"@id":"GetMessageTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32016,"/size":256,"@id":"GetPointerFrameInfoHistory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145316,"/size":84,"@id":"IsBeginLayoutUpdatePresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34000,"/size":224,"@id":"SetCaretBlinkTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134312,"/size":18,"@id":"__imp_load_EnumPropsExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133646,"/size":18,"@id":"__imp_load_GetAncestor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143376,"/size":139,"@id":"__imp_load_ReleaseDwmHitTestWaiters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191188,"/size":321,"@id":"?InternalDialogBox@@YA_JPEAXPEAUDLGTEMPLATE@@PEAUHWND__@@P6A_J2I_K_J@Z4I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531296,"/size":176,"@id":"?PowerSuspendResumeCallback@@YAKPEAXK0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471988,"/size":196,"@id":"?StartTaskModalDialog@@YAXPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89128,"/size":56,"@id":"?ValidateHwnd@@YAPEAUtagWND@@PEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334096,"/size":1406,"@id":"?xxxCBInternalUpdateEditWindow@@YAXPEAUtagCBox@@PEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170400,"/size":20,"@id":"GetMessageTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321840,"/size":64,"@id":"GetPointerFrameInfoHistory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173648,"/size":20,"@id":"SetCaretBlinkTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333616,"/size":36,"@id":"`xxxCBGetTextHelper'::`1'::fin$0"}
