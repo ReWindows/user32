@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":195200,"/size":16,"@id":"DelayLoadFailureHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384332,"/size":756,"@id":"ECDoIMEMenuCommand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195184,"/size":16,"@id":"DelayLoadFailureHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384316,"/size":756,"@id":"ECDoIMEMenuCommand"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17640,"/size":44,"@id":"FixupCallbackPointers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211344,"/size":16,"@id":"IsChildWindowDpiMessageEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207152,"/size":16,"@id":"NtGdiGetUFI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211968,"/size":16,"@id":"NtUserRegisterDManipHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":332936,"/size":304,"@id":"xxxCBCommandHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211328,"/size":16,"@id":"IsChildWindowDpiMessageEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207136,"/size":16,"@id":"NtGdiGetUFI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211952,"/size":16,"@id":"NtUserRegisterDManipHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332920,"/size":304,"@id":"xxxCBCommandHandler"}

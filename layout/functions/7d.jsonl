@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":473420,"/size":160,"@id":"CItemInWindowVarOwnerDraw"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175744,"/size":16,"@id":"DrawMenuBar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129296,"/size":48,"@id":"GetClassNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205296,"/size":16,"@id":"NtGdiDrawEscape"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207488,"/size":16,"@id":"NtGdiPATHOBJ_vEnumStartClipLines"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473404,"/size":160,"@id":"CItemInWindowVarOwnerDraw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175728,"/size":16,"@id":"DrawMenuBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129280,"/size":48,"@id":"GetClassNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205280,"/size":16,"@id":"NtGdiDrawEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207472,"/size":16,"@id":"NtGdiPATHOBJ_vEnumStartClipLines"}

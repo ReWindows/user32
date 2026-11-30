@@ -5,6 +5,12 @@
       "first_windows": "10.0.10240.17354",
       "key": "1479537640-47D15ECF74EF415391E12DCBAB9C5C20-1",
       "sha256": "256e3268bb41ac9fe92ddec31ba31bb4abb5a933ddb411b44b42980dd4b724a4"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.17643",
+      "key": "1505796164-786DC098C7C64A21B05D0EDB16D19E3D-1",
+      "sha256": "b92976b8523eafee162e36d21fbc29380606a251dec1d7ff6a79e9f665679ab1"
     }
   ],
   "format": 2,

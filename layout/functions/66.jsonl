@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":298656,"/size":584,"@id":"BNMultiExtent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194784,"/size":16,"@id":"GetCharABCWidthsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143632,"/size":80,"@id":"GetKeyboardLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298640,"/size":584,"@id":"BNMultiExtent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194768,"/size":16,"@id":"GetCharABCWidthsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143616,"/size":80,"@id":"GetKeyboardLayout"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121520,"/size":240,"@id":"GetMenuItemInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541000,"/size":212,"@id":"GetSystemModulePath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202896,"/size":16,"@id":"NtGdiDdDDIEscape"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206944,"/size":16,"@id":"NtGdiGetOPMRandomNumber"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196192,"/size":16,"@id":"NtUserCallHwndLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366448,"/size":128,"@id":"PackDDElParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540984,"/size":212,"@id":"GetSystemModulePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202880,"/size":16,"@id":"NtGdiDdDDIEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206928,"/size":16,"@id":"NtGdiGetOPMRandomNumber"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196176,"/size":16,"@id":"NtUserCallHwndLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366432,"/size":128,"@id":"PackDDElParam"}
