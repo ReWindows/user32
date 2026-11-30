@@ -1,5 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":70128,"/size":16,"@id":"GetClassWord#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20128,"/size":80,"@id":"LoadMenuW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27824,"/size":48,"@id":"ReleaseCapture"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64064,"/size":32,"@id":"__imp_load_IsHungAppWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74816,"/size":32,"@id":"__imp_load_MonitorFromRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593280,"/size":156,"@id":"CreateWindowIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587472,"/size":156,"@id":"FreeUMHandleEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78924,"/size":116,"@id":"HMValidateSharedHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19904,"/size":80,"@id":"LoadMenuW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559532,"/size":852,"@id":"MessageBoxWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414200,"/size":60,"@id":"ProcessTerminateMsg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180112,"/size":32,"@id":"ReleaseCapture"}

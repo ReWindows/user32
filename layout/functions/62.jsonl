@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":66752,"/size":16,"@id":"AdjustWindowRectEx#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52048,"/size":16,"@id":"EndPaint#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70368,"/size":16,"@id":"GetClassLongPtrA#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41760,"/size":96,"@id":"GetDCEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36544,"/size":64,"@id":"SwitchToThisWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36832,"/size":96,"@id":"UpdateWindowTrackingInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70912,"/size":32,"@id":"__imp_load_OpenDesktopA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7800,"/size":120,"@id":"ApplyFunctionToObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212432,"/size":16,"@id":"GetDCEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":635900,"/size":216,"@id":"GetWindowBordersWithCompatFlags2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166816,"/size":64,"@id":"IsImmersiveProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608336,"/size":32,"@id":"IsQueueAttached"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9744,"/size":32,"@id":"SwitchToThisWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111496,"/size":44,"@id":"wcsncpycch"}

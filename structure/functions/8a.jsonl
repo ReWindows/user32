@@ -1,5 +1,9 @@
-{"@id":"CheckMenuRadioItem","symbol_ids":["CheckMenuRadioItem","CheckMenuRadioItem_Forwarder"]}
-{"@id":"GetMessagePos","symbol_ids":["GetMessagePos","GetMessagePos_Forwarder"]}
-{"@id":"HungWindowFromGhostWindow#1","symbol_ids":["HungWindowFromGhostWindow"]}
-{"@id":"__imp_load_OffsetRect","symbol_ids":["__imp_load_OffsetRect"]}
-{"@id":"__imp_load_ScrollDC","symbol_ids":["__imp_load_ScrollDC"]}
+{"@id":"CallHookWithSEH$filt$0","symbol_ids":["CallHookWithSEH$filt$0"]}
+{"@id":"CheckMenuRadioItem","symbol_ids":["CheckMenuRadioItem"]}
+{"@id":"CsrBroadcastSystemMessageExW","symbol_ids":["CsrBroadcastSystemMessageExW"]}
+{"@id":"GetIcoCurHeight","symbol_ids":["GetIcoCurHeight"]}
+{"@id":"GetMessagePos","symbol_ids":["GetMessagePos"]}
+{"@id":"RtlMBMessageWParamCharToWCS","symbol_ids":["RtlMBMessageWParamCharToWCS"]}
+{"@id":"_GetMenuDefaultItem","symbol_ids":["_GetMenuDefaultItem"]}
+{"@id":"_GetWindowLong","symbol_ids":["_GetWindowLong"]}
+{"@id":"__imp_load_EdpGetAppLockerUniqueAppIdentifier","symbol_ids":["__imp_load_EdpGetAppLockerUniqueAppIdentifier"]}

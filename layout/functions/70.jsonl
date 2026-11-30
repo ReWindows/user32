@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":24400,"/size":80,"@id":"GetGestureInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68240,"/size":16,"@id":"GetWindowInfo#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29200,"/size":96,"@id":"MsgWaitForMultipleObjectsEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46320,"/size":80,"@id":"RIMOnTimerNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73904,"/size":16,"@id":"RegisterRawInputDevices#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68688,"/size":32,"@id":"__imp_load_EnableShellWindowManagementBehavior"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68112,"/size":32,"@id":"__imp_load_SoundSentry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212288,"/size":16,"@id":"GetCIMSSM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356304,"/size":176,"@id":"GetGestureInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604592,"/size":80,"@id":"ImeWndProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143696,"/size":384,"@id":"InternalEnumObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548944,"/size":3536,"@id":"MB_CalcDialogSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124320,"/size":608,"@id":"MsgWaitForMultipleObjectsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415476,"/size":488,"@id":"_ClientCopyDDEIn1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81648,"/size":832,"@id":"_GetWindowRect"}
