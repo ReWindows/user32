@@ -1,6 +1,7 @@
 {"@id":"#ordinal2519","symbol_ids":["#ordinal2519","NtUserEnableMouseInputForCursorSuppression","ZwUserEnableMouseInputForCursorSuppression"]}
 {"@id":"BringWindowToTop","symbol_ids":["BringWindowToTop"]}
 {"@id":"ECInvalidateClient","symbol_ids":["ECInvalidateClient"]}
+{"@id":"EdpContextIsManagedForAny","symbol_ids":["EdpContextIsManagedForAny"]}
 {"@id":"EnumDisplaySettingsExA","symbol_ids":["EnumDisplaySettingsExA"]}
 {"@id":"GetKeyboardType","symbol_ids":["GetKeyboardType"]}
 {"@id":"GetPropA","symbol_ids":["GetPropA"]}

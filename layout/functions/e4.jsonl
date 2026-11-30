@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":180288,"/size":16,"@id":"DisableProcessWindowsGhosting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175040,"/size":112,"@id":"GetScrollPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151616,"/size":128,"@id":"PostThreadMessageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540448,"/size":224,"@id":"SendMessageCallbackA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147248,"/size":112,"@id":"__fnEMPTY"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174192,"/size":16,"@id":"DisableProcessWindowsGhosting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581360,"/size":264,"@id":"EdpContextGetEnterpriseIdForClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187120,"/size":112,"@id":"GetScrollPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161216,"/size":128,"@id":"PostThreadMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559936,"/size":208,"@id":"SendMessageCallbackA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156016,"/size":112,"@id":"__fnEMPTY"}

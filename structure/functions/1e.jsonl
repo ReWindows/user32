@@ -9,7 +9,6 @@
 {"@id":"NtUserShowWindow","symbol_ids":["NtUserShowWindow","ShowWindow","ZwUserShowWindow"]}
 {"@id":"NtUserUnregisterClass","symbol_ids":["NtUserUnregisterClass","ZwUserUnregisterClass"]}
 {"@id":"NtUserWindowFromPhysicalPoint","symbol_ids":["NtUserWindowFromPhysicalPoint","WindowFromPhysicalPoint","ZwUserWindowFromPhysicalPoint"]}
-{"@id":"Pel8Checked","symbol_ids":["Pel8Checked"]}
 {"@id":"_FindProp","symbol_ids":["_FindProp"]}
 {"@id":"_MapWindowPoints","symbol_ids":["_MapWindowPoints"]}
 {"@id":"_SetWindowLongPtr","symbol_ids":["_SetWindowLongPtr"]}

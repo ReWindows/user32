@@ -1,5 +1,6 @@
 {"@id":"AllocLookasideEntry","symbol_ids":["AllocLookasideEntry"]}
 {"@id":"CheckDlgButton","symbol_ids":["CheckDlgButton"]}
+{"@id":"InitializeLocalizedStrings","symbol_ids":["InitializeLocalizedStrings"]}
 {"@id":"NtDCompositionSynchronize","symbol_ids":["NtDCompositionSynchronize","ZwDCompositionSynchronize"]}
 {"@id":"NtGdiDdBlt","symbol_ids":["NtGdiDdBlt","ZwGdiDdBlt"]}
 {"@id":"NtGdiDdDDICreateKeyedMutex","symbol_ids":["NtGdiDdDDICreateKeyedMutex","ZwGdiDdDDICreateKeyedMutex"]}

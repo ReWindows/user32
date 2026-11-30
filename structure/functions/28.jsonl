@@ -7,4 +7,5 @@
 {"@id":"NtGdiDdDDIPresentMultiPlaneOverlay","symbol_ids":["NtGdiDdDDIPresentMultiPlaneOverlay","ZwGdiDdDDIPresentMultiPlaneOverlay"]}
 {"@id":"NtGdiDdGetDxHandle","symbol_ids":["NtGdiDdGetDxHandle","ZwGdiDdGetDxHandle"]}
 {"@id":"SLPasteText","symbol_ids":["SLPasteText"]}
+{"@id":"SrpCreateEnterpriseId","symbol_ids":["SrpCreateEnterpriseId"]}
 {"@id":"__ClientMonitorEnumProc","symbol_ids":["__ClientMonitorEnumProc"]}

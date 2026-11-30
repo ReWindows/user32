@@ -8,4 +8,5 @@
 {"@id":"NtUserCheckMenuItem","symbol_ids":["NtUserCheckMenuItem","ZwUserCheckMenuItem"]}
 {"@id":"NtUserPostMessage","symbol_ids":["NtUserPostMessage","ZwUserPostMessage"]}
 {"@id":"SP_Reverse","symbol_ids":["SP_Reverse"]}
+{"@id":"SrpCreateEnterpriseContext","symbol_ids":["SrpCreateEnterpriseContext"]}
 {"@id":"_MonitorFromRect","symbol_ids":["_MonitorFromRect"]}

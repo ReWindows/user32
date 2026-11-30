@@ -6,7 +6,6 @@
 {"@id":"NtGdiDdDDIPresentMultiPlaneOverlay2","symbol_ids":["NtGdiDdDDIPresentMultiPlaneOverlay2","ZwGdiDdDDIPresentMultiPlaneOverlay2"]}
 {"@id":"NtGdiDdGetInternalMoCompInfo","symbol_ids":["NtGdiDdGetInternalMoCompInfo","ZwGdiDdGetInternalMoCompInfo"]}
 {"@id":"NtUserSwitchDesktop","symbol_ids":["NtUserSwitchDesktop","ZwUserSwitchDesktop"]}
-{"@id":"Pel4Checked","symbol_ids":["Pel4Checked"]}
 {"@id":"RegisterGhostWindow","symbol_ids":["RegisterGhostWindow"]}
 {"@id":"_DefSetText","symbol_ids":["_DefSetText"]}
 {"@id":"__ClientWOWGetProcModule","symbol_ids":["__ClientWOWGetProcModule"]}

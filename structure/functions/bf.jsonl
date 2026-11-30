@@ -1,5 +1,6 @@
 {"@id":"ClSpontAdviseData","symbol_ids":["ClSpontAdviseData"]}
 {"@id":"ClStartAdvise","symbol_ids":["ClStartAdvise"]}
+{"@id":"EdpContextSerializerUpdateOrAddKeyValue","symbol_ids":["EdpContextSerializerUpdateOrAddKeyValue"]}
 {"@id":"GetClipboardAccessToken","symbol_ids":["GetClipboardAccessToken","NtUserGetClipboardAccessToken","ZwUserGetClipboardAccessToken"]}
 {"@id":"GetRawInputDeviceInfoW","symbol_ids":["GetRawInputDeviceInfoW"]}
 {"@id":"GetRawInputDeviceList","symbol_ids":["GetRawInputDeviceList","NtUserGetRawInputDeviceList","ZwUserGetRawInputDeviceList"]}

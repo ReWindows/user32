@@ -3,6 +3,7 @@
 {"@id":"ECSetCaretHandler","symbol_ids":["ECSetCaretHandler"]}
 {"@id":"FreeDDEData","symbol_ids":["FreeDDEData"]}
 {"@id":"GetMenu","symbol_ids":["GetMenu"]}
+{"@id":"GetPointersOfAttributesValues","symbol_ids":["GetPointersOfAttributesValues"]}
 {"@id":"InitInstrument","symbol_ids":["InitInstrument"]}
 {"@id":"LoadBitmapA","symbol_ids":["LoadBitmapA"]}
 {"@id":"LockWorkStation","symbol_ids":["LockWorkStation","NtUserLockWorkStation","ZwUserLockWorkStation"]}

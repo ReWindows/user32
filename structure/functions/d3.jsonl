@@ -1,5 +1,6 @@
 {"@id":"AddEllipsisAndDrawLine","symbol_ids":["AddEllipsisAndDrawLine"]}
 {"@id":"CreateDlgFont","symbol_ids":["CreateDlgFont"]}
+{"@id":"EdpContextSubscribeEdpIsActiveCache","symbol_ids":["EdpContextSubscribeEdpIsActiveCache"]}
 {"@id":"ImeControlHandler","symbol_ids":["ImeControlHandler"]}
 {"@id":"LookupIconIdFromDirectoryWorker","symbol_ids":["LookupIconIdFromDirectoryWorker"]}
 {"@id":"NtGdiDdDDIDestroyAllocation","symbol_ids":["NtGdiDdDDIDestroyAllocation","ZwGdiDdDDIDestroyAllocation"]}

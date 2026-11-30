@@ -5,6 +5,7 @@
 {"@id":"NtCreateImplicitCompositionInputSink","symbol_ids":["NtCreateImplicitCompositionInputSink","ZwCreateImplicitCompositionInputSink"]}
 {"@id":"NtGdiDeleteColorSpace","symbol_ids":["NtGdiDeleteColorSpace","ZwGdiDeleteColorSpace"]}
 {"@id":"NtUserResolveDesktopForWOW","symbol_ids":["NtUserResolveDesktopForWOW","ResolveDesktopForWOW","ZwUserResolveDesktopForWOW"]}
+{"@id":"QueryFlags","symbol_ids":["QueryFlags"]}
 {"@id":"SLGetClipRect","symbol_ids":["SLGetClipRect"]}
 {"@id":"SetDlgItemTextA","symbol_ids":["SetDlgItemTextA"]}
 {"@id":"SetSysColorsTemp","symbol_ids":["SetSysColorsTemp"]}

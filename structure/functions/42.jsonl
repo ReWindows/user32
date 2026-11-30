@@ -1,4 +1,6 @@
 {"@id":"ChangeDisplaySettingsExW","symbol_ids":["ChangeDisplaySettingsExW"]}
+{"@id":"EdpContextSetProcessEdpState","symbol_ids":["EdpContextSetProcessEdpState"]}
+{"@id":"EdpContextUpdateEdpIsActiveCacheCallback","symbol_ids":["EdpContextUpdateEdpIsActiveCacheCallback"]}
 {"@id":"GetDoubleClickTime","symbol_ids":["GetDoubleClickTime","NtUserGetDoubleClickTime","ZwUserGetDoubleClickTime"]}
 {"@id":"GetPriorityClipboardFormat","symbol_ids":["GetPriorityClipboardFormat","NtUserGetPriorityClipboardFormat","ZwUserGetPriorityClipboardFormat"]}
 {"@id":"InjectTouchInput","symbol_ids":["InjectTouchInput","NtUserInjectTouchInput","ZwUserInjectTouchInput"]}

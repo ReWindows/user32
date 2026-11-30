@@ -9,7 +9,6 @@
 {"@id":"NtGdiDdLockD3D","symbol_ids":["NtGdiDdLockD3D","ZwGdiDdLockD3D"]}
 {"@id":"NtGdiTransformPoints","symbol_ids":["NtGdiTransformPoints","ZwGdiTransformPoints"]}
 {"@id":"NtUserGetDpiForMonitor","symbol_ids":["NtUserGetDpiForMonitor","ZwUserGetDpiForMonitor"]}
-{"@id":"Pel24Checked","symbol_ids":["Pel24Checked"]}
 {"@id":"SetMenu","symbol_ids":["SetMenu"]}
 {"@id":"WinHelpW","symbol_ids":["WinHelpW"]}
 {"@id":"wcscmp","symbol_ids":["wcscmp"]}

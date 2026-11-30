@@ -1,6 +1,5 @@
 {"@id":"MessageBoxTimeoutW","symbol_ids":["MessageBoxTimeoutW"]}
 {"@id":"NtGdiDdDDIAdjustFullscreenGamma","symbol_ids":["NtGdiDdDDIAdjustFullscreenGamma","ZwGdiDdDDIAdjustFullscreenGamma"]}
-{"@id":"NtGdiDdDDINetDispStartMiracastDisplayDeviceEx","symbol_ids":["NtGdiDdDDINetDispStartMiracastDisplayDeviceEx","ZwGdiDdDDINetDispStartMiracastDisplayDeviceEx"]}
 {"@id":"NtGdiDdDDIQueryClockCalibration","symbol_ids":["NtGdiDdDDIQueryClockCalibration","ZwGdiDdDDIQueryClockCalibration"]}
 {"@id":"NtUserCreateWindowEx","symbol_ids":["NtUserCreateWindowEx","ZwUserCreateWindowEx"]}
 {"@id":"NtUserMNDragLeave","symbol_ids":["NtUserMNDragLeave","ZwUserMNDragLeave"]}

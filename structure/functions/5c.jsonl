@@ -1,3 +1,4 @@
+{"@id":"CopyEnterpriseIds","symbol_ids":["CopyEnterpriseIds"]}
 {"@id":"CreateIconFromResource","symbol_ids":["CreateIconFromResource"]}
 {"@id":"DwmKernelStartup","symbol_ids":["DwmKernelStartup","NtUserDwmKernelStartup","ZwUserDwmKernelStartup"]}
 {"@id":"EditWndProc","symbol_ids":["EditWndProc"]}

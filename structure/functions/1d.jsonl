@@ -1,4 +1,5 @@
 {"@id":"CloseKeyboardLayoutFile","symbol_ids":["CloseKeyboardLayoutFile"]}
+{"@id":"EdpContextGetProcessUniqueAppIdAttributeValue","symbol_ids":["EdpContextGetProcessUniqueAppIdAttributeValue"]}
 {"@id":"GetMenuInfo","symbol_ids":["GetMenuInfo"]}
 {"@id":"GetTextExtentPointW","symbol_ids":["GetTextExtentPointW"]}
 {"@id":"ModifyMenuA","symbol_ids":["ModifyMenuA"]}

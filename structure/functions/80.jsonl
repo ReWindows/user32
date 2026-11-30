@@ -2,7 +2,6 @@
 {"@id":"DdeCreateStringHandleA","symbol_ids":["DdeCreateStringHandleA"]}
 {"@id":"EnableScrollBar$fin$0","symbol_ids":["EnableScrollBar$fin$0"]}
 {"@id":"GetCursorBitCount","symbol_ids":["GetCursorBitCount"]}
-{"@id":"NtDCompositionSendDwmLpcMessage","symbol_ids":["NtDCompositionSendDwmLpcMessage","ZwDCompositionSendDwmLpcMessage"]}
 {"@id":"NtGdiDdDDIMapGpuVirtualAddress","symbol_ids":["NtGdiDdDDIMapGpuVirtualAddress","ZwGdiDdDDIMapGpuVirtualAddress"]}
 {"@id":"NtGdiWidenPath","symbol_ids":["NtGdiWidenPath","ZwGdiWidenPath"]}
 {"@id":"NtUserUnregisterHotKey","symbol_ids":["NtUserUnregisterHotKey","UnregisterHotKey","ZwUserUnregisterHotKey"]}

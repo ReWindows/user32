@@ -1,4 +1,4 @@
-{"@id":"#ordinal2540","symbol_ids":["#ordinal2540","SetActiveImmersiveWindow"]}
+{"@id":"#ordinal2540","symbol_ids":["#ordinal2540","SetCancelRotationDelayHintWindow"]}
 {"@id":"CascadeChildWindows","symbol_ids":["CascadeChildWindows"]}
 {"@id":"EditWndProcW","symbol_ids":["EditWndProcW"]}
 {"@id":"GetClassInfoW","symbol_ids":["GetClassInfoW"]}

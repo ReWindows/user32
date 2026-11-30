@@ -6,12 +6,13 @@
 {"@id":"MessageBeep","symbol_ids":["MessageBeep"]}
 {"@id":"NtGdiDDCCIGetVCPFeature","symbol_ids":["NtGdiDDCCIGetVCPFeature","ZwGdiDDCCIGetVCPFeature"]}
 {"@id":"NtGdiEngDeletePalette","symbol_ids":["NtGdiEngDeletePalette","ZwGdiEngDeletePalette"]}
+{"@id":"NtGdiGetCertificateSizeByHandle","symbol_ids":["NtGdiGetCertificateSizeByHandle","ZwGdiGetCertificateSizeByHandle"]}
 {"@id":"NtGdiGetDeviceCaps","symbol_ids":["NtGdiGetDeviceCaps","ZwGdiGetDeviceCaps"]}
 {"@id":"NtGdiGetWidthTable","symbol_ids":["NtGdiGetWidthTable","ZwGdiGetWidthTable"]}
 {"@id":"NtGdiSelectBitmap","symbol_ids":["NtGdiSelectBitmap","ZwGdiSelectBitmap"]}
 {"@id":"NtGdiSetOPMSigningKeyAndSequenceNumbers","symbol_ids":["NtGdiSetOPMSigningKeyAndSequenceNumbers","ZwGdiSetOPMSigningKeyAndSequenceNumbers"]}
 {"@id":"NtUserGetAppImeLevel","symbol_ids":["NtUserGetAppImeLevel","ZwUserGetAppImeLevel"]}
-{"@id":"ULongLongAdd","symbol_ids":["ULongLongAdd"]}
+{"@id":"QueryAttributes","symbol_ids":["QueryAttributes"]}
 {"@id":"__fnINLPMDICREATESTRUCT","symbol_ids":["__fnINLPMDICREATESTRUCT"]}
 {"@id":"__fnNCDESTROY","symbol_ids":["__fnNCDESTROY"]}
 {"@id":"xxxBNReleaseCapture","symbol_ids":["xxxBNReleaseCapture"]}

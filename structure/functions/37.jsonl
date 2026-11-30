@@ -11,6 +11,7 @@
 {"@id":"NtGdiDdDDIOutputDuplGetMetaData","symbol_ids":["NtGdiDdDDIOutputDuplGetMetaData","ZwGdiDdDDIOutputDuplGetMetaData"]}
 {"@id":"NtGdiGetDeviceGammaRamp","symbol_ids":["NtGdiGetDeviceGammaRamp","ZwGdiGetDeviceGammaRamp"]}
 {"@id":"NtUserRemoteConnect","symbol_ids":["NtUserRemoteConnect","ZwUserRemoteConnect"]}
+{"@id":"StoreKeyValue","symbol_ids":["StoreKeyValue"]}
 {"@id":"__ClientThreadSetup","symbol_ids":["__ClientThreadSetup"]}
 {"@id":"__fnINSTRINGNULL","symbol_ids":["__fnINSTRINGNULL"]}
 {"@id":"__fnINWPARAMDBCSCHAR","symbol_ids":["__fnINWPARAMDBCSCHAR"]}

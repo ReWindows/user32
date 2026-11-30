@@ -1,5 +1,4 @@
 {"@id":"AdjustWindowRectExInternal","symbol_ids":["AdjustWindowRectExInternal"]}
-{"@id":"AreTimerProcExceptionsSuppressed","symbol_ids":["AreTimerProcExceptionsSuppressed"]}
 {"@id":"CreateIcoCur","symbol_ids":["CreateIcoCur"]}
 {"@id":"ImeBroadCastMsg","symbol_ids":["ImeBroadCastMsg"]}
 {"@id":"NtGdiGetCertificate","symbol_ids":["NtGdiGetCertificate","ZwGdiGetCertificate"]}

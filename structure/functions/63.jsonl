@@ -3,6 +3,7 @@
 {"@id":"CharLowerBuffW","symbol_ids":["CharLowerBuffW","CharLowerBuffWStub"]}
 {"@id":"ClStartRequest","symbol_ids":["ClStartRequest"]}
 {"@id":"CreateDpiCursors","symbol_ids":["CreateDpiCursors"]}
+{"@id":"EdpContextIsAccessExplicitlyAllowedForContext","symbol_ids":["EdpContextIsAccessExplicitlyAllowedForContext"]}
 {"@id":"FlashWindowEx","symbol_ids":["FlashWindowEx","NtUserFlashWindowEx","ZwUserFlashWindowEx"]}
 {"@id":"GetPointerFrameArrivalTimes","symbol_ids":["GetPointerFrameArrivalTimes","NtUserGetPointerFrameArrivalTimes","ZwUserGetPointerFrameArrivalTimes"]}
 {"@id":"InitClsMenuNameA","symbol_ids":["InitClsMenuNameA"]}

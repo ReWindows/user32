@@ -1,6 +1,7 @@
 {"@id":"#ordinal2506","symbol_ids":["#ordinal2506","SendGesture"]}
 {"@id":"CopyMsgMask","symbol_ids":["CopyMsgMask"]}
 {"@id":"CreateDesktopW","symbol_ids":["CreateDesktopW"]}
+{"@id":"EdpContextIsAppClipboardConsentCached","symbol_ids":["EdpContextIsAppClipboardConsentCached"]}
 {"@id":"GetQueueStatus","symbol_ids":["GetQueueStatus"]}
 {"@id":"GetRegistryKeyDWORDValue","symbol_ids":["GetRegistryKeyDWORDValue"]}
 {"@id":"IsCharUpperA","symbol_ids":["IsCharUpperA","IsCharUpperAStub"]}

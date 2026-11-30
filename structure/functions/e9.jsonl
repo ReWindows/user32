@@ -10,5 +10,5 @@
 {"@id":"NtGdiUnloadPrinterDriver","symbol_ids":["NtGdiUnloadPrinterDriver","ZwGdiUnloadPrinterDriver"]}
 {"@id":"NtTokenManagerConfirmOutstandingAnalogToken","symbol_ids":["NtTokenManagerConfirmOutstandingAnalogToken","ZwTokenManagerConfirmOutstandingAnalogToken"]}
 {"@id":"NtUserWaitForInputIdle","symbol_ids":["NtUserWaitForInputIdle","ZwUserWaitForInputIdle"]}
-{"@id":"RIMAreSiblingDevices","symbol_ids":["RIMAreSiblingDevices","RIMDeviceIoControl","RIMGetDevicePreparsedData","RIMGetDeviceProperties","RIMOnPnpNotification","RIMOnTimerNotification","RIMReadInput","RIMRegisterForInput","RIMSetTestModeStatus","RIMUnregisterForInput"]}
+{"@id":"RIMAreSiblingDevices","symbol_ids":["RIMAreSiblingDevices","RIMDeviceIoControl","RIMGetDevicePreparsedData","RIMGetDeviceProperties","RIMGetPhysicalDeviceRect","RIMOnPnpNotification","RIMOnTimerNotification","RIMReadInput","RIMRegisterForInput","RIMSetTestModeStatus","RIMUnregisterForInput"]}
 {"@id":"VerNtUserCreateWindowEx","symbol_ids":["VerNtUserCreateWindowEx"]}

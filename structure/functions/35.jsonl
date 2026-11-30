@@ -2,6 +2,7 @@
 {"@id":"DrawBox","symbol_ids":["DrawBox"]}
 {"@id":"ECGetText","symbol_ids":["ECGetText"]}
 {"@id":"FillTriangle","symbol_ids":["FillTriangle"]}
+{"@id":"NtDCompositionAttachMouseWheelToHwnd","symbol_ids":["NtDCompositionAttachMouseWheelToHwnd","ZwDCompositionAttachMouseWheelToHwnd"]}
 {"@id":"NtDCompositionGetFrameSurfaceUpdates","symbol_ids":["NtDCompositionGetFrameSurfaceUpdates","ZwDCompositionGetFrameSurfaceUpdates"]}
 {"@id":"NtTokenManagerThread","symbol_ids":["NtTokenManagerThread","ZwTokenManagerThread"]}
 {"@id":"NtUserGetMenuIndex","symbol_ids":["NtUserGetMenuIndex","ZwUserGetMenuIndex"]}

@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":315680,"/size":16,"@id":"GetWinStationInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74624,"/size":496,"@id":"GetWindowFrameMetricInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205152,"/size":16,"@id":"NtGdiDdDDIEnumAdapters2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206800,"/size":16,"@id":"NtGdiDdDDIUpdateGpuVirtualAddress"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208496,"/size":16,"@id":"NtGdiExtFloodFill"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209136,"/size":16,"@id":"NtGdiGetLinkedUFIs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161200,"/size":20,"@id":"SetWindowLongA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121744,"/size":112,"@id":"__fnDWORD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586304,"/size":228,"@id":"GetEnterpriseContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337312,"/size":16,"@id":"GetWinStationInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79504,"/size":512,"@id":"GetWindowFrameMetricInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218912,"/size":32,"@id":"NtGdiDdDDIEnumAdapters2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222240,"/size":32,"@id":"NtGdiDdDDIUpdateGpuVirtualAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225632,"/size":32,"@id":"NtGdiExtFloodFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226976,"/size":32,"@id":"NtGdiGetLinkedUFIs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94144,"/size":32,"@id":"SetWindowLongA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133456,"/size":112,"@id":"__fnDWORD"}

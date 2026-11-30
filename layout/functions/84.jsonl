@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":481072,"/size":128,"@id":"CreateMDIWindowA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557348,"/size":84,"@id":"EnumPwndDlgChildProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75216,"/size":84,"@id":"GetResizeBorderWidthInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206240,"/size":16,"@id":"NtGdiDdDDIQueryVideoMemoryInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198592,"/size":16,"@id":"NtUserCallTwoParam"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160048,"/size":96,"@id":"__ClientWaitMessageExMPH"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135808,"/size":256,"@id":"__fnINLPCREATESTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502224,"/size":128,"@id":"CreateMDIWindowA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576180,"/size":84,"@id":"EnumPwndDlgChildProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80112,"/size":84,"@id":"GetResizeBorderWidthInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221088,"/size":32,"@id":"NtGdiDdDDIQueryVideoMemoryInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205792,"/size":32,"@id":"NtUserCallTwoParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167072,"/size":96,"@id":"__ClientWaitMessageExMPH"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143728,"/size":256,"@id":"__fnINLPCREATESTRUCT"}

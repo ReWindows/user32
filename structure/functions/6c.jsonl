@@ -1,4 +1,5 @@
 {"@id":"#ordinal2010","symbol_ids":["#ordinal2010","NtUserSlicerControl","ZwUserSlicerControl"]}
+{"@id":"#ordinal2583","symbol_ids":["#ordinal2583","GetSystemDPI"]}
 {"@id":"CliSetDefaultImeHotKeys","symbol_ids":["CliSetDefaultImeHotKeys"]}
 {"@id":"CreateDialogIndirectParamW","symbol_ids":["CreateDialogIndirectParamW"]}
 {"@id":"CreateHandle","symbol_ids":["CreateHandle"]}

@@ -2,6 +2,7 @@
 {"@id":"AddAccResource","symbol_ids":["AddAccResource"]}
 {"@id":"CallHookWithSEH","symbol_ids":["CallHookWithSEH"]}
 {"@id":"DefWindowProcA$fin$0","symbol_ids":["DefWindowProcA$fin$0"]}
+{"@id":"EdpContextGetProcessEdpState","symbol_ids":["EdpContextGetProcessEdpState"]}
 {"@id":"EnumDisplaySettingsA","symbol_ids":["EnumDisplaySettingsA"]}
 {"@id":"ForceResetUserApiHook","symbol_ids":["ForceResetUserApiHook"]}
 {"@id":"NtGdiBRUSHOBJ_hGetColorTransform","symbol_ids":["NtGdiBRUSHOBJ_hGetColorTransform","ZwGdiBRUSHOBJ_hGetColorTransform"]}
@@ -9,6 +10,5 @@
 {"@id":"NtUserPromoteMouseInPointer","symbol_ids":["NtUserPromoteMouseInPointer","ZwUserPromoteMouseInPointer"]}
 {"@id":"ScrollBarWndProcWorker","symbol_ids":["ScrollBarWndProcWorker"]}
 {"@id":"SendMessageFontToDescendants","symbol_ids":["SendMessageFontToDescendants"]}
-{"@id":"SetUserObjectInformationA","symbol_ids":["SetUserObjectInformationA"]}
 {"@id":"WINNLSGetEnableStatus","symbol_ids":["WINNLSGetEnableStatus"]}
 {"@id":"xxxButtonNotifyParent","symbol_ids":["xxxButtonNotifyParent"]}

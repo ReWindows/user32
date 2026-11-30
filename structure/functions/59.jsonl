@@ -1,4 +1,5 @@
 {"@id":"#ordinal2539","symbol_ids":["#ordinal2539","NtUserHidePointerContactVisualization","ZwUserHidePointerContactVisualization"]}
+{"@id":"EdpContextSetEnterpriseIdForClipboard","symbol_ids":["EdpContextSetEnterpriseIdForClipboard"]}
 {"@id":"FrostCrashedWindow","symbol_ids":["FrostCrashedWindow","NtUserFrostCrashedWindow","ZwUserFrostCrashedWindow"]}
 {"@id":"MLSetTabStops","symbol_ids":["MLSetTabStops"]}
 {"@id":"NtDCompositionRemoveCrossDeviceVisualChild","symbol_ids":["NtDCompositionRemoveCrossDeviceVisualChild","ZwDCompositionRemoveCrossDeviceVisualChild"]}

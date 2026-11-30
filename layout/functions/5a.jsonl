@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":156944,"/size":16,"@id":"GetMessageTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8224,"/size":64,"@id":"GetPointerFrameInfoHistory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366500,"/size":328,"@id":"ProcessSyncDDEMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161808,"/size":32,"@id":"SetCaretBlinkTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308788,"/size":192,"@id":"SetEnableState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318084,"/size":140,"@id":"StringCbCatNW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304584,"/size":92,"@id":"xxxBNGetDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166288,"/size":16,"@id":"GetMessageTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9264,"/size":64,"@id":"GetPointerFrameInfoHistory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387172,"/size":328,"@id":"ProcessSyncDDEMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172784,"/size":32,"@id":"SetCaretBlinkTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331092,"/size":192,"@id":"SetEnableState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339588,"/size":140,"@id":"StringCbCatNW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327592,"/size":92,"@id":"xxxBNGetDC"}

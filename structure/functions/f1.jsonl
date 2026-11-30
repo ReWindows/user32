@@ -1,3 +1,4 @@
+{"@id":"CalcEnterpriseIdsBufferSize","symbol_ids":["CalcEnterpriseIdsBufferSize"]}
 {"@id":"DdeConnect","symbol_ids":["DdeConnect"]}
 {"@id":"EditWndProcA","symbol_ids":["EditWndProcA"]}
 {"@id":"LBSetCItemFullMax","symbol_ids":["LBSetCItemFullMax"]}
@@ -9,6 +10,5 @@
 {"@id":"NtGdiPtVisible","symbol_ids":["NtGdiPtVisible","ZwGdiPtVisible"]}
 {"@id":"NtGdiSetLayout","symbol_ids":["NtGdiSetLayout","ZwGdiSetLayout"]}
 {"@id":"NtGdiSetPixelFormat","symbol_ids":["NtGdiSetPixelFormat","ZwGdiSetPixelFormat"]}
-{"@id":"NtUserSetImmersiveBackgroundWindow","symbol_ids":["NtUserSetImmersiveBackgroundWindow","SetImmersiveBackgroundWindow","ZwUserSetImmersiveBackgroundWindow"]}
 {"@id":"SetDisplayConfig","symbol_ids":["SetDisplayConfig"]}
 {"@id":"SetTimer","symbol_ids":["SetTimer"]}

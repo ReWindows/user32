@@ -5,6 +5,7 @@
 {"@id":"DrawTextExA","symbol_ids":["DrawTextExA"]}
 {"@id":"EcImeRequestHandler","symbol_ids":["EcImeRequestHandler"]}
 {"@id":"GetClipboardFormatNameA","symbol_ids":["GetClipboardFormatNameA"]}
+{"@id":"GetProcessAppIdAttributeValue","symbol_ids":["GetProcessAppIdAttributeValue"]}
 {"@id":"NtGdiD3dValidateTextureStageState","symbol_ids":["NtGdiD3dValidateTextureStageState","ZwGdiD3dValidateTextureStageState"]}
 {"@id":"NtGdiDvpGetVideoPortLine","symbol_ids":["NtGdiDvpGetVideoPortLine","ZwGdiDvpGetVideoPortLine"]}
 {"@id":"NtGdiExtSelectClipRgn","symbol_ids":["NtGdiExtSelectClipRgn","ZwGdiExtSelectClipRgn"]}

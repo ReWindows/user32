@@ -2,6 +2,7 @@
 {"@id":"CountClipboardFormats","symbol_ids":["CountClipboardFormats","NtUserCountClipboardFormats","ZwUserCountClipboardFormats"]}
 {"@id":"DlgDirSelectComboBoxExA","symbol_ids":["DlgDirSelectComboBoxExA"]}
 {"@id":"ECNextIch","symbol_ids":["ECNextIch"]}
+{"@id":"EdpContextSetSourceAppIdForClipboard","symbol_ids":["EdpContextSetSourceAppIdForClipboard"]}
 {"@id":"GetCurrentProcessName","symbol_ids":["GetCurrentProcessName"]}
 {"@id":"NtGdiSetIcmMode","symbol_ids":["NtGdiSetIcmMode","ZwGdiSetIcmMode"]}
 {"@id":"NtUserRemoveMenu","symbol_ids":["NtUserRemoveMenu","RemoveMenu","ZwUserRemoveMenu"]}

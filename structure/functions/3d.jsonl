@@ -1,5 +1,6 @@
 {"@id":"CreateCursor","symbol_ids":["CreateCursor"]}
 {"@id":"CreateIcoCurIndirect","symbol_ids":["CreateIcoCurIndirect"]}
+{"@id":"EdpContextGetSourceAppIdForClipboard","symbol_ids":["EdpContextGetSourceAppIdForClipboard"]}
 {"@id":"MB_UpdateDlgItem","symbol_ids":["MB_UpdateDlgItem"]}
 {"@id":"NtDCompositionRegisterThumbnailVisual","symbol_ids":["NtDCompositionRegisterThumbnailVisual","ZwDCompositionRegisterThumbnailVisual"]}
 {"@id":"NtDCompositionSetResourceHandleProperty","symbol_ids":["NtDCompositionSetResourceHandleProperty","ZwDCompositionSetResourceHandleProperty"]}

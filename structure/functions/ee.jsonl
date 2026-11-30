@@ -12,6 +12,7 @@
 {"@id":"NtGdiDdDDIWaitForIdle","symbol_ids":["NtGdiDdDDIWaitForIdle","ZwGdiDdDDIWaitForIdle"]}
 {"@id":"NtGdiDdQueryVisRgnUniqueness","symbol_ids":["NtGdiDdQueryVisRgnUniqueness","ZwGdiDdQueryVisRgnUniqueness"]}
 {"@id":"NtGdiEngPlgBlt","symbol_ids":["NtGdiEngPlgBlt","ZwGdiEngPlgBlt"]}
+{"@id":"NtGdiGetCertificateByHandle","symbol_ids":["NtGdiGetCertificateByHandle","ZwGdiGetCertificateByHandle"]}
 {"@id":"NtGdiGetGlyphIndicesW","symbol_ids":["NtGdiGetGlyphIndicesW","ZwGdiGetGlyphIndicesW"]}
 {"@id":"NtUserValidateRect","symbol_ids":["NtUserValidateRect","ValidateRect","ZwUserValidateRect"]}
 {"@id":"SpontaneousClientMessage","symbol_ids":["SpontaneousClientMessage"]}

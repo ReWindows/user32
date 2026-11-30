@@ -6,6 +6,7 @@
 {"@id":"LockWindowStation","symbol_ids":["LockWindowStation","NtUserLockWindowStation","ZwUserLockWindowStation"]}
 {"@id":"NtDCompositionOpenSharedResource","symbol_ids":["NtDCompositionOpenSharedResource","ZwDCompositionOpenSharedResource"]}
 {"@id":"NtGdiDdDDIDestroyDevice","symbol_ids":["NtGdiDdDDIDestroyDevice","ZwGdiDdDDIDestroyDevice"]}
+{"@id":"NtGdiDdDDISetHwProtectionTeardownRecovery","symbol_ids":["NtGdiDdDDISetHwProtectionTeardownRecovery","ZwGdiDdDDISetHwProtectionTeardownRecovery"]}
 {"@id":"NtQueryCompositionInputSinkViewId","symbol_ids":["NtQueryCompositionInputSinkViewId","ZwQueryCompositionInputSinkViewId"]}
 {"@id":"NtUserGetPointerInfoList","symbol_ids":["NtUserGetPointerInfoList","ZwUserGetPointerInfoList"]}
 {"@id":"ScrollMDIChildren","symbol_ids":["ScrollMDIChildren"]}

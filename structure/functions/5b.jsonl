@@ -5,6 +5,7 @@
 {"@id":"NtGdiDdDestroyMoComp","symbol_ids":["NtGdiDdDestroyMoComp","ZwGdiDdDestroyMoComp"]}
 {"@id":"NtGdiRemoveFontResourceW","symbol_ids":["NtGdiRemoveFontResourceW","ZwGdiRemoveFontResourceW"]}
 {"@id":"NtUserOpenWindowStation","symbol_ids":["NtUserOpenWindowStation","ZwUserOpenWindowStation"]}
+{"@id":"NtUserRemoveInjectionDevice","symbol_ids":["NtUserRemoveInjectionDevice","RemoveInjectionDevice","ZwUserRemoveInjectionDevice"]}
 {"@id":"NtUserSetSystemTimer","symbol_ids":["NtUserSetSystemTimer","ZwUserSetSystemTimer"]}
 {"@id":"PostMessageW","symbol_ids":["PostMessageW"]}
 {"@id":"SmoothScrollWindowEx","symbol_ids":["SmoothScrollWindowEx"]}

@@ -3,6 +3,7 @@
 {"@id":"ClStartPoke","symbol_ids":["ClStartPoke"]}
 {"@id":"CreateDialogIndirectParamAorW","symbol_ids":["CreateDialogIndirectParamAorW"]}
 {"@id":"ECImmSetCompositionWindow","symbol_ids":["ECImmSetCompositionWindow"]}
+{"@id":"EdpSetSourceAppInfoForClipboard","symbol_ids":["EdpSetSourceAppInfoForClipboard"]}
 {"@id":"FixupDdeExecuteIfNecessary","symbol_ids":["FixupDdeExecuteIfNecessary"]}
 {"@id":"IsChild","symbol_ids":["IsChild"]}
 {"@id":"MLSetSelection","symbol_ids":["MLSetSelection"]}

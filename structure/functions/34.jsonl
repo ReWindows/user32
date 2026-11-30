@@ -1,3 +1,4 @@
+{"@id":"EdpContextGetEnterpriseContextByToken","symbol_ids":["EdpContextGetEnterpriseContextByToken"]}
 {"@id":"EnumDesktopWindows","symbol_ids":["EnumDesktopWindows"]}
 {"@id":"GetCaretPos","symbol_ids":["GetCaretPos","NtUserGetCaretPos","ZwUserGetCaretPos"]}
 {"@id":"NtGdiDdDDICreateKeyedMutex2","symbol_ids":["NtGdiDdDDICreateKeyedMutex2","ZwGdiDdDDICreateKeyedMutex2"]}
@@ -5,5 +6,6 @@
 {"@id":"NtGdiGetTransform","symbol_ids":["NtGdiGetTransform","ZwGdiGetTransform"]}
 {"@id":"NtGdiSetBitmapBits","symbol_ids":["NtGdiSetBitmapBits","ZwGdiSetBitmapBits"]}
 {"@id":"NtUserUpdateLayeredWindow","symbol_ids":["NtUserUpdateLayeredWindow","ZwUserUpdateLayeredWindow"]}
+{"@id":"OpenPoliciesKey","symbol_ids":["OpenPoliciesKey"]}
 {"@id":"RealDefWindowProcA","symbol_ids":["RealDefWindowProcA"]}
 {"@id":"__ClientWOWTask16SchedNotify","symbol_ids":["__ClientWOWTask16SchedNotify"]}

@@ -1,3 +1,4 @@
+{"@id":"GetEnterpriseContext","symbol_ids":["GetEnterpriseContext"]}
 {"@id":"GetWinStationInfo","symbol_ids":["GetWinStationInfo"]}
 {"@id":"GetWindowFrameMetricInternal","symbol_ids":["GetWindowFrameMetricInternal"]}
 {"@id":"NtGdiDdDDIEnumAdapters2","symbol_ids":["NtGdiDdDDIEnumAdapters2","ZwGdiDdDDIEnumAdapters2"]}

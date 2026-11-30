@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":119056,"/size":312,"@id":"DT_GetExtentMinusPrefixes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":487592,"/size":328,"@id":"MonitorLink"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203168,"/size":16,"@id":"NtDCompositionRetireFrame"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206352,"/size":16,"@id":"NtGdiDdDDIRender"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211104,"/size":16,"@id":"NtTokenManagerGetAnalogExclusiveSurfaceUpdates"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178144,"/size":16,"@id":"RealEnableScrollBar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5900,"/size":548,"@id":"xxxStaticPaint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335936,"/size":32,"@id":"#ordinal2584"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127768,"/size":216,"@id":"DT_GetExtentMinusPrefixes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508760,"/size":328,"@id":"MonitorLink"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215008,"/size":32,"@id":"NtDCompositionRetireFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221312,"/size":32,"@id":"NtGdiDdDDIRender"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230912,"/size":32,"@id":"NtTokenManagerGetAnalogExclusiveSurfaceUpdates"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190368,"/size":16,"@id":"RealEnableScrollBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5292,"/size":548,"@id":"xxxStaticPaint"}

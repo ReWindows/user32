@@ -1,3 +1,4 @@
+{"@id":"EdpContextCleanupLibrary","symbol_ids":["EdpContextCleanupLibrary"]}
 {"@id":"ExitWindowsThread","symbol_ids":["ExitWindowsThread"]}
 {"@id":"LastFullVisible","symbol_ids":["LastFullVisible"]}
 {"@id":"NtGdiDdDDIQueryVidPnExclusiveOwnership","symbol_ids":["NtGdiDdDDIQueryVidPnExclusiveOwnership","ZwGdiDdDDIQueryVidPnExclusiveOwnership"]}
