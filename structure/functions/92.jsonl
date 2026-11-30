@@ -2,4 +2,5 @@
 {"@id":"?ComboBoxWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z","symbol_ids":["?ComboBoxWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"]}
 {"@id":"?ScrollBarWndProcWorker@@YA_JPEAUHWND__@@I_K_JH@Z","symbol_ids":["?ScrollBarWndProcWorker@@YA_JPEAUHWND__@@I_K_JH@Z"]}
 {"@id":"?_GetWindowWord@@YAGPEAUtagWND@@H@Z","symbol_ids":["?_GetWindowWord@@YAGPEAUtagWND@@H@Z"]}
+{"@id":"?wil_details_SetHasNotificationStateCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z","symbol_ids":["?wil_details_SetHasNotificationStateCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z"]}
 {"@id":"UpdateWindow","symbol_ids":["UpdateWindow"]}

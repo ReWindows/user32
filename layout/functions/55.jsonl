@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":459008,"/size":136,"@id":"?ReaderProcInternal@@YAJ_JHHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310716,"/size":56,"@id":"?xxxCBInvertStaticWindow@@YAXPEAUtagCBox@@HPEAUHDC__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520336,"/size":32,"@id":"DisplayConfigSetDeviceInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145376,"/size":16,"@id":"GetFocus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159968,"/size":16,"@id":"MapVirtualKeyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":461680,"/size":16,"@id":"RIMGetPhysicalDeviceRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165744,"/size":32,"@id":"RegisterShellHookWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180816,"/size":96,"@id":"UpdateLayeredWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462080,"/size":136,"@id":"?ReaderProcInternal@@YAJ_JHHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313676,"/size":56,"@id":"?xxxCBInvertStaticWindow@@YAXPEAUtagCBox@@HPEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523408,"/size":32,"@id":"DisplayConfigSetDeviceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145472,"/size":16,"@id":"GetFocus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160064,"/size":16,"@id":"MapVirtualKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464752,"/size":16,"@id":"RIMGetPhysicalDeviceRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165840,"/size":32,"@id":"RegisterShellHookWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180912,"/size":96,"@id":"UpdateLayeredWindow"}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30724,"/size":1436,"@id":"?RtlLoadObjectFromDIBFile@@YAPEAXPEBGPEAGKKI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471340,"/size":116,"@id":"?_ValidatePointerTargetingInput@@YAHPEBUtagTOUCH_HIT_TESTING_INPUT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":432504,"/size":296,"@id":"?xxxLBSetFont@@YAXPEAUtagLBIV@@PEAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148816,"/size":80,"@id":"GetKeyboardLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102176,"/size":228,"@id":"GetMenuItemInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":331488,"/size":128,"@id":"PackDDElParam"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203778,"/size":21,"@id":"`ConvertDIBIcon'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30724,"/size":1532,"@id":"?RtlLoadObjectFromDIBFile@@YAPEAXPEBGPEAGKKI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474412,"/size":116,"@id":"?_ValidatePointerTargetingInput@@YAHPEBUtagTOUCH_HIT_TESTING_INPUT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435576,"/size":296,"@id":"?xxxLBSetFont@@YAXPEAUtagLBIV@@PEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148912,"/size":80,"@id":"GetKeyboardLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102272,"/size":228,"@id":"GetMenuItemInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334448,"/size":128,"@id":"PackDDElParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206834,"/size":21,"@id":"`ConvertDIBIcon'::`1'::filt$0"}

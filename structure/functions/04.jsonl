@@ -1,6 +1,7 @@
 {"@id":"?CreateMDIChild@@YAHPEAUtagSHORTCREATE@@PEAUtagMDICREATESTRUCTW@@KPEAPEAUHMENU__@@PEAUtagWND@@@Z","symbol_ids":["?CreateMDIChild@@YAHPEAUtagSHORTCREATE@@PEAUtagMDICREATESTRUCTW@@KPEAPEAUHMENU__@@PEAUtagWND@@@Z","CreateMDIChild"]}
 {"@id":"?ProcessRegistrationMessage@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?ProcessRegistrationMessage@@YA_JPEAUHWND__@@I_K_J@Z","ProcessRegistrationMessage"]}
 {"@id":"?UserGetCharDimensionsEx@@YAHPEAUHDC__@@PEAUHFONT__@@PEAUtagTEXTMETRICW@@PEAH@Z","symbol_ids":["?UserGetCharDimensionsEx@@YAHPEAUHDC__@@PEAUHFONT__@@PEAUtagTEXTMETRICW@@PEAH@Z"]}
+{"@id":"?wil_details_SetPropertyCacheOpportunityCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z","symbol_ids":["?wil_details_SetPropertyCacheOpportunityCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z"]}
 {"@id":"?xxxLBSetCurSel@@YAHPEAUtagLBIV@@H@Z","symbol_ids":["?xxxLBSetCurSel@@YAHPEAUtagLBIV@@H@Z"]}
 {"@id":"DdeFreeStringHandle","symbol_ids":["DdeFreeStringHandle"]}
 {"@id":"DoSoundConnect","symbol_ids":["DoSoundConnect","NtUserDoSoundConnect"]}

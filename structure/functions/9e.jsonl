@@ -5,6 +5,7 @@
 {"@id":"?MenuWndProcW@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?MenuWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"]}
 {"@id":"?RealMsgWaitForMultipleObjectsEx@@YAKKPEBQEAXKKK@Z","symbol_ids":["?RealMsgWaitForMultipleObjectsEx@@YAKKPEBQEAXKKK@Z","RealMsgWaitForMultipleObjectsEx"]}
 {"@id":"?SLPaint@@YAXPEAUtagED@@PEAUHDC__@@@Z","symbol_ids":["?SLPaint@@YAXPEAUtagED@@PEAUHDC__@@@Z"]}
+{"@id":"?wil_HasFeatureTestState@@YAHIPEAW4wil_FeatureEnabledState@@@Z","symbol_ids":["?wil_HasFeatureTestState@@YAHIPEAW4wil_FeatureEnabledState@@@Z"]}
 {"@id":"?xxxLBoxCaretBlinker@@YAXPEAUHWND__@@I_KK@Z","symbol_ids":["?xxxLBoxCaretBlinker@@YAXPEAUHWND__@@I_KK@Z"]}
 {"@id":"GetAppCompatFlags2","symbol_ids":["GetAppCompatFlags2"]}
 {"@id":"InitializePointerDeviceInjection","symbol_ids":["InitializePointerDeviceInjection","NtUserInitializePointerDeviceInjection"]}
