@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":72944,"/size":112,"@id":"#ordinal2558"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74176,"/size":96,"@id":"CopyRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22264,"/size":205,"@id":"IsSetAutoRotationPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42032,"/size":144,"@id":"MessageBoxTimeoutA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95872,"/size":96,"@id":"OpenInputDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11931,"/size":18,"@id":"__imp_load_GetKeyboardLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20267,"/size":18,"@id":"__imp_load_IsThreadDesktopComposited"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27104,"/size":18,"@id":"__imp_load_SetWindowTextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20092,"/size":18,"@id":"__imp_load_UpdateWindowInputSinkHints"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30832,"/size":148,"@id":"#ordinal2558"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457696,"/size":168,"@id":"?CenterRectangles@@YAXPEAUtagRECT@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329328,"/size":144,"@id":"?ComboListBoxWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503592,"/size":1028,"@id":"?ECImeComposition@@YA_JPEAUtagED@@_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575188,"/size":412,"@id":"?UnmaximizeChildWindows@@YAHPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261264,"/size":48,"@id":"CopyRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724048,"/size":21,"@id":"GetParent$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654816,"/size":352,"@id":"MessageBoxTimeoutA"}

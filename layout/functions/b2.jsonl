@@ -1,4 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":46112,"/size":80,"@id":"CreateIconIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26312,"/size":18,"@id":"__imp_load_AdjustWindowRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27441,"/size":18,"@id":"__imp_load_GetDpiForWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33371,"/size":18,"@id":"__imp_load_RegisterPointerDeviceNotifications"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398112,"/size":152,"@id":"#ordinal2001"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96304,"/size":48,"@id":"?DefWindowProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462320,"/size":100,"@id":"?ECNextIch@@YAKPEAUtagED@@PEADK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":704924,"/size":256,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_KeyboardSettings_60490815@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482424,"/size":220,"@id":"?GetMouseKeyState@@YAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234616,"/size":1068,"@id":"?SLDrawText@@YAXPEAUtagED@@PEAUHDC__@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393856,"/size":32,"@id":"CharNextExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18656,"/size":1180,"@id":"CreateIconIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45024,"/size":60,"@id":"GetResizableBorderHeightForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725118,"/size":42,"@id":"`xxxCBUpdateListBoxWindow'::`1'::fin$0"}

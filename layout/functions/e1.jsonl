@@ -1,3 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":46560,"/size":112,"@id":"FillRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103312,"/size":128,"@id":"RIMUpdateInputObserverRegistration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5633,"/size":19,"@id":"__imp_load_GetCaretBlinkTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624136,"/size":956,"@id":"?SelectMenuItem@Menus@@YAXPEAUtagUPOPUPMENU@@PEAUtagUMENUSTATE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":706764,"/size":144,"@id":"?StringCbCatNW@@YAJPEAG_KPEBG1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400320,"/size":1344,"@id":"?_ClientEventCallback@@YAKPEAUtagCL_INSTANCE_INFO@@PEAUtagEVENT_PACKET@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455268,"/size":104,"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116548,"/size":1056,"@id":"CreateWindowInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467856,"/size":16,"@id":"EnableSynchronizedLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708964,"/size":28,"@id":"Feature_AgentSessionsBaseSupport__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63808,"/size":128,"@id":"FillRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":695344,"/size":32,"@id":"IMPGetIMEA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472096,"/size":16,"@id":"NtUserTrackMouseEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722796,"/size":75,"@id":"_MonitorFromPoint$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473243,"/size":18,"@id":"__imp_load_WinStationGetLoggedOnCount"}

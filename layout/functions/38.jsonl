@@ -1,3 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":55680,"/size":128,"@id":"SetMenuItemBitmaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29688,"/size":18,"@id":"__imp_load_GetUserObjectInformationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34582,"/size":18,"@id":"__imp_load_InjectKeyboardInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499872,"/size":176,"@id":"?DLURectFromRect@@YA?AUtagRECT@@U1@UtagSIZE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":615744,"/size":796,"@id":"?FindWindowFromPoint@Menus@@YA_KPEAUtagUPOPUPMENU@@PEAIUtagPOINT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":650276,"/size":380,"@id":"?MonitorLink@@YAXPEAUtagCL_INSTANCE_INFO@@HHGGGGHPEAUHCONV__@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719880,"/size":108,"@id":"GetDpiServerInfoForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471904,"/size":16,"@id":"NtUserShellSetWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443120,"/size":192,"@id":"SetMenuItemBitmaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382320,"/size":144,"@id":"SetThreadDpiHostingBehavior"}
+{"/cfg_edges":[],"/instructions":[],"/rva":627332,"/size":132,"@id":"WPP_SF_qddqD"}

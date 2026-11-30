@@ -1,4 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":51984,"/size":128,"@id":"CheckMenuRadioItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56864,"/size":64,"@id":"GetMessagePos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22089,"/size":18,"@id":"__imp_load_OffsetRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17577,"/size":18,"@id":"__imp_load_ScrollDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4324,"/size":132,"@id":"??$Write@U?$_tlgWrapSz@D@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@D@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442032,"/size":112,"@id":"CheckMenuRadioItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357504,"/size":240,"@id":"CsrBroadcastSystemMessageExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":702752,"/size":28,"@id":"GetCurrentMonitorTopologyId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345056,"/size":32,"@id":"GetMessagePos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293232,"/size":316,"@id":"RtlMBMessageWParamCharToWCS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":627464,"/size":108,"@id":"WPP_SF_qqDq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321980,"/size":164,"@id":"_GetMenuDefaultItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473613,"/size":18,"@id":"__imp_load_EdpGetAppLockerUniqueAppIdentifier"}
