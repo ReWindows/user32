@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":104864,"/size":256,"@id":"EnableMouseInPointer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47648,"/size":272,"@id":"GetComboBoxInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189728,"/size":256,"@id":"WindowFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104848,"/size":256,"@id":"EnableMouseInPointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47632,"/size":272,"@id":"GetComboBoxInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189456,"/size":256,"@id":"WindowFromPoint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7805,"/size":18,"@id":"__imp_load_DialogBoxIndirectParamW"}

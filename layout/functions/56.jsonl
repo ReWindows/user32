@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":183584,"/size":272,"@id":"SetPropA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26360,"/size":18,"@id":"__imp_load_GetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183312,"/size":272,"@id":"SetPropA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26342,"/size":18,"@id":"__imp_load_GetForegroundWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21644,"/size":18,"@id":"__imp_load_GetRawInputDeviceInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34099,"/size":18,"@id":"__imp_load_RIMUpdateInputObserverRegistration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34083,"/size":18,"@id":"__imp_load_RIMUpdateInputObserverRegistration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9197,"/size":18,"@id":"__imp_load_RedrawWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13659,"/size":18,"@id":"__imp_load_SetMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230624,"/size":48,"@id":"_guard_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230352,"/size":48,"@id":"_guard_dispatch_icall_nop"}

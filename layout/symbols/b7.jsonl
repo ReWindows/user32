@@ -1,10 +1,10 @@
-{"/rva":133104,"/size":0,"/vaddr":6442584048,"@id":"#ordinal2508"}
-{"/rva":125536,"/size":512,"/vaddr":6442576480,"@id":"CreateWindowInBand_Forwarder"}
-{"/rva":165856,"/size":0,"/vaddr":6442616800,"@id":"GetActiveWindow"}
-{"/rva":28024,"/size":0,"/vaddr":6442478968,"@id":"IsRegisterClassAPresent"}
+{"/rva":133088,"/size":0,"/vaddr":6442584032,"@id":"#ordinal2508"}
+{"/rva":125520,"/size":512,"/vaddr":6442576464,"@id":"CreateWindowInBand_Forwarder"}
+{"/rva":165584,"/size":0,"/vaddr":6442616528,"@id":"GetActiveWindow"}
+{"/rva":28008,"/size":0,"/vaddr":6442478952,"@id":"IsRegisterClassAPresent"}
 {"/rva":10960,"/size":0,"/vaddr":6442461904,"@id":"IsSendInputPresent"}
-{"/rva":76224,"/size":0,"/vaddr":6442527168,"@id":"ToUnicode"}
-{"/rva":75904,"/size":320,"/vaddr":6442526848,"@id":"ToUnicodeEx_Forwarder"}
+{"/rva":76208,"/size":0,"/vaddr":6442527152,"@id":"ToUnicode"}
+{"/rva":75888,"/size":320,"/vaddr":6442526832,"@id":"ToUnicodeEx_Forwarder"}
 {"/rva":375656,"/size":0,"/vaddr":6442826600,"@id":"__dllonexit_data"}
 {"/rva":394368,"/size":0,"/vaddr":6442845312,"@id":"__imp_GetKeyboardLayoutNameW"}
 {"/rva":398136,"/size":0,"/vaddr":6442849080,"@id":"__imp_GetLastActivePopup"}

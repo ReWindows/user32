@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":150464,"/size":272,"@id":"EnumDisplaySettingsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150448,"/size":272,"@id":"EnumDisplaySettingsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18632,"/size":84,"@id":"IsCancelShutdownPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135968,"/size":272,"@id":"SetThreadInputBlocked"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27044,"/size":18,"@id":"__imp_load_ChildWindowFromPointEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25910,"/size":18,"@id":"__imp_load_EndDeferWindowPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33664,"/size":18,"@id":"__imp_load_InitializeTouchInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135952,"/size":272,"@id":"SetThreadInputBlocked"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27026,"/size":18,"@id":"__imp_load_ChildWindowFromPointEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25892,"/size":18,"@id":"__imp_load_EndDeferWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33648,"/size":18,"@id":"__imp_load_InitializeTouchInjection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20529,"/size":18,"@id":"__imp_load_SetWindowStationUser"}

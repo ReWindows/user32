@@ -5,5 +5,4 @@
 {"@id":"IsHungAppWindow","symbol_ids":["IsHungAppWindow","IsHungAppWindow_Forwarder"]}
 {"@id":"MessageBoxIndirectW","symbol_ids":["MessageBoxIndirectW","MessageBoxIndirectW_Forwarder"]}
 {"@id":"UpdatePerUserSystemParameters","symbol_ids":["UpdatePerUserSystemParameters","UpdatePerUserSystemParameters_Forwarder"]}
-{"@id":"__imp_load_CanBrokerForceForeground","symbol_ids":["__imp_load_CanBrokerForceForeground"]}
 {"@id":"__imp_load_InvertRect","symbol_ids":["__imp_load_InvertRect"]}

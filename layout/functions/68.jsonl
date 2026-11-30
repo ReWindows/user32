@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":200288,"/size":256,"@id":"CloseWindowStation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77328,"/size":256,"@id":"VkKeyScanA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200016,"/size":256,"@id":"CloseWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77312,"/size":256,"@id":"VkKeyScanA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23159,"/size":21,"@id":"__imp_load_IsWinEventHookInstalled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8878,"/size":18,"@id":"__imp_load_PrintWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32436,"/size":18,"@id":"__imp_load_SetProcessDPIAware"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32420,"/size":18,"@id":"__imp_load_SetProcessDPIAware"}

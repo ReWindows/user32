@@ -1,13 +1,13 @@
 {"/rva":243608,"/size":0,"/vaddr":6442694552,"@id":"??_C@_1DK@CEJAIMIE@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
 {"/rva":247936,"/size":0,"/vaddr":6442698880,"@id":"??_C@_1EC@PJJAKDMK@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
-{"/rva":104320,"/size":288,"/vaddr":6442555264,"@id":"DrawTextW_Forwarder"}
-{"/rva":150176,"/size":0,"/vaddr":6442601120,"@id":"EnumDisplayMonitors"}
-{"/rva":106976,"/size":272,"/vaddr":6442557920,"@id":"GetClipboardFormatNameW_Forwarder"}
-{"/rva":214464,"/size":272,"/vaddr":6442665408,"@id":"GetPointerInputTransform_Forwarder"}
+{"/rva":104304,"/size":288,"/vaddr":6442555248,"@id":"DrawTextW_Forwarder"}
+{"/rva":150160,"/size":0,"/vaddr":6442601104,"@id":"EnumDisplayMonitors"}
+{"/rva":106960,"/size":272,"/vaddr":6442557904,"@id":"GetClipboardFormatNameW_Forwarder"}
+{"/rva":214192,"/size":272,"/vaddr":6442665136,"@id":"GetPointerInputTransform_Forwarder"}
 {"/rva":14304,"/size":0,"/vaddr":6442465248,"@id":"IsDispatchMessageAPresent"}
 {"/rva":24640,"/size":0,"/vaddr":6442475584,"@id":"IsGetLayeredWindowAttributesPresent"}
 {"/rva":15784,"/size":0,"/vaddr":6442466728,"@id":"IsOpenClipboardPresent"}
-{"/rva":114288,"/size":256,"/vaddr":6442565232,"@id":"RegisterClipboardFormatA_Forwarder"}
+{"/rva":114272,"/size":256,"/vaddr":6442565216,"@id":"RegisterClipboardFormatA_Forwarder"}
 {"/rva":378088,"/size":0,"/vaddr":6442829032,"@id":"__hmod__ext_ms_win_ntuser_touch_hittest_l1_1_0_dll"}
 {"/rva":239432,"/size":0,"/vaddr":6442690376,"@id":"__imp_GetProcessHeap"}
 {"/rva":394624,"/size":0,"/vaddr":6442845568,"@id":"__imp_LoadMenuA"}
@@ -16,4 +16,4 @@
 {"/rva":15471,"/size":18,"/vaddr":6442466415,"@id":"__imp_load_PostMessageW"}
 {"/rva":11374,"/size":0,"/vaddr":6442462318,"@id":"__tailMerge_ext_ms_win_ntuser_keyboard_l1_1_0_dll"}
 {"/rva":239456,"/size":0,"/vaddr":6442690400,"@id":"api-ms-win-core-libraryloader-l1-2-0_NULL_THUNK_DATA"}
-{"/rva":321552,"/size":0,"/vaddr":6442772496,"@id":"ext-ms-win-ntuser-private-l1-3-3_NULL_THUNK_DATA_DLN"}
+{"/rva":321512,"/size":0,"/vaddr":6442772456,"@id":"ext-ms-win-ntuser-private-l1-3-3_NULL_THUNK_DATA_DLN"}

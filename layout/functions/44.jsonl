@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":45936,"/size":288,"@id":"DlgDirListW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33821,"/size":19,"@id":"__imp_load_EvaluateProximityToPolygon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45920,"/size":288,"@id":"DlgDirListW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33805,"/size":19,"@id":"__imp_load_EvaluateProximityToPolygon"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12404,"/size":18,"@id":"__imp_load_GetLastInputInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18197,"/size":18,"@id":"__imp_load_SetDoubleClickTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18215,"/size":18,"@id":"__imp_load_TrackMouseEvent"}

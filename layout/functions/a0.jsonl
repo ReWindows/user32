@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":134944,"/size":272,"@id":"#ordinal1502"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67584,"/size":272,"@id":"CreateAcceleratorTableA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209952,"/size":256,"@id":"GetWindowDpiAwarenessContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67856,"/size":272,"@id":"LoadAcceleratorsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134928,"/size":272,"@id":"#ordinal1502"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67568,"/size":272,"@id":"CreateAcceleratorTableA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209680,"/size":256,"@id":"GetWindowDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67840,"/size":272,"@id":"LoadAcceleratorsA"}

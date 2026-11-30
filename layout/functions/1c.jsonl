@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":176320,"/size":256,"@id":"IsWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32526,"/size":18,"@id":"__imp_load_IsProcessDPIAware"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26288,"/size":18,"@id":"__imp_load_UnhookWindowsHookEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26810,"/size":18,"@id":"__imp_load_WindowFromPhysicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176048,"/size":256,"@id":"IsWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32510,"/size":18,"@id":"__imp_load_IsProcessDPIAware"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26270,"/size":18,"@id":"__imp_load_UnhookWindowsHookEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26792,"/size":18,"@id":"__imp_load_WindowFromPhysicalPoint"}

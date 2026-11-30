@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":145440,"/size":272,"@id":"#ordinal2513"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151296,"/size":272,"@id":"GetDisplayConfigBufferSizes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174000,"/size":256,"@id":"HungWindowFromGhostWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131824,"/size":256,"@id":"IsThreadDesktopComposited"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186112,"/size":288,"@id":"SetWindowsHookExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137360,"/size":272,"@id":"SwitchDesktopWithFade"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28963,"/size":18,"@id":"__imp_load_GetClassLongA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145424,"/size":272,"@id":"#ordinal2513"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151280,"/size":272,"@id":"GetDisplayConfigBufferSizes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173728,"/size":256,"@id":"HungWindowFromGhostWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131808,"/size":256,"@id":"IsThreadDesktopComposited"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185840,"/size":288,"@id":"SetWindowsHookExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137344,"/size":272,"@id":"SwitchDesktopWithFade"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28947,"/size":18,"@id":"__imp_load_GetClassLongA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17353,"/size":18,"@id":"__imp_load_GetPriorityClipboardFormat"}

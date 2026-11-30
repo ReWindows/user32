@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":157920,"/size":272,"@id":"ClientToScreen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42064,"/size":304,"@id":"CreateDialogIndirectParamA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157648,"/size":272,"@id":"ClientToScreen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42048,"/size":304,"@id":"CreateDialogIndirectParamA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11044,"/size":84,"@id":"IsCopyAcceleratorTableWPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74224,"/size":272,"@id":"MapVirtualKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74208,"/size":272,"@id":"MapVirtualKeyW"}

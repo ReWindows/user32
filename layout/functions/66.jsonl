@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":71840,"/size":256,"@id":"GetKeyboardLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82960,"/size":288,"@id":"GetMenuItemInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40688,"/size":256,"@id":"PackDDElParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71824,"/size":256,"@id":"GetKeyboardLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82944,"/size":288,"@id":"GetMenuItemInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40672,"/size":256,"@id":"PackDDElParam"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23942,"/size":18,"@id":"__imp_load_EnumDisplayDevicesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26054,"/size":18,"@id":"__imp_load_RegisterWindowArrangementCallout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26036,"/size":18,"@id":"__imp_load_RegisterWindowArrangementCallout"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13515,"/size":18,"@id":"__imp_load_RemoveMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25663,"/size":18,"@id":"__imp_load_UpdateLayeredWindow"}

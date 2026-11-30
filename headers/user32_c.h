@@ -900,8 +900,6 @@ extern "C" {
 // Export: CallWindowProcA_Forwarder (ABI unverified)
 // Export: CallWindowProcW (ABI unverified)
 // Export: CallWindowProcW_Forwarder (ABI unverified)
-// Export: #ordinal2533 (ABI unverified)
-// Export: CanBrokerForceForeground_Forwarder (ABI unverified)
 // Export: ChildWindowFromPointEx (ABI unverified)
 // Export: ChildWindowFromPointEx_Forwarder (ABI unverified)
 // Export: ChildWindowFromPoint (ABI unverified)

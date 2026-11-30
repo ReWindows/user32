@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":172672,"/size":272,"@id":"GetWindowTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172400,"/size":272,"@id":"GetWindowTextW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24472,"/size":84,"@id":"IsAdjustWindowRectPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21082,"/size":18,"@id":"__imp_load_GetHimetricScaleFactorFromPixelLocation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9233,"/size":18,"@id":"__imp_load_GetWindowRgnEx"}

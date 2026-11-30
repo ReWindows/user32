@@ -1,8 +1,8 @@
 {"/rva":272032,"/size":0,"/vaddr":6442722976,"@id":"??_C@_1BM@BNANHBKM@?$AAD?$AAe?$AAf?$AAF?$AAr?$AAa?$AAm?$AAe?$AAP?$AAr?$AAo?$AAc?$AAA@"}
-{"/rva":225024,"/size":0,"/vaddr":6442675968,"@id":"GetUserObjectSecurity"}
-{"/rva":183056,"/size":272,"/vaddr":6442634000,"@id":"SetParent_Forwarder"}
-{"/rva":117344,"/size":0,"/vaddr":6442568288,"@id":"SetProcessRestrictionExemption"}
+{"/rva":224752,"/size":0,"/vaddr":6442675696,"@id":"GetUserObjectSecurity"}
+{"/rva":182784,"/size":272,"/vaddr":6442633728,"@id":"SetParent_Forwarder"}
+{"/rva":117328,"/size":0,"/vaddr":6442568272,"@id":"SetProcessRestrictionExemption"}
 {"/rva":395688,"/size":0,"/vaddr":6442846632,"@id":"__imp_GetOpenClipboardWindow"}
 {"/rva":396608,"/size":0,"/vaddr":6442847552,"@id":"__imp_RegisterRawInputDevices"}
 {"/rva":396024,"/size":0,"/vaddr":6442846968,"@id":"__imp_RegisterSuspendResumeNotification"}
-{"/rva":27988,"/size":18,"/vaddr":6442478932,"@id":"__imp_load_GetWindowTextLengthW"}
+{"/rva":27970,"/size":18,"/vaddr":6442478914,"@id":"__imp_load_GetWindowTextLengthW"}

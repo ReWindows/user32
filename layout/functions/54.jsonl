@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":188944,"/size":272,"@id":"#ordinal2585"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105120,"/size":272,"@id":"EnableScrollBar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163648,"/size":272,"@id":"EnumPropsExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188672,"/size":272,"@id":"#ordinal2585"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105104,"/size":272,"@id":"EnableScrollBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163376,"/size":272,"@id":"EnumPropsExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17992,"/size":205,"@id":"IsSetDoubleClickTimePresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7787,"/size":18,"@id":"__imp_load_GetDialogBaseUnits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22011,"/size":18,"@id":"__imp_load_IntersectRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17029,"/size":18,"@id":"__imp_load_LockWorkStation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27453,"/size":18,"@id":"__imp_load_SetWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27435,"/size":18,"@id":"__imp_load_SetWindowPos"}

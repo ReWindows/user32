@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":124176,"/size":256,"@id":"#ordinal2616"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155712,"/size":256,"@id":"BeginDeferWindowPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46512,"/size":288,"@id":"DlgDirSelectComboBoxExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106176,"/size":272,"@id":"FlashWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124160,"/size":256,"@id":"#ordinal2616"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155696,"/size":256,"@id":"BeginDeferWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46496,"/size":288,"@id":"DlgDirSelectComboBoxExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106160,"/size":272,"@id":"FlashWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15435,"/size":18,"@id":"__imp_load_SendMessageTimeoutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28909,"/size":18,"@id":"__imp_load_SetClassWord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28893,"/size":18,"@id":"__imp_load_SetClassWord"}
