@@ -3,6 +3,7 @@
 {"@id":"?LBCalcAllocNeeded@@YAHPEAUtagLBIV@@HPEAI@Z","symbol_ids":["?LBCalcAllocNeeded@@YAHPEAUtagLBIV@@HPEAI@Z"]}
 {"@id":"ClientToScreen$filt$0","symbol_ids":["ClientToScreen$filt$0"]}
 {"@id":"DlgDirListComboBoxA","symbol_ids":["DlgDirListComboBoxA"]}
+{"@id":"EventUnregister","symbol_ids":["EventUnregister"]}
 {"@id":"GetAppCompatFlags","symbol_ids":["GetAppCompatFlags"]}
 {"@id":"GetPointerFrameTouchInfo","symbol_ids":["GetPointerFrameTouchInfo"]}
 {"@id":"NtUserRegisterRawInputDevices","symbol_ids":["NtUserRegisterRawInputDevices","RegisterRawInputDevices"]}

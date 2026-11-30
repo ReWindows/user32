@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":512076,"/size":128,"@id":"?StringCbCatNW@@YAJPEAG_KPEBG1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306972,"/size":1272,"@id":"?_ClientEventCallback@@YAKPEAUtagCL_INSTANCE_INFO@@PEAUtagEVENT_PACKET@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30720,"/size":872,"@id":"CreateWindowInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144784,"/size":112,"@id":"FillRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502864,"/size":32,"@id":"IMPGetIMEA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209824,"/size":16,"@id":"NtUserTrackMouseEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218422,"/size":63,"@id":"_MonitorFromPoint$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210866,"/size":139,"@id":"__imp_load_WinStationGetLoggedOnCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554404,"/size":132,"@id":"?StringCbCatNW@@YAJPEAG_KPEBG1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316004,"/size":1332,"@id":"?_ClientEventCallback@@YAKPEAUtagCL_INSTANCE_INFO@@PEAUtagEVENT_PACKET@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455820,"/size":104,"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30644,"/size":892,"@id":"CreateWindowInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142672,"/size":112,"@id":"FillRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544544,"/size":32,"@id":"IMPGetIMEA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214336,"/size":16,"@id":"NtUserTrackMouseEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223731,"/size":75,"@id":"_MonitorFromPoint$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215402,"/size":139,"@id":"__imp_load_WinStationGetLoggedOnCount"}

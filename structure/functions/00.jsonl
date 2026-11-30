@@ -6,4 +6,3 @@
 {"@id":"NtUserRegisterErrorReportingDialog","symbol_ids":["NtUserRegisterErrorReportingDialog","RegisterErrorReportingDialog"]}
 {"@id":"QueryDisplayConfig","symbol_ids":["QueryDisplayConfig"]}
 {"@id":"ShowCaret","symbol_ids":["ShowCaret","ShowCaretStub"]}
-{"@id":"_TlgEnableCallback","symbol_ids":["_TlgEnableCallback"]}

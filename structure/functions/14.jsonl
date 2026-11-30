@@ -5,6 +5,7 @@
 {"@id":"?InternalDdeInitialize@@YAIPEAKP6APEAUHDDEDATA__@@IIPEAUHCONV__@@PEAUHSZ__@@2PEAU1@_K4@ZKH@Z","symbol_ids":["?InternalDdeInitialize@@YAIPEAKP6APEAUHDDEDATA__@@IIPEAUHCONV__@@PEAUHSZ__@@2PEAU1@_K4@ZKH@Z","InternalDdeInitialize"]}
 {"@id":"?OnDpiChanged@@YAXPEAUtagWND@@IPEAUtagRECT@@@Z","symbol_ids":["?OnDpiChanged@@YAXPEAUtagWND@@IPEAUtagRECT@@@Z","OnDpiChanged"]}
 {"@id":"?RealSystemParametersInfoForDpi@@YAHIIPEAXII@Z","symbol_ids":["?RealSystemParametersInfoForDpi@@YAHIIPEAXII@Z"]}
+{"@id":"?ReportFailure_GetLastError@details@wil@@YAKPEAXIPEBD110W4FailureType@2@@Z","symbol_ids":["?ReportFailure_GetLastError@details@wil@@YAKPEAXIPEBD110W4FailureType@2@@Z"]}
 {"@id":"?Scale2424@@YAXPEAKPEAEJHHHH1JHHJ@Z","symbol_ids":["?Scale2424@@YAXPEAKPEAEJHHHH1JHHJ@Z"]}
 {"@id":"?ShowWindowNoRepaint@@YAXPEAUtagWND@@@Z","symbol_ids":["?ShowWindowNoRepaint@@YAXPEAUtagWND@@@Z"]}
 {"@id":"CreateWindowExW","symbol_ids":["CreateWindowExW"]}

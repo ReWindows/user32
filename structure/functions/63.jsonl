@@ -7,3 +7,4 @@
 {"@id":"CharLowerBuffW","symbol_ids":["CharLowerBuffW","CharLowerBuffWStub"]}
 {"@id":"FlashWindowEx","symbol_ids":["FlashWindowEx","NtUserFlashWindowEx"]}
 {"@id":"InjectPointerInput","symbol_ids":["InjectPointerInput","InjectSyntheticPointerInput","NtUserInjectPointerInput"]}
+{"@id":"__chkstk","symbol_ids":["__chkstk"]}

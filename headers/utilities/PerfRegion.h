@@ -6,8 +6,8 @@ namespace InputTraceLogging {
 class PerfRegion {
 public:
     // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0PerfRegion@InputTraceLogging@@QEAA@PEBGPEBU01@@Z
-    PerfRegion(unsigned short const *, ::InputTraceLogging::PerfRegion const *);
+    // Symbol: ??0PerfRegion@InputTraceLogging@@QEAA@PEBDPEBU01@@Z
+    PerfRegion(char const *, ::InputTraceLogging::PerfRegion const *);
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1PerfRegion@InputTraceLogging@@QEAA@XZ
     ~PerfRegion();

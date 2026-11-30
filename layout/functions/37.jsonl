@@ -1,11 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":11228,"/size":181,"@id":"?GetDialogMonitor@@YAPEAUtagMONITOR@@PEAUHWND__@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163536,"/size":81,"@id":"?SendOpenStatusNotify@@YAXPEAUtagIMEUI@@PEAUHWND__@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484788,"/size":400,"@id":"?TransactionComplete@@YAHPEAUtagXACT_INFO@@PEAUHDDEDATA__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505264,"/size":32,"@id":"ChangeClipboardChain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497104,"/size":1568,"@id":"DdeClientTransaction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206576,"/size":16,"@id":"GetPointerDeviceRects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77904,"/size":320,"@id":"GetWindowLongPtrW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207744,"/size":16,"@id":"LogicalToPhysicalPointForPerMonitorDPI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124864,"/size":48,"@id":"__ClientThreadSetup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198336,"/size":128,"@id":"__fnINWPARAMDBCSCHAR"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211267,"/size":18,"@id":"__imp_load_EdpGetClipboardAccessDeniedData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547572,"/size":89,"@id":"<lambda_c3a9ea51112eca2c73c2575dd52bea0e>::operator()<HashTable<void *>,unsigned short &>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441052,"/size":132,"@id":"??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19360,"/size":188,"@id":"?GetDialogMonitor@@YAPEAUtagMONITOR@@PEAUHWND__@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39664,"/size":81,"@id":"?SendOpenStatusNotify@@YAXPEAUtagIMEUI@@PEAUHWND__@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525172,"/size":404,"@id":"?TransactionComplete@@YAHPEAUtagXACT_INFO@@PEAUHDDEDATA__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547040,"/size":32,"@id":"ChangeClipboardChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538416,"/size":1680,"@id":"DdeClientTransaction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211008,"/size":16,"@id":"GetPointerDeviceRects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62224,"/size":320,"@id":"GetWindowLongPtrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212192,"/size":16,"@id":"LogicalToPhysicalPointForPerMonitorDPI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118624,"/size":64,"@id":"__ClientThreadSetup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203056,"/size":144,"@id":"__fnINWPARAMDBCSCHAR"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215803,"/size":18,"@id":"__imp_load_EdpGetClipboardAccessDeniedData"}

@@ -5,5 +5,4 @@
 {"@id":"GetCurrentThreadDesktopWindow","symbol_ids":["GetCurrentThreadDesktopWindow"]}
 {"@id":"OpenWindowStationA","symbol_ids":["OpenWindowStationA"]}
 {"@id":"ReasonCodeNeedsComment","symbol_ids":["ReasonCodeNeedsComment"]}
-{"@id":"_TlgKeywordOn","symbol_ids":["_TlgKeywordOn"]}
 {"@id":"__fnINLPHELPINFOSTRUCT","symbol_ids":["__fnINLPHELPINFOSTRUCT","__fnINLPHLPSTRUCT","__fnINPGESTURENOTIFYSTRUCT","__fnPOPTINLPUINT","__fnTOUCHHITTESTING"]}

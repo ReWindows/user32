@@ -12,3 +12,4 @@
 {"@id":"GrayStringW","symbol_ids":["GrayStringW"]}
 {"@id":"IsIconic","symbol_ids":["IsIconic"]}
 {"@id":"NtUserSetCoreWindow","symbol_ids":["NtUserSetCoreWindow","SetCoreWindow"]}
+{"@id":"StringVPrintfWorkerW#1","symbol_ids":["StringVPrintfWorkerW"]}

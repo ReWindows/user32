@@ -3,6 +3,7 @@
 {"@id":"?SLDrawLine@@YAXPEAUtagED@@PEAUHDC__@@HHKHH@Z","symbol_ids":["?SLDrawLine@@YAXPEAUtagED@@PEAUHDC__@@HHKHH@Z"]}
 {"@id":"CascadeChildWindows","symbol_ids":["CascadeChildWindows"]}
 {"@id":"GetClassInfoW","symbol_ids":["GetClassInfoW"]}
+{"@id":"GetMonitorDpi","symbol_ids":["GetMonitorDpi"]}
 {"@id":"IsWindowVisible","symbol_ids":["IsWindowVisible"]}
 {"@id":"IsWow64Message","symbol_ids":["IsWow64Message"]}
 {"@id":"MessageBoxIndirectA","symbol_ids":["MessageBoxIndirectA"]}

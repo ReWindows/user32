@@ -4,6 +4,7 @@
 {"@id":"?InitWinpropManagerInSecondPhase@UserWindowPropMangerClassW@@AEAAXXZ","symbol_ids":["?InitWinpropManagerInSecondPhase@UserWindowPropMangerClassW@@AEAAXXZ","UserWindowPropMangerClassW::InitWinpropManagerInSecondPhase"]}
 {"@id":"?LBSetItemData@@YAHPEAUtagLBIV@@H_J@Z","symbol_ids":["?LBSetItemData@@YAHPEAUtagLBIV@@H_J@Z"]}
 {"@id":"EnumDesktopsA","symbol_ids":["EnumDesktopsA"]}
+{"@id":"EventRegister","symbol_ids":["EventRegister"]}
 {"@id":"IsVisible","symbol_ids":["IsVisible"]}
 {"@id":"IsWindowRedirectedForPrint","symbol_ids":["IsWindowRedirectedForPrint"]}
 {"@id":"SendIMEMessageExW","symbol_ids":["SendIMEMessageExW"]}

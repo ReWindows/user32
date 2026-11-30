@@ -1,6 +1,7 @@
 {"@id":"?GetResizeBorderWidthForDpiWithAppCompat2@@YAHIK@Z","symbol_ids":["?GetResizeBorderWidthForDpiWithAppCompat2@@YAHIK@Z","GetResizeBorderWidthForDpiWithAppCompat2"]}
 {"@id":"?HowManyColors@@YAHPEFAUtagBITMAPINFOHEADER@@HPEAPEAEPEAK@Z","symbol_ids":["?HowManyColors@@YAHPEFAUtagBITMAPINFOHEADER@@HPEAPEAEPEAK@Z","HowManyColors"]}
 {"@id":"?IsPushButton@@YAIPEAUtagWND@@@Z","symbol_ids":["?IsPushButton@@YAIPEAUtagWND@@@Z"]}
+{"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ","symbol_ids":["?ProcessShutdownInProgress@wil@@YA_NXZ"]}
 {"@id":"?RegisterService@@YAXHGPEAUHWND__@@@Z","symbol_ids":["?RegisterService@@YAXHGPEAUHWND__@@@Z"]}
 {"@id":"ChangeWindowMessageFilterEx","symbol_ids":["ChangeWindowMessageFilterEx","NtUserChangeWindowMessageFilterEx"]}
 {"@id":"DoSoundDisconnect","symbol_ids":["DoSoundDisconnect","NtUserDoSoundDisconnect"]}
@@ -8,4 +9,3 @@
 {"@id":"GetUpdateRect","symbol_ids":["GetUpdateRect"]}
 {"@id":"InjectKeyboardInput","symbol_ids":["InjectKeyboardInput","NtUserInjectKeyboardInput"]}
 {"@id":"SetCursor","symbol_ids":["SetCursor","SetCursorStub"]}
-{"@id":"_TlgCreateSz","symbol_ids":["_TlgCreateSz"]}

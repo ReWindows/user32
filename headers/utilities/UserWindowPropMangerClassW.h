@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from user32.dll by Windissect. 11 member(s).
+// Reconstructed from user32.dll by Windissect. 12 member(s).
 class UserWindowPropMangerClassW {
 public:
     // Category: Method | Source: PDB Internal
@@ -10,6 +10,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetUserWindowProp@UserWindowPropMangerClassW@@SAPEAXPEAUtagWND@@PEBG@Z
     static void * GetUserWindowProp(tagWND *, unsigned short const *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?InitWinpropManager@UserWindowPropMangerClassW@@SAXXZ
+    static void InitWinpropManager();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?RemoveUserWindowProp@UserWindowPropMangerClassW@@SAPEAXPEAUtagWND@@PEBG@Z
     static void * RemoveUserWindowProp(tagWND *, unsigned short const *);

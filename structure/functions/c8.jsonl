@@ -1,3 +1,4 @@
+{"@id":"??0UsageIndexes@details_abi@wil@@QEAA@XZ","symbol_ids":["??0UsageIndexes@details_abi@wil@@QEAA@XZ"]}
 {"@id":"?GetRemoteKeyboardLayoutFromConfigData@@YAKXZ","symbol_ids":["?GetRemoteKeyboardLayoutFromConfigData@@YAKXZ"]}
 {"@id":"?ValidatePositionableWindow@@YAPEAUtagWND@@PEAUHWND__@@PEAU1@1KPEAUtagMONITOR@@PEAK@Z","symbol_ids":["?ValidatePositionableWindow@@YAPEAUtagWND@@PEAUHWND__@@PEAU1@1KPEAUtagMONITOR@@PEAK@Z"]}
 {"@id":"?_Hash_bytes@@YA_KPEBE_K@Z","symbol_ids":["?_Hash_bytes@@YA_KPEBE_K@Z"]}
@@ -7,6 +8,6 @@
 {"@id":"GetDlgItemInt","symbol_ids":["GetDlgItemInt"]}
 {"@id":"InsertMenuItemW","symbol_ids":["InsertMenuItemW"]}
 {"@id":"IsThreadTSFEventAware","symbol_ids":["IsThreadTSFEventAware"]}
-{"@id":"SetWindowsHookExAW","symbol_ids":["SetWindowsHookExAW"]}
 {"@id":"SoftModalMessageBox","symbol_ids":["SoftModalMessageBox"]}
 {"@id":"__GSHandlerCheck","symbol_ids":["__GSHandlerCheck"]}
+{"@id":"__xxxClientCallDefWindowProc","symbol_ids":["__xxxClientCallDefWindowProc"]}

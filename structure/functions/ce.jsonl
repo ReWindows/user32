@@ -1,5 +1,7 @@
+{"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z","symbol_ids":["?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"]}
 {"@id":"?LaunchHelp@@YAHK@Z","symbol_ids":["?LaunchHelp@@YAHK@Z"]}
 {"@id":"?ProcessSyncDDEMessage@@YAHPEAUtagCONV_INFO@@I_J@Z","symbol_ids":["?ProcessSyncDDEMessage@@YAHPEAUtagCONV_INFO@@I_J@Z"]}
+{"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ","symbol_ids":["?RtlDllShutdownInProgress@details@wil@@YAEXZ"]}
 {"@id":"?VerNtUserCreateWindowEx@@YAPEAUHWND__@@KPEAU_LARGE_STRING@@0KHHHHPEAU1@PEAUHMENU__@@PEAX3W4ZBID@@KK@Z","symbol_ids":["?VerNtUserCreateWindowEx@@YAPEAUHWND__@@KPEAU_LARGE_STRING@@0KHHHHPEAU1@PEAUHMENU__@@PEAX3W4ZBID@@KK@Z","VerNtUserCreateWindowEx"]}
 {"@id":"?xxxLBInitStorage@@YAJPEAUtagLBIV@@HHH@Z","symbol_ids":["?xxxLBInitStorage@@YAJPEAUtagLBIV@@HHH@Z"]}
 {"@id":"?xxxNotifyOwner@@YAXPEAUtagLBIV@@H@Z","symbol_ids":["?xxxNotifyOwner@@YAXPEAUtagLBIV@@H@Z"]}

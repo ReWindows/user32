@@ -3,4 +3,5 @@
 {"@id":"?InitOemXlateTables@@YAXXZ","symbol_ids":["?InitOemXlateTables@@YAXXZ","InitOemXlateTables"]}
 {"@id":"?Pel4Checked@@YAEPEAEI0PEAH@Z","symbol_ids":["?Pel4Checked@@YAEPEAEI0PEAH@Z"]}
 {"@id":"?RealMDIRedrawFrame@@YAXPEAUHWND__@@H@Z","symbol_ids":["?RealMDIRedrawFrame@@YAXPEAUHWND__@@H@Z"]}
+{"@id":"?RecordException@details@wil@@YAHJ@Z","symbol_ids":["?RecordException@details@wil@@YAHJ@Z"]}
 {"@id":"TranslateMDISysAccel","symbol_ids":["TranslateMDISysAccel"]}

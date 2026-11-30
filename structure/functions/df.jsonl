@@ -1,6 +1,7 @@
 {"@id":"?CallNaturalInputHandler@@YA_JPEAUHWND__@@I_K_JH@Z","symbol_ids":["?CallNaturalInputHandler@@YA_JPEAUHWND__@@I_K_JH@Z","CallNaturalInputHandler"]}
 {"@id":"?RealSetScrollInfo@@YAHPEAUHWND__@@HPEBUtagSCROLLINFO@@H@Z","symbol_ids":["?RealSetScrollInfo@@YAHPEAUHWND__@@HPEBUtagSCROLLINFO@@H@Z"]}
 {"@id":"?SLPaste@@YAXPEAUtagED@@@Z","symbol_ids":["?SLPaste@@YAXPEAUtagED@@@Z"]}
+{"@id":"?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z","symbol_ids":["?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z"]}
 {"@id":"BroadcastSystemMessageExA","symbol_ids":["BroadcastSystemMessageExA"]}
 {"@id":"GetRawInputDeviceInfoA","symbol_ids":["GetRawInputDeviceInfoA"]}
 {"@id":"InvertRect","symbol_ids":["InvertRect"]}

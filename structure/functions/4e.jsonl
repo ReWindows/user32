@@ -8,6 +8,5 @@
 {"@id":"?SvSpontAdvise@@YAHPEAUtagSVR_CONV_INFO@@_J@Z","symbol_ids":["?SvSpontAdvise@@YAHPEAUtagSVR_CONV_INFO@@_J@Z"]}
 {"@id":"?xxxRestoreDlgFocus@@YAHPEAUtagWND@@@Z","symbol_ids":["?xxxRestoreDlgFocus@@YAHPEAUtagWND@@@Z"]}
 {"@id":"DwmGetRemoteSessionOcclusionEvent","symbol_ids":["DwmGetRemoteSessionOcclusionEvent","NtUserDwmGetRemoteSessionOcclusionEvent"]}
-{"@id":"GetWindowDpiLastNotify","symbol_ids":["GetWindowDpiLastNotify"]}
 {"@id":"GetWindowLongPtrW$filt$0","symbol_ids":["GetWindowLongPtrW$filt$0"]}
 {"@id":"memmove","symbol_ids":["memmove"]}

@@ -11,3 +11,4 @@
 {"@id":"NtUserSetWindowBand","symbol_ids":["NtUserSetWindowBand","SetWindowBand"]}
 {"@id":"RealDrawFrameControl","symbol_ids":["RealDrawFrameControl"]}
 {"@id":"__ClientLoadImage","symbol_ids":["__ClientLoadImage"]}
+{"@id":"_tlgEnableCallback","symbol_ids":["_tlgEnableCallback"]}

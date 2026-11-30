@@ -1,6 +1,7 @@
 {"@id":"#ordinal2533","symbol_ids":["#ordinal2533","NtUserCanBrokerForceForeground"]}
 {"@id":"?MLStripCrCrLf@@YAXPEAUtagED@@@Z","symbol_ids":["?MLStripCrCrLf@@YAXPEAUtagED@@@Z"]}
 {"@id":"?ScrollBarWndProcA@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?ScrollBarWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"]}
+{"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z","symbol_ids":["?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"]}
 {"@id":"DeleteMenu","symbol_ids":["DeleteMenu","NtUserDeleteMenu"]}
 {"@id":"GetKeyboardLayoutList","symbol_ids":["GetKeyboardLayoutList","NtUserGetKeyboardLayoutList"]}
 {"@id":"GetSystemMetricsForDpi","symbol_ids":["GetSystemMetricsForDpi"]}

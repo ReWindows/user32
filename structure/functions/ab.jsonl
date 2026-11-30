@@ -10,5 +10,6 @@
 {"@id":"ClipCursor","symbol_ids":["ClipCursor","NtUserClipCursor"]}
 {"@id":"DefFrameProcA","symbol_ids":["DefFrameProcA"]}
 {"@id":"DialogBoxIndirectParamAorW","symbol_ids":["DialogBoxIndirectParamAorW"]}
+{"@id":"GetDpiForCurrentProcess","symbol_ids":["GetDpiForCurrentProcess"]}
 {"@id":"GetMagnificationDesktopMagnification","symbol_ids":["GetMagnificationDesktopMagnification"]}
 {"@id":"IMPGetIMEW","symbol_ids":["IMPGetIMEW"]}

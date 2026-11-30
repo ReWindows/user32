@@ -1,6 +1,8 @@
 {"@id":"#ordinal2628","symbol_ids":["#ordinal2628","NtUserCreateWindowGroup"]}
 {"@id":"#ordinal2713","symbol_ids":["#ordinal2713","GetDpiForSession"]}
+{"@id":"<lambda_5035b992506f4af81a770c5842624510>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_5035b992506f4af81a770c5842624510>::<lambda_invoker_cdecl>"]}
 {"@id":"?CreateLocalMemHandle@@YAPEAXPEAX@Z","symbol_ids":["?CreateLocalMemHandle@@YAPEAXPEAX@Z","CreateLocalMemHandle"]}
+{"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z","symbol_ids":["?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"]}
 {"@id":"DdeInitializeW","symbol_ids":["DdeInitializeW"]}
 {"@id":"NtUserShowCursor","symbol_ids":["NtUserShowCursor","ShowCursor"]}
 {"@id":"TabbedTextOutA","symbol_ids":["TabbedTextOutA"]}

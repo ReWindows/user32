@@ -1,6 +1,8 @@
 {"@id":"#ordinal2614","symbol_ids":["#ordinal2614","NtUserGetResizeDCompositionSynchronizationObject"]}
 {"@id":"?CompareReasons@@YAHPEBX0@Z","symbol_ids":["?CompareReasons@@YAHPEBX0@Z"]}
+{"@id":"?DebugBreak@details@wil@@YAXXZ","symbol_ids":["?DebugBreak@details@wil@@YAXXZ"]}
 {"@id":"?DispatchLocalFree@@YAPEAXPEAX0@Z","symbol_ids":["?DispatchLocalFree@@YAPEAXPEAX0@Z"]}
+{"@id":"?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ","symbol_ids":["?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ"]}
 {"@id":"?GetClientKeyboardType@@YAHPEAU_CLIENTKEYBOARDTYPE@@@Z","symbol_ids":["?GetClientKeyboardType@@YAHPEAU_CLIENTKEYBOARDTYPE@@@Z"]}
 {"@id":"?MonitorConv@@YAXPEAUtagCONV_INFO@@H@Z","symbol_ids":["?MonitorConv@@YAXPEAUtagCONV_INFO@@H@Z"]}
 {"@id":"?fnHkINLPCWPRETSTRUCTW@@YA_JPEAUtagWND@@I_K_J1@Z","symbol_ids":["?fnHkINLPCWPRETSTRUCTW@@YA_JPEAUtagWND@@I_K_J1@Z"]}
