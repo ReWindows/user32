@@ -1,6 +1,6 @@
 {"/rva":195392,"/size":0,"/vaddr":6442646336,"@id":"#ordinal2592"}
-{"/rva":649496,"/size":0,"/vaddr":6443100440,"@id":"??_C@_09FDKODHFJ@FNID_MENU@"}
-{"/rva":649616,"/size":0,"/vaddr":6443100560,"@id":"??_C@_0M@KBIKCCPO@FNID_BUTTON@"}
+{"/rva":649512,"/size":0,"/vaddr":6443100456,"@id":"??_C@_09FDKODHFJ@FNID_MENU@"}
+{"/rva":649568,"/size":0,"/vaddr":6443100512,"@id":"??_C@_0M@KBIKCCPO@FNID_BUTTON@"}
 {"/rva":308208,"/size":0,"/vaddr":6442759152,"@id":"??_E?$CBaseLocalHook@$02@@MEAAPEAXI@Z"}
 {"/rva":296400,"/size":148,"/vaddr":6442747344,"@id":"?ButtonWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/rva":121160,"/size":0,"/vaddr":6442572104,"@id":"?GetParentDialog@@YAPEAUtagWND@@PEAU1@@Z"}
@@ -8,7 +8,7 @@
 {"/rva":426152,"/size":156,"/vaddr":6442877096,"@id":"?HelpMenu@@YAIPEAUHWND__@@PEAUtagPOINT@@@Z"}
 {"/rva":448380,"/size":176,"/vaddr":6442899324,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
 {"/rva":126336,"/size":64,"/vaddr":6442577280,"@id":"EnumDesktopWindows"}
-{"/rva":777152,"/size":0,"/vaddr":6443228096,"@id":"Feature_BackportGetActiveWindowInUserMode__private_reporting"}
+{"/rva":777136,"/size":0,"/vaddr":6443228080,"@id":"Feature_BackportGetActiveWindowInUserMode__private_reporting"}
 {"/rva":192048,"/size":0,"/vaddr":6442642992,"@id":"GetCaretPos"}
 {"/rva":192464,"/size":16,"/vaddr":6442643408,"@id":"NtUserGetKeyboardState"}
 {"/rva":194960,"/size":0,"/vaddr":6442645904,"@id":"NtUserSetAdditionalForegroundBoostProcesses"}
@@ -16,10 +16,10 @@
 {"/rva":173216,"/size":76,"/vaddr":6442624160,"@id":"RegisterDeviceNotificationW"}
 {"/rva":583488,"/size":32,"/vaddr":6443034432,"@id":"RegisterKeyboardCorrectionCallout"}
 {"/rva":196304,"/size":16,"/vaddr":6442647248,"@id":"UpdateWindowInputSinkHints"}
-{"/rva":634072,"/size":0,"/vaddr":6443085016,"@id":"__imp_NtUserGetLayeredWindowAttributes"}
-{"/rva":633536,"/size":0,"/vaddr":6443084480,"@id":"__imp_NtUserInteractiveControlQueryUsage"}
-{"/rva":631512,"/size":0,"/vaddr":6443082456,"@id":"__imp_NtUserSetProcessDpiAwarenessContext"}
-{"/rva":630312,"/size":0,"/vaddr":6443081256,"@id":"__imp_NtUserTranslateAccelerator"}
-{"/rva":629264,"/size":0,"/vaddr":6443080208,"@id":"__imp_RtlGetThreadLangIdByIndex"}
+{"/rva":634056,"/size":0,"/vaddr":6443085000,"@id":"__imp_NtUserGetLayeredWindowAttributes"}
+{"/rva":633520,"/size":0,"/vaddr":6443084464,"@id":"__imp_NtUserInteractiveControlQueryUsage"}
+{"/rva":631496,"/size":0,"/vaddr":6443082440,"@id":"__imp_NtUserSetProcessDpiAwarenessContext"}
+{"/rva":630296,"/size":0,"/vaddr":6443081240,"@id":"__imp_NtUserTranslateAccelerator"}
+{"/rva":629248,"/size":0,"/vaddr":6443080192,"@id":"__imp_RtlGetThreadLangIdByIndex"}
 {"/rva":197639,"/size":18,"/vaddr":6442648583,"@id":"__imp_load_EdpGetContextForWindow"}
 {"/rva":774880,"/size":0,"/vaddr":6443225824,"@id":"hmodUser"}

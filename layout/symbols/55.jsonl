@@ -1,5 +1,5 @@
-{"/rva":650256,"/size":0,"/vaddr":6443101200,"@id":"??_C@_09FJIIHIEE@MDIClient@"}
-{"/rva":664840,"/size":0,"/vaddr":6443115784,"@id":"??_C@_13LFIEIAHP@?$AAp@"}
+{"/rva":650240,"/size":0,"/vaddr":6443101184,"@id":"??_C@_09FJIIHIEE@MDIClient@"}
+{"/rva":664820,"/size":0,"/vaddr":6443115764,"@id":"??_C@_13LFIEIAHP@?$AAp@"}
 {"/rva":567600,"/size":0,"/vaddr":6443018544,"@id":"?CreateAndSetSharedWindowProp@UserWindowPropMangerClassA@@AEAAPEAU_SHAREDPROP@@PEAUtagCLIENTWNDINFO@@GPEAX@Z"}
 {"/rva":519680,"/size":148,"/vaddr":6442970624,"@id":"?ReaderProcInternal@@YAJ_JHHH@Z"}
 {"/rva":569136,"/size":0,"/vaddr":6443020080,"@id":"?RemoveSharedWindowProp@UserWindowPropMangerClassA@@AEAAPEAXPEAUtagWND@@G@Z"}
@@ -12,8 +12,8 @@
 {"/rva":194304,"/size":16,"/vaddr":6442645248,"@id":"RIMGetPhysicalDeviceRect"}
 {"/rva":182896,"/size":32,"/vaddr":6442633840,"@id":"RegisterShellHookWindow"}
 {"/rva":180512,"/size":112,"/vaddr":6442631456,"@id":"UpdateLayeredWindow"}
-{"/rva":626304,"/size":0,"/vaddr":6443077248,"@id":"__imp_GdiConvertAndCheckDC"}
-{"/rva":634720,"/size":0,"/vaddr":6443085664,"@id":"__imp_NtUserCompositionInputSinkViewInstanceIdFromPoint"}
-{"/rva":630744,"/size":0,"/vaddr":6443081688,"@id":"__imp_NtUserRegisterSiblingFrostWindow"}
-{"/rva":628952,"/size":0,"/vaddr":6443079896,"@id":"__imp_RtlCreateHashTable"}
-{"/rva":777120,"/size":0,"/vaddr":6443228064,"@id":"g_wil_details_realtimeFeatureUsageHook"}
+{"/rva":626288,"/size":0,"/vaddr":6443077232,"@id":"__imp_GdiConvertAndCheckDC"}
+{"/rva":634704,"/size":0,"/vaddr":6443085648,"@id":"__imp_NtUserCompositionInputSinkViewInstanceIdFromPoint"}
+{"/rva":630728,"/size":0,"/vaddr":6443081672,"@id":"__imp_NtUserRegisterSiblingFrostWindow"}
+{"/rva":628936,"/size":0,"/vaddr":6443079880,"@id":"__imp_RtlCreateHashTable"}
+{"/rva":777104,"/size":0,"/vaddr":6443228048,"@id":"g_wil_details_realtimeFeatureUsageHook"}

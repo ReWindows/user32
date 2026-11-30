@@ -1,8 +1,8 @@
 {"/rva":195120,"/size":0,"/vaddr":6442646064,"@id":"#ordinal2576"}
-{"/rva":645104,"/size":0,"/vaddr":6443096048,"@id":"??_C@_0N@POMBGFBL@CtfImmNotify@"}
+{"/rva":645088,"/size":0,"/vaddr":6443096032,"@id":"??_C@_0N@POMBGFBL@CtfImmNotify@"}
 {"/rva":476472,"/size":60,"/vaddr":6442927416,"@id":"?FindPwndChild@@YAPEAUtagWND@@PEAU1@I@Z"}
 {"/rva":65664,"/size":0,"/vaddr":6442516608,"@id":"?RegisterClassExWOWW@@YAGPEAUtagWNDCLASSEXW@@PEAUtagWOWCLS@@GKH@Z"}
-{"/rva":775616,"/size":0,"/vaddr":6443226560,"@id":"?gcsAvrt@@3U_RTL_CRITICAL_SECTION@@A"}
+{"/rva":775600,"/size":0,"/vaddr":6443226544,"@id":"?gcsAvrt@@3U_RTL_CRITICAL_SECTION@@A"}
 {"/rva":325228,"/size":363,"/vaddr":6442776172,"@id":"?xxxCBGetTextHelper@@YAJPEAUtagCBox@@HPEAGH@Z"}
 {"/rva":339552,"/size":96,"/vaddr":6442790496,"@id":"CancelShutdown"}
 {"/rva":493248,"/size":48,"/vaddr":6442944192,"@id":"CascadeWindows"}
@@ -17,5 +17,5 @@
 {"/rva":108304,"/size":64,"/vaddr":6442559248,"@id":"PostThreadMessageW"}
 {"/procedure_size":44,"/rva":134564,"/size":44,"/vaddr":6442585508,"@id":"RepaintButton"}
 {"/rva":811136,"/size":0,"/vaddr":6443262080,"@id":"__imp_I_ScUnregisterDeviceNotification"}
-{"/rva":632888,"/size":0,"/vaddr":6443083832,"@id":"__imp_NtUserRestoreWindowDpiChanges"}
-{"/rva":628872,"/size":0,"/vaddr":6443079816,"@id":"__imp_RtlDeleteHashTable"}
+{"/rva":632872,"/size":0,"/vaddr":6443083816,"@id":"__imp_NtUserRestoreWindowDpiChanges"}
+{"/rva":628856,"/size":0,"/vaddr":6443079800,"@id":"__imp_RtlDeleteHashTable"}

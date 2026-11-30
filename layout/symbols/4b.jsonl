@@ -1,7 +1,7 @@
 {"/rva":583488,"/size":0,"/vaddr":6443034432,"@id":"#ordinal2552"}
 {"/rva":431388,"/size":772,"/vaddr":6442882332,"@id":"??$ReportFailure_Return@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
-{"/rva":650196,"/size":0,"/vaddr":6443101140,"@id":"??_C@_04BBNPPDNC@Edit@"}
-{"/rva":649568,"/size":0,"/vaddr":6443100512,"@id":"??_C@_0M@OKNLBJFO@FNID_SWITCH@"}
+{"/rva":650180,"/size":0,"/vaddr":6443101124,"@id":"??_C@_04BBNPPDNC@Edit@"}
+{"/rva":649584,"/size":0,"/vaddr":6443100528,"@id":"??_C@_0M@OKNLBJFO@FNID_SWITCH@"}
 {"/rva":91808,"/size":1120,"/vaddr":6442542752,"@id":"?ImeWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
 {"/rva":417556,"/size":344,"/vaddr":6442868500,"@id":"?MLSetTabStops@@YAHPEAUtagED@@IPEAH@Z"}
 {"/rva":496384,"/size":128,"/vaddr":6442947328,"@id":"?QueryInterface@tagMNIDROPTARGET@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
@@ -16,9 +16,9 @@
 {"/rva":107476,"/size":188,"/vaddr":6442558420,"@id":"HMValidateHandleNoSecure"}
 {"/rva":195328,"/size":16,"/vaddr":6442646272,"@id":"NtUserSetForegroundWindowForApplication"}
 {"/rva":493728,"/size":48,"/vaddr":6442944672,"@id":"TileWindows"}
-{"/rva":626032,"/size":0,"/vaddr":6443076976,"@id":"__imp_EnableEUDC"}
-{"/rva":628080,"/size":0,"/vaddr":6443079024,"@id":"__imp_IsCharLowerW"}
-{"/rva":634544,"/size":0,"/vaddr":6443085488,"@id":"__imp_NtUserDragDetect"}
-{"/rva":630096,"/size":0,"/vaddr":6443081040,"@id":"__imp_NtUserEnumDisplaySettings"}
-{"/rva":632328,"/size":0,"/vaddr":6443083272,"@id":"__imp_NtUserShellSetWindowPos"}
-{"/rva":627680,"/size":0,"/vaddr":6443078624,"@id":"__imp_SetProcessValidCallTargets"}
+{"/rva":626016,"/size":0,"/vaddr":6443076960,"@id":"__imp_EnableEUDC"}
+{"/rva":628064,"/size":0,"/vaddr":6443079008,"@id":"__imp_IsCharLowerW"}
+{"/rva":634528,"/size":0,"/vaddr":6443085472,"@id":"__imp_NtUserDragDetect"}
+{"/rva":630080,"/size":0,"/vaddr":6443081024,"@id":"__imp_NtUserEnumDisplaySettings"}
+{"/rva":632312,"/size":0,"/vaddr":6443083256,"@id":"__imp_NtUserShellSetWindowPos"}
+{"/rva":627664,"/size":0,"/vaddr":6443078608,"@id":"__imp_SetProcessValidCallTargets"}

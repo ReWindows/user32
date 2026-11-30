@@ -1,6 +1,6 @@
 {"/rva":193744,"/size":0,"/vaddr":6442644688,"@id":"#ordinal2710"}
 {"/rva":191968,"/size":0,"/vaddr":6442642912,"@id":"#ordinal2711"}
-{"/rva":649600,"/size":0,"/vaddr":6443100544,"@id":"??_C@_0O@MBOEIPHP@FNID_COMBOBOX@"}
+{"/rva":649624,"/size":0,"/vaddr":6443100568,"@id":"??_C@_0O@MBOEIPHP@FNID_COMBOBOX@"}
 {"/rva":662032,"/size":0,"/vaddr":6443112976,"@id":"??_C@_1BE@DBKAINNB@?$AAO?$AAL?$AAE?$AA3?$AA2?$AA?4?$AAD?$AAL?$AAL@"}
 {"/rva":166144,"/size":56,"/vaddr":6442617088,"@id":"?FindAccResource@@YAPEAPEAUtagACCELCACHE@@PEAUHACCEL__@@PEAX@Z"}
 {"/rva":397804,"/size":184,"/vaddr":6442848748,"@id":"?MLKillFocus@@YAXPEAUtagED@@@Z"}
@@ -12,10 +12,10 @@
 {"/rva":191344,"/size":16,"/vaddr":6442642288,"@id":"NtUserDelegateCapturePointers"}
 {"/rva":195040,"/size":0,"/vaddr":6442645984,"@id":"NtUserSetCapture"}
 {"/rva":179168,"/size":48,"/vaddr":6442630112,"@id":"SetUserObjectSecurity"}
-{"/rva":776608,"/size":0,"/vaddr":6443227552,"@id":"WPP_REGISTRATION_GUIDS"}
+{"/rva":776632,"/size":0,"/vaddr":6443227576,"@id":"WPP_REGISTRATION_GUIDS"}
 {"/rva":590016,"/size":80,"/vaddr":6443040960,"@id":"__fnHkINLPNOTIFYSTRUCT"}
-{"/rva":634488,"/size":0,"/vaddr":6443085432,"@id":"__imp_NtUserDwmValidateWindow"}
-{"/rva":630560,"/size":0,"/vaddr":6443081504,"@id":"__imp_NtUserSetTaskmanWindow"}
-{"/rva":630376,"/size":0,"/vaddr":6443081320,"@id":"__imp_NtUserWaitForInputIdle"}
-{"/rva":629552,"/size":0,"/vaddr":6443080496,"@id":"__imp_RtlOpenCurrentUser"}
+{"/rva":634472,"/size":0,"/vaddr":6443085416,"@id":"__imp_NtUserDwmValidateWindow"}
+{"/rva":630544,"/size":0,"/vaddr":6443081488,"@id":"__imp_NtUserSetTaskmanWindow"}
+{"/rva":630360,"/size":0,"/vaddr":6443081304,"@id":"__imp_NtUserWaitForInputIdle"}
+{"/rva":629536,"/size":0,"/vaddr":6443080480,"@id":"__imp_RtlOpenCurrentUser"}
 {"/rva":197341,"/size":18,"/vaddr":6442648285,"@id":"__imp_load_WinStationSendMessageW"}

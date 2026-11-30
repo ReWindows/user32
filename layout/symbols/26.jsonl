@@ -1,5 +1,5 @@
-{"/rva":648200,"/size":0,"/vaddr":6443099144,"@id":"??_C@_0BE@IBJMLPHM@DefaultInputHandler@"}
-{"/rva":650184,"/size":0,"/vaddr":6443101128,"@id":"??_C@_19PLOBJMHF@?$AAE?$AAd?$AAi?$AAt@"}
+{"/rva":648184,"/size":0,"/vaddr":6443099128,"@id":"??_C@_0BE@IBJMLPHM@DefaultInputHandler@"}
+{"/rva":650168,"/size":0,"/vaddr":6443101112,"@id":"??_C@_19PLOBJMHF@?$AAE?$AAd?$AAi?$AAt@"}
 {"/rva":179408,"/size":0,"/vaddr":6442630352,"@id":"?ExitWindowsWorker@@YAHIH@Z"}
 {"/rva":474476,"/size":132,"/vaddr":6442925420,"@id":"?LBCalcVarITopScrollAmt@@YAHPEAUtagLBIV@@HH@Z"}
 {"/rva":393172,"/size":344,"/vaddr":6442844116,"@id":"?MLEnsureCaretVisible@@YAHPEAUtagED@@@Z"}
@@ -7,14 +7,14 @@
 {"/rva":51040,"/size":80,"/vaddr":6442501984,"@id":"?TryGetDwordIFEO@@YAHPEBGPEAK@Z"}
 {"/rva":175408,"/size":160,"/vaddr":6442626352,"@id":"CreateWindowInBand"}
 {"/rva":147024,"/size":44,"/vaddr":6442597968,"@id":"DrawTextExW"}
-{"/rva":777144,"/size":0,"/vaddr":6443228088,"@id":"Feature_Backport_EnableWPPForUser32__private_reporting"}
+{"/rva":777128,"/size":0,"/vaddr":6443228072,"@id":"Feature_Backport_EnableWPPForUser32__private_reporting"}
 {"/rva":599056,"/size":80,"/vaddr":6443050000,"@id":"GetWindowModuleFileNameA"}
 {"/rva":193920,"/size":0,"/vaddr":6442644864,"@id":"MenuItemFromPoint"}
 {"/rva":194880,"/size":16,"/vaddr":6442645824,"@id":"SendInput"}
 {"/rva":156048,"/size":304,"/vaddr":6442606992,"@id":"SendMessageTimeoutW"}
 {"/rva":617460,"/size":52,"/vaddr":6443068404,"@id":"_GetParent"}
 {"/rva":589920,"/size":96,"/vaddr":6443040864,"@id":"__fnHkINLPKBDLLHOOKSTRUCT"}
-{"/rva":634968,"/size":0,"/vaddr":6443085912,"@id":"__guard_dispatch_icall_fptr"}
-{"/rva":631144,"/size":0,"/vaddr":6443082088,"@id":"__imp_NtUserGetSysMenuOffset"}
-{"/rva":629944,"/size":0,"/vaddr":6443080888,"@id":"__imp_NtUserSBGetParms"}
+{"/rva":634952,"/size":0,"/vaddr":6443085896,"@id":"__guard_dispatch_icall_fptr"}
+{"/rva":631128,"/size":0,"/vaddr":6443082072,"@id":"__imp_NtUserGetSysMenuOffset"}
+{"/rva":629928,"/size":0,"/vaddr":6443080872,"@id":"__imp_NtUserSBGetParms"}
 {"/rva":774096,"/size":0,"/vaddr":6443225040,"@id":"g_wil_details_pfnNtUpdateWnfStateData"}

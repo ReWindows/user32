@@ -1,11 +1,11 @@
 {"/rva":191392,"/size":0,"/vaddr":6442642336,"@id":"#ordinal2648"}
 {"/rva":429824,"/size":96,"/vaddr":6442880768,"@id":"?<lambda_invoker_cdecl>@<lambda_d51448ba32f8ef42e59400edd4566183>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
-{"/rva":646024,"/size":0,"/vaddr":6443096968,"@id":"??_C@_0BI@LCGEKKLJ@ImmSetCompositionWindow@"}
+{"/rva":646008,"/size":0,"/vaddr":6443096952,"@id":"??_C@_0BI@LCGEKKLJ@ImmSetCompositionWindow@"}
 {"/rva":433760,"/size":64,"/vaddr":6442884704,"@id":"??_G?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z"}
 {"/rva":130736,"/size":160,"/vaddr":6442581680,"@id":"?ListBoxWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/rva":356772,"/size":280,"/vaddr":6442807716,"@id":"?PaintRect@@YAHPEAUHWND__@@0PEAUHDC__@@PEAUHBRUSH__@@PEAUtagRECT@@@Z"}
 {"/rva":135648,"/size":0,"/vaddr":6442586592,"@id":"?StaticWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
-{"/rva":775104,"/size":0,"/vaddr":6443226048,"@id":"Feature_BackportGetActiveWindowInUserMode__private_featureState"}
+{"/rva":775096,"/size":0,"/vaddr":6443226040,"@id":"Feature_BackportGetActiveWindowInUserMode__private_featureState"}
 {"/procedure_size":510,"/rva":50024,"/size":510,"/vaddr":6442500968,"@id":"InitProcessGdiScaling"}
 {"/rva":194080,"/size":0,"/vaddr":6442645024,"@id":"NtUserPrintWindow"}
 {"/rva":196128,"/size":16,"/vaddr":6442647072,"@id":"NtUserSlicerControl"}
@@ -15,8 +15,8 @@
 {"/rva":195840,"/size":16,"/vaddr":6442646784,"@id":"SetWindowPos"}
 {"/rva":195952,"/size":16,"/vaddr":6442646896,"@id":"ShellRegisterHotKey"}
 {"/rva":196064,"/size":16,"/vaddr":6442647008,"@id":"ShutdownBlockReasonDestroy"}
-{"/rva":634480,"/size":0,"/vaddr":6443085424,"@id":"__imp_NtUserEnableChildWindowDpiMessage"}
-{"/rva":630104,"/size":0,"/vaddr":6443081048,"@id":"__imp_NtUserGetAltTabInfo"}
-{"/rva":633664,"/size":0,"/vaddr":6443084608,"@id":"__imp_NtUserHiliteMenuItem"}
-{"/rva":630432,"/size":0,"/vaddr":6443081376,"@id":"__imp_NtUserOpenWindowStation"}
+{"/rva":634464,"/size":0,"/vaddr":6443085408,"@id":"__imp_NtUserEnableChildWindowDpiMessage"}
+{"/rva":630088,"/size":0,"/vaddr":6443081032,"@id":"__imp_NtUserGetAltTabInfo"}
+{"/rva":633648,"/size":0,"/vaddr":6443084592,"@id":"__imp_NtUserHiliteMenuItem"}
+{"/rva":630416,"/size":0,"/vaddr":6443081360,"@id":"__imp_NtUserOpenWindowStation"}
 {"/rva":183504,"/size":16,"/vaddr":6442634448,"@id":"_purecall"}

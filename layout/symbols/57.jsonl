@@ -1,8 +1,8 @@
 {"/rva":606864,"/size":0,"/vaddr":6443057808,"@id":"#ordinal2618"}
-{"/rva":649704,"/size":0,"/vaddr":6443100648,"@id":"??_C@_0M@LCFMHMCM@FNID_STATIC@"}
+{"/rva":649720,"/size":0,"/vaddr":6443100664,"@id":"??_C@_0M@LCFMHMCM@FNID_STATIC@"}
 {"/rva":531648,"/size":436,"/vaddr":6442982592,"@id":"?SvRespAdviseDataAck@@YAHPEAUtagXACT_INFO@@I_J@Z"}
 {"/rva":772304,"/size":0,"/vaddr":6443223248,"@id":"?awchSlashStar@@3PAGA"}
-{"/rva":777520,"/size":0,"/vaddr":6443228464,"@id":"?gcHorWheelDelta@@3HA"}
+{"/rva":777488,"/size":0,"/vaddr":6443228432,"@id":"?gcHorWheelDelta@@3HA"}
 {"/rva":451784,"/size":104,"/vaddr":6442902728,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
 {"/rva":491980,"/size":372,"/vaddr":6442942924,"@id":"?xxxMDIDestroy@@YAXPEAUtagWND@@PEAUHWND__@@@Z"}
 {"/rva":90240,"/size":48,"/vaddr":6442541184,"@id":"GetDpiCacheSlot"}
@@ -15,10 +15,10 @@
 {"/rva":509296,"/size":48,"/vaddr":6442960240,"@id":"MessageBoxExW"}
 {"/procedure_size":604,"/rva":6368,"/size":604,"/vaddr":6442457312,"@id":"PrivateEnumProc"}
 {"/rva":587232,"/size":32,"/vaddr":6443038176,"@id":"__ClientDeliverUserApc"}
-{"/rva":631600,"/size":0,"/vaddr":6443082544,"@id":"__imp_NtUserCsDdeUninitialize"}
-{"/rva":632056,"/size":0,"/vaddr":6443083000,"@id":"__imp_NtUserDestroyCursor"}
-{"/rva":630912,"/size":0,"/vaddr":6443081856,"@id":"__imp_NtUserDestroyPalmRejectionDelayZone"}
-{"/rva":631376,"/size":0,"/vaddr":6443082320,"@id":"__imp_NtUserKillSystemTimer"}
-{"/rva":631192,"/size":0,"/vaddr":6443082136,"@id":"__imp_NtUserSetVisible"}
+{"/rva":631584,"/size":0,"/vaddr":6443082528,"@id":"__imp_NtUserCsDdeUninitialize"}
+{"/rva":632040,"/size":0,"/vaddr":6443082984,"@id":"__imp_NtUserDestroyCursor"}
+{"/rva":630896,"/size":0,"/vaddr":6443081840,"@id":"__imp_NtUserDestroyPalmRejectionDelayZone"}
+{"/rva":631360,"/size":0,"/vaddr":6443082304,"@id":"__imp_NtUserKillSystemTimer"}
+{"/rva":631176,"/size":0,"/vaddr":6443082120,"@id":"__imp_NtUserSetVisible"}
 {"/rva":184048,"/size":16,"/vaddr":6442634992,"@id":"dummyIMPQueryIMEW"}
-{"/rva":628256,"/size":0,"/vaddr":6443079200,"@id":"api-ms-win-core-stringansi-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":628240,"/size":0,"/vaddr":6443079184,"@id":"api-ms-win-core-stringansi-l1-1-0_NULL_THUNK_DATA"}

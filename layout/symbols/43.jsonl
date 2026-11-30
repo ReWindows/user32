@@ -11,7 +11,7 @@
 {"/rva":16640,"/size":0,"/vaddr":6442467584,"@id":"GetOpenClipboardWindow"}
 {"/rva":193136,"/size":0,"/vaddr":6442644080,"@id":"GetWindowDC"}
 {"/rva":194208,"/size":0,"/vaddr":6442645152,"@id":"NtRIMEnableMonitorMappingForDevice"}
-{"/rva":634736,"/size":0,"/vaddr":6443085680,"@id":"__imp_NtUserCloseWindowStation"}
-{"/rva":633320,"/size":0,"/vaddr":6443084264,"@id":"__imp_NtUserOpenThreadDesktop"}
+{"/rva":634720,"/size":0,"/vaddr":6443085664,"@id":"__imp_NtUserCloseWindowStation"}
+{"/rva":633304,"/size":0,"/vaddr":6443084248,"@id":"__imp_NtUserOpenThreadDesktop"}
 {"/rva":197747,"/size":21,"/vaddr":6442648691,"@id":"__imp_load_EdpFreeContext"}
 {"/procedure_size":21,"/rva":211534,"/size":21,"/vaddr":6442662478,"@id":"`RtlLoadObjectFromDIBFile'::`1'::filt$0"}

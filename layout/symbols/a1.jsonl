@@ -1,7 +1,7 @@
 {"/rva":191216,"/size":0,"/vaddr":6442642160,"@id":"#ordinal2638"}
 {"/rva":430192,"/size":160,"/vaddr":6442881136,"@id":"??$ReportFailure_GetLastErrorHr@$00@details@wil@@YAJPEAXIPEBD110@Z"}
-{"/rva":646472,"/size":0,"/vaddr":6443097416,"@id":"??_C@_19BEHMAPDG@?$AA?4?$AAl?$AAn?$AAk@"}
-{"/rva":648512,"/size":0,"/vaddr":6443099456,"@id":"??_C@_1EM@IEDJEIGH@?$AAE?$AAn?$AAa?$AAb?$AAl?$AAe?$AAP?$AAe?$AAr?$AAP?$AAr?$AAo?$AAc?$AAe?$AAs@"}
+{"/rva":646456,"/size":0,"/vaddr":6443097400,"@id":"??_C@_19BEHMAPDG@?$AA?4?$AAl?$AAn?$AAk@"}
+{"/rva":648496,"/size":0,"/vaddr":6443099440,"@id":"??_C@_1EM@IEDJEIGH@?$AAE?$AAn?$AAa?$AAb?$AAl?$AAe?$AAP?$AAe?$AAr?$AAP?$AAr?$AAo?$AAc?$AAe?$AAs@"}
 {"/rva":309888,"/size":80,"/vaddr":6442760832,"@id":"?Call@CGetMessageHook@@UEAA_JH_K_J@Z"}
 {"/rva":126040,"/size":116,"/vaddr":6442576984,"@id":"?GlobalToLocalAtom@@YAGG@Z"}
 {"/rva":116336,"/size":404,"/vaddr":6442567280,"@id":"?RealGetScrollInfo@@YAHPEAUHWND__@@HPEAUtagSCROLLINFO@@@Z"}
@@ -13,8 +13,8 @@
 {"/rva":193248,"/size":16,"/vaddr":6442644192,"@id":"NtUserGhostWindowFromHungWindow"}
 {"/rva":195104,"/size":16,"/vaddr":6442646048,"@id":"SetCoreWindow"}
 {"/rva":594224,"/size":192,"/vaddr":6443045168,"@id":"__fnPOUTLPINT"}
-{"/rva":634400,"/size":0,"/vaddr":6443085344,"@id":"__imp_NtUserEnableWindowResizeOptimization"}
-{"/rva":633296,"/size":0,"/vaddr":6443084240,"@id":"__imp_NtUserPhysicalToLogicalDpiPointForWindow"}
-{"/rva":632536,"/size":0,"/vaddr":6443083480,"@id":"__imp_NtUserSetMirrorRendering"}
-{"/rva":629952,"/size":0,"/vaddr":6443080896,"@id":"__imp_NtUserUpdateLayeredWindow"}
-{"/rva":628528,"/size":0,"/vaddr":6443079472,"@id":"__imp_TraceMessage"}
+{"/rva":634384,"/size":0,"/vaddr":6443085328,"@id":"__imp_NtUserEnableWindowResizeOptimization"}
+{"/rva":633280,"/size":0,"/vaddr":6443084224,"@id":"__imp_NtUserPhysicalToLogicalDpiPointForWindow"}
+{"/rva":632520,"/size":0,"/vaddr":6443083464,"@id":"__imp_NtUserSetMirrorRendering"}
+{"/rva":629936,"/size":0,"/vaddr":6443080880,"@id":"__imp_NtUserUpdateLayeredWindow"}
+{"/rva":628512,"/size":0,"/vaddr":6443079456,"@id":"__imp_TraceMessage"}

@@ -1,6 +1,6 @@
 {"/rva":191472,"/size":0,"/vaddr":6442642416,"@id":"#ordinal2529"}
 {"/rva":192576,"/size":0,"/vaddr":6442643520,"@id":"#ordinal2559"}
-{"/rva":646304,"/size":0,"/vaddr":6443097248,"@id":"??_C@_0CC@BKDADGDH@CtfImmGetCompatibleKeyboardLayo@"}
+{"/rva":646288,"/size":0,"/vaddr":6443097232,"@id":"??_C@_0CC@BKDADGDH@CtfImmGetCompatibleKeyboardLayo@"}
 {"/rva":661384,"/size":0,"/vaddr":6443112328,"@id":"??_C@_13CACJPPAP@?$AAh@"}
 {"/rva":474316,"/size":160,"/vaddr":6442925260,"@id":"?CItemInWindowVarOwnerDraw@@YAHPEAUtagLBIV@@H@Z"}
 {"/rva":308544,"/size":0,"/vaddr":6442759488,"@id":"?CallNext@?$CBaseLocalHook@$03@@UEAA_JH_K_J@Z"}
@@ -11,6 +11,6 @@
 {"/rva":179664,"/size":64,"/vaddr":6442630608,"@id":"QueryDisplayConfig2"}
 {"/procedure_size":224,"/rva":161068,"/size":224,"/vaddr":6442612012,"@id":"RtlCaptureAnsiString"}
 {"/rva":171840,"/size":48,"/vaddr":6442622784,"@id":"UnhookWindowsHookEx"}
-{"/rva":630184,"/size":0,"/vaddr":6443081128,"@id":"__imp_NtUserCheckImeShowStatusInThread"}
-{"/rva":632408,"/size":0,"/vaddr":6443083352,"@id":"__imp_NtUserSetWindowFeedbackSetting"}
-{"/rva":628664,"/size":0,"/vaddr":6443079608,"@id":"__imp_memcmp"}
+{"/rva":630168,"/size":0,"/vaddr":6443081112,"@id":"__imp_NtUserCheckImeShowStatusInThread"}
+{"/rva":632392,"/size":0,"/vaddr":6443083336,"@id":"__imp_NtUserSetWindowFeedbackSetting"}
+{"/rva":628648,"/size":0,"/vaddr":6443079592,"@id":"__imp_memcmp"}

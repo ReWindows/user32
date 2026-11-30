@@ -1,5 +1,5 @@
 {"/rva":195856,"/size":0,"/vaddr":6442646800,"@id":"#ordinal2579"}
-{"/rva":649552,"/size":0,"/vaddr":6443100496,"@id":"??_C@_0N@DIMBBHGG@FNID_DESKTOP@"}
+{"/rva":649496,"/size":0,"/vaddr":6443100440,"@id":"??_C@_0N@DIMBBHGG@FNID_DESKTOP@"}
 {"/rva":433824,"/size":384,"/vaddr":6442884768,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
 {"/rva":128288,"/size":828,"/vaddr":6442579232,"@id":"?CreateDlgFont@@YAPEAUHFONT__@@PEAUHDC__@@PEAPEAGPEAUDLGTEMPLATE2@@KPEAHII@Z"}
 {"/rva":416204,"/size":168,"/vaddr":6442867148,"@id":"?MLGetLine@@YAJPEAUtagED@@KKPEAD@Z"}
@@ -10,11 +10,11 @@
 {"/rva":191936,"/size":16,"/vaddr":6442642880,"@id":"NtUserForceWindowToDpiForTest"}
 {"/rva":195488,"/size":0,"/vaddr":6442646432,"@id":"NtUserMagSetContextInformation"}
 {"/rva":195472,"/size":16,"/vaddr":6442646416,"@id":"SetMagnificationDesktopMagnifierOffsetsDWMUpdated"}
-{"/rva":627720,"/size":0,"/vaddr":6443078664,"@id":"__imp_ExpandEnvironmentStringsW"}
-{"/rva":626600,"/size":0,"/vaddr":6443077544,"@id":"__imp_GetBkMode"}
-{"/rva":628272,"/size":0,"/vaddr":6443079216,"@id":"__imp_LeaveCriticalSection"}
-{"/rva":629896,"/size":0,"/vaddr":6443080840,"@id":"__imp_NtMITGetCursorUpdateHandle"}
-{"/rva":629712,"/size":0,"/vaddr":6443080656,"@id":"__imp_NtUserOpenClipboard"}
-{"/rva":632912,"/size":0,"/vaddr":6443083856,"@id":"__imp_NtUserRemoveMenu"}
+{"/rva":627704,"/size":0,"/vaddr":6443078648,"@id":"__imp_ExpandEnvironmentStringsW"}
+{"/rva":626584,"/size":0,"/vaddr":6443077528,"@id":"__imp_GetBkMode"}
+{"/rva":628256,"/size":0,"/vaddr":6443079200,"@id":"__imp_LeaveCriticalSection"}
+{"/rva":629880,"/size":0,"/vaddr":6443080824,"@id":"__imp_NtMITGetCursorUpdateHandle"}
+{"/rva":629696,"/size":0,"/vaddr":6443080640,"@id":"__imp_NtUserOpenClipboard"}
+{"/rva":632896,"/size":0,"/vaddr":6443083840,"@id":"__imp_NtUserRemoveMenu"}
 {"/rva":196689,"/size":0,"/vaddr":6442647633,"@id":"__tailMerge_api_ms_win_power_base_l1_1_0_dll"}
 {"/procedure_size":42,"/rva":324985,"/size":42,"/vaddr":6442775929,"@id":"`xxxCBCompleteEditWindow'::`1'::fin$1"}

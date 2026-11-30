@@ -4,7 +4,7 @@
 {"/rva":311520,"/size":32,"/vaddr":6442762464,"@id":"?ScrollBarWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/rva":451028,"/size":28,"/vaddr":6442901972,"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/rva":191376,"/size":0,"/vaddr":6442642320,"@id":"DeleteMenu"}
-{"/rva":775120,"/size":0,"/vaddr":6443226064,"@id":"Feature_TestConfNum__private_featureState"}
+{"/rva":775112,"/size":0,"/vaddr":6443226056,"@id":"Feature_TestConfNum__private_featureState"}
 {"/rva":192448,"/size":0,"/vaddr":6442643392,"@id":"GetKeyboardLayoutList"}
 {"/rva":33904,"/size":272,"/vaddr":6442484848,"@id":"GetSystemMetricsForDpi"}
 {"/rva":193712,"/size":0,"/vaddr":6442644656,"@id":"IsTouchWindow"}
@@ -16,8 +16,8 @@
 {"/rva":565568,"/size":0,"/vaddr":6443016512,"@id":"SetClipboardViewer"}
 {"/procedure_size":209,"/rva":38288,"/size":209,"/vaddr":6442489232,"@id":"_MonitorFromWindowInternal"}
 {"/rva":773864,"/size":0,"/vaddr":6443224808,"@id":"__hmod__ext_ms_win_edputil_policy_l1_1_0_dll"}
-{"/rva":626504,"/size":0,"/vaddr":6443077448,"@id":"__imp_EnumFontsW"}
-{"/rva":629872,"/size":0,"/vaddr":6443080816,"@id":"__imp_NtUserHwndQueryRedirectionInfo"}
-{"/rva":633584,"/size":0,"/vaddr":6443084528,"@id":"__imp_NtUserInjectGenericHidInput"}
-{"/rva":630280,"/size":0,"/vaddr":6443081224,"@id":"__imp_NtUserRemoveClipboardFormatListener"}
-{"/rva":631080,"/size":0,"/vaddr":6443082024,"@id":"__imp_NtUserSetSysColors"}
+{"/rva":626488,"/size":0,"/vaddr":6443077432,"@id":"__imp_EnumFontsW"}
+{"/rva":629856,"/size":0,"/vaddr":6443080800,"@id":"__imp_NtUserHwndQueryRedirectionInfo"}
+{"/rva":633568,"/size":0,"/vaddr":6443084512,"@id":"__imp_NtUserInjectGenericHidInput"}
+{"/rva":630264,"/size":0,"/vaddr":6443081208,"@id":"__imp_NtUserRemoveClipboardFormatListener"}
+{"/rva":631064,"/size":0,"/vaddr":6443082008,"@id":"__imp_NtUserSetSysColors"}

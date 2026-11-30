@@ -1,5 +1,5 @@
 {"/rva":663496,"/size":0,"/vaddr":6443114440,"@id":"??_C@_1CK@JKBGBMME@?$AAM?$AAS?$AA_?$AAU?$AAI?$AAA?$AA_?$AAI?$AAs?$AAE?$AAd?$AAg?$AAe?$AAC?$AAU@"}
-{"/rva":663128,"/size":0,"/vaddr":6443114072,"@id":"??_C@_1DI@JIHGGLBA@?$AAM?$AAi?$AAr?$AAr?$AAo?$AAr?$AAC?$AAo?$AAm?$AAp?$AAa?$AAt?$AAB?$AAi?$AAn@"}
+{"/rva":663008,"/size":0,"/vaddr":6443113952,"@id":"??_C@_1DI@JIHGGLBA@?$AAM?$AAi?$AAr?$AAr?$AAo?$AAr?$AAC?$AAo?$AAm?$AAp?$AAa?$AAt?$AAB?$AAi?$AAn@"}
 {"/rva":308272,"/size":144,"/vaddr":6442759216,"@id":"?AddHook@CLocalHookManager@@SAPEAUHHOOK__@@IP6A_JH_K_J@Z_N@Z"}
 {"/rva":527584,"/size":336,"/vaddr":6442978528,"@id":"?ClRespPokeAck@@YAHPEAUtagXACT_INFO@@I_J@Z"}
 {"/rva":569076,"/size":60,"/vaddr":6443020020,"@id":"?LookUp@?$HashTable@_N@@QEAA?AUHashTableIter@1@_K@Z"}
@@ -7,7 +7,7 @@
 {"/rva":446504,"/size":32,"/vaddr":6442897448,"@id":"?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
 {"/rva":523296,"/size":80,"/vaddr":6442974240,"@id":"?StaticWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/rva":508216,"/size":464,"/vaddr":6442959160,"@id":"?StringCbPrintfExW@@YAJPEAG_KPEAPEAGPEA_KKPEBGZZ"}
-{"/rva":775696,"/size":0,"/vaddr":6443226640,"@id":"?gfMessagePumpHook@@3HA"}
+{"/rva":775680,"/size":0,"/vaddr":6443226624,"@id":"?gfMessagePumpHook@@3HA"}
 {"/rva":191264,"/size":0,"/vaddr":6442642208,"@id":"CopyAcceleratorTableW"}
 {"/rva":315024,"/size":224,"/vaddr":6442765968,"@id":"CreateIcon"}
 {"/rva":493648,"/size":32,"/vaddr":6442944592,"@id":"DefMDIChildProcW"}
@@ -16,8 +16,8 @@
 {"/rva":191728,"/size":16,"/vaddr":6442642672,"@id":"NtUserEnableNonClientDpiScaling"}
 {"/procedure_size":128,"/rva":602332,"/size":128,"/vaddr":6443053276,"@id":"SdcCompat::EnforceSDCCloneSourceIndexCoherency"}
 {"/rva":313024,"/size":32,"/vaddr":6442763968,"@id":"UnregisterEdgy"}
-{"/rva":634496,"/size":0,"/vaddr":6443085440,"@id":"__imp_NtUserDwmKernelStartup"}
-{"/rva":633376,"/size":0,"/vaddr":6443084320,"@id":"__imp_NtUserLogicalToPerMonitorDPIPhysicalPoint"}
-{"/rva":632360,"/size":0,"/vaddr":6443083304,"@id":"__imp_NtUserShellHandwritingHandleDelegatedInput"}
-{"/rva":629304,"/size":0,"/vaddr":6443080248,"@id":"__imp_RtlNtStatusToDosError"}
-{"/rva":695520,"/size":0,"/vaddr":6443146464,"@id":"api-ms-win-service-private-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":634480,"/size":0,"/vaddr":6443085424,"@id":"__imp_NtUserDwmKernelStartup"}
+{"/rva":633360,"/size":0,"/vaddr":6443084304,"@id":"__imp_NtUserLogicalToPerMonitorDPIPhysicalPoint"}
+{"/rva":632344,"/size":0,"/vaddr":6443083288,"@id":"__imp_NtUserShellHandwritingHandleDelegatedInput"}
+{"/rva":629288,"/size":0,"/vaddr":6443080232,"@id":"__imp_RtlNtStatusToDosError"}
+{"/rva":695464,"/size":0,"/vaddr":6443146408,"@id":"api-ms-win-service-private-l1-1-0_NULL_THUNK_DATA_DLN"}

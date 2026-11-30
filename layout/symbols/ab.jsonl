@@ -15,7 +15,7 @@
 {"/procedure_size":163,"/rva":137300,"/size":163,"/vaddr":6442588244,"@id":"GrowMem"}
 {"/rva":562384,"/size":32,"/vaddr":6443013328,"@id":"IMPGetIMEW"}
 {"/rva":192208,"/size":16,"/vaddr":6442643152,"@id":"NtUserGetDesktopID"}
-{"/rva":629864,"/size":0,"/vaddr":6443080808,"@id":"__imp_NtUserEnableIAMAccess"}
-{"/rva":633952,"/size":0,"/vaddr":6443084896,"@id":"__imp_NtUserGetPointerDevices"}
-{"/rva":633600,"/size":0,"/vaddr":6443084544,"@id":"__imp_NtUserInitializeTouchInjection"}
+{"/rva":629848,"/size":0,"/vaddr":6443080792,"@id":"__imp_NtUserEnableIAMAccess"}
+{"/rva":633936,"/size":0,"/vaddr":6443084880,"@id":"__imp_NtUserGetPointerDevices"}
+{"/rva":633584,"/size":0,"/vaddr":6443084528,"@id":"__imp_NtUserInitializeTouchInjection"}
 {"/rva":774056,"/size":0,"/vaddr":6443225000,"@id":"g_wil_details_pfnRtlQueryFeatureConfiguration"}

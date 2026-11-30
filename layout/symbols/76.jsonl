@@ -1,5 +1,5 @@
 {"/rva":660208,"/size":0,"/vaddr":6443111152,"@id":"??_C@_0M@EIMBINNJ@SendGesture@"}
-{"/rva":648344,"/size":0,"/vaddr":6443099288,"@id":"??_C@_1CK@LNIBBAIG@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAG?$AAd?$AAi?$AAD?$AAP?$AAI?$AAS?$AAc@"}
+{"/rva":648328,"/size":0,"/vaddr":6443099272,"@id":"??_C@_1CK@LNIBBAIG@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAG?$AAd?$AAi?$AAD?$AAP?$AAI?$AAS?$AAc@"}
 {"/rva":365152,"/size":60,"/vaddr":6442816096,"@id":"?GetCharABCWidthsAorW@@YAXPEAUtagED@@PEAUHDC__@@IIPEAU_ABC@@@Z"}
 {"/rva":394312,"/size":1328,"/vaddr":6442845256,"@id":"?MLInsertText@@YAKPEAUtagED@@PEADKH@Z"}
 {"/procedure_size":435,"/rva":185824,"/size":435,"/vaddr":6442636768,"@id":"BuildUserDefinedReasonArray"}
@@ -8,11 +8,11 @@
 {"/rva":353584,"/size":224,"/vaddr":6442804528,"@id":"SetDlgItemInt"}
 {"/rva":9776,"/size":112,"/vaddr":6442460720,"@id":"__fnGETTEXTLENGTHS"}
 {"/rva":811160,"/size":0,"/vaddr":6443262104,"@id":"__imp_EdpCanCallerAccessWin32Clipboard"}
-{"/rva":627160,"/size":0,"/vaddr":6443078104,"@id":"__imp_FindClose"}
-{"/rva":626472,"/size":0,"/vaddr":6443077416,"@id":"__imp_GetCharABCWidthsA"}
-{"/rva":627568,"/size":0,"/vaddr":6443078512,"@id":"__imp_IsDBCSLeadByteEx"}
-{"/rva":634528,"/size":0,"/vaddr":6443085472,"@id":"__imp_NtUserDrawAnimatedRects"}
-{"/rva":633864,"/size":0,"/vaddr":6443084808,"@id":"__imp_NtUserGetRawPointerDeviceData"}
-{"/rva":629768,"/size":0,"/vaddr":6443080712,"@id":"__imp_NtUserInternalGetWindowIcon"}
-{"/rva":632944,"/size":0,"/vaddr":6443083888,"@id":"__imp_NtUserRegisterTasklist"}
-{"/rva":632896,"/size":0,"/vaddr":6443083840,"@id":"__imp_NtUserResolveDesktopForWOW"}
+{"/rva":627144,"/size":0,"/vaddr":6443078088,"@id":"__imp_FindClose"}
+{"/rva":626456,"/size":0,"/vaddr":6443077400,"@id":"__imp_GetCharABCWidthsA"}
+{"/rva":627552,"/size":0,"/vaddr":6443078496,"@id":"__imp_IsDBCSLeadByteEx"}
+{"/rva":634512,"/size":0,"/vaddr":6443085456,"@id":"__imp_NtUserDrawAnimatedRects"}
+{"/rva":633848,"/size":0,"/vaddr":6443084792,"@id":"__imp_NtUserGetRawPointerDeviceData"}
+{"/rva":629752,"/size":0,"/vaddr":6443080696,"@id":"__imp_NtUserInternalGetWindowIcon"}
+{"/rva":632928,"/size":0,"/vaddr":6443083872,"@id":"__imp_NtUserRegisterTasklist"}
+{"/rva":632880,"/size":0,"/vaddr":6443083824,"@id":"__imp_NtUserResolveDesktopForWOW"}

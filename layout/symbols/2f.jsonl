@@ -1,6 +1,6 @@
 {"/rva":195408,"/size":0,"/vaddr":6442646352,"@id":"#ordinal2594"}
 {"/rva":193680,"/size":0,"/vaddr":6442644624,"@id":"#ordinal2617"}
-{"/rva":650268,"/size":0,"/vaddr":6443101212,"@id":"??_C@_03MNOLJCIH@IME@"}
+{"/rva":650252,"/size":0,"/vaddr":6443101196,"@id":"??_C@_03MNOLJCIH@IME@"}
 {"/rva":18084,"/size":84,"/vaddr":6442469028,"@id":"?InitClientDrawing@@YAHXZ"}
 {"/rva":445096,"/size":496,"/vaddr":6442896040,"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"}
 {"/rva":16256,"/size":48,"/vaddr":6442467200,"@id":"GetDialogBaseUnits"}
@@ -15,6 +15,6 @@
 {"/rva":177648,"/size":80,"/vaddr":6442628592,"@id":"UnregisterDeviceNotification"}
 {"/rva":201756,"/size":36,"/vaddr":6442652700,"@id":"WPP_INIT_CONTROL_ARRAY"}
 {"/rva":58704,"/size":128,"/vaddr":6442509648,"@id":"__ClientAddFontResourceW"}
-{"/rva":695152,"/size":0,"/vaddr":6443146096,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_service_private_l1_1_0_dll"}
-{"/rva":633192,"/size":0,"/vaddr":6443084136,"@id":"__imp_NtRIMGetDevicePreparsedData"}
-{"/rva":633408,"/size":0,"/vaddr":6443084352,"@id":"__imp_NtUserLockWindowUpdate"}
+{"/rva":695096,"/size":0,"/vaddr":6443146040,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_service_private_l1_1_0_dll"}
+{"/rva":633176,"/size":0,"/vaddr":6443084120,"@id":"__imp_NtRIMGetDevicePreparsedData"}
+{"/rva":633392,"/size":0,"/vaddr":6443084336,"@id":"__imp_NtUserLockWindowUpdate"}

@@ -1,6 +1,6 @@
 {"/rva":195264,"/size":0,"/vaddr":6442646208,"@id":"#ordinal2511"}
 {"/rva":661520,"/size":0,"/vaddr":6443112464,"@id":"??_C@_08KFPKLAKH@ReturnHr@"}
-{"/rva":645168,"/size":0,"/vaddr":6443096112,"@id":"??_C@_0O@BDGDAGGM@ImmLoadLayout@"}
+{"/rva":645152,"/size":0,"/vaddr":6443096096,"@id":"??_C@_0O@BDGDAGGM@ImmLoadLayout@"}
 {"/rva":205256,"/size":116,"/vaddr":6442656200,"@id":"?DestroyTooltipWindow@@YAXXZ"}
 {"/rva":207044,"/size":256,"/vaddr":6442657988,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ClipboardCredentialMonitor@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":423692,"/size":196,"/vaddr":6442874636,"@id":"?InternalFreeDataHandle@@YAHPEAUHDDEDATA__@@H@Z"}
@@ -9,7 +9,7 @@
 {"/rva":67056,"/size":0,"/vaddr":6442518000,"@id":"?RegisterDefaultClass@@YAHPEBGH@Z"}
 {"/rva":507448,"/size":564,"/vaddr":6442958392,"@id":"?ServiceMessageBox@@YAHPEBG0IK@Z"}
 {"/rva":13760,"/size":32,"/vaddr":6442464704,"@id":"CharPrevAStub"}
-{"/rva":775096,"/size":0,"/vaddr":6443226040,"@id":"Feature_Backport_EnableWPPForUser32__private_featureState"}
+{"/rva":775088,"/size":0,"/vaddr":6443226032,"@id":"Feature_Backport_EnableWPPForUser32__private_featureState"}
 {"/rva":581600,"/size":48,"/vaddr":6443032544,"@id":"GetDialogBaseUnits96"}
 {"/rva":192560,"/size":0,"/vaddr":6442643504,"@id":"GetMouseMovePointsEx"}
 {"/rva":565472,"/size":0,"/vaddr":6443016416,"@id":"IsCharAlphaW"}
@@ -23,6 +23,6 @@
 {"/rva":585792,"/size":16,"/vaddr":6443036736,"@id":"UserRegisterWowHandlers"}
 {"/procedure_size":171,"/rva":103392,"/size":171,"/vaddr":6442554336,"@id":"_SetWindowLong"}
 {"/rva":46816,"/size":2916,"/vaddr":6442497760,"@id":"_UserClientDllInitialize"}
-{"/rva":630512,"/size":0,"/vaddr":6443081456,"@id":"__imp_NtUserDwmLockScreenUpdates"}
-{"/rva":630656,"/size":0,"/vaddr":6443081600,"@id":"__imp_NtUserUpdateWindow"}
+{"/rva":630496,"/size":0,"/vaddr":6443081440,"@id":"__imp_NtUserDwmLockScreenUpdates"}
+{"/rva":630640,"/size":0,"/vaddr":6443081584,"@id":"__imp_NtUserUpdateWindow"}
 {"/rva":197359,"/size":21,"/vaddr":6442648303,"@id":"__imp_load_WinStationQueryInformationW"}

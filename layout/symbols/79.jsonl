@@ -1,6 +1,6 @@
 {"/rva":661944,"/size":0,"/vaddr":6443112888,"@id":"??_C@_19CKPLGOEL@?$AA?5?$AA?9?$AA?5?$AA?$FL@"}
-{"/rva":649352,"/size":0,"/vaddr":6443100296,"@id":"??_C@_1DA@JOPMKFFI@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw@"}
-{"/rva":643056,"/size":0,"/vaddr":6443094000,"@id":"??_C@_1JE@KLMCAJI@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":649336,"/size":0,"/vaddr":6443100280,"@id":"??_C@_1DA@JOPMKFFI@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw@"}
+{"/rva":643040,"/size":0,"/vaddr":6443093984,"@id":"??_C@_1JE@KLMCAJI@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":662096,"/size":0,"/vaddr":6443113040,"@id":"??_C@_1M@DBIHLLOK@?$AA?$AN?$AA?6?$AA?$CF?$AAs?$AA?$AA@"}
 {"/rva":436800,"/size":52,"/vaddr":6442887744,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
 {"/rva":444700,"/size":108,"/vaddr":6442895644,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
@@ -13,10 +13,10 @@
 {"/procedure_size":154,"/rva":75068,"/size":154,"/vaddr":6442526012,"@id":"LoadBmp"}
 {"/rva":195472,"/size":0,"/vaddr":6442646416,"@id":"NtUserSetMagnificationDesktopMagnifierOffsetsDWMUpdated"}
 {"/rva":565568,"/size":28,"/vaddr":6443016512,"@id":"SetClipboardViewerStub"}
-{"/rva":633480,"/size":0,"/vaddr":6443084424,"@id":"__imp_NtIsOneCoreTransformMode"}
-{"/rva":632528,"/size":0,"/vaddr":6443083472,"@id":"__imp_NtSetPointerDeviceInputSpace"}
-{"/rva":631832,"/size":0,"/vaddr":6443082776,"@id":"__imp_NtUserLoadUserApiHook"}
-{"/rva":629432,"/size":0,"/vaddr":6443080376,"@id":"__imp_RtlReleaseActivationContext"}
-{"/rva":629280,"/size":0,"/vaddr":6443080224,"@id":"__imp_RtlRunDecodeUnicodeString"}
+{"/rva":633464,"/size":0,"/vaddr":6443084408,"@id":"__imp_NtIsOneCoreTransformMode"}
+{"/rva":632512,"/size":0,"/vaddr":6443083456,"@id":"__imp_NtSetPointerDeviceInputSpace"}
+{"/rva":631816,"/size":0,"/vaddr":6443082760,"@id":"__imp_NtUserLoadUserApiHook"}
+{"/rva":629416,"/size":0,"/vaddr":6443080360,"@id":"__imp_RtlReleaseActivationContext"}
+{"/rva":629264,"/size":0,"/vaddr":6443080208,"@id":"__imp_RtlRunDecodeUnicodeString"}
 {"/rva":452540,"/size":12,"/vaddr":6442903484,"@id":"_tlgDefineProvider_annotation__Tlgg_hOCTLoggingProviderProv"}
 {"/rva":183920,"/size":16,"/vaddr":6442634864,"@id":"dummyCtfImmGetCompatibleKeyboardLayout"}

@@ -14,9 +14,9 @@
 {"/rva":183376,"/size":32,"/vaddr":6442634320,"@id":"SetShellChangeNotifyWindow"}
 {"/rva":517008,"/size":80,"/vaddr":6442967952,"@id":"SetWindowRgnEx"}
 {"/rva":811176,"/size":0,"/vaddr":6443262120,"@id":"__imp_EdpGetClipboardAccessDeniedData"}
-{"/rva":626624,"/size":0,"/vaddr":6443077568,"@id":"__imp_GditPopCallerInfo"}
-{"/rva":629928,"/size":0,"/vaddr":6443080872,"@id":"__imp_NtUserGetClassName"}
-{"/rva":630752,"/size":0,"/vaddr":6443081696,"@id":"__imp_NtUserGetDpiForMonitor"}
-{"/rva":633552,"/size":0,"/vaddr":6443084496,"@id":"__imp_NtUserInjectTouchInput"}
-{"/rva":629784,"/size":0,"/vaddr":6443080728,"@id":"__imp_NtUserSetSystemCursor"}
-{"/rva":632320,"/size":0,"/vaddr":6443083264,"@id":"__imp_NtUserShowCursor"}
+{"/rva":626608,"/size":0,"/vaddr":6443077552,"@id":"__imp_GditPopCallerInfo"}
+{"/rva":629912,"/size":0,"/vaddr":6443080856,"@id":"__imp_NtUserGetClassName"}
+{"/rva":630736,"/size":0,"/vaddr":6443081680,"@id":"__imp_NtUserGetDpiForMonitor"}
+{"/rva":633536,"/size":0,"/vaddr":6443084480,"@id":"__imp_NtUserInjectTouchInput"}
+{"/rva":629768,"/size":0,"/vaddr":6443080712,"@id":"__imp_NtUserSetSystemCursor"}
+{"/rva":632304,"/size":0,"/vaddr":6443083248,"@id":"__imp_NtUserShowCursor"}
