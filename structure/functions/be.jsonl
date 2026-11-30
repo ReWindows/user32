@@ -1,7 +1,2 @@
-{"@id":"GetMenuItemInfoA","symbol_ids":["GetMenuItemInfoA"]}
-{"@id":"IsWindowUnicode","symbol_ids":["IsWindowUnicode"]}
-{"@id":"MDIAddSysMenu","symbol_ids":["MDIAddSysMenu"]}
-{"@id":"MLLine","symbol_ids":["MLLine"]}
-{"@id":"PciiFromHandle","symbol_ids":["PciiFromHandle"]}
-{"@id":"SendMessageCallbackW","symbol_ids":["SendMessageCallbackW"]}
-{"@id":"__imp_load_EdpSetSourceIsEnlightenedForClipboard","symbol_ids":["__imp_load_EdpSetSourceIsEnlightenedForClipboard"]}
+{"@id":"GetMenuItemInfoA","symbol_ids":["GetMenuItemInfoA","GetMenuItemInfoA_Forwarder"]}
+{"@id":"IsWindowUnicode","symbol_ids":["IsWindowUnicode","IsWindowUnicode_Forwarder"]}

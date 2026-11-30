@@ -1,5 +1,6 @@
-{"@id":"DefMDIChildProcA","symbol_ids":["DefMDIChildProcA"]}
-{"@id":"DefWindowProcWorker","symbol_ids":["DefWindowProcWorker"]}
-{"@id":"HiliteMenuItem","symbol_ids":["HiliteMenuItem","NtUserHiliteMenuItem"]}
-{"@id":"LoadImageW","symbol_ids":["LoadImageW"]}
-{"@id":"PaintDesktop","symbol_ids":["PaintDesktop"]}
+{"@id":"GetGUIThreadInfo#1","symbol_ids":["GetGUIThreadInfo"]}
+{"@id":"GetProcessWindowStation#1","symbol_ids":["GetProcessWindowStation"]}
+{"@id":"GetThreadDesktop#1","symbol_ids":["GetThreadDesktop"]}
+{"@id":"GetUserObjectInformationA#1","symbol_ids":["GetUserObjectInformationA"]}
+{"@id":"LoadImageW","symbol_ids":["LoadImageW","LoadImageW_Forwarder"]}
+{"@id":"__imp_load_TranslateMessage","symbol_ids":["__imp_load_TranslateMessage"]}

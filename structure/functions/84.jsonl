@@ -1,5 +1,1 @@
-{"@id":"CreateMDIWindowA","symbol_ids":["CreateMDIWindowA"]}
-{"@id":"EnumPwndDlgChildProc","symbol_ids":["EnumPwndDlgChildProc"]}
-{"@id":"GetResizeBorderWidthInternal","symbol_ids":["GetResizeBorderWidthInternal"]}
-{"@id":"__ClientWaitMessageExMPH","symbol_ids":["__ClientWaitMessageExMPH"]}
-{"@id":"__fnINLPCREATESTRUCT","symbol_ids":["__fnINLPCREATESTRUCT"]}
+{"@id":"__imp_load_SystemParametersInfoA","symbol_ids":["__imp_load_SystemParametersInfoA"]}

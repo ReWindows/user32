@@ -1,8 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":214016,"/size":16,"@id":"#ordinal2508"}
-{"/cfg_edges":[],"/instructions":[],"/rva":593200,"/size":80,"@id":"AnyPopup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195440,"/size":256,"@id":"ChangeDispSettingsNotificationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431588,"/size":228,"@id":"ECCalcChangeSelection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177920,"/size":20,"@id":"GetActiveWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":619136,"/size":80,"@id":"ToUnicode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362928,"/size":32,"@id":"WowServerLoadCreateMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505744,"/size":312,"@id":"xxxAlterHilite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31360,"/size":48,"@id":"GetActiveWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70656,"/size":16,"@id":"RealGetWindowClassA#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65984,"/size":16,"@id":"SetActiveWindow#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66128,"/size":16,"@id":"SetForegroundWindow#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75040,"/size":16,"@id":"SetProcessDPIAware#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59520,"/size":16,"@id":"WaitForInputIdle#1"}
