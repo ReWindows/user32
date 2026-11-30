@@ -539,66 +539,6 @@
       "first_windows": "10.0.17763.134",
       "key": "3090510109-D729C03DC2903AB54316021A8B7D9736-1",
       "sha256": "f47b27d1d4fd0d52182c2d0f871cdd65a8cef9556f6f729986a6e13924ef3de6"
-    },
-    {
-      "analysis": 3,
-      "first_windows": "10.0.17763.832",
-      "key": "592388532-F60AEA5AB498129918A826D0DF235CA0-1",
-      "sha256": "62998b43b7008b61ba0e5e3c1c725beef921f13e1fd93e99f7680abf50b5522c"
-    },
-    {
-      "analysis": 3,
-      "first_windows": "10.0.17763.864",
-      "key": "2638488271-556ACAD71A3A6C7DF50500571E328F4E-1",
-      "sha256": "0a3e6dd925558742e3f493a4c957b301249921c575c371a489d55d8e69590319"
-    },
-    {
-      "analysis": 3,
-      "first_windows": "10.0.17763.973",
-      "key": "941124545-E0B3DFE9F3875A203DD55103A983AB17-1",
-      "sha256": "662c757788c28c14c641ea11c11e6b90a9a3cf106b6e6398e18dad67582b7fa9"
-    },
-    {
-      "analysis": 3,
-      "first_windows": "10.0.17763.1039",
-      "key": "1395070200-DC2D77E78E353E15067C77D8E6AC1911-1",
-      "sha256": "0ab0636898a21d7a5192c2ac580ab887572fe00a31e1bc4fea78125a0a89711b"
-    },
-    {
-      "analysis": 3,
-      "first_windows": "10.0.17763.1098",
-      "key": "21165374-B09F7F17DA60775332F6257317236726-1",
-      "sha256": "5242b52f88d8f213aa5d4b9406f94818504ee36e65e0fb6f3b0503e019b93b66"
-    },
-    {
-      "analysis": 3,
-      "first_windows": "10.0.17763.1131",
-      "key": "2982211822-B109BC485637198F33DD9FD213571E75-1",
-      "sha256": "92a8f89c4f52399cb150ca8e47f5f7317ddfbd8e9704f73b89de82966487c39d"
-    },
-    {
-      "analysis": 3,
-      "first_windows": "10.0.17763.1158",
-      "key": "2205000543-0F84FB1DA6940DA6C597B7E337A0B136-1",
-      "sha256": "633cab77819c80e8b3d52f4825d126ae3dff97bd44cd82be8d172eb5e674e160"
-    },
-    {
-      "analysis": 3,
-      "first_windows": "10.0.17763.1217",
-      "key": "1812582155-92C6C15E61C7B29E8F315E6028F6FBAD-1",
-      "sha256": "ec334959491264b4815f03e73005459df046f408976f62d39d5fb06fce3c700c"
-    },
-    {
-      "analysis": 3,
-      "first_windows": "10.0.17763.1369",
-      "key": "4106901599-6E12B3EF82F0451B1208A5F3DE7E57D4-1",
-      "sha256": "963657826b798d0d20f3641032062bb9ea74bb7384c0cafa64bfa1a2f3b5b15b"
-    },
-    {
-      "analysis": 3,
-      "first_windows": "10.0.17763.1971",
-      "key": "162988306-13B46E7CE754EE52304314334DE56134-1",
-      "sha256": "fea477d99c456bda1bf85a0799ec98e64d58f604cc88931d48fec0720bcecfc5"
     }
   ],
   "format": 2,
