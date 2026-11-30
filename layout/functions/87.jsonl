@@ -1,6 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":23120,"/size":80,"@id":"AttachThreadInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31088,"/size":80,"@id":"FindWindowA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62560,"/size":16,"@id":"RegisterPowerSettingNotification#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65024,"/size":16,"@id":"ShowOwnedPopups#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67184,"/size":16,"@id":"WindowFromPoint#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76448,"/size":32,"@id":"__imp_load_RIMGetDeviceProperties"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595296,"/size":64,"@id":"AbandonEnumerateProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210688,"/size":16,"@id":"AttachThreadInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173168,"/size":16,"@id":"CharNextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71360,"/size":880,"@id":"DispatchMessageWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599840,"/size":32,"@id":"FindWindowA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359440,"/size":80,"@id":"GetPointerInfoHistory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195288,"/size":584,"@id":"IsFontNotGood"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484988,"/size":212,"@id":"MLStripCrCrLf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609504,"/size":36,"@id":"TileChildWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206416,"/size":208,"@id":"__ClientEventCallback"}

@@ -1,5 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":23680,"/size":96,"@id":"EnableScrollBar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50848,"/size":32,"@id":"__imp_load_GetDialogBaseUnits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63040,"/size":32,"@id":"__imp_load_IntersectRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61360,"/size":32,"@id":"__imp_load_LockWorkStation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65088,"/size":32,"@id":"__imp_load_SetWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214704,"/size":16,"@id":"#ordinal2585"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604128,"/size":16,"@id":"CharLowerBuffA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151008,"/size":256,"@id":"EnableScrollBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159632,"/size":20,"@id":"EnumPropsExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450476,"/size":60,"@id":"IS_UI_LANGID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50348,"/size":244,"@id":"InitProcessDpiAwareness"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453812,"/size":676,"@id":"MLDeleteText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450844,"/size":172,"@id":"NextWordLpkCallBack"}
+{"/cfg_edges":[],"/instructions":[],"/rva":643076,"/size":844,"@id":"TouchTargetingCreateContact"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207980,"/size":612,"@id":"xxxBNPaint"}

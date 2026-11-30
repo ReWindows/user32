@@ -1,3 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":52144,"/size":16,"@id":"GetUpdateRgn#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35056,"/size":64,"@id":"SetForegroundWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69728,"/size":32,"@id":"__imp_load_SetWindowLongW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210752,"/size":16,"@id":"CalcMenuBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12884,"/size":408,"@id":"CreateAniIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111028,"/size":128,"@id":"FixupDlgLogFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42920,"/size":436,"@id":"InitUserApiHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182144,"/size":16,"@id":"InternalGetWindowIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58480,"/size":80,"@id":"IsWindowInDestroy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177408,"/size":32,"@id":"SetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493252,"/size":204,"@id":"SetLastDDEMLError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186264,"/size":196,"@id":"ShiftMenuIDs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6880,"/size":240,"@id":"StaticCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210388,"/size":32,"@id":"_DllMainCRTStartupForGS2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144800,"/size":112,"@id":"__ClientCallWinEventProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398028,"/size":104,"@id":"xxxCBPosition"}

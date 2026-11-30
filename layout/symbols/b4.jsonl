@@ -1,5 +1,10 @@
-{"/rva":23632,"/size":48,"/vaddr":6442474576,"@id":"EmptyClipboard_Forwarder"}
-{"/rva":68384,"/size":16,"/vaddr":6442519328,"@id":"IsChildWindowDpiMessageEnabled"}
-{"/rva":33328,"/size":80,"/vaddr":6442484272,"@id":"IsChild_Forwarder"}
-{"/rva":142408,"/size":0,"/vaddr":6442593352,"@id":"__imp_GetWindowLongPtrA"}
-{"/rva":142528,"/size":0,"/vaddr":6442593472,"@id":"__imp_SetClassLongPtrW"}
+{"/rva":664576,"/size":0,"/vaddr":6443115520,"@id":"??_C@_1HA@DFEGABBL@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo@"}
+{"/rva":432620,"/size":688,"/vaddr":6442883564,"@id":"ECDoIMEMenuCommand"}
+{"/rva":44392,"/size":56,"/vaddr":6442495336,"@id":"FixupCallbackPointers"}
+{"/rva":769704,"/size":0,"/vaddr":6443220648,"@id":"__hmod__api_ms_win_power_base_l1_1_0_dll"}
+{"/rva":656008,"/size":0,"/vaddr":6443106952,"@id":"__imp_NtUserGetScrollBarInfo"}
+{"/rva":655992,"/size":0,"/vaddr":6443106936,"@id":"__imp_NtUserGetThreadDesktop"}
+{"/rva":655680,"/size":0,"/vaddr":6443106624,"@id":"__imp_NtUserIsWindowBroadcastingDpiToChildren"}
+{"/rva":650360,"/size":0,"/vaddr":6443101304,"@id":"__imp_SetBoundsRect"}
+{"/rva":667280,"/size":0,"/vaddr":6443118224,"@id":"rgstk"}
+{"/rva":370952,"/size":304,"/vaddr":6442821896,"@id":"xxxCBCommandHandler"}

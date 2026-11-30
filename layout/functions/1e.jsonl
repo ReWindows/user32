@@ -1,1 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":34992,"/size":64,"@id":"SetFocus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214768,"/size":16,"@id":"#ordinal2530"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172640,"/size":32,"@id":"#ordinal2587"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608112,"/size":48,"@id":"#ordinal2596"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430356,"/size":140,"@id":"DbcsCombine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175408,"/size":32,"@id":"DispatchDefWindowProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430608,"/size":96,"@id":"ECAdjustIchNext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431536,"/size":260,"@id":"ECCopy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438512,"/size":64,"@id":"ECReleaseEditDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214400,"/size":16,"@id":"NtUserShowWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214816,"/size":16,"@id":"NtUserWindowFromPhysicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":646768,"/size":116,"@id":"_FindProp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140656,"/size":688,"@id":"_MapWindowPoints"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98496,"/size":412,"@id":"_SetWindowLongPtr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109220,"/size":172,"@id":"xxxRemoveDefaultButton"}

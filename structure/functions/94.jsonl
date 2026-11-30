@@ -1,1 +1,5 @@
-{"@id":"__imp_load_SendMessageTimeoutW","symbol_ids":["__imp_load_SendMessageTimeoutW"]}
+{"@id":"BeginDeferWindowPos","symbol_ids":["BeginDeferWindowPos"]}
+{"@id":"DlgDirSelectComboBoxExW","symbol_ids":["DlgDirSelectComboBoxExW"]}
+{"@id":"FlashWindow","symbol_ids":["FlashWindow"]}
+{"@id":"RealGetScrollInfo","symbol_ids":["RealGetScrollInfo"]}
+{"@id":"RegisterClassExWOWA","symbol_ids":["RegisterClassExWOWA"]}

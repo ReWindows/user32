@@ -1,1 +1,14 @@
-{"@id":"SetFocus","symbol_ids":["SetFocus","SetFocus_Forwarder"]}
+{"@id":"#ordinal2530","symbol_ids":["#ordinal2530","NtUserWaitAvailableMessageEx"]}
+{"@id":"#ordinal2587","symbol_ids":["#ordinal2587","InitDManipHookEx"]}
+{"@id":"#ordinal2596","symbol_ids":["#ordinal2596","ReadQueueWakeStatus"]}
+{"@id":"DbcsCombine","symbol_ids":["DbcsCombine"]}
+{"@id":"DispatchDefWindowProcW","symbol_ids":["DispatchDefWindowProcW"]}
+{"@id":"ECAdjustIchNext","symbol_ids":["ECAdjustIchNext"]}
+{"@id":"ECCopy","symbol_ids":["ECCopy"]}
+{"@id":"ECReleaseEditDC","symbol_ids":["ECReleaseEditDC"]}
+{"@id":"NtUserShowWindow","symbol_ids":["NtUserShowWindow","ShowWindow"]}
+{"@id":"NtUserWindowFromPhysicalPoint","symbol_ids":["NtUserWindowFromPhysicalPoint","WindowFromPhysicalPoint"]}
+{"@id":"_FindProp","symbol_ids":["_FindProp"]}
+{"@id":"_MapWindowPoints","symbol_ids":["_MapWindowPoints"]}
+{"@id":"_SetWindowLongPtr","symbol_ids":["_SetWindowLongPtr"]}
+{"@id":"xxxRemoveDefaultButton","symbol_ids":["xxxRemoveDefaultButton"]}

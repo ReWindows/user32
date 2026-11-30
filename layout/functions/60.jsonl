@@ -1,5 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":63216,"/size":16,"@id":"OffsetRect#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76192,"/size":16,"@id":"RIMAddInputObserver#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20400,"/size":112,"@id":"SetMenuItemInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63136,"/size":32,"@id":"__imp_load_SubtractRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54192,"/size":32,"@id":"__imp_load_ToUnicodeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10000,"/size":32,"@id":"#ordinal2597"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406304,"/size":44,"@id":"ExitWindowsThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504844,"/size":80,"@id":"LastFullVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352864,"/size":448,"@id":"Scale424"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137424,"/size":112,"@id":"SetMenuItemInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":618416,"/size":64,"@id":"SetWindowRgnEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544016,"/size":80,"@id":"mndtDragLeave"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371256,"/size":416,"@id":"xxxCBCompleteEditWindow"}

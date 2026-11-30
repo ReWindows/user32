@@ -1,4 +1,8 @@
-{"@id":"GetMenuItemID","symbol_ids":["GetMenuItemID","GetMenuItemID_Forwarder"]}
-{"@id":"LoadImageW#1","symbol_ids":["LoadImageW"]}
-{"@id":"RIMSetTestModeStatus#1","symbol_ids":["RIMSetTestModeStatus"]}
-{"@id":"UnionRect#1","symbol_ids":["UnionRect"]}
+{"@id":"BroadcastSystemMessageW","symbol_ids":["BroadcastSystemMessageW"]}
+{"@id":"CliGetImeHotKeysFromRegistry","symbol_ids":["CliGetImeHotKeysFromRegistry"]}
+{"@id":"EnableEnumProc","symbol_ids":["EnableEnumProc"]}
+{"@id":"GetMenuItemID","symbol_ids":["GetMenuItemID"]}
+{"@id":"RegisterPointerInputTarget","symbol_ids":["RegisterPointerInputTarget"]}
+{"@id":"SetTaskmanWindow","symbol_ids":["SetTaskmanWindow"]}
+{"@id":"WOWLoadBitmapA","symbol_ids":["WOWLoadBitmapA"]}
+{"@id":"xxxSaveDlgFocus","symbol_ids":["xxxSaveDlgFocus"]}

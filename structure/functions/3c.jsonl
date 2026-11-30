@@ -1,5 +1,7 @@
-{"@id":"GetClassWord#1","symbol_ids":["GetClassWord"]}
-{"@id":"LoadMenuW","symbol_ids":["LoadMenuW","LoadMenuW_Forwarder"]}
-{"@id":"ReleaseCapture","symbol_ids":["ReleaseCapture","ReleaseCapture_Forwarder"]}
-{"@id":"__imp_load_IsHungAppWindow","symbol_ids":["__imp_load_IsHungAppWindow"]}
-{"@id":"__imp_load_MonitorFromRect","symbol_ids":["__imp_load_MonitorFromRect"]}
+{"@id":"CreateWindowIndirect","symbol_ids":["CreateWindowIndirect"]}
+{"@id":"FreeUMHandleEntry","symbol_ids":["FreeUMHandleEntry"]}
+{"@id":"HMValidateSharedHandle","symbol_ids":["HMValidateSharedHandle"]}
+{"@id":"LoadMenuW","symbol_ids":["LoadMenuW"]}
+{"@id":"MessageBoxWorker","symbol_ids":["MessageBoxWorker"]}
+{"@id":"ProcessTerminateMsg","symbol_ids":["ProcessTerminateMsg"]}
+{"@id":"ReleaseCapture","symbol_ids":["ReleaseCapture"]}

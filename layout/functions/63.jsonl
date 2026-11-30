@@ -1,4 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":23840,"/size":64,"@id":"FlashWindowEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45120,"/size":96,"@id":"InjectPointerInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58064,"/size":16,"@id":"SendMessageA#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52688,"/size":32,"@id":"__imp_load_LoadBitmapW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182304,"/size":32,"@id":"#ordinal2702"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205044,"/size":124,"@id":"AppendReason"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202464,"/size":16,"@id":"CharLowerBuffW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579776,"/size":148,"@id":"ClStartRequest"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24796,"/size":484,"@id":"CreateDpiCursors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211472,"/size":16,"@id":"FlashWindowEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212144,"/size":16,"@id":"GetPointerFrameArrivalTimes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154308,"/size":220,"@id":"InitClsMenuNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212784,"/size":16,"@id":"InjectPointerInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398132,"/size":88,"@id":"xxxCBSetDroppedSize"}

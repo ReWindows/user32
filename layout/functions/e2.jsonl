@@ -1,4 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":40112,"/size":128,"@id":"CreateDesktopW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67424,"/size":16,"@id":"GetParent#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21296,"/size":64,"@id":"GetQueueStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49536,"/size":32,"@id":"__imp_load_CreateDialogParamA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356304,"/size":396,"@id":"#ordinal2506"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43356,"/size":68,"@id":"CopyMsgMask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176080,"/size":64,"@id":"CreateDesktopW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127744,"/size":128,"@id":"GetQueueStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43716,"/size":72,"@id":"GetRegistryKeyDWORDValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604288,"/size":16,"@id":"IsCharUpperA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":618320,"/size":96,"@id":"SetSystemCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113244,"/size":84,"@id":"ValidateCHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89984,"/size":340,"@id":"_AdjustWindowRectExForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505536,"/size":424,"@id":"xxxFindString"}
