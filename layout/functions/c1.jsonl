@@ -1,2 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":5376,"/size":240,"@id":"HideCaret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109182,"/size":18,"@id":"__imp_load_DefRawInputProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135712,"/size":48,"@id":"?Call@CCallWndProcHook@@UEAA_JH_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483024,"/size":64,"@id":"?DragEnter@tagMNIDROPTARGET@@UEAAJPEAUIDataObject@@KU_POINTL@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451760,"/size":64,"@id":"?GetLpszItem@@YAPEAGPEAUtagLBIV@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112108,"/size":68,"@id":"?GetNaturalInputHandler@@YAP6A_JPEAUHWND__@@I_K_J@ZH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325216,"/size":64,"@id":"?InsertIntoChain@?$CBaseLocalHook@$02@@UEAAXPEAXPEAPEAVILocalHook@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431492,"/size":284,"@id":"?MLCreate@@YAJPEAUtagED@@PEAUtagCREATESTRUCTW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6076,"/size":85,"@id":"?ValidateMENUINFO@@YAHPEBUtagMENUINFO@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203632,"/size":228,"@id":"ChangeDisplaySettingsExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482352,"/size":176,"@id":"ChangeMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169776,"/size":32,"@id":"HideCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218336,"/size":16,"@id":"NtUserRedrawWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219376,"/size":16,"@id":"NtUserSetProcessWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172656,"/size":192,"@id":"PostMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200992,"/size":64,"@id":"__xxxClientEnableMMCSS"}
