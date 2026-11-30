@@ -1,8 +1,5 @@
-{"@id":"#ordinal2561","symbol_ids":["#ordinal2561","EnableMouseInPointerForThread"]}
-{"@id":"#ordinal2708","symbol_ids":["#ordinal2708","NtUserBroadcastThemeChangeEvent"]}
-{"@id":"?BuildUserDefinedReasonArray@@YAHPEAU_REASONDATA@@PEAUHKEY__@@HH@Z","symbol_ids":["?BuildUserDefinedReasonArray@@YAHPEAU_REASONDATA@@PEAUHKEY__@@HH@Z","BuildUserDefinedReasonArray"]}
-{"@id":"?ECInsertText@@YAHPEAUtagED@@PEADPEAK@Z","symbol_ids":["?ECInsertText@@YAHPEAUtagED@@PEADPEAK@Z"]}
-{"@id":"?xxxLbInsertFile@@YAHPEAUtagLBIV@@PEAG@Z","symbol_ids":["?xxxLbInsertFile@@YAHPEAUtagLBIV@@PEAG@Z"]}
-{"@id":"GetDPIServerInfo","symbol_ids":["GetDPIServerInfo"]}
-{"@id":"RIMEnableMonitorMappingForDevice","symbol_ids":["RIMEnableMonitorMappingForDevice"]}
-{"@id":"__ClientLoadMenu","symbol_ids":["__ClientLoadMenu"]}
+{"@id":"IsLoadBitmapAPresent","symbol_ids":["IsLoadBitmapAPresent","IsLoadBitmapWPresent","IsWindowFromDCPresent"]}
+{"@id":"RIMEnableMonitorMappingForDevice","symbol_ids":["RIMEnableMonitorMappingForDevice","RIMEnableMonitorMappingForDevice_Forwarder"]}
+{"@id":"__imp_load_InitializePointerDeviceInjection","symbol_ids":["__imp_load_InitializePointerDeviceInjection"]}
+{"@id":"__imp_load_SetRectEmpty","symbol_ids":["__imp_load_SetRectEmpty"]}
+{"@id":"__imp_load_SwitchDesktop","symbol_ids":["__imp_load_SwitchDesktop"]}

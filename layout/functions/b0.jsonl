@@ -1,9 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":168256,"/size":32,"@id":"#ordinal2564"}
-{"/cfg_edges":[],"/instructions":[],"/rva":392060,"/size":232,"@id":"?SLSetCaretPosition@@YAXPEAUtagED@@PEAUHDC__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10976,"/size":447,"@id":"?xxxCheckDefPushButton@@YAXPEAUtagWND@@PEAUHWND__@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427944,"/size":1348,"@id":"?xxxDlgDirListHelper@@YAHPEAUtagWND@@PEAGPEAEHHIH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401072,"/size":299,"@id":"DdeGetData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29936,"/size":344,"@id":"DdeNameService"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499088,"/size":32,"@id":"IsValidDpiAwarenessContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198160,"/size":16,"@id":"NtUserSetLayeredWindowAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324272,"/size":48,"@id":"PSMTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132735,"/size":12,"@id":"__imp_load_RIMAreSiblingDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125753,"/size":12,"@id":"__imp_load_SetMenuDefaultItem"}

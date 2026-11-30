@@ -1,10 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":502400,"/size":16,"@id":"?DispatchLocalAlloc@@YAPEAXIIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":393796,"/size":260,"@id":"?MLSetSelection@@YAXPEAUtagED@@HKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10816,"/size":48,"@id":"?SkipIDorString@@YAPEAEPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292944,"/size":32,"@id":"GetGestureExtraArgs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515200,"/size":64,"@id":"RegisterClassExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":332064,"/size":192,"@id":"ReuseDDElParam"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511344,"/size":48,"@id":"UnregisterSuspendResumeNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504064,"/size":144,"@id":"__ClientNoMemoryPopup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32064,"/size":112,"@id":"__fnCOPYDATA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203550,"/size":21,"@id":"`ScaleDIB'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15840,"/size":272,"@id":"SetCoalescableTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118032,"/size":136,"@id":"__imp_load_GetRawInputDeviceList"}

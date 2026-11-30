@@ -1,6 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":6816,"/size":62,"@id":"?CvtDec@@YAXHPEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147500,"/size":327,"@id":"?InternalEnumProps@@YAHPEAUHWND__@@P6AH0PEBGPEAX@Z_JI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31244,"/size":292,"@id":"?SendRegisterMessageToClass@@YAXGIGPEAUHWND__@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497072,"/size":160,"@id":"ChildWindowFromPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197632,"/size":16,"@id":"NtUserReportInertia"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146752,"/size":144,"@id":"RemovePropW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112512,"/size":16,"@id":"ChildWindowFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127696,"/size":78,"@id":"IsGetCapturePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18288,"/size":240,"@id":"RemovePropW"}

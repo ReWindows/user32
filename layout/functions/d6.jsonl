@@ -1,11 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":373356,"/size":1848,"@id":"?MLKeyDown@@YAXPEAUtagED@@IH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":380888,"/size":136,"@id":"?MLSize@@YAXPEAUtagED@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24416,"/size":166,"@id":"?_GetNextDlgTabItem@@YAPEAUtagWND@@PEAU1@0H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194336,"/size":16,"@id":"BeginPaint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17696,"/size":512,"@id":"GetClassInfoExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152816,"/size":48,"@id":"GetLastInputInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490544,"/size":32,"@id":"IMPSetIMEA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462432,"/size":16,"@id":"MITCoreMsgKGetConnectionHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499344,"/size":32,"@id":"MessageBeep"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505888,"/size":112,"@id":"__fnINLPMDICREATESTRUCT"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151360,"/size":128,"@id":"__fnNCDESTROY"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44160,"/size":256,"@id":"BeginPaint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11360,"/size":256,"@id":"GetClassInfoExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57888,"/size":240,"@id":"GetLastInputInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79792,"/size":224,"@id":"MessageBeep"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123686,"/size":12,"@id":"__imp_load_FillRect"}
