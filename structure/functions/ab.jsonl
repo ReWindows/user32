@@ -10,3 +10,4 @@
 {"@id":"IMPGetIMEW","symbol_ids":["IMPGetIMEW"]}
 {"@id":"NtGdiEngCreateDeviceBitmap","symbol_ids":["NtGdiEngCreateDeviceBitmap","ZwGdiEngCreateDeviceBitmap"]}
 {"@id":"NtUserSetWindowCompositionAttribute","symbol_ids":["NtUserSetWindowCompositionAttribute","SetWindowCompositionAttribute","ZwUserSetWindowCompositionAttribute"]}
+{"@id":"ULongLongSub","symbol_ids":["ULongLongSub"]}

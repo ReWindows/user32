@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":95404,"/size":124,"@id":"AllocLookasideEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9312,"/size":64,"@id":"CheckDlgButton"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202800,"/size":16,"@id":"NtDCompositionSynchronize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199280,"/size":16,"@id":"NtGdiDdBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204224,"/size":16,"@id":"NtGdiDdDDICreateKeyedMutex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201216,"/size":16,"@id":"NtUserProcessConnect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216255,"/size":57,"@id":"UserCallWinProc$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356336,"/size":192,"@id":"__fnINPAINTCLIPBRD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95884,"/size":124,"@id":"AllocLookasideEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9392,"/size":64,"@id":"CheckDlgButton"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203312,"/size":16,"@id":"NtDCompositionSynchronize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199792,"/size":16,"@id":"NtGdiDdBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204736,"/size":16,"@id":"NtGdiDdDDICreateKeyedMutex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201728,"/size":16,"@id":"NtUserProcessConnect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216767,"/size":57,"@id":"UserCallWinProc$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357024,"/size":192,"@id":"__fnINPAINTCLIPBRD"}

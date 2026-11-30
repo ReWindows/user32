@@ -9,3 +9,4 @@
 {"@id":"NtUserGetClassName","symbol_ids":["NtUserGetClassName","ZwUserGetClassName"]}
 {"@id":"NtUserSetMenuDefaultItem","symbol_ids":["NtUserSetMenuDefaultItem","SetMenuDefaultItem","ZwUserSetMenuDefaultItem"]}
 {"@id":"TransferUMHandle","symbol_ids":["TransferUMHandle"]}
+{"@id":"ULongAdd","symbol_ids":["ULongAdd"]}
