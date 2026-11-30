@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":211072,"/size":16,"@id":"#ordinal2653"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374692,"/size":312,"@id":"?ECResultStrHandler@@YAHPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446440,"/size":704,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75388,"/size":48,"@id":"?_BeginIfHookedUserApiHook@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479760,"/size":96,"@id":"DlgDirListW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123520,"/size":1392,"@id":"DrawTextExWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328656,"/size":80,"@id":"GetPointerTouchInfoHistory"}

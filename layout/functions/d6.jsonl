@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":408760,"/size":1860,"@id":"?MLKeyDown@@YAXPEAUtagED@@IH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416596,"/size":144,"@id":"?MLSize@@YAXPEAUtagED@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21140,"/size":167,"@id":"?_GetNextDlgTabItem@@YAPEAUtagWND@@PEAU1@0H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209184,"/size":16,"@id":"BeginPaint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28864,"/size":512,"@id":"GetClassInfoExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156832,"/size":64,"@id":"GetLastInputInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544672,"/size":32,"@id":"IMPSetIMEA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557984,"/size":32,"@id":"MessageBeep"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565168,"/size":128,"@id":"__fnINLPMDICREATESTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156896,"/size":136,"@id":"__fnNCDESTROY"}

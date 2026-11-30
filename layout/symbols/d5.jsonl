@@ -1,0 +1,16 @@
+{"/rva":556512,"/size":0,"/vaddr":6443007456,"@id":"#ordinal2584"}
+{"/rva":615272,"/size":0,"/vaddr":6443066216,"@id":"??_C@_0BE@BDEIBNIK@ImmAssociateContext@"}
+{"/rva":441712,"/size":0,"/vaddr":6442892656,"@id":"??_E?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z"}
+{"/rva":445404,"/size":52,"/vaddr":6442896348,"@id":"?GetLastErrorFailHr@details@wil@@YAJXZ"}
+{"/rva":182512,"/size":0,"/vaddr":6442633456,"@id":"?GetNextHook@?$CBaseLocalHook@$02@@UEBAPEAVILocalHook@@XZ"}
+{"/rva":30284,"/size":212,"/vaddr":6442481228,"@id":"?InitClsMenuNameW@@YAHPEAUtagCLSMENUNAME@@PEBGPEAU_IN_STRING@@@Z"}
+{"/rva":496244,"/size":616,"/vaddr":6442947188,"@id":"?MB_CalcDialogSize@@YAXPEAUtagMONITOR@@PEAUHDC__@@PEAU_MSGBOXDATA@@HHHHPEAH333@Z"}
+{"/rva":455208,"/size":44,"/vaddr":6442906152,"@id":"?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
+{"/procedure_size":256,"/rva":126592,"/size":256,"/vaddr":6442577536,"@id":"DT_GetExtentMinusPrefixes"}
+{"/rva":213168,"/size":16,"/vaddr":6442664112,"@id":"NtUserSendEventMessage"}
+{"/rva":214368,"/size":0,"/vaddr":6442665312,"@id":"NtUserUndelegateInput"}
+{"/rva":600480,"/size":0,"/vaddr":6443051424,"@id":"__imp_RtlGetActiveConsoleId"}
+{"/rva":597096,"/size":0,"/vaddr":6443048040,"@id":"__imp_SelectObject"}
+{"/rva":597304,"/size":0,"/vaddr":6443048248,"@id":"__imp_TextOutA"}
+{"/procedure_size":549,"/rva":193040,"/size":549,"/vaddr":6442643984,"@id":"xxxStaticPaint"}
+{"/rva":661064,"/size":0,"/vaddr":6443112008,"@id":"MSIMG32_NULL_THUNK_DATA_DLN"}

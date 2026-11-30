@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":210112,"/size":16,"@id":"#ordinal2544"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379872,"/size":96,"@id":"?ECAdjustIchNext@@YAKPEAUtagED@@PEADK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117496,"/size":136,"@id":"?LoadAndSendWatermarkStrings@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326096,"/size":32,"@id":"?MenuWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165328,"/size":544,"@id":"?ScaleDIB@@YAHPEAUtagBITMAPINFOHEADER@@PEAX01J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313628,"/size":720,"@id":"?xxxBNPaint@@YAXPEAUtagBUTN@@PEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343188,"/size":312,"@id":"?xxxCBPaint@@YAXPEAUtagCBox@@PEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127632,"/size":128,"@id":"CheckMenuItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195792,"/size":48,"@id":"FrameRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162944,"/size":80,"@id":"InSendMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567008,"/size":80,"@id":"__xxxClientUpdateDpi"}

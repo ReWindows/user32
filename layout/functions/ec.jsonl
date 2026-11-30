@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":209264,"/size":16,"@id":"#ordinal2533"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430492,"/size":228,"@id":"?MLStripCrCrLf@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326464,"/size":32,"@id":"?ScrollBarWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455520,"/size":32,"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209664,"/size":16,"@id":"DeleteMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210752,"/size":16,"@id":"GetKeyboardLayoutList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67232,"/size":272,"@id":"GetSystemMetricsForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212032,"/size":16,"@id":"IsTouchWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214112,"/size":16,"@id":"NtUserSetWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204432,"/size":32,"@id":"SetClipboardViewer"}

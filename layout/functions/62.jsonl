@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":210720,"/size":16,"@id":"#ordinal2609"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176460,"/size":244,"@id":"?CallWindowServiceCallback@@YAXPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309076,"/size":692,"@id":"?CliSaveImeHotKey@@YAHKIIPEAUHKL__@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460232,"/size":156,"@id":"?LBlstrcmpi@@YAHPEAG0K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491496,"/size":344,"@id":"?LoadOLEOnce@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12716,"/size":236,"@id":"?RtlCaptureAnsiString@@YAHPEAU_IN_STRING@@PEBDH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22984,"/size":332,"@id":"?VersionRegisterClass@@YAHPEAG0PEAU_ACTIVATION_CONTEXT@@PEAPEAUHINSTANCE__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190212,"/size":350,"@id":"?xxxMDIActivate@@YAXPEAUtagWND@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210496,"/size":16,"@id":"GetDCEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167824,"/size":80,"@id":"IsImmersiveProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557696,"/size":32,"@id":"IsQueueAttached"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6832,"/size":28,"@id":"SwitchToThisWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16340,"/size":44,"@id":"wcsncpycch"}

@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":333424,"/size":356,"@id":"#ordinal1502"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547876,"/size":270,"@id":"<lambda_e47d7ee7c80664719235068383382759>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8504,"/size":148,"@id":"?RunHookChain@CLocalHookManager@@SA_JHH_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508768,"/size":96,"@id":"?fnTOUCH@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182064,"/size":32,"@id":"CharLowerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330224,"/size":144,"@id":"CreateAcceleratorTableA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77568,"/size":84,"@id":"GetWindowDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331664,"/size":64,"@id":"LoadAcceleratorsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433328,"/size":176,"@id":"PrivateExtractIconsA"}

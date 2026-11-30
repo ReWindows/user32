@@ -1,0 +1,10 @@
+{"@id":"?BNMultiDraw@@YAHPEAUHDC__@@_J_KHH@Z","symbol_ids":["?BNMultiDraw@@YAHPEAUHDC__@@_J_KHH@Z"]}
+{"@id":"?Compare@@YAHPEBG0K@Z","symbol_ids":["?Compare@@YAHPEBG0K@Z"]}
+{"@id":"?MDIAddSysMenu@@YAHPEAUHMENU__@@PEAUHWND__@@@Z","symbol_ids":["?MDIAddSysMenu@@YAHPEAUHMENU__@@PEAUHWND__@@@Z","MDIAddSysMenu"]}
+{"@id":"?ParseDpiAwareElement@@YA?AW4DPI_MANIFEST_VALUE@@XZ","symbol_ids":["?ParseDpiAwareElement@@YA?AW4DPI_MANIFEST_VALUE@@XZ"]}
+{"@id":"CharNextA","symbol_ids":["CharNextA","CharNextAStub"]}
+{"@id":"GetClassLongW$filt$0","symbol_ids":["GetClassLongW$filt$0"]}
+{"@id":"InvalidateRect","symbol_ids":["InvalidateRect","NtUserInvalidateRect"]}
+{"@id":"NtUserSetDialogControlDpiChangeBehavior","symbol_ids":["NtUserSetDialogControlDpiChangeBehavior","SetDialogControlDpiChangeBehavior"]}
+{"@id":"WCSToMBEx","symbol_ids":["WCSToMBEx"]}
+{"@id":"__fnINSTRING","symbol_ids":["__fnINSTRING","__fnINSTRINGNULL"]}

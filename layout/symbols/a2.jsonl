@@ -1,0 +1,13 @@
+{"/rva":159376,"/size":0,"/vaddr":6442610320,"@id":"#ordinal2569"}
+{"/rva":4384,"/size":0,"/vaddr":6442455328,"@id":"??_E?$CBaseLocalHook@$03@@MEAAPEAXI@Z"}
+{"/rva":423236,"/size":436,"/vaddr":6442874180,"@id":"?SLInsertText@@YAKPEAUtagED@@PEADK@Z"}
+{"/procedure_size":53,"/rva":14128,"/size":53,"/vaddr":6442465072,"@id":"DlgSetFocus"}
+{"/rva":78056,"/size":280,"/vaddr":6442529000,"@id":"FindNCHit"}
+{"/rva":44756,"/size":76,"/vaddr":6442495700,"@id":"GetCurrentThreadDesktopWindow"}
+{"/rva":114672,"/size":100,"/vaddr":6442565616,"@id":"OpenWindowStationA"}
+{"/procedure_size":331,"/rva":113940,"/size":331,"/vaddr":6442564884,"@id":"ProcessRegistrationMessage"}
+{"/rva":212560,"/size":16,"/vaddr":6442663504,"@id":"RIMFreeInputBuffer"}
+{"/rva":515328,"/size":16,"/vaddr":6442966272,"@id":"ReasonCodeNeedsComment"}
+{"/rva":564912,"/size":0,"/vaddr":6443015856,"@id":"__fnINLPHELPINFOSTRUCT"}
+{"/rva":599456,"/size":0,"/vaddr":6443050400,"@id":"__imp_CharPrevA"}
+{"/rva":601104,"/size":0,"/vaddr":6443052048,"@id":"__imp_NtUserSetClipboardViewer"}

@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":558112,"/size":80,"@id":"#ordinal2554"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141660,"/size":292,"@id":"?ResetUserApiHook@@YAXPEAUtagUSERAPIHOOK@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83052,"/size":320,"@id":"?RtlGetIdFromDirectory@@YAHPEAEHHHKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64740,"/size":60,"@id":"?_GetDlgItem@@YAPEAUtagWND@@PEAU1@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210672,"/size":16,"@id":"GetInputLocaleInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328560,"/size":96,"@id":"GetPointerTouchInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82192,"/size":48,"@id":"LoadCursorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510928,"/size":80,"@id":"OemToCharA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576964,"/size":312,"@id":"SdcCompat::ValidateSDCv1ModeInfoArray"}

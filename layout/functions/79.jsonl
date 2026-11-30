@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":440800,"/size":87,"@id":"<lambda_d51448ba32f8ef42e59400edd4566183>::<lambda_invoker_cdecl>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444528,"/size":64,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449728,"/size":108,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14332,"/size":164,"@id":"?xxxNewITopEx@@YAXPEAUtagLBIV@@HK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159296,"/size":80,"@id":"ConsoleControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64592,"/size":148,"@id":"GetDlgItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162112,"/size":48,"@id":"InternalGetWindowText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213744,"/size":16,"@id":"NtUserSetMagnificationDesktopMagnifierOffsetsDWMUpdated"}

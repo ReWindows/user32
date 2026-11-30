@@ -1,0 +1,16 @@
+{"@id":"?CloseHandle@details@wil@@YAXPEAX@Z","symbol_ids":["?CloseHandle@details@wil@@YAXPEAX@Z"]}
+{"@id":"?DestroyIMEUI@@YAXPEAUtagIMEUI@@@Z","symbol_ids":["?DestroyIMEUI@@YAXPEAUtagIMEUI@@@Z","DestroyIMEUI"]}
+{"@id":"?ECReleaseEditDC@@YAXPEAUtagED@@PEAUHDC__@@H@Z","symbol_ids":["?ECReleaseEditDC@@YAXPEAUtagED@@PEAUHDC__@@H@Z"]}
+{"@id":"?LoadCursorsAndIcons@@YAHXZ","symbol_ids":["?LoadCursorsAndIcons@@YAHXZ"]}
+{"@id":"?OpenKeyboardLayoutFile@@YAPEAXPEAGGPEAI111PEAUtagKBDTABLE_MULT_INTERNAL@@@Z","symbol_ids":["?OpenKeyboardLayoutFile@@YAPEAXPEAGGPEAI111PEAUtagKBDTABLE_MULT_INTERNAL@@@Z"]}
+{"@id":"?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z","symbol_ids":["?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z"]}
+{"@id":"?Release@tagMNIDROPTARGET@@UEAAKXZ","symbol_ids":["?Release@tagMNIDROPTARGET@@UEAAKXZ"]}
+{"@id":"?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z","symbol_ids":["?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"]}
+{"@id":"?xxxLBShowHideScrollBars@@YAXPEAUtagLBIV@@@Z","symbol_ids":["?xxxLBShowHideScrollBars@@YAXPEAUtagLBIV@@@Z"]}
+{"@id":"DispatchMessageA","symbol_ids":["DispatchMessageA"]}
+{"@id":"InitializeInputDeviceInjection","symbol_ids":["InitializeInputDeviceInjection","NtUserInitializeInputDeviceInjection"]}
+{"@id":"IsOneCoreTransformMode","symbol_ids":["IsOneCoreTransformMode","NtIsOneCoreTransformMode"]}
+{"@id":"MapServerToClientPfn","symbol_ids":["MapServerToClientPfn"]}
+{"@id":"MessageBoxA","symbol_ids":["MessageBoxA"]}
+{"@id":"__fnINOUTMENUGETOBJECT","symbol_ids":["__fnINOUTMENUGETOBJECT"]}
+{"@id":"__imp_load_EdpClearClipboardMetaData","symbol_ids":["__imp_load_EdpClearClipboardMetaData"]}

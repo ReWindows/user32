@@ -1,0 +1,17 @@
+{"/rva":587952,"/size":92,"/vaddr":6443038896,"@id":"?IsHelpParent@@YAHPEAUtagWND@@@Z"}
+{"/rva":499152,"/size":372,"/vaddr":6442950096,"@id":"?MB_UpdateDlgItem@@YAPEAEPEAUDLGITEMTEMPLATE@@PEAU_MSGBOXDATA@@HJJHHHHPEAGIH@Z"}
+{"/rva":149588,"/size":276,"/vaddr":6442600532,"@id":"?ReadIconFromFileMap@@YAPEAUHICON__@@PEAU_FILEINFO@@HKKK@Z"}
+{"/rva":515616,"/size":64,"/vaddr":6442966560,"@id":"CreateSyntheticPointerDevice"}
+{"/rva":182592,"/size":0,"/vaddr":6442633536,"@id":"DdeGetQualityOfService"}
+{"/rva":182560,"/size":0,"/vaddr":6442633504,"@id":"DwmGetDxRgn"}
+{"/rva":161680,"/size":48,"/vaddr":6442612624,"@id":"GetCapture"}
+{"/rva":120832,"/size":368,"/vaddr":6442571776,"@id":"GetParent"}
+{"/rva":211552,"/size":0,"/vaddr":6442662496,"@id":"GetWindowRgnEx"}
+{"/rva":213696,"/size":0,"/vaddr":6442664640,"@id":"NtUserSetInternalWindowPos"}
+{"/rva":692268,"/size":0,"/vaddr":6443143212,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-1-0"}
+{"/rva":599296,"/size":0,"/vaddr":6443050240,"@id":"__imp_CharLowerBuffW"}
+{"/rva":597576,"/size":0,"/vaddr":6443048520,"@id":"__imp_GdiProcessSetup"}
+{"/rva":597688,"/size":0,"/vaddr":6443048632,"@id":"__imp_GetCharWidthA"}
+{"/rva":598328,"/size":0,"/vaddr":6443049272,"@id":"__imp_GetFileSize"}
+{"/rva":600088,"/size":0,"/vaddr":6443051032,"@id":"__imp_RtlRemoveEntryHashTable"}
+{"/rva":600168,"/size":0,"/vaddr":6443051112,"@id":"__imp_wcsncpy_s"}

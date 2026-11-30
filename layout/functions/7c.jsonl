@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":321808,"/size":304,"@id":"?CopyGestureInfoHandle@@YAHPEAUHGESTUREINFO__@@PEAPEAU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383584,"/size":128,"@id":"?ECGetEditDC@@YAPEAUHDC__@@PEAUtagED@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92604,"/size":247,"@id":"?GetUserWindowProp@UserWindowPropMangerClassW@@SAPEAXPEAUtagWND@@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545088,"/size":196,"@id":"?IMEIndicatorGetMenuIDData@@YAHPEAIPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38896,"/size":80,"@id":"?ImeIsUsableContext@@YAHPEAUHWND__@@PEAUHIMC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160936,"/size":436,"@id":"?LoadAcc@@YAPEAXPEAUHINSTANCE__@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521836,"/size":80,"@id":"?SpontaneousClientMessage@@YAHPEAUtagCL_CONV_INFO@@I_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130448,"/size":276,"@id":"MNLookUpItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213040,"/size":16,"@id":"NtUserRegisterTouchHitTestingWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198032,"/size":80,"@id":"SendNotifyMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328832,"/size":28,"@id":"UnregisterPointerInputTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208256,"/size":36,"@id":"__security_check_cookie"}

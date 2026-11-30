@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":211952,"/size":16,"@id":"#ordinal2520"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213152,"/size":16,"@id":"#ordinal2643"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122620,"/size":224,"@id":"?DT_DrawJustifiedLine@@YAXPEAUHDC__@@HPEBGHIPEAUDRAWTEXTDATA@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521076,"/size":104,"@id":"?ExtractDDEDataInfo@@YAHPEAXPEAG1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434288,"/size":60,"@id":"?GetFullUserHandle@@YAKG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202676,"/size":124,"@id":"?IsFontNotGood@@YAEPEAGPEBGPEAUtagTEXTMETRICW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549128,"/size":216,"@id":"?IsSharedProp@UserWindowPropMangerClassA@@AEAAGPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464828,"/size":96,"@id":"?LastFullVisible@@YAHPEAUtagLBIV@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512864,"/size":1328,"@id":"?ReaderWndProc@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177388,"/size":116,"@id":"?RegisterDeviceNotificationWorker@@YAPEAXPEAX0K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528548,"/size":52,"@id":"?UMHandleActiveEntryFromHandle@@YAPEAUtagUMHANDLEENTRY@@QEAUtagUMHANDLELIST@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70416,"/size":580,"@id":"ClientToScreen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330368,"/size":48,"@id":"CreateDialogIndirectParamA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56864,"/size":288,"@id":"DispatchClientMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225050,"/size":28,"@id":"GetScrollInfo$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152624,"/size":132,"@id":"LookupIconIdFromDirectoryEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162160,"/size":32,"@id":"MapVirtualKeyW"}

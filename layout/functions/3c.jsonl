@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":381128,"/size":72,"@id":"?ECCutText@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100340,"/size":470,"@id":"?InitProcessSystemDpiBehavior@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91704,"/size":248,"@id":"?LoadImageInternal@@YAPEAXPEAUHINSTANCE__@@PEBGIHHI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197468,"/size":140,"@id":"?MDICheckCascadeRect@@YAXPEAUtagWND@@PEAUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134880,"/size":880,"@id":"?MixRGBA@@YAKKKKKHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28536,"/size":248,"@id":"?RegisterIMEClass@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507984,"/size":624,"@id":"?fnIMECONTROL@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6860,"/size":81,"@id":"?xxxBNReleaseCapture@@YAXPEAUtagBUTN@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536784,"/size":176,"@id":"CreateWindowIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541336,"/size":21,"@id":"DdeQueryConvInfo$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76640,"/size":108,"@id":"HMValidateSharedHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224145,"/size":21,"@id":"IsChild$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137376,"/size":68,"@id":"LoadMenuW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179904,"/size":24,"@id":"ReleaseCapture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576756,"/size":202,"@id":"SdcCompat::TranslateWddm13VirtualCloneTopologySdcv1Call"}

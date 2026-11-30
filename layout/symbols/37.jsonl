@@ -1,0 +1,26 @@
+{"/procedure_size":89,"/rva":547572,"/size":89,"/vaddr":6442998516,"@id":"<lambda_c3a9ea51112eca2c73c2575dd52bea0e>::operator()<HashTable<void *>,unsigned short &>"}
+{"/rva":441052,"/size":132,"/vaddr":6442891996,"@id":"??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z"}
+{"/rva":614896,"/size":0,"/vaddr":6443065840,"@id":"??_C@_0L@JGAMEFKO@ImmLockIMC@"}
+{"/rva":19360,"/size":0,"/vaddr":6442470304,"@id":"?GetDialogMonitor@@YAPEAUtagMONITOR@@PEAUHWND__@@K@Z"}
+{"/rva":39664,"/size":0,"/vaddr":6442490608,"@id":"?SendOpenStatusNotify@@YAXPEAUtagIMEUI@@PEAUHWND__@@H@Z"}
+{"/rva":525172,"/size":404,"/vaddr":6442976116,"@id":"?TransactionComplete@@YAHPEAUtagXACT_INFO@@PEAUHDDEDATA__@@@Z"}
+{"/rva":736168,"/size":0,"/vaddr":6443187112,"@id":"?g_wil_details_pfnRtlNotifyFeatureUsage@@3P6AJPEAU_RTL_FEATURE_USAGE_REPORT@@@ZEA"}
+{"/rva":736384,"/size":0,"/vaddr":6443187328,"@id":"?gpfnOLEOleUninitialize@@3P6A_JXZEA"}
+{"/rva":547040,"/size":0,"/vaddr":6442997984,"@id":"ChangeClipboardChain"}
+{"/procedure_size":20,"/rva":191760,"/size":20,"/vaddr":6442642704,"@id":"ClearWindowState"}
+{"/rva":538416,"/size":1680,"/vaddr":6442989360,"@id":"DdeClientTransaction"}
+{"/rva":211008,"/size":0,"/vaddr":6442661952,"@id":"GetPointerDeviceRects"}
+{"/rva":62224,"/size":320,"/vaddr":6442513168,"@id":"GetWindowLongPtrW"}
+{"/rva":212192,"/size":0,"/vaddr":6442663136,"@id":"LogicalToPhysicalPointForPerMonitorDPI"}
+{"/rva":211184,"/size":16,"/vaddr":6442662128,"@id":"NtUserGetRawInputDeviceList"}
+{"/rva":118624,"/size":64,"/vaddr":6442569568,"@id":"__ClientThreadSetup"}
+{"/rva":137152,"/size":112,"/vaddr":6442588096,"@id":"__fnINSTRINGNULL"}
+{"/rva":203056,"/size":144,"/vaddr":6442654000,"@id":"__fnINWPARAMDBCSCHAR"}
+{"/rva":597128,"/size":0,"/vaddr":6443048072,"@id":"__imp_GetStockObject"}
+{"/rva":599656,"/size":0,"/vaddr":6443050600,"@id":"__imp_GetSystemTimeAsFileTime"}
+{"/rva":601376,"/size":0,"/vaddr":6443052320,"@id":"__imp_NtUserCallHwndSafe"}
+{"/rva":602440,"/size":0,"/vaddr":6443053384,"@id":"__imp_NtUserSetWindowFNID"}
+{"/rva":599144,"/size":0,"/vaddr":6443050088,"@id":"__imp_RegQueryInfoKeyW"}
+{"/rva":598048,"/size":0,"/vaddr":6443048992,"@id":"__imp_WTSGetServiceSessionId"}
+{"/rva":215803,"/size":18,"/vaddr":6442666747,"@id":"__imp_load_EdpGetClipboardAccessDeniedData"}
+{"/rva":182560,"/size":0,"/vaddr":6442633504,"@id":"dummyImmSetCandidateWindow"}

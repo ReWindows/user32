@@ -1,0 +1,14 @@
+{"/rva":209600,"/size":0,"/vaddr":6442660544,"@id":"#ordinal2628"}
+{"/rva":180656,"/size":0,"/vaddr":6442631600,"@id":"#ordinal2713"}
+{"/procedure_size":118,"/rva":440672,"/size":118,"/vaddr":6442891616,"@id":"<lambda_5035b992506f4af81a770c5842624510>::<lambda_invoker_cdecl>"}
+{"/rva":617680,"/size":0,"/vaddr":6443068624,"@id":"??_C@_1EC@GGKHOIPB@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAe?$AAd?$AAp?$AAu@"}
+{"/rva":619248,"/size":0,"/vaddr":6443070192,"@id":"??_C@_1O@ECDFCEKO@?$AAS?$AAt?$AAa?$AAt?$AAi?$AAc@"}
+{"/rva":176044,"/size":0,"/vaddr":6442626988,"@id":"?CreateLocalMemHandle@@YAPEAXPEAX@Z"}
+{"/rva":448140,"/size":112,"/vaddr":6442899084,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
+{"/rva":117424,"/size":32,"/vaddr":6442568368,"@id":"DdeInitializeW"}
+{"/rva":214160,"/size":0,"/vaddr":6442665104,"@id":"NtUserShowCursor"}
+{"/rva":577968,"/size":52,"/vaddr":6443028912,"@id":"SetDisplayConfig2"}
+{"/rva":356784,"/size":304,"/vaddr":6442807728,"@id":"TabbedTextOutA"}
+{"/rva":566096,"/size":96,"/vaddr":6443017040,"@id":"__fnOUTLPSCROLLBARINFO"}
+{"/rva":597648,"/size":0,"/vaddr":6443048592,"@id":"__imp_GetPixel"}
+{"/rva":601424,"/size":0,"/vaddr":6443052368,"@id":"__imp_NtUserSystemParametersInfo"}
