@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":374756,"/size":336,"@id":"?ECNcDestroyHandler@@YAXPEAUtagWND@@PEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358704,"/size":1728,"@id":"?ProcessDDEMLInitiate@@YAXPEAUtagCL_INSTANCE_INFO@@PEAUHWND__@@GG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459680,"/size":128,"@id":"?RtlDisownModuleHeapAllocation@details@wil@@YAJPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376900,"/size":336,"@id":"?ECNcDestroyHandler@@YAXPEAUtagWND@@PEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360848,"/size":1728,"@id":"?ProcessDDEMLInitiate@@YAXPEAUtagCL_INSTANCE_INFO@@PEAUHWND__@@GG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461824,"/size":128,"@id":"?RtlDisownModuleHeapAllocation@details@wil@@YAJPEAX0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107376,"/size":535,"@id":"?Scale3232@@YAXPEAKPEAEJ1JHHHH1JHHJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467612,"/size":832,"@id":"?xxxLBoxCtlDelete@@YAHPEAUtagLBIV@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469644,"/size":832,"@id":"?xxxLBoxCtlDelete@@YAHPEAUtagLBIV@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11104,"/size":28,"@id":"EnumWindowStationsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77968,"/size":36,"@id":"IsMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207440,"/size":16,"@id":"NtRIMGetDevicePropertiesLockfree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215835,"/size":21,"@id":"UnregisterDeviceNotification$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208144,"/size":16,"@id":"NtRIMGetDevicePropertiesLockfree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217067,"/size":21,"@id":"UnregisterDeviceNotification$filt$0"}

@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":501064,"/size":744,"@id":"?ErrorMessageInst@@YAHPEAU_MSGBOXDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503096,"/size":744,"@id":"?ErrorMessageInst@@YAHPEAU_MSGBOXDATA@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14036,"/size":116,"@id":"?GetACPCharSet@@YAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352232,"/size":104,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205632,"/size":16,"@id":"GetLayeredWindowAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205808,"/size":16,"@id":"GetPointerDeviceInputSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208576,"/size":16,"@id":"NtUserSetKeyboardState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354172,"/size":104,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212764,"/size":264,"@id":"?wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState@@YA?ATwil_details_FeatureStateCache@@PEAT1@T1@PEBUwil_details_FeatureDescriptor@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206336,"/size":16,"@id":"GetLayeredWindowAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206512,"/size":16,"@id":"GetPointerDeviceInputSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209280,"/size":16,"@id":"NtUserSetKeyboardState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10288,"/size":48,"@id":"ReportInertia"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580272,"/size":112,"@id":"__fnINLPCOMPAREITEMSTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582304,"/size":112,"@id":"__fnINLPCOMPAREITEMSTRUCT"}

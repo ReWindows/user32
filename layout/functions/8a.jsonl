@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":314560,"/size":132,"@id":"??$Write@U?$_tlgWrapSz@D@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@D@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316144,"/size":132,"@id":"??$Write@U?$_tlgWrapSz@D@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@D@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8304,"/size":368,"@id":"CheckMenuRadioItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169584,"/size":224,"@id":"CsrBroadcastSystemMessageExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179136,"/size":20,"@id":"GetMessagePos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174096,"/size":208,"@id":"RtlMBMessageWParamCharToWCS"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167536,"/size":144,"@id":"_GetMenuDefaultItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210885,"/size":18,"@id":"__imp_load_EdpGetAppLockerUniqueAppIdentifier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169760,"/size":224,"@id":"CsrBroadcastSystemMessageExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179840,"/size":20,"@id":"GetMessagePos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176464,"/size":208,"@id":"RtlMBMessageWParamCharToWCS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167712,"/size":144,"@id":"_GetMenuDefaultItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211589,"/size":18,"@id":"__imp_load_EdpGetAppLockerUniqueAppIdentifier"}
