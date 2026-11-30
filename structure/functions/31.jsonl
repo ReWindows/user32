@@ -1,10 +1,10 @@
 {"@id":"#ordinal2542","symbol_ids":["#ordinal2542","NtUserRegisterShellPTPListener"]}
+{"@id":"??0last_error_context@wil@@QEAA@XZ","symbol_ids":["??0last_error_context@wil@@QEAA@XZ"]}
 {"@id":"?CreateScreenBitmap@@YAPEAUHBITMAP__@@HHIIPEADPEAH@Z","symbol_ids":["?CreateScreenBitmap@@YAPEAUHBITMAP__@@HHIIPEADPEAH@Z","CreateScreenBitmap"]}
 {"@id":"?DisconnectConv@@YAXPEAUtagCONV_INFO@@@Z","symbol_ids":["?DisconnectConv@@YAXPEAUtagCONV_INFO@@@Z"]}
 {"@id":"?FScrollEnabled@@YAHPEAUtagWND@@H@Z","symbol_ids":["?FScrollEnabled@@YAHPEAUtagWND@@H@Z"]}
 {"@id":"?RealDefWindowProcA@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?RealDefWindowProcA@@YA_JPEAUHWND__@@I_K_J@Z","RealDefWindowProcA"]}
 {"@id":"?Scale424@@YAXPEAKPEAEJ1JHHHH1JHHJJ@Z","symbol_ids":["?Scale424@@YAXPEAKPEAEJ1JHHHH1JHHJJ@Z"]}
-{"@id":"?wil_RtlStagingConfig_QueryFeatureState@@YAHPEAUwil_FeatureState@@IHPEAH@Z","symbol_ids":["?wil_RtlStagingConfig_QueryFeatureState@@YAHPEAUwil_FeatureState@@IHPEAH@Z"]}
 {"@id":"IsDialogMessage","symbol_ids":["IsDialogMessage","IsDialogMessageA"]}
 {"@id":"IsProcessDPIAware","symbol_ids":["IsProcessDPIAware"]}
 {"@id":"NtUserReleaseDwmHitTestWaiters","symbol_ids":["NtUserReleaseDwmHitTestWaiters","ReleaseDwmHitTestWaiters"]}

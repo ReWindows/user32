@@ -6,5 +6,6 @@
 {"@id":"CreateMDIWindowA","symbol_ids":["CreateMDIWindowA"]}
 {"@id":"GetMenuItemCount$filt$0","symbol_ids":["GetMenuItemCount$filt$0"]}
 {"@id":"VTagOutput","symbol_ids":["VTagOutput"]}
+{"@id":"WppInitUm","symbol_ids":["WppInitUm"]}
 {"@id":"__ClientWaitMessageExMPH","symbol_ids":["__ClientWaitMessageExMPH"]}
 {"@id":"__fnINLPCREATESTRUCT","symbol_ids":["__fnINLPCREATESTRUCT"]}

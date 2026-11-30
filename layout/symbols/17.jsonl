@@ -1,16 +1,17 @@
-{"/procedure_size":97,"/rva":552968,"/size":97,"/vaddr":6443003912,"@id":"<lambda_d95372074aefd6889307dbcb5ec37323>::operator()<HashTable<void *>,unsigned __int64 &>"}
-{"/rva":306768,"/size":176,"/vaddr":6442757712,"@id":"?ComboBoxWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/rva":603248,"/size":240,"/vaddr":6443054192,"@id":"?DT_BreakAWord@@YAPEBGPEAUHDC__@@PEBGHHIHPEAUDRAWTEXTDATA@@H@Z"}
-{"/rva":304820,"/size":36,"/vaddr":6442755764,"@id":"?GetTouchInputDataSize@@YAII@Z"}
-{"/rva":148608,"/size":0,"/vaddr":6442599552,"@id":"?RealSystemParametersInfoW@@YAHIIPEAXI@Z"}
-{"/rva":555792,"/size":128,"/vaddr":6443006736,"@id":"?RemoveSharedWindowProp@UserWindowPropMangerClassW@@AEAAPEAXPEAUtagWND@@G@Z"}
-{"/rva":403432,"/size":260,"/vaddr":6442854376,"@id":"?SLSetFocus@@YAXPEAUtagED@@@Z"}
-{"/rva":160476,"/size":0,"/vaddr":6442611420,"@id":"?UninitializeUMHandleList@@YAXPEAUtagUMHANDLELIST@@@Z"}
-{"/rva":586992,"/size":0,"/vaddr":6443037936,"@id":"GetWindowModuleFileName"}
-{"/procedure_size":70,"/rva":129588,"/size":70,"/vaddr":6442580532,"@id":"LBEvent"}
-{"/rva":187216,"/size":16,"/vaddr":6442638160,"@id":"NtUserGetComboBoxInfo"}
-{"/rva":329840,"/size":592,"/vaddr":6442780784,"@id":"UserLpkPSMTextOut"}
-{"/rva":614952,"/size":0,"/vaddr":6443065896,"@id":"__imp_LocalSize"}
-{"/rva":618592,"/size":0,"/vaddr":6443069536,"@id":"__imp_NtUserGetCursorPos"}
-{"/rva":621760,"/size":0,"/vaddr":6443072704,"@id":"__imp_NtUserGetDesktopID"}
-{"/rva":620216,"/size":0,"/vaddr":6443071160,"@id":"__imp_NtUserSetFocus"}
+{"/procedure_size":97,"/rva":566312,"/size":97,"/vaddr":6443017256,"@id":"<lambda_d95372074aefd6889307dbcb5ec37323>::operator()<HashTable<void *>,unsigned __int64 &>"}
+{"/rva":649248,"/size":0,"/vaddr":6443100192,"@id":"??_C@_07NNGJAKOC@SB_BOTH@"}
+{"/rva":319136,"/size":176,"/vaddr":6442770080,"@id":"?ComboBoxWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":615312,"/size":240,"/vaddr":6443066256,"@id":"?DT_BreakAWord@@YAPEBGPEAUHDC__@@PEBGHHIHPEAUDRAWTEXTDATA@@H@Z"}
+{"/rva":317188,"/size":36,"/vaddr":6442768132,"@id":"?GetTouchInputDataSize@@YAII@Z"}
+{"/rva":152176,"/size":0,"/vaddr":6442603120,"@id":"?RealSystemParametersInfoW@@YAHIIPEAXI@Z"}
+{"/rva":569136,"/size":128,"/vaddr":6443020080,"@id":"?RemoveSharedWindowProp@UserWindowPropMangerClassW@@AEAAPEAXPEAUtagWND@@G@Z"}
+{"/rva":415800,"/size":260,"/vaddr":6442866744,"@id":"?SLSetFocus@@YAXPEAUtagED@@@Z"}
+{"/rva":164044,"/size":0,"/vaddr":6442614988,"@id":"?UninitializeUMHandleList@@YAXPEAUtagUMHANDLELIST@@@Z"}
+{"/rva":599056,"/size":0,"/vaddr":6443050000,"@id":"GetWindowModuleFileName"}
+{"/procedure_size":70,"/rva":133156,"/size":70,"/vaddr":6442584100,"@id":"LBEvent"}
+{"/rva":192112,"/size":16,"/vaddr":6442643056,"@id":"NtUserGetComboBoxInfo"}
+{"/rva":342208,"/size":592,"/vaddr":6442793152,"@id":"UserLpkPSMTextOut"}
+{"/rva":627272,"/size":0,"/vaddr":6443078216,"@id":"__imp_LocalSize"}
+{"/rva":630952,"/size":0,"/vaddr":6443081896,"@id":"__imp_NtUserGetCursorPos"}
+{"/rva":634192,"/size":0,"/vaddr":6443085136,"@id":"__imp_NtUserGetDesktopID"}
+{"/rva":632648,"/size":0,"/vaddr":6443083592,"@id":"__imp_NtUserSetFocus"}

@@ -1,2 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":297936,"/size":28,"@id":"?DesktopWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172944,"/size":176,"@id":"CreateWindowInBandEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201132,"/size":76,"@id":"?BitmapSize@@YAHJJJPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310304,"/size":28,"@id":"?DesktopWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176512,"/size":176,"@id":"CreateWindowInBandEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198156,"/size":40,"@id":"Feature_Backport_EnableWPPForUser32__private_IsEnabledDeviceUsage"}

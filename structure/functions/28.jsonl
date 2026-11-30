@@ -7,4 +7,5 @@
 {"@id":"?xxxButtonNotifyParent@@YAXPEAUtagWND@@I@Z","symbol_ids":["?xxxButtonNotifyParent@@YAXPEAUtagWND@@I@Z"]}
 {"@id":"IsCharAlphaA","symbol_ids":["IsCharAlphaA","IsCharAlphaAStub"]}
 {"@id":"SdcCompat::ConvertDisplayConfigPathToInternalPath","symbol_ids":["SdcCompat::ConvertDisplayConfigPathToInternalPath"]}
+{"@id":"WPP_SF_qslsl","symbol_ids":["WPP_SF_qslsl"]}
 {"@id":"__ClientMonitorEnumProc","symbol_ids":["__ClientMonitorEnumProc"]}
