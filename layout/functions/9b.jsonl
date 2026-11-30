@@ -1,10 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":387908,"/size":688,"@id":"?SLMouseMotion@@YAXPEAUtagED@@IIPEAUtagPOINT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401384,"/size":88,"@id":"?SendWinHelpMessage@@YA_JPEAUHWND__@@_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50672,"/size":28,"@id":"CopyImage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203933,"/size":21,"@id":"GetClassLongPtrW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161488,"/size":112,"@id":"GetMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188432,"/size":64,"@id":"LoadBitmapA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197872,"/size":16,"@id":"LockWorkStation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434256,"/size":112,"@id":"SetMagnificationDesktopMagnification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188752,"/size":32,"@id":"ShowOwnedPopups"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502352,"/size":96,"@id":"__ClientFindMnemChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51296,"/size":272,"@id":"CopyImage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47984,"/size":256,"@id":"LoadBitmapA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83104,"/size":224,"@id":"LockWorkStation"}

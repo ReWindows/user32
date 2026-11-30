@@ -1,11 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":465892,"/size":140,"@id":"?ClStartPoke@@YAHPEAUtagXACT_INFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352664,"/size":2848,"@id":"?ECTabTheTextOut@@YAIPEAUHDC__@@HHHHPEADHKPEAUtagED@@HHPEAUSTRIPINFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60292,"/size":152,"@id":"?FindExistingCursorIcon@@YAPEAUHICON__@@PEAGPEBGPEAUtagCURSORFIND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99200,"/size":33,"@id":"?InsertIntoChain@?$CBaseLocalHook@$03@@UEAAXPEAXPEAPEAVILocalHook@@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477368,"/size":248,"@id":"?TakeWindowSnapshot@@YAPEAUHBITMAP__@@PEAUHWND__@@PEAUHDC__@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107632,"/size":80,"@id":"AppendMenuW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105120,"/size":44,"@id":"EnumThreadWindows"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102512,"/size":64,"@id":"GetMenuItemCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169392,"/size":16,"@id":"MITUpdateInputGlobals"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474512,"/size":80,"@id":"RemoveThreadTSFEventAwareness"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516468,"/size":2778,"@id":"SdcCompat::SetDisplayConfigValidateParamsUserMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65072,"/size":256,"@id":"AppendMenuW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26272,"/size":240,"@id":"EnumThreadWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64560,"/size":240,"@id":"GetMenuItemCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123840,"/size":80,"@id":"IsGetKeyboardLayoutNameAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118626,"/size":12,"@id":"__imp_load_GetDesktopWindow"}

@@ -1,5 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":466032,"/size":140,"@id":"?ClStartRequest@@YAHPEAUtagXACT_INFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409692,"/size":416,"@id":"?xxxLBSetCount@@YAHPEAUtagLBIV@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164432,"/size":16,"@id":"CharLowerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525876,"/size":28,"@id":"DrawFrameControl$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497760,"/size":96,"@id":"GrayStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121366,"/size":12,"@id":"__imp_load_GetDlgItemInt"}
