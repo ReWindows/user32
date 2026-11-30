@@ -3,7 +3,6 @@
 {"@id":"?MB_CopyToClipboard@@YAXPEAUHWND__@@@Z","symbol_ids":["?MB_CopyToClipboard@@YAXPEAUHWND__@@@Z"]}
 {"@id":"?OpenKeyboardLayoutFileWorker@@YAPEAXPEAG0PEBIPEAI2PEAUtagKBDTABLE_MULT_INTERNAL@@@Z","symbol_ids":["?OpenKeyboardLayoutFileWorker@@YAPEAXPEAG0PEBIPEAI2PEAUtagKBDTABLE_MULT_INTERNAL@@@Z","OpenKeyboardLayoutFileWorker"]}
 {"@id":"?PromoteToGesture@Pointer@InputTraceLogging@@SAXPEAUHWND__@@PEBUtagGESTUREINFO@@@Z","symbol_ids":["?PromoteToGesture@Pointer@InputTraceLogging@@SAXPEAUHWND__@@PEBUtagGESTUREINFO@@@Z"]}
-{"@id":"?ULongAdd@@YAJKKPEAK@Z","symbol_ids":["?ULongAdd@@YAJKKPEAK@Z"]}
 {"@id":"GetSubMenu","symbol_ids":["GetSubMenu"]}
 {"@id":"NtUserPhysicalToLogicalPoint","symbol_ids":["NtUserPhysicalToLogicalPoint","PhysicalToLogicalPoint"]}
 {"@id":"OemKeyScan","symbol_ids":["OemKeyScan"]}

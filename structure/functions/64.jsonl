@@ -12,4 +12,3 @@
 {"@id":"GetCursorInfo","symbol_ids":["GetCursorInfo","NtUserGetCursorInfo"]}
 {"@id":"GetWindowBorders","symbol_ids":["GetWindowBorders"]}
 {"@id":"SetCaretPos","symbol_ids":["SetCaretPos"]}
-{"@id":"`ScaleDIB'::`1'::filt$1","symbol_ids":["`ScaleDIB'::`1'::filt$1"]}
