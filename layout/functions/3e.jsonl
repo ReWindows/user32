@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":211920,"/size":16,"@id":"#ordinal2532"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207088,"/size":68,"@id":"#ordinal2535"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539936,"/size":48,"@id":"#ordinal2619"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540032,"/size":48,"@id":"#ordinal2619"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210720,"/size":16,"@id":"#ordinal2705"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398744,"/size":856,"@id":"?MLMouseMotion@@YAXPEAUtagED@@IIPEAUtagPOINT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398840,"/size":856,"@id":"?MLMouseMotion@@YAXPEAUtagED@@IIPEAUtagPOINT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117924,"/size":44,"@id":"?SkipSz@@YAPEAEPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214400,"/size":785,"@id":"?SmartStretchDIBits@@YAHPEAUHDC__@@HHHHHHHHPEAXKPEAUtagBITMAPINFO@@IK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100544,"/size":384,"@id":"CallNextHookEx"}

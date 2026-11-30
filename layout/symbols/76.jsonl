@@ -1,5 +1,5 @@
-{"/rva":366992,"/size":48,"/vaddr":6442817936,"@id":"?GetCharABCWidthsAorW@@YAXPEAUtagED@@PEAUHDC__@@IIPEAU_ABC@@@Z"}
-{"/rva":394896,"/size":1348,"/vaddr":6442845840,"@id":"?MLInsertText@@YAKPEAUtagED@@PEADKH@Z"}
+{"/rva":367088,"/size":48,"/vaddr":6442818032,"@id":"?GetCharABCWidthsAorW@@YAXPEAUtagED@@PEAUHDC__@@IIPEAU_ABC@@@Z"}
+{"/rva":394992,"/size":1348,"/vaddr":6442845936,"@id":"?MLInsertText@@YAKPEAUtagED@@PEADKH@Z"}
 {"/procedure_size":404,"/rva":204536,"/size":404,"/vaddr":6442655480,"@id":"BuildUserDefinedReasonArray"}
 {"/rva":212000,"/size":0,"/vaddr":6442662944,"@id":"NtUserSetGestureConfig"}
 {"/rva":212320,"/size":16,"/vaddr":6442663264,"@id":"NtUserSetWindowArrangement"}

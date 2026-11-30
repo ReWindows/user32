@@ -1,10 +1,10 @@
-{"/rva":303152,"/size":196,"/vaddr":6442754096,"@id":"?BNMultiDraw@@YAHPEAUHDC__@@_J_KHH@Z"}
-{"/rva":430304,"/size":132,"/vaddr":6442881248,"@id":"?Compare@@YAHPEBG0K@Z"}
+{"/rva":303248,"/size":196,"/vaddr":6442754192,"@id":"?BNMultiDraw@@YAHPEAUHDC__@@_J_KHH@Z"}
+{"/rva":430400,"/size":132,"/vaddr":6442881344,"@id":"?Compare@@YAHPEBG0K@Z"}
 {"/rva":189272,"/size":0,"/vaddr":6442640216,"@id":"?MDIAddSysMenu@@YAHPEAUHMENU__@@PEAUHWND__@@@Z"}
 {"/rva":67440,"/size":0,"/vaddr":6442518384,"@id":"?ParseDpiAwareElement@@YA?AW4DPI_MANIFEST_VALUE@@XZ"}
 {"/procedure_size":33,"/rva":178288,"/size":33,"/vaddr":6442629232,"@id":"CBaseLocalHook<4>::InsertIntoChain"}
 {"/rva":175392,"/size":0,"/vaddr":6442626336,"@id":"CharNextA"}
-{"/procedure_size":21,"/rva":220544,"/size":21,"/vaddr":6442671488,"@id":"GetClassLongW$filt$0"}
+{"/procedure_size":21,"/rva":220640,"/size":21,"/vaddr":6442671584,"@id":"GetClassLongW$filt$0"}
 {"/rva":210688,"/size":0,"/vaddr":6442661632,"@id":"InvalidateRect"}
 {"/rva":210240,"/size":16,"/vaddr":6442661184,"@id":"NtUserGetWindowCompositionInfo"}
 {"/rva":211888,"/size":0,"/vaddr":6442662832,"@id":"NtUserSetDialogControlDpiChangeBehavior"}

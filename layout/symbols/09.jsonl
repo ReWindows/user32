@@ -1,5 +1,5 @@
-{"/rva":403864,"/size":284,"/vaddr":6442854808,"@id":"?MLSetFocus@@YAXPEAUtagED@@@Z"}
-{"/rva":358588,"/size":392,"/vaddr":6442809532,"@id":"?xxxGNM_FindNextMnem@@YAPEAUtagWND@@PEAU1@0G@Z"}
+{"/rva":403960,"/size":284,"/vaddr":6442854904,"@id":"?MLSetFocus@@YAXPEAUtagED@@@Z"}
+{"/rva":358684,"/size":392,"/vaddr":6442809628,"@id":"?xxxGNM_FindNextMnem@@YAPEAUtagWND@@PEAU1@0G@Z"}
 {"/procedure_size":292,"/rva":188704,"/size":292,"/vaddr":6442639648,"@id":"AppendToWindowsMenu"}
 {"/rva":164912,"/size":144,"/vaddr":6442615856,"@id":"DestroyAcceleratorTable"}
 {"/rva":160320,"/size":80,"/vaddr":6442611264,"@id":"GetIconInfo"}

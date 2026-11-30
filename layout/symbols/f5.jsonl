@@ -1,7 +1,7 @@
 {"/rva":209072,"/size":0,"/vaddr":6442660016,"@id":"#ordinal2611"}
 {"/rva":590272,"/size":0,"/vaddr":6443041216,"@id":"??_C@_1DK@FLFNLOEK@?$AAS?$AAe?$AAr?$AAv?$AAi?$AAc?$AAe?$AA?9?$AA0?$AAx?$AA0?$AA0?$AA0?$AA0?$AA0?$AA0?$AA0?$AA0?$AA?9?$AA0?$AA0?$AA0?$AA0?$AA0?$AA0?$AA0?$AA0?$AA$?$AA?$AA@"}
 {"/rva":580320,"/size":0,"/vaddr":6443031264,"@id":"??_C@_1EO@LJIPMMGD@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAP?$AAe?$AAr?$AAP?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAD?$AAP?$AAI?$AAF?$AAo?$AAr?$AAP?$AAr?$AAo@"}
-{"/rva":357720,"/size":288,"/vaddr":6442808664,"@id":"?_GetNextDlgGroupItem@@YAPEAUtagWND@@PEAU1@0H@Z"}
+{"/rva":357816,"/size":288,"/vaddr":6442808760,"@id":"?_GetNextDlgGroupItem@@YAPEAUtagWND@@PEAU1@0H@Z"}
 {"/rva":694408,"/size":0,"/vaddr":6443145352,"@id":"?pfnLocalReAlloc@@3P6APEAXPEAXII0PEAPEAX@ZEA"}
 {"/rva":698648,"/size":0,"/vaddr":6443149592,"@id":"?pfnWowGetProcModule@@3P6AGK@ZEA"}
 {"/rva":141760,"/size":32,"/vaddr":6442592704,"@id":"CheckDBCSEnabledExt"}
@@ -9,8 +9,8 @@
 {"/rva":31472,"/size":32,"/vaddr":6442482416,"@id":"EnumDisplaySettingsW"}
 {"/procedure_size":35,"/rva":56040,"/size":35,"/vaddr":6442506984,"@id":"GetIcoCurWidth"}
 {"/rva":50640,"/size":1440,"/vaddr":6442501584,"@id":"GetWindowInfo"}
-{"/rva":533648,"/size":80,"/vaddr":6442984592,"@id":"GetWindowTextLengthA"}
-{"/procedure_size":21,"/rva":220448,"/size":21,"/vaddr":6442671392,"@id":"GetWindowTextW$filt$0"}
+{"/rva":533744,"/size":80,"/vaddr":6442984688,"@id":"GetWindowTextLengthA"}
+{"/procedure_size":21,"/rva":220544,"/size":21,"/vaddr":6442671488,"@id":"GetWindowTextW$filt$0"}
 {"/procedure_size":327,"/rva":162724,"/size":327,"/vaddr":6442613668,"@id":"InternalEnumProps"}
 {"/rva":133856,"/size":336,"/vaddr":6442584800,"@id":"MonitorFromWindow"}
 {"/rva":209888,"/size":16,"/vaddr":6442660832,"@id":"NtUserGetPointerFrameArrivalTimes"}
@@ -24,5 +24,5 @@
 {"/rva":565576,"/size":0,"/vaddr":6443016520,"@id":"__imp_NtUserSetImeHotKey"}
 {"/rva":564272,"/size":0,"/vaddr":6443015216,"@id":"__imp_NtUserTranslateMessage"}
 {"/rva":561272,"/size":0,"/vaddr":6443012216,"@id":"__imp_SetUnhandledExceptionFilter"}
-{"/rva":628088,"/size":0,"/vaddr":6443079032,"@id":"WINSTA_NULL_THUNK_DATA_DLB"}
+{"/rva":628096,"/size":0,"/vaddr":6443079040,"@id":"WINSTA_NULL_THUNK_DATA_DLB"}
 {"/rva":561376,"/size":0,"/vaddr":6443012320,"@id":"api-ms-win-core-handle-l1-1-0_NULL_THUNK_DATA"}

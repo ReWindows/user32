@@ -6,7 +6,7 @@
 {"/procedure_size":44,"/rva":155524,"/size":44,"/vaddr":6442606468,"@id":"QdcCompat::FindModeArrayEntry"}
 {"/rva":180800,"/size":64,"/vaddr":6442631744,"@id":"RtlInitLargeAnsiString"}
 {"/rva":212608,"/size":16,"/vaddr":6442663552,"@id":"SkipPointerFrameMessages"}
-{"/rva":503088,"/size":32,"/vaddr":6442954032,"@id":"WOWFindWindow"}
+{"/rva":503184,"/size":32,"/vaddr":6442954128,"@id":"WOWFindWindow"}
 {"/rva":560248,"/size":0,"/vaddr":6443011192,"@id":"__imp_GdiPrinterThunk"}
 {"/rva":561320,"/size":0,"/vaddr":6443012264,"@id":"__imp_GetLogicalDrives"}
 {"/rva":562816,"/size":0,"/vaddr":6443013760,"@id":"__imp_NtQuerySecurityObject"}

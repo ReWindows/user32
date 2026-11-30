@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":93488,"/size":256,"@id":"CallWindowProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321216,"/size":128,"@id":"CopyAcceleratorTableA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426832,"/size":32,"@id":"DdeQueryStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526400,"/size":224,"@id":"DrawCaptionTempW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321312,"/size":128,"@id":"CopyAcceleratorTableA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426928,"/size":32,"@id":"DdeQueryStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526496,"/size":224,"@id":"DrawCaptionTempW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74068,"/size":60,"@id":"GetNonChildAncestor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211792,"/size":16,"@id":"NtUserSetTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219055,"/size":12,"@id":"memset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219151,"/size":12,"@id":"memset"}

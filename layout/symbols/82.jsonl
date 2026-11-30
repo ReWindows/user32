@@ -4,13 +4,13 @@
 {"/rva":66404,"/size":0,"/vaddr":6442517348,"@id":"?InitializeNtdllUserPfn@@YAHXZ"}
 {"/rva":42428,"/size":0,"/vaddr":6442493372,"@id":"?LoadBmp@@YAPEAUHBITMAP__@@PEAUHINSTANCE__@@PEBGHHI@Z"}
 {"/rva":17688,"/size":0,"/vaddr":6442468632,"@id":"?xxxLBInvalidateRect@@YAHPEAUtagLBIV@@PEAUtagRECT@@H@Z"}
-{"/procedure_size":21,"/rva":219499,"/size":21,"/vaddr":6442670443,"@id":"CreateIconFromResourceEx$filt$0"}
+{"/procedure_size":21,"/rva":219595,"/size":21,"/vaddr":6442670539,"@id":"CreateIconFromResourceEx$filt$0"}
 {"/procedure_size":224,"/rva":7344,"/size":224,"/vaddr":6442458288,"@id":"DT_BreakAWord"}
 {"/rva":209312,"/size":0,"/vaddr":6442660256,"@id":"GetClipCursor"}
-{"/procedure_size":21,"/rva":222112,"/size":21,"/vaddr":6442673056,"@id":"GetTopWindow$filt$0"}
+{"/procedure_size":21,"/rva":222208,"/size":21,"/vaddr":6442673152,"@id":"GetTopWindow$filt$0"}
 {"/rva":210288,"/size":0,"/vaddr":6442661232,"@id":"GetWindowFeedbackSetting"}
 {"/rva":211280,"/size":16,"/vaddr":6442662224,"@id":"RedrawWindow"}
-{"/procedure_size":21,"/rva":221837,"/size":21,"/vaddr":6442672781,"@id":"RtlGetExpWinVer$filt$0"}
+{"/procedure_size":21,"/rva":221933,"/size":21,"/vaddr":6442672877,"@id":"RtlGetExpWinVer$filt$0"}
 {"/rva":182272,"/size":32,"/vaddr":6442633216,"@id":"SetPhysicalCursorPos"}
 {"/rva":179456,"/size":16,"/vaddr":6442630400,"@id":"SetThreadDesktopStub"}
 {"/rva":149888,"/size":0,"/vaddr":6442600832,"@id":"__fnINOUTLPSIZE"}
