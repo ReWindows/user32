@@ -1,4 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":12064,"/size":240,"@id":"IsWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129455,"/size":12,"@id":"__imp_load_IsProcessDPIAware"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118854,"/size":12,"@id":"__imp_load_UnhookWindowsHookEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119058,"/size":12,"@id":"__imp_load_WindowFromPhysicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354840,"/size":184,"@id":"?ECSetEditClip@@YAXPEAUtagED@@PEAUHDC__@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303932,"/size":292,"@id":"?GetTouchInputInfoWorker@@YAHPEAUHTOUCHINPUT__@@IPEAUtagTOUCHINPUT@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171620,"/size":64,"@id":"?RecalculateScrollRanges@@YAXPEAUtagWND@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477168,"/size":44,"@id":"?UnlockUMHandleList@@YAHPEAUtagUMHANDLELIST@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288584,"/size":112,"@id":"?xxxButtonDrawNewState@@YAXPEAUtagBUTN@@PEAUHDC__@@PEAUHBRUSH__@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194944,"/size":16,"@id":"ImpersonateDdeClientWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56752,"/size":288,"@id":"IsWindow"}

@@ -1,2 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":112528,"/size":16,"@id":"SetLastErrorEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129371,"/size":12,"@id":"__imp_load_SystemParametersInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196416,"/size":16,"@id":"#ordinal2511"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402432,"/size":176,"@id":"?InternalFreeDataHandle@@YAHPEAUHDDEDATA__@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450180,"/size":292,"@id":"?MB_AddPushButtons@@YAPEAEPEAUDLGITEMTEMPLATE@@PEAU_MSGBOXDATA@@II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380164,"/size":152,"@id":"?MLMoveSelectionRestricted@@YAKPEAUtagED@@KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20720,"/size":579,"@id":"?RegisterDefaultClass@@YAHPEBGH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454584,"/size":492,"@id":"?ServiceMessageBox@@YAHPEBG0IK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194224,"/size":16,"@id":"GetMouseMovePointsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495568,"/size":16,"@id":"IsCharAlphaW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195568,"/size":16,"@id":"NtUserOpenThreadDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460800,"/size":16,"@id":"SetLastErrorEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157392,"/size":32,"@id":"SetWindowCompositionAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503760,"/size":648,"@id":"UserRegisterWowHandlers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111044,"/size":1548,"@id":"_UserClientDllInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198213,"/size":15,"@id":"__imp_load_WinStationQueryInformationW"}

@@ -1,1 +1,16 @@
-{"@id":"__imp_load_GetSystemMenu","symbol_ids":["__imp_load_GetSystemMenu"]}
+{"@id":"#ordinal2613","symbol_ids":["#ordinal2613","DrainThreadCoreMessagingCompletions"]}
+{"@id":"?AddPathEllipsis@@YAHPEAUHDC__@@PEAGHIHHPEAUDRAWTEXTDATA@@H@Z","symbol_ids":["?AddPathEllipsis@@YAHPEAUHDC__@@PEAGHIHHPEAUDRAWTEXTDATA@@H@Z"]}
+{"@id":"?ArrangeWindows@@YAGPEAUHWND__@@IPEBUtagRECT@@IPEBQEAU1@P6AHPEAUHMONITOR__@@PEAUHDC__@@PEAU2@_J@Z@Z","symbol_ids":["?ArrangeWindows@@YAGPEAUHWND__@@IPEBUtagRECT@@IPEBQEAU1@P6AHPEAUHMONITOR__@@PEAUHDC__@@PEAU2@_J@Z@Z"]}
+{"@id":"?LoadIcoCur@@YAPEAUHICON__@@PEAUHINSTANCE__@@PEBGPEAGKKI@Z","symbol_ids":["?LoadIcoCur@@YAPEAUHICON__@@PEAUHINSTANCE__@@PEBGPEAGKKI@Z","LoadIcoCur"]}
+{"@id":"?wil_details_FeaturePropertyCache_ReportUsageToServiceDirect@@YAHPEATwil_details_FeaturePropertyCache@@IW4wil_details_ServiceReportingKind@@I_K@Z","symbol_ids":["?wil_details_FeaturePropertyCache_ReportUsageToServiceDirect@@YAHPEATwil_details_FeaturePropertyCache@@IW4wil_details_ServiceReportingKind@@I_K@Z"]}
+{"@id":"?xxxLBGetBrush@@YAPEAUHBRUSH__@@PEAUtagLBIV@@PEAPEAU1@@Z","symbol_ids":["?xxxLBGetBrush@@YAPEAUHBRUSH__@@PEAUtagLBIV@@PEAPEAU1@@Z"]}
+{"@id":"AlignRects","symbol_ids":["AlignRects"]}
+{"@id":"CreateDesktopExW","symbol_ids":["CreateDesktopExW"]}
+{"@id":"DdeQueryConvInfo","symbol_ids":["DdeQueryConvInfo"]}
+{"@id":"DefWindowProcA","symbol_ids":["DefWindowProcA"]}
+{"@id":"GetIconInfoExW","symbol_ids":["GetIconInfoExW"]}
+{"@id":"InsertMenuItemA","symbol_ids":["InsertMenuItemA"]}
+{"@id":"NtUserOpenInputDesktop","symbol_ids":["NtUserOpenInputDesktop","OpenInputDesktop"]}
+{"@id":"UserIsFullWidth","symbol_ids":["UserIsFullWidth"]}
+{"@id":"_MonitorFromPoint$filt$0","symbol_ids":["_MonitorFromPoint$filt$0"]}
+{"@id":"`IconFromBestImage'::`1'::filt$0","symbol_ids":["`IconFromBestImage'::`1'::filt$0"]}

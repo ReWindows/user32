@@ -1,2 +1,13 @@
-{"@id":"GetDisplayConfigBufferSizes","symbol_ids":["GetDisplayConfigBufferSizes","GetDisplayConfigBufferSizes_Forwarder"]}
-{"@id":"__imp_load_GetPriorityClipboardFormat","symbol_ids":["__imp_load_GetPriorityClipboardFormat"]}
+{"@id":"#ordinal2513","symbol_ids":["#ordinal2513","NtUserSetActiveProcessForMonitor"]}
+{"@id":"?CreateIcoCur@@YAPEAUHICON__@@PEAUtagCURSORDATA@@@Z","symbol_ids":["?CreateIcoCur@@YAPEAUHICON__@@PEAUtagCURSORDATA@@@Z","CreateIcoCur"]}
+{"@id":"?__private_IsEnabled@?$Feature@U__WilFeatureTraits_Feature_Servicing_26585994@@@wil@@SA_NXZ","symbol_ids":["?__private_IsEnabled@?$Feature@U__WilFeatureTraits_Feature_Servicing_26585994@@@wil@@SA_NXZ"]}
+{"@id":"CharPrevW","symbol_ids":["CharPrevW","CharPrevWStub"]}
+{"@id":"GetDisplayConfigBufferSizes","symbol_ids":["GetDisplayConfigBufferSizes"]}
+{"@id":"GetInputDesktop","symbol_ids":["GetInputDesktop"]}
+{"@id":"HandleDelegatedInput","symbol_ids":["HandleDelegatedInput","NtUserHandleDelegatedInput"]}
+{"@id":"HungWindowFromGhostWindow","symbol_ids":["HungWindowFromGhostWindow","NtUserHungWindowFromGhostWindow"]}
+{"@id":"IsThreadDesktopComposited","symbol_ids":["IsThreadDesktopComposited"]}
+{"@id":"NtUserPerMonitorDPIPhysicalToLogicalPoint","symbol_ids":["NtUserPerMonitorDPIPhysicalToLogicalPoint","PhysicalToLogicalPointForPerMonitorDPI"]}
+{"@id":"SetWindowsHookExA","symbol_ids":["SetWindowsHookExA"]}
+{"@id":"SwitchDesktopWithFade","symbol_ids":["SwitchDesktopWithFade"]}
+{"@id":"__ClientLoadStringW","symbol_ids":["__ClientLoadStringW"]}

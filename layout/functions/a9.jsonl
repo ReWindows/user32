@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":121366,"/size":12,"@id":"__imp_load_GetDlgItemInt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469648,"/size":140,"@id":"?ClStartRequest@@YAHPEAUtagXACT_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413308,"/size":416,"@id":"?xxxLBSetCount@@YAHPEAUtagLBIV@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161648,"/size":16,"@id":"CharLowerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529492,"/size":28,"@id":"DrawFrameControl$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501392,"/size":96,"@id":"GrayStringA"}

@@ -1,3 +1,5 @@
-{"@id":"GetClassNameW","symbol_ids":["GetClassNameW","GetClassNameW_Forwarder"]}
-{"@id":"__imp_load_FreeDDElParam","symbol_ids":["__imp_load_FreeDDElParam"]}
-{"@id":"__imp_load_GetWindowLongA","symbol_ids":["__imp_load_GetWindowLongA"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_Servicing_26585994@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_NPEAW4wil_details_CachedHasNotificationState@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_Servicing_26585994@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_NPEAW4wil_details_CachedHasNotificationState@@PEAH@Z"]}
+{"@id":"?_ClientFreeDDEHandle@@YAHPEAXK@Z","symbol_ids":["?_ClientFreeDDEHandle@@YAHPEAXK@Z"]}
+{"@id":"DrawMenuBar","symbol_ids":["DrawMenuBar"]}
+{"@id":"GetClassNameW","symbol_ids":["GetClassNameW"]}
+{"@id":"GetResizableBorderWidthForDpi","symbol_ids":["GetResizableBorderWidthForDpi"]}

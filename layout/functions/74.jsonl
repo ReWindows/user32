@@ -1,5 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":88432,"/size":240,"@id":"IsRectEmpty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87680,"/size":256,"@id":"UnionRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133238,"/size":34,"@id":"__DllMainCRTStartup$filt$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123481,"/size":12,"@id":"__imp_load_LoadIconW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130578,"/size":133,"@id":"__imp_load_OpenInputDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54212,"/size":196,"@id":"?CheckImageSize@@YAHPEFAUtagBITMAPINFOHEADER@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180708,"/size":196,"@id":"?SendMessageTimeoutWorker@@YA_JPEAUHWND__@@I_K_JIIPEA_KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42064,"/size":245,"@id":"?StaticCallback@@YAHPEAUHDC__@@_J_KHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180432,"/size":151,"@id":"?fnEMSETSEL@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208791,"/size":21,"@id":"GetLastActivePopup$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500944,"/size":96,"@id":"GetProgmanWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132720,"/size":32,"@id":"IsRectEmpty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143824,"/size":192,"@id":"UnionRect"}

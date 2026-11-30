@@ -1,4 +1,12 @@
-{"@id":"IsDrawTextWPresent","symbol_ids":["IsDrawTextWPresent","IsExitWindowsExPresent","IsFreeDDElParamPresent","IsGetClipboardFormatNameWPresent","IsGetGuiResourcesPresent","IsGetUserObjectSecurityPresent","IsMessageBeepPresent","IsPackDDElParamPresent","IsRegisterClipboardFormatWPresent","IsRegisterDeviceNotificationWPresent","IsSetUserObjectSecurityPresent","IsShutdownBlockReasonCreatePresent","IsShutdownBlockReasonDestroyPresent","IsTabbedTextOutWPresent","IsUnpackDDElParamPresent","IsUnregisterDeviceNotificationPresent","IsWaitForInputIdlePresent","IsWinHelpWPresent"]}
-{"@id":"LoadKeyboardLayoutW","symbol_ids":["LoadKeyboardLayoutW","LoadKeyboardLayoutW_Forwarder"]}
-{"@id":"ScrollWindowEx","symbol_ids":["ScrollWindowEx","ScrollWindowEx_Forwarder"]}
-{"@id":"__imp_load_GetWindowInfo","symbol_ids":["__imp_load_GetWindowInfo"]}
+{"@id":"?ClRespUnadviseAck@@YAHPEAUtagXACT_INFO@@I_J@Z","symbol_ids":["?ClRespUnadviseAck@@YAHPEAUtagXACT_INFO@@I_J@Z"]}
+{"@id":"?DumpDDEMessage@@YAXHI_J@Z","symbol_ids":["?DumpDDEMessage@@YAXHI_J@Z"]}
+{"@id":"?ImeSetImc@@YAXPEAUtagIMEUI@@PEAUHIMC__@@@Z","symbol_ids":["?ImeSetImc@@YAXPEAUtagIMEUI@@PEAUHIMC__@@@Z"]}
+{"@id":"?LoadPreloadKeyboardLayouts@@YAXXZ","symbol_ids":["?LoadPreloadKeyboardLayouts@@YAXXZ"]}
+{"@id":"?MDIClientWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z","symbol_ids":["?MDIClientWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z","MDIClientWndProcWorker"]}
+{"@id":"?MLIchToYPos@@YAHPEAUtagED@@KH@Z","symbol_ids":["?MLIchToYPos@@YAHPEAUtagED@@KH@Z"]}
+{"@id":"?Remove@?$CBaseLocalHook@$02@@UEAA_NPEAPEAVILocalHook@@@Z","symbol_ids":["?Remove@?$CBaseLocalHook@$02@@UEAA_NPEAPEAVILocalHook@@@Z","?Remove@?$CBaseLocalHook@$03@@UEAA_NPEAPEAVILocalHook@@@Z","?Remove@?$CBaseLocalHook@$06@@UEAA_NPEAPEAVILocalHook@@@Z"]}
+{"@id":"?TabTextOut@@YAJPEAUHDC__@@HHPEBGHHPEBHHHH@Z","symbol_ids":["?TabTextOut@@YAJPEAUHDC__@@HHPEBGHHPEBHHHH@Z"]}
+{"@id":"GetPointerDeviceProperties","symbol_ids":["GetPointerDeviceProperties","NtUserGetPointerDeviceProperties"]}
+{"@id":"LoadKeyboardLayoutW","symbol_ids":["LoadKeyboardLayoutW"]}
+{"@id":"NtUserRealChildWindowFromPoint","symbol_ids":["NtUserRealChildWindowFromPoint","RealChildWindowFromPoint"]}
+{"@id":"ScrollWindowEx","symbol_ids":["ScrollWindowEx"]}

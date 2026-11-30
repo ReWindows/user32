@@ -1,3 +1,7 @@
-{"@id":"LoadCursorA","symbol_ids":["LoadCursorA","LoadCursorA_Forwarder"]}
-{"@id":"__imp_load_EqualRect","symbol_ids":["__imp_load_EqualRect"]}
-{"@id":"__imp_load_WinHelpA","symbol_ids":["__imp_load_WinHelpA"]}
+{"@id":"<lambda_42ed7cb8e6cd03c5242b9a63c40e80d6>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_42ed7cb8e6cd03c5242b9a63c40e80d6>::<lambda_invoker_cdecl>"]}
+{"@id":"?ECSetIMEMenu@@YAHPEAUHMENU__@@PEAUHWND__@@UEditMenuItemState@@@Z","symbol_ids":["?ECSetIMEMenu@@YAHPEAUHMENU__@@PEAUHWND__@@UEditMenuItemState@@@Z"]}
+{"@id":"?LBSetCItemFullMax@@YAXPEAUtagLBIV@@@Z","symbol_ids":["?LBSetCItemFullMax@@YAXPEAUtagLBIV@@@Z"]}
+{"@id":"GetAltTabInfoW","symbol_ids":["GetAltTabInfoW"]}
+{"@id":"LoadCursorA","symbol_ids":["LoadCursorA"]}
+{"@id":"MakeThreadTSFEventAware","symbol_ids":["MakeThreadTSFEventAware"]}
+{"@id":"PeekMessageA","symbol_ids":["PeekMessageA"]}
