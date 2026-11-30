@@ -1,0 +1,16 @@
+{"/rva":643416,"/size":0,"/vaddr":6443094360,"@id":"??_C@_17ONNCDEJM@?$AA_?$AAp?$AA0@"}
+{"/rva":476160,"/size":112,"/vaddr":6442927104,"@id":"?DragLeave@tagMNIDROPTARGET@@UEAAJXZ"}
+{"/rva":348672,"/size":480,"/vaddr":6442799616,"@id":"?ECNcCreate@@YAHPEAUtagED@@PEAUtagWND@@PEAUtagCREATESTRUCTW@@@Z"}
+{"/rva":118448,"/size":0,"/vaddr":6442569392,"@id":"?GetImmFileName@@YAXPEAGI@Z"}
+{"/rva":375588,"/size":264,"/vaddr":6442826532,"@id":"?MLCalcXOffset@@YAHPEAUtagED@@PEAUHDC__@@H@Z"}
+{"/rva":42348,"/size":116,"/vaddr":6442493292,"@id":"?SendOrCallDefWindowProc@@YA_JPEAUHWND__@@I_K_JH@Z"}
+{"/rva":61780,"/size":48,"/vaddr":6442512724,"@id":"?ValidateHwndNoRip@@YAPEAUtagWND@@PEAUHWND__@@@Z"}
+{"/rva":749568,"/size":0,"/vaddr":6443200512,"@id":"?gdmaniph@@3UtagDMANIPHOOK@@A"}
+{"/rva":433188,"/size":136,"/vaddr":6442884132,"@id":"?wil_details_RtlRegisterFeatureConfigurationChangeNotification@@YAJP6AXPEAX@Z0PEA_KPEAPEAX@Z"}
+{"/rva":565072,"/size":48,"/vaddr":6443016016,"@id":"BroadcastSystemMessageExW"}
+{"/rva":577952,"/size":304,"/vaddr":6443028896,"@id":"GetMonitorInfoA"}
+{"/rva":206272,"/size":18,"/vaddr":6442657216,"@id":"IsCharUpperWStub"}
+{"/rva":183328,"/size":0,"/vaddr":6442634272,"@id":"NtUserRemoveInjectionDevice"}
+{"/rva":32912,"/size":152,"/vaddr":6442483856,"@id":"PostMessageW"}
+{"/rva":611472,"/size":0,"/vaddr":6443062416,"@id":"__imp_FoldStringW"}
+{"/rva":614560,"/size":0,"/vaddr":6443065504,"@id":"__imp_NtUserCheckAccessForIntegrityLevel"}

@@ -1,0 +1,7 @@
+{"@id":"?ErrorMessageInst@@YAHPEAU_MSGBOXDATA@@@Z","symbol_ids":["?ErrorMessageInst@@YAHPEAU_MSGBOXDATA@@@Z"]}
+{"@id":"?GetACPCharSet@@YAIXZ","symbol_ids":["?GetACPCharSet@@YAIXZ"]}
+{"@id":"GetLayeredWindowAttributes","symbol_ids":["GetLayeredWindowAttributes","NtUserGetLayeredWindowAttributes"]}
+{"@id":"GetPointerDeviceInputSpace","symbol_ids":["GetPointerDeviceInputSpace","NtUserGetPointerDeviceInputSpace"]}
+{"@id":"NtUserSetKeyboardState","symbol_ids":["NtUserSetKeyboardState","SetKeyboardState"]}
+{"@id":"ReportInertia","symbol_ids":["ReportInertia"]}
+{"@id":"__fnINLPCOMPAREITEMSTRUCT","symbol_ids":["__fnINLPCOMPAREITEMSTRUCT"]}

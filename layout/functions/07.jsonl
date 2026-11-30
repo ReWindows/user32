@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":185632,"/size":16,"@id":"#ordinal2710"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183856,"/size":16,"@id":"#ordinal2711"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159664,"/size":56,"@id":"?FindAccResource@@YAPEAPEAUtagACCELCACHE@@PEAUHACCEL__@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386204,"/size":184,"@id":"?MLKillFocus@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439568,"/size":108,"@id":"?xxxCaretDestroy@@YAXPEAUtagLBIV@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204208,"/size":96,"@id":"DefDlgProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538608,"/size":288,"@id":"DrawCaptionTempA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186928,"/size":16,"@id":"NtUserSetCapture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173872,"/size":48,"@id":"SetUserObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569232,"/size":80,"@id":"__fnHkINLPNOTIFYSTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189149,"/size":18,"@id":"__imp_load_WinStationSendMessageW"}

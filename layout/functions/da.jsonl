@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":546640,"/size":48,"@id":"??0HashTableIter@?$HashTable@PEAX@@AEAA@PEAU_RTL_DYNAMIC_HASH_TABLE_ENTRY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170776,"/size":216,"@id":"?CommonCreateDesktop@@YAPEAUHDESK__@@PEAU_UNICODE_STRING@@0PEAU_devicemodeW@@KKPEAU_SECURITY_ATTRIBUTES@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":591444,"/size":300,"@id":"?FlipUserTextOutW@@YAHPEAUHDC__@@HHPEBGH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120144,"/size":92,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47388,"/size":133,"@id":"?ValidateDialogPwnd@@YAHPEAUtagWND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182864,"/size":16,"@id":"CalcMenuBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204592,"/size":32,"@id":"InternalGetWindowIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49408,"/size":80,"@id":"IsWindowInDestroy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186400,"/size":16,"@id":"NtRIMUpdateInputObserverRegistration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173552,"/size":32,"@id":"SetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182484,"/size":32,"@id":"_DllMainCRTStartupForGS2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152576,"/size":128,"@id":"__ClientCallWinEventProc"}

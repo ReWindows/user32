@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":421492,"/size":52,"@id":"??1SemaphoreValue@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122132,"/size":57,"@id":"?CloseKeyboardLayoutFile@@YAXPEAXPEAUtagKBDTABLE_MULT_INTERNAL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366944,"/size":1296,"@id":"?ECWord@@YAXPEAUtagED@@KHPEAK1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66420,"/size":140,"@id":"?FocusSetIMCContext@@YAXPEAUHWND__@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551360,"/size":336,"@id":"?InitPropListForWnd@UserWindowPropMangerClassW@@CA_NPEAUtagCLIENTWNDINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512620,"/size":192,"@id":"?PackAndPostMessage@@YAKPEAUHWND__@@II0_J_K2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403292,"/size":660,"@id":"?SLScrollText@@YAHPEAUtagED@@PEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325056,"/size":176,"@id":"DdeDisconnect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183344,"/size":16,"@id":"DestroyWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567328,"/size":192,"@id":"__ClientLpkDrawTextEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569632,"/size":240,"@id":"__fnIMECONTROL"}

@@ -1,0 +1,15 @@
+{"@id":"<lambda_c3a9ea51112eca2c73c2575dd52bea0e>::operator()<HashTable<void *>,unsigned short &>","symbol_ids":["<lambda_c3a9ea51112eca2c73c2575dd52bea0e>::operator()<HashTable<void *>,unsigned short &>","<lambda_d95372074aefd6889307dbcb5ec37323>::operator()<HashTable<void *>,unsigned short &>"]}
+{"@id":"??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z","symbol_ids":["??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z"]}
+{"@id":"?GetDialogMonitor@@YAPEAUtagMONITOR@@PEAUHWND__@@K@Z","symbol_ids":["?GetDialogMonitor@@YAPEAUtagMONITOR@@PEAUHWND__@@K@Z","GetDialogMonitor"]}
+{"@id":"?SendOpenStatusNotify@@YAXPEAUtagIMEUI@@PEAUHWND__@@H@Z","symbol_ids":["?SendOpenStatusNotify@@YAXPEAUtagIMEUI@@PEAUHWND__@@H@Z","SendOpenStatusNotify"]}
+{"@id":"?TransactionComplete@@YAHPEAUtagXACT_INFO@@PEAUHDDEDATA__@@@Z","symbol_ids":["?TransactionComplete@@YAHPEAUtagXACT_INFO@@PEAUHDDEDATA__@@@Z"]}
+{"@id":"ChangeClipboardChain","symbol_ids":["ChangeClipboardChain","ChangeClipboardChainStub"]}
+{"@id":"DdeClientTransaction","symbol_ids":["DdeClientTransaction"]}
+{"@id":"GetPointerDeviceRects","symbol_ids":["GetPointerDeviceRects","NtUserGetPointerDeviceRects"]}
+{"@id":"GetWindowLongPtrW","symbol_ids":["GetWindowLongPtrW"]}
+{"@id":"LogicalToPhysicalPointForPerMonitorDPI","symbol_ids":["LogicalToPhysicalPointForPerMonitorDPI","NtUserLogicalToPerMonitorDPIPhysicalPoint"]}
+{"@id":"__ClientThreadSetup","symbol_ids":["__ClientThreadSetup"]}
+{"@id":"__fnINSTRINGNULL","symbol_ids":["__fnINSTRINGNULL"]}
+{"@id":"__fnINWPARAMDBCSCHAR","symbol_ids":["__fnINWPARAMDBCSCHAR"]}
+{"@id":"__imp_load_EdpGetClipboardAccessDeniedData","symbol_ids":["__imp_load_EdpGetClipboardAccessDeniedData"]}
+{"@id":"dummyImmSetCandidateWindow","symbol_ids":["dummyImmSetCandidateWindow"]}

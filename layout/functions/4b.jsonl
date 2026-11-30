@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":562416,"/size":32,"@id":"#ordinal2552"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419540,"/size":772,"@id":"??$ReportFailure_Return@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50576,"/size":714,"@id":"?ImeWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405956,"/size":344,"@id":"?MLSetTabStops@@YAHPEAUtagED@@IPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477168,"/size":128,"@id":"?QueryInterface@tagMNIDROPTARGET@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549712,"/size":396,"@id":"?SetUserWindowProp@UserWindowPropMangerClassA@@SAHPEAUtagWND@@PEBDPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516572,"/size":152,"@id":"?UnpackAndFreeDDEMLDataHandle@@YAPEAXPEAUHDDEDATA__@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115952,"/size":2496,"@id":"?_InitializeImmEntryTable@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558432,"/size":96,"@id":"DeferWindowPosAndBand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558576,"/size":64,"@id":"DrawIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14816,"/size":32,"@id":"GetClipboardSequenceNumber"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184976,"/size":16,"@id":"GetWindowBand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48636,"/size":196,"@id":"HMValidateHandleNoSecure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474512,"/size":48,"@id":"TileWindows"}

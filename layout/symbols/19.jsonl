@@ -1,0 +1,17 @@
+{"/rva":503824,"/size":0,"/vaddr":6442954768,"@id":"#ordinal1550"}
+{"/rva":185984,"/size":0,"/vaddr":6442636928,"@id":"#ordinal2608"}
+{"/rva":630828,"/size":0,"/vaddr":6443081772,"@id":"??_C@_13DIBMAFH@?$AA?$CJ@"}
+{"/rva":125028,"/size":60,"/vaddr":6442575972,"@id":"?InitializeIcs@@YAHXZ"}
+{"/rva":549240,"/size":60,"/vaddr":6443000184,"@id":"?LookUp@?$HashTable@PEAX@@QEAA?AUHashTableIter@1@_K@Z"}
+{"/rva":522472,"/size":1856,"/vaddr":6442973416,"@id":"?SmoothScrollWindowEx@@YAHPEAUHWND__@@HHPEBUtagRECT@@1PEAUHRGN__@@PEAU2@KK@Z"}
+{"/rva":282912,"/size":1252,"/vaddr":6442733856,"@id":"?xxxBNDrawText@@YAXPEAUtagBUTN@@PEAUHDC__@@HH@Z"}
+{"/rva":505568,"/size":384,"/vaddr":6442956512,"@id":"?xxxStaticLoadImage@@YAXPEAUtagSTAT@@PEAG@Z"}
+{"/rva":290896,"/size":32,"/vaddr":6442741840,"@id":"EnumPropsExA"}
+{"/procedure_size":69,"/rva":192301,"/size":69,"/vaddr":6442643245,"@id":"MonitorFromRect$filt$0"}
+{"/rva":187232,"/size":16,"/vaddr":6442638176,"@id":"SetFullscreenMagnifierOffsetsDWMUpdated"}
+{"/rva":626176,"/size":0,"/vaddr":6443077120,"@id":"__guard_iat_table"}
+{"/rva":614320,"/size":0,"/vaddr":6443065264,"@id":"__imp_NtUserGetRawInputDeviceInfo"}
+{"/rva":614472,"/size":0,"/vaddr":6443065416,"@id":"__imp_NtUserMNDragOver"}
+{"/rva":615800,"/size":0,"/vaddr":6443066744,"@id":"__imp_NtUserSetProcessRestrictionExemption"}
+{"/rva":176592,"/size":0,"/vaddr":6442627536,"@id":"dummyIMPGetIMEA"}
+{"/procedure_size":306,"/rva":17376,"/size":306,"/vaddr":6442468320,"@id":"xxxCheckDefPushButton"}

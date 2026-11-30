@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":165936,"/size":72,"@id":"#ordinal2636"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185920,"/size":16,"@id":"#ordinal2716"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296480,"/size":32,"@id":"?DesktopWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437364,"/size":432,"@id":"?LBGetItemRect@@YAHPEAUtagLBIV@@HPEAUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429444,"/size":44,"@id":"?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151152,"/size":144,"@id":"GetAwarenessFromDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190151,"/size":12,"@id":"memcmp"}

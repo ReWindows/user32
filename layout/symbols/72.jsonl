@@ -1,0 +1,16 @@
+{"/rva":627976,"/size":0,"/vaddr":6443078920,"@id":"??_C@_1BE@CJMCDJKK@?$AAI?$AAM?$AAM?$AA3?$AA2?$AA?4?$AAD?$AAL?$AAL@"}
+{"/rva":361984,"/size":284,"/vaddr":6442812928,"@id":"?ECResetTextInfo@@YAXPEAUtagED@@@Z"}
+{"/rva":423536,"/size":96,"/vaddr":6442874480,"@id":"?FormatNtStatusMsg@details@wil@@YAXJPEAGK@Z"}
+{"/rva":457712,"/size":12,"/vaddr":6442908656,"@id":"?MDIActivateDlgProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":369196,"/size":380,"/vaddr":6442820140,"@id":"?NextWordCallBack@@YAXPEAUtagED@@KHPEAK1@Z"}
+{"/rva":340284,"/size":476,"/vaddr":6442791228,"@id":"?RepositionDescendants@@YAPEAXPEAXPEAUtagWND@@UtagSIZE@@2@Z"}
+{"/rva":290352,"/size":480,"/vaddr":6442741296,"@id":"?Scale88@@YAXPEAKPEAEJ1JHHHH1JHHJJ@Z"}
+{"/rva":756892,"/size":0,"/vaddr":6443207836,"@id":"?s_cErrorCount@?1??RecordReturn@details@wil@@YAHJ@Z@4JC"}
+{"/rva":182944,"/size":0,"/vaddr":6442633888,"@id":"CheckProcessSession"}
+{"/rva":131200,"/size":160,"/vaddr":6442582144,"@id":"GetMessageA"}
+{"/rva":132288,"/size":784,"/vaddr":6442583232,"@id":"GetMonitorInfoW"}
+{"/rva":187504,"/size":16,"/vaddr":6442638448,"@id":"NtUserSetProcessMousewheelRoutingMode"}
+{"/rva":563568,"/size":32,"/vaddr":6443014512,"@id":"SetDoubleClickTime"}
+{"/rva":579728,"/size":32,"/vaddr":6443030672,"@id":"SetWindowLongPtrA"}
+{"/rva":612152,"/size":0,"/vaddr":6443063096,"@id":"__imp_wcstoul"}
+{"/procedure_size":35,"/rva":15268,"/size":35,"/vaddr":6442466212,"@id":"xxxLBoxDoDeleteItems"}

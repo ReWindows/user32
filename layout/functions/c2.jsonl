@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":507964,"/size":276,"@id":"?AllocAndSetDDEData@@YAPEAXPEAEKGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299764,"/size":340,"@id":"?Convert1BppToMonoBitmap@@YAPEAUHBITMAP__@@PEAUHDC__@@PEAU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331888,"/size":240,"@id":"?DDEMLServerWndProc@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123376,"/size":482,"@id":"?GetRemoteKeyboardLayout@@YAHPEAG0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388368,"/size":320,"@id":"?MLMoveSelection@@YAKPEAUtagED@@KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114352,"/size":630,"@id":"?ParseDpiAwarenessElement@@YA?AW4DPI_MANIFEST_VALUE@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512892,"/size":132,"@id":"?SpontaneousServerMessage@@YAHPEAUtagSVR_CONV_INFO@@I_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417952,"/size":48,"@id":"DdeQueryStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147376,"/size":256,"@id":"IsWinEventHookInstalled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504192,"/size":32,"@id":"MITSynthesizeTouchInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18912,"/size":76,"@id":"NotifyWinEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329408,"/size":96,"@id":"TabbedTextOutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181924,"/size":60,"@id":"__raise_securityfailure"}

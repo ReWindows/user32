@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":186816,"/size":16,"@id":"#ordinal2513"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206112,"/size":32,"@id":"CharPrevW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161056,"/size":112,"@id":"GetDisplayConfigBufferSizes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560576,"/size":32,"@id":"GetInputDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185152,"/size":16,"@id":"HandleDelegatedInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185200,"/size":16,"@id":"HungWindowFromGhostWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93360,"/size":72,"@id":"IsThreadDesktopComposited"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185952,"/size":16,"@id":"NtUserPerMonitorDPIPhysicalToLogicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186704,"/size":16,"@id":"NtUserRemoveVisualIdentifier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201712,"/size":30,"@id":"SetWindowsHookExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176016,"/size":32,"@id":"SwitchDesktopWithFade"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72704,"/size":192,"@id":"__ClientLoadStringW"}

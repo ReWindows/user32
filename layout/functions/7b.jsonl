@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":548188,"/size":300,"@id":"?GetUserWindowProp@UserWindowPropMangerClassA@@SAPEAXPEAUtagWND@@PEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405692,"/size":264,"@id":"?MLSetSelection@@YAXPEAUtagED@@HKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21860,"/size":44,"@id":"?SkipIDorString@@YAPEAEPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432704,"/size":164,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293616,"/size":48,"@id":"GetGestureExtraArgs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579200,"/size":80,"@id":"RegisterClassExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337056,"/size":176,"@id":"ReuseDDElParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497968,"/size":64,"@id":"UnregisterSuspendResumeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567520,"/size":160,"@id":"__ClientNoMemoryPopup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72896,"/size":144,"@id":"__fnCOPYDATA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192123,"/size":27,"@id":"`ScaleDIB'::`1'::filt$0"}

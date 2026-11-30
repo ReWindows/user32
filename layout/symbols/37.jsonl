@@ -1,0 +1,24 @@
+{"/procedure_size":98,"/rva":546304,"/size":98,"/vaddr":6442997248,"@id":"<lambda_c3a9ea51112eca2c73c2575dd52bea0e>::operator()<HashTable<void *>,unsigned short &>"}
+{"/rva":420952,"/size":132,"/vaddr":6442871896,"@id":"??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z"}
+{"/rva":628048,"/size":0,"/vaddr":6443078992,"@id":"??_C@_0L@JGAMEFKO@ImmLockIMC@"}
+{"/rva":26168,"/size":0,"/vaddr":6442477112,"@id":"?GetDialogMonitor@@YAPEAUtagMONITOR@@PEAUHWND__@@K@Z"}
+{"/rva":40876,"/size":0,"/vaddr":6442491820,"@id":"?SendOpenStatusNotify@@YAXPEAUtagIMEUI@@PEAUHWND__@@H@Z"}
+{"/rva":516168,"/size":404,"/vaddr":6442967112,"@id":"?TransactionComplete@@YAHPEAUtagXACT_INFO@@PEAUHDDEDATA__@@@Z"}
+{"/rva":756544,"/size":0,"/vaddr":6443207488,"@id":"?gpfnOLEOleUninitialize@@3P6A_JXZEA"}
+{"/rva":545344,"/size":0,"/vaddr":6442996288,"@id":"ChangeClipboardChain"}
+{"/rva":533664,"/size":1712,"/vaddr":6442984608,"@id":"DdeClientTransaction"}
+{"/rva":184592,"/size":0,"/vaddr":6442635536,"@id":"GetPointerDeviceRects"}
+{"/rva":43744,"/size":352,"/vaddr":6442494688,"@id":"GetWindowLongPtrW"}
+{"/rva":185760,"/size":0,"/vaddr":6442636704,"@id":"LogicalToPhysicalPointForPerMonitorDPI"}
+{"/rva":184768,"/size":16,"/vaddr":6442635712,"@id":"NtUserGetRawInputDeviceList"}
+{"/rva":126128,"/size":64,"/vaddr":6442577072,"@id":"__ClientThreadSetup"}
+{"/rva":149104,"/size":144,"/vaddr":6442600048,"@id":"__fnINSTRINGNULL"}
+{"/rva":572624,"/size":352,"/vaddr":6443023568,"@id":"__fnINWPARAMDBCSCHAR"}
+{"/rva":609352,"/size":0,"/vaddr":6443060296,"@id":"__imp_GetStockObject"}
+{"/rva":611896,"/size":0,"/vaddr":6443062840,"@id":"__imp_GetSystemTimeAsFileTime"}
+{"/rva":614248,"/size":0,"/vaddr":6443065192,"@id":"__imp_NtUserForceEnableNumpadTranslation"}
+{"/rva":615328,"/size":0,"/vaddr":6443066272,"@id":"__imp_NtUserSetWindowFNID"}
+{"/rva":611384,"/size":0,"/vaddr":6443062328,"@id":"__imp_RegQueryInfoKeyW"}
+{"/rva":610288,"/size":0,"/vaddr":6443061232,"@id":"__imp_WTSGetServiceSessionId"}
+{"/rva":189411,"/size":18,"/vaddr":6442640355,"@id":"__imp_load_EdpGetClipboardAccessDeniedData"}
+{"/rva":177088,"/size":16,"/vaddr":6442628032,"@id":"dummyImmSetCandidateWindow"}

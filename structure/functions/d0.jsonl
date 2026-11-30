@@ -1,0 +1,9 @@
+{"@id":"??1?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ","symbol_ids":["??1?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"]}
+{"@id":"?CliImmSetHotKeyWorker@@YAHKIIPEAUHKL__@@K@Z","symbol_ids":["?CliImmSetHotKeyWorker@@YAHKIIPEAUHKL__@@K@Z"]}
+{"@id":"?SP_GetFmtValueW@@YAPEBGPEBGPEAH@Z","symbol_ids":["?SP_GetFmtValueW@@YAPEBGPEBGPEAH@Z"]}
+{"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ","symbol_ids":["?StringCchPrintfW@@YAJPEAG_KPEBGZZ","StringCchPrintfW"]}
+{"@id":"?SvSpontUnadvise@@YAHPEAUtagSVR_CONV_INFO@@_J@Z","symbol_ids":["?SvSpontUnadvise@@YAHPEAUtagSVR_CONV_INFO@@_J@Z"]}
+{"@id":"DwmKernelShutdown","symbol_ids":["DwmKernelShutdown","NtUserDwmKernelShutdown"]}
+{"@id":"LoadStringW","symbol_ids":["LoadStringW"]}
+{"@id":"_IsChild","symbol_ids":["_IsChild"]}
+{"@id":"dummyImmGetCompositionWindow","symbol_ids":["dummyImmGetCompositionWindow"]}

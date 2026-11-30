@@ -1,0 +1,17 @@
+{"/rva":546732,"/size":0,"/vaddr":6442997676,"@id":"??0UserWindowPropMangerClassA@@AEAA@XZ"}
+{"/rva":629360,"/size":0,"/vaddr":6443080304,"@id":"??_C@_19FKLFLPMF@?$AAt?$AAr?$AAu?$AAe@"}
+{"/rva":92220,"/size":0,"/vaddr":6442543164,"@id":"?GetThreadDefCursorSize@@YAHXZ"}
+{"/rva":587632,"/size":436,"/vaddr":6443038576,"@id":"?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z"}
+{"/rva":122528,"/size":80,"/vaddr":6442573472,"@id":"?SetFeKeyboardFlags@@YAXGPEAUtagFE_KEYBOARDS@@@Z"}
+{"/rva":335988,"/size":300,"/vaddr":6442786932,"@id":"?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z"}
+{"/procedure_size":222,"/rva":40280,"/size":222,"/vaddr":6442491224,"@id":"ImeBroadCastMsg"}
+{"/rva":186448,"/size":16,"/vaddr":6442637392,"@id":"RegisterBSDRWindow"}
+{"/rva":610880,"/size":0,"/vaddr":6443061824,"@id":"__imp_DisableThreadLibraryCalls"}
+{"/rva":610048,"/size":0,"/vaddr":6443060992,"@id":"__imp_GetWindowExtEx"}
+{"/rva":610768,"/size":0,"/vaddr":6443061712,"@id":"__imp_GlobalFlags"}
+{"/rva":612752,"/size":0,"/vaddr":6443063696,"@id":"__imp_NtQueryInformationToken"}
+{"/rva":617824,"/size":0,"/vaddr":6443068768,"@id":"__imp_NtUserDwmGetRemoteSessionOcclusionEvent"}
+{"/rva":617288,"/size":0,"/vaddr":6443068232,"@id":"__imp_NtUserGetPointerDeviceInputSpace"}
+{"/rva":615976,"/size":0,"/vaddr":6443066920,"@id":"__imp_NtUserSetFeatureReportResponse"}
+{"/rva":613000,"/size":0,"/vaddr":6443063944,"@id":"__imp_NtUserUpdatePerUserSystemParameters"}
+{"/rva":433324,"/size":0,"/vaddr":6442884268,"@id":"_tlgDefineProvider_annotation__Tlgg_hInputTraceProviderProv"}

@@ -1,0 +1,12 @@
+{"/rva":184656,"/size":0,"/vaddr":6442635600,"@id":"#ordinal2653"}
+{"/rva":630536,"/size":0,"/vaddr":6443081480,"@id":"??_C@_19DOGDICKI@?$AA?4?$AAe?$AAx?$AAe@"}
+{"/rva":349472,"/size":360,"/vaddr":6442800416,"@id":"?ECResultStrHandler@@YAHPEAUtagED@@@Z"}
+{"/rva":45900,"/size":48,"/vaddr":6442496844,"@id":"?_BeginIfHookedUserApiHook@@YAHXZ"}
+{"/rva":545408,"/size":32,"/vaddr":6442996352,"@id":"CharLowerWStub"}
+{"/rva":453888,"/size":96,"/vaddr":6442904832,"@id":"DlgDirListW"}
+{"/rva":139312,"/size":1304,"/vaddr":6442590256,"@id":"DrawTextExWorker"}
+{"/rva":299504,"/size":80,"/vaddr":6442750448,"@id":"GetPointerTouchInfoHistory"}
+{"/rva":183504,"/size":16,"/vaddr":6442634448,"@id":"NtUserDwmKernelShutdown"}
+{"/rva":184384,"/size":16,"/vaddr":6442635328,"@id":"NtUserGetListBoxInfo"}
+{"/rva":612904,"/size":0,"/vaddr":6443063848,"@id":"__imp_NtOpenKey"}
+{"/rva":618224,"/size":0,"/vaddr":6443069168,"@id":"__imp_NtUserAddVisualIdentifier"}

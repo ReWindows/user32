@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":336500,"/size":316,"@id":"?_ClientFreeDDEHandle@@YAHPEAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558640,"/size":32,"@id":"DrawMenuBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155584,"/size":64,"@id":"GetClassNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10568,"/size":60,"@id":"GetResizableBorderWidthForDpi"}

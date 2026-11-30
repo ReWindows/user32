@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":546732,"/size":112,"@id":"??0UserWindowPropMangerClassA@@AEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92220,"/size":87,"@id":"?GetThreadDefCursorSize@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587632,"/size":436,"@id":"?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122528,"/size":80,"@id":"?SetFeKeyboardFlags@@YAXGPEAUtagFE_KEYBOARDS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335988,"/size":300,"@id":"?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z"}

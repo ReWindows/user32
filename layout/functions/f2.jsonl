@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":438864,"/size":152,"@id":"?LBoxGetSelItems@@YAHPEAUtagLBIV@@HHPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280852,"/size":60,"@id":"?NumToHexAscii@@YAXKPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148496,"/size":64,"@id":"EqualRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303888,"/size":208,"@id":"LoadImageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150848,"/size":64,"@id":"TranslateAcceleratorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564688,"/size":64,"@id":"UnloadKeyboardLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520528,"/size":224,"@id":"_UserTestTokenForInteractive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177200,"/size":16,"@id":"dummyImmTranslateMessage"}

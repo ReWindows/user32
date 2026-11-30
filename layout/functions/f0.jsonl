@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":338584,"/size":720,"@id":"?GetDialogDpiScaledSize@@YAHPEAUtagWND@@IPEAUtagSIZE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373688,"/size":1900,"@id":"?MLBuildchLines@@YAXPEAUtagED@@KHHPEAJ1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42124,"/size":100,"@id":"?SetThreadDpiAwarenessContextFromWindow@@YAKPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205552,"/size":214,"@id":"GetScrollRange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175856,"/size":64,"@id":"LoadRemoteFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149360,"/size":144,"@id":"MsgWaitForMultipleObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187856,"/size":16,"@id":"NtUserShowWindowAsync"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164608,"/size":112,"@id":"ShutdownBlockReasonCreate"}

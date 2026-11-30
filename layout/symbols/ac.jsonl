@@ -1,0 +1,16 @@
+{"/rva":503744,"/size":0,"/vaddr":6442954688,"@id":"#ordinal1552"}
+{"/rva":104248,"/size":56,"/vaddr":6442555192,"@id":"??$DisplayDelete@UDISPLAYCONFIG_PATH_INFO_INTERNAL@@@@YAXPEAUDISPLAYCONFIG_PATH_INFO_INTERNAL@@@Z"}
+{"/rva":628288,"/size":0,"/vaddr":6443079232,"@id":"??_C@_0BA@BFDJBCDC@ImmIMPQueryIMEW@"}
+{"/rva":627280,"/size":0,"/vaddr":6443078224,"@id":"??_C@_1GM@NAACKPOG@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4@"}
+{"/rva":18820,"/size":0,"/vaddr":6442469764,"@id":"?LBEvent@@YAXPEAUtagLBIV@@IH@Z"}
+{"/rva":437796,"/size":116,"/vaddr":6442888740,"@id":"?LBGetScrollFlags@@YAKPEAUtagLBIV@@K@Z"}
+{"/rva":556216,"/size":52,"/vaddr":6443007160,"@id":"?SetWindowState@@YAXPEAUtagWND@@I@Z"}
+{"/rva":556736,"/size":16,"/vaddr":6443007680,"@id":"AllowForegroundActivation"}
+{"/rva":475008,"/size":176,"/vaddr":6442925952,"@id":"ChangeMenuW"}
+{"/rva":183792,"/size":0,"/vaddr":6442634736,"@id":"ExcludeUpdateRgn"}
+{"/rva":157968,"/size":16,"/vaddr":6442608912,"@id":"FindWindowExW"}
+{"/rva":183872,"/size":16,"/vaddr":6442634816,"@id":"NtUserGetAncestor"}
+{"/rva":161168,"/size":32,"/vaddr":6442612112,"@id":"ScheduleDispatchNotification"}
+{"/rva":609704,"/size":0,"/vaddr":6443060648,"@id":"__imp_CreateBrushIndirect"}
+{"/rva":613456,"/size":0,"/vaddr":6443064400,"@id":"__imp_NtUserGetClassInfoEx"}
+{"/rva":614528,"/size":0,"/vaddr":6443065472,"@id":"__imp_NtUserSetWindowLongPtr"}

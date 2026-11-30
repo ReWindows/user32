@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":562288,"/size":64,"@id":"#ordinal2554"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418084,"/size":12,"@id":"??$ReportFailure_Base@$00$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74132,"/size":300,"@id":"?ResetUserApiHook@@YAXPEAUtagUSERAPIHOOK@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95120,"/size":1116,"@id":"?RtlGetIdFromDirectory@@YAHPEAEHHHKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33520,"/size":64,"@id":"?_GetDlgItem@@YAPEAUtagWND@@PEAU1@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184256,"/size":16,"@id":"GetInputLocaleInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202880,"/size":96,"@id":"GetPointerTouchInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92176,"/size":44,"@id":"LoadCursorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498688,"/size":80,"@id":"OemToCharA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":585464,"/size":310,"@id":"SdcCompat::ValidateSDCv1ModeInfoArray"}

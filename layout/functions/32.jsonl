@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":362268,"/size":40,"@id":"?ECSaveUndo@@YAXPEAUtagUNDO@@0H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564880,"/size":192,"@id":"?SetVideoTimeout@@YAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556752,"/size":32,"@id":"ArrangeIconicWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208528,"/size":163,"@id":"GetClassNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582068,"/size":203,"@id":"GetTargetVirtualization"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39856,"/size":36,"@id":"InflateRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191120,"/size":21,"@id":"IsZoomed$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171376,"/size":32,"@id":"PostQuitMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175600,"/size":48,"@id":"RegisterLogonProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601108,"/size":612,"@id":"TouchTargetingRankForRect"}

@@ -1,0 +1,8 @@
+{"@id":"?ECSetEditClip@@YAXPEAUtagED@@PEAUHDC__@@H@Z","symbol_ids":["?ECSetEditClip@@YAXPEAUtagED@@PEAUHDC__@@H@Z"]}
+{"@id":"?GetTouchInputInfoWorker@@YAHPEAUHTOUCHINPUT__@@IPEAUtagTOUCHINPUT@@H@Z","symbol_ids":["?GetTouchInputInfoWorker@@YAHPEAUHTOUCHINPUT__@@IPEAUtagTOUCHINPUT@@H@Z"]}
+{"@id":"?RecalculateScrollRanges@@YAXPEAUtagWND@@H@Z","symbol_ids":["?RecalculateScrollRanges@@YAXPEAUtagWND@@H@Z"]}
+{"@id":"?UnlockUMHandleList@@YAHPEAUtagUMHANDLELIST@@@Z","symbol_ids":["?UnlockUMHandleList@@YAHPEAUtagUMHANDLELIST@@@Z"]}
+{"@id":"?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z","symbol_ids":["?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z"]}
+{"@id":"?xxxButtonDrawNewState@@YAXPEAUtagBUTN@@PEAUHDC__@@PEAUHBRUSH__@@I@Z","symbol_ids":["?xxxButtonDrawNewState@@YAXPEAUtagBUTN@@PEAUHDC__@@PEAUHBRUSH__@@I@Z"]}
+{"@id":"ImpersonateDdeClientWindow","symbol_ids":["ImpersonateDdeClientWindow","NtUserImpersonateDdeClientWindow"]}
+{"@id":"IsWindow","symbol_ids":["IsWindow"]}

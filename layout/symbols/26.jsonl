@@ -1,0 +1,17 @@
+{"/rva":630144,"/size":0,"/vaddr":6443081088,"@id":"??_C@_0BE@IBJMLPHM@DefaultInputHandler@"}
+{"/rva":634248,"/size":0,"/vaddr":6443085192,"@id":"??_C@_19PLOBJMHF@?$AAE?$AAd?$AAi?$AAt@"}
+{"/rva":171824,"/size":0,"/vaddr":6442622768,"@id":"?ExitWindowsWorker@@YAHIH@Z"}
+{"/rva":455260,"/size":132,"/vaddr":6442906204,"@id":"?LBCalcVarITopScrollAmt@@YAHPEAUtagLBIV@@HH@Z"}
+{"/rva":381572,"/size":344,"/vaddr":6442832516,"@id":"?MLEnsureCaretVisible@@YAHPEAUtagED@@@Z"}
+{"/rva":389720,"/size":1736,"/vaddr":6442840664,"@id":"?MLScroll@@YAJPEAUtagED@@HHHH@Z"}
+{"/rva":168336,"/size":160,"/vaddr":6442619280,"@id":"CreateWindowInBand"}
+{"/rva":138848,"/size":44,"/vaddr":6442589792,"@id":"DrawTextExW"}
+{"/rva":578592,"/size":80,"/vaddr":6443029536,"@id":"GetWindowModuleFileNameA"}
+{"/rva":185808,"/size":0,"/vaddr":6442636752,"@id":"MenuItemFromPoint"}
+{"/rva":186768,"/size":16,"/vaddr":6442637712,"@id":"SendInput"}
+{"/rva":150384,"/size":304,"/vaddr":6442601328,"@id":"SendMessageTimeoutW"}
+{"/rva":597292,"/size":52,"/vaddr":6443048236,"@id":"_GetParent"}
+{"/rva":569136,"/size":96,"/vaddr":6443020080,"@id":"__fnHkINLPKBDLLHOOKSTRUCT"}
+{"/rva":618272,"/size":0,"/vaddr":6443069216,"@id":"__guard_dispatch_icall_fptr"}
+{"/rva":614488,"/size":0,"/vaddr":6443065432,"@id":"__imp_NtUserGetSysMenuOffset"}
+{"/rva":613336,"/size":0,"/vaddr":6443064280,"@id":"__imp_NtUserSBGetParms"}

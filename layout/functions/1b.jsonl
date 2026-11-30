@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":503968,"/size":16,"@id":"#ordinal1554"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421456,"/size":36,"@id":"??1?$unique_ptr@V?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@Uprocess_heap_deleter@3@@wistd@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373120,"/size":504,"@id":"EditWndProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":596056,"/size":80,"@id":"GetWindowBordersForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294352,"/size":32,"@id":"SetWindowsHookA"}

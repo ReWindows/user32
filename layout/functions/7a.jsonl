@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":528816,"/size":20,"@id":"#ordinal2540"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34736,"/size":160,"@id":"?ButtonWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394444,"/size":1044,"@id":"?SLDrawLine@@YAXPEAUtagED@@PEAUHDC__@@HHKHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556848,"/size":64,"@id":"CascadeChildWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75040,"/size":80,"@id":"GetClassInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133984,"/size":416,"@id":"IsWindowVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298560,"/size":32,"@id":"IsWow64Message"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490144,"/size":432,"@id":"MessageBoxIndirectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187824,"/size":16,"@id":"NtUserShowSystemCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563968,"/size":32,"@id":"SetWindowContextHelpId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600564,"/size":424,"@id":"TouchTargetingIntersectSegment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155648,"/size":224,"@id":"__fnINDEVICECHANGE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312323,"/size":42,"@id":"`xxxCBCompleteEditWindow'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176544,"/size":16,"@id":"dummyCtfImmNotify"}

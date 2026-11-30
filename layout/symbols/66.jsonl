@@ -1,0 +1,22 @@
+{"/rva":644076,"/size":0,"/vaddr":6443095020,"@id":"??_C@_13HOIJIPNN@?$AA?5@"}
+{"/rva":81188,"/size":0,"/vaddr":6442532132,"@id":"?CopyIcoCur@@YAPEAUHICON__@@PEAU1@HHHIH@Z"}
+{"/rva":429324,"/size":44,"/vaddr":6442880268,"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z"}
+{"/rva":98324,"/size":0,"/vaddr":6442549268,"@id":"?RtlLoadObjectFromDIBFile@@YAPEAXPEBGPEAGKKI@Z"}
+{"/rva":516724,"/size":124,"/vaddr":6442967668,"@id":"?_ValidatePointerTargetingInput@@YAHPEBUtagTOUCH_HIT_TESTING_INPUT@@@Z"}
+{"/rva":756256,"/size":0,"/vaddr":6443207200,"@id":"?s_processLocalData@?1??WilInitialize_Result@wil@@YAXW4WilInitializeCommand@2@@Z@4PAEA"}
+{"/rva":751796,"/size":0,"/vaddr":6443202740,"@id":"?szSLASHSTARDOTSTAR@@3PAGA"}
+{"/rva":15312,"/size":0,"/vaddr":6442466256,"@id":"?xxxLBSetFont@@YAXPEAUtagLBIV@@PEAXH@Z"}
+{"/rva":154992,"/size":80,"/vaddr":6442605936,"@id":"GetKeyboardLayout"}
+{"/rva":68736,"/size":248,"/vaddr":6442519680,"@id":"GetMenuItemInfoW"}
+{"/rva":185152,"/size":16,"/vaddr":6442636096,"@id":"NtUserHandleDelegatedInput"}
+{"/rva":336928,"/size":128,"/vaddr":6442787872,"@id":"PackDDElParam"}
+{"/rva":611000,"/size":0,"/vaddr":6443061944,"@id":"__imp_ConvertDefaultLocale"}
+{"/rva":617552,"/size":0,"/vaddr":6443068496,"@id":"__imp_NtUserGetCurrentInputMessageSource"}
+{"/rva":616688,"/size":0,"/vaddr":6443067632,"@id":"__imp_NtUserLogicalToPhysicalPoint"}
+{"/rva":616168,"/size":0,"/vaddr":6443067112,"@id":"__imp_NtUserSendInteractiveControlHapticsReport"}
+{"/rva":613544,"/size":0,"/vaddr":6443064488,"@id":"__imp_NtUserVkKeyScanEx"}
+{"/rva":610584,"/size":0,"/vaddr":6443061528,"@id":"__imp_ReadFile"}
+{"/rva":610176,"/size":0,"/vaddr":6443061120,"@id":"__imp_SetStretchBltMode"}
+{"/procedure_size":21,"/rva":191808,"/size":21,"/vaddr":6442642752,"@id":"`ConvertDIBIcon'::`1'::filt$0"}
+{"/rva":176848,"/size":16,"/vaddr":6442627792,"@id":"dummyImmGetContext"}
+{"/procedure_size":78,"/rva":115492,"/size":78,"/vaddr":6442566436,"@id":"wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>::~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>"}

@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":184272,"/size":16,"@id":"#ordinal2590"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576688,"/size":28,"@id":"?DispatchDefWindowProcA@@YA_JPEAUtagWND@@I_K_J1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345952,"/size":272,"@id":"?ECCreate@@YAHPEAUtagED@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337552,"/size":224,"@id":"?GetMessageBoxFontForDpi@@YAPEAUHFONT__@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33064,"/size":116,"@id":"?IncGlobalAtomCount@@YAGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36532,"/size":238,"@id":"?InitLookaside@@YAJPEAU_LOOKASIDE@@KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549488,"/size":224,"@id":"?RemoveUserWindowProp@UserWindowPropMangerClassA@@SAPEAXPEAUtagWND@@PEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447852,"/size":124,"@id":"?xxxSetISelBase@@YAXPEAUtagLBIV@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190555,"/size":21,"@id":"GetDlgItem$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561040,"/size":176,"@id":"GetUpdateRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344768,"/size":112,"@id":"GetWindowDpiHostingBehavior"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45636,"/size":60,"@id":"MapClientNeuterToClientPfn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152704,"/size":128,"@id":"RegisterClassA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75120,"/size":64,"@id":"RegisterClassExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9760,"/size":224,"@id":"UnregisterMessagePumpHook"}

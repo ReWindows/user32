@@ -1,0 +1,11 @@
+{"@id":"?EnableOrDisableMMCSSForDelegateOrIHT@@YAXXZ","symbol_ids":["?EnableOrDisableMMCSSForDelegateOrIHT@@YAXXZ"]}
+{"@id":"?LBGetItemData@@YA_JPEAUtagLBIV@@H@Z","symbol_ids":["?LBGetItemData@@YA_JPEAUtagLBIV@@H@Z"]}
+{"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z","symbol_ids":["?ResultStringSize@details@wil@@YA_KPEBG@Z"]}
+{"@id":"?_GetClassLongPtr@@YA_KPEAUtagWND@@HH@Z","symbol_ids":["?_GetClassLongPtr@@YA_KPEAUtagWND@@HH@Z","_GetClassLongPtr"]}
+{"@id":"?xxxLBSetRedraw@@YAXPEAUtagLBIV@@H@Z","symbol_ids":["?xxxLBSetRedraw@@YAXPEAUtagLBIV@@H@Z"]}
+{"@id":"CharPrevExA","symbol_ids":["CharPrevExA","CharPrevExAStub"]}
+{"@id":"MB_GetString","symbol_ids":["MB_GetString"]}
+{"@id":"MonitorFromPoint$filt$0","symbol_ids":["MonitorFromPoint$filt$0"]}
+{"@id":"NtUserRegisterForCustomDockTargets","symbol_ids":["NtUserRegisterForCustomDockTargets","RegisterForCustomDockTargets"]}
+{"@id":"NtUserSetActiveWindow","symbol_ids":["NtUserSetActiveWindow","SetActiveWindow"]}
+{"@id":"OemToCharBuffA","symbol_ids":["OemToCharBuffA"]}

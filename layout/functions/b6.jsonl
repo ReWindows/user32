@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":597648,"/size":92,"@id":"?IsHelpParent@@YAHPEAUtagWND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486788,"/size":372,"@id":"?MB_UpdateDlgItem@@YAPEAEPEAUDLGITEMTEMPLATE@@PEAU_MSGBOXDATA@@HJJHHHHPEAGIH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83412,"/size":276,"@id":"?ReadIconFromFileMap@@YAPEAUHICON__@@PEAU_FILEINFO@@HKKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504048,"/size":64,"@id":"CreateSyntheticPointerDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325536,"/size":16,"@id":"DdeGetQualityOfService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503536,"/size":16,"@id":"DwmGetDxRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172480,"/size":32,"@id":"GetCapture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134400,"/size":448,"@id":"GetParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185120,"/size":16,"@id":"GetWindowRgnEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187312,"/size":16,"@id":"NtUserSetInternalWindowPos"}

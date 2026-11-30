@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":587224,"/size":408,"@id":"?RemoveGaps@@YAHPEAUtagRECT@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57568,"/size":256,"@id":"CallWindowProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301392,"/size":144,"@id":"CopyAcceleratorTableA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417904,"/size":48,"@id":"DdeQueryStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575888,"/size":240,"@id":"DrawCaptionTempW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70892,"/size":48,"@id":"GetNonChildAncestor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186976,"/size":16,"@id":"NtUserSetTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176624,"/size":16,"@id":"dummyIMPQueryIMEA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190187,"/size":12,"@id":"memset"}

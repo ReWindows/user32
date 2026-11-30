@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":422312,"/size":192,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522176,"/size":204,"@id":"?EnableMMCSSForRIT@@YAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286692,"/size":268,"@id":"?xxxDrawButton@@YAXPEAUtagBUTN@@PEAUHDC__@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202160,"/size":48,"@id":"CallWindowProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183168,"/size":16,"@id":"CreateAcceleratorTableW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533440,"/size":224,"@id":"DdeAbandonTransaction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592624,"/size":320,"@id":"DrawFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561488,"/size":32,"@id":"GetWindowContextHelpId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185328,"/size":16,"@id":"InjectDeviceInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187680,"/size":16,"@id":"NtUserSetWindowFeedbackSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572976,"/size":112,"@id":"__fnOUTDWORDDWORD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191776,"/size":21,"@id":"`ReadIconGuts'::`1'::filt$1"}

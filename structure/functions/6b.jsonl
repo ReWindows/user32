@@ -1,0 +1,13 @@
+{"@id":"?RepaintButton@@YAXPEAUtagBUTN@@@Z","symbol_ids":["?RepaintButton@@YAXPEAUtagBUTN@@@Z","RepaintButton"]}
+{"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ","symbol_ids":["?StringCbPrintfW@@YAJPEAG_KPEBGZZ"]}
+{"@id":"?xxxMDINext@@YAXPEAUtagWND@@0H@Z","symbol_ids":["?xxxMDINext@@YAXPEAUtagWND@@0H@Z"]}
+{"@id":"CreateWindowExA","symbol_ids":["CreateWindowExA"]}
+{"@id":"EnableWindow","symbol_ids":["EnableWindow"]}
+{"@id":"EnumDisplaySettingsExW","symbol_ids":["EnumDisplaySettingsExW"]}
+{"@id":"NtRIMUnregisterForInput","symbol_ids":["NtRIMUnregisterForInput","RIMUnregisterForInput"]}
+{"@id":"NtUserPaintMenuBar","symbol_ids":["NtUserPaintMenuBar","PaintMenuBar"]}
+{"@id":"NtUserSetThreadInputBlocked","symbol_ids":["NtUserSetThreadInputBlocked","SetThreadInputBlocked"]}
+{"@id":"NtUserSetWindowBand","symbol_ids":["NtUserSetWindowBand","SetWindowBand"]}
+{"@id":"RealDrawFrameControl","symbol_ids":["RealDrawFrameControl"]}
+{"@id":"__ClientLoadImage","symbol_ids":["__ClientLoadImage"]}
+{"@id":"_tlgEnableCallback","symbol_ids":["_tlgEnableCallback"]}

@@ -1,0 +1,14 @@
+{"/rva":628304,"/size":0,"/vaddr":6443079248,"@id":"??_C@_0BA@JKBKHOF@ImmIMPQueryIMEA@"}
+{"/rva":627904,"/size":0,"/vaddr":6443078848,"@id":"??_C@_1BC@GAGKICDE@?$AAd?$AAp?$AAi?$AAA?$AAw?$AAa?$AAr?$AAe@"}
+{"/rva":121432,"/size":244,"/vaddr":6442572376,"@id":"?CliGetPreloadKeyboardLayouts@@YAXPEAUtagFE_KEYBOARDS@@@Z"}
+{"/rva":429712,"/size":108,"/vaddr":6442880656,"@id":"?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z"}
+{"/rva":25648,"/size":88,"/vaddr":6442476592,"@id":"?_GetChildControl@@YAPEAUtagWND@@PEAU1@0@Z"}
+{"/rva":756424,"/size":0,"/vaddr":6443207368,"@id":"?g_pfnDebugBreak@details@wil@@3P6AXX_EEA"}
+{"/rva":432972,"/size":104,"/vaddr":6442883916,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
+{"/rva":440828,"/size":408,"/vaddr":6442891772,"@id":"?xxxLBButtonUp@@YAXPEAUtagLBIV@@I@Z"}
+{"/rva":11664,"/size":84,"/vaddr":6442462608,"@id":"DrawFocusRect"}
+{"/rva":154176,"/size":80,"/vaddr":6442605120,"@id":"IsServerSideWindow"}
+{"/rva":183952,"/size":16,"/vaddr":6442634896,"@id":"NtUserGetClipCursor"}
+{"/rva":708168,"/size":0,"/vaddr":6443159112,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}
+{"/rva":614968,"/size":0,"/vaddr":6443065912,"@id":"__imp_NtUserConsoleControl"}
+{"/procedure_size":158,"/rva":14272,"/size":158,"/vaddr":6442465216,"@id":"fnEMSETSEL"}

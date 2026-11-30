@@ -1,0 +1,15 @@
+{"/rva":643936,"/size":0,"/vaddr":6443094880,"@id":"??_C@_19NMPHGKFO@?$AA?$CG?$AA?$CF?$AAd?$AA?5@"}
+{"/rva":408416,"/size":192,"/vaddr":6442859360,"@id":"?ExtractIconFromICO@@YAIPEAGHHHPEAPEAUHICON__@@I@Z"}
+{"/rva":125400,"/size":0,"/vaddr":6442576344,"@id":"?LoadNaturalInputHandler@@YAP6A_JPEAUHWND__@@I_K_J@ZXZ"}
+{"/rva":755568,"/size":0,"/vaddr":6443206512,"@id":"?guiContextInfo@@3UPROCESS_UICONTEXT_INFORMATION@@A"}
+{"/rva":691934,"/size":0,"/vaddr":6443142878,"@id":"DefWindowProcW#1"}
+{"/rva":10688,"/size":128,"/vaddr":6442461632,"@id":"GetCurrentThreadCompositedDpi"}
+{"/rva":561456,"/size":32,"/vaddr":6443012400,"@id":"GetWinStationInfo"}
+{"/rva":7888,"/size":20,"/vaddr":6442458832,"@id":"SetWindowLongA"}
+{"/procedure_size":158,"/rva":70728,"/size":158,"/vaddr":6442521672,"@id":"ValidateDpiAwarenessContextEx"}
+{"/rva":138736,"/size":112,"/vaddr":6442589680,"@id":"__fnDWORD"}
+{"/rva":616408,"/size":0,"/vaddr":6443067352,"@id":"__imp_NtRIMReadInput"}
+{"/rva":612120,"/size":0,"/vaddr":6443063064,"@id":"__imp_NtYieldExecution"}
+{"/rva":610552,"/size":0,"/vaddr":6443061496,"@id":"__imp_RaiseFailFastException"}
+{"/rva":609824,"/size":0,"/vaddr":6443060768,"@id":"__imp_SetPaletteEntries"}
+{"/rva":610928,"/size":0,"/vaddr":6443061872,"@id":"__imp_SizeofResource"}

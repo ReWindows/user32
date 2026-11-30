@@ -1,0 +1,10 @@
+{"/rva":187504,"/size":0,"/vaddr":6442638448,"@id":"#ordinal2657"}
+{"/rva":360160,"/size":76,"/vaddr":6442811104,"@id":"?ECIsAncestorActive@@YAHPEAUtagWND@@@Z"}
+{"/rva":65656,"/size":92,"/vaddr":6442516600,"@id":"?_BeginIfHookedDManipHook@@YAHXZ"}
+{"/rva":756408,"/size":0,"/vaddr":6443207352,"@id":"?g_pfnRtlDisownModuleHeapAllocation@details@wil@@3P6AJPEAX0@_EEA"}
+{"/rva":545504,"/size":32,"/vaddr":6442996448,"@id":"CharUpperAStub"}
+{"/procedure_size":442,"/rva":138272,"/size":442,"/vaddr":6442589216,"@id":"GetWindowWorker"}
+{"/rva":185904,"/size":16,"/vaddr":6442636848,"@id":"PaintMonitor"}
+{"/rva":207552,"/size":96,"/vaddr":6442658496,"@id":"__fnHkINLPMSLLHOOKSTRUCT"}
+{"/rva":611688,"/size":0,"/vaddr":6443062632,"@id":"__imp_CharNextExA"}
+{"/rva":612776,"/size":0,"/vaddr":6443063720,"@id":"__imp_RtlUnicodeToMultiByteSize"}

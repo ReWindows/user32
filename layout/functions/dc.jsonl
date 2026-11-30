@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":392232,"/size":32,"@id":"?MLShiftchLines@@YAXPEAUtagED@@KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322292,"/size":128,"@id":"?SetCommonStateFlags@@YAXPEAUHWND__@@0PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68420,"/size":304,"@id":"?ThunkedMenuItemInfo@@YAHPEAUHMENU__@@IHHPEAUtagMENUITEMINFOW@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115628,"/size":27,"@id":"CalculatePresentationVSync"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155920,"/size":96,"@id":"CopyIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184608,"/size":16,"@id":"GetPointerDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184672,"/size":16,"@id":"GetPointerType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":597200,"/size":40,"@id":"IsNonImmersiveBand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296320,"/size":24,"@id":"SetMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5936,"/size":160,"@id":"SetThreadDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416400,"/size":712,"@id":"WinHelpW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190199,"/size":25,"@id":"wcscmp"}

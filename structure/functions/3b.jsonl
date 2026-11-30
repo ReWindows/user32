@@ -1,0 +1,9 @@
+{"@id":"#ordinal2566","symbol_ids":["#ordinal2566","SetWindowArrangement"]}
+{"@id":"?DT_DrawStr@@YAHPEAUHDC__@@HHPEBGHHIPEAUDRAWTEXTDATA@@H@Z","symbol_ids":["?DT_DrawStr@@YAHPEAUHDC__@@HHPEBGHHIPEAUDRAWTEXTDATA@@H@Z","DT_DrawStr"]}
+{"@id":"GetMenuStringW","symbol_ids":["GetMenuStringW"]}
+{"@id":"InSendMessageEx","symbol_ids":["InSendMessageEx"]}
+{"@id":"MoveWindow","symbol_ids":["MoveWindow","NtUserMoveWindow"]}
+{"@id":"UserLpkTabbedTextOut","symbol_ids":["UserLpkTabbedTextOut"]}
+{"@id":"UserScaleRgn","symbol_ids":["UserScaleRgn"]}
+{"@id":"__xxxClientFreeWindowClassExtraBytes","symbol_ids":["__xxxClientFreeWindowClassExtraBytes"]}
+{"@id":"`ObjectFromDIBResource'::`1'::filt$0","symbol_ids":["`ObjectFromDIBResource'::`1'::filt$0"]}

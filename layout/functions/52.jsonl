@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":433336,"/size":248,"@id":"?SetLastDDEMLError@@YAXPEAUtagCL_INSTANCE_INFO@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460352,"/size":168,"@id":"?ShiftMenuIDs@@YAXPEAUtagWND@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171032,"/size":136,"@id":"?StringDuplicateW@@YAPEAGPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343248,"/size":120,"@id":"GetNextDlgTabItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137152,"/size":592,"@id":"MapWindowPoints"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186368,"/size":16,"@id":"NtRIMSetTestModeStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573744,"/size":176,"@id":"__fnSENTDDEMSG"}

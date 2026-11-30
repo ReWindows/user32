@@ -1,0 +1,24 @@
+{"/rva":187456,"/size":0,"/vaddr":6442638400,"@id":"#ordinal2549"}
+{"/rva":14912,"/size":0,"/vaddr":6442465856,"@id":"#ordinal2600"}
+{"/procedure_size":97,"/rva":546536,"/size":97,"/vaddr":6442997480,"@id":"<lambda_c3a9ea51112eca2c73c2575dd52bea0e>::operator()<HashTable<void *>,unsigned __int64 &>"}
+{"/rva":21596,"/size":0,"/vaddr":6442472540,"@id":"?GetSizeDialogTemplate@@YAKPEAUHINSTANCE__@@PEBUDLGTEMPLATE@@@Z"}
+{"/rva":455392,"/size":88,"/vaddr":6442906336,"@id":"?LBGetVariableHeightItemHeight@@YAHPEAUtagLBIV@@H@Z"}
+{"/rva":402612,"/size":292,"/vaddr":6442853556,"@id":"?SLPasteText@@YAKPEAUtagED@@@Z"}
+{"/rva":340760,"/size":232,"/vaddr":6442791704,"@id":"?SendMessageFontToDescendants@@YAXPEAUtagWND@@PEAUHFONT__@@@Z"}
+{"/rva":756912,"/size":0,"/vaddr":6443207856,"@id":"?gdwEMIThreadID@@3PEAXEA"}
+{"/rva":25736,"/size":0,"/vaddr":6442476680,"@id":"?xxxRemoveDefaultButton@@YAXPEAUtagWND@@0@Z"}
+{"/rva":151536,"/size":0,"/vaddr":6442602480,"@id":"CreateMenuFromResource"}
+{"/rva":453984,"/size":192,"/vaddr":6442904928,"@id":"DlgDirSelectExA"}
+{"/rva":166384,"/size":96,"/vaddr":6442617328,"@id":"GetProcessDpiAwarenessInternal"}
+{"/rva":185728,"/size":16,"/vaddr":6442636672,"@id":"NtUserLogicalToPhysicalDpiPointForWindow"}
+{"/rva":187008,"/size":16,"/vaddr":6442637952,"@id":"NtUserSetCoreWindowPartner"}
+{"/rva":207648,"/size":144,"/vaddr":6442658592,"@id":"__fnINLPDRAWITEMSTRUCT"}
+{"/rva":611096,"/size":0,"/vaddr":6443062040,"@id":"__imp_GetStringTypeA"}
+{"/rva":610760,"/size":0,"/vaddr":6443061704,"@id":"__imp_GlobalLock"}
+{"/rva":618064,"/size":0,"/vaddr":6443069008,"@id":"__imp_NtUserClearForeground"}
+{"/rva":614752,"/size":0,"/vaddr":6443065696,"@id":"__imp_NtUserCloseClipboard"}
+{"/rva":613840,"/size":0,"/vaddr":6443064784,"@id":"__imp_NtUserCreatePopupMenu"}
+{"/rva":617384,"/size":0,"/vaddr":6443068328,"@id":"__imp_NtUserGetKeyboardState"}
+{"/rva":614912,"/size":0,"/vaddr":6443065856,"@id":"__imp_NtUserZapActiveAndFocus"}
+{"/rva":611432,"/size":0,"/vaddr":6443062376,"@id":"__imp_QueryActCtxSettingsW"}
+{"/rva":610512,"/size":0,"/vaddr":6443061456,"@id":"__imp_SetLastError"}

@@ -1,0 +1,12 @@
+{"@id":"?GetLocal@?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUThreadLocalData@23@_N@Z","symbol_ids":["?GetLocal@?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUThreadLocalData@23@_N@Z"]}
+{"@id":"?GetResizeBorderWidthForDpiWithAppCompat2@@YAHIK@Z","symbol_ids":["?GetResizeBorderWidthForDpiWithAppCompat2@@YAHIK@Z"]}
+{"@id":"?HowManyColors@@YAHPEFAUtagBITMAPINFOHEADER@@HPEAPEAEPEAK@Z","symbol_ids":["?HowManyColors@@YAHPEFAUtagBITMAPINFOHEADER@@HPEAPEAEPEAK@Z"]}
+{"@id":"?IsPushButton@@YAIPEAUtagWND@@@Z","symbol_ids":["?IsPushButton@@YAIPEAUtagWND@@@Z"]}
+{"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ","symbol_ids":["?ProcessShutdownInProgress@wil@@YA_NXZ"]}
+{"@id":"?RegisterService@@YAXHGPEAUHWND__@@@Z","symbol_ids":["?RegisterService@@YAXHGPEAUHWND__@@@Z"]}
+{"@id":"ChangeWindowMessageFilterEx","symbol_ids":["ChangeWindowMessageFilterEx","NtUserChangeWindowMessageFilterEx"]}
+{"@id":"DoSoundDisconnect","symbol_ids":["DoSoundDisconnect","NtUserDoSoundDisconnect"]}
+{"@id":"GetPointerDevice","symbol_ids":["GetPointerDevice","NtUserGetPointerDevice"]}
+{"@id":"GetUpdateRect","symbol_ids":["GetUpdateRect"]}
+{"@id":"InjectKeyboardInput","symbol_ids":["InjectKeyboardInput","NtUserInjectKeyboardInput"]}
+{"@id":"SetCursor","symbol_ids":["SetCursor","SetCursorStub"]}

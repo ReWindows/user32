@@ -1,0 +1,9 @@
+{"@id":"#ordinal2578","symbol_ids":["#ordinal2578","NtUserNavigateFocus"]}
+{"@id":"?CopyDibHdr@@YAPEAUtagBITMAPINFOHEADER@@PEFAU1@KPEAPEADPEAH@Z","symbol_ids":["?CopyDibHdr@@YAPEAUtagBITMAPINFOHEADER@@PEFAU1@KPEAPEADPEAH@Z","CopyDibHdr"]}
+{"@id":"?LockUMHandleList@@YAHPEAUtagUMHANDLELIST@@@Z","symbol_ids":["?LockUMHandleList@@YAHPEAUtagUMHANDLELIST@@@Z"]}
+{"@id":"?MakeMenuItem@@YAXPEAGIPEAUtagWND@@@Z","symbol_ids":["?MakeMenuItem@@YAXPEAGIPEAUtagWND@@@Z"]}
+{"@id":"?StaticRepaint@@YAXPEAUtagSTAT@@@Z","symbol_ids":["?StaticRepaint@@YAXPEAUtagSTAT@@@Z","StaticRepaint"]}
+{"@id":"NtUserSetWindowDisplayAffinity","symbol_ids":["NtUserSetWindowDisplayAffinity","SetWindowDisplayAffinity"]}
+{"@id":"TextCopy","symbol_ids":["TextCopy"]}
+{"@id":"UnhookWindowsHook","symbol_ids":["UnhookWindowsHook"]}
+{"@id":"__ClientFreeDDEHandle","symbol_ids":["__ClientFreeDDEHandle"]}
