@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":180984,"/size":245,"@id":"?CreateMDIChild@@YAHPEAUtagSHORTCREATE@@PEAUtagMDICREATESTRUCTW@@KPEAPEAUHMENU__@@PEAUtagWND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120508,"/size":296,"@id":"?ProcessRegistrationMessage@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344376,"/size":276,"@id":"?UserGetCharDimensionsEx@@YAHPEAUHDC__@@PEAUHFONT__@@PEAUtagTEXTMETRICW@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418708,"/size":260,"@id":"?xxxLBSetCurSel@@YAHPEAUtagLBIV@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418692,"/size":260,"@id":"?xxxLBSetCurSel@@YAHPEAUtagLBIV@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402544,"/size":208,"@id":"DdeFreeStringHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193120,"/size":16,"@id":"DoSoundConnect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186160,"/size":48,"@id":"EnumClipboardFormats"}
@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":161984,"/size":272,"@id":"RegisterMessagePumpHook"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204752,"/size":21,"@id":"ScreenToClient$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180560,"/size":52,"@id":"SendMessageTimeoutA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504320,"/size":96,"@id":"__fnHkINLPDEBUGHOOKSTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504304,"/size":96,"@id":"__fnHkINLPDEBUGHOOKSTRUCT"}

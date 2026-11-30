@@ -2,8 +2,8 @@
 {"/rva":302928,"/size":4592,"/vaddr":6442753872,"@id":"?ComboBoxWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
 {"/rva":295844,"/size":292,"/vaddr":6442746788,"@id":"?ScrollBarWndProcWorker@@YA_JPEAUHWND__@@I_K_JH@Z"}
 {"/rva":396836,"/size":396,"/vaddr":6442847780,"@id":"?_GetWindowWord@@YAGPEAUtagWND@@H@Z"}
-{"/rva":509360,"/size":144,"/vaddr":6442960304,"@id":"?fnINSIZECLIPBRD@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
-{"/rva":493104,"/size":32,"/vaddr":6442944048,"@id":"DestroyPalmRejectionDelayZone"}
+{"/rva":509344,"/size":144,"/vaddr":6442960288,"@id":"?fnINSIZECLIPBRD@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
+{"/rva":493088,"/size":32,"/vaddr":6442944032,"@id":"DestroyPalmRejectionDelayZone"}
 {"/procedure_size":90,"/rva":179928,"/size":90,"/vaddr":6442630872,"@id":"FindWinHelpWindow"}
 {"/procedure_size":324,"/rva":122576,"/size":324,"/vaddr":6442573520,"@id":"GetActiveKeyboardName"}
 {"/rva":81456,"/size":112,"/vaddr":6442532400,"@id":"UpdateWindow"}

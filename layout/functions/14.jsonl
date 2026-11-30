@@ -5,10 +5,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":186532,"/size":83,"@id":"?OnDpiChanged@@YAXPEAUtagWND@@IPEAUtagRECT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159616,"/size":16,"@id":"?RealSystemParametersInfoForDpi@@YAHIIPEAXII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":288720,"/size":432,"@id":"?Scale2424@@YAXPEAKPEAEJHHHH1JHHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476148,"/size":80,"@id":"?ShowWindowNoRepaint@@YAXPEAUtagWND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476132,"/size":80,"@id":"?ShowWindowNoRepaint@@YAXPEAUtagWND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17216,"/size":140,"@id":"CreateWindowExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205995,"/size":21,"@id":"EnableMenuItem$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513360,"/size":55,"@id":"GetClassLongPtrA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513344,"/size":55,"@id":"GetClassLongPtrA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99728,"/size":320,"@id":"PeekMessageW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165104,"/size":16,"@id":"RIMReadInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178304,"/size":480,"@id":"SetClipboardData"}

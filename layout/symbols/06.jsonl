@@ -8,8 +8,8 @@
 {"/procedure_size":112,"/rva":53820,"/size":112,"/vaddr":6442504764,"@id":"ChangeDibColors"}
 {"/rva":127632,"/size":80,"/vaddr":6442578576,"@id":"CreateWindowStationW"}
 {"/rva":312976,"/size":96,"/vaddr":6442763920,"@id":"DlgDirListComboBoxW"}
-{"/rva":461072,"/size":224,"/vaddr":6442912016,"@id":"DwmGetDxSharedSurface"}
-{"/rva":492384,"/size":32,"/vaddr":6442943328,"@id":"GetClipboardViewerStub"}
+{"/rva":461056,"/size":224,"/vaddr":6442912000,"@id":"DwmGetDxSharedSurface"}
+{"/rva":492368,"/size":32,"/vaddr":6442943312,"@id":"GetClipboardViewerStub"}
 {"/rva":194064,"/size":0,"/vaddr":6442645008,"@id":"GetMagnificationLensCtxInformation"}
 {"/rva":67280,"/size":48,"/vaddr":6442518224,"@id":"MonitorFromRect"}
 {"/rva":186464,"/size":68,"/vaddr":6442637408,"@id":"SetScrollPos"}

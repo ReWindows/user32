@@ -1,8 +1,8 @@
-{"/rva":466288,"/size":164,"/vaddr":6442917232,"@id":"?ClStartExecute@@YAHPEAUtagXACT_INFO@@@Z"}
+{"/rva":466272,"/size":164,"/vaddr":6442917216,"@id":"?ClStartExecute@@YAHPEAUtagXACT_INFO@@@Z"}
 {"/rva":143664,"/size":64,"/vaddr":6442594608,"@id":"?CtfHookProcWorker@@YA_JH_K_J0@Z"}
 {"/rva":380608,"/size":172,"/vaddr":6442831552,"@id":"?MLUpdateiCaretLine@@YAXPEAUtagED@@@Z"}
 {"/rva":88768,"/size":0,"/vaddr":6442539712,"@id":"?_GetWindowLongPtr@@YA_KPEAUtagWND@@HH@Z"}
-{"/rva":441120,"/size":128,"/vaddr":6442892064,"@id":"CreateMDIWindowA"}
+{"/rva":441104,"/size":128,"/vaddr":6442892048,"@id":"CreateMDIWindowA"}
 {"/procedure_size":21,"/rva":205189,"/size":21,"/vaddr":6442656133,"@id":"GetMenuItemCount$filt$0"}
 {"/rva":166672,"/size":0,"/vaddr":6442617616,"@id":"VTagOutput"}
 {"/rva":197248,"/size":16,"/vaddr":6442648192,"@id":"WaitMessage"}

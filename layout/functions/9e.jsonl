@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":295472,"/size":20,"@id":"?MenuWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130256,"/size":34,"@id":"?RealMsgWaitForMultipleObjectsEx@@YAKKPEBQEAXKKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":389952,"/size":252,"@id":"?SLPaint@@YAXPEAUtagED@@PEAUHDC__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":419552,"/size":108,"@id":"?xxxLBoxCaretBlinker@@YAXPEAUHWND__@@I_KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419536,"/size":108,"@id":"?xxxLBoxCaretBlinker@@YAXPEAUHWND__@@I_KK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66736,"/size":96,"@id":"GetAppCompatFlags2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194912,"/size":16,"@id":"InitializePointerDeviceInjection"}

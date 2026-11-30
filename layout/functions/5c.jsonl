@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":426284,"/size":440,"@id":"?ChopText@@YAPEAGPEAUtagWND@@HPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431056,"/size":264,"@id":"?LBSetTabStops@@YAHPEAUtagLBIV@@IPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426268,"/size":440,"@id":"?ChopText@@YAPEAGPEAUtagWND@@HPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431040,"/size":264,"@id":"?LBSetTabStops@@YAHPEAUtagLBIV@@IPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":364704,"/size":280,"@id":"?MLChangeSelection@@YAXPEAUtagED@@PEAUHDC__@@KK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":308836,"/size":84,"@id":"?xxxCBGetTextLengthHelper@@YAJPEAUtagCBox@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":299664,"/size":48,"@id":"CreateIconFromResource"}

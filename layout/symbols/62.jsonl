@@ -1,14 +1,14 @@
 {"/rva":193968,"/size":0,"/vaddr":6442644912,"@id":"#ordinal2609"}
 {"/rva":160256,"/size":224,"/vaddr":6442611200,"@id":"?CallWindowServiceCallback@@YAXPEAUHWND__@@@Z"}
 {"/rva":279604,"/size":612,"/vaddr":6442730548,"@id":"?CliSaveImeHotKey@@YAHKIIPEAUHKL__@@H@Z"}
-{"/rva":443200,"/size":320,"/vaddr":6442894144,"@id":"?LoadOLEOnce@@YAJXZ"}
+{"/rva":443184,"/size":320,"/vaddr":6442894128,"@id":"?LoadOLEOnce@@YAJXZ"}
 {"/rva":24172,"/size":0,"/vaddr":6442475116,"@id":"?RtlCaptureAnsiString@@YAHPEAU_IN_STRING@@PEBDH@Z"}
 {"/rva":21300,"/size":0,"/vaddr":6442472244,"@id":"?VersionRegisterClass@@YAHPEAG0PEAU_ACTIVATION_CONTEXT@@PEAPEAUHINSTANCE__@@@Z"}
 {"/rva":172692,"/size":0,"/vaddr":6442623636,"@id":"?xxxMDIActivate@@YAXPEAUtagWND@@0@Z"}
 {"/rva":618529,"/size":0,"/vaddr":6443069473,"@id":"DefDlgProcW#1"}
 {"/rva":193776,"/size":0,"/vaddr":6442644720,"@id":"GetDCEx"}
 {"/rva":155808,"/size":64,"/vaddr":6442606752,"@id":"IsImmersiveProcess"}
-{"/rva":498512,"/size":32,"/vaddr":6442949456,"@id":"IsQueueAttached"}
+{"/rva":498496,"/size":32,"/vaddr":6442949440,"@id":"IsQueueAttached"}
 {"/rva":158896,"/size":16,"/vaddr":6442609840,"@id":"MITDispatchCompletion"}
 {"/rva":7904,"/size":32,"/vaddr":6442458848,"@id":"SwitchToThisWindow"}
 {"/rva":635008,"/size":0,"/vaddr":6443085952,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}

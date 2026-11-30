@@ -3,7 +3,7 @@
 {"/rva":388292,"/size":160,"/vaddr":6442839236,"@id":"?SLKillFocus@@YAXPEAUtagED@@PEAUHWND__@@@Z"}
 {"/procedure_size":269,"/rva":152152,"/size":269,"/vaddr":6442603096,"@id":"ChangeDispSettingsNotificationW"}
 {"/procedure_size":21,"/rva":204620,"/size":21,"/vaddr":6442655564,"@id":"GetWindowLongA$filt$0"}
-{"/rva":462016,"/size":16,"/vaddr":6442912960,"@id":"MITSetManipulationInputTarget"}
+{"/rva":462000,"/size":16,"/vaddr":6442912944,"@id":"MITSetManipulationInputTarget"}
 {"/rva":196576,"/size":0,"/vaddr":6442647520,"@id":"NtUserSetProcessRestrictionExemption"}
 {"/rva":396256,"/size":416,"/vaddr":6442847200,"@id":"PrivateExtractIconExW"}
 {"/rva":115312,"/size":240,"/vaddr":6442566256,"@id":"User32InitializeImmEntryTable"}

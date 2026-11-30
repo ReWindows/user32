@@ -7,14 +7,14 @@
 {"/rva":671824,"/size":0,"/vaddr":6443122768,"@id":"?ghmodDManipHook@@3PEAUHINSTANCE__@@EA"}
 {"/rva":159664,"/size":32,"/vaddr":6442610608,"@id":"ChangeWindowMessageFilter"}
 {"/rva":280272,"/size":168,"/vaddr":6442731216,"@id":"CliImmSetHotKey"}
-{"/procedure_size":28,"/rva":509748,"/size":28,"/vaddr":6442960692,"@id":"DrawCaption$fin$0"}
+{"/procedure_size":28,"/rva":509732,"/size":28,"/vaddr":6442960676,"@id":"DrawCaption$fin$0"}
 {"/rva":10272,"/size":516,"/vaddr":6442461216,"@id":"GetClassInfoExA"}
 {"/rva":61840,"/size":288,"/vaddr":6442512784,"@id":"GetSystemMetrics"}
 {"/procedure_size":416,"/rva":112992,"/size":416,"/vaddr":6442563936,"@id":"InitProcessSystemDpiBehavior"}
 {"/rva":193152,"/size":16,"/vaddr":6442644096,"@id":"NtUserDragDetect"}
-{"/rva":488656,"/size":176,"/vaddr":6442939600,"@id":"RealGetWindowClassA"}
+{"/rva":488640,"/size":176,"/vaddr":6442939584,"@id":"RealGetWindowClassA"}
 {"/procedure_size":81,"/rva":156976,"/size":81,"/vaddr":6442607920,"@id":"SendOpenStatusNotify"}
 {"/rva":197088,"/size":16,"/vaddr":6442648032,"@id":"UnregisterHotKey"}
-{"/rva":501976,"/size":8,"/vaddr":6442952920,"@id":"_TlgDefineProvider_annotation__Tlgg_User32TraceLoggingProviderProv"}
+{"/rva":501960,"/size":8,"/vaddr":6442952904,"@id":"_TlgDefineProvider_annotation__Tlgg_User32TraceLoggingProviderProv"}
 {"/rva":540520,"/size":0,"/vaddr":6442991464,"@id":"__imp_StretchDIBits"}
 {"/rva":166672,"/size":0,"/vaddr":6442617616,"@id":"dummyCtfImmDispatchDefImeMessage"}

@@ -3,9 +3,9 @@
 {"/rva":557144,"/size":0,"/vaddr":6443008088,"@id":"??_C@_0BC@OCDKEPCD@ImmReleaseContext?$AA@"}
 {"/rva":555936,"/size":0,"/vaddr":6443006880,"@id":"??_C@_1BK@CJPKHJN@?$AAD?$AAp?$AAi?$AAA?$AAw?$AAa?$AAr?$AAe?$AAn?$AAe?$AAs?$AAs?$AA?$AA@"}
 {"/rva":291096,"/size":200,"/vaddr":6442742040,"@id":"?AllocGestureDataCopy@@YAPEAEPEAUHGESTUREINFO__@@PEAK@Z"}
-{"/rva":493616,"/size":720,"/vaddr":6442944560,"@id":"?GetServerIMEKeyboardLayout@@YAKPEAG@Z"}
+{"/rva":493600,"/size":720,"/vaddr":6442944544,"@id":"?GetServerIMEKeyboardLayout@@YAKPEAG@Z"}
 {"/rva":8048,"/size":16,"/vaddr":6442458992,"@id":"CharLowerAStub"}
-{"/rva":462048,"/size":16,"/vaddr":6442912992,"@id":"MITSynthesizeMouseInput"}
+{"/rva":462032,"/size":16,"/vaddr":6442912976,"@id":"MITSynthesizeMouseInput"}
 {"/rva":193472,"/size":16,"/vaddr":6442644416,"@id":"NtUserEndDeferWindowPosEx"}
 {"/rva":196880,"/size":0,"/vaddr":6442647824,"@id":"NtUserShowWindow"}
 {"/rva":197280,"/size":0,"/vaddr":6442648224,"@id":"NtUserWindowFromPhysicalPoint"}

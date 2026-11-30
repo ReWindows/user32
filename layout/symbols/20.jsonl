@@ -4,11 +4,11 @@
 {"/rva":143920,"/size":0,"/vaddr":6442594864,"@id":"?LazyInitClientDrawing@@YAHXZ"}
 {"/rva":186336,"/size":0,"/vaddr":6442637280,"@id":"?fnINWPARAMDBCSCHAR@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
 {"/rva":673712,"/size":0,"/vaddr":6443124656,"@id":"?pfnWowWndProcEx@@3P6AKPEAUHWND__@@I_K_JKPEAX@ZEA"}
-{"/rva":506976,"/size":48,"/vaddr":6442957920,"@id":"ChangeDisplaySettingsW"}
+{"/rva":506960,"/size":48,"/vaddr":6442957904,"@id":"ChangeDisplaySettingsW"}
 {"/rva":297024,"/size":64,"/vaddr":6442747968,"@id":"GetPointerFramePenInfoHistory"}
 {"/rva":397232,"/size":88,"/vaddr":6442848176,"@id":"GetRawInputBuffer"}
-{"/rva":501744,"/size":64,"/vaddr":6442952688,"@id":"GetWindowModuleFileNameW"}
-{"/rva":482288,"/size":96,"/vaddr":6442933232,"@id":"GetWindowWord"}
+{"/rva":501728,"/size":64,"/vaddr":6442952672,"@id":"GetWindowModuleFileNameW"}
+{"/rva":482272,"/size":96,"/vaddr":6442933216,"@id":"GetWindowWord"}
 {"/rva":8064,"/size":48,"/vaddr":6442459008,"@id":"InternalEnumThreadWindows"}
 {"/rva":192720,"/size":16,"/vaddr":6442643664,"@id":"NtUserChangeWindowMessageFilterEx"}
 {"/procedure_size":83,"/rva":186532,"/size":83,"/vaddr":6442637476,"@id":"OnDpiChanged"}

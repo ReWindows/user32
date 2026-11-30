@@ -1,7 +1,7 @@
 {"/rva":196064,"/size":0,"/vaddr":6442647008,"@id":"#ordinal2507"}
 {"/rva":556184,"/size":0,"/vaddr":6443007128,"@id":"??_C@_1BE@CJMCDJKK@?$AAI?$AAM?$AAM?$AA3?$AA2?$AA?4?$AAD?$AAL?$AAL?$AA?$AA@"}
 {"/rva":294724,"/size":124,"/vaddr":6442745668,"@id":"?CheckAndRunLocalHooks@@YAXPEAUHWND__@@W4_WM_VALUE@@_K_J@Z"}
-{"/rva":407868,"/size":116,"/vaddr":6442858812,"@id":"?LBCalcAllocNeeded@@YAHPEAUtagLBIV@@HPEAI@Z"}
+{"/rva":407852,"/size":116,"/vaddr":6442858796,"@id":"?LBCalcAllocNeeded@@YAHPEAUtagLBIV@@HPEAI@Z"}
 {"/procedure_size":21,"/rva":204662,"/size":21,"/vaddr":6442655606,"@id":"ClientToScreen$filt$0"}
 {"/rva":312736,"/size":240,"/vaddr":6442763680,"@id":"DlgDirListComboBoxA"}
 {"/rva":158208,"/size":64,"/vaddr":6442609152,"@id":"GetAppCompatFlags"}

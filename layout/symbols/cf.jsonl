@@ -4,11 +4,11 @@
 {"/rva":566248,"/size":0,"/vaddr":6443017192,"@id":"??_C@_1BC@EMCLMMPB@?$AAN?$AAD?$AAD?$AAE?$AAA?$AAg?$AAn?$AAt?$AA?$AA@"}
 {"/rva":317200,"/size":396,"/vaddr":6442768144,"@id":"?InitiateEnumerationProc@@YAHPEAUHWND__@@PEAUtagINIT_ENUM@@@Z"}
 {"/rva":73964,"/size":0,"/vaddr":6442524908,"@id":"?UserCallDlgProcCheckWow@@YAHPEAU_ACTIVATION_CONTEXT@@P6A_JPEAUHWND__@@I_K_J@Z1W4_WM_VALUE@@23PEAXPEA_J@Z"}
-{"/rva":422716,"/size":340,"/vaddr":6442873660,"@id":"?xxxLBoxCtlScroll@@YAXPEAUtagLBIV@@HH@Z"}
+{"/rva":422700,"/size":340,"/vaddr":6442873644,"@id":"?xxxLBoxCtlScroll@@YAXPEAUtagLBIV@@HH@Z"}
 {"/rva":292464,"/size":128,"/vaddr":6442743408,"@id":"CloseGestureInfoHandle"}
 {"/rva":151104,"/size":80,"/vaddr":6442602048,"@id":"DeferWindowPos"}
 {"/rva":162496,"/size":160,"/vaddr":6442613440,"@id":"ExitWindowsEx"}
-{"/rva":492448,"/size":0,"/vaddr":6442943392,"@id":"GetUpdatedClipboardFormats"}
+{"/rva":492432,"/size":0,"/vaddr":6442943376,"@id":"GetUpdatedClipboardFormats"}
 {"/procedure_size":261,"/rva":173972,"/size":261,"/vaddr":6442624916,"@id":"MakeMenuItem"}
 {"/rva":196992,"/size":0,"/vaddr":6442647936,"@id":"NtUserSoundSentry"}
 {"/procedure_size":39,"/rva":159776,"/size":39,"/vaddr":6442610720,"@id":"RealGetQueueStatus"}

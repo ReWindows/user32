@@ -6,5 +6,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":108400,"/size":48,"@id":"EnumDesktopWindows"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193664,"/size":16,"@id":"GetCaretPos"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160928,"/size":56,"@id":"RegisterDeviceNotificationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503904,"/size":80,"@id":"__ClientWOWTask16SchedNotify"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503888,"/size":80,"@id":"__ClientWOWTask16SchedNotify"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198367,"/size":12,"@id":"__imp_load_EdpGetContextForWindow"}

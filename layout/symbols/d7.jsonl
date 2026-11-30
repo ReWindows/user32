@@ -7,12 +7,12 @@
 {"/rva":101204,"/size":132,"/vaddr":6442552148,"@id":"?SendMessageToUI@@YA_JPEAUtagIMEUI@@I_K_JH@Z"}
 {"/rva":669504,"/size":0,"/vaddr":6443120448,"@id":"?pfnGetExpWinVer@@3P6AKPEAX@ZEA"}
 {"/rva":565936,"/size":0,"/vaddr":6443016880,"@id":"?szOneChar@@3QBGB"}
-{"/rva":497184,"/size":112,"/vaddr":6442948128,"@id":"CreateWindowStationA"}
+{"/rva":497168,"/size":112,"/vaddr":6442948112,"@id":"CreateWindowStationA"}
 {"/rva":150400,"/size":128,"/vaddr":6442601344,"@id":"InitializeLpkHooks"}
 {"/rva":152640,"/size":48,"/vaddr":6442603584,"@id":"LoadAcceleratorsW"}
 {"/procedure_size":1315,"/rva":170208,"/size":1315,"/vaddr":6442621152,"@id":"MDIClientWndProcWorker"}
 {"/procedure_size":43,"/rva":28516,"/size":43,"/vaddr":6442479460,"@id":"ValidateHSZ"}
-{"/rva":502096,"/size":96,"/vaddr":6442953040,"@id":"__ClientCallLocalMouseHooks"}
+{"/rva":502080,"/size":96,"/vaddr":6442953024,"@id":"__ClientCallLocalMouseHooks"}
 {"/rva":634648,"/size":0,"/vaddr":6443085592,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-0"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"__imp_NtUserCallNextHookEx"}
 {"/rva":540192,"/size":0,"/vaddr":6442991136,"@id":"__imp_SetBrushOrgEx"}

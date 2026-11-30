@@ -1,13 +1,13 @@
 {"/rva":554648,"/size":0,"/vaddr":6443005592,"@id":"??_C@_19PINKOIBI@?$AA?4?$AAb?$AAa?$AAt?$AA?$AA@"}
 {"/rva":99040,"/size":36,"/vaddr":6442549984,"@id":"?Call@CCallWndProcHook@@UEAA_JH_K_J@Z"}
-{"/rva":442640,"/size":48,"/vaddr":6442893584,"@id":"?DragEnter@tagMNIDROPTARGET@@UEAAJPEAUIDataObject@@KU_POINTL@@PEAK@Z"}
-{"/rva":403360,"/size":64,"/vaddr":6442854304,"@id":"?GetLpszItem@@YAPEAGPEAUtagLBIV@@H@Z"}
+{"/rva":442624,"/size":48,"/vaddr":6442893568,"@id":"?DragEnter@tagMNIDROPTARGET@@UEAAJPEAUIDataObject@@KU_POINTL@@PEAK@Z"}
+{"/rva":403500,"/size":52,"/vaddr":6442854444,"@id":"?GetLpszItem@@YAPEAGPEAUtagLBIV@@H@Z"}
 {"/rva":103500,"/size":68,"/vaddr":6442554444,"@id":"?GetNaturalInputHandler@@YAP6A_JPEAUHWND__@@I_K_J@ZH@Z"}
 {"/rva":293664,"/size":0,"/vaddr":6442744608,"@id":"?InsertIntoChain@?$CBaseLocalHook@$02@@UEAAXPEAXPEAPEAVILocalHook@@_N@Z"}
 {"/rva":394440,"/size":288,"/vaddr":6442845384,"@id":"?MLCreate@@YAJPEAUtagED@@PEAUtagCREATESTRUCTW@@@Z"}
 {"/rva":294152,"/size":104,"/vaddr":6442745096,"@id":"?ValidateMENUINFO@@YAHPEBUtagMENUINFO@@K@Z"}
-{"/rva":487328,"/size":240,"/vaddr":6442938272,"@id":"ChangeDisplaySettingsExA"}
-{"/rva":441824,"/size":160,"/vaddr":6442892768,"@id":"ChangeMenuA"}
+{"/rva":487312,"/size":240,"/vaddr":6442938256,"@id":"ChangeDisplaySettingsExA"}
+{"/rva":441808,"/size":160,"/vaddr":6442892752,"@id":"ChangeMenuA"}
 {"/rva":151248,"/size":0,"/vaddr":6442602192,"@id":"HideCaret"}
 {"/rva":195664,"/size":0,"/vaddr":6442646608,"@id":"NtUserRedrawWindow"}
 {"/rva":196592,"/size":0,"/vaddr":6442647536,"@id":"NtUserSetProcessWindowStation"}
@@ -15,6 +15,6 @@
 {"/rva":166208,"/size":32,"/vaddr":6442617152,"@id":"RegisterWindowArrangementCallout"}
 {"/procedure_size":140,"/rva":118404,"/size":140,"/vaddr":6442569348,"@id":"ValidateDpiAwarenessContext"}
 {"/rva":541840,"/size":0,"/vaddr":6442992784,"@id":"__imp_IsCharUpperA"}
-{"/rva":506832,"/size":64,"/vaddr":6442957776,"@id":"__xxxClientEnableMMCSS"}
+{"/rva":506816,"/size":64,"/vaddr":6442957760,"@id":"__xxxClientEnableMMCSS"}
 {"/rva":166672,"/size":0,"/vaddr":6442617616,"@id":"dummyIMPSetIMEA"}
 {"/rva":166672,"/size":0,"/vaddr":6442617616,"@id":"dummyImmSetStatusWindowPos"}

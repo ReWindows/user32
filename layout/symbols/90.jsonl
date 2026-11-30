@@ -1,5 +1,5 @@
 {"/rva":50776,"/size":184,"/vaddr":6442501720,"@id":"?GetIconIdEx@@YAIPEAUHINSTANCE__@@PEAXPEBGKKIPEAK@Z"}
-{"/rva":530956,"/size":368,"/vaddr":6442981900,"@id":"?_TTIntersectSegmentAndLine@@YAHUtagPOINT@@000PEAU1@@Z"}
+{"/rva":530940,"/size":368,"/vaddr":6442981884,"@id":"?_TTIntersectSegmentAndLine@@YAHUtagPOINT@@000PEAU1@@Z"}
 {"/rva":673416,"/size":0,"/vaddr":6443124360,"@id":"?g_hMirrorDrvCompatHelperW@@3PEAUHINSTANCE__@@EA"}
 {"/rva":673956,"/size":0,"/vaddr":6443124900,"@id":"?gcOriginalRGBs@@3IA"}
 {"/rva":673568,"/size":0,"/vaddr":6443124512,"@id":"?pfn16GlobalAlloc@@3P6AGIK@ZEA"}
@@ -7,9 +7,9 @@
 {"/rva":194416,"/size":0,"/vaddr":6442645360,"@id":"GetRawPointerDeviceData"}
 {"/rva":193376,"/size":16,"/vaddr":6442644320,"@id":"NtUserEnableResizeLayoutSynchronization"}
 {"/rva":194560,"/size":16,"/vaddr":6442645504,"@id":"NtUserGetTouchValidationStatus"}
-{"/rva":503984,"/size":144,"/vaddr":6442954928,"@id":"__fnCOPYGLOBALDATA"}
+{"/rva":503968,"/size":144,"/vaddr":6442954912,"@id":"__fnCOPYGLOBALDATA"}
 {"/rva":133584,"/size":160,"/vaddr":6442584528,"@id":"__fnHkINLPMSG"}
-{"/rva":504912,"/size":192,"/vaddr":6442955856,"@id":"__fnINCNTOUTSTRING"}
+{"/rva":504896,"/size":192,"/vaddr":6442955840,"@id":"__fnINCNTOUTSTRING"}
 {"/rva":671152,"/size":0,"/vaddr":6443122096,"@id":"__hmod__api_ms_win_power_setting_l1_1_0_dll"}
 {"/rva":540200,"/size":0,"/vaddr":6442991144,"@id":"__imp_GetDCDpiScaleValue"}
 {"/rva":547032,"/size":0,"/vaddr":6442997976,"@id":"__imp_NtUserDestroyMenu"}

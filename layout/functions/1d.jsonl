@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":493104,"/size":32,"@id":"?DestroyPalmRejectionDelayZone@@YAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493088,"/size":32,"@id":"?DestroyPalmRejectionDelayZone@@YAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401136,"/size":128,"@id":"?GetNextDlgHelpItem@@YAPEAUtagWND@@PEAU1@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390644,"/size":384,"@id":"?SLReplaceSel@@YAXPEAUtagED@@PEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":294256,"/size":160,"@id":"GetMenuInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514528,"/size":128,"@id":"ModifyMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514512,"/size":128,"@id":"ModifyMenuA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186624,"/size":32,"@id":"RegisterSystemThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154976,"/size":224,"@id":"SetWinEventHook"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172268,"/size":68,"@id":"_GetMenuState"}

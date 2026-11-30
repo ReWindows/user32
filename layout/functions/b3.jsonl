@@ -3,4 +3,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":399044,"/size":428,"@id":"?InternalCreateDataHandle@@YAPEAUHDDEDATA__@@PEAUtagCL_INSTANCE_INFO@@PEAEKKKGG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193520,"/size":16,"@id":"EnumDisplayMonitors"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205231,"/size":21,"@id":"GetMenuItemID$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495297,"/size":21,"@id":"`InnerGrayStringAorW'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495281,"/size":21,"@id":"`InnerGrayStringAorW'::`1'::filt$0"}

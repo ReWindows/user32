@@ -5,8 +5,8 @@
 {"/rva":58540,"/size":580,"/vaddr":6442509484,"@id":"?LoadDIB@@YAPEAXPEAUHINSTANCE__@@PEBGPEAGKKIPEAK@Z"}
 {"/rva":58100,"/size":0,"/vaddr":6442509044,"@id":"?ObjectFromDIBResource@@YAPEAXPEAUHINSTANCE__@@PEBGPEAGKKI@Z"}
 {"/rva":669624,"/size":0,"/vaddr":6443120568,"@id":"?gfFirstThread@@3HA"}
-{"/rva":496304,"/size":112,"/vaddr":6442947248,"@id":"AdjustWindowRect"}
-{"/rva":496816,"/size":368,"/vaddr":6442947760,"@id":"CreateDesktopExA"}
+{"/rva":496288,"/size":112,"/vaddr":6442947232,"@id":"AdjustWindowRect"}
+{"/rva":496800,"/size":368,"/vaddr":6442947744,"@id":"CreateDesktopExA"}
 {"/rva":167472,"/size":48,"/vaddr":6442618416,"@id":"DialogBoxIndirectParamW"}
 {"/procedure_size":41,"/rva":204928,"/size":41,"/vaddr":6442655872,"@id":"DispatchClientMessage$filt$0"}
 {"/procedure_size":57,"/rva":205392,"/size":57,"/vaddr":6442656336,"@id":"MonitorFromWindow$filt$0"}

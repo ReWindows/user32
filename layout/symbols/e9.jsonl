@@ -1,7 +1,7 @@
 {"/rva":397760,"/size":56,"/vaddr":6442848704,"@id":"?ApplyFreeDataHandle@@YAHPEAX@Z"}
 {"/rva":401088,"/size":48,"/vaddr":6442852032,"@id":"?EnumHwndDlgChildProc@@YAHPEAUHWND__@@_J@Z"}
 {"/rva":97312,"/size":720,"/vaddr":6442548256,"@id":"GetClassLongW"}
-{"/rva":461568,"/size":16,"/vaddr":6442912512,"@id":"RIMAreSiblingDevices"}
+{"/rva":461552,"/size":16,"/vaddr":6442912496,"@id":"RIMAreSiblingDevices"}
 {"/procedure_size":814,"/rva":19180,"/size":814,"/vaddr":6442470124,"@id":"VerNtUserCreateWindowEx"}
 {"/rva":541824,"/size":0,"/vaddr":6442992768,"@id":"__imp_CharUpperBuffA"}
 {"/rva":543104,"/size":0,"/vaddr":6442994048,"@id":"__imp_NtUserSetClassLong"}

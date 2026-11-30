@@ -5,7 +5,7 @@
 {"/rva":568644,"/size":0,"/vaddr":6443019588,"@id":"??_C@_13HADAKIJA@?$AAx?$AA?$AA@"}
 {"/rva":337188,"/size":208,"/vaddr":6442788132,"@id":"?ECEnableDisableIME@@YAXPEAUtagED@@@Z"}
 {"/rva":672888,"/size":0,"/vaddr":6443123832,"@id":"?gdwEMIControl@@3KA"}
-{"/rva":497616,"/size":32,"/vaddr":6442948560,"@id":"GetDpiFromDpiAwarenessContext"}
+{"/rva":497600,"/size":32,"/vaddr":6442948544,"@id":"GetDpiFromDpiAwarenessContext"}
 {"/rva":166576,"/size":16,"/vaddr":6442617520,"@id":"MITRegisterManipulationThread"}
 {"/rva":193024,"/size":16,"/vaddr":6442643968,"@id":"NtUserDeleteMenu"}
 {"/rva":193984,"/size":16,"/vaddr":6442644928,"@id":"NtUserGetInternalWindowPos"}

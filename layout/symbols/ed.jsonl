@@ -5,10 +5,10 @@
 {"/rva":673424,"/size":0,"/vaddr":6443124368,"@id":"?gcsAvrt@@3U_RTL_CRITICAL_SECTION@@A"}
 {"/rva":308444,"/size":353,"/vaddr":6442759388,"@id":"?xxxCBGetTextHelper@@YAJPEAUtagCBox@@HPEAGH@Z"}
 {"/rva":321760,"/size":80,"/vaddr":6442772704,"@id":"CancelShutdown"}
-{"/rva":441072,"/size":48,"/vaddr":6442892016,"@id":"CascadeWindows"}
-{"/rva":497504,"/size":32,"/vaddr":6442948448,"@id":"ForceFocusBasedMouseWheelRouting"}
-{"/rva":513264,"/size":55,"/vaddr":6442964208,"@id":"GetClassLongA"}
-{"/rva":530452,"/size":64,"/vaddr":6442981396,"@id":"GetContextHelpId"}
+{"/rva":441056,"/size":48,"/vaddr":6442892000,"@id":"CascadeWindows"}
+{"/rva":497488,"/size":32,"/vaddr":6442948432,"@id":"ForceFocusBasedMouseWheelRouting"}
+{"/rva":513248,"/size":55,"/vaddr":6442964192,"@id":"GetClassLongA"}
+{"/rva":530436,"/size":64,"/vaddr":6442981380,"@id":"GetContextHelpId"}
 {"/rva":183424,"/size":64,"/vaddr":6442634368,"@id":"GetDlgItemTextW"}
 {"/rva":193984,"/size":0,"/vaddr":6442644928,"@id":"GetInternalWindowPos"}
 {"/rva":195088,"/size":0,"/vaddr":6442646032,"@id":"InvalidateRgn"}

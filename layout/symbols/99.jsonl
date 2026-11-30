@@ -1,5 +1,5 @@
 {"/rva":556456,"/size":0,"/vaddr":6443007400,"@id":"??_C@_0BJ@ONKIJFKB@ImmSetCompositionStringW?$AA@"}
-{"/rva":524928,"/size":292,"/vaddr":6442975872,"@id":"?DrawIt@@YAHPEAUHDC__@@PEAUtagRECT@@IG@Z"}
+{"/rva":524912,"/size":292,"/vaddr":6442975856,"@id":"?DrawIt@@YAHPEAUHDC__@@PEAUtagRECT@@IG@Z"}
 {"/rva":402016,"/size":284,"/vaddr":6442852960,"@id":"?InternalDdeQueryString@@YAKKPEAUHSZ__@@PEAXKH@Z"}
 {"/rva":160240,"/size":16,"/vaddr":6442611184,"@id":"AllowSetForegroundWindow"}
 {"/procedure_size":31,"/rva":99076,"/size":31,"/vaddr":6442550020,"@id":"CLocalHookManager::GetHookChainHeadOfType"}

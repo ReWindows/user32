@@ -6,7 +6,7 @@
 {"/rva":194480,"/size":0,"/vaddr":6442645424,"@id":"GetSystemDpiForProcess"}
 {"/rva":61400,"/size":232,"/vaddr":6442512344,"@id":"GetWindowBordersForDpiWithCompatFlags2"}
 {"/rva":6176,"/size":96,"/vaddr":6442457120,"@id":"GetWindowRgn"}
-{"/rva":488432,"/size":224,"/vaddr":6442939376,"@id":"MapVirtualKeyExA"}
+{"/rva":488416,"/size":224,"/vaddr":6442939360,"@id":"MapVirtualKeyExA"}
 {"/rva":195440,"/size":16,"/vaddr":6442646384,"@id":"NtUserNavigateFocus"}
 {"/rva":196944,"/size":0,"/vaddr":6442647888,"@id":"NtUserSignalRedirectionStartComplete"}
 {"/procedure_size":75,"/rva":204096,"/size":75,"/vaddr":6442655040,"@id":"_MonitorFromRect$filt$0"}

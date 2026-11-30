@@ -2,7 +2,7 @@
 {"/rva":561872,"/size":0,"/vaddr":6443012816,"@id":"??_C@_1BA@CIHEGHHL@?$AAL?$AAi?$AAs?$AAt?$AAB?$AAo?$AAx?$AA?$AA@"}
 {"/rva":362192,"/size":440,"/vaddr":6442813136,"@id":"EditWndProcWorker"}
 {"/procedure_size":276,"/rva":9372,"/size":276,"/vaddr":6442460316,"@id":"GetSizeDialogTemplate"}
-{"/rva":529016,"/size":72,"/vaddr":6442979960,"@id":"GetWindowBordersForDpi"}
+{"/rva":529000,"/size":72,"/vaddr":6442979944,"@id":"GetWindowBordersForDpi"}
 {"/rva":195296,"/size":16,"/vaddr":6442646240,"@id":"NtUserLockWindowStation"}
 {"/rva":195648,"/size":16,"/vaddr":6442646592,"@id":"RealChildWindowFromPoint"}
 {"/rva":196480,"/size":16,"/vaddr":6442647424,"@id":"SetMenuContextHelpId"}

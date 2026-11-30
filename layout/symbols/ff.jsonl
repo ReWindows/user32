@@ -3,11 +3,11 @@
 {"/rva":556848,"/size":0,"/vaddr":6443007792,"@id":"??_C@_0BG@CBDHANEM@ImmGetCandidateWindow?$AA@"}
 {"/rva":559528,"/size":0,"/vaddr":6443010472,"@id":"??_C@_1CO@DPPCKBPK@?$AAG?$AAl?$AAo?$AAb?$AAa?$AAl?$AA?2?$AAU?$AAS?$AAO?$AAR?$AAe?$AAb?$AAo?$AAo?$AAt?$AAC?$AAa?$AAn?$AAc?$AAe?$AAl?$AA?$AA@"}
 {"/rva":561936,"/size":0,"/vaddr":6443012880,"@id":"??_C@_1O@ECDFCEKO@?$AAS?$AAt?$AAa?$AAt?$AAi?$AAc?$AA?$AA@"}
-{"/rva":433796,"/size":204,"/vaddr":6442884740,"@id":"?LBPage@@YAHPEAUtagLBIV@@HH@Z"}
+{"/rva":433780,"/size":204,"/vaddr":6442884724,"@id":"?LBPage@@YAHPEAUtagLBIV@@HH@Z"}
 {"/rva":301532,"/size":100,"/vaddr":6442752476,"@id":"?TransferTouchInput@@YAPEAUHTOUCHINPUT__@@PEAU1@_K@Z"}
 {"/rva":61632,"/size":0,"/vaddr":6442512576,"@id":"?_MonitorFromWindowInternal@@YAPEAUtagMONITOR@@PEAUtagWND@@KH@Z"}
 {"/rva":193312,"/size":0,"/vaddr":6442644256,"@id":"EnableMouseInPointer"}
-{"/rva":509776,"/size":128,"/vaddr":6442960720,"@id":"GetClassWOWWords"}
+{"/rva":509760,"/size":128,"/vaddr":6442960704,"@id":"GetClassWOWWords"}
 {"/rva":193712,"/size":0,"/vaddr":6442644656,"@id":"GetComboBoxInfo"}
 {"/procedure_size":28,"/rva":204000,"/size":28,"/vaddr":6442654944,"@id":"GetSystemMetricsForDpi$fin$0"}
 {"/rva":194864,"/size":0,"/vaddr":6442645808,"@id":"InheritWindowMonitor"}
@@ -17,8 +17,8 @@
 {"/rva":195984,"/size":0,"/vaddr":6442646928,"@id":"NtUserSendInput"}
 {"/rva":196352,"/size":0,"/vaddr":6442647296,"@id":"NtUserSetFocus"}
 {"/rva":196640,"/size":16,"/vaddr":6442647584,"@id":"NtUserSetTargetForResourceBrokering"}
-{"/procedure_size":828,"/rva":44312,"/size":828,"/vaddr":6442495256,"@id":"ReadIconGuts"}
-{"/rva":529416,"/size":144,"/vaddr":6442980360,"@id":"SizeBoxHwnd"}
+{"/procedure_size":822,"/rva":44316,"/size":822,"/vaddr":6442495260,"@id":"ReadIconGuts"}
+{"/rva":529400,"/size":144,"/vaddr":6442980344,"@id":"SizeBoxHwnd"}
 {"/rva":197296,"/size":16,"/vaddr":6442648240,"@id":"WindowFromPoint"}
 {"/rva":543128,"/size":0,"/vaddr":6442994072,"@id":"__imp_NtUserDrawCaptionTemp"}
 {"/rva":546496,"/size":0,"/vaddr":6442997440,"@id":"__imp_NtUserGetOwnerTransformedMonitorRect"}

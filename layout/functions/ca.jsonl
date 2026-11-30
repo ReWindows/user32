@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":347656,"/size":88,"@id":"?ECFindXORblks@@YAXPEAUtagBLOCK@@000@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26008,"/size":117,"@id":"?InitClsMenuNameA@@YAHPEAUtagCLSMENUNAME@@PEBDPEAU_IN_STRING@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481888,"/size":32,"@id":"EnableSessionForMMCSS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481872,"/size":32,"@id":"EnableSessionForMMCSS"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188080,"/size":224,"@id":"GetReasonTitleFromReasonCode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194512,"/size":16,"@id":"GetThreadDesktop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154016,"/size":192,"@id":"GetWindowTextA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":294416,"/size":60,"@id":"LoadMenuA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530136,"/size":44,"@id":"_ClientToScreen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530120,"/size":44,"@id":"_ClientToScreen"}

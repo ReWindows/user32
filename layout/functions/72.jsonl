@@ -5,5 +5,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":153728,"/size":144,"@id":"GetMessageA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49632,"/size":736,"@id":"GetMonitorInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166192,"/size":16,"@id":"MITCoreMsgKOpenConnectionTo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499200,"/size":32,"@id":"SetDoubleClickTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499184,"/size":32,"@id":"SetDoubleClickTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165296,"/size":32,"@id":"SetWindowLongPtrA"}

@@ -1,12 +1,12 @@
 {"/rva":557072,"/size":0,"/vaddr":6443008016,"@id":"??_C@_0BH@OJAALLJI@ImmGetCompositionFontA?$AA@"}
 {"/rva":557096,"/size":0,"/vaddr":6443008040,"@id":"??_C@_0BH@PFJIAOEP@ImmGetCompositionFontW?$AA@"}
-{"/rva":493104,"/size":0,"/vaddr":6442944048,"@id":"?DestroyPalmRejectionDelayZone@@YAJK@Z"}
+{"/rva":493088,"/size":0,"/vaddr":6442944032,"@id":"?DestroyPalmRejectionDelayZone@@YAJK@Z"}
 {"/rva":401136,"/size":128,"/vaddr":6442852080,"@id":"?GetNextDlgHelpItem@@YAPEAUtagWND@@PEAU1@0@Z"}
 {"/rva":390644,"/size":384,"/vaddr":6442841588,"@id":"?SLReplaceSel@@YAXPEAUtagED@@PEAD@Z"}
 {"/rva":673984,"/size":0,"/vaddr":6443124928,"@id":"?gatomReaderMode@@3GA"}
 {"/procedure_size":50,"/rva":122376,"/size":50,"/vaddr":6442573320,"@id":"CloseKeyboardLayoutFile"}
 {"/rva":294256,"/size":160,"/vaddr":6442745200,"@id":"GetMenuInfo"}
-{"/rva":514528,"/size":128,"/vaddr":6442965472,"@id":"ModifyMenuA"}
+{"/rva":514512,"/size":128,"/vaddr":6442965456,"@id":"ModifyMenuA"}
 {"/rva":193280,"/size":16,"/vaddr":6442644224,"@id":"NtUserEnableChildWindowDpiMessage"}
 {"/rva":186624,"/size":32,"/vaddr":6442637568,"@id":"RegisterSystemThread"}
 {"/rva":59120,"/size":0,"/vaddr":6442510064,"@id":"SetMessageQueue"}

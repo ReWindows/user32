@@ -6,7 +6,7 @@
 {"/rva":130256,"/size":0,"/vaddr":6442581200,"@id":"?RealMsgWaitForMultipleObjectsEx@@YAKKPEBQEAXKKK@Z"}
 {"/rva":389952,"/size":252,"/vaddr":6442840896,"@id":"?SLPaint@@YAXPEAUtagED@@PEAUHDC__@@@Z"}
 {"/rva":672088,"/size":0,"/vaddr":6443123032,"@id":"?iFirstFree@@3HA"}
-{"/rva":419552,"/size":108,"/vaddr":6442870496,"@id":"?xxxLBoxCaretBlinker@@YAXPEAUHWND__@@I_KK@Z"}
+{"/rva":419536,"/size":108,"/vaddr":6442870480,"@id":"?xxxLBoxCaretBlinker@@YAXPEAUHWND__@@I_KK@Z"}
 {"/rva":66736,"/size":96,"/vaddr":6442517680,"@id":"GetAppCompatFlags2"}
 {"/rva":194912,"/size":0,"/vaddr":6442645856,"@id":"InitializePointerDeviceInjection"}
 {"/rva":193824,"/size":16,"/vaddr":6442644768,"@id":"NtUserGetDisplayAutoRotationPreferencesByProcessId"}

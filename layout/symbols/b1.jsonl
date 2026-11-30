@@ -1,5 +1,5 @@
 {"/rva":281392,"/size":192,"/vaddr":6442732336,"@id":"?BNMultiDraw@@YAHPEAUHDC__@@_J_KHH@Z"}
-{"/rva":412404,"/size":124,"/vaddr":6442863348,"@id":"?Compare@@YAHPEBG0K@Z"}
+{"/rva":412388,"/size":124,"/vaddr":6442863332,"@id":"?Compare@@YAHPEBG0K@Z"}
 {"/rva":174236,"/size":0,"/vaddr":6442625180,"@id":"?MDIAddSysMenu@@YAHPEAUHMENU__@@PEAUHWND__@@@Z"}
 {"/rva":114880,"/size":0,"/vaddr":6442565824,"@id":"?ParseDpiAwareElement@@YA?AW4DPI_MANIFEST_VALUE@@XZ"}
 {"/procedure_size":33,"/rva":99408,"/size":33,"/vaddr":6442550352,"@id":"CBaseLocalHook<4>::InsertIntoChain"}

@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":151056,"/size":48,"@id":"GetDpiForMonitorInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145392,"/size":48,"@id":"RealGetWindowClassW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":297696,"/size":32,"@id":"RegisterPointerInputTargetEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516736,"/size":51,"@id":"SdcCompat::DisplayConfigModeSortSdcv1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516720,"/size":51,"@id":"SdcCompat::DisplayConfigModeSortSdcv1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148736,"/size":80,"@id":"TranslateMessageEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198355,"/size":12,"@id":"__imp_load_EdpIsUIPolicyEvaluationEnabledForThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192348,"/size":212,"@id":"__security_init_cookie"}

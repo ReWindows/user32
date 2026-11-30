@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":530368,"/size":84,"@id":"?IsHelpParent@@YAHPEAUtagWND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450176,"/size":364,"@id":"?MB_UpdateDlgItem@@YAPEAEPEAUDLGITEMTEMPLATE@@PEAU_MSGBOXDATA@@HJJHHHHPEAGIH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530352,"/size":84,"@id":"?IsHelpParent@@YAHPEAUtagWND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450160,"/size":364,"@id":"?MB_UpdateDlgItem@@YAPEAEPEAUDLGITEMTEMPLATE@@PEAU_MSGBOXDATA@@HJJHHHHPEAGIH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43096,"/size":264,"@id":"?ReadIconFromFileMap@@YAPEAUHICON__@@PEAU_FILEINFO@@HKKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59120,"/size":16,"@id":"DdeGetQualityOfService"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146752,"/size":48,"@id":"GetCapture"}

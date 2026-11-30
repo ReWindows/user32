@@ -5,14 +5,14 @@
 {"/rva":346120,"/size":772,"/vaddr":6442797064,"@id":"?ECDeleteText@@YAKPEAUtagED@@@Z"}
 {"/rva":342568,"/size":524,"/vaddr":6442793512,"@id":"?ECSize@@YAXPEAUtagED@@PEAUtagRECT@@H@Z"}
 {"/rva":671800,"/size":0,"/vaddr":6443122744,"@id":"?gpac@@3PEAUtagACCELCACHE@@EA"}
-{"/rva":492288,"/size":0,"/vaddr":6442943232,"@id":"CharLowerBuffA"}
+{"/rva":492272,"/size":0,"/vaddr":6442943216,"@id":"CharLowerBuffA"}
 {"/rva":142464,"/size":256,"/vaddr":6442593408,"@id":"EnableScrollBar"}
 {"/rva":145024,"/size":12,"/vaddr":6442595968,"@id":"EnumPropsExW"}
 {"/rva":362632,"/size":52,"/vaddr":6442813576,"@id":"IS_UI_LANGID"}
 {"/procedure_size":268,"/rva":114016,"/size":268,"/vaddr":6442564960,"@id":"InitProcessDpiAwareness"}
 {"/rva":193200,"/size":16,"/vaddr":6442644144,"@id":"NtUserDwmGetRemoteSessionOcclusionEvent"}
-{"/rva":531820,"/size":604,"/vaddr":6442982764,"@id":"TouchTargetingCreateContact"}
-{"/rva":505360,"/size":0,"/vaddr":6442956304,"@id":"__fnPOPTINLPUINT"}
+{"/rva":531804,"/size":604,"/vaddr":6442982748,"@id":"TouchTargetingCreateContact"}
+{"/rva":505344,"/size":0,"/vaddr":6442956288,"@id":"__fnPOPTINLPUINT"}
 {"/rva":543376,"/size":0,"/vaddr":6442994320,"@id":"__imp_NtUserCreateDesktopEx"}
 {"/rva":544928,"/size":0,"/vaddr":6442995872,"@id":"__imp_NtUserWindowFromPhysicalPoint"}
 {"/rva":542720,"/size":0,"/vaddr":6442993664,"@id":"__imp_RtlDeactivateActivationContextUnsafeFast"}

@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":191672,"/size":55,"@id":"?xxxBNGetDC@@YAPEAUHDC__@@PEAUtagBUTN@@PEAPEAUHBRUSH__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182560,"/size":48,"@id":"BringWindowToTop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5584,"/size":512,"@id":"EnumDisplaySettingsExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497696,"/size":192,"@id":"GetKeyboardType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497680,"/size":192,"@id":"GetKeyboardType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167200,"/size":128,"@id":"GetPropA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30368,"/size":356,"@id":"GetWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155552,"/size":44,"@id":"MonitorFromPoint"}

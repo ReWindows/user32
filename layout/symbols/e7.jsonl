@@ -2,7 +2,7 @@
 {"/rva":202904,"/size":40,"/vaddr":6442653848,"@id":"?ULongLongSub@@YAJ_K0PEA_K@Z"}
 {"/rva":284972,"/size":556,"/vaddr":6442735916,"@id":"?xxxButtonDrawCheck@@YAXPEAUtagBUTN@@PEAUHDC__@@PEAUHBRUSH__@@@Z"}
 {"/rva":312200,"/size":310,"/vaddr":6442763144,"@id":"?xxxCBUpdateListBoxWindow@@YAXPEAUtagCBox@@H@Z"}
-{"/rva":415852,"/size":332,"/vaddr":6442866796,"@id":"?xxxInvertLBItem@@YAXPEAUtagLBIV@@HH@Z"}
+{"/rva":415836,"/size":332,"/vaddr":6442866780,"@id":"?xxxInvertLBItem@@YAXPEAUtagLBIV@@HH@Z"}
 {"/rva":186288,"/size":32,"/vaddr":6442637232,"@id":"CloseClipboardStub"}
 {"/rva":166240,"/size":32,"/vaddr":6442617184,"@id":"EnableShellWindowManagementBehavior"}
 {"/rva":87760,"/size":144,"/vaddr":6442538704,"@id":"FilteredProcessRedirectingWndProcW"}

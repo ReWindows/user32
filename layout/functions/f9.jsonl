@@ -4,9 +4,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":400544,"/size":112,"@id":"DdeFreeDataHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186928,"/size":16,"@id":"EmptyClipboard"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193488,"/size":16,"@id":"EndMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514288,"/size":128,"@id":"InsertMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514272,"/size":128,"@id":"InsertMenuA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165920,"/size":32,"@id":"SwitchDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500560,"/size":112,"@id":"UpdateLayeredWindowIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503088,"/size":112,"@id":"__ClientGetDDEFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504496,"/size":192,"@id":"__fnHkOPTINLPEVENTMSG"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500544,"/size":112,"@id":"UpdateLayeredWindowIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503072,"/size":112,"@id":"__ClientGetDDEFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504480,"/size":192,"@id":"__fnHkOPTINLPEVENTMSG"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203343,"/size":27,"@id":"`VersionRegisterClass'::`1'::fin$0"}

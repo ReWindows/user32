@@ -1,7 +1,7 @@
 {"/rva":561896,"/size":0,"/vaddr":6443012840,"@id":"??_C@_1BE@ECHJLGKM@?$AAM?$AAD?$AAI?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt?$AA?$AA@"}
 {"/rva":397484,"/size":100,"/vaddr":6442848428,"@id":"?BestSetLastDDEMLError@@YAXK@Z"}
 {"/rva":351224,"/size":284,"/vaddr":6442802168,"@id":"?ECPrevIch@@YAKPEAUtagED@@PEADK@Z"}
-{"/rva":490176,"/size":208,"/vaddr":6442941120,"@id":"?GetSystemModulePath@@YAIKPEAGKPEBG@Z"}
+{"/rva":490160,"/size":208,"/vaddr":6442941104,"@id":"?GetSystemModulePath@@YAIKPEAGKPEBG@Z"}
 {"/rva":393012,"/size":152,"/vaddr":6442843956,"@id":"?MLLineLength@@YAKPEAUtagED@@K@Z"}
 {"/rva":43360,"/size":52,"/vaddr":6442494304,"@id":"?ReadFilePtr@@YAHPEAU_FILEINFO@@PEAPEAXK@Z"}
 {"/rva":290048,"/size":432,"/vaddr":6442740992,"@id":"?Scale824@@YAXPEAKPEAEJHHHH1JHHJ@Z"}
@@ -10,7 +10,7 @@
 {"/procedure_size":102,"/rva":178928,"/size":102,"/vaddr":6442629872,"@id":"CreateLocalMemHandle"}
 {"/procedure_size":215,"/rva":180020,"/size":215,"/vaddr":6442630964,"@id":"HFill"}
 {"/rva":193440,"/size":16,"/vaddr":6442644384,"@id":"NtUserEnableWindowGroupPolicy"}
-{"/rva":488656,"/size":0,"/vaddr":6442939600,"@id":"RealGetWindowClass"}
+{"/rva":488640,"/size":0,"/vaddr":6442939584,"@id":"RealGetWindowClass"}
 {"/rva":153872,"/size":144,"/vaddr":6442604816,"@id":"RtlWCSMessageWParamCharToMB"}
 {"/rva":540056,"/size":0,"/vaddr":6442991000,"@id":"__imp_CopyEnhMetaFileW"}
 {"/rva":539728,"/size":0,"/vaddr":6442990672,"@id":"__imp_GdiFixUpHandle"}

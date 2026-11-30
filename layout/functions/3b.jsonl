@@ -4,6 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":142832,"/size":48,"@id":"InSendMessageEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195424,"/size":16,"@id":"MoveWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324768,"/size":640,"@id":"UserLpkTabbedTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495880,"/size":233,"@id":"UserScaleRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495864,"/size":233,"@id":"UserScaleRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154464,"/size":40,"@id":"__xxxClientFreeWindowClassExtraBytes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203877,"/size":21,"@id":"`ObjectFromDIBResource'::`1'::filt$0"}

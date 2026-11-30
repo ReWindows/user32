@@ -1,11 +1,11 @@
 {"/rva":558168,"/size":0,"/vaddr":6443009112,"@id":"??_C@_1CG@OGNFGGLN@?$AAk?$AAe?$AAy?$AAb?$AAo?$AAa?$AAr?$AAd?$AAl?$AAa?$AAy?$AAo?$AAu?$AAt?$AA?4?$AAi?$AAn?$AAi?$AA?$AA@"}
 {"/rva":178784,"/size":0,"/vaddr":6442629728,"@id":"?ConvertMemHandle@@YAPEAXPEAXI@Z"}
-{"/rva":446740,"/size":384,"/vaddr":6442897684,"@id":"?LogMessageBox@@YAHPEAU_ERROR_ELEMENT@@@Z"}
+{"/rva":446724,"/size":384,"/vaddr":6442897668,"@id":"?LogMessageBox@@YAHPEAU_ERROR_ELEMENT@@@Z"}
 {"/rva":319248,"/size":256,"/vaddr":6442770192,"@id":"DdeConnect"}
 {"/rva":194736,"/size":0,"/vaddr":6442645680,"@id":"GetWindowProcessHandle"}
-{"/rva":492496,"/size":16,"/vaddr":6442943440,"@id":"IsCharAlphaNumericAStub"}
+{"/rva":492480,"/size":16,"/vaddr":6442943424,"@id":"IsCharAlphaNumericAStub"}
 {"/rva":195744,"/size":16,"/vaddr":6442646688,"@id":"RegisterPointerDeviceNotifications"}
-{"/rva":520496,"/size":528,"/vaddr":6442971440,"@id":"SetDisplayConfig"}
+{"/rva":520480,"/size":528,"/vaddr":6442971424,"@id":"SetDisplayConfig"}
 {"/rva":144432,"/size":32,"/vaddr":6442595376,"@id":"SetTimer"}
 {"/rva":197280,"/size":16,"/vaddr":6442648224,"@id":"WindowFromPhysicalPoint"}
 {"/rva":539672,"/size":0,"/vaddr":6442990616,"@id":"__imp_GetMapMode"}

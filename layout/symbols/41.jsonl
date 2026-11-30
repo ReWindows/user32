@@ -2,10 +2,10 @@
 {"/rva":339812,"/size":284,"/vaddr":6442790756,"@id":"?ECNcDestroyHandler@@YAXPEAUtagWND@@PEAUtagED@@@Z"}
 {"/rva":327596,"/size":1664,"/vaddr":6442778540,"@id":"?ProcessDDEMLInitiate@@YAXPEAUtagCL_INSTANCE_INFO@@PEAUHWND__@@GG@Z"}
 {"/rva":673960,"/size":0,"/vaddr":6443124904,"@id":"?gpOriginalRGBs@@3PEAKEA"}
-{"/rva":410808,"/size":824,"/vaddr":6442861752,"@id":"?xxxLBoxCtlDelete@@YAHPEAUtagLBIV@@H@Z"}
+{"/rva":410792,"/size":824,"/vaddr":6442861736,"@id":"?xxxLBoxCtlDelete@@YAHPEAUtagLBIV@@H@Z"}
 {"/rva":150608,"/size":16,"/vaddr":6442601552,"@id":"CharUpperWStub"}
 {"/rva":9328,"/size":32,"/vaddr":6442460272,"@id":"EnumWindowStationsA"}
-{"/rva":520384,"/size":64,"/vaddr":6442971328,"@id":"FunctionalizeDisplayConfig"}
+{"/rva":520368,"/size":64,"/vaddr":6442971312,"@id":"FunctionalizeDisplayConfig"}
 {"/rva":107408,"/size":28,"/vaddr":6442558352,"@id":"IsMenu"}
 {"/procedure_size":21,"/rva":205925,"/size":21,"/vaddr":6442656869,"@id":"UnregisterDeviceNotification$filt$0"}
 {"/rva":542344,"/size":0,"/vaddr":6442993288,"@id":"__imp_NtSetSecurityObject"}

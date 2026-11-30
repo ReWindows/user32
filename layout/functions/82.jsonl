@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":193392,"/size":16,"@id":"#ordinal2606"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113596,"/size":272,"@id":"?InitializeNtdllUserPfn@@YAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57196,"/size":902,"@id":"?LoadBmp@@YAPEAUHBITMAP__@@PEAUHINSTANCE__@@PEBGHHI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417436,"/size":80,"@id":"?xxxLBInvalidateRect@@YAHPEAUtagLBIV@@PEAUtagRECT@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417420,"/size":80,"@id":"?xxxLBInvalidateRect@@YAHPEAUtagLBIV@@PEAUtagRECT@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203652,"/size":21,"@id":"CreateIconFromResourceEx$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193680,"/size":16,"@id":"GetClipCursor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205264,"/size":21,"@id":"GetTopWindow$filt$0"}

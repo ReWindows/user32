@@ -1,6 +1,6 @@
 {"/rva":558160,"/size":0,"/vaddr":6443009104,"@id":"??_C@_11LOCGONAA@?$AA?$AA@"}
 {"/rva":558224,"/size":0,"/vaddr":6443009168,"@id":"??_C@_1DA@FKJDDCGN@?$AAK?$AAe?$AAy?$AAb?$AAo?$AAa?$AAr?$AAd?$AA?5?$AAL?$AAa?$AAy?$AAo?$AAu?$AAt?$AA?2?$AAP?$AAr?$AAe?$AAl?$AAo?$AAa?$AAd?$AA?$AA@"}
-{"/rva":525528,"/size":140,"/vaddr":6442976472,"@id":"?FillTriangle@@YAHPEAUHDC__@@PEAUtagRECT@@PEAUHBRUSH__@@I@Z"}
+{"/rva":525512,"/size":140,"/vaddr":6442976456,"@id":"?FillTriangle@@YAHPEAUHDC__@@PEAUtagRECT@@PEAUHBRUSH__@@I@Z"}
 {"/rva":150972,"/size":52,"/vaddr":6442601916,"@id":"?InitializeUMHandleList@@YAJPEAUtagUMHANDLELIST@@@Z"}
 {"/procedure_size":409,"/rva":190756,"/size":409,"/vaddr":6442641700,"@id":"CsrTestShutdownPrivilege"}
 {"/rva":402512,"/size":32,"/vaddr":6442853456,"@id":"DdeCreateStringHandleA"}

@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":41968,"/size":245,"@id":"?StaticCallback@@YAHPEAUHDC__@@_J_KHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180336,"/size":151,"@id":"?fnEMSETSEL@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205735,"/size":21,"@id":"GetLastActivePopup$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497888,"/size":96,"@id":"GetProgmanWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497872,"/size":96,"@id":"GetProgmanWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132624,"/size":32,"@id":"IsRectEmpty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143728,"/size":192,"@id":"UnionRect"}
