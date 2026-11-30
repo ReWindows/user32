@@ -8,7 +8,6 @@
 {"@id":"DdeQueryStringW","symbol_ids":["DdeQueryStringW"]}
 {"@id":"IsWinEventHookInstalled","symbol_ids":["IsWinEventHookInstalled"]}
 {"@id":"MITSynthesizeTouchInput","symbol_ids":["MITSynthesizeTouchInput"]}
-{"@id":"MicrosoftTelemetryAssertTriggeredArgs","symbol_ids":["MicrosoftTelemetryAssertTriggeredArgs"]}
 {"@id":"NotifyWinEvent","symbol_ids":["NotifyWinEvent"]}
 {"@id":"TabbedTextOutW","symbol_ids":["TabbedTextOutW"]}
 {"@id":"__raise_securityfailure","symbol_ids":["__raise_securityfailure"]}

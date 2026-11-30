@@ -1,6 +1,5 @@
 {"@id":"#ordinal1550","symbol_ids":["#ordinal1550","DwmGetRedirSurfaceUpdateId"]}
 {"@id":"#ordinal2608","symbol_ids":["#ordinal2608","NtUserProcessInkFeedbackCommand"]}
-{"@id":"?CreateTooltipWindow@@YAXW4tagTOOLTIPID@@PEAUHFONT__@@PEAUHWND__@@@Z","symbol_ids":["?CreateTooltipWindow@@YAXW4tagTOOLTIPID@@PEAUHFONT__@@PEAUHWND__@@@Z"]}
 {"@id":"?InitializeIcs@@YAHXZ","symbol_ids":["?InitializeIcs@@YAHXZ"]}
 {"@id":"?LookUp@?$HashTable@PEAX@@QEAA?AUHashTableIter@1@_K@Z","symbol_ids":["?LookUp@?$HashTable@PEAX@@QEAA?AUHashTableIter@1@_K@Z"]}
 {"@id":"?SmoothScrollWindowEx@@YAHPEAUHWND__@@HHPEBUtagRECT@@1PEAUHRGN__@@PEAU2@KK@Z","symbol_ids":["?SmoothScrollWindowEx@@YAHPEAUHWND__@@HHPEBUtagRECT@@1PEAUHRGN__@@PEAU2@KK@Z"]}
@@ -8,6 +7,5 @@
 {"@id":"?xxxStaticLoadImage@@YAXPEAUtagSTAT@@PEAG@Z","symbol_ids":["?xxxStaticLoadImage@@YAXPEAUtagSTAT@@PEAG@Z"]}
 {"@id":"EnumPropsExA","symbol_ids":["EnumPropsExA"]}
 {"@id":"MonitorFromRect$filt$0","symbol_ids":["MonitorFromRect$filt$0"]}
-{"@id":"WPP_SF_q","symbol_ids":["WPP_SF_q"]}
 {"@id":"__imp_load_WtdProcessString","symbol_ids":["__imp_load_WtdProcessString"]}
 {"@id":"dummyIMPGetIMEA","symbol_ids":["dummyIMPGetIMEA","dummyIMPSetIMEA"]}

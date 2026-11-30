@@ -7,4 +7,3 @@
 {"@id":"NtUserUnlockWindowStation","symbol_ids":["NtUserUnlockWindowStation","UnlockWindowStation"]}
 {"@id":"SetMenuInfo","symbol_ids":["SetMenuInfo"]}
 {"@id":"`LoadCursorIconFromFileMap'::`1'::filt$0","symbol_ids":["`LoadCursorIconFromFileMap'::`1'::filt$0"]}
-{"@id":"wil_details_NtUpdateWnfStateData","symbol_ids":["wil_details_NtUpdateWnfStateData"]}

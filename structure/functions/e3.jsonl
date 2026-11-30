@@ -1,4 +1,5 @@
 {"@id":"#ordinal2519","symbol_ids":["#ordinal2519","NtUserEnableMouseInputForCursorSuppression"]}
+{"@id":"?BitmapSize@@YAHJJJPEAJ@Z","symbol_ids":["?BitmapSize@@YAHJJJPEAJ@Z"]}
 {"@id":"?EcImeGetDocFeedMin@@YAKPEAUtagED@@PEAD@Z","symbol_ids":["?EcImeGetDocFeedMin@@YAKPEAUtagED@@PEAD@Z"]}
 {"@id":"?IncLocalAtomCount@@YAGG@Z","symbol_ids":["?IncLocalAtomCount@@YAGG@Z"]}
 {"@id":"?xxxBNGetDC@@YAPEAUHDC__@@PEAUtagBUTN@@PEAPEAUHBRUSH__@@@Z","symbol_ids":["?xxxBNGetDC@@YAPEAUHDC__@@PEAUtagBUTN@@PEAPEAUHBRUSH__@@@Z","xxxBNGetDC"]}
@@ -12,5 +13,4 @@
 {"@id":"NtUserShutdownBlockReasonQuery","symbol_ids":["NtUserShutdownBlockReasonQuery","ShutdownBlockReasonQuery"]}
 {"@id":"ReleaseDC","symbol_ids":["ReleaseDC"]}
 {"@id":"_MonitorFromRect$filt$1","symbol_ids":["_MonitorFromRect$filt$1"]}
-{"@id":"__xxxTooltipCallback","symbol_ids":["__xxxTooltipCallback"]}
 {"@id":"`RtlGetIdFromDirectory'::`1'::filt$0","symbol_ids":["`RtlGetIdFromDirectory'::`1'::filt$0"]}

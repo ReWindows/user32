@@ -11,4 +11,3 @@
 {"@id":"LoadAcceleratorsW","symbol_ids":["LoadAcceleratorsW"]}
 {"@id":"NtRIMGetDevicePreparsedDataLockfree","symbol_ids":["NtRIMGetDevicePreparsedDataLockfree","RIMGetDevicePreparsedDataLockfree"]}
 {"@id":"__ClientCallLocalMouseHooks","symbol_ids":["__ClientCallLocalMouseHooks"]}
-{"@id":"wil_StagingConfig_LogStagedFeatureUsage","symbol_ids":["wil_StagingConfig_LogStagedFeatureUsage"]}

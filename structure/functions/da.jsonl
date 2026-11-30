@@ -1,7 +1,6 @@
 {"@id":"??0HashTableIter@?$HashTable@PEAX@@AEAA@PEAU_RTL_DYNAMIC_HASH_TABLE_ENTRY@@@Z","symbol_ids":["??0HashTableIter@?$HashTable@PEAX@@AEAA@PEAU_RTL_DYNAMIC_HASH_TABLE_ENTRY@@@Z"]}
 {"@id":"?CommonCreateDesktop@@YAPEAUHDESK__@@PEAU_UNICODE_STRING@@0PEAU_devicemodeW@@KKPEAU_SECURITY_ATTRIBUTES@@K@Z","symbol_ids":["?CommonCreateDesktop@@YAPEAUHDESK__@@PEAU_UNICODE_STRING@@0PEAU_devicemodeW@@KKPEAU_SECURITY_ATTRIBUTES@@K@Z"]}
 {"@id":"?FlipUserTextOutW@@YAHPEAUHDC__@@HHPEBGH@Z","symbol_ids":["?FlipUserTextOutW@@YAHPEAUHDC__@@HHPEBGH@Z"]}
-{"@id":"?RenderTooltip@@YAXPEAUHWND__@@PEAUHDC__@@PEAUTooltipInfo@@@Z","symbol_ids":["?RenderTooltip@@YAXPEAUHWND__@@PEAUHDC__@@PEAUTooltipInfo@@@Z"]}
 {"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z","symbol_ids":["?StringCchCopyW@@YAJPEAG_KPEBG@Z","StringCchCopyW"]}
 {"@id":"?ValidateDialogPwnd@@YAHPEAUtagWND@@@Z","symbol_ids":["?ValidateDialogPwnd@@YAHPEAUtagWND@@@Z","ValidateDialogPwnd"]}
 {"@id":"CalcMenuBar","symbol_ids":["CalcMenuBar","NtUserCalcMenuBar"]}

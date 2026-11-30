@@ -1,8 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":224272,"/size":32,"@id":"DefMDIChildProcA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193296,"/size":16,"@id":"HiliteMenuItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76480,"/size":24,"@id":"LoadImageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518464,"/size":592,"@id":"PaintDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204668,"/size":88,"@id":"WPP_SF_qq"}
-{"/cfg_edges":[],"/instructions":[],"/rva":595696,"/size":128,"@id":"__fnTOUCHHITTESTING"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213708,"/size":13,"@id":"`_GetChildControl'::`1'::filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200644,"/size":144,"@id":"wil_details_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209136,"/size":32,"@id":"DefMDIChildProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188400,"/size":16,"@id":"HiliteMenuItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74992,"/size":24,"@id":"LoadImageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504640,"/size":592,"@id":"PaintDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582784,"/size":128,"@id":"__fnTOUCHHITTESTING"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198380,"/size":13,"@id":"`_GetChildControl'::`1'::filt$0"}

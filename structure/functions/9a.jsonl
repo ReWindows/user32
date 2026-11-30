@@ -6,7 +6,5 @@
 {"@id":"GetDialogDpiChangeBehavior","symbol_ids":["GetDialogDpiChangeBehavior"]}
 {"@id":"GetMessageW","symbol_ids":["GetMessageW"]}
 {"@id":"NtUserUnregisterSessionPort","symbol_ids":["NtUserUnregisterSessionPort","UnregisterSessionPort"]}
-{"@id":"WPP_SF_qqDDDl","symbol_ids":["WPP_SF_qqDDDl"]}
-{"@id":"WPP_SF_qslDD","symbol_ids":["WPP_SF_qslDD"]}
 {"@id":"__ClientCopyDDEOut2","symbol_ids":["__ClientCopyDDEOut2"]}
 {"@id":"dummyImmLoadLayout","symbol_ids":["dummyImmLoadLayout"]}
