@@ -1,1 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":71680,"/size":272,"@id":"GetUserObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427856,"/size":16,"@id":"?DispatchLocalLock@@YAPEAXPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366100,"/size":308,"@id":"?ECSetMargin@@YAXPEAUtagED@@IJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107188,"/size":217,"@id":"?GetRegistryKeyValue@@YAKPEAG0PEAU_KEY_VALUE_PARTIAL_INFORMATION@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27480,"/size":168,"@id":"?ImeWndCreateHandler@@YAJPEAUtagIMEUI@@PEAUtagCREATESTRUCTW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417816,"/size":220,"@id":"?MLSetHandle@@YAXPEAUtagED@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425760,"/size":96,"@id":"DdeUnaccessData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210352,"/size":16,"@id":"EnableNonClientDpiScaling"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449664,"/size":224,"@id":"GetMagnificationDesktopColorEffect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517936,"/size":64,"@id":"GetUserObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212512,"/size":16,"@id":"NtUserPaintMonitor"}
