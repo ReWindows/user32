@@ -1,13 +1,13 @@
 {"/rva":177744,"/size":0,"/vaddr":6442628688,"@id":"#ordinal1554"}
-{"/rva":508072,"/size":184,"/vaddr":6442959016,"@id":"?CreatePalmRejectionDelayZoneInternal@@YAJPEAUIVisualPartner2@Composition@UI@Windows@@PEBUtagRECT@@01HPEAK@Z"}
+{"/rva":508104,"/size":184,"/vaddr":6442959048,"@id":"?CreatePalmRejectionDelayZoneInternal@@YAJPEAUIVisualPartner2@Composition@UI@Windows@@PEBUtagRECT@@01HPEAK@Z"}
 {"/rva":689000,"/size":0,"/vaddr":6443139944,"@id":"?s_instance@UserWindowPropMangerClassA@@0PEAV1@EA"}
-{"/rva":383760,"/size":480,"/vaddr":6442834704,"@id":"EditWndProcWorker"}
+{"/rva":383792,"/size":480,"/vaddr":6442834736,"@id":"EditWndProcWorker"}
 {"/procedure_size":288,"/rva":9668,"/size":288,"/vaddr":6442460612,"@id":"GetSizeDialogTemplate"}
-{"/rva":544944,"/size":80,"/vaddr":6442995888,"@id":"GetWindowBordersForDpi"}
+{"/rva":544976,"/size":80,"/vaddr":6442995920,"@id":"GetWindowBordersForDpi"}
 {"/rva":207376,"/size":16,"/vaddr":6442658320,"@id":"NtUserLockWindowStation"}
 {"/rva":208096,"/size":16,"/vaddr":6442659040,"@id":"RealChildWindowFromPoint"}
 {"/rva":208976,"/size":16,"/vaddr":6442659920,"@id":"SetMenuContextHelpId"}
-{"/rva":314256,"/size":32,"/vaddr":6442765200,"@id":"SetWindowsHookA"}
+{"/rva":314288,"/size":32,"/vaddr":6442765232,"@id":"SetWindowsHookA"}
 {"/rva":563920,"/size":0,"/vaddr":6443014864,"@id":"__imp_NtUserBeginLayoutUpdate"}
 {"/rva":563872,"/size":0,"/vaddr":6443014816,"@id":"__imp_NtUserCanBrokerForceForeground"}
 {"/rva":562608,"/size":0,"/vaddr":6443013552,"@id":"__imp_NtUserInjectMouseInput"}

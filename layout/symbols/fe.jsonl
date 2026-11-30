@@ -1,6 +1,6 @@
 {"/rva":161464,"/size":152,"/vaddr":6442612408,"@id":"??_GUserWinPropList@@QEAAPEAXI@Z"}
 {"/rva":141888,"/size":0,"/vaddr":6442592832,"@id":"?RealSystemParametersInfoA@@YAHIIPEAXI@Z"}
-{"/rva":432528,"/size":476,"/vaddr":6442883472,"@id":"?xxxLBDrawLBItem@@YAXPEAUtagLBIV@@HPEAUtagRECT@@HPEAUHBRUSH__@@@Z"}
+{"/rva":432560,"/size":476,"/vaddr":6442883504,"@id":"?xxxLBDrawLBItem@@YAXPEAUtagLBIV@@HPEAUtagRECT@@HPEAUHBRUSH__@@@Z"}
 {"/rva":49332,"/size":124,"/vaddr":6442500276,"@id":"GetScreenRectForDpiContext"}
 {"/rva":207136,"/size":16,"/vaddr":6442658080,"@id":"NtUserInteractiveControlQueryUsage"}
 {"/rva":209536,"/size":16,"/vaddr":6442660480,"@id":"TrackMouseEvent"}

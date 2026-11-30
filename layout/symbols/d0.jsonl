@@ -1,9 +1,9 @@
 {"/rva":571376,"/size":0,"/vaddr":6443022320,"@id":"??_C@_1BA@MLFFE@?$AAu?$AAn?$AAa?$AAw?$AAa?$AAr?$AAe@"}
 {"/rva":114352,"/size":104,"/vaddr":6442565296,"@id":"?CliImmSetHotKeyWorker@@YAHKIIPEAUHKL__@@K@Z"}
-{"/rva":314560,"/size":48,"/vaddr":6442765504,"@id":"?InsertIntoChain@?$CBaseLocalHook@$06@@UEAAXPEAXPEAPEAVILocalHook@@_N@Z"}
+{"/rva":314592,"/size":48,"/vaddr":6442765536,"@id":"?InsertIntoChain@?$CBaseLocalHook@$06@@UEAAXPEAXPEAPEAVILocalHook@@_N@Z"}
 {"/rva":166020,"/size":0,"/vaddr":6442616964,"@id":"?SP_GetFmtValueW@@YAPEBGPEBGPEAH@Z"}
 {"/rva":63608,"/size":0,"/vaddr":6442514552,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
-{"/rva":482712,"/size":544,"/vaddr":6442933656,"@id":"?SvSpontUnadvise@@YAHPEAUtagSVR_CONV_INFO@@_J@Z"}
+{"/rva":482744,"/size":544,"/vaddr":6442933688,"@id":"?SvSpontUnadvise@@YAHPEAUtagSVR_CONV_INFO@@_J@Z"}
 {"/rva":689888,"/size":0,"/vaddr":6443140832,"@id":"?gcsHdc@@3U_RTL_CRITICAL_SECTION@@A"}
 {"/rva":205232,"/size":0,"/vaddr":6442656176,"@id":"DwmKernelShutdown"}
 {"/procedure_size":456,"/rva":125688,"/size":456,"/vaddr":6442576632,"@id":"InitOemXlateTables"}

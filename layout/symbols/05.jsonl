@@ -2,13 +2,13 @@
 {"/rva":120120,"/size":104,"/vaddr":6442571064,"@id":"?FreeLookasideEntry@@YAXPEAU_LOOKASIDE@@PEAX@Z"}
 {"/rva":177696,"/size":16,"/vaddr":6442628640,"@id":"?GetHookType@?$CBaseLocalHook@$06@@UEBAIXZ"}
 {"/rva":126160,"/size":0,"/vaddr":6442577104,"@id":"?GetWindowWorker@@YAPEAUtagWND@@PEAU1@IH@Z"}
-{"/rva":523344,"/size":112,"/vaddr":6442974288,"@id":"?RealDrawCaption@@YAHPEAUHWND__@@PEAUHDC__@@PEBUtagRECT@@I@Z"}
+{"/rva":523376,"/size":112,"/vaddr":6442974320,"@id":"?RealDrawCaption@@YAHPEAUHWND__@@PEAUHDC__@@PEBUtagRECT@@I@Z"}
 {"/rva":689064,"/size":0,"/vaddr":6443140008,"@id":"?gpfnAvSetMmThreadPriority@@3P6AHPEAXW4_AVRT_PRIORITY@@@ZEA"}
 {"/rva":573840,"/size":0,"/vaddr":6443024784,"@id":"?szWindowsKey@@3QBGB"}
-{"/rva":342496,"/size":640,"/vaddr":6442793440,"@id":"DisplayExitWindowsWarnings"}
+{"/rva":342528,"/size":640,"/vaddr":6442793472,"@id":"DisplayExitWindowsWarnings"}
 {"/rva":155840,"/size":208,"/vaddr":6442606784,"@id":"EnumDisplayDevicesW"}
-{"/rva":504480,"/size":16,"/vaddr":6442955424,"@id":"IsCharLowerWStub"}
-{"/rva":466192,"/size":48,"/vaddr":6442917136,"@id":"MessageBoxExA"}
+{"/rva":504512,"/size":16,"/vaddr":6442955456,"@id":"IsCharLowerWStub"}
+{"/rva":466224,"/size":48,"/vaddr":6442917168,"@id":"MessageBoxExA"}
 {"/rva":209600,"/size":0,"/vaddr":6442660544,"@id":"NtUserUnlockWindowStation"}
 {"/rva":5376,"/size":68,"/vaddr":6442456320,"@id":"SetMenuInfo"}
 {"/rva":209264,"/size":16,"/vaddr":6442660208,"@id":"SetWindowFeedbackSetting"}
@@ -17,4 +17,4 @@
 {"/rva":557680,"/size":0,"/vaddr":6443008624,"@id":"__imp_IsDBCSLeadByte"}
 {"/rva":562112,"/size":0,"/vaddr":6443013056,"@id":"__imp_NtRIMUpdateInputObserverRegistration"}
 {"/rva":559576,"/size":0,"/vaddr":6443010520,"@id":"__imp_NtUserChangeDisplaySettings"}
-{"/procedure_size":21,"/rva":216907,"/size":21,"/vaddr":6442667851,"@id":"`LoadCursorIconFromFileMap'::`1'::filt$0"}
+{"/procedure_size":21,"/rva":216939,"/size":21,"/vaddr":6442667883,"@id":"`LoadCursorIconFromFileMap'::`1'::filt$0"}

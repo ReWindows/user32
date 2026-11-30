@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":153492,"/size":204,"@id":"?AppModelPolicy_GetPolicy_Internal@@YAJPEAXW4AppModelPolicy_Type@@PEAW4AppModelPolicy_PolicyValue@@PEAU_PS_PKG_CLAIM@@PEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191404,"/size":240,"@id":"?GetCascadeWindowPos@@YAXPEBUtagRECT@@HPEAU1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153124,"/size":60,"@id":"?IsMetaFile@@YAHPEAUHDC__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495380,"/size":244,"@id":"?UpdateLinkIfChanged@@YAHPEAUtagADVISE_LINK@@PEAUtagXACT_INFO@@PEAUtagCONV_INFO@@0PEAHK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317664,"/size":80,"@id":"GetPointerFramePenInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514320,"/size":64,"@id":"OpenIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495412,"/size":244,"@id":"?UpdateLinkIfChanged@@YAHPEAUtagADVISE_LINK@@PEAUtagXACT_INFO@@PEAUtagCONV_INFO@@0PEAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317696,"/size":80,"@id":"GetPointerFramePenInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514352,"/size":64,"@id":"OpenIcon"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176448,"/size":128,"@id":"SetClassLongPtrW"}

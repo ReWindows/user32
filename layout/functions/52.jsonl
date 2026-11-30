@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":150372,"/size":198,"@id":"?InternalFindWindowExA@@YAPEAUHWND__@@PEAU1@0PEBD1K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424912,"/size":208,"@id":"?SetLastDDEMLError@@YAXPEAUtagCL_INSTANCE_INFO@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424944,"/size":208,"@id":"?SetLastDDEMLError@@YAXPEAUtagCL_INSTANCE_INFO@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185824,"/size":173,"@id":"?ShiftMenuIDs@@YAXPEAUtagWND@@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22012,"/size":132,"@id":"?StringDuplicateW@@YAPEAGPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7648,"/size":112,"@id":"GetNextDlgTabItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79520,"/size":192,"@id":"MapWindowPoints"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208048,"/size":16,"@id":"NtRIMSetTestModeStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521904,"/size":144,"@id":"__fnSENTDDEMSG"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521936,"/size":144,"@id":"__fnSENTDDEMSG"}

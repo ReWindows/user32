@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":161464,"/size":152,"@id":"??_GUserWinPropList@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141888,"/size":805,"@id":"?RealSystemParametersInfoA@@YAHIIPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":432528,"/size":476,"@id":"?xxxLBDrawLBItem@@YAXPEAUtagLBIV@@HPEAUtagRECT@@HPEAUHBRUSH__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432560,"/size":476,"@id":"?xxxLBDrawLBItem@@YAXPEAUtagLBIV@@HPEAUtagRECT@@HPEAUHBRUSH__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49332,"/size":124,"@id":"GetScreenRectForDpiContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41892,"/size":736,"@id":"_MonitorFromRect"}

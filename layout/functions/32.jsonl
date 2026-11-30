@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":373380,"/size":48,"@id":"?ECSaveUndo@@YAXPEAUtagUNDO@@0H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516688,"/size":160,"@id":"?SetVideoTimeout@@YAHK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511936,"/size":32,"@id":"ArrangeIconicWindows"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526848,"/size":156,"@id":"GetClassNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":532676,"/size":175,"@id":"GetTargetVirtualization"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373412,"/size":48,"@id":"?ECSaveUndo@@YAXPEAUtagUNDO@@0H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516720,"/size":160,"@id":"?SetVideoTimeout@@YAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511968,"/size":32,"@id":"ArrangeIconicWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526880,"/size":156,"@id":"GetClassNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532708,"/size":175,"@id":"GetTargetVirtualization"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28144,"/size":36,"@id":"InflateRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218832,"/size":21,"@id":"IsZoomed$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218864,"/size":21,"@id":"IsZoomed$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172928,"/size":32,"@id":"PostQuitMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176576,"/size":48,"@id":"RegisterLogonProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":549012,"/size":580,"@id":"TouchTargetingRankForRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549044,"/size":580,"@id":"TouchTargetingRankForRect"}

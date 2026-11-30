@@ -1,11 +1,11 @@
 {"/rva":175008,"/size":0,"/vaddr":6442625952,"@id":"#ordinal2581"}
 {"/rva":205440,"/size":0,"/vaddr":6442656384,"@id":"#ordinal2631"}
 {"/rva":121116,"/size":0,"/vaddr":6442572060,"@id":"?AddInstance@@YAPEAXPEAX@Z"}
-{"/rva":505124,"/size":264,"/vaddr":6442956068,"@id":"?CleanupWinpropManager@UserWindowPropMangerClassA@@SAXXZ"}
-{"/rva":420248,"/size":232,"/vaddr":6442871192,"@id":"?CopyPalette@@YAPEAUHPALETTE__@@PEAU1@@Z"}
-{"/rva":507856,"/size":216,"/vaddr":6442958800,"@id":"?CreatePalmRejectionDelayZone@@YAJPEAUIInspectable@@PEBUtagRECT@@HPEAK@Z"}
+{"/rva":505156,"/size":264,"/vaddr":6442956100,"@id":"?CleanupWinpropManager@UserWindowPropMangerClassA@@SAXXZ"}
+{"/rva":420280,"/size":232,"/vaddr":6442871224,"@id":"?CopyPalette@@YAPEAUHPALETTE__@@PEAU1@@Z"}
+{"/rva":507888,"/size":216,"/vaddr":6442958832,"@id":"?CreatePalmRejectionDelayZone@@YAJPEAUIInspectable@@PEBUtagRECT@@HPEAK@Z"}
 {"/rva":133288,"/size":0,"/vaddr":6442584232,"@id":"?GetNextWordbreak@@YAPEBGKPEBG0KPEAUDRAWTEXTDATA@@@Z"}
-{"/rva":429472,"/size":508,"/vaddr":6442880416,"@id":"?LBPrintCallback@@YAHPEAUHDC__@@_J_KHH@Z"}
+{"/rva":429504,"/size":508,"/vaddr":6442880448,"@id":"?LBPrintCallback@@YAHPEAUHDC__@@_J_KHH@Z"}
 {"/rva":162688,"/size":80,"/vaddr":6442613632,"@id":"CharToOemA"}
 {"/rva":123136,"/size":80,"/vaddr":6442574080,"@id":"CtxInitUser32"}
 {"/rva":134512,"/size":144,"/vaddr":6442585456,"@id":"EnableMenuItem"}
@@ -14,9 +14,9 @@
 {"/rva":204432,"/size":16,"/vaddr":6442655376,"@id":"NtUserAcquireIAMKey"}
 {"/rva":206288,"/size":16,"/vaddr":6442657232,"@id":"NtUserGetPointerDeviceRects"}
 {"/rva":148304,"/size":144,"/vaddr":6442599248,"@id":"RtlGetExpWinVer"}
-{"/rva":355344,"/size":176,"/vaddr":6442806288,"@id":"SetDialogDpiChangeBehavior"}
+{"/rva":355376,"/size":176,"/vaddr":6442806320,"@id":"SetDialogDpiChangeBehavior"}
 {"/rva":208848,"/size":16,"/vaddr":6442659792,"@id":"SetGestureConfig"}
 {"/rva":563976,"/size":0,"/vaddr":6443014920,"@id":"__guard_check_icall_fptr"}
 {"/rva":561096,"/size":0,"/vaddr":6443012040,"@id":"__imp_NtUserBuildNameList"}
 {"/rva":560800,"/size":0,"/vaddr":6443011744,"@id":"__imp_NtUserUpdateInstance"}
-{"/procedure_size":28,"/rva":219083,"/size":28,"/vaddr":6442670027,"@id":"__xxxClientBroadcastThemeChange$fin$0"}
+{"/procedure_size":28,"/rva":219115,"/size":28,"/vaddr":6442670059,"@id":"__xxxClientBroadcastThemeChange$fin$0"}

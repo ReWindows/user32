@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":205840,"/size":16,"@id":"#ordinal2512"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11056,"/size":125,"@id":"?FixupDlgLogFont@@YAHPEAUHDC__@@PEAUtagLOGFONTW@@PEAUDLGTEMPLATE2@@EPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416632,"/size":468,"@id":"?SLUndo@@YAHPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416664,"/size":468,"@id":"?SLUndo@@YAHPEAUtagED@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206528,"/size":16,"@id":"GetScrollBarInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206544,"/size":16,"@id":"GetSystemDpiForProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37436,"/size":244,"@id":"GetWindowBordersForDpiWithCompatFlags2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166096,"/size":388,"@id":"GetWindowRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500304,"/size":224,"@id":"MapVirtualKeyExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500336,"/size":224,"@id":"MapVirtualKeyExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209472,"/size":16,"@id":"NtUserSignalRedirectionStartComplete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217365,"/size":63,"@id":"_MonitorFromRect$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217397,"/size":63,"@id":"_MonitorFromRect$filt$0"}

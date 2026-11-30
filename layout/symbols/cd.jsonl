@@ -2,7 +2,7 @@
 {"/rva":5148,"/size":0,"/vaddr":6442456092,"@id":"?CvtDec@@YAXHPEAPEAG@Z"}
 {"/rva":156468,"/size":0,"/vaddr":6442607412,"@id":"?InternalEnumProps@@YAHPEAUHWND__@@P6AH0PEBGPEAX@Z_JI@Z"}
 {"/rva":68508,"/size":260,"/vaddr":6442519452,"@id":"?SendRegisterMessageToClass@@YAXGIGPEAUHWND__@@H@Z"}
-{"/rva":512016,"/size":160,"/vaddr":6442962960,"@id":"ChildWindowFromPoint"}
+{"/rva":512048,"/size":160,"/vaddr":6442962992,"@id":"ChildWindowFromPoint"}
 {"/rva":177776,"/size":0,"/vaddr":6442628720,"@id":"DdeSetQualityOfService"}
 {"/rva":205872,"/size":0,"/vaddr":6442656816,"@id":"GetExtendedPointerDeviceProperty"}
 {"/rva":152320,"/size":112,"/vaddr":6442603264,"@id":"RemovePropW"}

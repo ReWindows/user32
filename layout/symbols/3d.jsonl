@@ -1,11 +1,11 @@
 {"/rva":553720,"/size":0,"/vaddr":6443004664,"@id":"??_7CMouseHook@@6B@"}
 {"/rva":575056,"/size":0,"/vaddr":6443026000,"@id":"??_C@_1M@JCICNEMC@?$AA?$CI?$AA?$CF?$AA?$CD?$AAp?$AA?$CJ@"}
-{"/rva":314400,"/size":112,"/vaddr":6442765344,"@id":"?Call@?$CBaseLocalHook@$06@@UEAA_JH_K_J@Z"}
+{"/rva":314432,"/size":112,"/vaddr":6442765376,"@id":"?Call@?$CBaseLocalHook@$06@@UEAA_JH_K_J@Z"}
 {"/rva":53952,"/size":0,"/vaddr":6442504896,"@id":"?CopyBmp@@YAPEAUHBITMAP__@@PEAU1@HHI@Z"}
-{"/rva":498984,"/size":104,"/vaddr":6442949928,"@id":"?StringDuplicateA@@YAPEADPEBD@Z"}
+{"/rva":499016,"/size":104,"/vaddr":6442949960,"@id":"?StringDuplicateA@@YAPEADPEBD@Z"}
 {"/rva":195200,"/size":256,"/vaddr":6442646144,"@id":"CreateCursor"}
 {"/procedure_size":409,"/rva":195456,"/size":409,"/vaddr":6442646400,"@id":"CreateIcoCurIndirect"}
-{"/rva":474592,"/size":128,"/vaddr":6442925536,"@id":"DwmGetRedirSurfaceUpdateId"}
+{"/rva":474624,"/size":128,"/vaddr":6442925568,"@id":"DwmGetRedirSurfaceUpdateId"}
 {"/rva":172832,"/size":16,"/vaddr":6442623776,"@id":"MITSetInputDelegationMode"}
 {"/rva":204560,"/size":16,"/vaddr":6442655504,"@id":"NtUserCalcMenuBar"}
 {"/rva":207616,"/size":16,"/vaddr":6442658560,"@id":"NtUserPhysicalToLogicalDpiPointForWindow"}
@@ -13,5 +13,5 @@
 {"/rva":190688,"/size":20,"/vaddr":6442641632,"@id":"UserRealizePalette"}
 {"/rva":650392,"/size":0,"/vaddr":6443101336,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
 {"/rva":556688,"/size":0,"/vaddr":6443007632,"@id":"__imp_GdiCreateLocalEnhMetaFile"}
-{"/procedure_size":21,"/rva":216928,"/size":21,"/vaddr":6442667872,"@id":"`LoadCursorIconFromFileMap'::`1'::filt$1"}
+{"/procedure_size":21,"/rva":216960,"/size":21,"/vaddr":6442667904,"@id":"`LoadCursorIconFromFileMap'::`1'::filt$1"}
 {"/rva":721128,"/size":0,"/vaddr":6443172072,"@id":"ext-ms-win-edputil-policy-l1-1-0_NULL_THUNK_DATA_DLA"}

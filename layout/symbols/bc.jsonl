@@ -9,7 +9,7 @@
 {"/rva":689056,"/size":0,"/vaddr":6443140000,"@id":"?ghmodAvrt@@3PEAUHINSTANCE__@@EA"}
 {"/rva":103680,"/size":688,"/vaddr":6442554624,"@id":"CalcWakeMask"}
 {"/rva":189616,"/size":36,"/vaddr":6442640560,"@id":"DefFrameProcW"}
-{"/rva":444544,"/size":240,"/vaddr":6442895488,"@id":"DlgDirListA"}
+{"/rva":444576,"/size":240,"/vaddr":6442895520,"@id":"DlgDirListA"}
 {"/rva":205680,"/size":16,"/vaddr":6442656624,"@id":"NtUserGetCaretPos"}
 {"/rva":207072,"/size":16,"/vaddr":6442658016,"@id":"NtUserInjectKeyboardInput"}
 {"/procedure_size":196,"/rva":194780,"/size":196,"/vaddr":6442645724,"@id":"SendMessageTimeoutWorker"}

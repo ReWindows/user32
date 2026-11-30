@@ -1,11 +1,11 @@
-{"/rva":356560,"/size":300,"/vaddr":6442807504,"@id":"?FindMnemChar@@YAHPEAGGHH@Z"}
+{"/rva":356592,"/size":300,"/vaddr":6442807536,"@id":"?FindMnemChar@@YAHPEAGGHH@Z"}
 {"/rva":101372,"/size":0,"/vaddr":6442552316,"@id":"?GetHookChainHeadOfType@CLocalHookManager@@CAPEAPEAVILocalHook@@PEAUtagLOCALHOOKCOLLECTION@@I@Z"}
-{"/rva":420812,"/size":408,"/vaddr":6442871756,"@id":"?InternalCreateDataHandle@@YAPEAUHDDEDATA__@@PEAUtagCL_INSTANCE_INFO@@PEAEKKKGG@Z"}
+{"/rva":420844,"/size":408,"/vaddr":6442871788,"@id":"?InternalCreateDataHandle@@YAPEAUHDDEDATA__@@PEAUtagCL_INSTANCE_INFO@@PEAEKKKGG@Z"}
 {"/rva":205520,"/size":0,"/vaddr":6442656464,"@id":"EnumDisplayMonitors"}
-{"/procedure_size":21,"/rva":219646,"/size":21,"/vaddr":6442670590,"@id":"GetMenuItemID$filt$0"}
+{"/procedure_size":21,"/rva":219678,"/size":21,"/vaddr":6442670622,"@id":"GetMenuItemID$filt$0"}
 {"/rva":559216,"/size":0,"/vaddr":6443010160,"@id":"__imp_CsrClientCallServer"}
 {"/rva":557304,"/size":0,"/vaddr":6443008248,"@id":"__imp_GetProcessHeap"}
 {"/rva":562736,"/size":0,"/vaddr":6443013680,"@id":"__imp_NtUserGetWindowRgnEx"}
-{"/procedure_size":21,"/rva":510759,"/size":21,"/vaddr":6442961703,"@id":"`InnerGrayStringAorW'::`1'::filt$0"}
+{"/procedure_size":21,"/rva":510791,"/size":21,"/vaddr":6442961735,"@id":"`InnerGrayStringAorW'::`1'::filt$0"}
 {"/rva":557032,"/size":0,"/vaddr":6443007976,"@id":"api-ms-win-core-appinit-l1-1-0_NULL_THUNK_DATA"}
 {"/rva":557600,"/size":0,"/vaddr":6443008544,"@id":"api-ms-win-core-libraryloader-l1-2-0_NULL_THUNK_DATA"}

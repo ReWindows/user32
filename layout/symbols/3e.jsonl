@@ -1,9 +1,9 @@
 {"/rva":208768,"/size":0,"/vaddr":6442659712,"@id":"#ordinal2532"}
-{"/rva":494656,"/size":0,"/vaddr":6442945600,"@id":"#ordinal2535"}
+{"/rva":494688,"/size":0,"/vaddr":6442945632,"@id":"#ordinal2535"}
 {"/rva":176368,"/size":0,"/vaddr":6442627312,"@id":"#ordinal2619"}
 {"/rva":207184,"/size":0,"/vaddr":6442658128,"@id":"#ordinal2705"}
 {"/rva":584696,"/size":0,"/vaddr":6443035640,"@id":"??_C@_0BG@DLJOKLOE@MirrorDrvLoadedNotify@"}
-{"/rva":396768,"/size":856,"/vaddr":6442847712,"@id":"?MLMouseMotion@@YAXPEAUtagED@@IIPEAUtagPOINT@@@Z"}
+{"/rva":396800,"/size":856,"/vaddr":6442847744,"@id":"?MLMouseMotion@@YAXPEAUtagED@@IIPEAUtagPOINT@@@Z"}
 {"/rva":11188,"/size":40,"/vaddr":6442462132,"@id":"?SkipSz@@YAPEAEPEAG@Z"}
 {"/rva":211164,"/size":785,"/vaddr":6442662108,"@id":"?SmartStretchDIBits@@YAHPEAUHDC__@@HHHHHHHHPEAXKPEAUtagBITMAPINFO@@IK@Z"}
 {"/rva":100832,"/size":392,"/vaddr":6442551776,"@id":"CallNextHookEx"}

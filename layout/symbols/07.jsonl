@@ -2,11 +2,11 @@
 {"/rva":205600,"/size":0,"/vaddr":6442656544,"@id":"#ordinal2711"}
 {"/rva":583664,"/size":0,"/vaddr":6443034608,"@id":"??_C@_1BE@DBKAINNB@?$AAO?$AAL?$AAE?$AA3?$AA2?$AA?4?$AAD?$AAL?$AAL@"}
 {"/rva":158784,"/size":56,"/vaddr":6442609728,"@id":"?FindAccResource@@YAPEAPEAUtagACCELCACHE@@PEAUHACCEL__@@PEAX@Z"}
-{"/rva":396384,"/size":184,"/vaddr":6442847328,"@id":"?MLKillFocus@@YAXPEAUtagED@@@Z"}
-{"/rva":430892,"/size":104,"/vaddr":6442881836,"@id":"?xxxCaretDestroy@@YAXPEAUtagLBIV@@@Z"}
+{"/rva":396416,"/size":184,"/vaddr":6442847360,"@id":"?MLKillFocus@@YAXPEAUtagED@@@Z"}
+{"/rva":430924,"/size":104,"/vaddr":6442881868,"@id":"?xxxCaretDestroy@@YAXPEAUtagLBIV@@@Z"}
 {"/procedure_size":145,"/rva":101412,"/size":145,"/vaddr":6442552356,"@id":"CLocalHookManager::CallNextHookInChain"}
-{"/rva":354720,"/size":80,"/vaddr":6442805664,"@id":"DefDlgProcA"}
-{"/rva":499408,"/size":272,"/vaddr":6442950352,"@id":"DrawCaptionTempA"}
+{"/rva":354752,"/size":80,"/vaddr":6442805696,"@id":"DefDlgProcA"}
+{"/rva":499440,"/size":272,"/vaddr":6442950384,"@id":"DrawCaptionTempA"}
 {"/rva":141616,"/size":272,"/vaddr":6442592560,"@id":"IsCoreWindow"}
 {"/procedure_size":139,"/rva":191256,"/size":139,"/vaddr":6442642200,"@id":"MDICheckCascadeRect"}
 {"/rva":204944,"/size":16,"/vaddr":6442655888,"@id":"NtUserDelegateCapturePointers"}

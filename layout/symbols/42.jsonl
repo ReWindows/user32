@@ -1,15 +1,15 @@
 {"/procedure_size":233,"/rva":66692,"/size":233,"/vaddr":6442517636,"@id":"<lambda_b27f91e059e05cd1fa5ef7f2f2bbd7fe>::operator()"}
 {"/rva":577632,"/size":0,"/vaddr":6443028576,"@id":"??_C@_0O@CPEIOMKM@UIA_HWNDWidth@"}
-{"/rva":314336,"/size":0,"/vaddr":6442765280,"@id":"??_G?$CBaseLocalHook@$06@@MEAAPEAXI@Z"}
+{"/rva":314368,"/size":0,"/vaddr":6442765312,"@id":"??_G?$CBaseLocalHook@$06@@MEAAPEAXI@Z"}
 {"/rva":118132,"/size":0,"/vaddr":6442569076,"@id":"?CItemInWindow@@YAHPEAUtagLBIV@@H@Z"}
 {"/rva":38336,"/size":192,"/vaddr":6442489280,"@id":"?CopyImageFromRes@@YAPEAUHICON__@@PEAG0PEAUtagCURSORFIND@@I@Z"}
-{"/rva":503304,"/size":412,"/vaddr":6442954248,"@id":"?ImeRunHelp@@YAXPEAG@Z"}
-{"/rva":445112,"/size":124,"/vaddr":6442896056,"@id":"?LBCalcItemRowsAndColumns@@YAXPEAUtagLBIV@@@Z"}
+{"/rva":503336,"/size":412,"/vaddr":6442954280,"@id":"?ImeRunHelp@@YAXPEAG@Z"}
+{"/rva":445144,"/size":124,"/vaddr":6442896088,"@id":"?LBCalcItemRowsAndColumns@@YAXPEAUtagLBIV@@@Z"}
 {"/rva":690568,"/size":0,"/vaddr":6443141512,"@id":"?gpfnOLERegisterDD@@3P6A_JXZEA"}
 {"/rva":155424,"/size":132,"/vaddr":6442606368,"@id":"ChangeDisplaySettingsExW"}
 {"/rva":174048,"/size":32,"/vaddr":6442624992,"@id":"CreateCaretStub"}
 {"/rva":205856,"/size":0,"/vaddr":6442656800,"@id":"GetDoubleClickTime"}
-{"/rva":504352,"/size":0,"/vaddr":6442955296,"@id":"GetPriorityClipboardFormat"}
+{"/rva":504384,"/size":0,"/vaddr":6442955328,"@id":"GetPriorityClipboardFormat"}
 {"/rva":207120,"/size":0,"/vaddr":6442658064,"@id":"InjectTouchInput"}
 {"/procedure_size":268,"/rva":182532,"/size":268,"/vaddr":6442633476,"@id":"ModifyMenuItem"}
 {"/rva":204720,"/size":16,"/vaddr":6442655664,"@id":"NtUserCloseDesktop"}
@@ -21,5 +21,5 @@
 {"/rva":563856,"/size":0,"/vaddr":6443014800,"@id":"__imp_NtUserValidateHandleSecure"}
 {"/rva":720984,"/size":0,"/vaddr":6443171928,"@id":"__imp_PowerSettingUnregisterNotification"}
 {"/rva":559472,"/size":0,"/vaddr":6443010416,"@id":"__imp_RtlAllocateHeap"}
-{"/procedure_size":21,"/rva":217022,"/size":21,"/vaddr":6442667966,"@id":"`IconFromBestImage'::`1'::filt$1"}
+{"/procedure_size":21,"/rva":217054,"/size":21,"/vaddr":6442667998,"@id":"`IconFromBestImage'::`1'::filt$1"}
 {"/rva":177744,"/size":0,"/vaddr":6442628688,"@id":"dummyImmGetOpenStatus"}
