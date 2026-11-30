@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":506048,"/size":16,"@id":"GetKeyNameTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172688,"/size":32,"@id":"GetProcessDefaultLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382848,"/size":252,"@id":"MLInsertchLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396848,"/size":392,"@id":"SLIchToLeftXPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498480,"/size":240,"@id":"ToAsciiEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179084,"/size":168,"@id":"xxxMDINext"}

@@ -1,0 +1,15 @@
+{"/rva":348776,"/size":176,"/vaddr":6442799720,"@id":"ECImmSetCompositionFont"}
+{"/rva":333296,"/size":192,"/vaddr":6442784240,"@id":"EndTask"}
+{"/rva":143040,"/size":240,"/vaddr":6442593984,"@id":"GetAsyncKeyState"}
+{"/rva":55920,"/size":64,"/vaddr":6442506864,"@id":"IsWindowEnabled"}
+{"/rva":172912,"/size":0,"/vaddr":6442623856,"@id":"MITSetForegroundRoutingInfo"}
+{"/rva":372420,"/size":308,"/vaddr":6442823364,"@id":"NextWordCallBack"}
+{"/rva":213392,"/size":0,"/vaddr":6442664336,"@id":"NtUserQuerySendMessage"}
+{"/rva":214000,"/size":16,"/vaddr":6442664944,"@id":"NtUserSetFallbackForeground"}
+{"/rva":214400,"/size":0,"/vaddr":6442665344,"@id":"NtUserSetWindowPlacement"}
+{"/rva":55860,"/size":60,"/vaddr":6442506804,"@id":"_EndUserApiHook"}
+{"/rva":533136,"/size":0,"/vaddr":6442984080,"@id":"__imp_CompareStringW"}
+{"/rva":538080,"/size":0,"/vaddr":6442989024,"@id":"__imp_NtUserDragObject"}
+{"/rva":535216,"/size":0,"/vaddr":6442986160,"@id":"__imp_NtUserTransformRect"}
+{"/rva":661848,"/size":0,"/vaddr":6443112792,"@id":"g_pfnImeWndProcW"}
+{"/rva":418768,"/size":1076,"/vaddr":6442869712,"@id":"xxxLBInsertItem"}

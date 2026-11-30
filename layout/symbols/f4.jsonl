@@ -1,0 +1,13 @@
+{"/rva":552248,"/size":0,"/vaddr":6443003192,"@id":"??_C@_06LKBCGDFD@Button?$AA@"}
+{"/rva":449168,"/size":24,"/vaddr":6442900112,"@id":"DefMDIChildProcA"}
+{"/rva":38480,"/size":48,"/vaddr":6442489424,"@id":"DefWindowProcWorker"}
+{"/rva":212640,"/size":0,"/vaddr":6442663584,"@id":"HiliteMenuItem"}
+{"/rva":97504,"/size":20,"/vaddr":6442548448,"@id":"LoadImageW"}
+{"/rva":506448,"/size":512,"/vaddr":6442957392,"@id":"PaintDesktop"}
+{"/rva":591344,"/size":0,"/vaddr":6443042288,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_service_private_l1_1_1_dll"}
+{"/rva":503408,"/size":112,"/vaddr":6442954352,"@id":"__fnTOUCHHITTESTING"}
+{"/rva":534552,"/size":0,"/vaddr":6442985496,"@id":"__imp_NtUserCreateWindowStation"}
+{"/rva":536504,"/size":0,"/vaddr":6442987448,"@id":"__imp_NtUserSetShellWindowEx"}
+{"/rva":536696,"/size":0,"/vaddr":6442987640,"@id":"__imp_NtUserSetTimer"}
+{"/rva":533776,"/size":0,"/vaddr":6442984720,"@id":"__imp_RtlFreeUnicodeString"}
+{"/rva":660952,"/size":0,"/vaddr":6443111896,"@id":"gpfnOLEOleUninitialize"}

@@ -1,0 +1,15 @@
+{"/rva":546432,"/size":0,"/vaddr":6442997376,"@id":"??_C@_1CO@GNIBFJNI@?$AAd?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAF?$AAi?$AAl?$AAt?$AAe?$AAr?$AAi?$AAn?$AAg?$AA?$AA@"}
+{"/rva":506048,"/size":16,"/vaddr":6442956992,"@id":"GetKeyNameTextW"}
+{"/rva":172688,"/size":32,"/vaddr":6442623632,"@id":"GetProcessDefaultLayout"}
+{"/rva":187648,"/size":8,"/vaddr":6442638592,"@id":"IsCharAlphaNumericWStub"}
+{"/rva":382848,"/size":252,"/vaddr":6442833792,"@id":"MLInsertchLine"}
+{"/rva":213360,"/size":16,"/vaddr":6442664304,"@id":"NtUserPromotePointer"}
+{"/rva":396848,"/size":392,"/vaddr":6442847792,"@id":"SLIchToLeftXPos"}
+{"/rva":411964,"/size":116,"/vaddr":6442862908,"@id":"StringCchCopyA"}
+{"/rva":498480,"/size":240,"/vaddr":6442949424,"@id":"ToAsciiEx"}
+{"/rva":532024,"/size":0,"/vaddr":6442982968,"@id":"__imp_GetLayout"}
+{"/rva":534248,"/size":0,"/vaddr":6442985192,"@id":"__imp_NtEnumerateKey"}
+{"/rva":534776,"/size":0,"/vaddr":6442985720,"@id":"__imp_NtUserCreateLocalMemHandle"}
+{"/rva":533240,"/size":0,"/vaddr":6442984184,"@id":"__imp_lstrlenA"}
+{"/rva":549280,"/size":0,"/vaddr":6443000224,"@id":"gwszShellFont"}
+{"/rva":179084,"/size":168,"/vaddr":6442630028,"@id":"xxxMDINext"}

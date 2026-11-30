@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":212960,"/size":16,"@id":"#ordinal2520"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52096,"/size":912,"@id":"ClientToScreen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309152,"/size":48,"@id":"CreateDialogIndirectParamA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47280,"/size":288,"@id":"DispatchClientMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217772,"/size":28,"@id":"GetScrollInfo$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10036,"/size":164,"@id":"InternalDdeCreateStringHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96624,"/size":112,"@id":"LookupIconIdFromDirectoryEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152320,"/size":32,"@id":"MapVirtualKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425488,"/size":164,"@id":"xxxInsureVisible"}

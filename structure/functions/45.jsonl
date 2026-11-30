@@ -1,0 +1,8 @@
+{"@id":"AdjustWindowRectExForDpi","symbol_ids":["AdjustWindowRectExForDpi"]}
+{"@id":"CreateSystemThreads","symbol_ids":["CreateSystemThreads"]}
+{"@id":"ImeWndCreateHandler","symbol_ids":["ImeWndCreateHandler"]}
+{"@id":"LoadIcoCur","symbol_ids":["LoadIcoCur"]}
+{"@id":"NtUserSetShellWindowEx","symbol_ids":["NtUserSetShellWindowEx","SetShellWindowEx"]}
+{"@id":"NtUserWaitForRedirectionStartComplete","symbol_ids":["NtUserWaitForRedirectionStartComplete","WaitForRedirectionStartComplete"]}
+{"@id":"TranslateAccelerator","symbol_ids":["TranslateAccelerator","TranslateAcceleratorA"]}
+{"@id":"__xxxClientCallDelegateThread","symbol_ids":["__xxxClientCallDelegateThread"]}

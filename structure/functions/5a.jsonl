@@ -1,0 +1,7 @@
+{"@id":"GetMessageTime","symbol_ids":["GetMessageTime"]}
+{"@id":"GetPointerFrameInfoHistory","symbol_ids":["GetPointerFrameInfoHistory"]}
+{"@id":"ProcessSyncDDEMessage","symbol_ids":["ProcessSyncDDEMessage"]}
+{"@id":"SetCaretBlinkTime","symbol_ids":["SetCaretBlinkTime"]}
+{"@id":"SetEnableState","symbol_ids":["SetEnableState"]}
+{"@id":"StringCbCatNW","symbol_ids":["StringCbCatNW"]}
+{"@id":"xxxBNGetDC","symbol_ids":["xxxBNGetDC"]}

@@ -1,0 +1,15 @@
+{"@id":"#ordinal2594","symbol_ids":["#ordinal2594","NtUserSetInteractiveCtrlRotationAngle"]}
+{"@id":"#ordinal2617","symbol_ids":["#ordinal2617","NtUserIsResizeLayoutSynchronizationEnabled"]}
+{"@id":"AllocUMHandle","symbol_ids":["AllocUMHandle"]}
+{"@id":"BuildHwndList","symbol_ids":["BuildHwndList"]}
+{"@id":"GetDialogBaseUnits","symbol_ids":["GetDialogBaseUnits"]}
+{"@id":"GetDlgItemTextA","symbol_ids":["GetDlgItemTextA"]}
+{"@id":"GetLastActivePopup","symbol_ids":["GetLastActivePopup"]}
+{"@id":"InitClsMenuNameW","symbol_ids":["InitClsMenuNameW"]}
+{"@id":"IsClipboardFormatAvailable","symbol_ids":["IsClipboardFormatAvailable","IsClipboardFormatAvailableStub"]}
+{"@id":"SetShellWindow","symbol_ids":["SetShellWindow"]}
+{"@id":"SetWindowTextW","symbol_ids":["SetWindowTextW"]}
+{"@id":"ShowStartGlass","symbol_ids":["ShowStartGlass"]}
+{"@id":"TraceLoggingRegisterEx","symbol_ids":["TraceLoggingRegisterEx"]}
+{"@id":"UnregisterDeviceNotification","symbol_ids":["UnregisterDeviceNotification"]}
+{"@id":"__ClientAddFontResourceW","symbol_ids":["__ClientAddFontResourceW"]}

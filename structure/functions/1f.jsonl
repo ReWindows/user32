@@ -1,0 +1,8 @@
+{"@id":"GetGuiResources","symbol_ids":["GetGuiResources","NtUserGetGuiResources"]}
+{"@id":"GetRect","symbol_ids":["GetRect"]}
+{"@id":"InitializePointerDeviceInjectionEx","symbol_ids":["InitializePointerDeviceInjectionEx","NtUserInitializePointerDeviceInjectionEx"]}
+{"@id":"NtUserRegisterHotKey","symbol_ids":["NtUserRegisterHotKey","RegisterHotKey"]}
+{"@id":"RegisterDManipHook","symbol_ids":["RegisterDManipHook"]}
+{"@id":"SetMagnificationDesktopColorEffect","symbol_ids":["SetMagnificationDesktopColorEffect"]}
+{"@id":"SetProgmanWindow","symbol_ids":["SetProgmanWindow"]}
+{"@id":"SetRectEmpty","symbol_ids":["SetRectEmpty"]}

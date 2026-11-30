@@ -1,0 +1,6 @@
+{"@id":"GetRemoteKeyboardLayoutFromConfigData","symbol_ids":["GetRemoteKeyboardLayoutFromConfigData"]}
+{"@id":"GetWindowStationName","symbol_ids":["GetWindowStationName"]}
+{"@id":"ImpersonateDdeClientWindow","symbol_ids":["ImpersonateDdeClientWindow","NtUserImpersonateDdeClientWindow"]}
+{"@id":"IsWindow","symbol_ids":["IsWindow"]}
+{"@id":"LaunchHelp","symbol_ids":["LaunchHelp"]}
+{"@id":"MLInsertCrCrLf","symbol_ids":["MLInsertCrCrLf"]}

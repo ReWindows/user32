@@ -1,0 +1,14 @@
+{"@id":"#ordinal2581","symbol_ids":["#ordinal2581","GetWindowTrackInfoAsync"]}
+{"@id":"CharToOemA","symbol_ids":["CharToOemA"]}
+{"@id":"CtxInitUser32","symbol_ids":["CtxInitUser32"]}
+{"@id":"ECMenu","symbol_ids":["ECMenu"]}
+{"@id":"ECSetText","symbol_ids":["ECSetText"]}
+{"@id":"EnableMenuItem","symbol_ids":["EnableMenuItem"]}
+{"@id":"InjectMouseInput","symbol_ids":["InjectMouseInput","NtUserInjectMouseInput"]}
+{"@id":"IntersectRect","symbol_ids":["IntersectRect"]}
+{"@id":"MLEnsureCaretVisible","symbol_ids":["MLEnsureCaretVisible"]}
+{"@id":"RtlGetExpWinVer","symbol_ids":["RtlGetExpWinVer"]}
+{"@id":"SetDialogDpiChangeBehavior","symbol_ids":["SetDialogDpiChangeBehavior"]}
+{"@id":"UserGetCharDimensionsEx","symbol_ids":["UserGetCharDimensionsEx"]}
+{"@id":"_GetNextDlgGroupItem","symbol_ids":["_GetNextDlgGroupItem"]}
+{"@id":"__xxxClientBroadcastThemeChange$fin$0","symbol_ids":["__xxxClientBroadcastThemeChange$fin$0"]}

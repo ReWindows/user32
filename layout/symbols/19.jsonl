@@ -1,0 +1,16 @@
+{"/rva":465120,"/size":0,"/vaddr":6442916064,"@id":"#ordinal1550"}
+{"/rva":213344,"/size":0,"/vaddr":6442664288,"@id":"#ordinal2608"}
+{"/rva":552280,"/size":0,"/vaddr":6443003224,"@id":"??_C@_08NGGNOKDJ@ComboBox?$AA@"}
+{"/rva":303648,"/size":32,"/vaddr":6442754592,"@id":"EnumPropsExA"}
+{"/procedure_size":57,"/rva":216829,"/size":57,"/vaddr":6442667773,"@id":"MonitorFromRect$filt$0"}
+{"/rva":310496,"/size":176,"/vaddr":6442761440,"@id":"WOWFindResourceExWCover"}
+{"/rva":545188,"/size":0,"/vaddr":6442996132,"@id":"__guard_iat_table"}
+{"/rva":532776,"/size":0,"/vaddr":6442983720,"@id":"__imp_MapViewOfFileEx"}
+{"/rva":535320,"/size":0,"/vaddr":6442986264,"@id":"__imp_NtMITCoreMsgKSend"}
+{"/rva":535344,"/size":0,"/vaddr":6442986288,"@id":"__imp_NtMITDeactivateInputProcessing"}
+{"/rva":538376,"/size":0,"/vaddr":6442989320,"@id":"__imp_NtUserGetRawInputDeviceInfo"}
+{"/rva":535608,"/size":0,"/vaddr":6442986552,"@id":"__imp_NtUserMNDragOver"}
+{"/rva":536520,"/size":0,"/vaddr":6442987464,"@id":"__imp_NtUserSetProcessRestrictionExemption"}
+{"/rva":172912,"/size":0,"/vaddr":6442623856,"@id":"dummyIMPGetIMEA"}
+{"/rva":657216,"/size":0,"/vaddr":6443108160,"@id":"pfnGetExpWinVer"}
+{"/rva":154584,"/size":460,"/vaddr":6442605528,"@id":"xxxCheckDefPushButton"}

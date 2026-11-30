@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":496672,"/size":32,"@id":"#ordinal2562"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210736,"/size":16,"@id":"CheckProcessSession"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128528,"/size":132,"@id":"GetMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33072,"/size":656,"@id":"GetMonitorInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172736,"/size":16,"@id":"MITCoreMsgKOpenConnectionTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497520,"/size":32,"@id":"SetDoubleClickTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11424,"/size":32,"@id":"SetWindowLongPtrA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442908,"/size":64,"@id":"xxxLBoxDoDeleteItems"}

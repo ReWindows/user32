@@ -1,0 +1,16 @@
+{"@id":"BNCalcRect","symbol_ids":["BNCalcRect"]}
+{"@id":"DdeReconnect","symbol_ids":["DdeReconnect"]}
+{"@id":"DdeUninitialize","symbol_ids":["DdeUninitialize"]}
+{"@id":"DeregisterShellHookWindow","symbol_ids":["DeregisterShellHookWindow"]}
+{"@id":"DwmGetRemoteSessionOcclusionState","symbol_ids":["DwmGetRemoteSessionOcclusionState","NtUserDwmGetRemoteSessionOcclusionState"]}
+{"@id":"GetKeyState","symbol_ids":["GetKeyState"]}
+{"@id":"GetSysColorBrush","symbol_ids":["GetSysColorBrush"]}
+{"@id":"GhostWindowFromHungWindow","symbol_ids":["GhostWindowFromHungWindow","NtUserGhostWindowFromHungWindow"]}
+{"@id":"HMValidateHandle","symbol_ids":["HMValidateHandle"]}
+{"@id":"InitDManipHook","symbol_ids":["InitDManipHook"]}
+{"@id":"MixRGBI","symbol_ids":["MixRGBI"]}
+{"@id":"SetScrollInfo$fin$0","symbol_ids":["SetScrollInfo$fin$0"]}
+{"@id":"StringExHandleOtherFlagsW","symbol_ids":["StringExHandleOtherFlagsW"]}
+{"@id":"__fnINLPKDRAWSWITCHWND","symbol_ids":["__fnINLPKDRAWSWITCHWND"]}
+{"@id":"__imp_load_PowerUnregisterSuspendResumeNotification","symbol_ids":["__imp_load_PowerUnregisterSuspendResumeNotification"]}
+{"@id":"xxxCBPaint","symbol_ids":["xxxCBPaint"]}

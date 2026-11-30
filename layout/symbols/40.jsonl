@@ -1,0 +1,15 @@
+{"/rva":59680,"/size":0,"/vaddr":6442510624,"@id":"#ordinal2707"}
+{"/rva":546144,"/size":0,"/vaddr":6442997088,"@id":"??_C@_1GM@LEOCNEBI@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4?$AAm?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?4?$AAc?$AAo?$AAm?$AA?1?$AAS?$AAM?$AAI@"}
+{"/rva":466656,"/size":272,"/vaddr":6442917600,"@id":"ClRespExecuteAck"}
+{"/rva":303680,"/size":32,"/vaddr":6442754624,"@id":"EnumPropsW"}
+{"/rva":557056,"/size":0,"/vaddr":6443008000,"@id":"ErrorInstrumentControlGuid"}
+{"/rva":212208,"/size":0,"/vaddr":6442663152,"@id":"GetProcessUIContextInformation"}
+{"/rva":114244,"/size":188,"/vaddr":6442565188,"@id":"LoadIcons"}
+{"/rva":400620,"/size":184,"/vaddr":6442851564,"@id":"SLPaste"}
+{"/rva":511792,"/size":80,"/vaddr":6442962736,"@id":"SendDlgItemMessageA"}
+{"/rva":500080,"/size":16,"/vaddr":6442951024,"@id":"WOWModuleUnload"}
+{"/rva":537992,"/size":0,"/vaddr":6442988936,"@id":"__imp_NtUserEnableNonClientDpiScaling"}
+{"/rva":537904,"/size":0,"/vaddr":6442988848,"@id":"__imp_NtUserFrostCrashedWindow"}
+{"/rva":534520,"/size":0,"/vaddr":6442985464,"@id":"__imp_NtUserGetUpdateRect"}
+{"/rva":537160,"/size":0,"/vaddr":6442988104,"@id":"__imp_NtUserIsMouseInputEnabled"}
+{"/rva":535120,"/size":0,"/vaddr":6442986064,"@id":"__imp_NtUserMapVirtualKeyEx"}

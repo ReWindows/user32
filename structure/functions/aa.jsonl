@@ -1,0 +1,11 @@
+{"@id":"#ordinal2595","symbol_ids":["#ordinal2595","NtUserSetProcessInteractionFlags"]}
+{"@id":"ClientEmptyClipboard","symbol_ids":["ClientEmptyClipboard"]}
+{"@id":"GetUserObjectInformationW","symbol_ids":["GetUserObjectInformationW","NtUserGetObjectInformation"]}
+{"@id":"InitializeIcs","symbol_ids":["InitializeIcs"]}
+{"@id":"RegisterGhostWindow","symbol_ids":["RegisterGhostWindow"]}
+{"@id":"_DefSetText","symbol_ids":["_DefSetText"]}
+{"@id":"__ClientWOWGetProcModule","symbol_ids":["__ClientWOWGetProcModule"]}
+{"@id":"__fnOUTSTRING","symbol_ids":["__fnOUTSTRING"]}
+{"@id":"__imp_load_PowerSettingUnregisterNotification","symbol_ids":["__imp_load_PowerSettingUnregisterNotification"]}
+{"@id":"memcpy","symbol_ids":["memcpy"]}
+{"@id":"xxxLBInitStorage","symbol_ids":["xxxLBInitStorage"]}

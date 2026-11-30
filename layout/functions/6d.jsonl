@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":488608,"/size":272,"@id":"CallMsgFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121712,"/size":124,"@id":"FixupDlgFaceName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144272,"/size":48,"@id":"GetClassInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495376,"/size":32,"@id":"GetUnpredictedMessagePos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390944,"/size":136,"@id":"MLSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214352,"/size":16,"@id":"NtUserSetWindowCompositionTransition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214784,"/size":16,"@id":"NtUserUpdateWindowInputSinkHints"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115764,"/size":68,"@id":"SetFeKeyboardFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433804,"/size":112,"@id":"xxxSetISelBase"}

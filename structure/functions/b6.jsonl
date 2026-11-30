@@ -1,0 +1,11 @@
+{"@id":"DdeGetQualityOfService","symbol_ids":["DdeGetQualityOfService","DdeSetQualityOfService","SetMessageQueue","_UnlockResource"]}
+{"@id":"DwmGetDxRgn","symbol_ids":["DwmGetDxRgn"]}
+{"@id":"GetCapture","symbol_ids":["GetCapture"]}
+{"@id":"GetParent","symbol_ids":["GetParent"]}
+{"@id":"GetParentArrangeRect","symbol_ids":["GetParentArrangeRect"]}
+{"@id":"GetWindowRgnEx","symbol_ids":["GetWindowRgnEx","NtUserGetWindowRgnEx"]}
+{"@id":"MLIchToLine","symbol_ids":["MLIchToLine"]}
+{"@id":"NtUserSetInternalWindowPos","symbol_ids":["NtUserSetInternalWindowPos","SetInternalWindowPos"]}
+{"@id":"SpontaneousServerMessage","symbol_ids":["SpontaneousServerMessage"]}
+{"@id":"fnPOWERBROADCAST","symbol_ids":["fnPOWERBROADCAST"]}
+{"@id":"xxxStaticLoadImage","symbol_ids":["xxxStaticLoadImage"]}

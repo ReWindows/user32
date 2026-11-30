@@ -1,0 +1,14 @@
+{"/rva":555360,"/size":0,"/vaddr":6443006304,"@id":"??_C@_1BI@MGHGDDLM@?$AAU?$AAs?$AAe?$AAr?$AAD?$AAe?$AAf?$AAi?$AAn?$AAe?$AAd?$AA?$AA@"}
+{"/rva":212096,"/size":0,"/vaddr":6442663040,"@id":"GetPointerDeviceProperties"}
+{"/rva":423488,"/size":504,"/vaddr":6442874432,"@id":"LBPrintCallback"}
+{"/rva":124368,"/size":32,"/vaddr":6442575312,"@id":"LoadKeyboardLayoutW"}
+{"/rva":213408,"/size":0,"/vaddr":6442664352,"@id":"NtUserRealChildWindowFromPoint"}
+{"/rva":148736,"/size":32,"/vaddr":6442599680,"@id":"ScrollWindowEx"}
+{"/rva":157732,"/size":44,"/vaddr":6442608676,"@id":"SkipIDorString"}
+{"/rva":117928,"/size":132,"/vaddr":6442568872,"@id":"StringCchCopyNW"}
+{"/rva":54808,"/size":844,"/vaddr":6442505752,"@id":"UserCallWinProc"}
+{"/rva":76632,"/size":320,"/vaddr":6442527576,"@id":"_GetWindowCallbackFromHWND"}
+{"/rva":535824,"/size":0,"/vaddr":6442986768,"@id":"__imp_NtUserCallHwndParamLock"}
+{"/rva":536872,"/size":0,"/vaddr":6442987816,"@id":"__imp_NtUserRegisterSessionPort"}
+{"/rva":445568,"/size":376,"/vaddr":6442896512,"@id":"xxxInitActivateDlg"}
+{"/rva":427220,"/size":80,"/vaddr":6442878164,"@id":"xxxLBInvalidateRect"}

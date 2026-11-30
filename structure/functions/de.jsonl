@@ -1,0 +1,7 @@
+{"@id":"AppendMenuW","symbol_ids":["AppendMenuW"]}
+{"@id":"ECResetTextInfo","symbol_ids":["ECResetTextInfo"]}
+{"@id":"EnumThreadWindows","symbol_ids":["EnumThreadWindows"]}
+{"@id":"GetMenuItemCount","symbol_ids":["GetMenuItemCount"]}
+{"@id":"IconFromBestImage","symbol_ids":["IconFromBestImage"]}
+{"@id":"IncLocalAtomCount","symbol_ids":["IncLocalAtomCount"]}
+{"@id":"MITUpdateInputGlobals","symbol_ids":["MITUpdateInputGlobals"]}

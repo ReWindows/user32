@@ -1,0 +1,6 @@
+{"@id":"#ordinal1552","symbol_ids":["#ordinal1552","DwmGetRedirSurfacePresentFlags"]}
+{"@id":"AllowForegroundActivation","symbol_ids":["AllowForegroundActivation"]}
+{"@id":"ChangeMenuW","symbol_ids":["ChangeMenuW"]}
+{"@id":"ExcludeUpdateRgn","symbol_ids":["ExcludeUpdateRgn","NtUserExcludeUpdateRgn"]}
+{"@id":"FindWindowExW","symbol_ids":["FindWindowExW"]}
+{"@id":"xxxCBShowListBoxWindow","symbol_ids":["xxxCBShowListBoxWindow"]}

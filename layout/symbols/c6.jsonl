@@ -1,0 +1,13 @@
+{"/rva":547688,"/size":0,"/vaddr":6442998632,"@id":"??_C@_0N@OLIMKHEA@ImmNotifyIME?$AA@"}
+{"/rva":18412,"/size":700,"/vaddr":6442469356,"@id":"DT_GetLineBreak"}
+{"/rva":306416,"/size":32,"/vaddr":6442757360,"@id":"DesktopWndProcA"}
+{"/rva":422648,"/size":112,"/vaddr":6442873592,"@id":"IsSelected"}
+{"/rva":417676,"/size":116,"/vaddr":6442868620,"@id":"LBCalcAllocNeeded"}
+{"/rva":210944,"/size":16,"/vaddr":6442661888,"@id":"NtUserCreateDCompositionHwndTarget"}
+{"/rva":214848,"/size":16,"/vaddr":6442665792,"@id":"NtUserWaitAvailableMessageEx"}
+{"/rva":398860,"/size":696,"/vaddr":6442849804,"@id":"SLMouseMotion"}
+{"/rva":170064,"/size":16,"/vaddr":6442621008,"@id":"SetParentStub"}
+{"/procedure_size":28,"/rva":217828,"/size":28,"/vaddr":6442668772,"@id":"SetWindowRgn$fin$0"}
+{"/rva":172912,"/size":0,"/vaddr":6442623856,"@id":"VRipOutput"}
+{"/rva":159392,"/size":96,"/vaddr":6442610336,"@id":"__fnINOUTLPUAHMEASUREMENUITEM"}
+{"/rva":552168,"/size":0,"/vaddr":6443003112,"@id":"aiClassOffset"}

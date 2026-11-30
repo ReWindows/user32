@@ -1,0 +1,9 @@
+{"@id":"CreateDialogParamA","symbol_ids":["CreateDialogParamA"]}
+{"@id":"DestroyMenu","symbol_ids":["DestroyMenu","NtUserDestroyMenu"]}
+{"@id":"ECGetEditDC","symbol_ids":["ECGetEditDC"]}
+{"@id":"FocusSetIMCContext","symbol_ids":["FocusSetIMCContext"]}
+{"@id":"GetPointerInfo","symbol_ids":["GetPointerInfo"]}
+{"@id":"GetWindowCompositionAttribute","symbol_ids":["GetWindowCompositionAttribute","NtUserGetWindowCompositionAttribute"]}
+{"@id":"SendMessageA","symbol_ids":["SendMessageA"]}
+{"@id":"SmartStretchDIBits","symbol_ids":["SmartStretchDIBits"]}
+{"@id":"VkKeyScanW","symbol_ids":["VkKeyScanW"]}

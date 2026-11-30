@@ -1,0 +1,13 @@
+{"/rva":312508,"/size":248,"/vaddr":6442763452,"@id":"ComboBoxDBCharHandler"}
+{"/rva":86176,"/size":272,"/vaddr":6442537120,"@id":"CreateWindowInBand"}
+{"/rva":15280,"/size":48,"/vaddr":6442466224,"@id":"DrawTextExW"}
+{"/rva":358936,"/size":1080,"/vaddr":6442809880,"@id":"ECInsertText"}
+{"/rva":511152,"/size":64,"/vaddr":6442962096,"@id":"GetWindowModuleFileNameA"}
+{"/rva":213184,"/size":0,"/vaddr":6442664128,"@id":"MenuItemFromPoint"}
+{"/rva":175804,"/size":64,"/vaddr":6442626748,"@id":"RecalculateScrollRanges"}
+{"/rva":213712,"/size":16,"/vaddr":6442664656,"@id":"SendInput"}
+{"/rva":8288,"/size":300,"/vaddr":6442459232,"@id":"SendMessageTimeoutW"}
+{"/rva":520288,"/size":52,"/vaddr":6442971232,"@id":"_GetParent"}
+{"/rva":156528,"/size":80,"/vaddr":6442607472,"@id":"__fnHkINLPKBDLLHOOKSTRUCT"}
+{"/rva":538408,"/size":0,"/vaddr":6442989352,"@id":"__guard_dispatch_icall_fptr"}
+{"/rva":535192,"/size":0,"/vaddr":6442986136,"@id":"__imp_NtUserSBGetParms"}

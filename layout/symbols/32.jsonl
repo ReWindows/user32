@@ -1,0 +1,14 @@
+{"/rva":493584,"/size":32,"/vaddr":6442944528,"@id":"ArrangeIconicWindows"}
+{"/rva":206528,"/size":160,"/vaddr":6442657472,"@id":"GetClassNameA"}
+{"/rva":32084,"/size":316,"/vaddr":6442483028,"@id":"GetDPIMonitorRect"}
+{"/rva":146656,"/size":48,"/vaddr":6442597600,"@id":"InflateRect"}
+{"/rva":210880,"/size":16,"/vaddr":6442661824,"@id":"NtUserConfirmResizeCommit"}
+{"/rva":166704,"/size":32,"/vaddr":6442617648,"@id":"PostQuitMessage"}
+{"/rva":465296,"/size":16,"/vaddr":6442916240,"@id":"RIMAddInputObserver"}
+{"/rva":171824,"/size":48,"/vaddr":6442622768,"@id":"RegisterLogonProcess"}
+{"/rva":145712,"/size":96,"/vaddr":6442596656,"@id":"RegisterWindowMessageA"}
+{"/rva":522220,"/size":588,"/vaddr":6442973164,"@id":"TouchTargetingRankForRect"}
+{"/rva":533336,"/size":0,"/vaddr":6442984280,"@id":"__imp_CharLowerA"}
+{"/rva":537656,"/size":0,"/vaddr":6442988600,"@id":"__imp_NtUserGetMenuBarInfo"}
+{"/rva":535008,"/size":0,"/vaddr":6442985952,"@id":"__imp_NtUserSetDisplayConfig"}
+{"/rva":661828,"/size":0,"/vaddr":6443112772,"@id":"cHandlesAllocated"}

@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":309952,"/size":32,"@id":"#ordinal2598"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211152,"/size":16,"@id":"DwmGetRemoteSessionOcclusionEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60980,"/size":44,"@id":"GetWindowDpiLastNotify"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71376,"/size":272,"@id":"InitializeNtdllUserPfn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380856,"/size":580,"@id":"MLIchToXYPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163712,"/size":128,"@id":"StringDuplicateW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518912,"/size":8,"@id":"UserTextOutWInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428048,"/size":424,"@id":"xxxLBSetCaret"}

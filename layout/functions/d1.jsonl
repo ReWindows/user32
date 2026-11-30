@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":466928,"/size":304,"@id":"ClRespPokeAck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96736,"/size":200,"@id":"CreateIconFromResourceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211536,"/size":16,"@id":"GetCaretBlinkTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310464,"/size":32,"@id":"LookupIconIdFromDirectory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476724,"/size":44,"@id":"UMHandleActiveEntryFromHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432784,"/size":240,"@id":"xxxLBoxDrawItem"}

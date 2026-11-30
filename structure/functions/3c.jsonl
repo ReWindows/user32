@@ -1,0 +1,7 @@
+{"@id":"CreateWindowIndirect","symbol_ids":["CreateWindowIndirect"]}
+{"@id":"FreeUMHandleEntry","symbol_ids":["FreeUMHandleEntry"]}
+{"@id":"HMValidateSharedHandle","symbol_ids":["HMValidateSharedHandle"]}
+{"@id":"LoadMenuW","symbol_ids":["LoadMenuW"]}
+{"@id":"MessageBoxWorker","symbol_ids":["MessageBoxWorker"]}
+{"@id":"ProcessTerminateMsg","symbol_ids":["ProcessTerminateMsg"]}
+{"@id":"ReleaseCapture","symbol_ids":["ReleaseCapture"]}

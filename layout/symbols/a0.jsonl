@@ -1,0 +1,16 @@
+{"/rva":312112,"/size":0,"/vaddr":6442763056,"@id":"#ordinal1502"}
+{"/rva":546864,"/size":0,"/vaddr":6442997808,"@id":"??_C@_1BE@GBAFMKEO@?$AA?2?$AAS?$AAe?$AAs?$AAs?$AAi?$AAo?$AAn?$AAs?$AA?$AA@"}
+{"/rva":171696,"/size":0,"/vaddr":6442622640,"@id":"CharLowerA"}
+{"/rva":164800,"/size":16,"/vaddr":6442615744,"@id":"CharNextAStub"}
+{"/rva":309024,"/size":128,"/vaddr":6442759968,"@id":"CreateAcceleratorTableA"}
+{"/rva":54624,"/size":68,"/vaddr":6442505568,"@id":"GetWindowDpiAwarenessContext"}
+{"/rva":156080,"/size":32,"/vaddr":6442607024,"@id":"HideCaretStub"}
+{"/rva":310304,"/size":48,"/vaddr":6442761248,"@id":"LoadAcceleratorsA"}
+{"/rva":12784,"/size":48,"/vaddr":6442463728,"@id":"PowerNotificationCallback"}
+{"/rva":406848,"/size":176,"/vaddr":6442857792,"@id":"PrivateExtractIconsA"}
+{"/rva":621736,"/size":0,"/vaddr":6443072680,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-2-0"}
+{"/rva":533216,"/size":0,"/vaddr":6442984160,"@id":"__imp_CharLowerW"}
+{"/rva":531576,"/size":0,"/vaddr":6442982520,"@id":"__imp_GetPaletteEntries"}
+{"/rva":537360,"/size":0,"/vaddr":6442988304,"@id":"__imp_NtUserGetWindowPlacement"}
+{"/rva":215838,"/size":0,"/vaddr":6442666782,"@id":"__tailMerge_ext_ms_win_edputil_policy_l1_1_1_dll"}
+{"/rva":442332,"/size":576,"/vaddr":6442893276,"@id":"xxxLBSize"}

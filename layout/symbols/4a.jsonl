@@ -1,0 +1,16 @@
+{"/rva":547384,"/size":0,"/vaddr":6442998328,"@id":"??_C@_0BA@OCEOEGCO@ImmUnlockImeDpi?$AA@"}
+{"/rva":509712,"/size":0,"/vaddr":6442960656,"@id":"BroadcastSystemMessage"}
+{"/rva":10016,"/size":20,"/vaddr":6442460960,"@id":"DdeCreateStringHandleW"}
+{"/rva":333488,"/size":128,"/vaddr":6442784432,"@id":"DrawTextA"}
+{"/rva":153808,"/size":0,"/vaddr":6442604752,"@id":"GetCursorPos"}
+{"/rva":113568,"/size":32,"/vaddr":6442564512,"@id":"LoadBitmapW"}
+{"/rva":171808,"/size":16,"/vaddr":6442622752,"@id":"MITActivateInputProcessing"}
+{"/rva":169520,"/size":48,"/vaddr":6442620464,"@id":"RegisterNaturalInputHandler"}
+{"/rva":621816,"/size":0,"/vaddr":6443072760,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-1"}
+{"/rva":532416,"/size":0,"/vaddr":6442983360,"@id":"__imp_LocalAlloc"}
+{"/rva":534400,"/size":0,"/vaddr":6442985344,"@id":"__imp_NtUserGetPriorityClipboardFormat"}
+{"/rva":537344,"/size":0,"/vaddr":6442988288,"@id":"__imp_NtUserGhostWindowFromHungWindow"}
+{"/rva":536664,"/size":0,"/vaddr":6442987608,"@id":"__imp_NtUserSetDialogControlDpiChangeBehavior"}
+{"/rva":172912,"/size":0,"/vaddr":6442623856,"@id":"dummyImmConfigureIMEW"}
+{"/rva":172912,"/size":0,"/vaddr":6442623856,"@id":"dummyImmRegisterClient"}
+{"/rva":591544,"/size":0,"/vaddr":6443042488,"@id":"WINSTA_NULL_THUNK_DATA_DLN"}

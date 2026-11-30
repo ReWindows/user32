@@ -1,0 +1,12 @@
+{"/rva":465040,"/size":0,"/vaddr":6442915984,"@id":"#ordinal1552"}
+{"/rva":493552,"/size":32,"/vaddr":6442944496,"@id":"AllowForegroundActivation"}
+{"/rva":452112,"/size":160,"/vaddr":6442903056,"@id":"ChangeMenuW"}
+{"/rva":211440,"/size":0,"/vaddr":6442662384,"@id":"ExcludeUpdateRgn"}
+{"/rva":136240,"/size":176,"/vaddr":6442587184,"@id":"FindWindowExW"}
+{"/rva":211488,"/size":16,"/vaddr":6442662432,"@id":"NtUserGetAncestor"}
+{"/rva":153248,"/size":32,"/vaddr":6442604192,"@id":"ScheduleDispatchNotification"}
+{"/rva":531464,"/size":0,"/vaddr":6442982408,"@id":"__imp_CreateBrushIndirect"}
+{"/rva":535104,"/size":0,"/vaddr":6442986048,"@id":"__imp_NtUserGetClassInfoEx"}
+{"/rva":536112,"/size":0,"/vaddr":6442987056,"@id":"__imp_NtUserSetWindowLongPtr"}
+{"/rva":660872,"/size":0,"/vaddr":6443111816,"@id":"gfMessagePumpHook"}
+{"/rva":321948,"/size":952,"/vaddr":6442772892,"@id":"xxxCBShowListBoxWindow"}

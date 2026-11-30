@@ -1,0 +1,11 @@
+{"/rva":547640,"/size":0,"/vaddr":6442998584,"@id":"??_C@_0L@PMONEPC@ImmLoadIME?$AA@"}
+{"/rva":150160,"/size":16,"/vaddr":6442601104,"@id":"CharUpperWStub"}
+{"/rva":11216,"/size":32,"/vaddr":6442462160,"@id":"EnumWindowStationsA"}
+{"/rva":512160,"/size":64,"/vaddr":6442963104,"@id":"FunctionalizeDisplayConfig"}
+{"/rva":35296,"/size":32,"/vaddr":6442486240,"@id":"IsMenu"}
+{"/rva":440204,"/size":196,"/vaddr":6442891148,"@id":"LBGetSetItemHeightHandler"}
+{"/rva":533800,"/size":0,"/vaddr":6442984744,"@id":"__imp_NtSetSecurityObject"}
+{"/rva":536944,"/size":0,"/vaddr":6442987888,"@id":"__imp_NtUserQuerySendMessage"}
+{"/rva":534496,"/size":0,"/vaddr":6442985440,"@id":"__imp_NtUserSetClipboardData"}
+{"/rva":536312,"/size":0,"/vaddr":6442987256,"@id":"__imp_NtUserUndelegateInput"}
+{"/rva":657368,"/size":0,"/vaddr":6443108312,"@id":"__security_cookie_complement"}

@@ -1,0 +1,8 @@
+{"@id":"#ordinal2620","symbol_ids":["#ordinal2620","FunctionalizeDisplayConfig"]}
+{"@id":"DrawMenuBarTemp","symbol_ids":["DrawMenuBarTemp"]}
+{"@id":"EndDialog","symbol_ids":["EndDialog"]}
+{"@id":"GetWindowPlacement","symbol_ids":["GetWindowPlacement","NtUserGetWindowPlacement"]}
+{"@id":"SetWindowStationUser","symbol_ids":["SetWindowStationUser"]}
+{"@id":"UninitializeUMHandleList","symbol_ids":["UninitializeUMHandleList"]}
+{"@id":"WINNLSEnableIME","symbol_ids":["WINNLSEnableIME"]}
+{"@id":"__ClientCharToWchar","symbol_ids":["__ClientCharToWchar"]}

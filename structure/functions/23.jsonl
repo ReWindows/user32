@@ -1,0 +1,8 @@
+{"@id":"ECGetControlBrush","symbol_ids":["ECGetControlBrush"]}
+{"@id":"GetSubMenu","symbol_ids":["GetSubMenu"]}
+{"@id":"NtUserPhysicalToLogicalPoint","symbol_ids":["NtUserPhysicalToLogicalPoint","PhysicalToLogicalPoint"]}
+{"@id":"OemKeyScan","symbol_ids":["OemKeyScan"]}
+{"@id":"OpenDesktopA","symbol_ids":["OpenDesktopA"]}
+{"@id":"RtlInitLargeUnicodeString","symbol_ids":["RtlInitLargeUnicodeString"]}
+{"@id":"__ClientGetCharsetInfo","symbol_ids":["__ClientGetCharsetInfo"]}
+{"@id":"__guard_ss_verify_failure_default","symbol_ids":["__guard_ss_verify_failure_default"]}

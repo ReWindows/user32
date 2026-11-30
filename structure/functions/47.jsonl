@@ -1,0 +1,8 @@
+{"@id":"AddNextContiguousRectangle","symbol_ids":["AddNextContiguousRectangle"]}
+{"@id":"DrawCommandRectangle","symbol_ids":["DrawCommandRectangle"]}
+{"@id":"InitProcessGdiScaling","symbol_ids":["InitProcessGdiScaling"]}
+{"@id":"MLLineLength","symbol_ids":["MLLineLength"]}
+{"@id":"NtUserPrintWindow","symbol_ids":["NtUserPrintWindow","PrintWindow"]}
+{"@id":"ScrollWindow","symbol_ids":["ScrollWindow"]}
+{"@id":"SetMenuItemInfoA","symbol_ids":["SetMenuItemInfoA"]}
+{"@id":"xxxBNInitDC","symbol_ids":["xxxBNInitDC"]}

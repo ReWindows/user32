@@ -1,0 +1,15 @@
+{"/rva":469412,"/size":228,"/vaddr":6442920356,"@id":"ClStartUnadvise"}
+{"/rva":346684,"/size":488,"/vaddr":6442797628,"@id":"ECCalcMarginForDBCSFont"}
+{"/rva":405760,"/size":528,"/vaddr":6442856704,"@id":"ExtractIconFromBMP"}
+{"/rva":488020,"/size":64,"/vaddr":6442938964,"@id":"GetConvContext"}
+{"/rva":211776,"/size":0,"/vaddr":6442662720,"@id":"GetGestureConfig"}
+{"/rva":213104,"/size":0,"/vaddr":6442664048,"@id":"LockWindowStation"}
+{"/rva":153920,"/size":48,"/vaddr":6442604864,"@id":"MITWaitForMultipleObjectsEx"}
+{"/rva":449412,"/size":604,"/vaddr":6442900356,"@id":"ScrollMDIChildren"}
+{"/rva":91888,"/size":336,"/vaddr":6442542832,"@id":"UnregisterClassW"}
+{"/rva":531120,"/size":0,"/vaddr":6442982064,"@id":"__imp_GetTextAlign"}
+{"/rva":538184,"/size":0,"/vaddr":6442989128,"@id":"__imp_NtUserCopyAcceleratorTable"}
+{"/rva":535168,"/size":0,"/vaddr":6442986112,"@id":"__imp_NtUserRegisterClassExWOW"}
+{"/rva":531416,"/size":0,"/vaddr":6442982360,"@id":"__imp_StretchBlt"}
+{"/rva":324784,"/size":996,"/vaddr":6442775728,"@id":"xxxCBCreateHandler"}
+{"/rva":429312,"/size":108,"/vaddr":6442880256,"@id":"xxxLBoxCaretBlinker"}

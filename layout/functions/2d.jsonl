@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":108604,"/size":516,"@id":"CreateScreenBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328304,"/size":160,"@id":"DdeDisconnect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211040,"/size":16,"@id":"DestroyWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465520,"/size":16,"@id":"RIMSetTestModeStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501472,"/size":160,"@id":"__ClientLpkDrawTextEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502704,"/size":208,"@id":"__fnIMECONTROL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505248,"/size":256,"@id":"__xxxClientCallPostPointerInputMessage"}

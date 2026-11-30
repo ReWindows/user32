@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":297820,"/size":220,"@id":"BNMultiExtent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150784,"/size":80,"@id":"GetKeyboardLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133376,"/size":240,"@id":"GetMenuItemInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491136,"/size":208,"@id":"GetSystemModulePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340672,"/size":128,"@id":"PackDDElParam"}

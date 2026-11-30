@@ -1,0 +1,14 @@
+{"/rva":448864,"/size":128,"/vaddr":6442899808,"@id":"CreateMDIWindowA"}
+{"/rva":520540,"/size":80,"/vaddr":6442971484,"@id":"EnumPwndDlgChildProc"}
+{"/rva":66328,"/size":104,"/vaddr":6442517272,"@id":"GetResizeBorderWidthInternal"}
+{"/rva":172912,"/size":0,"/vaddr":6442623856,"@id":"VTagOutput"}
+{"/rva":214880,"/size":16,"/vaddr":6442665824,"@id":"WaitMessage"}
+{"/rva":164288,"/size":80,"/vaddr":6442615232,"@id":"__ClientWaitMessageExMPH"}
+{"/rva":142096,"/size":240,"/vaddr":6442593040,"@id":"__fnINLPCREATESTRUCT"}
+{"/rva":532424,"/size":0,"/vaddr":6442983368,"@id":"__imp_GlobalFree"}
+{"/rva":538320,"/size":0,"/vaddr":6442989264,"@id":"__imp_NtUserCalcMenuBar"}
+{"/rva":537536,"/size":0,"/vaddr":6442988480,"@id":"__imp_NtUserGetProcessUIContextInformation"}
+{"/rva":534920,"/size":0,"/vaddr":6442985864,"@id":"__imp_NtUserSetWindowStationUser"}
+{"/rva":535624,"/size":0,"/vaddr":6442986568,"@id":"__imp_NtUserThunkedMenuInfo"}
+{"/rva":660320,"/size":0,"/vaddr":6443111264,"@id":"grgbWndLiteHookMsg"}
+{"/rva":532968,"/size":0,"/vaddr":6442983912,"@id":"api-ms-win-core-processthreads-l1-1-2_NULL_THUNK_DATA"}

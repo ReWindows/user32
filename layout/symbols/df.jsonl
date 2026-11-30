@@ -1,0 +1,15 @@
+{"/rva":509760,"/size":48,"/vaddr":6442960704,"@id":"BroadcastSystemMessageExA"}
+{"/rva":413056,"/size":0,"/vaddr":6442864000,"@id":"ComboListBoxWndProcW"}
+{"/rva":76204,"/size":68,"/vaddr":6442527148,"@id":"DpiAwarenessContextFromProcessDpiAwareness"}
+{"/rva":510864,"/size":288,"/vaddr":6442961808,"@id":"GetRawInputDeviceInfoA"}
+{"/rva":151520,"/size":48,"/vaddr":6442602464,"@id":"InvertRect"}
+{"/rva":192352,"/size":16,"/vaddr":6442643296,"@id":"IsClipboardFormatAvailableStub"}
+{"/rva":119680,"/size":256,"/vaddr":6442570624,"@id":"LoadPreloadKeyboardLayouts"}
+{"/rva":211120,"/size":16,"/vaddr":6442662064,"@id":"NtUserDragObject"}
+{"/rva":213840,"/size":16,"/vaddr":6442664784,"@id":"SetCapture"}
+{"/rva":507632,"/size":16,"/vaddr":6442958576,"@id":"UnregisterTouchWindow"}
+{"/rva":167616,"/size":80,"/vaddr":6442618560,"@id":"__fnHkINLPCBTACTIVATESTRUCT"}
+{"/rva":534176,"/size":0,"/vaddr":6442985120,"@id":"__imp_RtlActivateActivationContextUnsafeFast"}
+{"/rva":172912,"/size":0,"/vaddr":6442623856,"@id":"dummyImmAssociateContext"}
+{"/rva":557768,"/size":0,"/vaddr":6443008712,"@id":"szEventMsgFile"}
+{"/rva":439488,"/size":180,"/vaddr":6442890432,"@id":"xxxLbInsertFile"}

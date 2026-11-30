@@ -1,0 +1,10 @@
+{"/rva":496672,"/size":0,"/vaddr":6442947616,"@id":"#ordinal2562"}
+{"/rva":210736,"/size":0,"/vaddr":6442661680,"@id":"CheckProcessSession"}
+{"/rva":128528,"/size":132,"/vaddr":6442579472,"@id":"GetMessageA"}
+{"/rva":33072,"/size":656,"/vaddr":6442484016,"@id":"GetMonitorInfoW"}
+{"/rva":172736,"/size":16,"/vaddr":6442623680,"@id":"MITCoreMsgKOpenConnectionTo"}
+{"/rva":497520,"/size":32,"/vaddr":6442948464,"@id":"SetDoubleClickTime"}
+{"/rva":11424,"/size":32,"/vaddr":6442462368,"@id":"SetWindowLongPtrA"}
+{"/rva":533760,"/size":0,"/vaddr":6442984704,"@id":"__imp_wcstoul"}
+{"/rva":660944,"/size":0,"/vaddr":6443111888,"@id":"ghinstOLE"}
+{"/rva":442908,"/size":64,"/vaddr":6442893852,"@id":"xxxLBoxDoDeleteItems"}

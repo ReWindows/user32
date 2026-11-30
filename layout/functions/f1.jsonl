@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":327360,"/size":256,"@id":"DdeConnect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371024,"/size":144,"@id":"EditWndProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440400,"/size":144,"@id":"LBSetCItemFullMax"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391080,"/size":176,"@id":"MLUpdateiCaretLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512288,"/size":48,"@id":"SetDisplayConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149456,"/size":32,"@id":"SetTimer"}

@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":205648,"/size":264,"@id":"BuildPredefinedReasonArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150160,"/size":16,"@id":"CharUpperW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358340,"/size":364,"@id":"ECGetDBCSVector"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110580,"/size":136,"@id":"FindExistingCursorIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200932,"/size":96,"@id":"GetAlignment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465472,"/size":16,"@id":"RIMOnPnpNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61568,"/size":96,"@id":"RealAdjustWindowRectEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451232,"/size":360,"@id":"UnmaximizeChildWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143904,"/size":368,"@id":"UnregisterClassA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216709,"/size":60,"@id":"_MonitorFromPoint$filt$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80176,"/size":256,"@id":"__fnPOWERBROADCAST"}

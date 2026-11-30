@@ -1,0 +1,9 @@
+{"/rva":408492,"/size":228,"/vaddr":6442859436,"@id":"CopyPalette"}
+{"/rva":307280,"/size":32,"/vaddr":6442758224,"@id":"MenuWndProcA"}
+{"/rva":164272,"/size":16,"/vaddr":6442615216,"@id":"RealSystemParametersInfoForDpi"}
+{"/rva":452800,"/size":144,"/vaddr":6442903744,"@id":"SetMenuItemBitmaps"}
+{"/procedure_size":27,"/rva":217856,"/size":27,"/vaddr":6442668800,"@id":"VersionRegisterClass$fin$0"}
+{"/rva":531808,"/size":0,"/vaddr":6442982752,"@id":"__imp_GetTextCharset"}
+{"/rva":533056,"/size":0,"/vaddr":6442984000,"@id":"__imp_RegQueryValueExW"}
+{"/rva":550544,"/size":0,"/vaddr":6443001488,"@id":"__sz_ext_ms_win_edputil_policy_l1_1_1_dll"}
+{"/rva":548548,"/size":0,"/vaddr":6442999492,"@id":"cMapOemOic"}

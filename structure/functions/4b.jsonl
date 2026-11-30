@@ -1,0 +1,11 @@
+{"@id":"#ordinal2552","symbol_ids":["#ordinal2552","RegisterKeyboardCorrectionCallout"]}
+{"@id":"DDEMLServerWndProc","symbol_ids":["DDEMLServerWndProc"]}
+{"@id":"DeferWindowPosAndBand","symbol_ids":["DeferWindowPosAndBand"]}
+{"@id":"DrawIcon","symbol_ids":["DrawIcon"]}
+{"@id":"GetClipboardSequenceNumber","symbol_ids":["GetClipboardSequenceNumber","GetClipboardSequenceNumberStub"]}
+{"@id":"GetWindowBand","symbol_ids":["GetWindowBand","NtUserGetWindowBand"]}
+{"@id":"HMValidateHandleNoSecure","symbol_ids":["HMValidateHandleNoSecure"]}
+{"@id":"TileWindows","symbol_ids":["TileWindows"]}
+{"@id":"_GetChildControl","symbol_ids":["_GetChildControl"]}
+{"@id":"_GetWindowLongPtr","symbol_ids":["_GetWindowLongPtr"]}
+{"@id":"__guard_ss_verify_sp","symbol_ids":["__guard_ss_verify_sp"]}

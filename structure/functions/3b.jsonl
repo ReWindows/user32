@@ -1,0 +1,12 @@
+{"@id":"#ordinal2566","symbol_ids":["#ordinal2566","NtUserSetWindowArrangement"]}
+{"@id":"FindPwndChild","symbol_ids":["FindPwndChild"]}
+{"@id":"GetMenuStringW","symbol_ids":["GetMenuStringW"]}
+{"@id":"InSendMessageEx","symbol_ids":["InSendMessageEx"]}
+{"@id":"LBCalcItemRowsAndColumns","symbol_ids":["LBCalcItemRowsAndColumns"]}
+{"@id":"LoadOLEOnce","symbol_ids":["LoadOLEOnce"]}
+{"@id":"MoveWindow","symbol_ids":["MoveWindow","NtUserMoveWindow"]}
+{"@id":"UserLpkTabbedTextOut","symbol_ids":["UserLpkTabbedTextOut"]}
+{"@id":"UserScaleRgn","symbol_ids":["UserScaleRgn"]}
+{"@id":"__xxxClientFreeWindowClassExtraBytes","symbol_ids":["__xxxClientFreeWindowClassExtraBytes"]}
+{"@id":"fnGESTURE","symbol_ids":["fnGESTURE"]}
+{"@id":"xxxDestroyLBox","symbol_ids":["xxxDestroyLBox"]}

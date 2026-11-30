@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":408492,"/size":228,"@id":"CopyPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307280,"/size":32,"@id":"MenuWndProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164272,"/size":16,"@id":"RealSystemParametersInfoForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452800,"/size":144,"@id":"SetMenuItemBitmaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217856,"/size":27,"@id":"VersionRegisterClass$fin$0"}

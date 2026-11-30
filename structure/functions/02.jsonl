@@ -1,0 +1,8 @@
+{"@id":"#ordinal2582","symbol_ids":["#ordinal2582","ScheduleDispatchNotification"]}
+{"@id":"CreateCaret","symbol_ids":["CreateCaret","CreateCaretStub"]}
+{"@id":"DrawStateA","symbol_ids":["DrawStateA"]}
+{"@id":"GetMenuItemRect","symbol_ids":["GetMenuItemRect","NtUserGetMenuItemRect"]}
+{"@id":"NtUserUpdateDefaultDesktopThumbnail","symbol_ids":["NtUserUpdateDefaultDesktopThumbnail","UpdateDefaultDesktopThumbnail"]}
+{"@id":"SetDlgItemTextW","symbol_ids":["SetDlgItemTextW"]}
+{"@id":"UnregisterPowerSettingNotification","symbol_ids":["UnregisterPowerSettingNotification"]}
+{"@id":"__GSHandlerCheck_SEH","symbol_ids":["__GSHandlerCheck_SEH"]}

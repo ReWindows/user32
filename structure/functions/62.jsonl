@@ -1,0 +1,8 @@
+{"@id":"#ordinal2609","symbol_ids":["#ordinal2609","NtUserGetInteractiveCtrlSupportedWaveforms"]}
+{"@id":"ApplyFunctionToObjects","symbol_ids":["ApplyFunctionToObjects"]}
+{"@id":"GetDCEx","symbol_ids":["GetDCEx","NtUserGetDCEx"]}
+{"@id":"GetWindowBordersWithCompatFlags2","symbol_ids":["GetWindowBordersWithCompatFlags2"]}
+{"@id":"IsImmersiveProcess","symbol_ids":["IsImmersiveProcess"]}
+{"@id":"IsQueueAttached","symbol_ids":["IsQueueAttached"]}
+{"@id":"SwitchToThisWindow","symbol_ids":["SwitchToThisWindow"]}
+{"@id":"wcsncpycch","symbol_ids":["wcsncpycch"]}

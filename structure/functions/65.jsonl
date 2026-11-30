@@ -1,0 +1,11 @@
+{"@id":"BlockInput","symbol_ids":["BlockInput","NtUserBlockInput"]}
+{"@id":"CharUpperA","symbol_ids":["CharUpperA","CharUpperAStub"]}
+{"@id":"ECUnlock","symbol_ids":["ECUnlock"]}
+{"@id":"EvaluateProximityToPolygon","symbol_ids":["EvaluateProximityToPolygon"]}
+{"@id":"GetDialogMonitor","symbol_ids":["GetDialogMonitor"]}
+{"@id":"GetRawInputData","symbol_ids":["GetRawInputData","NtUserGetRawInputData"]}
+{"@id":"IsThreadMessageQueueAttached","symbol_ids":["IsThreadMessageQueueAttached"]}
+{"@id":"LBSetTabStops","symbol_ids":["LBSetTabStops"]}
+{"@id":"SetScrollRange","symbol_ids":["SetScrollRange"]}
+{"@id":"TouchTargetingRank","symbol_ids":["TouchTargetingRank"]}
+{"@id":"xxxCaretDestroy","symbol_ids":["xxxCaretDestroy"]}

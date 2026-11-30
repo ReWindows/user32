@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":213360,"/size":16,"@id":"#ordinal2508"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481952,"/size":80,"@id":"AnyPopup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183900,"/size":260,"@id":"ChangeDispSettingsNotificationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355356,"/size":236,"@id":"ECCalcChangeSelection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164464,"/size":32,"@id":"GetActiveWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507504,"/size":80,"@id":"ToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311040,"/size":32,"@id":"WowServerLoadCreateMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170080,"/size":96,"@id":"__xxxClientCallDevCallbackCapture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424592,"/size":308,"@id":"xxxAlterHilite"}

@@ -1,0 +1,12 @@
+{"/rva":493872,"/size":0,"/vaddr":6442944816,"@id":"#ordinal2584"}
+{"/rva":20512,"/size":268,"/vaddr":6442471456,"@id":"DT_GetExtentMinusPrefixes"}
+{"/rva":455000,"/size":324,"/vaddr":6442905944,"@id":"MonitorLink"}
+{"/rva":213696,"/size":16,"/vaddr":6442664640,"@id":"NtUserSendEventMessage"}
+{"/rva":214656,"/size":0,"/vaddr":6442665600,"@id":"NtUserUndelegateInput"}
+{"/rva":142752,"/size":16,"/vaddr":6442593696,"@id":"RealEnableScrollBar"}
+{"/rva":534048,"/size":0,"/vaddr":6442984992,"@id":"__imp_RtlGetActiveConsoleId"}
+{"/rva":531096,"/size":0,"/vaddr":6442982040,"@id":"__imp_SelectObject"}
+{"/rva":531296,"/size":0,"/vaddr":6442982240,"@id":"__imp_TextOutA"}
+{"/rva":551048,"/size":0,"/vaddr":6443001992,"@id":"cDib1Vga"}
+{"/rva":22256,"/size":768,"/vaddr":6442473200,"@id":"xxxStaticPaint"}
+{"/rva":591512,"/size":0,"/vaddr":6443042456,"@id":"MSIMG32_NULL_THUNK_DATA_DLN"}

@@ -1,0 +1,13 @@
+{"/rva":546952,"/size":0,"/vaddr":6442997896,"@id":"??_C@_0CF@DNIENIAF@CtfImmSetDefaultRemoteKeyboardLa@"}
+{"/rva":552648,"/size":0,"/vaddr":6443003592,"@id":"??_C@_1CG@NNNJPMPC@?$AAD?$AAD?$AAE?$AAM?$AAL?$AAU?$AAn?$AAi?$AAc?$AAo?$AAd?$AAe?$AAS?$AAe?$AAr?$AAv?$AAe?$AAr?$AA?$AA@"}
+{"/rva":210672,"/size":0,"/vaddr":6442661616,"@id":"CalculatePopupWindowPosition"}
+{"/rva":19392,"/size":208,"/vaddr":6442470336,"@id":"DT_DrawStr"}
+{"/rva":477264,"/size":124,"/vaddr":6442928208,"@id":"DeleteLinkCount"}
+{"/rva":187648,"/size":0,"/vaddr":6442638592,"@id":"IsCharAlphaNumericW"}
+{"/rva":496912,"/size":48,"/vaddr":6442947856,"@id":"LoadKeyboardLayoutEx"}
+{"/rva":211632,"/size":16,"/vaddr":6442662576,"@id":"NtUserGetCursorInfo"}
+{"/rva":511728,"/size":64,"/vaddr":6442962672,"@id":"RegisterDeviceNotificationA"}
+{"/rva":172912,"/size":0,"/vaddr":6442623856,"@id":"_FreeResource"}
+{"/rva":537720,"/size":0,"/vaddr":6442988664,"@id":"__imp_NtUserGetInteractiveControlInfo"}
+{"/rva":535592,"/size":0,"/vaddr":6442986536,"@id":"__imp_NtUserModifyUserStartupInfoFlags"}
+{"/rva":660896,"/size":0,"/vaddr":6443111840,"@id":"gcsMPH"}

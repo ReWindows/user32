@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":512336,"/size":44,"@id":"#ordinal2618"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211968,"/size":16,"@id":"GetMenuBarInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212512,"/size":16,"@id":"GetWindowDisplayAffinity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50016,"/size":288,"@id":"GetWindowLongW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117500,"/size":376,"@id":"HasExtension"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186784,"/size":48,"@id":"IsDlgButtonChecked"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457840,"/size":48,"@id":"MessageBoxExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72720,"/size":308,"@id":"ParseDpiAwareElement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87552,"/size":632,"@id":"PrivateEnumProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501120,"/size":16,"@id":"__ClientDeliverUserApc"}

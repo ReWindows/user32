@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":213792,"/size":16,"@id":"#ordinal2507"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323440,"/size":240,"@id":"DlgDirListComboBoxA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164496,"/size":44,"@id":"GetAppCompatFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308256,"/size":80,"@id":"GetPointerFrameTouchInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213504,"/size":16,"@id":"NtUserRegisterRawInputDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129088,"/size":608,"@id":"RealMsgWaitForMultipleObjectsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60760,"/size":80,"@id":"TestWindowProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12432,"/size":192,"@id":"fnINDEVICECHANGE"}

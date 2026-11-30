@@ -1,0 +1,12 @@
+{"@id":"#ordinal2512","symbol_ids":["#ordinal2512","NtUserGetDisplayAutoRotationPreferencesByProcessId"]}
+{"@id":"ApplyFreeDataHandle","symbol_ids":["ApplyFreeDataHandle"]}
+{"@id":"ButtonWndProcWorker","symbol_ids":["ButtonWndProcWorker"]}
+{"@id":"DrawScrollArrow","symbol_ids":["DrawScrollArrow"]}
+{"@id":"GetScrollBarInfo","symbol_ids":["GetScrollBarInfo","NtUserGetScrollBarInfo"]}
+{"@id":"GetWindowRgn","symbol_ids":["GetWindowRgn"]}
+{"@id":"LoadAvrt","symbol_ids":["LoadAvrt"]}
+{"@id":"MLMouseMotion","symbol_ids":["MLMouseMotion"]}
+{"@id":"MapVirtualKeyExA","symbol_ids":["MapVirtualKeyExA"]}
+{"@id":"NtUserSignalRedirectionStartComplete","symbol_ids":["NtUserSignalRedirectionStartComplete","SignalRedirectionStartComplete"]}
+{"@id":"SLChar","symbol_ids":["SLChar"]}
+{"@id":"_MonitorFromRect$filt$0","symbol_ids":["_MonitorFromRect$filt$0"]}

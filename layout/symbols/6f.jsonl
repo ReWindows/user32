@@ -1,0 +1,16 @@
+{"/rva":172752,"/size":0,"/vaddr":6442623696,"@id":"#ordinal2515"}
+{"/rva":548720,"/size":0,"/vaddr":6442999664,"@id":"??_C@_19CDGLJBOD@?$AA?4?$AAc?$AAo?$AAm?$AA?$AA@"}
+{"/rva":493456,"/size":96,"/vaddr":6442944400,"@id":"AdjustWindowRect"}
+{"/rva":207184,"/size":240,"/vaddr":6442658128,"@id":"CreateDesktopExA"}
+{"/rva":186480,"/size":48,"/vaddr":6442637424,"@id":"DialogBoxIndirectParamW"}
+{"/procedure_size":41,"/rva":217232,"/size":41,"/vaddr":6442668176,"@id":"DispatchClientMessage$filt$0"}
+{"/procedure_size":57,"/rva":217081,"/size":57,"/vaddr":6442668025,"@id":"MonitorFromWindow$filt$0"}
+{"/rva":44528,"/size":336,"/vaddr":6442495472,"@id":"SendMessageW"}
+{"/rva":186832,"/size":96,"/vaddr":6442637776,"@id":"__fnINDESTROYCLIPBRD"}
+{"/rva":156384,"/size":0,"/vaddr":6442607328,"@id":"__fnOPTOUTLPDWORDOPTOUTLPDWORD"}
+{"/rva":531176,"/size":0,"/vaddr":6442982120,"@id":"__imp_ExtSelectClipRgn"}
+{"/rva":534256,"/size":0,"/vaddr":6442985200,"@id":"__imp_NtClose"}
+{"/rva":535808,"/size":0,"/vaddr":6442986752,"@id":"__imp_NtUserSetInformationThread"}
+{"/rva":657376,"/size":0,"/vaddr":6443108320,"@id":"gDefaultDpiContext"}
+{"/rva":659088,"/size":0,"/vaddr":6443110032,"@id":"ghImm32"}
+{"/rva":548376,"/size":0,"/vaddr":6442999320,"@id":"szRegVK"}

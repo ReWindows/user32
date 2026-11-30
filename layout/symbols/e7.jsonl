@@ -1,0 +1,15 @@
+{"/rva":193696,"/size":32,"/vaddr":6442644640,"@id":"CloseClipboardStub"}
+{"/rva":172624,"/size":32,"/vaddr":6442623568,"@id":"EnableShellWindowManagementBehavior"}
+{"/rva":75264,"/size":320,"/vaddr":6442526208,"@id":"GetImmFileName"}
+{"/rva":118592,"/size":756,"/vaddr":6442569536,"@id":"GetKeyboardDllName"}
+{"/rva":212848,"/size":16,"/vaddr":6442663792,"@id":"NtUserInjectPointerInput"}
+{"/rva":140928,"/size":16,"/vaddr":6442591872,"@id":"RealSetScrollInfo"}
+{"/rva":159184,"/size":16,"/vaddr":6442610128,"@id":"ReplyMessage"}
+{"/rva":142064,"/size":32,"/vaddr":6442593008,"@id":"SetRect"}
+{"/rva":476768,"/size":44,"/vaddr":6442927712,"@id":"UnlockUMHandleList"}
+{"/rva":310848,"/size":192,"/vaddr":6442761792,"@id":"WowServerLoadCreateCursorIcon"}
+{"/rva":532928,"/size":0,"/vaddr":6442983872,"@id":"__imp_CreateThread"}
+{"/rva":692432,"/size":0,"/vaddr":6443143376,"@id":"__imp_EdpSetSourceAppIdForClipboard"}
+{"/rva":538232,"/size":0,"/vaddr":6442989176,"@id":"__imp_NtUserCloseDesktop"}
+{"/rva":655640,"/size":0,"/vaddr":6443106584,"@id":"fpLpkPSMTextOut"}
+{"/rva":532056,"/size":0,"/vaddr":6442983000,"@id":"KERNELBASE_NULL_THUNK_DATA"}

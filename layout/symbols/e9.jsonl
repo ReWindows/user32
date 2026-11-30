@@ -1,0 +1,10 @@
+{"/rva":466288,"/size":368,"/vaddr":6442917232,"@id":"ClRespAdviseAck"}
+{"/rva":342384,"/size":112,"/vaddr":6442793328,"@id":"GetCharsetEnumProc"}
+{"/rva":37776,"/size":704,"/vaddr":6442488720,"@id":"GetClassLongW"}
+{"/rva":189344,"/size":80,"/vaddr":6442640288,"@id":"MDIClientWndProcW"}
+{"/rva":465312,"/size":16,"/vaddr":6442916256,"@id":"RIMAreSiblingDevices"}
+{"/rva":94168,"/size":808,"/vaddr":6442545112,"@id":"VerNtUserCreateWindowEx"}
+{"/rva":533328,"/size":0,"/vaddr":6442984272,"@id":"__imp_CharUpperBuffA"}
+{"/rva":535056,"/size":0,"/vaddr":6442986000,"@id":"__imp_NtUserSetClassLong"}
+{"/rva":533048,"/size":0,"/vaddr":6442983992,"@id":"__imp_RegGetValueW"}
+{"/rva":659968,"/size":0,"/vaddr":6443110912,"@id":"gcsClassRegister"}

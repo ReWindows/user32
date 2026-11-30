@@ -1,0 +1,7 @@
+{"@id":"DisplayConfigSetDeviceInfo","symbol_ids":["DisplayConfigSetDeviceInfo"]}
+{"@id":"GetFocus","symbol_ids":["GetFocus"]}
+{"@id":"MapVirtualKeyExW","symbol_ids":["MapVirtualKeyExW"]}
+{"@id":"RIMGetPhysicalDeviceRect","symbol_ids":["RIMGetPhysicalDeviceRect"]}
+{"@id":"RegisterShellHookWindow","symbol_ids":["RegisterShellHookWindow"]}
+{"@id":"SkipChunk","symbol_ids":["SkipChunk"]}
+{"@id":"UpdateLayeredWindow","symbol_ids":["UpdateLayeredWindow"]}

@@ -1,0 +1,5 @@
+{"@id":"AdjustWindowRectEx","symbol_ids":["AdjustWindowRectEx"]}
+{"@id":"AnimateWindow","symbol_ids":["AnimateWindow"]}
+{"@id":"ExitWindowsWorker","symbol_ids":["ExitWindowsWorker"]}
+{"@id":"ForwardGestureMessage","symbol_ids":["ForwardGestureMessage"]}
+{"@id":"__fnINOUTLPPOINT5","symbol_ids":["__fnINOUTLPPOINT5","__fnINOUTLPWINDOWPOS"]}

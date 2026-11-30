@@ -1,0 +1,15 @@
+{"/rva":552472,"/size":0,"/vaddr":6443003416,"@id":"??_C@_08PFAPJKHO@DDEMLMom?$AA@"}
+{"/rva":206368,"/size":160,"/vaddr":6442657312,"@id":"GetRemoteKeyboardLayoutFromConfigData"}
+{"/rva":79540,"/size":124,"/vaddr":6442530484,"@id":"GetWindowStationName"}
+{"/rva":212672,"/size":0,"/vaddr":6442663616,"@id":"ImpersonateDdeClientWindow"}
+{"/rva":496672,"/size":32,"/vaddr":6442947616,"@id":"IsMiPShellThreadEnabled"}
+{"/rva":28032,"/size":288,"/vaddr":6442478976,"@id":"IsWindow"}
+{"/rva":411348,"/size":528,"/vaddr":6442862292,"@id":"LaunchHelp"}
+{"/rva":402824,"/size":580,"/vaddr":6442853768,"@id":"MLInsertCrCrLf"}
+{"/rva":211280,"/size":16,"/vaddr":6442662224,"@id":"NtUserEnableMouseInputForCursorSuppression"}
+{"/rva":213392,"/size":16,"/vaddr":6442664336,"@id":"QuerySendMessage"}
+{"/rva":622116,"/size":0,"/vaddr":6443073060,"@id":"__IMPORT_DESCRIPTOR_KERNELBASE"}
+{"/rva":532384,"/size":0,"/vaddr":6442983328,"@id":"__imp_GlobalAlloc"}
+{"/rva":532408,"/size":0,"/vaddr":6442983352,"@id":"__imp_LocalUnlock"}
+{"/rva":536984,"/size":0,"/vaddr":6442987928,"@id":"__imp_NtUserPerMonitorDPIPhysicalToLogicalPoint"}
+{"/rva":529824,"/size":0,"/vaddr":6442980768,"@id":"pfnClientWorker"}

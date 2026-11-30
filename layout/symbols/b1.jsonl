@@ -1,0 +1,12 @@
+{"/rva":164800,"/size":0,"/vaddr":6442615744,"@id":"CharNextA"}
+{"/rva":407800,"/size":304,"/vaddr":6442858744,"@id":"CopyBitmap"}
+{"/rva":212896,"/size":0,"/vaddr":6442663840,"@id":"InvalidateRect"}
+{"/rva":212480,"/size":16,"/vaddr":6442663424,"@id":"NtUserGetWindowCompositionInfo"}
+{"/rva":213952,"/size":0,"/vaddr":6442664896,"@id":"NtUserSetDialogControlDpiChangeBehavior"}
+{"/rva":391688,"/size":552,"/vaddr":6442842632,"@id":"SLChangeSelection"}
+{"/rva":402304,"/size":232,"/vaddr":6442853248,"@id":"SLSetFocus"}
+{"/rva":161484,"/size":308,"/vaddr":6442612428,"@id":"VersionRegisterClass"}
+{"/rva":24320,"/size":320,"/vaddr":6442475264,"@id":"WCSToMBEx"}
+{"/rva":159600,"/size":96,"/vaddr":6442610544,"@id":"__fnINSTRING"}
+{"/rva":657440,"/size":0,"/vaddr":6443108384,"@id":"gfTimerExceptionsSuppressed"}
+{"/rva":659664,"/size":0,"/vaddr":6443110608,"@id":"pwcHighContrastScheme"}

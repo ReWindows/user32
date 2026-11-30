@@ -1,0 +1,14 @@
+{"/rva":158736,"/size":16,"/vaddr":6442609680,"@id":"CharUpperBuffWStub"}
+{"/rva":210768,"/size":0,"/vaddr":6442661712,"@id":"ChildWindowFromPointEx"}
+{"/rva":659392,"/size":0,"/vaddr":6443110336,"@id":"DialogLookaside"}
+{"/rva":659328,"/size":0,"/vaddr":6443110272,"@id":"EditLookaside"}
+{"/rva":494624,"/size":16,"/vaddr":6442945568,"@id":"GetSendMessageReceiver"}
+{"/rva":491344,"/size":176,"/vaddr":6442942288,"@id":"IMEIndicatorGetMenuIDData"}
+{"/rva":659040,"/size":0,"/vaddr":6443109984,"@id":"ImeUILookaside"}
+{"/rva":378012,"/size":2372,"/vaddr":6442828956,"@id":"MLEditWndProc"}
+{"/rva":455324,"/size":320,"/vaddr":6442906268,"@id":"MonitorStringHandle"}
+{"/rva":465504,"/size":16,"/vaddr":6442916448,"@id":"RIMRemoveInputObserver"}
+{"/rva":167312,"/size":96,"/vaddr":6442618256,"@id":"__fnOUTLPTITLEBARINFOEX"}
+{"/rva":536016,"/size":0,"/vaddr":6442986960,"@id":"__imp_NtUserRealInternalGetMessage"}
+{"/rva":536336,"/size":0,"/vaddr":6442987280,"@id":"__imp_NtUserSoundSentry"}
+{"/rva":432440,"/size":344,"/vaddr":6442883384,"@id":"xxxLBoxCtlScroll"}

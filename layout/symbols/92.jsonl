@@ -1,0 +1,14 @@
+{"/rva":213824,"/size":0,"/vaddr":6442664768,"@id":"#ordinal2531"}
+{"/rva":355040,"/size":112,"/vaddr":6442805984,"@id":"ECAdjustIch"}
+{"/rva":355240,"/size":116,"/vaddr":6442806184,"@id":"ECAnsiPrev"}
+{"/rva":180580,"/size":92,"/vaddr":6442631524,"@id":"FindWinHelpWindow"}
+{"/rva":120704,"/size":324,"/vaddr":6442571648,"@id":"GetActiveKeyboardName"}
+{"/rva":424040,"/size":144,"/vaddr":6442874984,"@id":"LBSetItemData"}
+{"/rva":53824,"/size":128,"/vaddr":6442504768,"@id":"UpdateWindow"}
+{"/rva":214832,"/size":16,"/vaddr":6442665776,"@id":"ValidateRect"}
+{"/rva":533280,"/size":0,"/vaddr":6442984224,"@id":"__imp_IsCharAlphaNumericA"}
+{"/rva":535896,"/size":0,"/vaddr":6442986840,"@id":"__imp_NtUserGetHimetricScaleFactorFromPixelLocation"}
+{"/rva":537112,"/size":0,"/vaddr":6442988056,"@id":"__imp_NtUserIsWindowGDIScaledDpiMessageEnabled"}
+{"/rva":536832,"/size":0,"/vaddr":6442987776,"@id":"__imp_NtUserReleaseDwmHitTestWaiters"}
+{"/rva":531080,"/size":0,"/vaddr":6442982024,"@id":"__imp_PatBlt"}
+{"/rva":172912,"/size":0,"/vaddr":6442623856,"@id":"dummyIMPSetIMEW"}

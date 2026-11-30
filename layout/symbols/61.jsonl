@@ -1,0 +1,16 @@
+{"/rva":57744,"/size":1796,"/vaddr":6442508688,"@id":"DefDlgProcWorker"}
+{"/rva":206032,"/size":108,"/vaddr":6442656976,"@id":"DestroyReasons"}
+{"/rva":309712,"/size":240,"/vaddr":6442760656,"@id":"DialogBoxParamA"}
+{"/rva":211648,"/size":0,"/vaddr":6442662592,"@id":"GetDC"}
+{"/rva":141760,"/size":240,"/vaddr":6442592704,"@id":"GetDlgCtrlID"}
+{"/rva":213072,"/size":0,"/vaddr":6442664016,"@id":"KillTimer"}
+{"/rva":194560,"/size":368,"/vaddr":6442645504,"@id":"MB_AddPushButtons"}
+{"/rva":211440,"/size":16,"/vaddr":6442662384,"@id":"NtUserExcludeUpdateRgn"}
+{"/rva":214640,"/size":0,"/vaddr":6442665584,"@id":"NtUserTrackPopupMenuEx"}
+{"/rva":213328,"/size":16,"/vaddr":6442664272,"@id":"PrintWindow"}
+{"/rva":156240,"/size":144,"/vaddr":6442607184,"@id":"SystemParametersInfoForDpi"}
+{"/rva":535408,"/size":0,"/vaddr":6442986352,"@id":"__imp_NtRIMObserveNextInput"}
+{"/rva":536960,"/size":0,"/vaddr":6442987904,"@id":"__imp_NtUserPromotePointer"}
+{"/rva":533576,"/size":0,"/vaddr":6442984520,"@id":"__imp_RtlVirtualUnwind"}
+{"/rva":531192,"/size":0,"/vaddr":6442982136,"@id":"__imp_SetGraphicsMode"}
+{"/rva":80848,"/size":96,"/vaddr":6442531792,"@id":"__xxxClientCallDitThread"}

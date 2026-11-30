@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":172368,"/size":32,"@id":"#ordinal2514"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15328,"/size":96,"@id":"DrawTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211504,"/size":16,"@id":"GetAutoRotationState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489440,"/size":176,"@id":"GetKeyNameTextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109488,"/size":112,"@id":"HowManyColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214816,"/size":16,"@id":"NtUserUserHandleGrantAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145712,"/size":96,"@id":"RegisterClipboardFormatA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471624,"/size":408,"@id":"SvSpontPoke"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162768,"/size":44,"@id":"ValidateAnih"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167164,"/size":132,"@id":"_MonitorFromWindow"}

@@ -1,0 +1,5 @@
+{"@id":"EnumWindowStationsW","symbol_ids":["EnumWindowStationsW"]}
+{"@id":"GetAltTabInfo","symbol_ids":["GetAltTabInfo","GetAltTabInfoA"]}
+{"@id":"ReasonCodeNeedsBugID","symbol_ids":["ReasonCodeNeedsBugID"]}
+{"@id":"RegisterDefaultClass","symbol_ids":["RegisterDefaultClass"]}
+{"@id":"RepositionDescendants","symbol_ids":["RepositionDescendants"]}

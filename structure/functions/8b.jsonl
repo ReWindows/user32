@@ -1,0 +1,9 @@
+{"@id":"CenterRectangles","symbol_ids":["CenterRectangles"]}
+{"@id":"DdeCmpStringHandles","symbol_ids":["DdeCmpStringHandles"]}
+{"@id":"EnumPropsA","symbol_ids":["EnumPropsA"]}
+{"@id":"GetWindowRgnBox","symbol_ids":["GetWindowRgnBox"]}
+{"@id":"IsGUIThread","symbol_ids":["IsGUIThread"]}
+{"@id":"IsValidGlobalHandle","symbol_ids":["IsValidGlobalHandle"]}
+{"@id":"PreprocessGestureMessage","symbol_ids":["PreprocessGestureMessage"]}
+{"@id":"xxxLBSetSel","symbol_ids":["xxxLBSetSel"]}
+{"@id":"xxxLBoxDeleteItem","symbol_ids":["xxxLBoxDeleteItem"]}

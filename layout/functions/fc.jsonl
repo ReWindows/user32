@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":509632,"/size":80,"@id":"AppendMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170640,"/size":12,"@id":"DestroyCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56288,"/size":64,"@id":"GetNaturalInputHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308480,"/size":80,"@id":"GetPointerPenInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212768,"/size":16,"@id":"InitializeTouchInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93276,"/size":772,"@id":"RegisterClassExWOWW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157840,"/size":96,"@id":"__fnINOUTLPSCROLLINFO"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215826,"/size":133,"@id":"__imp_load_EdpCanCallerAccessWin32Clipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154304,"/size":172,"@id":"xxxRestoreDlgFocus"}

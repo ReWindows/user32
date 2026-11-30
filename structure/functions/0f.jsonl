@@ -1,0 +1,11 @@
+{"@id":"ApiSetQueryApiSetPresence","symbol_ids":["ApiSetQueryApiSetPresence"]}
+{"@id":"ChangeDisplaySettingsA","symbol_ids":["ChangeDisplaySettingsA"]}
+{"@id":"DDEMLClientWndProc","symbol_ids":["DDEMLClientWndProc"]}
+{"@id":"DdeCreateDataHandle","symbol_ids":["DdeCreateDataHandle"]}
+{"@id":"DdeEnableCallback","symbol_ids":["DdeEnableCallback"]}
+{"@id":"HMValidateHandleNoRip","symbol_ids":["HMValidateHandleNoRip"]}
+{"@id":"InternalGetRealClientRect","symbol_ids":["InternalGetRealClientRect"]}
+{"@id":"PrivateExtractIconExA","symbol_ids":["PrivateExtractIconExA"]}
+{"@id":"RIMGetDeviceProperties","symbol_ids":["RIMGetDeviceProperties"]}
+{"@id":"UserIsFELineBreakEnd","symbol_ids":["UserIsFELineBreakEnd"]}
+{"@id":"__xxxClientCallDevCallbackSimple","symbol_ids":["__xxxClientCallDevCallbackSimple"]}

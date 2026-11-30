@@ -1,0 +1,11 @@
+{"/rva":209664,"/size":0,"/vaddr":6442660608,"@id":"IsCharAlphaNumericA"}
+{"/rva":163520,"/size":80,"/vaddr":6442614464,"@id":"IsInDesktopWindowBand"}
+{"/rva":179012,"/size":72,"/vaddr":6442629956,"@id":"MDIRemoveSysMenu"}
+{"/rva":489728,"/size":96,"/vaddr":6442940672,"@id":"MapVirtualKeyA"}
+{"/rva":40176,"/size":3312,"/vaddr":6442491120,"@id":"RealDefWindowProcWorker"}
+{"/rva":506064,"/size":32,"/vaddr":6442957008,"@id":"SetClassLongW"}
+{"/rva":134856,"/size":220,"/vaddr":6442585800,"@id":"SetMenuItemInfoStruct"}
+{"/rva":533288,"/size":0,"/vaddr":6442984232,"@id":"__imp_CharPrevExA"}
+{"/rva":531240,"/size":0,"/vaddr":6442982184,"@id":"__imp_GdiAddFontResourceW"}
+{"/rva":533976,"/size":0,"/vaddr":6442984920,"@id":"__imp_strcpy_s"}
+{"/rva":172912,"/size":0,"/vaddr":6442623856,"@id":"dummyImmPutImeMenuItemsIntoMappedFile"}

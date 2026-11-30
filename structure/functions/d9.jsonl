@@ -1,0 +1,8 @@
+{"@id":"#ordinal2529","symbol_ids":["#ordinal2529","NtUserDisableImmersiveOwner"]}
+{"@id":"#ordinal2559","symbol_ids":["#ordinal2559","NtUserGetOwnerTransformedMonitorRect"]}
+{"@id":"ClRespRequestData","symbol_ids":["ClRespRequestData"]}
+{"@id":"ECIsDBCSLeadByte","symbol_ids":["ECIsDBCSLeadByte"]}
+{"@id":"GetMenuState","symbol_ids":["GetMenuState"]}
+{"@id":"GetTaskmanWindow","symbol_ids":["GetTaskmanWindow"]}
+{"@id":"RemoveOverlap","symbol_ids":["RemoveOverlap"]}
+{"@id":"RtlCaptureAnsiString","symbol_ids":["RtlCaptureAnsiString"]}

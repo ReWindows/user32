@@ -1,0 +1,13 @@
+{"/rva":494528,"/size":96,"/vaddr":6442945472,"@id":"GetProgmanWindow"}
+{"/rva":136192,"/size":48,"/vaddr":6442587136,"@id":"IsRectEmpty"}
+{"/rva":197636,"/size":228,"/vaddr":6442648580,"@id":"MB_FindDlgTemplateSize"}
+{"/rva":403556,"/size":212,"/vaddr":6442854500,"@id":"MLSetHandle"}
+{"/rva":148528,"/size":208,"/vaddr":6442599472,"@id":"UnionRect"}
+{"/rva":345408,"/size":132,"/vaddr":6442796352,"@id":"_PrevControl"}
+{"/rva":534408,"/size":0,"/vaddr":6442985352,"@id":"__imp_NtUserGetClipboardOwner"}
+{"/rva":536408,"/size":0,"/vaddr":6442987352,"@id":"__imp_NtUserShowScrollBar"}
+{"/rva":534008,"/size":0,"/vaddr":6442984952,"@id":"__imp_RtlRunEncodeUnicodeString"}
+{"/rva":207808,"/size":176,"/vaddr":6442658752,"@id":"fnHkINLPCWPRETSTRUCTA"}
+{"/rva":655664,"/size":0,"/vaddr":6443106608,"@id":"gImmApiEntries"}
+{"/rva":548320,"/size":0,"/vaddr":6442999264,"@id":"szRegHKL"}
+{"/rva":420432,"/size":148,"/vaddr":6442871376,"@id":"xxxLBShowHideScrollBars"}

@@ -1,0 +1,14 @@
+{"/rva":484752,"/size":60,"/vaddr":6442935696,"@id":"AbandonEnumerateProc"}
+{"/rva":210576,"/size":0,"/vaddr":6442661520,"@id":"AttachThreadInput"}
+{"/rva":163840,"/size":0,"/vaddr":6442614784,"@id":"CharNextW"}
+{"/rva":46128,"/size":848,"/vaddr":6442497072,"@id":"DispatchMessageWorker"}
+{"/rva":489200,"/size":0,"/vaddr":6442940144,"@id":"FindWindowA"}
+{"/rva":551008,"/size":0,"/vaddr":6443001952,"@id":"FullWidthUnicodes"}
+{"/rva":308400,"/size":80,"/vaddr":6442759344,"@id":"GetPointerInfoHistory"}
+{"/rva":184492,"/size":292,"/vaddr":6442635436,"@id":"IsFontNotGood"}
+{"/rva":404328,"/size":220,"/vaddr":6442855272,"@id":"MLStripCrCrLf"}
+{"/rva":498192,"/size":44,"/vaddr":6442949136,"@id":"TileChildWindows"}
+{"/rva":206928,"/size":192,"/vaddr":6442657872,"@id":"__ClientEventCallback"}
+{"/rva":531328,"/size":0,"/vaddr":6442982272,"@id":"__imp_GetClipBox"}
+{"/rva":660040,"/size":0,"/vaddr":6443110984,"@id":"ghdcGray"}
+{"/rva":657444,"/size":0,"/vaddr":6443108388,"@id":"szSLASHSTARDOTSTAR"}

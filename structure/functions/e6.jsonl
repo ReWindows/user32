@@ -1,0 +1,9 @@
+{"@id":"#ordinal2700","symbol_ids":["#ordinal2700","GetDialogBaseUnits96"]}
+{"@id":"IsCharLowerA","symbol_ids":["IsCharLowerA","IsCharLowerAStub"]}
+{"@id":"LogicalToPhysicalPoint","symbol_ids":["LogicalToPhysicalPoint","NtUserLogicalToPhysicalPoint"]}
+{"@id":"NtUserRealInternalGetMessage","symbol_ids":["NtUserRealInternalGetMessage"]}
+{"@id":"RIMGetDevicePreparsedData","symbol_ids":["RIMGetDevicePreparsedData"]}
+{"@id":"RIMRegisterForInput","symbol_ids":["RIMRegisterForInput"]}
+{"@id":"RegisterDeviceNotificationWorker","symbol_ids":["RegisterDeviceNotificationWorker"]}
+{"@id":"_InitializeImmEntryTable","symbol_ids":["_InitializeImmEntryTable"]}
+{"@id":"__fnOUTDWORDINDWORD","symbol_ids":["__fnOUTDWORDINDWORD"]}

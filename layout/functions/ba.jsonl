@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":140944,"/size":80,"@id":"#ordinal2565"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363428,"/size":2808,"@id":"ECTabTheTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462048,"/size":120,"@id":"EnterReaderModeHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211680,"/size":16,"@id":"GetDesktopID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206140,"/size":228,"@id":"GetRemoteInputLanguage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25156,"/size":68,"@id":"ImeIsUsableContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4576,"/size":32,"@id":"VkKeyScanExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215443,"/size":12,"@id":"__imp_load_I_ScUnregisterDeviceNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453504,"/size":48,"@id":"mndtDragEnter"}

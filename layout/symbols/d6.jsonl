@@ -1,0 +1,15 @@
+{"/rva":210608,"/size":0,"/vaddr":6442661552,"@id":"BeginPaint"}
+{"/rva":350324,"/size":292,"/vaddr":6442801268,"@id":"ECResultStrHandler"}
+{"/rva":91200,"/size":512,"/vaddr":6442542144,"@id":"GetClassInfoExW"}
+{"/rva":148896,"/size":48,"/vaddr":6442599840,"@id":"GetLastInputInfo"}
+{"/rva":490960,"/size":32,"/vaddr":6442941904,"@id":"IMPSetIMEA"}
+{"/rva":465584,"/size":16,"/vaddr":6442916528,"@id":"MITCoreMsgKGetConnectionHandle"}
+{"/rva":496992,"/size":32,"/vaddr":6442947936,"@id":"MessageBeep"}
+{"/rva":212560,"/size":16,"/vaddr":6442663504,"@id":"NtUserGetWindowPlacement"}
+{"/rva":214656,"/size":16,"/vaddr":6442665600,"@id":"UndelegateInput"}
+{"/rva":185056,"/size":112,"/vaddr":6442636000,"@id":"__fnINLPMDICREATESTRUCT"}
+{"/rva":148768,"/size":128,"/vaddr":6442599712,"@id":"__fnNCDESTROY"}
+{"/rva":537696,"/size":0,"/vaddr":6442988640,"@id":"__imp_NtUserGetKeyboardLayoutList"}
+{"/rva":533928,"/size":0,"/vaddr":6442984872,"@id":"__imp_RtlPcToFileHeader"}
+{"/rva":657424,"/size":0,"/vaddr":6443108368,"@id":"szUSER32"}
+{"/rva":203980,"/size":80,"/vaddr":6442654924,"@id":"xxxBNReleaseCapture"}

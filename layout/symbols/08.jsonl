@@ -1,0 +1,11 @@
+{"/rva":549664,"/size":0,"/vaddr":6443000608,"@id":"??_C@_1JE@KLMCAJI@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo@"}
+{"/rva":606517,"/size":0,"/vaddr":6443057461,"@id":"DefWindowProcW#1"}
+{"/rva":495472,"/size":32,"/vaddr":6442946416,"@id":"GetWinStationInfo"}
+{"/rva":65344,"/size":464,"/vaddr":6442516288,"@id":"GetWindowFrameMetricInternal"}
+{"/rva":168944,"/size":12,"/vaddr":6442619888,"@id":"SetWindowLongA"}
+{"/rva":135616,"/size":96,"/vaddr":6442586560,"@id":"__fnDWORD"}
+{"/rva":535504,"/size":0,"/vaddr":6442986448,"@id":"__imp_NtRIMReadInput"}
+{"/rva":533720,"/size":0,"/vaddr":6442984664,"@id":"__imp_NtYieldExecution"}
+{"/rva":531560,"/size":0,"/vaddr":6442982504,"@id":"__imp_SetPaletteEntries"}
+{"/rva":532576,"/size":0,"/vaddr":6442983520,"@id":"__imp_SizeofResource"}
+{"/rva":657456,"/size":0,"/vaddr":6443108400,"@id":"awchSlashStar"}

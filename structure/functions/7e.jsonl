@@ -1,0 +1,8 @@
+{"@id":"CloseClipboard","symbol_ids":["CloseClipboard","CloseClipboardStub"]}
+{"@id":"DdeDisconnectList","symbol_ids":["DdeDisconnectList"]}
+{"@id":"GetClipboardFormatNameW","symbol_ids":["GetClipboardFormatNameW"]}
+{"@id":"InsertMenuW","symbol_ids":["InsertMenuW"]}
+{"@id":"IsSETEnabled","symbol_ids":["IsSETEnabled"]}
+{"@id":"MDIActivateDlgProcWorker","symbol_ids":["MDIActivateDlgProcWorker"]}
+{"@id":"PtiCurrent","symbol_ids":["PtiCurrent"]}
+{"@id":"SLScrollText","symbol_ids":["SLScrollText"]}

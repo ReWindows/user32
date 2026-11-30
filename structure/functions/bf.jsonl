@@ -1,0 +1,16 @@
+{"@id":"#ordinal2614","symbol_ids":["#ordinal2614","NtUserGetResizeDCompositionSynchronizationObject"]}
+{"@id":"ClSpontAdviseData","symbol_ids":["ClSpontAdviseData"]}
+{"@id":"ClStartAdvise","symbol_ids":["ClStartAdvise"]}
+{"@id":"GetClipboardAccessToken","symbol_ids":["GetClipboardAccessToken","NtUserGetClipboardAccessToken"]}
+{"@id":"GetRawInputDeviceInfoW","symbol_ids":["GetRawInputDeviceInfoW"]}
+{"@id":"GetRawInputDeviceList","symbol_ids":["GetRawInputDeviceList","NtUserGetRawInputDeviceList"]}
+{"@id":"NtUserSetDisplayAutoRotationPreferences","symbol_ids":["NtUserSetDisplayAutoRotationPreferences","SetDisplayAutoRotationPreferences"]}
+{"@id":"SLUndo","symbol_ids":["SLUndo"]}
+{"@id":"SP_GetFmtValueW","symbol_ids":["SP_GetFmtValueW"]}
+{"@id":"SetClassLongA","symbol_ids":["SetClassLongA"]}
+{"@id":"TouchTargetingSnapToSegment","symbol_ids":["TouchTargetingSnapToSegment"]}
+{"@id":"WaitForInputIdle","symbol_ids":["WaitForInputIdle"]}
+{"@id":"WowGetDefWindowProcBits","symbol_ids":["WowGetDefWindowProcBits"]}
+{"@id":"_GetClassData","symbol_ids":["_GetClassData"]}
+{"@id":"_IsWindowVisible","symbol_ids":["_IsWindowVisible"]}
+{"@id":"__xxxClientBroadcastThemeChange","symbol_ids":["__xxxClientBroadcastThemeChange"]}

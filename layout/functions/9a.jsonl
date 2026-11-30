@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":164768,"/size":32,"@id":"#ordinal2586"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413248,"/size":144,"@id":"ComboListBoxWndProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182704,"/size":460,"@id":"GetClipboardData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342784,"/size":68,"@id":"GetDialogDpiChangeBehavior"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142400,"/size":96,"@id":"GetMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37008,"/size":768,"@id":"ImeWndProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386200,"/size":916,"@id":"MLMouseToIch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214736,"/size":16,"@id":"NtUserUnregisterSessionPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501056,"/size":64,"@id":"__ClientCopyDDEOut2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318888,"/size":359,"@id":"xxxCBGetTextHelper"}

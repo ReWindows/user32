@@ -1,0 +1,14 @@
+{"/rva":296712,"/size":616,"/vaddr":6442747656,"@id":"CliSaveImeHotKey"}
+{"/rva":79664,"/size":160,"/vaddr":6442530608,"@id":"CreateWindowInBandEx"}
+{"/rva":360272,"/size":136,"/vaddr":6442811216,"@id":"ECLock"}
+{"/rva":21748,"/size":252,"/vaddr":6442472692,"@id":"PaintRect"}
+{"/rva":60580,"/size":92,"/vaddr":6442511524,"@id":"_EndDManipHook"}
+{"/rva":621936,"/size":0,"/vaddr":6443072880,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-privateprofile-l1-1-1"}
+{"/rva":533224,"/size":0,"/vaddr":6442984168,"@id":"__imp_CharUpperBuffW"}
+{"/rva":531912,"/size":0,"/vaddr":6442982856,"@id":"__imp_CreateCompatibleBitmap"}
+{"/rva":535744,"/size":0,"/vaddr":6442986688,"@id":"__imp_NtUserGetControlColor"}
+{"/rva":537744,"/size":0,"/vaddr":6442988688,"@id":"__imp_NtUserGetGuiResources"}
+{"/rva":533040,"/size":0,"/vaddr":6442983984,"@id":"__imp_RegCloseKey"}
+{"/rva":532872,"/size":0,"/vaddr":6442983816,"@id":"__imp_SetCurrentDirectoryW"}
+{"/rva":656144,"/size":0,"/vaddr":6443107088,"@id":"gDefaultClasses"}
+{"/rva":421516,"/size":540,"/vaddr":6442872460,"@id":"xxxSetLBScrollParms"}

@@ -1,0 +1,8 @@
+{"@id":"MNLookUpItem","symbol_ids":["MNLookUpItem"]}
+{"@id":"NtUserRegisterTouchHitTestingWindow","symbol_ids":["NtUserRegisterTouchHitTestingWindow","RegisterTouchHitTestingWindow"]}
+{"@id":"SendNotifyMessageA","symbol_ids":["SendNotifyMessageA"]}
+{"@id":"UnregisterPointerInputTarget","symbol_ids":["UnregisterPointerInputTarget"]}
+{"@id":"UserCallDlgProcCheckWow$fin$0","symbol_ids":["UserCallDlgProcCheckWow$fin$0"]}
+{"@id":"ValidateDialogPwnd","symbol_ids":["ValidateDialogPwnd"]}
+{"@id":"ValidateInstance","symbol_ids":["ValidateInstance"]}
+{"@id":"__security_check_cookie","symbol_ids":["__security_check_cookie"]}

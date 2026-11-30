@@ -1,0 +1,10 @@
+{"@id":"#ordinal2618","symbol_ids":["#ordinal2618","SetDisplayConfig2"]}
+{"@id":"GetMenuBarInfo","symbol_ids":["GetMenuBarInfo","NtUserGetMenuBarInfo"]}
+{"@id":"GetWindowDisplayAffinity","symbol_ids":["GetWindowDisplayAffinity","NtUserGetWindowDisplayAffinity"]}
+{"@id":"GetWindowLongW","symbol_ids":["GetWindowLongW"]}
+{"@id":"HasExtension","symbol_ids":["HasExtension"]}
+{"@id":"IsDlgButtonChecked","symbol_ids":["IsDlgButtonChecked"]}
+{"@id":"MessageBoxExW","symbol_ids":["MessageBoxExW"]}
+{"@id":"ParseDpiAwareElement","symbol_ids":["ParseDpiAwareElement"]}
+{"@id":"PrivateEnumProc","symbol_ids":["PrivateEnumProc"]}
+{"@id":"__ClientDeliverUserApc","symbol_ids":["__ClientDeliverUserApc"]}

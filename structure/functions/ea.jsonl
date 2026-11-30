@@ -1,0 +1,8 @@
+{"@id":"#ordinal2525","symbol_ids":["#ordinal2525","InternalEnumChildWindows"]}
+{"@id":"GetRegistryKeyWtoIValue","symbol_ids":["GetRegistryKeyWtoIValue"]}
+{"@id":"GetWindowMinimizeRect","symbol_ids":["GetWindowMinimizeRect","NtUserGetWindowMinimizeRect"]}
+{"@id":"IsWindowArranged","symbol_ids":["IsWindowArranged"]}
+{"@id":"MB_CopyToClipboard","symbol_ids":["MB_CopyToClipboard"]}
+{"@id":"NotifyOverlayWindow","symbol_ids":["NotifyOverlayWindow"]}
+{"@id":"__ClientGetTextExtentPointW","symbol_ids":["__ClientGetTextExtentPointW"]}
+{"@id":"__fnHkINLPRECT","symbol_ids":["__fnHkINLPRECT"]}

@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":6064,"/size":32,"@id":"#ordinal2597"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332928,"/size":40,"@id":"ExitWindowsThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424380,"/size":76,"@id":"LastFullVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301936,"/size":448,"@id":"Scale424"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132784,"/size":112,"@id":"SetMenuItemInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507440,"/size":64,"@id":"SetWindowRgnEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453552,"/size":80,"@id":"mndtDragLeave"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318256,"/size":416,"@id":"xxxCBCompleteEditWindow"}

@@ -1,0 +1,9 @@
+{"@id":"CharNextA","symbol_ids":["CharNextA","CharNextAStub"]}
+{"@id":"CopyBitmap","symbol_ids":["CopyBitmap"]}
+{"@id":"InvalidateRect","symbol_ids":["InvalidateRect","NtUserInvalidateRect"]}
+{"@id":"NtUserSetDialogControlDpiChangeBehavior","symbol_ids":["NtUserSetDialogControlDpiChangeBehavior","SetDialogControlDpiChangeBehavior"]}
+{"@id":"SLChangeSelection","symbol_ids":["SLChangeSelection"]}
+{"@id":"SLSetFocus","symbol_ids":["SLSetFocus"]}
+{"@id":"VersionRegisterClass","symbol_ids":["VersionRegisterClass"]}
+{"@id":"WCSToMBEx","symbol_ids":["WCSToMBEx"]}
+{"@id":"__fnINSTRING","symbol_ids":["__fnINSTRING"]}

@@ -1,0 +1,14 @@
+{"/rva":547912,"/size":0,"/vaddr":6442998856,"@id":"??_C@_0O@KCHCFLMC@ImmGetContext?$AA@"}
+{"/rva":329464,"/size":36,"/vaddr":6442780408,"@id":"DisconnectConv"}
+{"/rva":211216,"/size":0,"/vaddr":6442662160,"@id":"DwmValidateWindow"}
+{"/rva":345008,"/size":124,"/vaddr":6442795952,"@id":"GetNextDlgGroupItem"}
+{"/rva":412400,"/size":284,"/vaddr":6442863344,"@id":"InternalDdeQueryString"}
+{"/rva":213120,"/size":0,"/vaddr":6442664064,"@id":"LockWindowUpdate"}
+{"/rva":211504,"/size":16,"/vaddr":6442662448,"@id":"NtUserGetAutoRotationState"}
+{"/rva":116032,"/size":188,"/vaddr":6442566976,"@id":"OpenKeyboardLayoutFile"}
+{"/rva":537336,"/size":0,"/vaddr":6442988280,"@id":"__imp_NtUserHandleDelegatedInput"}
+{"/rva":534200,"/size":0,"/vaddr":6442985144,"@id":"__imp_RtlEnterCriticalSection"}
+{"/rva":534288,"/size":0,"/vaddr":6442985232,"@id":"__imp_RtlInitUnicodeString"}
+{"/rva":12624,"/size":160,"/vaddr":6442463568,"@id":"fnEMGETSEL"}
+{"/rva":147216,"/size":976,"/vaddr":6442598160,"@id":"wvsprintfA"}
+{"/rva":323248,"/size":192,"/vaddr":6442774192,"@id":"xxxPressButton"}

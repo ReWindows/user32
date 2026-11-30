@@ -1,0 +1,5 @@
+{"@id":"#ordinal2557","symbol_ids":["#ordinal2557","TransformPoint"]}
+{"@id":"DefDlgProcW","symbol_ids":["DefDlgProcW"]}
+{"@id":"GetRegisteredRawInputDevices","symbol_ids":["GetRegisteredRawInputDevices","NtUserGetRegisteredRawInputDevices"]}
+{"@id":"LoadICSLibrary","symbol_ids":["LoadICSLibrary"]}
+{"@id":"MLInsertText","symbol_ids":["MLInsertText"]}

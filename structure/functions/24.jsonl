@@ -1,0 +1,8 @@
+{"@id":"#ordinal2554","symbol_ids":["#ordinal2554","PostUIActions"]}
+{"@id":"GetInputLocaleInfo","symbol_ids":["GetInputLocaleInfo","NtUserGetInputLocaleInfo"]}
+{"@id":"GetPointerTouchInfo","symbol_ids":["GetPointerTouchInfo"]}
+{"@id":"IsDwmDependentMetric","symbol_ids":["IsDwmDependentMetric"]}
+{"@id":"LoadCursorW","symbol_ids":["LoadCursorW"]}
+{"@id":"OemToCharA","symbol_ids":["OemToCharA"]}
+{"@id":"StaticNotifyParent","symbol_ids":["StaticNotifyParent"]}
+{"@id":"WOWCleanup","symbol_ids":["WOWCleanup"]}

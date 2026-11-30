@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":172464,"/size":32,"@id":"#ordinal2564"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409712,"/size":304,"@id":"DdeGetData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10512,"/size":436,"@id":"DdeNameService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496736,"/size":32,"@id":"IsValidDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214128,"/size":16,"@id":"NtUserSetLayeredWindowAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334336,"/size":44,"@id":"PSMTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504944,"/size":80,"@id":"__xxxClientCallMsgRoutingInfoCallback"}

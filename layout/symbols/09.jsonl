@@ -1,0 +1,17 @@
+{"/rva":177788,"/size":292,"/vaddr":6442628732,"@id":"AppendToWindowsMenu"}
+{"/rva":306468,"/size":252,"/vaddr":6442757412,"@id":"DesktopWndProcWorker"}
+{"/rva":114064,"/size":136,"/vaddr":6442565008,"@id":"DestroyAcceleratorTable"}
+{"/rva":113216,"/size":80,"/vaddr":6442564160,"@id":"GetIconInfo"}
+{"/rva":212944,"/size":0,"/vaddr":6442663888,"@id":"IsMouseInPointerEnabled"}
+{"/rva":375116,"/size":596,"/vaddr":6442826060,"@id":"MLChar"}
+{"/rva":214576,"/size":0,"/vaddr":6442665520,"@id":"NtUserDiscardPointerFrameMessages"}
+{"/rva":214880,"/size":0,"/vaddr":6442665824,"@id":"NtUserWaitMessage"}
+{"/rva":133084,"/size":292,"/vaddr":6442584028,"@id":"ThunkedMenuItemInfo"}
+{"/rva":488124,"/size":36,"/vaddr":6442939068,"@id":"UnlinkTransaction"}
+{"/rva":622096,"/size":0,"/vaddr":6443073040,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-private-l1-1-1"}
+{"/rva":531800,"/size":0,"/vaddr":6442982744,"@id":"__imp_GdiGetCharDimensions"}
+{"/rva":533424,"/size":0,"/vaddr":6442984368,"@id":"__imp_GetTickCount"}
+{"/rva":534376,"/size":0,"/vaddr":6442985320,"@id":"__imp_NtUserNotifyIMEStatus"}
+{"/rva":536888,"/size":0,"/vaddr":6442987832,"@id":"__imp_NtUserRegisterRawInputDevices"}
+{"/rva":533992,"/size":0,"/vaddr":6442984936,"@id":"__imp_memmove"}
+{"/rva":659904,"/size":0,"/vaddr":6443110848,"@id":"gcsAccelCache"}

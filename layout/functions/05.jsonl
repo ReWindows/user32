@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":477728,"/size":32,"@id":"AnimDec"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332288,"/size":640,"@id":"DisplayExitWindowsWarnings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152768,"/size":192,"@id":"EnumDisplayDevicesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25668,"/size":76,"@id":"ImeMarkUsedContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390212,"/size":432,"@id":"MLSetCaretPosition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457792,"/size":48,"@id":"MessageBoxExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214704,"/size":16,"@id":"NtUserUnlockWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497168,"/size":144,"@id":"RegisterClassWOWA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452736,"/size":64,"@id":"SetMenuInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155320,"/size":164,"@id":"_GetNextDlgTabItem"}

@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":435988,"/size":444,"@id":"ChopText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151296,"/size":32,"@id":"FindWindowW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76272,"/size":152,"@id":"GetClassWord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212704,"/size":16,"@id":"InitializeGenericHidInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493408,"/size":16,"@id":"IsCharUpperW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424184,"/size":52,"@id":"LBTermDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213376,"/size":16,"@id":"NtUserQueryBSDRWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465408,"/size":16,"@id":"RIMGetDevicePropertiesLockfree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513456,"/size":308,"@id":"RemoveGaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149024,"/size":48,"@id":"ScrollDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156832,"/size":80,"@id":"__ClientImmProcessKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159488,"/size":112,"@id":"__ClientPrinterThunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146432,"/size":112,"@id":"__fnINOUTNCCALCSIZE"}

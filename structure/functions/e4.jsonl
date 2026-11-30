@@ -1,0 +1,5 @@
+{"@id":"DisableProcessWindowsGhosting","symbol_ids":["DisableProcessWindowsGhosting"]}
+{"@id":"GetScrollPos","symbol_ids":["GetScrollPos"]}
+{"@id":"PostThreadMessageA","symbol_ids":["PostThreadMessageA"]}
+{"@id":"SendMessageCallbackA","symbol_ids":["SendMessageCallbackA"]}
+{"@id":"__fnEMPTY","symbol_ids":["__fnEMPTY","__fnGETWINDOWDATA"]}

@@ -1,0 +1,17 @@
+{"/rva":444368,"/size":0,"/vaddr":6442895312,"@id":"#ordinal2001"}
+{"/rva":547360,"/size":0,"/vaddr":6442998304,"@id":"??_C@_0BB@GAPKNCDL@ImmGetOpenStatus?$AA@"}
+{"/rva":493232,"/size":0,"/vaddr":6442944176,"@id":"CharNextExA"}
+{"/rva":105344,"/size":572,"/vaddr":6442556288,"@id":"CreateIconIndirect"}
+{"/rva":657472,"/size":0,"/vaddr":6443108416,"@id":"DefConvContext"}
+{"/rva":114200,"/size":44,"/vaddr":6442565144,"@id":"FindAccResource"}
+{"/rva":443128,"/size":124,"/vaddr":6442894072,"@id":"LBCalcVarITopScrollAmt"}
+{"/rva":211728,"/size":16,"/vaddr":6442662672,"@id":"NtUserGetDoubleClickTime"}
+{"/rva":308832,"/size":32,"/vaddr":6442759776,"@id":"UnregisterPointerInputTargetEx"}
+{"/rva":559368,"/size":0,"/vaddr":6443010312,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
+{"/rva":531952,"/size":0,"/vaddr":6442982896,"@id":"__imp_BitBlt"}
+{"/rva":538168,"/size":0,"/vaddr":6442989112,"@id":"__imp_NtUserCreateDCompositionHwndTarget"}
+{"/rva":537952,"/size":0,"/vaddr":6442988896,"@id":"__imp_NtUserEndDeferWindowPosEx"}
+{"/rva":536760,"/size":0,"/vaddr":6442987704,"@id":"__imp_NtUserSetActiveProcessForMonitor"}
+{"/rva":660608,"/size":0,"/vaddr":6443111552,"@id":"gcsUserApiHook"}
+{"/rva":298636,"/size":1384,"/vaddr":6442749580,"@id":"xxxButtonDrawCheck"}
+{"/procedure_size":36,"/rva":318708,"/size":36,"/vaddr":6442769652,"@id":"xxxCBCompleteEditWindow$fin$0"}

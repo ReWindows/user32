@@ -1,0 +1,11 @@
+{"/rva":552688,"/size":0,"/vaddr":6443003632,"@id":"??_C@_0BD@HHCPFINJ@DDEMLUnicodeServer?$AA@"}
+{"/rva":500240,"/size":48,"/vaddr":6442951184,"@id":"BroadcastSystemMessageExW"}
+{"/rva":100976,"/size":472,"/vaddr":6442551920,"@id":"GetBestImage"}
+{"/rva":32400,"/size":672,"/vaddr":6442483344,"@id":"GetMonitorInfoA"}
+{"/rva":493408,"/size":16,"/vaddr":6442944352,"@id":"IsCharUpperWStub"}
+{"/rva":213632,"/size":0,"/vaddr":6442664576,"@id":"NtUserRemoveInjectionDevice"}
+{"/rva":11056,"/size":160,"/vaddr":6442462000,"@id":"PostMessageW"}
+{"/rva":482752,"/size":1752,"/vaddr":6442933696,"@id":"SmoothScrollWindowEx"}
+{"/rva":533112,"/size":0,"/vaddr":6442984056,"@id":"__imp_FoldStringW"}
+{"/rva":535648,"/size":0,"/vaddr":6442986592,"@id":"__imp_NtUserCheckAccessForIntegrityLevel"}
+{"/rva":319720,"/size":1438,"/vaddr":6442770664,"@id":"xxxCBInternalUpdateEditWindow"}

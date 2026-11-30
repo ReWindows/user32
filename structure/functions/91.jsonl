@@ -1,0 +1,12 @@
+{"@id":"ActivateKeyboardLayout","symbol_ids":["ActivateKeyboardLayout","ActivateKeyboardLayoutStub"]}
+{"@id":"CreateDialogParamW","symbol_ids":["CreateDialogParamW"]}
+{"@id":"DdeKeepStringHandle","symbol_ids":["DdeKeepStringHandle"]}
+{"@id":"ECCreate","symbol_ids":["ECCreate"]}
+{"@id":"EnumWindows","symbol_ids":["EnumWindows"]}
+{"@id":"FreeDDElParam","symbol_ids":["FreeDDElParam"]}
+{"@id":"GetKeyboardState","symbol_ids":["GetKeyboardState","NtUserGetKeyboardState"]}
+{"@id":"InjectGenericHidInput","symbol_ids":["InjectGenericHidInput","NtUserInjectGenericHidInput"]}
+{"@id":"LoadDIB","symbol_ids":["LoadDIB"]}
+{"@id":"SLReplaceSel","symbol_ids":["SLReplaceSel"]}
+{"@id":"TrackPopupMenu","symbol_ids":["TrackPopupMenu"]}
+{"@id":"xxxCBGetTextLengthHelper","symbol_ids":["xxxCBGetTextLengthHelper"]}

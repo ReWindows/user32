@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":76424,"/size":136,"@id":"CommonOpenDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168672,"/size":32,"@id":"CountClipboardFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323776,"/size":160,"@id":"DlgDirSelectComboBoxExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361384,"/size":92,"@id":"ECNextIch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477388,"/size":148,"@id":"GetCurrentProcessName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213648,"/size":16,"@id":"NtUserRemoveMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149648,"/size":64,"@id":"RegisterClipboardFormatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153360,"/size":20,"@id":"SetWindowsHookExW"}

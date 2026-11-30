@@ -1,0 +1,9 @@
+{"@id":"ChangeDispSettingsNotificationW","symbol_ids":["ChangeDispSettingsNotificationW"]}
+{"@id":"DrawBox","symbol_ids":["DrawBox"]}
+{"@id":"ECGetText","symbol_ids":["ECGetText"]}
+{"@id":"FillTriangle","symbol_ids":["FillTriangle"]}
+{"@id":"MITSetManipulationInputTarget","symbol_ids":["MITSetManipulationInputTarget"]}
+{"@id":"NtUserSetProcessRestrictionExemption","symbol_ids":["NtUserSetProcessRestrictionExemption","SetProcessRestrictionExemption"]}
+{"@id":"PrivateExtractIconExW","symbol_ids":["PrivateExtractIconExW"]}
+{"@id":"User32InitializeImmEntryTable","symbol_ids":["User32InitializeImmEntryTable"]}
+{"@id":"__imp_load_PowerRegisterSuspendResumeNotification","symbol_ids":["__imp_load_PowerRegisterSuspendResumeNotification"]}

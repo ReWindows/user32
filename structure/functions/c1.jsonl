@@ -1,0 +1,10 @@
+{"@id":"CItemInWindow","symbol_ids":["CItemInWindow"]}
+{"@id":"ChangeDisplaySettingsExA","symbol_ids":["ChangeDisplaySettingsExA"]}
+{"@id":"ChangeMenuA","symbol_ids":["ChangeMenuA"]}
+{"@id":"HideCaret","symbol_ids":["HideCaret","HideCaretStub"]}
+{"@id":"LBoxGetSelItems","symbol_ids":["LBoxGetSelItems"]}
+{"@id":"NtUserRedrawWindow","symbol_ids":["NtUserRedrawWindow","RedrawWindow"]}
+{"@id":"NtUserSetProcessWindowStation","symbol_ids":["NtUserSetProcessWindowStation","SetProcessWindowStation"]}
+{"@id":"PostMessageA","symbol_ids":["PostMessageA"]}
+{"@id":"ValidateDpiAwarenessContext","symbol_ids":["ValidateDpiAwarenessContext"]}
+{"@id":"__xxxClientEnableMMCSS","symbol_ids":["__xxxClientEnableMMCSS"]}

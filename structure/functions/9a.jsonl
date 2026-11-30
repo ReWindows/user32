@@ -1,0 +1,10 @@
+{"@id":"#ordinal2586","symbol_ids":["#ordinal2586","SetInputServiceState"]}
+{"@id":"ComboListBoxWndProcA","symbol_ids":["ComboListBoxWndProcA","ListBoxWndProcA"]}
+{"@id":"GetClipboardData","symbol_ids":["GetClipboardData"]}
+{"@id":"GetDialogDpiChangeBehavior","symbol_ids":["GetDialogDpiChangeBehavior"]}
+{"@id":"GetMessageW","symbol_ids":["GetMessageW"]}
+{"@id":"ImeWndProcWorker","symbol_ids":["ImeWndProcWorker"]}
+{"@id":"MLMouseToIch","symbol_ids":["MLMouseToIch"]}
+{"@id":"NtUserUnregisterSessionPort","symbol_ids":["NtUserUnregisterSessionPort","UnregisterSessionPort"]}
+{"@id":"__ClientCopyDDEOut2","symbol_ids":["__ClientCopyDDEOut2"]}
+{"@id":"xxxCBGetTextHelper","symbol_ids":["xxxCBGetTextHelper"]}

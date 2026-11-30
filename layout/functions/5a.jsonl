@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":160016,"/size":32,"@id":"GetMessageTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308048,"/size":64,"@id":"GetPointerFrameInfoHistory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339620,"/size":308,"@id":"ProcessSyncDDEMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170464,"/size":32,"@id":"SetCaretBlinkTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300784,"/size":184,"@id":"SetEnableState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497952,"/size":124,"@id":"StringCbCatNW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203728,"/size":56,"@id":"xxxBNGetDC"}

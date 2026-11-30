@@ -1,0 +1,15 @@
+{"@id":"#ordinal2519","symbol_ids":["#ordinal2519","NtUserEnableMouseInputForCursorSuppression"]}
+{"@id":"BringWindowToTop","symbol_ids":["BringWindowToTop"]}
+{"@id":"ECInvalidateClient","symbol_ids":["ECInvalidateClient"]}
+{"@id":"EnumDisplaySettingsExA","symbol_ids":["EnumDisplaySettingsExA"]}
+{"@id":"GetKeyboardType","symbol_ids":["GetKeyboardType"]}
+{"@id":"GetPropA","symbol_ids":["GetPropA"]}
+{"@id":"GetWindow","symbol_ids":["GetWindow"]}
+{"@id":"InternalCopyImage","symbol_ids":["InternalCopyImage"]}
+{"@id":"MonitorFromPoint","symbol_ids":["MonitorFromPoint"]}
+{"@id":"NtUserSetWindowWord","symbol_ids":["NtUserSetWindowWord","SetWindowWord"]}
+{"@id":"NtUserShutdownBlockReasonQuery","symbol_ids":["NtUserShutdownBlockReasonQuery","ShutdownBlockReasonQuery"]}
+{"@id":"ReaderFeedback","symbol_ids":["ReaderFeedback"]}
+{"@id":"ReleaseDC","symbol_ids":["ReleaseDC"]}
+{"@id":"SendMessageWorker","symbol_ids":["SendMessageWorker"]}
+{"@id":"_MonitorFromRect$filt$1","symbol_ids":["_MonitorFromRect$filt$1"]}

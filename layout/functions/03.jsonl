@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":66432,"/size":208,"@id":"GetDpiForSystem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490992,"/size":32,"@id":"IMPSetIMEW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307332,"/size":300,"@id":"MenuWndProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11260,"/size":164,"@id":"RegisterService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302384,"/size":464,"@id":"Scale48"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519900,"/size":276,"@id":"_HasCaptionIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210136,"/size":20,"@id":"__report_rangecheckfailure"}

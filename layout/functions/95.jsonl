@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":25224,"/size":120,"@id":"AllocLookasideEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140048,"/size":64,"@id":"CheckDlgButton"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465440,"/size":16,"@id":"RIMGetSourceProcessId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217351,"/size":68,"@id":"UserCallWinProc$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503840,"/size":176,"@id":"__fnINPAINTCLIPBRD"}

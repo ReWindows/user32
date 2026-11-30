@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":306268,"/size":132,"@id":"CallNaturalInputHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210912,"/size":16,"@id":"CopyAcceleratorTableW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309440,"/size":176,"@id":"CreateIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173552,"/size":20,"@id":"DefMDIChildProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60896,"/size":84,"@id":"GetDpiForWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212384,"/size":16,"@id":"GetTitleBarInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500344,"/size":152,"@id":"SetVideoTimeout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523072,"/size":136,"@id":"_TTAddLineAndSegmentIntersection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323210,"/size":36,"@id":"xxxCBUpdateListBoxWindow$fin$0"}

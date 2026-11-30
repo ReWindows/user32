@@ -1,0 +1,12 @@
+{"@id":"#ordinal2572","symbol_ids":["#ordinal2572","IsCoreWindow"]}
+{"@id":"#ordinal2588","symbol_ids":["#ordinal2588","NtUserAcquireInteractiveControlBackgroundAccess"]}
+{"@id":"EnumDesktopsA","symbol_ids":["EnumDesktopsA"]}
+{"@id":"FlipUserTextOutW","symbol_ids":["FlipUserTextOutW"]}
+{"@id":"IsVisible","symbol_ids":["IsVisible"]}
+{"@id":"IsWindowRedirectedForPrint","symbol_ids":["IsWindowRedirectedForPrint"]}
+{"@id":"MLPasteText","symbol_ids":["MLPasteText"]}
+{"@id":"MLShiftchLines","symbol_ids":["MLShiftchLines"]}
+{"@id":"SendIMEMessageExW","symbol_ids":["SendIMEMessageExW"]}
+{"@id":"StringCbPrintfW","symbol_ids":["StringCbPrintfW"]}
+{"@id":"TranslateMessage","symbol_ids":["TranslateMessage"]}
+{"@id":"fnHkINLPCWPSTRUCTW","symbol_ids":["fnHkINLPCWPSTRUCTW"]}

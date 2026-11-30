@@ -1,0 +1,17 @@
+{"/rva":164768,"/size":0,"/vaddr":6442615712,"@id":"#ordinal2586"}
+{"/rva":548016,"/size":0,"/vaddr":6442998960,"@id":"??_C@_0L@PGFOMHLI@ImmEscapeW?$AA@"}
+{"/rva":413248,"/size":0,"/vaddr":6442864192,"@id":"ComboListBoxWndProcA"}
+{"/rva":182704,"/size":460,"/vaddr":6442633648,"@id":"GetClipboardData"}
+{"/rva":342784,"/size":68,"/vaddr":6442793728,"@id":"GetDialogDpiChangeBehavior"}
+{"/rva":142400,"/size":96,"/vaddr":6442593344,"@id":"GetMessageW"}
+{"/rva":37008,"/size":768,"/vaddr":6442487952,"@id":"ImeWndProcWorker"}
+{"/rva":413248,"/size":144,"/vaddr":6442864192,"@id":"ListBoxWndProcA"}
+{"/rva":386200,"/size":916,"/vaddr":6442837144,"@id":"MLMouseToIch"}
+{"/rva":210672,"/size":16,"/vaddr":6442661616,"@id":"NtUserCalculatePopupWindowPosition"}
+{"/rva":214736,"/size":0,"/vaddr":6442665680,"@id":"NtUserUnregisterSessionPort"}
+{"/rva":501056,"/size":64,"/vaddr":6442952000,"@id":"__ClientCopyDDEOut2"}
+{"/rva":531400,"/size":0,"/vaddr":6442982344,"@id":"__imp_PlayEnhMetaFile"}
+{"/rva":534144,"/size":0,"/vaddr":6442985088,"@id":"__imp_RtlIsThreadWithinLoaderCallout"}
+{"/rva":172912,"/size":0,"/vaddr":6442623856,"@id":"dummyImmLoadLayout"}
+{"/rva":555392,"/size":0,"/vaddr":6443006336,"@id":"g_rgReasonInits"}
+{"/rva":318888,"/size":359,"/vaddr":6442769832,"@id":"xxxCBGetTextHelper"}

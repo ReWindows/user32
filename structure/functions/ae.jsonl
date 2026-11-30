@@ -1,0 +1,6 @@
+{"@id":"ClRespUnadviseAck","symbol_ids":["ClRespUnadviseAck"]}
+{"@id":"InternalFreeDataHandle","symbol_ids":["InternalFreeDataHandle"]}
+{"@id":"MDIActivateDlgInit","symbol_ids":["MDIActivateDlgInit"]}
+{"@id":"ParseDpiAwarenessElement","symbol_ids":["ParseDpiAwarenessElement"]}
+{"@id":"SLMouseToIch","symbol_ids":["SLMouseToIch"]}
+{"@id":"SetValidatedThreadDpiAwarenessContext","symbol_ids":["SetValidatedThreadDpiAwarenessContext"]}

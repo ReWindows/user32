@@ -1,0 +1,11 @@
+{"@id":"ClStartUnadvise","symbol_ids":["ClStartUnadvise"]}
+{"@id":"ECCalcMarginForDBCSFont","symbol_ids":["ECCalcMarginForDBCSFont"]}
+{"@id":"ExtractIconFromBMP","symbol_ids":["ExtractIconFromBMP"]}
+{"@id":"GetConvContext","symbol_ids":["GetConvContext"]}
+{"@id":"GetGestureConfig","symbol_ids":["GetGestureConfig","NtUserGetGestureConfig"]}
+{"@id":"LockWindowStation","symbol_ids":["LockWindowStation","NtUserLockWindowStation"]}
+{"@id":"MITWaitForMultipleObjectsEx","symbol_ids":["MITWaitForMultipleObjectsEx"]}
+{"@id":"ScrollMDIChildren","symbol_ids":["ScrollMDIChildren"]}
+{"@id":"UnregisterClassW","symbol_ids":["UnregisterClassW"]}
+{"@id":"xxxCBCreateHandler","symbol_ids":["xxxCBCreateHandler"]}
+{"@id":"xxxLBoxCaretBlinker","symbol_ids":["xxxLBoxCaretBlinker"]}

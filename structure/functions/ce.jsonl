@@ -1,0 +1,9 @@
+{"@id":"CloseDesktop","symbol_ids":["CloseDesktop","NtUserCloseDesktop"]}
+{"@id":"DragDetect","symbol_ids":["DragDetect","NtUserDragDetect"]}
+{"@id":"DragObject","symbol_ids":["DragObject","NtUserDragObject"]}
+{"@id":"EndPaint","symbol_ids":["EndPaint","NtUserEndPaint"]}
+{"@id":"GetPointerFrameTouchInfoHistory","symbol_ids":["GetPointerFrameTouchInfoHistory"]}
+{"@id":"LockUMHandleList","symbol_ids":["LockUMHandleList"]}
+{"@id":"MessageBoxW","symbol_ids":["MessageBoxW"]}
+{"@id":"OemToCharW","symbol_ids":["OemToCharW"]}
+{"@id":"mndtAddRef","symbol_ids":["mndtAddRef"]}

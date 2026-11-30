@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":62280,"/size":424,"@id":"AdjustWindowRectExInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105192,"/size":76,"@id":"CreateIcoCur"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21436,"/size":256,"@id":"ImeBroadCastMsg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473008,"/size":452,"@id":"SvStartAdviseUpdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312424,"/size":84,"@id":"TransferTouchInput"}

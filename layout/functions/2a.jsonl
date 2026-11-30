@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":298040,"/size":120,"@id":"BNReleaseDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326540,"/size":820,"@id":"ConnectConv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23664,"/size":80,"@id":"DDEMLMotherWndProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347756,"/size":1020,"@id":"ECImeComposition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308112,"/size":80,"@id":"GetPointerFramePenInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388416,"/size":1796,"@id":"MLScroll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497056,"/size":64,"@id":"OpenIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337944,"/size":1676,"@id":"ProcessDDEMLInitiate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170176,"/size":128,"@id":"SetClassLongPtrW"}

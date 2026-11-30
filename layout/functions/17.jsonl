@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":345540,"/size":292,"@id":"FindMnemChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511152,"/size":64,"@id":"GetWindowModuleFileName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125312,"/size":348,"@id":"InitClientDrawing"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440116,"/size":88,"@id":"LBEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10396,"/size":116,"@id":"LocalToGlobalAtom"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217911,"/size":28,"@id":"MDIRedrawFrame$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335056,"/size":528,"@id":"UserLpkPSMTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488396,"/size":212,"@id":"ValidateTransaction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428472,"/size":256,"@id":"xxxLBSetCurSel"}

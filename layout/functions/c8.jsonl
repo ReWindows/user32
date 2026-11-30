@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":77176,"/size":148,"@id":"CliReadRegistryValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487888,"/size":132,"@id":"DdeSetUserHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183312,"/size":320,"@id":"GetDlgItemInt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132976,"/size":108,"@id":"InsertMenuItemW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387116,"/size":304,"@id":"MLMoveSelection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153380,"/size":156,"@id":"SetWindowsHookExAW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194928,"/size":1860,"@id":"SoftModalMessageBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216096,"/size":32,"@id":"__GSHandlerCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508480,"/size":160,"@id":"fnCOPYGLOBALDATA"}

@@ -1,0 +1,7 @@
+{"@id":"CreateScreenBitmap","symbol_ids":["CreateScreenBitmap"]}
+{"@id":"DdeDisconnect","symbol_ids":["DdeDisconnect"]}
+{"@id":"DestroyWindow","symbol_ids":["DestroyWindow","NtUserDestroyWindow"]}
+{"@id":"RIMSetTestModeStatus","symbol_ids":["RIMSetTestModeStatus"]}
+{"@id":"__ClientLpkDrawTextEx","symbol_ids":["__ClientLpkDrawTextEx"]}
+{"@id":"__fnIMECONTROL","symbol_ids":["__fnIMECONTROL"]}
+{"@id":"__xxxClientCallPostPointerInputMessage","symbol_ids":["__xxxClientCallPostPointerInputMessage"]}

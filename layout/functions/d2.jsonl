@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":193792,"/size":264,"@id":"MessageBoxTimeoutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163632,"/size":80,"@id":"RegisterPowerSettingNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12832,"/size":112,"@id":"SendNotifyMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140656,"/size":272,"@id":"SetScrollInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153968,"/size":128,"@id":"__fnOUTLPRECT"}

@@ -1,0 +1,12 @@
+{"/rva":548752,"/size":0,"/vaddr":6442999696,"@id":"??_C@_19BEHMAPDG@?$AA?4?$AAl?$AAn?$AAk?$AA?$AA@"}
+{"/rva":555984,"/size":0,"/vaddr":6443006928,"@id":"DefaultHotKeyTableC"}
+{"/rva":160016,"/size":32,"/vaddr":6442610960,"@id":"GetMessageTime"}
+{"/rva":308048,"/size":64,"/vaddr":6442758992,"@id":"GetPointerFrameInfoHistory"}
+{"/rva":210896,"/size":16,"/vaddr":6442661840,"@id":"NtUserMagControl"}
+{"/rva":339620,"/size":308,"/vaddr":6442790564,"@id":"ProcessSyncDDEMessage"}
+{"/rva":170464,"/size":32,"/vaddr":6442621408,"@id":"SetCaretBlinkTime"}
+{"/rva":300784,"/size":184,"/vaddr":6442751728,"@id":"SetEnableState"}
+{"/rva":497952,"/size":124,"/vaddr":6442948896,"@id":"StringCbCatNW"}
+{"/rva":536240,"/size":0,"/vaddr":6442987184,"@id":"__imp_NtUserUpdateWindowTrackingInfo"}
+{"/rva":533984,"/size":0,"/vaddr":6442984928,"@id":"__imp_RtlSizeHeap"}
+{"/rva":203728,"/size":56,"/vaddr":6442654672,"@id":"xxxBNGetDC"}

@@ -1,0 +1,10 @@
+{"@id":"CharToOemW","symbol_ids":["CharToOemW"]}
+{"@id":"ComboBoxWndProcA","symbol_ids":["ComboBoxWndProcA"]}
+{"@id":"CopyBmp","symbol_ids":["CopyBmp"]}
+{"@id":"CopyDDEData","symbol_ids":["CopyDDEData"]}
+{"@id":"DrawTextExA","symbol_ids":["DrawTextExA"]}
+{"@id":"EcImeRequestHandler","symbol_ids":["EcImeRequestHandler"]}
+{"@id":"GetClipboardFormatNameA","symbol_ids":["GetClipboardFormatNameA"]}
+{"@id":"OpenClipboard","symbol_ids":["OpenClipboard"]}
+{"@id":"StringVPrintfWorkerW","symbol_ids":["StringVPrintfWorkerW"]}
+{"@id":"__ClientPSMTextOut","symbol_ids":["__ClientPSMTextOut"]}
