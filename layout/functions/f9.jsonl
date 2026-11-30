@@ -1,4 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":76256,"/size":224,"@id":"EmptyClipboard"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67584,"/size":224,"@id":"EndMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":111680,"/size":240,"@id":"SwitchDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141111,"/size":18,"@id":"__imp_load_GetKeyboardLayoutNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389364,"/size":600,"@id":"?MLChar@@YAXPEAUtagED@@KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177892,"/size":129,"@id":"?_SetWindowLong@@YAJPEAUHWND__@@HJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77424,"/size":785,"@id":"?_SetWindowLongPtr@@YA_JPEAUHWND__@@H_JH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425312,"/size":112,"@id":"DdeFreeDataHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203072,"/size":32,"@id":"EmptyClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208832,"/size":16,"@id":"EndMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534640,"/size":128,"@id":"InsertMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182048,"/size":32,"@id":"SwitchDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520448,"/size":112,"@id":"UpdateLayeredWindowIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522832,"/size":128,"@id":"__ClientGetDDEFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524368,"/size":208,"@id":"__fnHkOPTINLPEVENTMSG"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220280,"/size":27,"@id":"`VersionRegisterClass'::`1'::fin$0"}
