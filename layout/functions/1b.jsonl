@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":178096,"/size":16,"@id":"#ordinal1554"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509304,"/size":184,"@id":"?CreatePalmRejectionDelayZoneInternal@@YAJPEAUIVisualPartner2@Composition@UI@Windows@@PEBUtagRECT@@01HPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384992,"/size":480,"@id":"EditWndProcWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546176,"/size":80,"@id":"GetWindowBordersForDpi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315440,"/size":32,"@id":"SetWindowsHookA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178048,"/size":16,"@id":"#ordinal1554"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509112,"/size":184,"@id":"?CreatePalmRejectionDelayZoneInternal@@YAJPEAUIVisualPartner2@Composition@UI@Windows@@PEBUtagRECT@@01HPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384800,"/size":480,"@id":"EditWndProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545984,"/size":80,"@id":"GetWindowBordersForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315248,"/size":32,"@id":"SetWindowsHookA"}
