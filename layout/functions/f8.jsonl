@@ -1,10 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":208144,"/size":16,"@id":"#ordinal2563"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185680,"/size":80,"@id":"?MDIClientWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418464,"/size":268,"@id":"?MLUndo@@YAHPEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173536,"/size":64,"@id":"?RealSetWindowRgn@@YAHPEAUHWND__@@PEAUHRGN__@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108816,"/size":139,"@id":"?StringCchCopyNW@@YAJPEAG_KPEBG1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174848,"/size":82,"@id":"?ValidateCHandle@@YA_KPEAXKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102016,"/size":246,"@id":"?_PeekMessage@@YAHPEAUtagMSG@@PEAUHWND__@@IIIIH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212272,"/size":16,"@id":"NtUserShowScrollBar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173360,"/size":176,"@id":"__ClientFreeLibrary"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221402,"/size":68,"@id":"`UserCallWinProc'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139052,"/size":84,"@id":"IsDrawIconPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145959,"/size":139,"@id":"__imp_load_PromotePointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152246,"/size":18,"@id":"__imp_load_RegisterTouchHitTestingWindow"}
