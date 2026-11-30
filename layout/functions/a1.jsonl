@@ -1,3 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":96000,"/size":272,"@id":"GetUserObjectInformationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125457,"/size":12,"@id":"__imp_load_BlockInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131971,"/size":12,"@id":"__imp_load_GetThreadDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168108,"/size":116,"@id":"?GlobalToLocalAtom@@YAGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144528,"/size":362,"@id":"?RealGetScrollInfo@@YAHPEAUHWND__@@HPEAUtagSCROLLINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463960,"/size":72,"@id":"?StaticNotifyParent@@YA_JPEAUtagWND@@0H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202384,"/size":16,"@id":"ControlMagnification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323568,"/size":336,"@id":"DdeQueryNextServer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172704,"/size":96,"@id":"GetUserObjectInformationA"}

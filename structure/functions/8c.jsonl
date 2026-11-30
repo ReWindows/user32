@@ -1,4 +1,4 @@
-{"@id":"IsEnumDisplaySettingsWPresent","symbol_ids":["IsEnumDisplaySettingsWPresent","IsGetSystemMetricsPresent","IsSystemParametersInfoAPresent","IsSystemParametersInfoWPresent"]}
-{"@id":"__imp_load_AllowSetForegroundWindow","symbol_ids":["__imp_load_AllowSetForegroundWindow"]}
-{"@id":"__imp_load_CheckRadioButton","symbol_ids":["__imp_load_CheckRadioButton"]}
-{"@id":"__imp_load_ScreenToClient","symbol_ids":["__imp_load_ScreenToClient"]}
+{"@id":"#ordinal2553","symbol_ids":["#ordinal2553","ToUnicodeExNonDestructive"]}
+{"@id":"?CreateLogSource@@YAJXZ","symbol_ids":["?CreateLogSource@@YAJXZ"]}
+{"@id":"DefRawInputProc","symbol_ids":["DefRawInputProc"]}
+{"@id":"RegisterSuspendResumeNotification","symbol_ids":["RegisterSuspendResumeNotification"]}
