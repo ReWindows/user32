@@ -1,5 +1,10 @@
-{"@id":"BNMultiExtent","symbol_ids":["BNMultiExtent"]}
-{"@id":"GetKeyboardLayout","symbol_ids":["GetKeyboardLayout"]}
-{"@id":"GetMenuItemInfoW","symbol_ids":["GetMenuItemInfoW"]}
-{"@id":"GetSystemModulePath","symbol_ids":["GetSystemModulePath"]}
-{"@id":"PackDDElParam","symbol_ids":["PackDDElParam"]}
+{"@id":"DrawFrameControl#1","symbol_ids":["DrawFrameControl"]}
+{"@id":"GetKeyboardLayout","symbol_ids":["GetKeyboardLayout","GetKeyboardLayout_Forwarder"]}
+{"@id":"GetMenuItemInfoW","symbol_ids":["GetMenuItemInfoW","GetMenuItemInfoW_Forwarder"]}
+{"@id":"InflateRect#1","symbol_ids":["InflateRect"]}
+{"@id":"PackDDElParam","symbol_ids":["PackDDElParam","PackDDElParam_Forwarder"]}
+{"@id":"ShowScrollBar#1","symbol_ids":["ShowScrollBar"]}
+{"@id":"__imp_load_EnumDisplayDevicesW","symbol_ids":["__imp_load_EnumDisplayDevicesW"]}
+{"@id":"__imp_load_RegisterWindowArrangementCallout","symbol_ids":["__imp_load_RegisterWindowArrangementCallout"]}
+{"@id":"__imp_load_RemoveMenu","symbol_ids":["__imp_load_RemoveMenu"]}
+{"@id":"__imp_load_UpdateLayeredWindow","symbol_ids":["__imp_load_UpdateLayeredWindow"]}

@@ -1,5 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":168224,"/size":48,"@id":"BeginDeferWindowPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384944,"/size":124,"@id":"DlgDirSelectComboBoxExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":604736,"/size":64,"@id":"FlashWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147344,"/size":384,"@id":"RealGetScrollInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152192,"/size":784,"@id":"RegisterClassExWOWA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58128,"/size":32,"@id":"__imp_load_SendMessageTimeoutW"}

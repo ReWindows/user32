@@ -1,8 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28780,"/size":868,"@id":"CopyIcoCur"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355408,"/size":32,"@id":"GetGestureExtraArgs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":622384,"/size":64,"@id":"RegisterClassExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":414000,"/size":192,"@id":"ReuseDDElParam"}
-{"/cfg_edges":[],"/instructions":[],"/rva":618288,"/size":48,"@id":"UnregisterSuspendResumeNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612912,"/size":144,"@id":"__ClientNoMemoryPopup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166128,"/size":112,"@id":"__fnCOPYDATA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372080,"/size":348,"@id":"xxxCBHideListBoxWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34816,"/size":112,"@id":"SetCoalescableTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68816,"/size":16,"@id":"UpdateWindowTrackingInfo#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73920,"/size":32,"@id":"__imp_load_GetRawInputDeviceList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53008,"/size":128,"@id":"__tailMerge_ext_ms_win_ntuser_gui_l1_3_0_dll"}

@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":610320,"/size":112,"@id":"#ordinal2558"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333664,"/size":148,"@id":"ButtonWndProcA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149968,"/size":32,"@id":"CopyRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433960,"/size":68,"@id":"ECGetModKeys"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452612,"/size":280,"@id":"MLChangeSelection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557872,"/size":336,"@id":"MessageBoxTimeoutA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213296,"/size":16,"@id":"NtUserSetMenuDefaultItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":586932,"/size":152,"@id":"TransferUMHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28160,"/size":80,"@id":"CopyRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40784,"/size":80,"@id":"OpenInputDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60384,"/size":16,"@id":"RemoveClipboardFormatListener#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69712,"/size":16,"@id":"SetWindowLongA#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69904,"/size":16,"@id":"SetWindowLongPtrA#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68000,"/size":16,"@id":"SetWindowsHookExW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54336,"/size":32,"@id":"__imp_load_GetKeyboardLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66432,"/size":32,"@id":"__imp_load_SetWindowTextW"}

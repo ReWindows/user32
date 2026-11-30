@@ -1,7 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":146320,"/size":192,"@id":"#ordinal2707"}
-{"/cfg_edges":[],"/instructions":[],"/rva":576864,"/size":272,"@id":"ClRespExecuteAck"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354336,"/size":32,"@id":"EnumPropsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12196,"/size":400,"@id":"LoadIcons"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480856,"/size":188,"@id":"SLPaste"}
-{"/cfg_edges":[],"/instructions":[],"/rva":622448,"/size":80,"@id":"SendDlgItemMessageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611312,"/size":32,"@id":"WOWModuleUnload"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12000,"/size":112,"@id":"SendDlgItemMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51968,"/size":32,"@id":"__imp_load_BeginPaint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67632,"/size":32,"@id":"__imp_load_FindWindowExW"}

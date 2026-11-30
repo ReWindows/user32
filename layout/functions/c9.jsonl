@@ -1,11 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":212224,"/size":16,"@id":"#ordinal2538"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162876,"/size":132,"@id":"AddAccResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127760,"/size":80,"@id":"CallHookWithSEH"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217174,"/size":28,"@id":"DefWindowProcA$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143120,"/size":32,"@id":"EnumDisplaySettingsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357392,"/size":64,"@id":"ForceResetUserApiHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358348,"/size":404,"@id":"ScrollBarWndProcWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418056,"/size":216,"@id":"SendMessageFontToDescendants"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608576,"/size":112,"@id":"SetUserObjectInformationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":601728,"/size":20,"@id":"WINNLSGetEnableStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349004,"/size":88,"@id":"xxxButtonNotifyParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65936,"/size":16,"@id":"IsWindowEnabled#1"}

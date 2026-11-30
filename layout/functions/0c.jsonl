@@ -1,5 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":490208,"/size":96,"@id":"DdeUnaccessData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210576,"/size":16,"@id":"EnableNonClientDpiScaling"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528400,"/size":224,"@id":"GetMagnificationDesktopColorEffect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606096,"/size":64,"@id":"GetUserObjectSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212416,"/size":16,"@id":"NtUserPaintMonitor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25136,"/size":112,"@id":"GetUserObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68768,"/size":16,"@id":"GetWindowTrackInfoAsync#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53424,"/size":16,"@id":"LoadIconA#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66576,"/size":32,"@id":"__imp_load_GetWindowTextLengthW"}

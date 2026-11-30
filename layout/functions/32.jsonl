@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":604256,"/size":32,"@id":"ArrangeIconicWindows"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204944,"/size":160,"@id":"GetClassNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79080,"/size":472,"@id":"GetDPIMonitorRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154768,"/size":48,"@id":"InflateRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175104,"/size":24,"@id":"PostQuitMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":574912,"/size":16,"@id":"RIMAddInputObserver"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180592,"/size":48,"@id":"RegisterLogonProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":644252,"/size":592,"@id":"TouchTargetingRankForRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37760,"/size":96,"@id":"GetClassNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28320,"/size":96,"@id":"InflateRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75104,"/size":96,"@id":"IsChangeDisplaySettingsExWPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21904,"/size":64,"@id":"PostQuitMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45216,"/size":144,"@id":"RIMAddInputObserver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22160,"/size":64,"@id":"RegisterWindowMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65232,"/size":32,"@id":"__imp_load_GetWindowDisplayAffinity"}

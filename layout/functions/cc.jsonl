@@ -1,12 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":595088,"/size":48,"@id":"AbandonTransaction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208864,"/size":48,"@id":"CallWindowProcA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210208,"/size":16,"@id":"CreateAcceleratorTableW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":595136,"/size":208,"@id":"DdeAbandonTransaction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":629472,"/size":1568,"@id":"DrawFrame"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606192,"/size":32,"@id":"GetWindowContextHelpId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":586668,"/size":212,"@id":"GrowUMHandleList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211952,"/size":16,"@id":"InjectDeviceInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158568,"/size":56,"@id":"IsMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468220,"/size":224,"@id":"MLReplaceSel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470672,"/size":284,"@id":"MLSetFocus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213504,"/size":16,"@id":"NtUserSetWindowFeedbackSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16288,"/size":80,"@id":"CreateAcceleratorTableW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44864,"/size":96,"@id":"InjectDeviceInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73648,"/size":32,"@id":"__imp_load_GetRawInputData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54960,"/size":32,"@id":"__imp_load_SendInput"}

@@ -1,9 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":212736,"/size":16,"@id":"#ordinal2546"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182800,"/size":148,"@id":"ChildMinMaxInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113608,"/size":284,"@id":"CliImmInitializeHotKeys"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210112,"/size":16,"@id":"ClipCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537296,"/size":48,"@id":"DefFrameProcA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188512,"/size":116,"@id":"DialogBoxIndirectParamAorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528624,"/size":144,"@id":"GetMagnificationDesktopMagnification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497552,"/size":208,"@id":"GrowMem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":601472,"/size":32,"@id":"IMPGetIMEW"}

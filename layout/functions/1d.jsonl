@@ -1,9 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":114756,"/size":56,"@id":"CloseKeyboardLayoutFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356576,"/size":160,"@id":"GetMenuInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":622256,"/size":128,"@id":"ModifyMenuA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197648,"/size":32,"@id":"RegisterSystemThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163168,"/size":224,"@id":"SetWinEventHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136356,"/size":92,"@id":"_GetMenuState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215750,"/size":14,"@id":"__C_specific_handler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378424,"/size":220,"@id":"xxxCBKillFocusHelper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510448,"/size":472,"@id":"xxxLBoxCtlHScroll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4972,"/size":232,"@id":"?WCSToMBEx@@YAHGPEBGHPEAPEADHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22928,"/size":64,"@id":"SetMessageQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77396,"/size":12,"@id":"__C_specific_handler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70528,"/size":32,"@id":"__imp_load_GetClassNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70672,"/size":32,"@id":"__imp_load_RealGetWindowClassW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54576,"/size":32,"@id":"__imp_load_SetKeyboardState"}

@@ -1,10 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":588112,"/size":48,"@id":"AnimDec"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405344,"/size":640,"@id":"DisplayExitWindowsWarnings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161616,"/size":208,"@id":"EnumDisplayDevicesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98240,"/size":72,"@id":"ImeMarkUsedContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470232,"/size":440,"@id":"MLSetCaretPosition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557168,"/size":48,"@id":"MessageBoxExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213824,"/size":16,"@id":"NtUserUnlockWindowStation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607904,"/size":144,"@id":"RegisterClassWOWA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542896,"/size":64,"@id":"SetMenuInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108624,"/size":172,"@id":"_GetNextDlgTabItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4268,"/size":500,"@id":"DllMain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42656,"/size":112,"@id":"EnumDisplayDevicesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62608,"/size":16,"@id":"UnregisterPowerSettingNotification#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53152,"/size":32,"@id":"__imp_load_GetPhysicalCursorPos"}

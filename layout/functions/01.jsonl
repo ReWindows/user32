@@ -1,12 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":211248,"/size":16,"@id":"#ordinal2545"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110388,"/size":108,"@id":"GetACPCharSet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153760,"/size":264,"@id":"MBToWCSEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403728,"/size":208,"@id":"ShutdownConversation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33516,"/size":100,"@id":"SplFreeResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609196,"/size":28,"@id":"SystemParametersInfoForDpi$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217440,"/size":28,"@id":"SystemParametersInfoW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216496,"/size":71,"@id":"UserCallWinProcCheckWow$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":616160,"/size":112,"@id":"__fnTOUCH"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155536,"/size":48,"@id":"wsprintfA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349092,"/size":1516,"@id":"xxxDrawButton"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521468,"/size":3520,"@id":"xxxLBCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54464,"/size":16,"@id":"UnregisterHotKey#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55584,"/size":32,"@id":"__imp_load_IsMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4784,"/size":48,"@id":"wsprintfA"}
