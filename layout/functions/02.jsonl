@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35552,"/size":288,"@id":"CreateCaret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102672,"/size":368,"@id":"DrawStateA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83264,"/size":288,"@id":"GetMenuItemRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23544,"/size":205,"@id":"IsEnumDisplaySettingsAPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54048,"/size":272,"@id":"SetDlgItemTextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147616,"/size":256,"@id":"UnhookWinEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123680,"/size":256,"@id":"UnregisterPowerSettingNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24266,"/size":139,"@id":"__imp_load_ChangeDisplaySettingsExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35600,"/size":288,"@id":"CreateCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102720,"/size":368,"@id":"DrawStateA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83312,"/size":288,"@id":"GetMenuItemRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23580,"/size":205,"@id":"IsEnumDisplaySettingsAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54096,"/size":272,"@id":"SetDlgItemTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148208,"/size":256,"@id":"UnhookWinEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123728,"/size":256,"@id":"UnregisterPowerSettingNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24302,"/size":139,"@id":"__imp_load_ChangeDisplaySettingsExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5776,"/size":143,"@id":"_guard_check_icall_nop"}

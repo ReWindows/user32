@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":172928,"/size":272,"@id":"GetWindowTextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24508,"/size":84,"@id":"IsAdjustWindowRectPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21118,"/size":18,"@id":"__imp_load_GetHimetricScaleFactorFromPixelLocation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173520,"/size":272,"@id":"GetWindowTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24544,"/size":84,"@id":"IsAdjustWindowRectPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21154,"/size":18,"@id":"__imp_load_GetHimetricScaleFactorFromPixelLocation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9233,"/size":18,"@id":"__imp_load_GetWindowRgnEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23439,"/size":21,"@id":"__imp_load_MsgWaitForMultipleObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23475,"/size":21,"@id":"__imp_load_MsgWaitForMultipleObjects"}

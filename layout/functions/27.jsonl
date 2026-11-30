@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":32896,"/size":20,"@id":"__imp_load_GetSysColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19721,"/size":139,"@id":"__imp_load_HasDeferredKeyboardInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34810,"/size":139,"@id":"__imp_load_RIMGetDevicePreparsedDataLockfree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32932,"/size":20,"@id":"__imp_load_GetSysColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19860,"/size":139,"@id":"__imp_load_HasDeferredKeyboardInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34846,"/size":139,"@id":"__imp_load_RIMGetDevicePreparsedDataLockfree"}

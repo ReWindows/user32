@@ -1,5 +1,5 @@
 {"@id":"GetGestureInfo","symbol_ids":["GetGestureInfo","GetGestureInfo_Forwarder"]}
-{"@id":"IsGetLatestInputMessageDataPresent","symbol_ids":["IsGetLatestInputMessageDataPresent","IsGetPointerIdForPromotionPresent","IsRegisterTouchpadCapableThreadPresent","IsRegisterTouchpadCapableWindowPresent"]}
+{"@id":"IsGetLatestInputMessageDataPresent","symbol_ids":["IsGetLatestInputMessageDataPresent","IsGetPointerIdForPromotionPresent","IsGetPointerTouchpadInfoHistoryPresent","IsGetPointerTouchpadInfoPresent","IsRegisterTouchpadCapableThreadPresent","IsRegisterTouchpadCapableWindowPresent"]}
 {"@id":"MsgWaitForMultipleObjectsEx","symbol_ids":["MsgWaitForMultipleObjectsEx","MsgWaitForMultipleObjectsEx_Forwarder"]}
 {"@id":"__imp_load_EnableShellWindowManagementBehavior","symbol_ids":["__imp_load_EnableShellWindowManagementBehavior"]}
 {"@id":"__imp_load_SendTouchFrame","symbol_ids":["__imp_load_SendTouchFrame"]}

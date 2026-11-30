@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":134400,"/size":256,"@id":"#ordinal2518"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97136,"/size":288,"@id":"#ordinal2537"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134992,"/size":256,"@id":"#ordinal2518"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97184,"/size":288,"@id":"#ordinal2537"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15784,"/size":84,"@id":"IsAttachThreadInputPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212000,"/size":272,"@id":"SetSysColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212592,"/size":272,"@id":"SetSysColors"}

@@ -1,9 +1,9 @@
-{"/rva":258576,"/size":0,"/vaddr":6442709520,"@id":"??_C@_1BI@NMPEFBC@?$AAT?$AAo?$AAU?$AAn?$AAi?$AAc?$AAo?$AAd?$AAe?$AAE?$AAx@"}
-{"/rva":265448,"/size":0,"/vaddr":6442716392,"@id":"??_C@_1DO@HPBMPLFN@?$AAS?$AAe?$AAt?$AAP?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs?$AAR?$AAe?$AAs?$AAt?$AAr@"}
-{"/rva":29236,"/size":0,"/vaddr":6442480180,"@id":"IsEnumWindowStationsAPresent"}
+{"/rva":258592,"/size":0,"/vaddr":6442709536,"@id":"??_C@_1BI@NMPEFBC@?$AAT?$AAo?$AAU?$AAn?$AAi?$AAc?$AAo?$AAd?$AAe?$AAE?$AAx@"}
+{"/rva":265464,"/size":0,"/vaddr":6442716408,"@id":"??_C@_1DO@HPBMPLFN@?$AAS?$AAe?$AAt?$AAP?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs?$AAR?$AAe?$AAs?$AAt?$AAr@"}
+{"/rva":29272,"/size":0,"/vaddr":6442480216,"@id":"IsEnumWindowStationsAPresent"}
 {"/rva":14304,"/size":0,"/vaddr":6442465248,"@id":"IsPostMessageWPresent"}
-{"/rva":24424,"/size":84,"/vaddr":6442475368,"@id":"IsUnhookWindowsHookExPresent"}
-{"/rva":182512,"/size":0,"/vaddr":6442633456,"@id":"SetFocus"}
-{"/rva":154304,"/size":288,"/vaddr":6442605248,"@id":"SystemParametersInfoA_Forwarder"}
+{"/rva":24460,"/size":84,"/vaddr":6442475404,"@id":"IsUnhookWindowsHookExPresent"}
+{"/rva":183104,"/size":0,"/vaddr":6442634048,"@id":"SetFocus"}
+{"/rva":154896,"/size":288,"/vaddr":6442605840,"@id":"SystemParametersInfoA_Forwarder"}
 {"/rva":239360,"/size":0,"/vaddr":6442690304,"@id":"__imp_DelayLoadFailureHook"}
-{"/rva":246544,"/size":0,"/vaddr":6442697488,"@id":"__sz_ext_ms_win_ntuser_message_l1_1_2_dll"}
+{"/rva":246560,"/size":0,"/vaddr":6442697504,"@id":"__sz_ext_ms_win_ntuser_message_l1_1_2_dll"}

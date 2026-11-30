@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":104624,"/size":256,"@id":"EmptyClipboard"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80848,"/size":256,"@id":"EndMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85488,"/size":304,"@id":"InsertMenuA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204672,"/size":256,"@id":"SwitchDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104672,"/size":256,"@id":"EmptyClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80896,"/size":256,"@id":"EndMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85536,"/size":304,"@id":"InsertMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205264,"/size":256,"@id":"SwitchDesktop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12350,"/size":18,"@id":"__imp_load_GetKeyboardLayoutNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7553,"/size":18,"@id":"__imp_load_GetNextDlgGroupItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230928,"/size":12,"@id":"_guard_xfg_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231520,"/size":12,"@id":"_guard_xfg_dispatch_icall_nop"}

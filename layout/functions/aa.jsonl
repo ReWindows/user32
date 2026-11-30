@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":202736,"/size":304,"@id":"GetUserObjectInformationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203328,"/size":304,"@id":"GetUserObjectInformationW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6407,"/size":18,"@id":"__imp_load_CharToOemA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8003,"/size":18,"@id":"__imp_load_DefDlgProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33139,"/size":21,"@id":"__imp_load_SetUserObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33175,"/size":21,"@id":"__imp_load_SetUserObjectSecurity"}

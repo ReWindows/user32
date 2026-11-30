@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":55712,"/size":272,"@id":"ExcludeUpdateRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165552,"/size":288,"@id":"FindWindowExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55760,"/size":272,"@id":"ExcludeUpdateRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166144,"/size":288,"@id":"FindWindowExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6896,"/size":84,"@id":"IsCheckRadioButtonPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30800,"/size":84,"@id":"IsClipCursorPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30836,"/size":84,"@id":"IsClipCursorPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11887,"/size":18,"@id":"__imp_load_CreateAcceleratorTableW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23960,"/size":18,"@id":"__imp_load_DisplayConfigSetDeviceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23996,"/size":18,"@id":"__imp_load_DisplayConfigSetDeviceInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12067,"/size":18,"@id":"__imp_load_GetKeyboardType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24122,"/size":18,"@id":"__imp_load_GetMonitorInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24158,"/size":18,"@id":"__imp_load_GetMonitorInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13821,"/size":18,"@id":"__imp_load_SetMenuItemInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230832,"/size":48,"@id":"_guard_dispatch_icall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231424,"/size":48,"@id":"_guard_dispatch_icall"}

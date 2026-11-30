@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":68960,"/size":256,"@id":"BlockInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216080,"/size":288,"@id":"EvaluateProximityToPolygon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140528,"/size":288,"@id":"GetRawInputData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132592,"/size":256,"@id":"IsThreadMessageQueueAttached"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118192,"/size":288,"@id":"SetScrollRange"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21311,"/size":18,"@id":"__imp_load_CompositionInputSinkLuidFromPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26900,"/size":18,"@id":"__imp_load_DefFrameProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29163,"/size":18,"@id":"__imp_load_SetWindowLongPtrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69008,"/size":256,"@id":"BlockInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216672,"/size":288,"@id":"EvaluateProximityToPolygon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141120,"/size":288,"@id":"GetRawInputData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133184,"/size":256,"@id":"IsThreadMessageQueueAttached"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118240,"/size":288,"@id":"SetScrollRange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21347,"/size":18,"@id":"__imp_load_CompositionInputSinkLuidFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26936,"/size":18,"@id":"__imp_load_DefFrameProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29199,"/size":18,"@id":"__imp_load_SetWindowLongPtrW"}

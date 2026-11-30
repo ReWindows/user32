@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":127360,"/size":272,"@id":"#ordinal2615"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170272,"/size":256,"@id":"GetShellWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30136,"/size":84,"@id":"IsOpenDesktopWPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178992,"/size":272,"@id":"PhysicalToLogicalPointForPerMonitorDPI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184960,"/size":272,"@id":"SetWindowDisplayAffinity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127408,"/size":272,"@id":"#ordinal2615"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170864,"/size":256,"@id":"GetShellWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30172,"/size":84,"@id":"IsOpenDesktopWPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179584,"/size":272,"@id":"PhysicalToLogicalPointForPerMonitorDPI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185552,"/size":272,"@id":"SetWindowDisplayAffinity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7985,"/size":18,"@id":"__imp_load_DlgDirListComboBoxA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9922,"/size":18,"@id":"__imp_load_DrawIconEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26432,"/size":18,"@id":"__imp_load_EnumPropsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26468,"/size":18,"@id":"__imp_load_EnumPropsW"}

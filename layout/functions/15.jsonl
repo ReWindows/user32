@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":137296,"/size":288,"@id":"#ordinal2579"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102128,"/size":288,"@id":"DrawAnimatedRects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137888,"/size":288,"@id":"#ordinal2579"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102176,"/size":288,"@id":"DrawAnimatedRects"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7607,"/size":18,"@id":"__imp_load_GetComboBoxInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15188,"/size":139,"@id":"__imp_load_InSendMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34648,"/size":18,"@id":"__imp_load_RIMGetDevicePreparsedData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22674,"/size":18,"@id":"__imp_load_SetAutoRotation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34684,"/size":18,"@id":"__imp_load_RIMGetDevicePreparsedData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22710,"/size":18,"@id":"__imp_load_SetAutoRotation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12440,"/size":18,"@id":"__imp_load_VkKeyScanExW"}

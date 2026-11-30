@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":21788,"/size":205,"@id":"IsCopyRectPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221728,"/size":256,"@id":"RIMOnAsyncPnpWorkNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31700,"/size":139,"@id":"__imp_load_GetDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26288,"/size":18,"@id":"__imp_load_GetPropA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21824,"/size":205,"@id":"IsCopyRectPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222320,"/size":256,"@id":"RIMOnAsyncPnpWorkNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31736,"/size":139,"@id":"__imp_load_GetDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26324,"/size":18,"@id":"__imp_load_GetPropA"}

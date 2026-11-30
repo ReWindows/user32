@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":142208,"/size":272,"@id":"EqualRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66144,"/size":320,"@id":"LoadImageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76544,"/size":272,"@id":"TranslateAcceleratorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76816,"/size":256,"@id":"UnloadKeyboardLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25272,"/size":139,"@id":"__imp_load_GetGUIThreadInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142800,"/size":272,"@id":"EqualRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66192,"/size":320,"@id":"LoadImageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76592,"/size":272,"@id":"TranslateAcceleratorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76864,"/size":256,"@id":"UnloadKeyboardLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25308,"/size":139,"@id":"__imp_load_GetGUIThreadInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8039,"/size":18,"@id":"__imp_load_IsDialogMessageA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16921,"/size":18,"@id":"__imp_load_WinHelpW"}

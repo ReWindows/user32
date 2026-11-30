@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":146224,"/size":256,"@id":"#ordinal2507"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45376,"/size":288,"@id":"DlgDirListComboBoxA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213904,"/size":272,"@id":"GetPointerFrameTouchInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30551,"/size":18,"@id":"__imp_load_CloseDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23421,"/size":18,"@id":"__imp_load_MsgWaitForMultipleObjectsEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35510,"/size":18,"@id":"__imp_load_RIMOnPnpNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146816,"/size":256,"@id":"#ordinal2507"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45424,"/size":288,"@id":"DlgDirListComboBoxA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214496,"/size":272,"@id":"GetPointerFrameTouchInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30587,"/size":18,"@id":"__imp_load_CloseDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23457,"/size":18,"@id":"__imp_load_MsgWaitForMultipleObjectsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35546,"/size":18,"@id":"__imp_load_RIMOnPnpNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16193,"/size":18,"@id":"__imp_load_RegisterClipboardFormatA"}

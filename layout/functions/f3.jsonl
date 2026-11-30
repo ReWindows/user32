@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":41792,"/size":288,"@id":"CheckRadioButton"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191872,"/size":272,"@id":"GetClassLongPtrW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183584,"/size":256,"@id":"SetProcessDefaultLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185824,"/size":272,"@id":"SetWindowTextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41840,"/size":288,"@id":"CheckRadioButton"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192464,"/size":272,"@id":"GetClassLongPtrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184176,"/size":256,"@id":"SetProcessDefaultLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186416,"/size":272,"@id":"SetWindowTextA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12013,"/size":18,"@id":"__imp_load_GetKeyboardLayoutList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13479,"/size":18,"@id":"__imp_load_GetMenuInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4104,"/size":184,"@id":"_tlgWriteTransfer_EventWriteTransfer"}

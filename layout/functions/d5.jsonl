@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":6812,"/size":84,"@id":"IsCheckDlgButtonPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30884,"/size":84,"@id":"IsDestroyCursorPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30920,"/size":84,"@id":"IsDestroyCursorPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4708,"/size":276,"@id":"__DllMainCRTStartup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9107,"/size":18,"@id":"__imp_load_DrawFocusRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26648,"/size":18,"@id":"__imp_load_EnumPropsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32492,"/size":18,"@id":"__imp_load_GetWindowDpiAwarenessContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31372,"/size":139,"@id":"__imp_load_ReleaseDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26684,"/size":18,"@id":"__imp_load_EnumPropsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32528,"/size":18,"@id":"__imp_load_GetWindowDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31408,"/size":139,"@id":"__imp_load_ReleaseDC"}

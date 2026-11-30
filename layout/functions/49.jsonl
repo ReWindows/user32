@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":138416,"/size":272,"@id":"#ordinal2558"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141936,"/size":272,"@id":"CopyRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22276,"/size":205,"@id":"IsSetAutoRotationPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203328,"/size":272,"@id":"OpenInputDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139008,"/size":272,"@id":"#ordinal2558"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142528,"/size":272,"@id":"CopyRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22312,"/size":205,"@id":"IsSetAutoRotationPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203920,"/size":272,"@id":"OpenInputDesktop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11995,"/size":18,"@id":"__imp_load_GetKeyboardLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20192,"/size":18,"@id":"__imp_load_IsThreadDesktopComposited"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27116,"/size":18,"@id":"__imp_load_SetWindowTextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20017,"/size":18,"@id":"__imp_load_UpdateWindowInputSinkHints"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20331,"/size":18,"@id":"__imp_load_IsThreadDesktopComposited"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27152,"/size":18,"@id":"__imp_load_SetWindowTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20156,"/size":18,"@id":"__imp_load_UpdateWindowInputSinkHints"}
