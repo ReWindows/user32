@@ -1,8 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":186400,"/size":32,"@id":"#ordinal2561"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214688,"/size":16,"@id":"#ordinal2708"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210232,"/size":435,"@id":"?BuildUserDefinedReasonArray@@YAHPEAU_REASONDATA@@PEAUHKEY__@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384352,"/size":1152,"@id":"?ECInsertText@@YAHPEAUtagED@@PEADPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471432,"/size":200,"@id":"?xxxLbInsertFile@@YAHPEAUtagLBIV@@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21000,"/size":136,"@id":"GetDPIServerInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218144,"/size":16,"@id":"NtRIMObserveNextInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140112,"/size":112,"@id":"__ClientLoadMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105379,"/size":18,"@id":"__imp_load_CharToOemBuffW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119315,"/size":18,"@id":"__imp_load_InitializePointerDeviceInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109441,"/size":18,"@id":"__imp_load_SetRectEmpty"}
