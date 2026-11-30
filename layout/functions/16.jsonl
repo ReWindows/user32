@@ -1,1 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9187,"/size":18,"@id":"__imp_load_SetWindowRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476400,"/size":16,"@id":"#ordinal2657"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584052,"/size":308,"@id":"?DeleteMenu@Menus@@YA_NPEAUHMENU__@@II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514156,"/size":64,"@id":"?ECIsAncestorActive@@YAHPEAUtagWND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458184,"/size":40,"@id":"?GetPSBInfo@NonClient@Scrollbar@@YAPEAUtagSBINFO@@PEBUtagWND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59968,"/size":96,"@id":"?_BeginIfHookedDManipHook@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":596456,"/size":25,"@id":"Menus::FindUAHCacheEntryLocked"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605872,"/size":49,"@id":"Menus::GetScrollArrowHeight"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308976,"/size":84,"@id":"__fnHkINLPMSLLHOOKSTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525536,"/size":332,"@id":"wil_details_RecordCachedUsage"}

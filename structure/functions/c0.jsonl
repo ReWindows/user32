@@ -1,4 +1,9 @@
-{"@id":"#ordinal2557","symbol_ids":["#ordinal2557","TransformPoint_Forwarder"]}
-{"@id":"DefDlgProcW","symbol_ids":["DefDlgProcW","DefDlgProcW_Forwarder"]}
-{"@id":"__imp_load_CopyRect","symbol_ids":["__imp_load_CopyRect"]}
-{"@id":"__imp_load_LockWindowUpdate","symbol_ids":["__imp_load_LockWindowUpdate"]}
+{"@id":"#ordinal2557","symbol_ids":["#ordinal2557","TransformPoint"]}
+{"@id":"?ConvertPNGToDIBIcon@@YAPEAXPEAEK@Z","symbol_ids":["?ConvertPNGToDIBIcon@@YAPEAXPEAEK@Z"]}
+{"@id":"?CopyBitmap@@YAPEAUHBITMAP__@@PEAU1@@Z","symbol_ids":["?CopyBitmap@@YAPEAUHBITMAP__@@PEAU1@@Z"]}
+{"@id":"?CreateHook@CHookFactory@@SAPEAVILocalHook@@I@Z","symbol_ids":["?CreateHook@CHookFactory@@SAPEAVILocalHook@@I@Z"]}
+{"@id":"?GetColorObjects@Scrollbar@@YAPEAUHBRUSH__@@PEAUtagWND@@PEAUHDC__@@H@Z","symbol_ids":["?GetColorObjects@Scrollbar@@YAPEAUHBRUSH__@@PEAUtagWND@@PEAUHDC__@@H@Z"]}
+{"@id":"DefDlgProcW","symbol_ids":["DefDlgProcW"]}
+{"@id":"DwmWindowNotificationsEnabled","symbol_ids":["DwmWindowNotificationsEnabled","NtUserDwmWindowNotificationsEnabled"]}
+{"@id":"GetRegisteredRawInputDevices","symbol_ids":["GetRegisteredRawInputDevices","NtUserGetRegisteredRawInputDevices"]}
+{"@id":"Menus::EnsureUAHCacheEntry","symbol_ids":["Menus::EnsureUAHCacheEntry"]}

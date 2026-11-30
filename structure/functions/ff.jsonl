@@ -1,4 +1,14 @@
-{"@id":"EnableMouseInPointer","symbol_ids":["EnableMouseInPointer","EnableMouseInPointer_Forwarder"]}
-{"@id":"GetComboBoxInfo","symbol_ids":["GetComboBoxInfo","GetComboBoxInfo_Forwarder"]}
-{"@id":"WindowFromPoint","symbol_ids":["WindowFromPoint","WindowFromPoint_Forwarder"]}
-{"@id":"__imp_load_DialogBoxIndirectParamW","symbol_ids":["__imp_load_DialogBoxIndirectParamW"]}
+{"@id":"#ordinal2715","symbol_ids":["#ordinal2715","NtUserLogicalToPhysicalDpiPointForWindow"]}
+{"@id":"?LBPage@@YAHPEAUtagLBIV@@HH@Z","symbol_ids":["?LBPage@@YAHPEAUtagLBIV@@HH@Z"]}
+{"@id":"?TrackPopupMenuOld@@YAHPEAUHMENU__@@IHHHPEAUHWND__@@PEBUtagRECT@@@Z","symbol_ids":["?TrackPopupMenuOld@@YAHPEAUHMENU__@@IHHHPEAUHWND__@@PEBUtagRECT@@@Z"]}
+{"@id":"?_MonitorFromWindowInternal@@YAPEAUtagMONITOR@@PEAUtagWND@@KH@Z","symbol_ids":["?_MonitorFromWindowInternal@@YAPEAUtagMONITOR@@PEAUtagWND@@KH@Z"]}
+{"@id":"CallWin32uFunction<int __cdecl(void *,unsigned long),&`SetJobUILimits'::`2'::exportName,void *,unsigned long>","symbol_ids":["CallWin32uFunction<int __cdecl(void *,unsigned long),&`SetJobUILimits'::`2'::exportName,void *,unsigned long>"]}
+{"@id":"EnableMouseInPointer","symbol_ids":["EnableMouseInPointer","NtUserEnableMouseInPointer"]}
+{"@id":"GetComboBoxInfo","symbol_ids":["GetComboBoxInfo","NtUserGetComboBoxInfo"]}
+{"@id":"GetSystemMetricsForDpi$fin$0","symbol_ids":["GetSystemMetricsForDpi$fin$0"]}
+{"@id":"InheritWindowMonitor","symbol_ids":["InheritWindowMonitor","NtUserInheritWindowMonitor"]}
+{"@id":"IsTopLevelWindow","symbol_ids":["IsTopLevelWindow","NtUserIsTopLevelWindow"]}
+{"@id":"MBToWCSExt","symbol_ids":["MBToWCSExt"]}
+{"@id":"NtUserSendInput","symbol_ids":["NtUserSendInput","SendInput"]}
+{"@id":"NtUserSetFocus","symbol_ids":["NtUserSetFocus","SetFocus"]}
+{"@id":"SizeBoxHwnd","symbol_ids":["SizeBoxHwnd"]}

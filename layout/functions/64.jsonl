@@ -1,7 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":96400,"/size":80,"@id":"DestroyCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95184,"/size":112,"@id":"EnumDesktopsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96560,"/size":80,"@id":"GetCursorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36016,"/size":80,"@id":"SetCaretPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22682,"/size":139,"@id":"__imp_load_GetDisplayAutoRotationPreferencesByProcessId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25864,"/size":18,"@id":"__imp_load_SetWindowsHookExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16183,"/size":139,"@id":"__imp_load_ShutdownBlockReasonDestroy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268960,"/size":204,"@id":"?DrawDiagonal@@YAHPEAUHDC__@@PEAUtagRECT@@PEAUHBRUSH__@@2I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458732,"/size":76,"@id":"?GetLocalCollection@CLocalHookManager@@CAPEAUtagLOCALHOOKCOLLECTION@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125952,"/size":2800,"@id":"?ListBoxWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91280,"/size":4991,"@id":"?RealDefWindowProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549424,"/size":20,"@id":"?RecordFailFast@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553892,"/size":208,"@id":"?SkipValues@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383104,"/size":168,"@id":"?TooltipWndProc@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50304,"/size":288,"@id":"?ValidateDpiAwarenessContextEx@@YAKPEAUDPI_AWARENESS_CONTEXT__@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":669944,"/size":88,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_PackagedComElevationSupport_v2@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490112,"/size":468,"@id":"?xxxCBCompleteEditWindow@@YAXPEAUtagCBox@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506104,"/size":129,"@id":"CallWin32uFunction<unsigned short __cdecl(void),&`GetPointerIdForPromotion'::`2'::exportName>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557504,"/size":1188,"@id":"ClientThreadSetup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346736,"/size":32,"@id":"DestroyCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334000,"/size":16,"@id":"EnumDesktopsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473104,"/size":16,"@id":"GetCursorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56408,"/size":616,"@id":"GetWindowBorders"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385568,"/size":32,"@id":"SetCaretPos"}

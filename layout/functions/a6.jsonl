@@ -1,5 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":70864,"/size":80,"@id":"#ordinal2574"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23432,"/size":84,"@id":"IsChangeDisplaySettingsAPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31811,"/size":21,"@id":"__imp_load_GetDpiForSystem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17505,"/size":18,"@id":"__imp_load_GetTouchInputInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17559,"/size":18,"@id":"__imp_load_ShowScrollBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484432,"/size":64,"@id":"#ordinal2526"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305600,"/size":64,"@id":"#ordinal2574"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169760,"/size":208,"@id":"#ordinal2635"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507920,"/size":16,"@id":"#ordinal2814"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507964,"/size":224,"@id":"?ECEnableDisableIME@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551688,"/size":140,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DpiMetricsInUserMode@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505984,"/size":48,"@id":"GetDpiFromDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477200,"/size":16,"@id":"NtUserWindowFromDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507936,"/size":16,"@id":"SetMaxTouchpadSensitivity"}

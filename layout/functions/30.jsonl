@@ -1,1 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":26458,"/size":18,"@id":"__imp_load_SetWindowDisplayAffinity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472448,"/size":16,"@id":"#ordinal2670"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261048,"/size":104,"@id":"?BestSetLastDDEMLError@@YAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444792,"/size":296,"@id":"?ECPrevIch@@YAKPEAUtagED@@PEADK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467244,"/size":172,"@id":"?MLLineLength@@YAKPEAUtagED@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29060,"/size":56,"@id":"?ReadFilePtr@@YAHPEAU_FILEINFO@@PEAPEAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":585352,"/size":360,"@id":"?SetMenuItemInfoW@Menus@@YA_NPEAUHMENU__@@I_NPEBUtagMENUITEMINFOW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411024,"/size":112,"@id":"Logon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":591128,"/size":81,"@id":"Menus::ClearUAHCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608952,"/size":207,"@id":"Menus::SetMenuTop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242528,"/size":224,"@id":"RealGetWindowClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309928,"/size":328,"@id":"RtlWCSMessageWParamCharToMB"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480732,"/size":244,"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache"}

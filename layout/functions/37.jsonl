@@ -1,8 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":59728,"/size":96,"@id":"ChangeClipboardChain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37104,"/size":160,"@id":"DdeClientTransaction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98752,"/size":112,"@id":"GetPointerDeviceRects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":92336,"/size":80,"@id":"GetWindowLongPtrW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86640,"/size":96,"@id":"LogicalToPhysicalPointForPerMonitorDPI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13973,"/size":18,"@id":"__imp_load_CheckMenuRadioItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7742,"/size":18,"@id":"__imp_load_MessageBoxIndirectW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35410,"/size":18,"@id":"__imp_load_RIMRegisterForInputEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538384,"/size":132,"@id":"??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172268,"/size":192,"@id":"?GetDialogMonitor@@YAPEAUtagMONITOR@@PEAUHWND__@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609856,"/size":256,"@id":"?SendMenuSelect@Menus@@YAXPEAUHWND__@@0PEAUtagUMENU@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144012,"/size":181,"@id":"?SendOpenStatusNotify@@YAXPEAUtagIMEUI@@PEAUHWND__@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663732,"/size":412,"@id":"?TransactionComplete@@YAHPEAUtagXACT_INFO@@PEAUHDDEDATA__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507240,"/size":142,"@id":"CallWin32uFunction<int __cdecl(enum COREMESSAGINGK_ENDPOINT_ID,tagMsgRoutingInfo *),&`RegisterCoreMessagingEndPoint'::`2'::exportName,enum COREMESSAGINGK_ENDPOINT_ID,tagMsgRoutingInfo *>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439824,"/size":32,"@id":"ChangeClipboardChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256000,"/size":1712,"@id":"DdeClientTransaction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473600,"/size":16,"@id":"GetPointerDeviceRects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75360,"/size":368,"@id":"GetWindowLongPtrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474720,"/size":16,"@id":"LogicalToPhysicalPointForPerMonitorDPI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330032,"/size":64,"@id":"__ClientThreadSetup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":392368,"/size":240,"@id":"__fnINWPARAMDBCSCHAR"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478387,"/size":18,"@id":"__imp_load_EdpGetClipboardAccessDeniedData"}
