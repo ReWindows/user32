@@ -1,3 +1,9 @@
-{"@id":"GetClassInfoA","symbol_ids":["GetClassInfoA","GetClassInfoA_Forwarder"]}
-{"@id":"GetKeyNameTextW#1","symbol_ids":["GetKeyNameTextW"]}
-{"@id":"TrackPopupMenuEx#1","symbol_ids":["TrackPopupMenuEx"]}
+{"@id":"CallMsgFilter","symbol_ids":["CallMsgFilter","CallMsgFilterA"]}
+{"@id":"FixupDlgFaceName","symbol_ids":["FixupDlgFaceName"]}
+{"@id":"GetClassInfoA","symbol_ids":["GetClassInfoA"]}
+{"@id":"GetUnpredictedMessagePos","symbol_ids":["GetUnpredictedMessagePos"]}
+{"@id":"MLSize","symbol_ids":["MLSize"]}
+{"@id":"NtUserSetWindowCompositionTransition","symbol_ids":["NtUserSetWindowCompositionTransition","SetWindowCompositionTransition"]}
+{"@id":"NtUserUpdateWindowInputSinkHints","symbol_ids":["NtUserUpdateWindowInputSinkHints","UpdateWindowInputSinkHints"]}
+{"@id":"SetFeKeyboardFlags","symbol_ids":["SetFeKeyboardFlags"]}
+{"@id":"xxxSetISelBase","symbol_ids":["xxxSetISelBase"]}

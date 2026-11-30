@@ -1,6 +1,7 @@
-{"@id":"DestroyWindow","symbol_ids":["DestroyWindow","DestroyWindow_Forwarder"]}
-{"@id":"RIMGetPhysicalDeviceRect#1","symbol_ids":["RIMGetPhysicalDeviceRect"]}
-{"@id":"RIMSetTestModeStatus","symbol_ids":["RIMSetTestModeStatus","RIMSetTestModeStatus_Forwarder"]}
-{"@id":"RegisterHotKey#1","symbol_ids":["RegisterHotKey"]}
-{"@id":"SetWindowRgn#1","symbol_ids":["SetWindowRgn"]}
-{"@id":"__imp_load_MapWindowPoints","symbol_ids":["__imp_load_MapWindowPoints"]}
+{"@id":"CreateScreenBitmap","symbol_ids":["CreateScreenBitmap"]}
+{"@id":"DdeDisconnect","symbol_ids":["DdeDisconnect"]}
+{"@id":"DestroyWindow","symbol_ids":["DestroyWindow","NtUserDestroyWindow"]}
+{"@id":"RIMSetTestModeStatus","symbol_ids":["RIMSetTestModeStatus"]}
+{"@id":"__ClientLpkDrawTextEx","symbol_ids":["__ClientLpkDrawTextEx"]}
+{"@id":"__fnIMECONTROL","symbol_ids":["__fnIMECONTROL"]}
+{"@id":"__xxxClientCallPostPointerInputMessage","symbol_ids":["__xxxClientCallPostPointerInputMessage"]}

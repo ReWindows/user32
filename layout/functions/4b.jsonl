@@ -1,4 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":24176,"/size":48,"@id":"GetClipboardSequenceNumber"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70576,"/size":32,"@id":"__imp_load_GetClassNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62112,"/size":32,"@id":"__imp_load_GetDoubleClickTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49024,"/size":32,"@id":"__imp_load_SetCaretPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497344,"/size":16,"@id":"#ordinal2552"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337232,"/size":212,"@id":"DDEMLServerWndProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493728,"/size":80,"@id":"DeferWindowPosAndBand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187504,"/size":48,"@id":"DrawIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187024,"/size":32,"@id":"GetClipboardSequenceNumber"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212448,"/size":16,"@id":"GetWindowBand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60452,"/size":128,"@id":"HMValidateHandleNoSecure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450016,"/size":48,"@id":"TileWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155804,"/size":84,"@id":"_GetChildControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50880,"/size":448,"@id":"_GetWindowLongPtr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216560,"/size":16,"@id":"__guard_ss_verify_sp"}

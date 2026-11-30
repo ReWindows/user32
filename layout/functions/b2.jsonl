@@ -1,2 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":68528,"/size":16,"@id":"CanBrokerForceForeground#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14800,"/size":64,"@id":"CreateIconIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444368,"/size":112,"@id":"#ordinal2001"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493232,"/size":16,"@id":"CharNextExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105344,"/size":572,"@id":"CreateIconIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114200,"/size":44,"@id":"FindAccResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443128,"/size":124,"@id":"LBCalcVarITopScrollAmt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298636,"/size":1384,"@id":"xxxButtonDrawCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318708,"/size":36,"@id":"xxxCBCompleteEditWindow$fin$0"}

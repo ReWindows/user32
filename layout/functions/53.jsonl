@@ -1,6 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14928,"/size":160,"@id":"DrawIconEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67760,"/size":16,"@id":"EnumWindows#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41344,"/size":48,"@id":"GetCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74464,"/size":16,"@id":"GetDisplayConfigBufferSizes#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57136,"/size":96,"@id":"IsAppendMenuWPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71120,"/size":16,"@id":"OpenWindowStationA#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6112,"/size":724,"@id":"DrawIconEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4272,"/size":32,"@id":"GetCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209440,"/size":80,"@id":"GetPointerFrameInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311560,"/size":276,"@id":"GetTouchInputInfoWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115184,"/size":288,"@id":"LoadKeyboardLayoutWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445068,"/size":500,"@id":"MDIActivateDlgSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497312,"/size":32,"@id":"RegisterFrostWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402536,"/size":128,"@id":"SLSetSelection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330556,"/size":124,"@id":"SetCommonStateFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497488,"/size":32,"@id":"SetDeskWallpaper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425964,"/size":192,"@id":"xxxLBBlockHilite"}

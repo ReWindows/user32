@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":53568,"/size":16,"@id":"LoadImageA#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43728,"/size":112,"@id":"SetDisplayConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35472,"/size":112,"@id":"SetTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36928,"/size":64,"@id":"WindowFromPhysicalPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57936,"/size":32,"@id":"__imp_load_GetMessagePos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51136,"/size":32,"@id":"__imp_load_MapDialogRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327360,"/size":256,"@id":"DdeConnect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371024,"/size":144,"@id":"EditWndProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440400,"/size":144,"@id":"LBSetCItemFullMax"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391080,"/size":176,"@id":"MLUpdateiCaretLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512288,"/size":48,"@id":"SetDisplayConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149456,"/size":32,"@id":"SetTimer"}

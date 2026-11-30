@@ -1,2 +1,5 @@
-{"@id":"CharToOemA#1","symbol_ids":["CharToOemA"]}
-{"@id":"EndDialog#1","symbol_ids":["EndDialog"]}
+{"@id":"CreateCursor","symbol_ids":["CreateCursor"]}
+{"@id":"CreateIcoCurIndirect","symbol_ids":["CreateIcoCurIndirect"]}
+{"@id":"MB_UpdateDlgItem","symbol_ids":["MB_UpdateDlgItem"]}
+{"@id":"NtUserRealWaitMessageEx","symbol_ids":["NtUserRealWaitMessageEx"]}
+{"@id":"UserRealizePalette","symbol_ids":["UserRealizePalette"]}

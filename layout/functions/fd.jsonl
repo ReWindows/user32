@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":66176,"/size":16,"@id":"AllowSetForegroundWindow#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41472,"/size":80,"@id":"LoadCursorA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21456,"/size":112,"@id":"PeekMessageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63280,"/size":32,"@id":"__imp_load_EqualRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64992,"/size":32,"@id":"__imp_load_ShowOwnedPopups"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506000,"/size":48,"@id":"GetAltTabInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96560,"/size":64,"@id":"LoadCursorA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384968,"/size":180,"@id":"MLKillFocus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126848,"/size":304,"@id":"PeekMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66792,"/size":64,"@id":"_GetClassLongPtr"}

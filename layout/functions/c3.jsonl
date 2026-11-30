@@ -1,6 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":31408,"/size":80,"@id":"GetAncestor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51120,"/size":16,"@id":"IsDialogMessageW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74800,"/size":16,"@id":"MonitorFromPoint#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38672,"/size":64,"@id":"RegisterClassW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69056,"/size":128,"@id":"__tailMerge_ext_ms_win_ntuser_windowclass_l1_1_1_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47828,"/size":16,"@id":"_decode_pointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113368,"/size":200,"@id":"BitBltSysBmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106260,"/size":604,"@id":"ConvertDIBBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500592,"/size":16,"@id":"DispatchLocalSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211488,"/size":16,"@id":"GetAncestor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172592,"/size":32,"@id":"LoadLocalFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91760,"/size":128,"@id":"RegisterClassW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497840,"/size":16,"@id":"SetUserObjectInformationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433476,"/size":56,"@id":"xxxNotifyOwner"}

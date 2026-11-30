@@ -1,2 +1,9 @@
-{"@id":"GetSysColorBrush#1","symbol_ids":["GetSysColorBrush"]}
-{"@id":"SetProcessWindowStation","symbol_ids":["SetProcessWindowStation","SetProcessWindowStation_Forwarder"]}
+{"@id":"AllocAndSetDDEData","symbol_ids":["AllocAndSetDDEData"]}
+{"@id":"DrawDiagonal","symbol_ids":["DrawDiagonal"]}
+{"@id":"DwmKernelShutdown","symbol_ids":["DwmKernelShutdown","NtUserDwmKernelShutdown"]}
+{"@id":"InitOemXlateTables","symbol_ids":["InitOemXlateTables"]}
+{"@id":"LoadStringW","symbol_ids":["LoadStringW"]}
+{"@id":"MITSetInputCallbacks","symbol_ids":["MITSetInputCallbacks"]}
+{"@id":"_BeginIfHookedDManipHook","symbol_ids":["_BeginIfHookedDManipHook"]}
+{"@id":"_IsChild","symbol_ids":["_IsChild"]}
+{"@id":"dummyImmGetCompositionWindow","symbol_ids":["dummyImmGetCompositionWindow"]}

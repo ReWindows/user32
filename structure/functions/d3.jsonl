@@ -1,7 +1,11 @@
-{"@id":"AppendMenuW#1","symbol_ids":["AppendMenuW"]}
-{"@id":"DefWindowProcA#1","symbol_ids":["DefWindowProcA"]}
-{"@id":"LoadBitmapW#1","symbol_ids":["LoadBitmapW"]}
-{"@id":"OpenWindowStationW","symbol_ids":["OpenWindowStationW","OpenWindowStationW_Forwarder"]}
+{"@id":"AddEllipsisAndDrawLine","symbol_ids":["AddEllipsisAndDrawLine"]}
+{"@id":"CreateDlgFont","symbol_ids":["CreateDlgFont"]}
+{"@id":"GetDialogDpiScaledSize","symbol_ids":["GetDialogDpiScaledSize"]}
+{"@id":"ImeControlHandler","symbol_ids":["ImeControlHandler"]}
+{"@id":"LookupIconIdFromDirectoryWorker","symbol_ids":["LookupIconIdFromDirectoryWorker"]}
+{"@id":"OpenWindowStationW","symbol_ids":["OpenWindowStationW"]}
+{"@id":"ValidatePositionableWindow","symbol_ids":["ValidatePositionableWindow"]}
+{"@id":"_BeginIfHookedUserApiHook","symbol_ids":["_BeginIfHookedUserApiHook"]}
+{"@id":"_MonitorFromRect$filt$2","symbol_ids":["_MonitorFromRect$filt$2"]}
 {"@id":"__GSHandlerCheckCommon","symbol_ids":["__GSHandlerCheckCommon"]}
-{"@id":"__imp_load_GetPropW","symbol_ids":["__imp_load_GetPropW"]}
-{"@id":"__imp_load_GetWindowLongPtrW","symbol_ids":["__imp_load_GetWindowLongPtrW"]}
+{"@id":"xxxLBSetCount","symbol_ids":["xxxLBSetCount"]}

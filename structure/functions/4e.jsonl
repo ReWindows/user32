@@ -1,5 +1,8 @@
-{"@id":"IsNotifyWinEventPresent","symbol_ids":["IsNotifyWinEventPresent"]}
-{"@id":"IsRectEmpty#1","symbol_ids":["IsRectEmpty"]}
-{"@id":"RIMGetDeviceProperties#1","symbol_ids":["RIMGetDeviceProperties"]}
-{"@id":"SwitchToThisWindow#1","symbol_ids":["SwitchToThisWindow"]}
-{"@id":"TranslateMessage#1","symbol_ids":["TranslateMessage"]}
+{"@id":"#ordinal2598","symbol_ids":["#ordinal2598","DisableDpiCursorScalingForProcess"]}
+{"@id":"DwmGetRemoteSessionOcclusionEvent","symbol_ids":["DwmGetRemoteSessionOcclusionEvent","NtUserDwmGetRemoteSessionOcclusionEvent"]}
+{"@id":"GetWindowDpiLastNotify","symbol_ids":["GetWindowDpiLastNotify"]}
+{"@id":"InitializeNtdllUserPfn","symbol_ids":["InitializeNtdllUserPfn"]}
+{"@id":"MLIchToXYPos","symbol_ids":["MLIchToXYPos"]}
+{"@id":"StringDuplicateW","symbol_ids":["StringDuplicateW"]}
+{"@id":"UserTextOutWInternal","symbol_ids":["UserTextOutWInternal"]}
+{"@id":"xxxLBSetCaret","symbol_ids":["xxxLBSetCaret"]}

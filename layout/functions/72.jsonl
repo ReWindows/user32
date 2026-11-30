@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":57776,"/size":16,"@id":"DispatchMessageW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74656,"/size":16,"@id":"DisplayConfigSetDeviceInfo#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20976,"/size":112,"@id":"GetMessageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43184,"/size":80,"@id":"GetMonitorInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58160,"/size":16,"@id":"SendMessageTimeoutW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39216,"/size":96,"@id":"SetWindowLongPtrA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50464,"/size":32,"@id":"__imp_load_GetDlgItemTextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60688,"/size":32,"@id":"__imp_load_ScrollWindowEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56704,"/size":32,"@id":"__imp_load_TrackPopupMenuEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496672,"/size":32,"@id":"#ordinal2562"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210736,"/size":16,"@id":"CheckProcessSession"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128528,"/size":132,"@id":"GetMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33072,"/size":656,"@id":"GetMonitorInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172736,"/size":16,"@id":"MITCoreMsgKOpenConnectionTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497520,"/size":32,"@id":"SetDoubleClickTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11424,"/size":32,"@id":"SetWindowLongPtrA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442908,"/size":64,"@id":"xxxLBoxDoDeleteItems"}

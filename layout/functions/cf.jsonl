@@ -1,5 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":23328,"/size":64,"@id":"CloseGestureInfoHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23776,"/size":64,"@id":"ExitWindowsEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67712,"/size":16,"@id":"GetShellWindow#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69856,"/size":16,"@id":"GetWindowLongPtrW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49056,"/size":16,"@id":"SetCaretPos#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212240,"/size":16,"@id":"#ordinal2541"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210848,"/size":16,"@id":"#ordinal2550"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303968,"/size":120,"@id":"CloseGestureInfoHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153280,"/size":80,"@id":"DeferWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168272,"/size":180,"@id":"ExitWindowsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207632,"/size":16,"@id":"GetUpdatedClipboardFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423364,"/size":124,"@id":"LBInitDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178080,"/size":252,"@id":"MakeMenuItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214608,"/size":16,"@id":"NtUserSoundSentry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89324,"/size":52,"@id":"ReadFilePtr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159200,"/size":40,"@id":"RealGetQueueStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507648,"/size":160,"@id":"_CreateWindowEx"}

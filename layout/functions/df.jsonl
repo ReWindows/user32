@@ -1,4 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15488,"/size":80,"@id":"InvertRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27872,"/size":64,"@id":"SetCapture"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62992,"/size":32,"@id":"__imp_load_InflateRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66960,"/size":32,"@id":"__imp_load_LogicalToPhysicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509760,"/size":48,"@id":"BroadcastSystemMessageExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413056,"/size":140,"@id":"ComboListBoxWndProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76204,"/size":68,"@id":"DpiAwarenessContextFromProcessDpiAwareness"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510864,"/size":288,"@id":"GetRawInputDeviceInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151520,"/size":48,"@id":"InvertRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119680,"/size":256,"@id":"LoadPreloadKeyboardLayouts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507632,"/size":16,"@id":"UnregisterTouchWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167616,"/size":80,"@id":"__fnHkINLPCBTACTIVATESTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439488,"/size":180,"@id":"xxxLbInsertFile"}

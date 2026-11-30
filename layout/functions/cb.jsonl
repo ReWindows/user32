@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":52000,"/size":16,"@id":"BeginPaint#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74992,"/size":16,"@id":"EnumDisplayMonitors#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32816,"/size":96,"@id":"GetWindowTextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52736,"/size":32,"@id":"__imp_load_GetWindowRgnEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63744,"/size":32,"@id":"__imp_load_MsgWaitForMultipleObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217184,"/size":45,"@id":"DispatchMessageWorker$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494480,"/size":16,"@id":"GetKBCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411088,"/size":124,"@id":"GetNextDlgHelpItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38672,"/size":800,"@id":"GetWindowTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498076,"/size":74,"@id":"StringCopyWorkerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345832,"/size":368,"@id":"xxxGNM_FindNextMnem"}

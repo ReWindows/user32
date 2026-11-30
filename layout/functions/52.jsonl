@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":65888,"/size":16,"@id":"EnableWindow#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11312,"/size":96,"@id":"GetNextDlgTabItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34160,"/size":96,"@id":"MapWindowPoints"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51072,"/size":16,"@id":"MessageBoxIndirectW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66480,"/size":32,"@id":"__imp_load_GetWindowTextA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74864,"/size":32,"@id":"__imp_load_MonitorFromWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72644,"/size":76,"@id":"CheckForDpiAwarenessIFEO"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77324,"/size":100,"@id":"CliImmSetHotKeyWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19172,"/size":220,"@id":"DT_DrawJustifiedLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5920,"/size":112,"@id":"GetNextDlgTabItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43488,"/size":368,"@id":"MapWindowPoints"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59872,"/size":536,"@id":"UserCallDlgProcCheckWow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504432,"/size":144,"@id":"__fnSENTDDEMSG"}

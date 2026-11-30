@@ -1,6 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":56160,"/size":16,"@id":"CreatePopupMenu#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60624,"/size":16,"@id":"TabbedTextOutW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51600,"/size":32,"@id":"__imp_load_DrawFrameControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61408,"/size":32,"@id":"__imp_load_GetGestureInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72160,"/size":32,"@id":"__imp_load_GetUserObjectInformationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72576,"/size":32,"@id":"__imp_load_SetCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171744,"/size":64,"@id":"#ordinal2525"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168856,"/size":88,"@id":"GetRegistryKeyWtoIValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212544,"/size":16,"@id":"GetWindowMinimizeRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138752,"/size":336,"@id":"IsWindowArranged"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457076,"/size":572,"@id":"MB_CopyToClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497024,"/size":32,"@id":"NotifyOverlayWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165008,"/size":96,"@id":"__ClientGetTextExtentPointW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502432,"/size":80,"@id":"__fnHkINLPRECT"}

@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":58128,"/size":32,"@id":"__imp_load_SendMessageTimeoutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210592,"/size":16,"@id":"#ordinal2616"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159360,"/size":32,"@id":"BeginDeferWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323936,"/size":124,"@id":"DlgDirSelectComboBoxExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493904,"/size":64,"@id":"FlashWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465600,"/size":16,"@id":"MITCoreMsgKSend"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139392,"/size":368,"@id":"RealGetScrollInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144964,"/size":748,"@id":"RegisterClassExWOWA"}

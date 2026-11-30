@@ -1,5 +1,7 @@
-{"@id":"GetForegroundWindow#1","symbol_ids":["GetForegroundWindow"]}
-{"@id":"GetMenuDefaultItem","symbol_ids":["GetMenuDefaultItem","GetMenuDefaultItem_Forwarder"]}
-{"@id":"SetWindowArrangement","symbol_ids":["SetWindowArrangement","SetWindowArrangement_Forwarder"]}
+{"@id":"#ordinal2610","symbol_ids":["#ordinal2610","NtUserCompositionInputSinkViewInstanceIdFromPoint"]}
+{"@id":"AddPathEllipsis","symbol_ids":["AddPathEllipsis"]}
+{"@id":"EcImeGetDocFeedMin","symbol_ids":["EcImeGetDocFeedMin"]}
+{"@id":"GetMenuDefaultItem","symbol_ids":["GetMenuDefaultItem"]}
+{"@id":"ImeSystemHandler","symbol_ids":["ImeSystemHandler"]}
 {"@id":"__delayLoadHelper2","symbol_ids":["__delayLoadHelper2"]}
-{"@id":"__imp_load_UnregisterClassA","symbol_ids":["__imp_load_UnregisterClassA"]}
+{"@id":"xxxMNCanClose","symbol_ids":["xxxMNCanClose"]}

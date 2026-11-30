@@ -1,3 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":12720,"/size":80,"@id":"DrawFocusRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76960,"/size":16,"@id":"InitializeInputDeviceInjection#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54864,"/size":32,"@id":"__imp_load_VkKeyScanW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500576,"/size":16,"@id":"DispatchLocalReAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167824,"/size":80,"@id":"DrawFocusRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366400,"/size":176,"@id":"ECUpdateFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301312,"/size":80,"@id":"InitDst8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148944,"/size":80,"@id":"IsServerSideWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11872,"/size":160,"@id":"fnEMSETSEL"}

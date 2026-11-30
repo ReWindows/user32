@@ -1,4 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":12224,"/size":112,"@id":"SetDlgItemInt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59872,"/size":32,"@id":"__imp_load_ChangeClipboardChain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55056,"/size":32,"@id":"__imp_load_MapVirtualKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76880,"/size":32,"@id":"__imp_load_RIMGetSourceProcessId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205244,"/size":404,"@id":"BuildUserDefinedReasonArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413196,"/size":52,"@id":"GetLpszItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402664,"/size":160,"@id":"MLGetLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214048,"/size":16,"@id":"NtUserSetGestureConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214912,"/size":16,"@id":"NtUserWindowFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4336,"/size":160,"@id":"SetDlgItemInt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103364,"/size":108,"@id":"WowGetModuleFileName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151200,"/size":96,"@id":"__fnGETTEXTLENGTHS"}

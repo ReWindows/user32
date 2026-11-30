@@ -1,8 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":56880,"/size":16,"@id":"GetMenuItemInfoA#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58976,"/size":96,"@id":"IsReplyMessagePresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74288,"/size":32,"@id":"__imp_load_EnumDisplaySettingsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56992,"/size":32,"@id":"__imp_load_GetMenuDefaultItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67680,"/size":32,"@id":"__imp_load_GetShellWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55152,"/size":32,"@id":"__imp_load_MapVirtualKeyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74768,"/size":32,"@id":"__imp_load_MonitorFromPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52976,"/size":32,"@id":"__imp_load_SetPhysicalCursorPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5360,"/size":140,"@id":"#ordinal2560"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163072,"/size":16,"@id":"EndDeferWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307040,"/size":128,"@id":"MenuWindowProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193728,"/size":32,"@id":"PrivateRegisterICSProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407112,"/size":364,"@id":"_GetWindowWord"}

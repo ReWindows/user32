@@ -1,4 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":73216,"/size":16,"@id":"GetDC#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52096,"/size":16,"@id":"GetUpdateRect#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13504,"/size":96,"@id":"InvalidateRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76672,"/size":16,"@id":"RIMOnTimerNotification#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164800,"/size":16,"@id":"CharNextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407800,"/size":304,"@id":"CopyBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212896,"/size":16,"@id":"InvalidateRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213952,"/size":16,"@id":"NtUserSetDialogControlDpiChangeBehavior"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391688,"/size":552,"@id":"SLChangeSelection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402304,"/size":232,"@id":"SLSetFocus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161484,"/size":308,"@id":"VersionRegisterClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24320,"/size":320,"@id":"WCSToMBEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159600,"/size":96,"@id":"__fnINSTRING"}

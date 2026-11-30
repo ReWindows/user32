@@ -1,6 +1,9 @@
-{"@id":"GetActiveWindow","symbol_ids":["GetActiveWindow","GetActiveWindow_Forwarder"]}
-{"@id":"RealGetWindowClassA#1","symbol_ids":["RealGetWindowClassA"]}
-{"@id":"SetActiveWindow#1","symbol_ids":["SetActiveWindow"]}
-{"@id":"SetForegroundWindow#1","symbol_ids":["SetForegroundWindow"]}
-{"@id":"SetProcessDPIAware#1","symbol_ids":["SetProcessDPIAware"]}
-{"@id":"WaitForInputIdle#1","symbol_ids":["WaitForInputIdle"]}
+{"@id":"#ordinal2508","symbol_ids":["#ordinal2508","NtUserPromotePointer"]}
+{"@id":"AnyPopup","symbol_ids":["AnyPopup"]}
+{"@id":"ChangeDispSettingsNotificationA","symbol_ids":["ChangeDispSettingsNotificationA"]}
+{"@id":"ECCalcChangeSelection","symbol_ids":["ECCalcChangeSelection"]}
+{"@id":"GetActiveWindow","symbol_ids":["GetActiveWindow"]}
+{"@id":"ToUnicode","symbol_ids":["ToUnicode"]}
+{"@id":"WowServerLoadCreateMenu","symbol_ids":["WowServerLoadCreateMenu"]}
+{"@id":"__xxxClientCallDevCallbackCapture","symbol_ids":["__xxxClientCallDevCallbackCapture"]}
+{"@id":"xxxAlterHilite","symbol_ids":["xxxAlterHilite"]}

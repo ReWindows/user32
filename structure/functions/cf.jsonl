@@ -1,5 +1,12 @@
-{"@id":"CloseGestureInfoHandle","symbol_ids":["CloseGestureInfoHandle","CloseGestureInfoHandle_Forwarder"]}
-{"@id":"ExitWindowsEx","symbol_ids":["ExitWindowsEx","ExitWindowsEx_Forwarder"]}
-{"@id":"GetShellWindow#1","symbol_ids":["GetShellWindow"]}
-{"@id":"GetWindowLongPtrW#1","symbol_ids":["GetWindowLongPtrW"]}
-{"@id":"SetCaretPos#1","symbol_ids":["SetCaretPos"]}
+{"@id":"#ordinal2541","symbol_ids":["#ordinal2541","NtUserGetQueueStatusReadonly"]}
+{"@id":"#ordinal2550","symbol_ids":["#ordinal2550","NtUserCompositionInputSinkLuidFromPoint"]}
+{"@id":"CloseGestureInfoHandle","symbol_ids":["CloseGestureInfoHandle"]}
+{"@id":"DeferWindowPos","symbol_ids":["DeferWindowPos"]}
+{"@id":"ExitWindowsEx","symbol_ids":["ExitWindowsEx"]}
+{"@id":"GetUpdatedClipboardFormats","symbol_ids":["GetUpdatedClipboardFormats","GetUpdatedClipboardFormatsStub"]}
+{"@id":"LBInitDC","symbol_ids":["LBInitDC"]}
+{"@id":"MakeMenuItem","symbol_ids":["MakeMenuItem"]}
+{"@id":"NtUserSoundSentry","symbol_ids":["NtUserSoundSentry","SoundSentry"]}
+{"@id":"ReadFilePtr","symbol_ids":["ReadFilePtr"]}
+{"@id":"RealGetQueueStatus","symbol_ids":["RealGetQueueStatus"]}
+{"@id":"_CreateWindowEx","symbol_ids":["_CreateWindowEx"]}

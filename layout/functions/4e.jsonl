@@ -1,5 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":63648,"/size":96,"@id":"IsNotifyWinEventPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63264,"/size":16,"@id":"IsRectEmpty#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76480,"/size":16,"@id":"RIMGetDeviceProperties#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66080,"/size":16,"@id":"SwitchToThisWindow#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57680,"/size":16,"@id":"TranslateMessage#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309952,"/size":32,"@id":"#ordinal2598"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211152,"/size":16,"@id":"DwmGetRemoteSessionOcclusionEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60980,"/size":44,"@id":"GetWindowDpiLastNotify"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71376,"/size":272,"@id":"InitializeNtdllUserPfn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380856,"/size":580,"@id":"MLIchToXYPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163712,"/size":128,"@id":"StringDuplicateW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518912,"/size":8,"@id":"UserTextOutWInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428048,"/size":424,"@id":"xxxLBSetCaret"}

@@ -1,6 +1,10 @@
-{"@id":"FillRect","symbol_ids":["FillRect","FillRect_Forwarder"]}
-{"@id":"IsIconic#1","symbol_ids":["IsIconic"]}
-{"@id":"MonitorFromWindow#1","symbol_ids":["MonitorFromWindow"]}
-{"@id":"RIMUpdateInputObserverRegistration","symbol_ids":["RIMUpdateInputObserverRegistration","RIMUpdateInputObserverRegistration_Forwarder"]}
-{"@id":"SetWindowDisplayAffinity#1","symbol_ids":["SetWindowDisplayAffinity"]}
-{"@id":"__imp_load_GetCaretBlinkTime","symbol_ids":["__imp_load_GetCaretBlinkTime"]}
+{"@id":"CreateIMEUI","symbol_ids":["CreateIMEUI"]}
+{"@id":"CreateWindowInternal","symbol_ids":["CreateWindowInternal"]}
+{"@id":"FillRect","symbol_ids":["FillRect"]}
+{"@id":"GetWindowData","symbol_ids":["GetWindowData"]}
+{"@id":"IMPGetIMEA","symbol_ids":["IMPGetIMEA"]}
+{"@id":"MixRGBA","symbol_ids":["MixRGBA"]}
+{"@id":"NtUserTrackMouseEvent","symbol_ids":["NtUserTrackMouseEvent","TrackMouseEvent"]}
+{"@id":"RIMUpdateInputObserverRegistration","symbol_ids":["RIMUpdateInputObserverRegistration"]}
+{"@id":"_MonitorFromPoint$filt$1","symbol_ids":["_MonitorFromPoint$filt$1"]}
+{"@id":"__imp_load_WinStationGetLoggedOnCount","symbol_ids":["__imp_load_WinStationGetLoggedOnCount"]}

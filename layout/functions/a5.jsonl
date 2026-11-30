@@ -1,5 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":70176,"/size":16,"@id":"GetClassLongA#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69344,"/size":32,"@id":"__imp_load_GetClassInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76976,"/size":32,"@id":"__imp_load_InitializePointerDeviceInjection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62896,"/size":32,"@id":"__imp_load_SetRectEmpty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71728,"/size":32,"@id":"__imp_load_SwitchDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493840,"/size":32,"@id":"#ordinal2561"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210640,"/size":16,"@id":"#ordinal2708"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349340,"/size":104,"@id":"ECInitInsert"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455908,"/size":112,"@id":"EndTaskModalDialog"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8588,"/size":116,"@id":"GetDPIServerInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490436,"/size":108,"@id":"StringDuplicateA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86448,"/size":92,"@id":"__ClientLoadMenu"}

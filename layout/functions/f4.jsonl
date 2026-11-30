@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":68192,"/size":16,"@id":"GetGUIThreadInfo#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72144,"/size":16,"@id":"GetProcessWindowStation#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71904,"/size":16,"@id":"GetThreadDesktop#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71168,"/size":16,"@id":"GetUserObjectInformationA#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15856,"/size":128,"@id":"LoadImageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57648,"/size":32,"@id":"__imp_load_TranslateMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449168,"/size":24,"@id":"DefMDIChildProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38480,"/size":48,"@id":"DefWindowProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212640,"/size":16,"@id":"HiliteMenuItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97504,"/size":20,"@id":"LoadImageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506448,"/size":512,"@id":"PaintDesktop"}

@@ -1,1 +1,7 @@
-{"@id":"__imp_load_SendMessageTimeoutW","symbol_ids":["__imp_load_SendMessageTimeoutW"]}
+{"@id":"#ordinal2616","symbol_ids":["#ordinal2616","NtUserBeginLayoutUpdate"]}
+{"@id":"BeginDeferWindowPos","symbol_ids":["BeginDeferWindowPos"]}
+{"@id":"DlgDirSelectComboBoxExW","symbol_ids":["DlgDirSelectComboBoxExW"]}
+{"@id":"FlashWindow","symbol_ids":["FlashWindow"]}
+{"@id":"MITCoreMsgKSend","symbol_ids":["MITCoreMsgKSend"]}
+{"@id":"RealGetScrollInfo","symbol_ids":["RealGetScrollInfo"]}
+{"@id":"RegisterClassExWOWA","symbol_ids":["RegisterClassExWOWA"]}

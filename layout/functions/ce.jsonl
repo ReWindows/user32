@@ -1,6 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":39984,"/size":64,"@id":"CloseDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12912,"/size":80,"@id":"EndPaint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11888,"/size":112,"@id":"MessageBoxW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52480,"/size":16,"@id":"ValidateRgn#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60448,"/size":32,"@id":"__imp_load_IsTouchWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61024,"/size":32,"@id":"__imp_load_PrivateExtractIconsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210816,"/size":16,"@id":"CloseDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211104,"/size":16,"@id":"DragDetect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211120,"/size":16,"@id":"DragObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211408,"/size":16,"@id":"EndPaint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308336,"/size":64,"@id":"GetPointerFrameTouchInfoHistory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476528,"/size":44,"@id":"LockUMHandleList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458832,"/size":84,"@id":"MessageBoxW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461232,"/size":80,"@id":"OemToCharW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172848,"/size":16,"@id":"mndtAddRef"}

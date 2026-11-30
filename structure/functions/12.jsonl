@@ -1,8 +1,5 @@
-{"@id":"GetMenuItemInfoA#1","symbol_ids":["GetMenuItemInfoA"]}
-{"@id":"IsReplyMessagePresent","symbol_ids":["IsReplyMessagePresent","IsSendEventMessagePresent"]}
-{"@id":"__imp_load_EnumDisplaySettingsW","symbol_ids":["__imp_load_EnumDisplaySettingsW"]}
-{"@id":"__imp_load_GetMenuDefaultItem","symbol_ids":["__imp_load_GetMenuDefaultItem"]}
-{"@id":"__imp_load_GetShellWindow","symbol_ids":["__imp_load_GetShellWindow"]}
-{"@id":"__imp_load_MapVirtualKeyExW","symbol_ids":["__imp_load_MapVirtualKeyExW"]}
-{"@id":"__imp_load_MonitorFromPoint","symbol_ids":["__imp_load_MonitorFromPoint"]}
-{"@id":"__imp_load_SetPhysicalCursorPos","symbol_ids":["__imp_load_SetPhysicalCursorPos"]}
+{"@id":"#ordinal2560","symbol_ids":["#ordinal2560","GetHimetricScaleFactorFromPixelLocation"]}
+{"@id":"EndDeferWindowPos","symbol_ids":["EndDeferWindowPos"]}
+{"@id":"MenuWindowProcA","symbol_ids":["MenuWindowProcA"]}
+{"@id":"PrivateRegisterICSProc","symbol_ids":["PrivateRegisterICSProc"]}
+{"@id":"_GetWindowWord","symbol_ids":["_GetWindowWord"]}

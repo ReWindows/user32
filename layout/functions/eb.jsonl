@@ -1,3 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17792,"/size":128,"@id":"ToUnicodeEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50512,"/size":32,"@id":"__imp_load_CheckDlgButton"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69488,"/size":32,"@id":"__imp_load_GetClassInfoExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25344,"/size":72,"@id":"CtfLoadThreadLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342736,"/size":48,"@id":"GetDialogControlDpiChangeBehavior"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423992,"/size":48,"@id":"LBReleaseDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214752,"/size":16,"@id":"NtUserUnregisterUserApiHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461152,"/size":80,"@id":"OemToCharBuffW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4112,"/size":80,"@id":"ToUnicodeEx"}

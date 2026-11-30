@@ -1,5 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":11232,"/size":80,"@id":"GetDlgItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52288,"/size":16,"@id":"GetWindowRgnBox#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62240,"/size":16,"@id":"SetCapture#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56320,"/size":32,"@id":"__imp_load_GetSubMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65328,"/size":32,"@id":"__imp_load_IsWindowVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149488,"/size":160,"@id":"ConsoleControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181092,"/size":248,"@id":"CreateMDIChild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360136,"/size":68,"@id":"ECIsAncestorActive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140112,"/size":400,"@id":"GetDlgItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82560,"/size":3616,"@id":"InternalCreateDialog"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153056,"/size":48,"@id":"InternalGetWindowText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417792,"/size":100,"@id":"LBGetItemData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97760,"/size":1672,"@id":"LoadBmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341664,"/size":248,"@id":"_ClientCopyDDEOut1"}

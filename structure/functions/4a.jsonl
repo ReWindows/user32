@@ -1,7 +1,6 @@
-{"@id":"GetComboBoxInfo#1","symbol_ids":["GetComboBoxInfo"]}
-{"@id":"GetCursorPos","symbol_ids":["GetCursorPos","GetCursorPos_Forwarder"]}
-{"@id":"IsChild#1","symbol_ids":["IsChild"]}
-{"@id":"LoadBitmapW","symbol_ids":["LoadBitmapW","LoadBitmapW_Forwarder"]}
-{"@id":"PostThreadMessageA#1","symbol_ids":["PostThreadMessageA"]}
-{"@id":"__imp_load_GetWindowRgn","symbol_ids":["__imp_load_GetWindowRgn"]}
-{"@id":"__imp_load_SetMenuItemInfoW","symbol_ids":["__imp_load_SetMenuItemInfoW"]}
+{"@id":"BroadcastSystemMessage","symbol_ids":["BroadcastSystemMessage","BroadcastSystemMessageA"]}
+{"@id":"DdeCreateStringHandleW","symbol_ids":["DdeCreateStringHandleW"]}
+{"@id":"DrawTextA","symbol_ids":["DrawTextA"]}
+{"@id":"GetCursorPos","symbol_ids":["GetCursorPos","GetPhysicalCursorPos"]}
+{"@id":"LoadBitmapW","symbol_ids":["LoadBitmapW"]}
+{"@id":"MITActivateInputProcessing","symbol_ids":["MITActivateInputProcessing"]}

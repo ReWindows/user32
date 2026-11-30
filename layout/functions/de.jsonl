@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":18288,"/size":112,"@id":"AppendMenuW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30912,"/size":96,"@id":"EnumThreadWindows"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60000,"/size":16,"@id":"GetClipboardData#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19104,"/size":64,"@id":"GetMenuItemCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52336,"/size":16,"@id":"InvalidateRect#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68384,"/size":16,"@id":"IsChildWindowDpiMessageEnabled#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67344,"/size":32,"@id":"__imp_load_GetDesktopWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132896,"/size":80,"@id":"AppendMenuW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361816,"/size":276,"@id":"ECResetTextInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78112,"/size":48,"@id":"EnumThreadWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35328,"/size":64,"@id":"GetMenuItemCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89376,"/size":800,"@id":"IconFromBestImage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9076,"/size":96,"@id":"IncLocalAtomCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172720,"/size":16,"@id":"MITUpdateInputGlobals"}

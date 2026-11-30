@@ -1,1 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":26896,"/size":96,"@id":"SetUserObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213056,"/size":16,"@id":"#ordinal2710"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342656,"/size":80,"@id":"DefDlgProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488928,"/size":272,"@id":"DrawCaptionTempA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181632,"/size":140,"@id":"MDICheckCascadeRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213840,"/size":16,"@id":"NtUserSetCapture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307632,"/size":32,"@id":"ScrollBarWndProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170016,"/size":48,"@id":"SetUserObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47568,"/size":1824,"@id":"UserCallWinProcCheckWow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215721,"/size":12,"@id":"__imp_load_WinStationSendMessageW"}

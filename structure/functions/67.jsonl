@@ -1,5 +1,11 @@
-{"@id":"GetMenuDefaultItem#1","symbol_ids":["GetMenuDefaultItem"]}
-{"@id":"GetWindowThreadProcessId#1","symbol_ids":["GetWindowThreadProcessId"]}
-{"@id":"SetDlgItemTextA","symbol_ids":["SetDlgItemTextA","SetDlgItemTextA_Forwarder"]}
-{"@id":"__imp_load_ActivateKeyboardLayout","symbol_ids":["__imp_load_ActivateKeyboardLayout"]}
-{"@id":"__imp_load_GetIconInfo","symbol_ids":["__imp_load_GetIconInfo"]}
+{"@id":"#ordinal2534","symbol_ids":["#ordinal2534","InternalClipCursor"]}
+{"@id":"CreateDCompositionHwndTarget","symbol_ids":["CreateDCompositionHwndTarget","NtUserCreateDCompositionHwndTarget"]}
+{"@id":"LoadCursorFromFileA","symbol_ids":["LoadCursorFromFileA"]}
+{"@id":"MLIchToYPos","symbol_ids":["MLIchToYPos"]}
+{"@id":"NtUserResolveDesktopForWOW","symbol_ids":["NtUserResolveDesktopForWOW","ResolveDesktopForWOW"]}
+{"@id":"SLGetClipRect","symbol_ids":["SLGetClipRect"]}
+{"@id":"SetDlgItemTextA","symbol_ids":["SetDlgItemTextA"]}
+{"@id":"SetSysColorsTemp","symbol_ids":["SetSysColorsTemp"]}
+{"@id":"__ClientLoadLocalT1Fonts","symbol_ids":["__ClientLoadLocalT1Fonts"]}
+{"@id":"__xxxClientCallMinTouchHitTestingCallback","symbol_ids":["__xxxClientCallMinTouchHitTestingCallback"]}
+{"@id":"xxxChildResize","symbol_ids":["xxxChildResize"]}

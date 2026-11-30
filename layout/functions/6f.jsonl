@@ -1,7 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":53904,"/size":16,"@id":"ChangeWindowMessageFilterEx#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10400,"/size":112,"@id":"DialogBoxIndirectParamW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54368,"/size":16,"@id":"GetKeyboardLayout#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62624,"/size":96,"@id":"IsRegisterPowerSettingNotificationPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22704,"/size":112,"@id":"SendMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76544,"/size":32,"@id":"__imp_load_RIMFreeInputBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73680,"/size":128,"@id":"__tailMerge_ext_ms_win_rtcore_ntuser_rawinput_l1_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172752,"/size":16,"@id":"#ordinal2515"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493456,"/size":96,"@id":"AdjustWindowRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207184,"/size":240,"@id":"CreateDesktopExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186480,"/size":48,"@id":"DialogBoxIndirectParamW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217232,"/size":41,"@id":"DispatchClientMessage$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217081,"/size":57,"@id":"MonitorFromWindow$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44528,"/size":336,"@id":"SendMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186832,"/size":96,"@id":"__fnINDESTROYCLIPBRD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156384,"/size":96,"@id":"__fnOPTOUTLPDWORDOPTOUTLPDWORD"}

@@ -1,2 +1,8 @@
-{"@id":"NotifyWinEvent#1","symbol_ids":["NotifyWinEvent"]}
-{"@id":"SetCursorPos","symbol_ids":["SetCursorPos","SetCursorPos_Forwarder"]}
+{"@id":"#ordinal2709","symbol_ids":["#ordinal2709","NtUserEnableWindowGDIScaledDpiMessage"]}
+{"@id":"CommonCreateWindowStation","symbol_ids":["CommonCreateWindowStation"]}
+{"@id":"GetThreadDpiAwarenessContext","symbol_ids":["GetThreadDpiAwarenessContext"]}
+{"@id":"SetCursorPos","symbol_ids":["SetCursorPos","SetPhysicalCursorPos"]}
+{"@id":"StaticWndProcA","symbol_ids":["StaticWndProcA"]}
+{"@id":"TransferGestureInfo","symbol_ids":["TransferGestureInfo"]}
+{"@id":"__ClientImmLoadLayout","symbol_ids":["__ClientImmLoadLayout"]}
+{"@id":"__imp_load_EdpSetEnterpriseIdForClipboard","symbol_ids":["__imp_load_EdpSetEnterpriseIdForClipboard"]}

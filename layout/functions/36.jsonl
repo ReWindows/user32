@@ -1,6 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":32208,"/size":48,"@id":"GetShellWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72304,"/size":96,"@id":"IsOpenDesktopWPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65840,"/size":16,"@id":"IsWindowUnicode#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34384,"/size":80,"@id":"PhysicalToLogicalPointForPerMonitorDPI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35696,"/size":80,"@id":"SetWindowDisplayAffinity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53680,"/size":32,"@id":"__imp_load_DrawIconEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211312,"/size":16,"@id":"#ordinal2615"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445944,"/size":556,"@id":"ArrangeWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114960,"/size":224,"@id":"CliGetPreloadKeyboardLayouts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21340,"/size":96,"@id":"FreeLookasideEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494284,"/size":116,"@id":"GetClipboardCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155952,"/size":96,"@id":"GetShellWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397240,"/size":380,"@id":"SLInsertText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61404,"/size":164,"@id":"_AdjustWindowRectEx"}

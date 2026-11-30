@@ -1,5 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":40048,"/size":64,"@id":"CloseWindowStation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56592,"/size":16,"@id":"RemoveMenu#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18096,"/size":64,"@id":"VkKeyScanA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51648,"/size":32,"@id":"__imp_load_PrintWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75008,"/size":32,"@id":"__imp_load_SetProcessDPIAware"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210832,"/size":16,"@id":"CloseWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355996,"/size":72,"@id":"ECClearText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482192,"/size":48,"@id":"GetInputState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449376,"/size":36,"@id":"ScrollChildren"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490544,"/size":96,"@id":"VkKeyScanA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113296,"/size":72,"@id":"__ClientCopyImage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149072,"/size":104,"@id":"__ClientGetMessageMPH"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215129,"/size":12,"@id":"__imp_load_PowerSetActiveScheme"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453632,"/size":320,"@id":"mndtDragOver"}

@@ -1,2 +1,4 @@
-{"@id":"MsgWaitForMultipleObjectsEx#1","symbol_ids":["MsgWaitForMultipleObjectsEx"]}
-{"@id":"__imp_load_RegisterTouchHitTestingWindow","symbol_ids":["__imp_load_RegisterTouchHitTestingWindow"]}
+{"@id":"#ordinal2563","symbol_ids":["#ordinal2563","NtUserClearForeground"]}
+{"@id":"EnterReaderMode","symbol_ids":["EnterReaderMode"]}
+{"@id":"NtUserShowScrollBar","symbol_ids":["NtUserShowScrollBar","ShowScrollBar"]}
+{"@id":"__ClientFreeLibrary","symbol_ids":["__ClientFreeLibrary"]}

@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":77248,"/size":16,"@id":"InjectKeyboardInput#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58304,"/size":16,"@id":"PostMessageW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60864,"/size":16,"@id":"SetScrollRange#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61632,"/size":16,"@id":"ShutdownBlockReasonDestroy#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71136,"/size":32,"@id":"__imp_load_GetUserObjectInformationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77216,"/size":32,"@id":"__imp_load_InjectKeyboardInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408492,"/size":228,"@id":"CopyPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307280,"/size":32,"@id":"MenuWndProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164272,"/size":16,"@id":"RealSystemParametersInfoForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452800,"/size":144,"@id":"SetMenuItemBitmaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217856,"/size":27,"@id":"VersionRegisterClass$fin$0"}

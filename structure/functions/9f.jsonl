@@ -1,4 +1,13 @@
-{"@id":"RegisterClipboardFormatA#1","symbol_ids":["RegisterClipboardFormatA"]}
-{"@id":"__imp_load_FindWindowW","symbol_ids":["__imp_load_FindWindowW"]}
-{"@id":"__imp_load_GetClipCursor","symbol_ids":["__imp_load_GetClipCursor"]}
-{"@id":"__imp_load_SendMessageA","symbol_ids":["__imp_load_SendMessageA"]}
+{"@id":"#ordinal2621","symbol_ids":["#ordinal2621","NtUserConfirmResizeCommit"]}
+{"@id":"AllocGestureDataCopy","symbol_ids":["AllocGestureDataCopy"]}
+{"@id":"CheckForGdiScalingIFEO","symbol_ids":["CheckForGdiScalingIFEO"]}
+{"@id":"DrawStateW","symbol_ids":["DrawStateW"]}
+{"@id":"IMPQueryIMEA","symbol_ids":["IMPQueryIMEA"]}
+{"@id":"ImeSetContextHandler","symbol_ids":["ImeSetContextHandler"]}
+{"@id":"NtUserMessageCall","symbol_ids":["NtUserMessageCall"]}
+{"@id":"NtUserRegisterSessionPort","symbol_ids":["NtUserRegisterSessionPort","RegisterSessionPort"]}
+{"@id":"ReadIconFromFileMap","symbol_ids":["ReadIconFromFileMap"]}
+{"@id":"RealGetSystemMetricsForDpi","symbol_ids":["RealGetSystemMetricsForDpi"]}
+{"@id":"StaticRepaint","symbol_ids":["StaticRepaint"]}
+{"@id":"_GetSubMenu","symbol_ids":["_GetSubMenu"]}
+{"@id":"__fnINLPWINDOWPOS","symbol_ids":["__fnINLPWINDOWPOS","__fnSHELLWINDOWMANAGEMENTNOTIFY"]}

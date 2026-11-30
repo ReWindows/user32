@@ -1,3 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19760,"/size":80,"@id":"GetSystemMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65120,"/size":16,"@id":"SetWindowPos#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56128,"/size":32,"@id":"__imp_load_CreatePopupMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207584,"/size":16,"@id":"CharPrevA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87408,"/size":144,"@id":"CommonLoadMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500560,"/size":16,"@id":"DispatchLocalLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211936,"/size":16,"@id":"GetListBoxInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494640,"/size":736,"@id":"GetServerIMEKeyboardLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212352,"/size":16,"@id":"GetSystemMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123160,"/size":132,"@id":"LoadAndSendWatermarkStrings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504160,"/size":96,"@id":"__fnKEYBOARDCORRECTIONCALLOUT"}

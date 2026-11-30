@@ -1,6 +1,8 @@
-{"@id":"GetShellWindow","symbol_ids":["GetShellWindow","GetShellWindow_Forwarder"]}
-{"@id":"IsOpenDesktopWPresent","symbol_ids":["IsOpenDesktopWPresent"]}
-{"@id":"IsWindowUnicode#1","symbol_ids":["IsWindowUnicode"]}
-{"@id":"PhysicalToLogicalPointForPerMonitorDPI","symbol_ids":["PhysicalToLogicalPointForPerMonitorDPI","PhysicalToLogicalPointForPerMonitorDPI_Forwarder"]}
-{"@id":"SetWindowDisplayAffinity","symbol_ids":["SetWindowDisplayAffinity","SetWindowDisplayAffinity_Forwarder"]}
-{"@id":"__imp_load_DrawIconEx","symbol_ids":["__imp_load_DrawIconEx"]}
+{"@id":"#ordinal2615","symbol_ids":["#ordinal2615","NtUserEnableResizeLayoutSynchronization"]}
+{"@id":"ArrangeWindows","symbol_ids":["ArrangeWindows"]}
+{"@id":"CliGetPreloadKeyboardLayouts","symbol_ids":["CliGetPreloadKeyboardLayouts"]}
+{"@id":"FreeLookasideEntry","symbol_ids":["FreeLookasideEntry"]}
+{"@id":"GetClipboardCodePage","symbol_ids":["GetClipboardCodePage"]}
+{"@id":"GetShellWindow","symbol_ids":["GetShellWindow"]}
+{"@id":"SLInsertText","symbol_ids":["SLInsertText"]}
+{"@id":"_AdjustWindowRectEx","symbol_ids":["_AdjustWindowRectEx"]}

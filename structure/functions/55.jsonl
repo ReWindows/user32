@@ -1,8 +1,7 @@
-{"@id":"DisplayConfigSetDeviceInfo","symbol_ids":["DisplayConfigSetDeviceInfo","DisplayConfigSetDeviceInfo_Forwarder"]}
-{"@id":"GetFocus","symbol_ids":["GetFocus","GetFocus_Forwarder"]}
-{"@id":"GetWindow#1","symbol_ids":["GetWindow"]}
-{"@id":"MapVirtualKeyExW","symbol_ids":["MapVirtualKeyExW","MapVirtualKeyExW_Forwarder"]}
-{"@id":"RIMGetPhysicalDeviceRect","symbol_ids":["RIMGetPhysicalDeviceRect","RIMGetPhysicalDeviceRect_Forwarder"]}
-{"@id":"SystemParametersInfoA#1","symbol_ids":["SystemParametersInfoA"]}
-{"@id":"UpdateLayeredWindow","symbol_ids":["UpdateLayeredWindow","UpdateLayeredWindow_Forwarder"]}
-{"@id":"__imp_load_SetSysColors","symbol_ids":["__imp_load_SetSysColors"]}
+{"@id":"DisplayConfigSetDeviceInfo","symbol_ids":["DisplayConfigSetDeviceInfo"]}
+{"@id":"GetFocus","symbol_ids":["GetFocus"]}
+{"@id":"MapVirtualKeyExW","symbol_ids":["MapVirtualKeyExW"]}
+{"@id":"RIMGetPhysicalDeviceRect","symbol_ids":["RIMGetPhysicalDeviceRect"]}
+{"@id":"RegisterShellHookWindow","symbol_ids":["RegisterShellHookWindow"]}
+{"@id":"SkipChunk","symbol_ids":["SkipChunk"]}
+{"@id":"UpdateLayeredWindow","symbol_ids":["UpdateLayeredWindow"]}
