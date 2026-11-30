@@ -2,7 +2,7 @@
 {"/rva":4544,"/size":0,"/vaddr":6442455488,"@id":"?CvtDec@@YAXHPEAPEAG@Z"}
 {"/rva":151804,"/size":0,"/vaddr":6442602748,"@id":"?InternalEnumProps@@YAHPEAUHWND__@@P6AH0PEBGPEAX@Z_JI@Z"}
 {"/rva":23776,"/size":256,"/vaddr":6442474720,"@id":"?SendRegisterMessageToClass@@YAXGIGPEAUHWND__@@H@Z"}
-{"/rva":497568,"/size":160,"/vaddr":6442948512,"@id":"ChildWindowFromPoint"}
+{"/rva":497584,"/size":160,"/vaddr":6442948528,"@id":"ChildWindowFromPoint"}
 {"/rva":61648,"/size":0,"/vaddr":6442512592,"@id":"DdeSetQualityOfService"}
 {"/rva":202752,"/size":0,"/vaddr":6442653696,"@id":"NtUserReportInertia"}
 {"/rva":147456,"/size":144,"/vaddr":6442598400,"@id":"RemovePropW"}

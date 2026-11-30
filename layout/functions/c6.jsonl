@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":348644,"/size":404,"@id":"?ECCchInWidth@@YAKPEAUtagED@@PEAUHDC__@@PEADKHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348756,"/size":404,"@id":"?ECCchInWidth@@YAKPEAUtagED@@PEAUHDC__@@PEADKHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179196,"/size":532,"@id":"?MDISetMenu@@YAPEAUHMENU__@@PEAUtagWND@@HPEAU1@1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38048,"/size":137,"@id":"?RealDefWindowProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485316,"/size":204,"@id":"?ValidateTransaction@@YAHPEAUHCONV__@@PEAXPEAPEAUtagCONV_INFO@@PEAPEAUtagXACT_INFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530044,"/size":304,"@id":"?_TTIntersectLine@@YAHUtagPOINT@@0PEBUtagTOUCHTARGETINGCONTACT@@PEAU1@2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317696,"/size":992,"@id":"?xxxCBCreateHandler@@YA_JPEAUtagCBox@@PEAUtagWND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210218,"/size":28,"@id":"SetWindowRgn$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485332,"/size":204,"@id":"?ValidateTransaction@@YAHPEAUHCONV__@@PEAXPEAPEAUtagCONV_INFO@@PEAPEAUtagXACT_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530060,"/size":304,"@id":"?_TTIntersectLine@@YAHUtagPOINT@@0PEBUtagTOUCHTARGETINGCONTACT@@PEAU1@2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317808,"/size":992,"@id":"?xxxCBCreateHandler@@YA_JPEAUtagCBox@@PEAUtagWND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210234,"/size":28,"@id":"SetWindowRgn$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163168,"/size":96,"@id":"__fnINOUTLPUAHMEASUREMENUITEM"}

@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":353068,"/size":120,"@id":"?ECInvalidateClient@@YAXPEAUtagED@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346372,"/size":64,"@id":"?EcImeGetDocFeedMax@@YAKPEAUtagED@@PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353180,"/size":120,"@id":"?ECInvalidateClient@@YAXPEAUtagED@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346484,"/size":64,"@id":"?EcImeGetDocFeedMax@@YAKPEAUtagED@@PEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7000,"/size":164,"@id":"?UnInitDManipHook@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318688,"/size":124,"@id":"?xxxCBNcDestroyHandler@@YAXPEAUtagWND@@PEAUtagCBox@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318800,"/size":124,"@id":"?xxxCBNcDestroyHandler@@YAXPEAUtagWND@@PEAUtagCBox@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202528,"/size":16,"@id":"NtUserRegisterDManipHook"}

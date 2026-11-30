@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":173936,"/size":16,"@id":"?DefaultPostDispatchProc@@YAX_JPEBUtagMSG@@1PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401440,"/size":324,"@id":"?FreeDDEData@@YAXPEAXHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431132,"/size":623,"@id":"?xxxLbDir@@YAHPEAUtagLBIV@@IPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337328,"/size":48,"@id":"GetDialogControlDpiChangeBehavior"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174000,"/size":16,"@id":"?DefaultPostDispatchProc@@YAX_JPEBUtagMSG@@1PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401552,"/size":324,"@id":"?FreeDDEData@@YAXPEAXHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431148,"/size":623,"@id":"?xxxLbDir@@YAHPEAUtagLBIV@@IPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337440,"/size":48,"@id":"GetDialogControlDpiChangeBehavior"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203888,"/size":16,"@id":"NtUserUnregisterUserApiHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460048,"/size":80,"@id":"OemToCharBuffW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460064,"/size":80,"@id":"OemToCharBuffW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160608,"/size":80,"@id":"ToUnicodeEx"}

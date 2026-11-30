@@ -2,15 +2,15 @@
 {"/rva":165840,"/size":0,"/vaddr":6442616784,"@id":"#ordinal2587"}
 {"/rva":556424,"/size":0,"/vaddr":6443007368,"@id":"??_C@_0BC@OCDKEPCD@ImmReleaseContext?$AA@"}
 {"/rva":555360,"/size":0,"/vaddr":6443006304,"@id":"??_C@_1BK@CJPKHJN@?$AAD?$AAp?$AAi?$AAA?$AAw?$AAa?$AAr?$AAe?$AAn?$AAe?$AAs?$AAs?$AA?$AA@"}
-{"/rva":296408,"/size":200,"/vaddr":6442747352,"@id":"?AllocGestureDataCopy@@YAPEAEPEAUHGESTUREINFO__@@PEAK@Z"}
-{"/rva":494716,"/size":720,"/vaddr":6442945660,"@id":"?GetServerIMEKeyboardLayout@@YAKPEAG@Z"}
+{"/rva":296520,"/size":200,"/vaddr":6442747464,"@id":"?AllocGestureDataCopy@@YAPEAEPEAUHGESTUREINFO__@@PEAK@Z"}
+{"/rva":494732,"/size":720,"/vaddr":6442945676,"@id":"?GetServerIMEKeyboardLayout@@YAKPEAG@Z"}
 {"/rva":172800,"/size":16,"/vaddr":6442623744,"@id":"CharLowerAStub"}
-{"/rva":464864,"/size":16,"/vaddr":6442915808,"@id":"MITSynthesizeMouseInput"}
+{"/rva":464880,"/size":16,"/vaddr":6442915824,"@id":"MITSynthesizeMouseInput"}
 {"/rva":200416,"/size":16,"/vaddr":6442651360,"@id":"NtUserEndDeferWindowPosEx"}
 {"/rva":203632,"/size":0,"/vaddr":6442654576,"@id":"NtUserShowWindow"}
 {"/rva":204048,"/size":0,"/vaddr":6442654992,"@id":"NtUserWindowFromPhysicalPoint"}
 {"/rva":203136,"/size":16,"/vaddr":6442654080,"@id":"SetFocus"}
-{"/rva":533460,"/size":112,"/vaddr":6442984404,"@id":"_FindProp"}
+{"/rva":533476,"/size":112,"/vaddr":6442984420,"@id":"_FindProp"}
 {"/rva":134224,"/size":560,"/vaddr":6442585168,"@id":"_MapWindowPoints"}
 {"/procedure_size":384,"/rva":23392,"/size":384,"/vaddr":6442474336,"@id":"_SetWindowLongPtr"}
 {"/rva":670112,"/size":0,"/vaddr":6443121056,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxudrmwldhUxlivUmgfhviUigoUxorvmgUwzbglmzUlyquivUznwGEUkivxlnkOlyq@userrtl"}
@@ -19,5 +19,5 @@
 {"/rva":542736,"/size":0,"/vaddr":6442993680,"@id":"__imp_NtUserCallMsgFilter"}
 {"/rva":541256,"/size":0,"/vaddr":6442992200,"@id":"__imp_QueryPerformanceFrequency"}
 {"/rva":204474,"/size":0,"/vaddr":6442655418,"@id":"__tailMerge_api_ms_win_service_private_l1_1_0_dll"}
-{"/rva":174000,"/size":0,"/vaddr":6442624944,"@id":"dummyImmEnumInputContext"}
+{"/rva":173936,"/size":0,"/vaddr":6442624880,"@id":"dummyImmEnumInputContext"}
 {"/rva":540696,"/size":0,"/vaddr":6442991640,"@id":"api-ms-win-core-heap-l2-1-0_NULL_THUNK_DATA"}

@@ -2,10 +2,10 @@
 {"/rva":200528,"/size":0,"/vaddr":6442651472,"@id":"#ordinal2711"}
 {"/rva":558248,"/size":0,"/vaddr":6443009192,"@id":"??_C@_0BN@ENJPGKAD@CsrRegisterClientThreadSetup?$AA@"}
 {"/rva":159284,"/size":44,"/vaddr":6442610228,"@id":"?FindAccResource@@YAPEAPEAUtagACCELCACHE@@PEAUHACCEL__@@PEAX@Z"}
-{"/rva":377928,"/size":180,"/vaddr":6442828872,"@id":"?MLKillFocus@@YAXPEAUtagED@@@Z"}
-{"/rva":417616,"/size":92,"/vaddr":6442868560,"@id":"?xxxCaretDestroy@@YAXPEAUtagLBIV@@@Z"}
-{"/rva":337248,"/size":80,"/vaddr":6442788192,"@id":"DefDlgProcA"}
-{"/rva":489360,"/size":272,"/vaddr":6442940304,"@id":"DrawCaptionTempA"}
+{"/rva":378040,"/size":180,"/vaddr":6442828984,"@id":"?MLKillFocus@@YAXPEAUtagED@@@Z"}
+{"/rva":417632,"/size":92,"/vaddr":6442868576,"@id":"?xxxCaretDestroy@@YAXPEAUtagLBIV@@@Z"}
+{"/rva":337360,"/size":80,"/vaddr":6442788304,"@id":"DefDlgProcA"}
+{"/rva":489376,"/size":272,"/vaddr":6442940320,"@id":"DrawCaptionTempA"}
 {"/rva":136784,"/size":272,"/vaddr":6442587728,"@id":"IsCoreWindow"}
 {"/procedure_size":139,"/rva":185596,"/size":139,"/vaddr":6442636540,"@id":"MDICheckCascadeRect"}
 {"/rva":200000,"/size":16,"/vaddr":6442650944,"@id":"NtUserDelegateCapturePointers"}

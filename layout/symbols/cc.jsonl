@@ -1,11 +1,11 @@
 {"/rva":193076,"/size":160,"/vaddr":6442644020,"@id":"?EnableMMCSSForRIT@@YAXH@Z"}
 {"/rva":668240,"/size":0,"/vaddr":6443119184,"@id":"?gpfnAvSetMmThreadCharacteristics@@3P6APEAXPEBGPEAK@ZEA"}
-{"/rva":292544,"/size":256,"/vaddr":6442743488,"@id":"?xxxDrawButton@@YAXPEAUtagBUTN@@PEAUHDC__@@I@Z"}
-{"/rva":300608,"/size":48,"/vaddr":6442751552,"@id":"CallWindowProcA"}
+{"/rva":292560,"/size":256,"/vaddr":6442743504,"@id":"?xxxDrawButton@@YAXPEAUtagBUTN@@PEAUHDC__@@I@Z"}
+{"/rva":300720,"/size":48,"/vaddr":6442751664,"@id":"CallWindowProcA"}
 {"/rva":199968,"/size":0,"/vaddr":6442650912,"@id":"CreateAcceleratorTableW"}
-{"/rva":485520,"/size":208,"/vaddr":6442936464,"@id":"DdeAbandonTransaction"}
-{"/rva":525040,"/size":304,"/vaddr":6442975984,"@id":"DrawFrame"}
-{"/rva":498400,"/size":32,"/vaddr":6442949344,"@id":"GetWindowContextHelpId"}
+{"/rva":485536,"/size":208,"/vaddr":6442936480,"@id":"DdeAbandonTransaction"}
+{"/rva":525056,"/size":304,"/vaddr":6442976000,"@id":"DrawFrame"}
+{"/rva":498416,"/size":32,"/vaddr":6442949360,"@id":"GetWindowContextHelpId"}
 {"/rva":201840,"/size":0,"/vaddr":6442652784,"@id":"InjectDeviceInput"}
 {"/rva":199664,"/size":16,"/vaddr":6442650608,"@id":"NtUserBlockInput"}
 {"/rva":203504,"/size":0,"/vaddr":6442654448,"@id":"NtUserSetWindowFeedbackSetting"}
@@ -13,5 +13,5 @@
 {"/rva":546448,"/size":0,"/vaddr":6442997392,"@id":"__imp_NtUserEnableMouseInputForCursorSuppression"}
 {"/rva":545808,"/size":0,"/vaddr":6442996752,"@id":"__imp_NtUserGetWindowMinimizeRect"}
 {"/rva":541896,"/size":0,"/vaddr":6442992840,"@id":"__imp_RtlMultiByteToUnicodeSize"}
-{"/procedure_size":21,"/rva":211535,"/size":21,"/vaddr":6442662479,"@id":"`ReadIconGuts'::`1'::filt$1"}
+{"/procedure_size":21,"/rva":211551,"/size":21,"/vaddr":6442662495,"@id":"`ReadIconGuts'::`1'::filt$1"}
 {"/rva":667856,"/size":0,"/vaddr":6443118800,"@id":"gHighestUserAddress"}

@@ -1,13 +1,13 @@
-{"/rva":498048,"/size":0,"/vaddr":6442948992,"@id":"#ordinal2700"}
+{"/rva":498064,"/size":0,"/vaddr":6442949008,"@id":"#ordinal2700"}
 {"/rva":179792,"/size":0,"/vaddr":6442630736,"@id":"?SwitchWindowsMenus@@YAHPEAUHMENU__@@00@Z"}
 {"/rva":665544,"/size":0,"/vaddr":6443116488,"@id":"?pfnFreeResource@@3P6AHPEAX0@ZEA"}
 {"/rva":124828,"/size":128,"/vaddr":6442575772,"@id":"GetMonitorWorkRectForDpi"}
-{"/rva":494256,"/size":0,"/vaddr":6442945200,"@id":"IsCharLowerA"}
+{"/rva":494272,"/size":0,"/vaddr":6442945216,"@id":"IsCharLowerA"}
 {"/rva":202208,"/size":0,"/vaddr":6442653152,"@id":"LogicalToPhysicalPoint"}
 {"/rva":204096,"/size":16,"/vaddr":6442655040,"@id":"NtUserRealInternalGetMessage"}
-{"/rva":464464,"/size":16,"/vaddr":6442915408,"@id":"RIMGetDevicePreparsedData"}
+{"/rva":464480,"/size":16,"/vaddr":6442915424,"@id":"RIMGetDevicePreparsedData"}
 {"/rva":171680,"/size":96,"/vaddr":6442622624,"@id":"RIMRegisterForInput"}
-{"/rva":505392,"/size":96,"/vaddr":6442956336,"@id":"__fnOUTDWORDINDWORD"}
+{"/rva":505296,"/size":96,"/vaddr":6442956240,"@id":"__fnOUTDWORDINDWORD"}
 {"/rva":539440,"/size":0,"/vaddr":6442990384,"@id":"__imp_GetHFONT"}
 {"/rva":546168,"/size":0,"/vaddr":6442997112,"@id":"__imp_NtUserGetInteractiveControlDeviceInfo"}
 {"/rva":545968,"/size":0,"/vaddr":6442996912,"@id":"__imp_NtUserGetProcessWindowStation"}

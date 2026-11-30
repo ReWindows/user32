@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":70816,"/size":441,"@id":"?InitProcessGdiScaling@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164012,"/size":160,"@id":"?MakeInstSpecificAtom@@YAGGPEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405120,"/size":176,"@id":"?ParseInstSpecificAtom@@YAPEAUHWND__@@GPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512224,"/size":192,"@id":"?fnHkINLPCWPRETSTRUCTA@@YA_JPEAUtagWND@@I_K_J1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405128,"/size":184,"@id":"?ParseInstSpecificAtom@@YAPEAUHWND__@@GPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512240,"/size":192,"@id":"?fnHkINLPCWPRETSTRUCTA@@YA_JPEAUtagWND@@I_K_J1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203040,"/size":16,"@id":"NtUserSetDesktopColorTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203808,"/size":16,"@id":"NtUserUnhookWinEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212755,"/size":21,"@id":"RegisterDeviceNotificationA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212771,"/size":21,"@id":"RegisterDeviceNotificationA$filt$0"}

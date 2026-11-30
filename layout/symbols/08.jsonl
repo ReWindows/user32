@@ -2,12 +2,12 @@
 {"/rva":72452,"/size":0,"/vaddr":6442523396,"@id":"?CheckForDpiAwarenessIFEO@@YAHXZ"}
 {"/rva":7164,"/size":0,"/vaddr":6442458108,"@id":"?ExtractIconFromICO@@YAIPEAGHHHPEAPEAUHICON__@@I@Z"}
 {"/rva":111072,"/size":0,"/vaddr":6442562016,"@id":"?LoadNaturalInputHandler@@YAP6A_JPEAUHWND__@@I_K_J@ZXZ"}
-{"/rva":297656,"/size":104,"/vaddr":6442748600,"@id":"?TransferGestureInfo@@YAPEAUHGESTUREINFO__@@PEAU1@PEAUtagTHREADINFO@@@Z"}
+{"/rva":297768,"/size":104,"/vaddr":6442748712,"@id":"?TransferGestureInfo@@YAPEAUHGESTUREINFO__@@PEAU1@PEAUtagTHREADINFO@@@Z"}
 {"/rva":668944,"/size":0,"/vaddr":6443119888,"@id":"?guiContextInfo@@3UPROCESS_UICONTEXT_INFORMATION@@A"}
 {"/rva":669760,"/size":0,"/vaddr":6443120704,"@id":"?pfnWowDlgProcEx@@3P6AHPEAUHWND__@@I_K_JKPEAX@ZEA"}
 {"/rva":616438,"/size":0,"/vaddr":6443067382,"@id":"DefWindowProcW#1"}
 {"/procedure_size":129,"/rva":123032,"/size":129,"/vaddr":6442573976,"@id":"GetCurrentThreadCompositedDpi"}
-{"/rva":498368,"/size":32,"/vaddr":6442949312,"@id":"GetWinStationInfo"}
+{"/rva":498384,"/size":32,"/vaddr":6442949328,"@id":"GetWinStationInfo"}
 {"/rva":170672,"/size":12,"/vaddr":6442621616,"@id":"SetWindowLongA"}
 {"/rva":132096,"/size":96,"/vaddr":6442583040,"@id":"__fnDWORD"}
 {"/rva":543864,"/size":0,"/vaddr":6442994808,"@id":"__imp_NtRIMReadInput"}

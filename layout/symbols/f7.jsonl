@@ -2,7 +2,7 @@
 {"/rva":665728,"/size":0,"/vaddr":6443116672,"@id":"?DefConvContext@@3UtagCONVCONTEXT@@A"}
 {"/rva":59848,"/size":0,"/vaddr":6442510792,"@id":"?GetResizeBorderWidthForDpiWithAppCompat2@@YAHIK@Z"}
 {"/rva":65632,"/size":0,"/vaddr":6442516576,"@id":"?HowManyColors@@YAHPEFAUtagBITMAPINFOHEADER@@HPEAPEAEPEAK@Z"}
-{"/rva":288084,"/size":40,"/vaddr":6442739028,"@id":"?IsPushButton@@YAIPEAUtagWND@@@Z"}
+{"/rva":288100,"/size":40,"/vaddr":6442739044,"@id":"?IsPushButton@@YAIPEAUtagWND@@@Z"}
 {"/rva":10300,"/size":164,"/vaddr":6442461244,"@id":"?RegisterService@@YAXHGPEAUHWND__@@@Z"}
 {"/rva":199744,"/size":0,"/vaddr":6442650688,"@id":"ChangeWindowMessageFilterEx"}
 {"/rva":200128,"/size":0,"/vaddr":6442651072,"@id":"DoSoundDisconnect"}

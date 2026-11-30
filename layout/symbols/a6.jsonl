@@ -1,8 +1,8 @@
-{"/rva":296320,"/size":0,"/vaddr":6442747264,"@id":"#ordinal2526"}
+{"/rva":296432,"/size":0,"/vaddr":6442747376,"@id":"#ordinal2526"}
 {"/rva":142256,"/size":0,"/vaddr":6442593200,"@id":"#ordinal2574"}
 {"/rva":555688,"/size":0,"/vaddr":6443006632,"@id":"??_C@_0BB@MOANCPGI@ImmSystemHandler?$AA@"}
 {"/rva":566564,"/size":0,"/vaddr":6443017508,"@id":"??_C@_13HADAKIJA@?$AAx?$AA?$AA@"}
-{"/rva":340444,"/size":208,"/vaddr":6442791388,"@id":"?ECEnableDisableIME@@YAXPEAUtagED@@@Z"}
+{"/rva":340556,"/size":208,"/vaddr":6442791500,"@id":"?ECEnableDisableIME@@YAXPEAUtagED@@@Z"}
 {"/rva":668952,"/size":0,"/vaddr":6443119896,"@id":"?gdwEMIControl@@3KA"}
 {"/rva":173872,"/size":16,"/vaddr":6442624816,"@id":"MITRegisterManipulationThread"}
 {"/rva":200032,"/size":16,"/vaddr":6442650976,"@id":"NtUserDeleteMenu"}
@@ -12,5 +12,5 @@
 {"/rva":539576,"/size":0,"/vaddr":6442990520,"@id":"__imp_GdiReleaseDC"}
 {"/rva":544296,"/size":0,"/vaddr":6442995240,"@id":"__imp_NtUserGetPointerInfoList"}
 {"/rva":543640,"/size":0,"/vaddr":6442994584,"@id":"__imp_NtUserStopAndEndInertia"}
-{"/rva":174000,"/size":0,"/vaddr":6442624944,"@id":"dummyImmLockImeDpi"}
+{"/rva":173936,"/size":0,"/vaddr":6442624880,"@id":"dummyImmLockImeDpi"}
 {"/rva":602344,"/size":0,"/vaddr":6443053288,"@id":"MSIMG32_NULL_THUNK_DATA_DLB"}

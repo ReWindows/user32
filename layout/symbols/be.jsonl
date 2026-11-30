@@ -1,12 +1,12 @@
 {"/rva":16704,"/size":0,"/vaddr":6442467648,"@id":"?NeedsEndEllipsis@@YAHPEAUHDC__@@PEBGPEAHPEAUDRAWTEXTDATA@@I3H@Z"}
 {"/rva":98220,"/size":92,"/vaddr":6442549164,"@id":"?ReadFilePtrCopy@@YAHPEAU_FILEINFO@@PEAXK@Z"}
 {"/rva":35632,"/size":0,"/vaddr":6442486576,"@id":"?_GetWindowLong@@YAKPEAUtagWND@@HH@Z"}
-{"/rva":513024,"/size":240,"/vaddr":6442963968,"@id":"GetMenuItemInfoA"}
+{"/rva":513040,"/size":240,"/vaddr":6442963984,"@id":"GetMenuItemInfoA"}
 {"/rva":140784,"/size":256,"/vaddr":6442591728,"@id":"IsWindowUnicode"}
 {"/procedure_size":492,"/rva":181660,"/size":492,"/vaddr":6442632604,"@id":"MDIAddSysMenu"}
 {"/rva":154848,"/size":144,"/vaddr":6442605792,"@id":"SendMessageCallbackW"}
 {"/rva":161856,"/size":32,"/vaddr":6442612800,"@id":"SetWindowCompositionAttributeStub"}
 {"/rva":543928,"/size":0,"/vaddr":6442994872,"@id":"__imp_NtUserCallTwoParam"}
 {"/rva":205195,"/size":12,"/vaddr":6442656139,"@id":"__imp_load_EdpSetSourceIsEnlightenedForClipboard"}
-{"/procedure_size":21,"/rva":496418,"/size":21,"/vaddr":6442947362,"@id":"`InnerGrayStringAorW'::`1'::filt$1"}
+{"/procedure_size":21,"/rva":496434,"/size":21,"/vaddr":6442947378,"@id":"`InnerGrayStringAorW'::`1'::filt$1"}
 {"/rva":541264,"/size":0,"/vaddr":6442992208,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}

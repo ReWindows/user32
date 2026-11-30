@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":75712,"/size":144,"@id":"#ordinal2557"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65744,"/size":735,"@id":"?ConvertPNGToDIBIcon@@YAPEAXPEAEK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400536,"/size":300,"@id":"?CopyBitmap@@YAPEAUHBITMAP__@@PEAU1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294992,"/size":464,"@id":"?Scale48@@YAXPEAKPEAEJHHHH1JHHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400648,"/size":300,"@id":"?CopyBitmap@@YAPEAUHBITMAP__@@PEAU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295104,"/size":464,"@id":"?Scale48@@YAXPEAKPEAEJHHHH1JHHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30176,"/size":80,"@id":"DefDlgProcW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201360,"/size":16,"@id":"GetRegisteredRawInputDevices"}

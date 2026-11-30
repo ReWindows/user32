@@ -1,7 +1,7 @@
 {"/rva":75712,"/size":0,"/vaddr":6442526656,"@id":"#ordinal2557"}
 {"/rva":65744,"/size":0,"/vaddr":6442516688,"@id":"?ConvertPNGToDIBIcon@@YAPEAXPEAEK@Z"}
-{"/rva":400536,"/size":300,"/vaddr":6442851480,"@id":"?CopyBitmap@@YAPEAUHBITMAP__@@PEAU1@@Z"}
-{"/rva":294992,"/size":464,"/vaddr":6442745936,"@id":"?Scale48@@YAXPEAKPEAEJHHHH1JHHJ@Z"}
+{"/rva":400648,"/size":300,"/vaddr":6442851592,"@id":"?CopyBitmap@@YAPEAUHBITMAP__@@PEAU1@@Z"}
+{"/rva":295104,"/size":464,"/vaddr":6442746048,"@id":"?Scale48@@YAXPEAKPEAEJHHHH1JHHJ@Z"}
 {"/rva":30176,"/size":80,"/vaddr":6442481120,"@id":"DefDlgProcW"}
 {"/rva":201360,"/size":0,"/vaddr":6442652304,"@id":"GetRegisteredRawInputDevices"}
 {"/procedure_size":417,"/rva":197236,"/size":417,"/vaddr":6442648180,"@id":"LoadICSLibrary"}

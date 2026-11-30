@@ -1,15 +1,15 @@
 {"/rva":559840,"/size":0,"/vaddr":6443010784,"@id":"??_C@_1BE@ECHJLGKM@?$AAM?$AAD?$AAI?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt?$AA?$AA@"}
-{"/rva":400216,"/size":88,"/vaddr":6442851160,"@id":"?BestSetLastDDEMLError@@YAXK@Z"}
-{"/rva":354520,"/size":284,"/vaddr":6442805464,"@id":"?ECPrevIch@@YAKPEAUtagED@@PEADK@Z"}
-{"/rva":492000,"/size":208,"/vaddr":6442942944,"@id":"?GetSystemModulePath@@YAIKPEAGKPEBG@Z"}
-{"/rva":396160,"/size":152,"/vaddr":6442847104,"@id":"?MLLineLength@@YAKPEAUtagED@@K@Z"}
+{"/rva":400328,"/size":88,"/vaddr":6442851272,"@id":"?BestSetLastDDEMLError@@YAXK@Z"}
+{"/rva":354632,"/size":284,"/vaddr":6442805576,"@id":"?ECPrevIch@@YAKPEAUtagED@@PEADK@Z"}
+{"/rva":492016,"/size":208,"/vaddr":6442942960,"@id":"?GetSystemModulePath@@YAIKPEAGKPEBG@Z"}
+{"/rva":396272,"/size":152,"/vaddr":6442847216,"@id":"?MLLineLength@@YAKPEAUtagED@@K@Z"}
 {"/rva":97356,"/size":52,"/vaddr":6442548300,"@id":"?ReadFilePtr@@YAHPEAU_FILEINFO@@PEAPEAXK@Z"}
-{"/rva":295456,"/size":352,"/vaddr":6442746400,"@id":"?Scale824@@YAXPEAKPEAEJHHHH1JHHJ@Z"}
+{"/rva":295568,"/size":352,"/vaddr":6442746512,"@id":"?Scale824@@YAXPEAKPEAEJHHHH1JHHJ@Z"}
 {"/rva":668112,"/size":0,"/vaddr":6443119056,"@id":"?gfDpiAwarenessInitialized@@3HA"}
 {"/rva":668136,"/size":0,"/vaddr":6443119080,"@id":"?pciiList@@3PEAUtagCL_INSTANCE_INFO@@EA"}
 {"/procedure_size":102,"/rva":186652,"/size":102,"/vaddr":6442637596,"@id":"CreateLocalMemHandle"}
 {"/procedure_size":215,"/rva":184404,"/size":215,"/vaddr":6442635348,"@id":"HFill"}
-{"/rva":490480,"/size":0,"/vaddr":6442941424,"@id":"RealGetWindowClass"}
+{"/rva":490496,"/size":0,"/vaddr":6442941440,"@id":"RealGetWindowClass"}
 {"/rva":127444,"/size":140,"/vaddr":6442578388,"@id":"RtlWCSMessageWParamCharToMB"}
 {"/rva":539816,"/size":0,"/vaddr":6442990760,"@id":"__imp_CopyEnhMetaFileW"}
 {"/rva":539488,"/size":0,"/vaddr":6442990432,"@id":"__imp_GdiFixUpHandle"}
@@ -17,4 +17,4 @@
 {"/rva":545472,"/size":0,"/vaddr":6442996416,"@id":"__imp_NtUserMoveWindow"}
 {"/rva":545320,"/size":0,"/vaddr":6442996264,"@id":"__imp_NtUserRegisterPointerDeviceNotifications"}
 {"/rva":542304,"/size":0,"/vaddr":6442993248,"@id":"__imp__wcsicmp"}
-{"/rva":174000,"/size":0,"/vaddr":6442624944,"@id":"dummyImmWINNLSEnableIME"}
+{"/rva":173936,"/size":0,"/vaddr":6442624880,"@id":"dummyImmWINNLSEnableIME"}

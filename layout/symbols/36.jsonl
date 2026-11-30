@@ -1,13 +1,13 @@
 {"/rva":200352,"/size":0,"/vaddr":6442651296,"@id":"#ordinal2615"}
 {"/rva":557552,"/size":0,"/vaddr":6443008496,"@id":"??_C@_1BI@CMEFKPBA@?$AAS?$AAu?$AAb?$AAs?$AAt?$AAi?$AAt?$AAu?$AAt?$AAe?$AAs?$AA?$AA@"}
-{"/rva":317084,"/size":108,"/vaddr":6442768028,"@id":"?CBNcCreateHandler@@YAJPEAUtagCBox@@PEAUtagWND@@@Z"}
-{"/rva":416888,"/size":52,"/vaddr":6442867832,"@id":"?LBTermDC@@YAXPEAUtagLBIV@@@Z"}
-{"/rva":435744,"/size":64,"/vaddr":6442886688,"@id":"?xxxLBoxDoDeleteItems@@YAXPEAUtagLBIV@@@Z"}
+{"/rva":317196,"/size":108,"/vaddr":6442768140,"@id":"?CBNcCreateHandler@@YAJPEAUtagCBox@@PEAUtagWND@@@Z"}
+{"/rva":416904,"/size":52,"/vaddr":6442867848,"@id":"?LBTermDC@@YAXPEAUtagLBIV@@@Z"}
+{"/rva":435760,"/size":64,"/vaddr":6442886704,"@id":"?xxxLBoxDoDeleteItems@@YAXPEAUtagLBIV@@@Z"}
 {"/rva":198372,"/size":76,"/vaddr":6442649316,"@id":"GetPrimaryMonitorWorkRect"}
 {"/rva":159552,"/size":96,"/vaddr":6442610496,"@id":"GetShellWindow"}
 {"/rva":202912,"/size":16,"/vaddr":6442653856,"@id":"NtUserSetCalibrationData"}
 {"/rva":202384,"/size":16,"/vaddr":6442653328,"@id":"PhysicalToLogicalPointForPerMonitorDPI"}
-{"/rva":173936,"/size":0,"/vaddr":6442624880,"@id":"SetDebugErrorLevel"}
+{"/rva":174000,"/size":0,"/vaddr":6442624944,"@id":"SetDebugErrorLevel"}
 {"/rva":203488,"/size":16,"/vaddr":6442654432,"@id":"SetWindowDisplayAffinity"}
 {"/rva":53456,"/size":160,"/vaddr":6442504400,"@id":"_AdjustWindowRectEx"}
 {"/rva":562808,"/size":0,"/vaddr":6443013752,"@id":"_TraceLoggingMetadata"}

@@ -1,12 +1,12 @@
-{"/rva":428728,"/size":428,"/vaddr":6442879672,"@id":"?ChopText@@YAPEAGPEAUtagWND@@HPEAG@Z"}
-{"/rva":433380,"/size":264,"/vaddr":6442884324,"@id":"?LBSetTabStops@@YAHPEAUtagLBIV@@IPEAH@Z"}
-{"/rva":367828,"/size":272,"/vaddr":6442818772,"@id":"?MLChangeSelection@@YAXPEAUtagED@@PEAUHDC__@@KK@Z"}
+{"/rva":428744,"/size":428,"/vaddr":6442879688,"@id":"?ChopText@@YAPEAGPEAUtagWND@@HPEAG@Z"}
+{"/rva":433396,"/size":264,"/vaddr":6442884340,"@id":"?LBSetTabStops@@YAHPEAUtagLBIV@@IPEAH@Z"}
+{"/rva":367940,"/size":272,"/vaddr":6442818884,"@id":"?MLChangeSelection@@YAXPEAUtagED@@PEAUHDC__@@KK@Z"}
 {"/rva":668152,"/size":0,"/vaddr":6443119096,"@id":"?aHandleEntry@@3PEAUtagCHANDLEENTRY@@EA"}
-{"/rva":312524,"/size":84,"/vaddr":6442763468,"@id":"?xxxCBGetTextLengthHelper@@YAJPEAUtagCBox@@H@Z"}
-{"/rva":303344,"/size":48,"/vaddr":6442754288,"@id":"CreateIconFromResource"}
+{"/rva":312636,"/size":84,"/vaddr":6442763580,"@id":"?xxxCBGetTextLengthHelper@@YAJPEAUtagCBox@@H@Z"}
+{"/rva":303456,"/size":48,"/vaddr":6442754400,"@id":"CreateIconFromResource"}
 {"/rva":200240,"/size":0,"/vaddr":6442651184,"@id":"DwmKernelStartup"}
-{"/rva":362336,"/size":3088,"/vaddr":6442813280,"@id":"EditWndProc"}
-{"/rva":305392,"/size":48,"/vaddr":6442756336,"@id":"GetTouchInputInfo"}
+{"/rva":362448,"/size":3088,"/vaddr":6442813392,"@id":"EditWndProc"}
+{"/rva":305504,"/size":48,"/vaddr":6442756448,"@id":"GetTouchInputInfo"}
 {"/procedure_size":139,"/rva":57628,"/size":139,"/vaddr":6442508572,"@id":"GetWindowFrameMetricForDpiWithCompatFlags2"}
 {"/rva":33696,"/size":96,"/vaddr":6442484640,"@id":"GetWindowLongPtrA"}
 {"/rva":142256,"/size":304,"/vaddr":6442593200,"@id":"IsShellManagedWindow"}
@@ -21,5 +21,5 @@
 {"/rva":544840,"/size":0,"/vaddr":6442995784,"@id":"__imp_NtUserSetWindowPos"}
 {"/rva":544720,"/size":0,"/vaddr":6442995664,"@id":"__imp_NtUserTrackPopupMenuEx"}
 {"/rva":542152,"/size":0,"/vaddr":6442993096,"@id":"__imp_RtlDeleteCriticalSection"}
-{"/rva":174000,"/size":0,"/vaddr":6442624944,"@id":"dummyCtfImmHideToolbarWnd"}
-{"/rva":174000,"/size":0,"/vaddr":6442624944,"@id":"dummyImmLoadIME"}
+{"/rva":173936,"/size":0,"/vaddr":6442624880,"@id":"dummyCtfImmHideToolbarWnd"}
+{"/rva":173936,"/size":0,"/vaddr":6442624880,"@id":"dummyImmLoadIME"}

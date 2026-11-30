@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":199824,"/size":16,"@id":"#ordinal2563"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177744,"/size":80,"@id":"?MDIClientWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397308,"/size":264,"@id":"?MLUndo@@YAHPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397420,"/size":264,"@id":"?MLUndo@@YAHPEAUtagED@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165408,"/size":64,"@id":"?RealSetWindowRgn@@YAHPEAUHWND__@@PEAUHRGN__@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":110940,"/size":132,"@id":"?StringCchCopyNW@@YAJPEAG_KPEBG1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9408,"/size":82,"@id":"?ValidateCHandle@@YA_KPEAXKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203600,"/size":16,"@id":"NtUserShowScrollBar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165664,"/size":176,"@id":"__ClientFreeLibrary"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210992,"/size":71,"@id":"`UserCallWinProc'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211008,"/size":71,"@id":"`UserCallWinProc'::`1'::fin$0"}

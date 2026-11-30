@@ -1,13 +1,13 @@
 {"/rva":559864,"/size":0,"/vaddr":6443010808,"@id":"??_C@_09FJIIHIEE@MDIClient?$AA@"}
 {"/rva":554168,"/size":0,"/vaddr":6443005112,"@id":"??_C@_1BG@GCJPEEMM@?$AAp?$AAe?$AAr?$AAm?$AAo?$AAn?$AAi?$AAt?$AAo?$AAr?$AA?$AA@"}
-{"/rva":373736,"/size":96,"/vaddr":6442824680,"@id":"?MLIchToLine@@YAHPEAUtagED@@K@Z"}
+{"/rva":373848,"/size":96,"/vaddr":6442824792,"@id":"?MLIchToLine@@YAHPEAUtagED@@K@Z"}
 {"/rva":199872,"/size":0,"/vaddr":6442650816,"@id":"CloseWindowStation"}
-{"/rva":484496,"/size":48,"/vaddr":6442935440,"@id":"GetInputState"}
+{"/rva":484512,"/size":48,"/vaddr":6442935456,"@id":"GetInputState"}
 {"/rva":158640,"/size":32,"/vaddr":6442609584,"@id":"GetModernAppWindow"}
 {"/rva":201856,"/size":16,"/vaddr":6442652800,"@id":"NtUserInjectGenericHidInput"}
 {"/rva":201968,"/size":16,"/vaddr":6442652912,"@id":"NtUserInvalidateRgn"}
-{"/rva":443936,"/size":48,"/vaddr":6442894880,"@id":"ScrollChildren"}
-{"/rva":491408,"/size":96,"/vaddr":6442942352,"@id":"VkKeyScanA"}
+{"/rva":443952,"/size":48,"/vaddr":6442894896,"@id":"ScrollChildren"}
+{"/rva":491424,"/size":96,"/vaddr":6442942368,"@id":"VkKeyScanA"}
 {"/rva":165328,"/size":80,"/vaddr":6442616272,"@id":"__ClientCopyImage"}
 {"/rva":151680,"/size":112,"/vaddr":6442602624,"@id":"__ClientGetMessageMPH"}
 {"/rva":540576,"/size":0,"/vaddr":6442991520,"@id":"__imp_FindFirstFileW"}
@@ -16,6 +16,6 @@
 {"/rva":700512,"/size":0,"/vaddr":6443151456,"@id":"__imp_PowerWriteACValueIndex"}
 {"/rva":204281,"/size":12,"/vaddr":6442655225,"@id":"__imp_load_PowerSetActiveScheme"}
 {"/procedure_size":21,"/rva":206067,"/size":21,"/vaddr":6442657011,"@id":"`SmartStretchDIBits'::`1'::filt$1"}
-{"/procedure_size":21,"/rva":322624,"/size":21,"/vaddr":6442773568,"@id":"`ValidateConnectParameters'::`1'::filt$0"}
-{"/rva":174000,"/size":0,"/vaddr":6442624944,"@id":"dummyImmGetCompositionFontA"}
-{"/rva":173936,"/size":16,"/vaddr":6442624880,"@id":"dummyImmUnlockImeDpi"}
+{"/procedure_size":21,"/rva":322736,"/size":21,"/vaddr":6442773680,"@id":"`ValidateConnectParameters'::`1'::filt$0"}
+{"/rva":173936,"/size":0,"/vaddr":6442624880,"@id":"dummyImmGetCompositionFontA"}
+{"/rva":174000,"/size":16,"/vaddr":6442624944,"@id":"dummyImmUnlockImeDpi"}
