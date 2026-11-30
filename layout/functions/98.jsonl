@@ -1,6 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":349048,"/size":68,"@id":"?ECInOutReconversionMode@@YAXPEAUtagED@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435992,"/size":228,"@id":"?MDIActivateDlgProcWorker@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318168,"/size":200,"@id":"?ShutdownConversation@@YAXPEAUtagCONV_INFO@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433328,"/size":552,"@id":"?xxxLBSize@@YAXPEAUtagLBIV@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507888,"/size":46,"@id":"DeviceNotificationCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60592,"/size":64,"@id":"GetPrimaryMonitorRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102832,"/size":256,"@id":"RegisterTouchHitTestingWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132940,"/size":12,"@id":"__imp_load_InjectDeviceInput"}

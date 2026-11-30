@@ -1,8 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":348104,"/size":88,"@id":"?ECFindXORblks@@YAXPEAUtagBLOCK@@000@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27176,"/size":117,"@id":"?InitClsMenuNameA@@YAHPEAUtagCLSMENUNAME@@PEBDPEAU_IN_STRING@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482400,"/size":32,"@id":"EnableSessionForMMCSS"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189792,"/size":224,"@id":"GetReasonTitleFromReasonCode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196224,"/size":16,"@id":"GetThreadDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156208,"/size":192,"@id":"GetWindowTextA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294768,"/size":60,"@id":"LoadMenuA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530680,"/size":44,"@id":"_ClientToScreen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97504,"/size":224,"@id":"GetThreadDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69440,"/size":256,"@id":"LoadMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21312,"/size":256,"@id":"PhysicalToLogicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133306,"/size":37,"@id":"__DllMainCRTStartup$filt$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122629,"/size":12,"@id":"__imp_load_LoadBitmapA"}
