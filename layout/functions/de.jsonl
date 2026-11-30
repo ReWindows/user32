@@ -1,6 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":51760,"/size":112,"@id":"AppendMenuW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82336,"/size":96,"@id":"EnumThreadWindows"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52896,"/size":80,"@id":"GetMenuItemCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18736,"/size":84,"@id":"IsCompositionInputSinkLuidFromPointPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11148,"/size":84,"@id":"IsGetKeyboardLayoutNameAPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25617,"/size":18,"@id":"__imp_load_GetDesktopWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510176,"/size":16,"@id":"#ordinal2816"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621040,"/size":152,"@id":"?ClStartPoke@@YAHPEAUtagXACT_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417376,"/size":2912,"@id":"?ECTabTheTextOut@@YAIPEAUHDC__@@HHHHPEADHKPEAUtagED@@HHPEAUSTRIPINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12252,"/size":204,"@id":"?FindExistingCursorIcon@@YAPEAUHICON__@@PEAGPEBGPEAUtagCURSORFIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547344,"/size":132,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192412,"/size":328,"@id":"?TakeWindowSnapshot@@YAPEAUHBITMAP__@@PEAUHWND__@@PEAUHDC__@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120208,"/size":148,"@id":"AppendMenuW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354080,"/size":52,"@id":"EnumThreadWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122160,"/size":68,"@id":"GetMenuItemCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":626944,"/size":84,"@id":"RemoveThreadTSFEventAwareness"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375580,"/size":2291,"@id":"SdcCompat::SetDisplayConfigValidateParamsUserMode"}
