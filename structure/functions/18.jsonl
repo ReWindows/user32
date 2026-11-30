@@ -4,4 +4,5 @@
 {"@id":"?BuildHwndList@@YAKPEAUHDESK__@@PEAUHWND__@@HHKPEAPEAU_tagHWNDCACHE@@@Z","symbol_ids":["?BuildHwndList@@YAKPEAUHDESK__@@PEAUHWND__@@HHKPEAPEAU_tagHWNDCACHE@@@Z"]}
 {"@id":"?ChildMinMaxInfo@@YAXPEAUtagWND@@PEAUtagMINMAXINFO@@@Z","symbol_ids":["?ChildMinMaxInfo@@YAXPEAUtagWND@@PEAUtagMINMAXINFO@@@Z","ChildMinMaxInfo"]}
 {"@id":"?LookupIconIdFromDirectoryWorker@@YAHPEAEHHHKPEAK@Z","symbol_ids":["?LookupIconIdFromDirectoryWorker@@YAHPEAEHHHKPEAK@Z","LookupIconIdFromDirectoryWorker"]}
+{"@id":"?Pel32Checked@@YAKPEAEI0@Z","symbol_ids":["?Pel32Checked@@YAKPEAEI0@Z"]}
 {"@id":"OpenDesktopW","symbol_ids":["OpenDesktopW"]}

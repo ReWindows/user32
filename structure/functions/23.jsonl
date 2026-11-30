@@ -1,6 +1,7 @@
 {"@id":"?ECCopy@@YAKPEAUtagED@@@Z","symbol_ids":["?ECCopy@@YAKPEAUtagED@@@Z"]}
 {"@id":"?MB_CopyToClipboard@@YAXPEAUHWND__@@@Z","symbol_ids":["?MB_CopyToClipboard@@YAXPEAUHWND__@@@Z"]}
 {"@id":"?OpenKeyboardLayoutFileWorker@@YAPEAXPEAG0PEBIPEAI2PEAUtagKBDTABLE_MULT_INTERNAL@@@Z","symbol_ids":["?OpenKeyboardLayoutFileWorker@@YAPEAXPEAG0PEBIPEAI2PEAUtagKBDTABLE_MULT_INTERNAL@@@Z","OpenKeyboardLayoutFileWorker"]}
+{"@id":"?ULongAdd@@YAJKKPEAK@Z","symbol_ids":["?ULongAdd@@YAJKKPEAK@Z"]}
 {"@id":"GetSubMenu","symbol_ids":["GetSubMenu"]}
 {"@id":"NtUserPhysicalToLogicalPoint","symbol_ids":["NtUserPhysicalToLogicalPoint","PhysicalToLogicalPoint"]}
 {"@id":"OemKeyScan","symbol_ids":["OemKeyScan"]}
