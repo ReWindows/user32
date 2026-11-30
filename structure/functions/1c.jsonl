@@ -1,4 +1,9 @@
-{"@id":"IsWindow","symbol_ids":["IsWindow","IsWindow_Forwarder"]}
-{"@id":"__imp_load_IsProcessDPIAware","symbol_ids":["__imp_load_IsProcessDPIAware"]}
-{"@id":"__imp_load_UnhookWindowsHookEx","symbol_ids":["__imp_load_UnhookWindowsHookEx"]}
-{"@id":"__imp_load_WindowFromPhysicalPoint","symbol_ids":["__imp_load_WindowFromPhysicalPoint"]}
+{"@id":"?ECSetEditClip@@YAXPEAUtagED@@PEAUHDC__@@H@Z","symbol_ids":["?ECSetEditClip@@YAXPEAUtagED@@PEAUHDC__@@H@Z"]}
+{"@id":"?GetTouchInputInfoWorker@@YAHPEAUHTOUCHINPUT__@@IPEAUtagTOUCHINPUT@@H@Z","symbol_ids":["?GetTouchInputInfoWorker@@YAHPEAUHTOUCHINPUT__@@IPEAUtagTOUCHINPUT@@H@Z"]}
+{"@id":"?RecalculateScrollRanges@@YAXPEAUtagWND@@H@Z","symbol_ids":["?RecalculateScrollRanges@@YAXPEAUtagWND@@H@Z"]}
+{"@id":"?UnlockUMHandleList@@YAHPEAUtagUMHANDLELIST@@@Z","symbol_ids":["?UnlockUMHandleList@@YAHPEAUtagUMHANDLELIST@@@Z"]}
+{"@id":"?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z","symbol_ids":["?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z"]}
+{"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z","symbol_ids":["?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"]}
+{"@id":"?xxxButtonDrawNewState@@YAXPEAUtagBUTN@@PEAUHDC__@@PEAUHBRUSH__@@I@Z","symbol_ids":["?xxxButtonDrawNewState@@YAXPEAUtagBUTN@@PEAUHDC__@@PEAUHBRUSH__@@I@Z"]}
+{"@id":"ImpersonateDdeClientWindow","symbol_ids":["ImpersonateDdeClientWindow","NtUserImpersonateDdeClientWindow"]}
+{"@id":"IsWindow","symbol_ids":["IsWindow"]}
