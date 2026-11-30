@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":212816,"/size":16,"@id":"IsCharAlphaNumericA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166720,"/size":80,"@id":"IsInDesktopWindowBand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181748,"/size":72,"@id":"MDIRemoveSysMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490544,"/size":96,"@id":"MapVirtualKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212832,"/size":16,"@id":"IsCharAlphaNumericA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166736,"/size":80,"@id":"IsInDesktopWindowBand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181764,"/size":72,"@id":"MDIRemoveSysMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490560,"/size":96,"@id":"MapVirtualKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39808,"/size":3392,"@id":"RealDefWindowProcWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506880,"/size":32,"@id":"SetClassLongW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142168,"/size":220,"@id":"SetMenuItemInfoStruct"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506896,"/size":32,"@id":"SetClassLongW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142184,"/size":220,"@id":"SetMenuItemInfoStruct"}

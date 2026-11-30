@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":205360,"/size":416,"@id":"CsrTestShutdownPrivilege"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412912,"/size":32,"@id":"DdeCreateStringHandleA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221040,"/size":28,"@id":"EnableScrollBar$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102092,"/size":36,"@id":"GetCursorBitCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205376,"/size":416,"@id":"CsrTestShutdownPrivilege"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412928,"/size":32,"@id":"DdeCreateStringHandleA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221056,"/size":28,"@id":"EnableScrollBar$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102092,"/size":52,"@id":"GetCursorBitCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19504,"/size":576,"@id":"GetNextWordbreak"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217872,"/size":16,"@id":"NtUserUnregisterHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217888,"/size":16,"@id":"NtUserUnregisterHotKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77904,"/size":48,"@id":"SetProcessDPIAware"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79824,"/size":32,"@id":"SetProcessDpiAwarenessInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56288,"/size":1184,"@id":"StaticWndProcWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472100,"/size":340,"@id":"SvSpontExecute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472116,"/size":340,"@id":"SvSpontExecute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68960,"/size":52,"@id":"UserClientDllInitialize"}

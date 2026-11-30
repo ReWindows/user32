@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":13072,"/size":36,"@id":"BroadcastSystemMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219328,"/size":32,"@id":"CheckBitmapBitsFitInMemoryBounds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219344,"/size":32,"@id":"CheckBitmapBitsFitInMemoryBounds"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76928,"/size":304,"@id":"CliGetImeHotKeysFromRegistry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301088,"/size":160,"@id":"EnableEnumProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164256,"/size":128,"@id":"GetMenuItemID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309440,"/size":32,"@id":"RegisterPointerInputTarget"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174960,"/size":32,"@id":"SetTaskmanWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311424,"/size":192,"@id":"WOWLoadBitmapA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172528,"/size":112,"@id":"xxxSaveDlgFocus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301104,"/size":160,"@id":"EnableEnumProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164272,"/size":128,"@id":"GetMenuItemID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309456,"/size":32,"@id":"RegisterPointerInputTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174976,"/size":32,"@id":"SetTaskmanWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311440,"/size":192,"@id":"WOWLoadBitmapA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172544,"/size":112,"@id":"xxxSaveDlgFocus"}

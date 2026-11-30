@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":168128,"/size":16,"@id":"CharNextA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408600,"/size":304,"@id":"CopyBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216048,"/size":16,"@id":"InvalidateRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217104,"/size":16,"@id":"NtUserSetDialogControlDpiChangeBehavior"}
-{"/cfg_edges":[],"/instructions":[],"/rva":392488,"/size":552,"@id":"SLChangeSelection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403104,"/size":232,"@id":"SLSetFocus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165692,"/size":308,"@id":"VersionRegisterClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168144,"/size":16,"@id":"CharNextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408616,"/size":304,"@id":"CopyBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216064,"/size":16,"@id":"InvalidateRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217120,"/size":16,"@id":"NtUserSetDialogControlDpiChangeBehavior"}
+{"/cfg_edges":[],"/instructions":[],"/rva":392504,"/size":552,"@id":"SLChangeSelection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403120,"/size":232,"@id":"SLSetFocus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165708,"/size":308,"@id":"VersionRegisterClass"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24032,"/size":320,"@id":"WCSToMBEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163808,"/size":96,"@id":"__fnINSTRING"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163824,"/size":96,"@id":"__fnINSTRING"}

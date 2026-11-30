@@ -1,9 +1,9 @@
 {"/rva":75936,"/size":0,"/vaddr":6442526880,"@id":"#ordinal2557"}
 {"/rva":57472,"/size":80,"/vaddr":6442508416,"@id":"DefDlgProcW"}
-{"/rva":215456,"/size":0,"/vaddr":6442666400,"@id":"GetRegisteredRawInputDevices"}
-{"/rva":195488,"/size":432,"/vaddr":6442646432,"@id":"LoadICSLibrary"}
-{"/rva":382292,"/size":1348,"/vaddr":6442833236,"@id":"MLInsertText"}
-{"/rva":216896,"/size":16,"/vaddr":6442667840,"@id":"NtUserSetActivationFilter"}
+{"/rva":215472,"/size":0,"/vaddr":6442666416,"@id":"GetRegisteredRawInputDevices"}
+{"/rva":195504,"/size":432,"/vaddr":6442646448,"@id":"LoadICSLibrary"}
+{"/rva":382308,"/size":1348,"/vaddr":6442833252,"@id":"MLInsertText"}
+{"/rva":216912,"/size":16,"/vaddr":6442667856,"@id":"NtUserSetActivationFilter"}
 {"/rva":532160,"/size":0,"/vaddr":6442983104,"@id":"__imp_GlobalFindAtomW"}
 {"/rva":660152,"/size":0,"/vaddr":6443111096,"@id":"pfnWOWTellWOWThehDlg"}
 {"/rva":556992,"/size":0,"/vaddr":6443007936,"@id":"szNull"}

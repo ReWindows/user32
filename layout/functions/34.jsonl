@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":217216,"/size":16,"@id":"#ordinal2592"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217232,"/size":16,"@id":"#ordinal2592"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77664,"/size":40,"@id":"EnumDesktopWindows"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214704,"/size":16,"@id":"GetCaretPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214720,"/size":16,"@id":"GetCaretPos"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28032,"/size":80,"@id":"RealDefWindowProcA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166304,"/size":56,"@id":"RegisterDeviceNotificationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502816,"/size":80,"@id":"__ClientWOWTask16SchedNotify"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219135,"/size":12,"@id":"__imp_load_EdpGetContextForWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166320,"/size":56,"@id":"RegisterDeviceNotificationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502832,"/size":80,"@id":"__ClientWOWTask16SchedNotify"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219151,"/size":12,"@id":"__imp_load_EdpGetContextForWindow"}

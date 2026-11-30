@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":25056,"/size":72,"@id":"CtfLoadThreadLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343504,"/size":48,"@id":"GetDialogControlDpiChangeBehavior"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424792,"/size":48,"@id":"LBReleaseDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217904,"/size":16,"@id":"NtUserUnregisterUserApiHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":461968,"/size":80,"@id":"OemToCharBuffW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343520,"/size":48,"@id":"GetDialogControlDpiChangeBehavior"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424808,"/size":48,"@id":"LBReleaseDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217920,"/size":16,"@id":"NtUserUnregisterUserApiHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461984,"/size":80,"@id":"OemToCharBuffW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4112,"/size":80,"@id":"ToUnicodeEx"}

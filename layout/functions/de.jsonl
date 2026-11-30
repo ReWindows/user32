@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":140208,"/size":80,"@id":"AppendMenuW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362584,"/size":276,"@id":"ECResetTextInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140224,"/size":80,"@id":"AppendMenuW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362600,"/size":276,"@id":"ECResetTextInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77616,"/size":48,"@id":"EnumThreadWindows"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52816,"/size":56,"@id":"GetMenuItemCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100384,"/size":800,"@id":"IconFromBestImage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100384,"/size":804,"@id":"IconFromBestImage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8980,"/size":96,"@id":"IncLocalAtomCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175456,"/size":16,"@id":"MITUpdateInputGlobals"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175472,"/size":16,"@id":"MITUpdateInputGlobals"}

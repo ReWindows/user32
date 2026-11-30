@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":214496,"/size":16,"@id":"#ordinal2709"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132336,"/size":768,"@id":"CommonCreateWindowStation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150752,"/size":128,"@id":"GetThreadDpiAwarenessContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172848,"/size":32,"@id":"SetCursorPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466608,"/size":76,"@id":"StaticWndProcA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306412,"/size":100,"@id":"TransferGestureInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174080,"/size":128,"@id":"__ClientImmLoadLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219159,"/size":12,"@id":"__imp_load_EdpSetEnterpriseIdForClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214512,"/size":16,"@id":"#ordinal2709"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132352,"/size":768,"@id":"CommonCreateWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150768,"/size":128,"@id":"GetThreadDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172864,"/size":32,"@id":"SetCursorPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466624,"/size":76,"@id":"StaticWndProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306428,"/size":100,"@id":"TransferGestureInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174096,"/size":128,"@id":"__ClientImmLoadLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219175,"/size":12,"@id":"__imp_load_EdpSetEnterpriseIdForClipboard"}

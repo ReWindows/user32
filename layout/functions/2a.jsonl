@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":298504,"/size":120,"@id":"BNReleaseDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":327308,"/size":820,"@id":"ConnectConv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298520,"/size":120,"@id":"BNReleaseDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327324,"/size":820,"@id":"ConnectConv"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23376,"/size":80,"@id":"DDEMLMotherWndProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348524,"/size":1020,"@id":"ECImeComposition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308752,"/size":80,"@id":"GetPointerFramePenInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":389216,"/size":1796,"@id":"MLScroll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497872,"/size":64,"@id":"OpenIcon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338712,"/size":1676,"@id":"ProcessDDEMLInitiate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172640,"/size":128,"@id":"SetClassLongPtrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348540,"/size":1020,"@id":"ECImeComposition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308768,"/size":80,"@id":"GetPointerFramePenInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389232,"/size":1796,"@id":"MLScroll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497888,"/size":64,"@id":"OpenIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338728,"/size":1676,"@id":"ProcessDDEMLInitiate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172656,"/size":128,"@id":"SetClassLongPtrW"}
