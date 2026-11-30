@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":186880,"/size":16,"@id":"#ordinal2650"}
-{"/cfg_edges":[],"/instructions":[],"/rva":299264,"/size":16,"@id":"?<lambda_invoker_cdecl>@<lambda_0374aa0a5d1201b2358c6bce99369c58>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477828,"/size":412,"@id":"?ScrollMDIChildren@@YAXPEAUHWND__@@HIH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179568,"/size":376,"@id":"BuildReasonArray"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207168,"/size":74,"@id":"CharToOemBuffA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187472,"/size":16,"@id":"#ordinal2650"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300368,"/size":16,"@id":"?<lambda_invoker_cdecl>@<lambda_0374aa0a5d1201b2358c6bce99369c58>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479140,"/size":412,"@id":"?ScrollMDIChildren@@YAXPEAUHWND__@@HIH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180160,"/size":376,"@id":"BuildReasonArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208832,"/size":74,"@id":"CharToOemBuffA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25792,"/size":756,"@id":"GetClientRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104928,"/size":96,"@id":"IsZoomed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550320,"/size":12,"@id":"WINNLSGetIMEHotkey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485840,"/size":80,"@id":"__ClientLoadOLE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104944,"/size":96,"@id":"IsZoomed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551632,"/size":12,"@id":"WINNLSGetIMEHotkey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487152,"/size":80,"@id":"__ClientLoadOLE"}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":340320,"/size":92,"@id":"?CvtDec@@YAXHPEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163924,"/size":378,"@id":"?InternalEnumProps@@YAHPEAUHWND__@@P6AH0PEBGPEAX@Z_JI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341648,"/size":92,"@id":"?CvtDec@@YAXHPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164516,"/size":378,"@id":"?InternalEnumProps@@YAHPEAUHWND__@@P6AH0PEBGPEAX@Z_JI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29040,"/size":520,"@id":"?SendRegisterMessageToClass@@YAXGIGPEAUHWND__@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":564288,"/size":176,"@id":"ChildWindowFromPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328896,"/size":16,"@id":"DdeSetQualityOfService"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186800,"/size":16,"@id":"GetExtendedPointerDeviceProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152640,"/size":128,"@id":"RemovePropW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565600,"/size":176,"@id":"ChildWindowFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330224,"/size":16,"@id":"DdeSetQualityOfService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187392,"/size":16,"@id":"GetExtendedPointerDeviceProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153232,"/size":128,"@id":"RemovePropW"}

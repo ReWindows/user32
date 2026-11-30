@@ -1,9 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":296000,"/size":16,"@id":"?Call@CMouseHook@@UEAA_JH_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362816,"/size":144,"@id":"?ECMergeUndoInsertInfo@@YAXPEAUtagUNDO@@KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":603940,"/size":84,"@id":"?EnumPwndDlgChildProc@@YAHPEAUtagWND@@_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":583904,"/size":96,"@id":"AppendMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297104,"/size":16,"@id":"?Call@CMouseHook@@UEAA_JH_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364144,"/size":144,"@id":"?ECMergeUndoInsertInfo@@YAXPEAUtagUNDO@@KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605252,"/size":84,"@id":"?EnumPwndDlgChildProc@@YAHPEAUtagWND@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194536,"/size":344,"@id":"?wil_details_GetCurrentFeatureEnabledState@@YA?ATwil_details_FeatureStateCache@@PEBUwil_details_FeatureDescriptor@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":585216,"/size":96,"@id":"AppendMenuA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15632,"/size":32,"@id":"DestroyCaret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206272,"/size":96,"@id":"GetPointerPenInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187952,"/size":16,"@id":"InitializeTouchInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207936,"/size":96,"@id":"GetPointerPenInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188544,"/size":16,"@id":"InitializeTouchInjection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11488,"/size":112,"@id":"__fnINOUTLPSCROLLINFO"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191912,"/size":139,"@id":"__imp_load_EdpCanCallerAccessWin32Clipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192504,"/size":139,"@id":"__imp_load_EdpCanCallerAccessWin32Clipboard"}

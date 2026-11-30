@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":187584,"/size":16,"@id":"#ordinal2652"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516544,"/size":304,"@id":"?ClRespExecuteAck@@YAHPEAUtagXACT_INFO@@I_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188176,"/size":16,"@id":"#ordinal2652"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517856,"/size":304,"@id":"?ClRespExecuteAck@@YAHPEAUtagXACT_INFO@@I_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31220,"/size":104,"@id":"?GetWindowFrameMetricForDpiWithCompatFlags2@@YAHHIK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":494716,"/size":204,"@id":"?MB_GetMaxButtonSize@@YAGPEAUHDC__@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496028,"/size":204,"@id":"?MB_GetMaxButtonSize@@YAGPEAUHDC__@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13632,"/size":32,"@id":"CharPrevA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187024,"/size":16,"@id":"GetListBoxInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187504,"/size":16,"@id":"GetSystemMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":587968,"/size":495,"@id":"SdcCompat::ConvertDisplayConfigToInternalPaths"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187616,"/size":16,"@id":"GetListBoxInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188096,"/size":16,"@id":"GetSystemMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589280,"/size":495,"@id":"SdcCompat::ConvertDisplayConfigToInternalPaths"}
