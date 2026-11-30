@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":567164,"/size":60,"@id":"??_GUserWinPropList@@QEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70972,"/size":44,"@id":"?GetNextFilePtr@@YAPEAEQEAU_FILEINFO@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567068,"/size":60,"@id":"??_GUserWinPropList@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55820,"/size":44,"@id":"?GetNextFilePtr@@YAPEAEQEAU_FILEINFO@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4112,"/size":567,"@id":"?RealSystemParametersInfoA@@YAHIIPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460580,"/size":532,"@id":"?xxxLBDrawLBItem@@YAXPEAUtagLBIV@@HPEAUtagRECT@@HPEAUHBRUSH__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38504,"/size":856,"@id":"_MonitorFromRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184672,"/size":12,"@id":"dummySendIMEMessageExAW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460484,"/size":532,"@id":"?xxxLBDrawLBItem@@YAXPEAUtagLBIV@@HPEAUtagRECT@@HPEAUHBRUSH__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29512,"/size":856,"@id":"_MonitorFromRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185232,"/size":12,"@id":"dummySendIMEMessageExAW"}
