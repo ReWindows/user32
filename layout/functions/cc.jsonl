@@ -1,5 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14128,"/size":256,"@id":"CreateAcceleratorTableW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103184,"/size":16,"@id":"DdeAbandonTransaction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96128,"/size":256,"@id":"InjectDeviceInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109128,"/size":18,"@id":"__imp_load_GetRawInputData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105740,"/size":139,"@id":"__imp_load_SendInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443348,"/size":176,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197888,"/size":168,"@id":"?EnableMMCSSForRIT@@YAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315668,"/size":268,"@id":"?xxxDrawButton@@YAXPEAUtagBUTN@@PEAUHDC__@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327440,"/size":48,"@id":"CallWindowProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211840,"/size":16,"@id":"CreateAcceleratorTableW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531696,"/size":224,"@id":"DdeAbandonTransaction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576832,"/size":320,"@id":"DrawFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550864,"/size":32,"@id":"GetWindowContextHelpId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214064,"/size":16,"@id":"InjectDeviceInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216368,"/size":16,"@id":"NtUserSetWindowFeedbackSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227326,"/size":21,"@id":"`ReadIconGuts'::`1'::filt$1"}

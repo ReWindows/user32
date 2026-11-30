@@ -1,3 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":107951,"/size":18,"@id":"__imp_load_DeleteMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117772,"/size":18,"@id":"__imp_load_GetPointerFrameTouchInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108426,"/size":18,"@id":"__imp_load_SetClipboardData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216224,"/size":16,"@id":"#ordinal2637"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218396,"/size":32,"@id":"?Pel8Checked@@YAEPEAEI0PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193880,"/size":80,"@id":"?_DefSetText@@YAHPEAUHWND__@@PEBGH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581620,"/size":144,"@id":"?_TTAddLineAndSegmentIntersection@@YAXUtagPOINT@@0JJJJPEAU1@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66496,"/size":512,"@id":"AdjustWindowRectExForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554640,"/size":48,"@id":"CreateSystemThreads"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216240,"/size":16,"@id":"NtUserSetShellWindowEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216864,"/size":16,"@id":"NtUserWaitForRedirectionStartComplete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553152,"/size":144,"@id":"TranslateAccelerator"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560160,"/size":144,"@id":"__xxxClientCallDelegateThread"}

@@ -1,2 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":106283,"/size":18,"@id":"__imp_load_BlockInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117366,"/size":18,"@id":"__imp_load_GetThreadDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211776,"/size":16,"@id":"#ordinal2638"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325392,"/size":80,"@id":"?Call@CGetMessageHook@@UEAA_JH_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115900,"/size":116,"@id":"?GlobalToLocalAtom@@YAGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66112,"/size":211,"@id":"?RealGetScrollInfo@@YAHPEAUHWND__@@HPEAUtagSCROLLINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509236,"/size":76,"@id":"?StaticNotifyParent@@YA_JPEAUtagWND@@0H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211808,"/size":16,"@id":"ControlMagnification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353680,"/size":352,"@id":"DdeQueryNextServer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181344,"/size":112,"@id":"GetUserObjectInformationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214800,"/size":16,"@id":"NtRIMAddInputObserver"}

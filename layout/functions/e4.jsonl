@@ -1,3 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":103008,"/size":32,"@id":"DisableProcessWindowsGhosting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107108,"/size":84,"@id":"IsInsertMenuItemWPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117898,"/size":18,"@id":"__imp_load_GetPointerInputTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38288,"/size":28,"@id":"?DispatchDefWindowProcW@@YA_JPEAUtagWND@@I_K_J1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376668,"/size":328,"@id":"?ECSetCaretHandler@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380612,"/size":324,"@id":"?HanjaKeyHandler@@YAHPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202608,"/size":214,"@id":"?MDICompleteChildCreation@@YAHPEAUHWND__@@PEAUHMENU__@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417484,"/size":448,"@id":"?MLSetCaretPosition@@YAXPEAUtagED@@PEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418772,"/size":32,"@id":"?SLCalcXOffsetLeft@@YAHPEAUtagED@@PEAUHDC__@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449616,"/size":152,"@id":"?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183216,"/size":32,"@id":"DisableProcessWindowsGhosting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201392,"/size":112,"@id":"GetScrollPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205168,"/size":144,"@id":"PostThreadMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537008,"/size":144,"@id":"SendMessageCallbackA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159696,"/size":96,"@id":"__fnEMPTY"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557008,"/size":80,"@id":"__fnGETWINDOWDATA"}

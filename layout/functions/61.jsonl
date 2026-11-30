@@ -1,5 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":38272,"/size":240,"@id":"GetDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117544,"/size":84,"@id":"IsEnableMouseInPointerPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":111848,"/size":84,"@id":"IsSetProcessDpiAwarenessContextPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66304,"/size":272,"@id":"KillTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44800,"/size":256,"@id":"PrintWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442288,"/size":36,"@id":"?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502112,"/size":160,"@id":"?fnINPAINTCLIPBRD@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73712,"/size":1796,"@id":"DefDlgProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206544,"/size":144,"@id":"DestroyReasons"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331376,"/size":240,"@id":"DialogBoxParamA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156064,"/size":48,"@id":"GetDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134240,"/size":208,"@id":"GetDlgCtrlID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214384,"/size":16,"@id":"KillTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216656,"/size":16,"@id":"NtUserTrackPopupMenuEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166144,"/size":160,"@id":"SystemParametersInfoForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157904,"/size":96,"@id":"__xxxClientCallDitThread"}

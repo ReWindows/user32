@@ -1,3 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":94288,"/size":256,"@id":"RIMFreeInputBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110833,"/size":18,"@id":"__imp_load_GetCursorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117952,"/size":18,"@id":"__imp_load_GetPointerPenInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160784,"/size":32,"@id":"#ordinal2569"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4768,"/size":64,"@id":"??_E?$CBaseLocalHook@$03@@MEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424900,"/size":436,"@id":"?SLInsertText@@YAKPEAUtagED@@PEADK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79368,"/size":280,"@id":"FindNCHit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44756,"/size":76,"@id":"GetCurrentThreadDesktopWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116016,"/size":100,"@id":"OpenWindowStationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508832,"/size":16,"@id":"ReasonCodeNeedsComment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558416,"/size":112,"@id":"__fnINLPHELPINFOSTRUCT"}
