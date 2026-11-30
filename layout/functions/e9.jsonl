@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":577488,"/size":384,"@id":"ClRespAdviseAck"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416736,"/size":116,"@id":"GetCharsetEnumProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66800,"/size":336,"@id":"GetClassLongW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199728,"/size":80,"@id":"MDIClientWndProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575936,"/size":16,"@id":"RIMAreSiblingDevices"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53796,"/size":812,"@id":"VerNtUserCreateWindowEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60960,"/size":16,"@id":"EnableScrollBar#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37680,"/size":80,"@id":"GetClassLongW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52576,"/size":16,"@id":"LockWindowUpdate#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45360,"/size":96,"@id":"RIMAreSiblingDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62880,"/size":16,"@id":"SetRect#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60352,"/size":32,"@id":"__imp_load_RemoveClipboardFormatListener"}

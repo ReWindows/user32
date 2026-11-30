@@ -1,5 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":211536,"/size":16,"@id":"#ordinal2563"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572316,"/size":324,"@id":"EnterReaderMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215024,"/size":16,"@id":"NtUserShowScrollBar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199476,"/size":252,"@id":"ScaleRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170080,"/size":176,"@id":"__ClientFreeLibrary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63952,"/size":16,"@id":"MsgWaitForMultipleObjectsEx#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75520,"/size":32,"@id":"__imp_load_RegisterTouchHitTestingWindow"}

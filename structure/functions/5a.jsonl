@@ -1,7 +1,5 @@
-{"@id":"GetMessageTime","symbol_ids":["GetMessageTime"]}
-{"@id":"GetPointerFrameInfoHistory","symbol_ids":["GetPointerFrameInfoHistory"]}
-{"@id":"ProcessSyncDDEMessage","symbol_ids":["ProcessSyncDDEMessage"]}
-{"@id":"SetCaretBlinkTime","symbol_ids":["SetCaretBlinkTime"]}
-{"@id":"SetEnableState","symbol_ids":["SetEnableState"]}
-{"@id":"StringCbCatNW","symbol_ids":["StringCbCatNW"]}
-{"@id":"xxxBNGetDC","symbol_ids":["xxxBNGetDC"]}
+{"@id":"DispatchMessageA#1","symbol_ids":["DispatchMessageA"]}
+{"@id":"GetMessageTime","symbol_ids":["GetMessageTime","GetMessageTime_Forwarder"]}
+{"@id":"SetCaretBlinkTime","symbol_ids":["SetCaretBlinkTime","SetCaretBlinkTime_Forwarder"]}
+{"@id":"__imp_load_GetAncestor","symbol_ids":["__imp_load_GetAncestor"]}
+{"@id":"__imp_load_ReleaseDwmHitTestWaiters","symbol_ids":["__imp_load_ReleaseDwmHitTestWaiters"]}

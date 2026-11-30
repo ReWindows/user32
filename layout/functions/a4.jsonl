@@ -1,11 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":177220,"/size":364,"@id":"ClientFrame"}
-{"/cfg_edges":[],"/instructions":[],"/rva":365712,"/size":816,"@id":"ComboBoxWndProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":439040,"/size":272,"@id":"ECPrevIch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":622512,"/size":80,"@id":"GetMenuStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408480,"/size":80,"@id":"GetTabbedTextExtentW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":486028,"/size":268,"@id":"MLUndo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96752,"/size":48,"@id":"OffsetRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146320,"/size":240,"@id":"SystemParametersInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42032,"/size":92,"@id":"WowGetModuleHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191696,"/size":96,"@id":"__fnINOUTLPMEASUREITEMSTRUCT"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514876,"/size":280,"@id":"xxxResetWorld"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14864,"/size":64,"@id":"DestroyIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59280,"/size":16,"@id":"GetUserObjectSecurity#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28576,"/size":96,"@id":"OffsetRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43888,"/size":96,"@id":"SystemParametersInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59728,"/size":32,"@id":"__imp_load_GetClipboardOwner"}

@@ -1,5 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":211952,"/size":16,"@id":"#ordinal2704"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545404,"/size":276,"@id":"BltColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128288,"/size":352,"@id":"GetPropW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472612,"/size":184,"@id":"SLCalcStringWidth"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128640,"/size":64,"@id":"__fnHkINLPMOUSEHOOKSTRUCTEX"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32144,"/size":64,"@id":"GetPropW"}

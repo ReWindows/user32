@@ -1,9 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":90224,"/size":112,"@id":"AdjustWindowRectExForDpi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612848,"/size":32,"@id":"CreateSystemThreads"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99876,"/size":164,"@id":"ImeWndCreateHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31048,"/size":612,"@id":"LoadIcoCur"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214832,"/size":16,"@id":"NtUserSetShellWindowEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215440,"/size":16,"@id":"NtUserWaitForRedirectionStartComplete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611408,"/size":144,"@id":"TranslateAccelerator"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216096,"/size":128,"@id":"__tailMerge_api_ms_win_service_private_l1_1_1_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191456,"/size":240,"@id":"__xxxClientCallDelegateThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54560,"/size":16,"@id":"GetAsyncKeyState#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61536,"/size":16,"@id":"GetGestureConfig#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63072,"/size":16,"@id":"IntersectRect#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70512,"/size":16,"@id":"SetClassLongPtrW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56608,"/size":32,"@id":"__imp_load_DeleteMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59920,"/size":32,"@id":"__imp_load_SetClipboardData"}

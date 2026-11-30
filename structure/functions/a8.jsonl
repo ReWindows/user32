@@ -1,9 +1,4 @@
-{"@id":"#ordinal2520","symbol_ids":["#ordinal2520","NtUserIsMouseInputEnabled"]}
-{"@id":"ClientToScreen","symbol_ids":["ClientToScreen"]}
-{"@id":"CreateDialogIndirectParamA","symbol_ids":["CreateDialogIndirectParamA"]}
-{"@id":"DispatchClientMessage","symbol_ids":["DispatchClientMessage"]}
-{"@id":"GetScrollInfo$fin$0","symbol_ids":["GetScrollInfo$fin$0"]}
-{"@id":"InternalDdeCreateStringHandle","symbol_ids":["InternalDdeCreateStringHandle"]}
-{"@id":"LookupIconIdFromDirectoryEx","symbol_ids":["LookupIconIdFromDirectoryEx"]}
-{"@id":"MapVirtualKeyW","symbol_ids":["MapVirtualKeyW"]}
-{"@id":"xxxInsureVisible","symbol_ids":["xxxInsureVisible"]}
+{"@id":"ClientToScreen","symbol_ids":["ClientToScreen","ClientToScreen_Forwarder"]}
+{"@id":"CreateDialogIndirectParamA","symbol_ids":["CreateDialogIndirectParamA","CreateDialogIndirectParamA_Forwarder"]}
+{"@id":"LockSetForegroundWindow#1","symbol_ids":["LockSetForegroundWindow"]}
+{"@id":"MapVirtualKeyW","symbol_ids":["MapVirtualKeyW","MapVirtualKeyW_Forwarder"]}

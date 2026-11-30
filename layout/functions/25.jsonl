@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":211696,"/size":16,"@id":"#ordinal2503"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210384,"/size":16,"@id":"IsCharAlphaNumericA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172352,"/size":76,"@id":"IsInDesktopWindowBand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189372,"/size":76,"@id":"MDIRemoveSysMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":601072,"/size":96,"@id":"MapVirtualKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61936,"/size":3408,"@id":"RealDefWindowProcWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198976,"/size":32,"@id":"SetClassLongW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140000,"/size":228,"@id":"SetMenuItemInfoStruct"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54272,"/size":16,"@id":"GetKeyboardLayoutNameW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49440,"/size":96,"@id":"IsCharToOemAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17072,"/size":64,"@id":"MapVirtualKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39024,"/size":96,"@id":"SetClassLongW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61200,"/size":16,"@id":"WinHelpW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74576,"/size":32,"@id":"__imp_load_DisplayConfigGetDeviceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67776,"/size":32,"@id":"__imp_load_EnumThreadWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50800,"/size":32,"@id":"__imp_load_GetDlgCtrlID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66240,"/size":32,"@id":"__imp_load_SetPropW"}

@@ -1,9 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":167152,"/size":48,"@id":"AdjustQsBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136448,"/size":88,"@id":"DT_AdjustWhiteSpaces"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425876,"/size":1404,"@id":"ECSetFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":604976,"/size":16,"@id":"IsCharLowerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466388,"/size":156,"@id":"MLMoveSelectionRestricted"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13784,"/size":472,"@id":"MenuLoadChicagoTemplates"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15508,"/size":1468,"@id":"RtlLoadObjectFromDIBFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":647000,"/size":504,"@id":"_TTUpdateRankWithSegment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207760,"/size":128,"@id":"fnHkINLPCWPSTRUCTA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67040,"/size":16,"@id":"LogicalToPhysicalPointForPerMonitorDPI#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76384,"/size":16,"@id":"RIMGetDevicePreparsedDataLockfree#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34752,"/size":64,"@id":"SetActiveWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68352,"/size":32,"@id":"__imp_load_IsChildWindowDpiMessageEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64944,"/size":32,"@id":"__imp_load_ShowWindowAsync"}
