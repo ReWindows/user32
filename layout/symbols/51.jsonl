@@ -3,11 +3,11 @@
 {"/rva":578008,"/size":0,"/vaddr":6443028952,"@id":"??_C@_0BA@JKBKHOF@ImmIMPQueryIMEA?$AA@"}
 {"/rva":581304,"/size":0,"/vaddr":6443032248,"@id":"??_C@_0BD@DIGNIDFK@DDEMLUnicodeClient?$AA@"}
 {"/rva":124496,"/size":0,"/vaddr":6442575440,"@id":"?AddInstance@@YAPEAXPEAX@Z"}
-{"/rva":508532,"/size":264,"/vaddr":6442959476,"@id":"?CleanupWinpropManager@UserWindowPropMangerClassA@@SAXXZ"}
-{"/rva":422328,"/size":232,"/vaddr":6442873272,"@id":"?CopyPalette@@YAPEAUHPALETTE__@@PEAU1@@Z"}
-{"/rva":511264,"/size":216,"/vaddr":6442962208,"@id":"?CreatePalmRejectionDelayZone@@YAJPEAUIInspectable@@PEBUtagRECT@@HPEAK@Z"}
+{"/rva":508628,"/size":264,"/vaddr":6442959572,"@id":"?CleanupWinpropManager@UserWindowPropMangerClassA@@SAXXZ"}
+{"/rva":422424,"/size":232,"/vaddr":6442873368,"@id":"?CopyPalette@@YAPEAUHPALETTE__@@PEAU1@@Z"}
+{"/rva":511360,"/size":216,"/vaddr":6442962304,"@id":"?CreatePalmRejectionDelayZone@@YAJPEAUIInspectable@@PEBUtagRECT@@HPEAK@Z"}
 {"/rva":137856,"/size":0,"/vaddr":6442588800,"@id":"?GetNextWordbreak@@YAPEBGKPEBG0KPEAUDRAWTEXTDATA@@@Z"}
-{"/rva":431664,"/size":508,"/vaddr":6442882608,"@id":"?LBPrintCallback@@YAHPEAUHDC__@@_J_KHH@Z"}
+{"/rva":431760,"/size":508,"/vaddr":6442882704,"@id":"?LBPrintCallback@@YAHPEAUHDC__@@_J_KHH@Z"}
 {"/rva":167136,"/size":80,"/vaddr":6442618080,"@id":"CharToOemA"}
 {"/rva":123792,"/size":80,"/vaddr":6442574736,"@id":"CtxInitUser32"}
 {"/rva":199488,"/size":148,"/vaddr":6442650432,"@id":"EnableMenuItem"}
@@ -16,9 +16,9 @@
 {"/rva":208128,"/size":16,"/vaddr":6442659072,"@id":"NtUserAcquireIAMKey"}
 {"/rva":209856,"/size":16,"/vaddr":6442660800,"@id":"NtUserGetPointerDeviceRects"}
 {"/rva":156224,"/size":144,"/vaddr":6442607168,"@id":"RtlGetExpWinVer"}
-{"/rva":357072,"/size":176,"/vaddr":6442808016,"@id":"SetDialogDpiChangeBehavior"}
+{"/rva":357168,"/size":176,"/vaddr":6442808112,"@id":"SetDialogDpiChangeBehavior"}
 {"/rva":212000,"/size":16,"/vaddr":6442662944,"@id":"SetGestureConfig"}
 {"/rva":568040,"/size":0,"/vaddr":6443018984,"@id":"__guard_check_icall_fptr"}
 {"/rva":565456,"/size":0,"/vaddr":6443016400,"@id":"__imp_NtUserBuildNameList"}
 {"/rva":565160,"/size":0,"/vaddr":6443016104,"@id":"__imp_NtUserUpdateInstance"}
-{"/procedure_size":28,"/rva":221318,"/size":28,"/vaddr":6442672262,"@id":"__xxxClientBroadcastThemeChange$fin$0"}
+{"/procedure_size":28,"/rva":221414,"/size":28,"/vaddr":6442672358,"@id":"__xxxClientBroadcastThemeChange$fin$0"}

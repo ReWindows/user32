@@ -1,10 +1,10 @@
 {"/rva":577216,"/size":0,"/vaddr":6443028160,"@id":"??_C@_0BE@HEMDDHKL@ImmTranslateMessage?$AA@"}
-{"/rva":482232,"/size":148,"/vaddr":6442933176,"@id":"?ClStartPoke@@YAHPEAUtagXACT_INFO@@@Z"}
+{"/rva":482328,"/size":148,"/vaddr":6442933272,"@id":"?ClStartPoke@@YAHPEAUtagXACT_INFO@@@Z"}
 {"/rva":182832,"/size":0,"/vaddr":6442633776,"@id":"?DefaultPreDispatchProc@@YAHPEAUtagMSG@@PEA_JPEAPEAX@Z"}
-{"/rva":376536,"/size":2848,"/vaddr":6442827480,"@id":"?ECTabTheTextOut@@YAIPEAUHDC__@@HHHHPEADHKPEAUtagED@@HHPEAUSTRIPINFO@@@Z"}
+{"/rva":376632,"/size":2848,"/vaddr":6442827576,"@id":"?ECTabTheTextOut@@YAIPEAUHDC__@@HHHHPEADHKPEAUtagED@@HHPEAUSTRIPINFO@@@Z"}
 {"/rva":56264,"/size":0,"/vaddr":6442507208,"@id":"?FindExistingCursorIcon@@YAPEAUHICON__@@PEAGPEBGPEAUtagCURSORFIND@@@Z"}
 {"/rva":178288,"/size":0,"/vaddr":6442629232,"@id":"?InsertIntoChain@?$CBaseLocalHook@$03@@UEAAXPEAXPEAPEAVILocalHook@@_N@Z"}
-{"/rva":494264,"/size":248,"/vaddr":6442945208,"@id":"?TakeWindowSnapshot@@YAPEAUHBITMAP__@@PEAUHWND__@@PEAUHDC__@@1@Z"}
+{"/rva":494360,"/size":248,"/vaddr":6442945304,"@id":"?TakeWindowSnapshot@@YAPEAUHBITMAP__@@PEAUHWND__@@PEAUHDC__@@1@Z"}
 {"/rva":694496,"/size":0,"/vaddr":6443145440,"@id":"?szUSER32@@3PAGA"}
 {"/rva":111728,"/size":80,"/vaddr":6442562672,"@id":"AppendMenuW"}
 {"/rva":132672,"/size":48,"/vaddr":6442583616,"@id":"EnumThreadWindows"}
@@ -14,6 +14,6 @@
 {"/rva":182592,"/size":16,"/vaddr":6442633536,"@id":"MITUpdateInputGlobals"}
 {"/rva":209120,"/size":16,"/vaddr":6442660064,"@id":"NtUserEndPaint"}
 {"/rva":8368,"/size":96,"/vaddr":6442459312,"@id":"RemoveThreadTSFEventAwareness"}
-{"/procedure_size":2791,"/rva":536508,"/size":2791,"/vaddr":6442987452,"@id":"SdcCompat::SetDisplayConfigValidateParamsUserMode"}
+{"/procedure_size":2791,"/rva":536604,"/size":2791,"/vaddr":6442987548,"@id":"SdcCompat::SetDisplayConfigValidateParamsUserMode"}
 {"/rva":562664,"/size":0,"/vaddr":6443013608,"@id":"__imp_NlsAnsiCodePage"}
 {"/rva":566184,"/size":0,"/vaddr":6443017128,"@id":"__imp_NtUserSetChildWindowNoActivate"}

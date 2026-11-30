@@ -1,10 +1,10 @@
-{"/rva":319232,"/size":0,"/vaddr":6442770176,"@id":"#ordinal2560"}
+{"/rva":319328,"/size":0,"/vaddr":6442770272,"@id":"#ordinal2560"}
 {"/rva":202112,"/size":0,"/vaddr":6442653056,"@id":"#ordinal2714"}
 {"/rva":589568,"/size":0,"/vaddr":6443040512,"@id":"??_C@_1GG@FCJPCINB@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi?$AAe?$AAs?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd@"}
 {"/rva":8144,"/size":112,"/vaddr":6442459088,"@id":"?RemoveHook@CLocalHookManager@@SA_NPEAUHHOOK__@@@Z"}
-{"/rva":305440,"/size":252,"/vaddr":6442756384,"@id":"?xxxBNOwnerDraw@@YAXPEAUtagBUTN@@PEAUHDC__@@I@Z"}
+{"/rva":305536,"/size":252,"/vaddr":6442756480,"@id":"?xxxBNOwnerDraw@@YAXPEAUtagBUTN@@PEAUHDC__@@I@Z"}
 {"/rva":173472,"/size":16,"/vaddr":6442624416,"@id":"EndDeferWindowPos"}
-{"/rva":318944,"/size":128,"/vaddr":6442769888,"@id":"MenuWindowProcA"}
+{"/rva":319040,"/size":128,"/vaddr":6442769984,"@id":"MenuWindowProcA"}
 {"/rva":208320,"/size":16,"/vaddr":6442659264,"@id":"NtUserCheckProcessSession"}
 {"/rva":208832,"/size":16,"/vaddr":6442659776,"@id":"NtUserDwmGetRemoteSessionOcclusionState"}
 {"/rva":8896,"/size":32,"/vaddr":6442459840,"@id":"PrivateRegisterICSProc"}

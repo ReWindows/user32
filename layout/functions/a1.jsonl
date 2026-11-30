@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":208464,"/size":16,"@id":"#ordinal2638"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316544,"/size":80,"@id":"?Call@CGetMessageHook@@UEAA_JH_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316640,"/size":80,"@id":"?Call@CGetMessageHook@@UEAA_JH_K_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173360,"/size":112,"@id":"?GlobalToLocalAtom@@YAGG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147696,"/size":358,"@id":"?RealGetScrollInfo@@YAHPEAUHWND__@@HPEAUtagSCROLLINFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477820,"/size":68,"@id":"?StaticNotifyParent@@YA_JPEAUtagWND@@0H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477916,"/size":68,"@id":"?StaticNotifyParent@@YA_JPEAUtagWND@@0H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208496,"/size":16,"@id":"ControlMagnification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343424,"/size":336,"@id":"DdeQueryNextServer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343520,"/size":336,"@id":"DdeQueryNextServer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180144,"/size":96,"@id":"GetUserObjectInformationA"}

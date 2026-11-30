@@ -8,12 +8,12 @@
 {"/rva":696688,"/size":0,"/vaddr":6443147632,"@id":"?gbICSProcRegistered@@3HA"}
 {"/rva":696856,"/size":0,"/vaddr":6443147800,"@id":"?gfSystemInitialized@@3HA"}
 {"/rva":697112,"/size":0,"/vaddr":6443148056,"@id":"?gphn@@3PEAU_HANDLENODE@@EA"}
-{"/rva":322016,"/size":48,"/vaddr":6442772960,"@id":"DialogBoxIndirectParamA"}
+{"/rva":322112,"/size":48,"/vaddr":6442773056,"@id":"DialogBoxIndirectParamA"}
 {"/rva":181168,"/size":24,"/vaddr":6442632112,"@id":"GetClipboardSequenceNumberStub"}
 {"/rva":209440,"/size":0,"/vaddr":6442660384,"@id":"GetDisplayAutoRotationPreferences"}
-{"/rva":457488,"/size":64,"/vaddr":6442908432,"@id":"GetMenuCheckMarkDimensions"}
+{"/rva":457584,"/size":64,"/vaddr":6442908528,"@id":"GetMenuCheckMarkDimensions"}
 {"/rva":39008,"/size":596,"/vaddr":6442489952,"@id":"GetWindowRect"}
-{"/rva":459136,"/size":44,"/vaddr":6442910080,"@id":"__ClientRevokeDragDrop"}
+{"/rva":459232,"/size":44,"/vaddr":6442910176,"@id":"__ClientRevokeDragDrop"}
 {"/rva":561616,"/size":0,"/vaddr":6443012560,"@id":"__imp_LoadResource"}
 {"/rva":564504,"/size":0,"/vaddr":6443015448,"@id":"__imp_NtMITSetLastInputRecipient"}
 {"/rva":563304,"/size":0,"/vaddr":6443014248,"@id":"__imp_NtOpenProcessToken"}

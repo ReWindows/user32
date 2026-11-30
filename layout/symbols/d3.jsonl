@@ -9,6 +9,6 @@
 {"/rva":210000,"/size":16,"/vaddr":6442660944,"@id":"NtUserGetRawInputData"}
 {"/rva":210496,"/size":16,"/vaddr":6442661440,"@id":"NtUserInitializeGenericHidInjection"}
 {"/rva":123328,"/size":64,"/vaddr":6442574272,"@id":"OpenWindowStationW"}
-{"/procedure_size":75,"/rva":219739,"/size":75,"/vaddr":6442670683,"@id":"_MonitorFromRect$filt$2"}
-{"/rva":218780,"/size":100,"/vaddr":6442669724,"@id":"__GSHandlerCheckCommon"}
+{"/procedure_size":75,"/rva":219835,"/size":75,"/vaddr":6442670779,"@id":"_MonitorFromRect$filt$2"}
+{"/rva":218876,"/size":100,"/vaddr":6442669820,"@id":"__GSHandlerCheckCommon"}
 {"/rva":565976,"/size":0,"/vaddr":6443016920,"@id":"__imp_NtUserSetPrecisionTouchPadConfiguration"}

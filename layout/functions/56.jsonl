@@ -3,10 +3,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":137780,"/size":58,"@id":"?DT_GetLongChar@@YAKPEBGHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115672,"/size":220,"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120636,"/size":152,"@id":"?_LoadKeyboardLayoutEx@@YAPEAUHKL__@@PEAXIIPEAUtagKBDTABLE_MULT_INTERNAL@@PEAU1@PEBGII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507712,"/size":16,"@id":"CharUpperBuffA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546040,"/size":312,"@id":"DrawPushButton"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504736,"/size":208,"@id":"SetPropA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520880,"/size":128,"@id":"__ClientCallDummyCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524080,"/size":176,"@id":"__fnINCNTOUTSTRINGNULL"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525712,"/size":80,"@id":"__xxxClientCallDefaultInputHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219104,"/size":16,"@id":"_guard_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507808,"/size":16,"@id":"CharUpperBuffA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546136,"/size":312,"@id":"DrawPushButton"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504832,"/size":208,"@id":"SetPropA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520976,"/size":128,"@id":"__ClientCallDummyCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524176,"/size":176,"@id":"__fnINCNTOUTSTRINGNULL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525808,"/size":80,"@id":"__xxxClientCallDefaultInputHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219200,"/size":16,"@id":"_guard_dispatch_icall_nop"}

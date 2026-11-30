@@ -1,13 +1,13 @@
 {"/rva":129260,"/size":0,"/vaddr":6442580204,"@id":"?BroadcastSystemMessageWorker@@YAJKPEAKI_K_JPEAUBSMINFO@@H@Z"}
-{"/rva":379384,"/size":168,"/vaddr":6442830328,"@id":"?ECUnlock@@YAXPEAUtagED@@@Z"}
-{"/rva":381376,"/size":632,"/vaddr":6442832320,"@id":"?GetActualNegA@@YAIPEAUHDC__@@PEAUtagED@@HPEADKHPEAUSTRIPINFO@@@Z"}
+{"/rva":379480,"/size":168,"/vaddr":6442830424,"@id":"?ECUnlock@@YAXPEAUtagED@@@Z"}
+{"/rva":381472,"/size":632,"/vaddr":6442832416,"@id":"?GetActualNegA@@YAIPEAUHDC__@@PEAUtagED@@HPEADKHPEAUSTRIPINFO@@@Z"}
 {"/rva":80896,"/size":112,"/vaddr":6442531840,"@id":"?ImeWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/rva":119136,"/size":0,"/vaddr":6442570080,"@id":"?LoadKeyboardLayoutWorker@@YAPEAUHKL__@@PEAU1@PEBGGIH@Z"}
 {"/rva":94832,"/size":0,"/vaddr":6442545776,"@id":"?UserCallWinProcCheckWow@@YA_JPEAU_ACTIVATION_CONTEXT@@P6A_JPEAUtagWND@@I_K_J@ZPEAUHWND__@@W4_WM_VALUE@@23PEAXH@Z"}
 {"/rva":209520,"/size":0,"/vaddr":6442660464,"@id":"GetGestureConfig"}
-{"/procedure_size":21,"/rva":221776,"/size":21,"/vaddr":6442672720,"@id":"IsWindowEnabled$filt$0"}
+{"/procedure_size":21,"/rva":221872,"/size":21,"/vaddr":6442672816,"@id":"IsWindowEnabled$filt$0"}
 {"/rva":210912,"/size":0,"/vaddr":6442661856,"@id":"LockWindowStation"}
-{"/rva":477728,"/size":16,"/vaddr":6442928672,"@id":"MITWaitForMultipleObjectsEx"}
+{"/rva":477824,"/size":16,"/vaddr":6442928768,"@id":"MITWaitForMultipleObjectsEx"}
 {"/rva":150928,"/size":752,"/vaddr":6442601872,"@id":"UnregisterClassW"}
 {"/rva":560136,"/size":0,"/vaddr":6443011080,"@id":"__imp_GetTextAlign"}
 {"/rva":567808,"/size":0,"/vaddr":6443018752,"@id":"__imp_NtUserCopyAcceleratorTable"}

@@ -1,13 +1,13 @@
 {"/rva":588024,"/size":0,"/vaddr":6443038968,"@id":"??_C@_1BI@FHHNFGLF@?$AAS?$AAe?$AAn?$AAd?$AAG?$AAe?$AAs?$AAt?$AAu?$AAr?$AAe?$AA?$AA@"}
 {"/rva":579112,"/size":0,"/vaddr":6443030056,"@id":"??_C@_1DA@POACEFPD@?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAS?$AAt?$AAa?$AAt?$AAi?$AAo?$AAn?$AAs?$AA?$AA@"}
-{"/rva":465196,"/size":332,"/vaddr":6442916140,"@id":"?MB_UpdateDlgHdr@@YAPEAEPEAUDLGTEMPLATE@@PEAU_MSGBOXDATA@@JJEHHHHPEAGI@Z"}
+{"/rva":465292,"/size":332,"/vaddr":6442916236,"@id":"?MB_UpdateDlgHdr@@YAPEAEPEAUDLGTEMPLATE@@PEAU_MSGBOXDATA@@JJEHHHHPEAGI@Z"}
 {"/procedure_size":133,"/rva":111968,"/size":133,"/vaddr":6442562912,"@id":"CHookFactory::CreateHook"}
 {"/rva":209232,"/size":0,"/vaddr":6442660176,"@id":"GetAncestor"}
 {"/rva":169824,"/size":80,"/vaddr":6442620768,"@id":"GetCurrentDpiInfoForWindow"}
 {"/rva":182432,"/size":32,"/vaddr":6442633376,"@id":"LoadLocalFonts"}
 {"/rva":34656,"/size":128,"/vaddr":6442485600,"@id":"RegisterClassW"}
-{"/rva":324352,"/size":384,"/vaddr":6442775296,"@id":"SendTouchFrame"}
-{"/rva":518656,"/size":16,"/vaddr":6442969600,"@id":"SetUserObjectInformationW"}
+{"/rva":324448,"/size":384,"/vaddr":6442775392,"@id":"SendTouchFrame"}
+{"/rva":518752,"/size":16,"/vaddr":6442969696,"@id":"SetUserObjectInformationW"}
 {"/rva":658440,"/size":0,"/vaddr":6443109384,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-obsolete-l1-2-0"}
 {"/rva":560720,"/size":0,"/vaddr":6443011664,"@id":"__imp_GetTextFaceAliasW"}
 {"/rva":560120,"/size":0,"/vaddr":6443011064,"@id":"__imp_IntersectClipRect"}
