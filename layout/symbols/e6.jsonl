@@ -1,21 +1,21 @@
-{"/rva":571344,"/size":0,"/vaddr":6443022288,"@id":"#ordinal2700"}
-{"/rva":643384,"/size":0,"/vaddr":6443094328,"@id":"??_C@_0DC@CHMIAILF@RtlRegisterFeatureConfiguration@"}
+{"/rva":570928,"/size":0,"/vaddr":6443021872,"@id":"#ordinal2700"}
+{"/rva":643368,"/size":0,"/vaddr":6443094312,"@id":"??_C@_0DC@CHMIAILF@RtlRegisterFeatureConfiguration@"}
 {"/rva":634960,"/size":0,"/vaddr":6443085904,"@id":"??_C@_1BG@LNIDPFMN@?$AAc?$AAs?$AAr?$AAs?$AAr?$AAv?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":632304,"/size":0,"/vaddr":6443083248,"@id":"??_C@_1CO@GNIBFJNI@?$AAd?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAF?$AAi@"}
-{"/rva":328868,"/size":248,"/vaddr":6442779812,"@id":"?PromoteToTouch@Pointer@InputTraceLogging@@SAXPEAUHWND__@@IPEBUtagTOUCHINPUT@@@Z"}
-{"/rva":189628,"/size":0,"/vaddr":6442640572,"@id":"?SwitchWindowsMenus@@YAHPEAUHMENU__@@00@Z"}
-{"/rva":463248,"/size":64,"/vaddr":6442914192,"@id":"?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
+{"/rva":328820,"/size":248,"/vaddr":6442779764,"@id":"?PromoteToTouch@Pointer@InputTraceLogging@@SAXPEAUHWND__@@IPEBUtagTOUCHINPUT@@@Z"}
+{"/rva":189484,"/size":0,"/vaddr":6442640428,"@id":"?SwitchWindowsMenus@@YAHPEAUHMENU__@@00@Z"}
+{"/rva":462896,"/size":64,"/vaddr":6442913840,"@id":"?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
 {"/rva":751528,"/size":0,"/vaddr":6443202472,"@id":"?pfnFreeResource@@3P6AHPEAX0@ZEA"}
-{"/rva":120076,"/size":140,"/vaddr":6442571020,"@id":"GetMonitorWorkRectForDpi"}
-{"/rva":558208,"/size":0,"/vaddr":6443009152,"@id":"IsCharLowerA"}
-{"/rva":207152,"/size":0,"/vaddr":6442658096,"@id":"LogicalToPhysicalPoint"}
-{"/rva":207520,"/size":0,"/vaddr":6442658464,"@id":"NtRIMFreeInputBuffer"}
-{"/rva":209680,"/size":16,"/vaddr":6442660624,"@id":"NtUserRealInternalGetMessage"}
-{"/rva":207536,"/size":16,"/vaddr":6442658480,"@id":"RIMGetDevicePreparsedData"}
-{"/rva":523456,"/size":48,"/vaddr":6442974400,"@id":"RIMRegisterForInput"}
-{"/rva":582912,"/size":112,"/vaddr":6443033856,"@id":"__fnOUTDWORDINDWORD"}
+{"/rva":120108,"/size":140,"/vaddr":6442571052,"@id":"GetMonitorWorkRectForDpi"}
+{"/rva":557792,"/size":0,"/vaddr":6443008736,"@id":"IsCharLowerA"}
+{"/rva":207008,"/size":0,"/vaddr":6442657952,"@id":"LogicalToPhysicalPoint"}
+{"/rva":207376,"/size":0,"/vaddr":6442658320,"@id":"NtRIMFreeInputBuffer"}
+{"/rva":209536,"/size":16,"/vaddr":6442660480,"@id":"NtUserRealInternalGetMessage"}
+{"/rva":207392,"/size":16,"/vaddr":6442658336,"@id":"RIMGetDevicePreparsedData"}
+{"/rva":523040,"/size":48,"/vaddr":6442973984,"@id":"RIMRegisterForInput"}
+{"/rva":582496,"/size":112,"/vaddr":6443033440,"@id":"__fnOUTDWORDINDWORD"}
 {"/rva":613600,"/size":0,"/vaddr":6443064544,"@id":"__imp_GetHFONT"}
 {"/rva":621704,"/size":0,"/vaddr":6443072648,"@id":"__imp_NtUserGetInteractiveControlDeviceInfo"}
 {"/rva":618320,"/size":0,"/vaddr":6443069264,"@id":"__imp_NtUserGetProcessDefaultLayout"}
 {"/rva":621480,"/size":0,"/vaddr":6443072424,"@id":"__imp_NtUserGetProcessWindowStation"}
-{"/procedure_size":120,"/rva":164560,"/size":120,"/vaddr":6442615504,"@id":"`anonymous namespace'::SetWindowServicesFlag"}
+{"/procedure_size":120,"/rva":164576,"/size":120,"/vaddr":6442615520,"@id":"`anonymous namespace'::SetWindowServicesFlag"}

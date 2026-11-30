@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":434792,"/size":104,"@id":"?BestSetLastDDEMLError@@YAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":386800,"/size":300,"@id":"?ECPrevIch@@YAKPEAUtagED@@PEADK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555420,"/size":240,"@id":"?GetSystemModulePath@@YAIKPEAGKPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430428,"/size":156,"@id":"?MLLineLength@@YAKPEAUtagED@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435320,"/size":104,"@id":"?BestSetLastDDEMLError@@YAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387328,"/size":300,"@id":"?ECPrevIch@@YAKPEAUtagED@@PEADK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555004,"/size":240,"@id":"?GetSystemModulePath@@YAIKPEAGKPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430956,"/size":156,"@id":"?MLLineLength@@YAKPEAUtagED@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25160,"/size":56,"@id":"?ReadFilePtr@@YAHPEAU_FILEINFO@@PEAPEAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553856,"/size":208,"@id":"RealGetWindowClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553440,"/size":208,"@id":"RealGetWindowClass"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107232,"/size":144,"@id":"RtlWCSMessageWParamCharToMB"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183376,"/size":16,"@id":"dummyImmWINNLSEnableIME"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183232,"/size":16,"@id":"dummyImmWINNLSEnableIME"}

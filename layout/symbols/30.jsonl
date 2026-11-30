@@ -1,13 +1,13 @@
 {"/rva":632688,"/size":0,"/vaddr":6443083632,"@id":"??_C@_1BG@DMFFACFP@?$AAg?$AAd?$AAi?$AAS?$AAc?$AAa?$AAl?$AAi?$AAn?$AAg@"}
-{"/rva":434792,"/size":104,"/vaddr":6442885736,"@id":"?BestSetLastDDEMLError@@YAXK@Z"}
-{"/rva":386800,"/size":300,"/vaddr":6442837744,"@id":"?ECPrevIch@@YAKPEAUtagED@@PEADK@Z"}
-{"/rva":555420,"/size":240,"/vaddr":6443006364,"@id":"?GetSystemModulePath@@YAIKPEAGKPEBG@Z"}
-{"/rva":430428,"/size":156,"/vaddr":6442881372,"@id":"?MLLineLength@@YAKPEAUtagED@@K@Z"}
+{"/rva":435320,"/size":104,"/vaddr":6442886264,"@id":"?BestSetLastDDEMLError@@YAXK@Z"}
+{"/rva":387328,"/size":300,"/vaddr":6442838272,"@id":"?ECPrevIch@@YAKPEAUtagED@@PEADK@Z"}
+{"/rva":555004,"/size":240,"/vaddr":6443005948,"@id":"?GetSystemModulePath@@YAIKPEAGKPEBG@Z"}
+{"/rva":430956,"/size":156,"/vaddr":6442881900,"@id":"?MLLineLength@@YAKPEAUtagED@@K@Z"}
 {"/rva":25160,"/size":56,"/vaddr":6442476104,"@id":"?ReadFilePtr@@YAHPEAU_FILEINFO@@PEAPEAXK@Z"}
 {"/rva":754520,"/size":0,"/vaddr":6443205464,"@id":"?gfDpiAwarenessInitialized@@3HA"}
 {"/rva":754544,"/size":0,"/vaddr":6443205488,"@id":"?pciiList@@3PEAUtagCL_INSTANCE_INFO@@EA"}
 {"/procedure_size":121,"/rva":8160,"/size":121,"/vaddr":6442459104,"@id":"CreateLocalMemHandle"}
-{"/rva":553856,"/size":0,"/vaddr":6443004800,"@id":"RealGetWindowClass"}
+{"/rva":553440,"/size":0,"/vaddr":6443004384,"@id":"RealGetWindowClass"}
 {"/rva":107232,"/size":144,"/vaddr":6442558176,"@id":"RtlWCSMessageWParamCharToMB"}
 {"/rva":613976,"/size":0,"/vaddr":6443064920,"@id":"__imp_CopyEnhMetaFileW"}
 {"/rva":613848,"/size":0,"/vaddr":6443064792,"@id":"__imp_GdiFixUpHandle"}
@@ -15,4 +15,4 @@
 {"/rva":620928,"/size":0,"/vaddr":6443071872,"@id":"__imp_NtUserMoveWindow"}
 {"/rva":620584,"/size":0,"/vaddr":6443071528,"@id":"__imp_NtUserRegisterPointerDeviceNotifications"}
 {"/rva":616848,"/size":0,"/vaddr":6443067792,"@id":"__imp__wcsicmp"}
-{"/rva":183376,"/size":16,"/vaddr":6442634320,"@id":"dummyImmWINNLSEnableIME"}
+{"/rva":183232,"/size":16,"/vaddr":6442634176,"@id":"dummyImmWINNLSEnableIME"}
