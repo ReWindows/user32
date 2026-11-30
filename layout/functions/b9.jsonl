@@ -1,5 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":111888,"/size":44,"@id":"#ordinal2527"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60720,"/size":720,"@id":"DefWindowProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609428,"/size":556,"@id":"TimerProcExceptionFilter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173856,"/size":192,"@id":"__ClientGetListboxString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615440,"/size":160,"@id":"__fnINSIZECLIPBRD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30496,"/size":112,"@id":"DefWindowProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49984,"/size":16,"@id":"DialogBoxIndirectParamA#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65168,"/size":16,"@id":"GetWindowPlacement#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54944,"/size":16,"@id":"VkKeyScanExW#1"}

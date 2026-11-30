@@ -1,8 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":211264,"/size":16,"@id":"#ordinal2529"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212160,"/size":16,"@id":"#ordinal2559"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577600,"/size":496,"@id":"ClRespRequestData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436948,"/size":76,"@id":"ECIsDBCSLeadByte"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136944,"/size":100,"@id":"GetMenuState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182304,"/size":80,"@id":"GetTaskmanWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":624412,"/size":424,"@id":"RemoveOverlap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154000,"/size":228,"@id":"RtlCaptureAnsiString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19472,"/size":96,"@id":"GetMenuState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50688,"/size":16,"@id":"SendDlgItemMessageA#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70464,"/size":16,"@id":"SetClassLongPtrA#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36608,"/size":64,"@id":"UnhookWindowsHookEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77678,"/size":34,"@id":"__DllMainCRTStartup$filt$3"}

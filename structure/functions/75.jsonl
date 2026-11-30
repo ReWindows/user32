@@ -1,8 +1,8 @@
-{"@id":"BuildReasonArray","symbol_ids":["BuildReasonArray"]}
-{"@id":"CharToOemBuffA","symbol_ids":["CharToOemBuffA"]}
-{"@id":"GetClientRect","symbol_ids":["GetClientRect"]}
-{"@id":"InitTask","symbol_ids":["InitTask"]}
-{"@id":"IsZoomed","symbol_ids":["IsZoomed"]}
-{"@id":"RegisterUserHungAppHandlers","symbol_ids":["RegisterUserHungAppHandlers"]}
-{"@id":"ValidateConnectParameters","symbol_ids":["ValidateConnectParameters"]}
-{"@id":"__ClientLoadOLE","symbol_ids":["__ClientLoadOLE"]}
+{"@id":"CharToOemBuffA","symbol_ids":["CharToOemBuffA","CharToOemBuffA_Forwarder"]}
+{"@id":"GetClientRect","symbol_ids":["GetClientRect","GetClientRect_Forwarder"]}
+{"@id":"GetScrollPos#1","symbol_ids":["GetScrollPos"]}
+{"@id":"IsZoomed","symbol_ids":["IsZoomed","IsZoomed_Forwarder"]}
+{"@id":"SetClassLongA#1","symbol_ids":["SetClassLongA"]}
+{"@id":"__imp_load_GetClassInfoExW","symbol_ids":["__imp_load_GetClassInfoExW"]}
+{"@id":"__imp_load_GetMenuBarInfo","symbol_ids":["__imp_load_GetMenuBarInfo"]}
+{"@id":"__imp_load_PhysicalToLogicalPointForPerMonitorDPI","symbol_ids":["__imp_load_PhysicalToLogicalPointForPerMonitorDPI"]}

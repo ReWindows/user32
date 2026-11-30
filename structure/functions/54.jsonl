@@ -1,10 +1,5 @@
-{"@id":"#ordinal2585","symbol_ids":["#ordinal2585","NtUserUpdateWindowTrackingInfo"]}
-{"@id":"CharLowerBuffA","symbol_ids":["CharLowerBuffA","CharLowerBuffAStub"]}
-{"@id":"EnableScrollBar","symbol_ids":["EnableScrollBar"]}
-{"@id":"EnumPropsExW","symbol_ids":["EnumPropsExW"]}
-{"@id":"IS_UI_LANGID","symbol_ids":["IS_UI_LANGID"]}
-{"@id":"InitProcessDpiAwareness","symbol_ids":["InitProcessDpiAwareness"]}
-{"@id":"MLDeleteText","symbol_ids":["MLDeleteText"]}
-{"@id":"NextWordLpkCallBack","symbol_ids":["NextWordLpkCallBack"]}
-{"@id":"TouchTargetingCreateContact","symbol_ids":["TouchTargetingCreateContact"]}
-{"@id":"xxxBNPaint","symbol_ids":["xxxBNPaint"]}
+{"@id":"EnableScrollBar","symbol_ids":["EnableScrollBar","EnableScrollBar_Forwarder"]}
+{"@id":"__imp_load_GetDialogBaseUnits","symbol_ids":["__imp_load_GetDialogBaseUnits"]}
+{"@id":"__imp_load_IntersectRect","symbol_ids":["__imp_load_IntersectRect"]}
+{"@id":"__imp_load_LockWorkStation","symbol_ids":["__imp_load_LockWorkStation"]}
+{"@id":"__imp_load_SetWindowPos","symbol_ids":["__imp_load_SetWindowPos"]}

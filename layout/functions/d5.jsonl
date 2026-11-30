@@ -1,5 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":604864,"/size":32,"@id":"#ordinal2584"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135568,"/size":192,"@id":"DT_GetExtentMinusPrefixes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545384,"/size":328,"@id":"MonitorLink"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151184,"/size":16,"@id":"RealEnableScrollBar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5604,"/size":544,"@id":"xxxStaticPaint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58816,"/size":16,"@id":"GetQueueStatus#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51328,"/size":96,"@id":"IsCheckDlgButtonPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72960,"/size":96,"@id":"IsDestroyCursorPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51904,"/size":16,"@id":"WindowFromDC#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47476,"/size":316,"@id":"__DllMainCRTStartup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52592,"/size":32,"@id":"__imp_load_DrawFocusRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73408,"/size":32,"@id":"__imp_load_ReleaseDC"}

@@ -1,10 +1,4 @@
-{"@id":"AnimDec","symbol_ids":["AnimDec"]}
-{"@id":"DisplayExitWindowsWarnings","symbol_ids":["DisplayExitWindowsWarnings"]}
-{"@id":"EnumDisplayDevicesW","symbol_ids":["EnumDisplayDevicesW"]}
-{"@id":"ImeMarkUsedContext","symbol_ids":["ImeMarkUsedContext"]}
-{"@id":"MLSetCaretPosition","symbol_ids":["MLSetCaretPosition"]}
-{"@id":"MessageBoxExA","symbol_ids":["MessageBoxExA"]}
-{"@id":"NtUserUnlockWindowStation","symbol_ids":["NtUserUnlockWindowStation","UnlockWindowStation"]}
-{"@id":"RegisterClassWOWA","symbol_ids":["RegisterClassWOWA"]}
-{"@id":"SetMenuInfo","symbol_ids":["SetMenuInfo"]}
-{"@id":"_GetNextDlgTabItem","symbol_ids":["_GetNextDlgTabItem"]}
+{"@id":"DllMain","symbol_ids":["DllMain"]}
+{"@id":"EnumDisplayDevicesW","symbol_ids":["EnumDisplayDevicesW","EnumDisplayDevicesW_Forwarder"]}
+{"@id":"UnregisterPowerSettingNotification#1","symbol_ids":["UnregisterPowerSettingNotification"]}
+{"@id":"__imp_load_GetPhysicalCursorPos","symbol_ids":["__imp_load_GetPhysicalCursorPos"]}

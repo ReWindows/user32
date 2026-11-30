@@ -1,3 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":208960,"/size":160,"@id":"ChildWindowFromPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334012,"/size":48,"@id":"IsPushButton"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155040,"/size":144,"@id":"RemovePropW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4880,"/size":16,"@id":"ChildWindowFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71440,"/size":16,"@id":"CreateDesktopW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62304,"/size":96,"@id":"IsGetCapturePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34544,"/size":64,"@id":"RemovePropW"}

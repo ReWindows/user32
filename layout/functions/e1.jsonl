@@ -1,10 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":103368,"/size":328,"@id":"CreateIMEUI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51440,"/size":860,"@id":"CreateWindowInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12080,"/size":116,"@id":"FillRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69664,"/size":656,"@id":"GetWindowData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":601600,"/size":32,"@id":"IMPGetIMEA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18752,"/size":976,"@id":"MixRGBA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214672,"/size":16,"@id":"NtUserTrackMouseEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575152,"/size":16,"@id":"RIMUpdateInputObserverRegistration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217701,"/size":60,"@id":"_MonitorFromPoint$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215904,"/size":32,"@id":"__imp_load_WinStationGetLoggedOnCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15088,"/size":96,"@id":"FillRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65408,"/size":16,"@id":"IsIconic#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74896,"/size":16,"@id":"MonitorFromWindow#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46912,"/size":112,"@id":"RIMUpdateInputObserverRegistration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65312,"/size":16,"@id":"SetWindowDisplayAffinity#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48784,"/size":32,"@id":"__imp_load_GetCaretBlinkTime"}

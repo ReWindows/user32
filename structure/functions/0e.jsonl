@@ -1,3 +1,3 @@
-{"@id":"RealMDIRedrawFrame","symbol_ids":["RealMDIRedrawFrame"]}
-{"@id":"SetThreadDesktop","symbol_ids":["SetThreadDesktop","SetThreadDesktopStub"]}
-{"@id":"xxxDlgDirListHelper","symbol_ids":["xxxDlgDirListHelper"]}
+{"@id":"GetDesktopWindow#1","symbol_ids":["GetDesktopWindow"]}
+{"@id":"SetThreadDesktop","symbol_ids":["SetThreadDesktop","SetThreadDesktop_Forwarder"]}
+{"@id":"__imp_load_DestroyCaret","symbol_ids":["__imp_load_DestroyCaret"]}

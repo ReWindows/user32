@@ -1,8 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":492624,"/size":36,"@id":"DdeQueryStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":402852,"/size":652,"@id":"FreeConversationResources"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153780,"/size":220,"@id":"InternalFindWindowExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148704,"/size":272,"@id":"IsWinEventHookInstalled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145424,"/size":304,"@id":"NotifyWinEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214736,"/size":16,"@id":"NtUserUnhookWindowsHookEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408384,"/size":80,"@id":"TabbedTextOutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209972,"/size":60,"@id":"__raise_securityfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75360,"/size":16,"@id":"GetSysColor#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29104,"/size":96,"@id":"NotifyWinEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27232,"/size":144,"@id":"TabbedTextOutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56848,"/size":32,"@id":"__imp_load_GetMenuItemInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59776,"/size":32,"@id":"__imp_load_SetClipboardViewer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48124,"/size":68,"@id":"__raise_securityfailure"}
