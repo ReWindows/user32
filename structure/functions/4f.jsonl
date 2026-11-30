@@ -1,5 +1,12 @@
-{"@id":"IsGetClassLongAPresent","symbol_ids":["IsGetClassLongAPresent","IsGetClassLongWPresent","IsRealGetWindowClassAPresent","IsRealGetWindowClassWPresent"]}
-{"@id":"ModifyMenuW","symbol_ids":["ModifyMenuW","ModifyMenuW_Forwarder"]}
-{"@id":"__imp_load_DispatchMessageA","symbol_ids":["__imp_load_DispatchMessageA"]}
-{"@id":"__imp_load_GetCurrentInputMessageSource","symbol_ids":["__imp_load_GetCurrentInputMessageSource"]}
-{"@id":"__imp_load_GetMenuItemCount","symbol_ids":["__imp_load_GetMenuItemCount"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
+{"@id":"?ImeBroadCastMsg@@YAHPEAUtagIMEUI@@I_K_J@Z","symbol_ids":["?ImeBroadCastMsg@@YAHPEAUtagIMEUI@@I_K_J@Z","ImeBroadCastMsg"]}
+{"@id":"?InitDst8@@YAXPEAUtagBITMAPINFOHEADER@@@Z","symbol_ids":["?InitDst8@@YAXPEAUtagBITMAPINFOHEADER@@@Z"]}
+{"@id":"?InitInstrument@@YAHPEAK@Z","symbol_ids":["?InitInstrument@@YAHPEAK@Z","InitInstrument"]}
+{"@id":"?LoadAvrt@@YAHXZ","symbol_ids":["?LoadAvrt@@YAHXZ"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_08_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_08_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
+{"@id":"?_EndDManipHook@@YAXXZ","symbol_ids":["?_EndDManipHook@@YAXXZ"]}
+{"@id":"DdeInitializeA","symbol_ids":["DdeInitializeA"]}
+{"@id":"GetScrollbarCodeString","symbol_ids":["GetScrollbarCodeString"]}
+{"@id":"ModifyMenuW","symbol_ids":["ModifyMenuW"]}
+{"@id":"__report_securityfailure","symbol_ids":["__report_securityfailure"]}
+{"@id":"xxxLoadSysMenu","symbol_ids":["xxxLoadSysMenu"]}
