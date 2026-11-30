@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":292204,"/size":48,"@id":"?ClearWindowState@@YAXPEAUtagWND@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30144,"/size":520,"@id":"?DIBFromBitmap@@YAPEAXPEAUHBITMAP__@@PEAUHDC__@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":638672,"/size":156,"@id":"?FindAdapterAndSourceForHash@DXGADAPTERSOURCEHASH@@QEAAJIPEAU_LUID@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":387504,"/size":32,"@id":"CountClipboardFormats"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491088,"/size":176,"@id":"DlgDirSelectComboBoxExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471008,"/size":16,"@id":"NtUserRemoveMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326464,"/size":80,"@id":"RegisterClipboardFormatW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326880,"/size":32,"@id":"SetWindowsHookExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60064,"/size":64,"@id":"CountClipboardFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39632,"/size":128,"@id":"DlgDirSelectComboBoxExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64672,"/size":80,"@id":"RegisterClipboardFormatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90000,"/size":112,"@id":"SetWindowsHookExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15281,"/size":18,"@id":"__imp_load_InSendMessageEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13919,"/size":18,"@id":"__imp_load_InsertMenuItemW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17806,"/size":18,"@id":"__imp_load_ReleaseCapture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29133,"/size":18,"@id":"__imp_load_UnregisterClassW"}

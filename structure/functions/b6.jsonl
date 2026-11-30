@@ -1,10 +1,7 @@
-{"@id":"?IsHelpParent@@YAHPEAUtagWND@@@Z","symbol_ids":["?IsHelpParent@@YAHPEAUtagWND@@@Z"]}
-{"@id":"?MB_UpdateDlgItem@@YAPEAEPEAUDLGITEMTEMPLATE@@PEAU_MSGBOXDATA@@HJJHHHHPEAGIH@Z","symbol_ids":["?MB_UpdateDlgItem@@YAPEAEPEAUDLGITEMTEMPLATE@@PEAU_MSGBOXDATA@@HJJHHHHPEAGIH@Z"]}
-{"@id":"?ReadIconFromFileMap@@YAPEAUHICON__@@PEAU_FILEINFO@@HKKK@Z","symbol_ids":["?ReadIconFromFileMap@@YAPEAUHICON__@@PEAU_FILEINFO@@HKKK@Z"]}
-{"@id":"?SetScrollBarParameters@Scrollbar@@YAHPEAUtagSBDATA@@PEAUtagSCROLLINFO@@PEAHPEAJ@Z","symbol_ids":["?SetScrollBarParameters@Scrollbar@@YAHPEAUtagSBDATA@@PEAUtagSCROLLINFO@@PEAHPEAJ@Z"]}
-{"@id":"CreateSyntheticPointerDevice","symbol_ids":["CreateSyntheticPointerDevice"]}
-{"@id":"DdeGetQualityOfService","symbol_ids":["DdeGetQualityOfService","DdeSetQualityOfService","SetMessageQueue"]}
-{"@id":"GetCapture","symbol_ids":["GetCapture"]}
-{"@id":"GetParent","symbol_ids":["GetParent"]}
-{"@id":"GetWindowRgnEx","symbol_ids":["GetWindowRgnEx","NtUserGetWindowRgnEx"]}
-{"@id":"NtUserSetInternalWindowPos","symbol_ids":["NtUserSetInternalWindowPos","SetInternalWindowPos"]}
+{"@id":"DwmGetDxRgn","symbol_ids":["DwmGetDxRgn","DwmGetDxRgn_Forwarder"]}
+{"@id":"GetCapture","symbol_ids":["GetCapture","GetCapture_Forwarder"]}
+{"@id":"GetParent","symbol_ids":["GetParent","GetParent_Forwarder"]}
+{"@id":"GetWindowRgnEx","symbol_ids":["GetWindowRgnEx","GetWindowRgnEx_Forwarder"]}
+{"@id":"IsGetClassInfoAPresent","symbol_ids":["IsGetClassInfoAPresent","IsGetClassInfoExAPresent","IsGetClassInfoExWPresent","IsGetClassInfoWPresent","IsGetClassNameAPresent","IsGetClassNameWPresent","IsGetWindowLongAPresent","IsGetWindowLongPtrAPresent","IsGetWindowLongPtrWPresent","IsGetWindowLongWPresent","IsRegisterClassAPresent","IsRegisterClassExAPresent","IsRegisterClassExWPresent","IsRegisterClassWPresent","IsSetWindowLongAPresent","IsSetWindowLongPtrAPresent","IsSetWindowLongPtrWPresent","IsSetWindowLongWPresent","IsUnregisterClassAPresent","IsUnregisterClassWPresent"]}
+{"@id":"__imp_load_BringWindowToTop","symbol_ids":["__imp_load_BringWindowToTop"]}
+{"@id":"__imp_load_MoveWindow","symbol_ids":["__imp_load_MoveWindow"]}

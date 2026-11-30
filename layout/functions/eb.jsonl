@@ -1,9 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":628716,"/size":276,"@id":"?AddInputSinkToVisual@@YAJPEAUIVisualInternal@Internal@Composition@UI@Windows@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460564,"/size":420,"@id":"?FreeDDEData@@YAXPEAXHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158748,"/size":36,"@id":"?GestureIDFromWParam@@YAK_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562144,"/size":680,"@id":"?xxxLbDir@@YAHPEAUtagLBIV@@IPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501504,"/size":48,"@id":"GetDialogControlDpiChangeBehavior"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472176,"/size":16,"@id":"NtUserShellMigrateWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472512,"/size":16,"@id":"NtUserUnregisterUserApiHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":380128,"/size":80,"@id":"OemToCharBuffW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328448,"/size":80,"@id":"ToUnicodeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36816,"/size":112,"@id":"OemToCharBuffW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50768,"/size":144,"@id":"ToUnicodeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7490,"/size":18,"@id":"__imp_load_CheckDlgButton"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28953,"/size":18,"@id":"__imp_load_GetClassInfoExA"}

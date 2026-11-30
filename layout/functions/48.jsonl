@@ -1,16 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":633552,"/size":96,"@id":"#ordinal2570"}
-{"/cfg_edges":[],"/instructions":[],"/rva":622660,"/size":88,"@id":"??EHashTableIter@?$HashTable@_N@@QEAAAEAU01@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":639280,"/size":544,"@id":"?AddNextContiguousRectangle@@YAPEAPEAUtagRECT@@PEAPEAU1@0I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401596,"/size":372,"@id":"?ISelFromPt@@YAHPEAUtagLBIV@@UtagPOINT@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":258704,"/size":720,"@id":"?_GetClassData@@YA_KPEAUtagCLS@@PEAUtagWND@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":621056,"/size":16,"@id":"?dummyCtfImmTIMActivate@@YAJPEAUHKL__@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":329792,"/size":240,"@id":"?fnPOWERBROADCAST@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97640,"/size":80,"@id":"?xxxCheckRedraw@@YAXPEAUtagLBIV@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502256,"/size":132,"@id":"CallWin32uFunction<int __cdecl(unsigned short),&`NtUserEnsureDpiServerInfoForDpi'::`2'::exportName,unsigned short>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467184,"/size":16,"@id":"CheckProcessForClipboardAccess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":630960,"/size":64,"@id":"CreateDesktopA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498176,"/size":160,"@id":"DdeImpersonateClient"}
-{"/cfg_edges":[],"/instructions":[],"/rva":632768,"/size":96,"@id":"GrayStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":251344,"/size":416,"@id":"IsIconic"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471328,"/size":16,"@id":"NtUserSetCoreWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575476,"/size":133,"@id":"StringVPrintfWorkerW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68240,"/size":80,"@id":"CheckProcessForClipboardAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63856,"/size":176,"@id":"GrayStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86080,"/size":80,"@id":"IsIconic"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26942,"/size":18,"@id":"__imp_load_GetActiveWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27513,"/size":18,"@id":"__imp_load_GetFocus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24074,"/size":18,"@id":"__imp_load_QueryDisplayConfig"}

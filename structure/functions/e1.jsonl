@@ -1,10 +1,3 @@
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_PackagedComElevationSupport@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_PackagedComElevationSupport@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
-{"@id":"?StringCbCatNW@@YAJPEAG_KPEBG1@Z","symbol_ids":["?StringCbCatNW@@YAJPEAG_KPEBG1@Z"]}
-{"@id":"?_ClientEventCallback@@YAKPEAUtagCL_INSTANCE_INFO@@PEAUtagEVENT_PACKET@@@Z","symbol_ids":["?_ClientEventCallback@@YAKPEAUtagCL_INSTANCE_INFO@@PEAUtagEVENT_PACKET@@@Z"]}
-{"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z","symbol_ids":["?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"]}
-{"@id":"CreateWindowInternal","symbol_ids":["CreateWindowInternal"]}
-{"@id":"FillRect","symbol_ids":["FillRect"]}
-{"@id":"IMPGetIMEA","symbol_ids":["IMPGetIMEA"]}
-{"@id":"NtUserTrackMouseEvent","symbol_ids":["NtUserTrackMouseEvent","TrackMouseEvent"]}
-{"@id":"_MonitorFromPoint$filt$1","symbol_ids":["_MonitorFromPoint$filt$1"]}
-{"@id":"__imp_load_WinStationGetLoggedOnCount","symbol_ids":["__imp_load_WinStationGetLoggedOnCount"]}
+{"@id":"FillRect","symbol_ids":["FillRect","FillRect_Forwarder"]}
+{"@id":"RIMUpdateInputObserverRegistration","symbol_ids":["RIMUpdateInputObserverRegistration","RIMUpdateInputObserverRegistration_Forwarder"]}
+{"@id":"__imp_load_GetCaretBlinkTime","symbol_ids":["__imp_load_GetCaretBlinkTime"]}
