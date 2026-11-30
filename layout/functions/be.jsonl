@@ -1,11 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":614888,"/size":76,"@id":"?Delete@?$HashTable@PEAX@@QEAAXAEAUHashTableIter@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185580,"/size":88,"@id":"?ReadFilePtrCopy@@YAHPEAU_FILEINFO@@PEAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90624,"/size":425,"@id":"?_GetWindowLong@@YAKPEAUtagWND@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104608,"/size":268,"@id":"GetMenuItemInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77696,"/size":48,"@id":"IsWindowUnicode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477152,"/size":16,"@id":"NtRIMOnPnpNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324048,"/size":140,"@id":"SendMessageCallbackW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491952,"/size":172,"@id":"WPP_SF_ddds"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442128,"/size":112,"@id":"__fnSHELLSYNCDISPLAYCHANGED"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480577,"/size":18,"@id":"__imp_load_EdpSetSourceIsEnlightenedForClipboard"}
-{"/cfg_edges":[],"/instructions":[],"/rva":639070,"/size":21,"@id":"`InnerGrayStringAorW'::`1'::filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82656,"/size":288,"@id":"GetMenuItemInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175536,"/size":256,"@id":"IsWindowUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97680,"/size":320,"@id":"SendMessageCallbackW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10362,"/size":18,"@id":"__imp_load_DrawIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20264,"/size":139,"@id":"__imp_load_EnableResizeLayoutSynchronization"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14073,"/size":18,"@id":"__imp_load_LoadMenuA"}

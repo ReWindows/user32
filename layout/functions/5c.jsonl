@@ -1,10 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":561312,"/size":484,"@id":"?ChopText@@YAPEAGPEAUtagWND@@HPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":299932,"/size":276,"@id":"?GetTooltipString@@YAPEBGW4tagTOOLTIPID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565516,"/size":272,"@id":"?LBSetTabStops@@YAHPEAUtagLBIV@@IPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517160,"/size":292,"@id":"?MLChangeSelection@@YAXPEAUtagED@@PEAUHDC__@@KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465476,"/size":92,"@id":"?xxxCBGetTextLengthHelper@@YAJPEAUtagCBox@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491264,"/size":48,"@id":"CreateIconFromResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474400,"/size":16,"@id":"DwmKernelStartup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275360,"/size":836,"@id":"EditWndProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427984,"/size":64,"@id":"GetTouchInputInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90128,"/size":80,"@id":"GetWindowLongPtrA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62240,"/size":288,"@id":"CreateIconFromResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111376,"/size":288,"@id":"GetTouchInputInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192976,"/size":272,"@id":"GetWindowLongPtrA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16723,"/size":18,"@id":"__imp_load_DrawMenuBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9765,"/size":139,"@id":"__imp_load_LoadImageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11977,"/size":18,"@id":"__imp_load_LoadKeyboardLayoutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6618,"/size":18,"@id":"__imp_load_UnpackDDElParam"}

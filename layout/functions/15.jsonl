@@ -1,9 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":478688,"/size":16,"@id":"#ordinal2579"}
-{"/cfg_edges":[],"/instructions":[],"/rva":535936,"/size":364,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128508,"/size":901,"@id":"?CreateDlgFont@@YAPEAUHFONT__@@PEAUHDC__@@PEAPEAGPEAUDLGTEMPLATE2@@KPEAHII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525004,"/size":168,"@id":"?MLGetLine@@YAJPEAUtagED@@KKPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312968,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_CustomKeyboardProfiles@@@details@wil@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474336,"/size":16,"@id":"DrawAnimatedRects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612784,"/size":32,"@id":"IMPQueryIMEW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478320,"/size":16,"@id":"NtUserMagSetContextInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":638749,"/size":42,"@id":"`xxxCBCompleteEditWindow'::`1'::fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136768,"/size":288,"@id":"#ordinal2579"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102096,"/size":288,"@id":"DrawAnimatedRects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7607,"/size":18,"@id":"__imp_load_GetComboBoxInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15188,"/size":139,"@id":"__imp_load_InSendMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34612,"/size":18,"@id":"__imp_load_RIMGetDevicePreparsedData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22638,"/size":18,"@id":"__imp_load_SetAutoRotation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12440,"/size":18,"@id":"__imp_load_VkKeyScanExW"}
