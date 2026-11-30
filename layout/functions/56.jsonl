@@ -1,5 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":115917,"/size":18,"@id":"__imp_load_GetForegroundWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109092,"/size":18,"@id":"__imp_load_GetRawInputDeviceInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118430,"/size":139,"@id":"__imp_load_RIMUpdateInputObserverRegistration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107789,"/size":18,"@id":"__imp_load_SetMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119904,"/size":8,"@id":"_guard_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215104,"/size":16,"@id":"#ordinal2516"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129368,"/size":150,"@id":"?DT_AdjustBreakForSurrogatesAndVariationSelectors@@YAHPEBGHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129524,"/size":59,"@id":"?DT_GetLongChar@@YAKPEBGHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108288,"/size":220,"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116328,"/size":168,"@id":"?_LoadKeyboardLayoutEx@@YAPEAUHKL__@@PEAXIIPEAUtagKBDTABLE_MULT_INTERNAL@@PEAU1@PEBGII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539360,"/size":32,"@id":"CharUpperBuffA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575988,"/size":332,"@id":"DrawPushButton"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536128,"/size":224,"@id":"SetPropA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553312,"/size":128,"@id":"__ClientCallDummyCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556752,"/size":192,"@id":"__fnINCNTOUTSTRINGNULL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558688,"/size":96,"@id":"__xxxClientCallDefaultInputHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228656,"/size":16,"@id":"_guard_dispatch_icall_nop"}
