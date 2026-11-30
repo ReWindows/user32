@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":517072,"/size":32,"@id":"#ordinal2584"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178160,"/size":16,"@id":"?GetNextHook@?$CBaseLocalHook@$02@@UEBAPEAVILocalHook@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30068,"/size":204,"@id":"?InitClsMenuNameW@@YAHPEAUtagCLSMENUNAME@@PEBGPEAU_IN_STRING@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464420,"/size":616,"@id":"?MB_CalcDialogSize@@YAXPEAUtagMONITOR@@PEAUHDC__@@PEAU_MSGBOXDATA@@HHHHPEAH333@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210000,"/size":16,"@id":"NtUserUndelegateInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514160,"/size":32,"@id":"#ordinal2584"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178064,"/size":16,"@id":"?GetNextHook@?$CBaseLocalHook@$02@@UEBAPEAVILocalHook@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29972,"/size":204,"@id":"?InitClsMenuNameW@@YAHPEAUtagCLSMENUNAME@@PEBGPEAU_IN_STRING@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461508,"/size":616,"@id":"?MB_CalcDialogSize@@YAXPEAUtagMONITOR@@PEAUHDC__@@PEAU_MSGBOXDATA@@HHHHPEAH333@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209904,"/size":16,"@id":"NtUserUndelegateInput"}

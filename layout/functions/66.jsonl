@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":216424,"/size":192,"@id":"?GetCachedFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_Servicing_26578906@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14932,"/size":1528,"@id":"?RtlLoadObjectFromDIBFile@@YAPEAXPEBGPEAGKKI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488424,"/size":120,"@id":"?_ValidatePointerTargetingInput@@YAHPEBUtagTOUCH_HIT_TESTING_INPUT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124260,"/size":214,"@id":"?xxxLBSetFont@@YAXPEAUtagLBIV@@PEAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156736,"/size":80,"@id":"GetKeyboardLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135968,"/size":272,"@id":"GetMenuItemInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356304,"/size":128,"@id":"PackDDElParam"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221746,"/size":21,"@id":"`ConvertDIBIcon'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14932,"/size":1432,"@id":"?RtlLoadObjectFromDIBFile@@YAPEAXPEBGPEAGKKI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485512,"/size":120,"@id":"?_ValidatePointerTargetingInput@@YAHPEBUtagTOUCH_HIT_TESTING_INPUT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124164,"/size":214,"@id":"?xxxLBSetFont@@YAXPEAUtagLBIV@@PEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156640,"/size":80,"@id":"GetKeyboardLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135872,"/size":272,"@id":"GetMenuItemInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353392,"/size":128,"@id":"PackDDElParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218834,"/size":21,"@id":"`ConvertDIBIcon'::`1'::filt$0"}

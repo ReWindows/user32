@@ -1,6 +1,5 @@
 {"@id":"#ordinal2650","symbol_ids":["#ordinal2650","NtUserGetInputContainerId"]}
 {"@id":"?Remove@?$CBaseLocalHook@$03@@UEAA_NPEAPEAVILocalHook@@@Z","symbol_ids":["?Remove@?$CBaseLocalHook@$03@@UEAA_NPEAPEAVILocalHook@@@Z","CBaseLocalHook<4>::Remove"]}
-{"@id":"?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_Servicing_26578906@@@wil@@CAX_NW4ReportingKind@2@_K@Z","symbol_ids":["?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_Servicing_26578906@@@wil@@CAX_NW4ReportingKind@2@_K@Z"]}
 {"@id":"?ScrollMDIChildren@@YAXPEAUHWND__@@HIH@Z","symbol_ids":["?ScrollMDIChildren@@YAXPEAUHWND__@@HIH@Z"]}
 {"@id":"BuildReasonArray","symbol_ids":["BuildReasonArray"]}
 {"@id":"CharToOemBuffA","symbol_ids":["CharToOemBuffA"]}
