@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":72048,"/size":80,"@id":"#ordinal2649"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87536,"/size":80,"@id":"#ordinal2666"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83136,"/size":80,"@id":"GetAncestor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71104,"/size":64,"@id":"LoadLocalFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93056,"/size":80,"@id":"RegisterClassW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13361,"/size":18,"@id":"__imp_load_HiliteMenuItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4680,"/size":16,"@id":"_decode_pointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471552,"/size":16,"@id":"#ordinal2649"}
+{"/cfg_edges":[],"/instructions":[],"/rva":638828,"/size":140,"@id":"?FindHashForAdapterAndSource@DXGADAPTERSOURCEHASH@@QEAAJPEBU_LUID@@IPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214648,"/size":344,"@id":"?MB_UpdateDlgHdr@@YAPEAEPEAUDLGTEMPLATE@@PEAU_MSGBOXDATA@@JJEHHHHPEAGI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468224,"/size":16,"@id":"GetAncestor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430672,"/size":32,"@id":"LoadLocalFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188944,"/size":128,"@id":"RegisterClassW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424000,"/size":16,"@id":"SetUserObjectInformationW"}

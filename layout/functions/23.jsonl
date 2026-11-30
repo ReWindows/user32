@@ -1,6 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":53856,"/size":80,"@id":"GetSubMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54800,"/size":80,"@id":"LoadMenuIndirectA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94544,"/size":112,"@id":"OpenDesktopA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28012,"/size":20,"@id":"__imp_load_GetWindowThreadProcessId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7261,"/size":18,"@id":"__imp_load_MessageBoxExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18464,"/size":20,"@id":"__imp_load_UnregisterSuspendResumeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529504,"/size":32,"@id":"?<lambda_invoker_cdecl>@<lambda_aa194dc0bf891154933407eb98fb868a>@@CA@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508816,"/size":296,"@id":"?ECCopy@@YAKPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573828,"/size":572,"@id":"?MB_CopyToClipboard@@YAXPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166772,"/size":1743,"@id":"?OpenKeyboardLayoutFileWorker@@YAPEAXPEAG0PEBIPEAI2PEAUtagKBDTABLE_MULT_INTERNAL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158164,"/size":188,"@id":"?PromoteToGesture@Pointer@InputTraceLogging@@SAXPEAUHWND__@@PEBUtagGESTUREINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65584,"/size":160,"@id":"GetSubMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470224,"/size":16,"@id":"NtUserPhysicalToLogicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578000,"/size":144,"@id":"OemKeyScan"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341296,"/size":128,"@id":"OpenDesktopA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297308,"/size":68,"@id":"RtlInitLargeUnicodeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402800,"/size":96,"@id":"__ClientGetCharsetInfo"}
