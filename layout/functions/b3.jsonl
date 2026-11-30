@@ -1,3 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":91248,"/size":256,"@id":"EnumDisplayMonitors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164005,"/size":18,"@id":"__imp_load_CallMsgFilterW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164396,"/size":18,"@id":"__imp_load_PostMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356704,"/size":300,"@id":"?FindMnemChar@@YAHPEAGGHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103548,"/size":31,"@id":"?GetHookChainHeadOfType@CLocalHookManager@@CAPEAPEAVILocalHook@@PEAUtagLOCALHOOKCOLLECTION@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420956,"/size":408,"@id":"?InternalCreateDataHandle@@YAPEAUHDDEDATA__@@PEAUtagCL_INSTANCE_INFO@@PEAEKKKGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207360,"/size":16,"@id":"EnumDisplayMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219267,"/size":21,"@id":"GetMenuItemID$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510903,"/size":21,"@id":"`InnerGrayStringAorW'::`1'::filt$0"}

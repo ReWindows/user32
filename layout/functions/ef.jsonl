@@ -1,2 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":167364,"/size":84,"@id":"IsGetModernAppWindowPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163087,"/size":21,"@id":"__imp_load_GetMenuItemInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206720,"/size":16,"@id":"#ordinal2633"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64308,"/size":128,"@id":"?ParseGdiScalingElement@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54380,"/size":180,"@id":"?_SetCursorIconData@@YAHPEAUHICON__@@PEAUtagCURSORDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12368,"/size":32,"@id":"EnumWindowStationsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499856,"/size":48,"@id":"GetAltTabInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59748,"/size":42,"@id":"QdcCompat::GetNextModeArrayEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474624,"/size":16,"@id":"ReasonCodeNeedsBugID"}

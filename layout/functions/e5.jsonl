@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":104368,"/size":256,"@id":"AdjustWindowRectEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94592,"/size":240,"@id":"AnimateWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147728,"/size":240,"@id":"RemoveInjectionDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173874,"/size":18,"@id":"__imp_load_BeginDeferWindowPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179012,"/size":18,"@id":"__imp_load_GetThreadDpiAwarenessContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168954,"/size":18,"@id":"__imp_load_GetWindowDPI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538628,"/size":140,"@id":"?RemoveOverlaps@@YAXPEAUtagRECT@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175236,"/size":201,"@id":"?RtlCaptureLargeAnsiString@@YAHPEAU_LARGE_IN_STRING@@PEBDH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303604,"/size":236,"@id":"?xxxBNInitDC@@YAPEAUHBRUSH__@@PEAUtagBUTN@@PEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102896,"/size":112,"@id":"AdjustWindowRectEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491312,"/size":3248,"@id":"AnimateWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150672,"/size":96,"@id":"__fnINOUTLPPOINT5"}

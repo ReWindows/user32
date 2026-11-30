@@ -1,7 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":6528,"/size":240,"@id":"CharToOemBuffA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103856,"/size":256,"@id":"GetClientRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98960,"/size":240,"@id":"IsZoomed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175093,"/size":18,"@id":"__imp_load_GetClassInfoExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165990,"/size":18,"@id":"__imp_load_GetMenuBarInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168936,"/size":18,"@id":"__imp_load_IsQueueAttached"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172745,"/size":18,"@id":"__imp_load_PhysicalToLogicalPointForPerMonitorDPI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207792,"/size":16,"@id":"#ordinal2650"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7280,"/size":102,"@id":"?Remove@?$CBaseLocalHook@$03@@UEAA_NPEAPEAVILocalHook@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451808,"/size":400,"@id":"?ScrollMDIChildren@@YAXPEAUHWND__@@HIH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8588,"/size":350,"@id":"?_GetWindowCallbackFromHWND@@YAJPEAUHWND__@@PEAP6AX0@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202496,"/size":344,"@id":"BuildReasonArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470112,"/size":80,"@id":"CharToOemBuffA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44096,"/size":1196,"@id":"GetClientRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102016,"/size":96,"@id":"IsZoomed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514656,"/size":32,"@id":"RegisterUserHungAppHandlers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456640,"/size":64,"@id":"__ClientLoadOLE"}
