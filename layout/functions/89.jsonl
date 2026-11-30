@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":215152,"/size":16,"@id":"#ordinal2549"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7360,"/size":32,"@id":"#ordinal2600"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547828,"/size":88,"@id":"<lambda_c3a9ea51112eca2c73c2575dd52bea0e>::operator()<HashTable<void *>,unsigned __int64 &>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216048,"/size":16,"@id":"#ordinal2549"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7744,"/size":32,"@id":"#ordinal2600"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548260,"/size":88,"@id":"<lambda_c3a9ea51112eca2c73c2575dd52bea0e>::operator()<HashTable<void *>,unsigned __int64 &>"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14800,"/size":289,"@id":"?GetSizeDialogTemplate@@YAKPEAUHINSTANCE__@@PEBUDLGTEMPLATE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481332,"/size":88,"@id":"?LBGetVariableHeightItemHeight@@YAHPEAUtagLBIV@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426840,"/size":292,"@id":"?SLPasteText@@YAKPEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367600,"/size":224,"@id":"?SendMessageFontToDescendants@@YAXPEAUtagWND@@PEAUHFONT__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":329536,"/size":176,"@id":"?WOWFindResourceExWCover@@YAPEAXPEAXPEBG1G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481764,"/size":88,"@id":"?LBGetVariableHeightItemHeight@@YAHPEAUtagLBIV@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427272,"/size":292,"@id":"?SLPasteText@@YAKPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368032,"/size":224,"@id":"?SendMessageFontToDescendants@@YAXPEAUtagWND@@PEAUHFONT__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329968,"/size":176,"@id":"?WOWFindResourceExWCover@@YAPEAXPEAXPEBG1G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20972,"/size":162,"@id":"?xxxRemoveDefaultButton@@YAXPEAUtagWND@@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138880,"/size":88,"@id":"CreateMenuFromResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479904,"/size":192,"@id":"DlgDirSelectExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177584,"/size":96,"@id":"GetProcessDpiAwarenessInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195952,"/size":112,"@id":"__fnINLPDRAWITEMSTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480336,"/size":192,"@id":"DlgDirSelectExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177712,"/size":96,"@id":"GetProcessDpiAwarenessInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196080,"/size":112,"@id":"__fnINLPDRAWITEMSTRUCT"}

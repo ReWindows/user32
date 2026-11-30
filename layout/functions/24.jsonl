@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":558160,"/size":80,"@id":"#ordinal2554"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558592,"/size":80,"@id":"#ordinal2554"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142972,"/size":292,"@id":"?ResetUserApiHook@@YAXPEAUtagUSERAPIHOOK@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84364,"/size":320,"@id":"?RtlGetIdFromDirectory@@YAHPEAEHHHKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66052,"/size":60,"@id":"?_GetDlgItem@@YAPEAUtagWND@@PEAU1@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211984,"/size":16,"@id":"GetInputLocaleInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328608,"/size":96,"@id":"GetPointerTouchInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212880,"/size":16,"@id":"GetInputLocaleInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329040,"/size":96,"@id":"GetPointerTouchInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83504,"/size":48,"@id":"LoadCursorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510976,"/size":80,"@id":"OemToCharA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577012,"/size":312,"@id":"SdcCompat::ValidateSDCv1ModeInfoArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511408,"/size":80,"@id":"OemToCharA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577444,"/size":312,"@id":"SdcCompat::ValidateSDCv1ModeInfoArray"}
