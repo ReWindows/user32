@@ -1,12 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":543308,"/size":332,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_GE_EssentialsBundle_L@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548544,"/size":116,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_05_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553248,"/size":316,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341696,"/size":64,"@id":"?PowerNotificationCallback@@YAKPEAXK0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35460,"/size":88,"@id":"?ReadChunk@@YAHPEAU_FILEINFO@@PEAU_RTAG@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333572,"/size":44,"@id":"?WilApi_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46048,"/size":380,"@id":"CreateIconFromResourceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474544,"/size":16,"@id":"GetCaretBlinkTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":662768,"/size":21,"@id":"GetWindowLongW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":663264,"/size":21,"@id":"IsWindow$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35424,"/size":36,"@id":"LookupIconIdFromDirectory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476880,"/size":16,"@id":"NtRIMReadInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35728,"/size":48,"@id":"GetCaretBlinkTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47696,"/size":80,"@id":"LookupIconIdFromDirectory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6454,"/size":18,"@id":"__imp_load_DdeClientTransaction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35096,"/size":18,"@id":"__imp_load_InjectGenericHidInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18446,"/size":18,"@id":"__imp_load_UnregisterPowerSettingNotification"}

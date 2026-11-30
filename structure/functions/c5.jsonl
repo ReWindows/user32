@@ -1,7 +1,3 @@
-{"@id":"#ordinal2002","symbol_ids":["#ordinal2002","GetMagnificationInputTransform"]}
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DpiMetricsFixes@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DpiMetricsFixes@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc03@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc03@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
-{"@id":"GetFnidString","symbol_ids":["GetFnidString"]}
-{"@id":"NtUserSetClassWord","symbol_ids":["NtUserSetClassWord","SetClassWord"]}
-{"@id":"WinHelpA","symbol_ids":["WinHelpA"]}
-{"@id":"`BitmapFromDIB'::`1'::filt$0","symbol_ids":["`BitmapFromDIB'::`1'::filt$0"]}
+{"@id":"ReleaseDwmHitTestWaiters","symbol_ids":["ReleaseDwmHitTestWaiters","ReleaseDwmHitTestWaiters_Forwarder"]}
+{"@id":"WinHelpA","symbol_ids":["WinHelpA","WinHelpA_Forwarder"]}
+{"@id":"__imp_load_PeekMessageW","symbol_ids":["__imp_load_PeekMessageW"]}

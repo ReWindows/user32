@@ -1,14 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":476304,"/size":16,"@id":"#ordinal2715"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581596,"/size":196,"@id":"?LBPage@@YAHPEAUtagLBIV@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":395444,"/size":124,"@id":"?TransferTouchInput@@YAPEAUHTOUCHINPUT__@@PEAU1@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112992,"/size":384,"@id":"?_MonitorFromWindowInternal@@YAPEAUtagMONITOR@@PEAUtagWND@@KH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508672,"/size":142,"@id":"CallWin32uFunction<int __cdecl(void *,unsigned long),&`SetJobUILimits'::`2'::exportName,void *,unsigned long>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474144,"/size":16,"@id":"EnableMouseInPointer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474624,"/size":16,"@id":"GetComboBoxInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":662261,"/size":28,"@id":"GetSystemMetricsForDpi$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475760,"/size":16,"@id":"InheritWindowMonitor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476144,"/size":16,"@id":"IsTopLevelWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307760,"/size":272,"@id":"MBToWCSExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477376,"/size":16,"@id":"NtUserSendInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477792,"/size":16,"@id":"NtUserSetFocus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":660604,"/size":144,"@id":"SizeBoxHwnd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61296,"/size":80,"@id":"EnableMouseInPointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40224,"/size":96,"@id":"GetComboBoxInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91008,"/size":80,"@id":"WindowFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7724,"/size":18,"@id":"__imp_load_DialogBoxIndirectParamW"}
