@@ -1,11 +1,2 @@
-{"@id":"#ordinal2568","symbol_ids":["#ordinal2568","SetModernAppWindow"]}
-{"@id":"?AdjustQsBits@@YAKK@Z","symbol_ids":["?AdjustQsBits@@YAKK@Z"]}
-{"@id":"?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z","symbol_ids":["?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z"]}
-{"@id":"?IsSelected@@YAHPEAUtagLBIV@@HI@Z","symbol_ids":["?IsSelected@@YAHPEAUtagLBIV@@HI@Z"]}
-{"@id":"?WowServerLoadCreateCursorIcon@@YAPEAUHICON__@@PEAXPEAGKPEBGK01H@Z","symbol_ids":["?WowServerLoadCreateCursorIcon@@YAPEAUHICON__@@PEAXPEAGKPEBGK01H@Z"]}
-{"@id":"CreateMDIWindowW","symbol_ids":["CreateMDIWindowW"]}
-{"@id":"NtUserSetMirrorRendering","symbol_ids":["NtUserSetMirrorRendering","SetMirrorRendering"]}
-{"@id":"SendDlgItemMessageW","symbol_ids":["SendDlgItemMessageW"]}
-{"@id":"__ClientCopyDDEIn1","symbol_ids":["__ClientCopyDDEIn1"]}
-{"@id":"__ClientGetDDEHookData","symbol_ids":["__ClientGetDDEHookData"]}
-{"@id":"__imp_load_PowerWriteACValueIndex","symbol_ids":["__imp_load_PowerWriteACValueIndex"]}
+{"@id":"__imp_load_KillTimer","symbol_ids":["__imp_load_KillTimer"]}
+{"@id":"__imp_load_RIMGetDevicePropertiesLockfree","symbol_ids":["__imp_load_RIMGetDevicePropertiesLockfree"]}
