@@ -1,4 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16108,"/size":84,"@id":"IsDrawAnimatedRectsPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90048,"/size":272,"@id":"SetMenuDefaultItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190000,"/size":272,"@id":"TranslateMDISysAccel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12019,"/size":18,"@id":"__imp_load_GetKeyNameTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251176,"/size":128,"@id":"?ApplyFunctionToObjects@@YAXKKP6AHPEAX@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280828,"/size":112,"@id":"?GetAlignment@@YAGPEAUtagWND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386780,"/size":692,"@id":"?InitOemXlateTables@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479296,"/size":48,"@id":"?Pel4Checked@@YAEPEAEI0PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483520,"/size":32,"@id":"?RealMDIRedrawFrame@@YAXPEAUHWND__@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543564,"/size":36,"@id":"?RecordException@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382960,"/size":63,"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@details@wil@@YAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582896,"/size":20,"@id":"Feature_FixSetScrollInfoNullArg__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349376,"/size":212,"@id":"TranslateMDISysAccel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460552,"/size":132,"@id":"WPP_SF_qDDDd"}

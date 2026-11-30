@@ -1,5 +1,11 @@
-{"@id":"GetWindowTextW","symbol_ids":["GetWindowTextW","GetWindowTextW_Forwarder"]}
-{"@id":"IsAdjustWindowRectPresent","symbol_ids":["IsAdjustWindowRectPresent","IsBeginDeferWindowPosPresent","IsCallWindowProcAPresent","IsCallWindowProcWPresent","IsChildWindowFromPointExPresent","IsChildWindowFromPointPresent","IsCloseWindowPresent","IsDeferWindowPosPresent","IsDisableProcessWindowsGhostingPresent","IsEnableShellWindowManagementBehaviorPresent","IsEnableWindowPresent","IsEndDeferWindowPosPresent","IsGetActiveWindowPresent","IsGetFocusPresent","IsGetMessageExtraInfoPresent","IsGetTopWindowPresent","IsGetWindowTextAPresent","IsGetWindowTrackInfoAsyncPresent","IsGhostWindowFromHungWindowPresent","IsHungWindowFromGhostWindowPresent","IsIsChildWindowDpiMessageEnabledPresent","IsIsWindowEnabledPresent","IsLogicalToPhysicalPointForPerMonitorDPIPresent","IsPhysicalToLogicalPointForPerMonitorDPIPresent","IsRealChildWindowFromPointPresent","IsRegisterWindowArrangementCalloutPresent","IsScrollWindowPresent","IsSetActiveImmersiveWindowPresent","IsSetActiveWindowPresent","IsSetFocusPresent","IsSetWindowArrangementPresent","IsShowWindowAsyncPresent","IsSwitchToThisWindowPresent","IsUpdateWindowTrackingInfoPresent","IsWaitMessagePresent"]}
-{"@id":"__imp_load_GetHimetricScaleFactorFromPixelLocation","symbol_ids":["__imp_load_GetHimetricScaleFactorFromPixelLocation"]}
-{"@id":"__imp_load_GetWindowRgnEx","symbol_ids":["__imp_load_GetWindowRgnEx"]}
-{"@id":"__imp_load_MsgWaitForMultipleObjects","symbol_ids":["__imp_load_MsgWaitForMultipleObjects"]}
+{"@id":"#ordinal2811","symbol_ids":["#ordinal2811","PromotePrimaryPointerToDrag"]}
+{"@id":"?ComputeMaxTrackSize@@YA?AUtagSIZE@@UtagRECT@@G@Z","symbol_ids":["?ComputeMaxTrackSize@@YA?AUtagSIZE@@UtagRECT@@G@Z"]}
+{"@id":"?ECGetControlBrush@@YAPEAUHBRUSH__@@PEAUtagED@@PEAUHDC__@@J@Z","symbol_ids":["?ECGetControlBrush@@YAPEAUHBRUSH__@@PEAUtagED@@PEAUHDC__@@J@Z"]}
+{"@id":"?HrToNtStatus@details@wil@@YAJJ@Z","symbol_ids":["?HrToNtStatus@details@wil@@YAJJ@Z"]}
+{"@id":"?MDIActivateDlgInit@@YAXPEAUHWND__@@_J@Z","symbol_ids":["?MDIActivateDlgInit@@YAXPEAUHWND__@@_J@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_PackagedComElevationSupport@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_PackagedComElevationSupport@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
+{"@id":"DispatchMessageWorker$filt$0","symbol_ids":["DispatchMessageWorker$filt$0"]}
+{"@id":"GetKBCodePage","symbol_ids":["GetKBCodePage"]}
+{"@id":"GetMenu$filt$0","symbol_ids":["GetMenu$filt$0"]}
+{"@id":"GetWindowTextW","symbol_ids":["GetWindowTextW"]}
+{"@id":"StringCopyWorkerW","symbol_ids":["StringCopyWorkerW"]}

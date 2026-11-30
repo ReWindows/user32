@@ -1,6 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":186384,"/size":288,"@id":"#ordinal2566"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85024,"/size":288,"@id":"GetMenuStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94800,"/size":240,"@id":"InSendMessageEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33208,"/size":84,"@id":"IsGetSysColorPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180144,"/size":304,"@id":"MoveWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26490,"/size":18,"@id":"__imp_load_CreateWindowExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607808,"/size":80,"@id":"#ordinal2566"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536288,"/size":88,"@id":"??1UsageIndexes@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110496,"/size":144,"@id":"GetMenuStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311584,"/size":64,"@id":"InSendMessageEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472704,"/size":16,"@id":"MoveWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499376,"/size":656,"@id":"UserLpkTabbedTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311044,"/size":297,"@id":"UserScaleRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343680,"/size":64,"@id":"__xxxClientFreeWindowClassExtraBytes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":647581,"/size":21,"@id":"`ObjectFromDIBResource'::`1'::filt$0"}
