@@ -1,2 +1,10 @@
-{"@id":"__imp_load_CloseClipboard","symbol_ids":["__imp_load_CloseClipboard"]}
-{"@id":"__imp_load_GetMenuState","symbol_ids":["__imp_load_GetMenuState"]}
+{"@id":"#ordinal2632","symbol_ids":["#ordinal2632","NtUserSetWindowGroup"]}
+{"@id":"?ECCchInWidth@@YAKPEAUtagED@@PEAUHDC__@@PEADKHH@Z","symbol_ids":["?ECCchInWidth@@YAKPEAUtagED@@PEAUHDC__@@PEADKHH@Z"]}
+{"@id":"?MDISetMenu@@YAPEAUHMENU__@@PEAUtagWND@@HPEAU1@1@Z","symbol_ids":["?MDISetMenu@@YAPEAUHMENU__@@PEAUtagWND@@HPEAU1@1@Z","MDISetMenu"]}
+{"@id":"?RealDefWindowProcW@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?RealDefWindowProcW@@YA_JPEAUHWND__@@I_K_J@Z","RealDefWindowProcW"]}
+{"@id":"?ValidateTransaction@@YAHPEAUHCONV__@@PEAXPEAPEAUtagCONV_INFO@@PEAPEAUtagXACT_INFO@@@Z","symbol_ids":["?ValidateTransaction@@YAHPEAUHCONV__@@PEAXPEAPEAUtagCONV_INFO@@PEAPEAUtagXACT_INFO@@@Z"]}
+{"@id":"?_TTIntersectLine@@YAHUtagPOINT@@0PEBUtagTOUCHTARGETINGCONTACT@@PEAU1@2@Z","symbol_ids":["?_TTIntersectLine@@YAHUtagPOINT@@0PEBUtagTOUCHTARGETINGCONTACT@@PEAU1@2@Z"]}
+{"@id":"?__private_IsEnabled@?$Feature@U__WilFeatureTraits_Feature_Servicing_26578906@@@wil@@SA_NXZ","symbol_ids":["?__private_IsEnabled@?$Feature@U__WilFeatureTraits_Feature_Servicing_26578906@@@wil@@SA_NXZ"]}
+{"@id":"?xxxCBCreateHandler@@YA_JPEAUtagCBox@@PEAUtagWND@@@Z","symbol_ids":["?xxxCBCreateHandler@@YA_JPEAUtagCBox@@PEAUtagWND@@@Z"]}
+{"@id":"SetWindowRgn$fin$0","symbol_ids":["SetWindowRgn$fin$0"]}
+{"@id":"__fnINOUTLPUAHMEASUREMENUITEM","symbol_ids":["__fnINOUTLPUAHMEASUREMENUITEM"]}

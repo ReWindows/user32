@@ -1,5 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":164968,"/size":84,"@id":"IsDrawTextWPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32416,"/size":256,"@id":"LoadKeyboardLayoutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58496,"/size":320,"@id":"ScrollWindowEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173766,"/size":18,"@id":"__imp_load_GetWindowInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172763,"/size":18,"@id":"__imp_load_IsWindowUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508672,"/size":98,"@id":"<lambda_5113a1aa92157cbbeb12bbb18a2c6f49>::operator()<HashTable<void *>,unsigned __int64 &>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482000,"/size":424,"@id":"?ClRespUnadviseAck@@YAHPEAUtagXACT_INFO@@I_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351896,"/size":216,"@id":"?DumpDDEMessage@@YAXHI_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105816,"/size":100,"@id":"?ImeSetImc@@YAXPEAUtagIMEUI@@PEAUHIMC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184224,"/size":1226,"@id":"?MDIClientWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396996,"/size":68,"@id":"?MLIchToYPos@@YAHPEAUtagED@@KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318704,"/size":144,"@id":"?Remove@?$CBaseLocalHook@$02@@UEAA_NPEAPEAVILocalHook@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347432,"/size":312,"@id":"?TabTextOut@@YAJPEAUHDC__@@HHPEBGHHPEBHHHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206704,"/size":16,"@id":"GetPointerDeviceProperties"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121888,"/size":36,"@id":"LoadKeyboardLayoutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208528,"/size":16,"@id":"NtUserRealChildWindowFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155664,"/size":48,"@id":"ScrollWindowEx"}

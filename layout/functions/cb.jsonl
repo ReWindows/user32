@@ -1,5 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":103120,"/size":256,"@id":"GetWindowTextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171848,"/size":84,"@id":"IsAdjustWindowRectPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169152,"/size":18,"@id":"__imp_load_GetHimetricScaleFactorFromPixelLocation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159225,"/size":18,"@id":"__imp_load_GetWindowRgnEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170743,"/size":21,"@id":"__imp_load_MsgWaitForMultipleObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373508,"/size":192,"@id":"?ECGetControlBrush@@YAPEAUHBRUSH__@@PEAUtagED@@PEAUHDC__@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451800,"/size":376,"@id":"?MDIActivateDlgInit@@YAXPEAUHWND__@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222160,"/size":45,"@id":"DispatchMessageWorker$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517328,"/size":16,"@id":"GetKBCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223513,"/size":21,"@id":"GetMenu$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80816,"/size":832,"@id":"GetWindowTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515292,"/size":82,"@id":"StringCopyWorkerW"}

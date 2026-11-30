@@ -1,5 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":176640,"/size":84,"@id":"IsCloseDesktopPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19552,"/size":240,"@id":"LockWindowUpdate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158021,"/size":18,"@id":"__imp_load_IsDialogMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170932,"/size":139,"@id":"__imp_load_SetDisplayConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150560,"/size":16,"@id":"wvsprintfA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490280,"/size":292,"@id":"?AllocUMHandle@@YAPEAUtagUMHANDLEENTRY@@PEAUtagUMHANDLELIST@@_KIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462624,"/size":312,"@id":"?DrawCommandRectangle@@YAXPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13064,"/size":340,"@id":"?_NextControl@@YAPEAUtagWND@@PEAU1@0I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443196,"/size":2132,"@id":"?xxxTrackMouse@@YAXPEAUtagLBIV@@IUtagPOINT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205696,"/size":16,"@id":"DwmValidateWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360544,"/size":128,"@id":"GetNextDlgGroupItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207824,"/size":16,"@id":"LockWindowUpdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157312,"/size":968,"@id":"wvsprintfA"}
