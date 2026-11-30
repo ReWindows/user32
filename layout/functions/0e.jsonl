@@ -1,3 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":169604,"/size":264,"@id":"?CliSetSingleHotKey@@YAHPEAU_KEY_BASIC_INFORMATION@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":635044,"/size":240,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ClipboardNullTerminationFix@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":382736,"/size":32,"@id":"SetThreadDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96256,"/size":80,"@id":"SetThreadDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5736,"/size":18,"@id":"__imp_load_DestroyCaret"}

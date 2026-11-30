@@ -1,10 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":585480,"/size":104,"@id":"?ReaderFeedback@@YAXPEAUtagWND@@PEAUtagREADERINFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":618132,"/size":416,"@id":"?SvSpontPoke@@YAHPEAUtagSVR_CONV_INFO@@_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":645088,"/size":48,"@id":"BroadcastSystemMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396448,"/size":28,"@id":"DdeCreateStringHandleW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210736,"/size":144,"@id":"DrawTextA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321488,"/size":32,"@id":"GetCursorPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94604,"/size":88,"@id":"GetMaxTrackSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470560,"/size":16,"@id":"IsInterceptWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191456,"/size":32,"@id":"LoadBitmapW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654008,"/size":21,"@id":"`RegisterDeviceNotificationWorker'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60704,"/size":128,"@id":"DrawTextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83312,"/size":80,"@id":"GetCursorPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44576,"/size":96,"@id":"LoadBitmapW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8549,"/size":139,"@id":"__imp_load_GetWindowRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20928,"/size":18,"@id":"__imp_load_SendGesture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13703,"/size":18,"@id":"__imp_load_SetMenuItemInfoW"}

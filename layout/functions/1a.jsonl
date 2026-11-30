@@ -1,8 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":621320,"/size":152,"@id":"?DeleteLinkCount@@YAXPEAUtagCL_INSTANCE_INFO@@PEAUtagLINK_COUNT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":234864,"/size":736,"@id":"DdePostAdvise"}
-{"/cfg_edges":[],"/instructions":[],"/rva":651442,"/size":28,"@id":"DefWindowProcW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":254592,"/size":312,"@id":"EvaluateProximityToRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":649948,"/size":40,"@id":"FindCharPosition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41648,"/size":96,"@id":"GetWindowTextLengthW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473874,"/size":18,"@id":"__imp_load_PowerGetActiveScheme"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416832,"/size":92,"@id":"keybd_event"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100160,"/size":112,"@id":"EvaluateProximityToRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85136,"/size":80,"@id":"GetWindowTextLengthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102640,"/size":208,"@id":"RIMRegisterForInputEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12268,"/size":18,"@id":"__imp_load_VkKeyScanA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4935,"/size":12,"@id":"_initterm_e"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51552,"/size":112,"@id":"keybd_event"}
