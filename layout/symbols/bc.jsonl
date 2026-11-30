@@ -8,11 +8,11 @@
 {"/rva":51668,"/size":96,"/vaddr":6442502612,"@id":"?WowGetModuleFileName@@YAHPEAUHINSTANCE__@@PEAGK@Z"}
 {"/rva":689056,"/size":0,"/vaddr":6443140000,"@id":"?ghmodAvrt@@3PEAUHINSTANCE__@@EA"}
 {"/rva":103840,"/size":688,"/vaddr":6442554784,"@id":"CalcWakeMask"}
-{"/rva":189952,"/size":36,"/vaddr":6442640896,"@id":"DefFrameProcW"}
-{"/rva":445680,"/size":240,"/vaddr":6442896624,"@id":"DlgDirListA"}
-{"/rva":206016,"/size":16,"/vaddr":6442656960,"@id":"NtUserGetCaretPos"}
-{"/rva":207408,"/size":16,"/vaddr":6442658352,"@id":"NtUserInjectKeyboardInput"}
-{"/procedure_size":196,"/rva":195116,"/size":196,"/vaddr":6442646060,"@id":"SendMessageTimeoutWorker"}
+{"/rva":189936,"/size":36,"/vaddr":6442640880,"@id":"DefFrameProcW"}
+{"/rva":445664,"/size":240,"/vaddr":6442896608,"@id":"DlgDirListA"}
+{"/rva":206000,"/size":16,"/vaddr":6442656944,"@id":"NtUserGetCaretPos"}
+{"/rva":207392,"/size":16,"/vaddr":6442658336,"@id":"NtUserInjectKeyboardInput"}
+{"/procedure_size":196,"/rva":195100,"/size":196,"/vaddr":6442646044,"@id":"SendMessageTimeoutWorker"}
 {"/procedure_size":115,"/rva":63768,"/size":115,"/vaddr":6442514712,"@id":"StringCchPrintfW"}
 {"/rva":169392,"/size":96,"/vaddr":6442620336,"@id":"__fnINOUTLPRECT"}
 {"/rva":558488,"/size":0,"/vaddr":6443009432,"@id":"__imp_EventProviderEnabled"}

@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":480408,"/size":148,"@id":"?ClStartPoke@@YAHPEAUtagXACT_INFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":375856,"/size":2832,"@id":"?ECTabTheTextOut@@YAIPEAUHDC__@@HHHHPEADHKPEAUtagED@@HHPEAUSTRIPINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480392,"/size":148,"@id":"?ClStartPoke@@YAHPEAUtagXACT_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375840,"/size":2832,"@id":"?ECTabTheTextOut@@YAIPEAUHDC__@@HHHHPEADHKPEAUtagED@@HHPEAUSTRIPINFO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50224,"/size":156,"@id":"?FindExistingCursorIcon@@YAPEAUHICON__@@PEAGPEBGPEAUtagCURSORFIND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173648,"/size":33,"@id":"?InsertIntoChain@?$CBaseLocalHook@$03@@UEAAXPEAXPEAPEAVILocalHook@@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492052,"/size":252,"@id":"?TakeWindowSnapshot@@YAPEAUHBITMAP__@@PEAUHWND__@@PEAUHDC__@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492036,"/size":252,"@id":"?TakeWindowSnapshot@@YAPEAUHBITMAP__@@PEAUHWND__@@PEAUHDC__@@1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135232,"/size":80,"@id":"AppendMenuW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106400,"/size":48,"@id":"EnumThreadWindows"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99296,"/size":64,"@id":"GetMenuItemCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7552,"/size":96,"@id":"RemoveThreadTSFEventAwareness"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534100,"/size":2783,"@id":"SdcCompat::SetDisplayConfigValidateParamsUserMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534084,"/size":2783,"@id":"SdcCompat::SetDisplayConfigValidateParamsUserMode"}

@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":366368,"/size":48,"@id":"?GetCharABCWidthsAorW@@YAXPEAUtagED@@PEAUHDC__@@IIPEAU_ABC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394056,"/size":1348,"@id":"?MLInsertText@@YAKPEAUtagED@@PEADKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209184,"/size":16,"@id":"NtUserSetGestureConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210160,"/size":16,"@id":"NtUserWindowFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366352,"/size":48,"@id":"?GetCharABCWidthsAorW@@YAXPEAUtagED@@PEAUHDC__@@IIPEAU_ABC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394040,"/size":1348,"@id":"?MLInsertText@@YAKPEAUtagED@@PEADKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209168,"/size":16,"@id":"NtUserSetGestureConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210144,"/size":16,"@id":"NtUserWindowFromPoint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4960,"/size":188,"@id":"SetDlgItemInt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159616,"/size":96,"@id":"__fnGETTEXTLENGTHS"}

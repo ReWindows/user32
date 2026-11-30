@@ -1,10 +1,10 @@
-{"/rva":205424,"/size":0,"/vaddr":6442656368,"@id":"#ordinal2529"}
-{"/rva":206512,"/size":0,"/vaddr":6442657456,"@id":"#ordinal2559"}
+{"/rva":205408,"/size":0,"/vaddr":6442656352,"@id":"#ordinal2529"}
+{"/rva":206496,"/size":0,"/vaddr":6442657440,"@id":"#ordinal2559"}
 {"/rva":572400,"/size":0,"/vaddr":6443023344,"@id":"??_C@_0CC@BKDADGDH@CtfImmGetCompatibleKeyboardLayo@"}
-{"/rva":447092,"/size":168,"/vaddr":6442898036,"@id":"?CItemInWindowVarOwnerDraw@@YAHPEAUtagLBIV@@H@Z"}
+{"/rva":447076,"/size":168,"/vaddr":6442898020,"@id":"?CItemInWindowVarOwnerDraw@@YAHPEAUtagLBIV@@H@Z"}
 {"/rva":166992,"/size":0,"/vaddr":6442617936,"@id":"?CallNext@?$CBaseLocalHook@$03@@UEAA_JH_K_J@Z"}
 {"/rva":122112,"/size":0,"/vaddr":6442573056,"@id":"?CommonCreateWindowStation@@YAPEAUHWINSTA__@@PEAU_UNICODE_STRING@@KKPEAU_SECURITY_ATTRIBUTES@@@Z"}
-{"/rva":203404,"/size":232,"/vaddr":6442654348,"@id":"?GetRemoteInputLanguage@@YAHPEAG0@Z"}
+{"/rva":203388,"/size":232,"/vaddr":6442654332,"@id":"?GetRemoteInputLanguage@@YAHPEAG0@Z"}
 {"/rva":135056,"/size":100,"/vaddr":6442586000,"@id":"GetMenuState"}
 {"/rva":177360,"/size":80,"/vaddr":6442628304,"@id":"GetTaskmanWindow"}
 {"/rva":176704,"/size":48,"/vaddr":6442627648,"@id":"QueryDisplayConfig2"}

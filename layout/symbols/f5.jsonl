@@ -1,7 +1,7 @@
-{"/rva":205792,"/size":0,"/vaddr":6442656736,"@id":"#ordinal2611"}
+{"/rva":205776,"/size":0,"/vaddr":6442656720,"@id":"#ordinal2611"}
 {"/rva":577168,"/size":0,"/vaddr":6443028112,"@id":"??_C@_1BE@MEKGIFPH@?$AAC?$AAo?$AAm?$AAb?$AAo?$AAL?$AAB?$AAo?$AAx@"}
 {"/rva":40232,"/size":0,"/vaddr":6442491176,"@id":"?MatchImage@@YAIPEAUtagRESDIR@@PEAH1IH@Z"}
-{"/rva":357096,"/size":288,"/vaddr":6442808040,"@id":"?_GetNextDlgGroupItem@@YAPEAUtagWND@@PEAU1@0H@Z"}
+{"/rva":357080,"/size":288,"/vaddr":6442808024,"@id":"?_GetNextDlgGroupItem@@YAPEAUtagWND@@PEAU1@0H@Z"}
 {"/rva":686328,"/size":0,"/vaddr":6443137272,"@id":"?pfnLocalReAlloc@@3P6APEAXPEAXII0PEAPEAX@ZEA"}
 {"/rva":690616,"/size":0,"/vaddr":6443141560,"@id":"?pfnWowGetProcModule@@3P6AGK@ZEA"}
 {"/rva":143760,"/size":32,"/vaddr":6442594704,"@id":"CheckDBCSEnabledExt"}
@@ -9,11 +9,11 @@
 {"/procedure_size":200,"/rva":145168,"/size":200,"/vaddr":6442596112,"@id":"DispatchHookW"}
 {"/rva":117376,"/size":32,"/vaddr":6442568320,"@id":"EnumDisplaySettingsW"}
 {"/rva":47216,"/size":1504,"/vaddr":6442498160,"@id":"GetWindowInfo"}
-{"/rva":531168,"/size":80,"/vaddr":6442982112,"@id":"GetWindowTextLengthA"}
-{"/procedure_size":21,"/rva":219072,"/size":21,"/vaddr":6442670016,"@id":"GetWindowTextW$filt$0"}
+{"/rva":531152,"/size":80,"/vaddr":6442982096,"@id":"GetWindowTextLengthA"}
+{"/procedure_size":21,"/rva":219056,"/size":21,"/vaddr":6442670000,"@id":"GetWindowTextW$filt$0"}
 {"/procedure_size":327,"/rva":156724,"/size":327,"/vaddr":6442607668,"@id":"InternalEnumProps"}
 {"/rva":139472,"/size":336,"/vaddr":6442590416,"@id":"MonitorFromWindow"}
-{"/rva":209136,"/size":0,"/vaddr":6442660080,"@id":"NtUserSetFeatureReportResponse"}
+{"/rva":209120,"/size":0,"/vaddr":6442660064,"@id":"NtUserSetFeatureReportResponse"}
 {"/procedure_size":706,"/rva":146080,"/size":706,"/vaddr":6442597024,"@id":"RealSystemParametersInfoW"}
 {"/rva":147088,"/size":96,"/vaddr":6442598032,"@id":"__fnINOUTSTYLECHANGE"}
 {"/rva":558528,"/size":0,"/vaddr":6443009472,"@id":"__imp_EventUnregister"}

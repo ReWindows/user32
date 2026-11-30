@@ -1,12 +1,12 @@
 {"/rva":577472,"/size":0,"/vaddr":6443028416,"@id":"??_C@_1CA@GGLBOFAC@?$AAD?$AAD?$AAE?$AAM?$AAL?$AAA?$AAn?$AAs?$AAi?$AAS?$AAe?$AAr?$AAv?$AAe?$AAr@"}
-{"/rva":315840,"/size":16,"/vaddr":6442766784,"@id":"?Call@CMouseHook@@UEAA_JH_K_J@Z"}
-{"/rva":373596,"/size":148,"/vaddr":6442824540,"@id":"?ECMergeUndoInsertInfo@@YAXPEAUtagUNDO@@KK@Z"}
-{"/rva":547432,"/size":84,"/vaddr":6442998376,"@id":"?EnumPwndDlgChildProc@@YAHPEAUtagWND@@_J@Z"}
-{"/rva":530032,"/size":80,"/vaddr":6442980976,"@id":"AppendMenuA"}
+{"/rva":315824,"/size":16,"/vaddr":6442766768,"@id":"?Call@CMouseHook@@UEAA_JH_K_J@Z"}
+{"/rva":373580,"/size":148,"/vaddr":6442824524,"@id":"?ECMergeUndoInsertInfo@@YAXPEAUtagUNDO@@KK@Z"}
+{"/rva":547416,"/size":84,"/vaddr":6442998360,"@id":"?EnumPwndDlgChildProc@@YAHPEAUtagWND@@_J@Z"}
+{"/rva":530016,"/size":80,"/vaddr":6442980960,"@id":"AppendMenuA"}
 {"/rva":176256,"/size":32,"/vaddr":6442627200,"@id":"DestroyCaret"}
-{"/rva":319200,"/size":80,"/vaddr":6442770144,"@id":"GetPointerPenInfo"}
-{"/rva":207360,"/size":0,"/vaddr":6442658304,"@id":"InitializeTouchInjection"}
-{"/rva":206448,"/size":16,"/vaddr":6442657392,"@id":"NtUserMagGetContextInformation"}
+{"/rva":319184,"/size":80,"/vaddr":6442770128,"@id":"GetPointerPenInfo"}
+{"/rva":207344,"/size":0,"/vaddr":6442658288,"@id":"InitializeTouchInjection"}
+{"/rva":206432,"/size":16,"/vaddr":6442657376,"@id":"NtUserMagGetContextInformation"}
 {"/procedure_size":726,"/rva":29224,"/size":726,"/vaddr":6442480168,"@id":"RegisterClassExWOWW"}
 {"/rva":585552,"/size":0,"/vaddr":6443036496,"@id":"_GUID_53456138_20b5_4f17_8f6c_f379a1ac98d0"}
 {"/rva":167552,"/size":96,"/vaddr":6442618496,"@id":"__fnINOUTLPSCROLLINFO"}
@@ -17,4 +17,4 @@
 {"/rva":563040,"/size":0,"/vaddr":6443013984,"@id":"__imp_NtUserGetPointerDevice"}
 {"/rva":563032,"/size":0,"/vaddr":6443013976,"@id":"__imp_NtUserGetPointerDeviceCursors"}
 {"/rva":560728,"/size":0,"/vaddr":6443011672,"@id":"__imp_NtUserShowCaret"}
-{"/rva":211176,"/size":139,"/vaddr":6442662120,"@id":"__imp_load_EdpCanCallerAccessWin32Clipboard"}
+{"/rva":211160,"/size":139,"/vaddr":6442662104,"@id":"__imp_load_EdpCanCallerAccessWin32Clipboard"}

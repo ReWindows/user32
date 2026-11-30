@@ -1,8 +1,8 @@
 {"/rva":577832,"/size":0,"/vaddr":6443028776,"@id":"??_C@_0BH@KIKEILCJ@CrossProcessParentHWND@"}
-{"/rva":316384,"/size":28,"/vaddr":6442767328,"@id":"?DesktopWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":316368,"/size":28,"/vaddr":6442767312,"@id":"?DesktopWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/rva":689040,"/size":0,"/vaddr":6443139984,"@id":"?gcLoadMPH@@3JA"}
 {"/rva":23904,"/size":160,"/vaddr":6442474848,"@id":"CreateWindowInBandEx"}
-{"/procedure_size":221,"/rva":189712,"/size":221,"/vaddr":6442640656,"@id":"PaintRect"}
+{"/procedure_size":221,"/rva":189696,"/size":221,"/vaddr":6442640640,"@id":"PaintRect"}
 {"/procedure_size":71,"/rva":100608,"/size":71,"/vaddr":6442551552,"@id":"_EndDManipHook"}
 {"/rva":558144,"/size":0,"/vaddr":6443009088,"@id":"__imp_CharUpperBuffW"}
 {"/rva":556880,"/size":0,"/vaddr":6443007824,"@id":"__imp_CreateCompatibleBitmap"}

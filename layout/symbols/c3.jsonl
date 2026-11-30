@@ -1,12 +1,12 @@
-{"/rva":209168,"/size":0,"/vaddr":6442660112,"@id":"#ordinal2649"}
-{"/rva":463884,"/size":332,"/vaddr":6442914828,"@id":"?MB_UpdateDlgHdr@@YAPEAEPEAUDLGTEMPLATE@@PEAU_MSGBOXDATA@@JJEHHHHPEAGI@Z"}
+{"/rva":209152,"/size":0,"/vaddr":6442660096,"@id":"#ordinal2649"}
+{"/rva":463868,"/size":332,"/vaddr":6442914812,"@id":"?MB_UpdateDlgHdr@@YAPEAEPEAUDLGTEMPLATE@@PEAU_MSGBOXDATA@@JJEHHHHPEAGI@Z"}
 {"/procedure_size":125,"/rva":107312,"/size":125,"/vaddr":6442558256,"@id":"CHookFactory::CreateHook"}
-{"/rva":205952,"/size":0,"/vaddr":6442656896,"@id":"GetAncestor"}
+{"/rva":205936,"/size":0,"/vaddr":6442656880,"@id":"GetAncestor"}
 {"/rva":164640,"/size":80,"/vaddr":6442615584,"@id":"GetCurrentDpiInfoForWindow"}
 {"/rva":177744,"/size":32,"/vaddr":6442628688,"@id":"LoadLocalFonts"}
 {"/rva":29120,"/size":104,"/vaddr":6442480064,"@id":"RegisterClassW"}
-{"/rva":323392,"/size":352,"/vaddr":6442774336,"@id":"SendTouchFrame"}
-{"/rva":516288,"/size":16,"/vaddr":6442967232,"@id":"SetUserObjectInformationW"}
+{"/rva":323376,"/size":352,"/vaddr":6442774320,"@id":"SendTouchFrame"}
+{"/rva":516272,"/size":16,"/vaddr":6442967216,"@id":"SetUserObjectInformationW"}
 {"/rva":650420,"/size":0,"/vaddr":6443101364,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-obsolete-l1-2-0"}
 {"/rva":556656,"/size":0,"/vaddr":6443007600,"@id":"__imp_GetTextFaceAliasW"}
 {"/rva":556040,"/size":0,"/vaddr":6443006984,"@id":"__imp_IntersectClipRect"}

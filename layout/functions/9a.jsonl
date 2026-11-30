@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":171200,"/size":32,"@id":"#ordinal2586"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8720,"/size":401,"@id":"?LoadCursorIconFromFileMap@@YAPEAXPEAU_FILEINFO@@PEAPEAGKKKPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313356,"/size":432,"@id":"?PreprocessGestureMessage@@YAHI_KPEA_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319808,"/size":208,"@id":"?WOWLoadBitmapA@@YAPEAUHBITMAP__@@PEAUHINSTANCE__@@PEBDPEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313340,"/size":432,"@id":"?PreprocessGestureMessage@@YAHI_KPEA_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319792,"/size":208,"@id":"?WOWLoadBitmapA@@YAPEAUHBITMAP__@@PEAUHINSTANCE__@@PEBDPEAEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171456,"/size":552,"@id":"GetClipboardData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355952,"/size":80,"@id":"GetDialogDpiChangeBehavior"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355936,"/size":80,"@id":"GetDialogDpiChangeBehavior"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145952,"/size":128,"@id":"GetMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209968,"/size":16,"@id":"NtUserUnregisterSessionPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519056,"/size":64,"@id":"__ClientCopyDDEOut2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209952,"/size":16,"@id":"NtUserUnregisterSessionPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519040,"/size":64,"@id":"__ClientCopyDDEOut2"}

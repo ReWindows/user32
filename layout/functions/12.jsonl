@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":318304,"/size":268,"@id":"#ordinal2560"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198272,"/size":48,"@id":"#ordinal2714"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318288,"/size":268,"@id":"#ordinal2560"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198256,"/size":48,"@id":"#ordinal2714"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7172,"/size":108,"@id":"?RemoveHook@CLocalHookManager@@SA_NPEAUHHOOK__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304544,"/size":252,"@id":"?xxxBNOwnerDraw@@YAXPEAUtagBUTN@@PEAUHDC__@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304528,"/size":252,"@id":"?xxxBNOwnerDraw@@YAXPEAUtagBUTN@@PEAUHDC__@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168256,"/size":16,"@id":"EndDeferWindowPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317984,"/size":128,"@id":"MenuWindowProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317968,"/size":128,"@id":"MenuWindowProcA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7808,"/size":32,"@id":"PrivateRegisterICSProc"}

@@ -1,17 +1,17 @@
-{"/procedure_size":98,"/rva":505664,"/size":98,"/vaddr":6442956608,"@id":"<lambda_9043e73a5c93de4afc6ba695ae3fa9a2>::operator()<HashTable<void *>,unsigned __int64 &>"}
+{"/procedure_size":98,"/rva":505648,"/size":98,"/vaddr":6442956592,"@id":"<lambda_9043e73a5c93de4afc6ba695ae3fa9a2>::operator()<HashTable<void *>,unsigned __int64 &>"}
 {"/rva":572648,"/size":0,"/vaddr":6443023592,"@id":"??_C@_0BJ@ONKIJFKB@ImmSetCompositionStringW@"}
 {"/rva":576464,"/size":0,"/vaddr":6443027408,"@id":"??_C@_1DE@MIOCIBNF@?$AAf?$AAo?$AAr?$AAc?$AAe?$AAF?$AAo?$AAc?$AAu?$AAs?$AAB?$AAa?$AAs?$AAe?$AAd@"}
-{"/rva":324368,"/size":176,"/vaddr":6442775312,"@id":"?ComboBoxWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/rva":420984,"/size":400,"/vaddr":6442871928,"@id":"?CopyDDEData@@YAPEAXPEAXH@Z"}
+{"/rva":324352,"/size":176,"/vaddr":6442775296,"@id":"?ComboBoxWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":420968,"/size":400,"/vaddr":6442871912,"@id":"?CopyDDEData@@YAPEAXPEAXH@Z"}
 {"/rva":40504,"/size":56,"/vaddr":6442491448,"@id":"?GetIcoCurBpp@@YAKI@Z"}
-{"/rva":187980,"/size":0,"/vaddr":6442638924,"@id":"?MDIRemoveSysMenu@@YAHPEAUHMENU__@@PEAUHWND__@@@Z"}
-{"/rva":388232,"/size":692,"/vaddr":6442839176,"@id":"?MLDeleteText@@YAKPEAUtagED@@@Z"}
-{"/rva":315696,"/size":144,"/vaddr":6442766640,"@id":"?Remove@?$CBaseLocalHook@$06@@UEAA_NPEAPEAVILocalHook@@@Z"}
+{"/rva":187964,"/size":0,"/vaddr":6442638908,"@id":"?MDIRemoveSysMenu@@YAHPEAUHMENU__@@PEAUHWND__@@@Z"}
+{"/rva":388216,"/size":692,"/vaddr":6442839160,"@id":"?MLDeleteText@@YAKPEAUtagED@@@Z"}
+{"/rva":315680,"/size":144,"/vaddr":6442766624,"@id":"?Remove@?$CBaseLocalHook@$06@@UEAA_NPEAPEAVILocalHook@@@Z"}
 {"/rva":49928,"/size":212,"/vaddr":6442500872,"@id":"?ScaleDPIRect@@YAXPEAUtagRECT@@0GGUtagPOINT@@1@Z"}
 {"/rva":688656,"/size":0,"/vaddr":6443139600,"@id":"?gfLogonProcess@@3HA"}
-{"/rva":334212,"/size":188,"/vaddr":6442785156,"@id":"?xxxPressButton@@YAXPEAUtagCBox@@H@Z"}
-{"/rva":208176,"/size":0,"/vaddr":6442659120,"@id":"NtRIMGetDevicePreparsedData"}
-{"/rva":209488,"/size":0,"/vaddr":6442660432,"@id":"NtUserSetSystemMenu"}
+{"/rva":334196,"/size":188,"/vaddr":6442785140,"@id":"?xxxPressButton@@YAXPEAUtagCBox@@H@Z"}
+{"/rva":208160,"/size":0,"/vaddr":6442659104,"@id":"NtRIMGetDevicePreparsedData"}
+{"/rva":209472,"/size":0,"/vaddr":6442660416,"@id":"NtUserSetSystemMenu"}
 {"/rva":154496,"/size":64,"/vaddr":6442605440,"@id":"RegisterWindowMessageW"}
 {"/rva":143456,"/size":304,"/vaddr":6442594400,"@id":"SystemParametersInfoW"}
 {"/rva":72960,"/size":96,"/vaddr":6442523904,"@id":"_GetClientRect"}

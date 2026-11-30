@@ -1,9 +1,9 @@
 {"/rva":161720,"/size":152,"/vaddr":6442612664,"@id":"??_GUserWinPropList@@QEAAPEAXI@Z"}
 {"/rva":142144,"/size":0,"/vaddr":6442593088,"@id":"?RealSystemParametersInfoA@@YAHIIPEAXI@Z"}
-{"/rva":433664,"/size":476,"/vaddr":6442884608,"@id":"?xxxLBDrawLBItem@@YAXPEAUtagLBIV@@HPEAUtagRECT@@HPEAUHBRUSH__@@@Z"}
+{"/rva":433648,"/size":476,"/vaddr":6442884592,"@id":"?xxxLBDrawLBItem@@YAXPEAUtagLBIV@@HPEAUtagRECT@@HPEAUHBRUSH__@@@Z"}
 {"/rva":49412,"/size":124,"/vaddr":6442500356,"@id":"GetScreenRectForDpiContext"}
-{"/rva":207472,"/size":16,"/vaddr":6442658416,"@id":"NtUserInteractiveControlQueryUsage"}
-{"/rva":209872,"/size":16,"/vaddr":6442660816,"@id":"TrackMouseEvent"}
+{"/rva":207456,"/size":16,"/vaddr":6442658400,"@id":"NtUserInteractiveControlQueryUsage"}
+{"/rva":209856,"/size":16,"/vaddr":6442660800,"@id":"TrackMouseEvent"}
 {"/rva":41972,"/size":736,"/vaddr":6442492916,"@id":"_MonitorFromRect"}
 {"/rva":558928,"/size":0,"/vaddr":6443009872,"@id":"__imp_RtlCompareUnicodeString"}
 {"/rva":178080,"/size":16,"/vaddr":6442629024,"@id":"dummySendIMEMessageExAW"}

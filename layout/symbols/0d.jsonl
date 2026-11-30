@@ -2,11 +2,11 @@
 {"/rva":572352,"/size":0,"/vaddr":6443023296,"@id":"??_C@_1BC@GAGKICDE@?$AAd?$AAp?$AAi?$AAA?$AAw?$AAa?$AAr?$AAe@"}
 {"/rva":112948,"/size":220,"/vaddr":6442563892,"@id":"?CliGetPreloadKeyboardLayouts@@YAXPEAUtagFE_KEYBOARDS@@@Z"}
 {"/rva":13412,"/size":84,"/vaddr":6442464356,"@id":"?_GetChildControl@@YAPEAUtagWND@@PEAU1@0@Z"}
-{"/rva":433264,"/size":400,"/vaddr":6442884208,"@id":"?xxxLBButtonUp@@YAXPEAUtagLBIV@@I@Z"}
-{"/rva":192912,"/size":84,"/vaddr":6442643856,"@id":"DrawFocusRect"}
+{"/rva":433248,"/size":400,"/vaddr":6442884192,"@id":"?xxxLBButtonUp@@YAXPEAUtagLBIV@@I@Z"}
+{"/rva":192896,"/size":84,"/vaddr":6442643840,"@id":"DrawFocusRect"}
 {"/rva":106828,"/size":52,"/vaddr":6442557772,"@id":"GetLogicalDpiFromMonitor"}
 {"/rva":153072,"/size":80,"/vaddr":6442604016,"@id":"IsServerSideWindow"}
-{"/rva":206032,"/size":16,"/vaddr":6442656976,"@id":"NtUserGetClipCursor"}
+{"/rva":206016,"/size":16,"/vaddr":6442656960,"@id":"NtUserGetClipCursor"}
 {"/rva":650300,"/size":0,"/vaddr":6443101244,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}
 {"/rva":560808,"/size":0,"/vaddr":6443011752,"@id":"__imp_NtUserConsoleControl"}
-{"/procedure_size":151,"/rva":194304,"/size":151,"/vaddr":6442645248,"@id":"fnEMSETSEL"}
+{"/procedure_size":151,"/rva":194288,"/size":151,"/vaddr":6442645232,"@id":"fnEMSETSEL"}

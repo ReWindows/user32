@@ -1,16 +1,16 @@
-{"/procedure_size":98,"/rva":505664,"/size":98,"/vaddr":6442956608,"@id":"<lambda_5113a1aa92157cbbeb12bbb18a2c6f49>::operator()<HashTable<void *>,unsigned __int64 &>"}
+{"/procedure_size":98,"/rva":505648,"/size":98,"/vaddr":6442956592,"@id":"<lambda_5113a1aa92157cbbeb12bbb18a2c6f49>::operator()<HashTable<void *>,unsigned __int64 &>"}
 {"/rva":572008,"/size":0,"/vaddr":6443022952,"@id":"??_C@_1BK@CJPKHJN@?$AAD?$AAp?$AAi?$AAA?$AAw?$AAa?$AAr?$AAe?$AAn?$AAe?$AAs?$AAs@"}
-{"/rva":478992,"/size":424,"/vaddr":6442929936,"@id":"?ClRespUnadviseAck@@YAHPEAUtagXACT_INFO@@I_J@Z"}
-{"/rva":348888,"/size":216,"/vaddr":6442799832,"@id":"?DumpDDEMessage@@YAXHI_J@Z"}
+{"/rva":478976,"/size":424,"/vaddr":6442929920,"@id":"?ClRespUnadviseAck@@YAHPEAUtagXACT_INFO@@I_J@Z"}
+{"/rva":348872,"/size":216,"/vaddr":6442799816,"@id":"?DumpDDEMessage@@YAXHI_J@Z"}
 {"/rva":105704,"/size":100,"/vaddr":6442556648,"@id":"?ImeSetImc@@YAXPEAUtagIMEUI@@PEAUHIMC__@@@Z"}
-{"/rva":184128,"/size":0,"/vaddr":6442635072,"@id":"?MDIClientWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
-{"/rva":393988,"/size":68,"/vaddr":6442844932,"@id":"?MLIchToYPos@@YAHPEAUtagED@@KH@Z"}
-{"/rva":315696,"/size":0,"/vaddr":6442766640,"@id":"?Remove@?$CBaseLocalHook@$02@@UEAA_NPEAPEAVILocalHook@@@Z"}
-{"/rva":344424,"/size":312,"/vaddr":6442795368,"@id":"?TabTextOut@@YAJPEAUHDC__@@HHPEBGHHPEBHHHH@Z"}
+{"/rva":184112,"/size":0,"/vaddr":6442635056,"@id":"?MDIClientWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
+{"/rva":393972,"/size":68,"/vaddr":6442844916,"@id":"?MLIchToYPos@@YAHPEAUtagED@@KH@Z"}
+{"/rva":315680,"/size":0,"/vaddr":6442766624,"@id":"?Remove@?$CBaseLocalHook@$02@@UEAA_NPEAPEAVILocalHook@@@Z"}
+{"/rva":344408,"/size":312,"/vaddr":6442795352,"@id":"?TabTextOut@@YAJPEAUHDC__@@HHPEBGHHPEBHHHH@Z"}
 {"/rva":690560,"/size":0,"/vaddr":6443141504,"@id":"?gpfnOLERevokeDD@@3P6A_JXZEA"}
-{"/rva":206608,"/size":0,"/vaddr":6442657552,"@id":"GetPointerDeviceProperties"}
+{"/rva":206592,"/size":0,"/vaddr":6442657536,"@id":"GetPointerDeviceProperties"}
 {"/rva":121776,"/size":36,"/vaddr":6442572720,"@id":"LoadKeyboardLayoutW"}
-{"/rva":208432,"/size":0,"/vaddr":6442659376,"@id":"NtUserRealChildWindowFromPoint"}
+{"/rva":208416,"/size":0,"/vaddr":6442659360,"@id":"NtUserRealChildWindowFromPoint"}
 {"/rva":155552,"/size":48,"/vaddr":6442606496,"@id":"ScrollWindowEx"}
 {"/procedure_size":139,"/rva":112800,"/size":139,"/vaddr":6442563744,"@id":"StringCchCopyNW"}
 {"/procedure_size":1640,"/rva":91312,"/size":1640,"/vaddr":6442542256,"@id":"UserCallWinProc"}

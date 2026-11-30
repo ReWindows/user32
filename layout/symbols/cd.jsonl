@@ -2,9 +2,9 @@
 {"/rva":5148,"/size":0,"/vaddr":6442456092,"@id":"?CvtDec@@YAXHPEAPEAG@Z"}
 {"/rva":156724,"/size":0,"/vaddr":6442607668,"@id":"?InternalEnumProps@@YAHPEAUHWND__@@P6AH0PEBGPEAX@Z_JI@Z"}
 {"/rva":68668,"/size":260,"/vaddr":6442519612,"@id":"?SendRegisterMessageToClass@@YAXGIGPEAUHWND__@@H@Z"}
-{"/rva":513152,"/size":160,"/vaddr":6442964096,"@id":"ChildWindowFromPoint"}
+{"/rva":513136,"/size":160,"/vaddr":6442964080,"@id":"ChildWindowFromPoint"}
 {"/rva":178112,"/size":0,"/vaddr":6442629056,"@id":"DdeSetQualityOfService"}
-{"/rva":206208,"/size":0,"/vaddr":6442657152,"@id":"GetExtendedPointerDeviceProperty"}
+{"/rva":206192,"/size":0,"/vaddr":6442657136,"@id":"GetExtendedPointerDeviceProperty"}
 {"/rva":152576,"/size":112,"/vaddr":6442603520,"@id":"RemovePropW"}
 {"/rva":557856,"/size":0,"/vaddr":6443008800,"@id":"__imp_GetCurrentThreadId"}
 {"/rva":562464,"/size":0,"/vaddr":6443013408,"@id":"__imp_NtUserLockWindowStation"}
