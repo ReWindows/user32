@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":161720,"/size":152,"@id":"??_GUserWinPropList@@QEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142144,"/size":805,"@id":"?RealSystemParametersInfoA@@YAHIIPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433648,"/size":476,"@id":"?xxxLBDrawLBItem@@YAXPEAUtagLBIV@@HPEAUtagRECT@@HPEAUHBRUSH__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49412,"/size":124,"@id":"GetScreenRectForDpiContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41972,"/size":736,"@id":"_MonitorFromRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161832,"/size":152,"@id":"??_GUserWinPropList@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142256,"/size":805,"@id":"?RealSystemParametersInfoA@@YAHIIPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436672,"/size":476,"@id":"?xxxLBDrawLBItem@@YAXPEAUtagLBIV@@HPEAUtagRECT@@HPEAUHBRUSH__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49524,"/size":124,"@id":"GetScreenRectForDpiContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42084,"/size":736,"@id":"_MonitorFromRect"}
