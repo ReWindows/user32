@@ -1,4 +1,8 @@
-{"@id":"TrackMouseEvent","symbol_ids":["TrackMouseEvent","TrackMouseEvent_Forwarder"]}
-{"@id":"__imp_load_AnimateWindow","symbol_ids":["__imp_load_AnimateWindow"]}
-{"@id":"__imp_load_DwmGetDxRgn","symbol_ids":["__imp_load_DwmGetDxRgn"]}
-{"@id":"__imp_load_GetWindowRect","symbol_ids":["__imp_load_GetWindowRect"]}
+{"@id":"??_GUserWinPropList@@QEAAPEAXI@Z","symbol_ids":["??_GUserWinPropList@@QEAAPEAXI@Z"]}
+{"@id":"?GetItemInfo@Menus@@YA_NPEAUHMENU__@@I_NPEAUtagMENUITEMINFOW@@1@Z","symbol_ids":["?GetItemInfo@Menus@@YA_NPEAUHMENU__@@I_NPEAUtagMENUITEMINFOW@@1@Z"]}
+{"@id":"?GetNextFilePtr@@YAPEAEQEAU_FILEINFO@@K@Z","symbol_ids":["?GetNextFilePtr@@YAPEAEQEAU_FILEINFO@@K@Z"]}
+{"@id":"?RealSystemParametersInfoA@@YAHIIPEAXI@Z","symbol_ids":["?RealSystemParametersInfoA@@YAHIIPEAXI@Z","RealSystemParametersInfoA"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_GE_EssentialsBundle_S@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_GE_EssentialsBundle_S@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
+{"@id":"?UAHEnsureThemedMenu@Menus@@YA_NPEAUtagUMENU@@PEAUHWND__@@PEAUHDC__@@@Z","symbol_ids":["?UAHEnsureThemedMenu@Menus@@YA_NPEAUtagUMENU@@PEAUHWND__@@PEAUHDC__@@@Z"]}
+{"@id":"?xxxLBDrawLBItem@@YAXPEAUtagLBIV@@HPEAUtagRECT@@HPEAUHBRUSH__@@@Z","symbol_ids":["?xxxLBDrawLBItem@@YAXPEAUtagLBIV@@HPEAUtagRECT@@HPEAUHBRUSH__@@@Z","xxxLBDrawLBItem"]}
+{"@id":"_MonitorFromRect","symbol_ids":["_MonitorFromRect"]}

@@ -1,4 +1,10 @@
-{"@id":"DrawIconEx","symbol_ids":["DrawIconEx","DrawIconEx_Forwarder"]}
-{"@id":"GetCursor","symbol_ids":["GetCursor","GetCursor_Forwarder"]}
-{"@id":"GetPointerFrameInfo","symbol_ids":["GetPointerFrameInfo","GetPointerFrameInfo_Forwarder"]}
-{"@id":"__imp_load_CloseWindow","symbol_ids":["__imp_load_CloseWindow"]}
+{"@id":"<lambda_68758b0df16dd0fe2195454aa3af65c7>::operator()","symbol_ids":["<lambda_68758b0df16dd0fe2195454aa3af65c7>::operator()"]}
+{"@id":"??0_SHAREDPROP@@QEAA@XZ","symbol_ids":["??0_SHAREDPROP@@QEAA@XZ"]}
+{"@id":"?InitializeCsrUserPfn@@YAHXZ","symbol_ids":["?InitializeCsrUserPfn@@YAHXZ"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_GE_EssentialsBundle_R@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_GE_EssentialsBundle_R@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
+{"@id":"DrawIconEx","symbol_ids":["DrawIconEx"]}
+{"@id":"GetCursor","symbol_ids":["GetCursor","NtUserGetCursor"]}
+{"@id":"GetPointerFrameInfo","symbol_ids":["GetPointerFrameInfo"]}
+{"@id":"RegisterFrostWindow","symbol_ids":["RegisterFrostWindow"]}
+{"@id":"SetDeskWallpaper","symbol_ids":["SetDeskWallpaper"]}
+{"@id":"`QdcCompat::ConvertPathModalityToDisplayConfig'::`2'::AUTO::~AUTO","symbol_ids":["`QdcCompat::ConvertPathModalityToDisplayConfig'::`2'::AUTO::~AUTO"]}

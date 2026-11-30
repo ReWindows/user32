@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":96160,"/size":96,"@id":"OpenWindowStationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108424,"/size":136,"@id":"__GSHandlerCheckCommon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27322,"/size":139,"@id":"__imp_load_GetPropW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29081,"/size":18,"@id":"__imp_load_GetWindowLongPtrW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18428,"/size":18,"@id":"__imp_load_RegisterSuspendResumeNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21018,"/size":18,"@id":"__imp_load_SetWindowCompositionAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214872,"/size":44,"@id":"?FixupCallbackPointers@@YAXPEAU_CAPTUREBUF@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568148,"/size":308,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ValUxPerf2@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404828,"/size":392,"@id":"?GetCursorHeight@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572128,"/size":240,"@id":"GetMagnificationInputTransformForMonitor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189552,"/size":76,"@id":"OpenWindowStationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":745223,"/size":87,"@id":"_MonitorFromRect$filt$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":743964,"/size":100,"@id":"__GSHandlerCheckCommon"}

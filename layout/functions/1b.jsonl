@@ -1,5 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":87520,"/size":96,"@id":"RealChildWindowFromPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55424,"/size":80,"@id":"SetMenuContextHelpId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17397,"/size":18,"@id":"__imp_load_GetGuiResources"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27749,"/size":18,"@id":"__imp_load_GetMessageExtraInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34620,"/size":18,"@id":"__imp_load_InitializeInputDeviceInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362096,"/size":16,"@id":"#ordinal1554"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549484,"/size":484,"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246080,"/size":400,"@id":"EditWndProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25936,"/size":456,"@id":"GetWindowBordersForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":638216,"/size":178,"@id":"Menus::RevalidateChildPopup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":664816,"/size":96,"@id":"SetMenuContextHelpId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479888,"/size":32,"@id":"SetWindowsHookA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":670928,"/size":32,"@id":"UMenuWndProcW"}

@@ -1,5 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":83472,"/size":64,"@id":"GetDesktopWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78432,"/size":144,"@id":"QueryDisplayConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36128,"/size":80,"@id":"ShowCaret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10015,"/size":18,"@id":"__imp_load_ChangeWindowMessageFilterEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16340,"/size":18,"@id":"__imp_load_GetClipboardFormatNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434868,"/size":436,"@id":"?AppendToWindowsMenu@@YAHPEAUtagWND@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189628,"/size":402,"@id":"?CommonOpenWindowStation@@YAPEAUHWINSTA__@@PEBU_UNICODE_STRING@@HK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424300,"/size":156,"@id":"?GetCurrentProcessName@@YAHPEAGH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174144,"/size":116,"@id":"?LocalToGlobalAtom@@YAGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442560,"/size":976,"@id":"?MB_DlgProc@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309864,"/size":330,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":615040,"/size":94,"@id":"Menus::RemoveUAHCacheEntryLocked"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469744,"/size":16,"@id":"NtUserRegisterErrorReportingDialog"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203696,"/size":640,"@id":"QueryDisplayConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360448,"/size":28,"@id":"ShowCaret"}

@@ -1,4 +1,11 @@
-{"@id":"GrayStringA","symbol_ids":["GrayStringA","GrayStringA_Forwarder"]}
-{"@id":"__imp_load_GetDlgItemInt","symbol_ids":["__imp_load_GetDlgItemInt"]}
-{"@id":"__imp_load_GetProcessDpiAwarenessInternal","symbol_ids":["__imp_load_GetProcessDpiAwarenessInternal"]}
-{"@id":"__imp_load_MessageBoxTimeoutA","symbol_ids":["__imp_load_MessageBoxTimeoutA"]}
+{"@id":"?ClStartRequest@@YAHPEAUtagXACT_INFO@@@Z","symbol_ids":["?ClStartRequest@@YAHPEAUtagXACT_INFO@@@Z"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_10_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_10_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
+{"@id":"?xxxLBSetCount@@YAHPEAUtagLBIV@@H@Z","symbol_ids":["?xxxLBSetCount@@YAHPEAUtagLBIV@@H@Z"]}
+{"@id":"CharLowerW","symbol_ids":["CharLowerW","CharLowerWStub"]}
+{"@id":"DrawFrameControl$fin$0","symbol_ids":["DrawFrameControl$fin$0"]}
+{"@id":"GrayStringA","symbol_ids":["GrayStringA"]}
+{"@id":"Menus::MakeRtoL","symbol_ids":["Menus::MakeRtoL"]}
+{"@id":"NtRIMAreSiblingDevices","symbol_ids":["NtRIMAreSiblingDevices","RIMAreSiblingDevices"]}
+{"@id":"NtRIMQueryDevicePath","symbol_ids":["NtRIMQueryDevicePath","RIMQueryDevicePath"]}
+{"@id":"__xxxClientDrawMenuBarUnderlines","symbol_ids":["__xxxClientDrawMenuBarUnderlines"]}
+{"@id":"wil_details_FeatureReporting_ReportUsageToService","symbol_ids":["wil_details_FeatureReporting_ReportUsageToService"]}
