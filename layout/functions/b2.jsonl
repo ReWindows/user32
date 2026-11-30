@@ -1,4 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":62528,"/size":256,"@id":"CreateIconIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26288,"/size":18,"@id":"__imp_load_AdjustWindowRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27417,"/size":18,"@id":"__imp_load_GetDpiForWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33347,"/size":18,"@id":"__imp_load_RegisterPointerDeviceNotifications"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409680,"/size":152,"@id":"#ordinal2001"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47504,"/size":48,"@id":"?DefWindowProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468080,"/size":100,"@id":"?ECNextIch@@YAKPEAUtagED@@PEADK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486984,"/size":220,"@id":"?GetMouseKeyState@@YAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126216,"/size":1068,"@id":"?SLDrawText@@YAXPEAUtagED@@PEAUHDC__@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406496,"/size":32,"@id":"CharNextExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26464,"/size":1180,"@id":"CreateIconIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583508,"/size":48,"@id":"Feature_FixSetScrollInfoNullArg__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101272,"/size":60,"@id":"GetResizableBorderHeightForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":677141,"/size":42,"@id":"`xxxCBUpdateListBoxWindow'::`1'::fin$0"}

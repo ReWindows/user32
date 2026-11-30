@@ -1,4 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9308,"/size":84,"@id":"IsChangeWindowMessageFilterExPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33612,"/size":18,"@id":"__imp_load_GetPointerDevices"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21347,"/size":18,"@id":"__imp_load_GetResizeDCompositionSynchronizationObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26360,"/size":18,"@id":"__imp_load_GetTopWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582576,"/size":48,"@id":"#ordinal1551"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474336,"/size":16,"@id":"#ordinal2656"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141328,"/size":143,"@id":"?ECLock@@YAPEADPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":653756,"/size":380,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_10_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427564,"/size":304,"@id":"?ProcessAsyncDDEMsg@@YAXPEAUtagCONV_INFO@@IPEAUHWND__@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159376,"/size":176,"@id":"?fnHkINLPCWPSTRUCTA@@YA_JPEAUtagWND@@I_K_J1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":635328,"/size":32,"@id":"FilteredProcessRedirectingWndProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97024,"/size":676,"@id":"GetScreenRectForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":674533,"/size":28,"@id":"SystemParametersInfoA$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":618676,"/size":88,"@id":"WPP_SF_dL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155488,"/size":420,"@id":"__ClientLoadLibrary"}
