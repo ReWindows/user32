@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":166332,"/size":451,"@id":"?CreateAniIcon@@YAPEAUHICON__@@PEBGPEAGHPEAKHPEAPEAU1@K2K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413732,"/size":340,"@id":"?HFill@@YAPEAUHLP@@PEBDK_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":305420,"/size":260,"@id":"?PreprocessTouchInputMessage@@YAHI_KPEA_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":439272,"/size":144,"@id":"?SetSelected@@YAXPEAUtagLBIV@@HHI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166236,"/size":451,"@id":"?CreateAniIcon@@YAPEAUHICON__@@PEBGPEAGHPEAKHPEAPEAU1@K2K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411108,"/size":340,"@id":"?HFill@@YAPEAUHLP@@PEBDK_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302796,"/size":260,"@id":"?PreprocessTouchInputMessage@@YAHI_KPEA_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436008,"/size":144,"@id":"?SetSelected@@YAXPEAUtagLBIV@@HHI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12500,"/size":380,"@id":"ClientFrame"}
-{"/cfg_edges":[],"/instructions":[],"/rva":576256,"/size":80,"@id":"GetMenuStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":329584,"/size":80,"@id":"GetTabbedTextExtentW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110864,"/size":36,"@id":"OffsetRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572960,"/size":80,"@id":"GetMenuStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326960,"/size":80,"@id":"GetTabbedTextExtentW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110832,"/size":36,"@id":"OffsetRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4688,"/size":272,"@id":"SystemParametersInfoA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13664,"/size":112,"@id":"__fnINOUTLPMEASUREITEMSTRUCT"}

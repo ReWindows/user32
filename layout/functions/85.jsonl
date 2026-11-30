@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":482612,"/size":744,"@id":"?ErrorMessageInst@@YAHPEAU_MSGBOXDATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125992,"/size":116,"@id":"?GetACPCharSet@@YAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193532,"/size":272,"@id":"?wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState@@YA?ATwil_details_FeatureStateCache@@PEAT1@T1@PEBUwil_details_FeatureDescriptor@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187600,"/size":16,"@id":"GetLayeredWindowAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187776,"/size":16,"@id":"GetPointerDeviceInputSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190560,"/size":16,"@id":"NtUserSetKeyboardState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479312,"/size":744,"@id":"?ErrorMessageInst@@YAHPEAU_MSGBOXDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125896,"/size":116,"@id":"?GetACPCharSet@@YAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187504,"/size":16,"@id":"GetLayeredWindowAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187680,"/size":16,"@id":"GetPointerDeviceInputSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190464,"/size":16,"@id":"NtUserSetKeyboardState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16416,"/size":48,"@id":"ReportInertia"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569088,"/size":112,"@id":"__fnINLPCOMPAREITEMSTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565792,"/size":112,"@id":"__fnINLPCOMPAREITEMSTRUCT"}
