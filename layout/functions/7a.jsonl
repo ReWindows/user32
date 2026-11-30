@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":10176,"/size":24,"@id":"#ordinal2540"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312864,"/size":48,"@id":"CascadeChildWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399680,"/size":144,"@id":"EditWndProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88544,"/size":80,"@id":"GetClassInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118896,"/size":352,"@id":"IsWindowVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321008,"/size":32,"@id":"IsWow64Message"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473792,"/size":192,"@id":"LBPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494112,"/size":416,"@id":"MessageBoxIndirectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200928,"/size":16,"@id":"NtDCompositionSetChannelCallbackId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207344,"/size":16,"@id":"NtGdiMakeObjectUnXferable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208384,"/size":16,"@id":"NtGdiXLATEOBJ_hGetColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213120,"/size":16,"@id":"NtUserShowSystemCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317072,"/size":20,"@id":"SetWindowContextHelpId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517924,"/size":448,"@id":"SvSpontRequest"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557308,"/size":456,"@id":"TouchTargetingIntersectSegment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122672,"/size":392,"@id":"ValidateMENUITEMINFO"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16432,"/size":272,"@id":"__fnINDEVICECHANGE"}

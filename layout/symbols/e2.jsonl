@@ -1,0 +1,14 @@
+{"/rva":312128,"/size":0,"/vaddr":6442763072,"@id":"#ordinal2506"}
+{"/rva":18112,"/size":68,"/vaddr":6442469056,"@id":"CopyMsgMask"}
+{"/rva":157264,"/size":64,"/vaddr":6442608208,"@id":"CreateDesktopW"}
+{"/rva":110144,"/size":160,"/vaddr":6442561088,"@id":"GetQueueStatus"}
+{"/rva":35424,"/size":72,"/vaddr":6442486368,"@id":"GetRegistryKeyDWORDValue"}
+{"/rva":543376,"/size":0,"/vaddr":6442994320,"@id":"IsCharUpperA"}
+{"/rva":200048,"/size":0,"/vaddr":6442650992,"@id":"NtGdiRemoveFontMemResourceEx"}
+{"/rva":212880,"/size":0,"/vaddr":6442663824,"@id":"SetShellWindowEx"}
+{"/rva":503264,"/size":96,"/vaddr":6442954208,"@id":"SetSystemCursor"}
+{"/rva":213152,"/size":0,"/vaddr":6442664096,"@id":"ShutdownBlockReasonQuery"}
+{"/rva":95980,"/size":84,"/vaddr":6442546924,"@id":"ValidateCHandle"}
+{"/rva":205344,"/size":16,"/vaddr":6442656288,"@id":"ZwGdiDvpColorControl"}
+{"/rva":213760,"/size":0,"/vaddr":6442664704,"@id":"dummyImmGetConversionStatus"}
+{"/rva":453992,"/size":424,"/vaddr":6442904936,"@id":"xxxFindString"}

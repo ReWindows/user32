@@ -1,0 +1,14 @@
+{"@id":"CreateCursor","symbol_ids":["CreateCursor"]}
+{"@id":"CreateIcoCurIndirect","symbol_ids":["CreateIcoCurIndirect"]}
+{"@id":"MB_UpdateDlgItem","symbol_ids":["MB_UpdateDlgItem"]}
+{"@id":"NtDCompositionRegisterThumbnailVisual","symbol_ids":["NtDCompositionRegisterThumbnailVisual","ZwDCompositionRegisterThumbnailVisual"]}
+{"@id":"NtDCompositionSetResourceHandleProperty","symbol_ids":["NtDCompositionSetResourceHandleProperty","ZwDCompositionSetResourceHandleProperty"]}
+{"@id":"NtDCompositionTelemetryAnimationScenarioUnreference","symbol_ids":["NtDCompositionTelemetryAnimationScenarioUnreference","ZwDCompositionTelemetryAnimationScenarioUnreference"]}
+{"@id":"NtGdiDdDDICreateContext","symbol_ids":["NtGdiDdDDICreateContext","ZwGdiDdDDICreateContext"]}
+{"@id":"NtGdiDdFlip","symbol_ids":["NtGdiDdFlip","ZwGdiDdFlip"]}
+{"@id":"NtGdiSTROBJ_bGetAdvanceWidths","symbol_ids":["NtGdiSTROBJ_bGetAdvanceWidths","ZwGdiSTROBJ_bGetAdvanceWidths"]}
+{"@id":"NtGdiXFORMOBJ_bApplyXform","symbol_ids":["NtGdiXFORMOBJ_bApplyXform","ZwGdiXFORMOBJ_bApplyXform"]}
+{"@id":"NtUserEvent","symbol_ids":["NtUserEvent","ZwUserEvent"]}
+{"@id":"NtUserMNDragOver","symbol_ids":["NtUserMNDragOver","ZwUserMNDragOver"]}
+{"@id":"NtUserRealWaitMessageEx","symbol_ids":["NtUserRealWaitMessageEx","ZwUserRealWaitMessageEx"]}
+{"@id":"UserRealizePalette","symbol_ids":["UserRealizePalette"]}

@@ -1,0 +1,11 @@
+{"@id":"CreateScreenBitmap","symbol_ids":["CreateScreenBitmap"]}
+{"@id":"DdeDisconnect","symbol_ids":["DdeDisconnect"]}
+{"@id":"DestroyWindow","symbol_ids":["DestroyWindow","NtUserDestroyWindow","ZwUserDestroyWindow"]}
+{"@id":"NtGdiDdDDICheckExclusiveOwnership","symbol_ids":["NtGdiDdDDICheckExclusiveOwnership","ZwGdiDdDDICheckExclusiveOwnership"]}
+{"@id":"NtGdiDdDDIGetProcessSchedulingPriorityClass","symbol_ids":["NtGdiDdDDIGetProcessSchedulingPriorityClass","ZwGdiDdDDIGetProcessSchedulingPriorityClass"]}
+{"@id":"NtGdiDdGetDC","symbol_ids":["NtGdiDdGetDC","ZwGdiDdGetDC"]}
+{"@id":"NtGdiGetCurrentDpiInfo","symbol_ids":["NtGdiGetCurrentDpiInfo","ZwGdiGetCurrentDpiInfo"]}
+{"@id":"NtUserBuildHimcList","symbol_ids":["NtUserBuildHimcList","ZwUserBuildHimcList"]}
+{"@id":"__ClientLpkDrawTextEx","symbol_ids":["__ClientLpkDrawTextEx"]}
+{"@id":"__fnIMECONTROL","symbol_ids":["__fnIMECONTROL"]}
+{"@id":"__tailMerge_WINSTA_dll","symbol_ids":["__tailMerge_WINSTA_dll"]}

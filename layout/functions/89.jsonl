@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":212816,"/size":16,"@id":"#ordinal2549"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19968,"/size":88,"@id":"CreateMenuFromResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465856,"/size":176,"@id":"DlgDirSelectExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376632,"/size":312,"@id":"ECNcDestroyHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144368,"/size":48,"@id":"GetProcessDpiAwarenessInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203776,"/size":16,"@id":"NtGdiDdDDIPollDisplayChildren"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151792,"/size":128,"@id":"__fnINLPDRAWITEMSTRUCT"}

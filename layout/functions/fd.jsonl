@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":357744,"/size":48,"@id":"GetAltTabInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20224,"/size":48,"@id":"LoadCursorA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413688,"/size":184,"@id":"MLKillFocus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107712,"/size":304,"@id":"PeekMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80332,"/size":60,"@id":"_GetClassLongPtr"}

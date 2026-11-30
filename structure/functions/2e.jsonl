@@ -1,0 +1,8 @@
+{"@id":"GetParentDialog","symbol_ids":["GetParentDialog"]}
+{"@id":"NtGdiQueryFontAssocInfo","symbol_ids":["NtGdiQueryFontAssocInfo","ZwGdiQueryFontAssocInfo"]}
+{"@id":"NtUserHwndQueryRedirectionInfo","symbol_ids":["NtUserHwndQueryRedirectionInfo","ZwUserHwndQueryRedirectionInfo"]}
+{"@id":"RealGetSystemMetrics","symbol_ids":["RealGetSystemMetrics"]}
+{"@id":"RegisterIMEClass","symbol_ids":["RegisterIMEClass"]}
+{"@id":"ValidateMENUINFO","symbol_ids":["ValidateMENUINFO"]}
+{"@id":"memcmp","symbol_ids":["memcmp"]}
+{"@id":"xxxMDIDestroy","symbol_ids":["xxxMDIDestroy"]}

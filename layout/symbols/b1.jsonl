@@ -1,0 +1,16 @@
+{"/rva":148064,"/size":0,"/vaddr":6442599008,"@id":"CharNextA"}
+{"/rva":436928,"/size":308,"/vaddr":6442887872,"@id":"CopyBitmap"}
+{"/rva":195728,"/size":0,"/vaddr":6442646672,"@id":"InvalidateRect"}
+{"/rva":202944,"/size":0,"/vaddr":6442653888,"@id":"NtGdiDdDDIFreeGpuVirtualAddress"}
+{"/rva":205904,"/size":0,"/vaddr":6442656848,"@id":"NtGdiEngDeletePath"}
+{"/rva":210896,"/size":0,"/vaddr":6442661840,"@id":"NtUserGetWindowCompositionInfo"}
+{"/rva":211984,"/size":0,"/vaddr":6442662928,"@id":"NtUserRegisterEdgy"}
+{"/rva":421144,"/size":564,"/vaddr":6442872088,"@id":"SLChangeSelection"}
+{"/rva":431868,"/size":260,"/vaddr":6442882812,"@id":"SLSetFocus"}
+{"/rva":151472,"/size":320,"/vaddr":6442602416,"@id":"VersionRegisterClass"}
+{"/rva":133344,"/size":320,"/vaddr":6442584288,"@id":"WCSToMBEx"}
+{"/rva":207248,"/size":16,"/vaddr":6442658192,"@id":"ZwGdiHT_Get8BPPMaskPalette"}
+{"/rva":197984,"/size":16,"/vaddr":6442648928,"@id":"ZwUserGetDCEx"}
+{"/rva":149072,"/size":112,"/vaddr":6442600016,"@id":"__fnINSTRING"}
+{"/rva":661360,"/size":0,"/vaddr":6443112304,"@id":"gfTimerExceptionsSuppressed"}
+{"/rva":663816,"/size":0,"/vaddr":6443114760,"@id":"pwcHighContrastScheme"}

@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":210672,"/size":16,"@id":"#ordinal2541"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209264,"/size":16,"@id":"#ordinal2550"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310720,"/size":128,"@id":"CloseGestureInfoHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146864,"/size":80,"@id":"DeferWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190128,"/size":188,"@id":"ExitWindowsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210832,"/size":16,"@id":"GetUpdatedClipboardFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452280,"/size":120,"@id":"LBInitDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165628,"/size":260,"@id":"MakeMenuItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206400,"/size":16,"@id":"NtGdiForceUFIMapping"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211856,"/size":16,"@id":"NtUserQueryDisplayConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213216,"/size":16,"@id":"NtUserSoundSentry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181224,"/size":56,"@id":"ReadFilePtr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146976,"/size":44,"@id":"RealGetQueueStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503568,"/size":160,"@id":"_CreateWindowEx"}

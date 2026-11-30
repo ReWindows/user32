@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":210224,"/size":16,"@id":"GetGuiResources"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171740,"/size":112,"@id":"GetRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201648,"/size":16,"@id":"NtGdiCancelDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207424,"/size":16,"@id":"NtGdiOffsetClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210240,"/size":16,"@id":"NtUserGetHimetricScaleFactorFromPixelLocation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212016,"/size":16,"@id":"NtUserRegisterHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190544,"/size":192,"@id":"RegisterDManipHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474512,"/size":208,"@id":"SetMagnificationDesktopColorEffect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316832,"/size":16,"@id":"SetProgmanWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129824,"/size":32,"@id":"SetRectEmpty"}

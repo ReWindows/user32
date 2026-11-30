@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":371844,"/size":304,"@id":"FindMnemChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536240,"/size":64,"@id":"GetWindowModuleFileName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106664,"/size":376,"@id":"InitClientDrawing"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469232,"/size":92,"@id":"LBEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95544,"/size":104,"@id":"LocalToGlobalAtom"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215107,"/size":28,"@id":"MDIRedrawFrame$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207360,"/size":16,"@id":"NtGdiMakeObjectXferable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208448,"/size":16,"@id":"NtOpenCompositionSurfaceDirtyRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199936,"/size":16,"@id":"NtUserCallHwnd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360784,"/size":528,"@id":"UserLpkPSMTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534424,"/size":216,"@id":"ValidateTransaction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457464,"/size":260,"@id":"xxxLBSetCurSel"}

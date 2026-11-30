@@ -1,0 +1,16 @@
+{"@id":"#ordinal2005","symbol_ids":["#ordinal2005","NtUserSetChildWindowNoActivate","ZwUserSetChildWindowNoActivate"]}
+{"@id":"#ordinal2509","symbol_ids":["#ordinal2509","NtUserAcquireIAMKey","ZwUserAcquireIAMKey"]}
+{"@id":"#ordinal2523","symbol_ids":["#ordinal2523","InternalGetWindow"]}
+{"@id":"DialogBoxIndirectParamA","symbol_ids":["DialogBoxIndirectParamA"]}
+{"@id":"GetDisplayAutoRotationPreferences","symbol_ids":["GetDisplayAutoRotationPreferences","NtUserGetDisplayAutoRotationPreferences","ZwUserGetDisplayAutoRotationPreferences"]}
+{"@id":"GetMenuCheckMarkDimensions","symbol_ids":["GetMenuCheckMarkDimensions"]}
+{"@id":"GetWindowRect","symbol_ids":["GetWindowRect"]}
+{"@id":"NeedsDisplayWarning","symbol_ids":["NeedsDisplayWarning"]}
+{"@id":"NtGdiCheckBitmapBits","symbol_ids":["NtGdiCheckBitmapBits","ZwGdiCheckBitmapBits"]}
+{"@id":"NtGdiDdDDIGetPresentHistory","symbol_ids":["NtGdiDdDDIGetPresentHistory","ZwGdiDdDDIGetPresentHistory"]}
+{"@id":"NtSetCompositionSurfaceStatistics","symbol_ids":["NtSetCompositionSurfaceStatistics","ZwSetCompositionSurfaceStatistics"]}
+{"@id":"NtUserRemoveProp","symbol_ids":["NtUserRemoveProp","ZwUserRemoveProp"]}
+{"@id":"__ClientRevokeDragDrop","symbol_ids":["__ClientRevokeDragDrop"]}
+{"@id":"mndtDrop","symbol_ids":["mndtDrop"]}
+{"@id":"xxxBNOwnerDraw","symbol_ids":["xxxBNOwnerDraw"]}
+{"@id":"xxxCBSetEditItemHeight","symbol_ids":["xxxCBSetEditItemHeight"]}

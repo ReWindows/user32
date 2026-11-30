@@ -1,0 +1,13 @@
+{"@id":"AddClipboardFormatListener","symbol_ids":["AddClipboardFormatListener","NtUserAddClipboardFormatListener","ZwUserAddClipboardFormatListener"]}
+{"@id":"AnimateBlend","symbol_ids":["AnimateBlend"]}
+{"@id":"DIBFromBitmap","symbol_ids":["DIBFromBitmap"]}
+{"@id":"DialogBox2","symbol_ids":["DialogBox2"]}
+{"@id":"EnumWindowsWorker","symbol_ids":["EnumWindowsWorker"]}
+{"@id":"GetScrollInfo","symbol_ids":["GetScrollInfo"]}
+{"@id":"InternalFindWindowExW","symbol_ids":["InternalFindWindowExW"]}
+{"@id":"LoadImageInternal","symbol_ids":["LoadImageInternal"]}
+{"@id":"NtGdiPATHOBJ_vEnumStart","symbol_ids":["NtGdiPATHOBJ_vEnumStart","ZwGdiPATHOBJ_vEnumStart"]}
+{"@id":"NtUserRegisterBSDRWindow","symbol_ids":["NtUserRegisterBSDRWindow","RegisterBSDRWindow","ZwUserRegisterBSDRWindow"]}
+{"@id":"PSMGetTextExtent","symbol_ids":["PSMGetTextExtent"]}
+{"@id":"RegisterUserApiHook","symbol_ids":["RegisterUserApiHook"]}
+{"@id":"__fnINLPDELETEITEMSTRUCT","symbol_ids":["__fnINLPDELETEITEMSTRUCT"]}

@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":209760,"/size":16,"@id":"#ordinal2510"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6624,"/size":176,"@id":"CheckRadioButton"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376120,"/size":512,"@id":"ECNcCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80272,"/size":60,"@id":"GetClassLongPtrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321456,"/size":28,"@id":"MenuWndProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203744,"/size":16,"@id":"NtGdiDdDDIOutputDuplReleaseFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206912,"/size":16,"@id":"NtGdiGetNumberOfPhysicalMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209312,"/size":16,"@id":"NtUserCreateInputContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180004,"/size":88,"@id":"ReadChunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427164,"/size":1124,"@id":"SLKeyDown"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316800,"/size":32,"@id":"SetProcessDefaultLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537056,"/size":112,"@id":"SetWindowTextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143200,"/size":128,"@id":"__fnOUTLPCOMBOBOXINFO"}

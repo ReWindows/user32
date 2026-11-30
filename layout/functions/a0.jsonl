@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":326576,"/size":316,"@id":"#ordinal1502"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159680,"/size":16,"@id":"CharLowerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323248,"/size":128,"@id":"CreateAcceleratorTableA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324576,"/size":96,"@id":"LoadAcceleratorsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199088,"/size":16,"@id":"NtGdiGetFontData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213664,"/size":16,"@id":"NtUserSetClassLongPtr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89856,"/size":48,"@id":"PowerNotificationCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436048,"/size":176,"@id":"PrivateExtractIconsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472252,"/size":1096,"@id":"xxxLBSize"}

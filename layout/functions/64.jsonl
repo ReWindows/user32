@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":105808,"/size":856,"@id":"ClientThreadSetup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148032,"/size":16,"@id":"DestroyCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132064,"/size":16,"@id":"EnumDesktopsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210048,"/size":16,"@id":"GetCursorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24216,"/size":200,"@id":"GetIconIdEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120504,"/size":232,"@id":"GetMenuItemInfoInternalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552792,"/size":72,"@id":"GetWindowBorders"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403240,"/size":264,"@id":"MLCalcXOffset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203840,"/size":16,"@id":"NtGdiDdDDIQueryAdapterInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205232,"/size":16,"@id":"NtGdiDescribePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207008,"/size":16,"@id":"NtGdiGetPhysicalMonitorDescription"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196528,"/size":16,"@id":"NtUserDispatchMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196752,"/size":16,"@id":"NtUserGetAsyncKeyState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423500,"/size":1020,"@id":"SLDrawText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158816,"/size":32,"@id":"SetCaretPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299728,"/size":4168,"@id":"xxxBNDrawText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455972,"/size":204,"@id":"xxxLBGetBrush"}

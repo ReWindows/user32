@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":159712,"/size":32,"@id":"#ordinal2514"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111696,"/size":96,"@id":"DrawTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209904,"/size":16,"@id":"GetAutoRotationState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538368,"/size":176,"@id":"GetKeyNameTextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32060,"/size":116,"@id":"HowManyColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199680,"/size":16,"@id":"NtGdiGetBitmapDimension"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208288,"/size":16,"@id":"NtGdiUpdateColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212720,"/size":16,"@id":"NtUserSetManipulationInputTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213520,"/size":16,"@id":"NtUserUserHandleGrantAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136912,"/size":96,"@id":"RegisterClipboardFormatA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517508,"/size":416,"@id":"SvSpontPoke"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182660,"/size":60,"@id":"ValidateAnih"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105128,"/size":120,"@id":"_MonitorFromWindow"}

@@ -1,0 +1,16 @@
+{"/rva":378992,"/size":308,"/vaddr":6442829936,"@id":"ECSetMargin"}
+{"/rva":73472,"/size":96,"/vaddr":6442524416,"@id":"GetAppCompatFlags2"}
+{"/rva":52240,"/size":112,"/vaddr":6442503184,"@id":"ImeWndProcW"}
+{"/rva":211184,"/size":0,"/vaddr":6442662128,"@id":"InitializePointerDeviceInjection"}
+{"/rva":442304,"/size":4036,"/vaddr":6442893248,"@id":"ListBoxWndProcWorker"}
+{"/rva":202080,"/size":0,"/vaddr":6442653024,"@id":"NtGdiDDCCISetVCPFeature"}
+{"/rva":203152,"/size":0,"/vaddr":6442654096,"@id":"NtGdiDdDDIGetRuntimeData"}
+{"/rva":204144,"/size":0,"/vaddr":6442655088,"@id":"NtGdiDdDDISetContextSchedulingPriority"}
+{"/rva":208192,"/size":0,"/vaddr":6442659136,"@id":"NtGdiStrokePath"}
+{"/rva":210112,"/size":0,"/vaddr":6442661056,"@id":"NtUserGetDisplayAutoRotationPreferencesByProcessId"}
+{"/rva":309072,"/size":384,"/vaddr":6442760016,"@id":"Scale2424"}
+{"/rva":206320,"/size":16,"/vaddr":6442657264,"@id":"ZwGdiFONTOBJ_pvTrueTypeFontFile"}
+{"/rva":196960,"/size":16,"/vaddr":6442647904,"@id":"ZwUserSetFocus"}
+{"/rva":96404,"/size":328,"/vaddr":6442547348,"@id":"_NextControl"}
+{"/rva":561824,"/size":0,"/vaddr":6443012768,"@id":"__imp_GetRegionData"}
+{"/rva":562152,"/size":0,"/vaddr":6443013096,"@id":"__imp_GlobalGetAtomNameA"}

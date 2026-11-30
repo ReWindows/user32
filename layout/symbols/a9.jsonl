@@ -1,0 +1,17 @@
+{"/rva":523744,"/size":32,"/vaddr":6442974688,"@id":"AnimInc"}
+{"/rva":158848,"/size":0,"/vaddr":6442609792,"@id":"CharLowerW"}
+{"/procedure_size":28,"/rva":548775,"/size":28,"/vaddr":6442999719,"@id":"DrawFrameControl$fin$0"}
+{"/rva":549164,"/size":304,"/vaddr":6443000108,"@id":"DrawIt"}
+{"/rva":538160,"/size":48,"/vaddr":6442989104,"@id":"GetAltTabInfoA"}
+{"/rva":551904,"/size":224,"/vaddr":6443002848,"@id":"GetPrefixCount"}
+{"/rva":314800,"/size":96,"/vaddr":6442765744,"@id":"GrayStringA"}
+{"/rva":556384,"/size":80,"/vaddr":6443007328,"@id":"IsHelpParent"}
+{"/rva":492264,"/size":1256,"/vaddr":6442943208,"@id":"MB_UpdateDlgHdr"}
+{"/rva":204992,"/size":0,"/vaddr":6442655936,"@id":"NtGdiDdQueryDirectDrawObject"}
+{"/rva":199312,"/size":0,"/vaddr":6442650256,"@id":"NtGdiSetMiterLimit"}
+{"/rva":199184,"/size":16,"/vaddr":6442650128,"@id":"ZwUserDestroyMenu"}
+{"/rva":562968,"/size":0,"/vaddr":6443013912,"@id":"__imp_GetCurrentProcess"}
+{"/rva":561648,"/size":0,"/vaddr":6443012592,"@id":"__imp_OffsetWindowOrgEx"}
+{"/rva":580320,"/size":0,"/vaddr":6443031264,"@id":"mpStyleCbr"}
+{"/rva":661448,"/size":0,"/vaddr":6443112392,"@id":"pfnLocalLock"}
+{"/rva":664216,"/size":0,"/vaddr":6443115160,"@id":"pfnWowGetProcModule"}

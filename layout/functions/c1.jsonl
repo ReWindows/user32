@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":450928,"/size":112,"@id":"CItemInWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171936,"/size":208,"@id":"ChangeDisplaySettingsExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483072,"/size":160,"@id":"ChangeMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196160,"/size":16,"@id":"HideCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453164,"/size":136,"@id":"LBoxGetSelItems"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201600,"/size":16,"@id":"NtGdiCLIPOBJ_bEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205056,"/size":16,"@id":"NtGdiDdReleaseDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205680,"/size":16,"@id":"NtGdiEndPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207872,"/size":16,"@id":"NtGdiSetBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199696,"/size":16,"@id":"NtUserConvertMemHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195968,"/size":16,"@id":"NtUserRedrawWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198336,"/size":16,"@id":"NtUserSetProcessWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149760,"/size":184,"@id":"PostMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153408,"/size":60,"@id":"__xxxClientEnableMMCSS"}

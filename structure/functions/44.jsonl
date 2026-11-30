@@ -1,0 +1,9 @@
+{"@id":"DlgDirListW","symbol_ids":["DlgDirListW"]}
+{"@id":"DrawTextExWorker","symbol_ids":["DrawTextExWorker"]}
+{"@id":"GetPointerTouchInfoHistory","symbol_ids":["GetPointerTouchInfoHistory"]}
+{"@id":"NtGdiCreateColorSpace","symbol_ids":["NtGdiCreateColorSpace","ZwGdiCreateColorSpace"]}
+{"@id":"NtGdiDdDeleteDirectDrawObject","symbol_ids":["NtGdiDdDeleteDirectDrawObject","ZwGdiDdDeleteDirectDrawObject"]}
+{"@id":"NtGdiGetFontResourceInfoInternalW","symbol_ids":["NtGdiGetFontResourceInfoInternalW","ZwGdiGetFontResourceInfoInternalW"]}
+{"@id":"NtGdiGetNearestPaletteIndex","symbol_ids":["NtGdiGetNearestPaletteIndex","ZwGdiGetNearestPaletteIndex"]}
+{"@id":"NtGdiSetPixel","symbol_ids":["NtGdiSetPixel","ZwGdiSetPixel"]}
+{"@id":"ReadFilePtrCopy","symbol_ids":["ReadFilePtrCopy"]}

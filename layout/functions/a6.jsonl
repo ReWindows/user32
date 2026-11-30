@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":310416,"/size":48,"@id":"#ordinal2526"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134640,"/size":288,"@id":"#ordinal2574"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313476,"/size":264,"@id":"GetClientKeyboardType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200288,"/size":16,"@id":"NtCreateCompositionSurfaceHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203440,"/size":16,"@id":"NtGdiDdDDINetDispStopSessions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195808,"/size":16,"@id":"NtGdiGetCharSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208704,"/size":16,"@id":"NtSetCompositionSurfaceAnalogExclusive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211008,"/size":16,"@id":"NtUserHardErrorControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196720,"/size":16,"@id":"NtUserSystemParametersInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213328,"/size":16,"@id":"NtUserUnloadKeyboardLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346972,"/size":144,"@id":"xxxCBSetFontHandler"}

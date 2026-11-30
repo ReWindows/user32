@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":144704,"/size":160,"@id":"ConsoleControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170684,"/size":252,"@id":"CreateMDIChild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387824,"/size":72,"@id":"ECIsAncestorActive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80544,"/size":100,"@id":"GetDlgItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90864,"/size":3456,"@id":"InternalCreateDialog"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145216,"/size":48,"@id":"InternalGetWindowText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446660,"/size":108,"@id":"LBGetItemData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21664,"/size":1440,"@id":"LoadBmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207376,"/size":16,"@id":"NtGdiMirrorWindowOrg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367452,"/size":268,"@id":"_ClientCopyDDEOut1"}

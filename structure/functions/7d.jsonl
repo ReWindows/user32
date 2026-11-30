@@ -1,0 +1,5 @@
+{"@id":"CItemInWindowVarOwnerDraw","symbol_ids":["CItemInWindowVarOwnerDraw"]}
+{"@id":"DrawMenuBar","symbol_ids":["DrawMenuBar"]}
+{"@id":"GetClassNameW","symbol_ids":["GetClassNameW"]}
+{"@id":"NtGdiDrawEscape","symbol_ids":["NtGdiDrawEscape","ZwGdiDrawEscape"]}
+{"@id":"NtGdiPATHOBJ_vEnumStartClipLines","symbol_ids":["NtGdiPATHOBJ_vEnumStartClipLines","ZwGdiPATHOBJ_vEnumStartClipLines"]}

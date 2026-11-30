@@ -1,0 +1,11 @@
+{"@id":"#ordinal2521","symbol_ids":["#ordinal2521","NtUserGetProcessUIContextInformation","ZwUserGetProcessUIContextInformation"]}
+{"@id":"#ordinal2561","symbol_ids":["#ordinal2561","EnableMiPShellThread"]}
+{"@id":"ECInitInsert","symbol_ids":["ECInitInsert"]}
+{"@id":"EndTaskModalDialog","symbol_ids":["EndTaskModalDialog"]}
+{"@id":"GetDPIServerInfo","symbol_ids":["GetDPIServerInfo"]}
+{"@id":"NtGdiDdDDISetStereoEnabled","symbol_ids":["NtGdiDdDDISetStereoEnabled","ZwGdiDdDDISetStereoEnabled"]}
+{"@id":"NtGdiDdUpdateOverlay","symbol_ids":["NtGdiDdUpdateOverlay","ZwGdiDdUpdateOverlay"]}
+{"@id":"NtRIMObserveNextInput","symbol_ids":["NtRIMObserveNextInput","ZwRIMObserveNextInput"]}
+{"@id":"NtUserGetDisplayConfigBufferSizes","symbol_ids":["NtUserGetDisplayConfigBufferSizes","ZwUserGetDisplayConfigBufferSizes"]}
+{"@id":"StringDuplicateA","symbol_ids":["StringDuplicateA"]}
+{"@id":"__ClientLoadMenu","symbol_ids":["__ClientLoadMenu"]}

@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":209376,"/size":16,"@id":"#ordinal2516"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543280,"/size":16,"@id":"CharUpperBuffA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549732,"/size":308,"@id":"DrawPushButton"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152980,"/size":164,"@id":"MakeInstSpecificAtom"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201008,"/size":16,"@id":"NtDCompositionSetResourceCallbackId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198832,"/size":16,"@id":"NtGdiGetCharWidthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431576,"/size":292,"@id":"SLSetCaretPosition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539824,"/size":160,"@id":"SetPropA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108336,"/size":176,"@id":"_PeekMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356720,"/size":208,"@id":"__fnINCNTOUTSTRINGNULL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357216,"/size":80,"@id":"__xxxClientCallDefaultInputHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213712,"/size":16,"@id":"_guard_dispatch_icall_nop"}

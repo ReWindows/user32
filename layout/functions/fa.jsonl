@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":485596,"/size":276,"@id":"BltColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110704,"/size":344,"@id":"GetPropW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200272,"/size":16,"@id":"NtCreateCompositionInputSink"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202864,"/size":16,"@id":"NtGdiDdDDIEnumAdapters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197296,"/size":16,"@id":"NtGdiGetRgnBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198032,"/size":16,"@id":"NtUserSetWindowFNID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420684,"/size":184,"@id":"SLCalcStringWidth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118064,"/size":64,"@id":"__fnHkINLPMOUSEHOOKSTRUCTEX"}

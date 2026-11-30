@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":187520,"/size":64,"@id":"CompareReasons"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211584,"/size":16,"@id":"ControlMagnification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349280,"/size":336,"@id":"DdeQueryNextServer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313360,"/size":32,"@id":"DirectedYield"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363152,"/size":216,"@id":"DumpDDEMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158080,"/size":96,"@id":"GetUserObjectInformationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208624,"/size":16,"@id":"NtRIMAddInputObserver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199120,"/size":16,"@id":"NtUserSetThreadState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18180,"/size":256,"@id":"ResetUserApiHook"}

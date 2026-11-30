@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":4624,"/size":16,"@id":"CharUpperBuffW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209200,"/size":16,"@id":"CheckWindowThreadDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210896,"/size":16,"@id":"GetWindowCompositionInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201696,"/size":16,"@id":"NtGdiClearBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201808,"/size":16,"@id":"NtGdiCreateColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202480,"/size":16,"@id":"NtGdiDdDDICloseAdapter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205152,"/size":16,"@id":"NtGdiDdUnattachSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197600,"/size":16,"@id":"NtUserGetControlBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212896,"/size":16,"@id":"NtUserSetSysColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521584,"/size":104,"@id":"PackTouchHitTestingProximityEvaluation"}

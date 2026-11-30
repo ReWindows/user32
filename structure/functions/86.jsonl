@@ -1,0 +1,12 @@
+{"@id":"#ordinal1551","symbol_ids":["#ordinal1551","DwmSetRedirSurfacePresentFlags"]}
+{"@id":"ECIsCharNumeric","symbol_ids":["ECIsCharNumeric"]}
+{"@id":"GlobalToLocalAtom","symbol_ids":["GlobalToLocalAtom"]}
+{"@id":"NtGdiGetCOPPCompatibleOPMInformation","symbol_ids":["NtGdiGetCOPPCompatibleOPMInformation","ZwGdiGetCOPPCompatibleOPMInformation"]}
+{"@id":"NtGdiHT_Get8BPPMaskPalette","symbol_ids":["NtGdiHT_Get8BPPMaskPalette","ZwGdiHT_Get8BPPMaskPalette"]}
+{"@id":"NtGdiInvertRgn","symbol_ids":["NtGdiInvertRgn","ZwGdiInvertRgn"]}
+{"@id":"NtUserPostThreadMessage","symbol_ids":["NtUserPostThreadMessage","ZwUserPostThreadMessage"]}
+{"@id":"ParseReasonCode","symbol_ids":["ParseReasonCode"]}
+{"@id":"StringCbCopyA","symbol_ids":["StringCbCopyA","StringCchCopyA"]}
+{"@id":"SystemParametersInfoA$fin$0","symbol_ids":["SystemParametersInfoA$fin$0"]}
+{"@id":"__ClientLoadLibrary","symbol_ids":["__ClientLoadLibrary"]}
+{"@id":"xxxLbDir","symbol_ids":["xxxLbDir"]}

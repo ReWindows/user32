@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":212352,"/size":16,"@id":"#ordinal2556"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209408,"/size":16,"@id":"DestroyDCompositionHwndTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171368,"/size":372,"@id":"GetCascadeWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145376,"/size":40,"@id":"GetDpiForMonitorInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201856,"/size":16,"@id":"NtGdiCreateMetafileDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205040,"/size":16,"@id":"NtGdiDdReenableDirectDrawObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205936,"/size":16,"@id":"NtGdiEngEraseSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209344,"/size":16,"@id":"NtUserCtxDisplayIOCtl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130576,"/size":48,"@id":"RealGetWindowClassW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481216,"/size":928,"@id":"TileWindowsEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140720,"/size":80,"@id":"TranslateMessageEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352432,"/size":352,"@id":"WaitForZombieTerminate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193744,"/size":240,"@id":"__security_init_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455492,"/size":480,"@id":"xxxLBDrawLBItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459668,"/size":1788,"@id":"xxxLBoxCtlKeyInput"}

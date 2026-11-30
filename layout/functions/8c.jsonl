@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":317760,"/size":128,"@id":"#ordinal2553"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320144,"/size":32,"@id":"DefRawInputProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85592,"/size":60,"@id":"DestroyIMEUI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145416,"/size":216,"@id":"InitLookaside"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202976,"/size":16,"@id":"NtGdiDdDDIGetContextInProcessSchedulingPriority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205312,"/size":16,"@id":"NtGdiDvpAcquireNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208464,"/size":16,"@id":"NtOpenCompositionSurfaceSectionInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208480,"/size":16,"@id":"NtOpenCompositionSurfaceSwapChainHandleInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503168,"/size":96,"@id":"RegisterSuspendResumeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503728,"/size":640,"@id":"fnCBGETEDITSEL"}

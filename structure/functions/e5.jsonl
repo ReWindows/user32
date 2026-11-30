@@ -1,0 +1,11 @@
+{"@id":"AdjustWindowRectEx","symbol_ids":["AdjustWindowRectEx"]}
+{"@id":"AnimateWindow","symbol_ids":["AnimateWindow"]}
+{"@id":"ExitWindowsWorker","symbol_ids":["ExitWindowsWorker"]}
+{"@id":"ForwardGestureMessage","symbol_ids":["ForwardGestureMessage"]}
+{"@id":"NtGdiCreateServerMetaFile","symbol_ids":["NtGdiCreateServerMetaFile","ZwGdiCreateServerMetaFile"]}
+{"@id":"NtGdiEngUnlockSurface","symbol_ids":["NtGdiEngUnlockSurface","ZwGdiEngUnlockSurface"]}
+{"@id":"NtGdiGetETM","symbol_ids":["NtGdiGetETM","ZwGdiGetETM"]}
+{"@id":"NtGdiGetEmbedFonts","symbol_ids":["NtGdiGetEmbedFonts","ZwGdiGetEmbedFonts"]}
+{"@id":"NtGdiSetPUMPDOBJ","symbol_ids":["NtGdiSetPUMPDOBJ","ZwGdiSetPUMPDOBJ"]}
+{"@id":"NtUserSBGetParms","symbol_ids":["NtUserSBGetParms","ZwUserSBGetParms"]}
+{"@id":"__fnINOUTLPPOINT5","symbol_ids":["__fnINOUTLPPOINT5","__fnINOUTLPWINDOWPOS"]}

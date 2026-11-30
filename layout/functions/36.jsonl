@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":476412,"/size":744,"@id":"ArrangeWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183316,"/size":220,"@id":"CliGetPreloadKeyboardLayouts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150716,"/size":116,"@id":"FreeLookasideEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313740,"/size":116,"@id":"GetClipboardCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147552,"/size":96,"@id":"GetShellWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201312,"/size":16,"@id":"NtDCompositionWaitForChannel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211152,"/size":16,"@id":"NtUserInitializeClientPfnArrays"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211872,"/size":16,"@id":"NtUserQueryInformationThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198464,"/size":16,"@id":"NtUserRegisterClassExWOW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426772,"/size":392,"@id":"SLInsertText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74452,"/size":204,"@id":"_AdjustWindowRectEx"}

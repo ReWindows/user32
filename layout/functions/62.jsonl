@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":105640,"/size":120,"@id":"ApplyFunctionToObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197984,"/size":16,"@id":"GetDCEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552864,"/size":216,"@id":"GetWindowBordersWithCompatFlags2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149440,"/size":64,"@id":"IsImmersiveProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315968,"/size":16,"@id":"IsQueueAttached"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201072,"/size":16,"@id":"NtDCompositionSetResourceIntegerProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202512,"/size":16,"@id":"NtGdiDdDDICreateAllocation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197808,"/size":16,"@id":"NtGdiDeleteClientObj"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206304,"/size":16,"@id":"NtGdiFONTOBJ_pifi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198608,"/size":16,"@id":"NtUserGetClassInfoEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213648,"/size":16,"@id":"NtVisualCaptureBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9968,"/size":32,"@id":"SwitchToThisWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97996,"/size":44,"@id":"wcsncpycch"}

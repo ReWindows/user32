@@ -1,0 +1,12 @@
+{"@id":"CsrTestShutdownPrivilege","symbol_ids":["CsrTestShutdownPrivilege"]}
+{"@id":"DdeCreateStringHandleA","symbol_ids":["DdeCreateStringHandleA"]}
+{"@id":"EnableScrollBar$fin$0","symbol_ids":["EnableScrollBar$fin$0"]}
+{"@id":"GetCursorBitCount","symbol_ids":["GetCursorBitCount"]}
+{"@id":"NtGdiDdDDIMapGpuVirtualAddress","symbol_ids":["NtGdiDdDDIMapGpuVirtualAddress","ZwGdiDdDDIMapGpuVirtualAddress"]}
+{"@id":"NtGdiWidenPath","symbol_ids":["NtGdiWidenPath","ZwGdiWidenPath"]}
+{"@id":"NtUserUnregisterHotKey","symbol_ids":["NtUserUnregisterHotKey","UnregisterHotKey","ZwUserUnregisterHotKey"]}
+{"@id":"SetProcessDPIAware","symbol_ids":["SetProcessDPIAware"]}
+{"@id":"SetProcessDpiAwarenessInternal","symbol_ids":["SetProcessDpiAwarenessInternal"]}
+{"@id":"StaticWndProcWorker","symbol_ids":["StaticWndProcWorker"]}
+{"@id":"SvSpontExecute","symbol_ids":["SvSpontExecute"]}
+{"@id":"UserClientDllInitialize","symbol_ids":["UserClientDllInitialize"]}

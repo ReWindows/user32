@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":32980,"/size":284,"@id":"Convert1BppToMonoBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102212,"/size":528,"@id":"LoadNaturalInputHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200416,"/size":16,"@id":"NtDCompositionConnectPipe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203680,"/size":16,"@id":"NtGdiDdDDIOutputDuplGetFrameInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205744,"/size":16,"@id":"NtGdiEngCheckAbort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208144,"/size":16,"@id":"NtGdiStartDoc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199824,"/size":16,"@id":"NtUserUnhookWinEvent"}

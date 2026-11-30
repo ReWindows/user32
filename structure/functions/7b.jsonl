@@ -1,0 +1,13 @@
+{"@id":"CopyIcoCur","symbol_ids":["CopyIcoCur"]}
+{"@id":"GetGestureExtraArgs","symbol_ids":["GetGestureExtraArgs"]}
+{"@id":"NtDCompositionCapturePointer","symbol_ids":["NtDCompositionCapturePointer","ZwDCompositionCapturePointer"]}
+{"@id":"NtDCompositionGetFrameLegacyTokens","symbol_ids":["NtDCompositionGetFrameLegacyTokens","ZwDCompositionGetFrameLegacyTokens"]}
+{"@id":"NtDuplicateCompositionInputSink","symbol_ids":["NtDuplicateCompositionInputSink","ZwDuplicateCompositionInputSink"]}
+{"@id":"NtGdiDdDestroyFullscreenSprite","symbol_ids":["NtGdiDdDestroyFullscreenSprite","ZwGdiDdDestroyFullscreenSprite"]}
+{"@id":"NtUserNotifyWinEvent","symbol_ids":["NtUserNotifyWinEvent","ZwUserNotifyWinEvent"]}
+{"@id":"RegisterClassExA","symbol_ids":["RegisterClassExA"]}
+{"@id":"ReuseDDElParam","symbol_ids":["ReuseDDElParam"]}
+{"@id":"UnregisterSuspendResumeNotification","symbol_ids":["UnregisterSuspendResumeNotification"]}
+{"@id":"__ClientNoMemoryPopup","symbol_ids":["__ClientNoMemoryPopup"]}
+{"@id":"__fnCOPYDATA","symbol_ids":["__fnCOPYDATA"]}
+{"@id":"xxxCBHideListBoxWindow","symbol_ids":["xxxCBHideListBoxWindow"]}

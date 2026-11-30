@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":523744,"/size":32,"@id":"AnimInc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158848,"/size":16,"@id":"CharLowerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548775,"/size":28,"@id":"DrawFrameControl$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549164,"/size":304,"@id":"DrawIt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314800,"/size":96,"@id":"GrayStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556384,"/size":80,"@id":"IsHelpParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492264,"/size":1256,"@id":"MB_UpdateDlgHdr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204992,"/size":16,"@id":"NtGdiDdQueryDirectDrawObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199312,"/size":16,"@id":"NtGdiSetMiterLimit"}

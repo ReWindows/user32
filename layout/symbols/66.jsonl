@@ -1,0 +1,17 @@
+{"/rva":298656,"/size":584,"/vaddr":6442749600,"@id":"BNMultiExtent"}
+{"/rva":194784,"/size":16,"/vaddr":6442645728,"@id":"GetCharABCWidthsA"}
+{"/rva":143632,"/size":80,"/vaddr":6442594576,"@id":"GetKeyboardLayout"}
+{"/rva":121520,"/size":240,"/vaddr":6442572464,"@id":"GetMenuItemInfoW"}
+{"/rva":541000,"/size":212,"/vaddr":6442991944,"@id":"GetSystemModulePath"}
+{"/rva":202896,"/size":0,"/vaddr":6442653840,"@id":"NtGdiDdDDIEscape"}
+{"/rva":206944,"/size":0,"/vaddr":6442657888,"@id":"NtGdiGetOPMRandomNumber"}
+{"/rva":196192,"/size":0,"/vaddr":6442647136,"@id":"NtUserCallHwndLock"}
+{"/rva":210992,"/size":0,"/vaddr":6442661936,"@id":"NtUserHandleDelegatedInput"}
+{"/rva":366448,"/size":128,"/vaddr":6442817392,"@id":"PackDDElParam"}
+{"/rva":205648,"/size":16,"/vaddr":6442656592,"@id":"ZwGdiEndDoc"}
+{"/rva":196736,"/size":16,"/vaddr":6442647680,"@id":"ZwGdiGetAppClipBox"}
+{"/rva":212064,"/size":16,"/vaddr":6442663008,"@id":"ZwUserRegisterPointerInputTarget"}
+{"/rva":562728,"/size":0,"/vaddr":6443013672,"@id":"__imp_ConvertDefaultLocale"}
+{"/rva":562320,"/size":0,"/vaddr":6443013264,"@id":"__imp_ReadFile"}
+{"/rva":561680,"/size":0,"/vaddr":6443012624,"@id":"__imp_SetStretchBltMode"}
+{"/rva":213760,"/size":0,"/vaddr":6442664704,"@id":"dummyImmGetContext"}

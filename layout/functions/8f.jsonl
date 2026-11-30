@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":544016,"/size":388,"@id":"AlignRects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157328,"/size":140,"@id":"CreateDesktopExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117620,"/size":76,"@id":"DT_GetLongChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533280,"/size":528,"@id":"DdeQueryConvInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75984,"/size":200,"@id":"DefWindowProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379508,"/size":880,"@id":"ECSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148832,"/size":240,"@id":"GetIconInfoExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536512,"/size":112,"@id":"InsertMenuItemA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201728,"/size":16,"@id":"NtGdiColorCorrectPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211712,"/size":16,"@id":"NtUserOpenInputDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150528,"/size":64,"@id":"RealSetWindowRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552552,"/size":136,"@id":"UserIsFullWidth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213893,"/size":63,"@id":"_MonitorFromPoint$filt$0"}

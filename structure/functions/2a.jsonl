@@ -1,0 +1,13 @@
+{"@id":"BNReleaseDC","symbol_ids":["BNReleaseDC"]}
+{"@id":"ConnectConv","symbol_ids":["ConnectConv"]}
+{"@id":"DDEMLMotherWndProc","symbol_ids":["DDEMLMotherWndProc"]}
+{"@id":"ECImeComposition","symbol_ids":["ECImeComposition"]}
+{"@id":"GetPointerFramePenInfo","symbol_ids":["GetPointerFramePenInfo"]}
+{"@id":"MLScroll","symbol_ids":["MLScroll"]}
+{"@id":"NtGdiGetFontUnicodeRanges","symbol_ids":["NtGdiGetFontUnicodeRanges","ZwGdiGetFontUnicodeRanges"]}
+{"@id":"NtGdiGetTextCharsetInfo","symbol_ids":["NtGdiGetTextCharsetInfo","ZwGdiGetTextCharsetInfo"]}
+{"@id":"NtGdiInit","symbol_ids":["NtGdiInit","ZwGdiInit"]}
+{"@id":"NtGdiSetSystemPaletteUse","symbol_ids":["NtGdiSetSystemPaletteUse","ZwGdiSetSystemPaletteUse"]}
+{"@id":"OpenIcon","symbol_ids":["OpenIcon"]}
+{"@id":"ProcessDDEMLInitiate","symbol_ids":["ProcessDDEMLInitiate"]}
+{"@id":"SetClassLongPtrW","symbol_ids":["SetClassLongPtrW"]}

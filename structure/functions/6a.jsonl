@@ -1,0 +1,14 @@
+{"@id":"CreateDialogParamA","symbol_ids":["CreateDialogParamA"]}
+{"@id":"DestroyMenu","symbol_ids":["DestroyMenu","NtUserDestroyMenu","ZwUserDestroyMenu"]}
+{"@id":"ECGetEditDC","symbol_ids":["ECGetEditDC"]}
+{"@id":"EnableChildWindowDpiMessage","symbol_ids":["EnableChildWindowDpiMessage","NtUserEnableChildWindowDpiMessage","ZwUserEnableChildWindowDpiMessage"]}
+{"@id":"FocusSetIMCContext","symbol_ids":["FocusSetIMCContext"]}
+{"@id":"GetPointerInfo","symbol_ids":["GetPointerInfo"]}
+{"@id":"GetWindowCompositionAttribute","symbol_ids":["GetWindowCompositionAttribute","NtUserGetWindowCompositionAttribute","ZwUserGetWindowCompositionAttribute"]}
+{"@id":"NtGdiCombineRgn","symbol_ids":["NtGdiCombineRgn","ZwGdiCombineRgn"]}
+{"@id":"NtGdiDdDDIDestroyOverlay","symbol_ids":["NtGdiDdDDIDestroyOverlay","ZwGdiDdDDIDestroyOverlay"]}
+{"@id":"NtGdiDvpFlipVideoPort","symbol_ids":["NtGdiDvpFlipVideoPort","ZwGdiDvpFlipVideoPort"]}
+{"@id":"NtGdiEngComputeGlyphSet","symbol_ids":["NtGdiEngComputeGlyphSet","ZwGdiEngComputeGlyphSet"]}
+{"@id":"SendMessageA","symbol_ids":["SendMessageA"]}
+{"@id":"SmartStretchDIBits","symbol_ids":["SmartStretchDIBits"]}
+{"@id":"VkKeyScanW","symbol_ids":["VkKeyScanW"]}

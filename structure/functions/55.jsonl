@@ -1,0 +1,10 @@
+{"@id":"DisplayConfigSetDeviceInfo","symbol_ids":["DisplayConfigSetDeviceInfo"]}
+{"@id":"GetFocus","symbol_ids":["GetFocus"]}
+{"@id":"MapVirtualKeyExW","symbol_ids":["MapVirtualKeyExW"]}
+{"@id":"NtDCompositionTelemetryAnimationScenarioBegin","symbol_ids":["NtDCompositionTelemetryAnimationScenarioBegin","ZwDCompositionTelemetryAnimationScenarioBegin"]}
+{"@id":"NtGdiAlphaBlend","symbol_ids":["NtGdiAlphaBlend","ZwGdiAlphaBlend"]}
+{"@id":"NtGdiDdDDIShareObjects","symbol_ids":["NtGdiDdDDIShareObjects","ZwGdiDdDDIShareObjects"]}
+{"@id":"NtGdiEnableEudc","symbol_ids":["NtGdiEnableEudc","ZwGdiEnableEudc"]}
+{"@id":"RegisterShellHookWindow","symbol_ids":["RegisterShellHookWindow"]}
+{"@id":"SkipChunk","symbol_ids":["SkipChunk"]}
+{"@id":"UpdateLayeredWindow","symbol_ids":["UpdateLayeredWindow"]}

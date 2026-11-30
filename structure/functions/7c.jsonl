@@ -1,0 +1,11 @@
+{"@id":"MNLookUpItem","symbol_ids":["MNLookUpItem"]}
+{"@id":"NtGdiDdCreateSurface","symbol_ids":["NtGdiDdCreateSurface","ZwGdiDdCreateSurface"]}
+{"@id":"NtGdiGetPhysicalMonitors","symbol_ids":["NtGdiGetPhysicalMonitors","ZwGdiGetPhysicalMonitors"]}
+{"@id":"NtSetCompositionSurfaceIndependentFlipInfo","symbol_ids":["NtSetCompositionSurfaceIndependentFlipInfo","ZwSetCompositionSurfaceIndependentFlipInfo"]}
+{"@id":"NtUserRegisterTouchHitTestingWindow","symbol_ids":["NtUserRegisterTouchHitTestingWindow","RegisterTouchHitTestingWindow","ZwUserRegisterTouchHitTestingWindow"]}
+{"@id":"SendNotifyMessageA","symbol_ids":["SendNotifyMessageA"]}
+{"@id":"UnregisterPointerInputTarget","symbol_ids":["UnregisterPointerInputTarget"]}
+{"@id":"UserCallDlgProcCheckWow$fin$0","symbol_ids":["UserCallDlgProcCheckWow$fin$0"]}
+{"@id":"ValidateDialogPwnd","symbol_ids":["ValidateDialogPwnd"]}
+{"@id":"ValidateInstance","symbol_ids":["ValidateInstance"]}
+{"@id":"__security_check_cookie","symbol_ids":["__security_check_cookie"]}

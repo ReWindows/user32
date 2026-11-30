@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":357792,"/size":16,"@id":"GetKeyNameTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159872,"/size":16,"@id":"GetProcessDefaultLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411540,"/size":260,"@id":"MLInsertchLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204240,"/size":16,"@id":"NtGdiDdDDISetQueuedLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196688,"/size":16,"@id":"NtGdiGetRegionData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207200,"/size":16,"@id":"NtGdiHLSurfGetInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196176,"/size":16,"@id":"NtGdiIntersectClipRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207984,"/size":16,"@id":"NtGdiSetLinkedUFIs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426372,"/size":400,"@id":"SLIchToLeftXPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317520,"/size":240,"@id":"ToAsciiEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166688,"/size":168,"@id":"xxxMDINext"}

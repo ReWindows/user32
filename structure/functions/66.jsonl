@@ -1,0 +1,9 @@
+{"@id":"BNMultiExtent","symbol_ids":["BNMultiExtent"]}
+{"@id":"GetCharABCWidthsA","symbol_ids":["GetCharABCWidthsA"]}
+{"@id":"GetKeyboardLayout","symbol_ids":["GetKeyboardLayout"]}
+{"@id":"GetMenuItemInfoW","symbol_ids":["GetMenuItemInfoW"]}
+{"@id":"GetSystemModulePath","symbol_ids":["GetSystemModulePath"]}
+{"@id":"NtGdiDdDDIEscape","symbol_ids":["NtGdiDdDDIEscape","ZwGdiDdDDIEscape"]}
+{"@id":"NtGdiGetOPMRandomNumber","symbol_ids":["NtGdiGetOPMRandomNumber","ZwGdiGetOPMRandomNumber"]}
+{"@id":"NtUserCallHwndLock","symbol_ids":["NtUserCallHwndLock","ZwUserCallHwndLock"]}
+{"@id":"PackDDElParam","symbol_ids":["PackDDElParam"]}

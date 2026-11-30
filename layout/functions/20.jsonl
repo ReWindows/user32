@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":212416,"/size":16,"@id":"#ordinal2522"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69616,"/size":112,"@id":"#ordinal2580"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357472,"/size":48,"@id":"ChangeDisplaySettingsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322448,"/size":64,"@id":"GetPointerFramePenInfoHistory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436224,"/size":92,"@id":"GetRawInputBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318976,"/size":60,"@id":"GetWindowModuleFileNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528512,"/size":84,"@id":"GetWindowWord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451176,"/size":372,"@id":"ISelFromPt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451668,"/size":68,"@id":"LBGetDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434476,"/size":280,"@id":"MLCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203216,"/size":16,"@id":"NtGdiDdDDIGetSharedResourceAdapterLuid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204576,"/size":16,"@id":"NtGdiDdDDIWaitForSynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209424,"/size":16,"@id":"NtUserDestroyInputContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369744,"/size":300,"@id":"OnDpiChanged"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83296,"/size":128,"@id":"SetWindowRgn"}

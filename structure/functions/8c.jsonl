@@ -1,0 +1,10 @@
+{"@id":"#ordinal2553","symbol_ids":["#ordinal2553","ToUnicodeExNonDestructive"]}
+{"@id":"DefRawInputProc","symbol_ids":["DefRawInputProc"]}
+{"@id":"DestroyIMEUI","symbol_ids":["DestroyIMEUI"]}
+{"@id":"InitLookaside","symbol_ids":["InitLookaside"]}
+{"@id":"NtGdiDdDDIGetContextInProcessSchedulingPriority","symbol_ids":["NtGdiDdDDIGetContextInProcessSchedulingPriority","ZwGdiDdDDIGetContextInProcessSchedulingPriority"]}
+{"@id":"NtGdiDvpAcquireNotification","symbol_ids":["NtGdiDvpAcquireNotification","ZwGdiDvpAcquireNotification"]}
+{"@id":"NtOpenCompositionSurfaceSectionInfo","symbol_ids":["NtOpenCompositionSurfaceSectionInfo","ZwOpenCompositionSurfaceSectionInfo"]}
+{"@id":"NtOpenCompositionSurfaceSwapChainHandleInfo","symbol_ids":["NtOpenCompositionSurfaceSwapChainHandleInfo","ZwOpenCompositionSurfaceSwapChainHandleInfo"]}
+{"@id":"RegisterSuspendResumeNotification","symbol_ids":["RegisterSuspendResumeNotification"]}
+{"@id":"fnCBGETEDITSEL","symbol_ids":["fnCBGETEDITSEL"]}

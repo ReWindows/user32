@@ -1,0 +1,15 @@
+{"@id":"#ordinal2530","symbol_ids":["#ordinal2530","NtUserWaitAvailableMessageEx","ZwUserWaitAvailableMessageEx"]}
+{"@id":"DbcsCombine","symbol_ids":["DbcsCombine"]}
+{"@id":"DispatchDefWindowProcW","symbol_ids":["DispatchDefWindowProcW"]}
+{"@id":"ECAdjustIchNext","symbol_ids":["ECAdjustIchNext"]}
+{"@id":"ECCopy","symbol_ids":["ECCopy"]}
+{"@id":"ECReleaseEditDC","symbol_ids":["ECReleaseEditDC"]}
+{"@id":"NtGdiEngGradientFill","symbol_ids":["NtGdiEngGradientFill","ZwGdiEngGradientFill"]}
+{"@id":"NtUserSetProcessUIAccessZorder","symbol_ids":["NtUserSetProcessUIAccessZorder","ZwUserSetProcessUIAccessZorder"]}
+{"@id":"NtUserShowWindow","symbol_ids":["NtUserShowWindow","ShowWindow","ZwUserShowWindow"]}
+{"@id":"NtUserUnregisterClass","symbol_ids":["NtUserUnregisterClass","ZwUserUnregisterClass"]}
+{"@id":"NtUserWindowFromPhysicalPoint","symbol_ids":["NtUserWindowFromPhysicalPoint","WindowFromPhysicalPoint","ZwUserWindowFromPhysicalPoint"]}
+{"@id":"_FindProp","symbol_ids":["_FindProp"]}
+{"@id":"_MapWindowPoints","symbol_ids":["_MapWindowPoints"]}
+{"@id":"_SetWindowLongPtr","symbol_ids":["_SetWindowLongPtr"]}
+{"@id":"xxxRemoveDefaultButton","symbol_ids":["xxxRemoveDefaultButton"]}

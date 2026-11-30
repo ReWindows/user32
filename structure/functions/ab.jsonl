@@ -1,0 +1,12 @@
+{"@id":"#ordinal2546","symbol_ids":["#ordinal2546","NtUserRegisterTouchPadCapable","ZwUserRegisterTouchPadCapable"]}
+{"@id":"ChildMinMaxInfo","symbol_ids":["ChildMinMaxInfo"]}
+{"@id":"CliImmInitializeHotKeys","symbol_ids":["CliImmInitializeHotKeys"]}
+{"@id":"ClipCursor","symbol_ids":["ClipCursor","NtUserClipCursor","ZwUserClipCursor"]}
+{"@id":"DefFrameProcA","symbol_ids":["DefFrameProcA"]}
+{"@id":"DialogBoxIndirectParamAorW","symbol_ids":["DialogBoxIndirectParamAorW"]}
+{"@id":"GetCharABCWidthsW","symbol_ids":["GetCharABCWidthsW"]}
+{"@id":"GetMagnificationDesktopMagnification","symbol_ids":["GetMagnificationDesktopMagnification"]}
+{"@id":"GrowMem","symbol_ids":["GrowMem"]}
+{"@id":"IMPGetIMEW","symbol_ids":["IMPGetIMEW"]}
+{"@id":"NtGdiEngCreateDeviceBitmap","symbol_ids":["NtGdiEngCreateDeviceBitmap","ZwGdiEngCreateDeviceBitmap"]}
+{"@id":"NtUserSetWindowCompositionAttribute","symbol_ids":["NtUserSetWindowCompositionAttribute","SetWindowCompositionAttribute","ZwUserSetWindowCompositionAttribute"]}

@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":210816,"/size":16,"@id":"#ordinal2517"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34064,"/size":180,"@id":"CopyImageFromRes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534848,"/size":816,"@id":"DispatchHookA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466032,"/size":56,"@id":"DlgDirSelectExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152704,"/size":276,"@id":"DoCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210016,"/size":16,"@id":"GetCurrentInputMessageSource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324672,"/size":112,"@id":"LoadCursorIconFromResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200832,"/size":16,"@id":"NtDCompositionReleaseAllResources"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195952,"/size":16,"@id":"NtGdiFlush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207456,"/size":16,"@id":"NtGdiPATHOBJ_bEnumClipLines"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26412,"/size":452,"@id":"ObjectFromDIBResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36336,"/size":48,"@id":"PtInRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507888,"/size":64,"@id":"ReaderSetCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79088,"/size":256,"@id":"ValidateHwnd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367720,"/size":204,"@id":"_ClientCopyDDEOut2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555556,"/size":64,"@id":"_IsDescendant"}

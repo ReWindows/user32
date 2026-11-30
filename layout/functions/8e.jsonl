@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":310848,"/size":300,"@id":"CopyGestureInfoHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548608,"/size":167,"@id":"DrawFrameControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390384,"/size":836,"@id":"ECSetIMEMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452168,"/size":112,"@id":"LBGetScrollFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204320,"/size":16,"@id":"NtGdiDdDDISetVidPnSourceOwner"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204592,"/size":16,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromCpu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204784,"/size":16,"@id":"NtGdiDdGetBltStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199008,"/size":16,"@id":"NtUserEnableMenuItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103488,"/size":748,"@id":"PrivateExtractIconsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75832,"/size":152,"@id":"SendMessageToUI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539520,"/size":304,"@id":"SetClassLongPtrA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317312,"/size":32,"@id":"SwapMouseButton"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9840,"/size":128,"@id":"fnINWPARAMDBCSCHAR"}

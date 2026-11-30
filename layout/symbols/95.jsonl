@@ -1,0 +1,13 @@
+{"/rva":94620,"/size":124,"/vaddr":6442545564,"@id":"AllocLookasideEntry"}
+{"/rva":9312,"/size":64,"/vaddr":6442460256,"@id":"CheckDlgButton"}
+{"/rva":201168,"/size":0,"/vaddr":6442652112,"@id":"NtDCompositionSynchronize"}
+{"/rva":197648,"/size":0,"/vaddr":6442648592,"@id":"NtGdiDdBlt"}
+{"/rva":202592,"/size":0,"/vaddr":6442653536,"@id":"NtGdiDdDDICreateKeyedMutex"}
+{"/rva":197744,"/size":0,"/vaddr":6442648688,"@id":"NtUserGetThreadDesktop"}
+{"/rva":199584,"/size":0,"/vaddr":6442650528,"@id":"NtUserProcessConnect"}
+{"/procedure_size":57,"/rva":214623,"/size":57,"/vaddr":6442665567,"@id":"UserCallWinProc$fin$0"}
+{"/rva":211712,"/size":16,"/vaddr":6442662656,"@id":"ZwUserOpenInputDesktop"}
+{"/rva":198272,"/size":16,"/vaddr":6442649216,"@id":"ZwUserSetCursorIconData"}
+{"/rva":356128,"/size":192,"/vaddr":6442807072,"@id":"__fnINPAINTCLIPBRD"}
+{"/rva":561640,"/size":0,"/vaddr":6443012584,"@id":"__imp_RestoreDC"}
+{"/rva":581104,"/size":0,"/vaddr":6443032048,"@id":"szOneChar"}

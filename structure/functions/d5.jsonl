@@ -1,0 +1,7 @@
+{"@id":"DT_GetExtentMinusPrefixes","symbol_ids":["DT_GetExtentMinusPrefixes"]}
+{"@id":"MonitorLink","symbol_ids":["MonitorLink"]}
+{"@id":"NtDCompositionRetireFrame","symbol_ids":["NtDCompositionRetireFrame","ZwDCompositionRetireFrame"]}
+{"@id":"NtGdiDdDDIRender","symbol_ids":["NtGdiDdDDIRender","ZwGdiDdDDIRender"]}
+{"@id":"NtTokenManagerGetAnalogExclusiveSurfaceUpdates","symbol_ids":["NtTokenManagerGetAnalogExclusiveSurfaceUpdates","ZwTokenManagerGetAnalogExclusiveSurfaceUpdates"]}
+{"@id":"RealEnableScrollBar","symbol_ids":["RealEnableScrollBar"]}
+{"@id":"xxxStaticPaint","symbol_ids":["xxxStaticPaint"]}

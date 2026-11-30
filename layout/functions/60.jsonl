@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":358560,"/size":44,"@id":"ExitWindowsThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453300,"/size":80,"@id":"LastFullVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203952,"/size":16,"@id":"NtGdiDdDDIQueryVidPnExclusiveOwnership"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198288,"/size":16,"@id":"NtGdiDdDestroySurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205168,"/size":16,"@id":"NtGdiDdUnlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209120,"/size":16,"@id":"NtUserChangeDisplaySettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186208,"/size":544,"@id":"Scale424"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120192,"/size":112,"@id":"SetMenuItemInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503360,"/size":64,"@id":"SetWindowRgnEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484816,"/size":112,"@id":"mndtDragLeave"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333240,"/size":416,"@id":"xxxCBCompleteEditWindow"}

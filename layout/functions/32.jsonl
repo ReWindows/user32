@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":312848,"/size":16,"@id":"ArrangeIconicWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78816,"/size":160,"@id":"GetClassNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40136,"/size":128,"@id":"GetDPIMonitorRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134928,"/size":48,"@id":"InflateRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205408,"/size":16,"@id":"NtGdiDvpGetVideoPortBandwidth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205424,"/size":16,"@id":"NtGdiDvpGetVideoPortConnectInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195760,"/size":16,"@id":"NtUserGetMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157088,"/size":20,"@id":"PostQuitMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510512,"/size":16,"@id":"RIMAddInputObserver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159616,"/size":48,"@id":"RegisterLogonProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557912,"/size":592,"@id":"TouchTargetingRankForRect"}

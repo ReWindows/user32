@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":121008,"/size":80,"@id":"AppendMenuW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389508,"/size":284,"@id":"ECResetTextInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86688,"/size":48,"@id":"EnumThreadWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51872,"/size":64,"@id":"GetMenuItemCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13856,"/size":816,"@id":"IconFromBestImage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96824,"/size":104,"@id":"IncLocalAtomCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201472,"/size":16,"@id":"NtGdiAnyLinkedFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202112,"/size":16,"@id":"NtGdiDdAlphaBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203536,"/size":16,"@id":"NtGdiDdDDIOpenKeyedMutex2"}
