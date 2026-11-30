@@ -1,0 +1,4 @@
+{"@id":"FlashWindowEx","symbol_ids":["FlashWindowEx","FlashWindowEx_Forwarder"]}
+{"@id":"InjectPointerInput","symbol_ids":["InjectPointerInput","InjectPointerInput_Forwarder"]}
+{"@id":"__imp_load_LoadBitmapW","symbol_ids":["__imp_load_LoadBitmapW"]}
+{"@id":"__imp_load_MessageBoxExW","symbol_ids":["__imp_load_MessageBoxExW"]}

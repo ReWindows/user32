@@ -1,0 +1,15 @@
+{"/rva":45648,"/size":0,"/vaddr":6442496592,"@id":"CopyIcon"}
+{"/rva":73424,"/size":96,"/vaddr":6442524368,"@id":"DefRawInputProc_Forwarder"}
+{"/rva":99056,"/size":0,"/vaddr":6442550000,"@id":"GetPointerDevices"}
+{"/rva":99728,"/size":0,"/vaddr":6442550672,"@id":"GetPointerType"}
+{"/rva":12572,"/size":0,"/vaddr":6442463516,"@id":"IsDeleteMenuPresent"}
+{"/rva":12572,"/size":0,"/vaddr":6442463516,"@id":"IsDestroyMenuPresent"}
+{"/rva":8260,"/size":0,"/vaddr":6442459204,"@id":"IsDrawEdgePresent"}
+{"/rva":86832,"/size":96,"/vaddr":6442537776,"@id":"LogicalToPhysicalPoint_Forwarder"}
+{"/rva":103120,"/size":0,"/vaddr":6442554064,"@id":"RIMSetExtendedDeviceProperty"}
+{"/rva":56032,"/size":0,"/vaddr":6442506976,"@id":"SetMenu"}
+{"/rva":98512,"/size":0,"/vaddr":6442549456,"@id":"SetThreadDpiAwarenessContext"}
+{"/rva":72288,"/size":0,"/vaddr":6442523232,"@id":"SetWindowBand"}
+{"/rva":67072,"/size":0,"/vaddr":6442518016,"@id":"WinHelpW"}
+{"/rva":205208,"/size":0,"/vaddr":6442656152,"@id":"__imp_DialogBoxIndirectParamW"}
+{"/rva":209728,"/size":0,"/vaddr":6442660672,"@id":"__imp_IsZoomed"}

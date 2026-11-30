@@ -1,0 +1,16 @@
+{"/rva":121336,"/size":0,"/vaddr":6442572280,"@id":"??_C@_1DM@FAANBDOI@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
+{"/rva":124768,"/size":0,"/vaddr":6442575712,"@id":"??_C@_1EC@PDFFKKND@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
+{"/rva":21584,"/size":0,"/vaddr":6442472528,"@id":"IsDragDetectPresent"}
+{"/rva":14240,"/size":0,"/vaddr":6442465184,"@id":"IsSendMessageAPresent"}
+{"/rva":10896,"/size":0,"/vaddr":6442461840,"@id":"IsVkKeyScanExWPresent"}
+{"/rva":87440,"/size":0,"/vaddr":6442538384,"@id":"RealChildWindowFromPoint"}
+{"/rva":55408,"/size":0,"/vaddr":6442506352,"@id":"SetMenuContextHelpId"}
+{"/rva":135888,"/size":0,"/vaddr":6442586832,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_touch_hittest_l1_1_0_dll"}
+{"/rva":205656,"/size":0,"/vaddr":6442656600,"@id":"__imp_FillRect"}
+{"/rva":206032,"/size":0,"/vaddr":6442656976,"@id":"__imp_GetKeyboardLayout"}
+{"/rva":210232,"/size":0,"/vaddr":6442661176,"@id":"__imp_GetWindowLongA"}
+{"/rva":206784,"/size":0,"/vaddr":6442657728,"@id":"__imp_RegisterWindowMessageA"}
+{"/rva":210824,"/size":0,"/vaddr":6442661768,"@id":"__imp_SetThreadDpiAwarenessContext"}
+{"/rva":17397,"/size":18,"/vaddr":6442468341,"@id":"__imp_load_GetGuiResources"}
+{"/rva":27729,"/size":18,"/vaddr":6442478673,"@id":"__imp_load_GetMessageExtraInfo"}
+{"/rva":34600,"/size":18,"/vaddr":6442485544,"@id":"__imp_load_InitializeInputDeviceInjection"}

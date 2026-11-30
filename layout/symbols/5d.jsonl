@@ -1,0 +1,10 @@
+{"/rva":83664,"/size":80,"/vaddr":6442534608,"@id":"GetGUIThreadInfo_Forwarder"}
+{"/rva":49152,"/size":80,"/vaddr":6442500096,"@id":"GetKeyboardLayoutList_Forwarder"}
+{"/rva":52992,"/size":0,"/vaddr":6442503936,"@id":"GetMenuItemID"}
+{"/rva":190048,"/size":0,"/vaddr":6442640992,"@id":"__hmod__ext_ms_win_ntuser_dialogbox_l1_1_1_dll"}
+{"/rva":204976,"/size":0,"/vaddr":6442655920,"@id":"__imp_FreeDDElParam"}
+{"/rva":205912,"/size":0,"/vaddr":6442656856,"@id":"__imp_VkKeyScanExW"}
+{"/rva":34937,"/size":18,"/vaddr":6442485881,"@id":"__imp_load_RIMQueryDevicePath"}
+{"/rva":110608,"/size":4080,"/vaddr":6442561552,"@id":"_guard_dispatch_icall$thunk$10345483385596137414"}
+{"/rva":156224,"/size":0,"/vaddr":6442607168,"@id":"ext-ms-win-ntuser-draw-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":138856,"/size":0,"/vaddr":6442589800,"@id":"ext-ms-win-ntuser-misc-l1-5-1_NULL_THUNK_DATA_DLN"}

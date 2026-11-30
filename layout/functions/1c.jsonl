@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":86400,"/size":80,"@id":"IsWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32534,"/size":18,"@id":"__imp_load_IsProcessDPIAware"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26294,"/size":18,"@id":"__imp_load_UnhookWindowsHookEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26816,"/size":18,"@id":"__imp_load_WindowFromPhysicalPoint"}

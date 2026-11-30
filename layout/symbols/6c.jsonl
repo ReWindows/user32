@@ -1,0 +1,12 @@
+{"/rva":38000,"/size":0,"/vaddr":6442488944,"@id":"CreateDialogIndirectParamW"}
+{"/rva":92512,"/size":80,"/vaddr":6442543456,"@id":"GetWindowLongW_Forwarder"}
+{"/rva":85328,"/size":0,"/vaddr":6442536272,"@id":"GetWindowThreadProcessId"}
+{"/rva":24412,"/size":0,"/vaddr":6442475356,"@id":"IsSetWindowPosPresent"}
+{"/rva":57456,"/size":128,"/vaddr":6442508400,"@id":"PeekMessageW_Forwarder"}
+{"/rva":71312,"/size":80,"/vaddr":6442522256,"@id":"PromotePointer_Forwarder"}
+{"/rva":87696,"/size":0,"/vaddr":6442538640,"@id":"RemovePropA"}
+{"/rva":93824,"/size":0,"/vaddr":6442544768,"@id":"SetWindowLongPtrW"}
+{"/rva":190024,"/size":0,"/vaddr":6442640968,"@id":"__hmod__ext_ms_win_ntuser_dialogbox_l1_1_3_dll"}
+{"/rva":206184,"/size":0,"/vaddr":6442657128,"@id":"__imp_GetKeyboardState"}
+{"/rva":210952,"/size":0,"/vaddr":6442661896,"@id":"__imp_GetPointerDeviceRects"}
+{"/rva":205512,"/size":0,"/vaddr":6442656456,"@id":"__imp_ValidateRect"}

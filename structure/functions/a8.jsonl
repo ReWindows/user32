@@ -1,0 +1,4 @@
+{"@id":"ClientToScreen","symbol_ids":["ClientToScreen","ClientToScreen_Forwarder"]}
+{"@id":"CreateDialogIndirectParamA","symbol_ids":["CreateDialogIndirectParamA","CreateDialogIndirectParamA_Forwarder"]}
+{"@id":"IsCopyAcceleratorTableWPresent","symbol_ids":["IsCopyAcceleratorTableWPresent","IsCreateAcceleratorTableWPresent","IsDestroyAcceleratorTablePresent","IsGetKeyNameTextWPresent","IsSetKeyboardStatePresent","IsToAsciiExPresent"]}
+{"@id":"MapVirtualKeyW","symbol_ids":["MapVirtualKeyW","MapVirtualKeyW_Forwarder"]}

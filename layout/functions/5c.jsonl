@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":46000,"/size":112,"@id":"CreateIconFromResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63488,"/size":112,"@id":"GetTouchInputInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92352,"/size":80,"@id":"GetWindowLongPtrA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16659,"/size":18,"@id":"__imp_load_DrawMenuBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9701,"/size":139,"@id":"__imp_load_LoadImageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11913,"/size":18,"@id":"__imp_load_LoadKeyboardLayoutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6314,"/size":18,"@id":"__imp_load_UnpackDDElParam"}

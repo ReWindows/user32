@@ -1,0 +1,16 @@
+{"/rva":77440,"/size":0,"/vaddr":6442528384,"@id":"EnumDisplaySettingsA"}
+{"/rva":18568,"/size":0,"/vaddr":6442469512,"@id":"IsCancelShutdownPresent"}
+{"/rva":12572,"/size":0,"/vaddr":6442463516,"@id":"IsGetMenuCheckMarkDimensionsPresent"}
+{"/rva":28200,"/size":0,"/vaddr":6442479144,"@id":"IsSetClassLongPtrAPresent"}
+{"/rva":55184,"/size":128,"/vaddr":6442506128,"@id":"ModifyMenuW_Forwarder"}
+{"/rva":72208,"/size":0,"/vaddr":6442523152,"@id":"SetThreadInputBlocked"}
+{"/rva":205496,"/size":0,"/vaddr":6442656440,"@id":"__imp_GetWindowDC"}
+{"/rva":206584,"/size":0,"/vaddr":6442657528,"@id":"__imp_ModifyMenuW"}
+{"/rva":208776,"/size":0,"/vaddr":6442659720,"@id":"__imp_MsgWaitForMultipleObjects"}
+{"/rva":205904,"/size":0,"/vaddr":6442656848,"@id":"__imp_SendInput"}
+{"/rva":27050,"/size":18,"/vaddr":6442477994,"@id":"__imp_load_ChildWindowFromPointEx"}
+{"/rva":25916,"/size":18,"/vaddr":6442476860,"@id":"__imp_load_EndDeferWindowPos"}
+{"/rva":33672,"/size":18,"/vaddr":6442484616,"@id":"__imp_load_InitializeTouchInjection"}
+{"/rva":20555,"/size":18,"/vaddr":6442471499,"@id":"__imp_load_SetWindowStationUser"}
+{"/rva":22535,"/size":0,"/vaddr":6442473479,"@id":"__tailMerge_ext_ms_win_ntuser_rotationmanager_l1_1_2_dll"}
+{"/rva":23610,"/size":0,"/vaddr":6442474554,"@id":"__tailMerge_ext_ms_win_ntuser_sysparams_ext_l1_1_1_dll"}

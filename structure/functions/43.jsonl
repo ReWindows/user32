@@ -1,0 +1,6 @@
+{"@id":"GetClipboardOwner","symbol_ids":["GetClipboardOwner","GetClipboardOwner_Forwarder"]}
+{"@id":"GetOpenClipboardWindow","symbol_ids":["GetOpenClipboardWindow","GetOpenClipboardWindow_Forwarder"]}
+{"@id":"GetWindowDC","symbol_ids":["GetWindowDC","GetWindowDC_Forwarder"]}
+{"@id":"IsGetDCPresent","symbol_ids":["IsGetDCPresent","IsReleaseDCPresent"]}
+{"@id":"__imp_load_GetSystemMetrics","symbol_ids":["__imp_load_GetSystemMetrics"]}
+{"@id":"__imp_load_RegisterClassA","symbol_ids":["__imp_load_RegisterClassA"]}

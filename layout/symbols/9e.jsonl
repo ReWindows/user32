@@ -1,0 +1,12 @@
+{"/rva":120768,"/size":0,"/vaddr":6442571712,"@id":"??_C@_1EG@DBIOJECG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
+{"/rva":49392,"/size":80,"/vaddr":6442500336,"@id":"GetKeyboardLayout_Forwarder"}
+{"/rva":100832,"/size":0,"/vaddr":6442551776,"@id":"InitializePointerDeviceInjection"}
+{"/rva":24412,"/size":0,"/vaddr":6442475356,"@id":"IsDefWindowProcWPresent"}
+{"/rva":33848,"/size":0,"/vaddr":6442484792,"@id":"IsEvaluateProximityToPolygonPresent"}
+{"/rva":31848,"/size":84,"/vaddr":6442482792,"@id":"IsSetThreadDpiAwarenessContextPresent"}
+{"/rva":98288,"/size":64,"/vaddr":6442549232,"@id":"SetProcessDPIAware_Forwarder"}
+{"/rva":190192,"/size":0,"/vaddr":6442641136,"@id":"__hmod__ext_ms_win_ntuser_keyboard_l1_1_0_dll"}
+{"/rva":190680,"/size":0,"/vaddr":6442641624,"@id":"__hmod__ext_ms_win_ntuser_window_l1_1_1_dll"}
+{"/rva":206368,"/size":0,"/vaddr":6442657312,"@id":"__imp_EndMenu"}
+{"/rva":5826,"/size":18,"/vaddr":6442456770,"@id":"__imp_load_GetCaretPos"}
+{"/rva":8850,"/size":18,"/vaddr":6442459794,"@id":"__imp_load_GetUpdateRect"}

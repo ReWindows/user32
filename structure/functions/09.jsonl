@@ -1,0 +1,4 @@
+{"@id":"DestroyAcceleratorTable","symbol_ids":["DestroyAcceleratorTable","DestroyAcceleratorTable_Forwarder"]}
+{"@id":"GetIconInfo","symbol_ids":["GetIconInfo","GetIconInfo_Forwarder"]}
+{"@id":"__imp_load_HungWindowFromGhostWindow","symbol_ids":["__imp_load_HungWindowFromGhostWindow"]}
+{"@id":"__imp_load_OpenWindowStationW","symbol_ids":["__imp_load_OpenWindowStationW"]}

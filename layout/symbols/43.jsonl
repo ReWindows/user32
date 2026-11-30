@@ -1,0 +1,16 @@
+{"/rva":62080,"/size":0,"/vaddr":6442513024,"@id":"GetClipboardOwner"}
+{"/rva":53520,"/size":128,"/vaddr":6442504464,"@id":"GetMenuStringA_Forwarder"}
+{"/rva":62704,"/size":0,"/vaddr":6442513648,"@id":"GetOpenClipboardWindow"}
+{"/rva":43872,"/size":0,"/vaddr":6442494816,"@id":"GetWindowDC"}
+{"/rva":6592,"/size":0,"/vaddr":6442457536,"@id":"IsGetComboBoxInfoPresent"}
+{"/rva":31604,"/size":0,"/vaddr":6442482548,"@id":"IsGetDCPresent"}
+{"/rva":33408,"/size":0,"/vaddr":6442484352,"@id":"IsInjectTouchInputPresent"}
+{"/rva":15636,"/size":0,"/vaddr":6442466580,"@id":"IsPrivateExtractIconsWPresent"}
+{"/rva":10896,"/size":0,"/vaddr":6442461840,"@id":"IsRegisterHotKeyPresent"}
+{"/rva":134224,"/size":0,"/vaddr":6442585168,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_message_l1_1_2_dll"}
+{"/rva":190144,"/size":0,"/vaddr":6442641088,"@id":"__hmod__ext_ms_win_ntuser_keyboard_ansi_l1_1_0_dll"}
+{"/rva":210656,"/size":0,"/vaddr":6442661600,"@id":"__imp_GetCursorInfo"}
+{"/rva":24146,"/size":18,"/vaddr":6442475090,"@id":"__imp_load_GetSystemMetrics"}
+{"/rva":28845,"/size":18,"/vaddr":6442479789,"@id":"__imp_load_RegisterClassA"}
+{"/rva":17679,"/size":0,"/vaddr":6442468623,"@id":"__tailMerge_ext_ms_win_ntuser_mouse_l1_1_0_dll"}
+{"/rva":210280,"/size":0,"/vaddr":6442661224,"@id":"ext-ms-win-ntuser-windowclass-l1-1-0_NULL_THUNK_DATA_DLA"}

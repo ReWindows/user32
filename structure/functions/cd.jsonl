@@ -1,0 +1,5 @@
+{"@id":"ChildWindowFromPoint","symbol_ids":["ChildWindowFromPoint","ChildWindowFromPoint_Forwarder"]}
+{"@id":"IsGetCapturePresent","symbol_ids":["IsGetCapturePresent","IsGetDoubleClickTimePresent","IsReleaseCapturePresent","IsSetCapturePresent","IsTrackMouseEventPresent"]}
+{"@id":"RemovePropW","symbol_ids":["RemovePropW","RemovePropW_Forwarder"]}
+{"@id":"__imp_load_DefMDIChildProcW","symbol_ids":["__imp_load_DefMDIChildProcW"]}
+{"@id":"__imp_load_GetQueueStatusReadonly","symbol_ids":["__imp_load_GetQueueStatusReadonly"]}

@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":62416,"/size":96,"@id":"GetGestureInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76256,"/size":128,"@id":"MsgWaitForMultipleObjectsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26780,"/size":18,"@id":"__imp_load_EnableShellWindowManagementBehavior"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21090,"/size":18,"@id":"__imp_load_SendTouchFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25952,"/size":18,"@id":"__imp_load_SoundSentry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16677,"/size":18,"@id":"__imp_load_mouse_event"}

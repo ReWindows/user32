@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":38992,"/size":128,"@id":"DialogBoxParamW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77088,"/size":112,"@id":"EnumDisplayDevicesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65120,"/size":80,"@id":"RemoveClipboardFormatListener"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56128,"/size":144,"@id":"TrackPopupMenuEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27140,"/size":18,"@id":"__imp_load_CallNextHookEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30346,"/size":139,"@id":"__imp_load_EnumDesktopWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21740,"/size":18,"@id":"__imp_load_GetRawInputDeviceInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31131,"/size":18,"@id":"__imp_load_InternalClipCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20802,"/size":18,"@id":"__imp_load_IsShellFrameWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15335,"/size":18,"@id":"__imp_load_SetMessageExtraInfo"}

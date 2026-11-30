@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":77008,"/size":80,"@id":"DisplayConfigSetDeviceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83536,"/size":64,"@id":"GetFocus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50048,"/size":96,"@id":"MapVirtualKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90672,"/size":176,"@id":"UpdateLayeredWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32988,"/size":139,"@id":"__imp_load_SetSysColors"}

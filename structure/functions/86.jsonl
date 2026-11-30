@@ -1,0 +1,4 @@
+{"@id":"IsChangeWindowMessageFilterExPresent","symbol_ids":["IsChangeWindowMessageFilterExPresent","IsCopyIconPresent","IsCopyImagePresent","IsCreateIconIndirectPresent"]}
+{"@id":"__imp_load_GetPointerDevices","symbol_ids":["__imp_load_GetPointerDevices"]}
+{"@id":"__imp_load_GetResizeDCompositionSynchronizationObject","symbol_ids":["__imp_load_GetResizeDCompositionSynchronizationObject"]}
+{"@id":"__imp_load_GetTopWindow","symbol_ids":["__imp_load_GetTopWindow"]}

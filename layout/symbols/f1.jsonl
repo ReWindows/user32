@@ -1,0 +1,12 @@
+{"/rva":23448,"/size":0,"/vaddr":6442474392,"@id":"IsChangeDisplaySettingsWPresent"}
+{"/rva":24496,"/size":0,"/vaddr":6442475440,"@id":"IsGetMessageExtraInfoPresent"}
+{"/rva":54624,"/size":80,"/vaddr":6442505568,"@id":"IsMenu_Forwarder"}
+{"/rva":99968,"/size":0,"/vaddr":6442550912,"@id":"RegisterPointerDeviceNotifications"}
+{"/rva":78496,"/size":0,"/vaddr":6442529440,"@id":"SetDisplayConfig"}
+{"/rva":89120,"/size":0,"/vaddr":6442540064,"@id":"SetTimer"}
+{"/rva":90960,"/size":64,"/vaddr":6442541904,"@id":"WaitMessage_Forwarder"}
+{"/rva":91024,"/size":0,"/vaddr":6442541968,"@id":"WindowFromPhysicalPoint"}
+{"/rva":15425,"/size":18,"/vaddr":6442466369,"@id":"__imp_load_GetMessagePos"}
+{"/rva":7562,"/size":18,"/vaddr":6442458506,"@id":"__imp_load_MapDialogRect"}
+{"/rva":205576,"/size":0,"/vaddr":6442656520,"@id":"ext-ms-win-ntuser-draw-l1-1-1_NULL_THUNK_DATA_DLA"}
+{"/rva":158312,"/size":0,"/vaddr":6442609256,"@id":"ext-ms-win-ntuser-powermanagement-l1-1-0_NULL_THUNK_DATA_DLB"}

@@ -1,0 +1,7 @@
+{"@id":"ApiSetQueryApiSetPresence","symbol_ids":["ApiSetQueryApiSetPresence"]}
+{"@id":"ChangeDisplaySettingsA","symbol_ids":["ChangeDisplaySettingsA","ChangeDisplaySettingsA_Forwarder"]}
+{"@id":"IsGetMenuInfoPresent","symbol_ids":["IsGetMenuInfoPresent","IsModifyMenuAPresent","IsModifyMenuWPresent","IsSetMenuInfoPresent","IsSetMenuPresent"]}
+{"@id":"RIMGetDeviceProperties","symbol_ids":["RIMGetDeviceProperties","RIMGetDeviceProperties_Forwarder"]}
+{"@id":"__imp_load_CloseGestureInfoHandle","symbol_ids":["__imp_load_CloseGestureInfoHandle"]}
+{"@id":"__imp_load_IsChild","symbol_ids":["__imp_load_IsChild"]}
+{"@id":"__imp_load_UnionRect","symbol_ids":["__imp_load_UnionRect"]}

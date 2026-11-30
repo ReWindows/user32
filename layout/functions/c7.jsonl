@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":34396,"/size":84,"@id":"IsRIMQueryDevicePathPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49888,"/size":80,"@id":"LoadKeyboardLayoutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65360,"/size":160,"@id":"ScrollWindowEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26762,"/size":18,"@id":"__imp_load_GetWindowInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25597,"/size":18,"@id":"__imp_load_IsWindowUnicode"}

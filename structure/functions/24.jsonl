@@ -1,0 +1,7 @@
+{"@id":"GetInputLocaleInfo","symbol_ids":["GetInputLocaleInfo","GetInputLocaleInfo_Forwarder"]}
+{"@id":"IsGetInputLocaleInfoPresent","symbol_ids":["IsGetInputLocaleInfoPresent"]}
+{"@id":"LoadCursorW","symbol_ids":["LoadCursorW","LoadCursorW_Forwarder"]}
+{"@id":"OemToCharA","symbol_ids":["OemToCharA","OemToCharA_Forwarder"]}
+{"@id":"__imp_load_CreateIconFromResource","symbol_ids":["__imp_load_CreateIconFromResource"]}
+{"@id":"__imp_load_RIMReadInput","symbol_ids":["__imp_load_RIMReadInput"]}
+{"@id":"__imp_load_TranslateAcceleratorW","symbol_ids":["__imp_load_TranslateAcceleratorW"]}

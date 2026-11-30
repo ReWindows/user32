@@ -1,0 +1,5 @@
+{"@id":"OpenIcon","symbol_ids":["OpenIcon","OpenIcon_Forwarder"]}
+{"@id":"SetClassLongPtrW","symbol_ids":["SetClassLongPtrW","SetClassLongPtrW_Forwarder"]}
+{"@id":"__imp_load_AppendMenuW","symbol_ids":["__imp_load_AppendMenuW"]}
+{"@id":"__imp_load_DeferWindowPos","symbol_ids":["__imp_load_DeferWindowPos"]}
+{"@id":"__imp_load_OemToCharBuffW","symbol_ids":["__imp_load_OemToCharBuffW"]}

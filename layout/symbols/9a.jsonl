@@ -1,0 +1,14 @@
+{"/rva":81744,"/size":80,"/vaddr":6442532688,"@id":"EnableWindow_Forwarder"}
+{"/rva":61808,"/size":0,"/vaddr":6442512752,"@id":"GetClipboardData"}
+{"/rva":56992,"/size":0,"/vaddr":6442507936,"@id":"GetMessageW"}
+{"/rva":95488,"/size":64,"/vaddr":6442546432,"@id":"GetProcessWindowStation_Forwarder"}
+{"/rva":11232,"/size":205,"/vaddr":6442462176,"@id":"IsGetKeyboardStatePresent"}
+{"/rva":12572,"/size":0,"/vaddr":6442463516,"@id":"IsGetMenuStringWPresent"}
+{"/rva":30040,"/size":84,"/vaddr":6442480984,"@id":"IsSwitchDesktopPresent"}
+{"/rva":190072,"/size":0,"/vaddr":6442641016,"@id":"__hmod__ext_ms_win_ntuser_draw_l1_1_2_dll"}
+{"/rva":205712,"/size":0,"/vaddr":6442656656,"@id":"__imp_DestroyIcon"}
+{"/rva":27495,"/size":18,"/vaddr":6442478439,"@id":"__imp_load_DestroyWindow"}
+{"/rva":29169,"/size":18,"/vaddr":6442480113,"@id":"__imp_load_GetClassLongPtrA"}
+{"/rva":13029,"/size":139,"/vaddr":6442463973,"@id":"__imp_load_InsertMenuItemA"}
+{"/rva":25844,"/size":18,"/vaddr":6442476788,"@id":"__imp_load_IsZoomed"}
+{"/rva":9876,"/size":139,"/vaddr":6442460820,"@id":"__imp_load_LoadIconA"}

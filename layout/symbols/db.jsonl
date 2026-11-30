@@ -1,0 +1,13 @@
+{"/rva":60064,"/size":0,"/vaddr":6442511008,"@id":"CountClipboardFormats"}
+{"/rva":39632,"/size":0,"/vaddr":6442490576,"@id":"DlgDirSelectComboBoxExA"}
+{"/rva":64672,"/size":0,"/vaddr":6442515616,"@id":"RegisterClipboardFormatW"}
+{"/rva":90000,"/size":0,"/vaddr":6442540944,"@id":"SetWindowsHookExW"}
+{"/rva":206232,"/size":0,"/vaddr":6442657176,"@id":"__imp_DeleteMenu"}
+{"/rva":207888,"/size":0,"/vaddr":6442658832,"@id":"__imp_GetWindowBand"}
+{"/rva":204952,"/size":0,"/vaddr":6442655896,"@id":"__imp_PackDDElParam"}
+{"/rva":208536,"/size":0,"/vaddr":6442659480,"@id":"__imp_RIMUpdateInputObserverRegistration"}
+{"/rva":206120,"/size":0,"/vaddr":6442657064,"@id":"__imp_ToAscii"}
+{"/rva":15281,"/size":18,"/vaddr":6442466225,"@id":"__imp_load_InSendMessageEx"}
+{"/rva":13919,"/size":18,"/vaddr":6442464863,"@id":"__imp_load_InsertMenuItemW"}
+{"/rva":17806,"/size":18,"/vaddr":6442468750,"@id":"__imp_load_ReleaseCapture"}
+{"/rva":29133,"/size":18,"/vaddr":6442480077,"@id":"__imp_load_UnregisterClassW"}

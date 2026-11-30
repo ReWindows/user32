@@ -1,0 +1,5 @@
+{"@id":"RealChildWindowFromPoint","symbol_ids":["RealChildWindowFromPoint","RealChildWindowFromPoint_Forwarder"]}
+{"@id":"SetMenuContextHelpId","symbol_ids":["SetMenuContextHelpId","SetMenuContextHelpId_Forwarder"]}
+{"@id":"__imp_load_GetGuiResources","symbol_ids":["__imp_load_GetGuiResources"]}
+{"@id":"__imp_load_GetMessageExtraInfo","symbol_ids":["__imp_load_GetMessageExtraInfo"]}
+{"@id":"__imp_load_InitializeInputDeviceInjection","symbol_ids":["__imp_load_InitializeInputDeviceInjection"]}

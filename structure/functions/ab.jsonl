@@ -1,0 +1,4 @@
+{"@id":"ClipCursor","symbol_ids":["ClipCursor","ClipCursor_Forwarder"]}
+{"@id":"DefFrameProcA","symbol_ids":["DefFrameProcA","DefFrameProcA_Forwarder"]}
+{"@id":"__imp_load_DwmGetRemoteSessionOcclusionEvent","symbol_ids":["__imp_load_DwmGetRemoteSessionOcclusionEvent"]}
+{"@id":"__imp_load_GetDpiForMonitorInternal","symbol_ids":["__imp_load_GetDpiForMonitorInternal"]}

@@ -1,0 +1,12 @@
+{"/rva":126800,"/size":0,"/vaddr":6442577744,"@id":"??_C@_1EO@CGDPHJBJ@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
+{"/rva":39760,"/size":128,"/vaddr":6442490704,"@id":"DlgDirSelectComboBoxExW_Forwarder"}
+{"/rva":9496,"/size":0,"/vaddr":6442460440,"@id":"IsInvertRectPresent"}
+{"/rva":24832,"/size":0,"/vaddr":6442475776,"@id":"IsSetWindowPlacementPresent"}
+{"/rva":10896,"/size":0,"/vaddr":6442461840,"@id":"IsTranslateAcceleratorWPresent"}
+{"/rva":209440,"/size":0,"/vaddr":6442660384,"@id":"__imp_CallNextHookEx"}
+{"/rva":32884,"/size":20,"/vaddr":6442483828,"@id":"__imp_load_GetSysColor"}
+{"/rva":19796,"/size":139,"/vaddr":6442470740,"@id":"__imp_load_HasDeferredKeyboardInput"}
+{"/rva":34798,"/size":139,"/vaddr":6442485742,"@id":"__imp_load_RIMGetDevicePreparsedDataLockfree"}
+{"/rva":136936,"/size":0,"/vaddr":6442587880,"@id":"ext-ms-win-ntuser-draw-l1-1-2_NULL_THUNK_DATA_DLN"}
+{"/rva":156616,"/size":0,"/vaddr":6442607560,"@id":"ext-ms-win-ntuser-keyboard-l1-3-0_NULL_THUNK_DATA_DLB"}
+{"/rva":142016,"/size":0,"/vaddr":6442592960,"@id":"ext-ms-win-rtcore-ntuser-cursor-l1-1-1_NULL_THUNK_DATA_DLN"}

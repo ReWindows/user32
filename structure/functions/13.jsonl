@@ -1,0 +1,4 @@
+{"@id":"RIMOnPnpNotification","symbol_ids":["RIMOnPnpNotification","RIMOnPnpNotification_Forwarder"]}
+{"@id":"UnregisterClassA","symbol_ids":["UnregisterClassA","UnregisterClassA_Forwarder"]}
+{"@id":"__imp_load_CharToOemW","symbol_ids":["__imp_load_CharToOemW"]}
+{"@id":"__imp_load_GetDCEx","symbol_ids":["__imp_load_GetDCEx"]}

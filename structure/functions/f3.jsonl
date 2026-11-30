@@ -1,0 +1,6 @@
+{"@id":"CheckRadioButton","symbol_ids":["CheckRadioButton","CheckRadioButton_Forwarder"]}
+{"@id":"GetClassLongPtrW","symbol_ids":["GetClassLongPtrW","GetClassLongPtrW_Forwarder"]}
+{"@id":"SetProcessDefaultLayout","symbol_ids":["SetProcessDefaultLayout","SetProcessDefaultLayout_Forwarder"]}
+{"@id":"SetWindowTextA","symbol_ids":["SetWindowTextA","SetWindowTextA_Forwarder"]}
+{"@id":"__imp_load_GetKeyboardLayoutList","symbol_ids":["__imp_load_GetKeyboardLayoutList"]}
+{"@id":"__imp_load_GetMenuInfo","symbol_ids":["__imp_load_GetMenuInfo"]}

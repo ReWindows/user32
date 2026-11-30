@@ -1,0 +1,6 @@
+{"@id":"IsGetCurrentInputMessageSourcePresent","symbol_ids":["IsGetCurrentInputMessageSourcePresent","IsGetPointerDevicePresent","IsGetPointerDeviceRectsPresent","IsGetPointerDevicesPresent","IsGetPointerFrameInfoHistoryPresent","IsGetPointerFrameInfoPresent","IsGetPointerFrameTouchInfoPresent","IsGetPointerInfoHistoryPresent","IsGetPointerInfoPresent","IsGetPointerInputTransformPresent","IsGetPointerTypePresent","IsInitializeTouchInjectionPresent","IsInjectTouchInputPresent","IsRegisterPointerDeviceNotificationsPresent"]}
+{"@id":"__imp_load_DrawFrameControl","symbol_ids":["__imp_load_DrawFrameControl"]}
+{"@id":"__imp_load_GetGestureInfo","symbol_ids":["__imp_load_GetGestureInfo"]}
+{"@id":"__imp_load_GetUserObjectInformationW","symbol_ids":["__imp_load_GetUserObjectInformationW"]}
+{"@id":"__imp_load_PaintDesktop","symbol_ids":["__imp_load_PaintDesktop"]}
+{"@id":"__imp_load_SetCursor","symbol_ids":["__imp_load_SetCursor"]}

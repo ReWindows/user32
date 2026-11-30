@@ -1,0 +1,4 @@
+{"@id":"EnumDisplaySettingsW","symbol_ids":["EnumDisplaySettingsW","EnumDisplaySettingsW_Forwarder"]}
+{"@id":"GetWindowInfo","symbol_ids":["GetWindowInfo","GetWindowInfo_Forwarder"]}
+{"@id":"GetWindowTextLengthA","symbol_ids":["GetWindowTextLengthA","GetWindowTextLengthA_Forwarder"]}
+{"@id":"MonitorFromWindow","symbol_ids":["MonitorFromWindow","MonitorFromWindow_Forwarder"]}

@@ -1,0 +1,3 @@
+{"@id":"CloseClipboard","symbol_ids":["CloseClipboard","CloseClipboard_Forwarder"]}
+{"@id":"GetClipboardFormatNameW","symbol_ids":["GetClipboardFormatNameW","GetClipboardFormatNameW_Forwarder"]}
+{"@id":"InsertMenuW","symbol_ids":["InsertMenuW","InsertMenuW_Forwarder"]}

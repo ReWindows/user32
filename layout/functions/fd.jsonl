@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":31848,"/size":84,"@id":"IsAreDpiAwarenessContextsEqualPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96896,"/size":96,"@id":"LoadCursorA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54880,"/size":80,"@id":"LoadMenuIndirectW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57328,"/size":128,"@id":"PeekMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22125,"/size":18,"@id":"__imp_load_EqualRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27176,"/size":18,"@id":"__imp_load_ShowOwnedPopups"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17631,"/size":18,"@id":"__imp_load_WinHelpA"}

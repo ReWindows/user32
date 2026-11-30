@@ -1,0 +1,14 @@
+{"@id":"#ordinal2535","symbol_ids":["#ordinal2535","DeferredDesktopRotation_Forwarder"]}
+{"@id":"#ordinal2705","symbol_ids":["#ordinal2705","IsChildWindowDpiMessageEnabled_Forwarder"]}
+{"@id":"CallNextHookEx","symbol_ids":["CallNextHookEx","CallNextHookEx_Forwarder"]}
+{"@id":"CreateMenu","symbol_ids":["CreateMenu","CreateMenu_Forwarder"]}
+{"@id":"EnumChildWindows","symbol_ids":["EnumChildWindows","EnumChildWindows_Forwarder"]}
+{"@id":"GetPhysicalCursorPos","symbol_ids":["GetPhysicalCursorPos","GetPhysicalCursorPos_Forwarder"]}
+{"@id":"__imp_load_DlgDirListComboBoxW","symbol_ids":["__imp_load_DlgDirListComboBoxW"]}
+{"@id":"__imp_load_GetClassLongPtrW","symbol_ids":["__imp_load_GetClassLongPtrW"]}
+{"@id":"__imp_load_GetClipboardViewer","symbol_ids":["__imp_load_GetClipboardViewer"]}
+{"@id":"__imp_load_LoadMenuIndirectW","symbol_ids":["__imp_load_LoadMenuIndirectW"]}
+{"@id":"__imp_load_PostMessageA","symbol_ids":["__imp_load_PostMessageA"]}
+{"@id":"__imp_load_PostQuitMessage","symbol_ids":["__imp_load_PostQuitMessage"]}
+{"@id":"__imp_load_SetParent","symbol_ids":["__imp_load_SetParent"]}
+{"@id":"__imp_load_SetPropA","symbol_ids":["__imp_load_SetPropA"]}

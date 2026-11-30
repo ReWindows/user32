@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":95552,"/size":80,"@id":"GetThreadDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84944,"/size":112,"@id":"GetWindowTextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54704,"/size":96,"@id":"LoadMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87344,"/size":96,"@id":"PhysicalToLogicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108724,"/size":18,"@id":"__DllMainCRTStartup$filt$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8012,"/size":18,"@id":"__imp_load_GetDlgItemTextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21355,"/size":18,"@id":"__imp_load_HidePointerContactVisualization"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9061,"/size":18,"@id":"__imp_load_LoadBitmapA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27693,"/size":18,"@id":"__imp_load_OpenIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20447,"/size":18,"@id":"__imp_load_SwitchDesktopWithFade"}

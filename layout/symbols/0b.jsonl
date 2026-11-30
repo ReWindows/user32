@@ -1,0 +1,11 @@
+{"/rva":78960,"/size":96,"/vaddr":6442529904,"@id":"AdjustWindowRect_Forwarder"}
+{"/rva":79712,"/size":0,"/vaddr":6442530656,"@id":"CallWindowProcW"}
+{"/rva":47872,"/size":0,"/vaddr":6442498816,"@id":"CopyAcceleratorTableA"}
+{"/rva":23532,"/size":0,"/vaddr":6442474476,"@id":"IsGetSystemMetricsPresent"}
+{"/rva":32016,"/size":0,"/vaddr":6442482960,"@id":"IsIsProcessDPIAwarePresent"}
+{"/rva":5652,"/size":0,"/vaddr":6442456596,"@id":"IsSetCaretBlinkTimePresent"}
+{"/rva":96080,"/size":96,"/vaddr":6442547024,"@id":"OpenWindowStationW_Forwarder"}
+{"/rva":185808,"/size":0,"/vaddr":6442636752,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
+{"/rva":207848,"/size":0,"/vaddr":6442658792,"@id":"__imp_DwmGetDxRgn"}
+{"/rva":28634,"/size":18,"/vaddr":6442479578,"@id":"__imp_load_GetClassLongW"}
+{"/rva":17361,"/size":18,"/vaddr":6442468305,"@id":"__imp_load_WaitForInputIdle"}

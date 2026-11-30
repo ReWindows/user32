@@ -1,0 +1,11 @@
+{"/rva":126192,"/size":0,"/vaddr":6442577136,"@id":"??_C@_1FC@BOLPIMBM@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
+{"/rva":77840,"/size":0,"/vaddr":6442528784,"@id":"GetMonitorInfoA"}
+{"/rva":22180,"/size":0,"/vaddr":6442473124,"@id":"IsDeferredDesktopRotationPresent"}
+{"/rva":6508,"/size":0,"/vaddr":6442457452,"@id":"IsGetDlgCtrlIDPresent"}
+{"/rva":8344,"/size":0,"/vaddr":6442459288,"@id":"IsLoadBitmapWPresent"}
+{"/rva":24916,"/size":205,"/vaddr":6442475860,"@id":"IsRegisterForTooltipDismissNotificationPresent"}
+{"/rva":57696,"/size":0,"/vaddr":6442508640,"@id":"PostMessageW"}
+{"/rva":207464,"/size":0,"/vaddr":6442658408,"@id":"__imp_GetClipboardViewer"}
+{"/rva":209152,"/size":0,"/vaddr":6442660096,"@id":"__imp_GetParent"}
+{"/rva":16785,"/size":18,"/vaddr":6442467729,"@id":"__imp_load_GetClipboardFormatNameW"}
+{"/rva":10702,"/size":18,"/vaddr":6442461646,"@id":"__imp_load_LoadAcceleratorsA"}

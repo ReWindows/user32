@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":61648,"/size":80,"@id":"FlashWindowEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101344,"/size":112,"@id":"InjectPointerInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9025,"/size":18,"@id":"__imp_load_LoadBitmapW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8084,"/size":18,"@id":"__imp_load_MessageBoxExW"}

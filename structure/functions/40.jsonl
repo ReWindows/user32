@@ -1,0 +1,5 @@
+{"@id":"#ordinal2707","symbol_ids":["#ordinal2707","GetWindowDPI_Forwarder"]}
+{"@id":"EnumPropsW","symbol_ids":["EnumPropsW","EnumPropsW_Forwarder"]}
+{"@id":"SendDlgItemMessageA","symbol_ids":["SendDlgItemMessageA","SendDlgItemMessageA_Forwarder"]}
+{"@id":"__imp_load_BeginPaint","symbol_ids":["__imp_load_BeginPaint"]}
+{"@id":"__imp_load_FindWindowExW","symbol_ids":["__imp_load_FindWindowExW"]}

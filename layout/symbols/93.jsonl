@@ -1,0 +1,17 @@
+{"/rva":69568,"/size":0,"/vaddr":6442520512,"@id":"#ordinal2809"}
+{"/rva":98080,"/size":0,"/vaddr":6442549024,"@id":"GetThreadDpiAwarenessContext"}
+{"/rva":24832,"/size":0,"/vaddr":6442475776,"@id":"IsGetProcessDefaultLayoutPresent"}
+{"/rva":8176,"/size":0,"/vaddr":6442459120,"@id":"IsSetWindowRgnPresent"}
+{"/rva":78352,"/size":144,"/vaddr":6442529296,"@id":"QueryDisplayConfig_Forwarder"}
+{"/rva":88368,"/size":0,"/vaddr":6442539312,"@id":"SetCursorPos"}
+{"/rva":56128,"/size":144,"/vaddr":6442507072,"@id":"TrackPopupMenuEx_Forwarder"}
+{"/rva":90592,"/size":80,"/vaddr":6442541536,"@id":"UnhookWindowsHookEx_Forwarder"}
+{"/rva":209384,"/size":0,"/vaddr":6442660328,"@id":"__imp_FindWindowA"}
+{"/rva":208008,"/size":0,"/vaddr":6442658952,"@id":"__imp_ForceEnableNumpadTranslation"}
+{"/rva":208328,"/size":0,"/vaddr":6442659272,"@id":"__imp_IsRectEmpty"}
+{"/rva":206752,"/size":0,"/vaddr":6442657696,"@id":"__imp_PeekMessageW"}
+{"/rva":208624,"/size":0,"/vaddr":6442659568,"@id":"__imp_RIMOnAsyncPnpWorkNotification"}
+{"/rva":210872,"/size":0,"/vaddr":6442661816,"@id":"__imp_SetProcessDpiAwarenessContext"}
+{"/rva":16839,"/size":18,"/vaddr":6442467783,"@id":"__imp_load_FlashWindow"}
+{"/rva":130912,"/size":0,"/vaddr":6442581856,"@id":"__sz_ext_ms_win_ntuser_rim_l1_1_2_dll"}
+{"/rva":116656,"/size":0,"/vaddr":6442567600,"@id":"api-ms-win-core-rtlsupport-l1-1-0_NULL_THUNK_DATA"}

@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":70576,"/size":64,"@id":"#ordinal2599"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52640,"/size":80,"@id":"GetMenuContextHelpId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28200,"/size":205,"@id":"IsGetClassLongPtrAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45360,"/size":96,"@id":"ValidateRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9079,"/size":18,"@id":"__imp_load_ValidateRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21319,"/size":18,"@id":"__imp_load_WaitForRedirectionStartComplete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5040,"/size":432,"@id":"__report_gsfailure"}

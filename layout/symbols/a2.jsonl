@@ -1,0 +1,15 @@
+{"/rva":69648,"/size":0,"/vaddr":6442520592,"@id":"#ordinal2569"}
+{"/rva":18820,"/size":0,"/vaddr":6442469764,"@id":"IsGetPointerTouchpadInfoHistoryPresent"}
+{"/rva":50048,"/size":96,"/vaddr":6442500992,"@id":"MapVirtualKeyExW_Forwarder"}
+{"/rva":94656,"/size":0,"/vaddr":6442545600,"@id":"OpenWindowStationA"}
+{"/rva":101616,"/size":0,"/vaddr":6442552560,"@id":"RIMFreeInputBuffer"}
+{"/rva":87952,"/size":128,"/vaddr":6442538896,"@id":"ScrollWindow_Forwarder"}
+{"/rva":210040,"/size":0,"/vaddr":6442660984,"@id":"__imp_BeginDeferWindowPos"}
+{"/rva":206960,"/size":0,"/vaddr":6442657904,"@id":"__imp_DrawStateA"}
+{"/rva":208912,"/size":0,"/vaddr":6442659856,"@id":"__imp_MonitorFromRect"}
+{"/rva":207432,"/size":0,"/vaddr":6442658376,"@id":"__imp_ScrollDC"}
+{"/rva":17523,"/size":18,"/vaddr":6442468467,"@id":"__imp_load_CloseTouchInputHandle"}
+{"/rva":10352,"/size":18,"/vaddr":6442461296,"@id":"__imp_load_CopyIcon"}
+{"/rva":8030,"/size":18,"/vaddr":6442458974,"@id":"__imp_load_DialogBoxIndirectParamA"}
+{"/rva":31167,"/size":18,"/vaddr":6442482111,"@id":"__imp_load_GetCursorInfo"}
+{"/rva":136248,"/size":0,"/vaddr":6442587192,"@id":"ext-ms-win-ntuser-chartranslation-l1-1-0_NULL_THUNK_DATA_DLN"}

@@ -1,0 +1,5 @@
+{"@id":"RegisterTouchHitTestingWindow","symbol_ids":["RegisterTouchHitTestingWindow","RegisterTouchHitTestingWindow_Forwarder"]}
+{"@id":"UnlockWindowStation","symbol_ids":["UnlockWindowStation","UnlockWindowStation_Forwarder"]}
+{"@id":"__imp_load_GetClassWord","symbol_ids":["__imp_load_GetClassWord"]}
+{"@id":"__imp_load_GetTitleBarInfo","symbol_ids":["__imp_load_GetTitleBarInfo"]}
+{"@id":"__imp_load_InjectDeviceInput","symbol_ids":["__imp_load_InjectDeviceInput"]}

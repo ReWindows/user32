@@ -1,0 +1,9 @@
+{"@id":"AreDpiAwarenessContextsEqual","symbol_ids":["AreDpiAwarenessContextsEqual","AreDpiAwarenessContextsEqual_Forwarder"]}
+{"@id":"CallMsgFilterW","symbol_ids":["CallMsgFilterW","CallMsgFilterW_Forwarder"]}
+{"@id":"CharToOemBuffW","symbol_ids":["CharToOemBuffW","CharToOemBuffW_Forwarder"]}
+{"@id":"GetPointerInputTransform","symbol_ids":["GetPointerInputTransform","GetPointerInputTransform_Forwarder"]}
+{"@id":"GetSysColor","symbol_ids":["GetSysColor","GetSysColor_Forwarder"]}
+{"@id":"GetWindowLongA","symbol_ids":["GetWindowLongA","GetWindowLongA_Forwarder"]}
+{"@id":"VkKeyScanExA","symbol_ids":["VkKeyScanExA","VkKeyScanExA_Forwarder"]}
+{"@id":"__imp_load_EnumClipboardFormats","symbol_ids":["__imp_load_EnumClipboardFormats"]}
+{"@id":"__imp_load_PhysicalToLogicalPoint","symbol_ids":["__imp_load_PhysicalToLogicalPoint"]}

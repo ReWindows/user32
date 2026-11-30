@@ -1,0 +1,12 @@
+{"/rva":97920,"/size":0,"/vaddr":6442548864,"@id":"GetDpiForSystem"}
+{"/rva":15804,"/size":0,"/vaddr":6442466748,"@id":"IsDrawStateWPresent"}
+{"/rva":10980,"/size":0,"/vaddr":6442461924,"@id":"IsGetKeyNameTextWPresent"}
+{"/rva":50224,"/size":0,"/vaddr":6442501168,"@id":"RegisterHotKey"}
+{"/rva":207808,"/size":0,"/vaddr":6442658752,"@id":"__imp_DwmGetRemoteSessionOcclusionEvent"}
+{"/rva":209168,"/size":0,"/vaddr":6442660112,"@id":"__imp_GetForegroundWindow"}
+{"/rva":208400,"/size":0,"/vaddr":6442659344,"@id":"__imp_RIMUnregisterForInput"}
+{"/rva":33389,"/size":19,"/vaddr":6442484333,"@id":"__imp_load_GetPointerType"}
+{"/rva":34654,"/size":18,"/vaddr":6442485598,"@id":"__imp_load_InjectPointerInput"}
+{"/rva":32552,"/size":18,"/vaddr":6442483496,"@id":"__imp_load_SetProcessDpiAwarenessInternal"}
+{"/rva":130864,"/size":0,"/vaddr":6442581808,"@id":"__sz_ext_ms_win_ntuser_rim_l1_1_1_dll"}
+{"/rva":139864,"/size":0,"/vaddr":6442590808,"@id":"ext-ms-win-ntuser-rim-l1-1-0_NULL_THUNK_DATA_DLN"}

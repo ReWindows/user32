@@ -1,0 +1,5 @@
+{"@id":"AttachThreadInput","symbol_ids":["AttachThreadInput","AttachThreadInput_Forwarder"]}
+{"@id":"FindWindowA","symbol_ids":["FindWindowA","FindWindowA_Forwarder"]}
+{"@id":"GetPointerInfoHistory","symbol_ids":["GetPointerInfoHistory","GetPointerInfoHistory_Forwarder"]}
+{"@id":"__imp_load_DlgDirSelectComboBoxExW","symbol_ids":["__imp_load_DlgDirSelectComboBoxExW"]}
+{"@id":"__imp_load_RIMGetDeviceProperties","symbol_ids":["__imp_load_RIMGetDeviceProperties"]}

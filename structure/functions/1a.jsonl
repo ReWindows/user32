@@ -1,0 +1,6 @@
+{"@id":"EvaluateProximityToRect","symbol_ids":["EvaluateProximityToRect","EvaluateProximityToRect_Forwarder"]}
+{"@id":"GetWindowTextLengthW","symbol_ids":["GetWindowTextLengthW","GetWindowTextLengthW_Forwarder"]}
+{"@id":"RIMRegisterForInputEx","symbol_ids":["RIMRegisterForInputEx","RIMRegisterForInputEx_Forwarder"]}
+{"@id":"__imp_load_VkKeyScanA","symbol_ids":["__imp_load_VkKeyScanA"]}
+{"@id":"_initterm_e","symbol_ids":["_initterm_e"]}
+{"@id":"keybd_event","symbol_ids":["keybd_event","keybd_event_Forwarder"]}

@@ -1,0 +1,11 @@
+{"/rva":81360,"/size":160,"/vaddr":6442532304,"@id":"DeferWindowPos_Forwarder"}
+{"/rva":108000,"/size":0,"/vaddr":6442558944,"@id":"GetClipboardMetadata"}
+{"/rva":97248,"/size":0,"/vaddr":6442548192,"@id":"GetDCEx"}
+{"/rva":90416,"/size":0,"/vaddr":6442541360,"@id":"SwitchToThisWindow"}
+{"/rva":133456,"/size":0,"/vaddr":6442584400,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_dialogbox_l1_1_3_dll"}
+{"/rva":185968,"/size":0,"/vaddr":6442636912,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
+{"/rva":205440,"/size":0,"/vaddr":6442656384,"@id":"__imp_BeginPaint"}
+{"/rva":205792,"/size":0,"/vaddr":6442656736,"@id":"__imp_CopyIcon"}
+{"/rva":206544,"/size":0,"/vaddr":6442657488,"@id":"__imp_SetMenuDefaultItem"}
+{"/rva":205848,"/size":0,"/vaddr":6442656792,"@id":"__imp_TranslateAcceleratorA"}
+{"/rva":29513,"/size":18,"/vaddr":6442480457,"@id":"__imp_load_OpenDesktopA"}

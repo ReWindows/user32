@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":46112,"/size":80,"@id":"CreateIconIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26312,"/size":18,"@id":"__imp_load_AdjustWindowRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27441,"/size":18,"@id":"__imp_load_GetDpiForWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33371,"/size":18,"@id":"__imp_load_RegisterPointerDeviceNotifications"}

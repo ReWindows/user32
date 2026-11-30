@@ -1,0 +1,9 @@
+{"/rva":128944,"/size":0,"/vaddr":6442579888,"@id":"??_C@_1EO@MIODLLLH@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAr?$AAt?$AAc?$AAo@"}
+{"/rva":61248,"/size":64,"/vaddr":6442512192,"@id":"EmptyClipboard_Forwarder"}
+{"/rva":85824,"/size":96,"/vaddr":6442536768,"@id":"IsChild_Forwarder"}
+{"/rva":210224,"/size":0,"/vaddr":6442661168,"@id":"__imp_GetWindowLongPtrA"}
+{"/rva":206512,"/size":0,"/vaddr":6442657456,"@id":"__imp_InsertMenuItemA"}
+{"/rva":208184,"/size":0,"/vaddr":6442659128,"@id":"__imp_RegisterTouchpadCapableThread"}
+{"/rva":210336,"/size":0,"/vaddr":6442661280,"@id":"__imp_SetClassLongPtrW"}
+{"/rva":13541,"/size":18,"/vaddr":6442464485,"@id":"__imp_load_LoadMenuIndirectA"}
+{"/rva":160816,"/size":0,"/vaddr":6442611760,"@id":"ext-ms-win-ntuser-windowstation-ansi-l1-1-0_NULL_THUNK_DATA_DLB"}

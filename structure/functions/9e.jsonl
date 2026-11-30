@@ -1,0 +1,4 @@
+{"@id":"InitializePointerDeviceInjection","symbol_ids":["InitializePointerDeviceInjection","InitializePointerDeviceInjection_Forwarder"]}
+{"@id":"IsEvaluateProximityToPolygonPresent","symbol_ids":["IsEvaluateProximityToPolygonPresent","IsEvaluateProximityToRectPresent","IsPackTouchHitTestingProximityEvaluationPresent","IsRegisterTouchHitTestingWindowPresent"]}
+{"@id":"__imp_load_GetCaretPos","symbol_ids":["__imp_load_GetCaretPos"]}
+{"@id":"__imp_load_GetUpdateRect","symbol_ids":["__imp_load_GetUpdateRect"]}

@@ -1,0 +1,12 @@
+{"/rva":91632,"/size":80,"/vaddr":6442542576,"@id":"GetClassLongA_Forwarder"}
+{"/rva":69984,"/size":80,"/vaddr":6442520928,"@id":"GetQueueStatusReadonly_Forwarder"}
+{"/rva":84320,"/size":64,"/vaddr":6442535264,"@id":"GetShellWindow_Forwarder"}
+{"/rva":24664,"/size":0,"/vaddr":6442475608,"@id":"IsFindWindowExAPresent"}
+{"/rva":30872,"/size":0,"/vaddr":6442481816,"@id":"IsGetCursorPresent"}
+{"/rva":51392,"/size":0,"/vaddr":6442502336,"@id":"VkKeyScanExW"}
+{"/rva":207816,"/size":0,"/vaddr":6442658760,"@id":"__imp_DwmLockScreenUpdates"}
+{"/rva":26726,"/size":18,"/vaddr":6442477670,"@id":"__imp_load_ClientToScreen"}
+{"/rva":7454,"/size":18,"/vaddr":6442458398,"@id":"__imp_load_CreateDialogIndirectParamW"}
+{"/rva":26006,"/size":18,"/vaddr":6442476950,"@id":"__imp_load_IsGUIThread"}
+{"/rva":158656,"/size":0,"/vaddr":6442609600,"@id":"ext-ms-win-ntuser-private-l1-6-2_NULL_THUNK_DATA_DLB"}
+{"/rva":208600,"/size":0,"/vaddr":6442659544,"@id":"ext-ms-win-ntuser-rim-l1-1-2_NULL_THUNK_DATA_DLA"}

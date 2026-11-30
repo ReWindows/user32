@@ -1,0 +1,5 @@
+{"@id":"SendDlgItemMessageW","symbol_ids":["SendDlgItemMessageW","SendDlgItemMessageW_Forwarder"]}
+{"@id":"__imp_load_ExitWindowsEx","symbol_ids":["__imp_load_ExitWindowsEx"]}
+{"@id":"__imp_load_KillTimer","symbol_ids":["__imp_load_KillTimer"]}
+{"@id":"__imp_load_LockWindowStation","symbol_ids":["__imp_load_LockWindowStation"]}
+{"@id":"__imp_load_RIMGetDevicePropertiesLockfree","symbol_ids":["__imp_load_RIMGetDevicePropertiesLockfree"]}

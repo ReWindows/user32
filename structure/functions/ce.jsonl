@@ -1,0 +1,8 @@
+{"@id":"CloseDesktop","symbol_ids":["CloseDesktop","CloseDesktop_Forwarder"]}
+{"@id":"DragDetect","symbol_ids":["DragDetect","DragDetect_Forwarder"]}
+{"@id":"EndPaint","symbol_ids":["EndPaint","EndPaint_Forwarder"]}
+{"@id":"MessageBoxW","symbol_ids":["MessageBoxW","MessageBoxW_Forwarder"]}
+{"@id":"OemToCharW","symbol_ids":["OemToCharW","OemToCharW_Forwarder"]}
+{"@id":"__imp_load_CancelShutdown","symbol_ids":["__imp_load_CancelShutdown"]}
+{"@id":"__imp_load_IsTouchWindow","symbol_ids":["__imp_load_IsTouchWindow"]}
+{"@id":"__imp_load_PrivateExtractIconsW","symbol_ids":["__imp_load_PrivateExtractIconsW"]}

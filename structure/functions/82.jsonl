@@ -1,0 +1,6 @@
+{"@id":"GetClipCursor","symbol_ids":["GetClipCursor","GetClipCursor_Forwarder"]}
+{"@id":"RedrawWindow","symbol_ids":["RedrawWindow","RedrawWindow_Forwarder"]}
+{"@id":"SetPhysicalCursorPos","symbol_ids":["SetPhysicalCursorPos","SetPhysicalCursorPos_Forwarder"]}
+{"@id":"__imp_load_DefMDIChildProcA","symbol_ids":["__imp_load_DefMDIChildProcA"]}
+{"@id":"__imp_load_DestroyIcon","symbol_ids":["__imp_load_DestroyIcon"]}
+{"@id":"__imp_load_ShowCursor","symbol_ids":["__imp_load_ShowCursor"]}

@@ -1,0 +1,8 @@
+{"/rva":103632,"/size":0,"/vaddr":6442554576,"@id":"GetUserObjectSecurity"}
+{"/rva":88720,"/size":96,"/vaddr":6442539664,"@id":"SetParent_Forwarder"}
+{"/rva":65680,"/size":0,"/vaddr":6442516624,"@id":"SetProcessRestrictionExemption"}
+{"/rva":207344,"/size":0,"/vaddr":6442658288,"@id":"__imp_GetOpenClipboardWindow"}
+{"/rva":208256,"/size":0,"/vaddr":6442659200,"@id":"__imp_RegisterRawInputDevices"}
+{"/rva":207632,"/size":0,"/vaddr":6442658576,"@id":"__imp_RegisterSuspendResumeNotification"}
+{"/rva":20411,"/size":18,"/vaddr":6442471355,"@id":"__imp_load_GetLatestInputMessageData"}
+{"/rva":27994,"/size":18,"/vaddr":6442478938,"@id":"__imp_load_GetWindowTextLengthW"}

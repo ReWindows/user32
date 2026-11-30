@@ -1,0 +1,9 @@
+{"/rva":24496,"/size":0,"/vaddr":6442475440,"@id":"IsRealChildWindowFromPointPresent"}
+{"/rva":65520,"/size":80,"/vaddr":6442516464,"@id":"SetClipboardData_Forwarder"}
+{"/rva":88528,"/size":0,"/vaddr":6442539472,"@id":"SetForegroundWindow"}
+{"/rva":185788,"/size":0,"/vaddr":6442636732,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":185988,"/size":0,"/vaddr":6442636932,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":206440,"/size":0,"/vaddr":6442657384,"@id":"__imp_GetMenuContextHelpId"}
+{"/rva":206944,"/size":0,"/vaddr":6442657888,"@id":"__imp_GetTabbedTextExtentA"}
+{"/rva":28652,"/size":139,"/vaddr":6442479596,"@id":"__imp_load_SetWindowLongW"}
+{"/rva":32317,"/size":0,"/vaddr":6442483261,"@id":"__tailMerge_ext_ms_win_rtcore_ntuser_dpi_l1_1_0_dll"}

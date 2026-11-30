@@ -1,0 +1,6 @@
+{"@id":"CheckProcessForClipboardAccess","symbol_ids":["CheckProcessForClipboardAccess","CheckProcessForClipboardAccess_Forwarder"]}
+{"@id":"GrayStringW","symbol_ids":["GrayStringW","GrayStringW_Forwarder"]}
+{"@id":"IsIconic","symbol_ids":["IsIconic","IsIconic_Forwarder"]}
+{"@id":"__imp_load_GetActiveWindow","symbol_ids":["__imp_load_GetActiveWindow"]}
+{"@id":"__imp_load_GetFocus","symbol_ids":["__imp_load_GetFocus"]}
+{"@id":"__imp_load_QueryDisplayConfig","symbol_ids":["__imp_load_QueryDisplayConfig"]}

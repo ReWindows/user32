@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":80048,"/size":80,"@id":"ClientToScreen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37872,"/size":128,"@id":"CreateDialogIndirectParamA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10980,"/size":84,"@id":"IsCopyAcceleratorTableWPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50144,"/size":80,"@id":"MapVirtualKeyW"}

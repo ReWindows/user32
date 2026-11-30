@@ -1,0 +1,14 @@
+{"/rva":123960,"/size":0,"/vaddr":6442574904,"@id":"??_C@_1DM@BJBMLEFI@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
+{"/rva":63600,"/size":80,"/vaddr":6442514544,"@id":"GetWindowContextHelpId_Forwarder"}
+{"/rva":6508,"/size":0,"/vaddr":6442457452,"@id":"IsDlgDirSelectExAPresent"}
+{"/rva":15804,"/size":0,"/vaddr":6442466748,"@id":"IsDrawAnimatedRectsPresent"}
+{"/rva":23448,"/size":0,"/vaddr":6442474392,"@id":"IsEnumDisplayMonitorsPresent"}
+{"/rva":70960,"/size":64,"/vaddr":6442521904,"@id":"IsThreadDesktopComposited_Forwarder"}
+{"/rva":87440,"/size":96,"/vaddr":6442538384,"@id":"RealChildWindowFromPoint_Forwarder"}
+{"/rva":55488,"/size":0,"/vaddr":6442506432,"@id":"SetMenuDefaultItem"}
+{"/rva":48160,"/size":112,"/vaddr":6442499104,"@id":"TranslateAcceleratorA_Forwarder"}
+{"/rva":90496,"/size":0,"/vaddr":6442541440,"@id":"TranslateMDISysAccel"}
+{"/rva":210632,"/size":0,"/vaddr":6442661576,"@id":"__imp_LoadCursorA"}
+{"/rva":207536,"/size":0,"/vaddr":6442658480,"@id":"__imp_PrivateExtractIconsW"}
+{"/rva":11715,"/size":18,"/vaddr":6442462659,"@id":"__imp_load_GetKeyNameTextW"}
+{"/rva":23282,"/size":0,"/vaddr":6442474226,"@id":"__tailMerge_ext_ms_win_ntuser_synch_l1_1_0_dll"}

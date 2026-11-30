@@ -1,0 +1,6 @@
+{"@id":"#ordinal2506","symbol_ids":["#ordinal2506","SendGesture_Forwarder"]}
+{"@id":"CreateDesktopW","symbol_ids":["CreateDesktopW","CreateDesktopW_Forwarder"]}
+{"@id":"GetQueueStatus","symbol_ids":["GetQueueStatus","GetQueueStatus_Forwarder"]}
+{"@id":"IsGetShellChangeNotifyWindowPresent","symbol_ids":["IsGetShellChangeNotifyWindowPresent","IsSetForegroundWindowForApplicationPresent","IsSetShellChangeNotifyWindowPresent"]}
+{"@id":"__imp_load_CreateDialogParamA","symbol_ids":["__imp_load_CreateDialogParamA"]}
+{"@id":"__imp_load_RIMOnAsyncPnpWorkNotification","symbol_ids":["__imp_load_RIMOnAsyncPnpWorkNotification"]}

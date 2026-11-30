@@ -1,0 +1,6 @@
+{"@id":"GetGestureInfo","symbol_ids":["GetGestureInfo","GetGestureInfo_Forwarder"]}
+{"@id":"MsgWaitForMultipleObjectsEx","symbol_ids":["MsgWaitForMultipleObjectsEx","MsgWaitForMultipleObjectsEx_Forwarder"]}
+{"@id":"__imp_load_EnableShellWindowManagementBehavior","symbol_ids":["__imp_load_EnableShellWindowManagementBehavior"]}
+{"@id":"__imp_load_SendTouchFrame","symbol_ids":["__imp_load_SendTouchFrame"]}
+{"@id":"__imp_load_SoundSentry","symbol_ids":["__imp_load_SoundSentry"]}
+{"@id":"__imp_load_mouse_event","symbol_ids":["__imp_load_mouse_event"]}

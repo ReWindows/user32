@@ -1,0 +1,12 @@
+{"/rva":76848,"/size":0,"/vaddr":6442527792,"@id":"ChangeDisplaySettingsW"}
+{"/rva":34312,"/size":84,"/vaddr":6442485256,"@id":"IsRIMRegisterForInputExPresent"}
+{"/rva":22180,"/size":0,"/vaddr":6442473124,"@id":"IsSetActiveProcessForMonitorPresent"}
+{"/rva":45072,"/size":0,"/vaddr":6442496016,"@id":"SetWindowRgn"}
+{"/rva":66192,"/size":0,"/vaddr":6442517136,"@id":"ShowScrollBar"}
+{"/rva":209120,"/size":0,"/vaddr":6442660064,"@id":"__imp_DefMDIChildProcW"}
+{"/rva":208144,"/size":0,"/vaddr":6442659088,"@id":"__imp_SetDesktopColorTransform"}
+{"/rva":35130,"/size":18,"/vaddr":6442486074,"@id":"__imp_load_RemoveInjectionDevice"}
+{"/rva":22855,"/size":21,"/vaddr":6442473799,"@id":"__imp_load_SetWinEventHook"}
+{"/rva":121872,"/size":0,"/vaddr":6442572816,"@id":"__sz_ext_ms_win_ntuser_gui_l1_1_0_dll"}
+{"/rva":30641,"/size":0,"/vaddr":6442481585,"@id":"__tailMerge_ext_ms_win_rtcore_ntuser_cursor_l1_1_0_dll"}
+{"/rva":161280,"/size":0,"/vaddr":6442612224,"@id":"ext-ms-win-rtcore-ntuser-syscolors-l1-1-0_NULL_THUNK_DATA_DLB"}

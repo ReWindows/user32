@@ -1,0 +1,14 @@
+{"/rva":125968,"/size":0,"/vaddr":6442576912,"@id":"??_C@_1EO@HOPBIBMF@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
+{"/rva":81904,"/size":112,"/vaddr":6442532848,"@id":"EnumChildWindows_Forwarder"}
+{"/rva":94208,"/size":0,"/vaddr":6442545152,"@id":"EnumDesktopsA"}
+{"/rva":6508,"/size":0,"/vaddr":6442457452,"@id":"IsCreateDialogIndirectParamWPresent"}
+{"/rva":24412,"/size":0,"/vaddr":6442475356,"@id":"IsGetParentPresent"}
+{"/rva":24664,"/size":0,"/vaddr":6442475608,"@id":"IsIsWindowVisiblePresent"}
+{"/rva":103520,"/size":0,"/vaddr":6442554464,"@id":"SetFeatureReportResponse"}
+{"/rva":90352,"/size":0,"/vaddr":6442541296,"@id":"SoundSentry"}
+{"/rva":59488,"/size":0,"/vaddr":6442510432,"@id":"TranslateMessage"}
+{"/rva":207448,"/size":0,"/vaddr":6442658392,"@id":"__imp_ReleaseDwmHitTestWaiters"}
+{"/rva":31203,"/size":18,"/vaddr":6442482147,"@id":"__imp_load_GetCursor"}
+{"/rva":18326,"/size":18,"/vaddr":6442469270,"@id":"__imp_load_RegisterPowerSettingNotification"}
+{"/rva":7652,"/size":18,"/vaddr":6442458596,"@id":"__imp_load_SendDlgItemMessageA"}
+{"/rva":18199,"/size":0,"/vaddr":6442469143,"@id":"__tailMerge_ext_ms_win_ntuser_powermanagement_l1_1_0_dll"}

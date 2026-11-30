@@ -1,0 +1,10 @@
+{"/rva":52176,"/size":64,"/vaddr":6442503120,"@id":"CreatePopupMenu_Forwarder"}
+{"/rva":15636,"/size":0,"/vaddr":6442466580,"@id":"IsChangeClipboardChainPresent"}
+{"/rva":9412,"/size":84,"/vaddr":6442460356,"@id":"IsDrawIconPresent"}
+{"/rva":9496,"/size":0,"/vaddr":6442460440,"@id":"IsGetSysColorBrushPresent"}
+{"/rva":21776,"/size":0,"/vaddr":6442472720,"@id":"IsSetRectPresent"}
+{"/rva":206024,"/size":0,"/vaddr":6442656968,"@id":"__imp_GetKeyboardLayoutList"}
+{"/rva":206352,"/size":0,"/vaddr":6442657296,"@id":"__imp_SetMenuItemBitmaps"}
+{"/rva":19639,"/size":18,"/vaddr":6442470583,"@id":"__imp_load_PromotePointer"}
+{"/rva":33950,"/size":18,"/vaddr":6442484894,"@id":"__imp_load_RegisterTouchHitTestingWindow"}
+{"/rva":206904,"/size":0,"/vaddr":6442657848,"@id":"ext-ms-win-ntuser-message-l1-1-3_NULL_THUNK_DATA_DLA"}

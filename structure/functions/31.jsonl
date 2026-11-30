@@ -1,0 +1,5 @@
+{"@id":"IsProcessDPIAware","symbol_ids":["IsProcessDPIAware","IsProcessDPIAware_Forwarder"]}
+{"@id":"__imp_load_CreateWindowStationW","symbol_ids":["__imp_load_CreateWindowStationW"]}
+{"@id":"__imp_load_DrawStateA","symbol_ids":["__imp_load_DrawStateA"]}
+{"@id":"__imp_load_ReuseDDElParam","symbol_ids":["__imp_load_ReuseDDElParam"]}
+{"@id":"__imp_load_SetForegroundWindow","symbol_ids":["__imp_load_SetForegroundWindow"]}

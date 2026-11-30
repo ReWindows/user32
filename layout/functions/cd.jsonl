@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":79952,"/size":96,"@id":"ChildWindowFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17844,"/size":84,"@id":"IsGetCapturePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87776,"/size":80,"@id":"RemovePropW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26258,"/size":18,"@id":"__imp_load_DefMDIChildProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20537,"/size":18,"@id":"__imp_load_GetQueueStatusReadonly"}

@@ -1,0 +1,9 @@
+{"@id":"CopyIcon","symbol_ids":["CopyIcon","CopyIcon_Forwarder"]}
+{"@id":"GetPointerDevices","symbol_ids":["GetPointerDevices","GetPointerDevices_Forwarder"]}
+{"@id":"GetPointerType","symbol_ids":["GetPointerType","GetPointerType_Forwarder"]}
+{"@id":"IsDrawEdgePresent","symbol_ids":["IsDrawEdgePresent","IsDrawFrameControlPresent","IsGetWindowRgnPresent","IsLockWindowUpdatePresent","IsPrintWindowPresent"]}
+{"@id":"RIMSetExtendedDeviceProperty","symbol_ids":["RIMSetExtendedDeviceProperty","RIMSetExtendedDeviceProperty_Forwarder"]}
+{"@id":"SetMenu","symbol_ids":["SetMenu","SetMenu_Forwarder"]}
+{"@id":"SetThreadDpiAwarenessContext","symbol_ids":["SetThreadDpiAwarenessContext","SetThreadDpiAwarenessContext_Forwarder"]}
+{"@id":"SetWindowBand","symbol_ids":["SetWindowBand","SetWindowBand_Forwarder"]}
+{"@id":"WinHelpW","symbol_ids":["WinHelpW","WinHelpW_Forwarder"]}

@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":71616,"/size":80,"@id":"#ordinal2688"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93632,"/size":96,"@id":"SetWindowLongA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26240,"/size":18,"@id":"__imp_load_EnumWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25435,"/size":18,"@id":"__imp_load_SetCursorPos"}

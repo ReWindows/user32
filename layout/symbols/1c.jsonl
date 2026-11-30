@@ -1,0 +1,13 @@
+{"/rva":62848,"/size":96,"/vaddr":6442513792,"@id":"GetScrollBarInfo_Forwarder"}
+{"/rva":15720,"/size":0,"/vaddr":6442466664,"@id":"IsEmptyClipboardPresent"}
+{"/rva":86400,"/size":0,"/vaddr":6442537344,"@id":"IsWindow"}
+{"/rva":103520,"/size":112,"/vaddr":6442554464,"@id":"SetFeatureReportResponse_Forwarder"}
+{"/rva":211032,"/size":0,"/vaddr":6442661976,"@id":"__imp_GetPointerInfoHistory"}
+{"/rva":207712,"/size":0,"/vaddr":6442658656,"@id":"__imp_SwitchDesktopWithFade"}
+{"/rva":32534,"/size":18,"/vaddr":6442483478,"@id":"__imp_load_IsProcessDPIAware"}
+{"/rva":26294,"/size":18,"/vaddr":6442477238,"@id":"__imp_load_UnhookWindowsHookEx"}
+{"/rva":26816,"/size":18,"/vaddr":6442477760,"@id":"__imp_load_WindowFromPhysicalPoint"}
+{"/rva":124464,"/size":0,"/vaddr":6442575408,"@id":"__sz_ext_ms_win_ntuser_powermanagement_l1_1_0_dll"}
+{"/rva":130176,"/size":0,"/vaddr":6442581120,"@id":"__sz_ext_ms_win_rtcore_ntuser_wmpointer_l1_1_0_dll"}
+{"/rva":27759,"/size":0,"/vaddr":6442478703,"@id":"__tailMerge_ext_ms_win_ntuser_window_l1_1_6_dll"}
+{"/rva":136584,"/size":0,"/vaddr":6442587528,"@id":"ext-ms-win-ntuser-dialogbox-l1-1-0_NULL_THUNK_DATA_DLN"}

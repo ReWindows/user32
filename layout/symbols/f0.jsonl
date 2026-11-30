@@ -1,0 +1,15 @@
+{"/rva":71696,"/size":0,"/vaddr":6442522640,"@id":"#ordinal2689"}
+{"/rva":63120,"/size":0,"/vaddr":6442514064,"@id":"GetScrollRange"}
+{"/rva":63360,"/size":128,"/vaddr":6442514304,"@id":"GetTabbedTextExtentW_Forwarder"}
+{"/rva":71168,"/size":0,"/vaddr":6442522112,"@id":"LoadRemoteFonts"}
+{"/rva":76384,"/size":0,"/vaddr":6442527328,"@id":"MsgWaitForMultipleObjects"}
+{"/rva":66288,"/size":0,"/vaddr":6442517232,"@id":"ShutdownBlockReasonCreate"}
+{"/rva":190160,"/size":0,"/vaddr":6442641104,"@id":"__hmod__ext_ms_win_ntuser_keyboard_l1_3_2_dll"}
+{"/rva":207016,"/size":0,"/vaddr":6442657960,"@id":"__imp_DrawTextW"}
+{"/rva":208528,"/size":0,"/vaddr":6442659472,"@id":"__imp_RIMObserveNextInput"}
+{"/rva":17145,"/size":18,"/vaddr":6442468089,"@id":"__imp_load_DrawTextA"}
+{"/rva":25453,"/size":18,"/vaddr":6442476397,"@id":"__imp_load_IsIconic"}
+{"/rva":26744,"/size":18,"/vaddr":6442477688,"@id":"__imp_load_TranslateMDISysAccel"}
+{"/rva":126288,"/size":0,"/vaddr":6442577232,"@id":"__sz_ext_ms_win_ntuser_rotationmanager_l1_1_0_dll"}
+{"/rva":127664,"/size":0,"/vaddr":6442578608,"@id":"__sz_ext_ms_win_ntuser_window_l1_1_5_dll"}
+{"/rva":161328,"/size":0,"/vaddr":6442612272,"@id":"ext-ms-win-rtcore-ntuser-wmpointer-l1-1-0_NULL_THUNK_DATA_DLB"}

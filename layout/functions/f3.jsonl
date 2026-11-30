@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":37760,"/size":112,"@id":"CheckRadioButton"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91792,"/size":80,"@id":"GetClassLongPtrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88816,"/size":80,"@id":"SetProcessDefaultLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89696,"/size":96,"@id":"SetWindowTextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11949,"/size":18,"@id":"__imp_load_GetKeyboardLayoutList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13415,"/size":18,"@id":"__imp_load_GetMenuInfo"}

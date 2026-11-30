@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":75680,"/size":80,"@id":"#ordinal2507"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39248,"/size":128,"@id":"DlgDirListComboBoxA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99360,"/size":96,"@id":"GetPointerFrameTouchInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30539,"/size":18,"@id":"__imp_load_CloseDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23409,"/size":18,"@id":"__imp_load_MsgWaitForMultipleObjectsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35498,"/size":18,"@id":"__imp_load_RIMOnPnpNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16129,"/size":18,"@id":"__imp_load_RegisterClipboardFormatA"}

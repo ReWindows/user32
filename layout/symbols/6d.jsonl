@@ -1,0 +1,8 @@
+{"/rva":60320,"/size":192,"/vaddr":6442511264,"@id":"DrawStateA_Forwarder"}
+{"/rva":91184,"/size":0,"/vaddr":6442542128,"@id":"GetClassInfoA"}
+{"/rva":18344,"/size":0,"/vaddr":6442469288,"@id":"IsRegisterSuspendResumeNotificationPresent"}
+{"/rva":12572,"/size":0,"/vaddr":6442463516,"@id":"IsSetMenuItemInfoAPresent"}
+{"/rva":18904,"/size":0,"/vaddr":6442469848,"@id":"IsTransformPointPresent"}
+{"/rva":54880,"/size":80,"/vaddr":6442505824,"@id":"LoadMenuIndirectW_Forwarder"}
+{"/rva":209312,"/size":0,"/vaddr":6442660256,"@id":"__imp_OpenIcon"}
+{"/rva":210152,"/size":0,"/vaddr":6442661096,"@id":"__imp_RegisterClassW"}

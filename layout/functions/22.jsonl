@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":85824,"/size":96,"@id":"IsChild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101696,"/size":112,"@id":"RIMGetDevicePreparsedDataLockfree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71392,"/size":80,"@id":"RecordShutdownReason"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18187,"/size":139,"@id":"__imp_load_GetCapture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29007,"/size":18,"@id":"__imp_load_GetClassInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33690,"/size":139,"@id":"__imp_load_GetPointerDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5772,"/size":18,"@id":"__imp_load_SetCaretBlinkTime"}

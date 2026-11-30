@@ -1,0 +1,4 @@
+{"@id":"DrawIconEx","symbol_ids":["DrawIconEx","DrawIconEx_Forwarder"]}
+{"@id":"GetCursor","symbol_ids":["GetCursor","GetCursor_Forwarder"]}
+{"@id":"GetPointerFrameInfo","symbol_ids":["GetPointerFrameInfo","GetPointerFrameInfo_Forwarder"]}
+{"@id":"__imp_load_CloseWindow","symbol_ids":["__imp_load_CloseWindow"]}

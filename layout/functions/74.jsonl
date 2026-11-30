@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":74576,"/size":80,"@id":"IsRectEmpty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75168,"/size":112,"@id":"UnionRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108688,"/size":18,"@id":"__DllMainCRTStartup$filt$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10033,"/size":18,"@id":"__imp_load_LoadIconW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30485,"/size":18,"@id":"__imp_load_OpenInputDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35287,"/size":139,"@id":"__imp_load_RIMSetExtendedDeviceProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32709,"/size":18,"@id":"__imp_load_SetProcessDpiAwarenessContext"}

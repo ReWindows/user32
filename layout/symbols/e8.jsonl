@@ -1,0 +1,8 @@
+{"/rva":79312,"/size":80,"/vaddr":6442530256,"@id":"BeginDeferWindowPos_Forwarder"}
+{"/rva":73520,"/size":96,"/vaddr":6442524464,"@id":"DragDetect_Forwarder"}
+{"/rva":21776,"/size":0,"/vaddr":6442472720,"@id":"IsSetRectEmptyPresent"}
+{"/rva":47232,"/size":0,"/vaddr":6442498176,"@id":"LoadIconA"}
+{"/rva":41392,"/size":0,"/vaddr":6442492336,"@id":"MapDialogRect"}
+{"/rva":209096,"/size":0,"/vaddr":6442660040,"@id":"__imp_DefWindowProcA"}
+{"/rva":210248,"/size":0,"/vaddr":6442661192,"@id":"__imp_UnregisterClassA"}
+{"/rva":14648,"/size":18,"/vaddr":6442465592,"@id":"__imp_load_CallMsgFilterA"}

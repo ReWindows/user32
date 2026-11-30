@@ -1,0 +1,4 @@
+{"@id":"CreateIconIndirect","symbol_ids":["CreateIconIndirect","CreateIconIndirect_Forwarder"]}
+{"@id":"__imp_load_AdjustWindowRect","symbol_ids":["__imp_load_AdjustWindowRect"]}
+{"@id":"__imp_load_GetDpiForWindow","symbol_ids":["__imp_load_GetDpiForWindow"]}
+{"@id":"__imp_load_RegisterPointerDeviceNotifications","symbol_ids":["__imp_load_RegisterPointerDeviceNotifications"]}

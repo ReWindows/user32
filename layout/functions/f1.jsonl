@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":99968,"/size":80,"@id":"RegisterPointerDeviceNotifications"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78496,"/size":128,"@id":"SetDisplayConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89120,"/size":128,"@id":"SetTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91024,"/size":80,"@id":"WindowFromPhysicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15425,"/size":18,"@id":"__imp_load_GetMessagePos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7562,"/size":18,"@id":"__imp_load_MapDialogRect"}

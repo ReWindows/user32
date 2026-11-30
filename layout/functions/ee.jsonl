@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":97536,"/size":96,"@id":"AreDpiAwarenessContextsEqual"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56496,"/size":80,"@id":"CallMsgFilterW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36400,"/size":112,"@id":"CharToOemBuffW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99632,"/size":96,"@id":"GetPointerInputTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98592,"/size":80,"@id":"GetSysColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92272,"/size":80,"@id":"GetWindowLongA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48272,"/size":96,"@id":"VkKeyScanExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16893,"/size":18,"@id":"__imp_load_EnumClipboardFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26168,"/size":18,"@id":"__imp_load_PhysicalToLogicalPoint"}

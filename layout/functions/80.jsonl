@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":104100,"/size":52,"@id":"?UserRtlFreeMem@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98288,"/size":64,"@id":"SetProcessDPIAware"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98432,"/size":80,"@id":"SetProcessDpiAwarenessInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34744,"/size":18,"@id":"__imp_load_SetFeatureReportResponse"}

@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":82016,"/size":96,"@id":"EnumPropsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43952,"/size":96,"@id":"GetWindowRgnBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85920,"/size":80,"@id":"IsGUIThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14492,"/size":84,"@id":"IsSendEventMessagePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20766,"/size":18,"@id":"__imp_load_SetDesktopColorTransform"}

@@ -1,0 +1,11 @@
+{"/rva":124928,"/size":0,"/vaddr":6442575872,"@id":"??_C@_1EC@JFPGGCMG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
+{"/rva":79840,"/size":112,"/vaddr":6442530784,"@id":"ChildWindowFromPointEx_Forwarder"}
+{"/rva":84240,"/size":0,"/vaddr":6442535184,"@id":"GetPropW"}
+{"/rva":103632,"/size":128,"/vaddr":6442554576,"@id":"GetUserObjectSecurity_Forwarder"}
+{"/rva":15720,"/size":0,"/vaddr":6442466664,"@id":"IsGetClipboardOwnerPresent"}
+{"/rva":22180,"/size":0,"/vaddr":6442473124,"@id":"IsGetDisplayAutoRotationPreferencesByProcessIdPresent"}
+{"/rva":41952,"/size":80,"/vaddr":6442492896,"@id":"MessageBoxIndirectW_Forwarder"}
+{"/rva":134032,"/size":0,"/vaddr":6442584976,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_menu_l1_1_1_dll"}
+{"/rva":190624,"/size":0,"/vaddr":6442641568,"@id":"__hmod__ext_ms_win_ntuser_sysparams_ext_l1_1_0_dll"}
+{"/rva":206712,"/size":0,"/vaddr":6442657656,"@id":"__imp_DispatchMessageA"}
+{"/rva":210472,"/size":0,"/vaddr":6442661416,"@id":"__imp_GetUserObjectInformationW"}

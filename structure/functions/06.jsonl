@@ -1,0 +1,11 @@
+{"@id":"CreateWindowStationW","symbol_ids":["CreateWindowStationW","CreateWindowStationW_Forwarder"]}
+{"@id":"DlgDirListComboBoxW","symbol_ids":["DlgDirListComboBoxW","DlgDirListComboBoxW_Forwarder"]}
+{"@id":"IsCheckProcessForClipboardAccessPresent","symbol_ids":["IsCheckProcessForClipboardAccessPresent","IsForceEnableNumpadTranslationPresent","IsGetSystemMetricsForDpiPresent","IsGetWindowDPIPresent","IsHasDeferredKeyboardInputPresent","IsSetWindowBandPresent","IsSetWindowShowStatePresent"]}
+{"@id":"MonitorFromRect","symbol_ids":["MonitorFromRect","MonitorFromRect_Forwarder"]}
+{"@id":"SetScrollPos","symbol_ids":["SetScrollPos","SetScrollPos_Forwarder"]}
+{"@id":"UnpackDDElParam","symbol_ids":["UnpackDDElParam","UnpackDDElParam_Forwarder"]}
+{"@id":"__imp_load_DlgDirSelectExA","symbol_ids":["__imp_load_DlgDirSelectExA"]}
+{"@id":"__imp_load_GetCurrentDpiInfoForWindow","symbol_ids":["__imp_load_GetCurrentDpiInfoForWindow"]}
+{"@id":"__imp_load_GhostWindowFromHungWindow","symbol_ids":["__imp_load_GhostWindowFromHungWindow"]}
+{"@id":"__imp_load_InsertMenuW","symbol_ids":["__imp_load_InsertMenuW"]}
+{"@id":"__imp_load_SetMessageQueue","symbol_ids":["__imp_load_SetMessageQueue"]}

@@ -1,0 +1,15 @@
+{"/rva":43008,"/size":0,"/vaddr":6442493952,"@id":"BeginPaint"}
+{"/rva":91408,"/size":0,"/vaddr":6442542352,"@id":"GetClassInfoExW"}
+{"/rva":49632,"/size":0,"/vaddr":6442500576,"@id":"GetLastInputInfo"}
+{"/rva":97984,"/size":96,"/vaddr":6442548928,"@id":"GetProcessDpiAwarenessInternal_Forwarder"}
+{"/rva":63232,"/size":128,"/vaddr":6442514176,"@id":"GetTabbedTextExtentA_Forwarder"}
+{"/rva":28032,"/size":0,"/vaddr":6442478976,"@id":"IsGetClassInfoExWPresent"}
+{"/rva":10896,"/size":0,"/vaddr":6442461840,"@id":"IsMapVirtualKeyWPresent"}
+{"/rva":11148,"/size":0,"/vaddr":6442462092,"@id":"IsToAsciiPresent"}
+{"/rva":24496,"/size":0,"/vaddr":6442475440,"@id":"IsUpdateWindowTrackingInfoPresent"}
+{"/rva":64272,"/size":0,"/vaddr":6442515216,"@id":"MessageBeep"}
+{"/rva":208000,"/size":0,"/vaddr":6442658944,"@id":"__imp_GetSystemMetricsForDpi"}
+{"/rva":206296,"/size":0,"/vaddr":6442657240,"@id":"__imp_HiliteMenuItem"}
+{"/rva":26204,"/size":18,"/vaddr":6442477148,"@id":"__imp_load_DefWindowProcA"}
+{"/rva":10334,"/size":18,"/vaddr":6442461278,"@id":"__imp_load_FillRect"}
+{"/rva":7116,"/size":0,"/vaddr":6442458060,"@id":"__tailMerge_ext_ms_win_ntuser_dialogbox_l1_1_0_dll"}

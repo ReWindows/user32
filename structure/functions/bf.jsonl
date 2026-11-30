@@ -1,0 +1,9 @@
+{"@id":"#ordinal2614","symbol_ids":["#ordinal2614","GetResizeDCompositionSynchronizationObject_Forwarder"]}
+{"@id":"GetClipboardAccessToken","symbol_ids":["GetClipboardAccessToken","GetClipboardAccessToken_Forwarder"]}
+{"@id":"GetRawInputDeviceInfoW","symbol_ids":["GetRawInputDeviceInfoW","GetRawInputDeviceInfoW_Forwarder"]}
+{"@id":"GetRawInputDeviceList","symbol_ids":["GetRawInputDeviceList","GetRawInputDeviceList_Forwarder"]}
+{"@id":"SetClassLongA","symbol_ids":["SetClassLongA","SetClassLongA_Forwarder"]}
+{"@id":"WaitForInputIdle","symbol_ids":["WaitForInputIdle","WaitForInputIdle_Forwarder"]}
+{"@id":"__imp_load_GetSysColorBrush","symbol_ids":["__imp_load_GetSysColorBrush"]}
+{"@id":"__imp_load_SendNotifyMessageA","symbol_ids":["__imp_load_SendNotifyMessageA"]}
+{"@id":"__imp_load_SetDlgItemInt","symbol_ids":["__imp_load_SetDlgItemInt"]}

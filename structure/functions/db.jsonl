@@ -1,0 +1,8 @@
+{"@id":"CountClipboardFormats","symbol_ids":["CountClipboardFormats","CountClipboardFormats_Forwarder"]}
+{"@id":"DlgDirSelectComboBoxExA","symbol_ids":["DlgDirSelectComboBoxExA","DlgDirSelectComboBoxExA_Forwarder"]}
+{"@id":"RegisterClipboardFormatW","symbol_ids":["RegisterClipboardFormatW","RegisterClipboardFormatW_Forwarder"]}
+{"@id":"SetWindowsHookExW","symbol_ids":["SetWindowsHookExW","SetWindowsHookExW_Forwarder"]}
+{"@id":"__imp_load_InSendMessageEx","symbol_ids":["__imp_load_InSendMessageEx"]}
+{"@id":"__imp_load_InsertMenuItemW","symbol_ids":["__imp_load_InsertMenuItemW"]}
+{"@id":"__imp_load_ReleaseCapture","symbol_ids":["__imp_load_ReleaseCapture"]}
+{"@id":"__imp_load_UnregisterClassW","symbol_ids":["__imp_load_UnregisterClassW"]}

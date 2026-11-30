@@ -1,0 +1,7 @@
+{"@id":"#ordinal2599","symbol_ids":["#ordinal2599","HasDeferredKeyboardInput_Forwarder"]}
+{"@id":"GetMenuContextHelpId","symbol_ids":["GetMenuContextHelpId","GetMenuContextHelpId_Forwarder"]}
+{"@id":"IsGetClassLongPtrAPresent","symbol_ids":["IsGetClassLongPtrAPresent","IsGetClassLongPtrWPresent","IsGetClassWordPresent","IsSetClassLongAPresent","IsSetClassLongPtrAPresent","IsSetClassLongPtrWPresent","IsSetClassLongWPresent","IsSetClassWordPresent"]}
+{"@id":"ValidateRgn","symbol_ids":["ValidateRgn","ValidateRgn_Forwarder"]}
+{"@id":"__imp_load_ValidateRect","symbol_ids":["__imp_load_ValidateRect"]}
+{"@id":"__imp_load_WaitForRedirectionStartComplete","symbol_ids":["__imp_load_WaitForRedirectionStartComplete"]}
+{"@id":"__report_gsfailure","symbol_ids":["__report_gsfailure"]}

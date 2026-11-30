@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":104152,"/size":220,"@id":"?WCSToMBEx@@YAHGPEBGHPEAPEADHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52816,"/size":96,"@id":"GetMenuInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55056,"/size":128,"@id":"ModifyMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59408,"/size":80,"@id":"SetMessageQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76032,"/size":144,"@id":"SetWinEventHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35516,"/size":12,"@id":"__C_specific_handler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32498,"/size":18,"@id":"__imp_load_AreDpiAwarenessContextsEqual"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29097,"/size":18,"@id":"__imp_load_GetClassNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29079,"/size":18,"@id":"__imp_load_RealGetWindowClassW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12250,"/size":18,"@id":"__imp_load_SetKeyboardState"}

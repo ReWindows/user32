@@ -1,0 +1,11 @@
+{"/rva":94912,"/size":144,"/vaddr":6442545856,"@id":"CreateDesktopW_Forwarder"}
+{"/rva":39504,"/size":128,"/vaddr":6442490448,"@id":"DlgDirListW_Forwarder"}
+{"/rva":69072,"/size":0,"/vaddr":6442520016,"@id":"DwmLockScreenUpdates"}
+{"/rva":12572,"/size":0,"/vaddr":6442463516,"@id":"IsGetMenuPresent"}
+{"/rva":19072,"/size":0,"/vaddr":6442470016,"@id":"IsLoadRemoteFontsPresent"}
+{"/rva":24412,"/size":0,"/vaddr":6442475356,"@id":"IsSetParentPresent"}
+{"/rva":89376,"/size":80,"/vaddr":6442540320,"@id":"SetWindowDisplayAffinity_Forwarder"}
+{"/rva":207680,"/size":0,"/vaddr":6442658624,"@id":"__imp_SetThreadInputBlocked"}
+{"/rva":29205,"/size":19,"/vaddr":6442480149,"@id":"__imp_load_GetWindowLongW"}
+{"/rva":26960,"/size":18,"/vaddr":6442477904,"@id":"__imp_load_GetWindowPlacement"}
+{"/rva":12304,"/size":18,"/vaddr":6442463248,"@id":"__imp_load_ToAsciiEx"}

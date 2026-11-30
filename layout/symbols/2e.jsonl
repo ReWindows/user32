@@ -1,0 +1,13 @@
+{"/rva":97712,"/size":0,"/vaddr":6442548656,"@id":"#ordinal2636"}
+{"/rva":76512,"/size":80,"/vaddr":6442527456,"@id":"ChangeDisplaySettingsA_Forwarder"}
+{"/rva":97632,"/size":0,"/vaddr":6442548576,"@id":"GetAwarenessFromDpiAwarenessContext"}
+{"/rva":101344,"/size":112,"/vaddr":6442552288,"@id":"InjectPointerInput_Forwarder"}
+{"/rva":32016,"/size":0,"/vaddr":6442482960,"@id":"IsGetDpiForMonitorInternalPresent"}
+{"/rva":31848,"/size":0,"/vaddr":6442482792,"@id":"IsGetThreadDpiAwarenessContextPresent"}
+{"/rva":34144,"/size":0,"/vaddr":6442485088,"@id":"IsInitializeGenericHidInjectionPresent"}
+{"/rva":36112,"/size":80,"/vaddr":6442487056,"@id":"ShowCaret_Forwarder"}
+{"/rva":209600,"/size":0,"/vaddr":6442660544,"@id":"__imp_FindWindowExW"}
+{"/rva":24092,"/size":18,"/vaddr":6442475036,"@id":"__imp_load_EnumDisplaySettingsExW"}
+{"/rva":21427,"/size":139,"/vaddr":6442472371,"@id":"__imp_load_GetWindowCompositionAttribute"}
+{"/rva":34726,"/size":18,"/vaddr":6442485670,"@id":"__imp_load_RIMAddInputObserver"}
+{"/rva":161656,"/size":0,"/vaddr":6442612600,"@id":"ext-ms-win-ntuser-rim-l1-1-1_NULL_THUNK_DATA_DLB"}

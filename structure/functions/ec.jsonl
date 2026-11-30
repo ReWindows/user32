@@ -1,0 +1,11 @@
+{"@id":"#ordinal2692","symbol_ids":["#ordinal2692","GetPointerTouchpadInfoHistory_Forwarder"]}
+{"@id":"DeleteMenu","symbol_ids":["DeleteMenu","DeleteMenu_Forwarder"]}
+{"@id":"GetKeyboardLayoutList","symbol_ids":["GetKeyboardLayoutList","GetKeyboardLayoutList_Forwarder"]}
+{"@id":"GetSystemMetricsForDpi","symbol_ids":["GetSystemMetricsForDpi","GetSystemMetricsForDpi_Forwarder"]}
+{"@id":"IsTouchWindow","symbol_ids":["IsTouchWindow","IsTouchWindow_Forwarder"]}
+{"@id":"RIMObserveNextInput","symbol_ids":["RIMObserveNextInput","RIMObserveNextInput_Forwarder"]}
+{"@id":"RIMUnregisterForInput","symbol_ids":["RIMUnregisterForInput","RIMUnregisterForInput_Forwarder"]}
+{"@id":"SetClipboardViewer","symbol_ids":["SetClipboardViewer","SetClipboardViewer_Forwarder"]}
+{"@id":"__imp_load_GetPointerFrameInfo","symbol_ids":["__imp_load_GetPointerFrameInfo"]}
+{"@id":"__imp_load_RIMRemoveInputObserver","symbol_ids":["__imp_load_RIMRemoveInputObserver"]}
+{"@id":"__imp_load_SetCoalescableTimer","symbol_ids":["__imp_load_SetCoalescableTimer"]}

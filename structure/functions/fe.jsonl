@@ -1,0 +1,4 @@
+{"@id":"TrackMouseEvent","symbol_ids":["TrackMouseEvent","TrackMouseEvent_Forwarder"]}
+{"@id":"__imp_load_AnimateWindow","symbol_ids":["__imp_load_AnimateWindow"]}
+{"@id":"__imp_load_DwmGetDxRgn","symbol_ids":["__imp_load_DwmGetDxRgn"]}
+{"@id":"__imp_load_GetWindowRect","symbol_ids":["__imp_load_GetWindowRect"]}

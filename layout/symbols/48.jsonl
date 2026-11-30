@@ -1,0 +1,14 @@
+{"/rva":129408,"/size":0,"/vaddr":6442580352,"@id":"??_C@_1EI@MKNEHMHF@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAr?$AAt?$AAc?$AAo@"}
+{"/rva":68240,"/size":0,"/vaddr":6442519184,"@id":"CheckProcessForClipboardAccess"}
+{"/rva":62144,"/size":64,"/vaddr":6442513088,"@id":"GetClipboardSequenceNumber_Forwarder"}
+{"/rva":63856,"/size":0,"/vaddr":6442514800,"@id":"GrayStringW"}
+{"/rva":86080,"/size":0,"/vaddr":6442537024,"@id":"IsIconic"}
+{"/rva":70800,"/size":80,"/vaddr":6442521744,"@id":"IsShellFrameWindow_Forwarder"}
+{"/rva":134992,"/size":0,"/vaddr":6442585936,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_sysparams_ext_l1_1_1_dll"}
+{"/rva":135408,"/size":0,"/vaddr":6442586352,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_windowstation_ansi_l1_1_0_dll"}
+{"/rva":209592,"/size":0,"/vaddr":6442660536,"@id":"__imp_GetWindowTextLengthW"}
+{"/rva":26942,"/size":18,"/vaddr":6442477886,"@id":"__imp_load_GetActiveWindow"}
+{"/rva":27513,"/size":18,"/vaddr":6442478457,"@id":"__imp_load_GetFocus"}
+{"/rva":24074,"/size":18,"/vaddr":6442475018,"@id":"__imp_load_QueryDisplayConfig"}
+{"/rva":122016,"/size":0,"/vaddr":6442572960,"@id":"__sz_ext_ms_win_ntuser_gui_l1_3_1_dll"}
+{"/rva":139448,"/size":0,"/vaddr":6442590392,"@id":"ext-ms-win-ntuser-private-l1-5-0_NULL_THUNK_DATA_DLN"}

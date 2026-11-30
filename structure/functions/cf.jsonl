@@ -1,0 +1,6 @@
+{"@id":"#ordinal2541","symbol_ids":["#ordinal2541","GetQueueStatusReadonly_Forwarder"]}
+{"@id":"#ordinal2550","symbol_ids":["#ordinal2550","CompositionInputSinkLuidFromPoint_Forwarder"]}
+{"@id":"CloseGestureInfoHandle","symbol_ids":["CloseGestureInfoHandle","CloseGestureInfoHandle_Forwarder"]}
+{"@id":"DeferWindowPos","symbol_ids":["DeferWindowPos","DeferWindowPos_Forwarder"]}
+{"@id":"ExitWindowsEx","symbol_ids":["ExitWindowsEx","ExitWindowsEx_Forwarder"]}
+{"@id":"__imp_load_GetPointerInfoHistory","symbol_ids":["__imp_load_GetPointerInfoHistory"]}

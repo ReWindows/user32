@@ -1,0 +1,9 @@
+{"@id":"#ordinal2600","symbol_ids":["#ordinal2600","ForceEnableNumpadTranslation_Forwarder"]}
+{"@id":"DlgDirSelectExA","symbol_ids":["DlgDirSelectExA","DlgDirSelectExA_Forwarder"]}
+{"@id":"GetProcessDpiAwarenessInternal","symbol_ids":["GetProcessDpiAwarenessInternal","GetProcessDpiAwarenessInternal_Forwarder"]}
+{"@id":"__imp_load_ArrangeIconicWindows","symbol_ids":["__imp_load_ArrangeIconicWindows"]}
+{"@id":"__imp_load_CreateDesktopW","symbol_ids":["__imp_load_CreateDesktopW"]}
+{"@id":"__imp_load_EnumChildWindows","symbol_ids":["__imp_load_EnumChildWindows"]}
+{"@id":"__imp_load_GetWindowLongPtrA","symbol_ids":["__imp_load_GetWindowLongPtrA"]}
+{"@id":"__imp_load_IsWindow","symbol_ids":["__imp_load_IsWindow"]}
+{"@id":"__imp_load_SetWindowPlacement","symbol_ids":["__imp_load_SetWindowPlacement"]}

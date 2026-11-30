@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":88160,"/size":80,"@id":"SetActiveWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27086,"/size":18,"@id":"__imp_load_IsChildWindowDpiMessageEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27675,"/size":18,"@id":"__imp_load_ShowWindowAsync"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22837,"/size":18,"@id":"__imp_load_UnhookWinEvent"}

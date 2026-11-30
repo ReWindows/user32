@@ -1,0 +1,13 @@
+{"/rva":45728,"/size":0,"/vaddr":6442496672,"@id":"CopyImage"}
+{"/rva":52416,"/size":96,"/vaddr":6442503360,"@id":"EnableMenuItem_Forwarder"}
+{"/rva":53776,"/size":0,"/vaddr":6442504720,"@id":"GetMenu"}
+{"/rva":44480,"/size":0,"/vaddr":6442495424,"@id":"LoadBitmapA"}
+{"/rva":64208,"/size":0,"/vaddr":6442515152,"@id":"LockWorkStation"}
+{"/rva":59408,"/size":80,"/vaddr":6442510352,"@id":"SetMessageQueue_Forwarder"}
+{"/rva":90112,"/size":0,"/vaddr":6442541056,"@id":"ShowOwnedPopups"}
+{"/rva":190776,"/size":0,"/vaddr":6442641720,"@id":"__hmod__ext_ms_win_ntuser_windowstation_ansi_l1_1_0_dll"}
+{"/rva":209896,"/size":0,"/vaddr":6442660840,"@id":"__imp_GetWindowTrackInfoAsync"}
+{"/rva":210520,"/size":0,"/vaddr":6442661464,"@id":"__imp_SetThreadDesktop"}
+{"/rva":15070,"/size":18,"/vaddr":6442466014,"@id":"__imp_load_PostThreadMessageA"}
+{"/rva":15106,"/size":18,"/vaddr":6442466050,"@id":"__imp_load_RegisterWindowMessageA"}
+{"/rva":21174,"/size":0,"/vaddr":6442472118,"@id":"__tailMerge_ext_ms_win_ntuser_private_l1_5_0_dll"}

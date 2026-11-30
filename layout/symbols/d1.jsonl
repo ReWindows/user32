@@ -1,0 +1,10 @@
+{"/rva":35744,"/size":0,"/vaddr":6442486688,"@id":"GetCaretBlinkTime"}
+{"/rva":49552,"/size":80,"/vaddr":6442500496,"@id":"GetKeyboardType_Forwarder"}
+{"/rva":19072,"/size":0,"/vaddr":6442470016,"@id":"IsSetThreadInputBlockedPresent"}
+{"/rva":47712,"/size":0,"/vaddr":6442498656,"@id":"LookupIconIdFromDirectory"}
+{"/rva":205200,"/size":0,"/vaddr":6442656144,"@id":"__imp_SetDlgItemTextW"}
+{"/rva":6454,"/size":18,"/vaddr":6442457398,"@id":"__imp_load_DdeClientTransaction"}
+{"/rva":35112,"/size":18,"/vaddr":6442486056,"@id":"__imp_load_InjectGenericHidInput"}
+{"/rva":18446,"/size":18,"/vaddr":6442469390,"@id":"__imp_load_UnregisterPowerSettingNotification"}
+{"/rva":206832,"/size":0,"/vaddr":6442657776,"@id":"ext-ms-win-ntuser-message-l1-1-0_NULL_THUNK_DATA_DLA"}
+{"/rva":159624,"/size":0,"/vaddr":6442610568,"@id":"ext-ms-win-ntuser-window-l1-1-3_NULL_THUNK_DATA_DLB"}

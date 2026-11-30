@@ -1,0 +1,15 @@
+{"/rva":75424,"/size":0,"/vaddr":6442526368,"@id":"#ordinal2512"}
+{"/rva":62848,"/size":0,"/vaddr":6442513792,"@id":"GetScrollBarInfo"}
+{"/rva":44160,"/size":0,"/vaddr":6442495104,"@id":"GetWindowRgn"}
+{"/rva":85920,"/size":80,"/vaddr":6442536864,"@id":"IsGUIThread_Forwarder"}
+{"/rva":15720,"/size":0,"/vaddr":6442466664,"@id":"IsGetClipboardDataPresent"}
+{"/rva":17844,"/size":0,"/vaddr":6442468788,"@id":"IsReleaseCapturePresent"}
+{"/rva":18988,"/size":84,"/vaddr":6442469932,"@id":"IsSetShellChangeNotifyWindowPresent"}
+{"/rva":44672,"/size":80,"/vaddr":6442495616,"@id":"LockWindowUpdate_Forwarder"}
+{"/rva":102304,"/size":80,"/vaddr":6442553248,"@id":"RIMOnPnpNotification_Forwarder"}
+{"/rva":89888,"/size":112,"/vaddr":6442540832,"@id":"SetWindowsHookExA_Forwarder"}
+{"/rva":210944,"/size":0,"/vaddr":6442661888,"@id":"__imp_GetPointerDevices"}
+{"/rva":28881,"/size":18,"/vaddr":6442479825,"@id":"__imp_load_RegisterClassW"}
+{"/rva":26852,"/size":18,"/vaddr":6442477796,"@id":"__imp_load_SetWindowArrangement"}
+{"/rva":10454,"/size":0,"/vaddr":6442461398,"@id":"__tailMerge_ext_ms_win_ntuser_keyboard_ansi_l1_1_0_dll"}
+{"/rva":14696,"/size":0,"/vaddr":6442465640,"@id":"__tailMerge_ext_ms_win_ntuser_message_l1_1_1_dll"}

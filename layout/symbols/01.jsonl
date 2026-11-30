@@ -1,0 +1,10 @@
+{"/rva":69008,"/size":64,"/vaddr":6442519952,"@id":"DwmGetRemoteSessionOcclusionState_Forwarder"}
+{"/rva":10600,"/size":0,"/vaddr":6442461544,"@id":"IsCopyAcceleratorTableAPresent"}
+{"/rva":50512,"/size":128,"/vaddr":6442501456,"@id":"ToAsciiEx_Forwarder"}
+{"/rva":209272,"/size":0,"/vaddr":6442660216,"@id":"__imp_DefWindowProcW"}
+{"/rva":209816,"/size":0,"/vaddr":6442660760,"@id":"__imp_EnableWindow"}
+{"/rva":210544,"/size":0,"/vaddr":6442661488,"@id":"__imp_EnumWindowStationsW"}
+{"/rva":207560,"/size":0,"/vaddr":6442658504,"@id":"__imp_GetDoubleClickTime"}
+{"/rva":13721,"/size":18,"/vaddr":6442464665,"@id":"__imp_load_IsMenu"}
+{"/rva":108128,"/size":48,"/vaddr":6442559072,"@id":"wsprintfA"}
+{"/rva":141736,"/size":0,"/vaddr":6442592680,"@id":"ext-ms-win-ntuser-windowstation-ansi-l1-1-0_NULL_THUNK_DATA_DLN"}

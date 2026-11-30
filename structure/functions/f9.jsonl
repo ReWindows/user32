@@ -1,0 +1,7 @@
+{"@id":"EmptyClipboard","symbol_ids":["EmptyClipboard","EmptyClipboard_Forwarder"]}
+{"@id":"EndMenu","symbol_ids":["EndMenu","EndMenu_Forwarder"]}
+{"@id":"InsertMenuA","symbol_ids":["InsertMenuA","InsertMenuA_Forwarder"]}
+{"@id":"SwitchDesktop","symbol_ids":["SwitchDesktop","SwitchDesktop_Forwarder"]}
+{"@id":"__imp_load_GetKeyboardLayoutNameA","symbol_ids":["__imp_load_GetKeyboardLayoutNameA"]}
+{"@id":"__imp_load_GetNextDlgGroupItem","symbol_ids":["__imp_load_GetNextDlgGroupItem"]}
+{"@id":"_guard_xfg_dispatch_icall_nop","symbol_ids":["_guard_xfg_dispatch_icall_nop"]}

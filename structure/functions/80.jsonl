@@ -1,0 +1,4 @@
+{"@id":"?UserRtlFreeMem@@YAXPEAX@Z","symbol_ids":["?UserRtlFreeMem@@YAXPEAX@Z"]}
+{"@id":"SetProcessDPIAware","symbol_ids":["SetProcessDPIAware","SetProcessDPIAware_Forwarder"]}
+{"@id":"SetProcessDpiAwarenessInternal","symbol_ids":["SetProcessDpiAwarenessInternal","SetProcessDpiAwarenessInternal_Forwarder"]}
+{"@id":"__imp_load_SetFeatureReportResponse","symbol_ids":["__imp_load_SetFeatureReportResponse"]}

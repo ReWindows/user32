@@ -1,0 +1,7 @@
+{"@id":"CreateIconFromResource","symbol_ids":["CreateIconFromResource","CreateIconFromResource_Forwarder"]}
+{"@id":"GetTouchInputInfo","symbol_ids":["GetTouchInputInfo","GetTouchInputInfo_Forwarder"]}
+{"@id":"GetWindowLongPtrA","symbol_ids":["GetWindowLongPtrA","GetWindowLongPtrA_Forwarder"]}
+{"@id":"__imp_load_DrawMenuBar","symbol_ids":["__imp_load_DrawMenuBar"]}
+{"@id":"__imp_load_LoadImageW","symbol_ids":["__imp_load_LoadImageW"]}
+{"@id":"__imp_load_LoadKeyboardLayoutW","symbol_ids":["__imp_load_LoadKeyboardLayoutW"]}
+{"@id":"__imp_load_UnpackDDElParam","symbol_ids":["__imp_load_UnpackDDElParam"]}

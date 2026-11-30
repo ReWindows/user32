@@ -1,0 +1,7 @@
+{"/rva":29224,"/size":0,"/vaddr":6442480168,"@id":"IsEnumWindowStationsAPresent"}
+{"/rva":14240,"/size":0,"/vaddr":6442465184,"@id":"IsPostMessageWPresent"}
+{"/rva":24412,"/size":84,"/vaddr":6442475356,"@id":"IsUnhookWindowsHookExPresent"}
+{"/rva":88448,"/size":0,"/vaddr":6442539392,"@id":"SetFocus"}
+{"/rva":78624,"/size":112,"/vaddr":6442529568,"@id":"SystemParametersInfoA_Forwarder"}
+{"/rva":116464,"/size":0,"/vaddr":6442567408,"@id":"__imp_DelayLoadFailureHook"}
+{"/rva":123744,"/size":0,"/vaddr":6442574688,"@id":"__sz_ext_ms_win_ntuser_message_l1_1_2_dll"}

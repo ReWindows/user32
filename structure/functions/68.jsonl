@@ -1,0 +1,5 @@
+{"@id":"CloseWindowStation","symbol_ids":["CloseWindowStation","CloseWindowStation_Forwarder"]}
+{"@id":"VkKeyScanA","symbol_ids":["VkKeyScanA","VkKeyScanA_Forwarder"]}
+{"@id":"__imp_load_IsWinEventHookInstalled","symbol_ids":["__imp_load_IsWinEventHookInstalled"]}
+{"@id":"__imp_load_PrintWindow","symbol_ids":["__imp_load_PrintWindow"]}
+{"@id":"__imp_load_SetProcessDPIAware","symbol_ids":["__imp_load_SetProcessDPIAware"]}

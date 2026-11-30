@@ -1,0 +1,5 @@
+{"@id":"LoadMenuW","symbol_ids":["LoadMenuW","LoadMenuW_Forwarder"]}
+{"@id":"ReleaseCapture","symbol_ids":["ReleaseCapture","ReleaseCapture_Forwarder"]}
+{"@id":"__imp_load_IsHungAppWindow","symbol_ids":["__imp_load_IsHungAppWindow"]}
+{"@id":"__imp_load_MonitorFromRect","symbol_ids":["__imp_load_MonitorFromRect"]}
+{"@id":"__imp_load_TransformRect","symbol_ids":["__imp_load_TransformRect"]}

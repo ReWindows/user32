@@ -1,0 +1,13 @@
+{"/rva":36512,"/size":96,"/vaddr":6442487456,"@id":"CharToOemW_Forwarder"}
+{"/rva":96416,"/size":0,"/vaddr":6442547360,"@id":"ClipCursor"}
+{"/rva":80656,"/size":0,"/vaddr":6442531600,"@id":"DefFrameProcA"}
+{"/rva":22180,"/size":0,"/vaddr":6442473124,"@id":"IsGetAutoRotationStatePresent"}
+{"/rva":21584,"/size":0,"/vaddr":6442472528,"@id":"IsGetRawInputDeviceInfoAPresent"}
+{"/rva":94016,"/size":96,"/vaddr":6442544960,"@id":"UnregisterClassA_Forwarder"}
+{"/rva":210088,"/size":0,"/vaddr":6442661032,"@id":"__imp_GetDpiForWindow"}
+{"/rva":206792,"/size":0,"/vaddr":6442657736,"@id":"__imp_InSendMessage"}
+{"/rva":209864,"/size":0,"/vaddr":6442660808,"@id":"__imp_PhysicalToLogicalPointForPerMonitorDPI"}
+{"/rva":208496,"/size":0,"/vaddr":6442659440,"@id":"__imp_RIMGetDevicePropertiesLockfree"}
+{"/rva":20303,"/size":18,"/vaddr":6442471247,"@id":"__imp_load_DwmGetRemoteSessionOcclusionEvent"}
+{"/rva":32570,"/size":139,"/vaddr":6442483514,"@id":"__imp_load_GetDpiForMonitorInternal"}
+{"/rva":161688,"/size":0,"/vaddr":6442612632,"@id":"ext-ms-win-ntuser-rim-l1-1-2_NULL_THUNK_DATA_DLB"}

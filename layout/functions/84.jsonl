@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":90960,"/size":64,"@id":"WaitMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24218,"/size":18,"@id":"__imp_load_EnumDisplayDevicesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20856,"/size":18,"@id":"__imp_load_IsResizeLayoutSynchronizationEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23930,"/size":18,"@id":"__imp_load_SystemParametersInfoA"}

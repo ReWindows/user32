@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":69648,"/size":80,"@id":"#ordinal2569"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94656,"/size":96,"@id":"OpenWindowStationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101616,"/size":80,"@id":"RIMFreeInputBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17523,"/size":18,"@id":"__imp_load_CloseTouchInputHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10352,"/size":18,"@id":"__imp_load_CopyIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8030,"/size":18,"@id":"__imp_load_DialogBoxIndirectParamA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31167,"/size":18,"@id":"__imp_load_GetCursorInfo"}

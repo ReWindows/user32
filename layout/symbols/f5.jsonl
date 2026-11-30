@@ -1,0 +1,14 @@
+{"/rva":77648,"/size":0,"/vaddr":6442528592,"@id":"EnumDisplaySettingsW"}
+{"/rva":84656,"/size":0,"/vaddr":6442535600,"@id":"GetWindowInfo"}
+{"/rva":85056,"/size":0,"/vaddr":6442536000,"@id":"GetWindowTextLengthA"}
+{"/rva":6352,"/size":84,"/vaddr":6442457296,"@id":"IsUnpackDDElParamPresent"}
+{"/rva":78272,"/size":0,"/vaddr":6442529216,"@id":"MonitorFromWindow"}
+{"/rva":87344,"/size":96,"/vaddr":6442538288,"@id":"PhysicalToLogicalPoint_Forwarder"}
+{"/rva":65760,"/size":112,"/vaddr":6442516704,"@id":"SetScrollInfo_Forwarder"}
+{"/rva":45360,"/size":96,"/vaddr":6442496304,"@id":"ValidateRgn_Forwarder"}
+{"/rva":190984,"/size":0,"/vaddr":6442641928,"@id":"__hmod__ext_ms_win_ntuser_rim_l1_1_0_dll"}
+{"/rva":209176,"/size":0,"/vaddr":6442660120,"@id":"__imp_IsGUIThread"}
+{"/rva":116504,"/size":0,"/vaddr":6442567448,"@id":"__imp_SetUnhandledExceptionFilter"}
+{"/rva":138144,"/size":0,"/vaddr":6442589088,"@id":"ext-ms-win-ntuser-message-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":207920,"/size":0,"/vaddr":6442658864,"@id":"ext-ms-win-ntuser-private-l1-1-1_NULL_THUNK_DATA_DLA"}
+{"/rva":159240,"/size":0,"/vaddr":6442610184,"@id":"ext-ms-win-ntuser-sysparams-ext-l1-1-0_NULL_THUNK_DATA_DLB"}

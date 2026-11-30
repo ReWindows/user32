@@ -1,0 +1,11 @@
+{"/rva":6508,"/size":0,"/vaddr":6442457452,"@id":"IsCreateDialogParamAPresent"}
+{"/rva":28116,"/size":0,"/vaddr":6442479060,"@id":"IsGetClassLongAPresent"}
+{"/rva":15804,"/size":0,"/vaddr":6442466748,"@id":"IsGetWindowContextHelpIdPresent"}
+{"/rva":18568,"/size":0,"/vaddr":6442469512,"@id":"IsHidePointerContactVisualizationPresent"}
+{"/rva":55184,"/size":0,"/vaddr":6442506128,"@id":"ModifyMenuW"}
+{"/rva":93824,"/size":96,"/vaddr":6442544768,"@id":"SetWindowLongPtrW_Forwarder"}
+{"/rva":134736,"/size":0,"/vaddr":6442585680,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_private_l1_5_0_dll"}
+{"/rva":116480,"/size":0,"/vaddr":6442567424,"@id":"__imp_ResolveDelayLoadedAPI"}
+{"/rva":15389,"/size":18,"/vaddr":6442466333,"@id":"__imp_load_DispatchMessageA"}
+{"/rva":33618,"/size":18,"/vaddr":6442484562,"@id":"__imp_load_GetCurrentInputMessageSource"}
+{"/rva":13883,"/size":18,"/vaddr":6442464827,"@id":"__imp_load_GetMenuItemCount"}

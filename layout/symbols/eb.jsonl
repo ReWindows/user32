@@ -1,0 +1,16 @@
+{"/rva":41216,"/size":96,"/vaddr":6442492160,"@id":"IsDialogMessageW_Forwarder"}
+{"/rva":6508,"/size":0,"/vaddr":6442457452,"@id":"IsDlgDirListComboBoxAPresent"}
+{"/rva":14240,"/size":0,"/vaddr":6442465184,"@id":"IsPeekMessageWPresent"}
+{"/rva":28032,"/size":0,"/vaddr":6442478976,"@id":"IsRegisterClassWPresent"}
+{"/rva":36608,"/size":96,"/vaddr":6442487552,"@id":"OemToCharA_Forwarder"}
+{"/rva":36816,"/size":0,"/vaddr":6442487760,"@id":"OemToCharBuffW"}
+{"/rva":98512,"/size":80,"/vaddr":6442549456,"@id":"SetThreadDpiAwarenessContext_Forwarder"}
+{"/rva":50768,"/size":0,"/vaddr":6442501712,"@id":"ToUnicodeEx"}
+{"/rva":59488,"/size":80,"/vaddr":6442510432,"@id":"TranslateMessage_Forwarder"}
+{"/rva":206736,"/size":0,"/vaddr":6442657680,"@id":"__imp_GetQueueStatus"}
+{"/rva":210760,"/size":0,"/vaddr":6442661704,"@id":"__imp_IsProcessDPIAware"}
+{"/rva":205672,"/size":0,"/vaddr":6442656616,"@id":"__imp_LoadIconA"}
+{"/rva":116648,"/size":0,"/vaddr":6442567592,"@id":"__imp_RtlCaptureContext"}
+{"/rva":7490,"/size":18,"/vaddr":6442458434,"@id":"__imp_load_CheckDlgButton"}
+{"/rva":28953,"/size":18,"/vaddr":6442479897,"@id":"__imp_load_GetClassInfoExA"}
+{"/rva":208760,"/size":0,"/vaddr":6442659704,"@id":"ext-ms-win-ntuser-server-l1-1-1_NULL_THUNK_DATA_DLA"}

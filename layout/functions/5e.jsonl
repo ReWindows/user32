@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":42576,"/size":128,"@id":"SendDlgItemMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17055,"/size":18,"@id":"__imp_load_ExitWindowsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25651,"/size":18,"@id":"__imp_load_KillTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20591,"/size":18,"@id":"__imp_load_LockWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34618,"/size":18,"@id":"__imp_load_RIMGetDevicePropertiesLockfree"}

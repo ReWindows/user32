@@ -1,0 +1,10 @@
+{"@id":"#ordinal2540","symbol_ids":["#ordinal2540","SetActiveImmersiveWindow_Forwarder"]}
+{"@id":"GetClassInfoW","symbol_ids":["GetClassInfoW","GetClassInfoW_Forwarder"]}
+{"@id":"IsMsgWaitForMultipleObjectsExPresent","symbol_ids":["IsMsgWaitForMultipleObjectsExPresent","IsMsgWaitForMultipleObjectsPresent"]}
+{"@id":"IsWindowVisible","symbol_ids":["IsWindowVisible","IsWindowVisible_Forwarder"]}
+{"@id":"MessageBoxIndirectA","symbol_ids":["MessageBoxIndirectA","MessageBoxIndirectA_Forwarder"]}
+{"@id":"SetClassWord","symbol_ids":["SetClassWord","SetClassWord_Forwarder"]}
+{"@id":"SetWindowContextHelpId","symbol_ids":["SetWindowContextHelpId","SetWindowContextHelpId_Forwarder"]}
+{"@id":"__imp_load_DestroyAcceleratorTable","symbol_ids":["__imp_load_DestroyAcceleratorTable"]}
+{"@id":"__imp_load_SetForegroundWindowForApplication","symbol_ids":["__imp_load_SetForegroundWindowForApplication"]}
+{"@id":"__imp_load_keybd_event","symbol_ids":["__imp_load_keybd_event"]}

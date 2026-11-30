@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":35552,"/size":128,"@id":"CreateCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60320,"/size":192,"@id":"DrawStateA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53296,"/size":128,"@id":"GetMenuItemRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23532,"/size":205,"@id":"IsEnumDisplaySettingsAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42912,"/size":96,"@id":"SetDlgItemTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76176,"/size":80,"@id":"UnhookWinEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67936,"/size":80,"@id":"UnregisterPowerSettingNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24254,"/size":139,"@id":"__imp_load_ChangeDisplaySettingsExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5472,"/size":143,"@id":"_guard_check_icall_nop"}

@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":48448,"/size":80,"@id":"BlockInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100048,"/size":112,"@id":"EvaluateProximityToPolygon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73616,"/size":128,"@id":"GetRawInputData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71024,"/size":80,"@id":"IsThreadMessageQueueAttached"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65984,"/size":128,"@id":"SetScrollRange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21301,"/size":18,"@id":"__imp_load_CompositionInputSinkLuidFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26888,"/size":18,"@id":"__imp_load_DefFrameProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29151,"/size":18,"@id":"__imp_load_SetWindowLongPtrW"}

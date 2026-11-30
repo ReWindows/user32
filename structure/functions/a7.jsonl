@@ -1,0 +1,5 @@
+{"@id":"DlgDirSelectExW","symbol_ids":["DlgDirSelectExW","DlgDirSelectExW_Forwarder"]}
+{"@id":"GetCurrentInputMessageSource","symbol_ids":["GetCurrentInputMessageSource","GetCurrentInputMessageSource_Forwarder"]}
+{"@id":"PtInRect","symbol_ids":["PtInRect","PtInRect_Forwarder"]}
+{"@id":"__imp_load_ClipCursor","symbol_ids":["__imp_load_ClipCursor"]}
+{"@id":"__imp_load_InvalidateRect","symbol_ids":["__imp_load_InvalidateRect"]}

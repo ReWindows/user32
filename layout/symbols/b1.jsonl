@@ -1,0 +1,11 @@
+{"/rva":172858,"/size":0,"/vaddr":6442623802,"@id":"CharNextA"}
+{"/rva":74368,"/size":96,"/vaddr":6442525312,"@id":"InflateRect_Forwarder"}
+{"/rva":44256,"/size":0,"/vaddr":6442495200,"@id":"InvalidateRect"}
+{"/rva":18904,"/size":0,"/vaddr":6442469848,"@id":"IsGetQueueStatusReadonlyPresent"}
+{"/rva":6592,"/size":0,"/vaddr":6442457536,"@id":"IsIsDialogMessageAPresent"}
+{"/rva":30040,"/size":0,"/vaddr":6442480984,"@id":"IsSetProcessWindowStationPresent"}
+{"/rva":210008,"/size":0,"/vaddr":6442660952,"@id":"__imp_AdjustWindowRect"}
+{"/rva":208672,"/size":0,"/vaddr":6442659616,"@id":"__imp_GetDisplayAutoRotationPreferences"}
+{"/rva":8796,"/size":18,"/vaddr":6442459740,"@id":"__imp_load_ExcludeUpdateRgn"}
+{"/rva":20285,"/size":18,"/vaddr":6442471229,"@id":"__imp_load_RegisterMessagePumpHook"}
+{"/rva":125504,"/size":0,"/vaddr":6442576448,"@id":"__sz_ext_ms_win_ntuser_private_l1_1_1_dll"}

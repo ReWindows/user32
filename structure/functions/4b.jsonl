@@ -1,0 +1,7 @@
+{"@id":"DrawIcon","symbol_ids":["DrawIcon","DrawIcon_Forwarder"]}
+{"@id":"GetClipboardSequenceNumber","symbol_ids":["GetClipboardSequenceNumber","GetClipboardSequenceNumber_Forwarder"]}
+{"@id":"GetWindowBand","symbol_ids":["GetWindowBand","GetWindowBand_Forwarder"]}
+{"@id":"__imp_load_DwmGetRemoteSessionOcclusionState","symbol_ids":["__imp_load_DwmGetRemoteSessionOcclusionState"]}
+{"@id":"__imp_load_GetClassNameW","symbol_ids":["__imp_load_GetClassNameW"]}
+{"@id":"__imp_load_GetDoubleClickTime","symbol_ids":["__imp_load_GetDoubleClickTime"]}
+{"@id":"__imp_load_SetCaretPos","symbol_ids":["__imp_load_SetCaretPos"]}

@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":75840,"/size":80,"@id":"IsWinEventHookInstalled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75920,"/size":112,"@id":"NotifyWinEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66624,"/size":160,"@id":"TabbedTextOutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19361,"/size":139,"@id":"__imp_load_BeginLayoutUpdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26402,"/size":18,"@id":"__imp_load_DefFrameProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13325,"/size":18,"@id":"__imp_load_GetMenuItemInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17469,"/size":18,"@id":"__imp_load_SetClipboardViewer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4968,"/size":72,"@id":"__raise_securityfailure"}

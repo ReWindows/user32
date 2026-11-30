@@ -1,0 +1,10 @@
+{"@id":"#ordinal2810","symbol_ids":["#ordinal2810","GetPointerIdForPromotion_Forwarder"]}
+{"@id":"GetDlgItemInt","symbol_ids":["GetDlgItemInt","GetDlgItemInt_Forwarder"]}
+{"@id":"InsertMenuItemW","symbol_ids":["InsertMenuItemW","InsertMenuItemW_Forwarder"]}
+{"@id":"IsCreateCursorPresent","symbol_ids":["IsCreateCursorPresent","IsCreateIconFromResourcePresent","IsDestroyIconPresent","IsDrawIconExPresent","IsFillRectPresent","IsGetIconInfoExWPresent","IsGetIconInfoPresent","IsLoadIconAPresent","IsLoadIconWPresent","IsLoadImageAPresent","IsLoadImageWPresent","IsLookupIconIdFromDirectoryPresent"]}
+{"@id":"__GSHandlerCheck","symbol_ids":["__GSHandlerCheck"]}
+{"@id":"__imp_load_AddClipboardFormatListener","symbol_ids":["__imp_load_AddClipboardFormatListener"]}
+{"@id":"__imp_load_SetDlgItemTextA","symbol_ids":["__imp_load_SetDlgItemTextA"]}
+{"@id":"__imp_load_SetWindowBand","symbol_ids":["__imp_load_SetWindowBand"]}
+{"@id":"__imp_load_SetWindowLongA","symbol_ids":["__imp_load_SetWindowLongA"]}
+{"@id":"__imp_load_ToUnicode","symbol_ids":["__imp_load_ToUnicode"]}

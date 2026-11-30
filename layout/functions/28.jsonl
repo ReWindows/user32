@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":5652,"/size":84,"@id":"IsCreateCaretPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55312,"/size":96,"@id":"RemoveMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10581,"/size":19,"@id":"__imp_load_CopyAcceleratorTableA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27122,"/size":18,"@id":"__imp_load_RemovePropW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28899,"/size":18,"@id":"__imp_load_SetClassLongPtrA"}

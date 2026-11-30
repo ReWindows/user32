@@ -1,0 +1,10 @@
+{"@id":"FindWindowW","symbol_ids":["FindWindowW","FindWindowW_Forwarder"]}
+{"@id":"GetClassWord","symbol_ids":["GetClassWord","GetClassWord_Forwarder"]}
+{"@id":"InitializeGenericHidInjection","symbol_ids":["InitializeGenericHidInjection","InitializeGenericHidInjection_Forwarder"]}
+{"@id":"RIMGetDevicePropertiesLockfree","symbol_ids":["RIMGetDevicePropertiesLockfree","RIMGetDevicePropertiesLockfree_Forwarder"]}
+{"@id":"ScrollDC","symbol_ids":["ScrollDC","ScrollDC_Forwarder"]}
+{"@id":"ShowWindow","symbol_ids":["ShowWindow","ShowWindow_Forwarder"]}
+{"@id":"__imp_load_CheckMenuItem","symbol_ids":["__imp_load_CheckMenuItem"]}
+{"@id":"__imp_load_EnableMenuItem","symbol_ids":["__imp_load_EnableMenuItem"]}
+{"@id":"__imp_load_GetPointerFrameInfoHistory","symbol_ids":["__imp_load_GetPointerFrameInfoHistory"]}
+{"@id":"__imp_load_SetThreadDpiAwarenessContext","symbol_ids":["__imp_load_SetThreadDpiAwarenessContext"]}

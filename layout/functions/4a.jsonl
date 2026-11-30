@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":60704,"/size":128,"@id":"DrawTextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83312,"/size":80,"@id":"GetCursorPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44576,"/size":96,"@id":"LoadBitmapW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8549,"/size":139,"@id":"__imp_load_GetWindowRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20928,"/size":18,"@id":"__imp_load_SendGesture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13703,"/size":18,"@id":"__imp_load_SetMenuItemInfoW"}

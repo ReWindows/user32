@@ -1,0 +1,10 @@
+{"/rva":81248,"/size":0,"/vaddr":6442532192,"@id":"DefWindowProcW"}
+{"/rva":28032,"/size":0,"/vaddr":6442478976,"@id":"IsGetWindowLongPtrAPresent"}
+{"/rva":18568,"/size":0,"/vaddr":6442469512,"@id":"IsIsShellFrameWindowPresent"}
+{"/rva":50912,"/size":128,"/vaddr":6442501856,"@id":"ToUnicode_Forwarder"}
+{"/rva":210168,"/size":0,"/vaddr":6442661112,"@id":"__imp_GetWindowLongPtrW"}
+{"/rva":209648,"/size":0,"/vaddr":6442660592,"@id":"__imp_MapWindowPoints"}
+{"/rva":8138,"/size":18,"/vaddr":6442459082,"@id":"__imp_load_DlgDirListW"}
+{"/rva":130320,"/size":0,"/vaddr":6442581264,"@id":"__sz_ext_ms_win_ntuser_touch_hittest_l1_1_0_dll"}
+{"/rva":127472,"/size":0,"/vaddr":6442578416,"@id":"__sz_ext_ms_win_ntuser_window_l1_1_4_dll"}
+{"/rva":142056,"/size":0,"/vaddr":6442593000,"@id":"ext-ms-win-rtcore-ntuser-dc-access-l1-1-1_NULL_THUNK_DATA_DLN"}

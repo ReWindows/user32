@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":40896,"/size":112,"@id":"GetNextDlgGroupItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30040,"/size":84,"@id":"IsCloseDesktopPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44672,"/size":80,"@id":"LockWindowUpdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7994,"/size":18,"@id":"__imp_load_IsDialogMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20357,"/size":18,"@id":"__imp_load_RegisterTouchpadCapableThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23737,"/size":139,"@id":"__imp_load_SetDisplayConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108224,"/size":16,"@id":"wvsprintfA"}

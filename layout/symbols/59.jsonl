@@ -1,0 +1,17 @@
+{"/rva":70640,"/size":0,"/vaddr":6442521584,"@id":"#ordinal2539"}
+{"/rva":56416,"/size":0,"/vaddr":6442507360,"@id":"CallMsgFilterA"}
+{"/rva":96736,"/size":64,"/vaddr":6442547680,"@id":"GetCursor_Forwarder"}
+{"/rva":85136,"/size":80,"/vaddr":6442536080,"@id":"GetWindowTextLengthW_Forwarder"}
+{"/rva":10896,"/size":0,"/vaddr":6442461840,"@id":"IsGetKeyboardLayoutListPresent"}
+{"/rva":8176,"/size":0,"/vaddr":6442459120,"@id":"IsGetUpdateRgnPresent"}
+{"/rva":67584,"/size":80,"/vaddr":6442518528,"@id":"SetDoubleClickTime_Forwarder"}
+{"/rva":98672,"/size":96,"/vaddr":6442549616,"@id":"SetSysColors_Forwarder"}
+{"/rva":134800,"/size":0,"/vaddr":6442585744,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_rectangle_ext_l1_1_0_dll"}
+{"/rva":135312,"/size":0,"/vaddr":6442586256,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_windowclass_l1_1_1_dll"}
+{"/rva":116408,"/size":0,"/vaddr":6442567352,"@id":"__imp_ApiSetQueryApiSetPresence"}
+{"/rva":205240,"/size":0,"/vaddr":6442656184,"@id":"__imp_MessageBoxA"}
+{"/rva":8048,"/size":18,"/vaddr":6442458992,"@id":"__imp_load_DialogBoxParamA"}
+{"/rva":10424,"/size":18,"/vaddr":6442461368,"@id":"__imp_load_LoadImageA"}
+{"/rva":16947,"/size":18,"/vaddr":6442467891,"@id":"__imp_load_ShutdownBlockReasonCreate"}
+{"/rva":10171,"/size":0,"/vaddr":6442461115,"@id":"__tailMerge_ext_ms_win_ntuser_gui_l1_3_1_dll"}
+{"/rva":159456,"/size":0,"/vaddr":6442610400,"@id":"ext-ms-win-ntuser-window-l1-1-1_NULL_THUNK_DATA_DLB"}

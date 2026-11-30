@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":97808,"/size":112,"@id":"GetDpiForMonitorInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102384,"/size":96,"@id":"RIMQueryDevicePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92704,"/size":112,"@id":"RealGetWindowClassW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73360,"/size":64,"@id":"WaitForRedirectionStartComplete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16767,"/size":18,"@id":"__imp_load_GetClipboardData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25399,"/size":18,"@id":"__imp_load_GetCursorPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13739,"/size":18,"@id":"__imp_load_GetMenuCheckMarkDimensions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26708,"/size":18,"@id":"__imp_load_SwitchToThisWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4712,"/size":223,"@id":"__security_init_cookie"}

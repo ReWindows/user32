@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":95632,"/size":128,"@id":"GetUserObjectInformationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6103,"/size":18,"@id":"__imp_load_CharToOemA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7940,"/size":18,"@id":"__imp_load_DefDlgProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33127,"/size":21,"@id":"__imp_load_SetUserObjectSecurity"}

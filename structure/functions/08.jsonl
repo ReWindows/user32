@@ -1,0 +1,4 @@
+{"@id":"#ordinal2688","symbol_ids":["#ordinal2688","RegisterTouchpadCapableThread_Forwarder"]}
+{"@id":"SetWindowLongA","symbol_ids":["SetWindowLongA","SetWindowLongA_Forwarder"]}
+{"@id":"__imp_load_EnumWindows","symbol_ids":["__imp_load_EnumWindows"]}
+{"@id":"__imp_load_SetCursorPos","symbol_ids":["__imp_load_SetCursorPos"]}

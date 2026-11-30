@@ -1,0 +1,12 @@
+{"/rva":75680,"/size":0,"/vaddr":6442526624,"@id":"#ordinal2507"}
+{"/rva":39248,"/size":0,"/vaddr":6442490192,"@id":"DlgDirListComboBoxA"}
+{"/rva":77744,"/size":96,"/vaddr":6442528688,"@id":"GetDisplayConfigBufferSizes_Forwarder"}
+{"/rva":99360,"/size":0,"/vaddr":6442550304,"@id":"GetPointerFrameTouchInfo"}
+{"/rva":99728,"/size":80,"/vaddr":6442550672,"@id":"GetPointerType_Forwarder"}
+{"/rva":24496,"/size":0,"/vaddr":6442475440,"@id":"IsGetFocusPresent"}
+{"/rva":74656,"/size":96,"/vaddr":6442525600,"@id":"OffsetRect_Forwarder"}
+{"/rva":134128,"/size":0,"/vaddr":6442585072,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_message_l1_1_0_dll"}
+{"/rva":30539,"/size":18,"/vaddr":6442481483,"@id":"__imp_load_CloseDesktop"}
+{"/rva":23409,"/size":18,"/vaddr":6442474353,"@id":"__imp_load_MsgWaitForMultipleObjectsEx"}
+{"/rva":35498,"/size":18,"/vaddr":6442486442,"@id":"__imp_load_RIMOnPnpNotification"}
+{"/rva":16129,"/size":18,"/vaddr":6442467073,"@id":"__imp_load_RegisterClipboardFormatA"}

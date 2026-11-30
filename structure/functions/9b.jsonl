@@ -1,0 +1,7 @@
+{"@id":"CopyImage","symbol_ids":["CopyImage","CopyImage_Forwarder"]}
+{"@id":"GetMenu","symbol_ids":["GetMenu","GetMenu_Forwarder"]}
+{"@id":"LoadBitmapA","symbol_ids":["LoadBitmapA","LoadBitmapA_Forwarder"]}
+{"@id":"LockWorkStation","symbol_ids":["LockWorkStation","LockWorkStation_Forwarder"]}
+{"@id":"ShowOwnedPopups","symbol_ids":["ShowOwnedPopups","ShowOwnedPopups_Forwarder"]}
+{"@id":"__imp_load_PostThreadMessageA","symbol_ids":["__imp_load_PostThreadMessageA"]}
+{"@id":"__imp_load_RegisterWindowMessageA","symbol_ids":["__imp_load_RegisterWindowMessageA"]}

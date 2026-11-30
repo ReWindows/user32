@@ -1,0 +1,8 @@
+{"@id":"IsCharToOemAPresent","symbol_ids":["IsCharToOemAPresent","IsCharToOemBuffAPresent","IsCharToOemBuffWPresent","IsCharToOemWPresent","IsOemToCharAPresent","IsOemToCharBuffAPresent","IsOemToCharBuffWPresent","IsOemToCharWPresent"]}
+{"@id":"MapVirtualKeyA","symbol_ids":["MapVirtualKeyA","MapVirtualKeyA_Forwarder"]}
+{"@id":"SetClassLongW","symbol_ids":["SetClassLongW","SetClassLongW_Forwarder"]}
+{"@id":"__imp_load_DisplayConfigGetDeviceInfo","symbol_ids":["__imp_load_DisplayConfigGetDeviceInfo"]}
+{"@id":"__imp_load_EnumThreadWindows","symbol_ids":["__imp_load_EnumThreadWindows"]}
+{"@id":"__imp_load_GetDlgCtrlID","symbol_ids":["__imp_load_GetDlgCtrlID"]}
+{"@id":"__imp_load_GetSystemMetricsForDpi","symbol_ids":["__imp_load_GetSystemMetricsForDpi"]}
+{"@id":"__imp_load_SetPropW","symbol_ids":["__imp_load_SetPropW"]}

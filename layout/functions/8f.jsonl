@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":81136,"/size":112,"@id":"DefWindowProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46784,"/size":96,"@id":"GetIconInfoExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54272,"/size":112,"@id":"InsertMenuItemA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14063,"/size":18,"@id":"__imp_load_GetSystemMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27230,"/size":18,"@id":"__imp_load_LockSetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21072,"/size":18,"@id":"__imp_load_RegisterTouchpadCapableWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27711,"/size":18,"@id":"__imp_load_RemovePropA"}

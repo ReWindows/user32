@@ -1,0 +1,16 @@
+{"/rva":172914,"/size":0,"/vaddr":6442623858,"@id":"CharNextExA"}
+{"/rva":46112,"/size":0,"/vaddr":6442497056,"@id":"CreateIconIndirect"}
+{"/rva":85744,"/size":80,"/vaddr":6442536688,"@id":"IsChildWindowDpiMessageEnabled_Forwarder"}
+{"/rva":24412,"/size":0,"/vaddr":6442475356,"@id":"IsDefFrameProcWPresent"}
+{"/rva":5652,"/size":0,"/vaddr":6442456596,"@id":"IsDestroyCaretPresent"}
+{"/rva":33848,"/size":0,"/vaddr":6442484792,"@id":"IsEvaluateProximityToRectPresent"}
+{"/rva":8176,"/size":0,"/vaddr":6442459120,"@id":"IsGetWindowRgnExPresent"}
+{"/rva":67072,"/size":128,"/vaddr":6442518016,"@id":"WinHelpW_Forwarder"}
+{"/rva":130996,"/size":0,"/vaddr":6442581940,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
+{"/rva":205952,"/size":0,"/vaddr":6442656896,"@id":"__imp_ActivateKeyboardLayout"}
+{"/rva":208064,"/size":0,"/vaddr":6442659008,"@id":"__imp_BeginLayoutUpdate"}
+{"/rva":210568,"/size":0,"/vaddr":6442661512,"@id":"__imp_CloseDesktop"}
+{"/rva":211000,"/size":0,"/vaddr":6442661944,"@id":"__imp_GetPointerInputTransform"}
+{"/rva":26312,"/size":18,"/vaddr":6442477256,"@id":"__imp_load_AdjustWindowRect"}
+{"/rva":27441,"/size":18,"/vaddr":6442478385,"@id":"__imp_load_GetDpiForWindow"}
+{"/rva":33371,"/size":18,"/vaddr":6442484315,"@id":"__imp_load_RegisterPointerDeviceNotifications"}

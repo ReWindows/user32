@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":73424,"/size":96,"@id":"DefRawInputProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67856,"/size":80,"@id":"RegisterSuspendResumeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27639,"/size":18,"@id":"__imp_load_AllowSetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8102,"/size":18,"@id":"__imp_load_CheckRadioButton"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30629,"/size":139,"@id":"__imp_load_EnumDesktopsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27158,"/size":18,"@id":"__imp_load_ScreenToClient"}

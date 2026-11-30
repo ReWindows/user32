@@ -1,0 +1,6 @@
+{"@id":"GetMenuItemInfoA","symbol_ids":["GetMenuItemInfoA","GetMenuItemInfoA_Forwarder"]}
+{"@id":"IsWindowUnicode","symbol_ids":["IsWindowUnicode","IsWindowUnicode_Forwarder"]}
+{"@id":"SendMessageCallbackW","symbol_ids":["SendMessageCallbackW","SendMessageCallbackW_Forwarder"]}
+{"@id":"__imp_load_DrawIcon","symbol_ids":["__imp_load_DrawIcon"]}
+{"@id":"__imp_load_EnableResizeLayoutSynchronization","symbol_ids":["__imp_load_EnableResizeLayoutSynchronization"]}
+{"@id":"__imp_load_LoadMenuA","symbol_ids":["__imp_load_LoadMenuA"]}

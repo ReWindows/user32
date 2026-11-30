@@ -1,0 +1,4 @@
+{"@id":"CallWindowProcW","symbol_ids":["CallWindowProcW","CallWindowProcW_Forwarder"]}
+{"@id":"CopyAcceleratorTableA","symbol_ids":["CopyAcceleratorTableA","CopyAcceleratorTableA_Forwarder"]}
+{"@id":"__imp_load_GetClassLongW","symbol_ids":["__imp_load_GetClassLongW"]}
+{"@id":"__imp_load_WaitForInputIdle","symbol_ids":["__imp_load_WaitForInputIdle"]}
