@@ -1,10 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":214976,"/size":16,"@id":"#ordinal2566"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186804,"/size":72,"@id":"FindPwndChild"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137728,"/size":80,"@id":"GetMenuStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141952,"/size":64,"@id":"InSendMessageEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521020,"/size":124,"@id":"LBCalcItemRowsAndColumns"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544104,"/size":328,"@id":"LoadOLEOnce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213872,"/size":16,"@id":"MoveWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409776,"/size":672,"@id":"UserLpkTabbedTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":620304,"/size":80,"@id":"fnGESTURE"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522184,"/size":276,"@id":"xxxDestroyLBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19568,"/size":112,"@id":"GetMenuStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58016,"/size":16,"@id":"GetMessageTime#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68288,"/size":16,"@id":"GetTitleBarInfo#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21360,"/size":48,"@id":"InSendMessageEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75424,"/size":96,"@id":"IsGetSysColorPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34256,"/size":128,"@id":"MoveWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64464,"/size":32,"@id":"__imp_load_CreateWindowExA"}

@@ -1,6 +1,3 @@
-{"@id":"#ordinal2553","symbol_ids":["#ordinal2553","ToUnicodeExNonDestructive"]}
-{"@id":"DefRawInputProc","symbol_ids":["DefRawInputProc"]}
-{"@id":"DestroyIMEUI","symbol_ids":["DestroyIMEUI"]}
-{"@id":"InitLookaside","symbol_ids":["InitLookaside"]}
-{"@id":"RegisterSuspendResumeNotification","symbol_ids":["RegisterSuspendResumeNotification"]}
-{"@id":"fnCBGETEDITSEL","symbol_ids":["fnCBGETEDITSEL"]}
+{"@id":"__imp_load_AllowSetForegroundWindow","symbol_ids":["__imp_load_AllowSetForegroundWindow"]}
+{"@id":"__imp_load_CheckRadioButton","symbol_ids":["__imp_load_CheckRadioButton"]}
+{"@id":"__imp_load_ScreenToClient","symbol_ids":["__imp_load_ScreenToClient"]}

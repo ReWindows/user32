@@ -1,9 +1,3 @@
-{"@id":"CloseClipboard","symbol_ids":["CloseClipboard","CloseClipboardStub"]}
-{"@id":"DdeDisconnectList","symbol_ids":["DdeDisconnectList"]}
-{"@id":"GetClipboardFormatNameW","symbol_ids":["GetClipboardFormatNameW"]}
-{"@id":"InsertMenuW","symbol_ids":["InsertMenuW"]}
-{"@id":"IsSETEnabled","symbol_ids":["IsSETEnabled"]}
-{"@id":"MDIActivateDlgProcWorker","symbol_ids":["MDIActivateDlgProcWorker"]}
-{"@id":"NtUserUpdateWindowTransform","symbol_ids":["NtUserUpdateWindowTransform","UpdateWindowTransform"]}
-{"@id":"PtiCurrent","symbol_ids":["PtiCurrent"]}
-{"@id":"SLScrollText","symbol_ids":["SLScrollText"]}
+{"@id":"CloseClipboard","symbol_ids":["CloseClipboard","CloseClipboard_Forwarder"]}
+{"@id":"GetClipboardFormatNameW","symbol_ids":["GetClipboardFormatNameW","GetClipboardFormatNameW_Forwarder"]}
+{"@id":"InsertMenuW","symbol_ids":["InsertMenuW","InsertMenuW_Forwarder"]}

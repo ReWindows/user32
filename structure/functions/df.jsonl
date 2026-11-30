@@ -1,9 +1,4 @@
-{"@id":"BroadcastSystemMessageExA","symbol_ids":["BroadcastSystemMessageExA"]}
-{"@id":"ComboListBoxWndProcW","symbol_ids":["ComboListBoxWndProcW","ListBoxWndProcW"]}
-{"@id":"DpiAwarenessContextFromProcessDpiAwareness","symbol_ids":["DpiAwarenessContextFromProcessDpiAwareness"]}
-{"@id":"GetRawInputDeviceInfoA","symbol_ids":["GetRawInputDeviceInfoA"]}
-{"@id":"InvertRect","symbol_ids":["InvertRect"]}
-{"@id":"LoadPreloadKeyboardLayouts","symbol_ids":["LoadPreloadKeyboardLayouts"]}
-{"@id":"UnregisterTouchWindow","symbol_ids":["UnregisterTouchWindow"]}
-{"@id":"__fnHkINLPCBTACTIVATESTRUCT","symbol_ids":["__fnHkINLPCBTACTIVATESTRUCT"]}
-{"@id":"xxxLbInsertFile","symbol_ids":["xxxLbInsertFile"]}
+{"@id":"InvertRect","symbol_ids":["InvertRect","InvertRect_Forwarder"]}
+{"@id":"SetCapture","symbol_ids":["SetCapture","SetCapture_Forwarder"]}
+{"@id":"__imp_load_InflateRect","symbol_ids":["__imp_load_InflateRect"]}
+{"@id":"__imp_load_LogicalToPhysicalPoint","symbol_ids":["__imp_load_LogicalToPhysicalPoint"]}

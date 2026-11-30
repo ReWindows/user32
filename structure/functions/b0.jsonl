@@ -1,7 +1,6 @@
-{"@id":"#ordinal2564","symbol_ids":["#ordinal2564","RegisterWindowArrangementCallout"]}
-{"@id":"DdeGetData","symbol_ids":["DdeGetData"]}
-{"@id":"DdeNameService","symbol_ids":["DdeNameService"]}
-{"@id":"GetDpiScaledSize","symbol_ids":["GetDpiScaledSize"]}
-{"@id":"IsValidDpiAwarenessContext","symbol_ids":["IsValidDpiAwarenessContext"]}
-{"@id":"NtUserSetLayeredWindowAttributes","symbol_ids":["NtUserSetLayeredWindowAttributes","SetLayeredWindowAttributes"]}
-{"@id":"PSMTextOut","symbol_ids":["PSMTextOut"]}
+{"@id":"RIMOnPnpNotification#1","symbol_ids":["RIMOnPnpNotification"]}
+{"@id":"SetDlgItemTextA#1","symbol_ids":["SetDlgItemTextA"]}
+{"@id":"__imp_load_RIMAreSiblingDevices","symbol_ids":["__imp_load_RIMAreSiblingDevices"]}
+{"@id":"__imp_load_SetMenuDefaultItem","symbol_ids":["__imp_load_SetMenuDefaultItem"]}
+{"@id":"__tailMerge_ext_ms_win_ntuser_misc_l1_5_1_dll","symbol_ids":["__tailMerge_ext_ms_win_ntuser_misc_l1_5_1_dll"]}
+{"@id":"__tailMerge_ext_ms_win_rtcore_ntuser_dc_access_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_rtcore_ntuser_dc_access_l1_1_0_dll"]}

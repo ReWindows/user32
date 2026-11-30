@@ -1,10 +1,4 @@
-{"@id":"#ordinal2702","symbol_ids":["#ordinal2702","EnablePerMonitorMenuScaling"]}
-{"@id":"AppendReason","symbol_ids":["AppendReason"]}
-{"@id":"CharLowerBuffW","symbol_ids":["CharLowerBuffW","CharLowerBuffWStub"]}
-{"@id":"ClStartRequest","symbol_ids":["ClStartRequest"]}
-{"@id":"CreateDpiCursors","symbol_ids":["CreateDpiCursors"]}
-{"@id":"FlashWindowEx","symbol_ids":["FlashWindowEx","NtUserFlashWindowEx"]}
-{"@id":"GetPointerFrameArrivalTimes","symbol_ids":["GetPointerFrameArrivalTimes","NtUserGetPointerFrameArrivalTimes"]}
-{"@id":"InitClsMenuNameA","symbol_ids":["InitClsMenuNameA"]}
-{"@id":"InjectPointerInput","symbol_ids":["InjectPointerInput","NtUserInjectPointerInput"]}
-{"@id":"xxxCBSetDroppedSize","symbol_ids":["xxxCBSetDroppedSize"]}
+{"@id":"FlashWindowEx","symbol_ids":["FlashWindowEx","FlashWindowEx_Forwarder"]}
+{"@id":"InjectPointerInput","symbol_ids":["InjectPointerInput","InjectPointerInput_Forwarder"]}
+{"@id":"SendMessageA#1","symbol_ids":["SendMessageA"]}
+{"@id":"__imp_load_LoadBitmapW","symbol_ids":["__imp_load_LoadBitmapW"]}

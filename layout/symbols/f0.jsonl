@@ -1,11 +1,6 @@
-{"/rva":593584,"/size":192,"/vaddr":6443044528,"@id":"GetScrollRange"}
-{"/rva":182544,"/size":48,"/vaddr":6442633488,"@id":"LoadRemoteFonts"}
-{"/rva":146992,"/size":160,"/vaddr":6442597936,"@id":"MsgWaitForMultipleObjects"}
-{"/rva":213680,"/size":16,"/vaddr":6442664624,"@id":"NtUserIsNonClientDpiScalingEnabled"}
-{"/rva":215168,"/size":0,"/vaddr":6442666112,"@id":"NtUserShowWindowAsync"}
-{"/rva":157832,"/size":48,"/vaddr":6442608776,"@id":"SP_GetFmtValue"}
-{"/rva":169392,"/size":96,"/vaddr":6442620336,"@id":"ShutdownBlockReasonCreate"}
-{"/rva":657552,"/size":0,"/vaddr":6443108496,"@id":"__imp_NtUserModifyWindowTouchCapability"}
-{"/rva":658016,"/size":0,"/vaddr":6443108960,"@id":"__imp_NtUserRegisterWindowMessage"}
-{"/rva":372520,"/size":152,"/vaddr":6442823464,"@id":"xxxCBGetFocusHelper"}
-{"/rva":807032,"/size":0,"/vaddr":6443257976,"@id":"api-ms-win-power-setting-l1-1-0_NULL_THUNK_DATA_DLA"}
+{"/rva":63904,"/size":16,"/vaddr":6442514848,"@id":"MsgWaitForMultipleObjects"}
+{"/rva":61584,"/size":16,"/vaddr":6442512528,"@id":"ShutdownBlockReasonCreate"}
+{"/rva":36496,"/size":0,"/vaddr":6442487440,"@id":"SoundSentry#1"}
+{"/rva":140872,"/size":0,"/vaddr":6442591816,"@id":"__imp_DrawTextW"}
+{"/rva":141432,"/size":0,"/vaddr":6442592376,"@id":"__imp_RIMObserveNextInput"}
+{"/rva":65376,"/size":32,"/vaddr":6442516320,"@id":"__imp_load_IsIconic"}

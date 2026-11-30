@@ -1,10 +1,4 @@
-{"@id":"#ordinal2506","symbol_ids":["#ordinal2506","SendGesture"]}
-{"@id":"CopyMsgMask","symbol_ids":["CopyMsgMask"]}
-{"@id":"CreateDesktopW","symbol_ids":["CreateDesktopW"]}
-{"@id":"GetQueueStatus","symbol_ids":["GetQueueStatus"]}
-{"@id":"GetRegistryKeyDWORDValue","symbol_ids":["GetRegistryKeyDWORDValue"]}
-{"@id":"IsCharUpperA","symbol_ids":["IsCharUpperA","IsCharUpperAStub"]}
-{"@id":"SetSystemCursor","symbol_ids":["SetSystemCursor"]}
-{"@id":"ValidateCHandle","symbol_ids":["ValidateCHandle"]}
-{"@id":"_AdjustWindowRectExForDpi","symbol_ids":["_AdjustWindowRectExForDpi"]}
-{"@id":"xxxFindString","symbol_ids":["xxxFindString"]}
+{"@id":"CreateDesktopW","symbol_ids":["CreateDesktopW","CreateDesktopW_Forwarder"]}
+{"@id":"GetParent#1","symbol_ids":["GetParent"]}
+{"@id":"GetQueueStatus","symbol_ids":["GetQueueStatus","GetQueueStatus_Forwarder"]}
+{"@id":"__imp_load_CreateDialogParamA","symbol_ids":["__imp_load_CreateDialogParamA"]}

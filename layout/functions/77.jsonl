@@ -1,9 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":214464,"/size":16,"@id":"#ordinal2507"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385536,"/size":240,"@id":"DlgDirListComboBoxA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176000,"/size":64,"@id":"GetAppCompatFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359888,"/size":80,"@id":"GetPointerFrameTouchInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43584,"/size":40,"@id":"IsValidKernelDpiAwarenessContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214176,"/size":16,"@id":"NtUserRegisterRawInputDevices"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147152,"/size":448,"@id":"RealMsgWaitForMultipleObjectsEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83504,"/size":88,"@id":"TestWindowProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101696,"/size":196,"@id":"fnINDEVICECHANGE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74608,"/size":16,"@id":"DisplayConfigGetDeviceInfo#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71824,"/size":32,"@id":"__imp_load_CloseDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63920,"/size":32,"@id":"__imp_load_MsgWaitForMultipleObjectsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76592,"/size":32,"@id":"__imp_load_RIMOnPnpNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60016,"/size":32,"@id":"__imp_load_RegisterClipboardFormatA"}
