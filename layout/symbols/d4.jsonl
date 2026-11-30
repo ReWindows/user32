@@ -15,10 +15,10 @@
 {"/rva":168224,"/size":104,"/vaddr":6442619168,"@id":"__ClientImmProcessKey"}
 {"/rva":578560,"/size":160,"/vaddr":6443029504,"@id":"__ClientPrinterThunk"}
 {"/rva":153776,"/size":120,"/vaddr":6442604720,"@id":"__fnINOUTNCCALCSIZE"}
-{"/rva":619536,"/size":0,"/vaddr":6443070480,"@id":"__imp_CreateFileMappingW"}
-{"/rva":625472,"/size":0,"/vaddr":6443076416,"@id":"__imp_NtUserHungWindowFromGhostWindow"}
-{"/rva":619752,"/size":0,"/vaddr":6443070696,"@id":"__imp_QueryPerformanceCounter"}
-{"/rva":618040,"/size":0,"/vaddr":6443068984,"@id":"__imp_SetLayout"}
-{"/rva":802832,"/size":0,"/vaddr":6443253776,"@id":"__imp_WinStationSendMessageW"}
-{"/rva":621048,"/size":0,"/vaddr":6443071992,"@id":"__imp_isspace"}
-{"/rva":688352,"/size":0,"/vaddr":6443139296,"@id":"api-ms-win-power-base-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":619504,"/size":0,"/vaddr":6443070448,"@id":"__imp_CreateFileMappingW"}
+{"/rva":625440,"/size":0,"/vaddr":6443076384,"@id":"__imp_NtUserHungWindowFromGhostWindow"}
+{"/rva":619720,"/size":0,"/vaddr":6443070664,"@id":"__imp_QueryPerformanceCounter"}
+{"/rva":618008,"/size":0,"/vaddr":6443068952,"@id":"__imp_SetLayout"}
+{"/rva":798736,"/size":0,"/vaddr":6443249680,"@id":"__imp_WinStationSendMessageW"}
+{"/rva":621016,"/size":0,"/vaddr":6443071960,"@id":"__imp_isspace"}
+{"/rva":688240,"/size":0,"/vaddr":6443139184,"@id":"api-ms-win-power-base-l1-1-0_NULL_THUNK_DATA_DLB"}

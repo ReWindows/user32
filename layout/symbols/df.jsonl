@@ -1,9 +1,9 @@
 {"/rva":654232,"/size":0,"/vaddr":6443105176,"@id":"??_C@_0CA@CEDGAADP@AvRevertMmThreadCharacteristics@"}
-{"/rva":638816,"/size":0,"/vaddr":6443089760,"@id":"??_C@_1BA@HKANFHOJ@?$AAt?$AAr?$AAu?$AAe?$AA?1?$AAp?$AAm@"}
+{"/rva":638784,"/size":0,"/vaddr":6443089728,"@id":"??_C@_1BA@HKANFHOJ@?$AAt?$AAr?$AAu?$AAe?$AA?1?$AAp?$AAm@"}
 {"/rva":211630,"/size":146,"/vaddr":6442662574,"@id":"?CallNaturalInputHandler@@YA_JPEAUHWND__@@I_K_JH@Z"}
 {"/rva":174864,"/size":32,"/vaddr":6442625808,"@id":"?RealSetScrollInfo@@YAHPEAUHWND__@@HPEBUtagSCROLLINFO@@H@Z"}
 {"/rva":405416,"/size":188,"/vaddr":6442856360,"@id":"?SLPaste@@YAXPEAUtagED@@@Z"}
-{"/rva":766668,"/size":0,"/vaddr":6443217612,"@id":"?gdwRegisteredClasses@@3KA"}
+{"/rva":762572,"/size":0,"/vaddr":6443213516,"@id":"?gdwRegisteredClasses@@3KA"}
 {"/rva":587680,"/size":64,"/vaddr":6443038624,"@id":"BroadcastSystemMessageExA"}
 {"/rva":588560,"/size":336,"/vaddr":6443039504,"@id":"GetRawInputDeviceInfoA"}
 {"/rva":166656,"/size":60,"/vaddr":6442617600,"@id":"InvertRect"}
@@ -13,5 +13,5 @@
 {"/rva":190576,"/size":16,"/vaddr":6442641520,"@id":"SetCapture"}
 {"/rva":508656,"/size":32,"/vaddr":6442959600,"@id":"UnregisterTouchWindow"}
 {"/rva":579280,"/size":96,"/vaddr":6443030224,"@id":"__fnHkINLPCBTACTIVATESTRUCT"}
-{"/rva":621288,"/size":0,"/vaddr":6443072232,"@id":"__imp_RtlActivateActivationContextUnsafeFast"}
+{"/rva":621256,"/size":0,"/vaddr":6443072200,"@id":"__imp_RtlActivateActivationContextUnsafeFast"}
 {"/rva":179616,"/size":16,"/vaddr":6442630560,"@id":"dummyImmAssociateContext"}

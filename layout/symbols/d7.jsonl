@@ -8,7 +8,7 @@
 {"/rva":651536,"/size":0,"/vaddr":6443102480,"@id":"?SEBbuttons@@3QBIB"}
 {"/rva":111160,"/size":152,"/vaddr":6442562104,"@id":"?SendMessageToUI@@YA_JPEAUtagIMEUI@@I_K_JH@Z"}
 {"/rva":441128,"/size":160,"/vaddr":6442892072,"@id":"?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
-{"/rva":769704,"/size":0,"/vaddr":6443220648,"@id":"?s_failureId@?1??LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@3@AEBUResultStatus@23@PEBG_NPEAG_KPEAD7PEAUFailureInfo@3@@Z@4JC"}
+{"/rva":765576,"/size":0,"/vaddr":6443216520,"@id":"?s_failureId@?1??LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@3@AEBUResultStatus@23@PEBG_NPEAG_KPEAD7PEAUFailureInfo@3@@Z@4JC"}
 {"/rva":651524,"/size":0,"/vaddr":6443102468,"@id":"?szOneChar@@3QBGB"}
 {"/rva":569216,"/size":128,"/vaddr":6443020160,"@id":"CreateWindowStationA"}
 {"/rva":160048,"/size":128,"/vaddr":6442610992,"@id":"InitializeLpkHooks"}
@@ -17,9 +17,9 @@
 {"/rva":586720,"/size":12,"/vaddr":6443037664,"@id":"SetOCTBannedApiExemption"}
 {"/procedure_size":37,"/rva":28648,"/size":37,"/vaddr":6442479592,"@id":"ValidateHSZ"}
 {"/rva":576368,"/size":112,"/vaddr":6443027312,"@id":"__ClientCallLocalMouseHooks"}
-{"/rva":719500,"/size":0,"/vaddr":6443170444,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-0"}
-{"/rva":618880,"/size":0,"/vaddr":6443069824,"@id":"__imp_DebugBreak"}
-{"/rva":622872,"/size":0,"/vaddr":6443073816,"@id":"__imp_NtUserCallNextHookEx"}
-{"/rva":618368,"/size":0,"/vaddr":6443069312,"@id":"__imp_SetBrushOrgEx"}
-{"/rva":620928,"/size":0,"/vaddr":6443071872,"@id":"__imp_wcsncat_s"}
+{"/rva":719388,"/size":0,"/vaddr":6443170332,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-0"}
+{"/rva":618848,"/size":0,"/vaddr":6443069792,"@id":"__imp_DebugBreak"}
+{"/rva":622840,"/size":0,"/vaddr":6443073784,"@id":"__imp_NtUserCallNextHookEx"}
+{"/rva":618336,"/size":0,"/vaddr":6443069280,"@id":"__imp_SetBrushOrgEx"}
+{"/rva":620896,"/size":0,"/vaddr":6443071840,"@id":"__imp_wcsncat_s"}
 {"/rva":194272,"/size":120,"/vaddr":6442645216,"@id":"wil_StagingConfig_LogStagedFeatureUsage"}

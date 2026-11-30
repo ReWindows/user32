@@ -1,10 +1,10 @@
 {"/rva":187312,"/size":0,"/vaddr":6442638256,"@id":"#ordinal2606"}
 {"/rva":423552,"/size":220,"/vaddr":6442874496,"@id":"??$ReportFailure_Return@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
-{"/rva":637436,"/size":0,"/vaddr":6443088380,"@id":"??_C@_13FPGAJAPJ@?$AA?2@"}
+{"/rva":637404,"/size":0,"/vaddr":6443088348,"@id":"??_C@_13FPGAJAPJ@?$AA?2@"}
 {"/rva":179248,"/size":0,"/vaddr":6442630192,"@id":"?GetHookType@?$CBaseLocalHook@$03@@UEBAIXZ"}
 {"/rva":48776,"/size":0,"/vaddr":6442499720,"@id":"?InitializeNtdllUserPfn@@YAHXZ"}
 {"/rva":74092,"/size":0,"/vaddr":6442525036,"@id":"?LoadBmp@@YAPEAUHBITMAP__@@PEAUHINSTANCE__@@PEBGHHI@Z"}
-{"/rva":766720,"/size":0,"/vaddr":6443217664,"@id":"?gPackedProcessDpiInfo@@3KA"}
+{"/rva":762624,"/size":0,"/vaddr":6443213568,"@id":"?gPackedProcessDpiInfo@@3KA"}
 {"/rva":129776,"/size":0,"/vaddr":6442580720,"@id":"?xxxLBInvalidateRect@@YAHPEAUtagLBIV@@PEAUtagRECT@@H@Z"}
 {"/procedure_size":21,"/rva":201161,"/size":21,"/vaddr":6442652105,"@id":"CreateIconFromResourceEx$filt$0"}
 {"/rva":686448,"/size":0,"/vaddr":6443137392,"@id":"Feature_UxConfTest__private_descriptor"}
@@ -18,6 +18,6 @@
 {"/rva":178224,"/size":32,"/vaddr":6442629168,"@id":"SetThreadDesktopStub"}
 {"/procedure_size":172,"/rva":15440,"/size":172,"/vaddr":6442466384,"@id":"UnInitDManipHook"}
 {"/rva":216544,"/size":112,"/vaddr":6442667488,"@id":"__fnINOUTLPSIZE"}
-{"/rva":622704,"/size":0,"/vaddr":6443073648,"@id":"__imp_NtUserGetModernAppWindow"}
+{"/rva":622672,"/size":0,"/vaddr":6443073616,"@id":"__imp_NtUserGetModernAppWindow"}
 {"/rva":180128,"/size":16,"/vaddr":6442631072,"@id":"dummyImmSystemHandler"}
 {"/rva":194148,"/size":124,"/vaddr":6442645092,"@id":"wil_RtlStagingConfig_RecordFeatureUsage"}

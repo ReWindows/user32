@@ -1,6 +1,6 @@
 {"/rva":190256,"/size":0,"/vaddr":6442641200,"@id":"#ordinal2542"}
 {"/rva":424424,"/size":44,"/vaddr":6442875368,"@id":"??0last_error_context@wil@@QEAA@XZ"}
-{"/rva":637232,"/size":0,"/vaddr":6443088176,"@id":"??_C@_1GM@EFHCHLHD@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4@"}
+{"/rva":637200,"/size":0,"/vaddr":6443088144,"@id":"??_C@_1GM@EFHCHLHD@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4@"}
 {"/rva":84980,"/size":0,"/vaddr":6442535924,"@id":"?CreateScreenBitmap@@YAPEAUHBITMAP__@@HHIIPEADPEAH@Z"}
 {"/rva":325180,"/size":44,"/vaddr":6442776124,"@id":"?DisconnectConv@@YAXPEAUtagCONV_INFO@@@Z"}
 {"/rva":510564,"/size":80,"/vaddr":6442961508,"@id":"?FScrollEnabled@@YAHPEAUtagWND@@H@Z"}
@@ -11,10 +11,10 @@
 {"/procedure_size":412,"/rva":170264,"/size":412,"/vaddr":6442621208,"@id":"LoadCursorIconFromFileMap"}
 {"/rva":190320,"/size":0,"/vaddr":6442641264,"@id":"NtUserReleaseDwmHitTestWaiters"}
 {"/rva":168112,"/size":112,"/vaddr":6442619056,"@id":"__fnSHELLWINDOWMANAGEMENTNOTIFY"}
-{"/rva":619216,"/size":0,"/vaddr":6443070160,"@id":"__imp_GlobalUnlock"}
-{"/rva":626704,"/size":0,"/vaddr":6443077648,"@id":"__imp_NtUserBlockInput"}
-{"/rva":623888,"/size":0,"/vaddr":6443074832,"@id":"__imp_NtUserCreateEmptyCursorObject"}
-{"/rva":623872,"/size":0,"/vaddr":6443074816,"@id":"__imp_NtUserGetControlBrush"}
-{"/rva":625624,"/size":0,"/vaddr":6443076568,"@id":"__imp_NtUserGetTitleBarInfo"}
-{"/rva":623912,"/size":0,"/vaddr":6443074856,"@id":"__imp_NtUserWindowFromPoint"}
+{"/rva":619184,"/size":0,"/vaddr":6443070128,"@id":"__imp_GlobalUnlock"}
+{"/rva":626672,"/size":0,"/vaddr":6443077616,"@id":"__imp_NtUserBlockInput"}
+{"/rva":623856,"/size":0,"/vaddr":6443074800,"@id":"__imp_NtUserCreateEmptyCursorObject"}
+{"/rva":623840,"/size":0,"/vaddr":6443074784,"@id":"__imp_NtUserGetControlBrush"}
+{"/rva":625592,"/size":0,"/vaddr":6443076536,"@id":"__imp_NtUserGetTitleBarInfo"}
+{"/rva":623880,"/size":0,"/vaddr":6443074824,"@id":"__imp_NtUserWindowFromPoint"}
 {"/rva":192565,"/size":18,"/vaddr":6442643509,"@id":"__imp_load_I_ScRegisterDeviceNotification"}

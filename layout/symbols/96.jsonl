@@ -3,7 +3,7 @@
 {"/rva":492640,"/size":376,"/vaddr":6442943584,"@id":"?DrawCommandRectangle@@YAXPEAUHWND__@@@Z"}
 {"/rva":435964,"/size":32,"/vaddr":6442886908,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
 {"/rva":124680,"/size":0,"/vaddr":6442575624,"@id":"?_NextControl@@YAPEAUtagWND@@PEAU1@0I@Z"}
-{"/rva":769572,"/size":0,"/vaddr":6443220516,"@id":"?depth@?4??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4JC"}
+{"/rva":765444,"/size":0,"/vaddr":6443216388,"@id":"?depth@?4??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4JC"}
 {"/rva":458696,"/size":2176,"/vaddr":6442909640,"@id":"?xxxTrackMouse@@YAXPEAUtagLBIV@@IUtagPOINT@@@Z"}
 {"/rva":187184,"/size":0,"/vaddr":6442638128,"@id":"DwmValidateWindow"}
 {"/rva":197120,"/size":40,"/vaddr":6442648064,"@id":"Feature_BackportGetActiveWindowInUserMode__private_IsEnabledDeviceUsage"}
@@ -11,9 +11,9 @@
 {"/rva":189344,"/size":0,"/vaddr":6442640288,"@id":"LockWindowUpdate"}
 {"/rva":187536,"/size":16,"/vaddr":6442638480,"@id":"NtUserGetAutoRotationState"}
 {"/rva":191440,"/size":0,"/vaddr":6442642384,"@id":"NtUserShellHandwritingUndelegateInput"}
-{"/rva":625496,"/size":0,"/vaddr":6443076440,"@id":"__imp_NtUserHandleDelegatedInput"}
-{"/rva":621312,"/size":0,"/vaddr":6443072256,"@id":"__imp_RtlEnterCriticalSection"}
-{"/rva":621400,"/size":0,"/vaddr":6443072344,"@id":"__imp_RtlInitUnicodeString"}
+{"/rva":625464,"/size":0,"/vaddr":6443076408,"@id":"__imp_NtUserHandleDelegatedInput"}
+{"/rva":621280,"/size":0,"/vaddr":6443072224,"@id":"__imp_RtlEnterCriticalSection"}
+{"/rva":621368,"/size":0,"/vaddr":6443072312,"@id":"__imp_RtlInitUnicodeString"}
 {"/procedure_size":168,"/rva":15264,"/size":168,"/vaddr":6442466208,"@id":"fnEMGETSEL"}
 {"/rva":539184,"/size":1760,"/vaddr":6442990128,"@id":"wvsprintfA"}
-{"/rva":619288,"/size":0,"/vaddr":6443070232,"@id":"api-ms-win-core-kernel32-private-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":619256,"/size":0,"/vaddr":6443070200,"@id":"api-ms-win-core-kernel32-private-l1-1-0_NULL_THUNK_DATA"}

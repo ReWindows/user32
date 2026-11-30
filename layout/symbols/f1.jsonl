@@ -1,5 +1,5 @@
 {"/rva":331924,"/size":52,"/vaddr":6442782868,"@id":"??0CAutoGdiCallerTelemetry@@QEAA@PEAX@Z"}
-{"/rva":638584,"/size":0,"/vaddr":6443089528,"@id":"??_C@_0BJ@EGGPJDH@ImmGetCompositionStringA@"}
+{"/rva":638552,"/size":0,"/vaddr":6443089496,"@id":"??_C@_0BJ@EGGPJDH@ImmGetCompositionStringA@"}
 {"/rva":655312,"/size":0,"/vaddr":6443106256,"@id":"??_C@_1CO@IHCEHBMA@?$AAC?$AAr?$AAo?$AAs?$AAs?$AAP?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs?$AAP?$AAa?$AAr@"}
 {"/rva":504644,"/size":192,"/vaddr":6442955588,"@id":"?ConvertMemHandle@@YAPEAXPEAXI@Z"}
 {"/rva":493880,"/size":404,"/vaddr":6442944824,"@id":"?LogMessageBox@@YAHPEAU_ERROR_ELEMENT@@@Z"}
@@ -12,7 +12,7 @@
 {"/rva":596144,"/size":560,"/vaddr":6443047088,"@id":"SetDisplayConfig"}
 {"/rva":159008,"/size":48,"/vaddr":6442609952,"@id":"SetTimer"}
 {"/rva":191952,"/size":16,"/vaddr":6442642896,"@id":"WindowFromPhysicalPoint"}
-{"/rva":617848,"/size":0,"/vaddr":6443068792,"@id":"__imp_GetMapMode"}
-{"/rva":626600,"/size":0,"/vaddr":6443077544,"@id":"__imp_NtUserCheckProcessSession"}
-{"/rva":624840,"/size":0,"/vaddr":6443075784,"@id":"__imp_NtUserRegisterDManipHook"}
-{"/rva":619552,"/size":0,"/vaddr":6443070496,"@id":"__imp_UnmapViewOfFile"}
+{"/rva":617816,"/size":0,"/vaddr":6443068760,"@id":"__imp_GetMapMode"}
+{"/rva":626568,"/size":0,"/vaddr":6443077512,"@id":"__imp_NtUserCheckProcessSession"}
+{"/rva":624808,"/size":0,"/vaddr":6443075752,"@id":"__imp_NtUserRegisterDManipHook"}
+{"/rva":619520,"/size":0,"/vaddr":6443070464,"@id":"__imp_UnmapViewOfFile"}

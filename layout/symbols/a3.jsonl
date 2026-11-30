@@ -3,7 +3,7 @@
 {"/rva":444784,"/size":116,"/vaddr":6442895728,"@id":"?LBGetItemData@@YA_JPEAUtagLBIV@@H@Z"}
 {"/rva":437796,"/size":44,"/vaddr":6442888740,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
 {"/rva":113556,"/size":0,"/vaddr":6442564500,"@id":"?_GetClassLongPtr@@YA_KPEAUtagWND@@HH@Z"}
-{"/rva":766792,"/size":0,"/vaddr":6443217736,"@id":"?g_pfnEditWndProcA@@3P6A_JPEAUHWND__@@I_K_J@ZEA"}
+{"/rva":762696,"/size":0,"/vaddr":6443213640,"@id":"?g_pfnEditWndProcA@@3P6A_JPEAUHWND__@@I_K_J@ZEA"}
 {"/rva":454252,"/size":144,"/vaddr":6442905196,"@id":"?xxxLBSetRedraw@@YAXPEAUtagLBIV@@H@Z"}
 {"/rva":555088,"/size":0,"/vaddr":6443006032,"@id":"CharPrevExA"}
 {"/rva":616904,"/size":0,"/vaddr":6443067848,"@id":"Feature_BackportGetActiveWindowInUserMode__private_requiresFeatures"}
@@ -13,9 +13,9 @@
 {"/rva":190480,"/size":0,"/vaddr":6442641424,"@id":"NtUserSetActiveWindow"}
 {"/rva":509392,"/size":80,"/vaddr":6442960336,"@id":"OemToCharBuffA"}
 {"/procedure_size":139,"/rva":90816,"/size":139,"/vaddr":6442541760,"@id":"RealDefWindowProcW"}
-{"/rva":719480,"/size":0,"/vaddr":6443170424,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-l1-2-0"}
-{"/rva":619624,"/size":0,"/vaddr":6443070568,"@id":"__imp_GetCurrentDirectoryW"}
-{"/rva":618800,"/size":0,"/vaddr":6443069744,"@id":"__imp_GlobalGetAtomNameW"}
-{"/rva":621856,"/size":0,"/vaddr":6443072800,"@id":"__imp_NtUserUpdateWindows"}
-{"/rva":620568,"/size":0,"/vaddr":6443071512,"@id":"__imp__wtoi"}
-{"/rva":619920,"/size":0,"/vaddr":6443070864,"@id":"api-ms-win-core-string-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":719368,"/size":0,"/vaddr":6443170312,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-l1-2-0"}
+{"/rva":619592,"/size":0,"/vaddr":6443070536,"@id":"__imp_GetCurrentDirectoryW"}
+{"/rva":618768,"/size":0,"/vaddr":6443069712,"@id":"__imp_GlobalGetAtomNameW"}
+{"/rva":621824,"/size":0,"/vaddr":6443072768,"@id":"__imp_NtUserUpdateWindows"}
+{"/rva":620536,"/size":0,"/vaddr":6443071480,"@id":"__imp__wtoi"}
+{"/rva":619888,"/size":0,"/vaddr":6443070832,"@id":"api-ms-win-core-string-l1-1-0_NULL_THUNK_DATA"}

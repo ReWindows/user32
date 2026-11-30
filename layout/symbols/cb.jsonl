@@ -1,5 +1,5 @@
 {"/rva":424756,"/size":36,"/vaddr":6442875700,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
-{"/rva":635392,"/size":0,"/vaddr":6443086336,"@id":"??_C@_1BA@NPEHGALP@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAw?$AAs@"}
+{"/rva":635360,"/size":0,"/vaddr":6443086304,"@id":"??_C@_1BA@NPEHGALP@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAw?$AAs@"}
 {"/rva":360992,"/size":188,"/vaddr":6442811936,"@id":"?ECGetControlBrush@@YAPEAUHBRUSH__@@PEAUtagED@@PEAUHDC__@@J@Z"}
 {"/rva":430844,"/size":464,"/vaddr":6442881788,"@id":"?HrToNtStatus@details@wil@@YAJJ@Z"}
 {"/rva":468036,"/size":396,"/vaddr":6442918980,"@id":"?MDIActivateDlgInit@@YAXPEAUHWND__@@_J@Z"}
@@ -10,9 +10,9 @@
 {"/rva":189264,"/size":16,"/vaddr":6442640208,"@id":"NtUserIsWindowBroadcastingDpiToChildren"}
 {"/procedure_size":83,"/rva":567188,"/size":83,"/vaddr":6443018132,"@id":"StringCopyWorkerW"}
 {"/rva":612028,"/size":20,"/vaddr":6443062972,"@id":"UserSetLastError"}
-{"/rva":617968,"/size":0,"/vaddr":6443068912,"@id":"__imp_GdiConvertToDevmodeW"}
-{"/rva":625344,"/size":0,"/vaddr":6443076288,"@id":"__imp_NtUserInvalidateRect"}
-{"/rva":624368,"/size":0,"/vaddr":6443075312,"@id":"__imp_NtUserSetMenuDefaultItem"}
-{"/rva":623848,"/size":0,"/vaddr":6443074792,"@id":"__imp_NtUserSetMsgBox"}
-{"/rva":622272,"/size":0,"/vaddr":6443073216,"@id":"__imp_NtUserThreadMessageQueueAttached"}
-{"/rva":620168,"/size":0,"/vaddr":6443071112,"@id":"__imp_ReleaseMutex"}
+{"/rva":617936,"/size":0,"/vaddr":6443068880,"@id":"__imp_GdiConvertToDevmodeW"}
+{"/rva":625312,"/size":0,"/vaddr":6443076256,"@id":"__imp_NtUserInvalidateRect"}
+{"/rva":624336,"/size":0,"/vaddr":6443075280,"@id":"__imp_NtUserSetMenuDefaultItem"}
+{"/rva":623816,"/size":0,"/vaddr":6443074760,"@id":"__imp_NtUserSetMsgBox"}
+{"/rva":622240,"/size":0,"/vaddr":6443073184,"@id":"__imp_NtUserThreadMessageQueueAttached"}
+{"/rva":620136,"/size":0,"/vaddr":6443071080,"@id":"__imp_ReleaseMutex"}

@@ -1,4 +1,4 @@
-{"/rva":636288,"/size":0,"/vaddr":6443087232,"@id":"??_C@_0M@BENCEGID@WilError_03@"}
+{"/rva":636256,"/size":0,"/vaddr":6443087200,"@id":"??_C@_0M@BENCEGID@WilError_03@"}
 {"/rva":428012,"/size":84,"/vaddr":6442878956,"@id":"?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ"}
 {"/rva":558192,"/size":124,"/vaddr":6443009136,"@id":"?InitWinpropManagerInSecondPhase@UserWindowPropMangerClassA@@AEAAXXZ"}
 {"/rva":16900,"/size":156,"/vaddr":6442467844,"@id":"?LoadIcons@@YAHXZ"}
@@ -9,7 +9,7 @@
 {"/rva":215584,"/size":32,"/vaddr":6442666528,"@id":"LockSetForegroundWindow"}
 {"/rva":37024,"/size":256,"/vaddr":6442487968,"@id":"SubtractRect"}
 {"/rva":581888,"/size":144,"/vaddr":6443032832,"@id":"__fnINLPUAHDRAWMENUITEM"}
-{"/rva":626744,"/size":0,"/vaddr":6443077688,"@id":"__imp_NtUserAcquireInteractiveControlBackgroundAccess"}
-{"/rva":622224,"/size":0,"/vaddr":6443073168,"@id":"__imp_NtUserDrawIconEx"}
+{"/rva":626712,"/size":0,"/vaddr":6443077656,"@id":"__imp_NtUserAcquireInteractiveControlBackgroundAccess"}
+{"/rva":622192,"/size":0,"/vaddr":6443073136,"@id":"__imp_NtUserDrawIconEx"}
 {"/procedure_size":348,"/rva":183784,"/size":348,"/vaddr":6442634728,"@id":"_tlgWriteTemplate<long __cdecl(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,unsigned int,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer,_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapSz<unsigned short>,_tlgWrapSz<unsigned short>,_tlgWrapSz<unsigned short> >"}
-{"/rva":618912,"/size":0,"/vaddr":6443069856,"@id":"api-ms-win-core-delayload-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":618880,"/size":0,"/vaddr":6443069824,"@id":"api-ms-win-core-delayload-l1-1-0_NULL_THUNK_DATA"}

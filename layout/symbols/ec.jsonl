@@ -14,9 +14,9 @@
 {"/rva":172432,"/size":32,"/vaddr":6442623376,"@id":"SetCITInfo"}
 {"/rva":555408,"/size":0,"/vaddr":6443006352,"@id":"SetClipboardViewer"}
 {"/procedure_size":209,"/rva":37856,"/size":209,"/vaddr":6442488800,"@id":"_MonitorFromWindowInternal"}
-{"/rva":765640,"/size":0,"/vaddr":6443216584,"@id":"__hmod__ext_ms_win_edputil_policy_l1_1_0_dll"}
-{"/rva":618392,"/size":0,"/vaddr":6443069336,"@id":"__imp_EnumFontsW"}
-{"/rva":621768,"/size":0,"/vaddr":6443072712,"@id":"__imp_NtUserHwndQueryRedirectionInfo"}
-{"/rva":625400,"/size":0,"/vaddr":6443076344,"@id":"__imp_NtUserInjectGenericHidInput"}
-{"/rva":622176,"/size":0,"/vaddr":6443073120,"@id":"__imp_NtUserRemoveClipboardFormatListener"}
-{"/rva":621464,"/size":0,"/vaddr":6443072408,"@id":"__imp_NtUserSetSysColors"}
+{"/rva":761544,"/size":0,"/vaddr":6443212488,"@id":"__hmod__ext_ms_win_edputil_policy_l1_1_0_dll"}
+{"/rva":618360,"/size":0,"/vaddr":6443069304,"@id":"__imp_EnumFontsW"}
+{"/rva":621736,"/size":0,"/vaddr":6443072680,"@id":"__imp_NtUserHwndQueryRedirectionInfo"}
+{"/rva":625368,"/size":0,"/vaddr":6443076312,"@id":"__imp_NtUserInjectGenericHidInput"}
+{"/rva":622144,"/size":0,"/vaddr":6443073088,"@id":"__imp_NtUserRemoveClipboardFormatListener"}
+{"/rva":621432,"/size":0,"/vaddr":6443072376,"@id":"__imp_NtUserSetSysColors"}

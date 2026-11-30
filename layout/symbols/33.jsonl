@@ -1,6 +1,6 @@
 {"/rva":186720,"/size":0,"/vaddr":6442637664,"@id":"#ordinal2610"}
 {"/procedure_size":270,"/rva":556600,"/size":270,"/vaddr":6443007544,"@id":"<lambda_dd0410a77784662f495742c414833144>::operator()"}
-{"/rva":641416,"/size":0,"/vaddr":6443092360,"@id":"??_C@_1CA@PPHMAADH@?$AAD?$AAD?$AAE?$AAM?$AAL?$AAA?$AAn?$AAs?$AAi?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt@"}
+{"/rva":641384,"/size":0,"/vaddr":6443092328,"@id":"??_C@_1CA@PPHMAADH@?$AAD?$AAD?$AAE?$AAM?$AAL?$AAA?$AAn?$AAs?$AAi?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt@"}
 {"/rva":324348,"/size":832,"/vaddr":6442775292,"@id":"?ConnectConv@@YAPEAUtagCL_CONV_INFO@@PEAUtagCL_INSTANCE_INFO@@GGPEAUHWND__@@1PEAUtagCONVCONTEXT@@PEAUHCONVLIST__@@K@Z"}
 {"/rva":146688,"/size":0,"/vaddr":6442597632,"@id":"?DT_InitDrawTextInfo@@YAHPEAUHDC__@@PEAUtagRECT@@IPEAUDRAWTEXTDATA@@PEAUtagDRAWTEXTPARAMS@@@Z"}
 {"/rva":73208,"/size":0,"/vaddr":6442524152,"@id":"?SmartStretchDIBits@@YAHPEAUHDC__@@HHHHHHHHPEAXKPEAUtagBITMAPINFO@@2IK@Z"}
@@ -11,9 +11,9 @@
 {"/rva":189072,"/size":0,"/vaddr":6442640016,"@id":"InputSpaceRegionFromPoint"}
 {"/rva":514352,"/size":96,"/vaddr":6442965296,"@id":"SetWindowArrangement"}
 {"/rva":174224,"/size":80,"/vaddr":6442625168,"@id":"__delayLoadHelper2"}
-{"/rva":618688,"/size":0,"/vaddr":6443069632,"@id":"__imp_CreateBitmap"}
-{"/rva":623624,"/size":0,"/vaddr":6443074568,"@id":"__imp_NtUserDispatchMessage"}
-{"/rva":625872,"/size":0,"/vaddr":6443076816,"@id":"__imp_NtUserMagGetContextInformation"}
-{"/rva":622568,"/size":0,"/vaddr":6443073512,"@id":"__imp_NtUserRealizePalette"}
-{"/rva":626632,"/size":0,"/vaddr":6443077576,"@id":"__imp_NtUserScaleSystemMetricForDPIWithoutCache"}
+{"/rva":618656,"/size":0,"/vaddr":6443069600,"@id":"__imp_CreateBitmap"}
+{"/rva":623592,"/size":0,"/vaddr":6443074536,"@id":"__imp_NtUserDispatchMessage"}
+{"/rva":625840,"/size":0,"/vaddr":6443076784,"@id":"__imp_NtUserMagGetContextInformation"}
+{"/rva":622536,"/size":0,"/vaddr":6443073480,"@id":"__imp_NtUserRealizePalette"}
+{"/rva":626600,"/size":0,"/vaddr":6443077544,"@id":"__imp_NtUserScaleSystemMetricForDPIWithoutCache"}
 {"/rva":608144,"/size":212,"/vaddr":6443059088,"@id":"xxxMNCanClose"}

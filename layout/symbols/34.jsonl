@@ -6,7 +6,7 @@
 {"/rva":417544,"/size":156,"/vaddr":6442868488,"@id":"?HelpMenu@@YAIPEAUHWND__@@PEAUtagPOINT@@@Z"}
 {"/rva":439820,"/size":176,"/vaddr":6442890764,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
 {"/rva":123344,"/size":64,"/vaddr":6442574288,"@id":"EnumDesktopWindows"}
-{"/rva":768944,"/size":0,"/vaddr":6443219888,"@id":"Feature_BackportGetActiveWindowInUserMode__private_reporting"}
+{"/rva":764832,"/size":0,"/vaddr":6443215776,"@id":"Feature_BackportGetActiveWindowInUserMode__private_reporting"}
 {"/rva":187584,"/size":0,"/vaddr":6442638528,"@id":"GetCaretPos"}
 {"/rva":188000,"/size":16,"/vaddr":6442638944,"@id":"NtUserGetKeyboardState"}
 {"/rva":190496,"/size":0,"/vaddr":6442641440,"@id":"NtUserSetAdditionalForegroundBoostProcesses"}
@@ -14,10 +14,10 @@
 {"/rva":170080,"/size":76,"/vaddr":6442621024,"@id":"RegisterDeviceNotificationW"}
 {"/rva":573328,"/size":32,"/vaddr":6443024272,"@id":"RegisterKeyboardCorrectionCallout"}
 {"/rva":191824,"/size":16,"/vaddr":6442642768,"@id":"UpdateWindowInputSinkHints"}
-{"/rva":625888,"/size":0,"/vaddr":6443076832,"@id":"__imp_NtUserGetLayeredWindowAttributes"}
-{"/rva":625352,"/size":0,"/vaddr":6443076296,"@id":"__imp_NtUserInteractiveControlQueryUsage"}
-{"/rva":623336,"/size":0,"/vaddr":6443074280,"@id":"__imp_NtUserSetProcessDpiAwarenessContext"}
-{"/rva":622200,"/size":0,"/vaddr":6443073144,"@id":"__imp_NtUserTranslateAccelerator"}
-{"/rva":621096,"/size":0,"/vaddr":6443072040,"@id":"__imp_RtlGetThreadLangIdByIndex"}
+{"/rva":625856,"/size":0,"/vaddr":6443076800,"@id":"__imp_NtUserGetLayeredWindowAttributes"}
+{"/rva":625320,"/size":0,"/vaddr":6443076264,"@id":"__imp_NtUserInteractiveControlQueryUsage"}
+{"/rva":623304,"/size":0,"/vaddr":6443074248,"@id":"__imp_NtUserSetProcessDpiAwarenessContext"}
+{"/rva":622168,"/size":0,"/vaddr":6443073112,"@id":"__imp_NtUserTranslateAccelerator"}
+{"/rva":621064,"/size":0,"/vaddr":6443072008,"@id":"__imp_RtlGetThreadLangIdByIndex"}
 {"/rva":193159,"/size":18,"/vaddr":6442644103,"@id":"__imp_load_EdpGetContextForWindow"}
-{"/rva":766656,"/size":0,"/vaddr":6443217600,"@id":"hmodUser"}
+{"/rva":762560,"/size":0,"/vaddr":6443213504,"@id":"hmodUser"}

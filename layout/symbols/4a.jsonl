@@ -1,4 +1,4 @@
-{"/rva":641464,"/size":0,"/vaddr":6443092408,"@id":"??_C@_1CG@EEBEBJMH@?$AAD?$AAD?$AAE?$AAM?$AAL?$AAU?$AAn?$AAi?$AAc?$AAo?$AAd?$AAe?$AAC?$AAl?$AAi@"}
+{"/rva":641432,"/size":0,"/vaddr":6443092376,"@id":"??_C@_1CG@EEBEBJMH@?$AAD?$AAD?$AAE?$AAM?$AAL?$AAU?$AAn?$AAi?$AAc?$AAo?$AAd?$AAe?$AAC?$AAl?$AAi@"}
 {"/rva":654400,"/size":0,"/vaddr":6443105344,"@id":"??_C@_1HI@GDNOOBBC@?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
 {"/rva":211776,"/size":272,"/vaddr":6442662720,"@id":"?CallWindowProcAorW@@YA_JP6A_JPEAUHWND__@@I_K_J@Z0W4_WM_VALUE@@12H@Z"}
 {"/rva":510644,"/size":112,"/vaddr":6442961588,"@id":"?ReaderFeedback@@YAXPEAUtagWND@@PEAUtagREADERINFO@@@Z"}
@@ -11,13 +11,13 @@
 {"/procedure_size":356,"/rva":153896,"/size":356,"/vaddr":6442604840,"@id":"LazyInitClientDrawing"}
 {"/rva":177456,"/size":32,"/vaddr":6442628400,"@id":"LoadBitmapW"}
 {"/rva":19408,"/size":36,"/vaddr":6442470352,"@id":"RegisterNaturalInputHandler"}
-{"/rva":719580,"/size":0,"/vaddr":6443170524,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-privateprofile-l1-1-0"}
-{"/rva":619144,"/size":0,"/vaddr":6443070088,"@id":"__imp_LocalAlloc"}
-{"/rva":622120,"/size":0,"/vaddr":6443073064,"@id":"__imp_NtUserGetPriorityClipboardFormat"}
-{"/rva":625504,"/size":0,"/vaddr":6443076448,"@id":"__imp_NtUserGhostWindowFromHungWindow"}
-{"/rva":624528,"/size":0,"/vaddr":6443075472,"@id":"__imp_NtUserSetDialogControlDpiChangeBehavior"}
-{"/rva":623000,"/size":0,"/vaddr":6443073944,"@id":"__imp_NtUserUpdateClientRect"}
+{"/rva":719468,"/size":0,"/vaddr":6443170412,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-privateprofile-l1-1-0"}
+{"/rva":619112,"/size":0,"/vaddr":6443070056,"@id":"__imp_LocalAlloc"}
+{"/rva":622088,"/size":0,"/vaddr":6443073032,"@id":"__imp_NtUserGetPriorityClipboardFormat"}
+{"/rva":625472,"/size":0,"/vaddr":6443076416,"@id":"__imp_NtUserGhostWindowFromHungWindow"}
+{"/rva":624496,"/size":0,"/vaddr":6443075440,"@id":"__imp_NtUserSetDialogControlDpiChangeBehavior"}
+{"/rva":622968,"/size":0,"/vaddr":6443073912,"@id":"__imp_NtUserUpdateClientRect"}
 {"/procedure_size":21,"/rva":203123,"/size":21,"/vaddr":6442654067,"@id":"`RegisterDeviceNotificationWorker'::`1'::filt$0"}
 {"/rva":179632,"/size":16,"/vaddr":6442630576,"@id":"dummyImmConfigureIMEW"}
 {"/rva":179984,"/size":16,"/vaddr":6442630928,"@id":"dummyImmRegisterClient"}
-{"/rva":687280,"/size":0,"/vaddr":6443138224,"@id":"WINSTA_NULL_THUNK_DATA_DLN"}
+{"/rva":687168,"/size":0,"/vaddr":6443138112,"@id":"WINSTA_NULL_THUNK_DATA_DLN"}

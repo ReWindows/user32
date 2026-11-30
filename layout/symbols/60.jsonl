@@ -13,10 +13,10 @@
 {"/rva":173248,"/size":128,"/vaddr":6442624192,"@id":"SetMenuItemInfoW"}
 {"/rva":179152,"/size":32,"/vaddr":6442630096,"@id":"SetShellChangeNotifyWindow"}
 {"/rva":508512,"/size":80,"/vaddr":6442959456,"@id":"SetWindowRgnEx"}
-{"/rva":802984,"/size":0,"/vaddr":6443253928,"@id":"__imp_EdpGetClipboardAccessDeniedData"}
-{"/rva":618512,"/size":0,"/vaddr":6443069456,"@id":"__imp_GditPopCallerInfo"}
-{"/rva":621824,"/size":0,"/vaddr":6443072768,"@id":"__imp_NtUserGetClassName"}
-{"/rva":622640,"/size":0,"/vaddr":6443073584,"@id":"__imp_NtUserGetDpiForMonitor"}
-{"/rva":625368,"/size":0,"/vaddr":6443076312,"@id":"__imp_NtUserInjectTouchInput"}
-{"/rva":621680,"/size":0,"/vaddr":6443072624,"@id":"__imp_NtUserSetSystemCursor"}
-{"/rva":624144,"/size":0,"/vaddr":6443075088,"@id":"__imp_NtUserShowCursor"}
+{"/rva":798888,"/size":0,"/vaddr":6443249832,"@id":"__imp_EdpGetClipboardAccessDeniedData"}
+{"/rva":618480,"/size":0,"/vaddr":6443069424,"@id":"__imp_GditPopCallerInfo"}
+{"/rva":621792,"/size":0,"/vaddr":6443072736,"@id":"__imp_NtUserGetClassName"}
+{"/rva":622608,"/size":0,"/vaddr":6443073552,"@id":"__imp_NtUserGetDpiForMonitor"}
+{"/rva":625336,"/size":0,"/vaddr":6443076280,"@id":"__imp_NtUserInjectTouchInput"}
+{"/rva":621648,"/size":0,"/vaddr":6443072592,"@id":"__imp_NtUserSetSystemCursor"}
+{"/rva":624112,"/size":0,"/vaddr":6443075056,"@id":"__imp_NtUserShowCursor"}

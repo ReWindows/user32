@@ -1,7 +1,7 @@
 {"/rva":652828,"/size":0,"/vaddr":6443103772,"@id":"??_C@_05LKGDKHFF@LogNt@"}
-{"/rva":637696,"/size":0,"/vaddr":6443088640,"@id":"??_C@_0O@FPMJGKEC@ImmIMPGetIMEW@"}
+{"/rva":637664,"/size":0,"/vaddr":6443088608,"@id":"??_C@_0O@FPMJGKEC@ImmIMPGetIMEW@"}
 {"/rva":651944,"/size":0,"/vaddr":6443102888,"@id":"??_C@_0P@FFHJMNLM@SendTouchFrame@"}
-{"/rva":764112,"/size":0,"/vaddr":6443215056,"@id":"?DefConvContext@@3UtagCONVCONTEXT@@A"}
+{"/rva":760016,"/size":0,"/vaddr":6443210960,"@id":"?DefConvContext@@3UtagCONVCONTEXT@@A"}
 {"/rva":429640,"/size":92,"/vaddr":6442880584,"@id":"?GetLocal@?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUThreadLocalData@23@_N@Z"}
 {"/rva":33780,"/size":100,"/vaddr":6442484724,"@id":"?GetResizeBorderWidthForDpiWithAppCompat2@@YAHIK@Z"}
 {"/rva":79108,"/size":0,"/vaddr":6442530052,"@id":"?HowManyColors@@YAHPEFAUtagBITMAPINFOHEADER@@HPEAPEAEPEAK@Z"}
@@ -10,11 +10,11 @@
 {"/rva":29480,"/size":152,"/vaddr":6442480424,"@id":"?RegisterService@@YAXHGPEAUHWND__@@@Z"}
 {"/rva":186560,"/size":0,"/vaddr":6442637504,"@id":"ChangeWindowMessageFilterEx"}
 {"/rva":187040,"/size":0,"/vaddr":6442637984,"@id":"DoSoundDisconnect"}
-{"/rva":641132,"/size":0,"/vaddr":6443092076,"@id":"Feature_HiberbootSessionInputFix_logged_traits"}
+{"/rva":641100,"/size":0,"/vaddr":6443092044,"@id":"Feature_HiberbootSessionInputFix_logged_traits"}
 {"/rva":188160,"/size":0,"/vaddr":6442639104,"@id":"GetPointerDevice"}
 {"/rva":118304,"/size":96,"/vaddr":6442569248,"@id":"GetUpdateRect"}
 {"/rva":189008,"/size":0,"/vaddr":6442639952,"@id":"InjectKeyboardInput"}
 {"/rva":190144,"/size":16,"/vaddr":6442641088,"@id":"RegisterForCustomDockTargets"}
 {"/rva":170832,"/size":0,"/vaddr":6442621776,"@id":"SetCursor"}
 {"/procedure_size":245,"/rva":135112,"/size":245,"/vaddr":6442586056,"@id":"xxxLBSetFont"}
-{"/rva":802880,"/size":0,"/vaddr":6443253824,"@id":"api-ms-win-power-base-l1-1-0_NULL_THUNK_DATA_DLA"}
+{"/rva":798784,"/size":0,"/vaddr":6443249728,"@id":"api-ms-win-power-base-l1-1-0_NULL_THUNK_DATA_DLA"}

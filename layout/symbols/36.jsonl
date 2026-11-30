@@ -13,8 +13,8 @@
 {"/rva":116436,"/size":156,"/vaddr":6442567380,"@id":"_AdjustWindowRectEx"}
 {"/rva":649728,"/size":0,"/vaddr":6443100672,"@id":"_TraceLoggingMetadata"}
 {"/rva":172464,"/size":112,"/vaddr":6442623408,"@id":"__fnSHELLWINDOWMANAGEMENTCALLOUT"}
-{"/rva":802816,"/size":0,"/vaddr":6443253760,"@id":"__imp_AlphaBlend"}
-{"/rva":618168,"/size":0,"/vaddr":6443069112,"@id":"__imp_GetTextCharacterExtra"}
-{"/rva":626728,"/size":0,"/vaddr":6443077672,"@id":"__imp_NtUserAttachThreadInput"}
-{"/rva":621512,"/size":0,"/vaddr":6443072456,"@id":"__imp_NtUserEvent"}
+{"/rva":798720,"/size":0,"/vaddr":6443249664,"@id":"__imp_AlphaBlend"}
+{"/rva":618136,"/size":0,"/vaddr":6443069080,"@id":"__imp_GetTextCharacterExtra"}
+{"/rva":626696,"/size":0,"/vaddr":6443077640,"@id":"__imp_NtUserAttachThreadInput"}
+{"/rva":621480,"/size":0,"/vaddr":6443072424,"@id":"__imp_NtUserEvent"}
 {"/procedure_size":21,"/rva":201398,"/size":21,"/vaddr":6442652342,"@id":"`SmartStretchDIBits'::`1'::filt$0"}

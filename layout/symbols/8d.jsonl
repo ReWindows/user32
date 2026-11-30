@@ -7,7 +7,7 @@
 {"/rva":437944,"/size":32,"/vaddr":6442888888,"@id":"?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
 {"/rva":514800,"/size":80,"/vaddr":6442965744,"@id":"?StaticWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/rva":499720,"/size":464,"/vaddr":6442950664,"@id":"?StringCbPrintfExW@@YAJPEAG_KPEAPEAGPEA_KKPEBGZZ"}
-{"/rva":767520,"/size":0,"/vaddr":6443218464,"@id":"?gfMessagePumpHook@@3HA"}
+{"/rva":763408,"/size":0,"/vaddr":6443214352,"@id":"?gfMessagePumpHook@@3HA"}
 {"/rva":186800,"/size":0,"/vaddr":6442637744,"@id":"CopyAcceleratorTableW"}
 {"/rva":306416,"/size":224,"/vaddr":6442757360,"@id":"CreateIcon"}
 {"/rva":485152,"/size":32,"/vaddr":6442936096,"@id":"DefMDIChildProcW"}
@@ -16,8 +16,8 @@
 {"/rva":187264,"/size":16,"/vaddr":6442638208,"@id":"NtUserEnableNonClientDpiScaling"}
 {"/procedure_size":128,"/rva":592172,"/size":128,"/vaddr":6443043116,"@id":"SdcCompat::EnforceSDCCloneSourceIndexCoherency"}
 {"/rva":304416,"/size":32,"/vaddr":6442755360,"@id":"UnregisterEdgy"}
-{"/rva":626312,"/size":0,"/vaddr":6443077256,"@id":"__imp_NtUserDwmKernelStartup"}
-{"/rva":625192,"/size":0,"/vaddr":6443076136,"@id":"__imp_NtUserLogicalToPerMonitorDPIPhysicalPoint"}
-{"/rva":624184,"/size":0,"/vaddr":6443075128,"@id":"__imp_NtUserShellHandwritingHandleDelegatedInput"}
-{"/rva":621136,"/size":0,"/vaddr":6443072080,"@id":"__imp_RtlNtStatusToDosError"}
-{"/rva":687384,"/size":0,"/vaddr":6443138328,"@id":"api-ms-win-service-private-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":626280,"/size":0,"/vaddr":6443077224,"@id":"__imp_NtUserDwmKernelStartup"}
+{"/rva":625160,"/size":0,"/vaddr":6443076104,"@id":"__imp_NtUserLogicalToPerMonitorDPIPhysicalPoint"}
+{"/rva":624152,"/size":0,"/vaddr":6443075096,"@id":"__imp_NtUserShellHandwritingHandleDelegatedInput"}
+{"/rva":621104,"/size":0,"/vaddr":6443072048,"@id":"__imp_RtlNtStatusToDosError"}
+{"/rva":687272,"/size":0,"/vaddr":6443138216,"@id":"api-ms-win-service-private-l1-1-0_NULL_THUNK_DATA_DLN"}

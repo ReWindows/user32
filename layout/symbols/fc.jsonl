@@ -1,4 +1,4 @@
-{"/rva":641528,"/size":0,"/vaddr":6443092472,"@id":"??_C@_1CA@GGLBOFAC@?$AAD?$AAD?$AAE?$AAM?$AAL?$AAA?$AAn?$AAs?$AAi?$AAS?$AAe?$AAr?$AAv?$AAe?$AAr@"}
+{"/rva":641496,"/size":0,"/vaddr":6443092440,"@id":"??_C@_1CA@GGLBOFAC@?$AAD?$AAD?$AAE?$AAM?$AAL?$AAA?$AAn?$AAs?$AAi?$AAS?$AAe?$AAr?$AAv?$AAe?$AAr@"}
 {"/rva":301264,"/size":16,"/vaddr":6442752208,"@id":"?Call@CMouseHook@@UEAA_JH_K_J@Z"}
 {"/rva":364368,"/size":144,"/vaddr":6442815312,"@id":"?ECMergeUndoInsertInfo@@YAXPEAUtagUNDO@@KK@Z"}
 {"/rva":607572,"/size":84,"/vaddr":6443058516,"@id":"?EnumPwndDlgChildProc@@YAHPEAUtagWND@@_J@Z"}
@@ -9,11 +9,11 @@
 {"/rva":188048,"/size":16,"/vaddr":6442638992,"@id":"NtUserMagGetContextInformation"}
 {"/procedure_size":1248,"/rva":69104,"/size":1248,"/vaddr":6442520048,"@id":"RegisterClassExWOWW"}
 {"/rva":11616,"/size":112,"/vaddr":6442462560,"@id":"__fnINOUTLPSCROLLINFO"}
-{"/rva":765608,"/size":0,"/vaddr":6443216552,"@id":"__hmod__MSIMG32_dll"}
-{"/rva":617840,"/size":0,"/vaddr":6443068784,"@id":"__imp_GetDeviceCaps"}
-{"/rva":619176,"/size":0,"/vaddr":6443070120,"@id":"__imp_GlobalSize"}
-{"/rva":618752,"/size":0,"/vaddr":6443069696,"@id":"__imp_LoadAppInitDlls"}
-{"/rva":625816,"/size":0,"/vaddr":6443076760,"@id":"__imp_NtUserGetPointerDevice"}
-{"/rva":625808,"/size":0,"/vaddr":6443076752,"@id":"__imp_NtUserGetPointerDeviceCursors"}
-{"/rva":623256,"/size":0,"/vaddr":6443074200,"@id":"__imp_NtUserShowCaret"}
+{"/rva":761512,"/size":0,"/vaddr":6443212456,"@id":"__hmod__MSIMG32_dll"}
+{"/rva":617808,"/size":0,"/vaddr":6443068752,"@id":"__imp_GetDeviceCaps"}
+{"/rva":619144,"/size":0,"/vaddr":6443070088,"@id":"__imp_GlobalSize"}
+{"/rva":618720,"/size":0,"/vaddr":6443069664,"@id":"__imp_LoadAppInitDlls"}
+{"/rva":625784,"/size":0,"/vaddr":6443076728,"@id":"__imp_NtUserGetPointerDevice"}
+{"/rva":625776,"/size":0,"/vaddr":6443076720,"@id":"__imp_NtUserGetPointerDeviceCursors"}
+{"/rva":623224,"/size":0,"/vaddr":6443074168,"@id":"__imp_NtUserShowCaret"}
 {"/rva":192984,"/size":139,"/vaddr":6442643928,"@id":"__imp_load_EdpCanCallerAccessWin32Clipboard"}
