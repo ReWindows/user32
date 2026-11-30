@@ -1,7 +1,3 @@
-{"@id":"??_GUserWinPropList@@QEAAPEAXI@Z","symbol_ids":["??_GUserWinPropList@@QEAAPEAXI@Z"]}
-{"@id":"?GetNextFilePtr@@YAPEAEQEAU_FILEINFO@@K@Z","symbol_ids":["?GetNextFilePtr@@YAPEAEQEAU_FILEINFO@@K@Z"]}
-{"@id":"?RealSystemParametersInfoA@@YAHIIPEAXI@Z","symbol_ids":["?RealSystemParametersInfoA@@YAHIIPEAXI@Z","RealSystemParametersInfoA"]}
-{"@id":"?wil_details_RtlSubscribeWnfStateChangeNotification@@YAJPEAPEAU__WIL__WNF_USER_SUBSCRIPTION@@U__WIL__WNF_STATE_NAME@@KP6AJ1KPEAU__WIL__WNF_TYPE_ID@@PEAXPEBXK@Z32KK@Z","symbol_ids":["?wil_details_RtlSubscribeWnfStateChangeNotification@@YAJPEAPEAU__WIL__WNF_USER_SUBSCRIPTION@@U__WIL__WNF_STATE_NAME@@KP6AJ1KPEAU__WIL__WNF_TYPE_ID@@PEAXPEBXK@Z32KK@Z"]}
-{"@id":"?xxxLBDrawLBItem@@YAXPEAUtagLBIV@@HPEAUtagRECT@@HPEAUHBRUSH__@@@Z","symbol_ids":["?xxxLBDrawLBItem@@YAXPEAUtagLBIV@@HPEAUtagRECT@@HPEAUHBRUSH__@@@Z"]}
-{"@id":"GetScreenRectForDpiContext","symbol_ids":["GetScreenRectForDpiContext"]}
-{"@id":"_MonitorFromRect","symbol_ids":["_MonitorFromRect"]}
+{"@id":"IsDrawIconExPresent","symbol_ids":["IsDrawIconExPresent","IsFillRectPresent","IsFrameRectPresent","IsGetSysColorBrushPresent","IsInvertRectPresent"]}
+{"@id":"TrackMouseEvent","symbol_ids":["TrackMouseEvent"]}
+{"@id":"__imp_load_GetWindowRect","symbol_ids":["__imp_load_GetWindowRect"]}
