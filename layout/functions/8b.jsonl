@@ -1,2 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":47136,"/size":256,"@id":"GetWindowRgnBox"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28208,"/size":224,"@id":"IsGUIThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462864,"/size":116,"@id":"?Drop@tagMNIDROPTARGET@@UEAAJPEAUIDataObject@@KU_POINTL@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43776,"/size":88,"@id":"?RealAdjustWindowRectEx@@YAHPEAUtagRECT@@KHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14168,"/size":134,"@id":"?xxxLBoxCtlHScroll@@YAXPEAUtagLBIV@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430928,"/size":32,"@id":"DdeCmpStringHandles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314736,"/size":32,"@id":"EnumPropsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74496,"/size":340,"@id":"GetWindowRgnBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163696,"/size":64,"@id":"IsGUIThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167360,"/size":128,"@id":"__CleanupClientWindowInfoAndFree"}

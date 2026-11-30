@@ -1,3 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":37520,"/size":272,"@id":"DialogBoxIndirectParamA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20512,"/size":256,"@id":"GetWindowRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133556,"/size":18,"@id":"__imp_load_EnableWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211472,"/size":16,"@id":"#ordinal2005"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207840,"/size":16,"@id":"#ordinal2509"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4112,"/size":288,"@id":"#ordinal2523"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170240,"/size":128,"@id":"?CommonOpenDesktop@@YAPEAUHDESK__@@PEAU_UNICODE_STRING@@KHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138928,"/size":251,"@id":"?DT_GetExtentMinusPrefixes@@YAHPEAUHDC__@@PEBGHIHPEAUDRAWTEXTDATA@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39932,"/size":84,"@id":"?ExpandMonitorSpaceVertex@@YA?AUtagPOINT@@GGU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110820,"/size":228,"@id":"?SetMenuItemInfoStruct@@YAXPEAUHMENU__@@I_KPEAGPEAUtagMENUITEMINFOW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348576,"/size":48,"@id":"?lock_exclusive@srwlock@wil@@QEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324240,"/size":48,"@id":"DialogBoxIndirectParamA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209152,"/size":16,"@id":"GetDisplayAutoRotationPreferences"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462048,"/size":64,"@id":"GetMenuCheckMarkDimensions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39008,"/size":596,"@id":"GetWindowRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463696,"/size":44,"@id":"__ClientRevokeDragDrop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213919,"/size":18,"@id":"__imp_load_EdpSetSourceAppIdForClipboard"}

@@ -1,2 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16544,"/size":272,"@id":"SetCoalescableTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133014,"/size":142,"@id":"__imp_load_GetRawInputDeviceList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431472,"/size":16,"@id":"?DispatchLocalAlloc@@YAPEAXIIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513684,"/size":436,"@id":"?GetUserWindowProp@UserWindowPropMangerClassA@@SAPEAXPEAUtagWND@@PEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421684,"/size":264,"@id":"?MLSetSelection@@YAXPEAUtagED@@HKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118384,"/size":40,"@id":"?SkipIDorString@@YAPEAEPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348752,"/size":172,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317424,"/size":32,"@id":"GetGestureExtraArgs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538656,"/size":64,"@id":"RegisterClassExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359040,"/size":192,"@id":"ReuseDDElParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534736,"/size":48,"@id":"UnregisterSuspendResumeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526848,"/size":144,"@id":"__ClientNoMemoryPopup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28192,"/size":128,"@id":"__fnCOPYDATA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224152,"/size":21,"@id":"`ScaleDIB'::`1'::filt$0"}

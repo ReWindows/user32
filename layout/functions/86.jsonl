@@ -1,4 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":138884,"/size":84,"@id":"IsChangeWindowMessageFilterExPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135842,"/size":18,"@id":"__imp_load_GetPointerDevices"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147392,"/size":18,"@id":"__imp_load_GetResizeDCompositionSynchronizationObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134168,"/size":18,"@id":"__imp_load_GetTopWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481744,"/size":48,"@id":"#ordinal1551"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377872,"/size":140,"@id":"?ECLock@@YAPEADPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354704,"/size":296,"@id":"?ProcessAsyncDDEMsg@@YAXPEAUtagCONV_INFO@@IPEAUHWND__@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536912,"/size":160,"@id":"?fnHkINLPCWPSTRUCTA@@YA_JPEAUtagWND@@I_K_J1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520976,"/size":32,"@id":"FilteredProcessRedirectingWndProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46452,"/size":152,"@id":"GetScreenRectForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224016,"/size":28,"@id":"SystemParametersInfoA$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28688,"/size":368,"@id":"__ClientLoadLibrary"}
