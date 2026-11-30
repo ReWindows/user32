@@ -6,7 +6,7 @@
 {"/rva":69136,"/size":56,"/vaddr":6442520080,"@id":"?ReadFilePtr@@YAHPEAU_FILEINFO@@PEAPEAXK@Z"}
 {"/rva":779056,"/size":0,"/vaddr":6443230000,"@id":"?gfDpiAwarenessInitialized@@3HA"}
 {"/rva":779080,"/size":0,"/vaddr":6443230024,"@id":"?pciiList@@3PEAUtagCL_INSTANCE_INFO@@EA"}
-{"/rva":699008,"/size":0,"/vaddr":6443149952,"@id":"Feature_NI_EssentialsBundle_A__private_descriptor"}
+{"/rva":698992,"/size":0,"/vaddr":6443149936,"@id":"Feature_NI_EssentialsBundle_A__private_descriptor"}
 {"/rva":563120,"/size":0,"/vaddr":6443014064,"@id":"RealGetWindowClass"}
 {"/rva":142624,"/size":128,"/vaddr":6442593568,"@id":"RtlWCSMessageWParamCharToMB"}
 {"/procedure_size":520,"/rva":30064,"/size":520,"/vaddr":6442481008,"@id":"SendRegisterMessageToClass"}

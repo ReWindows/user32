@@ -18,7 +18,7 @@
 {"/rva":195824,"/size":16,"/vaddr":6442646768,"@id":"SetWindowPlacement"}
 {"/procedure_size":92,"/rva":25232,"/size":92,"/vaddr":6442476176,"@id":"StringCchCopyW"}
 {"/rva":61728,"/size":216,"/vaddr":6442512672,"@id":"__ClientLoadImage"}
-{"/rva":731420,"/size":0,"/vaddr":6443182364,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":731404,"/size":0,"/vaddr":6443182348,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":638496,"/size":0,"/vaddr":6443089440,"@id":"__imp_NtUserEnableTouchPad"}
 {"/rva":638112,"/size":0,"/vaddr":6443089056,"@id":"__imp_NtUserGetMouseMovePointsEx"}
 {"/rva":634584,"/size":0,"/vaddr":6443085528,"@id":"__imp_NtUserGetUnpredictedMessagePos"}

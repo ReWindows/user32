@@ -7,7 +7,7 @@
 {"/rva":304784,"/size":480,"/vaddr":6442755728,"@id":"?Scale88@@YAXPEAKPEAEJ1JHHHH1JHHJJ@Z"}
 {"/rva":781948,"/size":0,"/vaddr":6443232892,"@id":"?s_cErrorCount@?1??RecordReturn@details@wil@@YAHJ@Z@4JC"}
 {"/rva":191056,"/size":0,"/vaddr":6442642000,"@id":"CheckProcessSession"}
-{"/rva":698952,"/size":0,"/vaddr":6443149896,"@id":"Feature_BackportGetActiveWindowInUserMode__private_descriptor"}
+{"/rva":698936,"/size":0,"/vaddr":6443149880,"@id":"Feature_BackportGetActiveWindowInUserMode__private_descriptor"}
 {"/rva":142464,"/size":160,"/vaddr":6442593408,"@id":"GetMessageA"}
 {"/rva":34528,"/size":768,"/vaddr":6442485472,"@id":"GetMonitorInfoW"}
 {"/rva":195632,"/size":16,"/vaddr":6442646576,"@id":"NtUserSetProcessMousewheelRoutingMode"}

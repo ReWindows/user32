@@ -17,7 +17,7 @@
 {"/rva":161872,"/size":80,"/vaddr":6442612816,"@id":"RegisterWindowMessageW"}
 {"/rva":144880,"/size":352,"/vaddr":6442595824,"@id":"SystemParametersInfoW"}
 {"/rva":103192,"/size":104,"/vaddr":6442554136,"@id":"_GetClientRect"}
-{"/rva":731620,"/size":0,"/vaddr":6443182564,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
+{"/rva":731604,"/size":0,"/vaddr":6443182548,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
 {"/rva":630280,"/size":0,"/vaddr":6443081224,"@id":"__imp_GetDCOrgEx"}
 {"/rva":627568,"/size":0,"/vaddr":6443078512,"@id":"apfnDispatch"}
-{"/rva":699728,"/size":0,"/vaddr":6443150672,"@id":"wtdccm_NULL_THUNK_DATA_DLN"}
+{"/rva":699712,"/size":0,"/vaddr":6443150656,"@id":"wtdccm_NULL_THUNK_DATA_DLN"}

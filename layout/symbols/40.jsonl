@@ -9,7 +9,7 @@
 {"/rva":192816,"/size":0,"/vaddr":6442643760,"@id":"GetProcessUIContextInformation"}
 {"/rva":194272,"/size":0,"/vaddr":6442645216,"@id":"NtRIMGetDeviceProperties"}
 {"/rva":600704,"/size":80,"/vaddr":6443051648,"@id":"SendDlgItemMessageA"}
-{"/rva":699272,"/size":0,"/vaddr":6443150216,"@id":"__DELAY_IMPORT_DESCRIPTOR_msimg32_dll"}
+{"/rva":699256,"/size":0,"/vaddr":6443150200,"@id":"__DELAY_IMPORT_DESCRIPTOR_msimg32_dll"}
 {"/rva":638528,"/size":0,"/vaddr":6443089472,"@id":"__imp_NtUserEnableNonClientDpiScaling"}
 {"/rva":638416,"/size":0,"/vaddr":6443089360,"@id":"__imp_NtUserFrostCrashedWindow"}
 {"/rva":634440,"/size":0,"/vaddr":6443085384,"@id":"__imp_NtUserGetUpdateRect"}

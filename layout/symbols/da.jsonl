@@ -18,8 +18,8 @@
 {"/rva":180256,"/size":32,"/vaddr":6442631200,"@id":"SetForegroundWindow"}
 {"/rva":190596,"/size":32,"/vaddr":6442641540,"@id":"_DllMainCRTStartupForGS2"}
 {"/rva":161312,"/size":112,"/vaddr":6442612256,"@id":"__ClientCallWinEventProc"}
-{"/rva":731320,"/size":0,"/vaddr":6443182264,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":732180,"/size":0,"/vaddr":6443183124,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":731304,"/size":0,"/vaddr":6443182248,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":732164,"/size":0,"/vaddr":6443183108,"@id":"__NULL_IMPORT_DESCRIPTOR"}
 {"/rva":631592,"/size":0,"/vaddr":6443082536,"@id":"__imp_GetModuleFileNameA"}
 {"/rva":635040,"/size":0,"/vaddr":6443085984,"@id":"__imp_NtUserCreateSystemThreads"}
 {"/rva":638544,"/size":0,"/vaddr":6443089488,"@id":"__imp_NtUserEnableMouseInPointerForWindow"}

@@ -1,6 +1,6 @@
 {"/rva":19408,"/size":0,"/vaddr":6442470352,"@id":"#ordinal2518"}
 {"/rva":194864,"/size":0,"/vaddr":6442645808,"@id":"#ordinal2537"}
-{"/rva":653344,"/size":0,"/vaddr":6443104288,"@id":"??_C@_07MFEOPKCL@SB_VERT@"}
+{"/rva":653328,"/size":0,"/vaddr":6443104272,"@id":"??_C@_07MFEOPKCL@SB_VERT@"}
 {"/rva":648512,"/size":0,"/vaddr":6443099456,"@id":"??_C@_1BG@LEMKJAJM@?$AAG?$AAd?$AAi?$AAS?$AAc?$AAa?$AAl?$AAi?$AAn?$AAg@"}
 {"/rva":567740,"/size":88,"/vaddr":6443018684,"@id":"?AddObserver@ClientWindowInfoClass@@SA_NAEBUClientWindowInfoObserver@1@@Z"}
 {"/rva":781704,"/size":0,"/vaddr":6443232648,"@id":"?EditLookaside@@3U_LOOKASIDE@@A"}
@@ -15,8 +15,8 @@
 {"/rva":193536,"/size":16,"/vaddr":6442644480,"@id":"NtInputSpaceRegionFromPoint"}
 {"/rva":182928,"/size":32,"/vaddr":6442633872,"@id":"SetSysColors"}
 {"/rva":587760,"/size":160,"/vaddr":6443038704,"@id":"__ClientCopyDDEIn2"}
-{"/rva":732160,"/size":0,"/vaddr":6443183104,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
-{"/rva":731440,"/size":0,"/vaddr":6443182384,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
+{"/rva":732144,"/size":0,"/vaddr":6443183088,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
+{"/rva":731424,"/size":0,"/vaddr":6443182368,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
 {"/rva":635888,"/size":0,"/vaddr":6443086832,"@id":"__imp_NtUserAutoPromoteMouseInPointer"}
 {"/rva":634752,"/size":0,"/vaddr":6443085696,"@id":"__imp_NtUserDeregisterShellHookWindow"}
 {"/rva":636424,"/size":0,"/vaddr":6443087368,"@id":"__imp_NtUserShellMigrateWindow"}

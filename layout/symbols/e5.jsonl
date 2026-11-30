@@ -1,5 +1,5 @@
 {"/rva":654504,"/size":0,"/vaddr":6443105448,"@id":"??_C@_0BD@DIGNIDFK@DDEMLUnicodeClient@"}
-{"/rva":653784,"/size":0,"/vaddr":6443104728,"@id":"??_C@_0N@HDJPOELP@FNID_LISTBOX@"}
+{"/rva":653752,"/size":0,"/vaddr":6443104696,"@id":"??_C@_0N@HDJPOELP@FNID_LISTBOX@"}
 {"/rva":609316,"/size":140,"/vaddr":6443060260,"@id":"?RemoveOverlaps@@YAXPEAUtagRECT@@I@Z"}
 {"/rva":597740,"/size":260,"/vaddr":6443048684,"@id":"?RtlCaptureLargeAnsiString@@YAHPEAU_LARGE_IN_STRING@@PEBDH@Z"}
 {"/rva":779132,"/size":0,"/vaddr":6443230076,"@id":"?s_hrErrorLast@?1??RecordFailFast@details@wil@@YAHJ@Z@4JC"}
@@ -11,8 +11,8 @@
 {"/rva":197768,"/size":84,"/vaddr":6442648712,"@id":"IsQueryWin32SubsystemHostPresent"}
 {"/rva":191440,"/size":16,"/vaddr":6442642384,"@id":"RemoveInjectionDevice"}
 {"/rva":586400,"/size":144,"/vaddr":6443037344,"@id":"ToUnicodeExNonDestructive"}
-{"/rva":731780,"/size":0,"/vaddr":6443182724,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-2"}
-{"/rva":731820,"/size":0,"/vaddr":6443182764,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-3"}
+{"/rva":731764,"/size":0,"/vaddr":6443182708,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-2"}
+{"/rva":731804,"/size":0,"/vaddr":6443182748,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-3"}
 {"/rva":165040,"/size":112,"/vaddr":6442615984,"@id":"__fnINOUTLPPOINT5"}
 {"/rva":636672,"/size":0,"/vaddr":6443087616,"@id":"__imp_NtUserSetKeyboardState"}
 {"/rva":635672,"/size":0,"/vaddr":6443086616,"@id":"__imp_NtUserSetWindowContextHelpId"}

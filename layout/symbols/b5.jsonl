@@ -16,7 +16,7 @@
 {"/rva":196336,"/size":0,"/vaddr":6442647280,"@id":"NtUserUserHandleGrantAccess"}
 {"/rva":160960,"/size":0,"/vaddr":6442611904,"@id":"RegisterClipboardFormatA"}
 {"/rva":195216,"/size":16,"/vaddr":6442646160,"@id":"SetDisplayAutoRotationPreferences"}
-{"/rva":731380,"/size":0,"/vaddr":6443182324,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
+{"/rva":731364,"/size":0,"/vaddr":6443182308,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
 {"/rva":152976,"/size":80,"/vaddr":6442603920,"@id":"__fnHkINLPCHARHOOKSTRUCT"}
 {"/rva":630840,"/size":0,"/vaddr":6443081784,"@id":"__imp_GdiTrackHCreate"}
 {"/rva":637200,"/size":0,"/vaddr":6443088144,"@id":"__imp_NtRIMOnTimerNotification"}

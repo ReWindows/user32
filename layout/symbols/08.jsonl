@@ -2,7 +2,7 @@
 {"/rva":423784,"/size":200,"/vaddr":6442874728,"@id":"?ExtractIconFromICO@@YAIPEAGHHHPEAPEAUHICON__@@I@Z"}
 {"/rva":19508,"/size":780,"/vaddr":6442470452,"@id":"?LoadNaturalInputHandler@@YAP6A_JPEAUHWND__@@I_K_J@ZXZ"}
 {"/rva":780384,"/size":0,"/vaddr":6443231328,"@id":"?guiContextInfo@@3UPROCESS_UICONTEXT_INFORMATION@@A"}
-{"/rva":715326,"/size":0,"/vaddr":6443166270,"@id":"DefWindowProcW#1"}
+{"/rva":715310,"/size":0,"/vaddr":6443166254,"@id":"DefWindowProcW#1"}
 {"/rva":44324,"/size":136,"/vaddr":6442495268,"@id":"GetCurrentThreadCompositedDpi"}
 {"/rva":583376,"/size":32,"/vaddr":6443034320,"@id":"GetWinStationInfo"}
 {"/rva":13488,"/size":32,"/vaddr":6442464432,"@id":"SetWindowLongA"}

@@ -14,7 +14,7 @@
 {"/procedure_size":21,"/rva":600660,"/size":21,"/vaddr":6443051604,"@id":"RegisterDeviceNotificationA$filt$0"}
 {"/rva":157684,"/size":188,"/vaddr":6442608628,"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation"}
 {"/rva":201016,"/size":116,"/vaddr":6442651960,"@id":"WPP_SF_qLLL"}
-{"/rva":731680,"/size":0,"/vaddr":6443182624,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-1-0"}
+{"/rva":731664,"/size":0,"/vaddr":6443182608,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-1-0"}
 {"/rva":630144,"/size":0,"/vaddr":6443081088,"@id":"__imp_GetNearestColor"}
 {"/rva":637384,"/size":0,"/vaddr":6443088328,"@id":"__imp_NtUserPaintMonitor"}
 {"/rva":634960,"/size":0,"/vaddr":6443085904,"@id":"__imp_NtUserSystemParametersInfoForDpi"}

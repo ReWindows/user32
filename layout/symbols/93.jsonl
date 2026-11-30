@@ -13,7 +13,7 @@
 {"/rva":193136,"/size":16,"/vaddr":6442644080,"@id":"NtUserGetWindowDC"}
 {"/rva":195152,"/size":0,"/vaddr":6442646096,"@id":"SetCursorPos"}
 {"/rva":182240,"/size":144,"/vaddr":6442633184,"@id":"__ClientImmLoadLayout"}
-{"/rva":731340,"/size":0,"/vaddr":6443182284,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-classicprovider-l1-1-0"}
+{"/rva":731324,"/size":0,"/vaddr":6443182268,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-classicprovider-l1-1-0"}
 {"/rva":630272,"/size":0,"/vaddr":6443081216,"@id":"__imp_CreateEllipticRgn"}
 {"/rva":633432,"/size":0,"/vaddr":6443084376,"@id":"__imp_CsrAllocateCaptureBuffer"}
 {"/rva":638312,"/size":0,"/vaddr":6443089256,"@id":"__imp_NtUserGetCursorInfo"}

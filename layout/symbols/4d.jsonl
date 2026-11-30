@@ -1,5 +1,5 @@
 {"/rva":434108,"/size":104,"/vaddr":6442885052,"@id":"??$ReportFailure_Hr@$00@details@wil@@YAXPEAXIPEBD110J@Z"}
-{"/rva":653576,"/size":0,"/vaddr":6443104520,"@id":"??_C@_0P@JFBJALKC@FNID_SCROLLBAR@"}
+{"/rva":653552,"/size":0,"/vaddr":6443104496,"@id":"??_C@_0P@JFBJALKC@FNID_SCROLLBAR@"}
 {"/rva":664984,"/size":0,"/vaddr":6443115928,"@id":"??_C@_1BA@HLKCAHLF@?$AA?$EA?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm@"}
 {"/rva":542048,"/size":32,"/vaddr":6442992992,"@id":"?AnimInc@@YAHHHH@Z"}
 {"/rva":319320,"/size":252,"/vaddr":6442770264,"@id":"?ComboBoxDBCharHandler@@YA_JPEAUtagCBox@@PEAUHWND__@@I_K_J@Z"}
@@ -18,7 +18,7 @@
 {"/rva":16752,"/size":32,"/vaddr":6442467696,"@id":"RegisterTouchWindow"}
 {"/rva":205404,"/size":92,"/vaddr":6442656348,"@id":"WPP_SF_qD"}
 {"/rva":587920,"/size":80,"/vaddr":6443038864,"@id":"__ClientCopyDDEOut1"}
-{"/rva":731880,"/size":0,"/vaddr":6443182824,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-obsolete-l1-1-0"}
+{"/rva":731864,"/size":0,"/vaddr":6443182808,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-obsolete-l1-1-0"}
 {"/rva":592784,"/size":112,"/vaddr":6443043728,"@id":"__fnINLPUAHDRAWMENU"}
 {"/rva":632408,"/size":0,"/vaddr":6443083352,"@id":"__imp_CreateMutexExW"}
 {"/rva":630736,"/size":0,"/vaddr":6443081680,"@id":"__imp_ExtTextOutW"}

@@ -1,6 +1,6 @@
 {"/rva":524736,"/size":0,"/vaddr":6442975680,"@id":"#ordinal1554"}
 {"/rva":437108,"/size":0,"/vaddr":6442888052,"@id":"??1?$unique_ptr@V?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@Uprocess_heap_deleter@3@@wistd@@QEAA@XZ"}
-{"/rva":781176,"/size":0,"/vaddr":6443232120,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_MTestUx14@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx14@@@details@3@XZ@4V453@A"}
+{"/rva":781160,"/size":0,"/vaddr":6443232104,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_MTestUx14@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx14@@@details@3@XZ@4V453@A"}
 {"/rva":782072,"/size":0,"/vaddr":6443233016,"@id":"?s_instance@UserWindowPropMangerClassA@@0PEAV1@EA"}
 {"/rva":454196,"/size":492,"/vaddr":6442905140,"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"}
 {"/rva":385360,"/size":504,"/vaddr":6442836304,"@id":"EditWndProcWorker"}

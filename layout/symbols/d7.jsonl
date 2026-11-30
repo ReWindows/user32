@@ -17,7 +17,7 @@
 {"/rva":597728,"/size":12,"/vaddr":6443048672,"@id":"SetOCTBannedApiExemption"}
 {"/procedure_size":37,"/rva":29080,"/size":37,"/vaddr":6442480024,"@id":"ValidateHSZ"}
 {"/rva":587376,"/size":112,"/vaddr":6443038320,"@id":"__ClientCallLocalMouseHooks"}
-{"/rva":731760,"/size":0,"/vaddr":6443182704,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-0"}
+{"/rva":731744,"/size":0,"/vaddr":6443182688,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-0"}
 {"/rva":631072,"/size":0,"/vaddr":6443082016,"@id":"__imp_DebugBreak"}
 {"/rva":635064,"/size":0,"/vaddr":6443086008,"@id":"__imp_NtUserCallNextHookEx"}
 {"/rva":630560,"/size":0,"/vaddr":6443081504,"@id":"__imp_SetBrushOrgEx"}

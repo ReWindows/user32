@@ -22,7 +22,7 @@
 {"/procedure_size":1125,"/rva":98304,"/size":1125,"/vaddr":6442549248,"@id":"SendMessageWorker"}
 {"/rva":652360,"/size":0,"/vaddr":6443103304,"@id":"WPP_c8530036ea8d309c35022d9c7e175b1c_Traceguids"}
 {"/procedure_size":87,"/rva":211850,"/size":87,"/vaddr":6442662794,"@id":"_MonitorFromRect$filt$1"}
-{"/rva":731860,"/size":0,"/vaddr":6443182804,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-atoms-l1-1-0"}
+{"/rva":731844,"/size":0,"/vaddr":6443182788,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-atoms-l1-1-0"}
 {"/rva":630096,"/size":0,"/vaddr":6443081040,"@id":"__imp_ExtCreateRegion"}
 {"/rva":638776,"/size":0,"/vaddr":6443089720,"@id":"__imp_NtUserConfirmResizeCommit"}
 {"/rva":637808,"/size":0,"/vaddr":6443088752,"@id":"__imp_NtUserGetWindowFeedbackSetting"}

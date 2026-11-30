@@ -4,7 +4,7 @@
 {"/rva":573916,"/size":216,"/vaddr":6443024860,"@id":"?IsSharedProp@UserWindowPropMangerClassW@@AEAAGPEBG@Z"}
 {"/rva":445304,"/size":264,"/vaddr":6442896248,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
 {"/rva":301908,"/size":236,"/vaddr":6442752852,"@id":"?_ClientGetDDEHookData@@YAKI_JPEAUtagDDEML_MSG_HOOK_DATA@@@Z"}
-{"/rva":781160,"/size":0,"/vaddr":6443232104,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_MTestUx15@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx15@@@details@3@XZ@4V453@A"}
+{"/rva":781176,"/size":0,"/vaddr":6443232120,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_MTestUx15@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx15@@@details@3@XZ@4V453@A"}
 {"/rva":163968,"/size":76,"/vaddr":6442614912,"@id":"AreDpiAwarenessContextsEqual"}
 {"/rva":104256,"/size":172,"/vaddr":6442555200,"@id":"CallMsgFilterW"}
 {"/rva":519600,"/size":96,"/vaddr":6442970544,"@id":"CharToOemBuffW"}

@@ -3,7 +3,7 @@
 {"/rva":426996,"/size":472,"/vaddr":6442877940,"@id":"?InternalCreateDataHandle@@YAPEAUHDDEDATA__@@PEAUtagCL_INSTANCE_INFO@@PEAEKKKGG@Z"}
 {"/rva":191888,"/size":0,"/vaddr":6442642832,"@id":"EnumDisplayMonitors"}
 {"/procedure_size":21,"/rva":214109,"/size":21,"/vaddr":6442665053,"@id":"GetMenuItemID$filt$0"}
-{"/rva":732100,"/size":0,"/vaddr":6443183044,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-stateseparation-helpers-l1-1-0"}
+{"/rva":732084,"/size":0,"/vaddr":6443183028,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-stateseparation-helpers-l1-1-0"}
 {"/rva":632368,"/size":0,"/vaddr":6443083312,"@id":"__imp_CreateSemaphoreExW"}
 {"/rva":633416,"/size":0,"/vaddr":6443084360,"@id":"__imp_CsrClientCallServer"}
 {"/rva":631272,"/size":0,"/vaddr":6443082216,"@id":"__imp_GetProcessHeap"}

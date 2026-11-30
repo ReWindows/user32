@@ -7,7 +7,7 @@
 {"/procedure_size":421,"/rva":84024,"/size":421,"/vaddr":6442534968,"@id":"DIBFromBitmap"}
 {"/procedure_size":21,"/rva":429114,"/size":21,"/vaddr":6442880058,"@id":"DdeGetData$filt$0"}
 {"/procedure_size":816,"/rva":5532,"/size":816,"/vaddr":6442456476,"@id":"DialogBox2"}
-{"/rva":698896,"/size":0,"/vaddr":6443149840,"@id":"Feature_Backport_EnableWPPForUser32__private_descriptor"}
+{"/rva":698880,"/size":0,"/vaddr":6443149824,"@id":"Feature_Backport_EnableWPPForUser32__private_descriptor"}
 {"/rva":117344,"/size":136,"/vaddr":6442568288,"@id":"GetScrollInfo"}
 {"/procedure_size":210,"/rva":76504,"/size":210,"/vaddr":6442527448,"@id":"LoadImageInternal"}
 {"/rva":194384,"/size":0,"/vaddr":6442645328,"@id":"NtRIMOnTimerNotification"}

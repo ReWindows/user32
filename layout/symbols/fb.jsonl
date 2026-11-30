@@ -1,5 +1,5 @@
 {"/rva":195728,"/size":0,"/vaddr":6442646672,"@id":"#ordinal2622"}
-{"/rva":667424,"/size":0,"/vaddr":6443118368,"@id":"??_C@_0BA@LPMGMLK@UIA_HWNDXOffset@"}
+{"/rva":667376,"/size":0,"/vaddr":6443118320,"@id":"??_C@_0BA@LPMGMLK@UIA_HWNDXOffset@"}
 {"/rva":304336,"/size":448,"/vaddr":6442755280,"@id":"?Scale824@@YAXPEAKPEAEJ1JHHHH1JHHJJ@Z"}
 {"/rva":662688,"/size":0,"/vaddr":6443113632,"@id":"?_tlgEvent@?3???1PerfRegion@InputTraceLogging@@QEAA@XZ@4U<unnamed-type-_tlgEvent>@?3???112@QEAA@XZ@B"}
 {"/rva":781424,"/size":0,"/vaddr":6443232368,"@id":"?g_pfnFailfastWithContextCallback@details@wil@@3P6AXAEBUFailureInfo@2@@_EEA"}
@@ -10,7 +10,7 @@
 {"/rva":226192,"/size":32,"/vaddr":6442677136,"@id":"IsCharAlphaNumericWStub"}
 {"/rva":194112,"/size":16,"/vaddr":6442645056,"@id":"NtUserPromotePointer"}
 {"/rva":586144,"/size":256,"/vaddr":6443037088,"@id":"ToAsciiEx"}
-{"/rva":731740,"/size":0,"/vaddr":6443182684,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-0"}
+{"/rva":731724,"/size":0,"/vaddr":6443182668,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-0"}
 {"/rva":629992,"/size":0,"/vaddr":6443080936,"@id":"__imp_GetLayout"}
 {"/rva":633608,"/size":0,"/vaddr":6443084552,"@id":"__imp_NtEnumerateKey"}
 {"/rva":633712,"/size":0,"/vaddr":6443084656,"@id":"__imp_NtUserCreateLocalMemHandle"}

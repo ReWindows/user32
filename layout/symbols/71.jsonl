@@ -19,4 +19,4 @@
 {"/rva":21088,"/size":396,"/vaddr":6442472032,"@id":"UpdatePerUserSystemParameters"}
 {"/rva":636160,"/size":0,"/vaddr":6443087104,"@id":"__imp_NtUserGetImeHotKey"}
 {"/rva":198003,"/size":0,"/vaddr":6442648947,"@id":"__tailMerge_wtdccm_dll"}
-{"/rva":699712,"/size":0,"/vaddr":6443150656,"@id":"ext-ms-win32-subsystem-query-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":699696,"/size":0,"/vaddr":6443150640,"@id":"ext-ms-win32-subsystem-query-l1-1-0_NULL_THUNK_DATA_DLN"}

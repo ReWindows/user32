@@ -1,6 +1,6 @@
 {"/rva":627248,"/size":0,"/vaddr":6443078192,"@id":"??_7?$CBaseLocalHook@$03@@6B@"}
 {"/rva":654176,"/size":0,"/vaddr":6443105120,"@id":"??_C@_06LKBCGDFD@Button@"}
-{"/rva":653864,"/size":0,"/vaddr":6443104808,"@id":"??_C@_0CE@DGMAGOMO@MicrosoftTelemetryAssertTrigger@"}
+{"/rva":653848,"/size":0,"/vaddr":6443104792,"@id":"??_C@_0CE@DGMAGOMO@MicrosoftTelemetryAssertTrigger@"}
 {"/rva":405280,"/size":32,"/vaddr":6442856224,"@id":"?MLShiftchLines@@YAXPEAUtagED@@KH@Z"}
 {"/rva":335636,"/size":128,"/vaddr":6442786580,"@id":"?SetCommonStateFlags@@YAXPEAUHWND__@@0PEAG@Z"}
 {"/rva":75348,"/size":0,"/vaddr":6442526292,"@id":"?ThunkedMenuItemInfo@@YAHPEAUHMENU__@@IHHPEAUtagMENUITEMINFOW@@H@Z"}

@@ -10,7 +10,7 @@
 {"/rva":195696,"/size":0,"/vaddr":6442646640,"@id":"NtUserSetShellWindowEx"}
 {"/rva":196384,"/size":0,"/vaddr":6442647328,"@id":"NtUserWaitForRedirectionStartComplete"}
 {"/rva":226896,"/size":0,"/vaddr":6442677840,"@id":"TranslateAccelerator"}
-{"/rva":668600,"/size":0,"/vaddr":6443119544,"@id":"WNF_ENTR_EDPENFORCEMENTLEVEL_CACHED_POLICY_VALUE_CHANGED"}
+{"/rva":668608,"/size":0,"/vaddr":6443119552,"@id":"WNF_ENTR_EDPENFORCEMENTLEVEL_CACHED_POLICY_VALUE_CHANGED"}
 {"/rva":634296,"/size":0,"/vaddr":6443085240,"@id":"__imp_NtUserCountClipboardFormats"}
 {"/rva":635792,"/size":0,"/vaddr":6443086736,"@id":"__imp_NtUserGetCursorFrameInfo"}
 {"/rva":639016,"/size":0,"/vaddr":6443089960,"@id":"__imp_NtUserGetUpdateRgn"}
