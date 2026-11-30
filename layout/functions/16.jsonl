@@ -1,6 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":478624,"/size":6,"@id":"#ordinal2657"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477008,"/size":6,"@id":"PaintMonitor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180580,"/size":286,"@id":"sub_0002C164"}
-{"/cfg_edges":[],"/instructions":[],"/rva":299652,"/size":199,"@id":"sub_00049284"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350240,"/size":78,"@id":"sub_00055820"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579104,"/size":7,"@id":"sub_0008D620"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9187,"/size":18,"@id":"__imp_load_SetWindowRgn"}

@@ -1,8 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":473872,"/size":6,"@id":"BeginPaint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161888,"/size":582,"@id":"GetClassInfoExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333728,"/size":60,"@id":"GetLastInputInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":631152,"/size":12,"@id":"IMPSetIMEA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434400,"/size":7,"@id":"MessageBeep"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479232,"/size":6,"@id":"UndelegateInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115920,"/size":119,"@id":"sub_0001C4D0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433792,"/size":158,"@id":"sub_00069E80"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42992,"/size":96,"@id":"BeginPaint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91312,"/size":112,"@id":"GetClassInfoExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49616,"/size":80,"@id":"GetLastInputInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64256,"/size":80,"@id":"MessageBeep"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26188,"/size":18,"@id":"__imp_load_DefWindowProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10334,"/size":18,"@id":"__imp_load_FillRect"}

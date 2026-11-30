@@ -1,8 +1,4 @@
-{"@id":"#ordinal2589","symbol_ids":["#ordinal2589"]}
-{"@id":"#ordinal2593","symbol_ids":["#ordinal2593"]}
-{"@id":"#ordinal2644","symbol_ids":["#ordinal2644"]}
-{"@id":"CreateWindowStationA","symbol_ids":["CreateWindowStationA"]}
-{"@id":"InitializeLpkHooks","symbol_ids":["InitializeLpkHooks"]}
-{"@id":"LoadAcceleratorsW","symbol_ids":["LoadAcceleratorsW"]}
-{"@id":"sub_0002F9E8","symbol_ids":["sub_0002F9E8"]}
-{"@id":"sub_0004BE40","symbol_ids":["sub_0004BE40"]}
+{"@id":"?wvsprintfA_worker@@YAHPEADPEBD0@Z","symbol_ids":["?wvsprintfA_worker@@YAHPEADPEBD0@Z"]}
+{"@id":"IsAddClipboardFormatListenerPresent","symbol_ids":["IsAddClipboardFormatListenerPresent","IsChangeClipboardChainPresent","IsEnumClipboardFormatsPresent","IsGetClipboardSequenceNumberPresent","IsGetClipboardViewerPresent","IsGetPriorityClipboardFormatPresent","IsLockWorkStationPresent","IsPrivateExtractIconsWPresent","IsRemoveClipboardFormatListenerPresent","IsSetClipboardViewerPresent"]}
+{"@id":"LoadAcceleratorsW","symbol_ids":["LoadAcceleratorsW","LoadAcceleratorsW_Forwarder"]}
+{"@id":"__imp_load_RegisterWindowMessageW","symbol_ids":["__imp_load_RegisterWindowMessageW"]}

@@ -1,7 +1,4 @@
-{"@id":"ReplyMessage","symbol_ids":["ReplyMessage"]}
-{"@id":"SetRect","symbol_ids":["SetRect"]}
-{"@id":"sub_0001657C","symbol_ids":["sub_0001657C"]}
-{"@id":"sub_00018CF8","symbol_ids":["sub_00018CF8"]}
-{"@id":"sub_0004BD20","symbol_ids":["sub_0004BD20"]}
-{"@id":"sub_000692F0","symbol_ids":["sub_000692F0"]}
-{"@id":"sub_00071130","symbol_ids":["sub_00071130"]}
+{"@id":"ReplyMessage","symbol_ids":["ReplyMessage","ReplyMessage_Forwarder"]}
+{"@id":"SetRect","symbol_ids":["SetRect","SetRect_Forwarder"]}
+{"@id":"__imp_load_LoadKeyboardLayoutA","symbol_ids":["__imp_load_LoadKeyboardLayoutA"]}
+{"@id":"__imp_load_RegisterHotKey","symbol_ids":["__imp_load_RegisterHotKey"]}

@@ -1,10 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":434624,"/size":7,"@id":"#ordinal2561"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473904,"/size":6,"@id":"#ordinal2708"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477200,"/size":6,"@id":"RIMEnableMonitorMappingForDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478944,"/size":6,"@id":"ShellHandwritingHandleDelegatedInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":392936,"/size":183,"@id":"sub_0005FEE8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463944,"/size":143,"@id":"sub_00071448"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483816,"/size":76,"@id":"sub_000761E8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544480,"/size":61,"@id":"sub_00084EE0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552260,"/size":25,"@id":"sub_00086D44"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611940,"/size":271,"@id":"sub_00095664"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29208,"/size":84,"@id":"IsEnumDesktopsAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8344,"/size":205,"@id":"IsLoadBitmapAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6067,"/size":18,"@id":"__imp_load_CharToOemBuffW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28811,"/size":18,"@id":"__imp_load_GetClassInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34939,"/size":18,"@id":"__imp_load_InitializePointerDeviceInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22001,"/size":18,"@id":"__imp_load_SetRectEmpty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30276,"/size":18,"@id":"__imp_load_SwitchDesktop"}

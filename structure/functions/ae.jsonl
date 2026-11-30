@@ -1,9 +1,5 @@
-{"@id":"sub_00025AE0","symbol_ids":["sub_00025AE0"]}
-{"@id":"sub_00032290","symbol_ids":["sub_00032290"]}
-{"@id":"sub_00044D68","symbol_ids":["sub_00044D68"]}
-{"@id":"sub_0005FE70","symbol_ids":["sub_0005FE70"]}
-{"@id":"sub_00063510","symbol_ids":["sub_00063510"]}
-{"@id":"sub_0006A6E0","symbol_ids":["sub_0006A6E0"]}
-{"@id":"sub_00081F48","symbol_ids":["sub_00081F48"]}
-{"@id":"sub_00094AA8","symbol_ids":["sub_00094AA8"]}
-{"@id":"sub_000A14A0","symbol_ids":["sub_000A14A0"]}
+{"@id":"__imp_load_CopyAcceleratorTableW","symbol_ids":["__imp_load_CopyAcceleratorTableW"]}
+{"@id":"__imp_load_CreateDialogParamW","symbol_ids":["__imp_load_CreateDialogParamW"]}
+{"@id":"__imp_load_PackTouchHitTestingProximityEvaluation","symbol_ids":["__imp_load_PackTouchHitTestingProximityEvaluation"]}
+{"@id":"__imp_load_SetActiveImmersiveWindow","symbol_ids":["__imp_load_SetActiveImmersiveWindow"]}
+{"@id":"__imp_load_SetDisplayAutoRotationPreferences","symbol_ids":["__imp_load_SetDisplayAutoRotationPreferences"]}

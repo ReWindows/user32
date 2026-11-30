@@ -1,10 +1,4 @@
-{"@id":"#ordinal2700","symbol_ids":["#ordinal2700"]}
-{"@id":"IsCharLowerA","symbol_ids":["IsCharLowerA"]}
-{"@id":"LogicalToPhysicalPoint","symbol_ids":["LogicalToPhysicalPoint"]}
-{"@id":"RIMGetDevicePreparsedData","symbol_ids":["RIMGetDevicePreparsedData"]}
-{"@id":"RIMRegisterForInput","symbol_ids":["RIMRegisterForInput"]}
-{"@id":"RaiseLowerShellWindow","symbol_ids":["RaiseLowerShellWindow"]}
-{"@id":"sub_00044818","symbol_ids":["sub_00044818"]}
-{"@id":"sub_00071C44","symbol_ids":["sub_00071C44"]}
-{"@id":"sub_0007EC50","symbol_ids":["sub_0007EC50"]}
-{"@id":"sub_00080800","symbol_ids":["sub_00080800"]}
+{"@id":"LogicalToPhysicalPoint","symbol_ids":["LogicalToPhysicalPoint","LogicalToPhysicalPoint_Forwarder"]}
+{"@id":"RIMGetDevicePreparsedData","symbol_ids":["RIMGetDevicePreparsedData","RIMGetDevicePreparsedData_Forwarder"]}
+{"@id":"RIMRegisterForInput","symbol_ids":["RIMRegisterForInput","RIMRegisterForInput_Forwarder"]}
+{"@id":"__imp_load_SetTimer","symbol_ids":["__imp_load_SetTimer"]}

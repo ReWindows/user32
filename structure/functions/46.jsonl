@@ -1,11 +1,4 @@
-{"@id":"SetMenuDefaultItem","symbol_ids":["SetMenuDefaultItem"]}
-{"@id":"TranslateMDISysAccel","symbol_ids":["TranslateMDISysAccel"]}
-{"@id":"sub_000210B8","symbol_ids":["sub_000210B8"]}
-{"@id":"sub_00023810","symbol_ids":["sub_00023810"]}
-{"@id":"sub_00027608","symbol_ids":["sub_00027608"]}
-{"@id":"sub_00035868","symbol_ids":["sub_00035868"]}
-{"@id":"sub_00056BCC","symbol_ids":["sub_00056BCC"]}
-{"@id":"sub_0005C5B0","symbol_ids":["sub_0005C5B0"]}
-{"@id":"sub_0009656C","symbol_ids":["sub_0009656C"]}
-{"@id":"sub_00096684","symbol_ids":["sub_00096684"]}
-{"@id":"sub_000A0E83","symbol_ids":["sub_000A0E83"]}
+{"@id":"IsDrawAnimatedRectsPresent","symbol_ids":["IsDrawAnimatedRectsPresent","IsDrawMenuBarPresent","IsDrawStateAPresent","IsDrawStateWPresent","IsDrawTextAPresent","IsDrawTextWPresent","IsEnableMouseInPointerPresent","IsExitWindowsExPresent","IsGetClipboardFormatNameAPresent","IsGetClipboardFormatNameWPresent","IsGetGuiResourcesPresent","IsGetTabbedTextExtentAPresent","IsGetTabbedTextExtentWPresent","IsGetWindowContextHelpIdPresent","IsGrayStringAPresent","IsGrayStringWPresent","IsMessageBeepPresent","IsRegisterClipboardFormatWPresent","IsRegisterDeviceNotificationAPresent","IsRegisterDeviceNotificationWPresent","IsSetProcessRestrictionExemptionPresent","IsSetWindowContextHelpIdPresent","IsShutdownBlockReasonCreatePresent","IsShutdownBlockReasonDestroyPresent","IsTabbedTextOutAPresent","IsTabbedTextOutWPresent","IsUnregisterDeviceNotificationPresent","IsWaitForInputIdlePresent","IsWinHelpAPresent","IsWinHelpWPresent","Ismouse_eventPresent"]}
+{"@id":"SetMenuDefaultItem","symbol_ids":["SetMenuDefaultItem","SetMenuDefaultItem_Forwarder"]}
+{"@id":"TranslateMDISysAccel","symbol_ids":["TranslateMDISysAccel","TranslateMDISysAccel_Forwarder"]}
+{"@id":"__imp_load_GetKeyNameTextW","symbol_ids":["__imp_load_GetKeyNameTextW"]}

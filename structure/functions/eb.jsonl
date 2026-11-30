@@ -1,9 +1,4 @@
-{"@id":"GetDialogControlDpiChangeBehavior","symbol_ids":["GetDialogControlDpiChangeBehavior"]}
-{"@id":"OemToCharBuffW","symbol_ids":["OemToCharBuffW"]}
-{"@id":"ToUnicodeEx","symbol_ids":["ToUnicodeEx"]}
-{"@id":"sub_000160C0","symbol_ids":["sub_000160C0"]}
-{"@id":"sub_00021EF8","symbol_ids":["sub_00021EF8"]}
-{"@id":"sub_0002FC84","symbol_ids":["sub_0002FC84"]}
-{"@id":"sub_000847E0","symbol_ids":["sub_000847E0"]}
-{"@id":"sub_000A15E0","symbol_ids":["sub_000A15E0"]}
-{"@id":"sub_000A1C9B","symbol_ids":["sub_000A1C9B"]}
+{"@id":"OemToCharBuffW","symbol_ids":["OemToCharBuffW","OemToCharBuffW_Forwarder"]}
+{"@id":"ToUnicodeEx","symbol_ids":["ToUnicodeEx","ToUnicodeEx_Forwarder"]}
+{"@id":"__imp_load_CheckDlgButton","symbol_ids":["__imp_load_CheckDlgButton"]}
+{"@id":"__imp_load_GetClassInfoExA","symbol_ids":["__imp_load_GetClassInfoExA"]}

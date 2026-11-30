@@ -1,13 +1,4 @@
-{"@id":"#ordinal2611","symbol_ids":["#ordinal2611"]}
-{"@id":"CheckDBCSEnabledExt","symbol_ids":["CheckDBCSEnabledExt"]}
-{"@id":"EnumDisplaySettingsW","symbol_ids":["EnumDisplaySettingsW"]}
-{"@id":"GetWindowInfo","symbol_ids":["GetWindowInfo"]}
-{"@id":"GetWindowTextLengthA","symbol_ids":["GetWindowTextLengthA"]}
-{"@id":"MonitorFromWindow","symbol_ids":["MonitorFromWindow"]}
-{"@id":"sub_0001AD18","symbol_ids":["sub_0001AD18"]}
-{"@id":"sub_0001CCE4","symbol_ids":["sub_0001CCE4"]}
-{"@id":"sub_00021050","symbol_ids":["sub_00021050"]}
-{"@id":"sub_0005C710","symbol_ids":["sub_0005C710"]}
-{"@id":"sub_00070F48","symbol_ids":["sub_00070F48"]}
-{"@id":"sub_00081B48","symbol_ids":["sub_00081B48"]}
-{"@id":"sub_0008BF6C","symbol_ids":["sub_0008BF6C"]}
+{"@id":"EnumDisplaySettingsW","symbol_ids":["EnumDisplaySettingsW","EnumDisplaySettingsW_Forwarder"]}
+{"@id":"GetWindowInfo","symbol_ids":["GetWindowInfo","GetWindowInfo_Forwarder"]}
+{"@id":"GetWindowTextLengthA","symbol_ids":["GetWindowTextLengthA","GetWindowTextLengthA_Forwarder"]}
+{"@id":"MonitorFromWindow","symbol_ids":["MonitorFromWindow","MonitorFromWindow_Forwarder"]}

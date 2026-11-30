@@ -1,14 +1,2 @@
-{"@id":"DrawFocusRect","symbol_ids":["DrawFocusRect"]}
-{"@id":"IsServerSideWindow","symbol_ids":["IsServerSideWindow"]}
-{"@id":"sub_0001C450","symbol_ids":["sub_0001C450"]}
-{"@id":"sub_00040D4C","symbol_ids":["sub_00040D4C"]}
-{"@id":"sub_0004F7F0","symbol_ids":["sub_0004F7F0"]}
-{"@id":"sub_00061DE0","symbol_ids":["sub_00061DE0"]}
-{"@id":"sub_00063160","symbol_ids":["sub_00063160"]}
-{"@id":"sub_00073780","symbol_ids":["sub_00073780"]}
-{"@id":"sub_00075F80","symbol_ids":["sub_00075F80"]}
-{"@id":"sub_00076FFC","symbol_ids":["sub_00076FFC"]}
-{"@id":"sub_000771F0","symbol_ids":["sub_000771F0"]}
-{"@id":"sub_0007F0C8","symbol_ids":["sub_0007F0C8"]}
-{"@id":"sub_0008646C","symbol_ids":["sub_0008646C"]}
-{"@id":"sub_00089580","symbol_ids":["sub_00089580"]}
+{"@id":"DrawFocusRect","symbol_ids":["DrawFocusRect","DrawFocusRect_Forwarder"]}
+{"@id":"__imp_load_VkKeyScanW","symbol_ids":["__imp_load_VkKeyScanW"]}

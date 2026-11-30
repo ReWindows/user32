@@ -1,10 +1,4 @@
-{"@id":"CharLowerW","symbol_ids":["CharLowerW"]}
-{"@id":"GrayStringA","symbol_ids":["GrayStringA"]}
-{"@id":"sub_00002AA0","symbol_ids":["sub_00002AA0"]}
-{"@id":"sub_00018BE4","symbol_ids":["sub_00018BE4"]}
-{"@id":"sub_00038FFC","symbol_ids":["sub_00038FFC"]}
-{"@id":"sub_0003AEC0","symbol_ids":["sub_0003AEC0"]}
-{"@id":"sub_0007B630","symbol_ids":["sub_0007B630"]}
-{"@id":"sub_0008A488","symbol_ids":["sub_0008A488"]}
-{"@id":"sub_000A0F70","symbol_ids":["sub_000A0F70"]}
-{"@id":"sub_000A1440","symbol_ids":["sub_000A1440"]}
+{"@id":"GrayStringA","symbol_ids":["GrayStringA","GrayStringA_Forwarder"]}
+{"@id":"__imp_load_GetDlgItemInt","symbol_ids":["__imp_load_GetDlgItemInt"]}
+{"@id":"__imp_load_GetProcessDpiAwarenessInternal","symbol_ids":["__imp_load_GetProcessDpiAwarenessInternal"]}
+{"@id":"__imp_load_MessageBoxTimeoutA","symbol_ids":["__imp_load_MessageBoxTimeoutA"]}

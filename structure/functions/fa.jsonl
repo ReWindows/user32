@@ -1,10 +1,1 @@
-{"@id":"#ordinal2704","symbol_ids":["#ordinal2704"]}
-{"@id":"GetPropW","symbol_ids":["GetPropW"]}
-{"@id":"sub_00019A80","symbol_ids":["sub_00019A80"]}
-{"@id":"sub_000210F4","symbol_ids":["sub_000210F4"]}
-{"@id":"sub_000338D8","symbol_ids":["sub_000338D8"]}
-{"@id":"sub_0004FE20","symbol_ids":["sub_0004FE20"]}
-{"@id":"sub_00060808","symbol_ids":["sub_00060808"]}
-{"@id":"sub_00062C20","symbol_ids":["sub_00062C20"]}
-{"@id":"sub_00083958","symbol_ids":["sub_00083958"]}
-{"@id":"sub_0008F89C","symbol_ids":["sub_0008F89C"]}
+{"@id":"GetPropW","symbol_ids":["GetPropW","GetPropW_Forwarder"]}

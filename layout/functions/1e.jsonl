@@ -1,10 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":479392,"/size":6,"@id":"#ordinal2530"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360048,"/size":13,"@id":"#ordinal2587"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478320,"/size":6,"@id":"SetFocus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52128,"/size":356,"@id":"sub_0000CBA0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198008,"/size":1761,"@id":"sub_00030578"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220112,"/size":656,"@id":"sub_00035BD0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":381420,"/size":206,"@id":"sub_0005D1EC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512068,"/size":299,"@id":"sub_0007D044"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579952,"/size":60,"@id":"sub_0008D970"}
-{"/cfg_edges":[],"/instructions":[],"/rva":585760,"/size":153,"@id":"sub_0008F020"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88352,"/size":80,"@id":"SetFocus"}

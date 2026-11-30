@@ -1,9 +1,6 @@
-{"@id":"AdjustWindowRectEx","symbol_ids":["AdjustWindowRectEx"]}
-{"@id":"AnimateWindow","symbol_ids":["AnimateWindow"]}
-{"@id":"sub_0003FB40","symbol_ids":["sub_0003FB40"]}
-{"@id":"sub_00059CAC","symbol_ids":["sub_00059CAC"]}
-{"@id":"sub_0005EA60","symbol_ids":["sub_0005EA60"]}
-{"@id":"sub_00076D90","symbol_ids":["sub_00076D90"]}
-{"@id":"sub_000870E8","symbol_ids":["sub_000870E8"]}
-{"@id":"sub_00099FD8","symbol_ids":["sub_00099FD8"]}
-{"@id":"sub_000A0874","symbol_ids":["sub_000A0874"]}
+{"@id":"AdjustWindowRectEx","symbol_ids":["AdjustWindowRectEx","AdjustWindowRectEx_Forwarder"]}
+{"@id":"AnimateWindow","symbol_ids":["AnimateWindow","AnimateWindow_Forwarder"]}
+{"@id":"RemoveInjectionDevice","symbol_ids":["RemoveInjectionDevice","RemoveInjectionDevice_Forwarder"]}
+{"@id":"__imp_load_BeginDeferWindowPos","symbol_ids":["__imp_load_BeginDeferWindowPos"]}
+{"@id":"__imp_load_GetThreadDpiAwarenessContext","symbol_ids":["__imp_load_GetThreadDpiAwarenessContext"]}
+{"@id":"__imp_load_GetWindowDPI","symbol_ids":["__imp_load_GetWindowDPI"]}

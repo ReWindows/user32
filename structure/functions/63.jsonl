@@ -1,8 +1,4 @@
-{"@id":"CharLowerBuffW","symbol_ids":["CharLowerBuffW"]}
-{"@id":"FlashWindowEx","symbol_ids":["FlashWindowEx"]}
-{"@id":"GetPointerFrameArrivalTimes","symbol_ids":["GetPointerFrameArrivalTimes","RegisterPointerInputTargetEx","UnregisterPointerInputTargetEx"]}
-{"@id":"InjectPointerInput","symbol_ids":["InjectPointerInput","InjectSyntheticPointerInput"]}
-{"@id":"sub_0004DC1C","symbol_ids":["sub_0004DC1C"]}
-{"@id":"sub_00077050","symbol_ids":["sub_00077050"]}
-{"@id":"sub_00080438","symbol_ids":["sub_00080438"]}
-{"@id":"sub_0009E134","symbol_ids":["sub_0009E134"]}
+{"@id":"FlashWindowEx","symbol_ids":["FlashWindowEx","FlashWindowEx_Forwarder"]}
+{"@id":"InjectPointerInput","symbol_ids":["InjectPointerInput","InjectPointerInput_Forwarder"]}
+{"@id":"__imp_load_LoadBitmapW","symbol_ids":["__imp_load_LoadBitmapW"]}
+{"@id":"__imp_load_MessageBoxExW","symbol_ids":["__imp_load_MessageBoxExW"]}

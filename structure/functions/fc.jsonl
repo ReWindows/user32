@@ -1,7 +1,6 @@
-{"@id":"AppendMenuA","symbol_ids":["AppendMenuA"]}
-{"@id":"DestroyCaret","symbol_ids":["DestroyCaret"]}
-{"@id":"GetPointerPenInfo","symbol_ids":["GetPointerPenInfo"]}
-{"@id":"InitializeTouchInjection","symbol_ids":["InitializeTouchInjection"]}
-{"@id":"sub_00012780","symbol_ids":["sub_00012780"]}
-{"@id":"sub_000256D4","symbol_ids":["sub_000256D4"]}
-{"@id":"sub_0008DD2C","symbol_ids":["sub_0008DD2C"]}
+{"@id":"AppendMenuA","symbol_ids":["AppendMenuA","AppendMenuA_Forwarder"]}
+{"@id":"DestroyCaret","symbol_ids":["DestroyCaret","DestroyCaret_Forwarder"]}
+{"@id":"InitializeTouchInjection","symbol_ids":["InitializeTouchInjection","InitializeTouchInjection_Forwarder"]}
+{"@id":"__imp_load_GetKeyboardInputThreadId","symbol_ids":["__imp_load_GetKeyboardInputThreadId"]}
+{"@id":"__imp_load_GetMenuItemRect","symbol_ids":["__imp_load_GetMenuItemRect"]}
+{"@id":"__imp_load_PostThreadMessageW","symbol_ids":["__imp_load_PostThreadMessageW"]}

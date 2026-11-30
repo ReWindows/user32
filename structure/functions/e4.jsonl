@@ -1,9 +1,7 @@
-{"@id":"DisableProcessWindowsGhosting","symbol_ids":["DisableProcessWindowsGhosting"]}
-{"@id":"GetScrollPos","symbol_ids":["GetScrollPos"]}
-{"@id":"PostThreadMessageA","symbol_ids":["PostThreadMessageA"]}
-{"@id":"SendMessageCallbackA","symbol_ids":["SendMessageCallbackA"]}
-{"@id":"sub_0001D8A4","symbol_ids":["sub_0001D8A4"]}
-{"@id":"sub_0005C8F0","symbol_ids":["sub_0005C8F0"]}
-{"@id":"sub_00063DAC","symbol_ids":["sub_00063DAC"]}
-{"@id":"sub_00076670","symbol_ids":["sub_00076670"]}
-{"@id":"sub_00076880","symbol_ids":["sub_00076880"]}
+{"@id":"DisableProcessWindowsGhosting","symbol_ids":["DisableProcessWindowsGhosting","DisableProcessWindowsGhosting_Forwarder"]}
+{"@id":"GetScrollPos","symbol_ids":["GetScrollPos","GetScrollPos_Forwarder"]}
+{"@id":"PostThreadMessageA","symbol_ids":["PostThreadMessageA","PostThreadMessageA_Forwarder"]}
+{"@id":"__imp_load_DrawStateW","symbol_ids":["__imp_load_DrawStateW"]}
+{"@id":"__imp_load_GetPointerInputTransform","symbol_ids":["__imp_load_GetPointerInputTransform"]}
+{"@id":"__imp_load_GetScrollPos","symbol_ids":["__imp_load_GetScrollPos"]}
+{"@id":"__imp_load_UnregisterMessagePumpHook","symbol_ids":["__imp_load_UnregisterMessagePumpHook"]}

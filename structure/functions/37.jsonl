@@ -1,8 +1,8 @@
-{"@id":"ChangeClipboardChain","symbol_ids":["ChangeClipboardChain"]}
-{"@id":"DdeClientTransaction","symbol_ids":["DdeClientTransaction"]}
-{"@id":"GetPointerDeviceRects","symbol_ids":["GetPointerDeviceRects"]}
-{"@id":"GetWindowLongPtrW","symbol_ids":["GetWindowLongPtrW"]}
-{"@id":"LogicalToPhysicalPointForPerMonitorDPI","symbol_ids":["LogicalToPhysicalPointForPerMonitorDPI"]}
-{"@id":"sub_000017F4","symbol_ids":["sub_000017F4"]}
-{"@id":"sub_00057820","symbol_ids":["sub_00057820"]}
-{"@id":"sub_000892D0","symbol_ids":["sub_000892D0"]}
+{"@id":"ChangeClipboardChain","symbol_ids":["ChangeClipboardChain","ChangeClipboardChain_Forwarder"]}
+{"@id":"DdeClientTransaction","symbol_ids":["DdeClientTransaction","DdeClientTransaction_Forwarder"]}
+{"@id":"GetPointerDeviceRects","symbol_ids":["GetPointerDeviceRects","GetPointerDeviceRects_Forwarder"]}
+{"@id":"GetWindowLongPtrW","symbol_ids":["GetWindowLongPtrW","GetWindowLongPtrW_Forwarder"]}
+{"@id":"LogicalToPhysicalPointForPerMonitorDPI","symbol_ids":["LogicalToPhysicalPointForPerMonitorDPI","LogicalToPhysicalPointForPerMonitorDPI_Forwarder"]}
+{"@id":"__imp_load_CheckMenuRadioItem","symbol_ids":["__imp_load_CheckMenuRadioItem"]}
+{"@id":"__imp_load_MessageBoxIndirectW","symbol_ids":["__imp_load_MessageBoxIndirectW"]}
+{"@id":"__imp_load_RIMRegisterForInputEx","symbol_ids":["__imp_load_RIMRegisterForInputEx"]}

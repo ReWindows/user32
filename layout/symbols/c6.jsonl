@@ -1,2 +1,11 @@
-{"/rva":381408,"/size":3,"/vaddr":6442832352,"@id":"VRipOutput"}
-{"/procedure_size":139,"/rva":484260,"/size":139,"/vaddr":6442935204,"@id":"sub_000763A4"}
+{"/rva":63104,"/size":112,"/vaddr":6442514048,"@id":"GetScrollRange_Forwarder"}
+{"/rva":24480,"/size":0,"/vaddr":6442475424,"@id":"IsDeferWindowPosPresent"}
+{"/rva":37424,"/size":112,"/vaddr":6442488368,"@id":"ReuseDDElParam_Forwarder"}
+{"/rva":133648,"/size":0,"/vaddr":6442584592,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_draw_l1_1_0_dll"}
+{"/rva":135376,"/size":0,"/vaddr":6442586320,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_windowclass_l1_1_2_dll"}
+{"/rva":207520,"/size":0,"/vaddr":6442658464,"@id":"__imp_AddClipboardFormatListener"}
+{"/rva":208496,"/size":0,"/vaddr":6442659440,"@id":"__imp_InitializeInputDeviceInjection"}
+{"/rva":17091,"/size":18,"/vaddr":6442468035,"@id":"__imp_load_CloseClipboard"}
+{"/rva":14045,"/size":18,"/vaddr":6442464989,"@id":"__imp_load_GetMenuState"}
+{"/rva":125584,"/size":0,"/vaddr":6442576528,"@id":"__sz_ext_ms_win_ntuser_private_l1_3_3_dll"}
+{"/rva":8422,"/size":0,"/vaddr":6442459366,"@id":"__tailMerge_ext_ms_win_ntuser_draw_l1_1_2_dll"}

@@ -1,7 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":378448,"/size":7,"@id":"ReplyMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297456,"/size":28,"@id":"SetRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":91516,"/size":362,"@id":"sub_0001657C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101624,"/size":130,"@id":"sub_00018CF8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310560,"/size":92,"@id":"sub_0004BD20"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430832,"/size":113,"@id":"sub_000692F0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463152,"/size":371,"@id":"sub_00071130"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58240,"/size":80,"@id":"ReplyMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74832,"/size":128,"@id":"SetRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11787,"/size":18,"@id":"__imp_load_LoadKeyboardLayoutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11877,"/size":18,"@id":"__imp_load_RegisterHotKey"}

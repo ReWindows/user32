@@ -1,9 +1,5 @@
-{"@id":"GetKBCodePage","symbol_ids":["GetKBCodePage"]}
-{"@id":"GetWindowTextW","symbol_ids":["GetWindowTextW"]}
-{"@id":"sub_000228A0","symbol_ids":["sub_000228A0"]}
-{"@id":"sub_0002EFDC","symbol_ids":["sub_0002EFDC"]}
-{"@id":"sub_0004AA70","symbol_ids":["sub_0004AA70"]}
-{"@id":"sub_000549E8","symbol_ids":["sub_000549E8"]}
-{"@id":"sub_000672B0","symbol_ids":["sub_000672B0"]}
-{"@id":"sub_0007ECAC","symbol_ids":["sub_0007ECAC"]}
-{"@id":"sub_000809B0","symbol_ids":["sub_000809B0"]}
+{"@id":"GetWindowTextW","symbol_ids":["GetWindowTextW","GetWindowTextW_Forwarder"]}
+{"@id":"IsAdjustWindowRectPresent","symbol_ids":["IsAdjustWindowRectPresent","IsBeginDeferWindowPosPresent","IsCallWindowProcAPresent","IsCallWindowProcWPresent","IsChildWindowFromPointExPresent","IsChildWindowFromPointPresent","IsCloseWindowPresent","IsDeferWindowPosPresent","IsDisableProcessWindowsGhostingPresent","IsEnableShellWindowManagementBehaviorPresent","IsEnableWindowPresent","IsEndDeferWindowPosPresent","IsGetActiveWindowPresent","IsGetFocusPresent","IsGetMessageExtraInfoPresent","IsGetTopWindowPresent","IsGetWindowTextAPresent","IsGetWindowTrackInfoAsyncPresent","IsGhostWindowFromHungWindowPresent","IsHungWindowFromGhostWindowPresent","IsIsChildWindowDpiMessageEnabledPresent","IsIsWindowEnabledPresent","IsLogicalToPhysicalPointForPerMonitorDPIPresent","IsPhysicalToLogicalPointForPerMonitorDPIPresent","IsRealChildWindowFromPointPresent","IsRegisterWindowArrangementCalloutPresent","IsScrollWindowPresent","IsSetActiveImmersiveWindowPresent","IsSetActiveWindowPresent","IsSetFocusPresent","IsSetWindowArrangementPresent","IsShowWindowAsyncPresent","IsSwitchToThisWindowPresent","IsUpdateWindowTrackingInfoPresent","IsWaitMessagePresent"]}
+{"@id":"__imp_load_GetHimetricScaleFactorFromPixelLocation","symbol_ids":["__imp_load_GetHimetricScaleFactorFromPixelLocation"]}
+{"@id":"__imp_load_GetWindowRgnEx","symbol_ids":["__imp_load_GetWindowRgnEx"]}
+{"@id":"__imp_load_MsgWaitForMultipleObjects","symbol_ids":["__imp_load_MsgWaitForMultipleObjects"]}

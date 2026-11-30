@@ -1,13 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":628784,"/size":273,"@id":"CallMsgFilter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363312,"/size":121,"@id":"GetClassInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":642240,"/size":7,"@id":"GetUnpredictedMessagePos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478576,"/size":6,"@id":"SetPointerDeviceInputSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":291644,"/size":372,"@id":"sub_0004733C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311568,"/size":87,"@id":"sub_0004C110"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337496,"/size":183,"@id":"sub_00052658"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496280,"/size":325,"@id":"sub_00079298"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515028,"/size":73,"@id":"sub_0007DBD4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":549536,"/size":12,"@id":"sub_000862A0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":651292,"/size":316,"@id":"sub_0009F01C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":660765,"/size":21,"@id":"sub_000A151D"}
-{"/cfg_edges":[],"/instructions":[],"/rva":662923,"/size":47,"@id":"sub_000A1D8B"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91088,"/size":112,"@id":"GetClassInfoA"}

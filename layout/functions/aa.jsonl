@@ -1,11 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":478592,"/size":6,"@id":"#ordinal2595"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476064,"/size":6,"@id":"GetUserObjectInformationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448112,"/size":7,"@id":"RegisterGhostWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219648,"/size":446,"@id":"sub_00035A00"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479924,"/size":119,"@id":"sub_000752B4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491696,"/size":166,"@id":"sub_000780B0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509572,"/size":142,"@id":"sub_0007C684"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612312,"/size":110,"@id":"sub_000957D8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":634200,"/size":136,"@id":"sub_0009AD58"}
-{"/cfg_edges":[],"/instructions":[],"/rva":637436,"/size":71,"@id":"sub_0009B9FC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654888,"/size":110,"@id":"sub_0009FE28"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95536,"/size":128,"@id":"GetUserObjectInformationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6103,"/size":18,"@id":"__imp_load_CharToOemA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7940,"/size":18,"@id":"__imp_load_DefDlgProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33111,"/size":21,"@id":"__imp_load_SetUserObjectSecurity"}

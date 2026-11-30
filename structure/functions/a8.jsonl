@@ -1,12 +1,4 @@
-{"@id":"#ordinal2520","symbol_ids":["#ordinal2520"]}
-{"@id":"#ordinal2643","symbol_ids":["#ordinal2643"]}
-{"@id":"ClientToScreen","symbol_ids":["ClientToScreen"]}
-{"@id":"CreateDialogIndirectParamA","symbol_ids":["CreateDialogIndirectParamA"]}
-{"@id":"LookupIconIdFromDirectoryEx","symbol_ids":["LookupIconIdFromDirectoryEx"]}
-{"@id":"MapVirtualKeyW","symbol_ids":["MapVirtualKeyW"]}
-{"@id":"sub_0002BB48","symbol_ids":["sub_0002BB48"]}
-{"@id":"sub_0003CCE0","symbol_ids":["sub_0003CCE0"]}
-{"@id":"sub_00048140","symbol_ids":["sub_00048140"]}
-{"@id":"sub_0004F760","symbol_ids":["sub_0004F760"]}
-{"@id":"sub_0005C550","symbol_ids":["sub_0005C550"]}
-{"@id":"sub_000A0E6B","symbol_ids":["sub_000A0E6B"]}
+{"@id":"ClientToScreen","symbol_ids":["ClientToScreen","ClientToScreen_Forwarder"]}
+{"@id":"CreateDialogIndirectParamA","symbol_ids":["CreateDialogIndirectParamA","CreateDialogIndirectParamA_Forwarder"]}
+{"@id":"IsCopyAcceleratorTableWPresent","symbol_ids":["IsCopyAcceleratorTableWPresent","IsCreateAcceleratorTableWPresent","IsDestroyAcceleratorTablePresent","IsGetKeyNameTextWPresent","IsSetKeyboardStatePresent","IsToAsciiExPresent"]}
+{"@id":"MapVirtualKeyW","symbol_ids":["MapVirtualKeyW","MapVirtualKeyW_Forwarder"]}

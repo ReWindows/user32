@@ -1,10 +1,3 @@
-{"@id":"CharNextA","symbol_ids":["CharNextA"]}
-{"@id":"InvalidateRect","symbol_ids":["InvalidateRect"]}
-{"@id":"ShellSetWindowPos","symbol_ids":["ShellSetWindowPos"]}
-{"@id":"WCSToMBEx","symbol_ids":["WCSToMBEx"]}
-{"@id":"sub_00045604","symbol_ids":["sub_00045604"]}
-{"@id":"sub_000739A8","symbol_ids":["sub_000739A8"]}
-{"@id":"sub_00075790","symbol_ids":["sub_00075790"]}
-{"@id":"sub_0008AF04","symbol_ids":["sub_0008AF04"]}
-{"@id":"sub_00097050","symbol_ids":["sub_00097050"]}
-{"@id":"sub_000973B0","symbol_ids":["sub_000973B0"]}
+{"@id":"InvalidateRect","symbol_ids":["InvalidateRect","InvalidateRect_Forwarder"]}
+{"@id":"__imp_load_ExcludeUpdateRgn","symbol_ids":["__imp_load_ExcludeUpdateRgn"]}
+{"@id":"__imp_load_RegisterMessagePumpHook","symbol_ids":["__imp_load_RegisterMessagePumpHook"]}

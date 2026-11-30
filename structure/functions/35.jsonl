@@ -1,9 +1,4 @@
-{"@id":"#ordinal2803","symbol_ids":["#ordinal2803"]}
-{"@id":"PrivateExtractIconExW","symbol_ids":["PrivateExtractIconExW"]}
-{"@id":"RIMOnAsyncPnpWorkNotification","symbol_ids":["RIMOnAsyncPnpWorkNotification"]}
-{"@id":"User32InitializeImmEntryTable","symbol_ids":["User32InitializeImmEntryTable"]}
-{"@id":"sub_00003D68","symbol_ids":["sub_00003D68"]}
-{"@id":"sub_00015B50","symbol_ids":["sub_00015B50"]}
-{"@id":"sub_0001BDEC","symbol_ids":["sub_0001BDEC"]}
-{"@id":"sub_00061CC4","symbol_ids":["sub_00061CC4"]}
-{"@id":"sub_000A0B78","symbol_ids":["sub_000A0B78"]}
+{"@id":"IsCopyRectPresent","symbol_ids":["IsCopyRectPresent","IsEqualRectPresent","IsInflateRectPresent","IsIntersectRectPresent","IsIsRectEmptyPresent","IsOffsetRectPresent","IsPtInRectPresent","IsSetRectEmptyPresent","IsSetRectPresent","IsSubtractRectPresent","IsUnionRectPresent"]}
+{"@id":"RIMOnAsyncPnpWorkNotification","symbol_ids":["RIMOnAsyncPnpWorkNotification","RIMOnAsyncPnpWorkNotification_Forwarder"]}
+{"@id":"__imp_load_GetDC","symbol_ids":["__imp_load_GetDC"]}
+{"@id":"__imp_load_GetPropA","symbol_ids":["__imp_load_GetPropA"]}

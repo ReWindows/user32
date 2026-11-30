@@ -1,10 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":476832,"/size":6,"@id":"#ordinal2715"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474688,"/size":6,"@id":"EnableMouseInPointer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475152,"/size":6,"@id":"GetComboBoxInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476288,"/size":6,"@id":"InheritWindowMonitor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476672,"/size":6,"@id":"IsTopLevelWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310288,"/size":257,"@id":"MBToWCSExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479472,"/size":6,"@id":"WindowFromPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101760,"/size":109,"@id":"sub_00018D80"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118960,"/size":660,"@id":"sub_0001D0B0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192804,"/size":2029,"@id":"sub_0002F124"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61296,"/size":80,"@id":"EnableMouseInPointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40224,"/size":96,"@id":"GetComboBoxInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91008,"/size":80,"@id":"WindowFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7724,"/size":18,"@id":"__imp_load_DialogBoxIndirectParamW"}

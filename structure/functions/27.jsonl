@@ -1,7 +1,3 @@
-{"@id":"CreateWindowInBandEx","symbol_ids":["CreateWindowInBandEx"]}
-{"@id":"sub_0003D104","symbol_ids":["sub_0003D104"]}
-{"@id":"sub_0004EB54","symbol_ids":["sub_0004EB54"]}
-{"@id":"sub_00080894","symbol_ids":["sub_00080894"]}
-{"@id":"sub_000875A4","symbol_ids":["sub_000875A4"]}
-{"@id":"sub_0008CB80","symbol_ids":["sub_0008CB80"]}
-{"@id":"sub_00097CF0","symbol_ids":["sub_00097CF0"]}
+{"@id":"__imp_load_GetSysColor","symbol_ids":["__imp_load_GetSysColor"]}
+{"@id":"__imp_load_HasDeferredKeyboardInput","symbol_ids":["__imp_load_HasDeferredKeyboardInput"]}
+{"@id":"__imp_load_RIMGetDevicePreparsedDataLockfree","symbol_ids":["__imp_load_RIMGetDevicePreparsedDataLockfree"]}

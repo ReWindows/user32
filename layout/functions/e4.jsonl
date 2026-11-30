@@ -1,9 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":451040,"/size":7,"@id":"DisableProcessWindowsGhosting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":592704,"/size":831,"@id":"GetScrollPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321232,"/size":216,"@id":"PostThreadMessageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":629360,"/size":136,"@id":"SendMessageCallbackA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120996,"/size":81,"@id":"sub_0001D8A4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379120,"/size":321,"@id":"sub_0005C8F0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409004,"/size":706,"@id":"sub_00063DAC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484976,"/size":510,"@id":"sub_00076670"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485504,"/size":426,"@id":"sub_00076880"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81504,"/size":64,"@id":"DisableProcessWindowsGhosting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63024,"/size":80,"@id":"GetScrollPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57856,"/size":112,"@id":"PostThreadMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17001,"/size":18,"@id":"__imp_load_DrawStateW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33584,"/size":18,"@id":"__imp_load_GetPointerInputTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17235,"/size":18,"@id":"__imp_load_GetScrollPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20766,"/size":18,"@id":"__imp_load_UnregisterMessagePumpHook"}

@@ -1,9 +1,4 @@
-{"@id":"#ordinal2010","symbol_ids":["#ordinal2010"]}
-{"@id":"#ordinal2712","symbol_ids":["#ordinal2712"]}
-{"@id":"CreateDialogIndirectParamW","symbol_ids":["CreateDialogIndirectParamW"]}
-{"@id":"GetIconInfoExA","symbol_ids":["GetIconInfoExA"]}
-{"@id":"GetWindowThreadProcessId","symbol_ids":["GetWindowThreadProcessId"]}
-{"@id":"RemovePropA","symbol_ids":["RemovePropA"]}
-{"@id":"SetWindowLongPtrW","symbol_ids":["SetWindowLongPtrW"]}
-{"@id":"sub_00084574","symbol_ids":["sub_00084574"]}
-{"@id":"sub_000A181F","symbol_ids":["sub_000A181F"]}
+{"@id":"CreateDialogIndirectParamW","symbol_ids":["CreateDialogIndirectParamW","CreateDialogIndirectParamW_Forwarder"]}
+{"@id":"GetWindowThreadProcessId","symbol_ids":["GetWindowThreadProcessId","GetWindowThreadProcessId_Forwarder"]}
+{"@id":"RemovePropA","symbol_ids":["RemovePropA","RemovePropA_Forwarder"]}
+{"@id":"SetWindowLongPtrW","symbol_ids":["SetWindowLongPtrW","SetWindowLongPtrW_Forwarder"]}

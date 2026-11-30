@@ -1,10 +1,1 @@
-{"@id":"#ordinal2530","symbol_ids":["#ordinal2530"]}
-{"@id":"#ordinal2587","symbol_ids":["#ordinal2587"]}
-{"@id":"SetFocus","symbol_ids":["SetFocus"]}
-{"@id":"sub_0000CBA0","symbol_ids":["sub_0000CBA0"]}
-{"@id":"sub_00030578","symbol_ids":["sub_00030578"]}
-{"@id":"sub_00035BD0","symbol_ids":["sub_00035BD0"]}
-{"@id":"sub_0005D1EC","symbol_ids":["sub_0005D1EC"]}
-{"@id":"sub_0007D044","symbol_ids":["sub_0007D044"]}
-{"@id":"sub_0008D970","symbol_ids":["sub_0008D970"]}
-{"@id":"sub_0008F020","symbol_ids":["sub_0008F020"]}
+{"@id":"SetFocus","symbol_ids":["SetFocus","SetFocus_Forwarder"]}

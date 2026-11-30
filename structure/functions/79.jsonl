@@ -1,8 +1,4 @@
-{"@id":"ConsoleControl","symbol_ids":["ConsoleControl"]}
-{"@id":"GetDlgItem","symbol_ids":["GetDlgItem"]}
-{"@id":"InternalGetWindowText","symbol_ids":["InternalGetWindowText"]}
-{"@id":"sub_0002196C","symbol_ids":["sub_0002196C"]}
-{"@id":"sub_00041F14","symbol_ids":["sub_00041F14"]}
-{"@id":"sub_0006AE90","symbol_ids":["sub_0006AE90"]}
-{"@id":"sub_0008EA6C","symbol_ids":["sub_0008EA6C"]}
-{"@id":"sub_0009B478","symbol_ids":["sub_0009B478"]}
+{"@id":"GetDlgItem","symbol_ids":["GetDlgItem","GetDlgItem_Forwarder"]}
+{"@id":"IsGetLastActivePopupPresent","symbol_ids":["IsGetLastActivePopupPresent","IsGetProcessDefaultLayoutPresent","IsGetTitleBarInfoPresent","IsIsHungAppWindowPresent","IsIsZoomedPresent","IsLockSetForegroundWindowPresent","IsSetProcessDefaultLayoutPresent","IsSetWindowPlacementPresent","IsSetWindowTextAPresent","IsShowOwnedPopupsPresent"]}
+{"@id":"__imp_load_GetSubMenu","symbol_ids":["__imp_load_GetSubMenu"]}
+{"@id":"__imp_load_IsWindowVisible","symbol_ids":["__imp_load_IsWindowVisible"]}

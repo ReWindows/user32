@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":338608,"/size":12,"@id":"GetMessageTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352032,"/size":55,"@id":"GetPointerFrameInfoHistory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":389264,"/size":7,"@id":"SetCaretBlinkTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33500,"/size":608,"@id":"sub_000082DC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38016,"/size":61,"@id":"sub_00009480"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122228,"/size":331,"@id":"sub_0001DD74"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444344,"/size":238,"@id":"sub_0006C7B8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56912,"/size":64,"@id":"GetMessageTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99056,"/size":112,"@id":"GetPointerFrameInfoHistory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18484,"/size":84,"@id":"IsBeginLayoutUpdatePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34296,"/size":84,"@id":"IsRIMOnAsyncPnpWorkNotificationPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35936,"/size":80,"@id":"SetCaretBlinkTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26548,"/size":18,"@id":"__imp_load_EnumPropsExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25455,"/size":18,"@id":"__imp_load_GetAncestor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16322,"/size":18,"@id":"__imp_load_ReleaseDwmHitTestWaiters"}

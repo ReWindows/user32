@@ -1,9 +1,5 @@
-{"@id":"GetPointerDeviceProperties","symbol_ids":["GetPointerDeviceProperties"]}
-{"@id":"LoadKeyboardLayoutW","symbol_ids":["LoadKeyboardLayoutW"]}
-{"@id":"ScrollWindowEx","symbol_ids":["ScrollWindowEx"]}
-{"@id":"sub_00028DF8","symbol_ids":["sub_00028DF8"]}
-{"@id":"sub_00054568","symbol_ids":["sub_00054568"]}
-{"@id":"sub_000719D8","symbol_ids":["sub_000719D8"]}
-{"@id":"sub_0007A0B0","symbol_ids":["sub_0007A0B0"]}
-{"@id":"sub_0009AEC0","symbol_ids":["sub_0009AEC0"]}
-{"@id":"sub_0009DA10","symbol_ids":["sub_0009DA10"]}
+{"@id":"IsRIMQueryDevicePathPresent","symbol_ids":["IsRIMQueryDevicePathPresent"]}
+{"@id":"LoadKeyboardLayoutW","symbol_ids":["LoadKeyboardLayoutW","LoadKeyboardLayoutW_Forwarder"]}
+{"@id":"ScrollWindowEx","symbol_ids":["ScrollWindowEx","ScrollWindowEx_Forwarder"]}
+{"@id":"__imp_load_GetWindowInfo","symbol_ids":["__imp_load_GetWindowInfo"]}
+{"@id":"__imp_load_IsWindowUnicode","symbol_ids":["__imp_load_IsWindowUnicode"]}

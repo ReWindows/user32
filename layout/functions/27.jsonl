@@ -1,7 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":159008,"/size":153,"@id":"CreateWindowInBandEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":250116,"/size":716,"@id":"sub_0003D104"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322388,"/size":365,"@id":"sub_0004EB54"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526484,"/size":83,"@id":"sub_00080894"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554404,"/size":449,"@id":"sub_000875A4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":576384,"/size":873,"@id":"sub_0008CB80"}
-{"/cfg_edges":[],"/instructions":[],"/rva":621808,"/size":122,"@id":"sub_00097CF0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32868,"/size":20,"@id":"__imp_load_GetSysColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19796,"/size":139,"@id":"__imp_load_HasDeferredKeyboardInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34782,"/size":139,"@id":"__imp_load_RIMGetDevicePreparsedDataLockfree"}

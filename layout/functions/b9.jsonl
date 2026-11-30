@@ -1,9 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":423712,"/size":37,"@id":"#ordinal2527"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89604,"/size":516,"@id":"sub_00015E04"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139424,"/size":133,"@id":"sub_000220A0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310660,"/size":134,"@id":"sub_0004BD84"}
-{"/cfg_edges":[],"/instructions":[],"/rva":386608,"/size":79,"@id":"sub_0005E630"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428764,"/size":734,"@id":"sub_00068ADC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538752,"/size":106,"@id":"sub_00083880"}
-{"/cfg_edges":[],"/instructions":[],"/rva":638436,"/size":254,"@id":"sub_0009BDE4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654432,"/size":217,"@id":"sub_0009FC60"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81152,"/size":112,"@id":"DefWindowProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8138,"/size":18,"@id":"__imp_load_DlgDirListW"}

@@ -1,9 +1,4 @@
-{"@id":"CreateCursor","symbol_ids":["CreateCursor"]}
-{"@id":"UserRealizePalette","symbol_ids":["UserRealizePalette"]}
-{"@id":"sub_0001EBFC","symbol_ids":["sub_0001EBFC"]}
-{"@id":"sub_00026584","symbol_ids":["sub_00026584"]}
-{"@id":"sub_000346C8","symbol_ids":["sub_000346C8"]}
-{"@id":"sub_0007F888","symbol_ids":["sub_0007F888"]}
-{"@id":"sub_000839B4","symbol_ids":["sub_000839B4"]}
-{"@id":"sub_0009AB60","symbol_ids":["sub_0009AB60"]}
-{"@id":"sub_0009D750","symbol_ids":["sub_0009D750"]}
+{"@id":"#ordinal2691","symbol_ids":["#ordinal2691","GetPointerTouchpadInfo_Forwarder"]}
+{"@id":"CreateCursor","symbol_ids":["CreateCursor","CreateCursor_Forwarder"]}
+{"@id":"__imp_load_ChildWindowFromPoint","symbol_ids":["__imp_load_ChildWindowFromPoint"]}
+{"@id":"__imp_load_InsertMenuA","symbol_ids":["__imp_load_InsertMenuA"]}

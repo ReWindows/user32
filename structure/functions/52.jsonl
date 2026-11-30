@@ -1,5 +1,4 @@
-{"@id":"GetNextDlgTabItem","symbol_ids":["GetNextDlgTabItem"]}
-{"@id":"MapWindowPoints","symbol_ids":["MapWindowPoints"]}
-{"@id":"sub_00055C20","symbol_ids":["sub_00055C20"]}
-{"@id":"sub_0007BC00","symbol_ids":["sub_0007BC00"]}
-{"@id":"sub_00088984","symbol_ids":["sub_00088984"]}
+{"@id":"GetNextDlgTabItem","symbol_ids":["GetNextDlgTabItem","GetNextDlgTabItem_Forwarder"]}
+{"@id":"MapWindowPoints","symbol_ids":["MapWindowPoints","MapWindowPoints_Forwarder"]}
+{"@id":"__imp_load_GetWindowTextA","symbol_ids":["__imp_load_GetWindowTextA"]}
+{"@id":"__imp_load_MonitorFromWindow","symbol_ids":["__imp_load_MonitorFromWindow"]}

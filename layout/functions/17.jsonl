@@ -1,11 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":647808,"/size":60,"@id":"GetWindowModuleFileName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503040,"/size":602,"@id":"UserLpkPSMTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31480,"/size":456,"@id":"sub_00007AF8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101888,"/size":143,"@id":"sub_00018E00"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105832,"/size":1261,"@id":"sub_00019D68"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218984,"/size":27,"@id":"sub_00035768"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378396,"/size":27,"@id":"sub_0005C61C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545912,"/size":192,"@id":"sub_00085478"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581640,"/size":114,"@id":"sub_0008E008"}
-{"/cfg_edges":[],"/instructions":[],"/rva":584380,"/size":185,"@id":"sub_0008EABC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611200,"/size":251,"@id":"sub_00095380"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16605,"/size":18,"@id":"__imp_load_EnableScrollBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6085,"/size":18,"@id":"__imp_load_OemToCharA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6157,"/size":18,"@id":"__imp_load_OemToCharBuffA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29027,"/size":18,"@id":"__imp_load_RegisterClassExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20802,"/size":18,"@id":"__imp_load_RegisterNaturalInputHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21036,"/size":18,"@id":"__imp_load_UpdatePerUserSystemParameters"}

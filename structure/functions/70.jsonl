@@ -1,8 +1,6 @@
-{"@id":"GetCIMSSM","symbol_ids":["GetCIMSSM"]}
-{"@id":"GetGestureInfo","symbol_ids":["GetGestureInfo"]}
-{"@id":"MsgWaitForMultipleObjectsEx","symbol_ids":["MsgWaitForMultipleObjectsEx"]}
-{"@id":"RIMOnTimerNotification","symbol_ids":["RIMOnTimerNotification"]}
-{"@id":"sub_00048100","symbol_ids":["sub_00048100"]}
-{"@id":"sub_000714E0","symbol_ids":["sub_000714E0"]}
-{"@id":"sub_000A1996","symbol_ids":["sub_000A1996"]}
-{"@id":"sub_000A19F0","symbol_ids":["sub_000A19F0"]}
+{"@id":"GetGestureInfo","symbol_ids":["GetGestureInfo","GetGestureInfo_Forwarder"]}
+{"@id":"MsgWaitForMultipleObjectsEx","symbol_ids":["MsgWaitForMultipleObjectsEx","MsgWaitForMultipleObjectsEx_Forwarder"]}
+{"@id":"__imp_load_EnableShellWindowManagementBehavior","symbol_ids":["__imp_load_EnableShellWindowManagementBehavior"]}
+{"@id":"__imp_load_SendTouchFrame","symbol_ids":["__imp_load_SendTouchFrame"]}
+{"@id":"__imp_load_SoundSentry","symbol_ids":["__imp_load_SoundSentry"]}
+{"@id":"__imp_load_mouse_event","symbol_ids":["__imp_load_mouse_event"]}

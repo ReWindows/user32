@@ -1,6 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":27216,"/size":92,"@id":"GetAppCompatFlags2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452448,"/size":66,"@id":"InitializePointerDeviceInjection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343220,"/size":45,"@id":"sub_00053CB4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481009,"/size":119,"@id":"sub_000756F1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538656,"/size":31,"@id":"sub_00083820"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569812,"/size":1311,"@id":"sub_0008B1D4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100736,"/size":128,"@id":"InitializePointerDeviceInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33832,"/size":84,"@id":"IsEvaluateProximityToPolygonPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5826,"/size":18,"@id":"__imp_load_GetCaretPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8850,"/size":18,"@id":"__imp_load_GetUpdateRect"}

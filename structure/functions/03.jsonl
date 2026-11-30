@@ -1,11 +1,5 @@
-{"@id":"#ordinal2645","symbol_ids":["#ordinal2645"]}
-{"@id":"GetDpiForSystem","symbol_ids":["GetDpiForSystem"]}
-{"@id":"IMPSetIMEW","symbol_ids":["IMPSetIMEW"]}
-{"@id":"RegisterCloakedNotification","symbol_ids":["RegisterCloakedNotification"]}
-{"@id":"RegisterHotKey","symbol_ids":["RegisterHotKey"]}
-{"@id":"sub_0003CC70","symbol_ids":["sub_0003CC70"]}
-{"@id":"sub_0005A2F0","symbol_ids":["sub_0005A2F0"]}
-{"@id":"sub_00071084","symbol_ids":["sub_00071084"]}
-{"@id":"sub_00080D34","symbol_ids":["sub_00080D34"]}
-{"@id":"sub_00083964","symbol_ids":["sub_00083964"]}
-{"@id":"sub_000A1940","symbol_ids":["sub_000A1940"]}
+{"@id":"GetDpiForSystem","symbol_ids":["GetDpiForSystem","GetDpiForSystem_Forwarder"]}
+{"@id":"RegisterHotKey","symbol_ids":["RegisterHotKey","RegisterHotKey_Forwarder"]}
+{"@id":"__imp_load_GetPointerType","symbol_ids":["__imp_load_GetPointerType"]}
+{"@id":"__imp_load_InjectPointerInput","symbol_ids":["__imp_load_InjectPointerInput"]}
+{"@id":"__imp_load_SetProcessDpiAwarenessInternal","symbol_ids":["__imp_load_SetProcessDpiAwarenessInternal"]}

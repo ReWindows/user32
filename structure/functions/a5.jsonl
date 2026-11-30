@@ -1,10 +1,7 @@
-{"@id":"#ordinal2561","symbol_ids":["#ordinal2561"]}
-{"@id":"#ordinal2708","symbol_ids":["#ordinal2708"]}
-{"@id":"RIMEnableMonitorMappingForDevice","symbol_ids":["RIMEnableMonitorMappingForDevice"]}
-{"@id":"ShellHandwritingHandleDelegatedInput","symbol_ids":["ShellHandwritingHandleDelegatedInput"]}
-{"@id":"sub_0005FEE8","symbol_ids":["sub_0005FEE8"]}
-{"@id":"sub_00071448","symbol_ids":["sub_00071448"]}
-{"@id":"sub_000761E8","symbol_ids":["sub_000761E8"]}
-{"@id":"sub_00084EE0","symbol_ids":["sub_00084EE0"]}
-{"@id":"sub_00086D44","symbol_ids":["sub_00086D44"]}
-{"@id":"sub_00095664","symbol_ids":["sub_00095664"]}
+{"@id":"IsEnumDesktopsAPresent","symbol_ids":["IsEnumDesktopsAPresent","IsEnumWindowStationsAPresent","IsGetUserObjectInformationAPresent"]}
+{"@id":"IsLoadBitmapAPresent","symbol_ids":["IsLoadBitmapAPresent","IsLoadBitmapWPresent","IsWindowFromDCPresent"]}
+{"@id":"__imp_load_CharToOemBuffW","symbol_ids":["__imp_load_CharToOemBuffW"]}
+{"@id":"__imp_load_GetClassInfoA","symbol_ids":["__imp_load_GetClassInfoA"]}
+{"@id":"__imp_load_InitializePointerDeviceInjection","symbol_ids":["__imp_load_InitializePointerDeviceInjection"]}
+{"@id":"__imp_load_SetRectEmpty","symbol_ids":["__imp_load_SetRectEmpty"]}
+{"@id":"__imp_load_SwitchDesktop","symbol_ids":["__imp_load_SwitchDesktop"]}

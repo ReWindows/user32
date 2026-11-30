@@ -1,9 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":507792,"/size":32,"@id":"GetDialogControlDpiChangeBehavior"}
-{"/cfg_edges":[],"/instructions":[],"/rva":392736,"/size":74,"@id":"OemToCharBuffW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338080,"/size":66,"@id":"ToUnicodeEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90304,"/size":656,"@id":"sub_000160C0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139000,"/size":415,"@id":"sub_00021EF8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195716,"/size":64,"@id":"sub_0002FC84"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542688,"/size":32,"@id":"sub_000847E0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":660960,"/size":85,"@id":"sub_000A15E0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":662683,"/size":28,"@id":"sub_000A1C9B"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36800,"/size":112,"@id":"OemToCharBuffW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50752,"/size":144,"@id":"ToUnicodeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7490,"/size":18,"@id":"__imp_load_CheckDlgButton"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28937,"/size":18,"@id":"__imp_load_GetClassInfoExA"}

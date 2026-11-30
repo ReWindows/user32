@@ -1,9 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":431600,"/size":113,"@id":"CreateMDIWindowA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479424,"/size":6,"@id":"WaitMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64560,"/size":124,"@id":"sub_0000FC30"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72544,"/size":284,"@id":"sub_00011B60"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214536,"/size":183,"@id":"sub_00034608"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610176,"/size":295,"@id":"sub_00094F80"}
-{"/cfg_edges":[],"/instructions":[],"/rva":614328,"/size":202,"@id":"sub_00095FB8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":634940,"/size":52,"@id":"sub_0009B03C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":661731,"/size":21,"@id":"sub_000A18E3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90864,"/size":64,"@id":"WaitMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24202,"/size":18,"@id":"__imp_load_EnumDisplayDevicesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20838,"/size":18,"@id":"__imp_load_IsResizeLayoutSynchronizationEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23914,"/size":18,"@id":"__imp_load_SystemParametersInfoA"}

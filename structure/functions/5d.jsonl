@@ -1,14 +1,3 @@
-{"@id":"BroadcastSystemMessageW","symbol_ids":["BroadcastSystemMessageW"]}
-{"@id":"GetMenuItemID","symbol_ids":["GetMenuItemID"]}
-{"@id":"MITSetLastInputRecipient","symbol_ids":["MITSetLastInputRecipient"]}
-{"@id":"RegisterPointerInputTarget","symbol_ids":["RegisterPointerInputTarget"]}
-{"@id":"SetTaskmanWindow","symbol_ids":["SetTaskmanWindow"]}
-{"@id":"sub_0000154C","symbol_ids":["sub_0000154C"]}
-{"@id":"sub_0000533C","symbol_ids":["sub_0000533C"]}
-{"@id":"sub_00009810","symbol_ids":["sub_00009810"]}
-{"@id":"sub_00045AFC","symbol_ids":["sub_00045AFC"]}
-{"@id":"sub_00049BC8","symbol_ids":["sub_00049BC8"]}
-{"@id":"sub_00053030","symbol_ids":["sub_00053030"]}
-{"@id":"sub_00060010","symbol_ids":["sub_00060010"]}
-{"@id":"sub_00085E08","symbol_ids":["sub_00085E08"]}
-{"@id":"sub_0008FAAC","symbol_ids":["sub_0008FAAC"]}
+{"@id":"GetMenuItemID","symbol_ids":["GetMenuItemID","GetMenuItemID_Forwarder"]}
+{"@id":"__imp_load_RIMQueryDevicePath","symbol_ids":["__imp_load_RIMQueryDevicePath"]}
+{"@id":"_guard_dispatch_icall$thunk$10345483385596137414","symbol_ids":["_guard_dispatch_icall$thunk$10345483385596137414"]}

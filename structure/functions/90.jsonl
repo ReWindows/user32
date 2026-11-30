@@ -1,8 +1,2 @@
-{"@id":"#ordinal2659","symbol_ids":["#ordinal2659","CheckBannedOneCoreTransformApi","SetDebugErrorLevel"]}
-{"@id":"GetRawPointerDeviceData","symbol_ids":["GetRawPointerDeviceData"]}
-{"@id":"sub_0002655C","symbol_ids":["sub_0002655C"]}
-{"@id":"sub_00043588","symbol_ids":["sub_00043588"]}
-{"@id":"sub_0004BE10","symbol_ids":["sub_0004BE10"]}
-{"@id":"sub_0007C548","symbol_ids":["sub_0007C548"]}
-{"@id":"sub_0008EB7C","symbol_ids":["sub_0008EB7C"]}
-{"@id":"sub_0009A0E0","symbol_ids":["sub_0009A0E0"]}
+{"@id":"IsGetDpiForWindowPresent","symbol_ids":["IsGetDpiForWindowPresent"]}
+{"@id":"__imp_load_EndPaint","symbol_ids":["__imp_load_EndPaint"]}
