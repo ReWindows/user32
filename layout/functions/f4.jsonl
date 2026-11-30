@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":223632,"/size":32,"@id":"DefMDIChildProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224272,"/size":32,"@id":"DefMDIChildProcA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193296,"/size":16,"@id":"HiliteMenuItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76480,"/size":24,"@id":"LoadImageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516320,"/size":592,"@id":"PaintDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203692,"/size":88,"@id":"WPP_SF_qq"}
-{"/cfg_edges":[],"/instructions":[],"/rva":594848,"/size":128,"@id":"__fnTOUCHHITTESTING"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213068,"/size":13,"@id":"`_GetChildControl'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518464,"/size":592,"@id":"PaintDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204668,"/size":88,"@id":"WPP_SF_qq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595696,"/size":128,"@id":"__fnTOUCHHITTESTING"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213708,"/size":13,"@id":"`_GetChildControl'::`1'::filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200644,"/size":144,"@id":"wil_details_IsEnabledFallback"}
