@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":524400,"/size":416,"@id":"?ClRespAdviseAck@@YAHPEAUtagXACT_INFO@@I_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333384,"/size":430,"@id":"?ValidateConnectParameters@@YAHPEAXPEAPEAUtagCL_INSTANCE_INFO@@PEAPEAUHSZ__@@PEAU2@PEAGPEAPEAUtagCONVCONTEXT@@PEAPEAUHWND__@@PEAUHCONVLIST__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323220,"/size":364,"@id":"?xxxCBHideListBoxWindow@@YAHPEAUtagCBox@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340960,"/size":96,"@id":"DdeGetLastError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191888,"/size":16,"@id":"EndDeferWindowPosEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":595502,"/size":21,"@id":"GetClassLongPtrA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31072,"/size":144,"@id":"GetCurrentThreadDesktopHwnd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182432,"/size":64,"@id":"LoadIconA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526976,"/size":416,"@id":"?ClRespAdviseAck@@YAHPEAUtagXACT_INFO@@I_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335960,"/size":430,"@id":"?ValidateConnectParameters@@YAHPEAXPEAPEAUtagCL_INSTANCE_INFO@@PEAPEAUHSZ__@@PEAU2@PEAGPEAPEAUtagCONVCONTEXT@@PEAPEAUHWND__@@PEAUHCONVLIST__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325796,"/size":364,"@id":"?xxxCBHideListBoxWindow@@YAHPEAUtagCBox@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343536,"/size":96,"@id":"DdeGetLastError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191872,"/size":16,"@id":"EndDeferWindowPosEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":598078,"/size":21,"@id":"GetClassLongPtrA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31056,"/size":144,"@id":"GetCurrentThreadDesktopHwnd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182416,"/size":64,"@id":"LoadIconA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13552,"/size":208,"@id":"MapDialogRect"}

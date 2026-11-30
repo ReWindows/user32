@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":193696,"/size":16,"@id":"#ordinal2703"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550496,"/size":64,"@id":"?AbandonEnumerateProc@@YAHPEAUHWND__@@_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103680,"/size":396,"@id":"IsDialogMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580320,"/size":144,"@id":"LoadKeyboardLayoutA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210546,"/size":28,"@id":"_AdjustWindowRectEx$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184384,"/size":16,"@id":"dummyImmGetProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193680,"/size":16,"@id":"#ordinal2703"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553072,"/size":64,"@id":"?AbandonEnumerateProc@@YAHPEAUHWND__@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103664,"/size":396,"@id":"IsDialogMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582896,"/size":144,"@id":"LoadKeyboardLayoutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213010,"/size":28,"@id":"_AdjustWindowRectEx$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184368,"/size":16,"@id":"dummyImmGetProperty"}

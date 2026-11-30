@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":6368,"/size":604,"@id":"?PrivateEnumProc@@YAHPEAUHINSTANCE__@@PEBG1_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183296,"/size":32,"@id":"DwmLockScreenUpdates"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206744,"/size":20,"@id":"Feature_HiberbootSessionInputFix__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52792,"/size":45,"@id":"QdcCompat::FindModeArrayEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182004,"/size":60,"@id":"RtlInitLargeAnsiString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183280,"/size":32,"@id":"DwmLockScreenUpdates"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209116,"/size":20,"@id":"Feature_HiberbootSessionInputFix__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52776,"/size":45,"@id":"QdcCompat::FindModeArrayEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181988,"/size":60,"@id":"RtlInitLargeAnsiString"}
