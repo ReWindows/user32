@@ -1,11 +1,6 @@
-{"@id":"DrawIconEx","symbol_ids":["DrawIconEx"]}
-{"@id":"GetCursor","symbol_ids":["GetCursor"]}
-{"@id":"GetPointerFrameInfo","symbol_ids":["GetPointerFrameInfo"]}
-{"@id":"GetTouchInputInfoWorker","symbol_ids":["GetTouchInputInfoWorker"]}
-{"@id":"LoadKeyboardLayoutWorker","symbol_ids":["LoadKeyboardLayoutWorker"]}
-{"@id":"MDIActivateDlgSize","symbol_ids":["MDIActivateDlgSize"]}
-{"@id":"RegisterFrostWindow","symbol_ids":["RegisterFrostWindow"]}
-{"@id":"SLSetSelection","symbol_ids":["SLSetSelection"]}
-{"@id":"SetCommonStateFlags","symbol_ids":["SetCommonStateFlags"]}
-{"@id":"SetDeskWallpaper","symbol_ids":["SetDeskWallpaper"]}
-{"@id":"xxxLBBlockHilite","symbol_ids":["xxxLBBlockHilite"]}
+{"@id":"DrawIconEx","symbol_ids":["DrawIconEx","DrawIconEx_Forwarder"]}
+{"@id":"EnumWindows#1","symbol_ids":["EnumWindows"]}
+{"@id":"GetCursor","symbol_ids":["GetCursor","GetCursor_Forwarder"]}
+{"@id":"GetDisplayConfigBufferSizes#1","symbol_ids":["GetDisplayConfigBufferSizes"]}
+{"@id":"IsAppendMenuWPresent","symbol_ids":["IsAppendMenuWPresent","IsCheckMenuItemPresent","IsCheckMenuRadioItemPresent","IsCreatePopupMenuPresent","IsDeleteMenuPresent","IsDestroyMenuPresent","IsEnableMenuItemPresent","IsEndMenuPresent","IsGetMenuDefaultItemPresent","IsGetMenuItemCountPresent","IsGetMenuItemIDPresent","IsGetMenuItemInfoWPresent","IsGetMenuStringWPresent","IsGetSubMenuPresent","IsGetSystemMenuPresent","IsInsertMenuItemWPresent","IsInsertMenuWPresent","IsIsMenuPresent","IsLoadMenuWPresent","IsRemoveMenuPresent","IsSetMenuItemInfoWPresent","IsTrackPopupMenuExPresent","IsTrackPopupMenuPresent"]}
+{"@id":"OpenWindowStationA#1","symbol_ids":["OpenWindowStationA"]}

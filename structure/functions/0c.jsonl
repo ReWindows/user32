@@ -1,5 +1,4 @@
-{"@id":"DdeUnaccessData","symbol_ids":["DdeUnaccessData"]}
-{"@id":"EnableNonClientDpiScaling","symbol_ids":["EnableNonClientDpiScaling","NtUserEnableNonClientDpiScaling"]}
-{"@id":"GetMagnificationDesktopColorEffect","symbol_ids":["GetMagnificationDesktopColorEffect"]}
-{"@id":"GetUserObjectSecurity","symbol_ids":["GetUserObjectSecurity"]}
-{"@id":"NtUserPaintMonitor","symbol_ids":["NtUserPaintMonitor","PaintMonitor"]}
+{"@id":"GetUserObjectSecurity","symbol_ids":["GetUserObjectSecurity","GetUserObjectSecurity_Forwarder"]}
+{"@id":"GetWindowTrackInfoAsync#1","symbol_ids":["GetWindowTrackInfoAsync"]}
+{"@id":"LoadIconA#1","symbol_ids":["LoadIconA"]}
+{"@id":"__imp_load_GetWindowTextLengthW","symbol_ids":["__imp_load_GetWindowTextLengthW"]}

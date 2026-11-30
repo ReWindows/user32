@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8816,"/size":144,"@id":"#ordinal2560"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46208,"/size":192,"@id":"AppModelPolicy_GetPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173648,"/size":16,"@id":"EndDeferWindowPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358544,"/size":128,"@id":"MenuWindowProcA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183088,"/size":32,"@id":"PrivateRegisterICSProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488524,"/size":248,"@id":"_GetWindowWord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216384,"/size":128,"@id":"__tailMerge_MSIMG32_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56880,"/size":16,"@id":"GetMenuItemInfoA#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58976,"/size":96,"@id":"IsReplyMessagePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74288,"/size":32,"@id":"__imp_load_EnumDisplaySettingsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56992,"/size":32,"@id":"__imp_load_GetMenuDefaultItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67680,"/size":32,"@id":"__imp_load_GetShellWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55152,"/size":32,"@id":"__imp_load_MapVirtualKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74768,"/size":32,"@id":"__imp_load_MonitorFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52976,"/size":32,"@id":"__imp_load_SetPhysicalCursorPos"}

@@ -1,5 +1,6 @@
-{"@id":"CopyPalette","symbol_ids":["CopyPalette"]}
-{"@id":"MenuWndProcA","symbol_ids":["MenuWndProcA"]}
-{"@id":"RealSystemParametersInfoForDpi","symbol_ids":["RealSystemParametersInfoForDpi"]}
-{"@id":"SetMenuItemBitmaps","symbol_ids":["SetMenuItemBitmaps"]}
-{"@id":"VersionRegisterClass$fin$0","symbol_ids":["VersionRegisterClass$fin$0"]}
+{"@id":"InjectKeyboardInput#1","symbol_ids":["InjectKeyboardInput"]}
+{"@id":"PostMessageW#1","symbol_ids":["PostMessageW"]}
+{"@id":"SetScrollRange#1","symbol_ids":["SetScrollRange"]}
+{"@id":"ShutdownBlockReasonDestroy#1","symbol_ids":["ShutdownBlockReasonDestroy"]}
+{"@id":"__imp_load_GetUserObjectInformationA","symbol_ids":["__imp_load_GetUserObjectInformationA"]}
+{"@id":"__imp_load_InjectKeyboardInput","symbol_ids":["__imp_load_InjectKeyboardInput"]}

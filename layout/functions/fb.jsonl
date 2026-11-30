@@ -1,6 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":617680,"/size":16,"@id":"GetKeyNameTextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182992,"/size":32,"@id":"GetProcessDefaultLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":461732,"/size":260,"@id":"MLInsertchLine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478104,"/size":396,"@id":"SLIchToLeftXPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610880,"/size":240,"@id":"ToAsciiEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189544,"/size":168,"@id":"xxxMDINext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64544,"/size":16,"@id":"CreateWindowExW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16496,"/size":96,"@id":"GetKeyNameTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32080,"/size":64,"@id":"GetProcessDefaultLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56064,"/size":16,"@id":"GetSystemMenu#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77312,"/size":84,"@id":"IsInitializeInputDeviceInjectionPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17552,"/size":128,"@id":"ToAsciiEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60976,"/size":32,"@id":"__imp_load_MessageBeep"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75936,"/size":32,"@id":"__imp_load_RIMRegisterForInput"}

@@ -1,14 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":215248,"/size":16,"@id":"#ordinal2010"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324740,"/size":116,"@id":"CliSetDefaultImeHotKeys"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9776,"/size":48,"@id":"CreateDialogIndirectParamW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175440,"/size":304,"@id":"CreateHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422304,"/size":212,"@id":"ECEnableDisableIME"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361680,"/size":320,"@id":"GetIconInfoExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96800,"/size":288,"@id":"GetWindowThreadProcessId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161632,"/size":48,"@id":"InitializeUMHandleList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451812,"/size":1656,"@id":"MLBuildchLines"}
-{"/cfg_edges":[],"/instructions":[],"/rva":601296,"/size":144,"@id":"RemovePropA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493052,"/size":100,"@id":"SendWinHelpMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99184,"/size":16,"@id":"SetWindowLongPtrW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128800,"/size":64,"@id":"__fnHkINDWORD"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349348,"/size":120,"@id":"xxxButtonDrawNewState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9952,"/size":112,"@id":"CreateDialogIndirectParamW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32912,"/size":80,"@id":"GetWindowThreadProcessId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39312,"/size":96,"@id":"SetWindowLongPtrW"}

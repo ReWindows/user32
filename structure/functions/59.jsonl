@@ -1,6 +1,4 @@
-{"@id":"#ordinal2539","symbol_ids":["#ordinal2539","NtUserHidePointerContactVisualization"]}
-{"@id":"FrostCrashedWindow","symbol_ids":["FrostCrashedWindow","NtUserFrostCrashedWindow"]}
-{"@id":"MLSetTabStops","symbol_ids":["MLSetTabStops"]}
-{"@id":"NtUserShutdownReasonDestroy","symbol_ids":["NtUserShutdownReasonDestroy","ShutdownBlockReasonDestroy"]}
-{"@id":"ReaderProcInternal","symbol_ids":["ReaderProcInternal"]}
-{"@id":"__imp_load_PowerSettingRegisterNotification","symbol_ids":["__imp_load_PowerSettingRegisterNotification"]}
+{"@id":"GetKeyboardLayoutList#1","symbol_ids":["GetKeyboardLayoutList"]}
+{"@id":"__imp_load_DialogBoxParamA","symbol_ids":["__imp_load_DialogBoxParamA"]}
+{"@id":"__imp_load_LoadImageA","symbol_ids":["__imp_load_LoadImageA"]}
+{"@id":"__imp_load_ShutdownBlockReasonCreate","symbol_ids":["__imp_load_ShutdownBlockReasonCreate"]}

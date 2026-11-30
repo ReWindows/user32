@@ -1,7 +1,5 @@
-{"@id":"CompareReasons","symbol_ids":["CompareReasons"]}
-{"@id":"ControlMagnification","symbol_ids":["ControlMagnification","NtUserMagControl"]}
-{"@id":"DdeQueryNextServer","symbol_ids":["DdeQueryNextServer"]}
-{"@id":"DirectedYield","symbol_ids":["DirectedYield"]}
-{"@id":"DumpDDEMessage","symbol_ids":["DumpDDEMessage"]}
-{"@id":"GetUserObjectInformationA","symbol_ids":["GetUserObjectInformationA"]}
-{"@id":"ResetUserApiHook","symbol_ids":["ResetUserApiHook"]}
+{"@id":"GetUserObjectInformationA","symbol_ids":["GetUserObjectInformationA","GetUserObjectInformationA_Forwarder"]}
+{"@id":"GetWindowRgn#1","symbol_ids":["GetWindowRgn"]}
+{"@id":"TranslateAcceleratorW#1","symbol_ids":["TranslateAcceleratorW"]}
+{"@id":"__imp_load_BlockInput","symbol_ids":["__imp_load_BlockInput"]}
+{"@id":"__imp_load_GetThreadDesktop","symbol_ids":["__imp_load_GetThreadDesktop"]}

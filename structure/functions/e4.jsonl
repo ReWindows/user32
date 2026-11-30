@@ -1,5 +1,5 @@
-{"@id":"DisableProcessWindowsGhosting","symbol_ids":["DisableProcessWindowsGhosting"]}
-{"@id":"GetScrollPos","symbol_ids":["GetScrollPos"]}
-{"@id":"PostThreadMessageA","symbol_ids":["PostThreadMessageA"]}
-{"@id":"SendMessageCallbackA","symbol_ids":["SendMessageCallbackA"]}
-{"@id":"__fnEMPTY","symbol_ids":["__fnEMPTY"]}
+{"@id":"GetMessageA#1","symbol_ids":["GetMessageA"]}
+{"@id":"GetScrollPos","symbol_ids":["GetScrollPos","GetScrollPos_Forwarder"]}
+{"@id":"InSendMessage#1","symbol_ids":["InSendMessage"]}
+{"@id":"PostThreadMessageA","symbol_ids":["PostThreadMessageA","PostThreadMessageA_Forwarder"]}
+{"@id":"__imp_load_GetScrollPos","symbol_ids":["__imp_load_GetScrollPos"]}

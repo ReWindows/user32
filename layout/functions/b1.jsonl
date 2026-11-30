@@ -1,8 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":166272,"/size":16,"@id":"CharNextA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":489136,"/size":312,"@id":"CopyBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213600,"/size":16,"@id":"InvalidateRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472884,"/size":560,"@id":"SLChangeSelection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483720,"/size":240,"@id":"SLSetFocus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169868,"/size":308,"@id":"VersionRegisterClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144944,"/size":320,"@id":"WCSToMBEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167296,"/size":96,"@id":"__fnINSTRING"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73216,"/size":16,"@id":"GetDC#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52096,"/size":16,"@id":"GetUpdateRect#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13504,"/size":96,"@id":"InvalidateRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76672,"/size":16,"@id":"RIMOnTimerNotification#1"}
