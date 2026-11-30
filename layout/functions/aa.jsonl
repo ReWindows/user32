@@ -1,4 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":95632,"/size":128,"@id":"GetUserObjectInformationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6103,"/size":18,"@id":"__imp_load_CharToOemA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7940,"/size":18,"@id":"__imp_load_DefDlgProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33127,"/size":21,"@id":"__imp_load_SetUserObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472592,"/size":16,"@id":"#ordinal2595"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595408,"/size":136,"@id":"?GetDisableFlags@NonClient@Scrollbar@@YAIPEAUtagWND@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394964,"/size":216,"@id":"?GrowMem@@YAHPEAUtagLBIV@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437304,"/size":168,"@id":"?SLSetSelection@@YAXPEAUtagED@@KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46160,"/size":1426,"@id":"?SendMessageWorker@@YA_JPEAUtagWND@@I_K_JH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":637884,"/size":100,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_KeyboardSettings_60490815@@@details@wil@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470048,"/size":16,"@id":"GetUserObjectInformationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433008,"/size":20,"@id":"RegisterGhostWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149296,"/size":184,"@id":"__fnOUTSTRING"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473699,"/size":139,"@id":"__imp_load_PowerSettingUnregisterNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":650579,"/size":12,"@id":"memcpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437472,"/size":240,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}
