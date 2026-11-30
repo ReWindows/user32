@@ -1,6 +1,8 @@
-{"@id":"AppendMenuW","symbol_ids":["AppendMenuW","AppendMenuW_Forwarder"]}
-{"@id":"EnumThreadWindows","symbol_ids":["EnumThreadWindows","EnumThreadWindows_Forwarder"]}
-{"@id":"GetMenuItemCount","symbol_ids":["GetMenuItemCount","GetMenuItemCount_Forwarder"]}
-{"@id":"IsCompositionInputSinkLuidFromPointPresent","symbol_ids":["IsCompositionInputSinkLuidFromPointPresent"]}
-{"@id":"IsGetKeyboardLayoutNameAPresent","symbol_ids":["IsGetKeyboardLayoutNameAPresent","IsLoadKeyboardLayoutAPresent","IsLoadKeyboardLayoutWPresent","IsMapVirtualKeyAPresent","IsToAsciiPresent","IsToUnicodePresent","IsUnloadKeyboardLayoutPresent","IsVkKeyScanAPresent","Iskeybd_eventPresent"]}
-{"@id":"__imp_load_GetDesktopWindow","symbol_ids":["__imp_load_GetDesktopWindow"]}
+{"@id":"#ordinal2816","symbol_ids":["#ordinal2816"]}
+{"@id":"AppendMenuW","symbol_ids":["AppendMenuW"]}
+{"@id":"EnumThreadWindows","symbol_ids":["EnumThreadWindows"]}
+{"@id":"GetMenuItemCount","symbol_ids":["GetMenuItemCount"]}
+{"@id":"RemoveThreadTSFEventAwareness","symbol_ids":["RemoveThreadTSFEventAwareness"]}
+{"@id":"sub_0001C138","symbol_ids":["sub_0001C138"]}
+{"@id":"sub_0004A9A0","symbol_ids":["sub_0004A9A0"]}
+{"@id":"sub_0009D8A0","symbol_ids":["sub_0009D8A0"]}

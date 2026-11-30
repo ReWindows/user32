@@ -1,4 +1,10 @@
-{"@id":"CheckMenuRadioItem","symbol_ids":["CheckMenuRadioItem","CheckMenuRadioItem_Forwarder"]}
-{"@id":"GetMessagePos","symbol_ids":["GetMessagePos","GetMessagePos_Forwarder"]}
-{"@id":"__imp_load_OffsetRect","symbol_ids":["__imp_load_OffsetRect"]}
-{"@id":"__imp_load_ScrollDC","symbol_ids":["__imp_load_ScrollDC"]}
+{"@id":"CheckMenuRadioItem","symbol_ids":["CheckMenuRadioItem"]}
+{"@id":"CsrBroadcastSystemMessageExW","symbol_ids":["CsrBroadcastSystemMessageExW"]}
+{"@id":"GetCurrentMonitorTopologyId","symbol_ids":["GetCurrentMonitorTopologyId"]}
+{"@id":"GetMessagePos","symbol_ids":["GetMessagePos"]}
+{"@id":"sub_000034E8","symbol_ids":["sub_000034E8"]}
+{"@id":"sub_0006A054","symbol_ids":["sub_0006A054"]}
+{"@id":"sub_0007E098","symbol_ids":["sub_0007E098"]}
+{"@id":"sub_00083F34","symbol_ids":["sub_00083F34"]}
+{"@id":"sub_0009D620","symbol_ids":["sub_0009D620"]}
+{"@id":"sub_0009D7F0","symbol_ids":["sub_0009D7F0"]}

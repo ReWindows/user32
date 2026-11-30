@@ -1,6 +1,9 @@
-{"@id":"DestroyIcon","symbol_ids":["DestroyIcon","DestroyIcon_Forwarder"]}
-{"@id":"GetMenuStringA","symbol_ids":["GetMenuStringA","GetMenuStringA_Forwarder"]}
-{"@id":"GetTabbedTextExtentW","symbol_ids":["GetTabbedTextExtentW","GetTabbedTextExtentW_Forwarder"]}
-{"@id":"OffsetRect","symbol_ids":["OffsetRect","OffsetRect_Forwarder"]}
-{"@id":"SystemParametersInfoA","symbol_ids":["SystemParametersInfoA","SystemParametersInfoA_Forwarder"]}
-{"@id":"__imp_load_GetClipboardOwner","symbol_ids":["__imp_load_GetClipboardOwner"]}
+{"@id":"GetMenuStringA","symbol_ids":["GetMenuStringA"]}
+{"@id":"GetTabbedTextExtentW","symbol_ids":["GetTabbedTextExtentW"]}
+{"@id":"OffsetRect","symbol_ids":["OffsetRect"]}
+{"@id":"SystemParametersInfoA","symbol_ids":["SystemParametersInfoA"]}
+{"@id":"sub_00030DEC","symbol_ids":["sub_00030DEC"]}
+{"@id":"sub_000806D4","symbol_ids":["sub_000806D4"]}
+{"@id":"sub_00080B68","symbol_ids":["sub_00080B68"]}
+{"@id":"sub_000971A0","symbol_ids":["sub_000971A0"]}
+{"@id":"sub_0009A720","symbol_ids":["sub_0009A720"]}

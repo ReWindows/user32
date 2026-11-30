@@ -1,7 +1,10 @@
-{"@id":"DwmGetDxRgn","symbol_ids":["DwmGetDxRgn","DwmGetDxRgn_Forwarder"]}
-{"@id":"GetCapture","symbol_ids":["GetCapture","GetCapture_Forwarder"]}
-{"@id":"GetParent","symbol_ids":["GetParent","GetParent_Forwarder"]}
-{"@id":"GetWindowRgnEx","symbol_ids":["GetWindowRgnEx","GetWindowRgnEx_Forwarder"]}
-{"@id":"IsGetClassInfoAPresent","symbol_ids":["IsGetClassInfoAPresent","IsGetClassInfoExAPresent","IsGetClassInfoExWPresent","IsGetClassInfoWPresent","IsGetClassNameAPresent","IsGetClassNameWPresent","IsGetWindowLongAPresent","IsGetWindowLongPtrAPresent","IsGetWindowLongPtrWPresent","IsGetWindowLongWPresent","IsRegisterClassAPresent","IsRegisterClassExAPresent","IsRegisterClassExWPresent","IsRegisterClassWPresent","IsSetWindowLongAPresent","IsSetWindowLongPtrAPresent","IsSetWindowLongPtrWPresent","IsSetWindowLongWPresent","IsUnregisterClassAPresent","IsUnregisterClassWPresent"]}
-{"@id":"__imp_load_BringWindowToTop","symbol_ids":["__imp_load_BringWindowToTop"]}
-{"@id":"__imp_load_MoveWindow","symbol_ids":["__imp_load_MoveWindow"]}
+{"@id":"CreateSyntheticPointerDevice","symbol_ids":["CreateSyntheticPointerDevice"]}
+{"@id":"DdeGetQualityOfService","symbol_ids":["DdeGetQualityOfService","DdeSetQualityOfService","SetMessageQueue"]}
+{"@id":"GetCapture","symbol_ids":["GetCapture"]}
+{"@id":"GetParent","symbol_ids":["GetParent"]}
+{"@id":"GetWindowRgnEx","symbol_ids":["GetWindowRgnEx"]}
+{"@id":"sub_00011E80","symbol_ids":["sub_00011E80"]}
+{"@id":"sub_00051A40","symbol_ids":["sub_00051A40"]}
+{"@id":"sub_0006BA10","symbol_ids":["sub_0006BA10"]}
+{"@id":"sub_00077040","symbol_ids":["sub_00077040"]}
+{"@id":"sub_000A1CBD","symbol_ids":["sub_000A1CBD"]}

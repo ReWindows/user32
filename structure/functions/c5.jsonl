@@ -1,3 +1,9 @@
-{"@id":"ReleaseDwmHitTestWaiters","symbol_ids":["ReleaseDwmHitTestWaiters","ReleaseDwmHitTestWaiters_Forwarder"]}
-{"@id":"WinHelpA","symbol_ids":["WinHelpA","WinHelpA_Forwarder"]}
-{"@id":"__imp_load_PeekMessageW","symbol_ids":["__imp_load_PeekMessageW"]}
+{"@id":"#ordinal2002","symbol_ids":["#ordinal2002"]}
+{"@id":"ReleaseDwmHitTestWaiters","symbol_ids":["ReleaseDwmHitTestWaiters"]}
+{"@id":"WinHelpA","symbol_ids":["WinHelpA"]}
+{"@id":"sub_00028038","symbol_ids":["sub_00028038"]}
+{"@id":"sub_000283FC","symbol_ids":["sub_000283FC"]}
+{"@id":"sub_0004B0D8","symbol_ids":["sub_0004B0D8"]}
+{"@id":"sub_00056A50","symbol_ids":["sub_00056A50"]}
+{"@id":"sub_00073544","symbol_ids":["sub_00073544"]}
+{"@id":"sub_000922BC","symbol_ids":["sub_000922BC"]}

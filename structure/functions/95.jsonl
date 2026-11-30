@@ -1,7 +1,10 @@
-{"@id":"CheckDlgButton","symbol_ids":["CheckDlgButton","CheckDlgButton_Forwarder"]}
-{"@id":"__imp_load_ChangeDisplaySettingsW","symbol_ids":["__imp_load_ChangeDisplaySettingsW"]}
-{"@id":"__imp_load_DrawTextW","symbol_ids":["__imp_load_DrawTextW"]}
-{"@id":"__imp_load_GetDlgItem","symbol_ids":["__imp_load_GetDlgItem"]}
-{"@id":"__imp_load_RegisterRawInputDevices","symbol_ids":["__imp_load_RegisterRawInputDevices"]}
-{"@id":"__imp_load_SetRect","symbol_ids":["__imp_load_SetRect"]}
-{"@id":"__imp_load_SetWindowLongPtrA","symbol_ids":["__imp_load_SetWindowLongPtrA"]}
+{"@id":"#ordinal2641","symbol_ids":["#ordinal2641"]}
+{"@id":"#ordinal2651","symbol_ids":["#ordinal2651"]}
+{"@id":"#ordinal2805","symbol_ids":["#ordinal2805"]}
+{"@id":"CheckDlgButton","symbol_ids":["CheckDlgButton"]}
+{"@id":"RIMGetSourceProcessId","symbol_ids":["RIMGetSourceProcessId"]}
+{"@id":"sub_000268F0","symbol_ids":["sub_000268F0"]}
+{"@id":"sub_00042188","symbol_ids":["sub_00042188"]}
+{"@id":"sub_00049230","symbol_ids":["sub_00049230"]}
+{"@id":"sub_00050588","symbol_ids":["sub_00050588"]}
+{"@id":"sub_0005F53C","symbol_ids":["sub_0005F53C"]}

@@ -1,6 +1,2 @@
-{"@id":"OpenWindowStationW","symbol_ids":["OpenWindowStationW","OpenWindowStationW_Forwarder"]}
-{"@id":"__GSHandlerCheckCommon","symbol_ids":["__GSHandlerCheckCommon"]}
-{"@id":"__imp_load_GetPropW","symbol_ids":["__imp_load_GetPropW"]}
-{"@id":"__imp_load_GetWindowLongPtrW","symbol_ids":["__imp_load_GetWindowLongPtrW"]}
-{"@id":"__imp_load_RegisterSuspendResumeNotification","symbol_ids":["__imp_load_RegisterSuspendResumeNotification"]}
-{"@id":"__imp_load_SetWindowCompositionAttribute","symbol_ids":["__imp_load_SetWindowCompositionAttribute"]}
+{"@id":"OpenWindowStationW","symbol_ids":["OpenWindowStationW"]}
+{"@id":"sub_000A08D8","symbol_ids":["sub_000A08D8"]}

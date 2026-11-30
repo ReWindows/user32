@@ -1,4 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":79616,"/size":128,"@id":"CallWindowProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47856,"/size":112,"@id":"CopyAcceleratorTableA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28618,"/size":18,"@id":"__imp_load_GetClassLongW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17361,"/size":18,"@id":"__imp_load_WaitForInputIdle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53664,"/size":828,"@id":"CallWindowProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416656,"/size":138,"@id":"CopyAcceleratorTableA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462048,"/size":26,"@id":"DdeQueryStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":647232,"/size":237,"@id":"DrawCaptionTempW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251772,"/size":80,"@id":"sub_0003D77C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254816,"/size":670,"@id":"sub_0003E360"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276728,"/size":354,"@id":"sub_000438F8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382480,"/size":982,"@id":"sub_0005D610"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519112,"/size":71,"@id":"sub_0007EBC8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533956,"/size":489,"@id":"sub_000825C4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558860,"/size":187,"@id":"sub_0008870C"}

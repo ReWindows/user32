@@ -1,5 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":5652,"/size":84,"@id":"IsCreateCaretPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55296,"/size":96,"@id":"RemoveMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10581,"/size":19,"@id":"__imp_load_CopyAcceleratorTableA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27106,"/size":18,"@id":"__imp_load_RemovePropW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28883,"/size":18,"@id":"__imp_load_SetClassLongPtrA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436144,"/size":7,"@id":"IsCharAlphaA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477824,"/size":6,"@id":"RemoveMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478784,"/size":6,"@id":"SetWindowCompositionTransition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205140,"/size":143,"@id":"sub_00032154"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361156,"/size":87,"@id":"sub_000582C4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482664,"/size":40,"@id":"sub_00075D68"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495020,"/size":227,"@id":"sub_00078DAC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545600,"/size":32,"@id":"sub_00085340"}
+{"/cfg_edges":[],"/instructions":[],"/rva":631496,"/size":164,"@id":"sub_0009A2C8"}

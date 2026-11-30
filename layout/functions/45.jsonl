@@ -1,4 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":20483,"/size":18,"@id":"__imp_load_CompositionInputSinkViewInstanceIdFromPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13865,"/size":18,"@id":"__imp_load_DeleteMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33530,"/size":18,"@id":"__imp_load_GetPointerFrameTouchInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16641,"/size":18,"@id":"__imp_load_SetClipboardData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478672,"/size":6,"@id":"#ordinal2637"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336704,"/size":147,"@id":"AdjustWindowRectExForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":643840,"/size":24,"@id":"CreateSystemThreads"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321456,"/size":138,"@id":"TranslateAccelerator"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233584,"/size":2423,"@id":"sub_00039070"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460796,"/size":67,"@id":"sub_000707FC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461660,"/size":167,"@id":"sub_00070B5C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547900,"/size":225,"@id":"sub_00085C3C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553864,"/size":250,"@id":"sub_00087388"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595132,"/size":202,"@id":"sub_000914BC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656264,"/size":125,"@id":"sub_000A0388"}

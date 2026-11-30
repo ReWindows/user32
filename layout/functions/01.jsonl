@@ -1,3 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":10600,"/size":84,"@id":"IsCopyAcceleratorTableAPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13721,"/size":18,"@id":"__imp_load_IsMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108160,"/size":48,"@id":"wsprintfA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475616,"/size":6,"@id":"#ordinal2545"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238528,"/size":419,"@id":"MBToWCSEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478960,"/size":6,"@id":"ShellHandwritingUndelegateInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4324,"/size":129,"@id":"sub_000010E4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161500,"/size":240,"@id":"sub_000276DC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302752,"/size":189,"@id":"sub_00049EA0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321104,"/size":111,"@id":"sub_0004E650"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328152,"/size":319,"@id":"sub_000501D8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548708,"/size":256,"@id":"sub_00085F64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555532,"/size":265,"@id":"sub_00087A0C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":617296,"/size":199,"@id":"sub_00096B50"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292032,"/size":42,"@id":"wsprintfA"}

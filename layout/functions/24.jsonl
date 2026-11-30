@@ -1,7 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":48864,"/size":96,"@id":"GetInputLocaleInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11064,"/size":84,"@id":"IsGetInputLocaleInfoPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96896,"/size":96,"@id":"LoadCursorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36592,"/size":96,"@id":"OemToCharA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10051,"/size":18,"@id":"__imp_load_CreateIconFromResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34746,"/size":18,"@id":"__imp_load_RIMReadInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11805,"/size":18,"@id":"__imp_load_TranslateAcceleratorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642928,"/size":50,"@id":"#ordinal2554"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475392,"/size":6,"@id":"GetInputLocaleInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363216,"/size":76,"@id":"GetPointerTouchInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27328,"/size":38,"@id":"LoadCursorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145200,"/size":58,"@id":"OemToCharA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21556,"/size":851,"@id":"sub_00005434"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397928,"/size":92,"@id":"sub_00061268"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555152,"/size":102,"@id":"sub_00087890"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659543,"/size":21,"@id":"sub_000A1057"}

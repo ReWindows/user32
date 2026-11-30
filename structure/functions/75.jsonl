@@ -1,6 +1,6 @@
-{"@id":"CharToOemBuffA","symbol_ids":["CharToOemBuffA","CharToOemBuffA_Forwarder"]}
-{"@id":"GetClientRect","symbol_ids":["GetClientRect","GetClientRect_Forwarder"]}
-{"@id":"IsZoomed","symbol_ids":["IsZoomed","IsZoomed_Forwarder"]}
-{"@id":"__imp_load_GetClassInfoExW","symbol_ids":["__imp_load_GetClassInfoExW"]}
-{"@id":"__imp_load_GetMenuBarInfo","symbol_ids":["__imp_load_GetMenuBarInfo"]}
-{"@id":"__imp_load_PhysicalToLogicalPointForPerMonitorDPI","symbol_ids":["__imp_load_PhysicalToLogicalPointForPerMonitorDPI"]}
+{"@id":"#ordinal2650","symbol_ids":["#ordinal2650"]}
+{"@id":"BuildReasonArray","symbol_ids":["BuildReasonArray"]}
+{"@id":"CharToOemBuffA","symbol_ids":["CharToOemBuffA"]}
+{"@id":"GetClientRect","symbol_ids":["GetClientRect"]}
+{"@id":"IsZoomed","symbol_ids":["IsZoomed"]}
+{"@id":"sub_00053670","symbol_ids":["sub_00053670"]}

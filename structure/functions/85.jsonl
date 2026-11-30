@@ -1,4 +1,10 @@
-{"@id":"GetLayeredWindowAttributes","symbol_ids":["GetLayeredWindowAttributes","GetLayeredWindowAttributes_Forwarder"]}
-{"@id":"__imp_load_CreateWindowExW","symbol_ids":["__imp_load_CreateWindowExW"]}
-{"@id":"__imp_load_DestroyMenu","symbol_ids":["__imp_load_DestroyMenu"]}
-{"@id":"__imp_load_EndMenu","symbol_ids":["__imp_load_EndMenu"]}
+{"@id":"GetLayeredWindowAttributes","symbol_ids":["GetLayeredWindowAttributes"]}
+{"@id":"GetPointerDeviceInputSpace","symbol_ids":["GetPointerDeviceInputSpace"]}
+{"@id":"ReportInertia","symbol_ids":["ReportInertia"]}
+{"@id":"sub_00004900","symbol_ids":["sub_00004900"]}
+{"@id":"sub_0005666C","symbol_ids":["sub_0005666C"]}
+{"@id":"sub_0005F8C0","symbol_ids":["sub_0005F8C0"]}
+{"@id":"sub_000736A8","symbol_ids":["sub_000736A8"]}
+{"@id":"sub_00080BDC","symbol_ids":["sub_00080BDC"]}
+{"@id":"sub_0009EFD4","symbol_ids":["sub_0009EFD4"]}
+{"@id":"sub_000A0E77","symbol_ids":["sub_000A0E77"]}

@@ -1,3 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":44240,"/size":112,"@id":"InvalidateRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8796,"/size":18,"@id":"__imp_load_ExcludeUpdateRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20146,"/size":18,"@id":"__imp_load_RegisterMessagePumpHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355552,"/size":7,"@id":"CharNextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476528,"/size":6,"@id":"InvalidateRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479008,"/size":6,"@id":"ShellSetWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252976,"/size":461,"@id":"WCSToMBEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284164,"/size":18,"@id":"sub_00045604"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473512,"/size":24,"@id":"sub_000739A8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481168,"/size":425,"@id":"sub_00075790"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569092,"/size":451,"@id":"sub_0008AF04"}
+{"/cfg_edges":[],"/instructions":[],"/rva":618576,"/size":318,"@id":"sub_00097050"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619440,"/size":438,"@id":"sub_000973B0"}

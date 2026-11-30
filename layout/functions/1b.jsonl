@@ -1,5 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":87344,"/size":96,"@id":"RealChildWindowFromPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55392,"/size":80,"@id":"SetMenuContextHelpId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17397,"/size":18,"@id":"__imp_load_GetGuiResources"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27713,"/size":18,"@id":"__imp_load_GetMessageExtraInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34584,"/size":18,"@id":"__imp_load_InitializeInputDeviceInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381408,"/size":3,"@id":"#ordinal1554"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477536,"/size":6,"@id":"RealChildWindowFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478528,"/size":6,"@id":"SetMenuContextHelpId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486672,"/size":13,"@id":"SetWindowsHookA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138832,"/size":102,"@id":"sub_00021E50"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182252,"/size":103,"@id":"sub_0002C7EC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195008,"/size":16,"@id":"sub_0002F9C0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305988,"/size":34,"@id":"sub_0004AB44"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328736,"/size":139,"@id":"sub_00050420"}
+{"/cfg_edges":[],"/instructions":[],"/rva":620928,"/size":146,"@id":"sub_00097980"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651036,"/size":152,"@id":"sub_0009EF1C"}

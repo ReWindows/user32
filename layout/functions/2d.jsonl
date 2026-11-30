@@ -1,4 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":81424,"/size":80,"@id":"DestroyWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7760,"/size":18,"@id":"__imp_load_DlgDirListA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24004,"/size":18,"@id":"__imp_load_GetMonitorInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26512,"/size":18,"@id":"__imp_load_MapWindowPoints"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263328,"/size":159,"@id":"DdeDisconnect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474416,"/size":6,"@id":"DestroyWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477472,"/size":6,"@id":"RIMSetTestModeStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147760,"/size":175,"@id":"sub_00024130"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214088,"/size":300,"@id":"sub_00034448"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435460,"/size":469,"@id":"sub_0006A504"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461176,"/size":300,"@id":"sub_00070978"}

@@ -1,4 +1,6 @@
-{"@id":"DwmLockScreenUpdates","symbol_ids":["DwmLockScreenUpdates","DwmLockScreenUpdates_Forwarder"]}
-{"@id":"__imp_load_GetWindowLongW","symbol_ids":["__imp_load_GetWindowLongW"]}
-{"@id":"__imp_load_GetWindowPlacement","symbol_ids":["__imp_load_GetWindowPlacement"]}
-{"@id":"__imp_load_ToAsciiEx","symbol_ids":["__imp_load_ToAsciiEx"]}
+{"@id":"DwmLockScreenUpdates","symbol_ids":["DwmLockScreenUpdates"]}
+{"@id":"SkipPointerFrameMessages","symbol_ids":["SkipPointerFrameMessages"]}
+{"@id":"sub_00024A80","symbol_ids":["sub_00024A80"]}
+{"@id":"sub_0006E0D4","symbol_ids":["sub_0006E0D4"]}
+{"@id":"sub_00088470","symbol_ids":["sub_00088470"]}
+{"@id":"sub_0009FD40","symbol_ids":["sub_0009FD40"]}

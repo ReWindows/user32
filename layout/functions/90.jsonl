@@ -1,2 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":24732,"/size":84,"@id":"IsGetDpiForWindowPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8688,"/size":18,"@id":"__imp_load_EndPaint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487872,"/size":3,"@id":"#ordinal2659"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475904,"/size":6,"@id":"GetRawPointerDeviceData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157020,"/size":34,"@id":"sub_0002655C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275848,"/size":434,"@id":"sub_00043588"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310800,"/size":39,"@id":"sub_0004BE10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509256,"/size":160,"@id":"sub_0007C548"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584572,"/size":133,"@id":"sub_0008EB7C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":631008,"/size":6,"@id":"sub_0009A0E0"}

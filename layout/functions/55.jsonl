@@ -1,5 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":76912,"/size":80,"@id":"DisplayConfigSetDeviceInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83440,"/size":64,"@id":"GetFocus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50032,"/size":96,"@id":"MapVirtualKeyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90576,"/size":176,"@id":"UpdateLayeredWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32972,"/size":139,"@id":"__imp_load_SetSysColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431520,"/size":34,"@id":"DisplayConfigSetDeviceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182368,"/size":26,"@id":"GetFocus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359968,"/size":15,"@id":"MapVirtualKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477296,"/size":6,"@id":"RIMGetPhysicalDeviceRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430800,"/size":7,"@id":"RegisterShellHookWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341808,"/size":105,"@id":"UpdateLayeredWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100092,"/size":61,"@id":"sub_000186FC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365936,"/size":648,"@id":"sub_00059570"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395992,"/size":545,"@id":"sub_00060AD8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555888,"/size":29,"@id":"sub_00087B70"}
+{"/cfg_edges":[],"/instructions":[],"/rva":637516,"/size":285,"@id":"sub_0009BA4C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":662827,"/size":42,"@id":"sub_000A1D2B"}

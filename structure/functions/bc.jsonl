@@ -1,4 +1,7 @@
-{"@id":"DefFrameProcW","symbol_ids":["DefFrameProcW","DefFrameProcW_Forwarder"]}
-{"@id":"DlgDirListA","symbol_ids":["DlgDirListA","DlgDirListA_Forwarder"]}
-{"@id":"IsGetUserObjectSecurityPresent","symbol_ids":["IsGetUserObjectSecurityPresent","IsSetUserObjectSecurityPresent"]}
-{"@id":"__imp_load_LoadCursorA","symbol_ids":["__imp_load_LoadCursorA"]}
+{"@id":"DefFrameProcW","symbol_ids":["DefFrameProcW"]}
+{"@id":"DlgDirListA","symbol_ids":["DlgDirListA"]}
+{"@id":"sub_00002B34","symbol_ids":["sub_00002B34"]}
+{"@id":"sub_000265C0","symbol_ids":["sub_000265C0"]}
+{"@id":"sub_00052B38","symbol_ids":["sub_00052B38"]}
+{"@id":"sub_0006EAD8","symbol_ids":["sub_0006EAD8"]}
+{"@id":"sub_000A1A66","symbol_ids":["sub_000A1A66"]}

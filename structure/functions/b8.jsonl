@@ -1,3 +1,11 @@
-{"@id":"AddClipboardFormatListener","symbol_ids":["AddClipboardFormatListener","AddClipboardFormatListener_Forwarder"]}
-{"@id":"GetScrollInfo","symbol_ids":["GetScrollInfo","GetScrollInfo_Forwarder"]}
-{"@id":"__imp_load_LoadMenuW","symbol_ids":["__imp_load_LoadMenuW"]}
+{"@id":"AddClipboardFormatListener","symbol_ids":["AddClipboardFormatListener"]}
+{"@id":"CreateSyntheticPointerDevice2","symbol_ids":["CreateSyntheticPointerDevice2"]}
+{"@id":"GetScrollInfo","symbol_ids":["GetScrollInfo"]}
+{"@id":"RegisterUserApiHook","symbol_ids":["RegisterUserApiHook"]}
+{"@id":"sub_0002280C","symbol_ids":["sub_0002280C"]}
+{"@id":"sub_00041FAC","symbol_ids":["sub_00041FAC"]}
+{"@id":"sub_00052FF0","symbol_ids":["sub_00052FF0"]}
+{"@id":"sub_00070C38","symbol_ids":["sub_00070C38"]}
+{"@id":"sub_00077760","symbol_ids":["sub_00077760"]}
+{"@id":"sub_0007EC30","symbol_ids":["sub_0007EC30"]}
+{"@id":"sub_00097AB0","symbol_ids":["sub_00097AB0"]}

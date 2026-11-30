@@ -1,5 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":12075,"/size":139,"@id":"__imp_load_CopyAcceleratorTableW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8156,"/size":20,"@id":"__imp_load_CreateDialogParamW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33916,"/size":18,"@id":"__imp_load_PackTouchHitTestingProximityEvaluation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25972,"/size":18,"@id":"__imp_load_SetActiveImmersiveWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22507,"/size":139,"@id":"__imp_load_SetDisplayAutoRotationPreferences"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154336,"/size":286,"@id":"sub_00025AE0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205456,"/size":189,"@id":"sub_00032290"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281960,"/size":241,"@id":"sub_00044D68"}
+{"/cfg_edges":[],"/instructions":[],"/rva":392816,"/size":114,"@id":"sub_0005FE70"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406800,"/size":959,"@id":"sub_00063510"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435936,"/size":198,"@id":"sub_0006A6E0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532296,"/size":218,"@id":"sub_00081F48"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608936,"/size":26,"@id":"sub_00094AA8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660640,"/size":21,"@id":"sub_000A14A0"}

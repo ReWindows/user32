@@ -1,4 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":69056,"/size":64,"@id":"DwmLockScreenUpdates"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29189,"/size":19,"@id":"__imp_load_GetWindowLongW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26944,"/size":18,"@id":"__imp_load_GetWindowPlacement"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12304,"/size":18,"@id":"__imp_load_ToAsciiEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449520,"/size":7,"@id":"DwmLockScreenUpdates"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479136,"/size":6,"@id":"SkipPointerFrameMessages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150144,"/size":196,"@id":"sub_00024A80"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450772,"/size":101,"@id":"sub_0006E0D4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558192,"/size":147,"@id":"sub_00088470"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654656,"/size":110,"@id":"sub_0009FD40"}

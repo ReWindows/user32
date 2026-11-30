@@ -1,4 +1,7 @@
-{"@id":"DestroyWindow","symbol_ids":["DestroyWindow","DestroyWindow_Forwarder"]}
-{"@id":"__imp_load_DlgDirListA","symbol_ids":["__imp_load_DlgDirListA"]}
-{"@id":"__imp_load_GetMonitorInfoA","symbol_ids":["__imp_load_GetMonitorInfoA"]}
-{"@id":"__imp_load_MapWindowPoints","symbol_ids":["__imp_load_MapWindowPoints"]}
+{"@id":"DdeDisconnect","symbol_ids":["DdeDisconnect"]}
+{"@id":"DestroyWindow","symbol_ids":["DestroyWindow"]}
+{"@id":"RIMSetTestModeStatus","symbol_ids":["RIMSetTestModeStatus"]}
+{"@id":"sub_00024130","symbol_ids":["sub_00024130"]}
+{"@id":"sub_00034448","symbol_ids":["sub_00034448"]}
+{"@id":"sub_0006A504","symbol_ids":["sub_0006A504"]}
+{"@id":"sub_00070978","symbol_ids":["sub_00070978"]}

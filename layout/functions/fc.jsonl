@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":51648,"/size":112,"@id":"AppendMenuA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35664,"/size":64,"@id":"DestroyCaret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99712,"/size":80,"@id":"InitializeTouchInjection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20290,"/size":139,"@id":"__imp_load_GetKeyboardInputThreadId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13379,"/size":18,"@id":"__imp_load_GetMenuItemRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14612,"/size":18,"@id":"__imp_load_PostThreadMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115168,"/size":139,"@id":"AppendMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404576,"/size":7,"@id":"DestroyCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358528,"/size":76,"@id":"GetPointerPenInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476368,"/size":6,"@id":"InitializeTouchInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75648,"/size":1179,"@id":"sub_00012780"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153300,"/size":35,"@id":"sub_000256D4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580908,"/size":355,"@id":"sub_0008DD2C"}

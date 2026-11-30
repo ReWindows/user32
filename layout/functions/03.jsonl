@@ -1,5 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":97824,"/size":64,"@id":"GetDpiForSystem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50208,"/size":112,"@id":"RegisterHotKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33373,"/size":19,"@id":"__imp_load_GetPointerType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34638,"/size":18,"@id":"__imp_load_InjectPointerInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32536,"/size":18,"@id":"__imp_load_SetProcessDpiAwarenessInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":641904,"/size":33,"@id":"#ordinal2645"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34336,"/size":155,"@id":"GetDpiForSystem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":631184,"/size":12,"@id":"IMPSetIMEW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477584,"/size":6,"@id":"RegisterCloakedNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477664,"/size":6,"@id":"RegisterHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248944,"/size":39,"@id":"sub_0003CC70"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369392,"/size":168,"@id":"sub_0005A2F0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462980,"/size":165,"@id":"sub_00071084"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527668,"/size":325,"@id":"sub_00080D34"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538980,"/size":73,"@id":"sub_00083964"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661824,"/size":13,"@id":"sub_000A1940"}

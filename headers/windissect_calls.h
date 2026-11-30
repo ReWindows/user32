@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 133620418U || rva >= image_size) return nullptr;
+if (live_timestamp != 1331720816U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,41 +34,6 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "f310202db69ed33508ea05a645b742eb7e9deb6aec67cf22591a71458dc2cf54"; }
-
-// RVA 0x1955C; ?MBToWCSEx@@YAHGPEBDHPEAPEAGHH@Z; PDB internal.
-[[nodiscard]] inline std::int32_t global_MBToWCSEx(std::uint16_t p0, const void* p1, std::int32_t p2, void* p3, std::int32_t p4, std::int32_t p5) {
-    using Fn = std::int32_t (*)(std::uint16_t, const void*, std::int32_t, void*, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1955CU)));
-    return target(p0, p1, p2, p3, p4, p5);
-}
-
-// RVA 0x19628; ?UserRtlFreeMem@@YAXPEAX@Z; PDB internal.
-inline void global_UserRtlFreeMem(void* p0) {
-    using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x19628U)));
-    target(p0);
-}
-
-// RVA 0x1965C; ?WCSToMBEx@@YAHGPEBGHPEAPEADHH@Z; PDB internal.
-[[nodiscard]] inline std::int32_t global_WCSToMBEx(std::uint16_t p0, const void* p1, std::int32_t p2, void* p3, std::int32_t p4, std::int32_t p5) {
-    using Fn = std::int32_t (*)(std::uint16_t, const void*, std::int32_t, void*, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1965CU)));
-    return target(p0, p1, p2, p3, p4, p5);
-}
-
-// RVA 0x19738; ?wvsprintfA_worker@@YAHPEADPEBD0@Z; PDB internal.
-[[nodiscard]] inline std::int32_t global_wvsprintfA_worker(void* p0, const void* p1, void* p2) {
-    using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x19738U)));
-    return target(p0, p1, p2);
-}
-
-// RVA 0x19E14; ?wvsprintfW_worker@@YAHPEAGPEBGPEAD@Z; PDB internal.
-[[nodiscard]] inline std::int32_t global_wvsprintfW_worker(void* p0, const void* p1, void* p2) {
-    using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x19E14U)));
-    return target(p0, p1, p2);
-}
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "0b8dc6b207518f8f4ce6d134530a23d957b97f1a0b188a357997e4ddf343e6c3"; }
 
 } // namespace windissect_calls

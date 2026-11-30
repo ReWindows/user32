@@ -1,4 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":86304,"/size":80,"@id":"IsWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32518,"/size":18,"@id":"__imp_load_IsProcessDPIAware"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26278,"/size":18,"@id":"__imp_load_UnhookWindowsHookEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26800,"/size":18,"@id":"__imp_load_WindowFromPhysicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476272,"/size":6,"@id":"ImpersonateDdeClientWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82352,"/size":367,"@id":"IsWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477136,"/size":6,"@id":"QuerySendMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92416,"/size":1190,"@id":"sub_00016900"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134500,"/size":171,"@id":"sub_00020D64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143264,"/size":12,"@id":"sub_00022FA0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150640,"/size":308,"@id":"sub_00024C70"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180264,"/size":135,"@id":"sub_0002C028"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223204,"/size":952,"@id":"sub_000367E4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326000,"/size":187,"@id":"sub_0004F970"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353848,"/size":43,"@id":"sub_00056638"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514600,"/size":420,"@id":"sub_0007DA28"}
+{"/cfg_edges":[],"/instructions":[],"/rva":662546,"/size":28,"@id":"sub_000A1C12"}

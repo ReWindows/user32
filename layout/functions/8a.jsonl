@@ -1,4 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":51968,"/size":128,"@id":"CheckMenuRadioItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56848,"/size":64,"@id":"GetMessagePos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22073,"/size":18,"@id":"__imp_load_OffsetRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17577,"/size":18,"@id":"__imp_load_ScrollDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121216,"/size":459,"@id":"CheckMenuRadioItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365648,"/size":220,"@id":"CsrBroadcastSystemMessageExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":637408,"/size":14,"@id":"GetCurrentMonitorTopologyId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361136,"/size":7,"@id":"GetMessagePos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13544,"/size":229,"@id":"sub_000034E8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434260,"/size":134,"@id":"sub_0006A054"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516248,"/size":76,"@id":"sub_0007E098"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540468,"/size":38,"@id":"sub_00083F34"}
+{"/cfg_edges":[],"/instructions":[],"/rva":644640,"/size":72,"@id":"sub_0009D620"}
+{"/cfg_edges":[],"/instructions":[],"/rva":645104,"/size":164,"@id":"sub_0009D7F0"}

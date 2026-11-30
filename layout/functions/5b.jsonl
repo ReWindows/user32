@@ -1,6 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":77744,"/size":96,"@id":"GetMonitorInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22164,"/size":84,"@id":"IsDeferredDesktopRotationPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24900,"/size":205,"@id":"IsRegisterForTooltipDismissNotificationPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57680,"/size":112,"@id":"PostMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16785,"/size":18,"@id":"__imp_load_GetClipboardFormatNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10702,"/size":18,"@id":"__imp_load_LoadAcceleratorsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365584,"/size":43,"@id":"BroadcastSystemMessageExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88608,"/size":298,"@id":"GetMonitorInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155616,"/size":415,"@id":"PostMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302520,"/size":225,"@id":"sub_00049DB8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351116,"/size":136,"@id":"sub_00055B8C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417440,"/size":2895,"@id":"sub_00065EA0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425392,"/size":185,"@id":"sub_00067DB0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":637808,"/size":192,"@id":"sub_0009BB70"}
+{"/cfg_edges":[],"/instructions":[],"/rva":652912,"/size":316,"@id":"sub_0009F670"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660064,"/size":28,"@id":"sub_000A1260"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661130,"/size":85,"@id":"sub_000A168A"}

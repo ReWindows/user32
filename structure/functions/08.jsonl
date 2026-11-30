@@ -1,4 +1,7 @@
-{"@id":"#ordinal2688","symbol_ids":["#ordinal2688","RegisterTouchpadCapableThread_Forwarder"]}
-{"@id":"SetWindowLongA","symbol_ids":["SetWindowLongA","SetWindowLongA_Forwarder"]}
-{"@id":"__imp_load_EnumWindows","symbol_ids":["__imp_load_EnumWindows"]}
-{"@id":"__imp_load_SetCursorPos","symbol_ids":["__imp_load_SetCursorPos"]}
+{"@id":"GetWinStationInfo","symbol_ids":["GetWinStationInfo"]}
+{"@id":"SetWindowLongA","symbol_ids":["SetWindowLongA"]}
+{"@id":"sub_0001D34C","symbol_ids":["sub_0001D34C"]}
+{"@id":"sub_00033AD0","symbol_ids":["sub_00033AD0"]}
+{"@id":"sub_000442F0","symbol_ids":["sub_000442F0"]}
+{"@id":"sub_000614C0","symbol_ids":["sub_000614C0"]}
+{"@id":"sub_00085540","symbol_ids":["sub_00085540"]}

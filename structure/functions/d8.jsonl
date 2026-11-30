@@ -1,7 +1,8 @@
-{"@id":"IsCallMsgFilterAPresent","symbol_ids":["IsCallMsgFilterAPresent","IsCallMsgFilterWPresent","IsDispatchMessageAPresent","IsDispatchMessageWPresent","IsGetMessageAPresent","IsGetMessageWPresent","IsGetQueueStatusPresent","IsInSendMessageExPresent","IsInSendMessagePresent","IsPeekMessageAPresent","IsPeekMessageWPresent","IsPostMessageAPresent","IsPostMessageWPresent","IsPostQuitMessagePresent","IsPostThreadMessageAPresent","IsPostThreadMessageWPresent","IsRegisterWindowMessageAPresent","IsRegisterWindowMessageWPresent","IsSendMessageAPresent","IsSendMessageCallbackWPresent","IsSendMessageTimeoutAPresent","IsSendMessageTimeoutWPresent","IsSendMessageWPresent","IsSetMessageExtraInfoPresent","IsSetMessageQueuePresent","IsTranslateMessagePresent"]}
-{"@id":"IsDialogMessageW","symbol_ids":["IsDialogMessageW","IsDialogMessageW_Forwarder"]}
-{"@id":"LoadKeyboardLayoutA","symbol_ids":["LoadKeyboardLayoutA","LoadKeyboardLayoutA_Forwarder"]}
-{"@id":"__imp_load_CheckProcessForClipboardAccess","symbol_ids":["__imp_load_CheckProcessForClipboardAccess"]}
-{"@id":"__imp_load_CountClipboardFormats","symbol_ids":["__imp_load_CountClipboardFormats"]}
-{"@id":"__imp_load_LoadRemoteFonts","symbol_ids":["__imp_load_LoadRemoteFonts"]}
-{"@id":"__imp_load_TabbedTextOutW","symbol_ids":["__imp_load_TabbedTextOutW"]}
+{"@id":"#ordinal2703","symbol_ids":["#ordinal2703"]}
+{"@id":"IsDialogMessageW","symbol_ids":["IsDialogMessageW"]}
+{"@id":"LoadKeyboardLayoutA","symbol_ids":["LoadKeyboardLayoutA"]}
+{"@id":"sub_0000663C","symbol_ids":["sub_0000663C"]}
+{"@id":"sub_00006AF0","symbol_ids":["sub_00006AF0"]}
+{"@id":"sub_00088C98","symbol_ids":["sub_00088C98"]}
+{"@id":"sub_0009B7B4","symbol_ids":["sub_0009B7B4"]}
+{"@id":"sub_000A1036","symbol_ids":["sub_000A1036"]}

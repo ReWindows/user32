@@ -1,3 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":65040,"/size":64,"@id":"ReleaseDwmHitTestWaiters"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66928,"/size":128,"@id":"WinHelpA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15034,"/size":18,"@id":"__imp_load_PeekMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397104,"/size":166,"@id":"#ordinal2002"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477808,"/size":6,"@id":"ReleaseDwmHitTestWaiters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536960,"/size":1176,"@id":"WinHelpA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163896,"/size":957,"@id":"sub_00028038"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164860,"/size":959,"@id":"sub_000283FC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307416,"/size":2504,"@id":"sub_0004B0D8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354896,"/size":153,"@id":"sub_00056A50"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472388,"/size":10,"@id":"sub_00073544"}
+{"/cfg_edges":[],"/instructions":[],"/rva":598716,"/size":255,"@id":"sub_000922BC"}

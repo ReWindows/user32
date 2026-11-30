@@ -1,1 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":13541,"/size":18,"@id":"__imp_load_LoadMenuIndirectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37104,"/size":84,"@id":"sub_000090F0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75264,"/size":70,"@id":"sub_00012600"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102208,"/size":2800,"@id":"sub_00018F40"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142664,"/size":131,"@id":"sub_00022D48"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150960,"/size":108,"@id":"sub_00024DB0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181104,"/size":41,"@id":"sub_0002C370"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263496,"/size":753,"@id":"sub_00040548"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513720,"/size":201,"@id":"sub_0007D6B8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":643648,"/size":179,"@id":"sub_0009D240"}
+{"/cfg_edges":[],"/instructions":[],"/rva":646336,"/size":158,"@id":"sub_0009DCC0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657320,"/size":54,"@id":"sub_000A07A8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659039,"/size":6,"@id":"sub_000A0E5F"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661677,"/size":21,"@id":"sub_000A18AD"}

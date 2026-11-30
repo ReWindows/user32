@@ -1,7 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":37648,"/size":96,"@id":"CheckDlgButton"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24112,"/size":18,"@id":"__imp_load_ChangeDisplaySettingsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16376,"/size":18,"@id":"__imp_load_DrawTextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7508,"/size":18,"@id":"__imp_load_GetDlgItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21688,"/size":18,"@id":"__imp_load_RegisterRawInputDevices"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21983,"/size":18,"@id":"__imp_load_SetRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28407,"/size":18,"@id":"__imp_load_SetWindowLongPtrA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":641296,"/size":366,"@id":"#ordinal2641"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474480,"/size":6,"@id":"#ordinal2651"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478000,"/size":6,"@id":"#ordinal2805"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425088,"/size":52,"@id":"CheckDlgButton"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477312,"/size":6,"@id":"RIMGetSourceProcessId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157936,"/size":153,"@id":"sub_000268F0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270728,"/size":89,"@id":"sub_00042188"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299568,"/size":78,"@id":"sub_00049230"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329096,"/size":210,"@id":"sub_00050588"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390460,"/size":355,"@id":"sub_0005F53C"}

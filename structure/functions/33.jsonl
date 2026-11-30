@@ -1,6 +1,10 @@
-{"@id":"#ordinal2610","symbol_ids":["#ordinal2610","CompositionInputSinkViewInstanceIdFromPoint_Forwarder"]}
-{"@id":"GetMenuDefaultItem","symbol_ids":["GetMenuDefaultItem","GetMenuDefaultItem_Forwarder"]}
-{"@id":"__delayLoadHelper2","symbol_ids":["__delayLoadHelper2"]}
-{"@id":"__imp_load_GetModernAppWindow","symbol_ids":["__imp_load_GetModernAppWindow"]}
-{"@id":"__imp_load_GetTabbedTextExtentA","symbol_ids":["__imp_load_GetTabbedTextExtentA"]}
-{"@id":"__imp_load_UnregisterClassA","symbol_ids":["__imp_load_UnregisterClassA"]}
+{"@id":"#ordinal2610","symbol_ids":["#ordinal2610"]}
+{"@id":"GetMenuDefaultItem","symbol_ids":["GetMenuDefaultItem"]}
+{"@id":"InputSpaceRegionFromPoint","symbol_ids":["InputSpaceRegionFromPoint"]}
+{"@id":"sub_000042DC","symbol_ids":["sub_000042DC"]}
+{"@id":"sub_0004E5F0","symbol_ids":["sub_0004E5F0"]}
+{"@id":"sub_00050F6C","symbol_ids":["sub_00050F6C"]}
+{"@id":"sub_000612CC","symbol_ids":["sub_000612CC"]}
+{"@id":"sub_00069370","symbol_ids":["sub_00069370"]}
+{"@id":"sub_0006A4A8","symbol_ids":["sub_0006A4A8"]}
+{"@id":"sub_00086698","symbol_ids":["sub_00086698"]}
