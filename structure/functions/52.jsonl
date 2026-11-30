@@ -1,4 +1,8 @@
-{"@id":"GetNextDlgTabItem","symbol_ids":["GetNextDlgTabItem","GetNextDlgTabItem_Forwarder"]}
-{"@id":"MapWindowPoints","symbol_ids":["MapWindowPoints","MapWindowPoints_Forwarder"]}
-{"@id":"__imp_load_GetWindowTextA","symbol_ids":["__imp_load_GetWindowTextA"]}
-{"@id":"__imp_load_MonitorFromWindow","symbol_ids":["__imp_load_MonitorFromWindow"]}
+{"@id":"?InternalFindWindowExA@@YAPEAUHWND__@@PEAU1@0PEBD1K@Z","symbol_ids":["?InternalFindWindowExA@@YAPEAUHWND__@@PEAU1@0PEBD1K@Z","InternalFindWindowExA"]}
+{"@id":"?SetLastDDEMLError@@YAXPEAUtagCL_INSTANCE_INFO@@K@Z","symbol_ids":["?SetLastDDEMLError@@YAXPEAUtagCL_INSTANCE_INFO@@K@Z"]}
+{"@id":"?ShiftMenuIDs@@YAXPEAUtagWND@@0@Z","symbol_ids":["?ShiftMenuIDs@@YAXPEAUtagWND@@0@Z","ShiftMenuIDs"]}
+{"@id":"?StringDuplicateW@@YAPEAGPEBG@Z","symbol_ids":["?StringDuplicateW@@YAPEAGPEBG@Z"]}
+{"@id":"GetNextDlgTabItem","symbol_ids":["GetNextDlgTabItem"]}
+{"@id":"MapWindowPoints","symbol_ids":["MapWindowPoints"]}
+{"@id":"NtRIMSetTestModeStatus","symbol_ids":["NtRIMSetTestModeStatus","RIMSetTestModeStatus"]}
+{"@id":"__fnSENTDDEMSG","symbol_ids":["__fnSENTDDEMSG"]}
