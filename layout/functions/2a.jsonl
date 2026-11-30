@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":159376,"/size":224,"@id":"?AppModelPolicy_GetPolicy_Internal@@YAJPEAXW4AppModelPolicy_Type@@PEAW4AppModelPolicy_PolicyValue@@PEAU_PS_PKG_CLAIM@@PEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194928,"/size":240,"@id":"?GetCascadeWindowPos@@YAXPEBUtagRECT@@HPEAU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194912,"/size":240,"@id":"?GetCascadeWindowPos@@YAXPEBUtagRECT@@HPEAU1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158892,"/size":52,"@id":"?IsMetaFile@@YAHPEAUHDC__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498804,"/size":244,"@id":"?UpdateLinkIfChanged@@YAHPEAUtagADVISE_LINK@@PEAUtagXACT_INFO@@PEAUtagCONV_INFO@@0PEAHK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319696,"/size":80,"@id":"GetPointerFramePenInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517808,"/size":64,"@id":"OpenIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498788,"/size":244,"@id":"?UpdateLinkIfChanged@@YAHPEAUtagADVISE_LINK@@PEAUtagXACT_INFO@@PEAUtagCONV_INFO@@0PEAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319680,"/size":80,"@id":"GetPointerFramePenInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517792,"/size":64,"@id":"OpenIcon"}
 {"/cfg_edges":[],"/instructions":[],"/rva":181488,"/size":128,"@id":"SetClassLongPtrW"}

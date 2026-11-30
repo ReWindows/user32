@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":182816,"/size":16,"@id":"?DefaultPostDispatchProc@@YAX_JPEBUtagMSG@@1PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422576,"/size":332,"@id":"?FreeDDEData@@YAXPEAXHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314156,"/size":36,"@id":"?GestureIDFromWParam@@YAK_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445916,"/size":624,"@id":"?xxxLbDir@@YAHPEAUtagLBIV@@IPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356960,"/size":48,"@id":"GetDialogControlDpiChangeBehavior"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212784,"/size":16,"@id":"NtUserUnregisterUserApiHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472992,"/size":80,"@id":"OemToCharBuffW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422560,"/size":332,"@id":"?FreeDDEData@@YAXPEAXHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314140,"/size":36,"@id":"?GestureIDFromWParam@@YAK_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445900,"/size":624,"@id":"?xxxLbDir@@YAHPEAUtagLBIV@@IPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356944,"/size":48,"@id":"GetDialogControlDpiChangeBehavior"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212768,"/size":16,"@id":"NtUserUnregisterUserApiHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472976,"/size":80,"@id":"OemToCharBuffW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168160,"/size":80,"@id":"ToUnicodeEx"}

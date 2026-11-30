@@ -1,7 +1,7 @@
-{"/rva":353980,"/size":276,"/vaddr":6442804924,"@id":"?_ClientFreeDDEHandle@@YAHPEAXK@Z"}
+{"/rva":353964,"/size":276,"/vaddr":6442804908,"@id":"?_ClientFreeDDEHandle@@YAHPEAXK@Z"}
 {"/rva":694512,"/size":0,"/vaddr":6443145456,"@id":"?g_systemCallFilterId@@3KA"}
 {"/rva":151776,"/size":32,"/vaddr":6442602720,"@id":"DrainThreadCoreMessagingCompletions"}
-{"/rva":202784,"/size":32,"/vaddr":6442653728,"@id":"DrawMenuBar"}
+{"/rva":202768,"/size":32,"/vaddr":6442653712,"@id":"DrawMenuBar"}
 {"/rva":156576,"/size":48,"/vaddr":6442607520,"@id":"GetClassNameW"}
 {"/rva":7284,"/size":60,"/vaddr":6442458228,"@id":"GetResizableBorderWidthForDpi"}
 {"/rva":562456,"/size":0,"/vaddr":6443013400,"@id":"__imp_AcquireSRWLockExclusive"}

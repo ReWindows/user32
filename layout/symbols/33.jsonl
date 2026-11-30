@@ -1,11 +1,11 @@
-{"/rva":208464,"/size":0,"/vaddr":6442659408,"@id":"#ordinal2610"}
+{"/rva":208448,"/size":0,"/vaddr":6442659392,"@id":"#ordinal2610"}
 {"/rva":576240,"/size":0,"/vaddr":6443027184,"@id":"??_C@_1GM@NAACKPOG@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4?$AAm?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?4?$AAc?$AAo?$AAm?$AA?1?$AAS?$AAM?$AAI@"}
-{"/rva":338448,"/size":796,"/vaddr":6442789392,"@id":"?ConnectConv@@YAPEAUtagCL_CONV_INFO@@PEAUtagCL_INSTANCE_INFO@@GGPEAUHWND__@@1PEAUtagCONVCONTEXT@@PEAUHCONVLIST__@@K@Z"}
+{"/rva":338432,"/size":796,"/vaddr":6442789376,"@id":"?ConnectConv@@YAPEAUtagCL_CONV_INFO@@PEAUtagCL_INSTANCE_INFO@@GGPEAUHWND__@@1PEAUtagCONVCONTEXT@@PEAUHCONVLIST__@@K@Z"}
 {"/rva":136416,"/size":0,"/vaddr":6442587360,"@id":"?DT_InitDrawTextInfo@@YAHPEAUHDC__@@PEAUtagRECT@@IPEAUDRAWTEXTDATA@@PEAUtagDRAWTEXTPARAMS@@@Z"}
 {"/rva":139280,"/size":496,"/vaddr":6442590224,"@id":"?Scale3232@@YAXPEAKPEAEJHHHH1JHHJ@Z"}
-{"/rva":515168,"/size":144,"/vaddr":6442966112,"@id":"?WowGetDefWindowProcBits@@YAGPEAEG@Z"}
+{"/rva":515152,"/size":144,"/vaddr":6442966096,"@id":"?WowGetDefWindowProcBits@@YAGPEAEG@Z"}
 {"/rva":41492,"/size":108,"/vaddr":6442492436,"@id":"?WowGetModuleHandle@@YAPEAUHINSTANCE__@@PEBG@Z"}
-{"/rva":435412,"/size":552,"/vaddr":6442886356,"@id":"?xxxLBPaint@@YAXPEAUtagLBIV@@PEAUHDC__@@PEAUtagRECT@@@Z"}
+{"/rva":435396,"/size":552,"/vaddr":6442886340,"@id":"?xxxLBPaint@@YAXPEAUtagLBIV@@PEAUHDC__@@PEAUtagRECT@@@Z"}
 {"/rva":110608,"/size":64,"/vaddr":6442561552,"@id":"GetMenuDefaultItem"}
 {"/procedure_size":403,"/rva":78300,"/size":403,"/vaddr":6442529244,"@id":"ImeSystemHandler"}
 {"/rva":698576,"/size":0,"/vaddr":6443149520,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxudrmwldhUxlivUmgfhviUxorvmgUwzbglmzUlyquivUznwGEUkivxlnkOlyq@user32"}
@@ -15,4 +15,4 @@
 {"/rva":567536,"/size":0,"/vaddr":6443018480,"@id":"__imp_NtUserEnableWindowGroupPolicy"}
 {"/rva":564168,"/size":0,"/vaddr":6443015112,"@id":"__imp_NtUserGetWOWClass"}
 {"/rva":567216,"/size":0,"/vaddr":6443018160,"@id":"__imp_NtUserMagGetContextInformation"}
-{"/rva":189928,"/size":88,"/vaddr":6442640872,"@id":"xxxMNCanClose"}
+{"/rva":189912,"/size":88,"/vaddr":6442640856,"@id":"xxxMNCanClose"}

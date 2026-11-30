@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":181968,"/size":32,"@id":"#ordinal2577"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58736,"/size":56,"@id":"?AcquireGlobalGdiResources@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205236,"/size":107,"@id":"?AppendReason@@YAHPEAU_REASONDATA@@PEAU_REASON@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205220,"/size":107,"@id":"?AppendReason@@YAHPEAU_REASONDATA@@PEAU_REASON@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133388,"/size":372,"@id":"?BuildHwndList@@YAKPEAUHDESK__@@PEAUHWND__@@HHKPEAPEAU_tagHWNDCACHE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185424,"/size":135,"@id":"?ChildMinMaxInfo@@YAXPEAUtagWND@@PEAUtagMINMAXINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185408,"/size":135,"@id":"?ChildMinMaxInfo@@YAXPEAUtagWND@@PEAUtagMINMAXINFO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53932,"/size":106,"@id":"?LookupIconIdFromDirectoryWorker@@YAHPEAEHHHKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214324,"/size":24,"@id":"?Pel32Checked@@YAKPEAEI0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214308,"/size":24,"@id":"?Pel32Checked@@YAKPEAEI0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170032,"/size":80,"@id":"OpenDesktopW"}

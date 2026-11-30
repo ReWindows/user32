@@ -1,14 +1,14 @@
-{"/rva":208384,"/size":0,"/vaddr":6442659328,"@id":"#ordinal2563"}
+{"/rva":208368,"/size":0,"/vaddr":6442659312,"@id":"#ordinal2563"}
 {"/rva":579352,"/size":0,"/vaddr":6443030296,"@id":"??_C@_01IDAFKMJL@_?$AA@"}
 {"/rva":583256,"/size":0,"/vaddr":6443034200,"@id":"??_C@_0CH@GIPDFHMA@?$HL51B76210?97912?943EC?9948A?9BF867C0@"}
-{"/rva":185920,"/size":80,"/vaddr":6442636864,"@id":"?MDIClientWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/rva":417952,"/size":268,"/vaddr":6442868896,"@id":"?MLUndo@@YAHPEAUtagED@@@Z"}
+{"/rva":185904,"/size":80,"/vaddr":6442636848,"@id":"?MDIClientWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":417936,"/size":268,"/vaddr":6442868880,"@id":"?MLUndo@@YAHPEAUtagED@@@Z"}
 {"/rva":173776,"/size":64,"/vaddr":6442624720,"@id":"?RealSetWindowRgn@@YAHPEAUHWND__@@PEAUHRGN__@@H@Z"}
 {"/rva":108960,"/size":0,"/vaddr":6442559904,"@id":"?StringCchCopyNW@@YAJPEAG_KPEBG1@Z"}
 {"/rva":175088,"/size":0,"/vaddr":6442626032,"@id":"?ValidateCHandle@@YA_KPEAXKK@Z"}
 {"/rva":102160,"/size":0,"/vaddr":6442553104,"@id":"?_PeekMessage@@YAHPEAUtagMSG@@PEAUHWND__@@IIIIH@Z"}
-{"/rva":212512,"/size":0,"/vaddr":6442663456,"@id":"NtUserShowScrollBar"}
-{"/rva":212112,"/size":16,"/vaddr":6442663056,"@id":"SetMagnificationLensCtxInformation"}
+{"/rva":212496,"/size":0,"/vaddr":6442663440,"@id":"NtUserShowScrollBar"}
+{"/rva":212096,"/size":16,"/vaddr":6442663040,"@id":"SetMagnificationLensCtxInformation"}
 {"/rva":173600,"/size":176,"/vaddr":6442624544,"@id":"__ClientFreeLibrary"}
 {"/rva":562320,"/size":0,"/vaddr":6443013264,"@id":"__imp_CharLowerBuffA"}
 {"/rva":561456,"/size":0,"/vaddr":6443012400,"@id":"__imp_LocalFree"}
@@ -17,4 +17,4 @@
 {"/rva":564208,"/size":0,"/vaddr":6443015152,"@id":"__imp_NtUserNotifyWinEvent"}
 {"/rva":563144,"/size":0,"/vaddr":6443014088,"@id":"__imp_RtlInitializeCriticalSection"}
 {"/rva":562496,"/size":0,"/vaddr":6443013440,"@id":"__imp_Sleep"}
-{"/procedure_size":68,"/rva":220874,"/size":68,"/vaddr":6442671818,"@id":"`UserCallWinProc'::`1'::fin$0"}
+{"/procedure_size":68,"/rva":220858,"/size":68,"/vaddr":6442671802,"@id":"`UserCallWinProc'::`1'::fin$0"}

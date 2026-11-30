@@ -1,12 +1,12 @@
 {"/rva":33088,"/size":0,"/vaddr":6442484032,"@id":"?PrivateEnumProc@@YAHPEAUHINSTANCE__@@PEBG1_J@Z"}
 {"/rva":182464,"/size":32,"/vaddr":6442633408,"@id":"DwmLockScreenUpdates"}
-{"/rva":202944,"/size":32,"/vaddr":6442653888,"@id":"EmptyClipboardStub"}
-{"/rva":210768,"/size":16,"/vaddr":6442661712,"@id":"NtUserIsMouseInputEnabled"}
-{"/rva":212832,"/size":16,"/vaddr":6442663776,"@id":"NtUserUpdateWindowTrackingInfo"}
+{"/rva":202928,"/size":32,"/vaddr":6442653872,"@id":"EmptyClipboardStub"}
+{"/rva":210752,"/size":16,"/vaddr":6442661696,"@id":"NtUserIsMouseInputEnabled"}
+{"/rva":212816,"/size":16,"/vaddr":6442663760,"@id":"NtUserUpdateWindowTrackingInfo"}
 {"/procedure_size":44,"/rva":155524,"/size":44,"/vaddr":6442606468,"@id":"QdcCompat::FindModeArrayEntry"}
 {"/rva":180800,"/size":64,"/vaddr":6442631744,"@id":"RtlInitLargeAnsiString"}
-{"/rva":212624,"/size":16,"/vaddr":6442663568,"@id":"SkipPointerFrameMessages"}
-{"/rva":503104,"/size":32,"/vaddr":6442954048,"@id":"WOWFindWindow"}
+{"/rva":212608,"/size":16,"/vaddr":6442663552,"@id":"SkipPointerFrameMessages"}
+{"/rva":503088,"/size":32,"/vaddr":6442954032,"@id":"WOWFindWindow"}
 {"/rva":560248,"/size":0,"/vaddr":6443011192,"@id":"__imp_GdiPrinterThunk"}
 {"/rva":561320,"/size":0,"/vaddr":6443012264,"@id":"__imp_GetLogicalDrives"}
 {"/rva":562816,"/size":0,"/vaddr":6443013760,"@id":"__imp_NtQuerySecurityObject"}

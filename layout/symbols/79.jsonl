@@ -2,13 +2,13 @@
 {"/rva":696904,"/size":0,"/vaddr":6443147848,"@id":"?aInstance@@3PEAPEAXEA"}
 {"/rva":14308,"/size":0,"/vaddr":6442465252,"@id":"?xxxNewITopEx@@YAXPEAUtagLBIV@@HK@Z"}
 {"/rva":162624,"/size":80,"/vaddr":6442613568,"@id":"ConsoleControl"}
-{"/procedure_size":245,"/rva":194232,"/size":245,"/vaddr":6442645176,"@id":"CreateMDIChild"}
+{"/procedure_size":245,"/rva":194216,"/size":245,"/vaddr":6442645160,"@id":"CreateMDIChild"}
 {"/rva":142208,"/size":416,"/vaddr":6442593152,"@id":"GetDlgItem"}
 {"/procedure_size":138,"/rva":168584,"/size":138,"/vaddr":6442619528,"@id":"HashTable<void * __ptr64>::Insert"}
 {"/procedure_size":3578,"/rva":105376,"/size":3578,"/vaddr":6442556320,"@id":"InternalCreateDialog"}
 {"/rva":163712,"/size":48,"/vaddr":6442614656,"@id":"InternalGetWindowText"}
 {"/procedure_size":902,"/rva":42428,"/size":902,"/vaddr":6442493372,"@id":"LoadBmp"}
-{"/rva":202816,"/size":32,"/vaddr":6442653760,"@id":"SetClipboardViewerStub"}
+{"/rva":202800,"/size":32,"/vaddr":6442653744,"@id":"SetClipboardViewerStub"}
 {"/rva":566672,"/size":0,"/vaddr":6443017616,"@id":"__imp_NtIsOneCoreTransformMode"}
 {"/rva":565984,"/size":0,"/vaddr":6443016928,"@id":"__imp_NtSetPointerDeviceInputSpace"}
 {"/rva":563376,"/size":0,"/vaddr":6443014320,"@id":"__imp_RtlReleaseActivationContext"}
