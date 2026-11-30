@@ -1,2 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35472,"/size":288,"@id":"MsgWaitForMultipleObjects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118096,"/size":18,"@id":"__imp_load_GetPointerFrameTimes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366240,"/size":720,"@id":"?GetDialogDpiScaledSize@@YAHPEAUtagWND@@IPEAUtagSIZE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398420,"/size":1656,"@id":"?MLBuildchLines@@YAXPEAUtagED@@KHHPEAJ1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75272,"/size":84,"@id":"?SetThreadDpiAwarenessContextFromWindow@@YAKPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456776,"/size":136,"@id":"?wil_details_NtQueryWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537200,"/size":208,"@id":"GetScrollRange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183264,"/size":64,"@id":"LoadRemoteFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132416,"/size":48,"@id":"MsgWaitForMultipleObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215312,"/size":16,"@id":"NtUserShowWindowAsync"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173520,"/size":112,"@id":"ShutdownBlockReasonCreate"}
