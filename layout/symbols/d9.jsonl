@@ -1,12 +1,12 @@
 {"/rva":208496,"/size":0,"/vaddr":6442659440,"@id":"#ordinal2529"}
 {"/rva":209536,"/size":0,"/vaddr":6442660480,"@id":"#ordinal2559"}
-{"/rva":448660,"/size":168,"/vaddr":6442899604,"@id":"?CItemInWindowVarOwnerDraw@@YAHPEAUtagLBIV@@H@Z"}
+{"/rva":448692,"/size":168,"/vaddr":6442899636,"@id":"?CItemInWindowVarOwnerDraw@@YAHPEAUtagLBIV@@H@Z"}
 {"/rva":169440,"/size":0,"/vaddr":6442620384,"@id":"?CallNext@?$CBaseLocalHook@$03@@UEAA_JH_K_J@Z"}
 {"/rva":122416,"/size":0,"/vaddr":6442573360,"@id":"?CommonCreateWindowStation@@YAPEAUHWINSTA__@@PEAU_UNICODE_STRING@@KKPEAU_SECURITY_ATTRIBUTES@@@Z"}
 {"/rva":206380,"/size":244,"/vaddr":6442657324,"@id":"?GetRemoteInputLanguage@@YAHPEAG0@Z"}
 {"/rva":187584,"/size":100,"/vaddr":6442638528,"@id":"GetMenuState"}
 {"/rva":181888,"/size":80,"/vaddr":6442632832,"@id":"GetTaskmanWindow"}
-{"/rva":540416,"/size":48,"/vaddr":6442991360,"@id":"QueryDisplayConfig2"}
+{"/rva":540448,"/size":48,"/vaddr":6442991392,"@id":"QueryDisplayConfig2"}
 {"/procedure_size":223,"/rva":13596,"/size":223,"/vaddr":6442464540,"@id":"RtlCaptureAnsiString"}
 {"/rva":175424,"/size":48,"/vaddr":6442626368,"@id":"UnhookWindowsHookEx"}
 {"/rva":565888,"/size":0,"/vaddr":6443016832,"@id":"__imp_NtUserSetWindowFeedbackSetting"}

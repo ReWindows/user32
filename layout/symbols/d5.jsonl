@@ -1,7 +1,7 @@
-{"/rva":516864,"/size":0,"/vaddr":6442967808,"@id":"#ordinal2584"}
+{"/rva":516896,"/size":0,"/vaddr":6442967840,"@id":"#ordinal2584"}
 {"/rva":182560,"/size":0,"/vaddr":6442633504,"@id":"?GetNextHook@?$CBaseLocalHook@$02@@UEBAPEAVILocalHook@@XZ"}
-{"/rva":526628,"/size":204,"/vaddr":6442977572,"@id":"?InitClsMenuNameW@@YAHPEAUtagCLSMENUNAME@@PEBGPEAU_IN_STRING@@@Z"}
-{"/rva":463204,"/size":616,"/vaddr":6442914148,"@id":"?MB_CalcDialogSize@@YAXPEAUtagMONITOR@@PEAUHDC__@@PEAU_MSGBOXDATA@@HHHHPEAH333@Z"}
+{"/rva":526660,"/size":204,"/vaddr":6442977604,"@id":"?InitClsMenuNameW@@YAHPEAUtagCLSMENUNAME@@PEBGPEAU_IN_STRING@@@Z"}
+{"/rva":463236,"/size":616,"/vaddr":6442914180,"@id":"?MB_CalcDialogSize@@YAXPEAUtagMONITOR@@PEAUHDC__@@PEAU_MSGBOXDATA@@HHHHPEAH333@Z"}
 {"/procedure_size":251,"/rva":138656,"/size":251,"/vaddr":6442589600,"@id":"DT_GetExtentMinusPrefixes"}
 {"/rva":211360,"/size":16,"/vaddr":6442662304,"@id":"NtUserSendEventMessage"}
 {"/rva":212464,"/size":0,"/vaddr":6442663408,"@id":"NtUserUndelegateInput"}

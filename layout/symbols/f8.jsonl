@@ -2,7 +2,7 @@
 {"/rva":579368,"/size":0,"/vaddr":6443030312,"@id":"??_C@_01IDAFKMJL@_?$AA@"}
 {"/rva":583272,"/size":0,"/vaddr":6443034216,"@id":"??_C@_0CH@GIPDFHMA@?$HL51B76210?97912?943EC?9948A?9BF867C0@"}
 {"/rva":185680,"/size":80,"/vaddr":6442636624,"@id":"?MDIClientWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/rva":418432,"/size":268,"/vaddr":6442869376,"@id":"?MLUndo@@YAHPEAUtagED@@@Z"}
+{"/rva":418464,"/size":268,"/vaddr":6442869408,"@id":"?MLUndo@@YAHPEAUtagED@@@Z"}
 {"/rva":173536,"/size":64,"/vaddr":6442624480,"@id":"?RealSetWindowRgn@@YAHPEAUHWND__@@PEAUHRGN__@@H@Z"}
 {"/rva":108816,"/size":0,"/vaddr":6442559760,"@id":"?StringCchCopyNW@@YAJPEAG_KPEBG1@Z"}
 {"/rva":174848,"/size":0,"/vaddr":6442625792,"@id":"?ValidateCHandle@@YA_KPEAXKK@Z"}
@@ -17,4 +17,4 @@
 {"/rva":564208,"/size":0,"/vaddr":6443015152,"@id":"__imp_NtUserNotifyWinEvent"}
 {"/rva":563160,"/size":0,"/vaddr":6443014104,"@id":"__imp_RtlInitializeCriticalSection"}
 {"/rva":562496,"/size":0,"/vaddr":6443013440,"@id":"__imp_Sleep"}
-{"/procedure_size":68,"/rva":221370,"/size":68,"/vaddr":6442672314,"@id":"`UserCallWinProc'::`1'::fin$0"}
+{"/procedure_size":68,"/rva":221402,"/size":68,"/vaddr":6442672346,"@id":"`UserCallWinProc'::`1'::fin$0"}

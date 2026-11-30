@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":208688,"/size":16,"@id":"#ordinal2510"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490588,"/size":464,"@id":"?AddLink@@YAHPEAUtagCONV_INFO@@GGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511200,"/size":204,"@id":"?RemoveUserWindowProp@UserWindowPropMangerClassW@@SAPEAXPEAUtagWND@@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490620,"/size":464,"@id":"?AddLink@@YAHPEAUtagCONV_INFO@@GGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511232,"/size":204,"@id":"?RemoveUserWindowProp@UserWindowPropMangerClassW@@SAPEAXPEAUtagWND@@PEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5464,"/size":32,"@id":"?SP_Reverse@@YAXPEAD0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310432,"/size":128,"@id":"?_GetClassLong@@YAKPEAUtagWND@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441032,"/size":248,"@id":"?xxxLBoxDrawItem@@YAXPEAUtagLBIV@@HIIPEAUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310464,"/size":128,"@id":"?_GetClassLong@@YAKPEAUtagWND@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441064,"/size":248,"@id":"?xxxLBoxDrawItem@@YAXPEAUtagLBIV@@HIIPEAUtagRECT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170144,"/size":160,"@id":"CheckRadioButton"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73984,"/size":60,"@id":"GetClassLongPtrW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518688,"/size":32,"@id":"SetProcessDefaultLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534976,"/size":96,"@id":"SetWindowTextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518720,"/size":32,"@id":"SetProcessDefaultLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535008,"/size":96,"@id":"SetWindowTextA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159840,"/size":96,"@id":"__fnOUTLPCOMBOBOXINFO"}

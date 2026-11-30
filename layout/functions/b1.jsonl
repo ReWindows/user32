@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":303728,"/size":196,"@id":"?BNMultiDraw@@YAHPEAUHDC__@@_J_KHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430784,"/size":132,"@id":"?Compare@@YAHPEBG0K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303760,"/size":196,"@id":"?BNMultiDraw@@YAHPEAUHDC__@@_J_KHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430816,"/size":132,"@id":"?Compare@@YAHPEBG0K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189048,"/size":500,"@id":"?MDIAddSysMenu@@YAHPEAUHMENU__@@PEAUHWND__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67296,"/size":306,"@id":"?ParseDpiAwareElement@@YA?AW4DPI_MANIFEST_VALUE@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175152,"/size":16,"@id":"CharNextA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221056,"/size":21,"@id":"GetClassLongW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221088,"/size":21,"@id":"GetClassLongW$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210464,"/size":16,"@id":"InvalidateRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211664,"/size":16,"@id":"NtUserSetDialogControlDpiChangeBehavior"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31056,"/size":320,"@id":"WCSToMBEx"}

@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":363704,"/size":300,"@id":"?ECResultStrHandler@@YAHPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363736,"/size":300,"@id":"?ECResultStrHandler@@YAHPEAUtagED@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101460,"/size":60,"@id":"?_BeginIfHookedUserApiHook@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447472,"/size":96,"@id":"DlgDirListW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447504,"/size":96,"@id":"DlgDirListW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134944,"/size":1328,"@id":"DrawTextExWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320928,"/size":80,"@id":"GetPointerTouchInfoHistory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320960,"/size":80,"@id":"GetPointerTouchInfoHistory"}

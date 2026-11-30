@@ -1,11 +1,11 @@
 {"/rva":591360,"/size":0,"/vaddr":6443042304,"@id":"??_C@_1JE@KLMCAJI@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo@"}
-{"/rva":420184,"/size":184,"/vaddr":6442871128,"@id":"?ExtractIconFromICO@@YAIPEAGHHHPEAPEAUHICON__@@I@Z"}
+{"/rva":420216,"/size":184,"/vaddr":6442871160,"@id":"?ExtractIconFromICO@@YAIPEAGHHHPEAPEAUHICON__@@I@Z"}
 {"/rva":111964,"/size":0,"/vaddr":6442562908,"@id":"?LoadNaturalInputHandler@@YAP6A_JPEAUHWND__@@I_K_J@ZXZ"}
 {"/rva":697952,"/size":0,"/vaddr":6443148896,"@id":"?guiContextInfo@@3UPROCESS_UICONTEXT_INFORMATION@@A"}
 {"/rva":698816,"/size":0,"/vaddr":6443149760,"@id":"?pfnWowDlgProcEx@@3P6AHPEAUHWND__@@I_K_JKPEAX@ZEA"}
 {"/rva":642635,"/size":0,"/vaddr":6443093579,"@id":"DefWindowProcW#1"}
 {"/procedure_size":129,"/rva":49640,"/size":129,"/vaddr":6442500584,"@id":"GetCurrentThreadCompositedDpi"}
-{"/rva":517584,"/size":32,"/vaddr":6442968528,"@id":"GetWinStationInfo"}
+{"/rva":517616,"/size":32,"/vaddr":6442968560,"@id":"GetWinStationInfo"}
 {"/rva":177488,"/size":20,"/vaddr":6442628432,"@id":"SetWindowLongA"}
 {"/rva":133616,"/size":96,"/vaddr":6442584560,"@id":"__fnDWORD"}
 {"/rva":564824,"/size":0,"/vaddr":6443015768,"@id":"__imp_NtRIMReadInput"}

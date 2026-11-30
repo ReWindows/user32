@@ -1,4 +1,4 @@
-{"/rva":354492,"/size":276,"/vaddr":6442805436,"@id":"?_ClientFreeDDEHandle@@YAHPEAXK@Z"}
+{"/rva":354524,"/size":276,"/vaddr":6442805468,"@id":"?_ClientFreeDDEHandle@@YAHPEAXK@Z"}
 {"/rva":694624,"/size":0,"/vaddr":6443145568,"@id":"?g_systemCallFilterId@@3KA"}
 {"/rva":151584,"/size":32,"/vaddr":6442602528,"@id":"DrainThreadCoreMessagingCompletions"}
 {"/rva":202544,"/size":32,"/vaddr":6442653488,"@id":"DrawMenuBar"}

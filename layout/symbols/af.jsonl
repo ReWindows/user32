@@ -1,12 +1,12 @@
 {"/rva":208800,"/size":0,"/vaddr":6442659744,"@id":"#ordinal2544"}
-{"/rva":368608,"/size":92,"/vaddr":6442819552,"@id":"?ECAdjustIchNext@@YAKPEAUtagED@@PEADK@Z"}
+{"/rva":368640,"/size":92,"/vaddr":6442819584,"@id":"?ECAdjustIchNext@@YAKPEAUtagED@@PEADK@Z"}
 {"/rva":124884,"/size":0,"/vaddr":6442575828,"@id":"?LoadAndSendWatermarkStrings@@YAHXZ"}
-{"/rva":318496,"/size":32,"/vaddr":6442769440,"@id":"?MenuWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":318528,"/size":32,"/vaddr":6442769472,"@id":"?MenuWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/rva":166268,"/size":0,"/vaddr":6442617212,"@id":"?ScaleDIB@@YAHPEAUtagBITMAPINFOHEADER@@PEAX01J@Z"}
-{"/rva":308404,"/size":120,"/vaddr":6442759348,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
+{"/rva":308436,"/size":120,"/vaddr":6442759380,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
 {"/rva":588420,"/size":0,"/vaddr":6443039364,"@id":"?mpTypeCcmd@@3QBEB"}
-{"/rva":306268,"/size":692,"/vaddr":6442757212,"@id":"?xxxBNPaint@@YAXPEAUtagBUTN@@PEAUHDC__@@@Z"}
-{"/rva":334332,"/size":308,"/vaddr":6442785276,"@id":"?xxxCBPaint@@YAXPEAUtagCBox@@PEAUHDC__@@@Z"}
+{"/rva":306300,"/size":692,"/vaddr":6442757244,"@id":"?xxxBNPaint@@YAXPEAUtagBUTN@@PEAUHDC__@@@Z"}
+{"/rva":334364,"/size":308,"/vaddr":6442785308,"@id":"?xxxCBPaint@@YAXPEAUtagCBox@@PEAUHDC__@@@Z"}
 {"/rva":114720,"/size":128,"/vaddr":6442565664,"@id":"CheckMenuItem"}
 {"/rva":197040,"/size":48,"/vaddr":6442647984,"@id":"FrameRect"}
 {"/rva":165056,"/size":80,"/vaddr":6442616000,"@id":"InSendMessage"}
@@ -19,6 +19,6 @@
 {"/rva":566352,"/size":0,"/vaddr":6443017296,"@id":"__imp_NtUserRegisterTouchHitTestingWindow"}
 {"/rva":565624,"/size":0,"/vaddr":6443016568,"@id":"__imp_NtUserWindowFromDC"}
 {"/rva":212804,"/size":0,"/vaddr":6442663748,"@id":"__tailMerge_api_ms_win_power_setting_l1_1_0_dll"}
-{"/rva":526560,"/size":68,"/vaddr":6442977504,"@id":"__xxxClientUpdateDpi"}
+{"/rva":526592,"/size":68,"/vaddr":6442977536,"@id":"__xxxClientUpdateDpi"}
 {"/rva":182592,"/size":0,"/vaddr":6442633536,"@id":"dummyImmSetCompositionFontW"}
 {"/rva":696864,"/size":0,"/vaddr":6443147808,"@id":"ghmodUserApiHook"}

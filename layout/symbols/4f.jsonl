@@ -1,10 +1,10 @@
 {"/rva":578056,"/size":0,"/vaddr":6443029000,"@id":"??_C@_0O@EDFBNPJF@ImmIMPGetIMEA?$AA@"}
 {"/rva":132268,"/size":0,"/vaddr":6442583212,"@id":"?ImeBroadCastMsg@@YAHPEAUtagIMEUI@@I_K_J@Z"}
-{"/rva":310560,"/size":100,"/vaddr":6442761504,"@id":"?InitDst8@@YAXPEAUtagBITMAPINFOHEADER@@@Z"}
+{"/rva":310592,"/size":100,"/vaddr":6442761536,"@id":"?InitDst8@@YAXPEAUtagBITMAPINFOHEADER@@@Z"}
 {"/rva":67140,"/size":0,"/vaddr":6442518084,"@id":"?InitInstrument@@YAHPEAK@Z"}
-{"/rva":492772,"/size":184,"/vaddr":6442943716,"@id":"?LoadAvrt@@YAHXZ"}
+{"/rva":492804,"/size":184,"/vaddr":6442943748,"@id":"?LoadAvrt@@YAHXZ"}
 {"/rva":5560,"/size":0,"/vaddr":6442456504,"@id":"?_EndDManipHook@@YAXXZ"}
-{"/rva":348976,"/size":32,"/vaddr":6442799920,"@id":"DdeInitializeA"}
+{"/rva":349008,"/size":32,"/vaddr":6442799952,"@id":"DdeInitializeA"}
 {"/rva":202512,"/size":32,"/vaddr":6442653456,"@id":"GetClipboardOwnerStub"}
 {"/rva":200944,"/size":128,"/vaddr":6442651888,"@id":"ModifyMenuW"}
 {"/rva":209408,"/size":16,"/vaddr":6442660352,"@id":"NtUserGetKeyboardLayoutList"}

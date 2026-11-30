@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":208768,"/size":16,"@id":"#ordinal2615"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336560,"/size":112,"@id":"?CBNcCreateHandler@@YAJPEAUtagCBox@@PEAUtagWND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":432808,"/size":60,"@id":"?LBTermDC@@YAXPEAUtagLBIV@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336592,"/size":112,"@id":"?CBNcCreateHandler@@YAJPEAUtagCBox@@PEAUtagWND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432840,"/size":60,"@id":"?LBTermDC@@YAXPEAUtagLBIV@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6040,"/size":100,"@id":"?TSFRangeFromEvent@@YAKKW4TSFLocality@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8992,"/size":34,"@id":"?xxxLBoxDoDeleteItems@@YAXPEAUtagLBIV@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548944,"/size":72,"@id":"GetPrimaryMonitorWorkRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548976,"/size":72,"@id":"GetPrimaryMonitorWorkRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166800,"/size":96,"@id":"GetShellWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101260,"/size":140,"@id":"_AdjustWindowRectEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214866,"/size":21,"@id":"`SmartStretchDIBits'::`1'::filt$0"}

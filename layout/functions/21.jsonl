@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":480224,"/size":272,"@id":"?ClRespExecuteAck@@YAHPEAUtagXACT_INFO@@I_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480256,"/size":272,"@id":"?ClRespExecuteAck@@YAHPEAUtagXACT_INFO@@I_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49844,"/size":139,"@id":"?GetWindowFrameMetricForDpiWithCompatFlags2@@YAHHIK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465476,"/size":200,"@id":"?MB_GetMaxButtonSize@@YAGPEAUHDC__@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465508,"/size":200,"@id":"?MB_GetMaxButtonSize@@YAGPEAUHDC__@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8880,"/size":16,"@id":"CharPrevA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209456,"/size":16,"@id":"GetListBoxInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209888,"/size":16,"@id":"GetSystemMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536160,"/size":501,"@id":"SdcCompat::ConvertDisplayConfigToInternalPaths"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525744,"/size":96,"@id":"__fnKEYBOARDCORRECTIONCALLOUT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536192,"/size":501,"@id":"SdcCompat::ConvertDisplayConfigToInternalPaths"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525776,"/size":96,"@id":"__fnKEYBOARDCORRECTIONCALLOUT"}

@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":104804,"/size":100,"@id":"?CallNaturalInputHandler@@YA_JPEAUHWND__@@I_K_JH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166976,"/size":16,"@id":"?RealSetScrollInfo@@YAHPEAUHWND__@@HPEBUtagSCROLLINFO@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":414392,"/size":188,"@id":"?SLPaste@@YAXPEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":533120,"/size":48,"@id":"BroadcastSystemMessageExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":533776,"/size":288,"@id":"GetRawInputDeviceInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414424,"/size":188,"@id":"?SLPaste@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533152,"/size":48,"@id":"BroadcastSystemMessageExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533808,"/size":288,"@id":"GetRawInputDeviceInfoA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157728,"/size":64,"@id":"InvertRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121052,"/size":244,"@id":"LoadPreloadKeyboardLayouts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530704,"/size":32,"@id":"UnregisterTouchWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530736,"/size":32,"@id":"UnregisterTouchWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198144,"/size":80,"@id":"__fnHkINLPCBTACTIVATESTRUCT"}

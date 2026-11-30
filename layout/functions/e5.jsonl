@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":542496,"/size":144,"@id":"?RemoveOverlaps@@YAXPEAUtagRECT@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542528,"/size":144,"@id":"?RemoveOverlaps@@YAXPEAUtagRECT@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178120,"/size":201,"@id":"?RtlCaptureLargeAnsiString@@YAHPEAU_LARGE_IN_STRING@@PEBDH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":305780,"/size":236,"@id":"?xxxBNInitDC@@YAPEAUHBRUSH__@@PEAUtagBUTN@@PEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305812,"/size":236,"@id":"?xxxBNInitDC@@YAPEAUHBRUSH__@@PEAUtagBUTN@@PEAUHDC__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101520,"/size":112,"@id":"AdjustWindowRectEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":494992,"/size":3248,"@id":"AnimateWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495024,"/size":3248,"@id":"AnimateWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156432,"/size":84,"@id":"__fnINOUTLPPOINT5"}

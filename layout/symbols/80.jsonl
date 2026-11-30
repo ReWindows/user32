@@ -1,11 +1,11 @@
 {"/rva":590428,"/size":0,"/vaddr":6443041372,"@id":"??_C@_05ONJLGLMB@MSAA_?$AA@"}
 {"/rva":578888,"/size":0,"/vaddr":6443029832,"@id":"??_C@_11LOCGONAA@?$AA?$AA@"}
 {"/rva":578784,"/size":0,"/vaddr":6443029728,"@id":"??_C@_1DA@FKJDDCGN@?$AAK?$AAe?$AAy?$AAb?$AAo?$AAa?$AAr?$AAd?$AA?5?$AAL?$AAa?$AAy?$AAo?$AAu?$AAt?$AA?2?$AAP?$AAr?$AAe?$AAl?$AAo?$AAa?$AAd?$AA?$AA@"}
-{"/rva":545568,"/size":148,"/vaddr":6442996512,"@id":"?FillTriangle@@YAHPEAUHDC__@@PEAUtagRECT@@PEAUHBRUSH__@@I@Z"}
+{"/rva":545600,"/size":148,"/vaddr":6442996544,"@id":"?FillTriangle@@YAHPEAUHDC__@@PEAUtagRECT@@PEAUHBRUSH__@@I@Z"}
 {"/rva":163036,"/size":52,"/vaddr":6442613980,"@id":"?InitializeUMHandleList@@YAJPEAUtagUMHANDLELIST@@@Z"}
 {"/procedure_size":409,"/rva":205964,"/size":409,"/vaddr":6442656908,"@id":"CsrTestShutdownPrivilege"}
-{"/rva":426896,"/size":32,"/vaddr":6442877840,"@id":"DdeCreateStringHandleA"}
-{"/procedure_size":28,"/rva":222315,"/size":28,"/vaddr":6442673259,"@id":"EnableScrollBar$fin$0"}
+{"/rva":426928,"/size":32,"/vaddr":6442877872,"@id":"DdeCreateStringHandleA"}
+{"/procedure_size":28,"/rva":222347,"/size":28,"/vaddr":6442673291,"@id":"EnableScrollBar$fin$0"}
 {"/procedure_size":587,"/rva":137712,"/size":587,"/vaddr":6442588656,"@id":"GetNextWordbreak"}
 {"/rva":210224,"/size":16,"/vaddr":6442661168,"@id":"NtUserHungWindowFromGhostWindow"}
 {"/rva":210400,"/size":16,"/vaddr":6442661344,"@id":"NtUserInjectMouseInput"}

@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":519664,"/size":128,"@id":"#ordinal2553"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519696,"/size":128,"@id":"#ordinal2553"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211312,"/size":16,"@id":"#ordinal2626"}
-{"/cfg_edges":[],"/instructions":[],"/rva":461140,"/size":268,"@id":"?CreateLogSource@@YAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319440,"/size":32,"@id":"DefRawInputProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461172,"/size":268,"@id":"?CreateLogSource@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319472,"/size":32,"@id":"DefRawInputProc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210784,"/size":16,"@id":"MapVisualRelativePoints"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530288,"/size":96,"@id":"RegisterSuspendResumeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530320,"/size":96,"@id":"RegisterSuspendResumeNotification"}

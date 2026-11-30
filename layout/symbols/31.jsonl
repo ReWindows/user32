@@ -1,11 +1,11 @@
 {"/rva":211200,"/size":0,"/vaddr":6442662144,"@id":"#ordinal2542"}
 {"/rva":182704,"/size":0,"/vaddr":6442633648,"@id":"?CreateScreenBitmap@@YAPEAUHBITMAP__@@HHIIPEADPEAH@Z"}
-{"/rva":339756,"/size":40,"/vaddr":6442790700,"@id":"?DisconnectConv@@YAXPEAUtagCONV_INFO@@@Z"}
-{"/rva":474356,"/size":76,"/vaddr":6442925300,"@id":"?FScrollEnabled@@YAHPEAUtagWND@@H@Z"}
+{"/rva":339788,"/size":40,"/vaddr":6442790732,"@id":"?DisconnectConv@@YAXPEAUtagCONV_INFO@@@Z"}
+{"/rva":474388,"/size":76,"/vaddr":6442925332,"@id":"?FScrollEnabled@@YAHPEAUtagWND@@H@Z"}
 {"/rva":73184,"/size":0,"/vaddr":6442524128,"@id":"?RealDefWindowProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/rva":696880,"/size":0,"/vaddr":6443147824,"@id":"?pfnFindResourceExW@@3P6APEAXPEAXPEBG1G@ZEA"}
 {"/rva":181728,"/size":32,"/vaddr":6442632672,"@id":"EnablePerMonitorDialogScaling"}
-{"/rva":357776,"/size":0,"/vaddr":6442808720,"@id":"IsDialogMessage"}
+{"/rva":357808,"/size":0,"/vaddr":6442808752,"@id":"IsDialogMessage"}
 {"/rva":140832,"/size":128,"/vaddr":6442591776,"@id":"IsProcessDPIAware"}
 {"/procedure_size":401,"/rva":10936,"/size":401,"/vaddr":6442461880,"@id":"LoadCursorIconFromFileMap"}
 {"/rva":211264,"/size":0,"/vaddr":6442662208,"@id":"NtUserReleaseDwmHitTestWaiters"}

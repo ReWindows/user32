@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":544952,"/size":300,"@id":"?DrawIt@@YAHPEAUHDC__@@PEAUtagRECT@@IG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426400,"/size":288,"@id":"?InternalDdeQueryString@@YAKKPEAUHSZ__@@PEAXKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544984,"/size":300,"@id":"?DrawIt@@YAHPEAUHDC__@@PEAUtagRECT@@IG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426432,"/size":288,"@id":"?InternalDdeQueryString@@YAKKPEAUHSZ__@@PEAXKH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176960,"/size":32,"@id":"AllowSetForegroundWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424176,"/size":384,"@id":"DdeAddData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424208,"/size":384,"@id":"DdeAddData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172272,"/size":32,"@id":"GetMessageExtraInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219936,"/size":28,"@id":"GetSystemMetrics$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219968,"/size":28,"@id":"GetSystemMetrics$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183072,"/size":304,"@id":"GetTopWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":72976,"/size":208,"@id":"SetPropW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89040,"/size":176,"@id":"SetWindowLongW"}

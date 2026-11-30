@@ -1,8 +1,8 @@
-{"/rva":511472,"/size":272,"/vaddr":6442962416,"@id":"?AddInputSinkToVisual@@YAJPEAUIVisualPartner2@Composition@UI@Windows@@PEAPEAX@Z"}
-{"/rva":372384,"/size":76,"/vaddr":6442823328,"@id":"?ECInOutReconversionMode@@YAXPEAUtagED@@H@Z"}
+{"/rva":511504,"/size":272,"/vaddr":6442962448,"@id":"?AddInputSinkToVisual@@YAJPEAUIVisualPartner2@Composition@UI@Windows@@PEAPEAX@Z"}
+{"/rva":372416,"/size":76,"/vaddr":6442823360,"@id":"?ECInOutReconversionMode@@YAXPEAUtagED@@H@Z"}
 {"/rva":167656,"/size":40,"/vaddr":6442618600,"@id":"?Init@?$HashTable@_N@@QEAA_NXZ"}
-{"/rva":450748,"/size":236,"/vaddr":6442901692,"@id":"?MDIActivateDlgProcWorker@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/rva":340996,"/size":208,"/vaddr":6442791940,"@id":"?ShutdownConversation@@YAXPEAUtagCONV_INFO@@H@Z"}
+{"/rva":450780,"/size":236,"/vaddr":6442901724,"@id":"?MDIActivateDlgProcWorker@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":341028,"/size":208,"/vaddr":6442791972,"@id":"?ShutdownConversation@@YAXPEAUtagCONV_INFO@@H@Z"}
 {"/rva":696912,"/size":0,"/vaddr":6443147856,"@id":"?gcyGray@@3HA"}
 {"/rva":10348,"/size":0,"/vaddr":6442461292,"@id":"?xxxLBSize@@YAXPEAUtagLBIV@@HH@Z"}
 {"/procedure_size":46,"/rva":206992,"/size":46,"/vaddr":6442657936,"@id":"DeviceNotificationCallback"}

@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":14720,"/size":1025,"@id":"?ButtonWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184812,"/size":363,"@id":"?DefMDIChildProcWorker@@YA_JPEAUHWND__@@I_K_JH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429228,"/size":196,"@id":"?xxxLBResetContent@@YAHPEAUtagLBIV@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429260,"/size":196,"@id":"?xxxLBResetContent@@YAHPEAUtagLBIV@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182448,"/size":32,"@id":"AddClipboardFormatListener"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425307,"/size":21,"@id":"DdeGetData$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425339,"/size":21,"@id":"DdeGetData$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103728,"/size":128,"@id":"GetScrollInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211072,"/size":16,"@id":"NtUserRegisterBSDRWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":549900,"/size":224,"@id":"PSMGetTextExtent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549932,"/size":224,"@id":"PSMGetTextExtent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180000,"/size":192,"@id":"RegisterUserApiHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524736,"/size":96,"@id":"__fnINLPDELETEITEMSTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524768,"/size":96,"@id":"__fnINLPDELETEITEMSTRUCT"}

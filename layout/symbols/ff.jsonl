@@ -3,13 +3,13 @@
 {"/rva":577472,"/size":0,"/vaddr":6443028416,"@id":"??_C@_0BG@CBDHANEM@ImmGetCandidateWindow?$AA@"}
 {"/rva":588624,"/size":0,"/vaddr":6443039568,"@id":"??_C@_1CO@DPPCKBPK@?$AAG?$AAl?$AAo?$AAb?$AAa?$AAl?$AA?2?$AAU?$AAS?$AAO?$AAR?$AAe?$AAb?$AAo?$AAo?$AAt?$AAC?$AAa?$AAn?$AAc?$AAe?$AAl?$AA?$AA@"}
 {"/rva":581168,"/size":0,"/vaddr":6443032112,"@id":"??_C@_1O@ECDFCEKO@?$AAS?$AAt?$AAa?$AAt?$AAi?$AAc?$AA?$AA@"}
-{"/rva":449044,"/size":204,"/vaddr":6442899988,"@id":"?LBPage@@YAHPEAUtagLBIV@@HH@Z"}
-{"/rva":324612,"/size":92,"/vaddr":6442775556,"@id":"?TransferTouchInput@@YAPEAUHTOUCHINPUT__@@PEAU1@_K@Z"}
+{"/rva":449076,"/size":204,"/vaddr":6442900020,"@id":"?LBPage@@YAHPEAUtagLBIV@@HH@Z"}
+{"/rva":324644,"/size":92,"/vaddr":6442775588,"@id":"?TransferTouchInput@@YAPEAUHTOUCHINPUT__@@PEAU1@_K@Z"}
 {"/rva":44288,"/size":0,"/vaddr":6442495232,"@id":"?_MonitorFromWindowInternal@@YAPEAUtagMONITOR@@PEAUtagWND@@KH@Z"}
 {"/rva":208704,"/size":0,"/vaddr":6442659648,"@id":"EnableMouseInPointer"}
-{"/rva":529632,"/size":128,"/vaddr":6442980576,"@id":"GetClassWOWWords"}
+{"/rva":529664,"/size":128,"/vaddr":6442980608,"@id":"GetClassWOWWords"}
 {"/rva":209120,"/size":0,"/vaddr":6442660064,"@id":"GetComboBoxInfo"}
-{"/procedure_size":28,"/rva":220656,"/size":28,"/vaddr":6442671600,"@id":"GetSystemMetricsForDpi$fin$0"}
+{"/procedure_size":28,"/rva":220688,"/size":28,"/vaddr":6442671632,"@id":"GetSystemMetricsForDpi$fin$0"}
 {"/rva":210256,"/size":0,"/vaddr":6442661200,"@id":"InheritWindowMonitor"}
 {"/procedure_size":321,"/rva":190836,"/size":321,"/vaddr":6442641780,"@id":"InternalDialogBox"}
 {"/rva":210592,"/size":0,"/vaddr":6442661536,"@id":"IsTopLevelWindow"}
@@ -18,7 +18,7 @@
 {"/rva":211744,"/size":0,"/vaddr":6442662688,"@id":"NtUserSetFocus"}
 {"/rva":212064,"/size":16,"/vaddr":6442663008,"@id":"NtUserSetTargetForResourceBrokering"}
 {"/procedure_size":828,"/rva":26352,"/size":828,"/vaddr":6442477296,"@id":"ReadIconGuts"}
-{"/rva":549496,"/size":152,"/vaddr":6443000440,"@id":"SizeBoxHwnd"}
+{"/rva":549528,"/size":152,"/vaddr":6443000472,"@id":"SizeBoxHwnd"}
 {"/rva":212720,"/size":16,"/vaddr":6442663664,"@id":"WindowFromPoint"}
 {"/rva":563704,"/size":0,"/vaddr":6443014648,"@id":"__imp_NtUserDrawCaptionTemp"}
 {"/rva":567200,"/size":0,"/vaddr":6443018144,"@id":"__imp_NtUserGetOwnerTransformedMonitorRect"}
