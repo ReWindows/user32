@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":340264,"/size":332,"@id":"?FindMnemChar@@YAHPEAGGHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294408,"/size":48,"@id":"?GetHookChainHeadOfType@CLocalHookManager@@CAPEAPEAVILocalHook@@PEAUtagLOCALHOOKCOLLECTION@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408516,"/size":472,"@id":"?InternalCreateDataHandle@@YAPEAUHDDEDATA__@@PEAUtagCL_INSTANCE_INFO@@PEAEKKKGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186912,"/size":16,"@id":"EnumDisplayMonitors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196445,"/size":21,"@id":"GetMenuItemID$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551824,"/size":21,"@id":"`InnerGrayStringAorW'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342648,"/size":332,"@id":"?FindMnemChar@@YAHPEAGGHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296792,"/size":48,"@id":"?GetHookChainHeadOfType@CLocalHookManager@@CAPEAPEAVILocalHook@@PEAUtagLOCALHOOKCOLLECTION@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410900,"/size":472,"@id":"?InternalCreateDataHandle@@YAPEAUHDDEDATA__@@PEAUtagCL_INSTANCE_INFO@@PEAEKKKGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565372,"/size":356,"@id":"?wil_details_RecordCachedUsage@@YAXIPEAUwil_details_FeatureReportingCache@@P6AXIIIPEBD@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186992,"/size":16,"@id":"EnumDisplayMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198829,"/size":21,"@id":"GetMenuItemID$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562664,"/size":21,"@id":"`InnerGrayStringAorW'::`1'::filt$0"}
