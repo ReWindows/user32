@@ -1,13 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":313548,"/size":148,"@id":"?BNReleaseDC@@YAXPEAUtagBUTN@@PEAUHDC__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32760,"/size":587,"@id":"?ClassNameToVersion@@YAPEAGPEBGPEAGIPEAPEAGPEAPEAU_ACTIVATION_CONTEXT@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447992,"/size":616,"@id":"?CreateFromValueInternal@SemaphoreValue@details_abi@wil@@AEAAJPEBG_N_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41436,"/size":397,"@id":"?ImeSystemHandler@@YA_JPEAUtagIMEUI@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356400,"/size":384,"@id":"?WaitForZombieTerminate@@YAHPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374844,"/size":148,"@id":"?_PrevControl@@YAPEAUtagWND@@PEAU1@0I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121552,"/size":96,"@id":"CreateWindowStationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350080,"/size":96,"@id":"DlgDirListComboBoxW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187440,"/size":192,"@id":"DwmGetDxSharedSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213376,"/size":16,"@id":"GetMagnificationLensCtxInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79584,"/size":52,"@id":"MonitorFromRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205952,"/size":76,"@id":"SetScrollPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370912,"/size":208,"@id":"UnpackDDElParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79888,"/size":272,"@id":"CreateWindowStationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52592,"/size":256,"@id":"MonitorFromRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111932,"/size":139,"@id":"__imp_load_GetCurrentDpiInfoForWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107717,"/size":18,"@id":"__imp_load_InsertMenuW"}

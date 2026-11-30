@@ -1,7 +1,3 @@
-{"@id":"?ECSetIMEMenu@@YAHPEAUHMENU__@@PEAUHWND__@@UEditMenuItemState@@@Z","symbol_ids":["?ECSetIMEMenu@@YAHPEAUHMENU__@@PEAUHWND__@@UEditMenuItemState@@@Z"]}
-{"@id":"?LBSetCItemFullMax@@YAXPEAUtagLBIV@@@Z","symbol_ids":["?LBSetCItemFullMax@@YAXPEAUtagLBIV@@@Z","LBSetCItemFullMax"]}
-{"@id":"?RetrieveUsageUnderLock@FeatureStateData@details_abi@wil@@AEAAXAEAUUsageIndexes@23@@Z","symbol_ids":["?RetrieveUsageUnderLock@FeatureStateData@details_abi@wil@@AEAAXAEAUUsageIndexes@23@@Z"]}
-{"@id":"GetAltTabInfoW","symbol_ids":["GetAltTabInfoW"]}
-{"@id":"LoadCursorA","symbol_ids":["LoadCursorA"]}
-{"@id":"MakeThreadTSFEventAware","symbol_ids":["MakeThreadTSFEventAware"]}
-{"@id":"PeekMessageA","symbol_ids":["PeekMessageA"]}
+{"@id":"IsAreDpiAwarenessContextsEqualPresent","symbol_ids":["IsAreDpiAwarenessContextsEqualPresent","IsGetAwarenessFromDpiAwarenessContextPresent","IsGetDpiForSystemPresent","IsGetThreadDpiAwarenessContextPresent","IsGetWindowDpiAwarenessContextPresent","IsSetThreadDpiAwarenessContextPresent"]}
+{"@id":"LoadCursorA","symbol_ids":["LoadCursorA","LoadCursorA_Forwarder"]}
+{"@id":"__imp_load_EqualRect","symbol_ids":["__imp_load_EqualRect"]}

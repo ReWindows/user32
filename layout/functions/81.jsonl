@@ -1,12 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":583680,"/size":64,"@id":"#ordinal2620"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491284,"/size":52,"@id":"?ByteOutsetRect@@YAXPEAUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118444,"/size":288,"@id":"?CreateHandle@@YAPEAX_KKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493728,"/size":944,"@id":"?TileWindowsEnum@@YAHPEAUHMONITOR__@@PEAUHDC__@@PEAUtagRECT@@_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200368,"/size":180,"@id":"?fnINDEVICECHANGE@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496912,"/size":144,"@id":"DrawMenuBarTemp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203872,"/size":384,"@id":"EndDialog"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214080,"/size":16,"@id":"GetWindowPlacement"}
-{"/cfg_edges":[],"/instructions":[],"/rva":578144,"/size":20,"@id":"SdcCompat::Convert16bitSdcModeInfoIdxTo32bit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182272,"/size":144,"@id":"SetWindowStationUser"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551136,"/size":32,"@id":"WINNLSEnableIME"}
-{"/cfg_edges":[],"/instructions":[],"/rva":567760,"/size":144,"@id":"__ClientCharToWchar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62944,"/size":272,"@id":"GetWindowPlacement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105433,"/size":18,"@id":"__imp_load_CharToOemBuffA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104314,"/size":22,"@id":"_initterm"}
