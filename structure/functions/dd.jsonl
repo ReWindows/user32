@@ -1,9 +1,6 @@
-{"@id":"?InitWinpropManagerInSecondPhase@UserWindowPropMangerClassA@@AEAAXXZ","symbol_ids":["?InitWinpropManagerInSecondPhase@UserWindowPropMangerClassA@@AEAAXXZ","UserWindowPropMangerClassA::InitWinpropManagerInSecondPhase"]}
-{"@id":"?LoadIcons@@YAHXZ","symbol_ids":["?LoadIcons@@YAHXZ"]}
-{"@id":"?_FindDlgItem@@YAPEAUtagWND@@PEAU1@K@Z","symbol_ids":["?_FindDlgItem@@YAPEAUtagWND@@PEAU1@K@Z"]}
-{"@id":"?xxxCBCommandHandler@@YAJPEAUtagCBox@@KPEAUHWND__@@@Z","symbol_ids":["?xxxCBCommandHandler@@YAJPEAUtagCBox@@KPEAUHWND__@@@Z"]}
-{"@id":"CloseTouchInputHandle","symbol_ids":["CloseTouchInputHandle"]}
-{"@id":"FindWindowExA","symbol_ids":["FindWindowExA"]}
-{"@id":"LockSetForegroundWindow","symbol_ids":["LockSetForegroundWindow"]}
-{"@id":"SubtractRect","symbol_ids":["SubtractRect"]}
-{"@id":"__fnINLPUAHDRAWMENUITEM","symbol_ids":["__fnINLPUAHDRAWMENUITEM"]}
+{"@id":"FindWindowExA","symbol_ids":["FindWindowExA","FindWindowExA_Forwarder"]}
+{"@id":"IsAdjustWindowRectExPresent","symbol_ids":["IsAdjustWindowRectExPresent","IsAllowSetForegroundWindowPresent","IsAnimateWindowPresent","IsBringWindowToTopPresent","IsCallNextHookExPresent","IsCreateWindowExAPresent","IsCreateWindowExWPresent","IsDefWindowProcAPresent","IsDefWindowProcWPresent","IsDestroyWindowPresent","IsEnumChildWindowsPresent","IsEnumThreadWindowsPresent","IsEnumWindowsPresent","IsFindWindowAPresent","IsFindWindowWPresent","IsGetClientRectPresent","IsGetDesktopWindowPresent","IsGetForegroundWindowPresent","IsGetParentPresent","IsGetPropWPresent","IsGetShellWindowPresent","IsGetWindowInfoPresent","IsGetWindowPlacementPresent","IsGetWindowPresent","IsGetWindowRectPresent","IsGetWindowTextWPresent","IsGetWindowThreadProcessIdPresent","IsIsChildPresent","IsIsIconicPresent","IsIsWindowPresent","IsRemovePropWPresent","IsSetForegroundWindowPresent","IsSetParentPresent","IsSetPropWPresent","IsSetWindowPosPresent","IsSetWindowTextWPresent","IsSetWindowsHookExWPresent","IsShowWindowPresent","IsSoundSentryPresent","IsUnhookWindowsHookExPresent"]}
+{"@id":"LockSetForegroundWindow","symbol_ids":["LockSetForegroundWindow","LockSetForegroundWindow_Forwarder"]}
+{"@id":"SubtractRect","symbol_ids":["SubtractRect","SubtractRect_Forwarder"]}
+{"@id":"__imp_load_MessageBoxIndirectA","symbol_ids":["__imp_load_MessageBoxIndirectA"]}
+{"@id":"__imp_load_SetThreadInputBlocked","symbol_ids":["__imp_load_SetThreadInputBlocked"]}
