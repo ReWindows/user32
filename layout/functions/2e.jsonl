@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":604800,"/size":32,"@id":"GetAwarenessFromDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604848,"/size":32,"@id":"GetAwarenessFromDpiAwarenessContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175044,"/size":76,"@id":"GetParentDialog"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90336,"/size":1248,"@id":"RealGetSystemMetrics"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41552,"/size":208,"@id":"RegisterIMEClass"}

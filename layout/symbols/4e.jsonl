@@ -3,13 +3,13 @@
 {"/rva":666344,"/size":0,"/vaddr":6443117288,"@id":"??_C@_1M@LPEEOHMF@?$AAI?$AAd?$AAe?$AAn?$AAt?$AA?$AA@"}
 {"/rva":210448,"/size":0,"/vaddr":6442661392,"@id":"DwmGetRemoteSessionOcclusionEvent"}
 {"/rva":49396,"/size":280,"/vaddr":6442500340,"@id":"InitializeNtdllUserPfn"}
-{"/rva":458592,"/size":568,"/vaddr":6442909536,"@id":"MLIchToXYPos"}
+{"/rva":458640,"/size":568,"/vaddr":6442909584,"@id":"MLIchToXYPos"}
 {"/rva":212336,"/size":16,"/vaddr":6442663280,"@id":"NtUserMenuItemFromPoint"}
-{"/rva":592880,"/size":20,"/vaddr":6443043824,"@id":"SetCancelRotationDelayHintWindow"}
+{"/rva":592928,"/size":20,"/vaddr":6443043872,"@id":"SetCancelRotationDelayHintWindow"}
 {"/rva":176436,"/size":124,"/vaddr":6442627380,"@id":"StringDuplicateW"}
-{"/rva":634448,"/size":16,"/vaddr":6443085392,"@id":"UserTextOutWInternal"}
+{"/rva":634496,"/size":16,"/vaddr":6443085440,"@id":"UserTextOutWInternal"}
 {"/rva":650936,"/size":0,"/vaddr":6443101880,"@id":"__imp_GetAtomNameW"}
 {"/rva":651480,"/size":0,"/vaddr":6443102424,"@id":"__imp_GetThreadLocale"}
 {"/rva":653216,"/size":0,"/vaddr":6443104160,"@id":"__imp_NtUserInitializeClientPfnArrays"}
 {"/rva":654832,"/size":0,"/vaddr":6443105776,"@id":"__imp_NtUserUnregisterSessionPort"}
-{"/rva":508244,"/size":436,"/vaddr":6442959188,"@id":"xxxLBSetCaret"}
+{"/rva":508292,"/size":436,"/vaddr":6442959236,"@id":"xxxLBSetCaret"}

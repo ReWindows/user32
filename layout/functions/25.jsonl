@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":208960,"/size":16,"@id":"IsCharAlphaNumericA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171168,"/size":76,"@id":"IsInDesktopWindowBand"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187948,"/size":76,"@id":"MDIRemoveSysMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":600064,"/size":96,"@id":"MapVirtualKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600112,"/size":96,"@id":"MapVirtualKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60560,"/size":3328,"@id":"RealDefWindowProcWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197552,"/size":32,"@id":"SetClassLongW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138832,"/size":228,"@id":"SetMenuItemInfoStruct"}

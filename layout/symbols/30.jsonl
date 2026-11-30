@@ -2,7 +2,7 @@
 {"/rva":197140,"/size":108,"/vaddr":6442648084,"@id":"CreateLocalMemHandle"}
 {"/rva":192916,"/size":220,"/vaddr":6442643860,"@id":"HFill"}
 {"/rva":324408,"/size":56,"/vaddr":6442775352,"@id":"NumToHexAscii"}
-{"/rva":600160,"/size":0,"/vaddr":6443051104,"@id":"RealGetWindowClass"}
+{"/rva":600208,"/size":0,"/vaddr":6443051152,"@id":"RealGetWindowClass"}
 {"/rva":125244,"/size":132,"/vaddr":6442576188,"@id":"RtlWCSMessageWParamCharToMB"}
 {"/rva":96920,"/size":248,"/vaddr":6442547864,"@id":"SendRegisterMessageToClass"}
 {"/rva":769712,"/size":0,"/vaddr":6443220656,"@id":"__hmod__api_ms_win_service_private_l1_1_1_dll"}

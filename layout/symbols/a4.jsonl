@@ -2,10 +2,10 @@
 {"/rva":175812,"/size":364,"/vaddr":6442626756,"@id":"ClientFrame"}
 {"/rva":364608,"/size":816,"/vaddr":6442815552,"@id":"ComboBoxWndProcW"}
 {"/rva":164320,"/size":32,"/vaddr":6442615264,"@id":"DestroyIcon"}
-{"/rva":437888,"/size":272,"/vaddr":6442888832,"@id":"ECPrevIch"}
-{"/rva":621472,"/size":80,"/vaddr":6443072416,"@id":"GetMenuStringA"}
+{"/rva":437936,"/size":272,"/vaddr":6442888880,"@id":"ECPrevIch"}
+{"/rva":621520,"/size":80,"/vaddr":6443072464,"@id":"GetMenuStringA"}
 {"/rva":407376,"/size":80,"/vaddr":6442858320,"@id":"GetTabbedTextExtentW"}
-{"/rva":484840,"/size":268,"/vaddr":6442935784,"@id":"MLUndo"}
+{"/rva":484888,"/size":268,"/vaddr":6442935832,"@id":"MLUndo"}
 {"/rva":210224,"/size":16,"/vaddr":6442661168,"@id":"NtUserCreateAcceleratorTable"}
 {"/rva":95280,"/size":48,"/vaddr":6442546224,"@id":"OffsetRect"}
 {"/rva":145152,"/size":240,"/vaddr":6442596096,"@id":"SystemParametersInfoA"}
@@ -13,4 +13,4 @@
 {"/rva":190272,"/size":96,"/vaddr":6442641216,"@id":"__fnINOUTLPMEASUREITEMSTRUCT"}
 {"/rva":655576,"/size":0,"/vaddr":6443106520,"@id":"__imp_NtUserOpenInputDesktop"}
 {"/rva":767856,"/size":0,"/vaddr":6443218800,"@id":"pfnLocalUnlock"}
-{"/rva":513804,"/size":280,"/vaddr":6442964748,"@id":"xxxResetWorld"}
+{"/rva":513852,"/size":280,"/vaddr":6442964796,"@id":"xxxResetWorld"}

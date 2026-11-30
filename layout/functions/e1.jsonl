@@ -2,9 +2,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":50560,"/size":860,"@id":"CreateWindowInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12080,"/size":116,"@id":"FillRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68704,"/size":656,"@id":"GetWindowData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":601408,"/size":32,"@id":"IMPGetIMEA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601456,"/size":32,"@id":"IMPGetIMEA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18752,"/size":976,"@id":"MixRGBA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213760,"/size":16,"@id":"NtUserTrackMouseEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":574960,"/size":16,"@id":"RIMUpdateInputObserverRegistration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575008,"/size":16,"@id":"RIMUpdateInputObserverRegistration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216789,"/size":60,"@id":"_MonitorFromPoint$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214992,"/size":32,"@id":"__imp_load_WinStationGetLoggedOnCount"}

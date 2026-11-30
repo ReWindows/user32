@@ -7,6 +7,6 @@
 {"/rva":210464,"/size":16,"/vaddr":6442661408,"@id":"NtUserDwmGetRemoteSessionOcclusionState"}
 {"/rva":181568,"/size":32,"/vaddr":6442632512,"@id":"PrivateRegisterICSProc"}
 {"/rva":99328,"/size":196,"/vaddr":6442550272,"@id":"SetWindowServicesDestroyCallback"}
-{"/rva":487372,"/size":248,"/vaddr":6442938316,"@id":"_GetWindowWord"}
+{"/rva":487420,"/size":248,"/vaddr":6442938364,"@id":"_GetWindowWord"}
 {"/rva":654784,"/size":0,"/vaddr":6443105728,"@id":"__imp_NtUserUserHandleGrantAccess"}
 {"/rva":214864,"/size":128,"/vaddr":6442665808,"@id":"__tailMerge_MSIMG32_dll"}

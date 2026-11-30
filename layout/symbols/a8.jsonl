@@ -16,4 +16,4 @@
 {"/rva":655952,"/size":0,"/vaddr":6443106896,"@id":"__imp_NtUserGetTouchValidationStatus"}
 {"/rva":652632,"/size":0,"/vaddr":6443103576,"@id":"__imp_wcstol"}
 {"/rva":216224,"/size":0,"/vaddr":6442667168,"@id":"dummyImmWINNLSGetEnableStatus"}
-{"/rva":505624,"/size":172,"/vaddr":6442956568,"@id":"xxxInsureVisible"}
+{"/rva":505672,"/size":172,"/vaddr":6442956616,"@id":"xxxInsureVisible"}

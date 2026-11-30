@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":210672,"/size":16,"@id":"EnumDisplayMonitors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460840,"/size":1888,"@id":"MLKeyDown"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460888,"/size":1888,"@id":"MLKeyDown"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193520,"/size":48,"@id":"SP_ReverseW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":583756,"/size":404,"@id":"TransactionComplete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505124,"/size":76,"@id":"xxxCheckRedraw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583804,"/size":404,"@id":"TransactionComplete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505172,"/size":76,"@id":"xxxCheckRedraw"}

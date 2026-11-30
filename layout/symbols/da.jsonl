@@ -6,7 +6,7 @@
 {"/rva":181376,"/size":16,"/vaddr":6442632320,"@id":"InternalGetWindowIcon"}
 {"/rva":57808,"/size":80,"/vaddr":6442508752,"@id":"IsWindowInDestroy"}
 {"/rva":176656,"/size":32,"/vaddr":6442627600,"@id":"SetForegroundWindow"}
-{"/rva":492900,"/size":204,"/vaddr":6442943844,"@id":"SetLastDDEMLError"}
+{"/rva":492948,"/size":204,"/vaddr":6442943892,"@id":"SetLastDDEMLError"}
 {"/rva":185496,"/size":196,"/vaddr":6442636440,"@id":"ShiftMenuIDs"}
 {"/rva":6880,"/size":240,"/vaddr":6442457824,"@id":"StaticCallback"}
 {"/rva":209620,"/size":32,"/vaddr":6442660564,"@id":"_DllMainCRTStartupForGS2"}

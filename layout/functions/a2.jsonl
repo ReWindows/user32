@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":605264,"/size":32,"@id":"#ordinal2569"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605312,"/size":32,"@id":"#ordinal2569"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114256,"/size":232,"@id":"CliSetSingleHotKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178896,"/size":64,"@id":"DlgSetFocus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57464,"/size":344,"@id":"FindNCHit"}
@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":357472,"/size":192,"@id":"GetMouseKeyState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120304,"/size":96,"@id":"OpenWindowStationA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169156,"/size":316,"@id":"ProcessRegistrationMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":574592,"/size":16,"@id":"ReasonCodeNeedsComment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574640,"/size":16,"@id":"ReasonCodeNeedsComment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4416,"/size":80,"@id":"StaticWndProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":614896,"/size":112,"@id":"__fnINLPHELPINFOSTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614944,"/size":112,"@id":"__fnINLPHELPINFOSTRUCT"}

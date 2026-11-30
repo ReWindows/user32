@@ -1,11 +1,11 @@
 {"/rva":662800,"/size":0,"/vaddr":6443113744,"@id":"??_C@_0O@BDGDAGGM@ImmLoadLayout?$AA@"}
 {"/procedure_size":57,"/rva":216384,"/size":57,"/vaddr":6442667328,"@id":"DispatchMessageWorker$filt$0"}
-{"/rva":605248,"/size":16,"/vaddr":6443056192,"@id":"GetKBCodePage"}
-{"/rva":491236,"/size":132,"/vaddr":6442942180,"@id":"GetNextDlgHelpItem"}
+{"/rva":605296,"/size":16,"/vaddr":6443056240,"@id":"GetKBCodePage"}
+{"/rva":491284,"/size":132,"/vaddr":6442942228,"@id":"GetNextDlgHelpItem"}
 {"/rva":58816,"/size":880,"/vaddr":6442509760,"@id":"GetWindowTextW"}
 {"/rva":212208,"/size":16,"/vaddr":6442663152,"@id":"NtUserIsWindowBroadcastingDpiToChildren"}
-{"/procedure_size":74,"/rva":608872,"/size":74,"/vaddr":6443059816,"@id":"StringCopyWorkerW"}
+{"/procedure_size":74,"/rva":608920,"/size":74,"/vaddr":6443059864,"@id":"StringCopyWorkerW"}
 {"/rva":650136,"/size":0,"/vaddr":6443101080,"@id":"__imp_GdiConvertToDevmodeW"}
 {"/rva":655728,"/size":0,"/vaddr":6443106672,"@id":"__imp_NtUserInvalidateRect"}
 {"/rva":655112,"/size":0,"/vaddr":6443106056,"@id":"__imp_NtUserSetMenuDefaultItem"}
-{"/rva":419560,"/size":376,"/vaddr":6442870504,"@id":"xxxGNM_FindNextMnem"}
+{"/rva":419608,"/size":376,"/vaddr":6442870552,"@id":"xxxGNM_FindNextMnem"}

@@ -2,10 +2,10 @@
 {"/rva":124480,"/size":624,"/vaddr":6442575424,"@id":"CalcWakeMask"}
 {"/rva":189712,"/size":36,"/vaddr":6442640656,"@id":"DefFrameProcW"}
 {"/rva":672472,"/size":0,"/vaddr":6443123416,"@id":"DefaultHotKeyTableK"}
-{"/rva":516752,"/size":240,"/vaddr":6442967696,"@id":"DlgDirListA"}
+{"/rva":516800,"/size":240,"/vaddr":6442967744,"@id":"DlgDirListA"}
 {"/rva":210800,"/size":16,"/vaddr":6442661744,"@id":"NtUserGetCaretPos"}
 {"/rva":211984,"/size":16,"/vaddr":6442662928,"@id":"NtUserInjectKeyboardInput"}
-{"/rva":480564,"/size":260,"/vaddr":6442931508,"@id":"SLPaint"}
+{"/rva":480612,"/size":260,"/vaddr":6442931556,"@id":"SLPaint"}
 {"/rva":193260,"/size":212,"/vaddr":6442644204,"@id":"SendMessageTimeoutWorker"}
 {"/rva":47656,"/size":136,"/vaddr":6442498600,"@id":"StringCchPrintfW"}
 {"/rva":163408,"/size":96,"/vaddr":6442614352,"@id":"__fnINOUTLPRECT"}

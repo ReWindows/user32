@@ -4,12 +4,12 @@
 {"/rva":384704,"/size":96,"/vaddr":6442835648,"@id":"DlgDirListComboBoxW"}
 {"/rva":197856,"/size":196,"/vaddr":6442648800,"@id":"DwmGetDxSharedSurface"}
 {"/rva":9572,"/size":172,"/vaddr":6442460516,"@id":"ExtractIconFromICO"}
-{"/rva":603872,"/size":32,"/vaddr":6443054816,"@id":"GetClipboardViewerStub"}
+{"/rva":603920,"/size":32,"/vaddr":6443054864,"@id":"GetClipboardViewerStub"}
 {"/rva":211184,"/size":0,"/vaddr":6442662128,"@id":"GetMagnificationLensCtxInformation"}
 {"/rva":77984,"/size":48,"/vaddr":6442528928,"@id":"MonitorFromRect"}
 {"/rva":9824,"/size":80,"/vaddr":6442460768,"@id":"SetScrollPos"}
-{"/rva":592900,"/size":88,"/vaddr":6443043844,"@id":"ShowWindowNoRepaint"}
-{"/rva":414160,"/size":196,"/vaddr":6442865104,"@id":"UnpackDDElParam"}
+{"/rva":592948,"/size":88,"/vaddr":6443043892,"@id":"ShowWindowNoRepaint"}
+{"/rva":414208,"/size":196,"/vaddr":6442865152,"@id":"UnpackDDElParam"}
 {"/rva":654416,"/size":0,"/vaddr":6443105360,"@id":"__imp_NtUserGetIconInfo"}
 {"/rva":802904,"/size":0,"/vaddr":6443253848,"@id":"__imp_PowerWriteDCValueIndex"}
 {"/rva":772432,"/size":0,"/vaddr":6443223376,"@id":"gfSentMixedModeTelemetry"}

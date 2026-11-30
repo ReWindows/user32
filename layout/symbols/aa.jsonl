@@ -10,4 +10,4 @@
 {"/rva":653880,"/size":0,"/vaddr":6443104824,"@id":"__imp_NtUserRemoveProp"}
 {"/rva":214416,"/size":32,"/vaddr":6442665360,"@id":"__imp_load_PowerSettingUnregisterNotification"}
 {"/rva":216084,"/size":12,"/vaddr":6442667028,"@id":"memcpy"}
-{"/rva":498620,"/size":184,"/vaddr":6442949564,"@id":"xxxLBInitStorage"}
+{"/rva":498668,"/size":184,"/vaddr":6442949612,"@id":"xxxLBInitStorage"}

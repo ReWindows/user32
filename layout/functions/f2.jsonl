@@ -2,5 +2,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":148304,"/size":48,"@id":"EqualRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16864,"/size":96,"@id":"LoadImageA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155344,"/size":64,"@id":"TranslateAcceleratorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610576,"/size":48,"@id":"UnloadKeyboardLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":587888,"/size":192,"@id":"_UserTestTokenForInteractive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610624,"/size":48,"@id":"UnloadKeyboardLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587936,"/size":192,"@id":"_UserTestTokenForInteractive"}

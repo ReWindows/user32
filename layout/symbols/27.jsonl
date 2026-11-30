@@ -1,7 +1,7 @@
 {"/rva":323672,"/size":620,"/vaddr":6442774616,"@id":"CliSaveImeHotKey"}
 {"/rva":171008,"/size":160,"/vaddr":6442621952,"@id":"CreateWindowInBandEx"}
-{"/rva":436688,"/size":140,"/vaddr":6442887632,"@id":"ECLock"}
-{"/rva":592444,"/size":100,"/vaddr":6443043388,"@id":"FChildVisible"}
+{"/rva":436736,"/size":140,"/vaddr":6442887680,"@id":"ECLock"}
+{"/rva":592492,"/size":100,"/vaddr":6443043436,"@id":"FChildVisible"}
 {"/rva":6148,"/size":252,"/vaddr":6442457092,"@id":"PaintRect"}
 {"/rva":82276,"/size":80,"/vaddr":6442533220,"@id":"_EndDManipHook"}
 {"/rva":736356,"/size":0,"/vaddr":6443187300,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-privateprofile-l1-1-1"}
@@ -12,4 +12,4 @@
 {"/rva":651864,"/size":0,"/vaddr":6443102808,"@id":"__imp_RegCloseKey"}
 {"/rva":651664,"/size":0,"/vaddr":6443102608,"@id":"__imp_SetCurrentDirectoryW"}
 {"/rva":766432,"/size":0,"/vaddr":6443217376,"@id":"gDefaultClasses"}
-{"/rva":501520,"/size":584,"/vaddr":6442952464,"@id":"xxxSetLBScrollParms"}
+{"/rva":501568,"/size":584,"/vaddr":6442952512,"@id":"xxxSetLBScrollParms"}

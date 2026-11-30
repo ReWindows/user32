@@ -1,8 +1,8 @@
 {"/rva":213344,"/size":0,"/vaddr":6442664288,"@id":"#ordinal2549"}
 {"/rva":666608,"/size":0,"/vaddr":6443117552,"@id":"??_C@_15CMBHNMLL@?$AA?5?$AA?$CI?$AA?$AA@"}
 {"/rva":19808,"/size":0,"/vaddr":6442470752,"@id":"CreateMenuFromResource"}
-{"/rva":517088,"/size":176,"/vaddr":6442968032,"@id":"DlgDirSelectExA"}
-{"/rva":423832,"/size":296,"/vaddr":6442874776,"@id":"ECNcDestroyHandler"}
+{"/rva":517136,"/size":176,"/vaddr":6442968080,"@id":"DlgDirSelectExA"}
+{"/rva":423880,"/size":296,"/vaddr":6442874824,"@id":"ECNcDestroyHandler"}
 {"/rva":157712,"/size":80,"/vaddr":6442608656,"@id":"GetProcessDpiAwarenessInternal"}
 {"/rva":213072,"/size":16,"/vaddr":6442664016,"@id":"NtUserSetCoreWindowPartner"}
 {"/rva":736156,"/size":0,"/vaddr":6443187100,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-2"}

@@ -7,9 +7,9 @@
 {"/rva":164960,"/size":32,"/vaddr":6442615904,"@id":"HideCaretStub"}
 {"/rva":361088,"/size":56,"/vaddr":6442812032,"@id":"LoadAcceleratorsA"}
 {"/rva":103680,"/size":48,"/vaddr":6442554624,"@id":"PowerNotificationCallback"}
-{"/rva":487104,"/size":176,"/vaddr":6442938048,"@id":"PrivateExtractIconsA"}
+{"/rva":487152,"/size":176,"/vaddr":6442938096,"@id":"PrivateExtractIconsA"}
 {"/rva":736136,"/size":0,"/vaddr":6443187080,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-2-0"}
 {"/rva":652016,"/size":0,"/vaddr":6443102960,"@id":"__imp_CharLowerW"}
 {"/rva":650392,"/size":0,"/vaddr":6443101336,"@id":"__imp_GetPaletteEntries"}
 {"/rva":655880,"/size":0,"/vaddr":6443106824,"@id":"__imp_NtUserGetWindowPlacement"}
-{"/rva":525272,"/size":2448,"/vaddr":6442976216,"@id":"xxxLBSize"}
+{"/rva":525320,"/size":2448,"/vaddr":6442976264,"@id":"xxxLBSize"}

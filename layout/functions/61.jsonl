@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":210896,"/size":16,"@id":"GetDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":149296,"/size":240,"@id":"GetDlgCtrlID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212224,"/size":16,"@id":"KillTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547600,"/size":352,"@id":"MB_AddPushButtons"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547648,"/size":352,"@id":"MB_AddPushButtons"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213776,"/size":16,"@id":"NtUserTrackPopupMenuEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608992,"/size":172,"@id":"SystemParametersInfoForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609040,"/size":172,"@id":"SystemParametersInfoForDpi"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8448,"/size":80,"@id":"__xxxClientCallDitThread"}

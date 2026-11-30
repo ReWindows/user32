@@ -1,8 +1,8 @@
 {"/rva":181232,"/size":0,"/vaddr":6442632176,"@id":"#ordinal2564"}
-{"/rva":489872,"/size":304,"/vaddr":6442940816,"@id":"DdeGetData"}
+{"/rva":489920,"/size":304,"/vaddr":6442940864,"@id":"DdeGetData"}
 {"/rva":111616,"/size":436,"/vaddr":6442562560,"@id":"DdeNameService"}
-{"/rva":416480,"/size":608,"/vaddr":6442867424,"@id":"GetDpiScaledSize"}
-{"/rva":607408,"/size":32,"/vaddr":6443058352,"@id":"IsValidDpiAwarenessContext"}
+{"/rva":416528,"/size":608,"/vaddr":6442867472,"@id":"GetDpiScaledSize"}
+{"/rva":607456,"/size":32,"/vaddr":6443058400,"@id":"IsValidDpiAwarenessContext"}
 {"/rva":213264,"/size":0,"/vaddr":6442664208,"@id":"NtUserSetLayeredWindowAttributes"}
 {"/rva":407456,"/size":48,"/vaddr":6442858400,"@id":"PSMTextOut"}
 {"/rva":706772,"/size":0,"/vaddr":6443157716,"@id":"__DELAY_IMPORT_DESCRIPTOR_WINSTA_dll"}

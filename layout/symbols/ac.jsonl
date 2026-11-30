@@ -1,6 +1,6 @@
-{"/rva":574608,"/size":0,"/vaddr":6443025552,"@id":"#ordinal1552"}
-{"/rva":604112,"/size":32,"/vaddr":6443055056,"@id":"AllowForegroundActivation"}
-{"/rva":541280,"/size":160,"/vaddr":6442992224,"@id":"ChangeMenuW"}
+{"/rva":574656,"/size":0,"/vaddr":6443025600,"@id":"#ordinal1552"}
+{"/rva":604160,"/size":32,"/vaddr":6443055104,"@id":"AllowForegroundActivation"}
+{"/rva":541328,"/size":160,"/vaddr":6442992272,"@id":"ChangeMenuW"}
 {"/rva":210688,"/size":0,"/vaddr":6442661632,"@id":"ExcludeUpdateRgn"}
 {"/rva":135936,"/size":192,"/vaddr":6442586880,"@id":"FindWindowExW"}
 {"/rva":210736,"/size":16,"/vaddr":6442661680,"@id":"NtUserGetAncestor"}

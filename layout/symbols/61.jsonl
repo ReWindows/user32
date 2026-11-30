@@ -4,11 +4,11 @@
 {"/rva":210896,"/size":0,"/vaddr":6442661840,"@id":"GetDC"}
 {"/rva":149296,"/size":240,"/vaddr":6442600240,"@id":"GetDlgCtrlID"}
 {"/rva":212224,"/size":0,"/vaddr":6442663168,"@id":"KillTimer"}
-{"/rva":547600,"/size":352,"/vaddr":6442998544,"@id":"MB_AddPushButtons"}
+{"/rva":547648,"/size":352,"/vaddr":6442998592,"@id":"MB_AddPushButtons"}
 {"/rva":210688,"/size":16,"/vaddr":6442661632,"@id":"NtUserExcludeUpdateRgn"}
 {"/rva":213776,"/size":0,"/vaddr":6442664720,"@id":"NtUserTrackPopupMenuEx"}
 {"/rva":212480,"/size":16,"/vaddr":6442663424,"@id":"PrintWindow"}
-{"/rva":608992,"/size":172,"/vaddr":6443059936,"@id":"SystemParametersInfoForDpi"}
+{"/rva":609040,"/size":172,"/vaddr":6443059984,"@id":"SystemParametersInfoForDpi"}
 {"/rva":654032,"/size":0,"/vaddr":6443104976,"@id":"__imp_NtRIMObserveNextInput"}
 {"/rva":655520,"/size":0,"/vaddr":6443106464,"@id":"__imp_NtUserPromotePointer"}
 {"/rva":652392,"/size":0,"/vaddr":6443103336,"@id":"__imp_RtlVirtualUnwind"}

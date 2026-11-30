@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":160784,"/size":80,"@id":"CopyIcon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431516,"/size":752,"@id":"ECDeleteText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431564,"/size":752,"@id":"ECDeleteText"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94096,"/size":320,"@id":"GetAppCompatFlags2WithDPIAware"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211360,"/size":16,"@id":"GetPointerDevices"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211408,"/size":16,"@id":"GetPointerType"}

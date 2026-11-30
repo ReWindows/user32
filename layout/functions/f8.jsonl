@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":210112,"/size":16,"@id":"#ordinal2563"}
-{"/cfg_edges":[],"/instructions":[],"/rva":571276,"/size":324,"@id":"EnterReaderMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571324,"/size":324,"@id":"EnterReaderMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213600,"/size":16,"@id":"NtUserShowScrollBar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198052,"/size":252,"@id":"ScaleRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168896,"/size":176,"@id":"__ClientFreeLibrary"}

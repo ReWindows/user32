@@ -11,9 +11,9 @@
 {"/rva":212624,"/size":0,"/vaddr":6442663568,"@id":"NtUserRegisterManipulationThread"}
 {"/rva":212640,"/size":0,"/vaddr":6442663584,"@id":"NtUserRegisterPointerDeviceNotifications"}
 {"/rva":212416,"/size":16,"/vaddr":6442663360,"@id":"PaintMenuBar"}
-{"/rva":471640,"/size":244,"/vaddr":6442922584,"@id":"SLCalcXOffsetSpecial"}
-{"/rva":594740,"/size":252,"/vaddr":6443045684,"@id":"TakeWindowSnapshot"}
+{"/rva":471688,"/size":244,"/vaddr":6442922632,"@id":"SLCalcXOffsetSpecial"}
+{"/rva":594788,"/size":252,"/vaddr":6443045732,"@id":"TakeWindowSnapshot"}
 {"/rva":650744,"/size":0,"/vaddr":6443101688,"@id":"__imp_CreateDCW"}
 {"/rva":650776,"/size":0,"/vaddr":6443101720,"@id":"__imp_DeleteObject"}
 {"/rva":655168,"/size":0,"/vaddr":6443106112,"@id":"__imp_NtUserSetInteractiveControlFocus"}
-{"/rva":506308,"/size":400,"/vaddr":6442957252,"@id":"xxxLBButtonUp"}
+{"/rva":506356,"/size":400,"/vaddr":6442957300,"@id":"xxxLBButtonUp"}

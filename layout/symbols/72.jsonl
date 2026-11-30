@@ -1,9 +1,9 @@
-{"/rva":607344,"/size":0,"/vaddr":6443058288,"@id":"#ordinal2562"}
+{"/rva":607392,"/size":0,"/vaddr":6443058336,"@id":"#ordinal2562"}
 {"/rva":210064,"/size":0,"/vaddr":6442661008,"@id":"CheckProcessSession"}
 {"/rva":125104,"/size":140,"/vaddr":6442576048,"@id":"GetMessageA"}
 {"/rva":76592,"/size":860,"/vaddr":6442527536,"@id":"GetMonitorInfoW"}
-{"/rva":608320,"/size":32,"/vaddr":6443059264,"@id":"SetDoubleClickTime"}
+{"/rva":608368,"/size":32,"/vaddr":6443059312,"@id":"SetDoubleClickTime"}
 {"/rva":104432,"/size":20,"/vaddr":6442555376,"@id":"SetWindowLongPtrA"}
 {"/rva":652568,"/size":0,"/vaddr":6443103512,"@id":"__imp_wcstoul"}
 {"/rva":771568,"/size":0,"/vaddr":6443222512,"@id":"ghinstOLE"}
-{"/rva":527720,"/size":72,"/vaddr":6442978664,"@id":"xxxLBoxDoDeleteItems"}
+{"/rva":527768,"/size":72,"/vaddr":6442978712,"@id":"xxxLBoxDoDeleteItems"}

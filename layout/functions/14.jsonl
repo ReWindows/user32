@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":50416,"/size":144,"@id":"CreateWindowExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154944,"/size":64,"@id":"CtfHookProcWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":620592,"/size":64,"@id":"GetClassLongPtrA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":620640,"/size":64,"@id":"GetClassLongPtrA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30796,"/size":68,"@id":"GetIcoCurBpp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123952,"/size":352,"@id":"PeekMessageW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205120,"/size":360,"@id":"SetClipboardData"}

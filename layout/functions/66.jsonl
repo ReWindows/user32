@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":332076,"/size":1484,"@id":"BNMultiExtent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159408,"/size":80,"@id":"GetKeyboardLayout"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137280,"/size":240,"@id":"GetMenuItemInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":601716,"/size":212,"@id":"GetSystemModulePath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413840,"/size":128,"@id":"PackDDElParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601764,"/size":212,"@id":"GetSystemModulePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413888,"/size":128,"@id":"PackDDElParam"}

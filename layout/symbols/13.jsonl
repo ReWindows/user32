@@ -4,14 +4,14 @@
 {"/rva":204000,"/size":276,"/vaddr":6442654944,"@id":"BuildPredefinedReasonArray"}
 {"/rva":205632,"/size":16,"/vaddr":6442656576,"@id":"CharPrevWStub"}
 {"/rva":160016,"/size":0,"/vaddr":6442610960,"@id":"CharUpperW"}
-{"/rva":433456,"/size":364,"/vaddr":6442884400,"@id":"ECGetDBCSVector"}
+{"/rva":433504,"/size":364,"/vaddr":6442884448,"@id":"ECGetDBCSVector"}
 {"/rva":40560,"/size":144,"/vaddr":6442491504,"@id":"FindExistingCursorIcon"}
 {"/rva":333828,"/size":104,"/vaddr":6442784772,"@id":"GetAlignment"}
 {"/rva":210336,"/size":16,"/vaddr":6442661280,"@id":"NtUserDestroyWindow"}
 {"/rva":213200,"/size":16,"/vaddr":6442664144,"@id":"NtUserSetInteractiveControlFocus"}
-{"/rva":574928,"/size":0,"/vaddr":6443025872,"@id":"RIMOnPnpNotification"}
+{"/rva":574976,"/size":0,"/vaddr":6443025920,"@id":"RIMOnPnpNotification"}
 {"/rva":88656,"/size":96,"/vaddr":6442539600,"@id":"RealAdjustWindowRectEx"}
-{"/rva":540436,"/size":364,"/vaddr":6442991380,"@id":"UnmaximizeChildWindows"}
+{"/rva":540484,"/size":364,"/vaddr":6442991428,"@id":"UnmaximizeChildWindows"}
 {"/rva":151104,"/size":368,"/vaddr":6442602048,"@id":"UnregisterClassA"}
 {"/procedure_size":60,"/rva":216729,"/size":60,"/vaddr":6442667673,"@id":"_MonitorFromPoint$filt$2"}
 {"/rva":772336,"/size":0,"/vaddr":6443223280,"@id":"__@@_PchSym_@00@drmwldhUxlivUmgfhviUxorvmgUwzbglmzUlyquivUznwGEUkivxlnkOlyq@user32"}

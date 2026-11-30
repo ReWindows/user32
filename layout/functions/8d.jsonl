@@ -4,6 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":182416,"/size":28,"@id":"DefMDIChildProcW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178960,"/size":96,"@id":"GetDpiForWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211600,"/size":16,"@id":"GetTitleBarInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611676,"/size":164,"@id":"SetVideoTimeout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":645084,"/size":140,"@id":"_TTAddLineAndSegmentIntersection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611724,"/size":164,"@id":"SetVideoTimeout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":645132,"/size":140,"@id":"_TTAddLineAndSegmentIntersection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383574,"/size":36,"@id":"xxxCBUpdateListBoxWindow$fin$0"}

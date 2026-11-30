@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":212976,"/size":16,"@id":"#ordinal2531"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430144,"/size":112,"@id":"ECAdjustIch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430352,"/size":116,"@id":"ECAnsiPrev"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430192,"/size":112,"@id":"ECAdjustIch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430400,"/size":116,"@id":"ECAnsiPrev"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192820,"/size":96,"@id":"FindWinHelpWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111244,"/size":328,"@id":"GetActiveKeyboardName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178452,"/size":28,"@id":"GetCPD"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504148,"/size":152,"@id":"LBSetItemData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504196,"/size":152,"@id":"LBSetItemData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76144,"/size":128,"@id":"UpdateWindow"}

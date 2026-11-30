@@ -1,8 +1,8 @@
-{"/rva":422536,"/size":184,"/vaddr":6442873480,"@id":"ECImmSetCompositionFont"}
+{"/rva":422584,"/size":184,"/vaddr":6442873528,"@id":"ECImmSetCompositionFont"}
 {"/rva":406384,"/size":192,"/vaddr":6442857328,"@id":"EndTask"}
 {"/rva":148784,"/size":240,"/vaddr":6442599728,"@id":"GetAsyncKeyState"}
 {"/rva":65248,"/size":96,"/vaddr":6442516192,"@id":"IsWindowEnabled"}
-{"/rva":450180,"/size":308,"/vaddr":6442901124,"@id":"NextWordCallBack"}
+{"/rva":450228,"/size":308,"/vaddr":6442901172,"@id":"NextWordCallBack"}
 {"/rva":212528,"/size":0,"/vaddr":6442663472,"@id":"NtUserQuerySendMessage"}
 {"/rva":213136,"/size":16,"/vaddr":6442664080,"@id":"NtUserSetFallbackForeground"}
 {"/rva":213536,"/size":0,"/vaddr":6442664480,"@id":"NtUserSetWindowPlacement"}
@@ -11,4 +11,4 @@
 {"/rva":656560,"/size":0,"/vaddr":6443107504,"@id":"__imp_NtUserDragObject"}
 {"/rva":654000,"/size":0,"/vaddr":6443104944,"@id":"__imp_NtUserTransformRect"}
 {"/rva":772344,"/size":0,"/vaddr":6443223288,"@id":"g_pfnImeWndProcW"}
-{"/rva":498804,"/size":1036,"/vaddr":6442949748,"@id":"xxxLBInsertItem"}
+{"/rva":498852,"/size":1036,"/vaddr":6442949796,"@id":"xxxLBInsertItem"}

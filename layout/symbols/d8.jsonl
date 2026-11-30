@@ -2,9 +2,9 @@
 {"/rva":662416,"/size":0,"/vaddr":6443113360,"@id":"??_C@_0CC@BKDADGDH@CtfImmGetCompatibleKeyboardLayou@"}
 {"/rva":675944,"/size":0,"/vaddr":6443126888,"@id":"??_C@_1BA@MKONEDAA@?$AAM?$AAa?$AAr?$AAl?$AAe?$AAt?$AAt?$AA?$AA@"}
 {"/rva":133788,"/size":148,"/vaddr":6442584732,"@id":"DT_AdjustBreakForSurrogatesAndVariationSelectors"}
-{"/rva":604452,"/size":156,"/vaddr":6443055396,"@id":"DeleteClientClipboardHandle"}
+{"/rva":604500,"/size":156,"/vaddr":6443055444,"@id":"DeleteClientClipboardHandle"}
 {"/rva":82416,"/size":700,"/vaddr":6442533360,"@id":"IsDialogMessageW"}
-{"/rva":607440,"/size":128,"/vaddr":6443058384,"@id":"LoadKeyboardLayoutA"}
+{"/rva":607488,"/size":128,"/vaddr":6443058432,"@id":"LoadKeyboardLayoutA"}
 {"/rva":212944,"/size":16,"/vaddr":6442663888,"@id":"NtUserSetAutoRotation"}
 {"/procedure_size":28,"/rva":217224,"/size":28,"/vaddr":6442668168,"@id":"_AdjustWindowRectEx$fin$0"}
 {"/rva":769756,"/size":0,"/vaddr":6443220700,"@id":"__@@_PchSym_@00@drmwldhUxlivUmgfhviUigoUxorvmgUwzbglmzUlyquivUznwGEUkivxlnkOlyq@userrtl"}

@@ -1,12 +1,12 @@
 {"/rva":662200,"/size":0,"/vaddr":6443113144,"@id":"??_C@_1BC@KHABBIHB@?$AAe?$AAx?$AAp?$AAl?$AAo?$AAr?$AAe?$AAr?$AA?$AA@"}
-{"/rva":541440,"/size":128,"/vaddr":6442992384,"@id":"DrawMenuBarTemp"}
+{"/rva":541488,"/size":128,"/vaddr":6442992432,"@id":"DrawMenuBarTemp"}
 {"/rva":194176,"/size":344,"/vaddr":6442645120,"@id":"EndDialog"}
 {"/rva":211776,"/size":0,"/vaddr":6442662720,"@id":"GetWindowPlacement"}
-{"/rva":607744,"/size":64,"/vaddr":6443058688,"@id":"PostUIActions"}
+{"/rva":607792,"/size":64,"/vaddr":6443058736,"@id":"PostUIActions"}
 {"/rva":178480,"/size":128,"/vaddr":6442629424,"@id":"SetWindowStationUser"}
 {"/rva":158772,"/size":108,"/vaddr":6442609716,"@id":"UninitializeUMHandleList"}
-{"/rva":601664,"/size":32,"/vaddr":6443052608,"@id":"WINNLSEnableIME"}
-{"/rva":611968,"/size":128,"/vaddr":6443062912,"@id":"__ClientCharToWchar"}
+{"/rva":601712,"/size":32,"/vaddr":6443052656,"@id":"WINNLSEnableIME"}
+{"/rva":612016,"/size":128,"/vaddr":6443062960,"@id":"__ClientCharToWchar"}
 {"/rva":736116,"/size":0,"/vaddr":6443187060,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-2-1"}
 {"/rva":157312,"/size":0,"/vaddr":6442608256,"@id":"__fnINLPUAHINITMENU"}
 {"/rva":651096,"/size":0,"/vaddr":6443102040,"@id":"__imp_CreateFileW"}

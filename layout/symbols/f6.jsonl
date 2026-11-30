@@ -5,11 +5,11 @@
 {"/rva":667112,"/size":0,"/vaddr":6443118056,"@id":"??_C@_1O@EMLLFJNI@?$AAA?$AAc?$AAt?$AAi?$AAv?$AAe?$AA?$AA@"}
 {"/rva":173992,"/size":168,"/vaddr":6442624936,"@id":"AddInstance"}
 {"/rva":181264,"/size":32,"/vaddr":6442632208,"@id":"SetSysColors"}
-{"/rva":612224,"/size":128,"/vaddr":6443063168,"@id":"__ClientCopyDDEIn2"}
+{"/rva":612272,"/size":128,"/vaddr":6443063216,"@id":"__ClientCopyDDEIn2"}
 {"/rva":736636,"/size":0,"/vaddr":6443187580,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
 {"/rva":736036,"/size":0,"/vaddr":6443186980,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
 {"/rva":654496,"/size":0,"/vaddr":6443105440,"@id":"__imp_NtUserAutoPromoteMouseInPointer"}
 {"/rva":654928,"/size":0,"/vaddr":6443105872,"@id":"__imp_NtUserShutdownBlockReasonQuery"}
 {"/rva":652968,"/size":0,"/vaddr":6443103912,"@id":"__imp_RtlFindActivationContextSectionString"}
 {"/rva":216224,"/size":0,"/vaddr":6442667168,"@id":"dummyImmActivateLayout"}
-{"/rva":544320,"/size":44,"/vaddr":6442995264,"@id":"mndtRelease"}
+{"/rva":544368,"/size":44,"/vaddr":6442995312,"@id":"mndtRelease"}

@@ -7,6 +7,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":211280,"/size":16,"@id":"GetPointerCursorId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212624,"/size":16,"@id":"NtUserRegisterManipulationThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212640,"/size":16,"@id":"NtUserRegisterPointerDeviceNotifications"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471640,"/size":244,"@id":"SLCalcXOffsetSpecial"}
-{"/cfg_edges":[],"/instructions":[],"/rva":594740,"/size":252,"@id":"TakeWindowSnapshot"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506308,"/size":400,"@id":"xxxLBButtonUp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471688,"/size":244,"@id":"SLCalcXOffsetSpecial"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594788,"/size":252,"@id":"TakeWindowSnapshot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506356,"/size":400,"@id":"xxxLBButtonUp"}

@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":188336,"/size":144,"@id":"DialogBoxParamW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444292,"/size":1356,"@id":"ECWord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444340,"/size":1356,"@id":"ECWord"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146528,"/size":448,"@id":"EnumDisplayDevicesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137520,"/size":912,"@id":"GetMenuItemInfoInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211312,"/size":16,"@id":"GetPointerDeviceCursors"}
@@ -7,6 +7,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":362676,"/size":268,"@id":"PreprocessTouchInputMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10080,"/size":32,"@id":"RemoveClipboardFormatListener"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172840,"/size":216,"@id":"RtlCaptureLargeAnsiString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581080,"/size":464,"@id":"SvSpontAdvise"}
-{"/cfg_edges":[],"/instructions":[],"/rva":613504,"/size":112,"@id":"__fnGESTURE"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500568,"/size":836,"@id":"xxxLBoxCtlDelete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581128,"/size":464,"@id":"SvSpontAdvise"}
+{"/cfg_edges":[],"/instructions":[],"/rva":613552,"/size":112,"@id":"__fnGESTURE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500616,"/size":836,"@id":"xxxLBoxCtlDelete"}

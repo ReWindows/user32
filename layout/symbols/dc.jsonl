@@ -1,5 +1,5 @@
 {"/rva":160784,"/size":80,"/vaddr":6442611728,"@id":"CopyIcon"}
-{"/rva":431516,"/size":752,"/vaddr":6442882460,"@id":"ECDeleteText"}
+{"/rva":431564,"/size":752,"/vaddr":6442882508,"@id":"ECDeleteText"}
 {"/rva":94096,"/size":320,"/vaddr":6442545040,"@id":"GetAppCompatFlags2WithDPIAware"}
 {"/rva":211360,"/size":0,"/vaddr":6442662304,"@id":"GetPointerDevices"}
 {"/rva":211408,"/size":0,"/vaddr":6442662352,"@id":"GetPointerType"}

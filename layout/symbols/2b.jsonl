@@ -1,13 +1,13 @@
 {"/rva":673888,"/size":0,"/vaddr":6443124832,"@id":"??_C@_1BC@LJHJGOKJ@?$AA?$CF?$AAw?$AAs?$AA?5?$AA?9?$AA?$CF?$AAw?$AAc?$AA?$AA@"}
 {"/rva":165968,"/size":48,"/vaddr":6442616912,"@id":"AdjustQsBits"}
 {"/rva":135264,"/size":88,"/vaddr":6442586208,"@id":"DT_AdjustWhiteSpaces"}
-{"/rva":424724,"/size":1404,"/vaddr":6442875668,"@id":"ECSetFont"}
-{"/rva":603968,"/size":0,"/vaddr":6443054912,"@id":"IsCharLowerW"}
-{"/rva":465200,"/size":0,"/vaddr":6442916144,"@id":"MLMoveSelectionRestricted"}
+{"/rva":424772,"/size":1404,"/vaddr":6442875716,"@id":"ECSetFont"}
+{"/rva":604016,"/size":0,"/vaddr":6443054960,"@id":"IsCharLowerW"}
+{"/rva":465248,"/size":0,"/vaddr":6442916192,"@id":"MLMoveSelectionRestricted"}
 {"/rva":13784,"/size":472,"/vaddr":6442464728,"@id":"MenuLoadChicagoTemplates"}
 {"/rva":15508,"/size":1356,"/vaddr":6442466452,"@id":"RtlLoadObjectFromDIBFile"}
 {"/rva":212928,"/size":16,"/vaddr":6442663872,"@id":"SetActiveWindow"}
-{"/rva":645960,"/size":504,"/vaddr":6443096904,"@id":"_TTUpdateRankWithSegment"}
+{"/rva":646008,"/size":504,"/vaddr":6443096952,"@id":"_TTUpdateRankWithSegment"}
 {"/rva":33488,"/size":16,"/vaddr":6442484432,"@id":"_UnlockResource"}
 {"/rva":652864,"/size":0,"/vaddr":6443103808,"@id":"__imp_CsrFreeCaptureBuffer"}
 {"/rva":651400,"/size":0,"/vaddr":6443102344,"@id":"__imp_GetModuleFileNameW"}

@@ -1,6 +1,6 @@
 {"/rva":211072,"/size":0,"/vaddr":6442662016,"@id":"#ordinal2590"}
-{"/rva":625708,"/size":3732,"/vaddr":6443076652,"@id":"DrawDiagonalLine"}
-{"/rva":604672,"/size":32,"/vaddr":6443055616,"@id":"EnableModernAppWindowKeyboardIntercept"}
+{"/rva":625756,"/size":3732,"/vaddr":6443076700,"@id":"DrawDiagonalLine"}
+{"/rva":604720,"/size":32,"/vaddr":6443055664,"@id":"EnableModernAppWindowKeyboardIntercept"}
 {"/rva":8592,"/size":112,"/vaddr":6442459536,"@id":"GetUpdateRgn"}
 {"/rva":82168,"/size":84,"/vaddr":6442533112,"@id":"MapClientNeuterToClientPfn"}
 {"/rva":209968,"/size":16,"/vaddr":6442660912,"@id":"NtUserBroadcastThemeChangeEvent"}

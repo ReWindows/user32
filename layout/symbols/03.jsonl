@@ -1,6 +1,6 @@
 {"/rva":674024,"/size":0,"/vaddr":6443124968,"@id":"??_C@_1BA@POLEIGAF@?$AAx?$AA?3?$AA?2?$AA?4?$AA?4?$AA?4?$AA?2?$AA?$AA@"}
 {"/rva":94608,"/size":304,"/vaddr":6442545552,"@id":"GetDpiForSystem"}
-{"/rva":601568,"/size":32,"/vaddr":6443052512,"@id":"IMPSetIMEW"}
+{"/rva":601616,"/size":32,"/vaddr":6443052560,"@id":"IMPSetIMEW"}
 {"/rva":357996,"/size":308,"/vaddr":6442808940,"@id":"MenuWndProcWorker"}
 {"/rva":210560,"/size":16,"/vaddr":6442661504,"@id":"NtUserEnableMouseInPointer"}
 {"/rva":210832,"/size":16,"/vaddr":6442661776,"@id":"NtUserGetClipboardAccessToken"}
@@ -8,5 +8,5 @@
 {"/rva":212608,"/size":16,"/vaddr":6442663552,"@id":"RegisterHotKey"}
 {"/rva":104452,"/size":172,"/vaddr":6442555396,"@id":"RegisterService"}
 {"/rva":353056,"/size":464,"/vaddr":6442804000,"@id":"Scale48"}
-{"/rva":641704,"/size":256,"/vaddr":6443092648,"@id":"_HasCaptionIcon"}
+{"/rva":641752,"/size":256,"/vaddr":6443092696,"@id":"_HasCaptionIcon"}
 {"/rva":209452,"/size":28,"/vaddr":6442660396,"@id":"__report_rangecheckfailure"}

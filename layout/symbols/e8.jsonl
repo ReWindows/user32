@@ -1,6 +1,6 @@
 {"/rva":662696,"/size":0,"/vaddr":6443113640,"@id":"??_C@_0BJ@PBDACAHG@ImmSetCompositionStringA?$AA@"}
 {"/rva":102972,"/size":516,"/vaddr":6442553916,"@id":"BroadcastSystemMessageWorker"}
-{"/rva":502216,"/size":136,"/vaddr":6442953160,"@id":"Compare"}
+{"/rva":502264,"/size":136,"/vaddr":6442953208,"@id":"Compare"}
 {"/rva":409376,"/size":80,"/vaddr":6442860320,"@id":"DdeGetLastError"}
 {"/rva":210624,"/size":0,"/vaddr":6442661568,"@id":"EndDeferWindowPosEx"}
 {"/rva":103488,"/size":0,"/vaddr":6442554432,"@id":"GetCurrentThreadDesktopHwnd"}
@@ -13,9 +13,9 @@
 {"/rva":140752,"/size":1568,"/vaddr":6442591696,"@id":"RealSystemParametersInfoA"}
 {"/rva":213424,"/size":16,"/vaddr":6442664368,"@id":"SetSystemMenu"}
 {"/rva":118444,"/size":208,"/vaddr":6442569388,"@id":"StringCchCatW"}
-{"/rva":610288,"/size":112,"/vaddr":6443061232,"@id":"TransformRect"}
+{"/rva":610336,"/size":112,"/vaddr":6443061280,"@id":"TransformRect"}
 {"/rva":656584,"/size":0,"/vaddr":6443107528,"@id":"__imp_NtUserDoSoundConnect"}
 {"/rva":649904,"/size":0,"/vaddr":6443100848,"@id":"__imp_SetBkMode"}
 {"/rva":216224,"/size":0,"/vaddr":6442667168,"@id":"dummyImmSetCompositionFontA"}
-{"/rva":620000,"/size":0,"/vaddr":6443070944,"@id":"fnINPAINTCLIPBRD"}
+{"/rva":620048,"/size":0,"/vaddr":6443070992,"@id":"fnINPAINTCLIPBRD"}
 {"/rva":768256,"/size":0,"/vaddr":6443219200,"@id":"pfnLoadResource"}

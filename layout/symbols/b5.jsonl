@@ -1,14 +1,14 @@
 {"/rva":180992,"/size":0,"/vaddr":6442631936,"@id":"#ordinal2514"}
 {"/rva":129728,"/size":96,"/vaddr":6442580672,"@id":"DrawTextW"}
 {"/rva":210752,"/size":0,"/vaddr":6442661696,"@id":"GetAutoRotationState"}
-{"/rva":599776,"/size":176,"/vaddr":6443050720,"@id":"GetKeyNameTextA"}
+{"/rva":599824,"/size":176,"/vaddr":6443050768,"@id":"GetKeyNameTextA"}
 {"/rva":38400,"/size":116,"/vaddr":6442489344,"@id":"HowManyColors"}
-{"/rva":529696,"/size":12,"/vaddr":6442980640,"@id":"MDIActivateDlgProcW"}
+{"/rva":529744,"/size":12,"/vaddr":6442980688,"@id":"MDIActivateDlgProcW"}
 {"/rva":211664,"/size":16,"/vaddr":6442662608,"@id":"NtUserGetWindowBand"}
 {"/rva":213968,"/size":0,"/vaddr":6442664912,"@id":"NtUserUserHandleGrantAccess"}
 {"/rva":152992,"/size":0,"/vaddr":6442603936,"@id":"RegisterClipboardFormatA"}
 {"/rva":213104,"/size":16,"/vaddr":6442664048,"@id":"SetDisplayAutoRotationPreferences"}
-{"/rva":581892,"/size":416,"/vaddr":6443032836,"@id":"SvSpontPoke"}
+{"/rva":581940,"/size":416,"/vaddr":6443032884,"@id":"SvSpontPoke"}
 {"/rva":12832,"/size":52,"/vaddr":6442463776,"@id":"ValidateAnih"}
 {"/rva":121520,"/size":116,"/vaddr":6442572464,"@id":"_MonitorFromWindow"}
 {"/rva":736056,"/size":0,"/vaddr":6443187000,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}

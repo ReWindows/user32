@@ -2,13 +2,13 @@
 {"/rva":324292,"/size":116,"/vaddr":6442775236,"@id":"CliSetDefaultImeHotKeys"}
 {"/rva":9776,"/size":48,"/vaddr":6442460720,"@id":"CreateDialogIndirectParamW"}
 {"/rva":174160,"/size":304,"/vaddr":6442625104,"@id":"CreateHandle"}
-{"/rva":421184,"/size":212,"/vaddr":6442872128,"@id":"ECEnableDisableIME"}
+{"/rva":421232,"/size":212,"/vaddr":6442872176,"@id":"ECEnableDisableIME"}
 {"/rva":360768,"/size":320,"/vaddr":6442811712,"@id":"GetIconInfoExA"}
 {"/rva":95328,"/size":288,"/vaddr":6442546272,"@id":"GetWindowThreadProcessId"}
 {"/rva":160368,"/size":48,"/vaddr":6442611312,"@id":"InitializeUMHandleList"}
-{"/rva":450660,"/size":1656,"/vaddr":6442901604,"@id":"MLBuildchLines"}
-{"/rva":600336,"/size":144,"/vaddr":6443051280,"@id":"RemovePropA"}
-{"/rva":491900,"/size":96,"/vaddr":6442942844,"@id":"SendWinHelpMessage"}
+{"/rva":450708,"/size":1656,"/vaddr":6442901652,"@id":"MLBuildchLines"}
+{"/rva":600384,"/size":144,"/vaddr":6443051328,"@id":"RemovePropA"}
+{"/rva":491948,"/size":96,"/vaddr":6442942892,"@id":"SendWinHelpMessage"}
 {"/rva":97712,"/size":16,"/vaddr":6442548656,"@id":"SetWindowLongPtrW"}
 {"/rva":736576,"/size":0,"/vaddr":6443187520,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-appinit-l1-1-0"}
 {"/rva":127520,"/size":64,"/vaddr":6442578464,"@id":"__fnHkINDWORD"}

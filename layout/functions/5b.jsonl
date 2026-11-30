@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":81008,"/size":928,"@id":"GetMonitorInfoA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212784,"/size":16,"@id":"NtUserRemoveInjectionDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":110496,"/size":148,"@id":"PostMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":592988,"/size":1752,"@id":"SmoothScrollWindowEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593036,"/size":1752,"@id":"SmoothScrollWindowEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372444,"/size":5872,"@id":"xxxCBInternalUpdateEditWindow"}

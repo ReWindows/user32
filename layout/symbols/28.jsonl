@@ -1,13 +1,13 @@
 {"/rva":55088,"/size":580,"/vaddr":6442506032,"@id":"ClassNameToVersion"}
 {"/rva":205480,"/size":152,"/vaddr":6442656424,"@id":"ConvertMemHandle"}
-{"/rva":487728,"/size":60,"/vaddr":6442938672,"@id":"GetFullUserHandle"}
+{"/rva":487776,"/size":60,"/vaddr":6442938720,"@id":"GetFullUserHandle"}
 {"/rva":173500,"/size":492,"/vaddr":6442624444,"@id":"InternalDdeInitialize"}
-{"/rva":603936,"/size":0,"/vaddr":6443054880,"@id":"IsCharAlphaA"}
+{"/rva":603984,"/size":0,"/vaddr":6443054928,"@id":"IsCharAlphaA"}
 {"/rva":210320,"/size":16,"/vaddr":6442661264,"@id":"NtUserDestroyMenu"}
 {"/rva":211456,"/size":16,"/vaddr":6442662400,"@id":"NtUserGetProcessWindowStation"}
 {"/rva":213216,"/size":16,"/vaddr":6442664160,"@id":"NtUserSetInteractiveCtrlRotationAngle"}
 {"/rva":212800,"/size":16,"/vaddr":6442663744,"@id":"RemoveMenu"}
-{"/rva":481012,"/size":260,"/vaddr":6442931956,"@id":"SLPasteText"}
+{"/rva":481060,"/size":260,"/vaddr":6442932004,"@id":"SLPasteText"}
 {"/rva":213488,"/size":16,"/vaddr":6442664432,"@id":"SetWindowCompositionTransition"}
 {"/rva":163104,"/size":80,"/vaddr":6442614048,"@id":"__ClientMonitorEnumProc"}
 {"/rva":654768,"/size":0,"/vaddr":6443105712,"@id":"__imp_NtUserWaitAvailableMessageEx"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":361888,"/size":128,"@id":"CloseTouchInputHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153088,"/size":20,"@id":"FindWindowExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":602924,"/size":412,"@id":"ImeRunHelp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607616,"/size":32,"@id":"LockSetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":602972,"/size":412,"@id":"ImeRunHelp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607664,"/size":32,"@id":"LockSetForegroundWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166576,"/size":240,"@id":"SubtractRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154512,"/size":112,"@id":"__fnINLPUAHDRAWMENUITEM"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508944,"/size":124,"@id":"xxxLBSetRedraw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508992,"/size":124,"@id":"xxxLBSetRedraw"}
