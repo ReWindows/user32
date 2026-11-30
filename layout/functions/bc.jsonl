@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":45232,"/size":128,"@id":"?StaticWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86748,"/size":104,"@id":"?WowGetModuleFileName@@YAHPEAUHINSTANCE__@@PEAGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41984,"/size":680,"@id":"CalcWakeMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200368,"/size":36,"@id":"DefFrameProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478704,"/size":256,"@id":"DlgDirListA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177600,"/size":96,"@id":"__fnINOUTLPRECT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198544,"/size":36,"@id":"DefFrameProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471632,"/size":256,"@id":"DlgDirListA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175776,"/size":96,"@id":"__fnINOUTLPRECT"}

@@ -10,4 +10,3 @@
 {"@id":"SetThreadDpiAwarenessContext","symbol_ids":["SetThreadDpiAwarenessContext"]}
 {"@id":"WinHelpW","symbol_ids":["WinHelpW"]}
 {"@id":"wcscmp","symbol_ids":["wcscmp"]}
-{"@id":"wil_details_StagingConfig_Load","symbol_ids":["wil_details_StagingConfig_Load"]}

@@ -8,4 +8,3 @@
 {"@id":"GetWindowFeedbackSetting","symbol_ids":["GetWindowFeedbackSetting","NtUserGetWindowFeedbackSetting"]}
 {"@id":"RtlGetExpWinVer$filt$0","symbol_ids":["RtlGetExpWinVer$filt$0"]}
 {"@id":"__fnINOUTLPSIZE","symbol_ids":["__fnINOUTLPSIZE","__fnINOUTSTYLECHANGE"]}
-{"@id":"wil_RtlStagingConfig_RecordFeatureUsage","symbol_ids":["wil_RtlStagingConfig_RecordFeatureUsage"]}
