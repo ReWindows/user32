@@ -8,6 +8,7 @@
 {"@id":"GetDlgItemInt","symbol_ids":["GetDlgItemInt"]}
 {"@id":"InsertMenuItemW","symbol_ids":["InsertMenuItemW"]}
 {"@id":"IsThreadTSFEventAware","symbol_ids":["IsThreadTSFEventAware"]}
+{"@id":"SetWindowsHookExAW","symbol_ids":["SetWindowsHookExAW"]}
 {"@id":"SoftModalMessageBox","symbol_ids":["SoftModalMessageBox"]}
 {"@id":"__GSHandlerCheck","symbol_ids":["__GSHandlerCheck"]}
 {"@id":"__xxxClientCallDefWindowProc","symbol_ids":["__xxxClientCallDefWindowProc"]}
