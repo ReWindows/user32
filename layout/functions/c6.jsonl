@@ -1,7 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":133696,"/size":568,"@id":"DT_GetLineBreak"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357280,"/size":32,"@id":"DesktopWndProcA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502948,"/size":120,"@id":"IsSelected"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497952,"/size":112,"@id":"LBCalcAllocNeeded"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479372,"/size":720,"@id":"SLMouseMotion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218292,"/size":28,"@id":"SetWindowRgn$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168480,"/size":96,"@id":"__fnINOUTLPUAHMEASUREMENUITEM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68576,"/size":16,"@id":"SetActiveImmersiveWindow#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59632,"/size":32,"@id":"__imp_load_CloseClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55856,"/size":32,"@id":"__imp_load_GetMenuState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51456,"/size":128,"@id":"__tailMerge_ext_ms_win_ntuser_draw_l1_1_2_dll"}

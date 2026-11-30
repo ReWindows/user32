@@ -1,9 +1,9 @@
-{"@id":"CliReadRegistryValue","symbol_ids":["CliReadRegistryValue"]}
-{"@id":"DdeSetUserHandle","symbol_ids":["DdeSetUserHandle"]}
-{"@id":"GetDlgItemInt","symbol_ids":["GetDlgItemInt"]}
-{"@id":"InsertMenuItemW","symbol_ids":["InsertMenuItemW"]}
-{"@id":"MLMoveSelection","symbol_ids":["MLMoveSelection"]}
-{"@id":"SetWindowsHookExAW","symbol_ids":["SetWindowsHookExAW"]}
-{"@id":"SoftModalMessageBox","symbol_ids":["SoftModalMessageBox"]}
+{"@id":"GetDlgItemInt","symbol_ids":["GetDlgItemInt","GetDlgItemInt_Forwarder"]}
+{"@id":"GetMonitorInfoW#1","symbol_ids":["GetMonitorInfoW"]}
+{"@id":"InsertMenuItemW","symbol_ids":["InsertMenuItemW","InsertMenuItemW_Forwarder"]}
+{"@id":"OpenInputDesktop#1","symbol_ids":["OpenInputDesktop"]}
+{"@id":"SetProcessWindowStation#1","symbol_ids":["SetProcessWindowStation"]}
 {"@id":"__GSHandlerCheck","symbol_ids":["__GSHandlerCheck"]}
-{"@id":"fnCOPYGLOBALDATA","symbol_ids":["fnCOPYGLOBALDATA"]}
+{"@id":"__imp_load_AddClipboardFormatListener","symbol_ids":["__imp_load_AddClipboardFormatListener"]}
+{"@id":"__imp_load_SetDlgItemTextA","symbol_ids":["__imp_load_SetDlgItemTextA"]}
+{"@id":"__imp_load_SetWindowLongA","symbol_ids":["__imp_load_SetWindowLongA"]}

@@ -1,12 +1,2 @@
-{"@id":"BroadcastSystemMessageWorker","symbol_ids":["BroadcastSystemMessageWorker"]}
-{"@id":"Compare","symbol_ids":["Compare"]}
-{"@id":"DdeGetLastError","symbol_ids":["DdeGetLastError"]}
-{"@id":"EndDeferWindowPosEx","symbol_ids":["EndDeferWindowPosEx","NtUserEndDeferWindowPosEx"]}
-{"@id":"GetCurrentThreadDesktopHwnd","symbol_ids":["GetCurrentThreadDesktopHwnd","GetDesktopWindow"]}
-{"@id":"GetDPIScreenRect","symbol_ids":["GetDPIScreenRect"]}
-{"@id":"LoadIconA","symbol_ids":["LoadIconA"]}
-{"@id":"MapDialogRect","symbol_ids":["MapDialogRect"]}
-{"@id":"NtUserSetCursorContents","symbol_ids":["NtUserSetCursorContents","SetCursorContents"]}
-{"@id":"RealSystemParametersInfoA","symbol_ids":["RealSystemParametersInfoA"]}
-{"@id":"StringCchCatW","symbol_ids":["StringCchCatW"]}
-{"@id":"fnINPAINTCLIPBRD","symbol_ids":["fnINPAINTCLIPBRD","fnINSIZECLIPBRD"]}
+{"@id":"LoadIconA","symbol_ids":["LoadIconA","LoadIconA_Forwarder"]}
+{"@id":"MapDialogRect","symbol_ids":["MapDialogRect","MapDialogRect_Forwarder"]}

@@ -1,10 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":211168,"/size":16,"@id":"#ordinal2516"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209888,"/size":16,"@id":"CharUpperBuffA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":632320,"/size":308,"@id":"DrawPushButton"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170408,"/size":164,"@id":"MakeInstSpecificAtom"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482644,"/size":264,"@id":"SLSetCaretPosition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":601152,"/size":160,"@id":"SetPropA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124992,"/size":176,"@id":"_PeekMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615888,"/size":176,"@id":"__fnINCNTOUTSTRINGNULL"}
-{"/cfg_edges":[],"/instructions":[],"/rva":616432,"/size":80,"@id":"__xxxClientCallDefaultInputHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217056,"/size":16,"@id":"_guard_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66000,"/size":32,"@id":"__imp_load_GetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76208,"/size":32,"@id":"__imp_load_RIMUpdateInputObserverRegistration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52496,"/size":32,"@id":"__imp_load_RedrawWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77568,"/size":8,"@id":"_guard_dispatch_icall_nop"}

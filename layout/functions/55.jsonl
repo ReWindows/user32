@@ -1,6 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":622960,"/size":32,"@id":"DisplayConfigSetDeviceInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160064,"/size":16,"@id":"GetFocus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7152,"/size":32,"@id":"MapVirtualKeyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181488,"/size":32,"@id":"RegisterShellHookWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324704,"/size":68,"@id":"SkipChunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177936,"/size":112,"@id":"UpdateLayeredWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42592,"/size":64,"@id":"DisplayConfigSetDeviceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31680,"/size":48,"@id":"GetFocus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67952,"/size":16,"@id":"GetWindow#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17136,"/size":80,"@id":"MapVirtualKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46000,"/size":96,"@id":"RIMGetPhysicalDeviceRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74704,"/size":16,"@id":"SystemParametersInfoA#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36672,"/size":160,"@id":"UpdateLayeredWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75376,"/size":32,"@id":"__imp_load_SetSysColors"}

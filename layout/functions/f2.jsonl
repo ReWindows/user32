@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":385372,"/size":112,"@id":"CBNcCreateHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148976,"/size":48,"@id":"EqualRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16864,"/size":96,"@id":"LoadImageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156016,"/size":64,"@id":"TranslateAcceleratorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610768,"/size":48,"@id":"UnloadKeyboardLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588080,"/size":192,"@id":"_UserTestTokenForInteractive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28240,"/size":80,"@id":"EqualRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15728,"/size":128,"@id":"LoadImageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17920,"/size":96,"@id":"TranslateAcceleratorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68160,"/size":32,"@id":"__imp_load_GetGUIThreadInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61168,"/size":32,"@id":"__imp_load_WinHelpW"}

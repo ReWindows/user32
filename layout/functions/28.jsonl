@@ -1,7 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":55968,"/size":580,"@id":"ClassNameToVersion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206392,"/size":152,"@id":"ConvertMemHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488064,"/size":60,"@id":"GetFullUserHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174172,"/size":492,"@id":"InternalDdeInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":604128,"/size":16,"@id":"IsCharAlphaA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481356,"/size":260,"@id":"SLPasteText"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163776,"/size":80,"@id":"__ClientMonitorEnumProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49120,"/size":96,"@id":"IsCreateCaretPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20208,"/size":96,"@id":"RemoveMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54992,"/size":16,"@id":"SendInput#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66336,"/size":32,"@id":"__imp_load_RemovePropW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70432,"/size":32,"@id":"__imp_load_SetClassLongPtrA"}

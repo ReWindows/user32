@@ -1,7 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":204096,"/size":64,"@id":"CompareReasons"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211104,"/size":16,"@id":"ControlMagnification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":402080,"/size":336,"@id":"DdeQueryNextServer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":604800,"/size":32,"@id":"DirectedYield"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410904,"/size":216,"@id":"DumpDDEMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178048,"/size":96,"@id":"GetUserObjectInformationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43632,"/size":292,"@id":"ResetUserApiHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39664,"/size":112,"@id":"GetUserObjectInformationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52240,"/size":16,"@id":"GetWindowRgn#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55424,"/size":16,"@id":"TranslateAcceleratorW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55440,"/size":32,"@id":"__imp_load_BlockInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71872,"/size":32,"@id":"__imp_load_GetThreadDesktop"}

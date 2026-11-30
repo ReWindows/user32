@@ -1,7 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":541632,"/size":128,"@id":"DrawMenuBarTemp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195088,"/size":344,"@id":"EndDialog"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212688,"/size":16,"@id":"GetWindowPlacement"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179376,"/size":128,"@id":"SetWindowStationUser"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159448,"/size":104,"@id":"UninitializeUMHandleList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":601856,"/size":32,"@id":"WINNLSEnableIME"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612160,"/size":128,"@id":"__ClientCharToWchar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10736,"/size":80,"@id":"EndDialog"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32496,"/size":80,"@id":"GetWindowPlacement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49392,"/size":32,"@id":"__imp_load_CharToOemBuffA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59536,"/size":32,"@id":"__imp_load_FlashWindowEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71456,"/size":32,"@id":"__imp_load_OpenDesktopW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50416,"/size":32,"@id":"__imp_load_SetDlgItemTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68784,"/size":32,"@id":"__imp_load_UpdateWindowTrackingInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52448,"/size":32,"@id":"__imp_load_ValidateRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48086,"/size":26,"@id":"_initterm"}
