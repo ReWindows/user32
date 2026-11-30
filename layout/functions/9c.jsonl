@@ -1,3 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":6980,"/size":84,"@id":"IsDialogBoxParamAPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16855,"/size":18,"@id":"__imp_load_GetTabbedTextExtentW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12662,"/size":18,"@id":"__imp_load_MapVirtualKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530400,"/size":112,"@id":"?<lambda_invoker_cdecl>@<lambda_5035b992506f4af81a770c5842624510>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149944,"/size":152,"@id":"?GetThreadDefCursorSize@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":640108,"/size":452,"@id":"?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233020,"/size":80,"@id":"?SetFeKeyboardFlags@@YAXGPEAUtagFE_KEYBOARDS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434500,"/size":300,"@id":"?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584120,"/size":224,"@id":"WPP_SF_qsls"}

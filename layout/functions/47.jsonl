@@ -1,7 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":182576,"/size":304,"@id":"ScrollWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90880,"/size":288,"@id":"SetMenuItemInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186944,"/size":320,"@id":"SetWindowPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120192,"/size":256,"@id":"ShutdownBlockReasonDestroy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17107,"/size":18,"@id":"__imp_load_DrawTextExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26150,"/size":18,"@id":"__imp_load_GetClientRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27266,"/size":18,"@id":"__imp_load_WindowFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470464,"/size":16,"@id":"#ordinal2648"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530512,"/size":96,"@id":"?<lambda_invoker_cdecl>@<lambda_d51448ba32f8ef42e59400edd4566183>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31168,"/size":144,"@id":"?ListBoxWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48908,"/size":292,"@id":"?PaintRect@@YAHPEAUHWND__@@0PEAUHDC__@@PEAUHBRUSH__@@PEAUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121888,"/size":990,"@id":"?StaticWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473168,"/size":16,"@id":"NtUserPrintWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382192,"/size":96,"@id":"ScrollWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119712,"/size":144,"@id":"SetMenuItemInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482752,"/size":16,"@id":"_purecall"}

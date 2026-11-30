@@ -1,4 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":135840,"/size":256,"@id":"#ordinal2518"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98032,"/size":288,"@id":"#ordinal2537"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16024,"/size":84,"@id":"IsAttachThreadInputPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213440,"/size":272,"@id":"SetSysColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322048,"/size":80,"@id":"#ordinal2518"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473984,"/size":16,"@id":"#ordinal2537"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621684,"/size":88,"@id":"?AddObserver@ClientWindowInfoClass@@SA_NAEBUClientWindowInfoObserver@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258180,"/size":252,"@id":"?InternalDdeCreateStringHandle@@YAPEAUHSZ__@@KPEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540788,"/size":200,"@id":"?RecordFeatureUsage@FeatureStateData@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181124,"/size":244,"@id":"?RepositionRect@@YAXPEAUtagMONITOR@@PEAUtagRECT@@KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381156,"/size":962,"@id":"?xxxLBCreate@@YAJPEAUtagLBIV@@PEAUtagWND@@PEAUtagCREATESTRUCTW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26924,"/size":120,"@id":"?xxxLBoxDeleteItem@@YAXPEAUtagLBIV@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426240,"/size":32,"@id":"SetSysColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441200,"/size":176,"@id":"__ClientCopyDDEIn2"}
