@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":130204,"/size":78,"@id":"IsEnumDisplaySettingsWPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120502,"/size":12,"@id":"__imp_load_AllowSetForegroundWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122800,"/size":12,"@id":"__imp_load_CheckRadioButton"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120286,"/size":12,"@id":"__imp_load_ScreenToClient"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499168,"/size":128,"@id":"#ordinal2553"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446908,"/size":264,"@id":"?CreateLogSource@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299776,"/size":32,"@id":"DefRawInputProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509120,"/size":96,"@id":"RegisterSuspendResumeNotification"}

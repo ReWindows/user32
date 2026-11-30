@@ -1,2 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":131103,"/size":133,"@id":"__imp_load_GetUserObjectInformationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133755,"/size":12,"@id":"__imp_load_InjectKeyboardInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334760,"/size":148,"@id":"?DLURectFromRect@@YA?AUtagRECT@@U1@UtagSIZE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446264,"/size":324,"@id":"?MonitorLink@@YAXPEAUtagCL_INSTANCE_INFO@@HHGGGGHPEAUHCONV__@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444000,"/size":144,"@id":"SetMenuItemBitmaps"}
