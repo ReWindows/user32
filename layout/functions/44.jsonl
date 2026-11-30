@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":213280,"/size":16,"@id":"#ordinal2653"}
-{"/cfg_edges":[],"/instructions":[],"/rva":375204,"/size":312,"@id":"?ECResultStrHandler@@YAHPEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":446952,"/size":704,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76700,"/size":48,"@id":"?_BeginIfHookedUserApiHook@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480272,"/size":96,"@id":"DlgDirListW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124832,"/size":1392,"@id":"DrawTextExWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":329168,"/size":80,"@id":"GetPointerTouchInfoHistory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214608,"/size":16,"@id":"#ordinal2653"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376276,"/size":312,"@id":"?ECResultStrHandler@@YAHPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448392,"/size":704,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76588,"/size":48,"@id":"?_BeginIfHookedUserApiHook@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484480,"/size":96,"@id":"DlgDirListW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125808,"/size":1392,"@id":"DrawTextExWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330240,"/size":80,"@id":"GetPointerTouchInfoHistory"}

@@ -1,1 +1,1 @@
-{"@id":"resolved-static-data","analyzer":"enrich","id":"resolved-static-data","reason":"5646 instruction data references carry bounded bytes","status":"supported"}
+{"@id":"resolved-static-data","analyzer":"enrich","id":"resolved-static-data","reason":"5676 instruction data references carry bounded bytes","status":"supported"}
