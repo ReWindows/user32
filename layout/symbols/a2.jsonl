@@ -10,6 +10,6 @@
 {"/rva":208992,"/size":0,"/vaddr":6442659936,"@id":"RIMFreeInputBuffer"}
 {"/rva":574640,"/size":16,"/vaddr":6443025584,"@id":"ReasonCodeNeedsComment"}
 {"/rva":4416,"/size":80,"/vaddr":6442455360,"@id":"StaticWndProcW"}
-{"/rva":614944,"/size":0,"/vaddr":6443065888,"@id":"__fnINLPHELPINFOSTRUCT"}
+{"/rva":614768,"/size":0,"/vaddr":6443065712,"@id":"__fnINLPHELPINFOSTRUCT"}
 {"/rva":652096,"/size":0,"/vaddr":6443103040,"@id":"__imp_CharPrevA"}
 {"/rva":653728,"/size":0,"/vaddr":6443104672,"@id":"__imp_NtUserSetClipboardViewer"}

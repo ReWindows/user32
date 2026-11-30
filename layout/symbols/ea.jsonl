@@ -9,7 +9,7 @@
 {"/rva":212304,"/size":16,"/vaddr":6442663248,"@id":"NtUserLogicalToPhysicalPoint"}
 {"/rva":173376,"/size":96,"/vaddr":6442624320,"@id":"__ClientGetTextExtentPointW"}
 {"/rva":613760,"/size":80,"/vaddr":6443064704,"@id":"__fnHkINLPRECT"}
-{"/rva":614944,"/size":0,"/vaddr":6443065888,"@id":"__fnINLPHLPSTRUCT"}
+{"/rva":614768,"/size":0,"/vaddr":6443065712,"@id":"__fnINLPHLPSTRUCT"}
 {"/rva":651624,"/size":0,"/vaddr":6443102568,"@id":"__imp_GetPrivateProfileStringW"}
 {"/rva":654024,"/size":0,"/vaddr":6443104968,"@id":"__imp_NtRIMGetDevicePreparsedDataLockfree"}
 {"/rva":653696,"/size":0,"/vaddr":6443104640,"@id":"__imp_NtUserGetUpdatedClipboardFormats"}

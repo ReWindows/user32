@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":324464,"/size":112,"@id":"LoadCursorFromFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459208,"/size":68,"@id":"MLIchToYPos"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212832,"/size":16,"@id":"NtUserResolveDesktopForWOW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476852,"/size":300,"@id":"SLGetClipRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476696,"/size":300,"@id":"SLGetClipRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":622544,"/size":48,"@id":"SetDlgItemTextA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":570960,"/size":364,"@id":"SetSysColorsTemp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180816,"/size":48,"@id":"__ClientLoadLocalT1Fonts"}

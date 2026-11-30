@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":405360,"/size":640,"@id":"DisplayExitWindowsWarnings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161632,"/size":208,"@id":"EnumDisplayDevicesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98240,"/size":72,"@id":"ImeMarkUsedContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470404,"/size":440,"@id":"MLSetCaretPosition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470248,"/size":440,"@id":"MLSetCaretPosition"}
 {"/cfg_edges":[],"/instructions":[],"/rva":557184,"/size":48,"@id":"MessageBoxExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213840,"/size":16,"@id":"NtUserUnlockWindowStation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":607920,"/size":144,"@id":"RegisterClassWOWA"}

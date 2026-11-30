@@ -7,8 +7,8 @@
 {"/rva":586684,"/size":212,"/vaddr":6443037628,"@id":"GrowUMHandleList"}
 {"/rva":211968,"/size":0,"/vaddr":6442662912,"@id":"InjectDeviceInput"}
 {"/rva":158584,"/size":56,"/vaddr":6442609528,"@id":"IsMetaFile"}
-{"/rva":468392,"/size":224,"/vaddr":6442919336,"@id":"MLReplaceSel"}
-{"/rva":470844,"/size":284,"/vaddr":6442921788,"@id":"MLSetFocus"}
+{"/rva":468236,"/size":224,"/vaddr":6442919180,"@id":"MLReplaceSel"}
+{"/rva":470688,"/size":284,"/vaddr":6442921632,"@id":"MLSetFocus"}
 {"/rva":209952,"/size":16,"/vaddr":6442660896,"@id":"NtUserBlockInput"}
 {"/rva":213520,"/size":0,"/vaddr":6442664464,"@id":"NtUserSetWindowFeedbackSetting"}
 {"/rva":163888,"/size":96,"/vaddr":6442614832,"@id":"__fnOUTDWORDDWORD"}

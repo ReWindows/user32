@@ -7,6 +7,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":586684,"/size":212,"@id":"GrowUMHandleList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211968,"/size":16,"@id":"InjectDeviceInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158584,"/size":56,"@id":"IsMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468392,"/size":224,"@id":"MLReplaceSel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470844,"/size":284,"@id":"MLSetFocus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468236,"/size":224,"@id":"MLReplaceSel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470688,"/size":284,"@id":"MLSetFocus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213520,"/size":16,"@id":"NtUserSetWindowFeedbackSetting"}

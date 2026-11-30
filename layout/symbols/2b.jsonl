@@ -3,7 +3,7 @@
 {"/rva":135264,"/size":88,"/vaddr":6442586208,"@id":"DT_AdjustWhiteSpaces"}
 {"/rva":424772,"/size":1404,"/vaddr":6442875716,"@id":"ECSetFont"}
 {"/rva":604016,"/size":0,"/vaddr":6443054960,"@id":"IsCharLowerW"}
-{"/rva":465248,"/size":0,"/vaddr":6442916192,"@id":"MLMoveSelectionRestricted"}
+{"/rva":480456,"/size":0,"/vaddr":6442931400,"@id":"MLMoveSelectionRestricted"}
 {"/rva":13784,"/size":472,"/vaddr":6442464728,"@id":"MenuLoadChicagoTemplates"}
 {"/rva":15508,"/size":1356,"/vaddr":6442466452,"@id":"RtlLoadObjectFromDIBFile"}
 {"/rva":212928,"/size":16,"/vaddr":6442663872,"@id":"SetActiveWindow"}

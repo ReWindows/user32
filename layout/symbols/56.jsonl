@@ -8,7 +8,7 @@
 {"/rva":482348,"/size":264,"/vaddr":6442933292,"@id":"SLSetCaretPosition"}
 {"/rva":601008,"/size":160,"/vaddr":6443051952,"@id":"SetPropA"}
 {"/rva":124304,"/size":176,"/vaddr":6442575248,"@id":"_PeekMessage"}
-{"/rva":614480,"/size":0,"/vaddr":6443065424,"@id":"__fnINCNTOUTSTRINGNULL"}
+{"/rva":615856,"/size":0,"/vaddr":6443066800,"@id":"__fnINCNTOUTSTRINGNULL"}
 {"/rva":651736,"/size":0,"/vaddr":6443102680,"@id":"__imp_CreateProcessW"}
 {"/rva":650312,"/size":0,"/vaddr":6443101256,"@id":"__imp_GetCurrentObject"}
 {"/rva":655200,"/size":0,"/vaddr":6443106144,"@id":"__imp_NtUserSetFallbackForeground"}

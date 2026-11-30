@@ -13,7 +13,7 @@
 {"/rva":150848,"/size":160,"/vaddr":6442601792,"@id":"MBToWCSExt"}
 {"/rva":212864,"/size":0,"/vaddr":6442663808,"@id":"NtUserSendInput"}
 {"/rva":213168,"/size":0,"/vaddr":6442664112,"@id":"NtUserSetFocus"}
-{"/rva":23716,"/size":828,"/vaddr":6442474660,"@id":"ReadIconGuts"}
+{"/rva":23720,"/size":828,"/vaddr":6442474664,"@id":"ReadIconGuts"}
 {"/rva":559572,"/size":508,"/vaddr":6443010516,"@id":"ServiceMessageBox"}
 {"/rva":639700,"/size":2052,"/vaddr":6443090644,"@id":"SizeBoxHwnd"}
 {"/rva":214064,"/size":16,"/vaddr":6442665008,"@id":"WindowFromPoint"}

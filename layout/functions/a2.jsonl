@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":169156,"/size":316,"@id":"ProcessRegistrationMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":574640,"/size":16,"@id":"ReasonCodeNeedsComment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4416,"/size":80,"@id":"StaticWndProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":614944,"/size":112,"@id":"__fnINLPHELPINFOSTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614768,"/size":112,"@id":"__fnINLPHELPINFOSTRUCT"}

@@ -17,7 +17,7 @@
 {"/rva":529264,"/size":120,"/vaddr":6442980208,"@id":"SetMagnificationInputTransform"}
 {"/procedure_size":28,"/rva":217584,"/size":28,"/vaddr":6442668528,"@id":"SetScrollInfo$fin$0"}
 {"/procedure_size":184,"/rva":569828,"/size":184,"/vaddr":6443020772,"@id":"StringExHandleOtherFlagsW"}
-{"/rva":615056,"/size":144,"/vaddr":6443066000,"@id":"__fnINLPKDRAWSWITCHWND"}
+{"/rva":614880,"/size":144,"/vaddr":6443065824,"@id":"__fnINLPKDRAWSWITCHWND"}
 {"/rva":650168,"/size":0,"/vaddr":6443101112,"@id":"__imp_CreateRectRgnIndirect"}
 {"/rva":652424,"/size":0,"/vaddr":6443103368,"@id":"__imp_NtPowerInformation"}
 {"/rva":655128,"/size":0,"/vaddr":6443106072,"@id":"__imp_NtUserMagSetContextInformation"}

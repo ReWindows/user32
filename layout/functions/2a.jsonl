@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":169072,"/size":84,"@id":"DDEMLMotherWndProc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":421572,"/size":1012,"@id":"ECImeComposition"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358864,"/size":80,"@id":"GetPointerFramePenInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468616,"/size":1788,"@id":"MLScroll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468460,"/size":1788,"@id":"MLScroll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":607728,"/size":64,"@id":"OpenIcon"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411128,"/size":1688,"@id":"ProcessDDEMLInitiate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178688,"/size":160,"@id":"SetClassLongPtrW"}

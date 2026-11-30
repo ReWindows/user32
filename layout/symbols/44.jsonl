@@ -6,6 +6,6 @@
 {"/rva":359472,"/size":80,"/vaddr":6442810416,"@id":"GetPointerTouchInfoHistory"}
 {"/rva":210480,"/size":16,"/vaddr":6442661424,"@id":"NtUserDwmKernelShutdown"}
 {"/rva":211168,"/size":16,"/vaddr":6442662112,"@id":"NtUserGetListBoxInfo"}
-{"/rva":23616,"/size":100,"/vaddr":6442474560,"@id":"ReadFilePtrCopy"}
+{"/rva":23620,"/size":100,"/vaddr":6442474564,"@id":"ReadFilePtrCopy"}
 {"/rva":653064,"/size":0,"/vaddr":6443104008,"@id":"__imp_NtOpenKey"}
 {"/rva":655040,"/size":0,"/vaddr":6443105984,"@id":"__imp_NtUserSetWindowArrangement"}

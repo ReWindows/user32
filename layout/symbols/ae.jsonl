@@ -7,7 +7,7 @@
 {"/rva":529384,"/size":360,"/vaddr":6442980328,"@id":"MDIActivateDlgInit"}
 {"/rva":211216,"/size":16,"/vaddr":6442662160,"@id":"NtUserGetMenuItemRect"}
 {"/rva":56428,"/size":576,"/vaddr":6442507372,"@id":"ParseDpiAwarenessElement"}
-{"/rva":479952,"/size":660,"/vaddr":6442930896,"@id":"SLMouseToIch"}
+{"/rva":479796,"/size":660,"/vaddr":6442930740,"@id":"SLMouseToIch"}
 {"/rva":76484,"/size":76,"/vaddr":6442527428,"@id":"SetValidatedThreadDpiAwarenessContext"}
 {"/rva":656056,"/size":0,"/vaddr":6443107000,"@id":"__imp_NtUserGetPrecisionTouchPadConfiguration"}
 {"/rva":653776,"/size":0,"/vaddr":6443104720,"@id":"__imp_NtUserUpdateInputContext"}

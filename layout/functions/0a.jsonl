@@ -12,6 +12,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":352060,"/size":164,"@id":"MixRGBI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217584,"/size":28,"@id":"SetScrollInfo$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":569828,"/size":184,"@id":"StringExHandleOtherFlagsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615056,"/size":144,"@id":"__fnINLPKDRAWSWITCHWND"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614880,"/size":144,"@id":"__fnINLPKDRAWSWITCHWND"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214608,"/size":32,"@id":"__imp_load_PowerUnregisterSuspendResumeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378852,"/size":300,"@id":"xxxCBPaint"}

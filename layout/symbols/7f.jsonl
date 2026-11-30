@@ -6,7 +6,7 @@
 {"/rva":211616,"/size":0,"/vaddr":6442662560,"@id":"GetTopLevelWindow"}
 {"/rva":206272,"/size":32,"/vaddr":6442657216,"@id":"GetUpdatedClipboardFormatsStub"}
 {"/rva":570928,"/size":16,"/vaddr":6443021872,"@id":"Local_NtUserCallNoParam"}
-{"/rva":465404,"/size":2748,"/vaddr":6442916348,"@id":"MLPaint"}
+{"/rva":465248,"/size":2748,"/vaddr":6442916192,"@id":"MLPaint"}
 {"/rva":211424,"/size":16,"/vaddr":6442662368,"@id":"NtUserGetPrecisionTouchPadConfiguration"}
 {"/rva":66080,"/size":944,"/vaddr":6442517024,"@id":"ScreenToClient"}
 {"/rva":601648,"/size":32,"/vaddr":6443052592,"@id":"SendIMEMessageExA"}

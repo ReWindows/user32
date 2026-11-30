@@ -5,7 +5,7 @@
 {"/rva":357968,"/size":28,"/vaddr":6442808912,"@id":"MenuWndProcW"}
 {"/rva":211968,"/size":16,"/vaddr":6442662912,"@id":"NtUserInjectDeviceInput"}
 {"/rva":13696,"/size":88,"/vaddr":6442464640,"@id":"ReadChunk"}
-{"/rva":477940,"/size":1124,"/vaddr":6442928884,"@id":"SLKeyDown"}
+{"/rva":477784,"/size":1124,"/vaddr":6442928728,"@id":"SLKeyDown"}
 {"/rva":173168,"/size":16,"/vaddr":6442624112,"@id":"SetCursorStub"}
 {"/rva":608416,"/size":32,"/vaddr":6443059360,"@id":"SetProcessDefaultLayout"}
 {"/rva":622704,"/size":112,"/vaddr":6443073648,"@id":"SetWindowTextA"}

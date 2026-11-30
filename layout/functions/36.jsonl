@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":171244,"/size":116,"@id":"FreeLookasideEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":605144,"/size":120,"@id":"GetClipboardCodePage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163536,"/size":96,"@id":"GetShellWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477548,"/size":392,"@id":"SLInsertText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477392,"/size":392,"@id":"SLInsertText"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88484,"/size":172,"@id":"_AdjustWindowRectEx"}

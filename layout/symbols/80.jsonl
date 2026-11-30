@@ -3,7 +3,7 @@
 {"/rva":202760,"/size":424,"/vaddr":6442653704,"@id":"CsrTestShutdownPrivilege"}
 {"/rva":492192,"/size":32,"/vaddr":6442943136,"@id":"DdeCreateStringHandleA"}
 {"/procedure_size":28,"/rva":217618,"/size":28,"/vaddr":6442668562,"@id":"EnableScrollBar$fin$0"}
-{"/rva":24544,"/size":48,"/vaddr":6442475488,"@id":"GetCursorBitCount"}
+{"/rva":24548,"/size":44,"/vaddr":6442475492,"@id":"GetCursorBitCount"}
 {"/rva":134000,"/size":540,"/vaddr":6442584944,"@id":"GetNextWordbreak"}
 {"/rva":211872,"/size":16,"/vaddr":6442662816,"@id":"NtUserHungWindowFromGhostWindow"}
 {"/rva":212000,"/size":16,"/vaddr":6442662944,"@id":"NtUserInjectMouseInput"}

@@ -3,7 +3,7 @@
 {"/rva":448816,"/size":160,"/vaddr":6442899760,"@id":"EditWndProcA"}
 {"/rva":208960,"/size":16,"/vaddr":6442659904,"@id":"IsCharAlphaNumericAStub"}
 {"/rva":520804,"/size":152,"/vaddr":6442971748,"@id":"LBSetCItemFullMax"}
-{"/rva":471304,"/size":168,"/vaddr":6442922248,"@id":"MLUpdateiCaretLine"}
+{"/rva":471148,"/size":168,"/vaddr":6442922092,"@id":"MLUpdateiCaretLine"}
 {"/rva":212640,"/size":16,"/vaddr":6442663584,"@id":"RegisterPointerDeviceNotifications"}
 {"/rva":622848,"/size":40,"/vaddr":6443073792,"@id":"SetDisplayConfig"}
 {"/rva":159808,"/size":32,"/vaddr":6442610752,"@id":"SetTimer"}

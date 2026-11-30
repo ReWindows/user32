@@ -5,8 +5,8 @@
 {"/rva":632672,"/size":240,"/vaddr":6443083616,"@id":"FlipUserTextOutW"}
 {"/rva":5516,"/size":88,"/vaddr":6442456460,"@id":"IsVisible"}
 {"/rva":85488,"/size":48,"/vaddr":6442536432,"@id":"IsWindowRedirectedForPrint"}
-{"/rva":468152,"/size":240,"/vaddr":6442919096,"@id":"MLPasteText"}
-{"/rva":471128,"/size":32,"/vaddr":6442922072,"@id":"MLShiftchLines"}
+{"/rva":467996,"/size":240,"/vaddr":6442918940,"@id":"MLPasteText"}
+{"/rva":470972,"/size":32,"/vaddr":6442921916,"@id":"MLShiftchLines"}
 {"/rva":601680,"/size":32,"/vaddr":6443052624,"@id":"SendIMEMessageExW"}
 {"/rva":213152,"/size":16,"/vaddr":6442664096,"@id":"SetFeatureReportResponse"}
 {"/rva":213744,"/size":16,"/vaddr":6442664688,"@id":"SoundSentry"}

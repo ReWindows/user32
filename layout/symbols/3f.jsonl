@@ -6,7 +6,7 @@
 {"/rva":10080,"/size":32,"/vaddr":6442461024,"@id":"RemoveClipboardFormatListenerStub"}
 {"/rva":8752,"/size":32,"/vaddr":6442459696,"@id":"SetModernAppWindow"}
 {"/rva":609840,"/size":128,"/vaddr":6443060784,"@id":"ToAscii"}
-{"/rva":615200,"/size":96,"/vaddr":6443066144,"@id":"__fnINOUTDRAG"}
+{"/rva":615024,"/size":96,"/vaddr":6443065968,"@id":"__fnINOUTDRAG"}
 {"/rva":656592,"/size":0,"/vaddr":6443107536,"@id":"__imp_NtUserDisableImmersiveOwner"}
 {"/rva":654920,"/size":0,"/vaddr":6443105864,"@id":"__imp_NtUserSignalRedirectionStartComplete"}
 {"/rva":654816,"/size":0,"/vaddr":6443105760,"@id":"__imp_NtUserUpdateDefaultDesktopThumbnail"}

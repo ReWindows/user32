@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":150848,"/size":160,"@id":"MBToWCSExt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212864,"/size":16,"@id":"NtUserSendInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213168,"/size":16,"@id":"NtUserSetFocus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23716,"/size":828,"@id":"ReadIconGuts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23720,"/size":828,"@id":"ReadIconGuts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559572,"/size":508,"@id":"ServiceMessageBox"}
 {"/cfg_edges":[],"/instructions":[],"/rva":639700,"/size":2052,"@id":"SizeBoxHwnd"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108332,"/size":120,"@id":"_FindDlgItem"}
