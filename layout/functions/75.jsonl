@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":204912,"/size":332,"@id":"BuildReasonArray"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460576,"/size":80,"@id":"CharToOemBuffA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205280,"/size":332,"@id":"BuildReasonArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461040,"/size":80,"@id":"CharToOemBuffA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33728,"/size":1232,"@id":"GetClientRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506416,"/size":32,"@id":"InitTask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506880,"/size":32,"@id":"InitTask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54336,"/size":96,"@id":"IsZoomed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465648,"/size":16,"@id":"MITInjectLegacyISMTouchFrame"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497360,"/size":32,"@id":"RegisterUserHungAppHandlers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":331428,"/size":428,"@id":"ValidateConnectParameters"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453296,"/size":64,"@id":"__ClientLoadOLE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466112,"/size":16,"@id":"MITInjectLegacyISMTouchFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497824,"/size":32,"@id":"RegisterUserHungAppHandlers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331876,"/size":428,"@id":"ValidateConnectParameters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453760,"/size":64,"@id":"__ClientLoadOLE"}

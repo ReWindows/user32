@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":466040,"/size":248,"@id":"AllocAndSetDDEData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515052,"/size":188,"@id":"DrawDiagonal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211184,"/size":16,"@id":"DwmKernelShutdown"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125660,"/size":468,"@id":"InitOemXlateTables"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153216,"/size":32,"@id":"LoadStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172448,"/size":16,"@id":"MITSetInputCallbacks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466504,"/size":248,"@id":"AllocAndSetDDEData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515516,"/size":188,"@id":"DrawDiagonal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211952,"/size":16,"@id":"DwmKernelShutdown"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125852,"/size":468,"@id":"InitOemXlateTables"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153584,"/size":32,"@id":"LoadStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172816,"/size":16,"@id":"MITSetInputCallbacks"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55784,"/size":76,"@id":"_BeginIfHookedDManipHook"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56232,"/size":56,"@id":"_IsChild"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172880,"/size":32,"@id":"dummyImmGetCompositionWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173264,"/size":32,"@id":"dummyImmGetCompositionWindow"}

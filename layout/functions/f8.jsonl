@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":210784,"/size":16,"@id":"#ordinal2563"}
-{"/cfg_edges":[],"/instructions":[],"/rva":461700,"/size":348,"@id":"EnterReaderMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214464,"/size":16,"@id":"NtUserShowScrollBar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161312,"/size":172,"@id":"__ClientFreeLibrary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211552,"/size":16,"@id":"#ordinal2563"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462164,"/size":348,"@id":"EnterReaderMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215232,"/size":16,"@id":"NtUserShowScrollBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161680,"/size":172,"@id":"__ClientFreeLibrary"}
