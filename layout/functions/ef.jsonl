@@ -1,1 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":108113,"/size":18,"@id":"__imp_load_GetMenuItemInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211824,"/size":16,"@id":"#ordinal2633"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102196,"/size":140,"@id":"?ParseGdiScalingElement@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218268,"/size":32,"@id":"?Pel32Checked@@YAKPEAEI0PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116836,"/size":71,"@id":"?UpdatePerUserImmEnabling@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89008,"/size":208,"@id":"?_SetCursorIconData@@YAHPEAUHICON__@@PEAUtagCURSORDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20400,"/size":32,"@id":"EnumWindowStationsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535840,"/size":48,"@id":"GetAltTabInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96876,"/size":44,"@id":"QdcCompat::GetNextModeArrayEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508896,"/size":16,"@id":"ReasonCodeNeedsBugID"}

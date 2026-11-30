@@ -1,1 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":90112,"/size":256,"@id":"UnregisterPointerInputTargetEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476256,"/size":132,"@id":"#ordinal2001"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47664,"/size":48,"@id":"?DefWindowProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388208,"/size":100,"@id":"?ECNextIch@@YAKPEAUtagED@@PEADK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326360,"/size":232,"@id":"?GetMouseKeyState@@YAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421636,"/size":1036,"@id":"?SLDrawText@@YAXPEAUtagED@@PEAUHDC__@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540720,"/size":32,"@id":"CharNextExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88352,"/size":656,"@id":"CreateIconIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6292,"/size":60,"@id":"GetResizableBorderHeightForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345087,"/size":42,"@id":"`xxxCBUpdateListBoxWindow'::`1'::fin$0"}

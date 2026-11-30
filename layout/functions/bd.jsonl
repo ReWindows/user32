@@ -1,3 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":54192,"/size":240,"@id":"RegisterWindowMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52064,"/size":272,"@id":"SystemParametersInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119333,"/size":18,"@id":"__imp_load_RIMUnregisterForInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211952,"/size":16,"@id":"#ordinal2655"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334896,"/size":176,"@id":"?ComboBoxWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436692,"/size":496,"@id":"?CopyDDEData@@YAPEAXPEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85036,"/size":56,"@id":"?GetIcoCurBpp@@YAKI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193364,"/size":70,"@id":"?MDIRemoveSysMenu@@YAHPEAUHMENU__@@PEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402928,"/size":680,"@id":"?MLDeleteText@@YAKPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81396,"/size":236,"@id":"?ScaleDPIRect@@YAXPEAUtagRECT@@0GGUtagPOINT@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345136,"/size":192,"@id":"?xxxPressButton@@YAXPEAUtagCBox@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214832,"/size":16,"@id":"NtRIMGetDevicePreparsedData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216208,"/size":16,"@id":"NtUserSetSystemMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144160,"/size":320,"@id":"SystemParametersInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44584,"/size":88,"@id":"_GetClientRect"}

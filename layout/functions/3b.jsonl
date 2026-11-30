@@ -1,4 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17440,"/size":272,"@id":"GetMenuStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59344,"/size":240,"@id":"InSendMessageEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114016,"/size":84,"@id":"IsGetSysColorPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62352,"/size":288,"@id":"MoveWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216256,"/size":16,"@id":"#ordinal2566"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127404,"/size":207,"@id":"?DT_DrawStr@@YAHPEAUHDC__@@HHPEBGHHIPEAUDRAWTEXTDATA@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199984,"/size":80,"@id":"GetMenuStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146240,"/size":64,"@id":"InSendMessageEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214512,"/size":16,"@id":"MoveWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359488,"/size":672,"@id":"UserLpkTabbedTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548328,"/size":297,"@id":"UserScaleRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165024,"/size":64,"@id":"__xxxClientFreeWindowClassExtraBytes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226625,"/size":21,"@id":"`ObjectFromDIBResource'::`1'::filt$0"}
