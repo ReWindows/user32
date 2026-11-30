@@ -5,4 +5,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":605460,"/size":620,"@id":"GetServerIMEKeyboardLayout"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211568,"/size":16,"@id":"GetSystemMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12596,"/size":236,"@id":"LoadAndSendWatermarkStrings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615744,"/size":96,"@id":"__fnKEYBOARDCORRECTIONCALLOUT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":615568,"/size":96,"@id":"__fnKEYBOARDCORRECTIONCALLOUT"}

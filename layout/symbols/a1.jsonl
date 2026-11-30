@@ -6,8 +6,8 @@
 {"/rva":177152,"/size":96,"/vaddr":6442628096,"@id":"GetUserObjectInformationA"}
 {"/rva":211808,"/size":16,"/vaddr":6442662752,"@id":"NtUserGhostWindowFromHungWindow"}
 {"/rva":42752,"/size":292,"/vaddr":6442493696,"@id":"ResetUserApiHook"}
-{"/rva":465248,"/size":156,"/vaddr":6442916192,"@id":"SLMoveSelectionRestricted"}
-{"/rva":614480,"/size":176,"/vaddr":6443065424,"@id":"__fnPOUTLPINT"}
+{"/rva":480456,"/size":156,"/vaddr":6442931400,"@id":"SLMoveSelectionRestricted"}
+{"/rva":615856,"/size":176,"/vaddr":6443066800,"@id":"__fnPOUTLPINT"}
 {"/rva":655104,"/size":0,"/vaddr":6443106048,"@id":"__imp_NtUserSetMirrorRendering"}
 {"/rva":653976,"/size":0,"/vaddr":6443104920,"@id":"__imp_NtUserUpdateLayeredWindow"}
 {"/rva":772352,"/size":0,"/vaddr":6443223296,"@id":"g_pfnEditWndProcW"}

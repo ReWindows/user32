@@ -7,7 +7,7 @@
 {"/rva":213552,"/size":0,"/vaddr":6442664496,"@id":"NtUserSetWindowPos"}
 {"/rva":574960,"/size":16,"/vaddr":6443025904,"@id":"RIMObserveNextInput"}
 {"/rva":574976,"/size":16,"/vaddr":6443025920,"@id":"RIMUnregisterForInput"}
-{"/rva":473288,"/size":1000,"/vaddr":6442924232,"@id":"SLDrawLine"}
+{"/rva":473132,"/size":1000,"/vaddr":6442924076,"@id":"SLDrawLine"}
 {"/rva":10000,"/size":32,"/vaddr":6442460944,"@id":"SetCITInfo"}
 {"/rva":197760,"/size":0,"/vaddr":6442648704,"@id":"SetClipboardViewer"}
 {"/rva":769744,"/size":0,"/vaddr":6443220688,"@id":"__hmod__ext_ms_win_edputil_policy_l1_1_0_dll"}

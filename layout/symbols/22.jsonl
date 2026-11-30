@@ -10,7 +10,7 @@
 {"/rva":484116,"/size":244,"/vaddr":6442935060,"@id":"MLSetSelection"}
 {"/rva":574944,"/size":16,"/vaddr":6443025888,"@id":"RIMGetDevicePreparsedDataLockfree"}
 {"/rva":201936,"/size":824,"/vaddr":6442652880,"@id":"RecordShutdownReason"}
-{"/rva":475304,"/size":1548,"/vaddr":6442926248,"@id":"SLEditWndProc"}
+{"/rva":475148,"/size":1548,"/vaddr":6442926092,"@id":"SLEditWndProc"}
 {"/procedure_size":49,"/rva":116816,"/size":49,"/vaddr":6442567760,"@id":"StrEqualIW"}
 {"/rva":582804,"/size":540,"/vaddr":6443033748,"@id":"SvSpontUnadvise"}
 {"/rva":161100,"/size":116,"/vaddr":6442612044,"@id":"_SetWindowsHookEx"}

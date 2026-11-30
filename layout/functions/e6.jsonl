@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":214096,"/size":16,"@id":"NtUserRealInternalGetMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171424,"/size":96,"@id":"RegisterDeviceNotificationWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45248,"/size":2096,"@id":"_InitializeImmEntryTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615840,"/size":96,"@id":"__fnOUTDWORDINDWORD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":615664,"/size":96,"@id":"__fnOUTDWORDINDWORD"}

@@ -6,7 +6,7 @@
 {"/rva":459208,"/size":68,"/vaddr":6442910152,"@id":"MLIchToYPos"}
 {"/rva":211472,"/size":16,"/vaddr":6442662416,"@id":"NtUserGetQueueStatusReadonly"}
 {"/rva":212832,"/size":0,"/vaddr":6442663776,"@id":"NtUserResolveDesktopForWOW"}
-{"/rva":476852,"/size":300,"/vaddr":6442927796,"@id":"SLGetClipRect"}
+{"/rva":476696,"/size":300,"/vaddr":6442927640,"@id":"SLGetClipRect"}
 {"/rva":622544,"/size":48,"/vaddr":6443073488,"@id":"SetDlgItemTextA"}
 {"/rva":570960,"/size":364,"/vaddr":6443021904,"@id":"SetSysColorsTemp"}
 {"/rva":180816,"/size":48,"/vaddr":6442631760,"@id":"__ClientLoadLocalT1Fonts"}

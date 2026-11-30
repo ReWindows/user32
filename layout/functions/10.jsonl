@@ -7,6 +7,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":557088,"/size":96,"@id":"MessageBoxA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353872,"/size":416,"@id":"Scale88"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504636,"/size":132,"@id":"SetSelected"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615296,"/size":96,"@id":"__fnINOUTMENUGETOBJECT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":615120,"/size":96,"@id":"__fnINOUTMENUGETOBJECT"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215552,"/size":32,"@id":"__imp_load_EdpClearClipboardMetaData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208608,"/size":96,"@id":"__xxxClientCallManipulationThread"}

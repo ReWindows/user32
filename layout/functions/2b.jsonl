@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":135264,"/size":88,"@id":"DT_AdjustWhiteSpaces"}
 {"/cfg_edges":[],"/instructions":[],"/rva":424772,"/size":1404,"@id":"ECSetFont"}
 {"/cfg_edges":[],"/instructions":[],"/rva":604016,"/size":16,"@id":"IsCharLowerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465248,"/size":156,"@id":"MLMoveSelectionRestricted"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480456,"/size":156,"@id":"MLMoveSelectionRestricted"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13784,"/size":472,"@id":"MenuLoadChicagoTemplates"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15508,"/size":1356,"@id":"RtlLoadObjectFromDIBFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":646008,"/size":504,"@id":"_TTUpdateRankWithSegment"}

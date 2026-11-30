@@ -3,7 +3,7 @@
 {"/rva":211584,"/size":16,"/vaddr":6442662528,"@id":"NtUserGetThreadDesktop"}
 {"/rva":574976,"/size":0,"/vaddr":6443025920,"@id":"RIMGetSourceProcessId"}
 {"/procedure_size":71,"/rva":216592,"/size":71,"/vaddr":6442667536,"@id":"UserCallWinProc$fin$0"}
-{"/rva":615392,"/size":192,"/vaddr":6443066336,"@id":"__fnINPAINTCLIPBRD"}
+{"/rva":615216,"/size":192,"/vaddr":6443066160,"@id":"__fnINPAINTCLIPBRD"}
 {"/rva":655336,"/size":0,"/vaddr":6443106280,"@id":"__imp_NtUserSendInput"}
 {"/rva":654528,"/size":0,"/vaddr":6443105472,"@id":"__imp_NtUserSetMenu"}
 {"/rva":650656,"/size":0,"/vaddr":6443101600,"@id":"__imp_RestoreDC"}

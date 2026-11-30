@@ -10,7 +10,7 @@
 {"/rva":450536,"/size":172,"/vaddr":6442901480,"@id":"NextWordLpkCallBack"}
 {"/rva":210448,"/size":16,"/vaddr":6442661392,"@id":"NtUserDwmGetRemoteSessionOcclusionEvent"}
 {"/rva":642820,"/size":844,"/vaddr":6443093764,"@id":"TouchTargetingCreateContact"}
-{"/rva":614944,"/size":0,"/vaddr":6443065888,"@id":"__fnPOPTINLPUINT"}
+{"/rva":614768,"/size":0,"/vaddr":6443065712,"@id":"__fnPOPTINLPUINT"}
 {"/rva":653592,"/size":0,"/vaddr":6443104536,"@id":"__imp_NtUserCreateDesktopEx"}
 {"/rva":654744,"/size":0,"/vaddr":6443105688,"@id":"__imp_NtUserWindowFromPhysicalPoint"}
 {"/rva":652976,"/size":0,"/vaddr":6443103920,"@id":"__imp_RtlDeactivateActivationContextUnsafeFast"}

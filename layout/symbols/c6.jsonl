@@ -5,7 +5,7 @@
 {"/rva":497776,"/size":112,"/vaddr":6442948720,"@id":"LBCalcAllocNeeded"}
 {"/rva":210240,"/size":16,"/vaddr":6442661184,"@id":"NtUserCreateDCompositionHwndTarget"}
 {"/rva":214000,"/size":16,"/vaddr":6442664944,"@id":"NtUserWaitAvailableMessageEx"}
-{"/rva":479232,"/size":720,"/vaddr":6442930176,"@id":"SLMouseMotion"}
+{"/rva":479076,"/size":720,"/vaddr":6442930020,"@id":"SLMouseMotion"}
 {"/rva":177984,"/size":32,"/vaddr":6442628928,"@id":"SetParentStub"}
 {"/procedure_size":28,"/rva":217380,"/size":28,"/vaddr":6442668324,"@id":"SetWindowRgn$fin$0"}
 {"/rva":216224,"/size":0,"/vaddr":6442667168,"@id":"VRipOutput"}

@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":621024,"/size":496,"@id":"GetMenuItemInfoInternalA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":634856,"/size":100,"@id":"GetWindowBorders"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452364,"/size":264,"@id":"MLCalcXOffset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474288,"/size":1016,"@id":"SLDrawText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474132,"/size":1016,"@id":"SLDrawText"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177952,"/size":32,"@id":"SetCaretPos"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334048,"/size":11884,"@id":"xxxBNDrawText"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507236,"/size":204,"@id":"xxxLBGetBrush"}

@@ -6,7 +6,7 @@
 {"/rva":574976,"/size":0,"/vaddr":6443025920,"@id":"RIMRegisterForInput"}
 {"/rva":171424,"/size":96,"/vaddr":6442622368,"@id":"RegisterDeviceNotificationWorker"}
 {"/rva":45248,"/size":2096,"/vaddr":6442496192,"@id":"_InitializeImmEntryTable"}
-{"/rva":615840,"/size":96,"/vaddr":6443066784,"@id":"__fnOUTDWORDINDWORD"}
+{"/rva":615664,"/size":96,"/vaddr":6443066608,"@id":"__fnOUTDWORDINDWORD"}
 {"/rva":649992,"/size":0,"/vaddr":6443100936,"@id":"__imp_GetHFONT"}
 {"/rva":656232,"/size":0,"/vaddr":6443107176,"@id":"__imp_NtUserGetInteractiveControlDeviceInfo"}
 {"/rva":656040,"/size":0,"/vaddr":6443106984,"@id":"__imp_NtUserGetProcessWindowStation"}

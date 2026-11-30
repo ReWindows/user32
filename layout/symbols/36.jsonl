@@ -6,7 +6,7 @@
 {"/rva":163536,"/size":96,"/vaddr":6442614480,"@id":"GetShellWindow"}
 {"/rva":212976,"/size":16,"/vaddr":6442663920,"@id":"NtUserSetCalibrationData"}
 {"/rva":212464,"/size":16,"/vaddr":6442663408,"@id":"PhysicalToLogicalPointForPerMonitorDPI"}
-{"/rva":477548,"/size":392,"/vaddr":6442928492,"@id":"SLInsertText"}
+{"/rva":477392,"/size":392,"/vaddr":6442928336,"@id":"SLInsertText"}
 {"/rva":208992,"/size":0,"/vaddr":6442659936,"@id":"SetDebugErrorLevel"}
 {"/rva":213504,"/size":16,"/vaddr":6442664448,"@id":"SetWindowDisplayAffinity"}
 {"/rva":88484,"/size":172,"/vaddr":6442539428,"@id":"_AdjustWindowRectEx"}

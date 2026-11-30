@@ -4,7 +4,7 @@
 {"/rva":197824,"/size":16,"/vaddr":6442648768,"@id":"IsCharAlphaNumericWStub"}
 {"/rva":460628,"/size":260,"/vaddr":6442911572,"@id":"MLInsertchLine"}
 {"/rva":212496,"/size":16,"/vaddr":6442663440,"@id":"NtUserPromotePointer"}
-{"/rva":477152,"/size":396,"/vaddr":6442928096,"@id":"SLIchToLeftXPos"}
+{"/rva":476996,"/size":396,"/vaddr":6442927940,"@id":"SLIchToLeftXPos"}
 {"/rva":492044,"/size":116,"/vaddr":6442942988,"@id":"StringCchCopyA"}
 {"/rva":609968,"/size":240,"/vaddr":6443060912,"@id":"ToAsciiEx"}
 {"/rva":650712,"/size":0,"/vaddr":6443101656,"@id":"__imp_GetLayout"}

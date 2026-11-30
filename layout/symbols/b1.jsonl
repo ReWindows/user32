@@ -2,7 +2,7 @@
 {"/rva":488032,"/size":312,"/vaddr":6442938976,"@id":"CopyBitmap"}
 {"/rva":212080,"/size":0,"/vaddr":6442663024,"@id":"InvalidateRect"}
 {"/rva":211696,"/size":16,"/vaddr":6442662640,"@id":"NtUserGetWindowCompositionInfo"}
-{"/rva":471932,"/size":560,"/vaddr":6442922876,"@id":"SLChangeSelection"}
+{"/rva":471776,"/size":560,"/vaddr":6442922720,"@id":"SLChangeSelection"}
 {"/rva":482612,"/size":240,"/vaddr":6442933556,"@id":"SLSetFocus"}
 {"/rva":168588,"/size":308,"/vaddr":6442619532,"@id":"VersionRegisterClass"}
 {"/rva":143680,"/size":320,"/vaddr":6442594624,"@id":"WCSToMBEx"}

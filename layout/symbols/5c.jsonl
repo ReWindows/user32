@@ -8,8 +8,8 @@
 {"/rva":210112,"/size":16,"/vaddr":6442661056,"@id":"NtUserClearForeground"}
 {"/rva":212352,"/size":16,"/vaddr":6442663296,"@id":"NtUserMoveWindow"}
 {"/rva":212832,"/size":16,"/vaddr":6442663776,"@id":"ResolveDesktopForWOW"}
-{"/rva":471656,"/size":32,"/vaddr":6442922600,"@id":"SLCalcXOffsetLeft"}
-{"/rva":479064,"/size":168,"/vaddr":6442930008,"@id":"SLKillFocus"}
+{"/rva":471500,"/size":32,"/vaddr":6442922444,"@id":"SLCalcXOffsetLeft"}
+{"/rva":478908,"/size":168,"/vaddr":6442929852,"@id":"SLKillFocus"}
 {"/rva":802992,"/size":0,"/vaddr":6443253936,"@id":"__imp_EdpGetContextForWindow"}
 {"/rva":803032,"/size":0,"/vaddr":6443253976,"@id":"__imp_EdpSetSourceIsEnlightenedForClipboard"}
 {"/rva":650576,"/size":0,"/vaddr":6443101520,"@id":"__imp_GetTextMetricsW"}

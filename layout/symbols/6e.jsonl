@@ -9,6 +9,6 @@
 {"/rva":207824,"/size":224,"/vaddr":6442658768,"@id":"MapVirtualKeyExA"}
 {"/rva":212368,"/size":16,"/vaddr":6442663312,"@id":"NtUserNavigateFocus"}
 {"/rva":213696,"/size":0,"/vaddr":6442664640,"@id":"NtUserSignalRedirectionStartComplete"}
-{"/rva":472492,"/size":796,"/vaddr":6442923436,"@id":"SLChar"}
+{"/rva":472336,"/size":796,"/vaddr":6442923280,"@id":"SLChar"}
 {"/procedure_size":63,"/rva":216918,"/size":63,"/vaddr":6442667862,"@id":"_MonitorFromRect$filt$0"}
 {"/rva":771712,"/size":0,"/vaddr":6443222656,"@id":"gSharedInfo"}

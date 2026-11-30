@@ -5,7 +5,7 @@
 {"/rva":28528,"/size":24,"/vaddr":6442479472,"@id":"LoadImageW"}
 {"/rva":617168,"/size":512,"/vaddr":6443068112,"@id":"PaintDesktop"}
 {"/rva":706804,"/size":0,"/vaddr":6443157748,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_service_private_l1_1_1_dll"}
-{"/rva":614944,"/size":112,"/vaddr":6443065888,"@id":"__fnTOUCHHITTESTING"}
+{"/rva":614768,"/size":112,"/vaddr":6443065712,"@id":"__fnTOUCHHITTESTING"}
 {"/rva":653608,"/size":0,"/vaddr":6443104552,"@id":"__imp_NtUserCreateWindowStation"}
 {"/rva":655064,"/size":0,"/vaddr":6443106008,"@id":"__imp_NtUserSetShellWindowEx"}
 {"/rva":655248,"/size":0,"/vaddr":6443106192,"@id":"__imp_NtUserSetTimer"}

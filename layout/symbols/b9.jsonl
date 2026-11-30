@@ -8,7 +8,7 @@
 {"/rva":609284,"/size":556,"/vaddr":6443060228,"@id":"TimerProcExceptionFilter"}
 {"/rva":173184,"/size":192,"/vaddr":6442624128,"@id":"__ClientGetListboxString"}
 {"/rva":157312,"/size":0,"/vaddr":6442608256,"@id":"__fnINLPUAHNCPAINTMENUPOPUP"}
-{"/rva":615584,"/size":160,"/vaddr":6443066528,"@id":"__fnINSIZECLIPBRD"}
+{"/rva":615408,"/size":160,"/vaddr":6443066352,"@id":"__fnINSIZECLIPBRD"}
 {"/rva":652112,"/size":0,"/vaddr":6443103056,"@id":"__imp_CharNextA"}
 {"/rva":650632,"/size":0,"/vaddr":6443101576,"@id":"__imp_GdiGetCodePage"}
 {"/rva":772384,"/size":0,"/vaddr":6443223328,"@id":"gfDpiAwarenessInitialized"}

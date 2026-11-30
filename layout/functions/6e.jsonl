@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":463168,"/size":868,"@id":"MLMouseMotion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207824,"/size":224,"@id":"MapVirtualKeyExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213696,"/size":16,"@id":"NtUserSignalRedirectionStartComplete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472492,"/size":796,"@id":"SLChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472336,"/size":796,"@id":"SLChar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216918,"/size":63,"@id":"_MonitorFromRect$filt$0"}

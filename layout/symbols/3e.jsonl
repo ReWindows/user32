@@ -11,7 +11,7 @@
 {"/rva":212624,"/size":0,"/vaddr":6442663568,"@id":"NtUserRegisterManipulationThread"}
 {"/rva":212640,"/size":0,"/vaddr":6442663584,"@id":"NtUserRegisterPointerDeviceNotifications"}
 {"/rva":212416,"/size":16,"/vaddr":6442663360,"@id":"PaintMenuBar"}
-{"/rva":471688,"/size":244,"/vaddr":6442922632,"@id":"SLCalcXOffsetSpecial"}
+{"/rva":471532,"/size":244,"/vaddr":6442922476,"@id":"SLCalcXOffsetSpecial"}
 {"/rva":594788,"/size":252,"/vaddr":6443045732,"@id":"TakeWindowSnapshot"}
 {"/rva":650744,"/size":0,"/vaddr":6443101688,"@id":"__imp_CreateDCW"}
 {"/rva":650776,"/size":0,"/vaddr":6443101720,"@id":"__imp_DeleteObject"}
