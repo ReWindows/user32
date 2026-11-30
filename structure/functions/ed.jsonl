@@ -10,4 +10,3 @@
 {"@id":"GetInternalWindowPos","symbol_ids":["GetInternalWindowPos","NtUserGetInternalWindowPos"]}
 {"@id":"InvalidateRgn","symbol_ids":["InvalidateRgn","NtUserInvalidateRgn"]}
 {"@id":"PostThreadMessageW","symbol_ids":["PostThreadMessageW"]}
-{"@id":"_TlgDefineProvider_annotation__Tlgg_TraceLoggingProviderForDiagTrackProv","symbol_ids":["_TlgDefineProvider_annotation__Tlgg_TraceLoggingProviderForDiagTrackProv","_TlgDefineProvider_annotation__Tlgg_User32TraceLoggingProviderProv","_TlgDefineProvider_annotation__Tlgg_hTraceLoggingProviderProv"]}

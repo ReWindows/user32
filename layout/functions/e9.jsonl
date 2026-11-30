@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":400592,"/size":56,"@id":"?ApplyFreeDataHandle@@YAHPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403920,"/size":48,"@id":"?EnumHwndDlgChildProc@@YAHPEAUHWND__@@_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48304,"/size":704,"@id":"GetClassLongW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464416,"/size":16,"@id":"RIMAreSiblingDevices"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212883,"/size":28,"@id":"`MDIRedrawFrame'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400000,"/size":56,"@id":"?ApplyFreeDataHandle@@YAHPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403328,"/size":48,"@id":"?EnumHwndDlgChildProc@@YAHPEAUHWND__@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48112,"/size":704,"@id":"GetClassLongW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463920,"/size":16,"@id":"RIMAreSiblingDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212272,"/size":28,"@id":"`MDIRedrawFrame'::`1'::fin$0"}

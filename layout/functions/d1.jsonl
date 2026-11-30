@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":18656,"/size":48,"@id":"?PowerNotificationCallback@@YAKPEAXK0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104956,"/size":80,"@id":"?ReadChunk@@YAHPEAU_FILEINFO@@PEAU_RTAG@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99952,"/size":300,"@id":"CreateIconFromResourceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200592,"/size":16,"@id":"GetCaretBlinkTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210624,"/size":21,"@id":"GetWindowLongW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210432,"/size":21,"@id":"IsWindow$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304352,"/size":32,"@id":"LookupIconIdFromDirectory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18464,"/size":48,"@id":"?PowerNotificationCallback@@YAKPEAXK0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140784,"/size":80,"@id":"?ReadChunk@@YAHPEAU_FILEINFO@@PEAU_RTAG@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146016,"/size":300,"@id":"CreateIconFromResourceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200576,"/size":16,"@id":"GetCaretBlinkTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210016,"/size":21,"@id":"GetWindowLongW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209824,"/size":21,"@id":"IsWindow$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303728,"/size":32,"@id":"LookupIconIdFromDirectory"}

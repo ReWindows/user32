@@ -8,4 +8,3 @@
 {"@id":"GetUpdateRect","symbol_ids":["GetUpdateRect"]}
 {"@id":"InjectKeyboardInput","symbol_ids":["InjectKeyboardInput","NtUserInjectKeyboardInput"]}
 {"@id":"SetCursor","symbol_ids":["SetCursor","SetCursorStub"]}
-{"@id":"_TlgCreateSz","symbol_ids":["_TlgCreateSz"]}
