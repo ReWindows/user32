@@ -1,3 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":52256,"/size":240,"@id":"OpenClipboard"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160125,"/size":18,"@id":"__imp_load_FrameRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163033,"/size":18,"@id":"__imp_load_ModifyMenuW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173040,"/size":103,"@id":"?DeleteClientClipboardHandle@@YAHPEAU_HANDLENODE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487660,"/size":156,"@id":"?FreeUMHandleEntry@@YAXPEAUtagUMHANDLELIST@@PEAUtagUMHANDLEENTRY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178048,"/size":16,"@id":"?GetHookType@?$CBaseLocalHook@$02@@UEBAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529272,"/size":504,"@id":"?GetMenuItemInfoInternalA@@YAHPEAUHMENU__@@IHPEAUtagMENUITEMINFOW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352100,"/size":464,"@id":"?_ClientCopyDDEIn1@@YAKPEAXPEAUtagINTDDEINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433160,"/size":200,"@id":"?xxxLBBlockHilite@@YAXPEAUtagLBIV@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471376,"/size":112,"@id":"CharToOemW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344960,"/size":416,"@id":"DrawTextExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500992,"/size":160,"@id":"GetClipboardFormatNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172848,"/size":48,"@id":"OpenClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467148,"/size":126,"@id":"StringVPrintfWorkerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520016,"/size":128,"@id":"__ClientPSMTextOut"}
