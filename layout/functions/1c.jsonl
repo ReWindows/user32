@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":205516,"/size":164,"@id":"GetRemoteKeyboardLayoutFromConfigData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121500,"/size":132,"@id":"GetWindowStationName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212656,"/size":16,"@id":"ImpersonateDdeClientWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205660,"/size":164,"@id":"GetRemoteKeyboardLayoutFromConfigData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121420,"/size":132,"@id":"GetWindowStationName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212800,"/size":16,"@id":"ImpersonateDdeClientWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101840,"/size":328,"@id":"IsWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491864,"/size":388,"@id":"LaunchHelp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483468,"/size":584,"@id":"MLInsertCrCrLf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491848,"/size":388,"@id":"LaunchHelp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483452,"/size":584,"@id":"MLInsertCrCrLf"}

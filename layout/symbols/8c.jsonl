@@ -1,10 +1,10 @@
-{"/rva":610464,"/size":0,"/vaddr":6443061408,"@id":"#ordinal2553"}
-{"/rva":357312,"/size":32,"/vaddr":6442808256,"@id":"DefRawInputProc"}
+{"/rva":610352,"/size":0,"/vaddr":6443061296,"@id":"#ordinal2553"}
+{"/rva":357248,"/size":32,"/vaddr":6442808192,"@id":"DefRawInputProc"}
 {"/rva":103308,"/size":60,"/vaddr":6442554252,"@id":"DestroyIMEUI"}
-{"/rva":162788,"/size":220,"/vaddr":6442613732,"@id":"InitLookaside"}
-{"/rva":211264,"/size":16,"/vaddr":6442662208,"@id":"NtUserDwmKernelStartup"}
-{"/rva":618224,"/size":96,"/vaddr":6443069168,"@id":"RegisterSuspendResumeNotification"}
+{"/rva":162708,"/size":220,"/vaddr":6442613652,"@id":"InitLookaside"}
+{"/rva":211408,"/size":16,"/vaddr":6442662352,"@id":"NtUserDwmKernelStartup"}
+{"/rva":618112,"/size":96,"/vaddr":6443069056,"@id":"RegisterSuspendResumeNotification"}
 {"/rva":803000,"/size":0,"/vaddr":6443253944,"@id":"__imp_EdpClearClipboardMetaData"}
 {"/rva":651744,"/size":0,"/vaddr":6443102688,"@id":"__imp_TerminateProcess"}
-{"/rva":216992,"/size":0,"/vaddr":6442667936,"@id":"dummyImmIsIME"}
-{"/rva":618800,"/size":640,"/vaddr":6443069744,"@id":"fnCBGETEDITSEL"}
+{"/rva":217088,"/size":0,"/vaddr":6442668032,"@id":"dummyImmIsIME"}
+{"/rva":618688,"/size":640,"/vaddr":6443069632,"@id":"fnCBGETEDITSEL"}

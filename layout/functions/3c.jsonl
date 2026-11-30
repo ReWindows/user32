@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":592592,"/size":156,"@id":"CreateWindowIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":586784,"/size":156,"@id":"FreeUMHandleEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78220,"/size":116,"@id":"HMValidateSharedHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592480,"/size":156,"@id":"CreateWindowIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586672,"/size":156,"@id":"FreeUMHandleEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78428,"/size":116,"@id":"HMValidateSharedHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19728,"/size":80,"@id":"LoadMenuW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558844,"/size":852,"@id":"MessageBoxWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413432,"/size":60,"@id":"ProcessTerminateMsg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179360,"/size":32,"@id":"ReleaseCapture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558732,"/size":852,"@id":"MessageBoxWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413416,"/size":60,"@id":"ProcessTerminateMsg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179504,"/size":32,"@id":"ReleaseCapture"}

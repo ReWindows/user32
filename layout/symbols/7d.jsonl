@@ -1,7 +1,7 @@
-{"/rva":528128,"/size":160,"/vaddr":6442979072,"@id":"CItemInWindowVarOwnerDraw"}
-{"/rva":198352,"/size":32,"/vaddr":6442649296,"@id":"DrawMenuBar"}
-{"/rva":149776,"/size":48,"/vaddr":6442600720,"@id":"GetClassNameW"}
-{"/rva":652456,"/size":0,"/vaddr":6443103400,"@id":"__imp_RtlRetrieveNtUserPfn"}
+{"/rva":528016,"/size":160,"/vaddr":6442978960,"@id":"CItemInWindowVarOwnerDraw"}
+{"/rva":198496,"/size":32,"/vaddr":6442649440,"@id":"DrawMenuBar"}
+{"/rva":149696,"/size":48,"/vaddr":6442600640,"@id":"GetClassNameW"}
+{"/rva":652432,"/size":0,"/vaddr":6443103376,"@id":"__imp_RtlRetrieveNtUserPfn"}
 {"/rva":649296,"/size":0,"/vaddr":6443100240,"@id":"gapfnScSendMessage"}
 {"/rva":768168,"/size":0,"/vaddr":6443219112,"@id":"pUserHeap"}
-{"/rva":652040,"/size":0,"/vaddr":6443102984,"@id":"api-ms-win-core-string-l2-1-0_NULL_THUNK_DATA"}
+{"/rva":652016,"/size":0,"/vaddr":6443102960,"@id":"api-ms-win-core-string-l2-1-0_NULL_THUNK_DATA"}

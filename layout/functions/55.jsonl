@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":623072,"/size":32,"@id":"DisplayConfigSetDeviceInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160144,"/size":16,"@id":"GetFocus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":622960,"/size":32,"@id":"DisplayConfigSetDeviceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160064,"/size":16,"@id":"GetFocus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7152,"/size":32,"@id":"MapVirtualKeyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181344,"/size":32,"@id":"RegisterShellHookWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324880,"/size":68,"@id":"SkipChunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177792,"/size":112,"@id":"UpdateLayeredWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181488,"/size":32,"@id":"RegisterShellHookWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324704,"/size":68,"@id":"SkipChunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177936,"/size":112,"@id":"UpdateLayeredWindow"}

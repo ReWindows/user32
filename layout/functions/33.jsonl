@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":634048,"/size":488,"@id":"AddPathEllipsis"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428824,"/size":48,"@id":"EcImeGetDocFeedMin"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165424,"/size":64,"@id":"GetMenuDefaultItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":633936,"/size":488,"@id":"AddPathEllipsis"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428808,"/size":48,"@id":"EcImeGetDocFeedMin"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165344,"/size":64,"@id":"GetMenuDefaultItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101300,"/size":412,"@id":"ImeSystemHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177312,"/size":64,"@id":"__delayLoadHelper2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188640,"/size":76,"@id":"xxxMNCanClose"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177456,"/size":64,"@id":"__delayLoadHelper2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188784,"/size":76,"@id":"xxxMNCanClose"}

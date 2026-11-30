@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":164256,"/size":32,"@id":"#ordinal2582"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181552,"/size":32,"@id":"CreateCaret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544944,"/size":272,"@id":"DrawStateA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211984,"/size":16,"@id":"GetMenuItemRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214672,"/size":16,"@id":"NtUserUpdateDefaultDesktopThumbnail"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110016,"/size":48,"@id":"SetDlgItemTextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177120,"/size":48,"@id":"UnregisterPowerSettingNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216684,"/size":156,"@id":"__GSHandlerCheck_SEH"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164176,"/size":32,"@id":"#ordinal2582"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181696,"/size":32,"@id":"CreateCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544832,"/size":272,"@id":"DrawStateA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212128,"/size":16,"@id":"GetMenuItemRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214816,"/size":16,"@id":"NtUserUpdateDefaultDesktopThumbnail"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109936,"/size":48,"@id":"SetDlgItemTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177264,"/size":48,"@id":"UnregisterPowerSettingNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216828,"/size":156,"@id":"__GSHandlerCheck_SEH"}

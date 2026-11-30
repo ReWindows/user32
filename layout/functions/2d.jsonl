@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":39636,"/size":360,"@id":"CreateScreenBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401664,"/size":160,"@id":"DdeDisconnect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211104,"/size":16,"@id":"DestroyWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191136,"/size":160,"@id":"__ClientLpkDrawTextEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":614320,"/size":224,"@id":"__fnIMECONTROL"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215792,"/size":128,"@id":"__tailMerge_WINSTA_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39788,"/size":360,"@id":"CreateScreenBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401648,"/size":160,"@id":"DdeDisconnect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211248,"/size":16,"@id":"DestroyWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191280,"/size":160,"@id":"__ClientLpkDrawTextEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614208,"/size":224,"@id":"__fnIMECONTROL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215936,"/size":128,"@id":"__tailMerge_WINSTA_dll"}

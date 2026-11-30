@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":489040,"/size":224,"@id":"CopyPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358208,"/size":32,"@id":"MenuWndProcA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608160,"/size":16,"@id":"RealSystemParametersInfoForDpi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543232,"/size":144,"@id":"SetMenuItemBitmaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218483,"/size":27,"@id":"VersionRegisterClass$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489024,"/size":224,"@id":"CopyPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358144,"/size":32,"@id":"MenuWndProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608048,"/size":16,"@id":"RealSystemParametersInfoForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543120,"/size":144,"@id":"SetMenuItemBitmaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218627,"/size":27,"@id":"VersionRegisterClass$fin$0"}

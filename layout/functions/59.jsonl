@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":212608,"/size":16,"@id":"#ordinal2539"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211488,"/size":16,"@id":"FrostCrashedWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484672,"/size":316,"@id":"MLSetTabStops"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214432,"/size":16,"@id":"NtUserShutdownReasonDestroy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572608,"/size":144,"@id":"ReaderProcInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215152,"/size":32,"@id":"__imp_load_PowerSettingRegisterNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212752,"/size":16,"@id":"#ordinal2539"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211632,"/size":16,"@id":"FrostCrashedWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484656,"/size":316,"@id":"MLSetTabStops"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214576,"/size":16,"@id":"NtUserShutdownReasonDestroy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572496,"/size":144,"@id":"ReaderProcInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215296,"/size":32,"@id":"__imp_load_PowerSettingRegisterNotification"}

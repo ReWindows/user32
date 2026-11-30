@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":211840,"/size":16,"@id":"#ordinal2590"}
-{"/cfg_edges":[],"/instructions":[],"/rva":626012,"/size":3732,"@id":"DrawDiagonalLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211984,"/size":16,"@id":"#ordinal2590"}
+{"/cfg_edges":[],"/instructions":[],"/rva":625900,"/size":3732,"@id":"DrawDiagonalLine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8592,"/size":112,"@id":"GetUpdateRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82936,"/size":84,"@id":"MapClientNeuterToClientPfn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152832,"/size":128,"@id":"RegisterClassA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44800,"/size":48,"@id":"RegisterClassExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177584,"/size":208,"@id":"UnregisterMessagePumpHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165104,"/size":20,"@id":"WindowFromDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83144,"/size":84,"@id":"MapClientNeuterToClientPfn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152752,"/size":128,"@id":"RegisterClassA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45008,"/size":48,"@id":"RegisterClassExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177728,"/size":208,"@id":"UnregisterMessagePumpHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165024,"/size":20,"@id":"WindowFromDC"}

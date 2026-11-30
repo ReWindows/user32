@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":165124,"/size":124,"@id":"AllocLookasideEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165044,"/size":124,"@id":"AllocLookasideEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8528,"/size":64,"@id":"CheckDlgButton"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217360,"/size":71,"@id":"UserCallWinProc$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615536,"/size":192,"@id":"__fnINPAINTCLIPBRD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217504,"/size":71,"@id":"UserCallWinProc$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":615248,"/size":192,"@id":"__fnINPAINTCLIPBRD"}
