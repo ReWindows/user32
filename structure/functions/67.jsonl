@@ -2,6 +2,7 @@
 {"@id":"?CheckValidLayoutName@@YAXPEAG@Z","symbol_ids":["?CheckValidLayoutName@@YAXPEAG@Z","CheckValidLayoutName"]}
 {"@id":"?CopyMsgMask@@YAXPEAUtagMSGMASK@@0PEAEK@Z","symbol_ids":["?CopyMsgMask@@YAXPEAUtagMSGMASK@@0PEAEK@Z"]}
 {"@id":"?DispatchHookW@@YA_JH_K_JP6A_JH01@Z@Z","symbol_ids":["?DispatchHookW@@YA_JH_K_JP6A_JH01@Z@Z","DispatchHookW"]}
+{"@id":"?ReportUsageToService@details@wil@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z","symbol_ids":["?ReportUsageToService@details@wil@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z"]}
 {"@id":"?xxxLBSelRange@@YAXPEAUtagLBIV@@HHH@Z","symbol_ids":["?xxxLBSelRange@@YAXPEAUtagLBIV@@HHH@Z"]}
 {"@id":"?xxxStaticPaint@@YAXPEAUtagSTAT@@PEAUHDC__@@H@Z","symbol_ids":["?xxxStaticPaint@@YAXPEAUtagSTAT@@PEAUHDC__@@H@Z"]}
 {"@id":"CreateDCompositionHwndTarget","symbol_ids":["CreateDCompositionHwndTarget","NtUserCreateDCompositionHwndTarget"]}

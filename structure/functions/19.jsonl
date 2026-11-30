@@ -7,4 +7,5 @@
 {"@id":"?xxxStaticLoadImage@@YAXPEAUtagSTAT@@PEAG@Z","symbol_ids":["?xxxStaticLoadImage@@YAXPEAUtagSTAT@@PEAG@Z"]}
 {"@id":"EnumPropsExA","symbol_ids":["EnumPropsExA"]}
 {"@id":"MonitorFromRect$filt$0","symbol_ids":["MonitorFromRect$filt$0"]}
+{"@id":"__imp_load_WtdProcessString","symbol_ids":["__imp_load_WtdProcessString"]}
 {"@id":"dummyIMPGetIMEA","symbol_ids":["dummyIMPGetIMEA","dummyIMPSetIMEA"]}

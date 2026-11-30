@@ -6,4 +6,5 @@
 {"@id":"DwmValidateWindow","symbol_ids":["DwmValidateWindow","NtUserDwmValidateWindow"]}
 {"@id":"GetNextDlgGroupItem","symbol_ids":["GetNextDlgGroupItem"]}
 {"@id":"LockWindowUpdate","symbol_ids":["LockWindowUpdate","NtUserLockWindowUpdate"]}
+{"@id":"NtUserShellHandwritingUndelegateInput","symbol_ids":["NtUserShellHandwritingUndelegateInput","ShellHandwritingUndelegateInput"]}
 {"@id":"wvsprintfA","symbol_ids":["wvsprintfA"]}
