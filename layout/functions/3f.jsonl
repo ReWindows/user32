@@ -1,3 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":80032,"/size":80,"@id":"CloseWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50624,"/size":128,"@id":"ToAscii"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25563,"/size":18,"@id":"__imp_load_EnumPropsExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489360,"/size":32,"@id":"#ordinal2548"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477776,"/size":16,"@id":"#ordinal2591"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195200,"/size":404,"@id":"?ECGetDBCSVector@@YAHPEAUtagED@@PEAUHDC__@@E@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211668,"/size":136,"@id":"?ECGetText@@YAKPEAUtagED@@KPEADH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560360,"/size":76,"@id":"?LBGetDC@@YAHPEAUtagLBIV@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449748,"/size":48,"@id":"?LinkTransaction@@YAXPEAUtagXACT_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551712,"/size":124,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_10_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555904,"/size":36,"@id":"?__clone@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353356,"/size":100,"@id":"?xxxCBSetDroppedSize@@YAXPEAUtagCBox@@PEAUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":639920,"/size":64,"@id":"CloseWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377376,"/size":176,"@id":"ToAscii"}
+{"/cfg_edges":[],"/instructions":[],"/rva":645040,"/size":96,"@id":"__fnINOUTDRAG"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479750,"/size":18,"@id":"__imp_load_PowerWriteDCValueIndex"}

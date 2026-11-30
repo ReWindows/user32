@@ -1,5 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":70864,"/size":80,"@id":"#ordinal2574"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23432,"/size":84,"@id":"IsChangeDisplaySettingsAPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31811,"/size":21,"@id":"__imp_load_GetDpiForSystem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17505,"/size":18,"@id":"__imp_load_GetTouchInputInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17559,"/size":18,"@id":"__imp_load_ShowScrollBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486368,"/size":64,"@id":"#ordinal2526"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333552,"/size":64,"@id":"#ordinal2574"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38352,"/size":208,"@id":"#ordinal2635"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509648,"/size":16,"@id":"#ordinal2814"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509692,"/size":224,"@id":"?ECEnableDisableIME@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508144,"/size":48,"@id":"GetDpiFromDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479296,"/size":16,"@id":"NtUserWindowFromDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509664,"/size":16,"@id":"SetMaxTouchpadSensitivity"}
