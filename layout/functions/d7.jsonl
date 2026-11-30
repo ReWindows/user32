@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":212608,"/size":16,"@id":"#ordinal2589"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213648,"/size":16,"@id":"#ordinal2593"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207840,"/size":112,"@id":"CreateWindowStationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151440,"/size":128,"@id":"InitializeLpkHooks"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113792,"/size":48,"@id":"LoadAcceleratorsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174864,"/size":1308,"@id":"MDIClientWndProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213584,"/size":16,"@id":"#ordinal2589"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214624,"/size":16,"@id":"#ordinal2593"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208800,"/size":112,"@id":"CreateWindowStationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152400,"/size":128,"@id":"InitializeLpkHooks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114736,"/size":48,"@id":"LoadAcceleratorsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175824,"/size":1308,"@id":"MDIClientWndProcWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54692,"/size":116,"@id":"SetThreadDpiAwarenessContextFromWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493568,"/size":112,"@id":"SyncSoftKbdState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492992,"/size":112,"@id":"SyncSoftKbdState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10352,"/size":44,"@id":"ValidateHSZ"}

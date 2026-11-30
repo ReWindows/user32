@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":159104,"/size":16,"@id":"CharUpperBuffW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211520,"/size":16,"@id":"CheckWindowThreadDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213248,"/size":16,"@id":"GetWindowCompositionInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216516,"/size":78,"@id":"IsEdpUtilGetEnterpriseContextByProcessPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476128,"/size":96,"@id":"PackTouchHitTestingProximityEvaluation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170432,"/size":16,"@id":"SetParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160064,"/size":16,"@id":"CharUpperBuffW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212496,"/size":16,"@id":"CheckWindowThreadDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214224,"/size":16,"@id":"GetWindowCompositionInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217492,"/size":78,"@id":"IsEdpUtilGetEnterpriseContextByProcessPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475584,"/size":96,"@id":"PackTouchHitTestingProximityEvaluation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171392,"/size":16,"@id":"SetParent"}

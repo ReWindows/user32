@@ -8,8 +8,8 @@
   "file": "user32.dll",
   "machine": "0x8664",
   "pdb_age": 1,
-  "pdb_guid": "57AA5550EB2D009C96E4FE70400B43CC",
+  "pdb_guid": "D05CAB86F0F70C166E65A0A0A7AA50E7",
   "pdb_name": "user32.pdb",
-  "sha256": "bbebf16c5598e9b5dcdef290f496074fd14cba24de9f936d1ac8e8d72b74fc36",
-  "timestamp": "521389383"
+  "sha256": "e1b6f6b47beb1f4bf621ca7ad585003ea386f3005affb14132d3283f38504038",
+  "timestamp": "1839064378"
 }

@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":207952,"/size":16,"@id":"CharPrevA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87600,"/size":144,"@id":"CommonLoadMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501024,"/size":16,"@id":"DispatchLocalLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212704,"/size":16,"@id":"GetListBoxInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495104,"/size":736,"@id":"GetServerIMEKeyboardLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213120,"/size":16,"@id":"GetSystemMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123352,"/size":132,"@id":"LoadAndSendWatermarkStrings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504624,"/size":96,"@id":"__fnKEYBOARDCORRECTIONCALLOUT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208912,"/size":16,"@id":"CharPrevA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88544,"/size":144,"@id":"CommonLoadMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500448,"/size":16,"@id":"DispatchLocalLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213680,"/size":16,"@id":"GetListBoxInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494528,"/size":736,"@id":"GetServerIMEKeyboardLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214096,"/size":16,"@id":"GetSystemMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124296,"/size":132,"@id":"LoadAndSendWatermarkStrings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504048,"/size":96,"@id":"__fnKEYBOARDCORRECTIONCALLOUT"}

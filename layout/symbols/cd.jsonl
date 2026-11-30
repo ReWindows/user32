@@ -1,9 +1,9 @@
 {"/rva":548480,"/size":0,"/vaddr":6442999424,"@id":"??_C@_1BI@LMBALDDC@?$AAp?$AAe?$AAr?$AA?5?$AAm?$AAo?$AAn?$AAi?$AAt?$AAo?$AAr?$AA?$AA@"}
-{"/rva":209328,"/size":160,"/vaddr":6442660272,"@id":"ChildWindowFromPoint"}
-{"/rva":103440,"/size":0,"/vaddr":6442554384,"@id":"DdeSetQualityOfService"}
-{"/rva":201396,"/size":40,"/vaddr":6442652340,"@id":"IsPushButton"}
-{"/rva":214432,"/size":0,"/vaddr":6442665376,"@id":"NtUserReportInertia"}
-{"/rva":147072,"/size":144,"/vaddr":6442598016,"@id":"RemovePropW"}
+{"/rva":210304,"/size":160,"/vaddr":6442661248,"@id":"ChildWindowFromPoint"}
+{"/rva":104384,"/size":0,"/vaddr":6442555328,"@id":"DdeSetQualityOfService"}
+{"/rva":202356,"/size":40,"/vaddr":6442653300,"@id":"IsPushButton"}
+{"/rva":215408,"/size":0,"/vaddr":6442666352,"@id":"NtUserReportInertia"}
+{"/rva":148032,"/size":144,"/vaddr":6442598976,"@id":"RemovePropW"}
 {"/rva":532976,"/size":0,"/vaddr":6442983920,"@id":"__imp_GetCurrentThreadId"}
 {"/rva":537112,"/size":0,"/vaddr":6442988056,"@id":"__imp_NtUserLockWindowStation"}
 {"/rva":536448,"/size":0,"/vaddr":6442987392,"@id":"__imp_NtUserSetWindowShowState"}

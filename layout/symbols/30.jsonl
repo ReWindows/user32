@@ -1,9 +1,9 @@
-{"/rva":552400,"/size":0,"/vaddr":6443003344,"@id":"??_C@_1BE@ECHJLGKM@?$AAM?$AAD?$AAI?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt?$AA?$AA@"}
-{"/rva":183532,"/size":104,"/vaddr":6442634476,"@id":"CreateLocalMemHandle"}
-{"/rva":181040,"/size":224,"/vaddr":6442631984,"@id":"HFill"}
-{"/rva":297776,"/size":64,"/vaddr":6442748720,"@id":"NumToHexAscii"}
-{"/rva":490288,"/size":0,"/vaddr":6442941232,"@id":"RealGetWindowClass"}
-{"/rva":128852,"/size":140,"/vaddr":6442579796,"@id":"RtlWCSMessageWParamCharToMB"}
+{"/rva":552416,"/size":0,"/vaddr":6443003360,"@id":"??_C@_1BE@ECHJLGKM@?$AAM?$AAD?$AAI?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt?$AA?$AA@"}
+{"/rva":184492,"/size":104,"/vaddr":6442635436,"@id":"CreateLocalMemHandle"}
+{"/rva":182000,"/size":224,"/vaddr":6442632944,"@id":"HFill"}
+{"/rva":297216,"/size":64,"/vaddr":6442748160,"@id":"NumToHexAscii"}
+{"/rva":489712,"/size":0,"/vaddr":6442940656,"@id":"RealGetWindowClass"}
+{"/rva":129796,"/size":140,"/vaddr":6442580740,"@id":"RtlWCSMessageWParamCharToMB"}
 {"/rva":26308,"/size":252,"/vaddr":6442477252,"@id":"SendRegisterMessageToClass"}
 {"/rva":658976,"/size":0,"/vaddr":6443109920,"@id":"__hmod__api_ms_win_service_private_l1_1_1_dll"}
 {"/rva":531536,"/size":0,"/vaddr":6442982480,"@id":"__imp_CopyEnhMetaFileW"}
@@ -12,6 +12,6 @@
 {"/rva":537064,"/size":0,"/vaddr":6442988008,"@id":"__imp_NtUserMoveWindow"}
 {"/rva":536920,"/size":0,"/vaddr":6442987864,"@id":"__imp_NtUserRegisterPointerDeviceNotifications"}
 {"/rva":534048,"/size":0,"/vaddr":6442984992,"@id":"__imp__wcsicmp"}
-{"/rva":173248,"/size":0,"/vaddr":6442624192,"@id":"dummyImmWINNLSEnableIME"}
-{"/rva":555356,"/size":0,"/vaddr":6443006300,"@id":"mpTypeIich"}
-{"/procedure_size":36,"/rva":319120,"/size":36,"/vaddr":6442770064,"@id":"xxxCBCompleteEditWindow$fin$1"}
+{"/rva":174208,"/size":0,"/vaddr":6442625152,"@id":"dummyImmWINNLSEnableIME"}
+{"/rva":555372,"/size":0,"/vaddr":6443006316,"@id":"mpTypeIich"}
+{"/procedure_size":36,"/rva":318672,"/size":36,"/vaddr":6442769616,"@id":"xxxCBCompleteEditWindow$fin$1"}

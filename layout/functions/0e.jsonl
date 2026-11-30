@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":187984,"/size":32,"@id":"RealMDIRedrawFrame"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166976,"/size":16,"@id":"SetThreadDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438008,"/size":1320,"@id":"xxxDlgDirListHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188944,"/size":32,"@id":"RealMDIRedrawFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167936,"/size":16,"@id":"SetThreadDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437464,"/size":1320,"@id":"xxxDlgDirListHelper"}

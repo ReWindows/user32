@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":141312,"/size":80,"@id":"#ordinal2565"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363876,"/size":2808,"@id":"ECTabTheTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462512,"/size":120,"@id":"EnterReaderModeHelper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212448,"/size":16,"@id":"GetDesktopID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206508,"/size":228,"@id":"GetRemoteInputLanguage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142272,"/size":80,"@id":"#ordinal2565"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363428,"/size":2808,"@id":"ECTabTheTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461968,"/size":120,"@id":"EnterReaderModeHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213424,"/size":16,"@id":"GetDesktopID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207468,"/size":228,"@id":"GetRemoteInputLanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25156,"/size":68,"@id":"ImeIsUsableContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4576,"/size":32,"@id":"VkKeyScanExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216211,"/size":12,"@id":"__imp_load_I_ScUnregisterDeviceNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453968,"/size":48,"@id":"mndtDragEnter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217187,"/size":12,"@id":"__imp_load_I_ScUnregisterDeviceNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453424,"/size":48,"@id":"mndtDragEnter"}

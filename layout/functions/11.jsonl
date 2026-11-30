@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":349224,"/size":176,"@id":"ECImmSetCompositionFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333744,"/size":192,"@id":"EndTask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143408,"/size":240,"@id":"GetAsyncKeyState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348776,"/size":176,"@id":"ECImmSetCompositionFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333296,"/size":192,"@id":"EndTask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144368,"/size":240,"@id":"GetAsyncKeyState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55920,"/size":64,"@id":"IsWindowEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372868,"/size":308,"@id":"NextWordCallBack"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214160,"/size":16,"@id":"NtUserQuerySendMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215168,"/size":16,"@id":"NtUserSetWindowPlacement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372420,"/size":308,"@id":"NextWordCallBack"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215136,"/size":16,"@id":"NtUserQuerySendMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216144,"/size":16,"@id":"NtUserSetWindowPlacement"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55860,"/size":60,"@id":"_EndUserApiHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":419232,"/size":1076,"@id":"xxxLBInsertItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418688,"/size":1076,"@id":"xxxLBInsertItem"}

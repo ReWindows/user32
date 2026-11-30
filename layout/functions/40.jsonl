@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":59680,"/size":192,"@id":"#ordinal2707"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467120,"/size":272,"@id":"ClRespExecuteAck"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304128,"/size":32,"@id":"EnumPropsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212976,"/size":16,"@id":"GetProcessUIContextInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114436,"/size":188,"@id":"LoadIcons"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401068,"/size":184,"@id":"SLPaste"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512256,"/size":80,"@id":"SendDlgItemMessageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500544,"/size":16,"@id":"WOWModuleUnload"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466576,"/size":272,"@id":"ClRespExecuteAck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303680,"/size":32,"@id":"EnumPropsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213952,"/size":16,"@id":"GetProcessUIContextInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115380,"/size":188,"@id":"LoadIcons"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400620,"/size":184,"@id":"SLPaste"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511712,"/size":80,"@id":"SendDlgItemMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499968,"/size":16,"@id":"WOWModuleUnload"}

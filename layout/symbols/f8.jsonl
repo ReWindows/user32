@@ -1,9 +1,9 @@
-{"/rva":211552,"/size":0,"/vaddr":6442662496,"@id":"#ordinal2563"}
+{"/rva":212528,"/size":0,"/vaddr":6442663472,"@id":"#ordinal2563"}
 {"/rva":549560,"/size":0,"/vaddr":6443000504,"@id":"??_C@_01IDAFKMJL@_?$AA@"}
-{"/rva":462164,"/size":348,"/vaddr":6442913108,"@id":"EnterReaderMode"}
-{"/rva":215232,"/size":0,"/vaddr":6442666176,"@id":"NtUserShowScrollBar"}
-{"/rva":214912,"/size":16,"/vaddr":6442665856,"@id":"SetMagnificationLensCtxInformation"}
-{"/rva":161680,"/size":172,"/vaddr":6442612624,"@id":"__ClientFreeLibrary"}
+{"/rva":461620,"/size":348,"/vaddr":6442912564,"@id":"EnterReaderMode"}
+{"/rva":216208,"/size":0,"/vaddr":6442667152,"@id":"NtUserShowScrollBar"}
+{"/rva":215888,"/size":16,"/vaddr":6442666832,"@id":"SetMagnificationLensCtxInformation"}
+{"/rva":162640,"/size":172,"/vaddr":6442613584,"@id":"__ClientFreeLibrary"}
 {"/rva":533368,"/size":0,"/vaddr":6442984312,"@id":"__imp_CharLowerBuffA"}
 {"/rva":532392,"/size":0,"/vaddr":6442983336,"@id":"__imp_LocalFree"}
 {"/rva":535408,"/size":0,"/vaddr":6442986352,"@id":"__imp_NtRIMSetTestModeStatus"}

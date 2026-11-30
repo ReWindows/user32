@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":513756,"/size":164,"@id":"CenterRectangles"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412528,"/size":32,"@id":"DdeCmpStringHandles"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304064,"/size":32,"@id":"EnumPropsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513212,"/size":164,"@id":"CenterRectangles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411984,"/size":32,"@id":"DdeCmpStringHandles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303616,"/size":32,"@id":"EnumPropsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61024,"/size":332,"@id":"GetWindowRgnBox"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157376,"/size":64,"@id":"IsGUIThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341048,"/size":72,"@id":"IsValidGlobalHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":305388,"/size":420,"@id":"PreprocessGestureMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429324,"/size":452,"@id":"xxxLBSetSel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421872,"/size":108,"@id":"xxxLBoxDeleteItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158336,"/size":64,"@id":"IsGUIThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340600,"/size":72,"@id":"IsValidGlobalHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304940,"/size":420,"@id":"PreprocessGestureMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428780,"/size":452,"@id":"xxxLBSetSel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421328,"/size":108,"@id":"xxxLBoxDeleteItem"}
