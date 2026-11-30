@@ -6,3 +6,4 @@
 {"@id":"NtUserPrintWindow","symbol_ids":["NtUserPrintWindow","PrintWindow"]}
 {"@id":"ScrollWindow","symbol_ids":["ScrollWindow"]}
 {"@id":"SetMenuItemInfoA","symbol_ids":["SetMenuItemInfoA"]}
+{"@id":"_purecall","symbol_ids":["_purecall"]}
