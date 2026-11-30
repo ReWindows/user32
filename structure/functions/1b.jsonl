@@ -1,6 +1,4 @@
-{"@id":"#ordinal1554","symbol_ids":["#ordinal1554","DwmHintDxUpdate"]}
-{"@id":"EditWndProcWorker","symbol_ids":["EditWndProcWorker"]}
-{"@id":"GetSizeDialogTemplate","symbol_ids":["GetSizeDialogTemplate"]}
-{"@id":"InitiateEnumerationProc","symbol_ids":["InitiateEnumerationProc"]}
-{"@id":"SetWindowsHookA","symbol_ids":["SetWindowsHookA"]}
-{"@id":"xxxNewITopEx","symbol_ids":["xxxNewITopEx"]}
+{"@id":"GetRawInputDeviceList#1","symbol_ids":["GetRawInputDeviceList"]}
+{"@id":"GetWindowTextLengthW#1","symbol_ids":["GetWindowTextLengthW"]}
+{"@id":"__imp_load_GetGuiResources","symbol_ids":["__imp_load_GetGuiResources"]}
+{"@id":"__imp_load_InitializeInputDeviceInjection","symbol_ids":["__imp_load_InitializeInputDeviceInjection"]}

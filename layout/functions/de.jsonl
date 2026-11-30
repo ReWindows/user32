@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":136768,"/size":80,"@id":"AppendMenuW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438256,"/size":284,"@id":"ECResetTextInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101488,"/size":48,"@id":"EnumThreadWindows"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76080,"/size":64,"@id":"GetMenuItemCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22812,"/size":808,"@id":"IconFromBestImage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112784,"/size":104,"@id":"IncLocalAtomCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18288,"/size":112,"@id":"AppendMenuW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30912,"/size":96,"@id":"EnumThreadWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60000,"/size":16,"@id":"GetClipboardData#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19104,"/size":64,"@id":"GetMenuItemCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52336,"/size":16,"@id":"InvalidateRect#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68384,"/size":16,"@id":"IsChildWindowDpiMessageEnabled#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67344,"/size":32,"@id":"__imp_load_GetDesktopWindow"}

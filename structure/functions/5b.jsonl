@@ -1,7 +1,5 @@
-{"@id":"BroadcastSystemMessageExW","symbol_ids":["BroadcastSystemMessageExW"]}
-{"@id":"GetBestImage","symbol_ids":["GetBestImage"]}
-{"@id":"GetMonitorInfoA","symbol_ids":["GetMonitorInfoA"]}
-{"@id":"NtUserRemoveInjectionDevice","symbol_ids":["NtUserRemoveInjectionDevice","RemoveInjectionDevice"]}
-{"@id":"PostMessageW","symbol_ids":["PostMessageW"]}
-{"@id":"SmoothScrollWindowEx","symbol_ids":["SmoothScrollWindowEx"]}
-{"@id":"xxxCBInternalUpdateEditWindow","symbol_ids":["xxxCBInternalUpdateEditWindow"]}
+{"@id":"AddClipboardFormatListener#1","symbol_ids":["AddClipboardFormatListener"]}
+{"@id":"GetClipboardViewer#1","symbol_ids":["GetClipboardViewer"]}
+{"@id":"GetKeyState#1","symbol_ids":["GetKeyState"]}
+{"@id":"PostMessageW","symbol_ids":["PostMessageW","PostMessageW_Forwarder"]}
+{"@id":"__imp_load_GetClipboardFormatNameW","symbol_ids":["__imp_load_GetClipboardFormatNameW"]}

@@ -1,9 +1,5 @@
-{"@id":"AdjustQsBits","symbol_ids":["AdjustQsBits"]}
-{"@id":"DT_AdjustWhiteSpaces","symbol_ids":["DT_AdjustWhiteSpaces"]}
-{"@id":"ECSetFont","symbol_ids":["ECSetFont"]}
-{"@id":"IsCharLowerW","symbol_ids":["IsCharLowerW","IsCharLowerWStub"]}
-{"@id":"MLMoveSelectionRestricted","symbol_ids":["MLMoveSelectionRestricted","SLMoveSelectionRestricted"]}
-{"@id":"MenuLoadChicagoTemplates","symbol_ids":["MenuLoadChicagoTemplates"]}
-{"@id":"RtlLoadObjectFromDIBFile","symbol_ids":["RtlLoadObjectFromDIBFile"]}
-{"@id":"_TTUpdateRankWithSegment","symbol_ids":["_TTUpdateRankWithSegment"]}
-{"@id":"fnHkINLPCWPSTRUCTA","symbol_ids":["fnHkINLPCWPSTRUCTA"]}
+{"@id":"LogicalToPhysicalPointForPerMonitorDPI#1","symbol_ids":["LogicalToPhysicalPointForPerMonitorDPI"]}
+{"@id":"RIMGetDevicePreparsedDataLockfree#1","symbol_ids":["RIMGetDevicePreparsedDataLockfree"]}
+{"@id":"SetActiveWindow","symbol_ids":["SetActiveWindow","SetActiveWindow_Forwarder"]}
+{"@id":"__imp_load_IsChildWindowDpiMessageEnabled","symbol_ids":["__imp_load_IsChildWindowDpiMessageEnabled"]}
+{"@id":"__imp_load_ShowWindowAsync","symbol_ids":["__imp_load_ShowWindowAsync"]}

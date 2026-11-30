@@ -1,8 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":10000,"/size":32,"@id":"#ordinal2597"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405984,"/size":44,"@id":"ExitWindowsThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504540,"/size":80,"@id":"LastFullVisible"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352592,"/size":448,"@id":"Scale424"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136656,"/size":112,"@id":"SetMenuItemInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":618144,"/size":64,"@id":"SetWindowRgnEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543744,"/size":80,"@id":"mndtDragLeave"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370936,"/size":416,"@id":"xxxCBCompleteEditWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63216,"/size":16,"@id":"OffsetRect#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76192,"/size":16,"@id":"RIMAddInputObserver#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20400,"/size":112,"@id":"SetMenuItemInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63136,"/size":32,"@id":"__imp_load_SubtractRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54192,"/size":32,"@id":"__imp_load_ToUnicodeEx"}

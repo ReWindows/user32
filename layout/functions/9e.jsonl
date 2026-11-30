@@ -1,7 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":426160,"/size":308,"@id":"ECSetMargin"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94416,"/size":96,"@id":"GetAppCompatFlags2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57888,"/size":112,"@id":"ImeWndProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211920,"/size":16,"@id":"InitializePointerDeviceInjection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493504,"/size":4048,"@id":"ListBoxWndProcWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352208,"/size":384,"@id":"Scale2424"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108796,"/size":352,"@id":"_NextControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66656,"/size":16,"@id":"GetClientRect#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44752,"/size":112,"@id":"InitializePointerDeviceInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75840,"/size":96,"@id":"IsEvaluateProximityToPolygonPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49072,"/size":32,"@id":"__imp_load_GetCaretPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52064,"/size":32,"@id":"__imp_load_GetUpdateRect"}

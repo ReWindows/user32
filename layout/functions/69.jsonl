@@ -1,10 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":579652,"/size":236,"@id":"ClStartUnadvise"}
-{"/cfg_edges":[],"/instructions":[],"/rva":420460,"/size":504,"@id":"ECCalcMarginForDBCSFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":486048,"/size":528,"@id":"ExtractIconFromBMP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":598280,"/size":76,"@id":"GetConvContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211008,"/size":16,"@id":"GetGestureConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212240,"/size":16,"@id":"LockWindowStation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537596,"/size":1620,"@id":"ScrollMDIChildren"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50080,"/size":336,"@id":"UnregisterClassW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394196,"/size":3384,"@id":"xxxCBCreateHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509552,"/size":112,"@id":"xxxLBoxCaretBlinker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24272,"/size":128,"@id":"GetGestureConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57072,"/size":16,"@id":"SetMenuDefaultItem#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39584,"/size":80,"@id":"UnregisterClassW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60544,"/size":32,"@id":"__imp_load_DrawTextExW"}

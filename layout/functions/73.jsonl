@@ -1,10 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":212352,"/size":16,"@id":"#ordinal2578"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357104,"/size":28,"@id":"DesktopWndProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184748,"/size":520,"@id":"MDISetMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213488,"/size":16,"@id":"NtUserSetWindowDisplayAffinity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580368,"/size":180,"@id":"PackAndPostMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358320,"/size":28,"@id":"ScrollBarWndProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180848,"/size":32,"@id":"ShowCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186564,"/size":104,"@id":"TextCopy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610576,"/size":32,"@id":"UnhookWindowsHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612640,"/size":64,"@id":"__ClientFreeDDEHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49696,"/size":16,"@id":"CreateDialogParamA#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59328,"/size":16,"@id":"ExitWindowsEx#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50304,"/size":16,"@id":"SetDlgItemInt#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41696,"/size":64,"@id":"ShowCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57552,"/size":32,"@id":"__imp_load_GetMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57984,"/size":32,"@id":"__imp_load_GetMessageTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51696,"/size":32,"@id":"__imp_load_UpdateWindow"}

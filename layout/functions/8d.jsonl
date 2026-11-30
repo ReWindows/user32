@@ -1,9 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":356904,"/size":136,"@id":"CallNaturalInputHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210192,"/size":16,"@id":"CopyAcceleratorTableW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360208,"/size":176,"@id":"CreateIcon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182400,"/size":28,"@id":"DefMDIChildProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178944,"/size":96,"@id":"GetDpiForWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211584,"/size":16,"@id":"GetTitleBarInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611708,"/size":164,"@id":"SetVideoTimeout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":645116,"/size":140,"@id":"_TTAddLineAndSegmentIntersection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383558,"/size":36,"@id":"xxxCBUpdateListBoxWindow$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16192,"/size":96,"@id":"CopyAcceleratorTableW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32256,"/size":80,"@id":"GetTitleBarInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61120,"/size":32,"@id":"__imp_load_GetScrollInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55200,"/size":32,"@id":"__imp_load_LoadAcceleratorsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72064,"/size":32,"@id":"__imp_load_SetProcessWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55888,"/size":128,"@id":"__tailMerge_ext_ms_win_ntuser_menu_l1_1_3_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47844,"/size":16,"@id":"_encoded_null"}

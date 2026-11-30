@@ -1,7 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":197392,"/size":48,"@id":"#ordinal2700"}
-{"/cfg_edges":[],"/instructions":[],"/rva":603984,"/size":16,"@id":"IsCharLowerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212288,"/size":16,"@id":"LogicalToPhysicalPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214080,"/size":16,"@id":"NtUserRealInternalGetMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171408,"/size":96,"@id":"RegisterDeviceNotificationWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45248,"/size":2096,"@id":"_InitializeImmEntryTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615648,"/size":96,"@id":"__fnOUTDWORDINDWORD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65456,"/size":16,"@id":"BringWindowToTop#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34080,"/size":80,"@id":"LogicalToPhysicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55136,"/size":16,"@id":"MapVirtualKeyW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45792,"/size":112,"@id":"RIMGetDevicePreparsedData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46544,"/size":176,"@id":"RIMRegisterForInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65664,"/size":32,"@id":"__imp_load_SetTimer"}

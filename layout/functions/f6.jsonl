@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":117024,"/size":36,"@id":"#ordinal2518"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212832,"/size":16,"@id":"#ordinal2537"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173976,"/size":168,"@id":"AddInstance"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181248,"/size":32,"@id":"SetSysColors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612256,"/size":128,"@id":"__ClientCopyDDEIn2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544352,"/size":44,"@id":"mndtRelease"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49744,"/size":16,"@id":"CreateDialogParamW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70608,"/size":16,"@id":"GetClassNameW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51680,"/size":16,"@id":"PrintWindow#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34688,"/size":64,"@id":"SetActiveImmersiveWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64928,"/size":16,"@id":"SetLayeredWindowAttributes#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44144,"/size":96,"@id":"SetSysColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54752,"/size":16,"@id":"ToAscii#1"}

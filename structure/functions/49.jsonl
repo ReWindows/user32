@@ -1,8 +1,8 @@
-{"@id":"#ordinal2558","symbol_ids":["#ordinal2558","TransformRect"]}
-{"@id":"ButtonWndProcA","symbol_ids":["ButtonWndProcA"]}
-{"@id":"CopyRect","symbol_ids":["CopyRect"]}
-{"@id":"ECGetModKeys","symbol_ids":["ECGetModKeys"]}
-{"@id":"MLChangeSelection","symbol_ids":["MLChangeSelection"]}
-{"@id":"MessageBoxTimeoutA","symbol_ids":["MessageBoxTimeoutA"]}
-{"@id":"NtUserSetMenuDefaultItem","symbol_ids":["NtUserSetMenuDefaultItem","SetMenuDefaultItem"]}
-{"@id":"TransferUMHandle","symbol_ids":["TransferUMHandle"]}
+{"@id":"CopyRect","symbol_ids":["CopyRect","CopyRect_Forwarder"]}
+{"@id":"OpenInputDesktop","symbol_ids":["OpenInputDesktop","OpenInputDesktop_Forwarder"]}
+{"@id":"RemoveClipboardFormatListener#1","symbol_ids":["RemoveClipboardFormatListener"]}
+{"@id":"SetWindowLongA#1","symbol_ids":["SetWindowLongA"]}
+{"@id":"SetWindowLongPtrA#1","symbol_ids":["SetWindowLongPtrA"]}
+{"@id":"SetWindowsHookExW#1","symbol_ids":["SetWindowsHookExW"]}
+{"@id":"__imp_load_GetKeyboardLayout","symbol_ids":["__imp_load_GetKeyboardLayout"]}
+{"@id":"__imp_load_SetWindowTextW","symbol_ids":["__imp_load_SetWindowTextW"]}

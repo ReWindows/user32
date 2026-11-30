@@ -1,7 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":119548,"/size":756,"@id":"CommonCreateWindowStation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154224,"/size":128,"@id":"GetThreadDpiAwarenessContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179168,"/size":32,"@id":"SetCursorPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575088,"/size":80,"@id":"StaticWndProcA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356428,"/size":100,"@id":"TransferGestureInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180256,"/size":128,"@id":"__ClientImmLoadLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215568,"/size":32,"@id":"__imp_load_EdpSetEnterpriseIdForClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63632,"/size":16,"@id":"NotifyWinEvent#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34928,"/size":64,"@id":"SetCursorPos"}

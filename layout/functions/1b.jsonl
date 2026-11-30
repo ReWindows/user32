@@ -1,6 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":208768,"/size":96,"@id":"#ordinal1554"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449104,"/size":444,"@id":"EditWndProcWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110872,"/size":284,"@id":"GetSizeDialogTemplate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403200,"/size":400,"@id":"InitiateEnumerationProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356528,"/size":32,"@id":"SetWindowsHookA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513312,"/size":460,"@id":"xxxNewITopEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73952,"/size":16,"@id":"GetRawInputDeviceList#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66608,"/size":16,"@id":"GetWindowTextLengthW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61216,"/size":32,"@id":"__imp_load_GetGuiResources"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76928,"/size":32,"@id":"__imp_load_InitializeInputDeviceInjection"}

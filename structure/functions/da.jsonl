@@ -1,13 +1,3 @@
-{"@id":"CalcMenuBar","symbol_ids":["CalcMenuBar","NtUserCalcMenuBar"]}
-{"@id":"CreateAniIcon","symbol_ids":["CreateAniIcon"]}
-{"@id":"FixupDlgLogFont","symbol_ids":["FixupDlgLogFont"]}
-{"@id":"InitUserApiHook","symbol_ids":["InitUserApiHook"]}
-{"@id":"InternalGetWindowIcon","symbol_ids":["InternalGetWindowIcon"]}
-{"@id":"IsWindowInDestroy","symbol_ids":["IsWindowInDestroy"]}
-{"@id":"SetForegroundWindow","symbol_ids":["SetForegroundWindow"]}
-{"@id":"SetLastDDEMLError","symbol_ids":["SetLastDDEMLError"]}
-{"@id":"ShiftMenuIDs","symbol_ids":["ShiftMenuIDs"]}
-{"@id":"StaticCallback","symbol_ids":["StaticCallback"]}
-{"@id":"_DllMainCRTStartupForGS2","symbol_ids":["_DllMainCRTStartupForGS2"]}
-{"@id":"__ClientCallWinEventProc","symbol_ids":["__ClientCallWinEventProc"]}
-{"@id":"xxxCBPosition","symbol_ids":["xxxCBPosition"]}
+{"@id":"GetUpdateRgn#1","symbol_ids":["GetUpdateRgn"]}
+{"@id":"SetForegroundWindow","symbol_ids":["SetForegroundWindow","SetForegroundWindow_Forwarder"]}
+{"@id":"__imp_load_SetWindowLongW","symbol_ids":["__imp_load_SetWindowLongW"]}
