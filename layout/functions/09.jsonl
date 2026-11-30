@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":402924,"/size":284,"@id":"?MLSetFocus@@YAXPEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357868,"/size":392,"@id":"?xxxGNM_FindNextMnem@@YAPEAUtagWND@@PEAU1@0G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402940,"/size":284,"@id":"?MLSetFocus@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357884,"/size":392,"@id":"?xxxGNM_FindNextMnem@@YAPEAUtagWND@@PEAU1@0G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158912,"/size":128,"@id":"DestroyAcceleratorTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154768,"/size":80,"@id":"GetIconInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207488,"/size":16,"@id":"IsMouseInPointerEnabled"}

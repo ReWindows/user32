@@ -4,5 +4,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":205952,"/size":16,"@id":"GetCaretBlinkTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218912,"/size":21,"@id":"GetWindowLongW$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218736,"/size":21,"@id":"IsWindow$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321872,"/size":32,"@id":"LookupIconIdFromDirectory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321888,"/size":32,"@id":"LookupIconIdFromDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208272,"/size":16,"@id":"NtRIMReadInput"}

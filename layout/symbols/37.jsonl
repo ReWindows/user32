@@ -1,11 +1,11 @@
 {"/rva":573160,"/size":0,"/vaddr":6443024104,"@id":"??_C@_0L@JGAMEFKO@ImmLockIMC@"}
 {"/rva":11228,"/size":0,"/vaddr":6442462172,"@id":"?GetDialogMonitor@@YAPEAUtagMONITOR@@PEAUHWND__@@K@Z"}
 {"/rva":163536,"/size":0,"/vaddr":6442614480,"@id":"?SendOpenStatusNotify@@YAXPEAUtagIMEUI@@PEAUHWND__@@H@Z"}
-{"/rva":484772,"/size":400,"/vaddr":6442935716,"@id":"?TransactionComplete@@YAHPEAUtagXACT_INFO@@PEAUHDDEDATA__@@@Z"}
+{"/rva":484788,"/size":400,"/vaddr":6442935732,"@id":"?TransactionComplete@@YAHPEAUtagXACT_INFO@@PEAUHDDEDATA__@@@Z"}
 {"/rva":690576,"/size":0,"/vaddr":6443141520,"@id":"?gpfnOLEOleUninitialize@@3P6A_JXZEA"}
-{"/rva":505248,"/size":0,"/vaddr":6442956192,"@id":"ChangeClipboardChain"}
+{"/rva":505264,"/size":0,"/vaddr":6442956208,"@id":"ChangeClipboardChain"}
 {"/procedure_size":19,"/rva":187816,"/size":19,"/vaddr":6442638760,"@id":"ClearWindowState"}
-{"/rva":497088,"/size":1568,"/vaddr":6442948032,"@id":"DdeClientTransaction"}
+{"/rva":497104,"/size":1568,"/vaddr":6442948048,"@id":"DdeClientTransaction"}
 {"/rva":206576,"/size":0,"/vaddr":6442657520,"@id":"GetPointerDeviceRects"}
 {"/rva":77904,"/size":320,"/vaddr":6442528848,"@id":"GetWindowLongPtrW"}
 {"/rva":207744,"/size":0,"/vaddr":6442658688,"@id":"LogicalToPhysicalPointForPerMonitorDPI"}

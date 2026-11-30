@@ -1,9 +1,9 @@
-{"/rva":508556,"/size":68,"/vaddr":6442959500,"@id":"??$As@UIVisualPartner2@Composition@UI@Windows@@@?$ComPtr@UIVisual@Composition@UI@Windows@@@WRL@Microsoft@@QEBAJV?$ComPtrRef@V?$ComPtr@UIVisualPartner2@Composition@UI@Windows@@@WRL@Microsoft@@@Details@12@@Z"}
+{"/rva":508572,"/size":68,"/vaddr":6442959516,"@id":"??$As@UIVisualPartner2@Composition@UI@Windows@@@?$ComPtr@UIVisual@Composition@UI@Windows@@@WRL@Microsoft@@QEBAJV?$ComPtrRef@V?$ComPtr@UIVisualPartner2@Composition@UI@Windows@@@WRL@Microsoft@@@Details@12@@Z"}
 {"/rva":68112,"/size":48,"/vaddr":6442519056,"@id":"??0HashTableIter@?$HashTable@PEAX@@AEAA@PEAU_RTL_DYNAMIC_HASH_TABLE_ENTRY@@@Z"}
 {"/rva":575184,"/size":0,"/vaddr":6443026128,"@id":"??_C@_0BG@ENBOCIEO@AvSetMmThreadPriority@"}
 {"/rva":573016,"/size":0,"/vaddr":6443023960,"@id":"??_C@_0BG@NLBNDLKE@ImmSetCandidateWindow@"}
 {"/rva":174140,"/size":0,"/vaddr":6442625084,"@id":"?CommonCreateDesktop@@YAPEAUHDESK__@@PEAU_UNICODE_STRING@@0PEAU_devicemodeW@@KKPEAU_SECURITY_ATTRIBUTES@@K@Z"}
-{"/rva":542736,"/size":240,"/vaddr":6442993680,"@id":"?FlipUserTextOutW@@YAHPEAUHDC__@@HHPEBGH@Z"}
+{"/rva":542752,"/size":240,"/vaddr":6442993696,"@id":"?FlipUserTextOutW@@YAHPEAUHDC__@@HHPEBGH@Z"}
 {"/rva":107972,"/size":0,"/vaddr":6442558916,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
 {"/rva":97704,"/size":0,"/vaddr":6442548648,"@id":"?ValidateDialogPwnd@@YAHPEAUtagWND@@@Z"}
 {"/rva":686336,"/size":0,"/vaddr":6443137280,"@id":"?pfnLocalAlloc@@3P6APEAXIIPEAX@ZEA"}

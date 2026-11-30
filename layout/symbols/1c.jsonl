@@ -1,9 +1,9 @@
 {"/rva":572904,"/size":0,"/vaddr":6443023848,"@id":"??_C@_0BA@LMHEKCC@ImmGetImeInfoEx@"}
-{"/rva":374436,"/size":192,"/vaddr":6442825380,"@id":"?ECSetEditClip@@YAXPEAUtagED@@PEAUHDC__@@H@Z"}
-{"/rva":322272,"/size":256,"/vaddr":6442773216,"@id":"?GetTouchInputInfoWorker@@YAHPEAUHTOUCHINPUT__@@IPEAUtagTOUCHINPUT@@H@Z"}
+{"/rva":374452,"/size":192,"/vaddr":6442825396,"@id":"?ECSetEditClip@@YAXPEAUtagED@@PEAUHDC__@@H@Z"}
+{"/rva":322288,"/size":256,"/vaddr":6442773232,"@id":"?GetTouchInputInfoWorker@@YAHPEAUHTOUCHINPUT__@@IPEAUtagTOUCHINPUT@@H@Z"}
 {"/rva":185312,"/size":68,"/vaddr":6442636256,"@id":"?RecalculateScrollRanges@@YAXPEAUtagWND@@H@Z"}
-{"/rva":488100,"/size":52,"/vaddr":6442939044,"@id":"?UnlockUMHandleList@@YAHPEAUtagUMHANDLELIST@@@Z"}
-{"/rva":306028,"/size":116,"/vaddr":6442756972,"@id":"?xxxButtonDrawNewState@@YAXPEAUtagBUTN@@PEAUHDC__@@PEAUHBRUSH__@@I@Z"}
+{"/rva":488116,"/size":52,"/vaddr":6442939060,"@id":"?UnlockUMHandleList@@YAHPEAUtagUMHANDLELIST@@@Z"}
+{"/rva":306044,"/size":116,"/vaddr":6442756988,"@id":"?xxxButtonDrawNewState@@YAXPEAUtagBUTN@@PEAUHDC__@@PEAUHBRUSH__@@I@Z"}
 {"/rva":207216,"/size":0,"/vaddr":6442658160,"@id":"ImpersonateDdeClientWindow"}
 {"/rva":69408,"/size":288,"/vaddr":6442520352,"@id":"IsWindow"}
 {"/rva":205616,"/size":16,"/vaddr":6442656560,"@id":"NtUserEnableMouseInputForCursorSuppression"}

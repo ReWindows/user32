@@ -1,10 +1,10 @@
 {"/rva":207712,"/size":0,"/vaddr":6442658656,"@id":"#ordinal2715"}
 {"/rva":571184,"/size":0,"/vaddr":6443022128,"@id":"??_C@_1BI@LMBALDDC@?$AAp?$AAe?$AAr?$AA?5?$AAm?$AAo?$AAn?$AAi?$AAt?$AAo?$AAr@"}
-{"/rva":447380,"/size":204,"/vaddr":6442898324,"@id":"?LBPage@@YAHPEAUtagLBIV@@HH@Z"}
-{"/rva":323020,"/size":100,"/vaddr":6442773964,"@id":"?TransferTouchInput@@YAPEAUHTOUCHINPUT__@@PEAU1@_K@Z"}
+{"/rva":447396,"/size":204,"/vaddr":6442898340,"@id":"?LBPage@@YAHPEAUtagLBIV@@HH@Z"}
+{"/rva":323036,"/size":100,"/vaddr":6442773980,"@id":"?TransferTouchInput@@YAPEAUHTOUCHINPUT__@@PEAU1@_K@Z"}
 {"/rva":40672,"/size":0,"/vaddr":6442491616,"@id":"?_MonitorFromWindowInternal@@YAPEAUtagMONITOR@@PEAUtagWND@@KH@Z"}
 {"/rva":205600,"/size":0,"/vaddr":6442656544,"@id":"EnableMouseInPointer"}
-{"/rva":526608,"/size":128,"/vaddr":6442977552,"@id":"GetClassWOWWords"}
+{"/rva":526624,"/size":128,"/vaddr":6442977568,"@id":"GetClassWOWWords"}
 {"/rva":206016,"/size":0,"/vaddr":6442656960,"@id":"GetComboBoxInfo"}
 {"/procedure_size":28,"/rva":218560,"/size":28,"/vaddr":6442669504,"@id":"GetSystemMetricsForDpi$fin$0"}
 {"/rva":207232,"/size":0,"/vaddr":6442658176,"@id":"InheritWindowMonitor"}
@@ -15,7 +15,7 @@
 {"/rva":209104,"/size":0,"/vaddr":6442660048,"@id":"NtUserSetFocus"}
 {"/rva":209456,"/size":16,"/vaddr":6442660400,"@id":"NtUserSetTargetForResourceBrokering"}
 {"/procedure_size":823,"/rva":18496,"/size":823,"/vaddr":6442469440,"@id":"ReadIconGuts"}
-{"/rva":546396,"/size":152,"/vaddr":6442997340,"@id":"SizeBoxHwnd"}
+{"/rva":546412,"/size":152,"/vaddr":6442997356,"@id":"SizeBoxHwnd"}
 {"/rva":210112,"/size":16,"/vaddr":6442661056,"@id":"WindowFromPoint"}
 {"/rva":559640,"/size":0,"/vaddr":6443010584,"@id":"__imp_NtUserDrawCaptionTemp"}
 {"/rva":563064,"/size":0,"/vaddr":6443014008,"@id":"__imp_NtUserGetOwnerTransformedMonitorRect"}

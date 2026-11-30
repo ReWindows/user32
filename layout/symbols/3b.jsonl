@@ -3,11 +3,11 @@
 {"/rva":688648,"/size":0,"/vaddr":6443139592,"@id":"?gpICSProc@@3P6APEAXPEAEKPEAKK@ZEA"}
 {"/rva":193936,"/size":80,"/vaddr":6442644880,"@id":"GetMenuStringW"}
 {"/rva":147968,"/size":48,"/vaddr":6442598912,"@id":"InSendMessageEx"}
-{"/rva":311888,"/size":44,"/vaddr":6442762832,"@id":"InternalEnumWindows"}
+{"/rva":311904,"/size":44,"/vaddr":6442762848,"@id":"InternalEnumWindows"}
 {"/rva":207808,"/size":0,"/vaddr":6442658752,"@id":"MoveWindow"}
-{"/rva":515984,"/size":96,"/vaddr":6442966928,"@id":"SetThreadQueueMergeSetting"}
-{"/rva":346448,"/size":640,"/vaddr":6442797392,"@id":"UserLpkTabbedTextOut"}
-{"/procedure_size":248,"/rva":512380,"/size":248,"/vaddr":6442963324,"@id":"UserScaleRgn"}
+{"/rva":516000,"/size":96,"/vaddr":6442966944,"@id":"SetThreadQueueMergeSetting"}
+{"/rva":346464,"/size":640,"/vaddr":6442797408,"@id":"UserLpkTabbedTextOut"}
+{"/procedure_size":248,"/rva":512396,"/size":248,"/vaddr":6442963340,"@id":"UserScaleRgn"}
 {"/rva":563864,"/size":0,"/vaddr":6443014808,"@id":"__imp_NtUserChangeWindowMessageFilterEx"}
 {"/rva":563192,"/size":0,"/vaddr":6443014136,"@id":"__imp_NtUserGetGestureConfig"}
 {"/rva":563056,"/size":0,"/vaddr":6443014000,"@id":"__imp_NtUserGetPhysicalDeviceRect"}

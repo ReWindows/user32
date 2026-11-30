@@ -1,8 +1,8 @@
 {"/rva":573704,"/size":0,"/vaddr":6443024648,"@id":"??_C@_0BJ@JKKENIAP@ImmWINNLSGetEnableStatus@"}
 {"/rva":582720,"/size":0,"/vaddr":6443033664,"@id":"??_C@_0N@LLDMADLH@TwoFingerTap@"}
 {"/rva":127484,"/size":0,"/vaddr":6442578428,"@id":"?BroadcastSystemMessageWorker@@YAJKPEAKI_K_JPEAUBSMINFO@@H@Z"}
-{"/rva":378592,"/size":168,"/vaddr":6442829536,"@id":"?ECUnlock@@YAXPEAUtagED@@@Z"}
-{"/rva":380576,"/size":632,"/vaddr":6442831520,"@id":"?GetActualNegA@@YAIPEAUHDC__@@PEAUtagED@@HPEADKHPEAUSTRIPINFO@@@Z"}
+{"/rva":378608,"/size":168,"/vaddr":6442829552,"@id":"?ECUnlock@@YAXPEAUtagED@@@Z"}
+{"/rva":380592,"/size":632,"/vaddr":6442831536,"@id":"?GetActualNegA@@YAIPEAUHDC__@@PEAUtagED@@HPEADKHPEAUSTRIPINFO@@@Z"}
 {"/rva":74944,"/size":112,"/vaddr":6442525888,"@id":"?ImeWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/rva":113168,"/size":0,"/vaddr":6442564112,"@id":"?LoadKeyboardLayoutWorker@@YAPEAUHKL__@@PEAU1@PEBGGIH@Z"}
 {"/rva":88400,"/size":0,"/vaddr":6442539344,"@id":"?UserCallWinProcCheckWow@@YA_JPEAU_ACTIVATION_CONTEXT@@P6A_JPEAUtagWND@@I_K_J@ZPEAUHWND__@@W4_WM_VALUE@@23PEAXH@Z"}

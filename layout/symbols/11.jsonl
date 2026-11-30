@@ -1,12 +1,12 @@
 {"/rva":573128,"/size":0,"/vaddr":6443024072,"@id":"??_C@_0L@PMONEPC@ImmLoadIME@"}
 {"/rva":114356,"/size":156,"/vaddr":6442565300,"@id":"?CliReadRegistryValue@@YAKPEAXPEBG@Z"}
 {"/rva":129568,"/size":0,"/vaddr":6442580512,"@id":"?DT_GetLineBreak@@YAPEAGPEAUHDC__@@PEBGHKPEAHPEAUDRAWTEXTDATA@@H@Z"}
-{"/rva":375420,"/size":340,"/vaddr":6442826364,"@id":"?ECSetText@@YAHPEAUtagED@@PEAD@Z"}
+{"/rva":375436,"/size":340,"/vaddr":6442826380,"@id":"?ECSetText@@YAHPEAUtagED@@PEAD@Z"}
 {"/rva":41420,"/size":64,"/vaddr":6442492364,"@id":"?GetIcoCurHeight@@YAKKHIK@Z"}
-{"/rva":404584,"/size":792,"/vaddr":6442855528,"@id":"?SLChar@@YAXPEAUtagED@@K@Z"}
+{"/rva":404600,"/size":792,"/vaddr":6442855544,"@id":"?SLChar@@YAXPEAUtagED@@K@Z"}
 {"/rva":190800,"/size":0,"/vaddr":6442641744,"@id":"?fnEMGETSEL@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
 {"/procedure_size":55,"/rva":4396,"/size":55,"/vaddr":6442455340,"@id":"CLocalHookManager::IsLocalHookInstalled"}
-{"/rva":344144,"/size":184,"/vaddr":6442795088,"@id":"EndTask"}
+{"/rva":344160,"/size":184,"/vaddr":6442795104,"@id":"EndTask"}
 {"/rva":148256,"/size":208,"/vaddr":6442599200,"@id":"GetAsyncKeyState"}
 {"/rva":176256,"/size":32,"/vaddr":6442627200,"@id":"GetDpiForSession"}
 {"/rva":94528,"/size":96,"/vaddr":6442545472,"@id":"IsWindowEnabled"}

@@ -1,8 +1,8 @@
 {"/rva":573312,"/size":0,"/vaddr":6443024256,"@id":"??_C@_0BC@JINGPGID@ImmRegisterClient@"}
 {"/rva":61296,"/size":0,"/vaddr":6442512240,"@id":"?InitProcessGdiScaling@@YAXXZ"}
 {"/rva":169084,"/size":164,"/vaddr":6442620028,"@id":"?MakeInstSpecificAtom@@YAGGPEAUHWND__@@@Z"}
-{"/rva":425136,"/size":176,"/vaddr":6442876080,"@id":"?ParseInstSpecificAtom@@YAPEAUHWND__@@GPEAG@Z"}
-{"/rva":529584,"/size":192,"/vaddr":6442980528,"@id":"?fnHkINLPCWPRETSTRUCTA@@YA_JPEAUtagWND@@I_K_J1@Z"}
+{"/rva":425152,"/size":176,"/vaddr":6442876096,"@id":"?ParseInstSpecificAtom@@YAPEAUHWND__@@GPEAG@Z"}
+{"/rva":529600,"/size":192,"/vaddr":6442980544,"@id":"?fnHkINLPCWPRETSTRUCTA@@YA_JPEAUtagWND@@I_K_J1@Z"}
 {"/rva":686224,"/size":0,"/vaddr":6443137168,"@id":"?gmph@@3UtagMESSAGEPUMPHOOK@@A"}
 {"/procedure_size":519,"/rva":107444,"/size":519,"/vaddr":6442558388,"@id":"LoadNaturalInputHandler"}
 {"/rva":206032,"/size":16,"/vaddr":6442656976,"@id":"NtUserGetCurrentInputMessageSource"}

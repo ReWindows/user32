@@ -4,6 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":190336,"/size":245,"@id":"?StaticCallback@@YAHPEAUHDC__@@_J_KHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194256,"/size":151,"@id":"?fnEMSETSEL@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218763,"/size":21,"@id":"GetLastActivePopup$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514240,"/size":96,"@id":"GetProgmanWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514256,"/size":96,"@id":"GetProgmanWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144944,"/size":48,"@id":"IsRectEmpty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147520,"/size":208,"@id":"UnionRect"}

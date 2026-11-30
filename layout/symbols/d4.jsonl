@@ -1,9 +1,9 @@
 {"/rva":583240,"/size":0,"/vaddr":6443034184,"@id":"??_C@_1O@GINMMDNN@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm@"}
-{"/rva":367572,"/size":228,"/vaddr":6442818516,"@id":"?ECCalcChangeSelection@@YAHPEAUtagED@@KKPEAUtagBLOCK@@1@Z"}
+{"/rva":367588,"/size":228,"/vaddr":6442818532,"@id":"?ECCalcChangeSelection@@YAHPEAUtagED@@KKPEAUtagBLOCK@@1@Z"}
 {"/rva":146800,"/size":176,"/vaddr":6442597744,"@id":"FindWindowW"}
 {"/rva":104576,"/size":160,"/vaddr":6442555520,"@id":"GetClassWord"}
 {"/rva":207248,"/size":0,"/vaddr":6442658192,"@id":"InitializeGenericHidInjection"}
-{"/rva":505552,"/size":0,"/vaddr":6442956496,"@id":"IsCharUpperW"}
+{"/rva":505568,"/size":0,"/vaddr":6442956512,"@id":"IsCharUpperW"}
 {"/rva":208320,"/size":0,"/vaddr":6442659264,"@id":"NtRIMSetExtendedDeviceProperty"}
 {"/rva":208016,"/size":0,"/vaddr":6442658960,"@id":"NtUserQueryBSDRWindow"}
 {"/rva":208544,"/size":16,"/vaddr":6442659488,"@id":"NtUserRegisterShellPTPListener"}

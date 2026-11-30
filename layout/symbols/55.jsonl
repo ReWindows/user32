@@ -1,10 +1,10 @@
 {"/rva":577280,"/size":0,"/vaddr":6443028224,"@id":"??_C@_09FJIIHIEE@MDIClient@"}
 {"/rva":585872,"/size":0,"/vaddr":6443036816,"@id":"??_C@_13LFIEIAHP@?$AAp@"}
-{"/rva":506428,"/size":264,"/vaddr":6442957372,"@id":"?CreateAndSetSharedWindowProp@UserWindowPropMangerClassA@@AEAAPEAU_SHAREDPROP@@PEAUtagCLIENTWNDINFO@@GPEAX@Z"}
-{"/rva":473072,"/size":144,"/vaddr":6442924016,"@id":"?ReaderProcInternal@@YAJ_JHHH@Z"}
-{"/rva":507400,"/size":0,"/vaddr":6442958344,"@id":"?RemoveSharedWindowProp@UserWindowPropMangerClassA@@AEAAPEAXPEAUtagWND@@G@Z"}
-{"/rva":332236,"/size":64,"/vaddr":6442783180,"@id":"?xxxCBInvertStaticWindow@@YAXPEAUtagCBox@@HPEAUHDC__@@@Z"}
-{"/rva":537328,"/size":32,"/vaddr":6442988272,"@id":"DisplayConfigSetDeviceInfo"}
+{"/rva":506444,"/size":264,"/vaddr":6442957388,"@id":"?CreateAndSetSharedWindowProp@UserWindowPropMangerClassA@@AEAAPEAU_SHAREDPROP@@PEAUtagCLIENTWNDINFO@@GPEAX@Z"}
+{"/rva":473088,"/size":144,"/vaddr":6442924032,"@id":"?ReaderProcInternal@@YAJ_JHHH@Z"}
+{"/rva":507416,"/size":0,"/vaddr":6442958360,"@id":"?RemoveSharedWindowProp@UserWindowPropMangerClassA@@AEAAPEAXPEAUtagWND@@G@Z"}
+{"/rva":332252,"/size":64,"/vaddr":6442783196,"@id":"?xxxCBInvertStaticWindow@@YAXPEAUtagCBox@@HPEAUHDC__@@@Z"}
+{"/rva":537344,"/size":32,"/vaddr":6442988288,"@id":"DisplayConfigSetDeviceInfo"}
 {"/rva":148784,"/size":16,"/vaddr":6442599728,"@id":"GetFocus"}
 {"/rva":170912,"/size":32,"/vaddr":6442621856,"@id":"MapVirtualKeyExW"}
 {"/rva":206784,"/size":16,"/vaddr":6442657728,"@id":"NtUserGetRegisteredRawInputDevices"}

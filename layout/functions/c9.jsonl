@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":219751,"/size":28,"@id":"DefWindowProcA$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182096,"/size":32,"@id":"EnumDisplaySettingsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220160,"/size":21,"@id":"IsIconic$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516080,"/size":112,"@id":"SetUserObjectInformationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503136,"/size":20,"@id":"WINNLSGetEnableStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516096,"/size":112,"@id":"SetUserObjectInformationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503152,"/size":20,"@id":"WINNLSGetEnableStatus"}

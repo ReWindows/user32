@@ -1,11 +1,11 @@
 {"/rva":577320,"/size":0,"/vaddr":6443028264,"@id":"??_C@_1BC@LOKIKAGI@?$AAD?$AAD?$AAE?$AAM?$AAL?$AAM?$AAo?$AAm@"}
-{"/rva":512060,"/size":128,"/vaddr":6442963004,"@id":"?StringCbCatNW@@YAJPEAG_KPEBG1@Z"}
-{"/rva":306956,"/size":1272,"/vaddr":6442757900,"@id":"?_ClientEventCallback@@YAKPEAUtagCL_INSTANCE_INFO@@PEAUtagEVENT_PACKET@@@Z"}
+{"/rva":512076,"/size":128,"/vaddr":6442963020,"@id":"?StringCbCatNW@@YAJPEAG_KPEBG1@Z"}
+{"/rva":306972,"/size":1272,"/vaddr":6442757916,"@id":"?_ClientEventCallback@@YAKPEAUtagCL_INSTANCE_INFO@@PEAUtagEVENT_PACKET@@@Z"}
 {"/procedure_size":313,"/rva":22880,"/size":313,"/vaddr":6442473824,"@id":"CreateIMEUI"}
 {"/rva":30720,"/size":872,"/vaddr":6442481664,"@id":"CreateWindowInternal"}
 {"/rva":144784,"/size":112,"/vaddr":6442595728,"@id":"FillRect"}
 {"/procedure_size":904,"/rva":78768,"/size":904,"/vaddr":6442529712,"@id":"GetWindowData"}
-{"/rva":502848,"/size":32,"/vaddr":6442953792,"@id":"IMPGetIMEA"}
+{"/rva":502864,"/size":32,"/vaddr":6442953808,"@id":"IMPGetIMEA"}
 {"/rva":209824,"/size":0,"/vaddr":6442660768,"@id":"NtUserTrackMouseEvent"}
 {"/rva":208368,"/size":16,"/vaddr":6442659312,"@id":"RIMUpdateInputObserverRegistration"}
 {"/procedure_size":63,"/rva":218422,"/size":63,"/vaddr":6442669366,"@id":"_MonitorFromPoint$filt$1"}

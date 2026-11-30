@@ -1,9 +1,9 @@
 {"/rva":583256,"/size":0,"/vaddr":6443034200,"@id":"??_C@_1BA@HLKCAHLF@?$AA?$EA?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm@"}
-{"/rva":489136,"/size":32,"/vaddr":6442940080,"@id":"?AnimInc@@YAHHHH@Z"}
-{"/rva":323648,"/size":252,"/vaddr":6442774592,"@id":"?ComboBoxDBCharHandler@@YA_JPEAUtagCBox@@PEAUHWND__@@I_K_J@Z"}
-{"/rva":397608,"/size":200,"/vaddr":6442848552,"@id":"?MLLine@@YAKPEAUtagED@@K@Z"}
+{"/rva":489152,"/size":32,"/vaddr":6442940096,"@id":"?AnimInc@@YAHHHH@Z"}
+{"/rva":323664,"/size":252,"/vaddr":6442774608,"@id":"?ComboBoxDBCharHandler@@YA_JPEAUtagCBox@@PEAUHWND__@@I_K_J@Z"}
+{"/rva":397624,"/size":200,"/vaddr":6442848568,"@id":"?MLLine@@YAKPEAUtagED@@K@Z"}
 {"/rva":182820,"/size":0,"/vaddr":6442633764,"@id":"?ModifyMenuItem@@YAXPEAUtagWND@@@Z"}
-{"/rva":301192,"/size":72,"/vaddr":6442752136,"@id":"?SkipChunk@@YAHPEAU_FILEINFO@@PEAU_RTAG@@@Z"}
+{"/rva":301208,"/size":72,"/vaddr":6442752152,"@id":"?SkipChunk@@YAHPEAU_FILEINFO@@PEAU_RTAG@@@Z"}
 {"/rva":689136,"/size":0,"/vaddr":6443140080,"@id":"?gphwndCache@@3PEAU_tagHWNDCACHE@@EA"}
 {"/rva":177952,"/size":32,"/vaddr":6442628896,"@id":"AddClipboardFormatListenerStub"}
 {"/rva":87056,"/size":16,"/vaddr":6442538000,"@id":"DispatchMessageW"}
@@ -13,8 +13,8 @@
 {"/rva":174528,"/size":64,"/vaddr":6442625472,"@id":"GetShellChangeNotifyWindow"}
 {"/procedure_size":21,"/rva":220436,"/size":21,"/vaddr":6442671380,"@id":"IsInDesktopWindowBand$filt$0"}
 {"/rva":206416,"/size":16,"/vaddr":6442657360,"@id":"NtUserGetMenuBarInfo"}
-{"/rva":527360,"/size":32,"/vaddr":6442978304,"@id":"RegisterTouchWindow"}
-{"/rva":518896,"/size":64,"/vaddr":6442969840,"@id":"__ClientCopyDDEOut1"}
+{"/rva":527376,"/size":32,"/vaddr":6442978320,"@id":"RegisterTouchWindow"}
+{"/rva":518912,"/size":64,"/vaddr":6442969856,"@id":"__ClientCopyDDEOut1"}
 {"/rva":650364,"/size":0,"/vaddr":6443101308,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-obsolete-l1-1-0"}
 {"/rva":153952,"/size":0,"/vaddr":6442604896,"@id":"__fnINLPUAHDRAWMENU"}
 {"/rva":556800,"/size":0,"/vaddr":6443007744,"@id":"__imp_ExtTextOutW"}

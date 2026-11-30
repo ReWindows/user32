@@ -2,10 +2,10 @@
 {"/rva":204832,"/size":0,"/vaddr":6442655776,"@id":"#ordinal2708"}
 {"/rva":583712,"/size":0,"/vaddr":6443034656,"@id":"??_C@_19FGKAJLAG@?$AA?$AN?$AA?6?$AA?$CF?$AAs@"}
 {"/rva":201288,"/size":0,"/vaddr":6442652232,"@id":"?BuildUserDefinedReasonArray@@YAHPEAU_REASONDATA@@PEAUHKEY__@@HH@Z"}
-{"/rva":371180,"/size":1080,"/vaddr":6442822124,"@id":"?ECInsertText@@YAHPEAUtagED@@PEADPEAK@Z"}
+{"/rva":371196,"/size":1080,"/vaddr":6442822140,"@id":"?ECInsertText@@YAHPEAUtagED@@PEADPEAK@Z"}
 {"/rva":138164,"/size":52,"/vaddr":6442589108,"@id":"?IsInsideMessagePumpHook@@YAHXZ"}
 {"/rva":688896,"/size":0,"/vaddr":6443139840,"@id":"?gfForcedDialogsDpiScaling@@3HA"}
-{"/rva":445384,"/size":200,"/vaddr":6442896328,"@id":"?xxxLbInsertFile@@YAHPEAUtagLBIV@@PEAG@Z"}
+{"/rva":445400,"/size":200,"/vaddr":6442896344,"@id":"?xxxLbInsertFile@@YAHPEAUtagLBIV@@PEAG@Z"}
 {"/rva":13496,"/size":136,"/vaddr":6442464440,"@id":"GetDPIServerInfo"}
 {"/rva":208224,"/size":0,"/vaddr":6442659168,"@id":"NtRIMObserveNextInput"}
 {"/rva":205680,"/size":16,"/vaddr":6442656624,"@id":"NtUserEnableSoftwareCursorForScreenCapture"}

@@ -1,10 +1,10 @@
 {"/rva":205280,"/size":0,"/vaddr":6442656224,"@id":"#ordinal2629"}
 {"/rva":583744,"/size":0,"/vaddr":6443034688,"@id":"??_C@_1EC@CCJGKDIL@?$AA?$CF?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt?$AA?$CF?$AA?2?$AAS?$AAy@"}
-{"/rva":372260,"/size":128,"/vaddr":6442823204,"@id":"?ECInvalidateClient@@YAXPEAUtagED@@H@Z"}
-{"/rva":365476,"/size":68,"/vaddr":6442816420,"@id":"?EcImeGetDocFeedMax@@YAKPEAUtagED@@PEAD@Z"}
-{"/rva":317608,"/size":168,"/vaddr":6442768552,"@id":"?UnInitDManipHook@@YAHXZ"}
+{"/rva":372276,"/size":128,"/vaddr":6442823220,"@id":"?ECInvalidateClient@@YAXPEAUtagED@@H@Z"}
+{"/rva":365492,"/size":68,"/vaddr":6442816436,"@id":"?EcImeGetDocFeedMax@@YAKPEAUtagED@@PEAD@Z"}
+{"/rva":317624,"/size":168,"/vaddr":6442768568,"@id":"?UnInitDManipHook@@YAHXZ"}
 {"/rva":689928,"/size":0,"/vaddr":6443140872,"@id":"?gcsLookaside@@3U_RTL_CRITICAL_SECTION@@A"}
-{"/rva":336556,"/size":128,"/vaddr":6442787500,"@id":"?xxxCBNcDestroyHandler@@YAXPEAUtagWND@@PEAUtagCBox@@@Z"}
+{"/rva":336572,"/size":128,"/vaddr":6442787516,"@id":"?xxxCBNcDestroyHandler@@YAXPEAUtagWND@@PEAUtagCBox@@@Z"}
 {"/rva":208432,"/size":0,"/vaddr":6442659376,"@id":"NtUserRegisterDManipHook"}
 {"/rva":687976,"/size":0,"/vaddr":6443138920,"@id":"__hmod__api_ms_win_power_base_l1_1_0_dll"}
 {"/rva":562888,"/size":0,"/vaddr":6443013832,"@id":"__imp_NtUserGetScrollBarInfo"}

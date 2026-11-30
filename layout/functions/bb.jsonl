@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":171976,"/size":102,"@id":"?CreateLocalMemHandle@@YAPEAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121744,"/size":32,"@id":"DdeInitializeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209648,"/size":16,"@id":"NtUserShowCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345552,"/size":288,"@id":"TabbedTextOutA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522848,"/size":96,"@id":"__fnOUTLPSCROLLBARINFO"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345568,"/size":288,"@id":"TabbedTextOutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522864,"/size":96,"@id":"__fnOUTLPSCROLLBARINFO"}

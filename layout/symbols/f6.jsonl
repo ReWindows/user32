@@ -8,10 +8,10 @@
 {"/rva":11416,"/size":0,"/vaddr":6442462360,"@id":"?RepositionRect@@YAXPEAUtagMONITOR@@PEAUtagRECT@@KK@Z"}
 {"/rva":688760,"/size":0,"/vaddr":6443139704,"@id":"?ghbrWindowText@@3PEAUHBRUSH__@@EA"}
 {"/rva":123456,"/size":0,"/vaddr":6442574400,"@id":"?xxxLBCreate@@YAJPEAUtagLBIV@@PEAUtagWND@@PEAUtagCREATESTRUCTW@@@Z"}
-{"/rva":429044,"/size":116,"/vaddr":6442879988,"@id":"?xxxLBoxDeleteItem@@YAXPEAUtagLBIV@@H@Z"}
+{"/rva":429060,"/size":116,"/vaddr":6442880004,"@id":"?xxxLBoxDeleteItem@@YAXPEAUtagLBIV@@H@Z"}
 {"/procedure_size":160,"/rva":121276,"/size":160,"/vaddr":6442572220,"@id":"AddInstance"}
 {"/rva":177648,"/size":32,"/vaddr":6442628592,"@id":"SetSysColors"}
-{"/rva":518768,"/size":128,"/vaddr":6442969712,"@id":"__ClientCopyDDEIn2"}
+{"/rva":518784,"/size":128,"/vaddr":6442969728,"@id":"__ClientCopyDDEIn2"}
 {"/rva":650604,"/size":0,"/vaddr":6443101548,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
 {"/rva":649944,"/size":0,"/vaddr":6443100888,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
 {"/rva":560984,"/size":0,"/vaddr":6443011928,"@id":"__imp_NtUserAutoPromoteMouseInPointer"}

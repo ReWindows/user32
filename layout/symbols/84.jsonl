@@ -1,10 +1,10 @@
 {"/rva":574264,"/size":0,"/vaddr":6443025208,"@id":"??_C@_19BDKLHPGC@?$AA?4?$AAc?$AAm?$AAd@"}
 {"/rva":584856,"/size":0,"/vaddr":6443035800,"@id":"??_C@_1BC@EFMLIMPA@?$AA0?$AA0?$AA0?$AA0?$AA0?$AA4?$AA0?$AA9@"}
-{"/rva":480144,"/size":168,"/vaddr":6442931088,"@id":"?ClStartExecute@@YAHPEAUtagXACT_INFO@@@Z"}
+{"/rva":480160,"/size":168,"/vaddr":6442931104,"@id":"?ClStartExecute@@YAHPEAUtagXACT_INFO@@@Z"}
 {"/rva":153008,"/size":64,"/vaddr":6442603952,"@id":"?CtfHookProcWorker@@YA_JH_K_J0@Z"}
-{"/rva":403384,"/size":180,"/vaddr":6442854328,"@id":"?MLUpdateiCaretLine@@YAXPEAUtagED@@@Z"}
+{"/rva":403400,"/size":180,"/vaddr":6442854344,"@id":"?MLUpdateiCaretLine@@YAXPEAUtagED@@@Z"}
 {"/rva":78224,"/size":0,"/vaddr":6442529168,"@id":"?_GetWindowLongPtr@@YA_KPEAUtagWND@@HH@Z"}
-{"/rva":455120,"/size":128,"/vaddr":6442906064,"@id":"CreateMDIWindowA"}
+{"/rva":455136,"/size":128,"/vaddr":6442906080,"@id":"CreateMDIWindowA"}
 {"/procedure_size":21,"/rva":219514,"/size":21,"/vaddr":6442670458,"@id":"GetMenuItemCount$filt$0"}
 {"/rva":205072,"/size":16,"/vaddr":6442656016,"@id":"NtUserConfigureActivationObject"}
 {"/rva":178048,"/size":0,"/vaddr":6442628992,"@id":"VTagOutput"}

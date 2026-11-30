@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":100688,"/size":48,"@id":"?IsMsgOverride@@YAHIPEAUtagMSGMASK@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11416,"/size":164,"@id":"?RepositionRect@@YAXPEAUtagMONITOR@@PEAUtagRECT@@KK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123456,"/size":625,"@id":"?xxxLBCreate@@YAJPEAUtagLBIV@@PEAUtagWND@@PEAUtagCREATESTRUCTW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429044,"/size":116,"@id":"?xxxLBoxDeleteItem@@YAXPEAUtagLBIV@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429060,"/size":116,"@id":"?xxxLBoxDeleteItem@@YAXPEAUtagLBIV@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177648,"/size":32,"@id":"SetSysColors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518768,"/size":128,"@id":"__ClientCopyDDEIn2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518784,"/size":128,"@id":"__ClientCopyDDEIn2"}

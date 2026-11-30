@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":209344,"/size":16,"@id":"#ordinal2595"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121812,"/size":156,"@id":"?GrowMem@@YAHPEAUtagLBIV@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":414868,"/size":136,"@id":"?SLSetSelection@@YAXPEAUtagED@@KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414884,"/size":136,"@id":"?SLSetSelection@@YAXPEAUtagED@@KK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86000,"/size":1038,"@id":"?SendMessageWorker@@YA_JPEAUtagWND@@I_K_JH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206944,"/size":16,"@id":"GetUserObjectInformationW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199616,"/size":32,"@id":"RegisterGhostWindow"}

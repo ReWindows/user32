@@ -1,12 +1,12 @@
-{"/rva":475552,"/size":0,"/vaddr":6442926496,"@id":"#ordinal1552"}
+{"/rva":475568,"/size":0,"/vaddr":6442926512,"@id":"#ordinal1552"}
 {"/rva":67536,"/size":40,"/vaddr":6442518480,"@id":"??$DisplayDelete@UDISPLAYCONFIG_PATH_INFO_INTERNAL@@@@YAXPEAUDISPLAYCONFIG_PATH_INFO_INTERNAL@@@Z"}
 {"/rva":573608,"/size":0,"/vaddr":6443024552,"@id":"??_C@_0BA@BFDJBCDC@ImmIMPQueryIMEW@"}
 {"/rva":571872,"/size":0,"/vaddr":6443022816,"@id":"??_C@_1GM@NAACKPOG@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4@"}
 {"/rva":117696,"/size":0,"/vaddr":6442568640,"@id":"?LBEvent@@YAXPEAUtagLBIV@@IH@Z"}
-{"/rva":430276,"/size":112,"/vaddr":6442881220,"@id":"?LBGetScrollFlags@@YAKPEAUtagLBIV@@K@Z"}
-{"/rva":512004,"/size":56,"/vaddr":6442962948,"@id":"?SetWindowState@@YAXPEAUtagWND@@I@Z"}
-{"/rva":512944,"/size":32,"/vaddr":6442963888,"@id":"AllowForegroundActivation"}
-{"/rva":455968,"/size":160,"/vaddr":6442906912,"@id":"ChangeMenuW"}
+{"/rva":430292,"/size":112,"/vaddr":6442881236,"@id":"?LBGetScrollFlags@@YAKPEAUtagLBIV@@K@Z"}
+{"/rva":512020,"/size":56,"/vaddr":6442962964,"@id":"?SetWindowState@@YAXPEAUtagWND@@I@Z"}
+{"/rva":512960,"/size":32,"/vaddr":6442963904,"@id":"AllowForegroundActivation"}
+{"/rva":455984,"/size":160,"/vaddr":6442906928,"@id":"ChangeMenuW"}
 {"/rva":205824,"/size":0,"/vaddr":6442656768,"@id":"ExcludeUpdateRgn"}
 {"/rva":152688,"/size":28,"/vaddr":6442603632,"@id":"FindWindowExW"}
 {"/rva":205904,"/size":16,"/vaddr":6442656848,"@id":"NtUserGetAncestor"}

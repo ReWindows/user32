@@ -1,12 +1,12 @@
 {"/rva":207520,"/size":0,"/vaddr":6442658464,"@id":"#ordinal2703"}
 {"/rva":577344,"/size":0,"/vaddr":6443028288,"@id":"??_C@_08PFAPJKHO@DDEMLMom@"}
-{"/rva":496160,"/size":64,"/vaddr":6442947104,"@id":"?AbandonEnumerateProc@@YAHPEAUHWND__@@_J@Z"}
+{"/rva":496176,"/size":64,"/vaddr":6442947120,"@id":"?AbandonEnumerateProc@@YAHPEAUHWND__@@_J@Z"}
 {"/rva":134576,"/size":96,"/vaddr":6442585520,"@id":"?DT_AdjustWhiteSpaces@@YAPEBGPEBGPEAHI@Z"}
 {"/rva":582908,"/size":0,"/vaddr":6443033852,"@id":"?szNull@@3QBGB"}
 {"/procedure_size":149,"/rva":133228,"/size":149,"/vaddr":6442584172,"@id":"DT_AdjustBreakForSurrogatesAndVariationSelectors"}
 {"/procedure_size":103,"/rva":172992,"/size":103,"/vaddr":6442623936,"@id":"DeleteClientClipboardHandle"}
 {"/rva":92960,"/size":960,"/vaddr":6442543904,"@id":"IsDialogMessageW"}
-{"/rva":515072,"/size":144,"/vaddr":6442966016,"@id":"LoadKeyboardLayoutA"}
+{"/rva":515088,"/size":144,"/vaddr":6442966032,"@id":"LoadKeyboardLayoutA"}
 {"/rva":208800,"/size":16,"/vaddr":6442659744,"@id":"NtUserSetAutoRotation"}
 {"/procedure_size":28,"/rva":219629,"/size":28,"/vaddr":6442670573,"@id":"_AdjustWindowRectEx$fin$0"}
 {"/rva":217220,"/size":0,"/vaddr":6442668164,"@id":"_TlgDefineProvider_annotation__Tlgg_hOCTLoggingProviderProv"}

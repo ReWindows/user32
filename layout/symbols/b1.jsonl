@@ -1,6 +1,6 @@
 {"/rva":575520,"/size":0,"/vaddr":6443026464,"@id":"??_C@_15CMBHNMLL@?$AA?5?$AA?$CI@"}
-{"/rva":302160,"/size":196,"/vaddr":6442753104,"@id":"?BNMultiDraw@@YAHPEAUHDC__@@_J_KHH@Z"}
-{"/rva":429160,"/size":132,"/vaddr":6442880104,"@id":"?Compare@@YAHPEBG0K@Z"}
+{"/rva":302176,"/size":196,"/vaddr":6442753120,"@id":"?BNMultiDraw@@YAHPEAUHDC__@@_J_KHH@Z"}
+{"/rva":429176,"/size":132,"/vaddr":6442880120,"@id":"?Compare@@YAHPEBG0K@Z"}
 {"/rva":187204,"/size":0,"/vaddr":6442638148,"@id":"?MDIAddSysMenu@@YAHPEAUHMENU__@@PEAUHWND__@@@Z"}
 {"/rva":63456,"/size":0,"/vaddr":6442514400,"@id":"?ParseDpiAwareElement@@YA?AW4DPI_MANIFEST_VALUE@@XZ"}
 {"/procedure_size":33,"/rva":173616,"/size":33,"/vaddr":6442624560,"@id":"CBaseLocalHook<4>::InsertIntoChain"}

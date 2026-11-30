@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":33612,"/size":249,"@id":"?CreateDpiCursors@@YAXPEAUHICON__@@PEAUHINSTANCE__@@PEBGKKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418140,"/size":516,"@id":"?ExtractIconFromBMP@@YAIPEAGHHHPEAPEAUHICON__@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527788,"/size":100,"@id":"?GetRegistryKeyWtoIValue@@YAKPEAG0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306644,"/size":192,"@id":"?SetEnableState@@YAHPEAUtagCONV_INFO@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418156,"/size":516,"@id":"?ExtractIconFromBMP@@YAIPEAGHHHPEAPEAUHICON__@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527804,"/size":100,"@id":"?GetRegistryKeyWtoIValue@@YAKPEAG0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306660,"/size":192,"@id":"?SetEnableState@@YAHPEAUtagCONV_INFO@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156432,"/size":16,"@id":"CharUpperW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218496,"/size":21,"@id":"GetClientRect$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67576,"/size":125,"@id":"QdcCompat::FilterQdcPaths"}
