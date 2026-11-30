@@ -1,7 +1,7 @@
 {"/rva":187248,"/size":0,"/vaddr":6442638192,"@id":"#ordinal2519"}
-{"/rva":637760,"/size":0,"/vaddr":6443088704,"@id":"??_C@_0BB@MOANCPGI@ImmSystemHandler@"}
-{"/rva":638264,"/size":0,"/vaddr":6443089208,"@id":"??_C@_0BH@GMNMAKPF@ImmGetConversionStatus@"}
-{"/rva":640240,"/size":0,"/vaddr":6443091184,"@id":"??_C@_1CI@FJAIHDMA@?$AAE?$AAn?$AAa?$AAb?$AAl?$AAe?$AAG?$AAd?$AAi?$AAD?$AAP?$AAI?$AAS?$AAc?$AAa@"}
+{"/rva":637776,"/size":0,"/vaddr":6443088720,"@id":"??_C@_0BB@MOANCPGI@ImmSystemHandler@"}
+{"/rva":638280,"/size":0,"/vaddr":6443089224,"@id":"??_C@_0BH@GMNMAKPF@ImmGetConversionStatus@"}
+{"/rva":640256,"/size":0,"/vaddr":6443091200,"@id":"??_C@_1CI@FJAIHDMA@?$AAE?$AAn?$AAa?$AAb?$AAl?$AAe?$AAG?$AAd?$AAi?$AAD?$AAP?$AAI?$AAS?$AAc?$AAa@"}
 {"/rva":355784,"/size":40,"/vaddr":6442806728,"@id":"?EcImeGetDocFeedMin@@YAKPEAUtagED@@PEAD@Z"}
 {"/rva":27640,"/size":120,"/vaddr":6442478584,"@id":"?IncLocalAtomCount@@YAGG@Z"}
 {"/rva":760056,"/size":0,"/vaddr":6443211000,"@id":"?szDefaultHelpFileA@@3PADA"}
@@ -22,10 +22,10 @@
 {"/procedure_size":1125,"/rva":96064,"/size":1125,"/vaddr":6442547008,"@id":"SendMessageWorker"}
 {"/procedure_size":87,"/rva":200810,"/size":87,"/vaddr":6442651754,"@id":"_MonitorFromRect$filt$1"}
 {"/rva":719488,"/size":0,"/vaddr":6443170432,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-atoms-l1-1-0"}
-{"/rva":617888,"/size":0,"/vaddr":6443068832,"@id":"__imp_ExtCreateRegion"}
-{"/rva":626480,"/size":0,"/vaddr":6443077424,"@id":"__imp_NtUserConfirmResizeCommit"}
-{"/rva":625512,"/size":0,"/vaddr":6443076456,"@id":"__imp_NtUserGetWindowFeedbackSetting"}
-{"/rva":622256,"/size":0,"/vaddr":6443073200,"@id":"__imp_NtUserSetObjectInformation"}
-{"/rva":624160,"/size":0,"/vaddr":6443075104,"@id":"__imp_NtUserShellHandwritingDelegateInput"}
+{"/rva":617904,"/size":0,"/vaddr":6443068848,"@id":"__imp_ExtCreateRegion"}
+{"/rva":626496,"/size":0,"/vaddr":6443077440,"@id":"__imp_NtUserConfirmResizeCommit"}
+{"/rva":625528,"/size":0,"/vaddr":6443076472,"@id":"__imp_NtUserGetWindowFeedbackSetting"}
+{"/rva":622272,"/size":0,"/vaddr":6443073216,"@id":"__imp_NtUserSetObjectInformation"}
+{"/rva":624176,"/size":0,"/vaddr":6443075120,"@id":"__imp_NtUserShellHandwritingDelegateInput"}
 {"/rva":192734,"/size":0,"/vaddr":6442643678,"@id":"__tailMerge_winsta_dll"}
 {"/procedure_size":21,"/rva":201467,"/size":21,"/vaddr":6442652411,"@id":"`RtlGetIdFromDirectory'::`1'::filt$0"}

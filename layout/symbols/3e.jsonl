@@ -16,8 +16,8 @@
 {"/rva":188144,"/size":0,"/vaddr":6442639088,"@id":"GetPointerCursorId"}
 {"/rva":190192,"/size":0,"/vaddr":6442641136,"@id":"NtUserRegisterPointerDeviceNotifications"}
 {"/rva":189536,"/size":16,"/vaddr":6442640480,"@id":"PaintMenuBar"}
-{"/rva":618608,"/size":0,"/vaddr":6443069552,"@id":"__imp_CreateDCW"}
-{"/rva":618648,"/size":0,"/vaddr":6443069592,"@id":"__imp_DeleteObject"}
-{"/rva":621200,"/size":0,"/vaddr":6443072144,"@id":"__imp_NtQueryVirtualMemory"}
-{"/rva":624400,"/size":0,"/vaddr":6443075344,"@id":"__imp_NtUserSetInteractiveControlFocus"}
-{"/rva":622224,"/size":0,"/vaddr":6443073168,"@id":"__imp_NtUserSwitchToThisWindow"}
+{"/rva":618624,"/size":0,"/vaddr":6443069568,"@id":"__imp_CreateDCW"}
+{"/rva":618664,"/size":0,"/vaddr":6443069608,"@id":"__imp_DeleteObject"}
+{"/rva":621216,"/size":0,"/vaddr":6443072160,"@id":"__imp_NtQueryVirtualMemory"}
+{"/rva":624416,"/size":0,"/vaddr":6443075360,"@id":"__imp_NtUserSetInteractiveControlFocus"}
+{"/rva":622240,"/size":0,"/vaddr":6443073184,"@id":"__imp_NtUserSwitchToThisWindow"}

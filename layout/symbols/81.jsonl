@@ -14,7 +14,7 @@
 {"/rva":552496,"/size":32,"/vaddr":6443003440,"@id":"WINNLSEnableIME"}
 {"/rva":576480,"/size":144,"/vaddr":6443027424,"@id":"__ClientCharToWchar"}
 {"/rva":582032,"/size":112,"/vaddr":6443032976,"@id":"__fnINLPUAHINITMENU"}
-{"/rva":619016,"/size":0,"/vaddr":6443069960,"@id":"__imp_CreateFileW"}
-{"/rva":619288,"/size":0,"/vaddr":6443070232,"@id":"__imp_GetModuleHandleExA"}
-{"/rva":624960,"/size":0,"/vaddr":6443075904,"@id":"__imp_NtRIMGetDeviceProperties"}
-{"/rva":625400,"/size":0,"/vaddr":6443076344,"@id":"__imp_NtUserInitializePointerDeviceInjection"}
+{"/rva":619032,"/size":0,"/vaddr":6443069976,"@id":"__imp_CreateFileW"}
+{"/rva":619304,"/size":0,"/vaddr":6443070248,"@id":"__imp_GetModuleHandleExA"}
+{"/rva":624976,"/size":0,"/vaddr":6443075920,"@id":"__imp_NtRIMGetDeviceProperties"}
+{"/rva":625416,"/size":0,"/vaddr":6443076360,"@id":"__imp_NtUserInitializePointerDeviceInjection"}

@@ -10,13 +10,13 @@
 {"/rva":85792,"/size":248,"/vaddr":6442536736,"@id":"GetMenuItemInfoW"}
 {"/rva":188800,"/size":16,"/vaddr":6442639744,"@id":"NtUserHandleDelegatedInput"}
 {"/rva":341024,"/size":128,"/vaddr":6442791968,"@id":"PackDDElParam"}
-{"/rva":619392,"/size":0,"/vaddr":6443070336,"@id":"__imp_ConvertDefaultLocale"}
-{"/rva":626032,"/size":0,"/vaddr":6443076976,"@id":"__imp_NtUserGetCurrentInputMessageSource"}
-{"/rva":625168,"/size":0,"/vaddr":6443076112,"@id":"__imp_NtUserLogicalToPhysicalPoint"}
-{"/rva":624648,"/size":0,"/vaddr":6443075592,"@id":"__imp_NtUserSendInteractiveControlHapticsReport"}
-{"/rva":622016,"/size":0,"/vaddr":6443072960,"@id":"__imp_NtUserVkKeyScanEx"}
-{"/rva":618976,"/size":0,"/vaddr":6443069920,"@id":"__imp_ReadFile"}
-{"/rva":618568,"/size":0,"/vaddr":6443069512,"@id":"__imp_SetStretchBltMode"}
+{"/rva":619408,"/size":0,"/vaddr":6443070352,"@id":"__imp_ConvertDefaultLocale"}
+{"/rva":626048,"/size":0,"/vaddr":6443076992,"@id":"__imp_NtUserGetCurrentInputMessageSource"}
+{"/rva":625184,"/size":0,"/vaddr":6443076128,"@id":"__imp_NtUserLogicalToPhysicalPoint"}
+{"/rva":624664,"/size":0,"/vaddr":6443075608,"@id":"__imp_NtUserSendInteractiveControlHapticsReport"}
+{"/rva":622032,"/size":0,"/vaddr":6443072976,"@id":"__imp_NtUserVkKeyScanEx"}
+{"/rva":618992,"/size":0,"/vaddr":6443069936,"@id":"__imp_ReadFile"}
+{"/rva":618584,"/size":0,"/vaddr":6443069528,"@id":"__imp_SetStretchBltMode"}
 {"/procedure_size":21,"/rva":201521,"/size":21,"/vaddr":6442652465,"@id":"`ConvertDIBIcon'::`1'::filt$0"}
 {"/rva":179792,"/size":16,"/vaddr":6442630736,"@id":"dummyImmGetContext"}
 {"/procedure_size":78,"/rva":51700,"/size":78,"/vaddr":6442502644,"@id":"wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>::~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>"}

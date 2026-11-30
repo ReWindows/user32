@@ -1,6 +1,6 @@
 {"/rva":616184,"/size":0,"/vaddr":6443067128,"@id":"??_7CCallWndProcHook@@6B@"}
 {"/rva":652800,"/size":0,"/vaddr":6443103744,"@id":"??_C@_08PHCNGLJD@ReturnNt@"}
-{"/rva":641152,"/size":0,"/vaddr":6443092096,"@id":"??_C@_1BC@JMHHNFHJ@?$AAC?$AAo?$AAm?$AAb?$AAo?$AAB?$AAo?$AAx@"}
+{"/rva":641168,"/size":0,"/vaddr":6443092112,"@id":"??_C@_1BC@JMHHNFHJ@?$AAC?$AAo?$AAm?$AAb?$AAo?$AAB?$AAo?$AAx@"}
 {"/rva":653176,"/size":0,"/vaddr":6443104120,"@id":"??_C@_1BE@GJOFHIHD@?$AAn?$AAt?$AAd?$AAl?$AAl?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":59136,"/size":0,"/vaddr":6442510080,"@id":"?CreateIMEUI@@YAPEAUHWND__@@PEAUtagIMEUI@@PEAUHKL__@@@Z"}
 {"/rva":179264,"/size":0,"/vaddr":6442630208,"@id":"?GetNextHook@?$CBaseLocalHook@$03@@UEBAPEAVILocalHook@@XZ"}
@@ -17,7 +17,7 @@
 {"/procedure_size":255,"/rva":184812,"/size":255,"/vaddr":6442635756,"@id":"SendMessageTimeoutWorker"}
 {"/procedure_size":53,"/rva":51836,"/size":53,"/vaddr":6442502780,"@id":"StringCchPrintfW"}
 {"/rva":165424,"/size":112,"/vaddr":6442616368,"@id":"__fnINOUTLPRECT"}
-{"/rva":622112,"/size":0,"/vaddr":6443073056,"@id":"__imp_NtUserGetClipboardViewer"}
-{"/rva":621384,"/size":0,"/vaddr":6443072328,"@id":"__imp_RtlFreeHeap"}
-{"/rva":620816,"/size":0,"/vaddr":6443071760,"@id":"__imp_iswspace"}
+{"/rva":622128,"/size":0,"/vaddr":6443073072,"@id":"__imp_NtUserGetClipboardViewer"}
+{"/rva":621400,"/size":0,"/vaddr":6443072344,"@id":"__imp_RtlFreeHeap"}
+{"/rva":620832,"/size":0,"/vaddr":6443071776,"@id":"__imp_iswspace"}
 {"/rva":616336,"/size":0,"/vaddr":6443067280,"@id":"_load_config_used"}

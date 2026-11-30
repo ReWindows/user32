@@ -17,6 +17,6 @@
 {"/rva":191232,"/size":16,"/vaddr":6442642176,"@id":"SetSystemMenu"}
 {"/procedure_size":199,"/rva":25552,"/size":199,"/vaddr":6442476496,"@id":"StringCchCatW"}
 {"/rva":14496,"/size":128,"/vaddr":6442465440,"@id":"TransformRect"}
-{"/rva":626352,"/size":0,"/vaddr":6443077296,"@id":"__imp_NtUserDoSoundConnect"}
-{"/rva":617704,"/size":0,"/vaddr":6443068648,"@id":"__imp_SetBkMode"}
+{"/rva":626368,"/size":0,"/vaddr":6443077312,"@id":"__imp_NtUserDoSoundConnect"}
+{"/rva":617720,"/size":0,"/vaddr":6443068664,"@id":"__imp_SetBkMode"}
 {"/rva":179712,"/size":16,"/vaddr":6442630656,"@id":"dummyImmSetCompositionFontA"}

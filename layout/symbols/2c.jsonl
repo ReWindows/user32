@@ -1,4 +1,4 @@
-{"/rva":637904,"/size":0,"/vaddr":6443088848,"@id":"??_C@_0BC@JINGPGID@ImmRegisterClient@"}
+{"/rva":637920,"/size":0,"/vaddr":6443088864,"@id":"??_C@_0BC@JINGPGID@ImmRegisterClient@"}
 {"/rva":653096,"/size":0,"/vaddr":6443104040,"@id":"??_C@_1BI@PKOCHLJN@?$AA?$FL?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAh?$AAs?$AA?$CJ?$AA?$FN?$AA?6@"}
 {"/rva":49068,"/size":0,"/vaddr":6442500012,"@id":"?InitProcessGdiScaling@@YAXXZ"}
 {"/rva":123164,"/size":180,"/vaddr":6442574108,"@id":"?MakeInstSpecificAtom@@YAGGPEAUHWND__@@@Z"}
@@ -15,5 +15,5 @@
 {"/procedure_size":21,"/rva":589652,"/size":21,"/vaddr":6443040596,"@id":"RegisterDeviceNotificationA$filt$0"}
 {"/rva":154548,"/size":188,"/vaddr":6442605492,"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation"}
 {"/rva":719268,"/size":0,"/vaddr":6443170212,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-1-0"}
-{"/rva":625088,"/size":0,"/vaddr":6443076032,"@id":"__imp_NtUserPaintMonitor"}
-{"/rva":622736,"/size":0,"/vaddr":6443073680,"@id":"__imp_NtUserSystemParametersInfoForDpi"}
+{"/rva":625104,"/size":0,"/vaddr":6443076048,"@id":"__imp_NtUserPaintMonitor"}
+{"/rva":622752,"/size":0,"/vaddr":6443073696,"@id":"__imp_NtUserSystemParametersInfoForDpi"}

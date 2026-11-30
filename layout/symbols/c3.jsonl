@@ -4,7 +4,6 @@
 {"/rva":497160,"/size":332,"/vaddr":6442948104,"@id":"?MB_UpdateDlgHdr@@YAPEAEPEAUDLGTEMPLATE@@PEAU_MSGBOXDATA@@JJEHHHHPEAGI@Z"}
 {"/rva":198696,"/size":124,"/vaddr":6442649640,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx14@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/procedure_size":827,"/rva":82496,"/size":827,"/vaddr":6442533440,"@id":"ConvertDIBBitmap"}
-{"/rva":641108,"/size":0,"/vaddr":6443092052,"@id":"Feature_UxAccOptimization_logged_traits"}
 {"/rva":187520,"/size":0,"/vaddr":6442638464,"@id":"GetAncestor"}
 {"/rva":167776,"/size":80,"/vaddr":6442618720,"@id":"GetCurrentDpiInfoForWindow"}
 {"/rva":178896,"/size":32,"/vaddr":6442629840,"@id":"LoadLocalFonts"}
@@ -12,11 +11,11 @@
 {"/rva":309712,"/size":360,"/vaddr":6442760656,"@id":"SendTouchFrame"}
 {"/rva":215616,"/size":16,"/vaddr":6442666560,"@id":"SetUserObjectInformationW"}
 {"/rva":719548,"/size":0,"/vaddr":6443170492,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-obsolete-l1-2-0"}
-{"/rva":626760,"/size":0,"/vaddr":6443077704,"@id":"__guard_xfg_check_icall_fptr"}
-{"/rva":618352,"/size":0,"/vaddr":6443069296,"@id":"__imp_GetTextFaceAliasW"}
-{"/rva":617720,"/size":0,"/vaddr":6443068664,"@id":"__imp_IntersectClipRect"}
-{"/rva":623768,"/size":0,"/vaddr":6443074712,"@id":"__imp_NtUserAlterWindowStyle"}
-{"/rva":625912,"/size":0,"/vaddr":6443076856,"@id":"__imp_NtUserGetInputLocaleInfo"}
-{"/rva":621624,"/size":0,"/vaddr":6443072568,"@id":"__imp_NtUserInternalGetWindowText"}
-{"/rva":625176,"/size":0,"/vaddr":6443076120,"@id":"__imp_NtUserLogicalToPhysicalDpiPointForWindow"}
-{"/rva":625056,"/size":0,"/vaddr":6443076000,"@id":"__imp_NtUserPrintWindow"}
+{"/rva":626776,"/size":0,"/vaddr":6443077720,"@id":"__guard_xfg_check_icall_fptr"}
+{"/rva":618368,"/size":0,"/vaddr":6443069312,"@id":"__imp_GetTextFaceAliasW"}
+{"/rva":617736,"/size":0,"/vaddr":6443068680,"@id":"__imp_IntersectClipRect"}
+{"/rva":623784,"/size":0,"/vaddr":6443074728,"@id":"__imp_NtUserAlterWindowStyle"}
+{"/rva":625928,"/size":0,"/vaddr":6443076872,"@id":"__imp_NtUserGetInputLocaleInfo"}
+{"/rva":621640,"/size":0,"/vaddr":6443072584,"@id":"__imp_NtUserInternalGetWindowText"}
+{"/rva":625192,"/size":0,"/vaddr":6443076136,"@id":"__imp_NtUserLogicalToPhysicalDpiPointForWindow"}
+{"/rva":625072,"/size":0,"/vaddr":6443076016,"@id":"__imp_NtUserPrintWindow"}

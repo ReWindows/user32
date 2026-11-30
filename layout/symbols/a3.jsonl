@@ -14,8 +14,8 @@
 {"/rva":509392,"/size":80,"/vaddr":6442960336,"@id":"OemToCharBuffA"}
 {"/procedure_size":139,"/rva":90816,"/size":139,"/vaddr":6442541760,"@id":"RealDefWindowProcW"}
 {"/rva":719368,"/size":0,"/vaddr":6443170312,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-l1-2-0"}
-{"/rva":619592,"/size":0,"/vaddr":6443070536,"@id":"__imp_GetCurrentDirectoryW"}
-{"/rva":618768,"/size":0,"/vaddr":6443069712,"@id":"__imp_GlobalGetAtomNameW"}
-{"/rva":621824,"/size":0,"/vaddr":6443072768,"@id":"__imp_NtUserUpdateWindows"}
-{"/rva":620536,"/size":0,"/vaddr":6443071480,"@id":"__imp__wtoi"}
-{"/rva":619888,"/size":0,"/vaddr":6443070832,"@id":"api-ms-win-core-string-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":619608,"/size":0,"/vaddr":6443070552,"@id":"__imp_GetCurrentDirectoryW"}
+{"/rva":618784,"/size":0,"/vaddr":6443069728,"@id":"__imp_GlobalGetAtomNameW"}
+{"/rva":621840,"/size":0,"/vaddr":6443072784,"@id":"__imp_NtUserUpdateWindows"}
+{"/rva":620552,"/size":0,"/vaddr":6443071496,"@id":"__imp__wtoi"}
+{"/rva":619904,"/size":0,"/vaddr":6443070848,"@id":"api-ms-win-core-string-l1-1-0_NULL_THUNK_DATA"}

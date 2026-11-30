@@ -13,6 +13,6 @@
 {"/procedure_size":827,"/rva":73208,"/size":827,"/vaddr":6442524152,"@id":"SmartStretchDIBits"}
 {"/rva":586672,"/size":32,"/vaddr":6443037616,"@id":"VkKeyScanW"}
 {"/rva":719068,"/size":0,"/vaddr":6443170012,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
-{"/rva":619656,"/size":0,"/vaddr":6443070600,"@id":"__imp_GetCurrentThread"}
-{"/rva":626472,"/size":0,"/vaddr":6443077416,"@id":"__imp_NtUserMagControl"}
+{"/rva":619672,"/size":0,"/vaddr":6443070616,"@id":"__imp_GetCurrentThread"}
+{"/rva":626488,"/size":0,"/vaddr":6443077432,"@id":"__imp_NtUserMagControl"}
 {"/rva":179856,"/size":16,"/vaddr":6442630800,"@id":"dummyImmUnlockIMC"}

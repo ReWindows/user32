@@ -11,5 +11,5 @@
 {"/rva":189488,"/size":16,"/vaddr":6442640432,"@id":"NtUserNavigateFocus"}
 {"/rva":191616,"/size":0,"/vaddr":6442642560,"@id":"NtUserSignalRedirectionStartComplete"}
 {"/procedure_size":75,"/rva":200648,"/size":75,"/vaddr":6442651592,"@id":"_MonitorFromRect$filt$0"}
-{"/rva":624528,"/size":0,"/vaddr":6443075472,"@id":"__imp_NtSetCursorInputSpace"}
+{"/rva":624544,"/size":0,"/vaddr":6443075488,"@id":"__imp_NtSetCursorInputSpace"}
 {"/rva":761808,"/size":0,"/vaddr":6443212752,"@id":"gSharedInfo"}

@@ -1,4 +1,4 @@
-{"/rva":640672,"/size":0,"/vaddr":6443091616,"@id":"??_C@_0BG@LJJEOHNN@RtlNotifyFeatureUsage@"}
+{"/rva":640688,"/size":0,"/vaddr":6443091632,"@id":"??_C@_0BG@LJJEOHNN@RtlNotifyFeatureUsage@"}
 {"/rva":654200,"/size":0,"/vaddr":6443105144,"@id":"??_C@_0BO@INDCFIDG@AvSetMmThreadCharacteristicsW@"}
 {"/rva":131428,"/size":0,"/vaddr":6442582372,"@id":"?RepaintButton@@YAXPEAUtagBUTN@@@Z"}
 {"/rva":500184,"/size":84,"/vaddr":6442951128,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
@@ -19,12 +19,12 @@
 {"/procedure_size":92,"/rva":25452,"/size":92,"/vaddr":6442476396,"@id":"StringCchCopyW"}
 {"/rva":60768,"/size":216,"/vaddr":6442511712,"@id":"__ClientLoadImage"}
 {"/rva":719008,"/size":0,"/vaddr":6443169952,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
-{"/rva":626200,"/size":0,"/vaddr":6443077144,"@id":"__imp_NtUserEnableTouchPad"}
-{"/rva":625816,"/size":0,"/vaddr":6443076760,"@id":"__imp_NtUserGetMouseMovePointsEx"}
-{"/rva":622360,"/size":0,"/vaddr":6443073304,"@id":"__imp_NtUserGetUnpredictedMessagePos"}
-{"/rva":621512,"/size":0,"/vaddr":6443072456,"@id":"__imp_NtUserSetWinEventHook"}
+{"/rva":626216,"/size":0,"/vaddr":6443077160,"@id":"__imp_NtUserEnableTouchPad"}
+{"/rva":625832,"/size":0,"/vaddr":6443076776,"@id":"__imp_NtUserGetMouseMovePointsEx"}
+{"/rva":622376,"/size":0,"/vaddr":6443073320,"@id":"__imp_NtUserGetUnpredictedMessagePos"}
+{"/rva":621528,"/size":0,"/vaddr":6443072472,"@id":"__imp_NtUserSetWinEventHook"}
 {"/rva":798768,"/size":0,"/vaddr":6443249712,"@id":"__imp_PowerRegisterSuspendResumeNotification"}
-{"/rva":618112,"/size":0,"/vaddr":6443069056,"@id":"__imp_SetViewportOrgEx"}
-{"/rva":619232,"/size":0,"/vaddr":6443070176,"@id":"__imp_VerifyVersionInfoW"}
+{"/rva":618128,"/size":0,"/vaddr":6443069072,"@id":"__imp_SetViewportOrgEx"}
+{"/rva":619248,"/size":0,"/vaddr":6443070192,"@id":"__imp_VerifyVersionInfoW"}
 {"/rva":161408,"/size":100,"/vaddr":6442612352,"@id":"_tlgEnableCallback"}
-{"/rva":619240,"/size":0,"/vaddr":6443070184,"@id":"api-ms-win-core-kernel32-legacy-l1-1-1_NULL_THUNK_DATA"}
+{"/rva":619256,"/size":0,"/vaddr":6443070200,"@id":"api-ms-win-core-kernel32-legacy-l1-1-1_NULL_THUNK_DATA"}

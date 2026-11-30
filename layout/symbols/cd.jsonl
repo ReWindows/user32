@@ -6,7 +6,7 @@
 {"/rva":330448,"/size":16,"/vaddr":6442781392,"@id":"DdeSetQualityOfService"}
 {"/rva":187808,"/size":0,"/vaddr":6442638752,"@id":"GetExtendedPointerDeviceProperty"}
 {"/rva":153648,"/size":128,"/vaddr":6442604592,"@id":"RemovePropW"}
-{"/rva":619672,"/size":0,"/vaddr":6443070616,"@id":"__imp_GetCurrentThreadId"}
-{"/rva":625328,"/size":0,"/vaddr":6443076272,"@id":"__imp_NtInputSpaceRegionFromPoint"}
-{"/rva":625200,"/size":0,"/vaddr":6443076144,"@id":"__imp_NtUserLockWindowStation"}
-{"/rva":624176,"/size":0,"/vaddr":6443075120,"@id":"__imp_NtUserSetWindowShowState"}
+{"/rva":619688,"/size":0,"/vaddr":6443070632,"@id":"__imp_GetCurrentThreadId"}
+{"/rva":625344,"/size":0,"/vaddr":6443076288,"@id":"__imp_NtInputSpaceRegionFromPoint"}
+{"/rva":625216,"/size":0,"/vaddr":6443076160,"@id":"__imp_NtUserLockWindowStation"}
+{"/rva":624192,"/size":0,"/vaddr":6443075136,"@id":"__imp_NtUserSetWindowShowState"}

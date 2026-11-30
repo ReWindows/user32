@@ -20,9 +20,9 @@
 {"/rva":552032,"/size":208,"/vaddr":6443002976,"@id":"VkKeyScanExA"}
 {"/rva":578720,"/size":144,"/vaddr":6443029664,"@id":"__ClientRimDevCallback"}
 {"/rva":579376,"/size":272,"/vaddr":6443030320,"@id":"__fnHkINLPCBTCREATESTRUCT"}
-{"/rva":619368,"/size":0,"/vaddr":6443070312,"@id":"__imp_FindResourceExW"}
-{"/rva":625536,"/size":0,"/vaddr":6443076480,"@id":"__imp_NtUserGetWindowCompositionInfo"}
-{"/rva":623040,"/size":0,"/vaddr":6443073984,"@id":"__imp_NtUserRedrawFrameAndHook"}
-{"/rva":624792,"/size":0,"/vaddr":6443075736,"@id":"__imp_NtUserRegisterForCustomDockTargets"}
-{"/rva":620928,"/size":0,"/vaddr":6443071872,"@id":"__imp_RtlGetIntegerAtom"}
-{"/rva":620000,"/size":0,"/vaddr":6443070944,"@id":"__imp_lstrcmpiW"}
+{"/rva":619384,"/size":0,"/vaddr":6443070328,"@id":"__imp_FindResourceExW"}
+{"/rva":625552,"/size":0,"/vaddr":6443076496,"@id":"__imp_NtUserGetWindowCompositionInfo"}
+{"/rva":623056,"/size":0,"/vaddr":6443074000,"@id":"__imp_NtUserRedrawFrameAndHook"}
+{"/rva":624808,"/size":0,"/vaddr":6443075752,"@id":"__imp_NtUserRegisterForCustomDockTargets"}
+{"/rva":620944,"/size":0,"/vaddr":6443071888,"@id":"__imp_RtlGetIntegerAtom"}
+{"/rva":620016,"/size":0,"/vaddr":6443070960,"@id":"__imp_lstrcmpiW"}

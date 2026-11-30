@@ -1,5 +1,5 @@
-{"/rva":639248,"/size":0,"/vaddr":6443090192,"@id":"??_C@_1GM@FDMABGB@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
-{"/rva":636464,"/size":0,"/vaddr":6443087408,"@id":"??_C@_1HM@KECJKNOD@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":639264,"/size":0,"/vaddr":6443090208,"@id":"??_C@_1GM@FDMABGB@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
+{"/rva":636480,"/size":0,"/vaddr":6443087424,"@id":"??_C@_1HM@KECJKNOD@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":301360,"/size":64,"/vaddr":6442752304,"@id":"?CallNext@CGetMessageHook@@UEAA_JH_K_J@Z"}
 {"/rva":765248,"/size":0,"/vaddr":6443216192,"@id":"?ComboboxLookaside@@3U_LOOKASIDE@@A"}
 {"/rva":122764,"/size":0,"/vaddr":6442573708,"@id":"?DoCallback@@YAPEAUHDDEDATA__@@PEAUtagCL_INSTANCE_INFO@@GGPEAUHCONV__@@PEAUHSZ__@@2PEAU1@_K4@Z"}
@@ -22,7 +22,7 @@
 {"/procedure_size":28,"/rva":202512,"/size":28,"/vaddr":6442653456,"@id":"SetScrollInfo$fin$0"}
 {"/procedure_size":185,"/rva":500268,"/size":185,"/vaddr":6442951212,"@id":"StringExHandleOtherFlagsW"}
 {"/rva":581488,"/size":160,"/vaddr":6443032432,"@id":"__fnINLPKDRAWSWITCHWND"}
-{"/rva":617968,"/size":0,"/vaddr":6443068912,"@id":"__imp_CreateRectRgnIndirect"}
-{"/rva":620840,"/size":0,"/vaddr":6443071784,"@id":"__imp_NtPowerInformation"}
-{"/rva":624352,"/size":0,"/vaddr":6443075296,"@id":"__imp_NtUserMagSetContextInformation"}
+{"/rva":617984,"/size":0,"/vaddr":6443068928,"@id":"__imp_CreateRectRgnIndirect"}
+{"/rva":620856,"/size":0,"/vaddr":6443071800,"@id":"__imp_NtPowerInformation"}
+{"/rva":624368,"/size":0,"/vaddr":6443075312,"@id":"__imp_NtUserMagSetContextInformation"}
 {"/rva":192336,"/size":18,"/vaddr":6442643280,"@id":"__imp_load_PowerUnregisterSuspendResumeNotification"}

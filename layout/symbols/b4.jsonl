@@ -9,9 +9,9 @@
 {"/rva":323504,"/size":140,"/vaddr":6442774448,"@id":"?xxxCBNcDestroyHandler@@YAXPEAUtagWND@@PEAUtagCBox@@@Z"}
 {"/rva":190112,"/size":0,"/vaddr":6442641056,"@id":"NtUserRegisterDManipHook"}
 {"/rva":761496,"/size":0,"/vaddr":6443212440,"@id":"__hmod__api_ms_win_power_base_l1_1_0_dll"}
-{"/rva":625624,"/size":0,"/vaddr":6443076568,"@id":"__imp_NtUserGetScrollBarInfo"}
-{"/rva":625600,"/size":0,"/vaddr":6443076544,"@id":"__imp_NtUserGetThreadDesktop"}
-{"/rva":625232,"/size":0,"/vaddr":6443076176,"@id":"__imp_NtUserIsWindowBroadcastingDpiToChildren"}
-{"/rva":623432,"/size":0,"/vaddr":6443074376,"@id":"__imp_NtUserPrepareForLogoff"}
-{"/rva":618168,"/size":0,"/vaddr":6443069112,"@id":"__imp_SetBoundsRect"}
+{"/rva":625640,"/size":0,"/vaddr":6443076584,"@id":"__imp_NtUserGetScrollBarInfo"}
+{"/rva":625616,"/size":0,"/vaddr":6443076560,"@id":"__imp_NtUserGetThreadDesktop"}
+{"/rva":625248,"/size":0,"/vaddr":6443076192,"@id":"__imp_NtUserIsWindowBroadcastingDpiToChildren"}
+{"/rva":623448,"/size":0,"/vaddr":6443074392,"@id":"__imp_NtUserPrepareForLogoff"}
+{"/rva":618184,"/size":0,"/vaddr":6443069128,"@id":"__imp_SetBoundsRect"}
 {"/rva":798976,"/size":0,"/vaddr":6443249920,"@id":"__imp_WtdProcessString"}

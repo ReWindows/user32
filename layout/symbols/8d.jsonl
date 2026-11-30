@@ -16,8 +16,8 @@
 {"/rva":187264,"/size":16,"/vaddr":6442638208,"@id":"NtUserEnableNonClientDpiScaling"}
 {"/procedure_size":128,"/rva":592172,"/size":128,"/vaddr":6443043116,"@id":"SdcCompat::EnforceSDCCloneSourceIndexCoherency"}
 {"/rva":304416,"/size":32,"/vaddr":6442755360,"@id":"UnregisterEdgy"}
-{"/rva":626280,"/size":0,"/vaddr":6443077224,"@id":"__imp_NtUserDwmKernelStartup"}
-{"/rva":625160,"/size":0,"/vaddr":6443076104,"@id":"__imp_NtUserLogicalToPerMonitorDPIPhysicalPoint"}
-{"/rva":624152,"/size":0,"/vaddr":6443075096,"@id":"__imp_NtUserShellHandwritingHandleDelegatedInput"}
-{"/rva":621104,"/size":0,"/vaddr":6443072048,"@id":"__imp_RtlNtStatusToDosError"}
+{"/rva":626296,"/size":0,"/vaddr":6443077240,"@id":"__imp_NtUserDwmKernelStartup"}
+{"/rva":625176,"/size":0,"/vaddr":6443076120,"@id":"__imp_NtUserLogicalToPerMonitorDPIPhysicalPoint"}
+{"/rva":624168,"/size":0,"/vaddr":6443075112,"@id":"__imp_NtUserShellHandwritingHandleDelegatedInput"}
+{"/rva":621120,"/size":0,"/vaddr":6443072064,"@id":"__imp_RtlNtStatusToDosError"}
 {"/rva":687272,"/size":0,"/vaddr":6443138216,"@id":"api-ms-win-service-private-l1-1-0_NULL_THUNK_DATA_DLN"}

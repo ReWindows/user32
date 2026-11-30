@@ -15,7 +15,7 @@
 {"/rva":70360,"/size":136,"/vaddr":6442521304,"@id":"RtlGetExpWinVer"}
 {"/rva":11024,"/size":164,"/vaddr":6442461968,"@id":"SetDialogDpiChangeBehavior"}
 {"/rva":190896,"/size":16,"/vaddr":6442641840,"@id":"SetGestureConfig"}
-{"/rva":626744,"/size":0,"/vaddr":6443077688,"@id":"__guard_check_icall_fptr"}
-{"/rva":623728,"/size":0,"/vaddr":6443074672,"@id":"__imp_NtUserBuildNameList"}
-{"/rva":623408,"/size":0,"/vaddr":6443074352,"@id":"__imp_NtUserUpdateInstance"}
+{"/rva":626760,"/size":0,"/vaddr":6443077704,"@id":"__guard_check_icall_fptr"}
+{"/rva":623744,"/size":0,"/vaddr":6443074688,"@id":"__imp_NtUserBuildNameList"}
+{"/rva":623424,"/size":0,"/vaddr":6443074368,"@id":"__imp_NtUserUpdateInstance"}
 {"/procedure_size":28,"/rva":203198,"/size":28,"/vaddr":6442654142,"@id":"__xxxClientBroadcastThemeChange$fin$0"}

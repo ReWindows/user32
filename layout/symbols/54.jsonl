@@ -11,9 +11,9 @@
 {"/rva":187120,"/size":16,"/vaddr":6442638064,"@id":"NtUserDwmGetRemoteSessionOcclusionEvent"}
 {"/rva":610056,"/size":548,"/vaddr":6443061000,"@id":"TouchTargetingCreateContact"}
 {"/rva":583936,"/size":128,"/vaddr":6443034880,"@id":"__fnPOPTINLPUINT"}
-{"/rva":622296,"/size":0,"/vaddr":6443073240,"@id":"__imp_NtUserCreateDesktopEx"}
-{"/rva":623888,"/size":0,"/vaddr":6443074832,"@id":"__imp_NtUserWindowFromPhysicalPoint"}
-{"/rva":621248,"/size":0,"/vaddr":6443072192,"@id":"__imp_RtlDeactivateActivationContextUnsafeFast"}
+{"/rva":622312,"/size":0,"/vaddr":6443073256,"@id":"__imp_NtUserCreateDesktopEx"}
+{"/rva":623904,"/size":0,"/vaddr":6443074848,"@id":"__imp_NtUserWindowFromPhysicalPoint"}
+{"/rva":621264,"/size":0,"/vaddr":6443072208,"@id":"__imp_RtlDeactivateActivationContextUnsafeFast"}
 {"/rva":759872,"/size":0,"/vaddr":6443210816,"@id":"__security_cookie"}
-{"/rva":639504,"/size":0,"/vaddr":6443090448,"@id":"__sz_api_ms_win_power_setting_l1_1_0_dll"}
+{"/rva":639520,"/size":0,"/vaddr":6443090464,"@id":"__sz_api_ms_win_power_setting_l1_1_0_dll"}
 {"/procedure_size":21,"/rva":201440,"/size":21,"/vaddr":6442652384,"@id":"`SmartStretchDIBits'::`1'::filt$2"}

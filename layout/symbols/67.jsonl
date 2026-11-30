@@ -1,5 +1,5 @@
 {"/rva":116272,"/size":0,"/vaddr":6442567216,"@id":"#ordinal2534"}
-{"/rva":640032,"/size":0,"/vaddr":6443090976,"@id":"??_C@_1EI@GIJEHBGM@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA3?$AA2?$AA?9?$AAs?$AAu@"}
+{"/rva":640048,"/size":0,"/vaddr":6443090992,"@id":"??_C@_1EI@GIJEHBGM@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA3?$AA2?$AA?9?$AAs?$AAu@"}
 {"/rva":25760,"/size":0,"/vaddr":6442476704,"@id":"?CheckValidLayoutName@@YAXPEAG@Z"}
 {"/rva":58776,"/size":68,"/vaddr":6442509720,"@id":"?CopyMsgMask@@YAXPEAUtagMSGMASK@@0PEAEK@Z"}
 {"/rva":162272,"/size":0,"/vaddr":6442613216,"@id":"?DispatchHookW@@YA_JH_K_JP6A_JH01@Z@Z"}
@@ -8,7 +8,7 @@
 {"/rva":453288,"/size":208,"/vaddr":6442904232,"@id":"?xxxLBSelRange@@YAXPEAUtagLBIV@@HHH@Z"}
 {"/rva":516080,"/size":2012,"/vaddr":6442967024,"@id":"?xxxStaticPaint@@YAXPEAUtagSTAT@@PEAUHDC__@@H@Z"}
 {"/rva":186848,"/size":0,"/vaddr":6442637792,"@id":"CreateDCompositionHwndTarget"}
-{"/rva":764912,"/size":0,"/vaddr":6443215856,"@id":"Feature_Standalone_24_09_NonSec__private_reporting"}
+{"/rva":764920,"/size":0,"/vaddr":6443215864,"@id":"Feature_Standalone_24_09_NonSec__private_reporting"}
 {"/rva":188208,"/size":0,"/vaddr":6442639152,"@id":"GetPointerDeviceOrientation"}
 {"/rva":286320,"/size":112,"/vaddr":6442737264,"@id":"LoadCursorFromFileA"}
 {"/rva":188384,"/size":16,"/vaddr":6442639328,"@id":"NtUserGetQueueStatusReadonly"}
@@ -16,12 +16,12 @@
 {"/rva":589776,"/size":64,"/vaddr":6443040720,"@id":"SetDlgItemTextA"}
 {"/rva":509696,"/size":392,"/vaddr":6442960640,"@id":"SetSysColorsTemp"}
 {"/rva":178544,"/size":48,"/vaddr":6442629488,"@id":"__ClientLoadLocalT1Fonts"}
-{"/rva":618776,"/size":0,"/vaddr":6443069720,"@id":"__imp_DeleteAtom"}
-{"/rva":618064,"/size":0,"/vaddr":6443069008,"@id":"__imp_GdiTrackHDelete"}
-{"/rva":626128,"/size":0,"/vaddr":6443077072,"@id":"__imp_NtUserForceWindowToDpiForTest"}
-{"/rva":623472,"/size":0,"/vaddr":6443074416,"@id":"__imp_NtUserGetTouchInputInfo"}
-{"/rva":625240,"/size":0,"/vaddr":6443076184,"@id":"__imp_NtUserIsTouchWindow"}
-{"/rva":619688,"/size":0,"/vaddr":6443070632,"@id":"__imp_ProcessIdToSessionId"}
-{"/rva":620720,"/size":0,"/vaddr":6443071664,"@id":"__imp_RtlInitEnumerationHashTable"}
+{"/rva":618792,"/size":0,"/vaddr":6443069736,"@id":"__imp_DeleteAtom"}
+{"/rva":618080,"/size":0,"/vaddr":6443069024,"@id":"__imp_GdiTrackHDelete"}
+{"/rva":626144,"/size":0,"/vaddr":6443077088,"@id":"__imp_NtUserForceWindowToDpiForTest"}
+{"/rva":623488,"/size":0,"/vaddr":6443074432,"@id":"__imp_NtUserGetTouchInputInfo"}
+{"/rva":625256,"/size":0,"/vaddr":6443076200,"@id":"__imp_NtUserIsTouchWindow"}
+{"/rva":619704,"/size":0,"/vaddr":6443070648,"@id":"__imp_ProcessIdToSessionId"}
+{"/rva":620736,"/size":0,"/vaddr":6443071680,"@id":"__imp_RtlInitEnumerationHashTable"}
 {"/rva":584928,"/size":96,"/vaddr":6443035872,"@id":"__xxxClientCallMinTouchHitTestingCallback"}
 {"/rva":798864,"/size":0,"/vaddr":6443249808,"@id":"api-ms-win-service-private-l1-1-0_NULL_THUNK_DATA_DLA"}

@@ -10,9 +10,9 @@
 {"/procedure_size":813,"/rva":103972,"/size":813,"/vaddr":6442554916,"@id":"UserCallDlgProcCheckWow"}
 {"/rva":719208,"/size":0,"/vaddr":6443170152,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
 {"/rva":584256,"/size":176,"/vaddr":6443035200,"@id":"__fnSENTDDEMSG"}
-{"/rva":619928,"/size":0,"/vaddr":6443070872,"@id":"__imp_CharPrevW"}
-{"/rva":620448,"/size":0,"/vaddr":6443071392,"@id":"__imp_GetPersistedRegistryLocationW"}
-{"/rva":619456,"/size":0,"/vaddr":6443070400,"@id":"__imp_GetUserDefaultLCID"}
-{"/rva":625608,"/size":0,"/vaddr":6443076552,"@id":"__imp_NtUserGetSystemMenu"}
-{"/rva":624440,"/size":0,"/vaddr":6443075384,"@id":"__imp_NtUserSetForegroundRedirectionForActivationObject"}
-{"/rva":620240,"/size":0,"/vaddr":6443071184,"@id":"__imp_SetEvent"}
+{"/rva":619944,"/size":0,"/vaddr":6443070888,"@id":"__imp_CharPrevW"}
+{"/rva":620464,"/size":0,"/vaddr":6443071408,"@id":"__imp_GetPersistedRegistryLocationW"}
+{"/rva":619472,"/size":0,"/vaddr":6443070416,"@id":"__imp_GetUserDefaultLCID"}
+{"/rva":625624,"/size":0,"/vaddr":6443076568,"@id":"__imp_NtUserGetSystemMenu"}
+{"/rva":624456,"/size":0,"/vaddr":6443075400,"@id":"__imp_NtUserSetForegroundRedirectionForActivationObject"}
+{"/rva":620256,"/size":0,"/vaddr":6443071200,"@id":"__imp_SetEvent"}

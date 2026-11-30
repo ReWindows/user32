@@ -1,4 +1,4 @@
-{"/rva":646648,"/size":0,"/vaddr":6443097592,"@id":"??_C@_1BI@MGHGDDLM@?$AAU?$AAs?$AAe?$AAr?$AAD?$AAe?$AAf?$AAi?$AAn?$AAe?$AAd@"}
+{"/rva":646664,"/size":0,"/vaddr":6443097608,"@id":"??_C@_1BI@MGHGDDLM@?$AAU?$AAs?$AAe?$AAr?$AAD?$AAe?$AAf?$AAi?$AAn?$AAe?$AAd@"}
 {"/rva":585180,"/size":792,"/vaddr":6443036124,"@id":"?ChangeDispSettingsNotificationW@@YAXPEAU_UNICODE_STRING@@PEAU_devicemodeW@@KJ@Z"}
 {"/rva":340384,"/size":212,"/vaddr":6442791328,"@id":"?_ClientCopyDDEOut2@@YAHPEAUtagINTDDEINFO@@@Z"}
 {"/rva":79224,"/size":228,"/vaddr":6442530168,"@id":"?_SetCursorIconData@@YAHPEAUHICON__@@PEAUtagCURSORDATA@@H@Z"}
@@ -12,10 +12,10 @@
 {"/rva":190272,"/size":16,"/vaddr":6442641216,"@id":"RegisterTasklist"}
 {"/rva":12240,"/size":160,"/vaddr":6442463184,"@id":"SetScrollRange"}
 {"/rva":611028,"/size":120,"/vaddr":6443061972,"@id":"TouchTargetingRank"}
-{"/rva":626576,"/size":0,"/vaddr":6443077520,"@id":"__imp_NtUserCheckProcessForClipboardAccess"}
-{"/rva":623232,"/size":0,"/vaddr":6443074176,"@id":"__imp_NtUserCreateCaret"}
-{"/rva":621584,"/size":0,"/vaddr":6443072528,"@id":"__imp_NtUserPeekMessage"}
-{"/rva":620776,"/size":0,"/vaddr":6443071720,"@id":"__imp_RtlQueryPackageClaims"}
-{"/rva":619008,"/size":0,"/vaddr":6443069952,"@id":"__imp_SetFileTime"}
-{"/rva":620656,"/size":0,"/vaddr":6443071600,"@id":"__imp_wcsncmp"}
+{"/rva":626592,"/size":0,"/vaddr":6443077536,"@id":"__imp_NtUserCheckProcessForClipboardAccess"}
+{"/rva":623248,"/size":0,"/vaddr":6443074192,"@id":"__imp_NtUserCreateCaret"}
+{"/rva":621600,"/size":0,"/vaddr":6443072544,"@id":"__imp_NtUserPeekMessage"}
+{"/rva":620792,"/size":0,"/vaddr":6443071736,"@id":"__imp_RtlQueryPackageClaims"}
+{"/rva":619024,"/size":0,"/vaddr":6443069968,"@id":"__imp_SetFileTime"}
+{"/rva":620672,"/size":0,"/vaddr":6443071616,"@id":"__imp_wcsncmp"}
 {"/rva":688368,"/size":0,"/vaddr":6443139312,"@id":"ext-ms-win-edputil-policy-l1-1-0_NULL_THUNK_DATA_DLB"}

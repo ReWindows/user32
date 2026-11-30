@@ -1,5 +1,5 @@
 {"/rva":424824,"/size":36,"/vaddr":6442875768,"@id":"??1?$unique_ptr@V?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@Uprocess_heap_deleter@3@@wistd@@QEAA@XZ"}
-{"/rva":638648,"/size":0,"/vaddr":6443089592,"@id":"??_C@_0CB@JOJOEKHB@ImmPutImeMenuItemsIntoMappedFil@"}
+{"/rva":638664,"/size":0,"/vaddr":6443089608,"@id":"??_C@_0CB@JOJOEKHB@ImmPutImeMenuItemsIntoMappedFil@"}
 {"/rva":654288,"/size":0,"/vaddr":6443105232,"@id":"??_C@_1BA@HAGKAIOE@?$AAC?$AAa?$AAp?$AAt?$AAu?$AAr?$AAe@"}
 {"/rva":518092,"/size":276,"/vaddr":6442969036,"@id":"?AllocAndSetDDEData@@YAPEAXPEAEKGG@Z"}
 {"/rva":85448,"/size":344,"/vaddr":6442536392,"@id":"?Convert1BppToMonoBitmap@@YAPEAUHBITMAP__@@PEAUHDC__@@PEAU1@@Z"}
@@ -17,8 +17,8 @@
 {"/rva":130112,"/size":76,"/vaddr":6442581056,"@id":"NotifyWinEvent"}
 {"/rva":188096,"/size":16,"/vaddr":6442639040,"@id":"NtUserGetMouseMovePointsEx"}
 {"/rva":333504,"/size":96,"/vaddr":6442784448,"@id":"TabbedTextOutW"}
-{"/rva":626080,"/size":0,"/vaddr":6443077024,"@id":"__imp_NtUserGetCaretBlinkTime"}
-{"/rva":626040,"/size":0,"/vaddr":6443076984,"@id":"__imp_NtUserGetComboBoxInfo"}
-{"/rva":624816,"/size":0,"/vaddr":6443075760,"@id":"__imp_NtUserRegisterBSDRWindow"}
-{"/rva":624272,"/size":0,"/vaddr":6443075216,"@id":"__imp_NtUserSetProcessWindowStation"}
+{"/rva":626096,"/size":0,"/vaddr":6443077040,"@id":"__imp_NtUserGetCaretBlinkTime"}
+{"/rva":626056,"/size":0,"/vaddr":6443077000,"@id":"__imp_NtUserGetComboBoxInfo"}
+{"/rva":624832,"/size":0,"/vaddr":6443075776,"@id":"__imp_NtUserRegisterBSDRWindow"}
+{"/rva":624288,"/size":0,"/vaddr":6443075232,"@id":"__imp_NtUserSetProcessWindowStation"}
 {"/rva":185572,"/size":60,"/vaddr":6442636516,"@id":"__raise_securityfailure"}

@@ -18,8 +18,8 @@
 {"/procedure_size":37,"/rva":28648,"/size":37,"/vaddr":6442479592,"@id":"ValidateHSZ"}
 {"/rva":576368,"/size":112,"/vaddr":6443027312,"@id":"__ClientCallLocalMouseHooks"}
 {"/rva":719388,"/size":0,"/vaddr":6443170332,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-0"}
-{"/rva":618848,"/size":0,"/vaddr":6443069792,"@id":"__imp_DebugBreak"}
-{"/rva":622840,"/size":0,"/vaddr":6443073784,"@id":"__imp_NtUserCallNextHookEx"}
-{"/rva":618336,"/size":0,"/vaddr":6443069280,"@id":"__imp_SetBrushOrgEx"}
-{"/rva":620896,"/size":0,"/vaddr":6443071840,"@id":"__imp_wcsncat_s"}
+{"/rva":618864,"/size":0,"/vaddr":6443069808,"@id":"__imp_DebugBreak"}
+{"/rva":622856,"/size":0,"/vaddr":6443073800,"@id":"__imp_NtUserCallNextHookEx"}
+{"/rva":618352,"/size":0,"/vaddr":6443069296,"@id":"__imp_SetBrushOrgEx"}
+{"/rva":620912,"/size":0,"/vaddr":6443071856,"@id":"__imp_wcsncat_s"}
 {"/rva":194272,"/size":120,"/vaddr":6442645216,"@id":"wil_StagingConfig_LogStagedFeatureUsage"}

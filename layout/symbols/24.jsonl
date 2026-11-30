@@ -12,9 +12,9 @@
 {"/rva":187920,"/size":16,"/vaddr":6442638864,"@id":"NtUserGetInteractiveControlDeviceInfo"}
 {"/rva":509312,"/size":80,"/vaddr":6442960256,"@id":"OemToCharA"}
 {"/procedure_size":310,"/rva":595704,"/size":310,"/vaddr":6443046648,"@id":"SdcCompat::ValidateSDCv1ModeInfoArray"}
-{"/rva":618984,"/size":0,"/vaddr":6443069928,"@id":"__imp_FindNextFileW"}
-{"/rva":618312,"/size":0,"/vaddr":6443069256,"@id":"__imp_GetTextFaceW"}
-{"/rva":619208,"/size":0,"/vaddr":6443070152,"@id":"__imp_MulDiv"}
-{"/rva":626000,"/size":0,"/vaddr":6443076944,"@id":"__imp_NtUserGetDCompositionHwndBitmap"}
-{"/rva":623912,"/size":0,"/vaddr":6443074856,"@id":"__imp_NtUserWaitForRedirectionStartComplete"}
+{"/rva":619000,"/size":0,"/vaddr":6443069944,"@id":"__imp_FindNextFileW"}
+{"/rva":618328,"/size":0,"/vaddr":6443069272,"@id":"__imp_GetTextFaceW"}
+{"/rva":619224,"/size":0,"/vaddr":6443070168,"@id":"__imp_MulDiv"}
+{"/rva":626016,"/size":0,"/vaddr":6443076960,"@id":"__imp_NtUserGetDCompositionHwndBitmap"}
+{"/rva":623928,"/size":0,"/vaddr":6443074872,"@id":"__imp_NtUserWaitForRedirectionStartComplete"}
 {"/rva":798984,"/size":0,"/vaddr":6443249928,"@id":"wtdccm_NULL_THUNK_DATA_DLA"}

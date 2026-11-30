@@ -1,5 +1,5 @@
 {"/rva":656172,"/size":0,"/vaddr":6443107116,"@id":"??_C@_13HADAKIJA@?$AAx@"}
-{"/rva":634992,"/size":0,"/vaddr":6443085936,"@id":"??_C@_1BK@JJDEDMPF@?$AAp?$AAe?$AAr?$AAm?$AAo?$AAn?$AAi?$AAt?$AAo?$AAr?$AAv?$AA2@"}
+{"/rva":635008,"/size":0,"/vaddr":6443085952,"@id":"??_C@_1BK@JJDEDMPF@?$AAp?$AAe?$AAr?$AAm?$AAo?$AAn?$AAi?$AAt?$AAo?$AAr?$AAv?$AA2@"}
 {"/rva":180952,"/size":0,"/vaddr":6442631896,"@id":"?BuildPredefinedReasonArray@@YAHPEAU_REASONDATA@@HH@Z"}
 {"/rva":65472,"/size":100,"/vaddr":6442516416,"@id":"?CtfLoadThreadLayout@@YAXPEAUtagIMEUI@@@Z"}
 {"/rva":24652,"/size":0,"/vaddr":6442475596,"@id":"?GetKeyboardDllName@@YAPEAGPEAG0GPEAI1@Z"}
@@ -23,8 +23,8 @@
 {"/rva":573616,"/size":800,"/vaddr":6443024560,"@id":"SetClipboardData"}
 {"/rva":303696,"/size":32,"/vaddr":6442754640,"@id":"SetMessageExtraInfo"}
 {"/rva":299568,"/size":32,"/vaddr":6442750512,"@id":"SetWindowsHookW"}
-{"/rva":625432,"/size":0,"/vaddr":6443076376,"@id":"__imp_NtUserImpersonateDdeClientWindow"}
-{"/rva":620120,"/size":0,"/vaddr":6443071064,"@id":"__imp_ReleaseSemaphore"}
-{"/rva":621184,"/size":0,"/vaddr":6443072128,"@id":"__imp_RtlAllocateAndInitializeSid"}
+{"/rva":625448,"/size":0,"/vaddr":6443076392,"@id":"__imp_NtUserImpersonateDdeClientWindow"}
+{"/rva":620136,"/size":0,"/vaddr":6443071080,"@id":"__imp_ReleaseSemaphore"}
+{"/rva":621200,"/size":0,"/vaddr":6443072144,"@id":"__imp_RtlAllocateAndInitializeSid"}
 {"/rva":762472,"/size":0,"/vaddr":6443213416,"@id":"fpLpkEditControl"}
 {"/rva":539136,"/size":48,"/vaddr":6442990080,"@id":"wsprintfW"}

@@ -15,8 +15,8 @@
 {"/rva":187696,"/size":16,"/vaddr":6442638640,"@id":"NtUserGetCursorInfo"}
 {"/rva":589584,"/size":68,"/vaddr":6443040528,"@id":"RegisterDeviceNotificationA"}
 {"/rva":656128,"/size":0,"/vaddr":6443107072,"@id":"_GUID_92179cc0_ae1f_48bc_a354_8f7a8800f2fb"}
-{"/rva":625896,"/size":0,"/vaddr":6443076840,"@id":"__imp_NtUserGetInteractiveControlInfo"}
-{"/rva":622184,"/size":0,"/vaddr":6443073128,"@id":"__imp_NtUserModifyUserStartupInfoFlags"}
-{"/rva":623072,"/size":0,"/vaddr":6443074016,"@id":"__imp_NtUserResetDblClk"}
-{"/rva":620768,"/size":0,"/vaddr":6443071712,"@id":"__imp_RtlEnumerateEntryHashTable"}
+{"/rva":625912,"/size":0,"/vaddr":6443076856,"@id":"__imp_NtUserGetInteractiveControlInfo"}
+{"/rva":622200,"/size":0,"/vaddr":6443073144,"@id":"__imp_NtUserModifyUserStartupInfoFlags"}
+{"/rva":623088,"/size":0,"/vaddr":6443074032,"@id":"__imp_NtUserResetDblClk"}
+{"/rva":620784,"/size":0,"/vaddr":6443071728,"@id":"__imp_RtlEnumerateEntryHashTable"}
 {"/rva":196124,"/size":272,"/vaddr":6442647068,"@id":"wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState"}

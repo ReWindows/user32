@@ -1,4 +1,4 @@
-{"/rva":639392,"/size":0,"/vaddr":6443090336,"@id":"??_C@_1GG@FCJPCINB@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi@"}
+{"/rva":639408,"/size":0,"/vaddr":6443090352,"@id":"??_C@_1GG@FCJPCINB@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi@"}
 {"/rva":493136,"/size":744,"/vaddr":6442944080,"@id":"?ErrorMessageInst@@YAHPEAU_MSGBOXDATA@@@Z"}
 {"/rva":126376,"/size":116,"/vaddr":6442577320,"@id":"?GetACPCharSet@@YAIXZ"}
 {"/rva":764824,"/size":0,"/vaddr":6443215768,"@id":"?gbDisableDpiCursorScaling@@3HA"}
@@ -11,10 +11,10 @@
 {"/rva":190976,"/size":0,"/vaddr":6442641920,"@id":"NtUserSetKeyboardState"}
 {"/rva":16672,"/size":48,"/vaddr":6442467616,"@id":"ReportInertia"}
 {"/rva":581008,"/size":112,"/vaddr":6443031952,"@id":"__fnINLPCOMPAREITEMSTRUCT"}
-{"/rva":619936,"/size":0,"/vaddr":6443070880,"@id":"__imp_CharUpperW"}
-{"/rva":618304,"/size":0,"/vaddr":6443069248,"@id":"__imp_GetTextExtentPointA"}
-{"/rva":626536,"/size":0,"/vaddr":6443077480,"@id":"__imp_NtUserClipCursor"}
-{"/rva":621360,"/size":0,"/vaddr":6443072304,"@id":"__imp_RtlUnicodeStringToInteger"}
-{"/rva":621296,"/size":0,"/vaddr":6443072240,"@id":"__imp___C_specific_handler"}
+{"/rva":619952,"/size":0,"/vaddr":6443070896,"@id":"__imp_CharUpperW"}
+{"/rva":618320,"/size":0,"/vaddr":6443069264,"@id":"__imp_GetTextExtentPointA"}
+{"/rva":626552,"/size":0,"/vaddr":6443077496,"@id":"__imp_NtUserClipCursor"}
+{"/rva":621376,"/size":0,"/vaddr":6443072320,"@id":"__imp_RtlUnicodeStringToInteger"}
+{"/rva":621312,"/size":0,"/vaddr":6443072256,"@id":"__imp___C_specific_handler"}
 {"/rva":765176,"/size":0,"/vaddr":6443216120,"@id":"g_wil_details_internalGetFeatureEnabledState"}
-{"/rva":620320,"/size":0,"/vaddr":6443071264,"@id":"api-ms-win-core-sysinfo-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":620336,"/size":0,"/vaddr":6443071280,"@id":"api-ms-win-core-sysinfo-l1-1-0_NULL_THUNK_DATA"}

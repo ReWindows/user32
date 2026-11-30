@@ -16,7 +16,7 @@
 {"/procedure_size":83,"/rva":28556,"/size":83,"/vaddr":6442479500,"@id":"ValidateCHandle"}
 {"/rva":31220,"/size":252,"/vaddr":6442482164,"@id":"_AdjustWindowRectExForDpi"}
 {"/rva":798896,"/size":0,"/vaddr":6443249840,"@id":"__imp_EdpIsUIPolicyEvaluationEnabledForThread"}
-{"/rva":626400,"/size":0,"/vaddr":6443077344,"@id":"__imp_NtUserDestroyActivationObject"}
-{"/rva":622712,"/size":0,"/vaddr":6443073656,"@id":"__imp_NtUserDrainThreadCoreMessagingCompletions"}
+{"/rva":626416,"/size":0,"/vaddr":6443077360,"@id":"__imp_NtUserDestroyActivationObject"}
+{"/rva":622728,"/size":0,"/vaddr":6443073672,"@id":"__imp_NtUserDrainThreadCoreMessagingCompletions"}
 {"/procedure_size":21,"/rva":200288,"/size":21,"/vaddr":6442651232,"@id":"`SendRegisterMessageToClass'::`1'::filt$0"}
 {"/rva":179808,"/size":16,"/vaddr":6442630752,"@id":"dummyImmGetConversionStatus"}

@@ -16,9 +16,9 @@
 {"/rva":89232,"/size":16,"/vaddr":6442540176,"@id":"SetWindowLongPtrW"}
 {"/rva":719688,"/size":0,"/vaddr":6443170632,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-appinit-l1-1-0"}
 {"/rva":149920,"/size":80,"/vaddr":6442600864,"@id":"__fnHkINDWORD"}
-{"/rva":623608,"/size":0,"/vaddr":6443074552,"@id":"__imp_NtUserGetDManipHookInitFunction"}
-{"/rva":620496,"/size":0,"/vaddr":6443071440,"@id":"__imp_RtlSetLastWin32Error"}
+{"/rva":623624,"/size":0,"/vaddr":6443074568,"@id":"__imp_NtUserGetDManipHookInitFunction"}
+{"/rva":620512,"/size":0,"/vaddr":6443071456,"@id":"__imp_RtlSetLastWin32Error"}
 {"/procedure_size":21,"/rva":201605,"/size":21,"/vaddr":6442652549,"@id":"`ConvertDIBBitmap'::`1'::filt$1"}
 {"/rva":764968,"/size":0,"/vaddr":6443215912,"@id":"g_pfnResultLoggingCallback"}
 {"/rva":762608,"/size":0,"/vaddr":6443213552,"@id":"ghbrWhite"}
-{"/rva":619712,"/size":0,"/vaddr":6443070656,"@id":"api-ms-win-core-processthreads-l1-1-1_NULL_THUNK_DATA"}
+{"/rva":619728,"/size":0,"/vaddr":6443070672,"@id":"api-ms-win-core-processthreads-l1-1-1_NULL_THUNK_DATA"}

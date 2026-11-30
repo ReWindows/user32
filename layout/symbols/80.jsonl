@@ -2,8 +2,7 @@
 {"/rva":161508,"/size":60,"/vaddr":6442612452,"@id":"?InitializeUMHandleList@@YAJPEAUtagUMHANDLELIST@@@Z"}
 {"/rva":420656,"/size":32,"/vaddr":6442871600,"@id":"DdeCreateStringHandleA"}
 {"/procedure_size":28,"/rva":202634,"/size":28,"/vaddr":6442653578,"@id":"EnableScrollBar$fin$0"}
-{"/rva":616968,"/size":0,"/vaddr":6443067912,"@id":"Feature_SettingsDel__private_requiresFeatures"}
-{"/rva":641108,"/size":0,"/vaddr":6443092052,"@id":"Feature_Standalone_Future_logged_traits"}
+{"/rva":617000,"/size":0,"/vaddr":6443067944,"@id":"Feature_SettingsDel__private_requiresFeatures"}
 {"/procedure_size":422,"/rva":144448,"/size":422,"/vaddr":6442595392,"@id":"GetNextWordbreak"}
 {"/rva":188848,"/size":16,"/vaddr":6442639792,"@id":"NtUserHungWindowFromGhostWindow"}
 {"/rva":189024,"/size":16,"/vaddr":6442639968,"@id":"NtUserInjectMouseInput"}
@@ -13,9 +12,9 @@
 {"/rva":51472,"/size":80,"/vaddr":6442502416,"@id":"SetProcessDpiAwarenessInternal"}
 {"/procedure_size":861,"/rva":132512,"/size":861,"/vaddr":6442583456,"@id":"StaticWndProcWorker"}
 {"/rva":46320,"/size":64,"/vaddr":6442497264,"@id":"UserClientDllInitialize"}
-{"/rva":618088,"/size":0,"/vaddr":6443069032,"@id":"__imp_CreatePen"}
-{"/rva":619632,"/size":0,"/vaddr":6443070576,"@id":"__imp_ExitThread"}
-{"/rva":619424,"/size":0,"/vaddr":6443070368,"@id":"__imp_GetSystemDefaultLangID"}
-{"/rva":625528,"/size":0,"/vaddr":6443076472,"@id":"__imp_NtUserGetWindowDC"}
-{"/rva":624416,"/size":0,"/vaddr":6443075360,"@id":"__imp_NtUserSetGestureConfig"}
-{"/rva":622312,"/size":0,"/vaddr":6443073256,"@id":"__imp_NtUserSwitchDesktop"}
+{"/rva":618104,"/size":0,"/vaddr":6443069048,"@id":"__imp_CreatePen"}
+{"/rva":619648,"/size":0,"/vaddr":6443070592,"@id":"__imp_ExitThread"}
+{"/rva":619440,"/size":0,"/vaddr":6443070384,"@id":"__imp_GetSystemDefaultLangID"}
+{"/rva":625544,"/size":0,"/vaddr":6443076488,"@id":"__imp_NtUserGetWindowDC"}
+{"/rva":624432,"/size":0,"/vaddr":6443075376,"@id":"__imp_NtUserSetGestureConfig"}
+{"/rva":622328,"/size":0,"/vaddr":6443073272,"@id":"__imp_NtUserSwitchDesktop"}

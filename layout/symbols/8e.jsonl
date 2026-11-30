@@ -14,6 +14,6 @@
 {"/rva":574912,"/size":32,"/vaddr":6443025856,"@id":"SwapMouseButton"}
 {"/rva":719608,"/size":0,"/vaddr":6443170552,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-private-l1-1-0"}
 {"/rva":719088,"/size":0,"/vaddr":6443170032,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
-{"/rva":626408,"/size":0,"/vaddr":6443077352,"@id":"__imp_NtUserDeleteMenu"}
-{"/rva":624752,"/size":0,"/vaddr":6443075696,"@id":"__imp_NtUserRegisterServicesProcess"}
-{"/rva":623272,"/size":0,"/vaddr":6443074216,"@id":"__imp_NtUserTransformPoint"}
+{"/rva":626424,"/size":0,"/vaddr":6443077368,"@id":"__imp_NtUserDeleteMenu"}
+{"/rva":624768,"/size":0,"/vaddr":6443075712,"@id":"__imp_NtUserRegisterServicesProcess"}
+{"/rva":623288,"/size":0,"/vaddr":6443074232,"@id":"__imp_NtUserTransformPoint"}

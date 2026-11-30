@@ -1,4 +1,4 @@
-{"/rva":641344,"/size":0,"/vaddr":6443092288,"@id":"??_C@_1BC@LOKIKAGI@?$AAD?$AAD?$AAE?$AAM?$AAL?$AAM?$AAo?$AAm@"}
+{"/rva":641360,"/size":0,"/vaddr":6443092304,"@id":"??_C@_1BC@LOKIKAGI@?$AAD?$AAD?$AAE?$AAM?$AAL?$AAM?$AAo?$AAm@"}
 {"/rva":567044,"/size":144,"/vaddr":6443017988,"@id":"?StringCbCatNW@@YAJPEAG_KPEBG1@Z"}
 {"/rva":10296,"/size":0,"/vaddr":6442461240,"@id":"?_ClientEventCallback@@YAKPEAUtagCL_INSTANCE_INFO@@PEAUtagEVENT_PACKET@@@Z"}
 {"/rva":442816,"/size":104,"/vaddr":6442893760,"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"}
@@ -10,11 +10,11 @@
 {"/rva":191680,"/size":0,"/vaddr":6442642624,"@id":"NtUserTrackMouseEvent"}
 {"/rva":190048,"/size":16,"/vaddr":6442640992,"@id":"RIMUpdateInputObserverRegistration"}
 {"/procedure_size":75,"/rva":201053,"/size":75,"/vaddr":6442651997,"@id":"_MonitorFromPoint$filt$1"}
-{"/rva":619216,"/size":0,"/vaddr":6443070160,"@id":"__imp_FindResourceExA"}
-{"/rva":621776,"/size":0,"/vaddr":6443072720,"@id":"__imp_NtUserEnableScrollBar"}
-{"/rva":622896,"/size":0,"/vaddr":6443073840,"@id":"__imp_NtUserFunctionalizeDisplayConfig"}
-{"/rva":625640,"/size":0,"/vaddr":6443076584,"@id":"__imp_NtUserGetRegisteredRawInputDevices"}
-{"/rva":625488,"/size":0,"/vaddr":6443076432,"@id":"__imp_NtUserGetWindowProcessHandle"}
-{"/rva":625424,"/size":0,"/vaddr":6443076368,"@id":"__imp_NtUserInheritWindowMonitor"}
+{"/rva":619232,"/size":0,"/vaddr":6443070176,"@id":"__imp_FindResourceExA"}
+{"/rva":621792,"/size":0,"/vaddr":6443072736,"@id":"__imp_NtUserEnableScrollBar"}
+{"/rva":622912,"/size":0,"/vaddr":6443073856,"@id":"__imp_NtUserFunctionalizeDisplayConfig"}
+{"/rva":625656,"/size":0,"/vaddr":6443076600,"@id":"__imp_NtUserGetRegisteredRawInputDevices"}
+{"/rva":625504,"/size":0,"/vaddr":6443076448,"@id":"__imp_NtUserGetWindowProcessHandle"}
+{"/rva":625440,"/size":0,"/vaddr":6443076384,"@id":"__imp_NtUserInheritWindowMonitor"}
 {"/rva":192722,"/size":139,"/vaddr":6442643666,"@id":"__imp_load_WinStationGetLoggedOnCount"}
 {"/rva":688472,"/size":0,"/vaddr":6443139416,"@id":"wtdccm_NULL_THUNK_DATA_DLB"}

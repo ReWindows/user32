@@ -1,5 +1,5 @@
 {"/rva":180220,"/size":36,"/vaddr":6442631164,"@id":"??0_SHAREDPROP@@QEAA@XZ"}
-{"/rva":640288,"/size":0,"/vaddr":6443091232,"@id":"??_C@_1EO@LJIPMMGD@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAP?$AAe?$AAr?$AAP?$AAr?$AAo?$AAc?$AAe@"}
+{"/rva":640304,"/size":0,"/vaddr":6443091248,"@id":"??_C@_1EO@LJIPMMGD@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAP?$AAe?$AAr?$AAP?$AAr?$AAo?$AAc?$AAe@"}
 {"/rva":177488,"/size":112,"/vaddr":6442628432,"@id":"?InitializeCsrUserPfn@@YAHXZ"}
 {"/rva":586704,"/size":16,"/vaddr":6443037648,"@id":"CheckBannedOneCoreTransformApi"}
 {"/rva":307056,"/size":144,"/vaddr":6442758000,"@id":"DisableDpiCursorScalingForProcess"}
@@ -15,10 +15,10 @@
 {"/rva":574416,"/size":32,"/vaddr":6443025360,"@id":"SetDeskWallpaper"}
 {"/rva":765768,"/size":0,"/vaddr":6443216712,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxuxorvmgxlivUdrmwldhUxlivUmgfhviUigoUxorvmgUwzbglmzUlyquivUznwGEUkivxlnkOlyq@userrtl"}
 {"/rva":719188,"/size":0,"/vaddr":6443170132,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
-{"/rva":621320,"/size":0,"/vaddr":6443072264,"@id":"__imp_NtQueryValueKey"}
-{"/rva":623656,"/size":0,"/vaddr":6443074600,"@id":"__imp_NtUserCreateMenu"}
-{"/rva":625360,"/size":0,"/vaddr":6443076304,"@id":"__imp_NtUserInjectKeyboardInput"}
-{"/rva":623080,"/size":0,"/vaddr":6443074024,"@id":"__imp_NtUserRegisterLPK"}
-{"/rva":621264,"/size":0,"/vaddr":6443072208,"@id":"__imp_RtlUnicodeToMultiByteN"}
+{"/rva":621336,"/size":0,"/vaddr":6443072280,"@id":"__imp_NtQueryValueKey"}
+{"/rva":623672,"/size":0,"/vaddr":6443074616,"@id":"__imp_NtUserCreateMenu"}
+{"/rva":625376,"/size":0,"/vaddr":6443076320,"@id":"__imp_NtUserInjectKeyboardInput"}
+{"/rva":623096,"/size":0,"/vaddr":6443074040,"@id":"__imp_NtUserRegisterLPK"}
+{"/rva":621280,"/size":0,"/vaddr":6443072224,"@id":"__imp_RtlUnicodeToMultiByteN"}
 {"/procedure_size":39,"/rva":590052,"/size":39,"/vaddr":6443040996,"@id":"`QdcCompat::ConvertPathModalityToDisplayConfig'::`2'::AUTO::~AUTO"}
 {"/rva":179824,"/size":16,"/vaddr":6442630768,"@id":"dummyImmGetDefaultIMEWnd"}

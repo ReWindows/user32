@@ -1,4 +1,4 @@
-{"/rva":638168,"/size":0,"/vaddr":6443089112,"@id":"??_C@_0BG@HKJMAPDL@ImmSetStatusWindowPos@"}
+{"/rva":638184,"/size":0,"/vaddr":6443089128,"@id":"??_C@_0BG@HKJMAPDL@ImmSetStatusWindowPos@"}
 {"/rva":560224,"/size":156,"/vaddr":6443011168,"@id":"?CleanupPropListForWnd@UserWindowPropMangerClassW@@CA_NPEAUtagCLIENTWNDINFO@@@Z"}
 {"/rva":417068,"/size":136,"/vaddr":6442868012,"@id":"?GetNextDlgHelpItem@@YAPEAUtagWND@@PEAU1@0@Z"}
 {"/rva":430468,"/size":376,"/vaddr":6442881412,"@id":"?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z"}
@@ -13,6 +13,6 @@
 {"/rva":164512,"/size":240,"/vaddr":6442615456,"@id":"SetWinEventHook"}
 {"/rva":7768,"/size":84,"/vaddr":6442458712,"@id":"_GetMenuState"}
 {"/rva":192028,"/size":12,"/vaddr":6442642972,"@id":"__C_specific_handler"}
-{"/rva":624040,"/size":0,"/vaddr":6443074984,"@id":"__imp_NtUserSlicerControl"}
+{"/rva":624056,"/size":0,"/vaddr":6443075000,"@id":"__imp_NtUserSlicerControl"}
 {"/rva":444036,"/size":0,"/vaddr":6442894980,"@id":"_tlgDefineProvider_annotation__Tlgg_User32TraceLoggingProviderProv"}
 {"/procedure_size":135,"/rva":130696,"/size":135,"/vaddr":6442581640,"@id":"xxxLBoxCtlHScroll"}

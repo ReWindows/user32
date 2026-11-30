@@ -12,7 +12,7 @@
 {"/rva":321440,"/size":96,"/vaddr":6442772384,"@id":"DlgDirListComboBoxW"}
 {"/rva":513680,"/size":192,"/vaddr":6442964624,"@id":"DwmGetDxSharedSurface"}
 {"/rva":762768,"/size":0,"/vaddr":6443213712,"@id":"Feature_DiscardSuspendedDeviceChangeMsg__private_featureState"}
-{"/rva":641100,"/size":0,"/vaddr":6443092044,"@id":"Feature_DiscardSuspendedDeviceChangeMsg_logged_traits"}
+{"/rva":641116,"/size":0,"/vaddr":6443092060,"@id":"Feature_DiscardSuspendedDeviceChangeMsg_logged_traits"}
 {"/rva":555184,"/size":32,"/vaddr":6443006128,"@id":"GetClipboardViewerStub"}
 {"/rva":188048,"/size":0,"/vaddr":6442638992,"@id":"GetMagnificationLensCtxInformation"}
 {"/rva":37792,"/size":64,"/vaddr":6442488736,"@id":"MonitorFromRect"}
@@ -20,5 +20,5 @@
 {"/rva":191408,"/size":16,"/vaddr":6442642352,"@id":"ShellHandwritingDelegateInput"}
 {"/rva":341328,"/size":192,"/vaddr":6442792272,"@id":"UnpackDDElParam"}
 {"/rva":718988,"/size":0,"/vaddr":6443169932,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-0"}
-{"/rva":623512,"/size":0,"/vaddr":6443074456,"@id":"__imp_NtUserGetIconInfo"}
+{"/rva":623528,"/size":0,"/vaddr":6443074472,"@id":"__imp_NtUserGetIconInfo"}
 {"/rva":798824,"/size":0,"/vaddr":6443249768,"@id":"__imp_PowerWriteDCValueIndex"}
