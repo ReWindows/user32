@@ -1,6 +1,3 @@
-{"@id":"ClRespPokeAck","symbol_ids":["ClRespPokeAck"]}
-{"@id":"CreateIconFromResourceEx","symbol_ids":["CreateIconFromResourceEx"]}
-{"@id":"GetCaretBlinkTime","symbol_ids":["GetCaretBlinkTime","NtUserGetCaretBlinkTime"]}
-{"@id":"LookupIconIdFromDirectory","symbol_ids":["LookupIconIdFromDirectory"]}
-{"@id":"UMHandleActiveEntryFromHandle","symbol_ids":["UMHandleActiveEntryFromHandle"]}
-{"@id":"xxxLBoxDrawItem","symbol_ids":["xxxLBoxDrawItem"]}
+{"@id":"GetCaretBlinkTime","symbol_ids":["GetCaretBlinkTime","GetCaretBlinkTime_Forwarder"]}
+{"@id":"SetClipboardViewer#1","symbol_ids":["SetClipboardViewer"]}
+{"@id":"__imp_load_UnregisterPowerSettingNotification","symbol_ids":["__imp_load_UnregisterPowerSettingNotification"]}

@@ -1,5 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":143584,"/size":32,"@id":"EnumWindowStationsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78032,"/size":32,"@id":"IsMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521580,"/size":200,"@id":"LBGetSetItemHeightHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83724,"/size":24,"@id":"REBASESHAREDPTR"}
-{"/cfg_edges":[],"/instructions":[],"/rva":599360,"/size":80,"@id":"SetConvContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5204,"/size":180,"@id":"?MBToWCSEx@@YAHGPEBDHPEAPEAGHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60576,"/size":16,"@id":"DrawTextExW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20064,"/size":64,"@id":"IsMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49248,"/size":128,"@id":"__tailMerge_ext_ms_win_ntuser_chartranslation_l1_1_0_dll"}

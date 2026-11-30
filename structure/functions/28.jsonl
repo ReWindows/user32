@@ -1,7 +1,5 @@
-{"@id":"ClassNameToVersion","symbol_ids":["ClassNameToVersion"]}
-{"@id":"ConvertMemHandle","symbol_ids":["ConvertMemHandle"]}
-{"@id":"GetFullUserHandle","symbol_ids":["GetFullUserHandle"]}
-{"@id":"InternalDdeInitialize","symbol_ids":["InternalDdeInitialize"]}
-{"@id":"IsCharAlphaA","symbol_ids":["IsCharAlphaA","IsCharAlphaAStub"]}
-{"@id":"SLPasteText","symbol_ids":["SLPasteText"]}
-{"@id":"__ClientMonitorEnumProc","symbol_ids":["__ClientMonitorEnumProc"]}
+{"@id":"IsCreateCaretPresent","symbol_ids":["IsCreateCaretPresent","IsDestroyCaretPresent","IsGetCaretBlinkTimePresent","IsGetCaretPosPresent","IsHideCaretPresent","IsSetCaretBlinkTimePresent","IsSetCaretPosPresent","IsShowCaretPresent"]}
+{"@id":"RemoveMenu","symbol_ids":["RemoveMenu","RemoveMenu_Forwarder"]}
+{"@id":"SendInput#1","symbol_ids":["SendInput"]}
+{"@id":"__imp_load_RemovePropW","symbol_ids":["__imp_load_RemovePropW"]}
+{"@id":"__imp_load_SetClassLongPtrA","symbol_ids":["__imp_load_SetClassLongPtrA"]}

@@ -1,8 +1,8 @@
-{"@id":"GetProgmanWindow","symbol_ids":["GetProgmanWindow"]}
-{"@id":"IsRectEmpty","symbol_ids":["IsRectEmpty"]}
-{"@id":"MB_FindDlgTemplateSize","symbol_ids":["MB_FindDlgTemplateSize"]}
-{"@id":"MLSetHandle","symbol_ids":["MLSetHandle"]}
-{"@id":"UnionRect","symbol_ids":["UnionRect"]}
-{"@id":"_PrevControl","symbol_ids":["_PrevControl"]}
-{"@id":"fnHkINLPCWPRETSTRUCTA","symbol_ids":["fnHkINLPCWPRETSTRUCTA"]}
-{"@id":"xxxLBShowHideScrollBars","symbol_ids":["xxxLBShowHideScrollBars"]}
+{"@id":"CallNextHookEx#1","symbol_ids":["CallNextHookEx"]}
+{"@id":"IsRectEmpty","symbol_ids":["IsRectEmpty","IsRectEmpty_Forwarder"]}
+{"@id":"SetProcessDefaultLayout#1","symbol_ids":["SetProcessDefaultLayout"]}
+{"@id":"UnionRect","symbol_ids":["UnionRect","UnionRect_Forwarder"]}
+{"@id":"__DllMainCRTStartup$filt$2","symbol_ids":["__DllMainCRTStartup$filt$2"]}
+{"@id":"__imp_load_LoadIconW","symbol_ids":["__imp_load_LoadIconW"]}
+{"@id":"__imp_load_OpenInputDesktop","symbol_ids":["__imp_load_OpenInputDesktop"]}
+{"@id":"__tailMerge_ext_ms_win_ntuser_rim_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_ntuser_rim_l1_1_0_dll"]}

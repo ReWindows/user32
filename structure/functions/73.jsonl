@@ -1,10 +1,7 @@
-{"@id":"#ordinal2578","symbol_ids":["#ordinal2578","NtUserNavigateFocus"]}
-{"@id":"DesktopWndProcW","symbol_ids":["DesktopWndProcW"]}
-{"@id":"MDISetMenu","symbol_ids":["MDISetMenu"]}
-{"@id":"NtUserSetWindowDisplayAffinity","symbol_ids":["NtUserSetWindowDisplayAffinity","SetWindowDisplayAffinity"]}
-{"@id":"PackAndPostMessage","symbol_ids":["PackAndPostMessage"]}
-{"@id":"ScrollBarWndProcW","symbol_ids":["ScrollBarWndProcW"]}
-{"@id":"ShowCursor","symbol_ids":["ShowCursor"]}
-{"@id":"TextCopy","symbol_ids":["TextCopy"]}
-{"@id":"UnhookWindowsHook","symbol_ids":["UnhookWindowsHook"]}
-{"@id":"__ClientFreeDDEHandle","symbol_ids":["__ClientFreeDDEHandle"]}
+{"@id":"CreateDialogParamA#1","symbol_ids":["CreateDialogParamA"]}
+{"@id":"ExitWindowsEx#1","symbol_ids":["ExitWindowsEx"]}
+{"@id":"SetDlgItemInt#1","symbol_ids":["SetDlgItemInt"]}
+{"@id":"ShowCursor","symbol_ids":["ShowCursor","ShowCursor_Forwarder"]}
+{"@id":"__imp_load_GetMessageA","symbol_ids":["__imp_load_GetMessageA"]}
+{"@id":"__imp_load_GetMessageTime","symbol_ids":["__imp_load_GetMessageTime"]}
+{"@id":"__imp_load_UpdateWindow","symbol_ids":["__imp_load_UpdateWindow"]}

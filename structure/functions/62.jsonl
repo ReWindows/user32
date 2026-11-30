@@ -1,7 +1,7 @@
-{"@id":"ApplyFunctionToObjects","symbol_ids":["ApplyFunctionToObjects"]}
-{"@id":"GetDCEx","symbol_ids":["GetDCEx","NtUserGetDCEx"]}
-{"@id":"GetWindowBordersWithCompatFlags2","symbol_ids":["GetWindowBordersWithCompatFlags2"]}
-{"@id":"IsImmersiveProcess","symbol_ids":["IsImmersiveProcess"]}
-{"@id":"IsQueueAttached","symbol_ids":["IsQueueAttached"]}
-{"@id":"SwitchToThisWindow","symbol_ids":["SwitchToThisWindow"]}
-{"@id":"wcsncpycch","symbol_ids":["wcsncpycch"]}
+{"@id":"AdjustWindowRectEx#1","symbol_ids":["AdjustWindowRectEx"]}
+{"@id":"EndPaint#1","symbol_ids":["EndPaint"]}
+{"@id":"GetClassLongPtrA#1","symbol_ids":["GetClassLongPtrA"]}
+{"@id":"GetDCEx","symbol_ids":["GetDCEx","GetDCEx_Forwarder"]}
+{"@id":"SwitchToThisWindow","symbol_ids":["SwitchToThisWindow","SwitchToThisWindow_Forwarder"]}
+{"@id":"UpdateWindowTrackingInfo","symbol_ids":["UpdateWindowTrackingInfo","UpdateWindowTrackingInfo_Forwarder"]}
+{"@id":"__imp_load_OpenDesktopA","symbol_ids":["__imp_load_OpenDesktopA"]}

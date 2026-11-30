@@ -1,9 +1,5 @@
-{"@id":"CloseWindowStation","symbol_ids":["CloseWindowStation","NtUserCloseWindowStation"]}
-{"@id":"ECClearText","symbol_ids":["ECClearText"]}
-{"@id":"GetInputState","symbol_ids":["GetInputState"]}
-{"@id":"ScrollChildren","symbol_ids":["ScrollChildren"]}
-{"@id":"VkKeyScanA","symbol_ids":["VkKeyScanA"]}
-{"@id":"__ClientCopyImage","symbol_ids":["__ClientCopyImage"]}
-{"@id":"__ClientGetMessageMPH","symbol_ids":["__ClientGetMessageMPH"]}
-{"@id":"__imp_load_PowerSetActiveScheme","symbol_ids":["__imp_load_PowerSetActiveScheme"]}
-{"@id":"mndtDragOver","symbol_ids":["mndtDragOver"]}
+{"@id":"CloseWindowStation","symbol_ids":["CloseWindowStation","CloseWindowStation_Forwarder"]}
+{"@id":"RemoveMenu#1","symbol_ids":["RemoveMenu"]}
+{"@id":"VkKeyScanA","symbol_ids":["VkKeyScanA","VkKeyScanA_Forwarder"]}
+{"@id":"__imp_load_PrintWindow","symbol_ids":["__imp_load_PrintWindow"]}
+{"@id":"__imp_load_SetProcessDPIAware","symbol_ids":["__imp_load_SetProcessDPIAware"]}
