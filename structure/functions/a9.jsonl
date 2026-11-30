@@ -1,6 +1,2 @@
-{"@id":"?ClStartRequest@@YAHPEAUtagXACT_INFO@@@Z","symbol_ids":["?ClStartRequest@@YAHPEAUtagXACT_INFO@@@Z"]}
-{"@id":"?xxxLBSetCount@@YAHPEAUtagLBIV@@H@Z","symbol_ids":["?xxxLBSetCount@@YAHPEAUtagLBIV@@H@Z"]}
-{"@id":"CharLowerW","symbol_ids":["CharLowerW","CharLowerWStub"]}
-{"@id":"DrawFrameControl$fin$0","symbol_ids":["DrawFrameControl$fin$0"]}
-{"@id":"GrayStringA","symbol_ids":["GrayStringA"]}
-{"@id":"NtRIMAreSiblingDevices","symbol_ids":["NtRIMAreSiblingDevices","RIMAreSiblingDevices"]}
+{"@id":"__imp_load_GetDlgItemInt","symbol_ids":["__imp_load_GetDlgItemInt"]}
+{"@id":"__imp_load_GetProcessDpiAwarenessInternal","symbol_ids":["__imp_load_GetProcessDpiAwarenessInternal"]}

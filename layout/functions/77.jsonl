@@ -1,10 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":211424,"/size":16,"@id":"#ordinal2507"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211600,"/size":16,"@id":"#ordinal2639"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56976,"/size":369,"@id":"?DIBFromBitmap@@YAPEAXPEAUHBITMAP__@@PEAUHDC__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424268,"/size":144,"@id":"?LBCalcAllocNeeded@@YAHPEAUtagLBIV@@HPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216301,"/size":21,"@id":"ClientToScreen$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":332064,"/size":240,"@id":"DlgDirListComboBoxA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174160,"/size":64,"@id":"GetAppCompatFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316464,"/size":80,"@id":"GetPointerFrameTouchInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211120,"/size":16,"@id":"NtUserRegisterRawInputDevices"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76844,"/size":112,"@id":"TestWindowProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139536,"/size":240,"@id":"GetPointerFrameTouchInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177121,"/size":18,"@id":"__imp_load_CloseDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170604,"/size":139,"@id":"__imp_load_MsgWaitForMultipleObjectsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181113,"/size":18,"@id":"__imp_load_RIMOnPnpNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164782,"/size":18,"@id":"__imp_load_RegisterClipboardFormatA"}
