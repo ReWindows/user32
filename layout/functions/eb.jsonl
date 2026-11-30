@@ -1,2 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7952,"/size":256,"@id":"OemToCharBuffW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9536,"/size":304,"@id":"ToUnicodeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549860,"/size":284,"@id":"?AddInputSinkToVisual@@YAJPEAUIVisualInternal@Internal@Composition@UI@Windows@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442752,"/size":420,"@id":"?FreeDDEData@@YAXPEAXHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329512,"/size":36,"@id":"?GestureIDFromWParam@@YAK_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477824,"/size":650,"@id":"?xxxLbDir@@YAHPEAUtagLBIV@@IPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374896,"/size":48,"@id":"GetDialogControlDpiChangeBehavior"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221744,"/size":16,"@id":"NtUserUnregisterUserApiHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510288,"/size":80,"@id":"OemToCharBuffW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169632,"/size":80,"@id":"ToUnicodeEx"}

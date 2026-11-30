@@ -1,3 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":116565,"/size":18,"@id":"__imp_load_CreateWindowExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107771,"/size":18,"@id":"__imp_load_DestroyMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107735,"/size":18,"@id":"__imp_load_EndMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493996,"/size":744,"@id":"?ErrorMessageInst@@YAHPEAU_MSGBOXDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12984,"/size":116,"@id":"?GetACPCharSet@@YAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455008,"/size":72,"@id":"?ReportFailure_Hr@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218080,"/size":16,"@id":"GetLayeredWindowAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218256,"/size":16,"@id":"GetPointerDeviceInputSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221008,"/size":16,"@id":"NtUserSetKeyboardState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7776,"/size":48,"@id":"ReportInertia"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174096,"/size":96,"@id":"__fnINLPCOMPAREITEMSTRUCT"}

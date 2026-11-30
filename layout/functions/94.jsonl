@@ -1,2 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":63728,"/size":240,"@id":"BeginDeferWindowPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116745,"/size":18,"@id":"__imp_load_SendMessageTimeoutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216464,"/size":16,"@id":"#ordinal2616"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162304,"/size":176,"@id":"?Cleanup@?$HashTable@PEAX@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458528,"/size":160,"@id":"?ComboListBoxWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385780,"/size":208,"@id":"?GetNegABCwidthInfo@@YAHPEAUtagED@@PEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369912,"/size":60,"@id":"?ProcessTerminateMsg@@YAXPEAUtagCONV_INFO@@PEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401680,"/size":48,"@id":"?ULongSub@@YAJKKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175968,"/size":48,"@id":"BeginDeferWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352352,"/size":136,"@id":"DlgDirSelectComboBoxExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555776,"/size":80,"@id":"FlashWindow"}

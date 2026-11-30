@@ -1,3 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":25616,"/size":272,"@id":"GetMenuStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33920,"/size":256,"@id":"OffsetRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51792,"/size":272,"@id":"SystemParametersInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100600,"/size":237,"@id":"?CreateAndSetSharedWindowProp@UserWindowPropMangerClassW@@AEAAPEAU_SHAREDPROP@@PEAUtagCLIENTWNDINFO@@GPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157044,"/size":442,"@id":"?CreateAniIcon@@YAPEAUHICON__@@PEBGPEAGHPEAKHPEAPEAU1@K2K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207180,"/size":212,"@id":"?HFill@@YAPEAUHLP@@PEBDK_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339632,"/size":264,"@id":"?PreprocessTouchInputMessage@@YAHI_KPEA_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464124,"/size":144,"@id":"?SetSelected@@YAXPEAUtagLBIV@@HHI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202452,"/size":364,"@id":"ClientFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569664,"/size":80,"@id":"GetMenuStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363680,"/size":80,"@id":"GetTabbedTextExtentW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44096,"/size":48,"@id":"OffsetRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170224,"/size":144,"@id":"SystemParametersInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204640,"/size":96,"@id":"__fnINOUTLPMEASUREITEMSTRUCT"}
