@@ -1,10 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":472672,"/size":16,"@id":"#ordinal2538"}
-{"/cfg_edges":[],"/instructions":[],"/rva":234696,"/size":1131,"@id":"?CliImmInitializeHotKeys@@YAXKPEAUHKL__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308384,"/size":224,"@id":"?InternalFindWindowExW@@YAPEAUHWND__@@PEAU1@0PEBG1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550848,"/size":216,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":656335,"/size":28,"@id":"DefWindowProcA$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355360,"/size":32,"@id":"EnumDisplaySettingsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":658160,"/size":21,"@id":"IsIconic$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":389920,"/size":128,"@id":"SetUserObjectInformationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":633264,"/size":32,"@id":"WINNLSGetEnableStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":486012,"/size":68,"@id":"WPP_SF_D"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152688,"/size":272,"@id":"EnumDisplaySettingsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18872,"/size":84,"@id":"IsCancelShutdownPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138192,"/size":272,"@id":"SetThreadInputBlocked"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27354,"/size":18,"@id":"__imp_load_ChildWindowFromPointEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26220,"/size":18,"@id":"__imp_load_EndDeferWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33976,"/size":18,"@id":"__imp_load_InitializeTouchInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20859,"/size":18,"@id":"__imp_load_SetWindowStationUser"}

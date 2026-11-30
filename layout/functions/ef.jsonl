@@ -1,9 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":470176,"/size":16,"@id":"#ordinal2633"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330084,"/size":140,"@id":"?ParseGdiScalingElement@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468216,"/size":92,"@id":"?UpdatePerUserImmEnabling@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347376,"/size":108,"@id":"?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559432,"/size":40,"@id":"?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422592,"/size":24,"@id":"EnumWindowStationsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":630160,"/size":48,"@id":"GetAltTabInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":276152,"/size":44,"@id":"QdcCompat::GetNextModeArrayEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":591936,"/size":16,"@id":"ReasonCodeNeedsBugID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203664,"/size":272,"@id":"EnumWindowStationsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19208,"/size":84,"@id":"IsGetModernAppWindowPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14385,"/size":139,"@id":"__imp_load_GetMenuItemInfoW"}
