@@ -29,10 +29,18 @@ inline constexpr BaseLayout bases[] = {
 };
 inline constexpr std::size_t base_count = (sizeof(bases) / sizeof(bases[0])) - 1;
 inline constexpr VTableLayout vtables[] = {
+    {"const tagMNIDROPTARGET::`vftable'", 0x83A68U, 7U, "msvc-??_7-plus-pe-rdata", "likely"},
     {nullptr, 0, 0, nullptr, nullptr},
 };
 inline constexpr std::size_t vtable_count = (sizeof(vtables) / sizeof(vtables[0])) - 1;
 inline constexpr VTableSlotLayout vtable_slots[] = {
+    {0x83A68U, 0U, 0x6CF90U, "?QueryInterface@tagMNIDROPTARGET@@UEAAJAEBU_GUID@@PEAPEAX@Z", "public: virtual long __cdecl tagMNIDROPTARGET::QueryInterface(struct _GUID const &, void * *)", false, 0},
+    {0x83A68U, 1U, 0x2AF80U, "?AddRef@tagMNIDROPTARGET@@UEAAKXZ", "public: virtual unsigned long __cdecl tagMNIDROPTARGET::AddRef(void)", false, 0},
+    {0x83A68U, 2U, 0x6D000U, "?Release@tagMNIDROPTARGET@@UEAAKXZ", "public: virtual unsigned long __cdecl tagMNIDROPTARGET::Release(void)", false, 0},
+    {0x83A68U, 3U, 0x6CC20U, "?DragEnter@tagMNIDROPTARGET@@UEAAJPEAUIDataObject@@KU_POINTL@@PEAK@Z", "public: virtual long __cdecl tagMNIDROPTARGET::DragEnter(struct IDataObject *, unsigned long, struct _POINTL, unsigned long *)", false, 0},
+    {0x83A68U, 4U, 0x6CCA0U, "?DragOver@tagMNIDROPTARGET@@UEAAJKU_POINTL@@PEAK@Z", "public: virtual long __cdecl tagMNIDROPTARGET::DragOver(unsigned long, struct _POINTL, unsigned long *)", false, 0},
+    {0x83A68U, 5U, 0x6CC50U, "?DragLeave@tagMNIDROPTARGET@@UEAAJXZ", "public: virtual long __cdecl tagMNIDROPTARGET::DragLeave(void)", false, 0},
+    {0x83A68U, 6U, 0x6CDE0U, "?Drop@tagMNIDROPTARGET@@UEAAJPEAUIDataObject@@KU_POINTL@@PEAK@Z", "public: virtual long __cdecl tagMNIDROPTARGET::Drop(struct IDataObject *, unsigned long, struct _POINTL, unsigned long *)", false, 0},
     {0, 0, 0, nullptr, nullptr, true, 0},
 };
 inline constexpr std::size_t vtable_slot_count = (sizeof(vtable_slots) / sizeof(vtable_slots[0])) - 1;

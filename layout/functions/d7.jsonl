@@ -1,4 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":114012,"/size":1744,"@id":"?wvsprintfA_worker@@YAHPEADPEBD0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127236,"/size":80,"@id":"IsAddClipboardFormatListenerPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58608,"/size":256,"@id":"LoadAcceleratorsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119566,"/size":12,"@id":"__imp_load_RegisterWindowMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202464,"/size":16,"@id":"#ordinal2589"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203504,"/size":16,"@id":"#ordinal2593"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206808,"/size":525,"@id":"?ConvertDIBBitmap@@YAPEAUHBITMAP__@@PEFAUtagBITMAPINFOHEADER@@KKKIPEAPEAU2@PEAPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349496,"/size":72,"@id":"?ECClearText@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342824,"/size":104,"@id":"?ECInitInsert@@YAXPEAUtagED@@PEAUHKL__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28200,"/size":132,"@id":"?SendMessageToUI@@YA_JPEAUtagIMEUI@@I_K_JH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200016,"/size":112,"@id":"CreateWindowStationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159824,"/size":128,"@id":"InitializeLpkHooks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162608,"/size":48,"@id":"LoadAcceleratorsW"}

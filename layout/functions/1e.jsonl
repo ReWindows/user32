@@ -1,1 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14672,"/size":240,"@id":"SetFocus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205552,"/size":16,"@id":"#ordinal2530"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128544,"/size":32,"@id":"#ordinal2587"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296760,"/size":200,"@id":"?AllocGestureDataCopy@@YAPEAEPEAUHGESTUREINFO__@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495068,"/size":720,"@id":"?GetServerIMEKeyboardLayout@@YAKPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465216,"/size":16,"@id":"MITSynthesizeMouseInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205200,"/size":16,"@id":"NtUserShowWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205616,"/size":16,"@id":"NtUserWindowFromPhysicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533812,"/size":112,"@id":"_FindProp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138912,"/size":560,"@id":"_MapWindowPoints"}

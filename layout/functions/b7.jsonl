@@ -1,2 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14912,"/size":224,"@id":"GetActiveWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61344,"/size":272,"@id":"ToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204000,"/size":16,"@id":"#ordinal2508"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452260,"/size":224,"@id":"?MB_FindDlgTemplateSize@@YAIPEAU_MSGBOXDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129936,"/size":353,"@id":"?fnHkINLPCWPSTRUCTW@@YA_JPEAUtagWND@@I_K_J1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418128,"/size":428,"@id":"?xxxFindString@@YAHPEAUtagLBIV@@PEAGHHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484512,"/size":80,"@id":"AnyPopup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171168,"/size":32,"@id":"GetActiveWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437088,"/size":80,"@id":"GetMagnificationDesktopSamplingMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210034,"/size":21,"@id":"GetWindowTextA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510864,"/size":80,"@id":"ToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304720,"/size":20,"@id":"WowServerLoadCreateMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129104,"/size":80,"@id":"__xxxClientCallDevCallbackCapture"}

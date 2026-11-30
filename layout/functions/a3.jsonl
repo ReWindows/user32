@@ -1,3 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":122788,"/size":12,"@id":"__imp_load_EndDialog"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125589,"/size":12,"@id":"__imp_load_GetAsyncKeyState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129222,"/size":133,"@id":"__imp_load_PtInRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410928,"/size":92,"@id":"?LBGetItemData@@YA_JPEAUtagLBIV@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27736,"/size":63,"@id":"?_GetClassLongPtr@@YA_KPEAUtagWND@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421828,"/size":132,"@id":"?xxxLBSetRedraw@@YAXPEAUtagLBIV@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494464,"/size":16,"@id":"CharPrevExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455904,"/size":48,"@id":"MB_GetString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211350,"/size":57,"@id":"MonitorFromPoint$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204432,"/size":16,"@id":"NtUserSetActiveWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460320,"/size":80,"@id":"OemToCharBuffA"}

@@ -1,1 +1,11 @@
-{"@id":"__imp_load_SetThreadDesktop","symbol_ids":["__imp_load_SetThreadDesktop"]}
+{"@id":"?CsrTestShutdownPrivilege@@YAHPEAX@Z","symbol_ids":["?CsrTestShutdownPrivilege@@YAHPEAX@Z","CsrTestShutdownPrivilege"]}
+{"@id":"?ImeNotifyHandler@@YA_JPEAUtagIMEUI@@I_K_J@Z","symbol_ids":["?ImeNotifyHandler@@YA_JPEAUtagIMEUI@@I_K_J@Z","ImeNotifyHandler"]}
+{"@id":"?SLCalcStringWidth@@YAHPEAUtagED@@PEAUHDC__@@KK@Z","symbol_ids":["?SLCalcStringWidth@@YAHPEAUtagED@@PEAUHDC__@@KK@Z"]}
+{"@id":"?xxxGotoNextMnem@@YAPEAUtagWND@@PEAU1@0G@Z","symbol_ids":["?xxxGotoNextMnem@@YAPEAUtagWND@@PEAU1@0G@Z"]}
+{"@id":"?xxxLBSetSel@@YAJPEAUtagLBIV@@HH@Z","symbol_ids":["?xxxLBSetSel@@YAJPEAUtagLBIV@@HH@Z"]}
+{"@id":"CalculatePopupWindowPosition","symbol_ids":["CalculatePopupWindowPosition","NtUserCalculatePopupWindowPosition"]}
+{"@id":"GetClassNameA$filt$0","symbol_ids":["GetClassNameA$filt$0"]}
+{"@id":"IsCharAlphaNumericW","symbol_ids":["IsCharAlphaNumericW","IsCharAlphaNumericWStub"]}
+{"@id":"LoadKeyboardLayoutEx","symbol_ids":["LoadKeyboardLayoutEx"]}
+{"@id":"MITGetCursorUpdateHandle","symbol_ids":["MITGetCursorUpdateHandle"]}
+{"@id":"RegisterDeviceNotificationA","symbol_ids":["RegisterDeviceNotificationA","RegisterDeviceNotificationW"]}

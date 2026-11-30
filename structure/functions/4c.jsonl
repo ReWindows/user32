@@ -1,5 +1,11 @@
-{"@id":"InternalClipCursor","symbol_ids":["InternalClipCursor","InternalClipCursor_Forwarder"]}
-{"@id":"ValidateRgn","symbol_ids":["ValidateRgn","ValidateRgn_Forwarder"]}
+{"@id":"#ordinal2575","symbol_ids":["#ordinal2575","ForceFocusBasedMouseWheelRouting"]}
+{"@id":"#ordinal2599","symbol_ids":["#ordinal2599","HasDeferredKeyboardInput"]}
+{"@id":"?ComboBoxMsgOKInInit@@YAHIPEA_J@Z","symbol_ids":["?ComboBoxMsgOKInInit@@YAHIPEA_J@Z"]}
+{"@id":"?GetActiveKeyboardName@@YAXPEAG@Z","symbol_ids":["?GetActiveKeyboardName@@YAXPEAG@Z","GetActiveKeyboardName"]}
+{"@id":"?LBGetText@@YAHPEAUtagLBIV@@HHHPEAG@Z","symbol_ids":["?LBGetText@@YAHPEAUtagLBIV@@HHHPEAG@Z"]}
+{"@id":"?xxxLBBinarySearchString@@YAHPEAUtagLBIV@@PEAG@Z","symbol_ids":["?xxxLBBinarySearchString@@YAHPEAUtagLBIV@@PEAG@Z"]}
+{"@id":"GetMenuContextHelpId","symbol_ids":["GetMenuContextHelpId"]}
+{"@id":"ValidateRgn","symbol_ids":["ValidateRgn"]}
 {"@id":"_TlgWrite","symbol_ids":["_TlgWrite"]}
-{"@id":"__imp_load_ValidateRect","symbol_ids":["__imp_load_ValidateRect"]}
+{"@id":"__ClientExtTextOutW","symbol_ids":["__ClientExtTextOutW"]}
 {"@id":"__report_gsfailure","symbol_ids":["__report_gsfailure"]}

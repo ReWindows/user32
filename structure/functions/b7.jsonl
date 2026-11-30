@@ -1,2 +1,11 @@
-{"@id":"GetActiveWindow","symbol_ids":["GetActiveWindow","GetActiveWindow_Forwarder"]}
-{"@id":"ToUnicode","symbol_ids":["ToUnicode","ToUnicode_Forwarder"]}
+{"@id":"#ordinal2508","symbol_ids":["#ordinal2508","NtUserPromotePointer"]}
+{"@id":"?MB_FindDlgTemplateSize@@YAIPEAU_MSGBOXDATA@@@Z","symbol_ids":["?MB_FindDlgTemplateSize@@YAIPEAU_MSGBOXDATA@@@Z"]}
+{"@id":"?fnHkINLPCWPSTRUCTW@@YA_JPEAUtagWND@@I_K_J1@Z","symbol_ids":["?fnHkINLPCWPSTRUCTW@@YA_JPEAUtagWND@@I_K_J1@Z","fnHkINLPCWPSTRUCTW"]}
+{"@id":"?xxxFindString@@YAHPEAUtagLBIV@@PEAGHHH@Z","symbol_ids":["?xxxFindString@@YAHPEAUtagLBIV@@PEAGHHH@Z"]}
+{"@id":"AnyPopup","symbol_ids":["AnyPopup"]}
+{"@id":"GetActiveWindow","symbol_ids":["GetActiveWindow"]}
+{"@id":"GetMagnificationDesktopSamplingMode","symbol_ids":["GetMagnificationDesktopSamplingMode"]}
+{"@id":"GetWindowTextA$filt$0","symbol_ids":["GetWindowTextA$filt$0"]}
+{"@id":"ToUnicode","symbol_ids":["ToUnicode"]}
+{"@id":"WowServerLoadCreateMenu","symbol_ids":["WowServerLoadCreateMenu"]}
+{"@id":"__xxxClientCallDevCallbackCapture","symbol_ids":["__xxxClientCallDevCallbackCapture"]}

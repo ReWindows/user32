@@ -1,3 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":57392,"/size":256,"@id":"VkKeyScanExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119998,"/size":12,"@id":"__imp_load_ClientToScreen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122270,"/size":12,"@id":"__imp_load_CreateDialogIndirectParamW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145296,"/size":80,"@id":"#ordinal2565"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87592,"/size":40,"@id":"?GetCursorBitCount@@YAGU_FILEINFO@@IPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429956,"/size":124,"@id":"?LB_CreateLBLine@@YAXPEAU_WIN32_FIND_DATAW@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199016,"/size":417,"@id":"?LoadICSLibrary@@YAPEAUHINSTANCE__@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390036,"/size":392,"@id":"?SLIchToLeftXPos@@YAHPEAUtagED@@PEAUHDC__@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463200,"/size":120,"@id":"EnterReaderModeHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202304,"/size":16,"@id":"GetDesktopID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5456,"/size":32,"@id":"VkKeyScanExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206163,"/size":12,"@id":"__imp_load_I_ScUnregisterDeviceNotification"}

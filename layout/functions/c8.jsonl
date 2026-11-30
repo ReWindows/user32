@@ -1,7 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":37648,"/size":256,"@id":"GetDlgItemInt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66624,"/size":256,"@id":"InsertMenuItemW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134232,"/size":32,"@id":"__GSHandlerCheck"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127759,"/size":133,"@id":"__imp_load_AddClipboardFormatListener"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122366,"/size":12,"@id":"__imp_load_SetDlgItemTextA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120010,"/size":12,"@id":"__imp_load_SetWindowLongA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125397,"/size":12,"@id":"__imp_load_ToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198656,"/size":160,"@id":"?GetRemoteKeyboardLayoutFromConfigData@@YAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443540,"/size":364,"@id":"?ValidatePositionableWindow@@YAPEAUtagWND@@PEAUHWND__@@PEAU1@1KPEAUtagMONITOR@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465404,"/size":172,"@id":"?xxxNextAniIconStep@@YAXPEAUtagSTAT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488896,"/size":132,"@id":"DdeSetUserHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513159,"/size":21,"@id":"GetClassLongA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188416,"/size":320,"@id":"GetDlgItemInt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134160,"/size":108,"@id":"InsertMenuItemW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457648,"/size":2176,"@id":"SoftModalMessageBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209520,"/size":32,"@id":"__GSHandlerCheck"}

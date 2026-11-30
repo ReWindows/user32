@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":305888,"/size":316,"@id":"#ordinal1502"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509696,"/size":80,"@id":"?fnTOUCH@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174848,"/size":16,"@id":"CharLowerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303168,"/size":128,"@id":"CreateAcceleratorTableA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52352,"/size":80,"@id":"GetWindowDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304480,"/size":64,"@id":"LoadAcceleratorsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400048,"/size":164,"@id":"PrivateExtractIconsA"}

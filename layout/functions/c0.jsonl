@@ -1,2 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":129403,"/size":12,"@id":"__imp_load_CopyRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123436,"/size":12,"@id":"__imp_load_LockWindowUpdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78192,"/size":144,"@id":"#ordinal2557"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66464,"/size":735,"@id":"?ConvertPNGToDIBIcon@@YAPEAXPEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400984,"/size":300,"@id":"?CopyBitmap@@YAPEAUHBITMAP__@@PEAU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295344,"/size":464,"@id":"?Scale48@@YAXPEAKPEAEJHHHH1JHHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30912,"/size":80,"@id":"DefDlgProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202928,"/size":16,"@id":"GetRegisteredRawInputDevices"}

@@ -1,3 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":125601,"/size":12,"@id":"__imp_load_CopyAcceleratorTableW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122824,"/size":12,"@id":"__imp_load_CreateDialogParamW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133402,"/size":12,"@id":"__imp_load_PackTouchHitTestingProximityEvaluation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314924,"/size":216,"@id":"?xxxCBKillFocusHelper@@YAXPEAUtagCBox@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30132,"/size":60,"@id":"SetValidatedThreadDpiAwarenessContext"}

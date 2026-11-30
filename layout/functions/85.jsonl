@@ -1,3 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":120298,"/size":12,"@id":"__imp_load_CreateWindowExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126705,"/size":12,"@id":"__imp_load_DestroyMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126681,"/size":12,"@id":"__imp_load_EndMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448884,"/size":672,"@id":"?ErrorMessageInst@@YAHPEAU_MSGBOXDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102488,"/size":96,"@id":"?GetACPCharSet@@YAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202544,"/size":16,"@id":"GetLayeredWindowAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204784,"/size":16,"@id":"NtUserSetKeyboardState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504736,"/size":80,"@id":"__fnINLPCOMPAREITEMSTRUCT"}

@@ -1,7 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":90208,"/size":224,"@id":"GetSystemMetrics"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55728,"/size":256,"@id":"UnregisterHotKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130656,"/size":12,"@id":"__imp_load_ChangeDisplaySettingsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122318,"/size":12,"@id":"__imp_load_CreateDialogIndirectParamA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122246,"/size":12,"@id":"__imp_load_DialogBoxParamW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127747,"/size":12,"@id":"__imp_load_IsClipboardFormatAvailable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125385,"/size":12,"@id":"__imp_load_UnloadKeyboardLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203664,"/size":16,"@id":"#ordinal2706"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381176,"/size":252,"@id":"?MLPasteText@@YAKPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109312,"/size":400,"@id":"?MenuLoadWinTemplates@@YAPEAEPEAEPEAPEAUHMENU__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169456,"/size":39,"@id":"?RealGetQueueStatus@@YAKI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169600,"/size":32,"@id":"ChangeWindowMessageFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":285552,"/size":168,"@id":"CliImmSetHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509940,"/size":28,"@id":"DrawCaption$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107120,"/size":528,"@id":"GetClassInfoExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55488,"/size":284,"@id":"GetSystemMetrics"}
