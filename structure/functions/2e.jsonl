@@ -1,6 +1,3 @@
-{"@id":"?DesktopWndProcA@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?DesktopWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"]}
-{"@id":"?LBGetItemRect@@YAHPEAUtagLBIV@@HPEAUtagRECT@@@Z","symbol_ids":["?LBGetItemRect@@YAHPEAUtagLBIV@@HPEAUtagRECT@@@Z"]}
-{"@id":"?Scale424@@YAXPEAKPEAEJHHHH1JHHJ@Z","symbol_ids":["?Scale424@@YAXPEAKPEAEJHHHH1JHHJ@Z"]}
-{"@id":"GetAwarenessFromDpiAwarenessContext","symbol_ids":["GetAwarenessFromDpiAwarenessContext"]}
-{"@id":"__xxxClientCallNonMinUserCallback","symbol_ids":["__xxxClientCallNonMinUserCallback"]}
-{"@id":"memcmp","symbol_ids":["memcmp"]}
+{"@id":"IsInitializeGenericHidInjectionPresent","symbol_ids":["IsInitializeGenericHidInjectionPresent","IsInitializePointerDeviceInjectionExPresent","IsInjectGenericHidInputPresent"]}
+{"@id":"__imp_load_EnumDisplaySettingsExW","symbol_ids":["__imp_load_EnumDisplaySettingsExW"]}
+{"@id":"__imp_load_RIMAddInputObserver","symbol_ids":["__imp_load_RIMAddInputObserver"]}

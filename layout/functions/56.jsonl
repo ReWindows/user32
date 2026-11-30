@@ -1,11 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":202448,"/size":16,"@id":"#ordinal2516"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11844,"/size":149,"@id":"?DT_AdjustBreakForSurrogatesAndVariationSelectors@@YAHPEBGHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17940,"/size":58,"@id":"?DT_GetLongChar@@YAKPEBGHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95036,"/size":212,"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":91484,"/size":148,"@id":"?_LoadKeyboardLayoutEx@@YAPEAUHKL__@@PEAXIIPEAUtagKBDTABLE_MULT_INTERNAL@@PEAU1@PEBGII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493152,"/size":16,"@id":"CharUpperBuffA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524416,"/size":304,"@id":"DrawPushButton"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490272,"/size":160,"@id":"SetPropA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504240,"/size":160,"@id":"__fnINCNTOUTSTRINGNULL"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504768,"/size":80,"@id":"__xxxClientCallDefaultInputHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208000,"/size":16,"@id":"_guard_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119866,"/size":12,"@id":"__imp_load_GetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119222,"/size":12,"@id":"__imp_load_GetRawInputDeviceInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133598,"/size":133,"@id":"__imp_load_RIMUpdateInputObserverRegistration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123641,"/size":12,"@id":"__imp_load_RedrawWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126717,"/size":12,"@id":"__imp_load_SetMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134384,"/size":2,"@id":"_guard_dispatch_icall_nop"}

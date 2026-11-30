@@ -1,10 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":297216,"/size":416,"@id":"#ordinal2506"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431964,"/size":56,"@id":"?InitHStrings@@YAXPEAUtagLBIV@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184600,"/size":97,"@id":"?MDIRedrawFrame@@YAXPEAUHWND__@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292168,"/size":104,"@id":"?StringCbCopyA@@YAJPEAD_KPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171264,"/size":64,"@id":"CreateDesktopW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142576,"/size":128,"@id":"GetQueueStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493312,"/size":16,"@id":"IsCharUpperA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509216,"/size":96,"@id":"SetSystemCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55500,"/size":452,"@id":"_AdjustWindowRectExForDpi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208086,"/size":21,"@id":"`SendRegisterMessageToClass'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96768,"/size":288,"@id":"CreateDesktopW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15360,"/size":224,"@id":"GetQueueStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122354,"/size":12,"@id":"__imp_load_CreateDialogParamA"}

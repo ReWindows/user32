@@ -383,12 +383,6 @@
       "first_windows": "10.0.16299.64",
       "key": "2989332016-E1E756592C9D4AC864815A695A684C18-1",
       "sha256": "95f4ac9e0607938382754a25916839c4fc2f1f5f7794425fd173c8975794c89d"
-    },
-    {
-      "analysis": 3,
-      "first_windows": "10.0.16299.98",
-      "key": "1814308469-2103C0950C7DEC7F7AAA44348EDC1DDD-1",
-      "sha256": "6f0ff65c9fb132fbc96ab55ab14d285cfa94b2eb90a24da6cc72e0fd72c1abfe"
     }
   ],
   "format": 2,
