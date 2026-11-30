@@ -1,9 +1,5 @@
-{"@id":"?AppendToWindowsMenu@@YAHPEAUtagWND@@0@Z","symbol_ids":["?AppendToWindowsMenu@@YAHPEAUtagWND@@0@Z"]}
-{"@id":"?CommonOpenWindowStation@@YAPEAUHWINSTA__@@PEBU_UNICODE_STRING@@HK@Z","symbol_ids":["?CommonOpenWindowStation@@YAPEAUHWINSTA__@@PEBU_UNICODE_STRING@@HK@Z","CommonOpenWindowStation"]}
-{"@id":"?GetCurrentProcessName@@YAHPEAGH@Z","symbol_ids":["?GetCurrentProcessName@@YAHPEAGH@Z"]}
-{"@id":"?LocalToGlobalAtom@@YAGG@Z","symbol_ids":["?LocalToGlobalAtom@@YAGG@Z"]}
-{"@id":"?MB_DlgProc@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?MB_DlgProc@@YA_JPEAUHWND__@@I_K_J@Z","MB_DlgProc"]}
-{"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z","symbol_ids":["?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z","wil::details::ReportUsageToServiceDirect"]}
-{"@id":"NtUserRegisterErrorReportingDialog","symbol_ids":["NtUserRegisterErrorReportingDialog","RegisterErrorReportingDialog"]}
-{"@id":"QueryDisplayConfig","symbol_ids":["QueryDisplayConfig"]}
-{"@id":"ShowCaret","symbol_ids":["ShowCaret","ShowCaretStub"]}
+{"@id":"GetDesktopWindow","symbol_ids":["GetDesktopWindow","GetDesktopWindow_Forwarder"]}
+{"@id":"QueryDisplayConfig","symbol_ids":["QueryDisplayConfig","QueryDisplayConfig_Forwarder"]}
+{"@id":"ShowCaret","symbol_ids":["ShowCaret","ShowCaret_Forwarder"]}
+{"@id":"__imp_load_ChangeWindowMessageFilterEx","symbol_ids":["__imp_load_ChangeWindowMessageFilterEx"]}
+{"@id":"__imp_load_GetClipboardFormatNameA","symbol_ids":["__imp_load_GetClipboardFormatNameA"]}

@@ -1,12 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":399952,"/size":80,"@id":"#ordinal2565"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324364,"/size":288,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx15@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8340,"/size":391,"@id":"?InitPSBCalcWorker@Scrollbar@@YAXPEAUtagSBCALC@@QEAUtagRECT@@QEAUtagSBDATA@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562608,"/size":168,"@id":"?LB_CreateLBLine@@YAXPEAU_WIN32_FIND_DATAW@@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400032,"/size":656,"@id":"?LoadICSLibrary@@YAPEAUHINSTANCE__@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":274728,"/size":142,"@id":"?SLIchToLeftXPos@@YAHPEAUtagED@@PEAUHDC__@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134752,"/size":80,"@id":"?_NextSibblingOrAncestor@@YAPEAUtagWND@@PEAU1@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581408,"/size":132,"@id":"EnterReaderModeHelper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475408,"/size":16,"@id":"GetDesktopID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":489440,"/size":128,"@id":"ReportPointerDeviceInertia"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405168,"/size":32,"@id":"VkKeyScanExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480227,"/size":18,"@id":"__imp_load_I_ScUnregisterDeviceNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24640,"/size":84,"@id":"IsFindWindowExAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77584,"/size":272,"@id":"VkKeyScanExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26720,"/size":18,"@id":"__imp_load_ClientToScreen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7535,"/size":18,"@id":"__imp_load_CreateDialogIndirectParamW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26000,"/size":18,"@id":"__imp_load_IsGUIThread"}

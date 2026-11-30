@@ -1,11 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":449840,"/size":20,"@id":"#ordinal2564"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553976,"/size":56,"@id":"?LBReleaseDC@@YAXPEAUtagLBIV@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272504,"/size":236,"@id":"?SLSetCaretPosition@@YAXPEAUtagED@@PEAUHDC__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130948,"/size":524,"@id":"?xxxCheckDefPushButton@@YAXPEAUtagWND@@PEAUHWND__@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562868,"/size":1356,"@id":"?xxxDlgDirListHelper@@YAHPEAUtagWND@@PEAGPEAEHHIH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226528,"/size":348,"@id":"DdeGetData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230192,"/size":660,"@id":"DdeNameService"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488944,"/size":144,"@id":"GetPointerFrameTouchpadInfoHistory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61120,"/size":152,"@id":"IsValidDpiAwarenessContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478640,"/size":16,"@id":"NtUserSetLayeredWindowAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344272,"/size":48,"@id":"PSMTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179824,"/size":272,"@id":"#ordinal2564"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13695,"/size":18,"@id":"__imp_load_SetMenuDefaultItem"}
