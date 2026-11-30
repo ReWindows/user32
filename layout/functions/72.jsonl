@@ -1,9 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":351564,"/size":276,"@id":"?ECResetTextInfo@@YAXPEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358608,"/size":312,"@id":"?NextWordCallBack@@YAXPEAUtagED@@KHPEAK1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333272,"/size":460,"@id":"?RepositionDescendants@@YAPEAXPEAXPEAUtagWND@@UtagSIZE@@2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192752,"/size":16,"@id":"CheckProcessSession"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153728,"/size":144,"@id":"GetMessageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49632,"/size":736,"@id":"GetMonitorInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166192,"/size":16,"@id":"MITCoreMsgKOpenConnectionTo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499184,"/size":32,"@id":"SetDoubleClickTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165296,"/size":32,"@id":"SetWindowLongPtrA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94016,"/size":256,"@id":"GetMonitorInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85696,"/size":224,"@id":"SetDoubleClickTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24064,"/size":240,"@id":"SetWindowLongPtrA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121486,"/size":12,"@id":"__imp_load_GetDlgItemTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127000,"/size":12,"@id":"__imp_load_ScrollWindowEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125560,"/size":133,"@id":"__imp_load_TrackPopupMenuEx"}

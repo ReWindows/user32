@@ -1,11 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":466044,"/size":228,"@id":"?ClStartAdvise@@YAHPEAUtagXACT_INFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175856,"/size":282,"@id":"?DefFrameProcWorker@@YA_JPEAUHWND__@@0I_K_JH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525884,"/size":68,"@id":"?GetCaptionChar@@YAGI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473636,"/size":224,"@id":"?GrowUMHandleList@@YAHPEAUtagUMHANDLELIST@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319504,"/size":720,"@id":"DdeConnectList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186656,"/size":32,"@id":"GetClipboardOwner"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163648,"/size":48,"@id":"GetCursorFrameInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186768,"/size":16,"@id":"GetOpenClipboardWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194640,"/size":16,"@id":"GetWindowDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198439,"/size":25,"@id":"__imp_load_EdpFreeContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203477,"/size":21,"@id":"`RtlLoadObjectFromDIBFile'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72656,"/size":224,"@id":"GetClipboardOwner"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43680,"/size":240,"@id":"GetWindowDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131652,"/size":78,"@id":"IsGetDCPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129503,"/size":12,"@id":"__imp_load_GetSystemMetrics"}

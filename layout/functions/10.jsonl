@@ -1,13 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":108332,"/size":53,"@id":"?DestroyIMEUI@@YAXPEAUtagIMEUI@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351508,"/size":56,"@id":"?ECReleaseEditDC@@YAXPEAUtagED@@PEAUHDC__@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125932,"/size":88,"@id":"?LoadCursorsAndIcons@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121160,"/size":188,"@id":"?OpenKeyboardLayoutFile@@YAPEAXPEAGGPEAI111PEAUtagKBDTABLE_MULT_INTERNAL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443616,"/size":64,"@id":"?Release@tagMNIDROPTARGET@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410652,"/size":140,"@id":"?xxxLBShowHideScrollBars@@YAXPEAUtagLBIV@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104304,"/size":16,"@id":"DispatchMessageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194896,"/size":16,"@id":"InitializeInputDeviceInjection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195168,"/size":16,"@id":"IsOneCoreTransformMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184268,"/size":84,"@id":"MapServerToClientPfn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453104,"/size":96,"@id":"MessageBoxA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505792,"/size":96,"@id":"__fnINOUTMENUGETOBJECT"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198379,"/size":12,"@id":"__imp_load_EdpClearClipboardMetaData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109200,"/size":304,"@id":"InitializeInputDeviceInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40656,"/size":256,"@id":"MessageBoxA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116696,"/size":232,"@id":"_CRT_INIT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133343,"/size":16,"@id":"__DllMainCRTStartup$fin$5"}

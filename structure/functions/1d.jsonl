@@ -1,9 +1,7 @@
-{"@id":"?DestroyPalmRejectionDelayZone@@YAJK@Z","symbol_ids":["?DestroyPalmRejectionDelayZone@@YAJK@Z","DestroyPalmRejectionDelayZone"]}
-{"@id":"?GetNextDlgHelpItem@@YAPEAUtagWND@@PEAU1@0@Z","symbol_ids":["?GetNextDlgHelpItem@@YAPEAUtagWND@@PEAU1@0@Z"]}
-{"@id":"?SLReplaceSel@@YAXPEAUtagED@@PEAD@Z","symbol_ids":["?SLReplaceSel@@YAXPEAUtagED@@PEAD@Z"]}
-{"@id":"GetMenuInfo","symbol_ids":["GetMenuInfo"]}
-{"@id":"ModifyMenuA","symbol_ids":["ModifyMenuA"]}
-{"@id":"RegisterSystemThread","symbol_ids":["RegisterSystemThread"]}
-{"@id":"SetWinEventHook","symbol_ids":["SetWinEventHook"]}
-{"@id":"_GetMenuState","symbol_ids":["_GetMenuState"]}
+{"@id":"?WCSToMBEx@@YAHGPEBGHPEAPEADHH@Z","symbol_ids":["?WCSToMBEx@@YAHGPEBGHPEAPEADHH@Z"]}
+{"@id":"GetMenuInfo","symbol_ids":["GetMenuInfo","GetMenuInfo_Forwarder"]}
+{"@id":"ModifyMenuA","symbol_ids":["ModifyMenuA","ModifyMenuA_Forwarder"]}
+{"@id":"SetWinEventHook","symbol_ids":["SetWinEventHook","SetWinEventHook_Forwarder"]}
 {"@id":"__C_specific_handler","symbol_ids":["__C_specific_handler"]}
+{"@id":"__imp_load_RealGetWindowClassW","symbol_ids":["__imp_load_RealGetWindowClassW"]}
+{"@id":"__imp_load_SetKeyboardState","symbol_ids":["__imp_load_SetKeyboardState"]}

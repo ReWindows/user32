@@ -1,12 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":154560,"/size":320,"@id":"#ordinal2536"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166240,"/size":32,"@id":"#ordinal2567"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350144,"/size":844,"@id":"?ECMenu@@YAXPEAUHWND__@@PEAUtagED@@PEAUtagPOINT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165600,"/size":16,"@id":"CreatePopupMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193008,"/size":16,"@id":"DelegateInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509568,"/size":164,"@id":"DrawCaption"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155984,"/size":656,"@id":"DrawEdge"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205672,"/size":21,"@id":"GetClassWord$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155632,"/size":48,"@id":"IsHungAppWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280624,"/size":40,"@id":"LoadCursorFromFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453712,"/size":192,"@id":"MessageBoxIndirectW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124240,"/size":296,"@id":"UpdatePerUserSystemParameters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63104,"/size":224,"@id":"CreatePopupMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42672,"/size":256,"@id":"DrawEdge"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41408,"/size":240,"@id":"MessageBoxIndirectW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123722,"/size":12,"@id":"__imp_load_InvertRect"}

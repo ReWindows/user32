@@ -1,8 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":39488,"/size":581,"@id":"?NeedsEndEllipsis@@YAHPEAUHDC__@@PEBGPEAHPEAUDRAWTEXTDATA@@I3H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44224,"/size":92,"@id":"?ReadFilePtrCopy@@YAHPEAU_FILEINFO@@PEAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88192,"/size":258,"@id":"?_GetWindowLong@@YAKPEAUtagWND@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513520,"/size":240,"@id":"GetMenuItemInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135104,"/size":256,"@id":"IsWindowUnicode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151840,"/size":128,"@id":"SendMessageCallbackW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198427,"/size":12,"@id":"__imp_load_EdpSetSourceIsEnlightenedForClipboard"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495302,"/size":21,"@id":"`InnerGrayStringAorW'::`1'::filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66880,"/size":256,"@id":"GetMenuItemInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123541,"/size":133,"@id":"__imp_load_DrawIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125921,"/size":12,"@id":"__imp_load_LoadMenuA"}

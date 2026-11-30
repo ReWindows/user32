@@ -1,9 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":196096,"/size":16,"@id":"#ordinal2522"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143920,"/size":291,"@id":"?LazyInitClientDrawing@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186336,"/size":109,"@id":"?fnINWPARAMDBCSCHAR@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506960,"/size":48,"@id":"ChangeDisplaySettingsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297024,"/size":64,"@id":"GetPointerFramePenInfoHistory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397232,"/size":88,"@id":"GetRawInputBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501728,"/size":64,"@id":"GetWindowModuleFileNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482272,"/size":96,"@id":"GetWindowWord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45792,"/size":120,"@id":"SetWindowRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45184,"/size":256,"@id":"SetWindowRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79312,"/size":240,"@id":"ShowScrollBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132892,"/size":12,"@id":"__imp_load_RemoveInjectionDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119767,"/size":13,"@id":"__imp_load_SetWinEventHook"}

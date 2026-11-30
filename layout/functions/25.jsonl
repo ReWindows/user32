@@ -1,10 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":486196,"/size":688,"@id":"?ChangeDispSettingsNotificationA@@YAXPEAU_UNICODE_STRING@@PEAU_devicemodeW@@KJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51276,"/size":1456,"@id":"?ConvertDIBIcon@@YAPEAUHICON__@@PEAUtagBITMAPINFOHEADER@@KPEAUHINSTANCE__@@PEBGHKKI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501904,"/size":16,"@id":"?DispatchLocalSize@@YAIPEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66224,"/size":503,"@id":"?RealGetSystemMetricsForDpi@@YAHHI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28360,"/size":72,"@id":"?ValidateInstance@@YAPEAUtagCL_INSTANCE_INFO@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":284900,"/size":72,"@id":"?xxxBNSetCapture@@YAHPEAUtagBUTN@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492480,"/size":16,"@id":"IsCharAlphaNumericA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160096,"/size":68,"@id":"IsInDesktopWindowBand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488320,"/size":96,"@id":"MapVirtualKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507296,"/size":16,"@id":"SetClassLongW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120608,"/size":78,"@id":"IsCharToOemAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53920,"/size":240,"@id":"MapVirtualKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129395,"/size":12,"@id":"__imp_load_DisplayConfigGetDeviceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118722,"/size":12,"@id":"__imp_load_EnumThreadWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121510,"/size":12,"@id":"__imp_load_GetDlgCtrlID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118794,"/size":12,"@id":"__imp_load_SetPropW"}

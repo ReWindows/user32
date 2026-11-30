@@ -1,8 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":126020,"/size":140,"@id":"?LoadIcons@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22968,"/size":112,"@id":"?_FindDlgItem@@YAPEAUtagWND@@PEAU1@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307520,"/size":288,"@id":"?xxxCBCommandHandler@@YAJPEAUtagCBox@@KPEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301632,"/size":128,"@id":"CloseTouchInputHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23952,"/size":16,"@id":"FindWindowExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498752,"/size":32,"@id":"LockSetForegroundWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130768,"/size":240,"@id":"SubtractRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6272,"/size":112,"@id":"__fnINLPUAHDRAWMENUITEM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87936,"/size":256,"@id":"SubtractRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120819,"/size":133,"@id":"__imp_load_MessageBoxIndirectA"}
