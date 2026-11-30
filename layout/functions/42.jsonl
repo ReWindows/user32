@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":69940,"/size":233,"@id":"<lambda_b27f91e059e05cd1fa5ef7f2f2bbd7fe>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121764,"/size":92,"@id":"?CItemInWindow@@YAHPEAUtagLBIV@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38944,"/size":192,"@id":"?CopyImageFromRes@@YAPEAUHICON__@@PEAG0PEAUtagCURSORFIND@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502088,"/size":412,"@id":"?ImeRunHelp@@YAXPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443896,"/size":124,"@id":"?LBCalcItemRowsAndColumns@@YAXPEAUtagLBIV@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158688,"/size":132,"@id":"ChangeDisplaySettingsExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208768,"/size":16,"@id":"GetDoubleClickTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503136,"/size":32,"@id":"GetPriorityClipboardFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210032,"/size":16,"@id":"InjectTouchInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211136,"/size":16,"@id":"NtUserRegisterServicesProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214606,"/size":21,"@id":"`IconFromBestImage'::`1'::filt$1"}

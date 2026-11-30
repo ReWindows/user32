@@ -1,0 +1,16 @@
+{"/rva":180656,"/size":0,"/vaddr":6442631600,"@id":"#ordinal2564"}
+{"/rva":573128,"/size":0,"/vaddr":6443024072,"@id":"??_C@_09EMDEGKGL@ComboLBox@"}
+{"/rva":412120,"/size":236,"/vaddr":6442863064,"@id":"?SLSetCaretPosition@@YAXPEAUtagED@@PEAUHDC__@@@Z"}
+{"/rva":685024,"/size":0,"/vaddr":6443135968,"@id":"?grgbWndDManipHookMsg@@3PAEA"}
+{"/rva":12800,"/size":0,"/vaddr":6442463744,"@id":"?xxxCheckDefPushButton@@YAXPEAUtagWND@@PEAUHWND__@@1@Z"}
+{"/rva":441120,"/size":1356,"/vaddr":6442892064,"@id":"?xxxDlgDirListHelper@@YAHPEAUtagWND@@PEAGPEAEHHIH@Z"}
+{"/rva":421168,"/size":296,"/vaddr":6442872112,"@id":"DdeGetData"}
+{"/rva":172816,"/size":356,"/vaddr":6442623760,"@id":"DdeNameService"}
+{"/rva":512784,"/size":32,"/vaddr":6442963728,"@id":"IsValidDpiAwarenessContext"}
+{"/rva":211840,"/size":0,"/vaddr":6442662784,"@id":"NtUserSetLayeredWindowAttributes"}
+{"/rva":343264,"/size":48,"/vaddr":6442794208,"@id":"PSMTextOut"}
+{"/rva":614892,"/size":0,"/vaddr":6443065836,"@id":"__DELAY_IMPORT_DESCRIPTOR_WINSTA_dll"}
+{"/rva":553552,"/size":0,"/vaddr":6443004496,"@id":"__imp_GetOEMCP"}
+{"/rva":557008,"/size":0,"/vaddr":6443007952,"@id":"__imp_NtUserBuildPropList"}
+{"/rva":557928,"/size":0,"/vaddr":6443008872,"@id":"__imp_NtUserRegisterShellPTPListener"}
+{"/rva":554688,"/size":0,"/vaddr":6443005632,"@id":"__imp_ZwQueryWnfStateData"}

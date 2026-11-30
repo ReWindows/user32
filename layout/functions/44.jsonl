@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":209264,"/size":16,"@id":"#ordinal2653"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360220,"/size":300,"@id":"?ECResultStrHandler@@YAHPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102336,"/size":48,"@id":"?_BeginIfHookedUserApiHook@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443568,"/size":96,"@id":"DlgDirListW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133712,"/size":2272,"@id":"DrawTextExWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317008,"/size":80,"@id":"GetPointerTouchInfoHistory"}

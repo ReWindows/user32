@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":484920,"/size":292,"@id":"?AllocUMHandle@@YAPEAUtagUMHANDLEENTRY@@PEAUtagUMHANDLELIST@@_KIPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457264,"/size":312,"@id":"?DrawCommandRectangle@@YAXPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13752,"/size":340,"@id":"?_NextControl@@YAPEAUtagWND@@PEAU1@0I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437836,"/size":2132,"@id":"?xxxTrackMouse@@YAXPEAUtagLBIV@@IUtagPOINT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208176,"/size":16,"@id":"DwmValidateWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355200,"/size":128,"@id":"GetNextDlgGroupItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210304,"/size":16,"@id":"LockWindowUpdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161408,"/size":968,"@id":"wvsprintfA"}

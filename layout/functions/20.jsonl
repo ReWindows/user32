@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":211456,"/size":16,"@id":"#ordinal2522"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155488,"/size":291,"@id":"?LazyInitClientDrawing@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201744,"/size":109,"@id":"?fnINWPARAMDBCSCHAR@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521600,"/size":48,"@id":"ChangeDisplaySettingsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316400,"/size":64,"@id":"GetPointerFramePenInfoHistory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417696,"/size":92,"@id":"GetRawInputBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515872,"/size":64,"@id":"GetWindowModuleFileNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493776,"/size":96,"@id":"GetWindowWord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103568,"/size":128,"@id":"SetWindowRgn"}

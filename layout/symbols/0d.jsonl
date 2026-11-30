@@ -1,0 +1,12 @@
+{"/rva":569544,"/size":0,"/vaddr":6443020488,"@id":"??_C@_0BA@JKBKHOF@ImmIMPQueryIMEA@"}
+{"/rva":568304,"/size":0,"/vaddr":6443019248,"@id":"??_C@_1BC@GAGKICDE@?$AAd?$AAp?$AAi?$AAA?$AAw?$AAa?$AAr?$AAe@"}
+{"/rva":116420,"/size":220,"/vaddr":6442567364,"@id":"?CliGetPreloadKeyboardLayouts@@YAXPEAUtagFE_KEYBOARDS@@@Z"}
+{"/rva":14100,"/size":84,"/vaddr":6442465044,"@id":"?_GetChildControl@@YAPEAUtagWND@@PEAU1@0@Z"}
+{"/rva":430912,"/size":400,"/vaddr":6442881856,"@id":"?xxxLBButtonUp@@YAXPEAUtagLBIV@@I@Z"}
+{"/rva":195488,"/size":84,"/vaddr":6442646432,"@id":"DrawFocusRect"}
+{"/rva":109916,"/size":52,"/vaddr":6442560860,"@id":"GetLogicalDpiFromMonitor"}
+{"/rva":156352,"/size":80,"/vaddr":6442607296,"@id":"IsServerSideWindow"}
+{"/rva":208608,"/size":16,"/vaddr":6442659552,"@id":"NtUserGetClipCursor"}
+{"/rva":646148,"/size":0,"/vaddr":6443097092,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}
+{"/rva":556712,"/size":0,"/vaddr":6443007656,"@id":"__imp_NtUserConsoleControl"}
+{"/procedure_size":151,"/rva":196880,"/size":151,"/vaddr":6442647824,"@id":"fnEMSETSEL"}

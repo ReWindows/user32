@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":180160,"/size":32,"@id":"#ordinal2577"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56428,"/size":56,"@id":"?AcquireGlobalGdiResources@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204596,"/size":107,"@id":"?AppendReason@@YAHPEAU_REASONDATA@@PEAU_REASON@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93984,"/size":416,"@id":"?BuildHwndList@@YAKPEAUHDESK__@@PEAUHWND__@@HHKPEAPEAU_tagHWNDCACHE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186128,"/size":135,"@id":"?ChildMinMaxInfo@@YAXPEAUtagWND@@PEAUtagMINMAXINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37548,"/size":106,"@id":"?LookupIconIdFromDirectoryWorker@@YAHPEAEHHHKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211616,"/size":16,"@id":"NtUserSetCursorPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168400,"/size":80,"@id":"OpenDesktopW"}

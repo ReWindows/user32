@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":156752,"/size":208,"@id":"?AppModelPolicy_GetPolicy_Internal@@YAJPEAXW4AppModelPolicy_Type@@PEAW4AppModelPolicy_PolicyValue@@PEAU_PS_PKG_CLAIM@@PEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194316,"/size":240,"@id":"?GetCascadeWindowPos@@YAXPEBUtagRECT@@HPEAU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156660,"/size":60,"@id":"?IsMetaFile@@YAHPEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494164,"/size":244,"@id":"?UpdateLinkIfChanged@@YAHPEAUtagADVISE_LINK@@PEAUtagXACT_INFO@@PEAUtagCONV_INFO@@0PEAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316320,"/size":80,"@id":"GetPointerFramePenInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513104,"/size":64,"@id":"OpenIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179728,"/size":128,"@id":"SetClassLongPtrW"}

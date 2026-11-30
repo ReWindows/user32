@@ -1,0 +1,16 @@
+{"/rva":573872,"/size":0,"/vaddr":6443024816,"@id":"??_C@_1CA@NLDIPADL@?$AAU?$AAI?$AAA?$AA_?$AAH?$AAW?$AAN?$AAD?$AAX?$AAO?$AAf?$AAf?$AAs?$AAe?$AAt@"}
+{"/rva":156752,"/size":208,"/vaddr":6442607696,"@id":"?AppModelPolicy_GetPolicy_Internal@@YAJPEAXW4AppModelPolicy_Type@@PEAW4AppModelPolicy_PolicyValue@@PEAU_PS_PKG_CLAIM@@PEA_K@Z"}
+{"/rva":194316,"/size":240,"/vaddr":6442645260,"@id":"?GetCascadeWindowPos@@YAXPEBUtagRECT@@HPEAU1@@Z"}
+{"/rva":156660,"/size":60,"/vaddr":6442607604,"@id":"?IsMetaFile@@YAHPEAUHDC__@@@Z"}
+{"/rva":494164,"/size":244,"/vaddr":6442945108,"@id":"?UpdateLinkIfChanged@@YAHPEAUtagADVISE_LINK@@PEAUtagXACT_INFO@@PEAUtagCONV_INFO@@0PEAHK@Z"}
+{"/procedure_size":77,"/rva":171648,"/size":77,"/vaddr":6442622592,"@id":"DDEMLMotherWndProc"}
+{"/rva":316320,"/size":80,"/vaddr":6442767264,"@id":"GetPointerFramePenInfo"}
+{"/rva":207408,"/size":16,"/vaddr":6442658352,"@id":"NtUserBeginLayoutUpdate"}
+{"/rva":513104,"/size":64,"/vaddr":6442964048,"@id":"OpenIcon"}
+{"/rva":179728,"/size":128,"/vaddr":6442630672,"@id":"SetClassLongPtrW"}
+{"/rva":552944,"/size":0,"/vaddr":6443003888,"@id":"__imp_GetAtomNameA"}
+{"/rva":552888,"/size":0,"/vaddr":6443003832,"@id":"__imp_LoadStringBaseExW"}
+{"/rva":559864,"/size":0,"/vaddr":6443010808,"@id":"__imp_NtUserAcquireIAMKey"}
+{"/rva":556496,"/size":0,"/vaddr":6443007440,"@id":"__imp_NtUserMinMaximize"}
+{"/rva":558264,"/size":0,"/vaddr":6443009208,"@id":"__imp_NtUserPaintMenuBar"}
+{"/rva":557448,"/size":0,"/vaddr":6443008392,"@id":"__imp_NtUserSetWindowBand"}

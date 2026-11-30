@@ -1,0 +1,17 @@
+{"/rva":446320,"/size":0,"/vaddr":6442897264,"@id":"#ordinal2001"}
+{"/rva":571760,"/size":0,"/vaddr":6443022704,"@id":"??_C@_1EC@NOBLIPJE@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAe?$AAd?$AAp?$AAu@"}
+{"/rva":80160,"/size":44,"/vaddr":6442531104,"@id":"?DefWindowProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
+{"/rva":371408,"/size":100,"/vaddr":6442822352,"@id":"?ECNextIch@@YAKPEAUtagED@@PEADK@Z"}
+{"/rva":314304,"/size":240,"/vaddr":6442765248,"@id":"?GetMouseKeyState@@YAGXZ"}
+{"/rva":404140,"/size":1008,"/vaddr":6442855084,"@id":"?SLDrawText@@YAXPEAUtagED@@PEAUHDC__@@K@Z"}
+{"/rva":503040,"/size":0,"/vaddr":6442953984,"@id":"CharNextExA"}
+{"/rva":54000,"/size":588,"/vaddr":6442504944,"@id":"CreateIconIndirect"}
+{"/rva":6108,"/size":60,"/vaddr":6442457052,"@id":"GetResizableBorderHeightForDpi"}
+{"/rva":208768,"/size":16,"/vaddr":6442659712,"@id":"NtUserGetDoubleClickTime"}
+{"/rva":315840,"/size":32,"/vaddr":6442766784,"@id":"UnregisterPointerInputTargetEx"}
+{"/rva":582088,"/size":0,"/vaddr":6443033032,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
+{"/rva":552808,"/size":0,"/vaddr":6443003752,"@id":"__imp_BitBlt"}
+{"/rva":559608,"/size":0,"/vaddr":6443010552,"@id":"__imp_NtUserCreateDCompositionHwndTarget"}
+{"/rva":559320,"/size":0,"/vaddr":6443010264,"@id":"__imp_NtUserEndDeferWindowPosEx"}
+{"/rva":557816,"/size":0,"/vaddr":6443008760,"@id":"__imp_NtUserSetActiveProcessForMonitor"}
+{"/procedure_size":36,"/rva":331834,"/size":36,"/vaddr":6442782778,"@id":"`xxxCBUpdateListBoxWindow'::`1'::fin$0"}

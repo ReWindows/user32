@@ -1,0 +1,14 @@
+{"/rva":212192,"/size":0,"/vaddr":6442663136,"@id":"#ordinal2632"}
+{"/rva":365560,"/size":428,"/vaddr":6442816504,"@id":"?ECCchInWidth@@YAKPEAUtagED@@PEAUHDC__@@PEADKHH@Z"}
+{"/rva":188004,"/size":0,"/vaddr":6442638948,"@id":"?MDISetMenu@@YAPEAUHMENU__@@PEAUtagWND@@HPEAU1@1@Z"}
+{"/rva":83648,"/size":0,"/vaddr":6442534592,"@id":"?RealDefWindowProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":494408,"/size":216,"/vaddr":6442945352,"@id":"?ValidateTransaction@@YAHPEAUHCONV__@@PEAXPEAPEAUtagCONV_INFO@@PEAPEAUtagXACT_INFO@@@Z"}
+{"/rva":545468,"/size":312,"/vaddr":6442996412,"@id":"?_TTIntersectLine@@YAHUtagPOINT@@0PEBUtagTOUCHTARGETINGCONTACT@@PEAU1@2@Z"}
+{"/rva":333320,"/size":996,"/vaddr":6442784264,"@id":"?xxxCBCreateHandler@@YA_JPEAUtagCBox@@PEAUtagWND@@@Z"}
+{"/procedure_size":515,"/rva":133040,"/size":515,"/vaddr":6442583984,"@id":"DT_GetLineBreak"}
+{"/rva":207808,"/size":16,"/vaddr":6442658752,"@id":"NtUserCreateDCompositionHwndTarget"}
+{"/rva":212656,"/size":16,"/vaddr":6442663600,"@id":"NtUserWaitAvailableMessageEx"}
+{"/rva":178320,"/size":32,"/vaddr":6442629264,"@id":"SetParentStub"}
+{"/procedure_size":28,"/rva":216571,"/size":28,"/vaddr":6442667515,"@id":"SetWindowRgn$fin$0"}
+{"/rva":181024,"/size":0,"/vaddr":6442631968,"@id":"VRipOutput"}
+{"/rva":171552,"/size":96,"/vaddr":6442622496,"@id":"__fnINOUTLPUAHMEASUREMENUITEM"}

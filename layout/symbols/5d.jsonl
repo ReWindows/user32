@@ -1,0 +1,14 @@
+{"/rva":299504,"/size":736,"/vaddr":6442750448,"@id":"?BNCalcRect@@YAXPEAUtagWND@@PEAUHDC__@@PEAUtagRECT@@HI@Z"}
+{"/rva":364832,"/size":176,"/vaddr":6442815776,"@id":"?DbcsCombine@@YAGPEAUHWND__@@G@Z"}
+{"/rva":64104,"/size":0,"/vaddr":6442515048,"@id":"?InitProcessDpiAwareness@@YAXXZ"}
+{"/rva":428132,"/size":124,"/vaddr":6442879076,"@id":"?LBInitDC@@YAXPEAUtagLBIV@@@Z"}
+{"/rva":682256,"/size":0,"/vaddr":6443133200,"@id":"?gfTimerExceptionsSuppressed@@3HA"}
+{"/rva":130912,"/size":44,"/vaddr":6442581856,"@id":"BroadcastSystemMessageW"}
+{"/rva":170608,"/size":128,"/vaddr":6442621552,"@id":"GetMenuItemID"}
+{"/rva":473600,"/size":16,"/vaddr":6442924544,"@id":"MITSetLastInputRecipient"}
+{"/rva":317120,"/size":32,"/vaddr":6442768064,"@id":"RegisterPointerInputTarget"}
+{"/rva":180816,"/size":32,"/vaddr":6442631760,"@id":"SetTaskmanWindow"}
+{"/rva":555416,"/size":0,"/vaddr":6443006360,"@id":"__imp_NtUserPostThreadMessage"}
+{"/rva":557728,"/size":0,"/vaddr":6443008672,"@id":"__imp_NtUserSetCoreWindowPartner"}
+{"/rva":556576,"/size":0,"/vaddr":6443007520,"@id":"__imp_NtUserSetProcessUIAccessZorder"}
+{"/procedure_size":21,"/rva":215490,"/size":21,"/vaddr":6442666434,"@id":"`ConvertDIBIcon'::`1'::filt$1"}

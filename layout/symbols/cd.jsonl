@@ -1,0 +1,11 @@
+{"/rva":578376,"/size":0,"/vaddr":6443029320,"@id":"??_C@_06OLMBOMJH@Rotate@"}
+{"/rva":5148,"/size":0,"/vaddr":6442456092,"@id":"?CvtDec@@YAXHPEAPEAG@Z"}
+{"/rva":160932,"/size":0,"/vaddr":6442611876,"@id":"?InternalEnumProps@@YAHPEAUHWND__@@P6AH0PEBGPEAX@Z_JI@Z"}
+{"/rva":71756,"/size":260,"/vaddr":6442522700,"@id":"?SendRegisterMessageToClass@@YAXGIGPEAUHWND__@@H@Z"}
+{"/rva":510800,"/size":160,"/vaddr":6442961744,"@id":"ChildWindowFromPoint"}
+{"/rva":181056,"/size":0,"/vaddr":6442632000,"@id":"DdeSetQualityOfService"}
+{"/rva":208784,"/size":0,"/vaddr":6442659728,"@id":"GetExtendedPointerDeviceProperty"}
+{"/rva":155856,"/size":112,"/vaddr":6442606800,"@id":"RemovePropW"}
+{"/rva":553808,"/size":0,"/vaddr":6443004752,"@id":"__imp_GetCurrentThreadId"}
+{"/rva":558368,"/size":0,"/vaddr":6443009312,"@id":"__imp_NtUserLockWindowStation"}
+{"/rva":557392,"/size":0,"/vaddr":6443008336,"@id":"__imp_NtUserSetWindowShowState"}

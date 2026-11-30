@@ -1,0 +1,12 @@
+{"/rva":572592,"/size":0,"/vaddr":6443023536,"@id":"??_C@_1CA@GLIJBCFK@?$AAK?$AAe?$AAy?$AAb?$AAo?$AAa?$AAr?$AAd?$AA?5?$AAL?$AAa?$AAy?$AAo?$AAu?$AAt@"}
+{"/rva":684856,"/size":0,"/vaddr":6443135800,"@id":"?gpfnAvRevertMmThreadCharacteristics@@3P6AHPEAX@ZEA"}
+{"/rva":453168,"/size":32,"/vaddr":6442904112,"@id":"DefMDIChildProcA"}
+{"/rva":209808,"/size":0,"/vaddr":6442660752,"@id":"HiliteMenuItem"}
+{"/rva":36208,"/size":24,"/vaddr":6442487152,"@id":"LoadImageW"}
+{"/rva":524480,"/size":528,"/vaddr":6442975424,"@id":"PaintDesktop"}
+{"/rva":519488,"/size":112,"/vaddr":6442970432,"@id":"__fnTOUCHHITTESTING"}
+{"/rva":555784,"/size":0,"/vaddr":6443006728,"@id":"__imp_NtUserCreateWindowStation"}
+{"/rva":557488,"/size":0,"/vaddr":6443008432,"@id":"__imp_NtUserSetShellWindowEx"}
+{"/rva":557744,"/size":0,"/vaddr":6443008688,"@id":"__imp_NtUserSetTimer"}
+{"/rva":554632,"/size":0,"/vaddr":6443005576,"@id":"__imp_RtlFreeUnicodeString"}
+{"/procedure_size":13,"/rva":214539,"/size":13,"/vaddr":6442665483,"@id":"`_GetChildControl'::`1'::filt$0"}

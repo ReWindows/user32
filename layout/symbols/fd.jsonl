@@ -1,0 +1,17 @@
+{"/rva":573168,"/size":0,"/vaddr":6443024112,"@id":"??_C@_1BA@CIHEGHHL@?$AAL?$AAi?$AAs?$AAt?$AAB?$AAo?$AAx@"}
+{"/rva":372388,"/size":792,"/vaddr":6442823332,"@id":"?ECSetIMEMenu@@YAHPEAUHMENU__@@PEAUHWND__@@UEditMenuItemState@@@Z"}
+{"/rva":119124,"/size":0,"/vaddr":6442570068,"@id":"?LBSetCItemFullMax@@YAXPEAUtagLBIV@@@Z"}
+{"/rva":684816,"/size":0,"/vaddr":6443135760,"@id":"?gpfnInitMPH@@3P6AHKPEAX@ZEA"}
+{"/rva":521872,"/size":48,"/vaddr":6442972816,"@id":"GetAltTabInfoW"}
+{"/rva":34448,"/size":64,"/vaddr":6442485392,"@id":"LoadCursorA"}
+{"/rva":14624,"/size":88,"/vaddr":6442465568,"@id":"LoadMenuIndirectW"}
+{"/rva":174224,"/size":112,"/vaddr":6442625168,"@id":"MakeThreadTSFEventAware"}
+{"/rva":574304,"/size":0,"/vaddr":6443025248,"@id":"MessageTable"}
+{"/rva":108160,"/size":384,"/vaddr":6442559104,"@id":"PeekMessageA"}
+{"/rva":211808,"/size":16,"/vaddr":6442662752,"@id":"SetInternalWindowPos"}
+{"/rva":211920,"/size":16,"/vaddr":6442662864,"@id":"SetMirrorRendering"}
+{"/procedure_size":54,"/rva":105692,"/size":54,"/vaddr":6442556636,"@id":"_GetClassLongPtr"}
+{"/rva":614764,"/size":0,"/vaddr":6443065708,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_power_setting_l1_1_0_dll"}
+{"/rva":552384,"/size":0,"/vaddr":6443003328,"@id":"__imp_GdiDllInitialize"}
+{"/rva":558200,"/size":0,"/vaddr":6443009144,"@id":"__imp_NtUserQueryActivationObject"}
+{"/rva":181024,"/size":0,"/vaddr":6442631968,"@id":"dummyImmFreeLayout"}

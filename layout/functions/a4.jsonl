@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":61536,"/size":234,"@id":"?CreateAndSetSharedWindowProp@UserWindowPropMangerClassW@@AEAAPEAU_SHAREDPROP@@PEAUtagCLIENTWNDINFO@@GPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9868,"/size":425,"@id":"?CreateAniIcon@@YAPEAUHICON__@@PEBGPEAGHPEAKHPEAPEAU1@K2K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199604,"/size":205,"@id":"?HFill@@YAPEAUHLP@@PEBDK_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320272,"/size":256,"@id":"?PreprocessTouchInputMessage@@YAHI_KPEA_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429220,"/size":144,"@id":"?SetSelected@@YAXPEAUtagLBIV@@HHI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195572,"/size":348,"@id":"ClientFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528384,"/size":80,"@id":"GetMenuStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343184,"/size":80,"@id":"GetTabbedTextExtentW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76144,"/size":48,"@id":"OffsetRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149088,"/size":240,"@id":"SystemParametersInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196640,"/size":96,"@id":"__fnINOUTLPMEASUREITEMSTRUCT"}

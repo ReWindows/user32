@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":209344,"/size":16,"@id":"#ordinal2541"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207664,"/size":16,"@id":"#ordinal2550"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336592,"/size":388,"@id":"?InitiateEnumerationProc@@YAHPEAUHWND__@@PEAUtagINIT_ENUM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100932,"/size":892,"@id":"?UserCallDlgProcCheckWow@@YAHPEAU_ACTIVATION_CONTEXT@@P6A_JPEAUHWND__@@I_K_J@Z1W4_WM_VALUE@@23PEAXPEA_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436780,"/size":348,"@id":"?xxxLBoxCtlScroll@@YAXPEAUtagLBIV@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311968,"/size":128,"@id":"CloseGestureInfoHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163440,"/size":80,"@id":"DeferWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177728,"/size":168,"@id":"ExitWindowsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503168,"/size":32,"@id":"GetUpdatedClipboardFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212432,"/size":16,"@id":"NtUserSoundSentry"}

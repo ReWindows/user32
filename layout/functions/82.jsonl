@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":208304,"/size":16,"@id":"#ordinal2606"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65508,"/size":272,"@id":"?InitializeNtdllUserPfn@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36460,"/size":902,"@id":"?LoadBmp@@YAPEAUHBITMAP__@@PEAUHINSTANCE__@@PEBGHHI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121620,"/size":59,"@id":"?xxxLBInvalidateRect@@YAHPEAUtagLBIV@@PEAUtagRECT@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214741,"/size":21,"@id":"CreateIconFromResourceEx$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208608,"/size":16,"@id":"GetClipCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217600,"/size":21,"@id":"GetTopWindow$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209664,"/size":16,"@id":"GetWindowFeedbackSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217250,"/size":21,"@id":"RtlGetExpWinVer$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150464,"/size":96,"@id":"__fnINOUTLPSIZE"}

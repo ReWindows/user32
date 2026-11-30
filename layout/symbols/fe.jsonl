@@ -1,0 +1,10 @@
+{"/rva":165544,"/size":152,"/vaddr":6442616488,"@id":"??_GUserWinPropList@@QEAAPEAXI@Z"}
+{"/rva":145520,"/size":0,"/vaddr":6442596464,"@id":"?RealSystemParametersInfoA@@YAHIIPEAXI@Z"}
+{"/rva":431312,"/size":476,"/vaddr":6442882256,"@id":"?xxxLBDrawLBItem@@YAXPEAUtagLBIV@@HPEAUtagRECT@@HPEAUHBRUSH__@@@Z"}
+{"/rva":49940,"/size":124,"/vaddr":6442500884,"@id":"GetScreenRectForDpiContext"}
+{"/rva":210048,"/size":16,"/vaddr":6442660992,"@id":"NtUserInteractiveControlQueryUsage"}
+{"/rva":212448,"/size":16,"/vaddr":6442663392,"@id":"TrackMouseEvent"}
+{"/rva":42500,"/size":736,"/vaddr":6442493444,"@id":"_MonitorFromRect"}
+{"/rva":554840,"/size":0,"/vaddr":6443005784,"@id":"__imp_RtlCompareUnicodeString"}
+{"/rva":181024,"/size":16,"/vaddr":6442631968,"@id":"dummySendIMEMessageExAW"}
+{"/rva":553840,"/size":0,"/vaddr":6443004784,"@id":"api-ms-win-core-processthreads-l1-1-0_NULL_THUNK_DATA"}

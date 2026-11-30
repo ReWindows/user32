@@ -1,0 +1,16 @@
+{"/rva":8336,"/size":0,"/vaddr":6442459280,"@id":"#ordinal2536"}
+{"/rva":180784,"/size":0,"/vaddr":6442631728,"@id":"#ordinal2567"}
+{"/rva":370436,"/size":824,"/vaddr":6442821380,"@id":"?ECMenu@@YAXPEAUHWND__@@PEAUtagED@@PEAUtagPOINT@@@Z"}
+{"/rva":179184,"/size":16,"/vaddr":6442630128,"@id":"ActivateKeyboardLayoutStub"}
+{"/rva":179408,"/size":20,"/vaddr":6442630352,"@id":"CreatePopupMenu"}
+{"/rva":207872,"/size":0,"/vaddr":6442658816,"@id":"DelegateInput"}
+{"/rva":524144,"/size":164,"/vaddr":6442975088,"@id":"DrawCaption"}
+{"/rva":147408,"/size":752,"/vaddr":6442598352,"@id":"DrawEdge"}
+{"/procedure_size":21,"/rva":216700,"/size":21,"/vaddr":6442667644,"@id":"GetClassWord$filt$0"}
+{"/rva":170416,"/size":36,"/vaddr":6442621360,"@id":"IsHungAppWindow"}
+{"/rva":299456,"/size":48,"/vaddr":6442750400,"@id":"LoadCursorFromFileW"}
+{"/rva":465488,"/size":192,"/vaddr":6442916432,"@id":"MessageBoxIndirectW"}
+{"/rva":207920,"/size":16,"/vaddr":6442658864,"@id":"NtUserDestroyActivationObject"}
+{"/rva":208176,"/size":16,"/vaddr":6442659120,"@id":"NtUserDwmValidateWindow"}
+{"/rva":123024,"/size":304,"/vaddr":6442573968,"@id":"UpdatePerUserSystemParameters"}
+{"/rva":557128,"/size":0,"/vaddr":6443008072,"@id":"__imp_NtUserGetImeHotKey"}

@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":8336,"/size":252,"@id":"#ordinal2536"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180784,"/size":32,"@id":"#ordinal2567"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370436,"/size":824,"@id":"?ECMenu@@YAXPEAUHWND__@@PEAUtagED@@PEAUtagPOINT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179408,"/size":20,"@id":"CreatePopupMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207872,"/size":16,"@id":"DelegateInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524144,"/size":164,"@id":"DrawCaption"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147408,"/size":752,"@id":"DrawEdge"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216700,"/size":21,"@id":"GetClassWord$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170416,"/size":36,"@id":"IsHungAppWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299456,"/size":48,"@id":"LoadCursorFromFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465488,"/size":192,"@id":"MessageBoxIndirectW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123024,"/size":304,"@id":"UpdatePerUserSystemParameters"}

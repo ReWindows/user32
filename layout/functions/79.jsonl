@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":118952,"/size":163,"@id":"?xxxNewITopEx@@YAXPEAUtagLBIV@@HK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158608,"/size":80,"@id":"ConsoleControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77824,"/size":208,"@id":"GetDlgItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163744,"/size":48,"@id":"InternalGetWindowText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211856,"/size":16,"@id":"NtUserSetMagnificationDesktopMagnifierOffsetsDWMUpdated"}

@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":418240,"/size":64,"@id":"?ApplyFreeDataHandle@@YAHPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421600,"/size":52,"@id":"?EnumHwndDlgChildProc@@YAHPEAUHWND__@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98048,"/size":196,"@id":"GetClassLongW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217627,"/size":28,"@id":"`MDIRedrawFrame'::`1'::fin$0"}

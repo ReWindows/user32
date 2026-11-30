@@ -1,0 +1,13 @@
+{"/rva":109968,"/size":0,"/vaddr":6442560912,"@id":"#ordinal2557"}
+{"/rva":568664,"/size":0,"/vaddr":6443019608,"@id":"??_C@_0P@KLJNOAPA@ImmGetProperty@"}
+{"/rva":570352,"/size":0,"/vaddr":6443021296,"@id":"??_C@_15KNBIKKIN@?$AA?$CF?$AAd@"}
+{"/rva":58160,"/size":0,"/vaddr":6442509104,"@id":"?ConvertPNGToDIBIcon@@YAPEAXPEAEK@Z"}
+{"/rva":418304,"/size":312,"/vaddr":6442869248,"@id":"?CopyBitmap@@YAPEAUHBITMAP__@@PEAU1@@Z"}
+{"/rva":110400,"/size":0,"/vaddr":6442561344,"@id":"?CreateHook@CHookFactory@@SAPEAVILocalHook@@I@Z"}
+{"/rva":308208,"/size":528,"/vaddr":6442759152,"@id":"?Scale48@@YAXPEAKPEAEJHHHH1JHHJ@Z"}
+{"/rva":98896,"/size":112,"/vaddr":6442549840,"@id":"DefDlgProcW"}
+{"/rva":209408,"/size":0,"/vaddr":6442660352,"@id":"GetRegisteredRawInputDevices"}
+{"/procedure_size":417,"/rva":6516,"/size":417,"/vaddr":6442457460,"@id":"LoadICSLibrary"}
+{"/rva":211376,"/size":16,"/vaddr":6442662320,"@id":"NtUserSetActivationFilter"}
+{"/rva":553032,"/size":0,"/vaddr":6443003976,"@id":"__imp_GlobalFindAtomW"}
+{"/rva":554576,"/size":0,"/vaddr":6443005520,"@id":"__imp_RtlRaiseException"}

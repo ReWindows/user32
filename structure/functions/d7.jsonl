@@ -1,0 +1,11 @@
+{"@id":"#ordinal2589","symbol_ids":["#ordinal2589","NtUserGetInteractiveControlInfo"]}
+{"@id":"#ordinal2593","symbol_ids":["#ordinal2593","NtUserInteractiveControlQueryUsage"]}
+{"@id":"#ordinal2644","symbol_ids":["#ordinal2644","NtUserDeferWindowDpiChanges"]}
+{"@id":"?ECClearText@@YAXPEAUtagED@@@Z","symbol_ids":["?ECClearText@@YAXPEAUtagED@@@Z"]}
+{"@id":"?ECInitInsert@@YAXPEAUtagED@@PEAUHKL__@@@Z","symbol_ids":["?ECInitInsert@@YAXPEAUtagED@@PEAUHKL__@@@Z"]}
+{"@id":"?SendMessageToUI@@YA_JPEAUtagIMEUI@@I_K_JH@Z","symbol_ids":["?SendMessageToUI@@YA_JPEAUtagIMEUI@@I_K_JH@Z"]}
+{"@id":"CreateWindowStationA","symbol_ids":["CreateWindowStationA"]}
+{"@id":"InitializeLpkHooks","symbol_ids":["InitializeLpkHooks"]}
+{"@id":"LoadAcceleratorsW","symbol_ids":["LoadAcceleratorsW"]}
+{"@id":"NtRIMGetDevicePreparsedDataLockfree","symbol_ids":["NtRIMGetDevicePreparsedDataLockfree","RIMGetDevicePreparsedDataLockfree"]}
+{"@id":"__ClientCallLocalMouseHooks","symbol_ids":["__ClientCallLocalMouseHooks"]}

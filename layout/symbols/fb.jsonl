@@ -1,0 +1,14 @@
+{"/rva":212080,"/size":0,"/vaddr":6442663024,"@id":"#ordinal2622"}
+{"/rva":573584,"/size":0,"/vaddr":6443024528,"@id":"??_C@_0BA@LPMGMLK@UIA_HWNDXOffset@"}
+{"/rva":546144,"/size":504,"/vaddr":6442997088,"@id":"?_TTUpdateRankWithSegment@@YAXJJJJPEAUtagPOINT@@PEAGUtagRECT@@PEBUtagTOUCHTARGETINGCONTACT@@@Z"}
+{"/rva":190632,"/size":0,"/vaddr":6442641576,"@id":"?xxxSetFrameTitle@@YAXPEAUtagWND@@0PEAG@Z"}
+{"/rva":178128,"/size":16,"/vaddr":6442629072,"@id":"GetKeyNameTextW"}
+{"/rva":180272,"/size":32,"/vaddr":6442631216,"@id":"GetProcessDefaultLayout"}
+{"/rva":202224,"/size":16,"/vaddr":6442653168,"@id":"IsCharAlphaNumericWStub"}
+{"/rva":210608,"/size":16,"/vaddr":6442661552,"@id":"NtUserPromotePointer"}
+{"/rva":514224,"/size":240,"/vaddr":6442965168,"@id":"ToAsciiEx"}
+{"/rva":552760,"/size":0,"/vaddr":6443003704,"@id":"__imp_GetLayout"}
+{"/rva":555312,"/size":0,"/vaddr":6443006256,"@id":"__imp_NtEnumerateKey"}
+{"/rva":556024,"/size":0,"/vaddr":6443006968,"@id":"__imp_NtUserCreateLocalMemHandle"}
+{"/rva":556784,"/size":0,"/vaddr":6443007728,"@id":"__imp_NtUserGetRequiredCursorSizes"}
+{"/rva":554144,"/size":0,"/vaddr":6443005088,"@id":"__imp_lstrlenA"}

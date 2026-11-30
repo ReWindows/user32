@@ -1,0 +1,15 @@
+{"/rva":570168,"/size":0,"/vaddr":6443021112,"@id":"??_C@_19GPGAIFNL@?$AA?4?$AAi?$AAc?$AAo@"}
+{"/rva":5568,"/size":352,"/vaddr":6442456512,"@id":"CheckMenuRadioItem"}
+{"/rva":130704,"/size":208,"/vaddr":6442581648,"@id":"CsrBroadcastSystemMessageExW"}
+{"/rva":174352,"/size":32,"/vaddr":6442625296,"@id":"GetMessagePos"}
+{"/rva":208576,"/size":16,"/vaddr":6442659520,"@id":"NtUserGetCaretBlinkTime"}
+{"/rva":208736,"/size":16,"/vaddr":6442659680,"@id":"NtUserGetDisplayAutoRotationPreferences"}
+{"/rva":208784,"/size":16,"/vaddr":6442659728,"@id":"NtUserGetExtendedPointerDeviceProperty"}
+{"/rva":109720,"/size":196,"/vaddr":6442560664,"@id":"RtlMBMessageWParamCharToWCS"}
+{"/rva":165888,"/size":160,"/vaddr":6442616832,"@id":"_GetMenuDefaultItem"}
+{"/procedure_size":255,"/rva":80720,"/size":255,"/vaddr":6442531664,"@id":"_GetWindowLong"}
+{"/rva":552312,"/size":0,"/vaddr":6443003256,"@id":"__imp_GetViewportOrgEx"}
+{"/rva":559136,"/size":0,"/vaddr":6443010080,"@id":"__imp_NtUserGetDisplayAutoRotationPreferencesByProcessId"}
+{"/rva":558888,"/size":0,"/vaddr":6443009832,"@id":"__imp_NtUserGetPointerInputTransform"}
+{"/rva":557232,"/size":0,"/vaddr":6443008176,"@id":"__imp_NtUserUnregisterUserApiHook"}
+{"/rva":213981,"/size":18,"/vaddr":6442664925,"@id":"__imp_load_EdpGetAppLockerUniqueAppIdentifier"}

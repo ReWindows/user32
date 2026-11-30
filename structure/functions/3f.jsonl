@@ -1,0 +1,11 @@
+{"@id":"#ordinal2548","symbol_ids":["#ordinal2548","NtUserGetPrecisionTouchPadConfiguration"]}
+{"@id":"#ordinal2591","symbol_ids":["#ordinal2591","NtUserSendInteractiveControlHapticsReport"]}
+{"@id":"?ECGetDBCSVector@@YAHPEAUtagED@@PEAUHDC__@@E@Z","symbol_ids":["?ECGetDBCSVector@@YAHPEAUtagED@@PEAUHDC__@@E@Z"]}
+{"@id":"?ECGetText@@YAKPEAUtagED@@KPEADH@Z","symbol_ids":["?ECGetText@@YAKPEAUtagED@@KPEADH@Z"]}
+{"@id":"?LBGetDC@@YAHPEAUtagLBIV@@@Z","symbol_ids":["?LBGetDC@@YAHPEAUtagLBIV@@@Z"]}
+{"@id":"?LinkTransaction@@YAXPEAUtagXACT_INFO@@@Z","symbol_ids":["?LinkTransaction@@YAXPEAUtagXACT_INFO@@@Z"]}
+{"@id":"?xxxCBSetDroppedSize@@YAXPEAUtagCBox@@PEAUtagRECT@@@Z","symbol_ids":["?xxxCBSetDroppedSize@@YAXPEAUtagCBox@@PEAUtagRECT@@@Z"]}
+{"@id":"CloseWindow","symbol_ids":["CloseWindow"]}
+{"@id":"ToAscii","symbol_ids":["ToAscii"]}
+{"@id":"__fnINOUTDRAG","symbol_ids":["__fnINOUTDRAG"]}
+{"@id":"__imp_load_PowerWriteDCValueIndex","symbol_ids":["__imp_load_PowerWriteDCValueIndex"]}

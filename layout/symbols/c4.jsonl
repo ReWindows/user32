@@ -1,0 +1,14 @@
+{"/rva":476144,"/size":496,"/vaddr":6442927088,"@id":"?ClRespRequestData@@YAHPEAUtagXACT_INFO@@I_J@Z"}
+{"/rva":340844,"/size":292,"/vaddr":6442791788,"@id":"?IsSeShutdownNameEnabled@@YAHXZ"}
+{"/rva":398340,"/size":224,"/vaddr":6442849284,"@id":"?MLReplaceSel@@YAXPEAUtagED@@PEAD@Z"}
+{"/rva":472340,"/size":508,"/vaddr":6442923284,"@id":"?ParseReasonCode@@YAHPEAGPEAK@Z"}
+{"/rva":153132,"/size":0,"/vaddr":6442604076,"@id":"?RegisterClassExWOWA@@YAGPEAUtagWNDCLASSEXA@@PEAUtagWOWCLS@@GKH@Z"}
+{"/rva":327568,"/size":152,"/vaddr":6442778512,"@id":"?xxxCBGetFocusHelper@@YAXPEAUtagCBox@@@Z"}
+{"/rva":4464,"/size":16,"/vaddr":6442455408,"@id":"CharUpperBuffWStub"}
+{"/rva":207584,"/size":0,"/vaddr":6442658528,"@id":"ChildWindowFromPointEx"}
+{"/rva":512080,"/size":32,"/vaddr":6442963024,"@id":"GetSendMessageReceiver"}
+{"/rva":210928,"/size":16,"/vaddr":6442661872,"@id":"RIMRemoveInputObserver"}
+{"/rva":646368,"/size":0,"/vaddr":6443097312,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-0"}
+{"/rva":178192,"/size":96,"/vaddr":6442629136,"@id":"__fnOUTLPTITLEBARINFOEX"}
+{"/rva":556960,"/size":0,"/vaddr":6443007904,"@id":"__imp_NtUserRealInternalGetMessage"}
+{"/rva":557296,"/size":0,"/vaddr":6443008240,"@id":"__imp_NtUserSoundSentry"}

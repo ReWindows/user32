@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":365332,"/size":228,"@id":"?ECCalcChangeSelection@@YAHPEAUtagED@@KKPEAUtagBLOCK@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150176,"/size":176,"@id":"FindWindowW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107664,"/size":160,"@id":"GetClassWord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209872,"/size":16,"@id":"InitializeGenericHidInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503296,"/size":16,"@id":"IsCharUpperW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210944,"/size":16,"@id":"NtRIMSetExtendedDeviceProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210640,"/size":16,"@id":"NtUserQueryBSDRWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159456,"/size":48,"@id":"ScrollDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165696,"/size":96,"@id":"__ClientImmProcessKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168160,"/size":128,"@id":"__ClientPrinterThunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155232,"/size":104,"@id":"__fnINOUTNCCALCSIZE"}
