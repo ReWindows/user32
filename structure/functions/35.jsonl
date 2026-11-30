@@ -1,8 +1,4 @@
-{"@id":"#ordinal2803","symbol_ids":["#ordinal2803","NtUserInjectTouchpadAction"]}
-{"@id":"?CliGetImeHotKeysFromRegistry@@YAHXZ","symbol_ids":["?CliGetImeHotKeysFromRegistry@@YAHXZ"]}
-{"@id":"?SLKillFocus@@YAXPEAUtagED@@PEAUHWND__@@@Z","symbol_ids":["?SLKillFocus@@YAXPEAUtagED@@PEAUHWND__@@@Z"]}
-{"@id":"GetWindowLongA$filt$0","symbol_ids":["GetWindowLongA$filt$0"]}
-{"@id":"NtUserSetProcessRestrictionExemption","symbol_ids":["NtUserSetProcessRestrictionExemption","SetProcessRestrictionExemption"]}
-{"@id":"PrivateExtractIconExW","symbol_ids":["PrivateExtractIconExW"]}
-{"@id":"User32InitializeImmEntryTable","symbol_ids":["User32InitializeImmEntryTable"]}
-{"@id":"__imp_load_PowerRegisterSuspendResumeNotification","symbol_ids":["__imp_load_PowerRegisterSuspendResumeNotification"]}
+{"@id":"IsCopyRectPresent","symbol_ids":["IsCopyRectPresent","IsEqualRectPresent","IsInflateRectPresent","IsIntersectRectPresent","IsIsRectEmptyPresent","IsOffsetRectPresent","IsPtInRectPresent","IsSetRectEmptyPresent","IsSetRectPresent","IsSubtractRectPresent","IsUnionRectPresent"]}
+{"@id":"RIMOnAsyncPnpWorkNotification","symbol_ids":["RIMOnAsyncPnpWorkNotification","RIMOnAsyncPnpWorkNotification_Forwarder"]}
+{"@id":"__imp_load_GetDC","symbol_ids":["__imp_load_GetDC"]}
+{"@id":"__imp_load_GetPropA","symbol_ids":["__imp_load_GetPropA"]}

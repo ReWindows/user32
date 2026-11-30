@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":473808,"/size":16,"@id":"#ordinal2703"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607808,"/size":64,"@id":"?AbandonEnumerateProc@@YAHPEAUHWND__@@_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654124,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_CadTest@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38272,"/size":896,"@id":"IsDialogMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":621744,"/size":144,"@id":"LoadKeyboardLayoutA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":658000,"/size":28,"@id":"_AdjustWindowRectEx$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14304,"/size":84,"@id":"IsCallMsgFilterAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50368,"/size":272,"@id":"IsDialogMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73120,"/size":272,"@id":"LoadKeyboardLayoutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21118,"/size":18,"@id":"__imp_load_CheckProcessForClipboardAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17083,"/size":18,"@id":"__imp_load_CountClipboardFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21136,"/size":139,"@id":"__imp_load_LoadRemoteFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17659,"/size":18,"@id":"__imp_load_TabbedTextOutW"}
