@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":32832,"/size":555,"@id":"?PrivateEnumProc@@YAHPEAUHINSTANCE__@@PEBG1_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166304,"/size":32,"@id":"DwmLockScreenUpdates"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141760,"/size":57,"@id":"QdcCompat::FindModeArrayEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8400,"/size":64,"@id":"RtlInitLargeAnsiString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97792,"/size":546,"@id":"?PrivateEnumProc@@YAHPEAUHINSTANCE__@@PEBG1_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185568,"/size":32,"@id":"DwmLockScreenUpdates"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155492,"/size":44,"@id":"QdcCompat::FindModeArrayEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183840,"/size":64,"@id":"RtlInitLargeAnsiString"}

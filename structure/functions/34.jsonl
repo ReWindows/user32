@@ -1,5 +1,5 @@
 {"@id":"#ordinal2592","symbol_ids":["#ordinal2592","NtUserSetInteractiveControlFocus"]}
-{"@id":"??_E?$CBaseLocalHook@$02@@MEAAPEAXI@Z","symbol_ids":["??_E?$CBaseLocalHook@$02@@MEAAPEAXI@Z","??_E?$CBaseLocalHook@$06@@MEAAPEAXI@Z","??_ECMouseHook@@UEAAPEAXI@Z","??_G?$CBaseLocalHook@$02@@MEAAPEAXI@Z","??_G?$CBaseLocalHook@$06@@MEAAPEAXI@Z","??_GCMouseHook@@UEAAPEAXI@Z"]}
+{"@id":"??_E?$CBaseLocalHook@$02@@MEAAPEAXI@Z","symbol_ids":["??_E?$CBaseLocalHook@$02@@MEAAPEAXI@Z","??_E?$CBaseLocalHook@$06@@MEAAPEAXI@Z","??_ECGetMessageHook@@UEAAPEAXI@Z","??_ECMouseHook@@UEAAPEAXI@Z","??_G?$CBaseLocalHook@$02@@MEAAPEAXI@Z","??_G?$CBaseLocalHook@$06@@MEAAPEAXI@Z","??_GCGetMessageHook@@UEAAPEAXI@Z","??_GCMouseHook@@UEAAPEAXI@Z"]}
 {"@id":"?ButtonWndProcA@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?ButtonWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"]}
 {"@id":"?GetParentDialog@@YAPEAUtagWND@@PEAU1@@Z","symbol_ids":["?GetParentDialog@@YAPEAUtagWND@@PEAU1@@Z"]}
 {"@id":"?HelpMenu@@YAIPEAUHWND__@@PEAUtagPOINT@@@Z","symbol_ids":["?HelpMenu@@YAIPEAUHWND__@@PEAUtagPOINT@@@Z"]}

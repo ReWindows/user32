@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":197216,"/size":16,"@id":"#ordinal2530"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157728,"/size":32,"@id":"#ordinal2587"}
-{"/cfg_edges":[],"/instructions":[],"/rva":291096,"/size":200,"@id":"?AllocGestureDataCopy@@YAPEAEPEAUHGESTUREINFO__@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493648,"/size":720,"@id":"?GetServerIMEKeyboardLayout@@YAKPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462048,"/size":16,"@id":"MITSynthesizeMouseInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196880,"/size":16,"@id":"NtUserShowWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197280,"/size":16,"@id":"NtUserWindowFromPhysicalPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80896,"/size":560,"@id":"_MapWindowPoints"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215616,"/size":16,"@id":"#ordinal2530"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148688,"/size":32,"@id":"#ordinal2587"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214736,"/size":16,"@id":"#ordinal2646"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312792,"/size":204,"@id":"?AllocGestureDataCopy@@YAPEAEPEAUHGESTUREINFO__@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512120,"/size":724,"@id":"?GetServerIMEKeyboardLayout@@YAKPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477248,"/size":16,"@id":"MITSynthesizeMouseInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215280,"/size":16,"@id":"NtUserShowWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215680,"/size":16,"@id":"NtUserWindowFromPhysicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44944,"/size":552,"@id":"_MapWindowPoints"}

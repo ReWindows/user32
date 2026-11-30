@@ -1,6 +1,7 @@
 {"@id":"#ordinal2572","symbol_ids":["#ordinal2572","IsCoreWindow"]}
 {"@id":"#ordinal2588","symbol_ids":["#ordinal2588","NtUserAcquireInteractiveControlBackgroundAccess"]}
 {"@id":"?FreeConversationResources@@YAXPEAUtagCONV_INFO@@@Z","symbol_ids":["?FreeConversationResources@@YAXPEAUtagCONV_INFO@@@Z"]}
+{"@id":"?InitWinpropManagerInSecondPhase@UserWindowPropMangerClassW@@AEAAXXZ","symbol_ids":["?InitWinpropManagerInSecondPhase@UserWindowPropMangerClassW@@AEAAXXZ","UserWindowPropMangerClassW::InitWinpropManagerInSecondPhase"]}
 {"@id":"?LBSetItemData@@YAHPEAUtagLBIV@@H_J@Z","symbol_ids":["?LBSetItemData@@YAHPEAUtagLBIV@@H_J@Z"]}
 {"@id":"EnumDesktopsA","symbol_ids":["EnumDesktopsA"]}
 {"@id":"IsVisible","symbol_ids":["IsVisible"]}

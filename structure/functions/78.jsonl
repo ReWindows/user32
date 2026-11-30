@@ -1,6 +1,6 @@
 {"@id":"#ordinal2556","symbol_ids":["#ordinal2556","NtUserSetActivationFilter"]}
+{"@id":"??1PerfRegion@InputTraceLogging@@QEAA@XZ","symbol_ids":["??1PerfRegion@InputTraceLogging@@QEAA@XZ"]}
 {"@id":"?ECIsCharNumeric@@YAHPEAUtagED@@K@Z","symbol_ids":["?ECIsCharNumeric@@YAHPEAUtagED@@K@Z"]}
-{"@id":"CategoryMaskFromEvent","symbol_ids":["CategoryMaskFromEvent"]}
 {"@id":"DestroyDCompositionHwndTarget","symbol_ids":["DestroyDCompositionHwndTarget","NtUserDestroyDCompositionHwndTarget"]}
 {"@id":"GetDpiForMonitorInternal","symbol_ids":["GetDpiForMonitorInternal"]}
 {"@id":"RealGetWindowClassW","symbol_ids":["RealGetWindowClassW"]}

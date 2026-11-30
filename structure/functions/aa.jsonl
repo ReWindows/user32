@@ -1,5 +1,5 @@
 {"@id":"#ordinal2595","symbol_ids":["#ordinal2595","NtUserSetProcessInteractionFlags"]}
-{"@id":"?GrowMem@@YAHPEAUtagLBIV@@H@Z","symbol_ids":["?GrowMem@@YAHPEAUtagLBIV@@H@Z"]}
+{"@id":"?GrowMem@@YAHPEAUtagLBIV@@H@Z","symbol_ids":["?GrowMem@@YAHPEAUtagLBIV@@H@Z","GrowMem"]}
 {"@id":"?SLSetSelection@@YAXPEAUtagED@@KK@Z","symbol_ids":["?SLSetSelection@@YAXPEAUtagED@@KK@Z"]}
 {"@id":"?SendMessageWorker@@YA_JPEAUtagWND@@I_K_JH@Z","symbol_ids":["?SendMessageWorker@@YA_JPEAUtagWND@@I_K_JH@Z","SendMessageWorker"]}
 {"@id":"GetUserObjectInformationW","symbol_ids":["GetUserObjectInformationW","NtUserGetObjectInformation"]}

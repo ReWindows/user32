@@ -1,4 +1,5 @@
 {"@id":"#ordinal2582","symbol_ids":["#ordinal2582","ScheduleDispatchNotification"]}
+{"@id":"#ordinal2642","symbol_ids":["#ordinal2642","NtUserForceWindowToDpiForTest"]}
 {"@id":"?LBGetSetItemHeightHandler@@YAHPEAUtagLBIV@@IHI@Z","symbol_ids":["?LBGetSetItemHeightHandler@@YAHPEAUtagLBIV@@IHI@Z"]}
 {"@id":"?MLMouseToIch@@YAKPEAUtagED@@PEAUHDC__@@PEAUtagPOINT@@PEAK@Z","symbol_ids":["?MLMouseToIch@@YAKPEAUtagED@@PEAUHDC__@@PEAUtagPOINT@@PEAK@Z"]}
 {"@id":"CreateCaret","symbol_ids":["CreateCaret","CreateCaretStub"]}

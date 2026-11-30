@@ -1,5 +1,7 @@
+{"@id":"??_H@YAXPEAX_K1P6APEAX0@Z@Z","symbol_ids":["??_H@YAXPEAX_K1P6APEAX0@Z@Z"]}
 {"@id":"?ECFindXORblks@@YAXPEAUtagBLOCK@@000@Z","symbol_ids":["?ECFindXORblks@@YAXPEAUtagBLOCK@@000@Z"]}
 {"@id":"?InitClsMenuNameA@@YAHPEAUtagCLSMENUNAME@@PEBDPEAU_IN_STRING@@@Z","symbol_ids":["?InitClsMenuNameA@@YAHPEAUtagCLSMENUNAME@@PEBDPEAU_IN_STRING@@@Z","InitClsMenuNameA"]}
+{"@id":"?begin@?$HashTable@_N@@QEAA?AUHashTableIter@1@XZ","symbol_ids":["?begin@?$HashTable@_N@@QEAA?AUHashTableIter@1@XZ"]}
 {"@id":"EnableSessionForMMCSS","symbol_ids":["EnableSessionForMMCSS"]}
 {"@id":"GetReasonTitleFromReasonCode","symbol_ids":["GetReasonTitleFromReasonCode"]}
 {"@id":"GetThreadDesktop","symbol_ids":["GetThreadDesktop","NtUserGetThreadDesktop"]}

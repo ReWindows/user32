@@ -1,7 +1,7 @@
 {"@id":"?RepaintButton@@YAXPEAUtagBUTN@@@Z","symbol_ids":["?RepaintButton@@YAXPEAUtagBUTN@@@Z","RepaintButton"]}
 {"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ","symbol_ids":["?StringCbPrintfW@@YAJPEAG_KPEBGZZ"]}
 {"@id":"?WOWCleanup@@YAHPEAXK@Z","symbol_ids":["?WOWCleanup@@YAHPEAXK@Z"]}
-{"@id":"?xxxMDINext@@YAXPEAUtagWND@@0H@Z","symbol_ids":["?xxxMDINext@@YAXPEAUtagWND@@0H@Z","xxxMDINext"]}
+{"@id":"?xxxMDINext@@YAXPEAUtagWND@@0H@Z","symbol_ids":["?xxxMDINext@@YAXPEAUtagWND@@0H@Z"]}
 {"@id":"CreateWindowExA","symbol_ids":["CreateWindowExA"]}
 {"@id":"EnableWindow","symbol_ids":["EnableWindow"]}
 {"@id":"EnumDisplaySettingsExW","symbol_ids":["EnumDisplaySettingsExW"]}

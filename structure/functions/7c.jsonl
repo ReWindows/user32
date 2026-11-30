@@ -1,9 +1,10 @@
 {"@id":"?CopyGestureInfoHandle@@YAHPEAUHGESTUREINFO__@@PEAPEAU1@@Z","symbol_ids":["?CopyGestureInfoHandle@@YAHPEAUHGESTUREINFO__@@PEAPEAU1@@Z"]}
 {"@id":"?ECGetEditDC@@YAPEAUHDC__@@PEAUtagED@@H@Z","symbol_ids":["?ECGetEditDC@@YAPEAUHDC__@@PEAUtagED@@H@Z"]}
+{"@id":"?GetUserWindowProp@UserWindowPropMangerClassW@@SAPEAXPEAUtagWND@@PEBG@Z","symbol_ids":["?GetUserWindowProp@UserWindowPropMangerClassW@@SAPEAXPEAUtagWND@@PEBG@Z","UserWindowPropMangerClassW::GetUserWindowProp"]}
 {"@id":"?IMEIndicatorGetMenuIDData@@YAHPEAIPEAK@Z","symbol_ids":["?IMEIndicatorGetMenuIDData@@YAHPEAIPEAK@Z"]}
 {"@id":"?ImeIsUsableContext@@YAHPEAUHWND__@@PEAUHIMC__@@@Z","symbol_ids":["?ImeIsUsableContext@@YAHPEAUHWND__@@PEAUHIMC__@@@Z"]}
 {"@id":"?LoadAcc@@YAPEAXPEAUHINSTANCE__@@PEAX@Z","symbol_ids":["?LoadAcc@@YAPEAXPEAUHINSTANCE__@@PEAX@Z"]}
-{"@id":"?Pel4Checked@@YAEPEAEI0@Z","symbol_ids":["?Pel4Checked@@YAEPEAEI0@Z"]}
+{"@id":"?SmartStretchDIBits@@YAHPEAUHDC__@@HHHHHHHHPEAXPEAUtagBITMAPINFO@@IK@Z","symbol_ids":["?SmartStretchDIBits@@YAHPEAUHDC__@@HHHHHHHHPEAXPEAUtagBITMAPINFO@@IK@Z","SmartStretchDIBits"]}
 {"@id":"?SpontaneousClientMessage@@YAHPEAUtagCL_CONV_INFO@@I_J@Z","symbol_ids":["?SpontaneousClientMessage@@YAHPEAUtagCL_CONV_INFO@@I_J@Z"]}
 {"@id":"MNLookUpItem","symbol_ids":["MNLookUpItem"]}
 {"@id":"NtUserRegisterTouchHitTestingWindow","symbol_ids":["NtUserRegisterTouchHitTestingWindow","RegisterTouchHitTestingWindow"]}

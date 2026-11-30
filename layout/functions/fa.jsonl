@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":193280,"/size":16,"@id":"#ordinal2704"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482460,"/size":32,"@id":"?AbandonTransaction@@YAXPEAUtagCONV_INFO@@PEAUtagXACT_INFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317920,"/size":532,"@id":"?UnlinkConvFromOthers@@YAXPEAUtagCONV_INFO@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128336,"/size":352,"@id":"GetPropW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133456,"/size":64,"@id":"__fnHkINLPMOUSEHOOKSTRUCTEX"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211648,"/size":16,"@id":"#ordinal2704"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498160,"/size":40,"@id":"?AbandonTransaction@@YAXPEAUtagCONV_INFO@@PEAUtagXACT_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117000,"/size":138,"@id":"?Insert@?$HashTable@PEAX@@QEAA_N_KPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340276,"/size":540,"@id":"?UnlinkConvFromOthers@@YAXPEAUtagCONV_INFO@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16640,"/size":384,"@id":"GetPropW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6752,"/size":64,"@id":"__fnHkINLPMOUSEHOOKSTRUCTEX"}

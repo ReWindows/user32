@@ -7,4 +7,4 @@
 {"@id":"DrawCaption$fin$0","symbol_ids":["DrawCaption$fin$0"]}
 {"@id":"GetClassInfoExA","symbol_ids":["GetClassInfoExA"]}
 {"@id":"GetSystemMetrics","symbol_ids":["GetSystemMetrics"]}
-{"@id":"_TlgDefineProvider_annotation__Tlgg_User32TraceLoggingProviderProv","symbol_ids":["_TlgDefineProvider_annotation__Tlgg_User32TraceLoggingProviderProv"]}
+{"@id":"_TlgDefineProvider_annotation__Tlgg_User32TraceLoggingProviderProv","symbol_ids":["_TlgDefineProvider_annotation__Tlgg_User32TraceLoggingProviderProv","_TlgDefineProvider_annotation__Tlgg_hInputTraceProviderProv","_TlgDefineProvider_annotation__Tlgg_hOCTLoggingProviderProv"]}

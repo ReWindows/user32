@@ -5,7 +5,7 @@
 {"@id":"?SLPasteText@@YAKPEAUtagED@@@Z","symbol_ids":["?SLPasteText@@YAKPEAUtagED@@@Z"]}
 {"@id":"?SendMessageFontToDescendants@@YAXPEAUtagWND@@PEAUHFONT__@@@Z","symbol_ids":["?SendMessageFontToDescendants@@YAXPEAUtagWND@@PEAUHFONT__@@@Z"]}
 {"@id":"?WOWFindResourceExWCover@@YAPEAXPEAXPEBG1G@Z","symbol_ids":["?WOWFindResourceExWCover@@YAPEAXPEAXPEBG1G@Z"]}
-{"@id":"?xxxRemoveDefaultButton@@YAXPEAUtagWND@@0@Z","symbol_ids":["?xxxRemoveDefaultButton@@YAXPEAUtagWND@@0@Z"]}
+{"@id":"?xxxRemoveDefaultButton@@YAXPEAUtagWND@@0@Z","symbol_ids":["?xxxRemoveDefaultButton@@YAXPEAUtagWND@@0@Z","xxxRemoveDefaultButton"]}
 {"@id":"CreateMenuFromResource","symbol_ids":["CreateMenuFromResource","LoadMenuIndirectA","LoadMenuIndirectW"]}
 {"@id":"DlgDirSelectExA","symbol_ids":["DlgDirSelectExA"]}
 {"@id":"GetProcessDpiAwarenessInternal","symbol_ids":["GetProcessDpiAwarenessInternal"]}

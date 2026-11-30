@@ -4,4 +4,5 @@
 {"@id":"MITSetInputDelegationMode","symbol_ids":["MITSetInputDelegationMode"]}
 {"@id":"NtUserRealWaitMessageEx","symbol_ids":["NtUserRealWaitMessageEx"]}
 {"@id":"UserRealizePalette","symbol_ids":["UserRealizePalette"]}
+{"@id":"`CopyDibHdr'::`1'::filt$1","symbol_ids":["`CopyDibHdr'::`1'::filt$1"]}
 {"@id":"`LoadCursorIconFromFileMap'::`1'::filt$1","symbol_ids":["`LoadCursorIconFromFileMap'::`1'::filt$1"]}

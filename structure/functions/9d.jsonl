@@ -4,6 +4,7 @@
 {"@id":"?GetMessageBoxFontForDpi@@YAPEAUHFONT__@@I@Z","symbol_ids":["?GetMessageBoxFontForDpi@@YAPEAUHFONT__@@I@Z"]}
 {"@id":"?IncGlobalAtomCount@@YAGG@Z","symbol_ids":["?IncGlobalAtomCount@@YAGG@Z"]}
 {"@id":"?InitLookaside@@YAJPEAU_LOOKASIDE@@KK@Z","symbol_ids":["?InitLookaside@@YAJPEAU_LOOKASIDE@@KK@Z","InitLookaside"]}
+{"@id":"?RemoveUserWindowProp@UserWindowPropMangerClassA@@SAPEAXPEAUtagWND@@PEBD@Z","symbol_ids":["?RemoveUserWindowProp@UserWindowPropMangerClassA@@SAPEAXPEAUtagWND@@PEBD@Z"]}
 {"@id":"?xxxSetISelBase@@YAXPEAUtagLBIV@@H@Z","symbol_ids":["?xxxSetISelBase@@YAXPEAUtagLBIV@@H@Z"]}
 {"@id":"GetDlgItem$filt$0","symbol_ids":["GetDlgItem$filt$0"]}
 {"@id":"GetUpdateRgn","symbol_ids":["GetUpdateRgn"]}

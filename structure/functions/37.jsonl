@@ -7,6 +7,5 @@
 {"@id":"GetWindowLongPtrW","symbol_ids":["GetWindowLongPtrW"]}
 {"@id":"LogicalToPhysicalPointForPerMonitorDPI","symbol_ids":["LogicalToPhysicalPointForPerMonitorDPI","NtUserLogicalToPerMonitorDPIPhysicalPoint"]}
 {"@id":"__ClientThreadSetup","symbol_ids":["__ClientThreadSetup"]}
-{"@id":"__fnINSTRINGNULL","symbol_ids":["__fnINSTRINGNULL"]}
 {"@id":"__fnINWPARAMDBCSCHAR","symbol_ids":["__fnINWPARAMDBCSCHAR"]}
 {"@id":"__imp_load_EdpGetClipboardAccessDeniedData","symbol_ids":["__imp_load_EdpGetClipboardAccessDeniedData"]}

@@ -6,6 +6,7 @@
 {"@id":"CreateDesktopW","symbol_ids":["CreateDesktopW"]}
 {"@id":"GetQueueStatus","symbol_ids":["GetQueueStatus"]}
 {"@id":"IsCharUpperA","symbol_ids":["IsCharUpperA","IsCharUpperAStub"]}
+{"@id":"NtSetPointerDeviceInputSpace","symbol_ids":["NtSetPointerDeviceInputSpace","SetPointerDeviceInputSpace"]}
 {"@id":"SetSystemCursor","symbol_ids":["SetSystemCursor"]}
 {"@id":"_AdjustWindowRectExForDpi","symbol_ids":["_AdjustWindowRectExForDpi"]}
 {"@id":"`SendRegisterMessageToClass'::`1'::filt$0","symbol_ids":["`SendRegisterMessageToClass'::`1'::filt$0"]}

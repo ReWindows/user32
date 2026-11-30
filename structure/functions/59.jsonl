@@ -5,7 +5,7 @@
 {"@id":"?MLInsertchLine@@YAHPEAUtagED@@KKH@Z","symbol_ids":["?MLInsertchLine@@YAHPEAUtagED@@KKH@Z"]}
 {"@id":"?ReaderMouseMove@@YAXPEAUtagWND@@PEAUtagREADERINFO@@_J@Z","symbol_ids":["?ReaderMouseMove@@YAXPEAUtagWND@@PEAUtagREADERINFO@@_J@Z"]}
 {"@id":"?xxxCBSetFontHandler@@YAXPEAUtagCBox@@PEAXH@Z","symbol_ids":["?xxxCBSetFontHandler@@YAXPEAUtagCBox@@PEAXH@Z"]}
-{"@id":"?xxxSetLBScrollParms@@YAHPEAUtagLBIV@@H@Z","symbol_ids":["?xxxSetLBScrollParms@@YAHPEAUtagLBIV@@H@Z"]}
+{"@id":"?xxxSetLBScrollParms@@YAHPEAUtagLBIV@@H@Z","symbol_ids":["?xxxSetLBScrollParms@@YAHPEAUtagLBIV@@H@Z","xxxSetLBScrollParms"]}
 {"@id":"FrostCrashedWindow","symbol_ids":["FrostCrashedWindow","NtUserFrostCrashedWindow"]}
 {"@id":"NtUserShutdownReasonDestroy","symbol_ids":["NtUserShutdownReasonDestroy","ShutdownBlockReasonDestroy"]}
 {"@id":"__imp_load_PowerSettingRegisterNotification","symbol_ids":["__imp_load_PowerSettingRegisterNotification"]}

@@ -2,7 +2,7 @@
 {"@id":"?CBNcCreateHandler@@YAJPEAUtagCBox@@PEAUtagWND@@@Z","symbol_ids":["?CBNcCreateHandler@@YAJPEAUtagCBox@@PEAUtagWND@@@Z"]}
 {"@id":"?LBTermDC@@YAXPEAUtagLBIV@@@Z","symbol_ids":["?LBTermDC@@YAXPEAUtagLBIV@@@Z"]}
 {"@id":"?TSFRangeFromEvent@@YAKKW4TSFLocality@@@Z","symbol_ids":["?TSFRangeFromEvent@@YAKKW4TSFLocality@@@Z","TSFRangeFromEvent"]}
-{"@id":"?xxxLBoxDoDeleteItems@@YAXPEAUtagLBIV@@@Z","symbol_ids":["?xxxLBoxDoDeleteItems@@YAXPEAUtagLBIV@@@Z"]}
+{"@id":"?xxxLBoxDoDeleteItems@@YAXPEAUtagLBIV@@@Z","symbol_ids":["?xxxLBoxDoDeleteItems@@YAXPEAUtagLBIV@@@Z","xxxLBoxDoDeleteItems"]}
 {"@id":"GetPrimaryMonitorWorkRect","symbol_ids":["GetPrimaryMonitorWorkRect"]}
 {"@id":"GetShellWindow","symbol_ids":["GetShellWindow"]}
 {"@id":"_AdjustWindowRectEx","symbol_ids":["_AdjustWindowRectEx"]}

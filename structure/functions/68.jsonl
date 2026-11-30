@@ -1,4 +1,5 @@
-{"@id":"?IsLocalHookInstalled@CLocalHookManager@@SA_NH@Z","symbol_ids":["?IsLocalHookInstalled@CLocalHookManager@@SA_NH@Z"]}
+{"@id":"?Cleanup@?$HashTable@_N@@QEAAXXZ","symbol_ids":["?Cleanup@?$HashTable@_N@@QEAAXXZ"]}
+{"@id":"?IsLocalHookInstalled@CLocalHookManager@@SA_NH@Z","symbol_ids":["?IsLocalHookInstalled@CLocalHookManager@@SA_NH@Z","CLocalHookManager::IsLocalHookInstalled"]}
 {"@id":"?MLIchToLine@@YAHPEAUtagED@@K@Z","symbol_ids":["?MLIchToLine@@YAHPEAUtagED@@K@Z"]}
 {"@id":"CloseWindowStation","symbol_ids":["CloseWindowStation","NtUserCloseWindowStation"]}
 {"@id":"GetInputState","symbol_ids":["GetInputState"]}

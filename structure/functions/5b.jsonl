@@ -5,5 +5,4 @@
 {"@id":"?ValidateHwndNoRip@@YAPEAUtagWND@@PEAUHWND__@@@Z","symbol_ids":["?ValidateHwndNoRip@@YAPEAUtagWND@@PEAUHWND__@@@Z"]}
 {"@id":"BroadcastSystemMessageExW","symbol_ids":["BroadcastSystemMessageExW"]}
 {"@id":"GetMonitorInfoA","symbol_ids":["GetMonitorInfoA"]}
-{"@id":"NtUserRemoveInjectionDevice","symbol_ids":["NtUserRemoveInjectionDevice","RemoveInjectionDevice"]}
 {"@id":"PostMessageW","symbol_ids":["PostMessageW"]}
