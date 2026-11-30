@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":440080,"/size":224,"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517632,"/size":176,"@id":"?fnINPAINTCLIPBRD@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436980,"/size":220,"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515616,"/size":176,"@id":"?fnINPAINTCLIPBRD@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104704,"/size":1480,"@id":"DefDlgProcWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186272,"/size":144,"@id":"DestroyReasons"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315984,"/size":160,"@id":"DialogBoxParamA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315344,"/size":160,"@id":"DialogBoxParamA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163552,"/size":48,"@id":"GetDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":92928,"/size":80,"@id":"GetDlgCtrlID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193760,"/size":16,"@id":"KillTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196176,"/size":16,"@id":"NtUserTrackPopupMenuEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214136,"/size":21,"@id":"RegisterDeviceNotificationW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213496,"/size":21,"@id":"RegisterDeviceNotificationW$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108720,"/size":176,"@id":"SystemParametersInfoForDpi"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164272,"/size":96,"@id":"__xxxClientCallDitThread"}

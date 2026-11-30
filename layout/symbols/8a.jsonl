@@ -1,6 +1,6 @@
-{"/rva":305520,"/size":132,"/vaddr":6442756464,"@id":"??$Write@U?$_tlgWrapSz@D@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@D@@@Z"}
-{"/rva":650536,"/size":0,"/vaddr":6443101480,"@id":"??_C@_19GPGAIFNL@?$AA?4?$AAi?$AAc?$AAo@"}
-{"/rva":496672,"/size":448,"/vaddr":6442947616,"@id":"CheckMenuRadioItem"}
+{"/rva":304880,"/size":132,"/vaddr":6442755824,"@id":"??$Write@U?$_tlgWrapSz@D@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@D@@@Z"}
+{"/rva":646440,"/size":0,"/vaddr":6443097384,"@id":"??_C@_19GPGAIFNL@?$AA?4?$AAi?$AAc?$AAo@"}
+{"/rva":494656,"/size":448,"/vaddr":6442945600,"@id":"CheckMenuRadioItem"}
 {"/rva":19184,"/size":224,"/vaddr":6442470128,"@id":"CsrBroadcastSystemMessageExW"}
 {"/procedure_size":25,"/rva":77036,"/size":25,"/vaddr":6442527980,"@id":"GetIcoCurHeight"}
 {"/rva":181456,"/size":32,"/vaddr":6442632400,"@id":"GetMessagePos"}
@@ -10,8 +10,8 @@
 {"/rva":9596,"/size":180,"/vaddr":6442460540,"@id":"RtlMBMessageWParamCharToWCS"}
 {"/rva":119104,"/size":160,"/vaddr":6442570048,"@id":"_GetMenuDefaultItem"}
 {"/procedure_size":244,"/rva":110512,"/size":244,"/vaddr":6442561456,"@id":"_GetWindowLong"}
-{"/rva":630344,"/size":0,"/vaddr":6443081288,"@id":"__imp_GetViewportOrgEx"}
-{"/rva":638272,"/size":0,"/vaddr":6443089216,"@id":"__imp_NtUserGetDisplayAutoRotationPreferencesByProcessId"}
-{"/rva":638016,"/size":0,"/vaddr":6443088960,"@id":"__imp_NtUserGetPointerInputTransform"}
-{"/rva":636256,"/size":0,"/vaddr":6443087200,"@id":"__imp_NtUserUnregisterUserApiHook"}
+{"/rva":626248,"/size":0,"/vaddr":6443077192,"@id":"__imp_GetViewportOrgEx"}
+{"/rva":634176,"/size":0,"/vaddr":6443085120,"@id":"__imp_NtUserGetDisplayAutoRotationPreferencesByProcessId"}
+{"/rva":633920,"/size":0,"/vaddr":6443084864,"@id":"__imp_NtUserGetPointerInputTransform"}
+{"/rva":632160,"/size":0,"/vaddr":6443083104,"@id":"__imp_NtUserUnregisterUserApiHook"}
 {"/rva":197693,"/size":18,"/vaddr":6442648637,"@id":"__imp_load_EdpGetAppLockerUniqueAppIdentifier"}

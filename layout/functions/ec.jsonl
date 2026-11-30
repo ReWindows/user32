@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":191008,"/size":16,"@id":"#ordinal2533"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62144,"/size":48,"@id":"?AddModuleReference@WindowServicesCommon@@YA_NP6AXPEAUHWND__@@@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421668,"/size":228,"@id":"?MLStripCrCrLf@@YAXPEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312160,"/size":32,"@id":"?ScrollBarWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453684,"/size":28,"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418020,"/size":228,"@id":"?MLStripCrCrLf@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311520,"/size":32,"@id":"?ScrollBarWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451156,"/size":28,"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191376,"/size":16,"@id":"DeleteMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192448,"/size":16,"@id":"GetKeyboardLayoutList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33904,"/size":272,"@id":"GetSystemMetricsForDpi"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193712,"/size":16,"@id":"IsTouchWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195840,"/size":16,"@id":"NtUserSetWindowPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":567712,"/size":28,"@id":"SetClipboardViewer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565696,"/size":28,"@id":"SetClipboardViewer"}

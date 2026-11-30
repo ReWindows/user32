@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":441480,"/size":92,"@id":"?GetLocal@?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUThreadLocalData@23@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438376,"/size":92,"@id":"?GetLocal@?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUThreadLocalData@23@_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34212,"/size":100,"@id":"?GetResizeBorderWidthForDpiWithAppCompat2@@YAHIK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81076,"/size":109,"@id":"?HowManyColors@@YAHPEFAUtagBITMAPINFOHEADER@@HPEAPEAEPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297296,"/size":48,"@id":"?IsPushButton@@YAIPEAUtagWND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405984,"/size":68,"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296656,"/size":48,"@id":"?IsPushButton@@YAIPEAUtagWND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443352,"/size":68,"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29904,"/size":160,"@id":"?RegisterService@@YAXHGPEAUHWND__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191024,"/size":16,"@id":"ChangeWindowMessageFilterEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191504,"/size":16,"@id":"DoSoundDisconnect"}
