@@ -1,9 +1,5 @@
-{"@id":"?Drop@tagMNIDROPTARGET@@UEAAJPEAUIDataObject@@KU_POINTL@@PEAK@Z","symbol_ids":["?Drop@tagMNIDROPTARGET@@UEAAJPEAUIDataObject@@KU_POINTL@@PEAK@Z"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
-{"@id":"?RealAdjustWindowRectEx@@YAHPEAUtagRECT@@KHK@Z","symbol_ids":["?RealAdjustWindowRectEx@@YAHPEAUtagRECT@@KHK@Z"]}
-{"@id":"?xxxLBoxCtlHScroll@@YAXPEAUtagLBIV@@HH@Z","symbol_ids":["?xxxLBoxCtlHScroll@@YAXPEAUtagLBIV@@HH@Z","xxxLBoxCtlHScroll"]}
-{"@id":"DdeCmpStringHandles","symbol_ids":["DdeCmpStringHandles"]}
-{"@id":"EnumPropsA","symbol_ids":["EnumPropsA"]}
-{"@id":"GetWindowRgnBox","symbol_ids":["GetWindowRgnBox"]}
-{"@id":"IsGUIThread","symbol_ids":["IsGUIThread"]}
-{"@id":"__CleanupClientWindowInfoAndFree","symbol_ids":["__CleanupClientWindowInfoAndFree"]}
+{"@id":"EnumPropsA","symbol_ids":["EnumPropsA","EnumPropsA_Forwarder"]}
+{"@id":"GetWindowRgnBox","symbol_ids":["GetWindowRgnBox","GetWindowRgnBox_Forwarder"]}
+{"@id":"IsGUIThread","symbol_ids":["IsGUIThread","IsGUIThread_Forwarder"]}
+{"@id":"IsSendEventMessagePresent","symbol_ids":["IsSendEventMessagePresent","IsSendNotifyMessageAPresent"]}
+{"@id":"__imp_load_SetDesktopColorTransform","symbol_ids":["__imp_load_SetDesktopColorTransform"]}

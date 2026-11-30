@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":476096,"/size":16,"@id":"#ordinal2703"}
-{"/cfg_edges":[],"/instructions":[],"/rva":635600,"/size":64,"@id":"?AbandonEnumerateProc@@YAHPEAUHWND__@@_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76896,"/size":880,"@id":"IsDialogMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":650208,"/size":144,"@id":"LoadKeyboardLayoutA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":618352,"/size":304,"@id":"WPP_SF_lddddddddddddddd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":664094,"/size":28,"@id":"_AdjustWindowRectEx$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14240,"/size":84,"@id":"IsCallMsgFilterAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41200,"/size":96,"@id":"IsDialogMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49792,"/size":80,"@id":"LoadKeyboardLayoutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21126,"/size":18,"@id":"__imp_load_CheckProcessForClipboardAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17019,"/size":18,"@id":"__imp_load_CountClipboardFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21144,"/size":139,"@id":"__imp_load_LoadRemoteFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17595,"/size":18,"@id":"__imp_load_TabbedTextOutW"}
