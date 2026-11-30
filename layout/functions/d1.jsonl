@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":513024,"/size":304,"@id":"ClRespPokeAck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513168,"/size":304,"@id":"ClRespPokeAck"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21232,"/size":160,"@id":"CreateIconFromResourceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200336,"/size":16,"@id":"GetCaretBlinkTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325104,"/size":32,"@id":"LookupIconIdFromDirectory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205088,"/size":16,"@id":"NtGdiDdDDISetVidPnSourceHwProtection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208224,"/size":16,"@id":"NtGdiPATHOBJ_bEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214224,"/size":16,"@id":"NtUserUpdateInstance"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522956,"/size":52,"@id":"UMHandleActiveEntryFromHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462080,"/size":248,"@id":"xxxLBoxDrawItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201056,"/size":16,"@id":"GetCaretBlinkTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325360,"/size":32,"@id":"LookupIconIdFromDirectory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205808,"/size":16,"@id":"NtGdiDdDDISetVidPnSourceHwProtection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208944,"/size":16,"@id":"NtGdiPATHOBJ_bEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214944,"/size":16,"@id":"NtUserUpdateInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523100,"/size":52,"@id":"UMHandleActiveEntryFromHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462256,"/size":248,"@id":"xxxLBoxDrawItem"}

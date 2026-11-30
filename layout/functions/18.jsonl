@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":159264,"/size":32,"@id":"#ordinal2577"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195520,"/size":16,"@id":"FindResourceExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204032,"/size":16,"@id":"NtGdiDdDDIInvalidateCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148976,"/size":80,"@id":"OpenDesktopW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29864,"/size":152,"@id":"_SetCursorIconData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159984,"/size":32,"@id":"#ordinal2577"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196240,"/size":16,"@id":"FindResourceExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204752,"/size":16,"@id":"NtGdiDdDDIInvalidateCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149696,"/size":80,"@id":"OpenDesktopW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30104,"/size":152,"@id":"_SetCursorIconData"}

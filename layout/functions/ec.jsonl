@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":209888,"/size":16,"@id":"#ordinal2533"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199440,"/size":16,"@id":"DeleteMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197856,"/size":16,"@id":"GetKeyboardLayoutList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212192,"/size":16,"@id":"IsTouchWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197024,"/size":16,"@id":"NtUserSetWindowPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510832,"/size":16,"@id":"RIMObserveNextInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422520,"/size":1000,"@id":"SLDrawLine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334404,"/size":36,"@id":"xxxCBGetTextHelper$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210608,"/size":16,"@id":"#ordinal2533"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200160,"/size":16,"@id":"DeleteMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198576,"/size":16,"@id":"GetKeyboardLayoutList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212912,"/size":16,"@id":"IsTouchWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197744,"/size":16,"@id":"NtUserSetWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510976,"/size":16,"@id":"RIMObserveNextInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422792,"/size":1000,"@id":"SLDrawLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334676,"/size":36,"@id":"xxxCBGetTextHelper$fin$0"}
