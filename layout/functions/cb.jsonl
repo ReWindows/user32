@@ -1,11 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":505792,"/size":144,"@id":"#ordinal2811"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160636,"/size":92,"@id":"?ComputeMaxTrackSize@@YA?AUtagSIZE@@UtagRECT@@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10728,"/size":188,"@id":"?ECGetControlBrush@@YAPEAUHBRUSH__@@PEAUtagED@@PEAUHDC__@@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":549208,"/size":464,"@id":"?HrToNtStatus@details@wil@@YAJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":576948,"/size":396,"@id":"?MDIActivateDlgInit@@YAXPEAUHWND__@@_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":632380,"/size":132,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_PackagedComElevationSupport@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":656560,"/size":45,"@id":"DispatchMessageWorker$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":644352,"/size":32,"@id":"GetKBCodePage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657290,"/size":21,"@id":"GetMenu$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79376,"/size":176,"@id":"GetWindowTextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":642492,"/size":83,"@id":"StringCopyWorkerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174640,"/size":272,"@id":"GetWindowTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24800,"/size":84,"@id":"IsAdjustWindowRectPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21412,"/size":18,"@id":"__imp_load_GetHimetricScaleFactorFromPixelLocation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9473,"/size":18,"@id":"__imp_load_GetWindowRgnEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23731,"/size":21,"@id":"__imp_load_MsgWaitForMultipleObjects"}

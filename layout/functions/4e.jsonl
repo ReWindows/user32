@@ -1,13 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":487968,"/size":48,"@id":"#ordinal2598"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346488,"/size":152,"@id":"?AddAccResource@@YAXPEAUHACCEL__@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146392,"/size":1180,"@id":"?BitmapFromDIB@@YAPEAUHBITMAP__@@HHGGIHHPEADKPEAUtagBITMAPINFO@@1PEAUHPALETTE__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":281512,"/size":408,"@id":"?DrawGrip@@YAHPEAUHDC__@@PEAUtagRECT@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465004,"/size":60,"@id":"?ECGetModKeys@@YAHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139228,"/size":975,"@id":"?GetBestImage@@YAIPEAUtagRESDIR@@IHHIH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526652,"/size":244,"@id":"?SLCalcXOffsetSpecial@@YAHPEAUtagED@@PEAUHDC__@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":622744,"/size":500,"@id":"?SvSpontAdvise@@YAHPEAUtagSVR_CONV_INFO@@_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189672,"/size":168,"@id":"?xxxRestoreDlgFocus@@YAHPEAUtagWND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470496,"/size":16,"@id":"DwmGetRemoteSessionOcclusionEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":486800,"/size":144,"@id":"GetPointerTouchpadInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657024,"/size":21,"@id":"GetWindowLongPtrW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655135,"/size":12,"@id":"memmove"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127504,"/size":256,"@id":"DwmGetRemoteSessionOcclusionEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23264,"/size":84,"@id":"IsNotifyWinEventPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17485,"/size":18,"@id":"__imp_load_EnableMouseInPointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33958,"/size":18,"@id":"__imp_load_GetPointerDeviceRects"}

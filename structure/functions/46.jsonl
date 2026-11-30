@@ -1,10 +1,4 @@
-{"@id":"?ApplyFunctionToObjects@@YAXKKP6AHPEAX@Z@Z","symbol_ids":["?ApplyFunctionToObjects@@YAXKKP6AHPEAX@Z@Z","ApplyFunctionToObjects"]}
-{"@id":"?GetAlignment@@YAGPEAUtagWND@@@Z","symbol_ids":["?GetAlignment@@YAGPEAUtagWND@@@Z"]}
-{"@id":"?InitOemXlateTables@@YAXXZ","symbol_ids":["?InitOemXlateTables@@YAXXZ"]}
-{"@id":"?Pel4Checked@@YAEPEAEI0PEAH@Z","symbol_ids":["?Pel4Checked@@YAEPEAEI0PEAH@Z"]}
-{"@id":"?RealMDIRedrawFrame@@YAXPEAUHWND__@@H@Z","symbol_ids":["?RealMDIRedrawFrame@@YAXPEAUHWND__@@H@Z"]}
-{"@id":"?RecordException@details@wil@@YAHJ@Z","symbol_ids":["?RecordException@details@wil@@YAHJ@Z"]}
-{"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@details@wil@@YAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z","symbol_ids":["?SubscribeFeatureStateCacheToConfigurationChanges@details@wil@@YAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z","wil::details::SubscribeFeatureStateCacheToConfigurationChanges"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_GatePerf@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_GatePerf@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
-{"@id":"TranslateMDISysAccel","symbol_ids":["TranslateMDISysAccel"]}
-{"@id":"WPP_SF_qDDDd","symbol_ids":["WPP_SF_qDDDd"]}
+{"@id":"IsDrawAnimatedRectsPresent","symbol_ids":["IsDrawAnimatedRectsPresent","IsDrawMenuBarPresent","IsDrawStateAPresent","IsDrawStateWPresent","IsDrawTextAPresent","IsDrawTextWPresent","IsEnableMouseInPointerPresent","IsExitWindowsExPresent","IsGetClipboardFormatNameAPresent","IsGetClipboardFormatNameWPresent","IsGetGuiResourcesPresent","IsGetTabbedTextExtentAPresent","IsGetTabbedTextExtentWPresent","IsGetWindowContextHelpIdPresent","IsGrayStringAPresent","IsGrayStringWPresent","IsMessageBeepPresent","IsRegisterClipboardFormatWPresent","IsRegisterDeviceNotificationAPresent","IsRegisterDeviceNotificationWPresent","IsSetProcessRestrictionExemptionPresent","IsSetWindowContextHelpIdPresent","IsShutdownBlockReasonCreatePresent","IsShutdownBlockReasonDestroyPresent","IsTabbedTextOutAPresent","IsTabbedTextOutWPresent","IsUnregisterDeviceNotificationPresent","IsWaitForInputIdlePresent","IsWinHelpAPresent","IsWinHelpWPresent","Ismouse_eventPresent"]}
+{"@id":"SetMenuDefaultItem","symbol_ids":["SetMenuDefaultItem","SetMenuDefaultItem_Forwarder"]}
+{"@id":"TranslateMDISysAccel","symbol_ids":["TranslateMDISysAccel","TranslateMDISysAccel_Forwarder"]}
+{"@id":"__imp_load_GetKeyNameTextW","symbol_ids":["__imp_load_GetKeyNameTextW"]}
