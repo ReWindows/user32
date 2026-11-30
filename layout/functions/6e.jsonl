@@ -1,9 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":469088,"/size":16,"@id":"#ordinal2512"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201256,"/size":160,"@id":"?FixupDlgLogFont@@YAHPEAUHDC__@@PEAUtagLOGFONTW@@PEAUDLGTEMPLATE2@@EPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457776,"/size":440,"@id":"?SLUndo@@YAHPEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448944,"/size":600,"@id":"GetScrollBarInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469744,"/size":16,"@id":"GetSystemDpiForProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451792,"/size":464,"@id":"GetWindowRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340112,"/size":176,"@id":"MapVirtualKeyExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472928,"/size":16,"@id":"NtUserSignalRedirectionStartComplete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655456,"/size":87,"@id":"_MonitorFromRect$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75424,"/size":96,"@id":"#ordinal2512"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62848,"/size":96,"@id":"GetScrollBarInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44160,"/size":96,"@id":"GetWindowRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28881,"/size":18,"@id":"__imp_load_RegisterClassW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26852,"/size":18,"@id":"__imp_load_SetWindowArrangement"}
