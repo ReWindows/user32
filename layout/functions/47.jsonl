@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":512300,"/size":532,"@id":"AddNextContiguousRectangle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200448,"/size":304,"@id":"DrawCommandRectangle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70736,"/size":444,"@id":"InitProcessGdiScaling"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403404,"/size":152,"@id":"MLLineLength"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215072,"/size":16,"@id":"NtUserPrintWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497280,"/size":96,"@id":"ScrollWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511840,"/size":112,"@id":"SetMenuItemInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205112,"/size":196,"@id":"xxxBNInitDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512492,"/size":532,"@id":"AddNextContiguousRectangle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200576,"/size":304,"@id":"DrawCommandRectangle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70848,"/size":444,"@id":"InitProcessGdiScaling"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403588,"/size":152,"@id":"MLLineLength"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215200,"/size":16,"@id":"NtUserPrintWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497472,"/size":96,"@id":"ScrollWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512032,"/size":112,"@id":"SetMenuItemInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205240,"/size":196,"@id":"xxxBNInitDC"}

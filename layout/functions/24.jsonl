@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":497008,"/size":48,"@id":"#ordinal2554"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213552,"/size":16,"@id":"GetInputLocaleInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308640,"/size":80,"@id":"GetPointerTouchInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63776,"/size":48,"@id":"IsDwmDependentMetric"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102640,"/size":36,"@id":"LoadCursorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460912,"/size":80,"@id":"OemToCharA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465640,"/size":72,"@id":"StaticNotifyParent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499952,"/size":16,"@id":"WOWCleanup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497200,"/size":48,"@id":"#ordinal2554"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213680,"/size":16,"@id":"GetInputLocaleInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308816,"/size":80,"@id":"GetPointerTouchInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63872,"/size":48,"@id":"IsDwmDependentMetric"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102752,"/size":36,"@id":"LoadCursorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461104,"/size":80,"@id":"OemToCharA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465832,"/size":72,"@id":"StaticNotifyParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500144,"/size":16,"@id":"WOWCleanup"}

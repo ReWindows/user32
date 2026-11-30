@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":174080,"/size":16,"@id":"#ordinal2515"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493344,"/size":96,"@id":"AdjustWindowRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208512,"/size":240,"@id":"CreateDesktopExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187808,"/size":48,"@id":"DialogBoxIndirectParamW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218976,"/size":41,"@id":"DispatchClientMessage$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218825,"/size":57,"@id":"MonitorFromWindow$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174208,"/size":16,"@id":"#ordinal2515"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493536,"/size":96,"@id":"AdjustWindowRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208640,"/size":240,"@id":"CreateDesktopExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187936,"/size":48,"@id":"DialogBoxIndirectParamW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219104,"/size":41,"@id":"DispatchClientMessage$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218953,"/size":57,"@id":"MonitorFromWindow$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44528,"/size":336,"@id":"SendMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188160,"/size":96,"@id":"__fnINDESTROYCLIPBRD"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157712,"/size":96,"@id":"__fnOPTOUTLPDWORDOPTOUTLPDWORD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188288,"/size":96,"@id":"__fnINDESTROYCLIPBRD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157824,"/size":96,"@id":"__fnOPTOUTLPDWORDOPTOUTLPDWORD"}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":109740,"/size":516,"@id":"CreateScreenBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328304,"/size":160,"@id":"DdeDisconnect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212784,"/size":16,"@id":"DestroyWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465440,"/size":16,"@id":"RIMSetTestModeStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501360,"/size":160,"@id":"__ClientLpkDrawTextEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502592,"/size":208,"@id":"__fnIMECONTROL"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505136,"/size":256,"@id":"__xxxClientCallPostPointerInputMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109852,"/size":516,"@id":"CreateScreenBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328480,"/size":160,"@id":"DdeDisconnect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212912,"/size":16,"@id":"DestroyWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465632,"/size":16,"@id":"RIMSetTestModeStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501552,"/size":160,"@id":"__ClientLpkDrawTextEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502784,"/size":208,"@id":"__fnIMECONTROL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505328,"/size":256,"@id":"__xxxClientCallPostPointerInputMessage"}

@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":5824,"/size":48,"@id":"#ordinal2526"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142784,"/size":304,"@id":"#ordinal2574"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493916,"/size":256,"@id":"GetClientKeyboardType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174128,"/size":16,"@id":"MITRegisterManipulationThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167876,"/size":60,"@id":"MonitorDpiFromDpiAwarenessContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326404,"/size":136,"@id":"xxxCBSetFontHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142896,"/size":304,"@id":"#ordinal2574"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494108,"/size":256,"@id":"GetClientKeyboardType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174256,"/size":16,"@id":"MITRegisterManipulationThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167988,"/size":60,"@id":"MonitorDpiFromDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326580,"/size":136,"@id":"xxxCBSetFontHandler"}

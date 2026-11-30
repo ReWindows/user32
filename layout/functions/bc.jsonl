@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":128800,"/size":864,"@id":"CalcWakeMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180720,"/size":32,"@id":"DefFrameProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436352,"/size":240,"@id":"DlgDirListA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400368,"/size":252,"@id":"SLPaint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183668,"/size":204,"@id":"SendMessageTimeoutWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73028,"/size":124,"@id":"StringCchPrintfW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158240,"/size":96,"@id":"__fnINOUTLPRECT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128912,"/size":864,"@id":"CalcWakeMask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180848,"/size":32,"@id":"DefFrameProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436528,"/size":240,"@id":"DlgDirListA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400552,"/size":252,"@id":"SLPaint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183796,"/size":204,"@id":"SendMessageTimeoutWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73140,"/size":124,"@id":"StringCchPrintfW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158352,"/size":96,"@id":"__fnINOUTLPRECT"}

@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":309200,"/size":240,"@id":"CreateDialogParamA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212768,"/size":16,"@id":"DestroyMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358704,"/size":104,"@id":"ECGetEditDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309376,"/size":240,"@id":"CreateDialogParamA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212896,"/size":16,"@id":"DestroyMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358880,"/size":104,"@id":"ECGetEditDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27904,"/size":128,"@id":"FocusSetIMCContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5184,"/size":80,"@id":"GetPointerInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214208,"/size":16,"@id":"GetWindowCompositionAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160112,"/size":112,"@id":"SendMessageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":111852,"/size":752,"@id":"SmartStretchDIBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168624,"/size":16,"@id":"VkKeyScanW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214336,"/size":16,"@id":"GetWindowCompositionAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160224,"/size":112,"@id":"SendMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111964,"/size":752,"@id":"SmartStretchDIBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168736,"/size":16,"@id":"VkKeyScanW"}

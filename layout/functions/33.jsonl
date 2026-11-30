@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":212608,"/size":16,"@id":"#ordinal2610"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518144,"/size":488,"@id":"AddPathEllipsis"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353400,"/size":40,"@id":"EcImeGetDocFeedMin"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157936,"/size":56,"@id":"GetMenuDefaultItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212736,"/size":16,"@id":"#ordinal2610"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518336,"/size":488,"@id":"AddPathEllipsis"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353576,"/size":40,"@id":"EcImeGetDocFeedMin"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158048,"/size":56,"@id":"GetMenuDefaultItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29568,"/size":416,"@id":"ImeSystemHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168736,"/size":64,"@id":"__delayLoadHelper2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180272,"/size":68,"@id":"xxxMNCanClose"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168848,"/size":64,"@id":"__delayLoadHelper2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180400,"/size":68,"@id":"xxxMNCanClose"}

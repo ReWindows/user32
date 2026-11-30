@@ -1,8 +1,8 @@
-{"/rva":446420,"/size":52,"/vaddr":6442897364,"@id":"ByteOutsetRect"}
-{"/rva":454648,"/size":272,"/vaddr":6442905592,"@id":"MonitorConv"}
-{"/rva":214624,"/size":16,"/vaddr":6442665568,"@id":"NtUserInteractiveControlQueryUsage"}
-{"/rva":149560,"/size":40,"/vaddr":6442600504,"@id":"SP_Reverse"}
-{"/rva":216368,"/size":16,"/vaddr":6442667312,"@id":"TrackMouseEvent"}
+{"/rva":446596,"/size":52,"/vaddr":6442897540,"@id":"ByteOutsetRect"}
+{"/rva":454840,"/size":272,"/vaddr":6442905784,"@id":"MonitorConv"}
+{"/rva":214752,"/size":16,"/vaddr":6442665696,"@id":"NtUserInteractiveControlQueryUsage"}
+{"/rva":149672,"/size":40,"/vaddr":6442600616,"@id":"SP_Reverse"}
+{"/rva":216496,"/size":16,"/vaddr":6442667440,"@id":"TrackMouseEvent"}
 {"/rva":31160,"/size":548,"/vaddr":6442482104,"@id":"_MonitorFromRect"}
-{"/rva":533888,"/size":0,"/vaddr":6442984832,"@id":"__imp_RtlCompareUnicodeString"}
-{"/rva":174208,"/size":16,"/vaddr":6442625152,"@id":"dummySendIMEMessageExAW"}
+{"/rva":533896,"/size":0,"/vaddr":6442984840,"@id":"__imp_RtlCompareUnicodeString"}
+{"/rva":174336,"/size":16,"/vaddr":6442625280,"@id":"dummySendIMEMessageExAW"}

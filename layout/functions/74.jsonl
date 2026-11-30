@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":494416,"/size":96,"@id":"GetProgmanWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137520,"/size":48,"@id":"IsRectEmpty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198964,"/size":228,"@id":"MB_FindDlgTemplateSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403556,"/size":212,"@id":"MLSetHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149856,"/size":208,"@id":"UnionRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345408,"/size":132,"@id":"_PrevControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209136,"/size":176,"@id":"fnHkINLPCWPRETSTRUCTA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":420352,"/size":148,"@id":"xxxLBShowHideScrollBars"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494608,"/size":96,"@id":"GetProgmanWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137632,"/size":48,"@id":"IsRectEmpty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199092,"/size":228,"@id":"MB_FindDlgTemplateSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403740,"/size":212,"@id":"MLSetHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149968,"/size":208,"@id":"UnionRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345584,"/size":132,"@id":"_PrevControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209264,"/size":176,"@id":"fnHkINLPCWPRETSTRUCTA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420528,"/size":148,"@id":"xxxLBShowHideScrollBars"}

@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":467648,"/size":428,"@id":"ClRespUnadviseAck"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410864,"/size":176,"@id":"InternalFreeDataHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444400,"/size":352,"@id":"MDIActivateDlgInit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72060,"/size":584,"@id":"ParseDpiAwarenessElement"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399556,"/size":660,"@id":"SLMouseToIch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55724,"/size":60,"@id":"SetValidatedThreadDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467840,"/size":428,"@id":"ClRespUnadviseAck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411040,"/size":176,"@id":"InternalFreeDataHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444576,"/size":352,"@id":"MDIActivateDlgInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72172,"/size":584,"@id":"ParseDpiAwarenessElement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399740,"/size":660,"@id":"SLMouseToIch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55820,"/size":60,"@id":"SetValidatedThreadDpiAwarenessContext"}
