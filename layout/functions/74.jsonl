@@ -1,6 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":83872,"/size":240,"@id":"IsRectEmpty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83120,"/size":256,"@id":"UnionRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181388,"/size":34,"@id":"__DllMainCRTStartup$filt$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160089,"/size":18,"@id":"__imp_load_LoadIconW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176946,"/size":139,"@id":"__imp_load_OpenInputDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180884,"/size":139,"@id":"__imp_load_RIMSetExtendedDeviceProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55404,"/size":212,"@id":"?CheckImageSize@@YAHPEFAUtagBITMAPINFOHEADER@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211484,"/size":32,"@id":"?Pel24Checked@@YAKPEAEI0PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195100,"/size":196,"@id":"?SendMessageTimeoutWorker@@YA_JPEAUHWND__@@I_K_JIIPEA_KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190368,"/size":245,"@id":"?StaticCallback@@YAHPEAUHDC__@@_J_KHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194288,"/size":151,"@id":"?fnEMSETSEL@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218843,"/size":21,"@id":"GetLastActivePopup$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514320,"/size":96,"@id":"GetProgmanWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144944,"/size":48,"@id":"IsRectEmpty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147520,"/size":208,"@id":"UnionRect"}

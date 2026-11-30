@@ -1,4 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":165558,"/size":18,"@id":"__imp_load_EnableScrollBar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175677,"/size":18,"@id":"__imp_load_RegisterClassExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168846,"/size":18,"@id":"__imp_load_RegisterNaturalInputHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169116,"/size":18,"@id":"__imp_load_UpdatePerUserSystemParameters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324176,"/size":176,"@id":"?ComboBoxWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6228,"/size":224,"@id":"?DT_BreakAWord@@YAPEBGPEAUHDC__@@PEBGHHIHPEAUDRAWTEXTDATA@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322320,"/size":32,"@id":"?GetTouchInputDataSize@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146080,"/size":706,"@id":"?RealSystemParametersInfoW@@YAHIIPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414708,"/size":240,"@id":"?SLSetFocus@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154308,"/size":92,"@id":"?UninitializeUMHandleList@@YAXPEAUtagUMHANDLELIST@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216140,"/size":157,"@id":"GetImageTuple"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531088,"/size":64,"@id":"GetWindowModuleFileName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346000,"/size":528,"@id":"UserLpkPSMTextOut"}
