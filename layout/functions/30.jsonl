@@ -1,1 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":26474,"/size":18,"@id":"__imp_load_SetWindowDisplayAffinity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470768,"/size":16,"@id":"#ordinal2670"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255656,"/size":104,"@id":"?BestSetLastDDEMLError@@YAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441832,"/size":296,"@id":"?ECPrevIch@@YAKPEAUtagED@@PEADK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465540,"/size":156,"@id":"?MLLineLength@@YAKPEAUtagED@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130288,"/size":56,"@id":"?ReadFilePtr@@YAHPEAU_FILEINFO@@PEAPEAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408432,"/size":112,"@id":"Logon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290448,"/size":224,"@id":"RealGetWindowClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61268,"/size":124,"@id":"RtlWCSMessageWParamCharToMB"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478992,"/size":228,"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache"}

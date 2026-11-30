@@ -1,4 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":63680,"/size":176,"@id":"GrayStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7580,"/size":18,"@id":"__imp_load_GetDlgItemInt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32745,"/size":139,"@id":"__imp_load_GetProcessDpiAwarenessInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6965,"/size":139,"@id":"__imp_load_MessageBoxTimeoutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614328,"/size":152,"@id":"?ClStartRequest@@YAHPEAUtagXACT_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554252,"/size":412,"@id":"?xxxLBSetCount@@YAHPEAUtagLBIV@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353056,"/size":32,"@id":"CharLowerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":649408,"/size":28,"@id":"DrawFrameControl$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":637008,"/size":96,"@id":"GrayStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473376,"/size":16,"@id":"NtRIMAreSiblingDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473600,"/size":16,"@id":"NtRIMQueryDevicePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479220,"/size":132,"@id":"wil_details_FeatureReporting_ReportUsageToService"}

@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":96080,"/size":96,"@id":"OpenWindowStationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108312,"/size":136,"@id":"__GSHandlerCheckCommon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27302,"/size":139,"@id":"__imp_load_GetPropW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29061,"/size":18,"@id":"__imp_load_GetWindowLongPtrW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18428,"/size":18,"@id":"__imp_load_RegisterSuspendResumeNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21000,"/size":18,"@id":"__imp_load_SetWindowCompositionAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218152,"/size":44,"@id":"?FixupCallbackPointers@@YAXPEAU_CAPTUREBUF@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325848,"/size":376,"@id":"?GetCursorHeight@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230752,"/size":76,"@id":"OpenWindowStationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":649879,"/size":87,"@id":"_MonitorFromRect$filt$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":648908,"/size":100,"@id":"__GSHandlerCheckCommon"}
