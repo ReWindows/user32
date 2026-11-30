@@ -1,3 +1,12 @@
-{"@id":"GetMenuItemID","symbol_ids":["GetMenuItemID","GetMenuItemID_Forwarder"]}
-{"@id":"__imp_load_RIMQueryDevicePath","symbol_ids":["__imp_load_RIMQueryDevicePath"]}
+{"@id":"?BNCalcRect@@YAXPEAUtagWND@@PEAUHDC__@@PEAUtagRECT@@HI@Z","symbol_ids":["?BNCalcRect@@YAXPEAUtagWND@@PEAUHDC__@@PEAUtagRECT@@HI@Z"]}
+{"@id":"?DbcsCombine@@YAGPEAUHWND__@@G@Z","symbol_ids":["?DbcsCombine@@YAGPEAUHWND__@@G@Z"]}
+{"@id":"?InitProcessDpiAwareness@@YAXXZ","symbol_ids":["?InitProcessDpiAwareness@@YAXXZ"]}
+{"@id":"?LBInitDC@@YAXPEAUtagLBIV@@@Z","symbol_ids":["?LBInitDC@@YAXPEAUtagLBIV@@@Z"]}
+{"@id":"BroadcastSystemMessageW","symbol_ids":["BroadcastSystemMessageW"]}
+{"@id":"Feature_UserModeMenus__private_IsEnabledFallback","symbol_ids":["Feature_UserModeMenus__private_IsEnabledFallback"]}
+{"@id":"GetMenuItemID","symbol_ids":["GetMenuItemID"]}
+{"@id":"MITSetLastInputRecipient","symbol_ids":["MITSetLastInputRecipient"]}
+{"@id":"RegisterPointerInputTarget","symbol_ids":["RegisterPointerInputTarget"]}
+{"@id":"SetTaskmanWindow","symbol_ids":["SetTaskmanWindow"]}
 {"@id":"_guard_dispatch_icall$thunk$10345483385596137414","symbol_ids":["_guard_dispatch_icall$thunk$10345483385596137414"]}
+{"@id":"`ConvertDIBIcon'::`1'::filt$1","symbol_ids":["`ConvertDIBIcon'::`1'::filt$1"]}

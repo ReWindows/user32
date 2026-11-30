@@ -1,7 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":39488,"/size":128,"@id":"DlgDirListW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33813,"/size":19,"@id":"__imp_load_EvaluateProximityToPolygon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12340,"/size":18,"@id":"__imp_load_GetLastInputInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20465,"/size":18,"@id":"__imp_load_GetPointerIdForPromotion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18133,"/size":18,"@id":"__imp_load_SetDoubleClickTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18151,"/size":18,"@id":"__imp_load_TrackMouseEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19953,"/size":18,"@id":"__imp_load_UnlockWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473664,"/size":16,"@id":"#ordinal2653"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509892,"/size":308,"@id":"?ECResultStrHandler@@YAHPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":688864,"/size":120,"@id":"?GetMenuOld@@YAPEAUHMENU__@@PEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614232,"/size":136,"@id":"?SetItemStateByIndex@Menus@@YA_NPEAUHMENU__@@II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60272,"/size":64,"@id":"?_BeginIfHookedUserApiHook@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573280,"/size":96,"@id":"DlgDirListW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215392,"/size":7760,"@id":"DrawTextExWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373376,"/size":80,"@id":"GetPointerTouchInfoHistory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":687968,"/size":112,"@id":"__xxxClientLoadUMenu"}

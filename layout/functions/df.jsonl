@@ -1,6 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":73648,"/size":112,"@id":"GetRawInputDeviceInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47120,"/size":96,"@id":"InvertRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67488,"/size":80,"@id":"SetCapture"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22127,"/size":18,"@id":"__imp_load_InflateRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33494,"/size":18,"@id":"__imp_load_InjectTouchInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27587,"/size":18,"@id":"__imp_load_LogicalToPhysicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289876,"/size":208,"@id":"?CallNaturalInputHandler@@YA_JPEAUHWND__@@I_K_JH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604380,"/size":188,"@id":"?DismissMenu@Menus@@YAXPEAUtagUMENUSTATE@@W4MenuDismissReason@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":631088,"/size":652,"@id":"?RealSetScrollInfo@@YAHPEAUHWND__@@HPEBUtagSCROLLINFO@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524916,"/size":132,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_09_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456764,"/size":232,"@id":"?SLPaste@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":689376,"/size":64,"@id":"BroadcastSystemMessageExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507388,"/size":158,"@id":"CallWin32uFunction<int __cdecl(enum GUI_SYSTEM_INFORMATION_CLASS,void *,unsigned long),&`SetGUISystemInformation'::`2'::exportName,enum GUI_SYSTEM_INFORMATION_CLASS,void *,unsigned long>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242192,"/size":336,"@id":"GetRawInputDeviceInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389840,"/size":60,"@id":"InvertRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20648,"/size":300,"@id":"LoadPreloadKeyboardLayouts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439888,"/size":24,"@id":"UnregisterTouchWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381872,"/size":88,"@id":"__fnHkINLPCBTACTIVATESTRUCT"}

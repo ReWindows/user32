@@ -1,7 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29208,"/size":84,"@id":"IsEnumDesktopsAPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8344,"/size":205,"@id":"IsLoadBitmapAPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6067,"/size":18,"@id":"__imp_load_CharToOemBuffW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28811,"/size":18,"@id":"__imp_load_GetClassInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34939,"/size":18,"@id":"__imp_load_InitializePointerDeviceInjection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22001,"/size":18,"@id":"__imp_load_SetRectEmpty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30276,"/size":18,"@id":"__imp_load_SwitchDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430208,"/size":32,"@id":"#ordinal2561"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471840,"/size":16,"@id":"#ordinal2708"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507904,"/size":16,"@id":"#ordinal2819"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294272,"/size":1088,"@id":"?BuildUserDefinedReasonArray@@YAHPEAU_REASONDATA@@PEAUHKEY__@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187364,"/size":1153,"@id":"?ECInsertText@@YAHPEAUtagED@@PEADPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542276,"/size":332,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UserModeMenus@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185440,"/size":64,"@id":"?IsInsideMessagePumpHook@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572788,"/size":236,"@id":"?xxxLbInsertFile@@YAHPEAUtagLBIV@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475152,"/size":16,"@id":"NtRIMObserveNextInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138656,"/size":112,"@id":"__ClientLoadMenu"}

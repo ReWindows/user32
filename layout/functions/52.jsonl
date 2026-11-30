@@ -1,4 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":40992,"/size":112,"@id":"GetNextDlgTabItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86832,"/size":112,"@id":"MapWindowPoints"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26584,"/size":18,"@id":"__imp_load_GetWindowTextA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24166,"/size":18,"@id":"__imp_load_MonitorFromWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504452,"/size":124,"@id":"?ExpandRectByNonClientSize@@YAXPEBUtagWND@@IPEAUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260804,"/size":244,"@id":"?SetLastDDEMLError@@YAXPEAUtagCL_INSTANCE_INFO@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135108,"/size":172,"@id":"?ShiftMenuIDs@@YAXPEAUtagWND@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157580,"/size":124,"@id":"?StringDuplicateW@@YAPEAGPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421620,"/size":2632,"@id":"?WndProcWorker@Control@Scrollbar@@YA_JPEAUtagWND@@I_K_JH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170016,"/size":120,"@id":"GetNextDlgTabItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250544,"/size":704,"@id":"MapWindowPoints"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475296,"/size":16,"@id":"NtRIMSetTestModeStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":687184,"/size":176,"@id":"__fnSENTDDEMSG"}

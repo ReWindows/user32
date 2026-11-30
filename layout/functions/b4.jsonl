@@ -1,1 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":13541,"/size":18,"@id":"__imp_load_LoadMenuIndirectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661028,"/size":148,"@id":"?CloseTransaction@@YAXPEAUtagCONV_INFO@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":638696,"/size":540,"@id":"?DrawSize@Scrollbar@@YAXPEAUtagWND@@PEAUHDC__@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208492,"/size":140,"@id":"?ECInvalidateClient@@YAXPEAUtagED@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510744,"/size":72,"@id":"?EcImeGetDocFeedMax@@YAKPEAUtagED@@PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":628220,"/size":208,"@id":"?IsActiveSessionCountLimited@@YA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552384,"/size":140,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_UxAccOptimization@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554732,"/size":120,"@id":"?TryGetPointer@SemaphoreValue@details_abi@wil@@SAJPEBGPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355612,"/size":196,"@id":"?UnInitDManipHook@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468880,"/size":152,"@id":"?xxxCBNcDestroyHandler@@YAXPEAUtagWND@@PEAUtagCBox@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601916,"/size":137,"@id":"Menus::HasAnotherMnemonicMatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":597716,"/size":233,"@id":"Menus::SetUAHItemMetrics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475424,"/size":16,"@id":"NtUserRegisterDManipHook"}
