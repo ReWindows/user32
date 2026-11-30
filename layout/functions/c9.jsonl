@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":214352,"/size":16,"@id":"#ordinal2538"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214304,"/size":16,"@id":"#ordinal2538"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111956,"/size":334,"@id":"?CliImmInitializeHotKeys@@YAXKPEAUHKL__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225056,"/size":28,"@id":"DefWindowProcA$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224864,"/size":28,"@id":"DefWindowProcA$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35328,"/size":32,"@id":"EnumDisplaySettingsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225179,"/size":21,"@id":"IsIconic$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559552,"/size":128,"@id":"SetUserObjectInformationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545536,"/size":20,"@id":"WINNLSGetEnableStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224987,"/size":21,"@id":"IsIconic$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559360,"/size":128,"@id":"SetUserObjectInformationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545344,"/size":20,"@id":"WINNLSGetEnableStatus"}

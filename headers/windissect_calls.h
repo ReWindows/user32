@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 329703837U || rva >= image_size) return nullptr;
+if (live_timestamp != 4020679463U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "462bde118d226b0e821384ccae0072703133fee263733567f3ae5fcb5b3e4dfc"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "8bd5191ad142a6e9f9648434fbbb14b0e2ff2fd7cf445d90f0791cbfc2d23805"; }
 
 // RVA 0x1618; ?CvtDec@@YAXHPEAPEAG@Z; PDB internal.
 inline void global_CvtDec(std::int32_t p0, void* p1) {
@@ -1520,3951 +1520,3951 @@ inline void global_ResetUserApiHook(void* p0) {
     return target(p0, p1);
 }
 
-// RVA 0x259D4; ?CreateAniIcon@@YAPEAUHICON__@@PEBGPEAGHPEAKHPEAPEAU1@K2K@Z; PDB internal.
+// RVA 0x259C4; ?CreateAniIcon@@YAPEAUHICON__@@PEBGPEAGHPEAKHPEAPEAU1@K2K@Z; PDB internal.
 [[nodiscard]] inline void* global_CreateAniIcon(const void* p0, void* p1, std::int32_t p2, void* p3, std::int32_t p4, void* p5, std::uint32_t p6, void* p7, std::uint32_t p8) {
     using Fn = void* (*)(const void*, void*, std::int32_t, void*, std::int32_t, void*, std::uint32_t, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x259D4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x259C4U)));
     return target(p0, p1, p2, p3, p4, p5, p6, p7, p8);
 }
 
-// RVA 0x25CE0; ?LazyInitClientDrawing@@YAHXZ; PDB internal.
+// RVA 0x25CD0; ?LazyInitClientDrawing@@YAHXZ; PDB internal.
 [[nodiscard]] inline std::int32_t global_LazyInitClientDrawing() {
     using Fn = std::int32_t (*)();
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x25CE0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x25CD0U)));
     return target();
 }
 
-// RVA 0x25EAC; ?InternalFindWindowExW@@YAPEAUHWND__@@PEAU1@0PEBG1K@Z; PDB internal.
+// RVA 0x25E9C; ?InternalFindWindowExW@@YAPEAUHWND__@@PEAU1@0PEBG1K@Z; PDB internal.
 [[nodiscard]] inline void* global_InternalFindWindowExW(void* p0, void* p1, const void* p2, const void* p3, std::uint32_t p4) {
     using Fn = void* (*)(void*, void*, const void*, const void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x25EACU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x25E9CU)));
     return target(p0, p1, p2, p3, p4);
 }
 
-// RVA 0x26384; ?IsMetaFile@@YAHPEAUHDC__@@@Z; PDB internal.
+// RVA 0x26374; ?IsMetaFile@@YAHPEAUHDC__@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_IsMetaFile(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x26384U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x26374U)));
     return target(p0);
 }
 
-// RVA 0x263B8; ?Convert1BppToMonoBitmap@@YAPEAUHBITMAP__@@PEAUHDC__@@PEAU1@@Z; PDB internal.
+// RVA 0x263A8; ?Convert1BppToMonoBitmap@@YAPEAUHBITMAP__@@PEAUHDC__@@PEAU1@@Z; PDB internal.
 [[nodiscard]] inline void* global_Convert1BppToMonoBitmap(void* p0, void* p1) {
     using Fn = void* (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x263B8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x263A8U)));
     return target(p0, p1);
 }
 
-// RVA 0x26794; ??$DisplayDelete@UDISPLAYCONFIG_PATH_INFO_INTERNAL@@@@YAXPEAUDISPLAYCONFIG_PATH_INFO_INTERNAL@@@Z; PDB internal.
+// RVA 0x26784; ??$DisplayDelete@UDISPLAYCONFIG_PATH_INFO_INTERNAL@@@@YAXPEAUDISPLAYCONFIG_PATH_INFO_INTERNAL@@@Z; PDB internal.
 inline void global_DisplayDelete_struct_DISPLAYCONFIG_PATH_INFO_INTERNAL(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x26794U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x26784U)));
     target(p0);
 }
 
-// RVA 0x26A88; ?UninitializeUMHandleList@@YAXPEAUtagUMHANDLELIST@@@Z; PDB internal.
+// RVA 0x26A78; ?UninitializeUMHandleList@@YAXPEAUtagUMHANDLELIST@@@Z; PDB internal.
 inline void global_UninitializeUMHandleList(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x26A88U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x26A78U)));
     target(p0);
 }
 
-// RVA 0x26BF0; ?InitializeClientWndInfo@ClientWindowInfoClass@@SA_NPEAUtagCLIENTWNDINFO@@@Z; PDB internal.
+// RVA 0x26BE0; ?InitializeClientWndInfo@ClientWindowInfoClass@@SA_NPEAUtagCLIENTWNDINFO@@@Z; PDB internal.
 [[nodiscard]] inline bool ClientWindowInfoClass_InitializeClientWndInfo(void* p0) {
     using Fn = bool (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x26BF0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x26BE0U)));
     return target(p0);
 }
 
-// RVA 0x26E00; ?Cleanup@?$HashTable@PEAX@@QEAAXXZ; PDB internal.
+// RVA 0x26DF0; ?Cleanup@?$HashTable@PEAX@@QEAAXXZ; PDB internal.
 inline void HashTable_void____Cleanup(void* self) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x26E00U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x26DF0U)));
     target(self);
 }
 
-// RVA 0x26E00; ?Cleanup@?$HashTable@_N@@QEAAXXZ; PDB internal.
+// RVA 0x26DF0; ?Cleanup@?$HashTable@_N@@QEAAXXZ; PDB internal.
 inline void HashTable_bool__Cleanup(void* self) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x26E00U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x26DF0U)));
     target(self);
 }
 
-// RVA 0x270D0; ?ChangeDispSettingsNotificationW@@YAXPEAU_UNICODE_STRING@@PEAU_devicemodeW@@KJ@Z; PDB internal.
+// RVA 0x270C0; ?ChangeDispSettingsNotificationW@@YAXPEAU_UNICODE_STRING@@PEAU_devicemodeW@@KJ@Z; PDB internal.
 inline void global_ChangeDispSettingsNotificationW(void* p0, void* p1, std::uint32_t p2, std::int32_t p3) {
     using Fn = void (*)(void*, void*, std::uint32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x270D0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x270C0U)));
     target(p0, p1, p2, p3);
 }
 
-// RVA 0x277C0; ?SP_GetFmtValue@@YAPEBDPEBDPEAH@Z; PDB internal.
+// RVA 0x277B0; ?SP_GetFmtValue@@YAPEBDPEBDPEAH@Z; PDB internal.
 [[nodiscard]] inline const void* global_SP_GetFmtValue(const void* p0, void* p1) {
     using Fn = const void* (*)(const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x277C0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x277B0U)));
     return target(p0, p1);
 }
 
-// RVA 0x277F0; ?SP_Reverse@@YAXPEAD0@Z; PDB internal.
+// RVA 0x277E0; ?SP_Reverse@@YAXPEAD0@Z; PDB internal.
 inline void global_SP_Reverse(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x277F0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x277E0U)));
     target(p0, p1);
 }
 
-// RVA 0x27894; ?InitializeUMHandleList@@YAJPEAUtagUMHANDLELIST@@@Z; PDB internal.
+// RVA 0x27884; ?InitializeUMHandleList@@YAJPEAUtagUMHANDLELIST@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_InitializeUMHandleList(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x27894U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x27884U)));
     return target(p0);
 }
 
-// RVA 0x279C8; ?LoadAcc@@YAPEAXPEAUHINSTANCE__@@PEAX@Z; PDB internal.
+// RVA 0x279B8; ?LoadAcc@@YAPEAXPEAUHINSTANCE__@@PEAX@Z; PDB internal.
 [[nodiscard]] inline void* global_LoadAcc(void* p0, void* p1) {
     using Fn = void* (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x279C8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x279B8U)));
     return target(p0, p1);
 }
 
-// RVA 0x27B7C; ?FindAccResource@@YAPEAPEAUtagACCELCACHE@@PEAUHACCEL__@@PEAX@Z; PDB internal.
+// RVA 0x27B6C; ?FindAccResource@@YAPEAPEAUtagACCELCACHE@@PEAUHACCEL__@@PEAX@Z; PDB internal.
 [[nodiscard]] inline void* global_FindAccResource(void* p0, void* p1) {
     using Fn = void* (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x27B7CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x27B6CU)));
     return target(p0, p1);
 }
 
-// RVA 0x27BB8; ?AddAccResource@@YAXPEAUHACCEL__@@PEAX@Z; PDB internal.
+// RVA 0x27BA8; ?AddAccResource@@YAXPEAUHACCEL__@@PEAX@Z; PDB internal.
 inline void global_AddAccResource(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x27BB8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x27BA8U)));
     target(p0, p1);
 }
 
-// RVA 0x28024; ?CreateDpiCursors@@YAXPEAUHICON__@@PEAUHINSTANCE__@@PEBGKKK@Z; PDB internal.
+// RVA 0x28014; ?CreateDpiCursors@@YAXPEAUHICON__@@PEAUHINSTANCE__@@PEBGKKK@Z; PDB internal.
 inline void global_CreateDpiCursors(void* p0, void* p1, const void* p2, std::uint32_t p3, std::uint32_t p4, std::uint32_t p5) {
     using Fn = void (*)(void*, void*, const void*, std::uint32_t, std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x28024U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x28014U)));
     target(p0, p1, p2, p3, p4, p5);
 }
 
-// RVA 0x28450; ?RealSetScrollInfo@@YAHPEAUHWND__@@HPEBUtagSCROLLINFO@@H@Z; PDB internal.
+// RVA 0x28440; ?RealSetScrollInfo@@YAHPEAUHWND__@@HPEBUtagSCROLLINFO@@H@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_RealSetScrollInfo(void* p0, std::int32_t p1, const void* p2, std::int32_t p3) {
     using Fn = std::int32_t (*)(void*, std::int32_t, const void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x28450U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x28440U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x284B0; ?CleanupPropListForWnd@UserWindowPropMangerClassW@@CA_NPEAUtagCLIENTWNDINFO@@@Z; PDB internal.
+// RVA 0x284A0; ?CleanupPropListForWnd@UserWindowPropMangerClassW@@CA_NPEAUtagCLIENTWNDINFO@@@Z; PDB internal.
 [[nodiscard]] inline bool UserWindowPropMangerClassW_CleanupPropListForWnd(void* p0) {
     using Fn = bool (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x284B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x284A0U)));
     return target(p0);
 }
 
-// RVA 0x287C0; ?RealSetWindowRgn@@YAHPEAUHWND__@@PEAUHRGN__@@H@Z; PDB internal.
+// RVA 0x287B0; ?RealSetWindowRgn@@YAHPEAUHWND__@@PEAUHRGN__@@H@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_RealSetWindowRgn(void* p0, void* p1, std::int32_t p2) {
     using Fn = std::int32_t (*)(void*, void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x287C0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x287B0U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x28A00; ?_EndDManipHook@@YAXXZ; PDB internal.
+// RVA 0x289F0; ?_EndDManipHook@@YAXXZ; PDB internal.
 inline void global__EndDManipHook() {
     using Fn = void (*)();
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x28A00U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x289F0U)));
     target();
 }
 
-// RVA 0x28AF0; ?ScaleDIB@@YAHPEAUtagBITMAPINFOHEADER@@PEAX01J@Z; PDB internal.
+// RVA 0x28AE0; ?ScaleDIB@@YAHPEAUtagBITMAPINFOHEADER@@PEAX01J@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ScaleDIB(void* p0, void* p1, void* p2, void* p3, std::int32_t p4) {
     using Fn = std::int32_t (*)(void*, void*, void*, void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x28AF0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x28AE0U)));
     return target(p0, p1, p2, p3, p4);
 }
 
-// RVA 0x28E6C; ?_SetWindowsHookEx@@YAPEAUHHOOK__@@PEAXPEAGKHP6A_JXZK@Z; PDB internal.
+// RVA 0x28E3C; ?_SetWindowsHookEx@@YAPEAUHHOOK__@@PEAXPEAGKHP6A_JXZK@Z; PDB internal.
 [[nodiscard]] inline void* global__SetWindowsHookEx(void* p0, void* p1, std::uint32_t p2, std::int32_t p3, void* p4, std::uint32_t p5) {
     using Fn = void* (*)(void*, void*, std::uint32_t, std::int32_t, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x28E6CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x28E3CU)));
     return target(p0, p1, p2, p3, p4, p5);
 }
 
-// RVA 0x28F08; ?InitWinpropManager@UserWindowPropMangerClassW@@SAXXZ; PDB internal.
+// RVA 0x28ED8; ?InitWinpropManager@UserWindowPropMangerClassW@@SAXXZ; PDB internal.
 inline void UserWindowPropMangerClassW_InitWinpropManager() {
     using Fn = void (*)();
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x28F08U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x28ED8U)));
     target();
 }
 
-// RVA 0x28F90; ?AddObserver@ClientWindowInfoClass@@SA_NAEBUClientWindowInfoObserver@1@@Z; PDB internal.
+// RVA 0x28F60; ?AddObserver@ClientWindowInfoClass@@SA_NAEBUClientWindowInfoObserver@1@@Z; PDB internal.
 [[nodiscard]] inline bool ClientWindowInfoClass_AddObserver(const void* p0) {
     using Fn = bool (*)(const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x28F90U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x28F60U)));
     return target(p0);
 }
 
-// RVA 0x2906C; ?Init@?$HashTable@_N@@QEAA_NXZ; PDB internal.
+// RVA 0x2903C; ?Init@?$HashTable@_N@@QEAA_NXZ; PDB internal.
 [[nodiscard]] inline bool HashTable_bool__Init(void* self) {
     using Fn = bool (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2906CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2903CU)));
     return target(self);
 }
 
-// RVA 0x29178; ?DestroyIMEUI@@YAXPEAUtagIMEUI@@@Z; PDB internal.
+// RVA 0x29148; ?DestroyIMEUI@@YAXPEAUtagIMEUI@@@Z; PDB internal.
 inline void global_DestroyIMEUI(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x29178U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x29148U)));
     target(p0);
 }
 
-// RVA 0x29320; ?PowerNotificationCallback@@YAKPEAXK0@Z; PDB internal.
+// RVA 0x292F0; ?PowerNotificationCallback@@YAKPEAXK0@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_PowerNotificationCallback(void* p0, std::uint32_t p1, void* p2) {
     using Fn = std::uint32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x29320U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x292F0U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x294D0; ?RealEnableScrollBar@@YAHPEAUHWND__@@II@Z; PDB internal.
+// RVA 0x294A0; ?RealEnableScrollBar@@YAHPEAUHWND__@@II@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_RealEnableScrollBar(void* p0, std::uint32_t p1, std::uint32_t p2) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x294D0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x294A0U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x29D2C; ?SP_ReverseW@@YAXPEAG0@Z; PDB internal.
+// RVA 0x29CFC; ?SP_ReverseW@@YAXPEAG0@Z; PDB internal.
 inline void global_SP_ReverseW(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x29D2CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x29CFCU)));
     target(p0, p1);
 }
 
-// RVA 0x29D54; ?SP_GetFmtValueW@@YAPEBGPEBGPEAH@Z; PDB internal.
+// RVA 0x29D24; ?SP_GetFmtValueW@@YAPEBGPEBGPEAH@Z; PDB internal.
 [[nodiscard]] inline const void* global_SP_GetFmtValueW(const void* p0, void* p1) {
     using Fn = const void* (*)(const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x29D54U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x29D24U)));
     return target(p0, p1);
 }
 
-// RVA 0x2A6A4; ?ClearUserApiHook@@YAHPEAUHINSTANCE__@@@Z; PDB internal.
+// RVA 0x2A674; ?ClearUserApiHook@@YAHPEAUHINSTANCE__@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ClearUserApiHook(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2A6A4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2A674U)));
     return target(p0);
 }
 
-// RVA 0x2A958; ?RegisterService@@YAXHGPEAUHWND__@@@Z; PDB internal.
+// RVA 0x2A928; ?RegisterService@@YAXHGPEAUHWND__@@@Z; PDB internal.
 inline void global_RegisterService(std::int32_t p0, std::uint16_t p1, void* p2) {
     using Fn = void (*)(std::int32_t, std::uint16_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2A958U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2A928U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x2A9F0; ?LocalToGlobalAtom@@YAGG@Z; PDB internal.
+// RVA 0x2A9C0; ?LocalToGlobalAtom@@YAGG@Z; PDB internal.
 [[nodiscard]] inline std::uint16_t global_LocalToGlobalAtom(std::uint16_t p0) {
     using Fn = std::uint16_t (*)(std::uint16_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2A9F0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2A9C0U)));
     return target(p0);
 }
 
-// RVA 0x2AA64; ?IncLocalAtomCount@@YAGG@Z; PDB internal.
+// RVA 0x2AA34; ?IncLocalAtomCount@@YAGG@Z; PDB internal.
 [[nodiscard]] inline std::uint16_t global_IncLocalAtomCount(std::uint16_t p0) {
     using Fn = std::uint16_t (*)(std::uint16_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2AA64U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2AA34U)));
     return target(p0);
 }
 
-// RVA 0x2AAD8; ?ValidateHSZ@@YAKPEAUHSZ__@@@Z; PDB internal.
+// RVA 0x2AAA8; ?ValidateHSZ@@YAKPEAUHSZ__@@@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_ValidateHSZ(void* p0) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2AAD8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2AAA8U)));
     return target(p0);
 }
 
-// RVA 0x2AB2C; ?InternalDdeCreateStringHandle@@YAPEAUHSZ__@@KPEAXH@Z; PDB internal.
+// RVA 0x2AAFC; ?InternalDdeCreateStringHandle@@YAPEAUHSZ__@@KPEAXH@Z; PDB internal.
 [[nodiscard]] inline void* global_InternalDdeCreateStringHandle(std::uint32_t p0, void* p1, std::int32_t p2) {
     using Fn = void* (*)(std::uint32_t, void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2AB2CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2AAFCU)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x2ABE8; ?ValidateInstance@@YAPEAUtagCL_INSTANCE_INFO@@PEAX@Z; PDB internal.
+// RVA 0x2ABB8; ?ValidateInstance@@YAPEAUtagCL_INSTANCE_INFO@@PEAX@Z; PDB internal.
 [[nodiscard]] inline void* global_ValidateInstance(void* p0) {
     using Fn = void* (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2ABE8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2ABB8U)));
     return target(p0);
 }
 
-// RVA 0x2B220; ?RealSystemParametersInfoForDpi@@YAHIIPEAXII@Z; PDB internal.
+// RVA 0x2B1F0; ?RealSystemParametersInfoForDpi@@YAHIIPEAXII@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_RealSystemParametersInfoForDpi(std::uint32_t p0, std::uint32_t p1, void* p2, std::uint32_t p3, std::uint32_t p4) {
     using Fn = std::int32_t (*)(std::uint32_t, std::uint32_t, void*, std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2B220U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2B1F0U)));
     return target(p0, p1, p2, p3, p4);
 }
 
-// RVA 0x2B57C; ?CreateLocalMemHandle@@YAPEAXPEAX@Z; PDB internal.
+// RVA 0x2B54C; ?CreateLocalMemHandle@@YAPEAXPEAX@Z; PDB internal.
 [[nodiscard]] inline void* global_CreateLocalMemHandle(void* p0) {
     using Fn = void* (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2B57CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2B54CU)));
     return target(p0);
 }
 
-// RVA 0x2B610; ?GetParentDialog@@YAPEAUtagWND@@PEAU1@@Z; PDB internal.
+// RVA 0x2B5E0; ?GetParentDialog@@YAPEAUtagWND@@PEAU1@@Z; PDB internal.
 [[nodiscard]] inline void* global_GetParentDialog(void* p0) {
     using Fn = void* (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2B610U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2B5E0U)));
     return target(p0);
 }
 
-// RVA 0x2B71C; ?CallWindowServiceCallback@@YAXPEAUHWND__@@@Z; PDB internal.
+// RVA 0x2B6EC; ?CallWindowServiceCallback@@YAXPEAUHWND__@@@Z; PDB internal.
 inline void global_CallWindowServiceCallback(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2B71CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2B6ECU)));
     target(p0);
 }
 
-// RVA 0x2B874; ?ClientEmptyClipboard@@YAXXZ; PDB internal.
+// RVA 0x2B844; ?ClientEmptyClipboard@@YAXXZ; PDB internal.
 inline void global_ClientEmptyClipboard() {
     using Fn = void (*)();
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2B874U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2B844U)));
     target();
 }
 
-// RVA 0x2B914; ?DeleteClientClipboardHandle@@YAHPEAU_HANDLENODE@@@Z; PDB internal.
+// RVA 0x2B8E4; ?DeleteClientClipboardHandle@@YAHPEAU_HANDLENODE@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_DeleteClientClipboardHandle(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2B914U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2B8E4U)));
     return target(p0);
 }
 
-// RVA 0x2B9B0; ?RealGetQueueStatus@@YAKI@Z; PDB internal.
+// RVA 0x2B980; ?RealGetQueueStatus@@YAKI@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_RealGetQueueStatus(std::uint32_t p0) {
+    using Fn = std::uint32_t (*)(std::uint32_t);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2B980U)));
+    return target(p0);
+}
+
+// RVA 0x2B9B0; ?AdjustQsBits@@YAKK@Z; PDB internal.
+[[nodiscard]] inline std::uint32_t global_AdjustQsBits(std::uint32_t p0) {
     using Fn = std::uint32_t (*)(std::uint32_t);
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2B9B0U)));
     return target(p0);
 }
 
-// RVA 0x2B9E0; ?AdjustQsBits@@YAKK@Z; PDB internal.
-[[nodiscard]] inline std::uint32_t global_AdjustQsBits(std::uint32_t p0) {
-    using Fn = std::uint32_t (*)(std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2B9E0U)));
-    return target(p0);
-}
-
-// RVA 0x2BABC; ?RegisterDeviceNotificationWorker@@YAPEAXPEAX0K@Z; PDB internal.
+// RVA 0x2BA8C; ?RegisterDeviceNotificationWorker@@YAPEAXPEAX0K@Z; PDB internal.
 [[nodiscard]] inline void* global_RegisterDeviceNotificationWorker(void* p0, void* p1, std::uint32_t p2) {
     using Fn = void* (*)(void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2BABCU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2BA8CU)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x2BB50; ?InsertIntoChain@?$CBaseLocalHook@$03@@UEAAXPEAXPEAPEAVILocalHook@@_N@Z; PDB internal.
+// RVA 0x2BB20; ?InsertIntoChain@?$CBaseLocalHook@$03@@UEAAXPEAXPEAPEAVILocalHook@@_N@Z; PDB internal.
 inline void CBaseLocalHook_4__InsertIntoChain(void* self, void* p0, void* p1, bool p2) {
     using Fn = void (*)(void*, void*, void*, bool);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2BB50U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2BB20U)));
     target(self, p0, p1, p2);
 }
 
-// RVA 0x2BF8C; ?ExitWindowsWorker@@YAHIH@Z; PDB internal.
+// RVA 0x2BF5C; ?ExitWindowsWorker@@YAHIH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ExitWindowsWorker(std::uint32_t p0, std::int32_t p1) {
     using Fn = std::int32_t (*)(std::uint32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2BF8CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2BF5CU)));
     return target(p0, p1);
 }
 
-// RVA 0x2C1D8; ?CommonCreateDesktop@@YAPEAUHDESK__@@PEAU_UNICODE_STRING@@0PEAU_devicemodeW@@KKPEAU_SECURITY_ATTRIBUTES@@K@Z; PDB internal.
+// RVA 0x2C1A8; ?CommonCreateDesktop@@YAPEAUHDESK__@@PEAU_UNICODE_STRING@@0PEAU_devicemodeW@@KKPEAU_SECURITY_ATTRIBUTES@@K@Z; PDB internal.
 [[nodiscard]] inline void* global_CommonCreateDesktop(void* p0, void* p1, void* p2, std::uint32_t p3, std::uint32_t p4, void* p5, std::uint32_t p6) {
     using Fn = void* (*)(void*, void*, void*, std::uint32_t, std::uint32_t, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2C1D8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2C1A8U)));
     return target(p0, p1, p2, p3, p4, p5, p6);
 }
 
-// RVA 0x2C3A0; ?IncGlobalAtomCount@@YAGG@Z; PDB internal.
+// RVA 0x2C370; ?IncGlobalAtomCount@@YAGG@Z; PDB internal.
 [[nodiscard]] inline std::uint16_t global_IncGlobalAtomCount(std::uint16_t p0) {
     using Fn = std::uint16_t (*)(std::uint16_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2C3A0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2C370U)));
     return target(p0);
 }
 
-// RVA 0x2C4A8; ?GetRegistryKeyWtoIValue@@YAKPEAG0@Z; PDB internal.
+// RVA 0x2C478; ?GetRegistryKeyWtoIValue@@YAKPEAG0@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_GetRegistryKeyWtoIValue(void* p0, void* p1) {
     using Fn = std::uint32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2C4A8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2C478U)));
     return target(p0, p1);
 }
 
-// RVA 0x2CA3C; ?InitializeCsrUserPfn@@YAHXZ; PDB internal.
+// RVA 0x2CA0C; ?InitializeCsrUserPfn@@YAHXZ; PDB internal.
 [[nodiscard]] inline std::int32_t global_InitializeCsrUserPfn() {
     using Fn = std::int32_t (*)();
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2CA3CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2CA0CU)));
     return target();
 }
 
-// RVA 0x2CEB0; ?GetHookType@?$CBaseLocalHook@$02@@UEBAIXZ; PDB internal.
+// RVA 0x2CE80; ?GetHookType@?$CBaseLocalHook@$02@@UEBAIXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t CBaseLocalHook_3__GetHookType(const void* self) {
     using Fn = std::uint32_t (*)(const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2CEB0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2CE80U)));
     return target(self);
 }
 
-// RVA 0x2CEB0; ?GetHookType@?$CBaseLocalHook@$03@@UEBAIXZ; PDB internal.
+// RVA 0x2CE80; ?GetHookType@?$CBaseLocalHook@$03@@UEBAIXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t CBaseLocalHook_4__GetHookType(const void* self) {
     using Fn = std::uint32_t (*)(const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2CEB0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2CE80U)));
     return target(self);
 }
 
-// RVA 0x2CEB0; ?GetHookType@?$CBaseLocalHook@$06@@UEBAIXZ; PDB internal.
+// RVA 0x2CE80; ?GetHookType@?$CBaseLocalHook@$06@@UEBAIXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t CBaseLocalHook_7__GetHookType(const void* self) {
     using Fn = std::uint32_t (*)(const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2CEB0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2CE80U)));
     return target(self);
 }
 
-// RVA 0x2CEC0; ?GetNextHook@?$CBaseLocalHook@$02@@UEBAPEAVILocalHook@@XZ; PDB internal.
+// RVA 0x2CE90; ?GetNextHook@?$CBaseLocalHook@$02@@UEBAPEAVILocalHook@@XZ; PDB internal.
 [[nodiscard]] inline void* CBaseLocalHook_3__GetNextHook(const void* self) {
     using Fn = void* (*)(const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2CEC0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2CE90U)));
     return target(self);
 }
 
-// RVA 0x2CEC0; ?GetNextHook@?$CBaseLocalHook@$03@@UEBAPEAVILocalHook@@XZ; PDB internal.
+// RVA 0x2CE90; ?GetNextHook@?$CBaseLocalHook@$03@@UEBAPEAVILocalHook@@XZ; PDB internal.
 [[nodiscard]] inline void* CBaseLocalHook_4__GetNextHook(const void* self) {
     using Fn = void* (*)(const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2CEC0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2CE90U)));
     return target(self);
 }
 
-// RVA 0x2CEC0; ?GetNextHook@?$CBaseLocalHook@$06@@UEBAPEAVILocalHook@@XZ; PDB internal.
+// RVA 0x2CE90; ?GetNextHook@?$CBaseLocalHook@$06@@UEBAPEAVILocalHook@@XZ; PDB internal.
 [[nodiscard]] inline void* CBaseLocalHook_7__GetNextHook(const void* self) {
     using Fn = void* (*)(const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2CEC0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2CE90U)));
     return target(self);
 }
 
-// RVA 0x2CEF0; ?DefaultPreDispatchProc@@YAHPEAUtagMSG@@PEA_JPEAPEAX@Z; PE export.
+// RVA 0x2CEC0; ?DefaultPreDispatchProc@@YAHPEAUtagMSG@@PEA_JPEAPEAX@Z; PE export.
 [[nodiscard]] inline std::int32_t global_DefaultPreDispatchProc(void* p0, void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2CEF0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2CEC0U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x2CF40; ?AddRef@tagMNIDROPTARGET@@UEAAKXZ; PDB internal.
+// RVA 0x2CF10; ?AddRef@tagMNIDROPTARGET@@UEAAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t tagMNIDROPTARGET_AddRef(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2CF40U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2CF10U)));
     return target(self);
 }
 
-// RVA 0x2CF50; ?dummyCtfImmTIMActivate@@YAJPEAUHKL__@@K@Z; PDB internal.
+// RVA 0x2CF20; ?dummyCtfImmTIMActivate@@YAJPEAUHKL__@@K@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_dummyCtfImmTIMActivate(void* p0, std::uint32_t p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2CF50U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2CF20U)));
     return target(p0, p1);
 }
 
-// RVA 0x2CF80; ?CreateScreenBitmap@@YAPEAUHBITMAP__@@HHIIPEADPEAH@Z; PDB internal.
+// RVA 0x2CF50; ?CreateScreenBitmap@@YAPEAUHBITMAP__@@HHIIPEADPEAH@Z; PDB internal.
 [[nodiscard]] inline void* global_CreateScreenBitmap(std::int32_t p0, std::int32_t p1, std::uint32_t p2, std::uint32_t p3, void* p4, void* p5) {
     using Fn = void* (*)(std::int32_t, std::int32_t, std::uint32_t, std::uint32_t, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2CF80U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2CF50U)));
     return target(p0, p1, p2, p3, p4, p5);
 }
 
-// RVA 0x2DE70; ?xxxMDIDestroy@@YAXPEAUtagWND@@PEAUHWND__@@@Z; PDB internal.
+// RVA 0x2DE40; ?xxxMDIDestroy@@YAXPEAUtagWND@@PEAUHWND__@@@Z; PDB internal.
 inline void global_xxxMDIDestroy(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2DE70U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2DE40U)));
     target(p0, p1);
 }
 
-// RVA 0x2DF34; ?ModifyMenuItem@@YAXPEAUtagWND@@@Z; PDB internal.
+// RVA 0x2DF04; ?ModifyMenuItem@@YAXPEAUtagWND@@@Z; PDB internal.
 inline void global_ModifyMenuItem(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2DF34U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2DF04U)));
     target(p0);
 }
 
-// RVA 0x2E1E4; ?ChildMinMaxInfo@@YAXPEAUtagWND@@PEAUtagMINMAXINFO@@@Z; PDB internal.
+// RVA 0x2E1B4; ?ChildMinMaxInfo@@YAXPEAUtagWND@@PEAUtagMINMAXINFO@@@Z; PDB internal.
 inline void global_ChildMinMaxInfo(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2E1E4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2E1B4U)));
     target(p0, p1);
 }
 
-// RVA 0x2E274; ?xxxChildResize@@YAXPEAUtagWND@@I@Z; PDB internal.
+// RVA 0x2E244; ?xxxChildResize@@YAXPEAUtagWND@@I@Z; PDB internal.
 inline void global_xxxChildResize(void* p0, std::uint32_t p1) {
     using Fn = void (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2E274U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2E244U)));
     target(p0, p1);
 }
 
-// RVA 0x2E8F4; ?RecalculateScrollRanges@@YAXPEAUtagWND@@H@Z; PDB internal.
+// RVA 0x2E8C4; ?RecalculateScrollRanges@@YAXPEAUtagWND@@H@Z; PDB internal.
 inline void global_RecalculateScrollRanges(void* p0, std::int32_t p1) {
     using Fn = void (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2E8F4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2E8C4U)));
     target(p0, p1);
 }
 
-// RVA 0x2E938; ?MDISetMenu@@YAPEAUHMENU__@@PEAUtagWND@@HPEAU1@1@Z; PDB internal.
+// RVA 0x2E908; ?MDISetMenu@@YAPEAUHMENU__@@PEAUtagWND@@HPEAU1@1@Z; PDB internal.
 [[nodiscard]] inline void* global_MDISetMenu(void* p0, std::int32_t p1, void* p2, void* p3) {
     using Fn = void* (*)(void*, std::int32_t, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2E938U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2E908U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x2EB58; ?FindPwndChild@@YAPEAUtagWND@@PEAU1@I@Z; PDB internal.
+// RVA 0x2EB28; ?FindPwndChild@@YAPEAUtagWND@@PEAU1@I@Z; PDB internal.
 [[nodiscard]] inline void* global_FindPwndChild(void* p0, std::uint32_t p1) {
     using Fn = void* (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2EB58U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2EB28U)));
     return target(p0, p1);
 }
 
-// RVA 0x2EB94; ?SwitchWindowsMenus@@YAHPEAUHMENU__@@00@Z; PDB internal.
+// RVA 0x2EB64; ?SwitchWindowsMenus@@YAHPEAUHMENU__@@00@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_SwitchWindowsMenus(void* p0, void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2EB94U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2EB64U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x2EC20; ?ShiftMenuIDs@@YAXPEAUtagWND@@0@Z; PDB internal.
+// RVA 0x2EBF0; ?ShiftMenuIDs@@YAXPEAUtagWND@@0@Z; PDB internal.
 inline void global_ShiftMenuIDs(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2EC20U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2EBF0U)));
     target(p0, p1);
 }
 
-// RVA 0x2ECD4; ?xxxMDIActivate@@YAXPEAUtagWND@@0@Z; PDB internal.
+// RVA 0x2ECA4; ?xxxMDIActivate@@YAXPEAUtagWND@@0@Z; PDB internal.
 inline void global_xxxMDIActivate(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2ECD4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2ECA4U)));
     target(p0, p1);
 }
 
-// RVA 0x2EE38; ?AppendToWindowsMenu@@YAHPEAUtagWND@@0@Z; PDB internal.
+// RVA 0x2EE08; ?AppendToWindowsMenu@@YAHPEAUtagWND@@0@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_AppendToWindowsMenu(void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2EE38U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2EE08U)));
     return target(p0, p1);
 }
 
-// RVA 0x2EF68; ?MakeMenuItem@@YAXPEAGIPEAUtagWND@@@Z; PDB internal.
+// RVA 0x2EF38; ?MakeMenuItem@@YAXPEAGIPEAUtagWND@@@Z; PDB internal.
 inline void global_MakeMenuItem(void* p0, std::uint32_t p1, void* p2) {
     using Fn = void (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2EF68U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2EF38U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x2F074; ?MDIAddSysMenu@@YAHPEAUHMENU__@@PEAUHWND__@@@Z; PDB internal.
+// RVA 0x2F044; ?MDIAddSysMenu@@YAHPEAUHMENU__@@PEAUHWND__@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_MDIAddSysMenu(void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2F074U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2F044U)));
     return target(p0, p1);
 }
 
-// RVA 0x2F278; ?MDIRedrawFrame@@YAXPEAUHWND__@@H@Z; PDB internal.
+// RVA 0x2F248; ?MDIRedrawFrame@@YAXPEAUHWND__@@H@Z; PDB internal.
 inline void global_MDIRedrawFrame(void* p0, std::int32_t p1) {
     using Fn = void (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2F278U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2F248U)));
     target(p0, p1);
 }
 
-// RVA 0x2F2E0; ?ClearWindowState@@YAXPEAUtagWND@@I@Z; PDB internal.
+// RVA 0x2F2B0; ?ClearWindowState@@YAXPEAUtagWND@@I@Z; PDB internal.
 inline void global_ClearWindowState(void* p0, std::uint32_t p1) {
     using Fn = void (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2F2E0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2F2B0U)));
     target(p0, p1);
 }
 
-// RVA 0x2F354; ?MDIRemoveSysMenu@@YAHPEAUHMENU__@@PEAUHWND__@@@Z; PDB internal.
+// RVA 0x2F324; ?MDIRemoveSysMenu@@YAHPEAUHMENU__@@PEAUHWND__@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_MDIRemoveSysMenu(void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2F354U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2F324U)));
     return target(p0, p1);
 }
 
-// RVA 0x2F3A0; ?xxxSetFrameTitle@@YAXPEAUtagWND@@0PEAG@Z; PDB internal.
+// RVA 0x2F370; ?xxxSetFrameTitle@@YAXPEAUtagWND@@0PEAG@Z; PDB internal.
 inline void global_xxxSetFrameTitle(void* p0, void* p1, void* p2) {
     using Fn = void (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2F3A0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2F370U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x2F528; ?_DefSetText@@YAHPEAUHWND__@@PEBGH@Z; PDB internal.
+// RVA 0x2F4F8; ?_DefSetText@@YAHPEAUHWND__@@PEBGH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global__DefSetText(void* p0, const void* p1, std::int32_t p2) {
     using Fn = std::int32_t (*)(void*, const void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2F528U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2F4F8U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x2F7E0; ?xxxStaticPaint@@YAXPEAUtagSTAT@@PEAUHDC__@@H@Z; PDB internal.
+// RVA 0x2F7B0; ?xxxStaticPaint@@YAXPEAUtagSTAT@@PEAUHDC__@@H@Z; PDB internal.
 inline void global_xxxStaticPaint(void* p0, void* p1, std::int32_t p2) {
     using Fn = void (*)(void*, void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2F7E0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2F7B0U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x2FA0C; ?PaintRect@@YAHPEAUHWND__@@0PEAUHDC__@@PEAUHBRUSH__@@PEAUtagRECT@@@Z; PDB internal.
+// RVA 0x2F9DC; ?PaintRect@@YAHPEAUHWND__@@0PEAUHDC__@@PEAUHBRUSH__@@PEAUtagRECT@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_PaintRect(void* p0, void* p1, void* p2, void* p3, void* p4) {
     using Fn = std::int32_t (*)(void*, void*, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2FA0CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2F9DCU)));
     return target(p0, p1, p2, p3, p4);
 }
 
-// RVA 0x30110; ?ConvertMemHandle@@YAPEAXPEAXI@Z; PDB internal.
+// RVA 0x300E0; ?ConvertMemHandle@@YAPEAXPEAXI@Z; PDB internal.
 [[nodiscard]] inline void* global_ConvertMemHandle(void* p0, std::uint32_t p1) {
     using Fn = void* (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x30110U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x300E0U)));
     return target(p0, p1);
 }
 
-// RVA 0x304D0; ?EnableMMCSSForRIT@@YAXH@Z; PDB internal.
+// RVA 0x304A0; ?EnableMMCSSForRIT@@YAXH@Z; PDB internal.
 inline void global_EnableMMCSSForRIT(std::int32_t p0) {
     using Fn = void (*)(std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x304D0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x304A0U)));
     target(p0);
 }
 
-// RVA 0x30578; ?LoadAvrt@@YAHXZ; PDB internal.
+// RVA 0x30548; ?LoadAvrt@@YAHXZ; PDB internal.
 [[nodiscard]] inline std::int32_t global_LoadAvrt() {
     using Fn = std::int32_t (*)();
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x30578U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x30548U)));
     return target();
 }
 
-// RVA 0x306E8; ?CreateMDIChild@@YAHPEAUtagSHORTCREATE@@PEAUtagMDICREATESTRUCTW@@KPEAPEAUHMENU__@@PEAUtagWND@@@Z; PDB internal.
+// RVA 0x306B8; ?CreateMDIChild@@YAHPEAUtagSHORTCREATE@@PEAUtagMDICREATESTRUCTW@@KPEAPEAUHMENU__@@PEAUtagWND@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_CreateMDIChild(void* p0, void* p1, std::uint32_t p2, void* p3, void* p4) {
     using Fn = std::int32_t (*)(void*, void*, std::uint32_t, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x306E8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x306B8U)));
     return target(p0, p1, p2, p3, p4);
 }
 
-// RVA 0x3092C; ?MDICheckCascadeRect@@YAXPEAUtagWND@@PEAUtagRECT@@@Z; PDB internal.
+// RVA 0x308FC; ?MDICheckCascadeRect@@YAXPEAUtagWND@@PEAUtagRECT@@@Z; PDB internal.
 inline void global_MDICheckCascadeRect(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x3092CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x308FCU)));
     target(p0, p1);
 }
 
-// RVA 0x309C0; ?GetCascadeWindowPos@@YAXPEBUtagRECT@@HPEAU1@@Z; PDB internal.
+// RVA 0x30990; ?GetCascadeWindowPos@@YAXPEBUtagRECT@@HPEAU1@@Z; PDB internal.
 inline void global_GetCascadeWindowPos(const void* p0, std::int32_t p1, void* p2) {
     using Fn = void (*)(const void*, std::int32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x309C0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x30990U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x30FC4; ?ChangeDispSettingsNotificationA@@YAXPEAU_UNICODE_STRING@@PEAU_devicemodeW@@KJ@Z; PDB internal.
+// RVA 0x30F94; ?ChangeDispSettingsNotificationA@@YAXPEAU_UNICODE_STRING@@PEAU_devicemodeW@@KJ@Z; PDB internal.
 inline void global_ChangeDispSettingsNotificationA(void* p0, void* p1, std::uint32_t p2, std::int32_t p3) {
     using Fn = void (*)(void*, void*, std::uint32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x30FC4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x30F94U)));
     target(p0, p1, p2, p3);
 }
 
-// RVA 0x31538; ?FindWinHelpWindow@@YAPEAUHWND__@@PEBGKH@Z; PDB internal.
+// RVA 0x31508; ?FindWinHelpWindow@@YAPEAUHWND__@@PEBGKH@Z; PDB internal.
 [[nodiscard]] inline void* global_FindWinHelpWindow(const void* p0, std::uint32_t p1, std::int32_t p2) {
     using Fn = void* (*)(const void*, std::uint32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x31538U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x31508U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x31740; ?MDICompleteChildCreation@@YAHPEAUHWND__@@PEAUHMENU__@@HH@Z; PDB internal.
+// RVA 0x31710; ?MDICompleteChildCreation@@YAHPEAUHWND__@@PEAUHMENU__@@HH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_MDICompleteChildCreation(void* p0, void* p1, std::int32_t p2, std::int32_t p3) {
     using Fn = std::int32_t (*)(void*, void*, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x31740U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x31710U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x31920; ?CreateIcoCurIndirect@@YAPEAUHICON__@@PEAUtagCURSORDATA@@IIPEBE1@Z; PDB internal.
+// RVA 0x318F0; ?CreateIcoCurIndirect@@YAPEAUHICON__@@PEAUtagCURSORDATA@@IIPEBE1@Z; PDB internal.
 [[nodiscard]] inline void* global_CreateIcoCurIndirect(void* p0, std::uint32_t p1, std::uint32_t p2, const void* p3, const void* p4) {
     using Fn = void* (*)(void*, std::uint32_t, std::uint32_t, const void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x31920U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x318F0U)));
     return target(p0, p1, p2, p3, p4);
 }
 
-// RVA 0x31D84; ?IsFontNotGood@@YAEPEAGPEBGPEAUtagTEXTMETRICW@@@Z; PDB internal.
+// RVA 0x31D54; ?IsFontNotGood@@YAEPEAGPEBGPEAUtagTEXTMETRICW@@@Z; PDB internal.
 [[nodiscard]] inline std::uint8_t global_IsFontNotGood(void* p0, const void* p1, void* p2) {
     using Fn = std::uint8_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x31D84U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x31D54U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x3239C; ?OnDpiChanged@@YAXPEAUtagWND@@IPEAUtagRECT@@@Z; PDB internal.
+// RVA 0x3236C; ?OnDpiChanged@@YAXPEAUtagWND@@IPEAUtagRECT@@@Z; PDB internal.
 inline void global_OnDpiChanged(void* p0, std::uint32_t p1, void* p2) {
     using Fn = void (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x3239CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x3236CU)));
     target(p0, p1, p2);
 }
 
-// RVA 0x32480; ?RealMDIRedrawFrame@@YAXPEAUHWND__@@H@Z; PDB internal.
+// RVA 0x32450; ?RealMDIRedrawFrame@@YAXPEAUHWND__@@H@Z; PDB internal.
 inline void global_RealMDIRedrawFrame(void* p0, std::int32_t p1) {
     using Fn = void (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x32480U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x32450U)));
     target(p0, p1);
 }
 
-// RVA 0x324FC; ?StaticRepaint@@YAXPEAUtagSTAT@@@Z; PDB internal.
+// RVA 0x324CC; ?StaticRepaint@@YAXPEAUtagSTAT@@@Z; PDB internal.
 inline void global_StaticRepaint(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x324FCU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x324CCU)));
     target(p0);
 }
 
-// RVA 0x32560; ?CompareReasons@@YAHPEBX0@Z; PDB internal.
+// RVA 0x32530; ?CompareReasons@@YAHPEBX0@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_CompareReasons(const void* p0, const void* p1) {
     using Fn = std::int32_t (*)(const void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x32560U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x32530U)));
     return target(p0, p1);
 }
 
-// RVA 0x328A8; ?BuildUserDefinedReasonArray@@YAHPEAU_REASONDATA@@PEAUHKEY__@@HH@Z; PDB internal.
+// RVA 0x32878; ?BuildUserDefinedReasonArray@@YAHPEAU_REASONDATA@@PEAUHKEY__@@HH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_BuildUserDefinedReasonArray(void* p0, void* p1, std::int32_t p2, std::int32_t p3) {
     using Fn = std::int32_t (*)(void*, void*, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x328A8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x32878U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x32A64; ?BuildPredefinedReasonArray@@YAHPEAU_REASONDATA@@HH@Z; PDB internal.
+// RVA 0x32A34; ?BuildPredefinedReasonArray@@YAHPEAU_REASONDATA@@HH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_BuildPredefinedReasonArray(void* p0, std::int32_t p1, std::int32_t p2) {
     using Fn = std::int32_t (*)(void*, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x32A64U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x32A34U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x32B88; ?AppendReason@@YAHPEAU_REASONDATA@@PEAU_REASON@@@Z; PDB internal.
+// RVA 0x32B58; ?AppendReason@@YAHPEAU_REASONDATA@@PEAU_REASON@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_AppendReason(void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x32B88U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x32B58U)));
     return target(p0, p1);
 }
 
-// RVA 0x33294; ?CsrTestShutdownPrivilege@@YAHPEAX@Z; PDB internal.
+// RVA 0x33264; ?CsrTestShutdownPrivilege@@YAHPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_CsrTestShutdownPrivilege(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x33294U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x33264U)));
     return target(p0);
 }
 
-// RVA 0x33460; ?GetRemoteInputLanguage@@YAHPEAG0@Z; PDB internal.
+// RVA 0x33430; ?GetRemoteInputLanguage@@YAHPEAG0@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_GetRemoteInputLanguage(void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x33460U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x33430U)));
     return target(p0, p1);
 }
 
-// RVA 0x3355C; ?GetRemoteKeyboardLayoutFromConfigData@@YAKXZ; PDB internal.
+// RVA 0x3352C; ?GetRemoteKeyboardLayoutFromConfigData@@YAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t global_GetRemoteKeyboardLayoutFromConfigData() {
     using Fn = std::uint32_t (*)();
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x3355CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x3352CU)));
     return target();
 }
 
-// RVA 0x33608; ?RepaintButton@@YAXPEAUtagBUTN@@@Z; PDB internal.
+// RVA 0x335D8; ?RepaintButton@@YAXPEAUtagBUTN@@@Z; PDB internal.
 inline void global_RepaintButton(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x33608U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x335D8U)));
     target(p0);
 }
 
-// RVA 0x3547C; ?Pel24Checked@@YAKPEAEI0PEAH@Z; PDB internal.
+// RVA 0x3544C; ?Pel24Checked@@YAKPEAEI0PEAH@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_Pel24Checked(void* p0, std::uint32_t p1, void* p2, void* p3) {
     using Fn = std::uint32_t (*)(void*, std::uint32_t, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x3547CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x3544CU)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x3549C; ?Pel32Checked@@YAKPEAEI0PEAH@Z; PDB internal.
+// RVA 0x3546C; ?Pel32Checked@@YAKPEAEI0PEAH@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_Pel32Checked(void* p0, std::uint32_t p1, void* p2, void* p3) {
     using Fn = std::uint32_t (*)(void*, std::uint32_t, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x3549CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x3546CU)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x354BC; ?Pel4Checked@@YAEPEAEI0PEAH@Z; PDB internal.
+// RVA 0x3548C; ?Pel4Checked@@YAEPEAEI0PEAH@Z; PDB internal.
 [[nodiscard]] inline std::uint8_t global_Pel4Checked(void* p0, std::uint32_t p1, void* p2, void* p3) {
+    using Fn = std::uint8_t (*)(void*, std::uint32_t, void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x3548CU)));
+    return target(p0, p1, p2, p3);
+}
+
+// RVA 0x354BC; ?Pel8Checked@@YAEPEAEI0PEAH@Z; PDB internal.
+[[nodiscard]] inline std::uint8_t global_Pel8Checked(void* p0, std::uint32_t p1, void* p2, void* p3) {
     using Fn = std::uint8_t (*)(void*, std::uint32_t, void*, void*);
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x354BCU)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x354EC; ?Pel8Checked@@YAEPEAEI0PEAH@Z; PDB internal.
-[[nodiscard]] inline std::uint8_t global_Pel8Checked(void* p0, std::uint32_t p1, void* p2, void* p3) {
-    using Fn = std::uint8_t (*)(void*, std::uint32_t, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x354ECU)));
-    return target(p0, p1, p2, p3);
-}
-
-// RVA 0x3550C; ?SmartStretchDIBits@@YAHPEAUHDC__@@HHHHHHHHPEAXKPEAUtagBITMAPINFO@@IK@Z; PDB internal.
+// RVA 0x354DC; ?SmartStretchDIBits@@YAHPEAUHDC__@@HHHHHHHHPEAXKPEAUtagBITMAPINFO@@IK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_SmartStretchDIBits(void* p0, std::int32_t p1, std::int32_t p2, std::int32_t p3, std::int32_t p4, std::int32_t p5, std::int32_t p6, std::int32_t p7, std::int32_t p8, void* p9, std::uint32_t p10, void* p11, std::uint32_t p12, std::uint32_t p13) {
     using Fn = std::int32_t (*)(void*, std::int32_t, std::int32_t, std::int32_t, std::int32_t, std::int32_t, std::int32_t, std::int32_t, std::int32_t, void*, std::uint32_t, void*, std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x3550CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x354DCU)));
     return target(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12, p13);
 }
 
-// RVA 0x35984; ?BitmapFromDIB@@YAPEAUHBITMAP__@@HHGGIHHPEADKPEAUtagBITMAPINFO@@PEAUHPALETTE__@@@Z; PDB internal.
+// RVA 0x35954; ?BitmapFromDIB@@YAPEAUHBITMAP__@@HHGGIHHPEADKPEAUtagBITMAPINFO@@PEAUHPALETTE__@@@Z; PDB internal.
 [[nodiscard]] inline void* global_BitmapFromDIB(std::int32_t p0, std::int32_t p1, std::uint16_t p2, std::uint16_t p3, std::uint32_t p4, std::int32_t p5, std::int32_t p6, void* p7, std::uint32_t p8, void* p9, void* p10) {
     using Fn = void* (*)(std::int32_t, std::int32_t, std::uint16_t, std::uint16_t, std::uint32_t, std::int32_t, std::int32_t, void*, std::uint32_t, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x35984U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x35954U)));
     return target(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10);
 }
 
-// RVA 0x35D90; ?ConvertDIBBitmap@@YAPEAUHBITMAP__@@PEFAUtagBITMAPINFOHEADER@@KKKIPEAPEAU2@PEAPEADPEAK@Z; PDB internal.
+// RVA 0x35D60; ?ConvertDIBBitmap@@YAPEAUHBITMAP__@@PEFAUtagBITMAPINFOHEADER@@KKKIPEAPEAU2@PEAPEADPEAK@Z; PDB internal.
 [[nodiscard]] inline void* global_ConvertDIBBitmap(const void* p0, std::uint32_t p1, std::uint32_t p2, std::uint32_t p3, std::uint32_t p4, void* p5, void* p6, void* p7) {
     using Fn = void* (*)(const void*, std::uint32_t, std::uint32_t, std::uint32_t, std::uint32_t, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x35D90U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x35D60U)));
     return target(p0, p1, p2, p3, p4, p5, p6, p7);
 }
 
-// RVA 0x36114; ?CopyDibHdr@@YAPEAUtagBITMAPINFOHEADER@@PEFAU1@KPEAPEADPEAH@Z; PDB internal.
+// RVA 0x360E4; ?CopyDibHdr@@YAPEAUtagBITMAPINFOHEADER@@PEFAU1@KPEAPEADPEAH@Z; PDB internal.
 [[nodiscard]] inline void* global_CopyDibHdr(const void* p0, std::uint32_t p1, void* p2, void* p3) {
     using Fn = void* (*)(const void*, std::uint32_t, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x36114U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x360E4U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x364A4; ?DIBFromBitmap@@YAPEAXPEAUHBITMAP__@@PEAUHDC__@@PEAK@Z; PDB internal.
+// RVA 0x36454; ?DIBFromBitmap@@YAPEAXPEAUHBITMAP__@@PEAUHDC__@@PEAK@Z; PDB internal.
 [[nodiscard]] inline void* global_DIBFromBitmap(void* p0, void* p1, void* p2) {
     using Fn = void* (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x364A4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x36454U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x366A0; ?LoadCursorIconFromResource@@YAPEAXPEAEKPEBGHHI@Z; PDB internal.
+// RVA 0x36650; ?LoadCursorIconFromResource@@YAPEAXPEAEKPEBGHHI@Z; PDB internal.
 [[nodiscard]] inline void* global_LoadCursorIconFromResource(void* p0, std::uint32_t p1, const void* p2, std::int32_t p3, std::int32_t p4, std::uint32_t p5) {
     using Fn = void* (*)(void*, std::uint32_t, const void*, std::int32_t, std::int32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x366A0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x36650U)));
     return target(p0, p1, p2, p3, p4, p5);
 }
 
-// RVA 0x367C0; ?IsActiveSessionCountLimited@@YA_NXZ; PDB internal.
+// RVA 0x36708; ?IsActiveSessionCountLimited@@YA_NXZ; PDB internal.
 [[nodiscard]] inline bool global_IsActiveSessionCountLimited() {
     using Fn = bool (*)();
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x367C0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x36708U)));
     return target();
 }
 
-// RVA 0x4BA10; ?CliSaveImeHotKey@@YAHKIIPEAUHKL__@@H@Z; PDB internal.
+// RVA 0x4B950; ?CliSaveImeHotKey@@YAHKIIPEAUHKL__@@H@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_CliSaveImeHotKey(std::uint32_t p0, std::uint32_t p1, std::uint32_t p2, void* p3, std::int32_t p4) {
     using Fn = std::int32_t (*)(std::uint32_t, std::uint32_t, std::uint32_t, void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4BA10U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4B950U)));
     return target(p0, p1, p2, p3, p4);
 }
 
-// RVA 0x4BCC4; ?NumToHexAscii@@YAXKPEAG@Z; PDB internal.
+// RVA 0x4BC04; ?NumToHexAscii@@YAXKPEAG@Z; PDB internal.
 inline void global_NumToHexAscii(std::uint32_t p0, void* p1) {
     using Fn = void (*)(std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4BCC4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4BC04U)));
     target(p0, p1);
 }
 
-// RVA 0x4BDA8; ?SkipChunk@@YAHPEAU_FILEINFO@@PEAU_RTAG@@@Z; PDB internal.
+// RVA 0x4BCE8; ?SkipChunk@@YAHPEAU_FILEINFO@@PEAU_RTAG@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_SkipChunk(void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4BDA8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4BCE8U)));
     return target(p0, p1);
 }
 
-// RVA 0x4BE80; ?BNCalcRect@@YAXPEAUtagWND@@PEAUHDC__@@PEAUtagRECT@@HI@Z; PDB internal.
+// RVA 0x4BDC0; ?BNCalcRect@@YAXPEAUtagWND@@PEAUHDC__@@PEAUtagRECT@@HI@Z; PDB internal.
 inline void global_BNCalcRect(void* p0, void* p1, void* p2, std::int32_t p3, std::uint32_t p4) {
     using Fn = void (*)(void*, void*, void*, std::int32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4BE80U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4BDC0U)));
     target(p0, p1, p2, p3, p4);
 }
 
-// RVA 0x4C234; ?BNMultiExtent@@YAXGPEAUHDC__@@PEAUtagRECT@@PEAGHPEAH3@Z; PDB internal.
+// RVA 0x4C174; ?BNMultiExtent@@YAXGPEAUHDC__@@PEAUtagRECT@@PEAGHPEAH3@Z; PDB internal.
 inline void global_BNMultiExtent(std::uint16_t p0, void* p1, void* p2, void* p3, std::int32_t p4, void* p5, void* p6) {
     using Fn = void (*)(std::uint16_t, void*, void*, void*, std::int32_t, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4C234U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4C174U)));
     target(p0, p1, p2, p3, p4, p5, p6);
 }
 
-// RVA 0x4C31C; ?BNReleaseDC@@YAXPEAUtagBUTN@@PEAUHDC__@@@Z; PDB internal.
+// RVA 0x4C25C; ?BNReleaseDC@@YAXPEAUtagBUTN@@PEAUHDC__@@@Z; PDB internal.
 inline void global_BNReleaseDC(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4C31CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4C25CU)));
     target(p0, p1);
 }
 
-// RVA 0x4C444; ?GetAlignment@@YAGPEAUtagWND@@@Z; PDB internal.
+// RVA 0x4C384; ?GetAlignment@@YAGPEAUtagWND@@@Z; PDB internal.
 [[nodiscard]] inline std::uint16_t global_GetAlignment(void* p0) {
     using Fn = std::uint16_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4C444U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4C384U)));
     return target(p0);
 }
 
-// RVA 0x4C4B0; ?IsPushButton@@YAIPEAUtagWND@@@Z; PDB internal.
+// RVA 0x4C3F0; ?IsPushButton@@YAIPEAUtagWND@@@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_IsPushButton(void* p0) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4C4B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4C3F0U)));
     return target(p0);
 }
 
-// RVA 0x4C4E0; ?xxxBNDrawText@@YAXPEAUtagBUTN@@PEAUHDC__@@HH@Z; PDB internal.
+// RVA 0x4C420; ?xxxBNDrawText@@YAXPEAUtagBUTN@@PEAUHDC__@@HH@Z; PDB internal.
 inline void global_xxxBNDrawText(void* p0, void* p1, std::int32_t p2, std::int32_t p3) {
     using Fn = void (*)(void*, void*, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4C4E0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4C420U)));
     target(p0, p1, p2, p3);
 }
 
-// RVA 0x4C9D0; ?xxxBNInitDC@@YAPEAUHBRUSH__@@PEAUtagBUTN@@PEAUHDC__@@@Z; PDB internal.
+// RVA 0x4C910; ?xxxBNInitDC@@YAPEAUHBRUSH__@@PEAUtagBUTN@@PEAUHDC__@@@Z; PDB internal.
 [[nodiscard]] inline void* global_xxxBNInitDC(void* p0, void* p1) {
     using Fn = void* (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4C9D0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4C910U)));
     return target(p0, p1);
 }
 
-// RVA 0x4CAE0; ?xxxBNOwnerDraw@@YAXPEAUtagBUTN@@PEAUHDC__@@I@Z; PDB internal.
+// RVA 0x4CA20; ?xxxBNOwnerDraw@@YAXPEAUtagBUTN@@PEAUHDC__@@I@Z; PDB internal.
 inline void global_xxxBNOwnerDraw(void* p0, void* p1, std::uint32_t p2) {
     using Fn = void (*)(void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4CAE0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4CA20U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x4CBDC; ?xxxBNPaint@@YAXPEAUtagBUTN@@PEAUHDC__@@@Z; PDB internal.
+// RVA 0x4CB1C; ?xxxBNPaint@@YAXPEAUtagBUTN@@PEAUHDC__@@@Z; PDB internal.
 inline void global_xxxBNPaint(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4CBDCU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4CB1CU)));
     target(p0, p1);
 }
 
-// RVA 0x4CEAC; ?xxxBNSetCapture@@YAHPEAUtagBUTN@@I@Z; PDB internal.
+// RVA 0x4CDEC; ?xxxBNSetCapture@@YAHPEAUtagBUTN@@I@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_xxxBNSetCapture(void* p0, std::uint32_t p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4CEACU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4CDECU)));
     return target(p0, p1);
 }
 
-// RVA 0x4CF04; ?xxxButtonDrawCheck@@YAXPEAUtagBUTN@@PEAUHDC__@@PEAUHBRUSH__@@@Z; PDB internal.
+// RVA 0x4CE44; ?xxxButtonDrawCheck@@YAXPEAUtagBUTN@@PEAUHDC__@@PEAUHBRUSH__@@@Z; PDB internal.
 inline void global_xxxButtonDrawCheck(void* p0, void* p1, void* p2) {
     using Fn = void (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4CF04U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4CE44U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x4D170; ?xxxButtonDrawNewState@@YAXPEAUtagBUTN@@PEAUHDC__@@PEAUHBRUSH__@@I@Z; PDB internal.
+// RVA 0x4D0B0; ?xxxButtonDrawNewState@@YAXPEAUtagBUTN@@PEAUHDC__@@PEAUHBRUSH__@@I@Z; PDB internal.
 inline void global_xxxButtonDrawNewState(void* p0, void* p1, void* p2, std::uint32_t p3) {
     using Fn = void (*)(void*, void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4D170U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4D0B0U)));
     target(p0, p1, p2, p3);
 }
 
-// RVA 0x4D1E8; ?xxxButtonNotifyParent@@YAXPEAUtagWND@@I@Z; PDB internal.
+// RVA 0x4D128; ?xxxButtonNotifyParent@@YAXPEAUtagWND@@I@Z; PDB internal.
 inline void global_xxxButtonNotifyParent(void* p0, std::uint32_t p1) {
     using Fn = void (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4D1E8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4D128U)));
     target(p0, p1);
 }
 
-// RVA 0x4D234; ?xxxDrawButton@@YAXPEAUtagBUTN@@PEAUHDC__@@I@Z; PDB internal.
+// RVA 0x4D174; ?xxxDrawButton@@YAXPEAUtagBUTN@@PEAUHDC__@@I@Z; PDB internal.
 inline void global_xxxDrawButton(void* p0, void* p1, std::uint32_t p2) {
     using Fn = void (*)(void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4D234U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4D174U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x4D340; ?EnableEnumProc@@YAHPEAUHWND__@@PEAUtagENABLE_ENUM_STRUCT@@@Z; PDB internal.
+// RVA 0x4D280; ?EnableEnumProc@@YAHPEAUHWND__@@PEAUtagENABLE_ENUM_STRUCT@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_EnableEnumProc(void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4D340U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4D280U)));
     return target(p0, p1);
 }
 
-// RVA 0x4D3E8; ?SetEnableState@@YAHPEAUtagCONV_INFO@@I@Z; PDB internal.
+// RVA 0x4D328; ?SetEnableState@@YAHPEAUtagCONV_INFO@@I@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_SetEnableState(void* p0, std::uint32_t p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4D3E8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4D328U)));
     return target(p0, p1);
 }
 
-// RVA 0x4D524; ?_ClientEventCallback@@YAKPEAUtagCL_INSTANCE_INFO@@PEAUtagEVENT_PACKET@@@Z; PDB internal.
+// RVA 0x4D464; ?_ClientEventCallback@@YAKPEAUtagCL_INSTANCE_INFO@@PEAUtagEVENT_PACKET@@@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global__ClientEventCallback(void* p0, void* p1) {
     using Fn = std::uint32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4D524U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4D464U)));
     return target(p0, p1);
 }
 
-// RVA 0x4DD00; ?InitDst8@@YAXPEAUtagBITMAPINFOHEADER@@@Z; PDB internal.
+// RVA 0x4DC40; ?InitDst8@@YAXPEAUtagBITMAPINFOHEADER@@@Z; PDB internal.
 inline void global_InitDst8(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4DD00U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4DC40U)));
     target(p0);
 }
 
-// RVA 0x4DD64; ?MixRGBI@@YAKPEAKEEEEHH@Z; PDB internal.
+// RVA 0x4DCA4; ?MixRGBI@@YAKPEAKEEEEHH@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_MixRGBI(void* p0, std::uint8_t p1, std::uint8_t p2, std::uint8_t p3, std::uint8_t p4, std::int32_t p5, std::int32_t p6) {
     using Fn = std::uint32_t (*)(void*, std::uint8_t, std::uint8_t, std::uint8_t, std::uint8_t, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4DD64U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4DCA4U)));
     return target(p0, p1, p2, p3, p4, p5, p6);
 }
 
-// RVA 0x4DE00; ?Scale2424@@YAXPEAKPEAEJHHHH1JHHJ@Z; PDB internal.
+// RVA 0x4DD40; ?Scale2424@@YAXPEAKPEAEJHHHH1JHHJ@Z; PDB internal.
 inline void global_Scale2424(void* p0, void* p1, std::int32_t p2, std::int32_t p3, std::int32_t p4, std::int32_t p5, std::int32_t p6, void* p7, std::int32_t p8, std::int32_t p9, std::int32_t p10, std::int32_t p11) {
     using Fn = void (*)(void*, void*, std::int32_t, std::int32_t, std::int32_t, std::int32_t, std::int32_t, void*, std::int32_t, std::int32_t, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4DE00U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4DD40U)));
     target(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11);
 }
 
-// RVA 0x4DFE0; ?Scale424@@YAXPEAKPEAEJHHHH1JHHJ@Z; PDB internal.
+// RVA 0x4DF20; ?Scale424@@YAXPEAKPEAEJHHHH1JHHJ@Z; PDB internal.
 inline void global_Scale424(void* p0, void* p1, std::int32_t p2, std::int32_t p3, std::int32_t p4, std::int32_t p5, std::int32_t p6, void* p7, std::int32_t p8, std::int32_t p9, std::int32_t p10, std::int32_t p11) {
     using Fn = void (*)(void*, void*, std::int32_t, std::int32_t, std::int32_t, std::int32_t, std::int32_t, void*, std::int32_t, std::int32_t, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4DFE0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4DF20U)));
     target(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11);
 }
 
-// RVA 0x4E1C0; ?Scale48@@YAXPEAKPEAEJHHHH1JHHJ@Z; PDB internal.
+// RVA 0x4E110; ?Scale48@@YAXPEAKPEAEJHHHH1JHHJ@Z; PDB internal.
 inline void global_Scale48(void* p0, void* p1, std::int32_t p2, std::int32_t p3, std::int32_t p4, std::int32_t p5, std::int32_t p6, void* p7, std::int32_t p8, std::int32_t p9, std::int32_t p10, std::int32_t p11) {
     using Fn = void (*)(void*, void*, std::int32_t, std::int32_t, std::int32_t, std::int32_t, std::int32_t, void*, std::int32_t, std::int32_t, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4E1C0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4E110U)));
     target(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11);
 }
 
-// RVA 0x4E3D0; ?Scale824@@YAXPEAKPEAEJHHHH1JHHJ@Z; PDB internal.
+// RVA 0x4E310; ?Scale824@@YAXPEAKPEAEJHHHH1JHHJ@Z; PDB internal.
 inline void global_Scale824(void* p0, void* p1, std::int32_t p2, std::int32_t p3, std::int32_t p4, std::int32_t p5, std::int32_t p6, void* p7, std::int32_t p8, std::int32_t p9, std::int32_t p10, std::int32_t p11) {
     using Fn = void (*)(void*, void*, std::int32_t, std::int32_t, std::int32_t, std::int32_t, std::int32_t, void*, std::int32_t, std::int32_t, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4E3D0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4E310U)));
     target(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11);
 }
 
-// RVA 0x4E5B0; ?Scale88@@YAXPEAKPEAEJHHHH1JHHJ@Z; PDB internal.
+// RVA 0x4E500; ?Scale88@@YAXPEAKPEAEJHHHH1JHHJ@Z; PDB internal.
 inline void global_Scale88(void* p0, void* p1, std::int32_t p2, std::int32_t p3, std::int32_t p4, std::int32_t p5, std::int32_t p6, void* p7, std::int32_t p8, std::int32_t p9, std::int32_t p10, std::int32_t p11) {
     using Fn = void (*)(void*, void*, std::int32_t, std::int32_t, std::int32_t, std::int32_t, std::int32_t, void*, std::int32_t, std::int32_t, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4E5B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4E500U)));
     target(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11);
 }
 
-// RVA 0x4EAF4; ?AllocGestureDataCopy@@YAPEAEPEAUHGESTUREINFO__@@PEAK@Z; PDB internal.
+// RVA 0x4EA34; ?AllocGestureDataCopy@@YAPEAEPEAUHGESTUREINFO__@@PEAK@Z; PDB internal.
 [[nodiscard]] inline void* global_AllocGestureDataCopy(void* p0, void* p1) {
     using Fn = void* (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4EAF4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4EA34U)));
     return target(p0, p1);
 }
 
-// RVA 0x4EBD0; ?CopyGestureInfoHandle@@YAHPEAUHGESTUREINFO__@@PEAPEAU1@@Z; PDB internal.
+// RVA 0x4EB10; ?CopyGestureInfoHandle@@YAHPEAUHGESTUREINFO__@@PEAPEAU1@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_CopyGestureInfoHandle(void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4EBD0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4EB10U)));
     return target(p0, p1);
 }
 
-// RVA 0x4F05C; ?PromoteToGesture@Pointer@InputTraceLogging@@SAXPEAUHWND__@@PEBUtagGESTUREINFO@@@Z; PDB internal.
+// RVA 0x4EF9C; ?PromoteToGesture@Pointer@InputTraceLogging@@SAXPEAUHWND__@@PEBUtagGESTUREINFO@@@Z; PDB internal.
 inline void Pointer_PromoteToGesture(void* p0, const void* p1) {
     using Fn = void (*)(void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4F05CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4EF9CU)));
     target(p0, p1);
 }
 
-// RVA 0x4F750; ?InsertIntoChain@?$CBaseLocalHook@$02@@UEAAXPEAXPEAPEAVILocalHook@@_N@Z; PDB internal.
+// RVA 0x4F690; ?InsertIntoChain@?$CBaseLocalHook@$02@@UEAAXPEAXPEAPEAVILocalHook@@_N@Z; PDB internal.
 inline void CBaseLocalHook_3__InsertIntoChain(void* self, void* p0, void* p1, bool p2) {
     using Fn = void (*)(void*, void*, void*, bool);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4F750U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4F690U)));
     target(self, p0, p1, p2);
 }
 
-// RVA 0x4F750; ?InsertIntoChain@?$CBaseLocalHook@$06@@UEAAXPEAXPEAPEAVILocalHook@@_N@Z; PDB internal.
+// RVA 0x4F690; ?InsertIntoChain@?$CBaseLocalHook@$06@@UEAAXPEAXPEAPEAVILocalHook@@_N@Z; PDB internal.
 inline void CBaseLocalHook_7__InsertIntoChain(void* self, void* p0, void* p1, bool p2) {
     using Fn = void (*)(void*, void*, void*, bool);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4F750U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4F690U)));
     target(self, p0, p1, p2);
 }
 
-// RVA 0x4F790; ?Remove@?$CBaseLocalHook@$02@@UEAA_NPEAPEAVILocalHook@@@Z; PDB internal.
+// RVA 0x4F6D0; ?Remove@?$CBaseLocalHook@$02@@UEAA_NPEAPEAVILocalHook@@@Z; PDB internal.
 [[nodiscard]] inline bool CBaseLocalHook_3__Remove(void* self, void* p0) {
     using Fn = bool (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4F790U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4F6D0U)));
     return target(self, p0);
 }
 
-// RVA 0x4F790; ?Remove@?$CBaseLocalHook@$06@@UEAA_NPEAPEAVILocalHook@@@Z; PDB internal.
+// RVA 0x4F6D0; ?Remove@?$CBaseLocalHook@$06@@UEAA_NPEAPEAVILocalHook@@@Z; PDB internal.
 [[nodiscard]] inline bool CBaseLocalHook_7__Remove(void* self, void* p0) {
     using Fn = bool (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4F790U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4F6D0U)));
     return target(self, p0);
 }
 
-// RVA 0x4FB60; ?ForceResetUserApiHook@@YAHPEAUHINSTANCE__@@@Z; PDB internal.
+// RVA 0x4FAA0; ?ForceResetUserApiHook@@YAHPEAUHINSTANCE__@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ForceResetUserApiHook(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4FB60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4FAA0U)));
     return target(p0);
 }
 
-// RVA 0x4FBA8; ?GetMouseKeyState@@YAGXZ; PDB internal.
+// RVA 0x4FAE8; ?GetMouseKeyState@@YAGXZ; PDB internal.
 [[nodiscard]] inline std::uint16_t global_GetMouseKeyState() {
     using Fn = std::uint16_t (*)();
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4FBA8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4FAE8U)));
     return target();
 }
 
-// RVA 0x4FF74; ?UnInitDManipHook@@YAHXZ; PDB internal.
+// RVA 0x4FEB4; ?UnInitDManipHook@@YAHXZ; PDB internal.
 [[nodiscard]] inline std::int32_t global_UnInitDManipHook() {
     using Fn = std::int32_t (*)();
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4FF74U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x4FEB4U)));
     return target();
 }
 
-// RVA 0x501A0; ?GetPointerFrameArrivalTimes@@YAHIIPEA_K@Z; PE export.
+// RVA 0x500E0; ?GetPointerFrameArrivalTimes@@YAHIIPEA_K@Z; PE export.
 [[nodiscard]] inline std::int32_t global_GetPointerFrameArrivalTimes(std::uint32_t p0, std::uint32_t p1, void* p2) {
     using Fn = std::int32_t (*)(std::uint32_t, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x501A0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x500E0U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x5075C; ?InitializeIcs@@YAHXZ; PDB internal.
+// RVA 0x5069C; ?InitializeIcs@@YAHXZ; PDB internal.
 [[nodiscard]] inline std::int32_t global_InitializeIcs() {
     using Fn = std::int32_t (*)();
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5075CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5069CU)));
     return target();
 }
 
-// RVA 0x50790; ?LoadICSLibrary@@YAPEAUHINSTANCE__@@XZ; PDB internal.
+// RVA 0x506D0; ?LoadICSLibrary@@YAPEAUHINSTANCE__@@XZ; PDB internal.
 [[nodiscard]] inline void* global_LoadICSLibrary() {
     using Fn = void* (*)();
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x50790U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x506D0U)));
     return target();
 }
 
-// RVA 0x509D0; ?WOWFindResourceExWCover@@YAPEAXPEAXPEBG1G@Z; PDB internal.
+// RVA 0x50910; ?WOWFindResourceExWCover@@YAPEAXPEAXPEBG1G@Z; PDB internal.
 [[nodiscard]] inline void* global_WOWFindResourceExWCover(void* p0, const void* p1, const void* p2, std::uint16_t p3) {
     using Fn = void* (*)(void*, const void*, const void*, std::uint16_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x509D0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x50910U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x50A80; ?WOWLoadBitmapA@@YAPEAUHBITMAP__@@PEAUHINSTANCE__@@PEBDPEAEK@Z; PDB internal.
+// RVA 0x509C0; ?WOWLoadBitmapA@@YAPEAUHBITMAP__@@PEAUHINSTANCE__@@PEBDPEAEK@Z; PDB internal.
 [[nodiscard]] inline void* global_WOWLoadBitmapA(void* p0, const void* p1, void* p2, std::uint32_t p3) {
     using Fn = void* (*)(void*, const void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x50A80U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x509C0U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x50B50; ?WowServerLoadCreateCursorIcon@@YAPEAUHICON__@@PEAXPEAGKPEBGK01H@Z; PDB internal.
+// RVA 0x50A90; ?WowServerLoadCreateCursorIcon@@YAPEAUHICON__@@PEAXPEAGKPEBGK01H@Z; PDB internal.
 [[nodiscard]] inline void* global_WowServerLoadCreateCursorIcon(void* p0, void* p1, std::uint32_t p2, const void* p3, std::uint32_t p4, void* p5, void* p6, std::int32_t p7) {
     using Fn = void* (*)(void*, void*, std::uint32_t, const void*, std::uint32_t, void*, void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x50B50U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x50A90U)));
     return target(p0, p1, p2, p3, p4, p5, p6, p7);
 }
 
-// RVA 0x514E0; ?GetTouchInputDataSize@@YAII@Z; PDB internal.
+// RVA 0x51420; ?GetTouchInputDataSize@@YAII@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_GetTouchInputDataSize(std::uint32_t p0) {
     using Fn = std::uint32_t (*)(std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x514E0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x51420U)));
     return target(p0);
 }
 
-// RVA 0x51504; ?GetTouchInputInfoWorker@@YAHPEAUHTOUCHINPUT__@@IPEAUtagTOUCHINPUT@@H@Z; PDB internal.
+// RVA 0x51444; ?GetTouchInputInfoWorker@@YAHPEAUHTOUCHINPUT__@@IPEAUtagTOUCHINPUT@@H@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_GetTouchInputInfoWorker(void* p0, std::uint32_t p1, void* p2, std::int32_t p3) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x51504U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x51444U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x51718; ?PromoteToTouch@Pointer@InputTraceLogging@@SAXPEAUHWND__@@IPEBUtagTOUCHINPUT@@@Z; PDB internal.
+// RVA 0x51658; ?PromoteToTouch@Pointer@InputTraceLogging@@SAXPEAUHWND__@@IPEBUtagTOUCHINPUT@@@Z; PDB internal.
 inline void Pointer_PromoteToTouch(void* p0, std::uint32_t p1, const void* p2) {
     using Fn = void (*)(void*, std::uint32_t, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x51718U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x51658U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x51B90; ?ComboBoxMsgOKInInit@@YAHIPEA_J@Z; PDB internal.
+// RVA 0x51AD0; ?ComboBoxMsgOKInInit@@YAHIPEA_J@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ComboBoxMsgOKInInit(std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x51B90U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x51AD0U)));
     return target(p0, p1);
 }
 
-// RVA 0x5301C; ?xxxCBCommandHandler@@YAJPEAUtagCBox@@KPEAUHWND__@@@Z; PDB internal.
+// RVA 0x52F5C; ?xxxCBCommandHandler@@YAJPEAUtagCBox@@KPEAUHWND__@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_xxxCBCommandHandler(void* p0, std::uint32_t p1, void* p2) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5301CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x52F5CU)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x53140; ?xxxCBCompleteEditWindow@@YAXPEAUtagCBox@@@Z; PDB internal.
+// RVA 0x53080; ?xxxCBCompleteEditWindow@@YAXPEAUtagCBox@@@Z; PDB internal.
 inline void global_xxxCBCompleteEditWindow(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x53140U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x53080U)));
     target(p0);
 }
 
-// RVA 0x53354; ?xxxCBGetFocusHelper@@YAXPEAUtagCBox@@@Z; PDB internal.
+// RVA 0x53294; ?xxxCBGetFocusHelper@@YAXPEAUtagCBox@@@Z; PDB internal.
 inline void global_xxxCBGetFocusHelper(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x53354U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x53294U)));
     target(p0);
 }
 
-// RVA 0x533F0; ?xxxCBGetTextHelper@@YAJPEAUtagCBox@@HPEAGH@Z; PDB internal.
+// RVA 0x53330; ?xxxCBGetTextHelper@@YAJPEAUtagCBox@@HPEAGH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_xxxCBGetTextHelper(void* p0, std::int32_t p1, void* p2, std::int32_t p3) {
     using Fn = std::int32_t (*)(void*, std::int32_t, void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x533F0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x53330U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x5358C; ?xxxCBGetTextLengthHelper@@YAJPEAUtagCBox@@H@Z; PDB internal.
+// RVA 0x534CC; ?xxxCBGetTextLengthHelper@@YAJPEAUtagCBox@@H@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_xxxCBGetTextLengthHelper(void* p0, std::int32_t p1) {
     using Fn = std::int32_t (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5358CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x534CCU)));
     return target(p0, p1);
 }
 
-// RVA 0x535E8; ?xxxCBHideListBoxWindow@@YAHPEAUtagCBox@@HH@Z; PDB internal.
+// RVA 0x53528; ?xxxCBHideListBoxWindow@@YAHPEAUtagCBox@@HH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_xxxCBHideListBoxWindow(void* p0, std::int32_t p1, std::int32_t p2) {
     using Fn = std::int32_t (*)(void*, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x535E8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x53528U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x53754; ?xxxCBInternalUpdateEditWindow@@YAXPEAUtagCBox@@PEAUHDC__@@@Z; PDB internal.
+// RVA 0x53694; ?xxxCBInternalUpdateEditWindow@@YAXPEAUtagCBox@@PEAUHDC__@@@Z; PDB internal.
 inline void global_xxxCBInternalUpdateEditWindow(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x53754U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x53694U)));
     target(p0, p1);
 }
 
-// RVA 0x53D74; ?xxxCBInvertStaticWindow@@YAXPEAUtagCBox@@HPEAUHDC__@@@Z; PDB internal.
+// RVA 0x53CB4; ?xxxCBInvertStaticWindow@@YAXPEAUtagCBox@@HPEAUHDC__@@@Z; PDB internal.
 inline void global_xxxCBInvertStaticWindow(void* p0, std::int32_t p1, void* p2) {
     using Fn = void (*)(void*, std::int32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x53D74U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x53CB4U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x53DB4; ?xxxCBKillFocusHelper@@YAXPEAUtagCBox@@@Z; PDB internal.
+// RVA 0x53CF4; ?xxxCBKillFocusHelper@@YAXPEAUtagCBox@@@Z; PDB internal.
 inline void global_xxxCBKillFocusHelper(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x53DB4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x53CF4U)));
     target(p0);
 }
 
-// RVA 0x53F08; ?xxxCBNotifyParent@@YAXPEAUtagCBox@@F@Z; PDB internal.
+// RVA 0x53E48; ?xxxCBNotifyParent@@YAXPEAUtagCBox@@F@Z; PDB internal.
 inline void global_xxxCBNotifyParent(void* p0, std::int16_t p1) {
     using Fn = void (*)(void*, std::int16_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x53F08U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x53E48U)));
     target(p0, p1);
 }
 
-// RVA 0x53F54; ?xxxCBPaint@@YAXPEAUtagCBox@@PEAUHDC__@@@Z; PDB internal.
+// RVA 0x53E94; ?xxxCBPaint@@YAXPEAUtagCBox@@PEAUHDC__@@@Z; PDB internal.
 inline void global_xxxCBPaint(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x53F54U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x53E94U)));
     target(p0, p1);
 }
 
-// RVA 0x5408C; ?xxxCBShowListBoxWindow@@YAXPEAUtagCBox@@H@Z; PDB internal.
+// RVA 0x53FCC; ?xxxCBShowListBoxWindow@@YAXPEAUtagCBox@@H@Z; PDB internal.
 inline void global_xxxCBShowListBoxWindow(void* p0, std::int32_t p1) {
     using Fn = void (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5408CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x53FCCU)));
     target(p0, p1);
 }
 
-// RVA 0x5438C; ?xxxCBUpdateListBoxWindow@@YAXPEAUtagCBox@@H@Z; PDB internal.
+// RVA 0x542CC; ?xxxCBUpdateListBoxWindow@@YAXPEAUtagCBox@@H@Z; PDB internal.
 inline void global_xxxCBUpdateListBoxWindow(void* p0, std::int32_t p1) {
     using Fn = void (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5438CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x542CCU)));
     target(p0, p1);
 }
 
-// RVA 0x54500; ?xxxPressButton@@YAXPEAUtagCBox@@H@Z; PDB internal.
+// RVA 0x54440; ?xxxPressButton@@YAXPEAUtagCBox@@H@Z; PDB internal.
 inline void global_xxxPressButton(void* p0, std::int32_t p1) {
     using Fn = void (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x54500U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x54440U)));
     target(p0, p1);
 }
 
-// RVA 0x54848; ?CBNcCreateHandler@@YAJPEAUtagCBox@@PEAUtagWND@@@Z; PDB internal.
+// RVA 0x54788; ?CBNcCreateHandler@@YAJPEAUtagCBox@@PEAUtagWND@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_CBNcCreateHandler(void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x54848U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x54788U)));
     return target(p0, p1);
 }
 
-// RVA 0x548B8; ?xxxCBCalcControlRects@@YAXPEAUtagCBox@@PEAUtagRECT@@@Z; PDB internal.
+// RVA 0x547F8; ?xxxCBCalcControlRects@@YAXPEAUtagCBox@@PEAUtagRECT@@@Z; PDB internal.
 inline void global_xxxCBCalcControlRects(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x548B8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x547F8U)));
     target(p0, p1);
 }
 
-// RVA 0x54ED4; ?xxxCBNcDestroyHandler@@YAXPEAUtagWND@@PEAUtagCBox@@@Z; PDB internal.
+// RVA 0x54E14; ?xxxCBNcDestroyHandler@@YAXPEAUtagWND@@PEAUtagCBox@@@Z; PDB internal.
 inline void global_xxxCBNcDestroyHandler(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x54ED4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x54E14U)));
     target(p0, p1);
 }
 
-// RVA 0x54F60; ?xxxCBPosition@@YAXPEAUtagCBox@@@Z; PDB internal.
+// RVA 0x54EA0; ?xxxCBPosition@@YAXPEAUtagCBox@@@Z; PDB internal.
 inline void global_xxxCBPosition(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x54F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x54EA0U)));
     target(p0);
 }
 
-// RVA 0x54FD0; ?xxxCBSetDroppedSize@@YAXPEAUtagCBox@@PEAUtagRECT@@@Z; PDB internal.
+// RVA 0x54F10; ?xxxCBSetDroppedSize@@YAXPEAUtagCBox@@PEAUtagRECT@@@Z; PDB internal.
 inline void global_xxxCBSetDroppedSize(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x54FD0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x54F10U)));
     target(p0, p1);
 }
 
-// RVA 0x55030; ?xxxCBSetEditItemHeight@@YAJPEAUtagCBox@@H@Z; PDB internal.
+// RVA 0x54F70; ?xxxCBSetEditItemHeight@@YAJPEAUtagCBox@@H@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_xxxCBSetEditItemHeight(void* p0, std::int32_t p1) {
     using Fn = std::int32_t (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x55030U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x54F70U)));
     return target(p0, p1);
 }
 
-// RVA 0x55188; ?xxxCBSetFontHandler@@YAXPEAUtagCBox@@PEAXH@Z; PDB internal.
+// RVA 0x550C8; ?xxxCBSetFontHandler@@YAXPEAUtagCBox@@PEAXH@Z; PDB internal.
 inline void global_xxxCBSetFontHandler(void* p0, void* p1, std::int32_t p2) {
     using Fn = void (*)(void*, void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x55188U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x550C8U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x55220; ?ConnectConv@@YAPEAUtagCL_CONV_INFO@@PEAUtagCL_INSTANCE_INFO@@GGPEAUHWND__@@1PEAUtagCONVCONTEXT@@PEAUHCONVLIST__@@K@Z; PDB internal.
+// RVA 0x55160; ?ConnectConv@@YAPEAUtagCL_CONV_INFO@@PEAUtagCL_INSTANCE_INFO@@GGPEAUHWND__@@1PEAUtagCONVCONTEXT@@PEAUHCONVLIST__@@K@Z; PDB internal.
 [[nodiscard]] inline void* global_ConnectConv(void* p0, std::uint16_t p1, std::uint16_t p2, void* p3, void* p4, void* p5, void* p6, std::uint32_t p7) {
     using Fn = void* (*)(void*, std::uint16_t, std::uint16_t, void*, void*, void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x55220U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x55160U)));
     return target(p0, p1, p2, p3, p4, p5, p6, p7);
 }
 
-// RVA 0x55570; ?DisconnectConv@@YAXPEAUtagCONV_INFO@@@Z; PDB internal.
+// RVA 0x554B0; ?DisconnectConv@@YAXPEAUtagCONV_INFO@@@Z; PDB internal.
 inline void global_DisconnectConv(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x55570U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x554B0U)));
     target(p0);
 }
 
-// RVA 0x5559C; ?FreeConversationResources@@YAXPEAUtagCONV_INFO@@@Z; PDB internal.
+// RVA 0x554DC; ?FreeConversationResources@@YAXPEAUtagCONV_INFO@@@Z; PDB internal.
 inline void global_FreeConversationResources(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5559CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x554DCU)));
     target(p0);
 }
 
-// RVA 0x55860; ?InitiateEnumerationProc@@YAHPEAUHWND__@@PEAUtagINIT_ENUM@@@Z; PDB internal.
+// RVA 0x557A0; ?InitiateEnumerationProc@@YAHPEAUHWND__@@PEAUtagINIT_ENUM@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_InitiateEnumerationProc(void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x55860U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x557A0U)));
     return target(p0, p1);
 }
 
-// RVA 0x55A08; ?SetCommonStateFlags@@YAXPEAUHWND__@@0PEAG@Z; PDB internal.
+// RVA 0x55948; ?SetCommonStateFlags@@YAXPEAUHWND__@@0PEAG@Z; PDB internal.
 inline void global_SetCommonStateFlags(void* p0, void* p1, void* p2) {
     using Fn = void (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x55A08U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x55948U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x55A88; ?ShutdownConversation@@YAXPEAUtagCONV_INFO@@H@Z; PDB internal.
+// RVA 0x559C8; ?ShutdownConversation@@YAXPEAUtagCONV_INFO@@H@Z; PDB internal.
 inline void global_ShutdownConversation(void* p0, std::int32_t p1) {
     using Fn = void (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x55A88U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x559C8U)));
     target(p0, p1);
 }
 
-// RVA 0x55B5C; ?UnlinkConvFromOthers@@YAXPEAUtagCONV_INFO@@H@Z; PDB internal.
+// RVA 0x55A9C; ?UnlinkConvFromOthers@@YAXPEAUtagCONV_INFO@@H@Z; PDB internal.
 inline void global_UnlinkConvFromOthers(void* p0, std::int32_t p1) {
     using Fn = void (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x55B5CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x55A9CU)));
     target(p0, p1);
 }
 
-// RVA 0x55D98; ?ValidateConnectParameters@@YAHPEAXPEAPEAUtagCL_INSTANCE_INFO@@PEAPEAUHSZ__@@PEAU2@PEAGPEAPEAUtagCONVCONTEXT@@PEAPEAUHWND__@@PEAUHCONVLIST__@@@Z; PDB internal.
+// RVA 0x55CD8; ?ValidateConnectParameters@@YAHPEAXPEAPEAUtagCL_INSTANCE_INFO@@PEAPEAUHSZ__@@PEAU2@PEAGPEAPEAUtagCONVCONTEXT@@PEAPEAUHWND__@@PEAUHCONVLIST__@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ValidateConnectParameters(void* p0, void* p1, void* p2, void* p3, void* p4, void* p5, void* p6, void* p7) {
     using Fn = std::int32_t (*)(void*, void*, void*, void*, void*, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x55D98U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x55CD8U)));
     return target(p0, p1, p2, p3, p4, p5, p6, p7);
 }
 
-// RVA 0x55F60; ?WaitForZombieTerminate@@YAHPEAX@Z; PDB internal.
+// RVA 0x55EA0; ?WaitForZombieTerminate@@YAHPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_WaitForZombieTerminate(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x55F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x55EA0U)));
     return target(p0);
 }
 
-// RVA 0x569D0; ?ExitWindowsThread@@YAKPEAX@Z; PDB internal.
+// RVA 0x56910; ?ExitWindowsThread@@YAKPEAX@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_ExitWindowsThread(void* p0) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x569D0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x56910U)));
     return target(p0);
 }
 
-// RVA 0x56A08; ?IsSeShutdownNameEnabled@@YAHXZ; PDB internal.
+// RVA 0x56948; ?IsSeShutdownNameEnabled@@YAHXZ; PDB internal.
 [[nodiscard]] inline std::int32_t global_IsSeShutdownNameEnabled() {
     using Fn = std::int32_t (*)();
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x56A08U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x56948U)));
     return target();
 }
 
-// RVA 0x56B64; ?NeedsDisplayWarning@@YAHIII@Z; PDB internal.
+// RVA 0x56AA4; ?NeedsDisplayWarning@@YAHIII@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_NeedsDisplayWarning(std::uint32_t p0, std::uint32_t p1, std::uint32_t p2) {
     using Fn = std::int32_t (*)(std::uint32_t, std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x56B64U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x56AA4U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x56F64; ?TabTextOut@@YAJPEAUHDC__@@HHPEBGHHPEBHHHH@Z; PDB internal.
+// RVA 0x56EA4; ?TabTextOut@@YAJPEAUHDC__@@HHPEBGHHPEBHHHH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_TabTextOut(void* p0, std::int32_t p1, std::int32_t p2, const void* p3, std::int32_t p4, std::int32_t p5, const void* p6, std::int32_t p7, std::int32_t p8, std::int32_t p9) {
     using Fn = std::int32_t (*)(void*, std::int32_t, std::int32_t, const void*, std::int32_t, std::int32_t, const void*, std::int32_t, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x56F64U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x56EA4U)));
     return target(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9);
 }
 
-// RVA 0x57DE4; ?CheckForQueuedMessages@@YAHPEAUtagCONV_INFO@@@Z; PDB internal.
+// RVA 0x57D24; ?CheckForQueuedMessages@@YAHPEAUtagCONV_INFO@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_CheckForQueuedMessages(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x57DE4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x57D24U)));
     return target(p0);
 }
 
-// RVA 0x58440; ?ProcessDDEMLInitiate@@YAXPEAUtagCL_INSTANCE_INFO@@PEAUHWND__@@GG@Z; PDB internal.
+// RVA 0x58380; ?ProcessDDEMLInitiate@@YAXPEAUtagCL_INSTANCE_INFO@@PEAUHWND__@@GG@Z; PDB internal.
 inline void global_ProcessDDEMLInitiate(void* p0, void* p1, std::uint16_t p2, std::uint16_t p3) {
     using Fn = void (*)(void*, void*, std::uint16_t, std::uint16_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x58440U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x58380U)));
     target(p0, p1, p2, p3);
 }
 
-// RVA 0x58C38; ?ProcessTerminateMsg@@YAXPEAUtagCONV_INFO@@PEAUHWND__@@@Z; PDB internal.
+// RVA 0x58B78; ?ProcessTerminateMsg@@YAXPEAUtagCONV_INFO@@PEAUHWND__@@@Z; PDB internal.
 inline void global_ProcessTerminateMsg(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x58C38U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x58B78U)));
     target(p0, p1);
 }
 
-// RVA 0x58C74; ?FixupDdeExecuteIfNecessary@@YAHPEAPEAXH@Z; PDB internal.
+// RVA 0x58BB4; ?FixupDdeExecuteIfNecessary@@YAHPEAPEAXH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_FixupDdeExecuteIfNecessary(void* p0, std::int32_t p1) {
     using Fn = std::int32_t (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x58C74U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x58BB4U)));
     return target(p0, p1);
 }
 
-// RVA 0x58EC8; ?IsValidGlobalHandle@@YAHPEAX@Z; PDB internal.
+// RVA 0x58E08; ?IsValidGlobalHandle@@YAHPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_IsValidGlobalHandle(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x58EC8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x58E08U)));
     return target(p0);
 }
 
-// RVA 0x58F1C; ?_ClientCopyDDEIn1@@YAKPEAXPEAUtagINTDDEINFO@@@Z; PDB internal.
+// RVA 0x58E5C; ?_ClientCopyDDEIn1@@YAKPEAXPEAUtagINTDDEINFO@@@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global__ClientCopyDDEIn1(void* p0, void* p1) {
     using Fn = std::uint32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x58F1CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x58E5CU)));
     return target(p0, p1);
 }
 
-// RVA 0x5913C; ?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z; PDB internal.
+// RVA 0x5907C; ?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z; PDB internal.
 [[nodiscard]] inline void* global__ClientCopyDDEOut1(void* p0) {
     using Fn = void* (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5913CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5907CU)));
     return target(p0);
 }
 
-// RVA 0x59268; ?_ClientCopyDDEOut2@@YAHPEAUtagINTDDEINFO@@@Z; PDB internal.
+// RVA 0x591A8; ?_ClientCopyDDEOut2@@YAHPEAUtagINTDDEINFO@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global__ClientCopyDDEOut2(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59268U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x591A8U)));
     return target(p0);
 }
 
-// RVA 0x5933C; ?_ClientFreeDDEHandle@@YAHPEAXK@Z; PDB internal.
+// RVA 0x5927C; ?_ClientFreeDDEHandle@@YAHPEAXK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global__ClientFreeDDEHandle(void* p0, std::uint32_t p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5933CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5927CU)));
     return target(p0, p1);
 }
 
-// RVA 0x59790; ?GetMessageBoxFontForDpi@@YAPEAUHFONT__@@I@Z; PDB internal.
+// RVA 0x596D0; ?GetMessageBoxFontForDpi@@YAPEAUHFONT__@@I@Z; PDB internal.
 [[nodiscard]] inline void* global_GetMessageBoxFontForDpi(std::uint32_t p0) {
     using Fn = void* (*)(std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59790U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x596D0U)));
     return target(p0);
 }
 
-// RVA 0x59920; ?GetDialogDpiScaledSize@@YAHPEAUtagWND@@IPEAUtagSIZE@@@Z; PDB internal.
+// RVA 0x59860; ?GetDialogDpiScaledSize@@YAHPEAUtagWND@@IPEAUtagSIZE@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_GetDialogDpiScaledSize(void* p0, std::uint32_t p1, void* p2) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59920U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59860U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x59E80; ?SendMessageFontToDescendants@@YAXPEAUtagWND@@PEAUHFONT__@@@Z; PDB internal.
+// RVA 0x59DC0; ?SendMessageFontToDescendants@@YAXPEAUtagWND@@PEAUHFONT__@@@Z; PDB internal.
 inline void global_SendMessageFontToDescendants(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59E80U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59DC0U)));
     target(p0, p1);
 }
 
-// RVA 0x5A47C; ?_GetNextDlgGroupItem@@YAPEAUtagWND@@PEAU1@0H@Z; PDB internal.
+// RVA 0x5A3BC; ?_GetNextDlgGroupItem@@YAPEAUtagWND@@PEAU1@0H@Z; PDB internal.
 [[nodiscard]] inline void* global__GetNextDlgGroupItem(void* p0, void* p1, std::int32_t p2) {
     using Fn = void* (*)(void*, void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5A47CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5A3BCU)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x5A59C; ?_PrevControl@@YAPEAUtagWND@@PEAU1@0I@Z; PDB internal.
+// RVA 0x5A4DC; ?_PrevControl@@YAPEAUtagWND@@PEAU1@0I@Z; PDB internal.
 [[nodiscard]] inline void* global__PrevControl(void* p0, void* p1, std::uint32_t p2) {
     using Fn = void* (*)(void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5A59CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5A4DCU)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x5A6B0; ?FindMnemChar@@YAHPEAGGHH@Z; PDB internal.
+// RVA 0x5A5F0; ?FindMnemChar@@YAHPEAGGHH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_FindMnemChar(void* p0, std::uint16_t p1, std::int32_t p2, std::int32_t p3) {
     using Fn = std::int32_t (*)(void*, std::uint16_t, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5A6B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5A5F0U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x5A7FC; ?xxxGNM_FindNextMnem@@YAPEAUtagWND@@PEAU1@0G@Z; PDB internal.
+// RVA 0x5A73C; ?xxxGNM_FindNextMnem@@YAPEAUtagWND@@PEAU1@0G@Z; PDB internal.
 [[nodiscard]] inline void* global_xxxGNM_FindNextMnem(void* p0, void* p1, std::uint16_t p2) {
     using Fn = void* (*)(void*, void*, std::uint16_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5A7FCU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5A73CU)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x5A974; ?xxxGotoNextMnem@@YAPEAUtagWND@@PEAU1@0G@Z; PDB internal.
+// RVA 0x5A8B4; ?xxxGotoNextMnem@@YAPEAUtagWND@@PEAU1@0G@Z; PDB internal.
 [[nodiscard]] inline void* global_xxxGotoNextMnem(void* p0, void* p1, std::uint16_t p2) {
     using Fn = void* (*)(void*, void*, std::uint16_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5A974U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5A8B4U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x5AB74; ?ECCalcMarginForDBCSFont@@YAXPEAUtagED@@H@Z; PDB internal.
+// RVA 0x5AAB4; ?ECCalcMarginForDBCSFont@@YAXPEAUtagED@@H@Z; PDB internal.
 inline void global_ECCalcMarginForDBCSFont(void* p0, std::int32_t p1) {
     using Fn = void (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5AB74U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5AAB4U)));
     target(p0, p1);
 }
 
-// RVA 0x5AD6C; ?ECCreate@@YAHPEAUtagED@@J@Z; PDB internal.
+// RVA 0x5ACAC; ?ECCreate@@YAHPEAUtagED@@J@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ECCreate(void* p0, std::int32_t p1) {
     using Fn = std::int32_t (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5AD6CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5ACACU)));
     return target(p0, p1);
 }
 
-// RVA 0x5AE70; ?ECEnableDisableIME@@YAXPEAUtagED@@@Z; PDB internal.
+// RVA 0x5ADB0; ?ECEnableDisableIME@@YAXPEAUtagED@@@Z; PDB internal.
 inline void global_ECEnableDisableIME(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5AE70U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5ADB0U)));
     target(p0);
 }
 
-// RVA 0x5AF4C; ?ECGetText@@YAKPEAUtagED@@KPEADH@Z; PDB internal.
+// RVA 0x5AE8C; ?ECGetText@@YAKPEAUtagED@@KPEADH@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_ECGetText(void* p0, std::uint32_t p1, void* p2, std::int32_t p3) {
     using Fn = std::uint32_t (*)(void*, std::uint32_t, void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5AF4CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5AE8CU)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x5B3E4; ?ECImmSetCompositionFont@@YAXPEAUtagED@@@Z; PDB internal.
+// RVA 0x5B324; ?ECImmSetCompositionFont@@YAXPEAUtagED@@@Z; PDB internal.
 inline void global_ECImmSetCompositionFont(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5B3E4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5B324U)));
     target(p0);
 }
 
-// RVA 0x5B4A8; ?ECImmSetCompositionWindow@@YAXPEAUtagED@@JJ@Z; PDB internal.
+// RVA 0x5B3E8; ?ECImmSetCompositionWindow@@YAXPEAUtagED@@JJ@Z; PDB internal.
 inline void global_ECImmSetCompositionWindow(void* p0, std::int32_t p1, std::int32_t p2) {
     using Fn = void (*)(void*, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5B4A8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5B3E8U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x5B634; ?ECInitInsert@@YAXPEAUtagED@@PEAUHKL__@@@Z; PDB internal.
+// RVA 0x5B574; ?ECInitInsert@@YAXPEAUtagED@@PEAUHKL__@@@Z; PDB internal.
 inline void global_ECInitInsert(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5B634U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5B574U)));
     target(p0, p1);
 }
 
-// RVA 0x5B6A4; ?ECIsCharNumeric@@YAHPEAUtagED@@K@Z; PDB internal.
+// RVA 0x5B5E4; ?ECIsCharNumeric@@YAHPEAUtagED@@K@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ECIsCharNumeric(void* p0, std::uint32_t p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5B6A4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5B5E4U)));
     return target(p0, p1);
 }
 
-// RVA 0x5B730; ?ECNcCreate@@YAHPEAUtagED@@PEAUtagWND@@PEAUtagCREATESTRUCTW@@@Z; PDB internal.
+// RVA 0x5B670; ?ECNcCreate@@YAHPEAUtagED@@PEAUtagWND@@PEAUtagCREATESTRUCTW@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ECNcCreate(void* p0, void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5B730U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5B670U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x5B91C; ?ECNcDestroyHandler@@YAXPEAUtagWND@@PEAUtagED@@@Z; PDB internal.
+// RVA 0x5B85C; ?ECNcDestroyHandler@@YAXPEAUtagWND@@PEAUtagED@@@Z; PDB internal.
 inline void global_ECNcDestroyHandler(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5B91CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5B85CU)));
     target(p0, p1);
 }
 
-// RVA 0x5BA64; ?ECResultStrHandler@@YAHPEAUtagED@@@Z; PDB internal.
+// RVA 0x5B9A4; ?ECResultStrHandler@@YAHPEAUtagED@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ECResultStrHandler(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5BA64U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5B9A4U)));
     return target(p0);
 }
 
-// RVA 0x5BB9C; ?ECSetCaretHandler@@YAXPEAUtagED@@@Z; PDB internal.
+// RVA 0x5BADC; ?ECSetCaretHandler@@YAXPEAUtagED@@@Z; PDB internal.
 inline void global_ECSetCaretHandler(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5BB9CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5BADCU)));
     target(p0);
 }
 
-// RVA 0x5BCE4; ?ECSetFont@@YAXPEAUtagED@@PEAUHFONT__@@H@Z; PDB internal.
+// RVA 0x5BC24; ?ECSetFont@@YAXPEAUtagED@@PEAUHFONT__@@H@Z; PDB internal.
 inline void global_ECSetFont(void* p0, void* p1, std::int32_t p2) {
     using Fn = void (*)(void*, void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5BCE4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5BC24U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x5C2AC; ?ECSetMargin@@YAXPEAUtagED@@IJH@Z; PDB internal.
+// RVA 0x5C1EC; ?ECSetMargin@@YAXPEAUtagED@@IJH@Z; PDB internal.
 inline void global_ECSetMargin(void* p0, std::uint32_t p1, std::int32_t p2, std::int32_t p3) {
     using Fn = void (*)(void*, std::uint32_t, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5C2ACU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5C1ECU)));
     target(p0, p1, p2, p3);
 }
 
-// RVA 0x5C3E0; ?ECSetPasswordChar@@YAXPEAUtagED@@I@Z; PDB internal.
+// RVA 0x5C320; ?ECSetPasswordChar@@YAXPEAUtagED@@I@Z; PDB internal.
 inline void global_ECSetPasswordChar(void* p0, std::uint32_t p1) {
     using Fn = void (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5C3E0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5C320U)));
     target(p0, p1);
 }
 
-// RVA 0x5C4B8; ?ECSize@@YAXPEAUtagED@@PEAUtagRECT@@H@Z; PDB internal.
+// RVA 0x5C3F8; ?ECSize@@YAXPEAUtagED@@PEAUtagRECT@@H@Z; PDB internal.
 inline void global_ECSize(void* p0, void* p1, std::int32_t p2) {
     using Fn = void (*)(void*, void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5C4B8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5C3F8U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x5C6D8; ?EcImeGetDocFeedMax@@YAKPEAUtagED@@PEAD@Z; PDB internal.
+// RVA 0x5C618; ?EcImeGetDocFeedMax@@YAKPEAUtagED@@PEAD@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_EcImeGetDocFeedMax(void* p0, void* p1) {
     using Fn = std::uint32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5C6D8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5C618U)));
     return target(p0, p1);
 }
 
-// RVA 0x5C720; ?EcImeGetDocFeedMin@@YAKPEAUtagED@@PEAD@Z; PDB internal.
+// RVA 0x5C660; ?EcImeGetDocFeedMin@@YAKPEAUtagED@@PEAD@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_EcImeGetDocFeedMin(void* p0, void* p1) {
     using Fn = std::uint32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5C720U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5C660U)));
     return target(p0, p1);
 }
 
-// RVA 0x5C9F8; ?GetCharABCWidthsAorW@@YAXPEAUtagED@@PEAUHDC__@@IIPEAU_ABC@@@Z; PDB internal.
+// RVA 0x5C938; ?GetCharABCWidthsAorW@@YAXPEAUtagED@@PEAUHDC__@@IIPEAU_ABC@@@Z; PDB internal.
 inline void global_GetCharABCWidthsAorW(void* p0, void* p1, std::uint32_t p2, std::uint32_t p3, void* p4) {
     using Fn = void (*)(void*, void*, std::uint32_t, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5C9F8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5C938U)));
     target(p0, p1, p2, p3, p4);
 }
 
-// RVA 0x5CA34; ?GetNegABCwidthInfo@@YAHPEAUtagED@@PEAUHDC__@@@Z; PDB internal.
+// RVA 0x5C974; ?GetNegABCwidthInfo@@YAHPEAUtagED@@PEAUHDC__@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_GetNegABCwidthInfo(void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5CA34U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5C974U)));
     return target(p0, p1);
 }
 
-// RVA 0x5CB04; ?HanjaKeyHandler@@YAHPEAUtagED@@@Z; PDB internal.
+// RVA 0x5CA44; ?HanjaKeyHandler@@YAHPEAUtagED@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_HanjaKeyHandler(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5CB04U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5CA44U)));
     return target(p0);
 }
 
-// RVA 0x5CC48; ?UserGetCharDimensionsEx@@YAHPEAUHDC__@@PEAUHFONT__@@PEAUtagTEXTMETRICW@@PEAH@Z; PDB internal.
+// RVA 0x5CB88; ?UserGetCharDimensionsEx@@YAHPEAUHDC__@@PEAUHFONT__@@PEAUtagTEXTMETRICW@@PEAH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_UserGetCharDimensionsEx(void* p0, void* p1, void* p2, void* p3) {
     using Fn = std::int32_t (*)(void*, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5CC48U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5CB88U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x5CD80; ?DbcsCombine@@YAGPEAUHWND__@@G@Z; PDB internal.
+// RVA 0x5CCC0; ?DbcsCombine@@YAGPEAUHWND__@@G@Z; PDB internal.
 [[nodiscard]] inline std::uint16_t global_DbcsCombine(void* p0, std::uint16_t p1) {
     using Fn = std::uint16_t (*)(void*, std::uint16_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5CD80U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5CCC0U)));
     return target(p0, p1);
 }
 
-// RVA 0x5CE30; ?ECAdjustIch@@YAKPEAUtagED@@PEADK@Z; PDB internal.
+// RVA 0x5CD70; ?ECAdjustIch@@YAKPEAUtagED@@PEADK@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_ECAdjustIch(void* p0, void* p1, std::uint32_t p2) {
     using Fn = std::uint32_t (*)(void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5CE30U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5CD70U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x5CEA0; ?ECAdjustIchNext@@YAKPEAUtagED@@PEADK@Z; PDB internal.
+// RVA 0x5CDE0; ?ECAdjustIchNext@@YAKPEAUtagED@@PEADK@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_ECAdjustIchNext(void* p0, void* p1, std::uint32_t p2) {
     using Fn = std::uint32_t (*)(void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5CEA0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5CDE0U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x5CF00; ?ECAnsiPrev@@YAPEADPEAUtagED@@PEAD1@Z; PDB internal.
+// RVA 0x5CE40; ?ECAnsiPrev@@YAPEADPEAUtagED@@PEAD1@Z; PDB internal.
 [[nodiscard]] inline void* global_ECAnsiPrev(void* p0, void* p1, void* p2) {
     using Fn = void* (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5CF00U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5CE40U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x5CF78; ?ECCalcChangeSelection@@YAHPEAUtagED@@KKPEAUtagBLOCK@@1@Z; PDB internal.
+// RVA 0x5CEB8; ?ECCalcChangeSelection@@YAHPEAUtagED@@KKPEAUtagBLOCK@@1@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ECCalcChangeSelection(void* p0, std::uint32_t p1, std::uint32_t p2, void* p3, void* p4) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5CF78U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5CEB8U)));
     return target(p0, p1, p2, p3, p4);
 }
 
-// RVA 0x5D05C; ?ECCchInWidth@@YAKPEAUtagED@@PEAUHDC__@@PEADKHH@Z; PDB internal.
+// RVA 0x5CF9C; ?ECCchInWidth@@YAKPEAUtagED@@PEAUHDC__@@PEADKHH@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_ECCchInWidth(void* p0, void* p1, void* p2, std::uint32_t p3, std::int32_t p4, std::int32_t p5) {
     using Fn = std::uint32_t (*)(void*, void*, void*, std::uint32_t, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5D05CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5CF9CU)));
     return target(p0, p1, p2, p3, p4, p5);
 }
 
-// RVA 0x5D214; ?ECClearText@@YAXPEAUtagED@@@Z; PDB internal.
+// RVA 0x5D154; ?ECClearText@@YAXPEAUtagED@@@Z; PDB internal.
 inline void global_ECClearText(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5D214U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5D154U)));
     target(p0);
 }
 
-// RVA 0x5D260; ?ECCopy@@YAKPEAUtagED@@@Z; PDB internal.
+// RVA 0x5D1A0; ?ECCopy@@YAKPEAUtagED@@@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_ECCopy(void* p0) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5D260U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5D1A0U)));
     return target(p0);
 }
 
-// RVA 0x5D388; ?ECCutText@@YAXPEAUtagED@@@Z; PDB internal.
+// RVA 0x5D2C8; ?ECCutText@@YAXPEAUtagED@@@Z; PDB internal.
 inline void global_ECCutText(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5D388U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5D2C8U)));
     target(p0);
 }
 
-// RVA 0x5D3D0; ?ECDeleteText@@YAKPEAUtagED@@@Z; PDB internal.
+// RVA 0x5D310; ?ECDeleteText@@YAKPEAUtagED@@@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_ECDeleteText(void* p0) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5D3D0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5D310U)));
     return target(p0);
 }
 
-// RVA 0x5D6D8; ?ECDoIMEMenuCommand@@YAHPEAUtagED@@HPEAUHWND__@@@Z; PDB internal.
+// RVA 0x5D618; ?ECDoIMEMenuCommand@@YAHPEAUtagED@@HPEAUHWND__@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ECDoIMEMenuCommand(void* p0, std::int32_t p1, void* p2) {
     using Fn = std::int32_t (*)(void*, std::int32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5D6D8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5D618U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x5D9A4; ?ECEmptyUndo@@YAXPEAUtagUNDO@@@Z; PDB internal.
+// RVA 0x5D8E4; ?ECEmptyUndo@@YAXPEAUtagUNDO@@@Z; PDB internal.
 inline void global_ECEmptyUndo(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5D9A4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5D8E4U)));
     target(p0);
 }
 
-// RVA 0x5D9DC; ?ECFindXORblks@@YAXPEAUtagBLOCK@@000@Z; PDB internal.
+// RVA 0x5D91C; ?ECFindXORblks@@YAXPEAUtagBLOCK@@000@Z; PDB internal.
 inline void global_ECFindXORblks(void* p0, void* p1, void* p2, void* p3) {
     using Fn = void (*)(void*, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5D9DCU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5D91CU)));
     target(p0, p1, p2, p3);
 }
 
-// RVA 0x5DA3C; ?ECGetBrush@@YAPEAUHBRUSH__@@PEAUtagED@@PEAUHDC__@@@Z; PDB internal.
+// RVA 0x5D97C; ?ECGetBrush@@YAPEAUHBRUSH__@@PEAUtagED@@PEAUHDC__@@@Z; PDB internal.
 [[nodiscard]] inline void* global_ECGetBrush(void* p0, void* p1) {
     using Fn = void* (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5DA3CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5D97CU)));
     return target(p0, p1);
 }
 
-// RVA 0x5DAF0; ?ECGetControlBrush@@YAPEAUHBRUSH__@@PEAUtagED@@PEAUHDC__@@J@Z; PDB internal.
+// RVA 0x5DA30; ?ECGetControlBrush@@YAPEAUHBRUSH__@@PEAUtagED@@PEAUHDC__@@J@Z; PDB internal.
 [[nodiscard]] inline void* global_ECGetControlBrush(void* p0, void* p1, std::int32_t p2) {
     using Fn = void* (*)(void*, void*, std::int32_t);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5DA30U)));
+    return target(p0, p1, p2);
+}
+
+// RVA 0x5DAF0; ?ECGetDBCSVector@@YAHPEAUtagED@@PEAUHDC__@@E@Z; PDB internal.
+[[nodiscard]] inline std::int32_t global_ECGetDBCSVector(void* p0, void* p1, std::uint8_t p2) {
+    using Fn = std::int32_t (*)(void*, void*, std::uint8_t);
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5DAF0U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x5DBB0; ?ECGetDBCSVector@@YAHPEAUtagED@@PEAUHDC__@@E@Z; PDB internal.
-[[nodiscard]] inline std::int32_t global_ECGetDBCSVector(void* p0, void* p1, std::uint8_t p2) {
-    using Fn = std::int32_t (*)(void*, void*, std::uint8_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5DBB0U)));
-    return target(p0, p1, p2);
-}
-
-// RVA 0x5DD20; ?ECGetEditDC@@YAPEAUHDC__@@PEAUtagED@@H@Z; PDB internal.
+// RVA 0x5DC60; ?ECGetEditDC@@YAPEAUHDC__@@PEAUtagED@@H@Z; PDB internal.
 [[nodiscard]] inline void* global_ECGetEditDC(void* p0, std::int32_t p1) {
     using Fn = void* (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5DD20U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5DC60U)));
     return target(p0, p1);
 }
 
-// RVA 0x5DDA0; ?ECGetModKeys@@YAHH@Z; PDB internal.
+// RVA 0x5DCE0; ?ECGetModKeys@@YAHH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ECGetModKeys(std::int32_t p0) {
     using Fn = std::int32_t (*)(std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5DDA0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5DCE0U)));
     return target(p0);
 }
 
-// RVA 0x5DDE4; ?ECInOutReconversionMode@@YAXPEAUtagED@@H@Z; PDB internal.
+// RVA 0x5DD24; ?ECInOutReconversionMode@@YAXPEAUtagED@@H@Z; PDB internal.
 inline void global_ECInOutReconversionMode(void* p0, std::int32_t p1) {
     using Fn = void (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5DDE4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5DD24U)));
     target(p0, p1);
 }
 
-// RVA 0x5DE30; ?ECInsertText@@YAHPEAUtagED@@PEADPEAK@Z; PDB internal.
+// RVA 0x5DD70; ?ECInsertText@@YAHPEAUtagED@@PEADPEAK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ECInsertText(void* p0, void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5DE30U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5DD70U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x5E2B0; ?ECInvalidateClient@@YAXPEAUtagED@@H@Z; PDB internal.
+// RVA 0x5E1F0; ?ECInvalidateClient@@YAXPEAUtagED@@H@Z; PDB internal.
 inline void global_ECInvalidateClient(void* p0, std::int32_t p1) {
     using Fn = void (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E2B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E1F0U)));
     target(p0, p1);
 }
 
-// RVA 0x5E334; ?ECIsAncestorActive@@YAHPEAUtagWND@@@Z; PDB internal.
+// RVA 0x5E274; ?ECIsAncestorActive@@YAHPEAUtagWND@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ECIsAncestorActive(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E334U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E274U)));
     return target(p0);
 }
 
-// RVA 0x5E380; ?ECIsDBCSLeadByte@@YAHPEAUtagED@@E@Z; PDB internal.
+// RVA 0x5E2C0; ?ECIsDBCSLeadByte@@YAHPEAUtagED@@E@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ECIsDBCSLeadByte(void* p0, std::uint8_t p1) {
     using Fn = std::int32_t (*)(void*, std::uint8_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E380U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E2C0U)));
     return target(p0, p1);
 }
 
-// RVA 0x5E3CC; ?ECLock@@YAPEADPEAUtagED@@@Z; PDB internal.
+// RVA 0x5E30C; ?ECLock@@YAPEADPEAUtagED@@@Z; PDB internal.
 [[nodiscard]] inline void* global_ECLock(void* p0) {
     using Fn = void* (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E3CCU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E30CU)));
     return target(p0);
 }
 
-// RVA 0x5E460; ?ECMenu@@YAXPEAUHWND__@@PEAUtagED@@PEAUtagPOINT@@@Z; PDB internal.
+// RVA 0x5E3A0; ?ECMenu@@YAXPEAUHWND__@@PEAUtagED@@PEAUtagPOINT@@@Z; PDB internal.
 inline void global_ECMenu(void* p0, void* p1, void* p2) {
     using Fn = void (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E460U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E3A0U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x5E7C4; ?ECMergeUndoInsertInfo@@YAXPEAUtagUNDO@@KK@Z; PDB internal.
+// RVA 0x5E704; ?ECMergeUndoInsertInfo@@YAXPEAUtagUNDO@@KK@Z; PDB internal.
 inline void global_ECMergeUndoInsertInfo(void* p0, std::uint32_t p1, std::uint32_t p2) {
     using Fn = void (*)(void*, std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E7C4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E704U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x5E860; ?ECNextIch@@YAKPEAUtagED@@PEADK@Z; PDB internal.
+// RVA 0x5E7A0; ?ECNextIch@@YAKPEAUtagED@@PEADK@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_ECNextIch(void* p0, void* p1, std::uint32_t p2) {
     using Fn = std::uint32_t (*)(void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E860U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E7A0U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x5E8C4; ?ECPrevIch@@YAKPEAUtagED@@PEADK@Z; PDB internal.
+// RVA 0x5E804; ?ECPrevIch@@YAKPEAUtagED@@PEADK@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_ECPrevIch(void* p0, void* p1, std::uint32_t p2) {
     using Fn = std::uint32_t (*)(void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E8C4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E804U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x5E9E8; ?ECReleaseEditDC@@YAXPEAUtagED@@PEAUHDC__@@H@Z; PDB internal.
+// RVA 0x5E928; ?ECReleaseEditDC@@YAXPEAUtagED@@PEAUHDC__@@H@Z; PDB internal.
 inline void global_ECReleaseEditDC(void* p0, void* p1, std::int32_t p2) {
     using Fn = void (*)(void*, void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E9E8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E928U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x5EA2C; ?ECResetTextInfo@@YAXPEAUtagED@@@Z; PDB internal.
+// RVA 0x5E96C; ?ECResetTextInfo@@YAXPEAUtagED@@@Z; PDB internal.
 inline void global_ECResetTextInfo(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5EA2CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E96CU)));
     target(p0);
 }
 
-// RVA 0x5EB48; ?ECSaveUndo@@YAXPEAUtagUNDO@@0H@Z; PDB internal.
+// RVA 0x5EA88; ?ECSaveUndo@@YAXPEAUtagUNDO@@0H@Z; PDB internal.
 inline void global_ECSaveUndo(void* p0, void* p1, std::int32_t p2) {
     using Fn = void (*)(void*, void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5EB48U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5EA88U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x5EB70; ?ECSetEditClip@@YAXPEAUtagED@@PEAUHDC__@@H@Z; PDB internal.
+// RVA 0x5EAB0; ?ECSetEditClip@@YAXPEAUtagED@@PEAUHDC__@@H@Z; PDB internal.
 inline void global_ECSetEditClip(void* p0, void* p1, std::int32_t p2) {
     using Fn = void (*)(void*, void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5EB70U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5EAB0U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x5EF64; ?ECSetText@@YAHPEAUtagED@@PEAD@Z; PDB internal.
+// RVA 0x5EEA4; ?ECSetText@@YAHPEAUtagED@@PEAD@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ECSetText(void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5EF64U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5EEA4U)));
     return target(p0, p1);
 }
 
-// RVA 0x5F0B8; ?ECTabTheTextOut@@YAIPEAUHDC__@@HHHHPEADHKPEAUtagED@@HHPEAUSTRIPINFO@@@Z; PDB internal.
+// RVA 0x5EFF8; ?ECTabTheTextOut@@YAIPEAUHDC__@@HHHHPEADHKPEAUtagED@@HHPEAUSTRIPINFO@@@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_ECTabTheTextOut(void* p0, std::int32_t p1, std::int32_t p2, std::int32_t p3, std::int32_t p4, void* p5, std::int32_t p6, std::uint32_t p7, void* p8, std::int32_t p9, std::int32_t p10, void* p11) {
     using Fn = std::uint32_t (*)(void*, std::int32_t, std::int32_t, std::int32_t, std::int32_t, void*, std::int32_t, std::uint32_t, void*, std::int32_t, std::int32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5F0B8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5EFF8U)));
     return target(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11);
 }
 
-// RVA 0x5FC18; ?ECUnlock@@YAXPEAUtagED@@@Z; PDB internal.
+// RVA 0x5FB58; ?ECUnlock@@YAXPEAUtagED@@@Z; PDB internal.
 inline void global_ECUnlock(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5FC18U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5FB58U)));
     target(p0);
 }
 
-// RVA 0x5FCC8; ?ECUpdateFormat@@YAXPEAUtagED@@KK@Z; PDB internal.
+// RVA 0x5FC08; ?ECUpdateFormat@@YAXPEAUtagED@@KK@Z; PDB internal.
 inline void global_ECUpdateFormat(void* p0, std::uint32_t p1, std::uint32_t p2) {
     using Fn = void (*)(void*, std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5FCC8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5FC08U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x5FD7C; ?ECWord@@YAXPEAUtagED@@KHPEAK1@Z; PDB internal.
+// RVA 0x5FCBC; ?ECWord@@YAXPEAUtagED@@KHPEAK1@Z; PDB internal.
 inline void global_ECWord(void* p0, std::uint32_t p1, std::int32_t p2, void* p3, void* p4) {
     using Fn = void (*)(void*, std::uint32_t, std::int32_t, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5FD7CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5FCBCU)));
     target(p0, p1, p2, p3, p4);
 }
 
-// RVA 0x603E0; ?GetActualNegA@@YAIPEAUHDC__@@PEAUtagED@@HPEADKHPEAUSTRIPINFO@@@Z; PDB internal.
+// RVA 0x60320; ?GetActualNegA@@YAIPEAUHDC__@@PEAUtagED@@HPEADKHPEAUSTRIPINFO@@@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_GetActualNegA(void* p0, void* p1, std::int32_t p2, void* p3, std::uint32_t p4, std::int32_t p5, void* p6) {
     using Fn = std::uint32_t (*)(void*, void*, std::int32_t, void*, std::uint32_t, std::int32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x603E0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x60320U)));
     return target(p0, p1, p2, p3, p4, p5, p6);
 }
 
-// RVA 0x60664; ?NextWordCallBack@@YAXPEAUtagED@@KHPEAK1@Z; PDB internal.
+// RVA 0x605A4; ?NextWordCallBack@@YAXPEAUtagED@@KHPEAK1@Z; PDB internal.
 inline void global_NextWordCallBack(void* p0, std::uint32_t p1, std::int32_t p2, void* p3, void* p4) {
     using Fn = void (*)(void*, std::uint32_t, std::int32_t, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x60664U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x605A4U)));
     target(p0, p1, p2, p3, p4);
 }
 
-// RVA 0x607A4; ?NextWordLpkCallBack@@YAXPEAUtagED@@KHPEAK1@Z; PDB internal.
+// RVA 0x606E4; ?NextWordLpkCallBack@@YAXPEAUtagED@@KHPEAK1@Z; PDB internal.
 inline void global_NextWordLpkCallBack(void* p0, std::uint32_t p1, std::int32_t p2, void* p3, void* p4) {
     using Fn = void (*)(void*, std::uint32_t, std::int32_t, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x607A4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x606E4U)));
     target(p0, p1, p2, p3, p4);
 }
 
-// RVA 0x60850; ?ULongSub@@YAJKKPEAK@Z; PDB internal.
+// RVA 0x60790; ?ULongSub@@YAJKKPEAK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ULongSub(std::uint32_t p0, std::uint32_t p1, void* p2) {
     using Fn = std::int32_t (*)(std::uint32_t, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x60850U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x60790U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x616D4; ?MLBuildchLines@@YAXPEAUtagED@@KHHPEAJ1@Z; PDB internal.
+// RVA 0x61614; ?MLBuildchLines@@YAXPEAUtagED@@KHHPEAJ1@Z; PDB internal.
 inline void global_MLBuildchLines(void* p0, std::uint32_t p1, std::int32_t p2, std::int32_t p3, void* p4, void* p5) {
     using Fn = void (*)(void*, std::uint32_t, std::int32_t, std::int32_t, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x616D4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x61614U)));
     target(p0, p1, p2, p3, p4, p5);
 }
 
-// RVA 0x61D4C; ?MLCalcXOffset@@YAHPEAUtagED@@PEAUHDC__@@H@Z; PDB internal.
+// RVA 0x61C8C; ?MLCalcXOffset@@YAHPEAUtagED@@PEAUHDC__@@H@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_MLCalcXOffset(void* p0, void* p1, std::int32_t p2) {
     using Fn = std::int32_t (*)(void*, void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x61D4CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x61C8CU)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x61E54; ?MLChangeSelection@@YAXPEAUtagED@@PEAUHDC__@@KK@Z; PDB internal.
+// RVA 0x61D94; ?MLChangeSelection@@YAXPEAUtagED@@PEAUHDC__@@KK@Z; PDB internal.
 inline void global_MLChangeSelection(void* p0, void* p1, std::uint32_t p2, std::uint32_t p3) {
     using Fn = void (*)(void*, void*, std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x61E54U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x61D94U)));
     target(p0, p1, p2, p3);
 }
 
-// RVA 0x61F78; ?MLChar@@YAXPEAUtagED@@KH@Z; PDB internal.
+// RVA 0x61EB8; ?MLChar@@YAXPEAUtagED@@KH@Z; PDB internal.
 inline void global_MLChar(void* p0, std::uint32_t p1, std::int32_t p2) {
     using Fn = void (*)(void*, std::uint32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x61F78U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x61EB8U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x621E0; ?MLDeleteText@@YAKPEAUtagED@@@Z; PDB internal.
+// RVA 0x62120; ?MLDeleteText@@YAKPEAUtagED@@@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_MLDeleteText(void* p0) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x621E0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x62120U)));
     return target(p0);
 }
 
-// RVA 0x62488; ?MLDrawText@@YAXPEAUtagED@@PEAUHDC__@@KKH@Z; PDB internal.
+// RVA 0x623C8; ?MLDrawText@@YAXPEAUtagED@@PEAUHDC__@@KKH@Z; PDB internal.
 inline void global_MLDrawText(void* p0, void* p1, std::uint32_t p2, std::uint32_t p3, std::int32_t p4) {
     using Fn = void (*)(void*, void*, std::uint32_t, std::uint32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x62488U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x623C8U)));
     target(p0, p1, p2, p3, p4);
 }
 
-// RVA 0x634D0; ?MLEnsureCaretVisible@@YAHPEAUtagED@@@Z; PDB internal.
+// RVA 0x63410; ?MLEnsureCaretVisible@@YAHPEAUtagED@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_MLEnsureCaretVisible(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x634D0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x63410U)));
     return target(p0);
 }
 
-// RVA 0x6362C; ?MLIchToLine@@YAHPEAUtagED@@K@Z; PDB internal.
+// RVA 0x6356C; ?MLIchToLine@@YAHPEAUtagED@@K@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_MLIchToLine(void* p0, std::uint32_t p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6362CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6356CU)));
     return target(p0, p1);
 }
 
-// RVA 0x63698; ?MLIchToXYPos@@YAXPEAUtagED@@PEAUHDC__@@KHPEAUtagPOINT@@@Z; PDB internal.
+// RVA 0x635D8; ?MLIchToXYPos@@YAXPEAUtagED@@PEAUHDC__@@KHPEAUtagPOINT@@@Z; PDB internal.
 inline void global_MLIchToXYPos(void* p0, void* p1, std::uint32_t p2, std::int32_t p3, void* p4) {
     using Fn = void (*)(void*, void*, std::uint32_t, std::int32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x63698U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x635D8U)));
     target(p0, p1, p2, p3, p4);
 }
 
-// RVA 0x638E8; ?MLIchToYPos@@YAHPEAUtagED@@KH@Z; PDB internal.
+// RVA 0x63828; ?MLIchToYPos@@YAHPEAUtagED@@KH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_MLIchToYPos(void* p0, std::uint32_t p1, std::int32_t p2) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x638E8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x63828U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x63930; ?MLInsertText@@YAKPEAUtagED@@PEADKH@Z; PDB internal.
+// RVA 0x63870; ?MLInsertText@@YAKPEAUtagED@@PEADKH@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_MLInsertText(void* p0, void* p1, std::uint32_t p2, std::int32_t p3) {
     using Fn = std::uint32_t (*)(void*, void*, std::uint32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x63930U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x63870U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x63E64; ?MLInsertchLine@@YAHPEAUtagED@@KKH@Z; PDB internal.
+// RVA 0x63DA4; ?MLInsertchLine@@YAHPEAUtagED@@KKH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_MLInsertchLine(void* p0, std::uint32_t p1, std::uint32_t p2, std::int32_t p3) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x63E64U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x63DA4U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x63F78; ?MLKeyDown@@YAXPEAUtagED@@IH@Z; PDB internal.
+// RVA 0x63EB8; ?MLKeyDown@@YAXPEAUtagED@@IH@Z; PDB internal.
 inline void global_MLKeyDown(void* p0, std::uint32_t p1, std::int32_t p2) {
     using Fn = void (*)(void*, std::uint32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x63F78U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x63EB8U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x646BC; ?MLKillFocus@@YAXPEAUtagED@@@Z; PDB internal.
+// RVA 0x645FC; ?MLKillFocus@@YAXPEAUtagED@@@Z; PDB internal.
 inline void global_MLKillFocus(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x646BCU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x645FCU)));
     target(p0);
 }
 
-// RVA 0x6477C; ?MLLine@@YAKPEAUtagED@@K@Z; PDB internal.
+// RVA 0x646BC; ?MLLine@@YAKPEAUtagED@@K@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_MLLine(void* p0, std::uint32_t p1) {
     using Fn = std::uint32_t (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6477CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x646BCU)));
     return target(p0, p1);
 }
 
-// RVA 0x64844; ?MLMouseMotion@@YAXPEAUtagED@@IIPEAUtagPOINT@@@Z; PDB internal.
+// RVA 0x64784; ?MLMouseMotion@@YAXPEAUtagED@@IIPEAUtagPOINT@@@Z; PDB internal.
 inline void global_MLMouseMotion(void* p0, std::uint32_t p1, std::uint32_t p2, void* p3) {
     using Fn = void (*)(void*, std::uint32_t, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x64844U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x64784U)));
     target(p0, p1, p2, p3);
 }
 
-// RVA 0x64BC0; ?MLMouseToIch@@YAKPEAUtagED@@PEAUHDC__@@PEAUtagPOINT@@PEAK@Z; PDB internal.
+// RVA 0x64B00; ?MLMouseToIch@@YAKPEAUtagED@@PEAUHDC__@@PEAUtagPOINT@@PEAK@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_MLMouseToIch(void* p0, void* p1, void* p2, void* p3) {
     using Fn = std::uint32_t (*)(void*, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x64BC0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x64B00U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x64F3C; ?MLMoveSelection@@YAKPEAUtagED@@KH@Z; PDB internal.
+// RVA 0x64E7C; ?MLMoveSelection@@YAKPEAUtagED@@KH@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_MLMoveSelection(void* p0, std::uint32_t p1, std::int32_t p2) {
     using Fn = std::uint32_t (*)(void*, std::uint32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x64F3CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x64E7CU)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x6507C; ?MLMoveSelectionRestricted@@YAKPEAUtagED@@KH@Z; PDB internal.
+// RVA 0x64FBC; ?MLMoveSelectionRestricted@@YAKPEAUtagED@@KH@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_MLMoveSelectionRestricted(void* p0, std::uint32_t p1, std::int32_t p2) {
     using Fn = std::uint32_t (*)(void*, std::uint32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6507CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x64FBCU)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x6507C; ?SLMoveSelectionRestricted@@YAKPEAUtagED@@KH@Z; PDB internal.
+// RVA 0x64FBC; ?SLMoveSelectionRestricted@@YAKPEAUtagED@@KH@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_SLMoveSelectionRestricted(void* p0, std::uint32_t p1, std::int32_t p2) {
     using Fn = std::uint32_t (*)(void*, std::uint32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6507CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x64FBCU)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x65118; ?MLPaint@@YAXPEAUtagED@@PEAUHDC__@@PEAUtagRECT@@@Z; PDB internal.
+// RVA 0x65058; ?MLPaint@@YAXPEAUtagED@@PEAUHDC__@@PEAUtagRECT@@@Z; PDB internal.
 inline void global_MLPaint(void* p0, void* p1, void* p2) {
     using Fn = void (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x65118U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x65058U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x65270; ?MLPasteText@@YAKPEAUtagED@@@Z; PDB internal.
+// RVA 0x651B0; ?MLPasteText@@YAKPEAUtagED@@@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_MLPasteText(void* p0) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x65270U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x651B0U)));
     return target(p0);
 }
 
-// RVA 0x65398; ?MLReplaceSel@@YAXPEAUtagED@@PEAD@Z; PDB internal.
+// RVA 0x652D8; ?MLReplaceSel@@YAXPEAUtagED@@PEAD@Z; PDB internal.
 inline void global_MLReplaceSel(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x65398U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x652D8U)));
     target(p0, p1);
 }
 
-// RVA 0x65478; ?MLScroll@@YAJPEAUtagED@@HHHH@Z; PDB internal.
+// RVA 0x653B8; ?MLScroll@@YAJPEAUtagED@@HHHH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_MLScroll(void* p0, std::int32_t p1, std::int32_t p2, std::int32_t p3, std::int32_t p4) {
     using Fn = std::int32_t (*)(void*, std::int32_t, std::int32_t, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x65478U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x653B8U)));
     return target(p0, p1, p2, p3, p4);
 }
 
-// RVA 0x65B0C; ?MLSetCaretPosition@@YAXPEAUtagED@@PEAUHDC__@@@Z; PDB internal.
+// RVA 0x65A4C; ?MLSetCaretPosition@@YAXPEAUtagED@@PEAUHDC__@@@Z; PDB internal.
 inline void global_MLSetCaretPosition(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x65B0CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x65A4CU)));
     target(p0, p1);
 }
 
-// RVA 0x65CCC; ?MLSetFocus@@YAXPEAUtagED@@@Z; PDB internal.
+// RVA 0x65C0C; ?MLSetFocus@@YAXPEAUtagED@@@Z; PDB internal.
 inline void global_MLSetFocus(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x65CCCU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x65C0CU)));
     target(p0);
 }
 
-// RVA 0x65DF4; ?MLShiftchLines@@YAXPEAUtagED@@KH@Z; PDB internal.
+// RVA 0x65D34; ?MLShiftchLines@@YAXPEAUtagED@@KH@Z; PDB internal.
 inline void global_MLShiftchLines(void* p0, std::uint32_t p1, std::int32_t p2) {
     using Fn = void (*)(void*, std::uint32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x65DF4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x65D34U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x65E14; ?MLSize@@YAXPEAUtagED@@H@Z; PDB internal.
+// RVA 0x65D54; ?MLSize@@YAXPEAUtagED@@H@Z; PDB internal.
 inline void global_MLSize(void* p0, std::int32_t p1) {
     using Fn = void (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x65E14U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x65D54U)));
     target(p0, p1);
 }
 
-// RVA 0x65EA4; ?MLUpdateiCaretLine@@YAXPEAUtagED@@@Z; PDB internal.
+// RVA 0x65DE4; ?MLUpdateiCaretLine@@YAXPEAUtagED@@@Z; PDB internal.
 inline void global_MLUpdateiCaretLine(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x65EA4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x65DE4U)));
     target(p0);
 }
 
-// RVA 0x65F54; ?SLCalcStringWidth@@YAHPEAUtagED@@PEAUHDC__@@KK@Z; PDB internal.
+// RVA 0x65E94; ?SLCalcStringWidth@@YAHPEAUtagED@@PEAUHDC__@@KK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_SLCalcStringWidth(void* p0, void* p1, std::uint32_t p2, std::uint32_t p3) {
     using Fn = std::int32_t (*)(void*, void*, std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x65F54U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x65E94U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x66014; ?SLCalcXOffsetLeft@@YAHPEAUtagED@@PEAUHDC__@@K@Z; PDB internal.
+// RVA 0x65F54; ?SLCalcXOffsetLeft@@YAHPEAUtagED@@PEAUHDC__@@K@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_SLCalcXOffsetLeft(void* p0, void* p1, std::uint32_t p2) {
     using Fn = std::int32_t (*)(void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x66014U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x65F54U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x66034; ?SLCalcXOffsetSpecial@@YAHPEAUtagED@@PEAUHDC__@@K@Z; PDB internal.
+// RVA 0x65F74; ?SLCalcXOffsetSpecial@@YAHPEAUtagED@@PEAUHDC__@@K@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_SLCalcXOffsetSpecial(void* p0, void* p1, std::uint32_t p2) {
     using Fn = std::int32_t (*)(void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x66034U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x65F74U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x66128; ?SLChangeSelection@@YAXPEAUtagED@@PEAUHDC__@@KK@Z; PDB internal.
+// RVA 0x66068; ?SLChangeSelection@@YAXPEAUtagED@@PEAUHDC__@@KK@Z; PDB internal.
 inline void global_SLChangeSelection(void* p0, void* p1, std::uint32_t p2, std::uint32_t p3) {
     using Fn = void (*)(void*, void*, std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x66128U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x66068U)));
     target(p0, p1, p2, p3);
 }
 
-// RVA 0x66374; ?SLChar@@YAXPEAUtagED@@K@Z; PDB internal.
+// RVA 0x662B4; ?SLChar@@YAXPEAUtagED@@K@Z; PDB internal.
 inline void global_SLChar(void* p0, std::uint32_t p1) {
     using Fn = void (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x66374U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x662B4U)));
     target(p0, p1);
 }
 
-// RVA 0x6669C; ?SLDrawLine@@YAXPEAUtagED@@PEAUHDC__@@HHKHH@Z; PDB internal.
+// RVA 0x665DC; ?SLDrawLine@@YAXPEAUtagED@@PEAUHDC__@@HHKHH@Z; PDB internal.
 inline void global_SLDrawLine(void* p0, void* p1, std::int32_t p2, std::int32_t p3, std::uint32_t p4, std::int32_t p5, std::int32_t p6) {
     using Fn = void (*)(void*, void*, std::int32_t, std::int32_t, std::uint32_t, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6669CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x665DCU)));
     target(p0, p1, p2, p3, p4, p5, p6);
 }
 
-// RVA 0x66AF4; ?SLDrawText@@YAXPEAUtagED@@PEAUHDC__@@K@Z; PDB internal.
+// RVA 0x66A34; ?SLDrawText@@YAXPEAUtagED@@PEAUHDC__@@K@Z; PDB internal.
 inline void global_SLDrawText(void* p0, void* p1, std::uint32_t p2) {
     using Fn = void (*)(void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x66AF4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x66A34U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x67530; ?SLGetClipRect@@YAXPEAUtagED@@PEAUHDC__@@KHPEAUtagRECT@@@Z; PDB internal.
+// RVA 0x67470; ?SLGetClipRect@@YAXPEAUtagED@@PEAUHDC__@@KHPEAUtagRECT@@@Z; PDB internal.
 inline void global_SLGetClipRect(void* p0, void* p1, std::uint32_t p2, std::int32_t p3, void* p4) {
     using Fn = void (*)(void*, void*, std::uint32_t, std::int32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x67530U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x67470U)));
     target(p0, p1, p2, p3, p4);
 }
 
-// RVA 0x67668; ?SLIchToLeftXPos@@YAHPEAUtagED@@PEAUHDC__@@K@Z; PDB internal.
+// RVA 0x675A8; ?SLIchToLeftXPos@@YAHPEAUtagED@@PEAUHDC__@@K@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_SLIchToLeftXPos(void* p0, void* p1, std::uint32_t p2) {
     using Fn = std::int32_t (*)(void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x67668U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x675A8U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x67804; ?SLInsertText@@YAKPEAUtagED@@PEADK@Z; PDB internal.
+// RVA 0x67744; ?SLInsertText@@YAKPEAUtagED@@PEADK@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_SLInsertText(void* p0, void* p1, std::uint32_t p2) {
     using Fn = std::uint32_t (*)(void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x67804U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x67744U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x679B8; ?SLKeyDown@@YAXPEAUtagED@@KH@Z; PDB internal.
+// RVA 0x678F8; ?SLKeyDown@@YAXPEAUtagED@@KH@Z; PDB internal.
 inline void global_SLKeyDown(void* p0, std::uint32_t p1, std::int32_t p2) {
     using Fn = void (*)(void*, std::uint32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x679B8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x678F8U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x67DFC; ?SLKillFocus@@YAXPEAUtagED@@PEAUHWND__@@@Z; PDB internal.
+// RVA 0x67D3C; ?SLKillFocus@@YAXPEAUtagED@@PEAUHWND__@@@Z; PDB internal.
 inline void global_SLKillFocus(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x67DFCU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x67D3CU)));
     target(p0, p1);
 }
 
-// RVA 0x67EB0; ?SLMouseMotion@@YAXPEAUtagED@@IIPEAUtagPOINT@@@Z; PDB internal.
+// RVA 0x67DF0; ?SLMouseMotion@@YAXPEAUtagED@@IIPEAUtagPOINT@@@Z; PDB internal.
 inline void global_SLMouseMotion(void* p0, std::uint32_t p1, std::uint32_t p2, void* p3) {
     using Fn = void (*)(void*, std::uint32_t, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x67EB0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x67DF0U)));
     target(p0, p1, p2, p3);
 }
 
-// RVA 0x68178; ?SLMouseToIch@@YAKPEAUtagED@@PEAUHDC__@@PEAUtagPOINT@@@Z; PDB internal.
+// RVA 0x680B8; ?SLMouseToIch@@YAKPEAUtagED@@PEAUHDC__@@PEAUtagPOINT@@@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_SLMouseToIch(void* p0, void* p1, void* p2) {
     using Fn = std::uint32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x68178U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x680B8U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x68410; ?SLPaint@@YAXPEAUtagED@@PEAUHDC__@@@Z; PDB internal.
+// RVA 0x68350; ?SLPaint@@YAXPEAUtagED@@PEAUHDC__@@@Z; PDB internal.
 inline void global_SLPaint(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x68410U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x68350U)));
     target(p0, p1);
 }
 
-// RVA 0x6852C; ?SLPaste@@YAXPEAUtagED@@@Z; PDB internal.
+// RVA 0x6846C; ?SLPaste@@YAXPEAUtagED@@@Z; PDB internal.
 inline void global_SLPaste(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6852CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6846CU)));
     target(p0);
 }
 
-// RVA 0x685E8; ?SLPasteText@@YAKPEAUtagED@@@Z; PDB internal.
+// RVA 0x68528; ?SLPasteText@@YAKPEAUtagED@@@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_SLPasteText(void* p0) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x685E8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x68528U)));
     return target(p0);
 }
 
-// RVA 0x6870C; ?SLReplaceSel@@YAXPEAUtagED@@PEAD@Z; PDB internal.
+// RVA 0x6864C; ?SLReplaceSel@@YAXPEAUtagED@@PEAD@Z; PDB internal.
 inline void global_SLReplaceSel(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6870CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6864CU)));
     target(p0, p1);
 }
 
-// RVA 0x68894; ?SLScrollText@@YAHPEAUtagED@@PEAUHDC__@@@Z; PDB internal.
+// RVA 0x687D4; ?SLScrollText@@YAHPEAUtagED@@PEAUHDC__@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_SLScrollText(void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x68894U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x687D4U)));
     return target(p0, p1);
 }
 
-// RVA 0x68B14; ?SLSetCaretPosition@@YAXPEAUtagED@@PEAUHDC__@@@Z; PDB internal.
+// RVA 0x68A54; ?SLSetCaretPosition@@YAXPEAUtagED@@PEAUHDC__@@@Z; PDB internal.
 inline void global_SLSetCaretPosition(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x68B14U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x68A54U)));
     target(p0, p1);
 }
 
-// RVA 0x68C10; ?SLSetFocus@@YAXPEAUtagED@@@Z; PDB internal.
+// RVA 0x68B50; ?SLSetFocus@@YAXPEAUtagED@@@Z; PDB internal.
 inline void global_SLSetFocus(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x68C10U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x68B50U)));
     target(p0);
 }
 
-// RVA 0x68D0C; ?SLSetSelection@@YAXPEAUtagED@@KK@Z; PDB internal.
+// RVA 0x68C4C; ?SLSetSelection@@YAXPEAUtagED@@KK@Z; PDB internal.
 inline void global_SLSetSelection(void* p0, std::uint32_t p1, std::uint32_t p2) {
     using Fn = void (*)(void*, std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x68D0CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x68C4CU)));
     target(p0, p1, p2);
 }
 
-// RVA 0x68D94; ?MLGetLine@@YAJPEAUtagED@@KKPEAD@Z; PDB internal.
+// RVA 0x68CD4; ?MLGetLine@@YAJPEAUtagED@@KKPEAD@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_MLGetLine(void* p0, std::uint32_t p1, std::uint32_t p2, void* p3) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x68D94U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x68CD4U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x68E40; ?MLInsertCrCrLf@@YAHPEAUtagED@@@Z; PDB internal.
+// RVA 0x68D80; ?MLInsertCrCrLf@@YAHPEAUtagED@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_MLInsertCrCrLf(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x68E40U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x68D80U)));
     return target(p0);
 }
 
-// RVA 0x69074; ?MLLineLength@@YAKPEAUtagED@@K@Z; PDB internal.
+// RVA 0x68FB4; ?MLLineLength@@YAKPEAUtagED@@K@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_MLLineLength(void* p0, std::uint32_t p1) {
     using Fn = std::uint32_t (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69074U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x68FB4U)));
     return target(p0, p1);
 }
 
-// RVA 0x69110; ?MLSetHandle@@YAXPEAUtagED@@PEAX@Z; PDB internal.
+// RVA 0x69050; ?MLSetHandle@@YAXPEAUtagED@@PEAX@Z; PDB internal.
 inline void global_MLSetHandle(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69110U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69050U)));
     target(p0, p1);
 }
 
-// RVA 0x691F8; ?MLSetSelection@@YAXPEAUtagED@@HKK@Z; PDB internal.
+// RVA 0x69138; ?MLSetSelection@@YAXPEAUtagED@@HKK@Z; PDB internal.
 inline void global_MLSetSelection(void* p0, std::int32_t p1, std::uint32_t p2, std::uint32_t p3) {
     using Fn = void (*)(void*, std::int32_t, std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x691F8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69138U)));
     target(p0, p1, p2, p3);
 }
 
-// RVA 0x69304; ?MLSetTabStops@@YAHPEAUtagED@@IPEAH@Z; PDB internal.
+// RVA 0x69244; ?MLSetTabStops@@YAHPEAUtagED@@IPEAH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_MLSetTabStops(void* p0, std::uint32_t p1, void* p2) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69304U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69244U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x6945C; ?MLStripCrCrLf@@YAXPEAUtagED@@@Z; PDB internal.
+// RVA 0x6939C; ?MLStripCrCrLf@@YAXPEAUtagED@@@Z; PDB internal.
 inline void global_MLStripCrCrLf(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6945CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6939CU)));
     target(p0);
 }
 
-// RVA 0x69540; ?MLUndo@@YAHPEAUtagED@@@Z; PDB internal.
+// RVA 0x69480; ?MLUndo@@YAHPEAUtagED@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_MLUndo(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69540U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69480U)));
     return target(p0);
 }
 
-// RVA 0x69654; ?MLCreate@@YAJPEAUtagED@@PEAUtagCREATESTRUCTW@@@Z; PDB internal.
+// RVA 0x69594; ?MLCreate@@YAJPEAUtagED@@PEAUtagCREATESTRUCTW@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_MLCreate(void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69654U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69594U)));
     return target(p0, p1);
 }
 
-// RVA 0x69770; ?SLCreate@@YAJPEAUtagED@@PEAUtagCREATESTRUCTW@@@Z; PDB internal.
+// RVA 0x696B0; ?SLCreate@@YAJPEAUtagED@@PEAUtagCREATESTRUCTW@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_SLCreate(void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69770U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x696B0U)));
     return target(p0, p1);
 }
 
-// RVA 0x69850; ?SLUndo@@YAHPEAUtagED@@@Z; PDB internal.
+// RVA 0x69790; ?SLUndo@@YAHPEAUtagED@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_SLUndo(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69850U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69790U)));
     return target(p0);
 }
 
-// RVA 0x69A2C; ?ExtractIconFromBMP@@YAIPEAGHHHPEAPEAUHICON__@@I@Z; PDB internal.
+// RVA 0x6996C; ?ExtractIconFromBMP@@YAIPEAGHHHPEAPEAUHICON__@@I@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_ExtractIconFromBMP(void* p0, std::int32_t p1, std::int32_t p2, std::int32_t p3, void* p4, std::uint32_t p5) {
     using Fn = std::uint32_t (*)(void*, std::int32_t, std::int32_t, std::int32_t, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69A2CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6996CU)));
     return target(p0, p1, p2, p3, p4, p5);
 }
 
-// RVA 0x69C84; ?ExtractIconFromICO@@YAIPEAGHHHPEAPEAUHICON__@@I@Z; PDB internal.
+// RVA 0x69BC4; ?ExtractIconFromICO@@YAIPEAGHHHPEAPEAUHICON__@@I@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_ExtractIconFromICO(void* p0, std::int32_t p1, std::int32_t p2, std::int32_t p3, void* p4, std::uint32_t p5) {
     using Fn = std::uint32_t (*)(void*, std::int32_t, std::int32_t, std::int32_t, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69C84U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69BC4U)));
     return target(p0, p1, p2, p3, p4, p5);
 }
 
-// RVA 0x6A020; ?_GetWindowWord@@YAGPEAUtagWND@@H@Z; PDB internal.
+// RVA 0x69F60; ?_GetWindowWord@@YAGPEAUtagWND@@H@Z; PDB internal.
 [[nodiscard]] inline std::uint16_t global__GetWindowWord(void* p0, std::int32_t p1) {
     using Fn = std::uint16_t (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A020U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69F60U)));
     return target(p0, p1);
 }
 
-// RVA 0x6A218; ?ApplyFunctionToObjects@@YAXKKP6AHPEAX@Z@Z; PDB internal.
+// RVA 0x6A158; ?ApplyFunctionToObjects@@YAXKKP6AHPEAX@Z@Z; PDB internal.
 inline void global_ApplyFunctionToObjects(std::uint32_t p0, std::uint32_t p1, void* p2) {
     using Fn = void (*)(std::uint32_t, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A218U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A158U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x6A2D0; ?BestSetLastDDEMLError@@YAXK@Z; PDB internal.
+// RVA 0x6A210; ?BestSetLastDDEMLError@@YAXK@Z; PDB internal.
 inline void global_BestSetLastDDEMLError(std::uint32_t p0) {
     using Fn = void (*)(std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A2D0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A210U)));
     target(p0);
 }
 
-// RVA 0x6A330; ?GetFullUserHandle@@YAKG@Z; PDB internal.
+// RVA 0x6A270; ?GetFullUserHandle@@YAKG@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_GetFullUserHandle(std::uint16_t p0) {
     using Fn = std::uint32_t (*)(std::uint16_t);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A270U)));
+    return target(p0);
+}
+
+// RVA 0x6A2AC; ?PciiFromHandle@@YAPEAUtagCL_INSTANCE_INFO@@PEAX@Z; PDB internal.
+[[nodiscard]] inline void* global_PciiFromHandle(void* p0) {
+    using Fn = void* (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A2ACU)));
+    return target(p0);
+}
+
+// RVA 0x6A330; ?ApplyFreeDataHandle@@YAHPEAX@Z; PDB internal.
+[[nodiscard]] inline std::int32_t global_ApplyFreeDataHandle(void* p0) {
+    using Fn = std::int32_t (*)(void*);
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A330U)));
     return target(p0);
 }
 
-// RVA 0x6A36C; ?PciiFromHandle@@YAPEAUtagCL_INSTANCE_INFO@@PEAX@Z; PDB internal.
-[[nodiscard]] inline void* global_PciiFromHandle(void* p0) {
-    using Fn = void* (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A36CU)));
-    return target(p0);
-}
-
-// RVA 0x6A3F0; ?ApplyFreeDataHandle@@YAHPEAX@Z; PDB internal.
-[[nodiscard]] inline std::int32_t global_ApplyFreeDataHandle(void* p0) {
-    using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A3F0U)));
-    return target(p0);
-}
-
-// RVA 0x6A43C; ?CopyBitmap@@YAPEAUHBITMAP__@@PEAU1@@Z; PDB internal.
+// RVA 0x6A37C; ?CopyBitmap@@YAPEAUHBITMAP__@@PEAU1@@Z; PDB internal.
 [[nodiscard]] inline void* global_CopyBitmap(void* p0) {
     using Fn = void* (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A43CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A37CU)));
     return target(p0);
 }
 
-// RVA 0x6A5C4; ?CopyDDEData@@YAPEAXPEAXH@Z; PDB internal.
+// RVA 0x6A504; ?CopyDDEData@@YAPEAXPEAXH@Z; PDB internal.
 [[nodiscard]] inline void* global_CopyDDEData(void* p0, std::int32_t p1) {
     using Fn = void* (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A5C4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A504U)));
     return target(p0, p1);
 }
 
-// RVA 0x6A7B4; ?CopyPalette@@YAPEAUHPALETTE__@@PEAU1@@Z; PDB internal.
+// RVA 0x6A6F4; ?CopyPalette@@YAPEAUHPALETTE__@@PEAU1@@Z; PDB internal.
 [[nodiscard]] inline void* global_CopyPalette(void* p0) {
     using Fn = void* (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A7B4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A6F4U)));
     return target(p0);
 }
 
-// RVA 0x6A8C0; ?FreeDDEData@@YAXPEAXHH@Z; PDB internal.
+// RVA 0x6A800; ?FreeDDEData@@YAXPEAXHH@Z; PDB internal.
 inline void global_FreeDDEData(void* p0, std::int32_t p1, std::int32_t p2) {
     using Fn = void (*)(void*, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A8C0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A800U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x6AA64; ?InternalCreateDataHandle@@YAPEAUHDDEDATA__@@PEAUtagCL_INSTANCE_INFO@@PEAEKKKGG@Z; PDB internal.
+// RVA 0x6A9A4; ?InternalCreateDataHandle@@YAPEAUHDDEDATA__@@PEAUtagCL_INSTANCE_INFO@@PEAEKKKGG@Z; PDB internal.
 [[nodiscard]] inline void* global_InternalCreateDataHandle(void* p0, void* p1, std::uint32_t p2, std::uint32_t p3, std::uint32_t p4, std::uint16_t p5, std::uint16_t p6) {
     using Fn = void* (*)(void*, void*, std::uint32_t, std::uint32_t, std::uint32_t, std::uint16_t, std::uint16_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6AA64U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A9A4U)));
     return target(p0, p1, p2, p3, p4, p5, p6);
 }
 
-// RVA 0x6AC3C; ?InternalFreeDataHandle@@YAHPEAUHDDEDATA__@@H@Z; PDB internal.
+// RVA 0x6AB7C; ?InternalFreeDataHandle@@YAHPEAUHDDEDATA__@@H@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_InternalFreeDataHandle(void* p0, std::int32_t p1) {
     using Fn = std::int32_t (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6AC3CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6AB7CU)));
     return target(p0, p1);
 }
 
-// RVA 0x6B368; ?GetNextDlgHelpItem@@YAPEAUtagWND@@PEAU1@0@Z; PDB internal.
+// RVA 0x6B2A8; ?GetNextDlgHelpItem@@YAPEAUtagWND@@PEAU1@0@Z; PDB internal.
 [[nodiscard]] inline void* global_GetNextDlgHelpItem(void* p0, void* p1) {
     using Fn = void* (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6B368U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6B2A8U)));
     return target(p0, p1);
 }
 
-// RVA 0x6B3F0; ?HelpMenu@@YAIPEAUHWND__@@PEAUtagPOINT@@@Z; PDB internal.
+// RVA 0x6B330; ?HelpMenu@@YAIPEAUHWND__@@PEAUtagPOINT@@@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_HelpMenu(void* p0, void* p1) {
     using Fn = std::uint32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6B3F0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6B330U)));
     return target(p0, p1);
 }
 
-// RVA 0x6B48C; ?LaunchHelp@@YAHK@Z; PDB internal.
+// RVA 0x6B3CC; ?LaunchHelp@@YAHK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_LaunchHelp(std::uint32_t p0) {
     using Fn = std::int32_t (*)(std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6B48CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6B3CCU)));
     return target(p0);
 }
 
-// RVA 0x6B74C; ?InternalDdeQueryString@@YAKKPEAUHSZ__@@PEAXKH@Z; PDB internal.
+// RVA 0x6B68C; ?InternalDdeQueryString@@YAKKPEAUHSZ__@@PEAXKH@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_InternalDdeQueryString(std::uint32_t p0, void* p1, void* p2, std::uint32_t p3, std::int32_t p4) {
     using Fn = std::uint32_t (*)(std::uint32_t, void*, void*, std::uint32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6B74CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6B68CU)));
     return target(p0, p1, p2, p3, p4);
 }
 
-// RVA 0x6B888; ?ParseInstSpecificAtom@@YAPEAUHWND__@@GPEAG@Z; PDB internal.
+// RVA 0x6B7C8; ?ParseInstSpecificAtom@@YAPEAUHWND__@@GPEAG@Z; PDB internal.
 [[nodiscard]] inline void* global_ParseInstSpecificAtom(std::uint16_t p0, void* p1) {
     using Fn = void* (*)(std::uint16_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6B888U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6B7C8U)));
     return target(p0, p1);
 }
 
-// RVA 0x6BBC0; ?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CAXPEAX@Z; PDB internal.
+// RVA 0x6BB00; ?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CAXPEAX@Z; PDB internal.
 inline void lambda_152aa9d2a3a0648fa2fa7fcef514b376___lambda_invoker_cdecl(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6BBC0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6BB00U)));
     target(p0);
 }
 
-// RVA 0x6BBF0; ?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CAXPEAX@Z; PDB internal.
+// RVA 0x6BB30; ?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CAXPEAX@Z; PDB internal.
 inline void lambda_1ad7ecfab602a777ecf020873216a663___lambda_invoker_cdecl(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6BBF0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6BB30U)));
     target(p0);
 }
 
-// RVA 0x6C610; ?DispatchLocalAlloc@@YAPEAXIIPEAX@Z; PDB internal.
+// RVA 0x6C550; ?DispatchLocalAlloc@@YAPEAXIIPEAX@Z; PDB internal.
 [[nodiscard]] inline void* global_DispatchLocalAlloc(std::uint32_t p0, std::uint32_t p1, void* p2) {
     using Fn = void* (*)(std::uint32_t, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6C610U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6C550U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x6C630; ?DispatchLocalFree@@YAPEAXPEAX0@Z; PDB internal.
+// RVA 0x6C570; ?DispatchLocalFree@@YAPEAXPEAX0@Z; PDB internal.
 [[nodiscard]] inline void* global_DispatchLocalFree(void* p0, void* p1) {
     using Fn = void* (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6C630U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6C570U)));
     return target(p0, p1);
 }
 
-// RVA 0x6C650; ?DispatchLocalLock@@YAPEAXPEAX0@Z; PDB internal.
+// RVA 0x6C590; ?DispatchLocalLock@@YAPEAXPEAX0@Z; PDB internal.
 [[nodiscard]] inline void* global_DispatchLocalLock(void* p0, void* p1) {
     using Fn = void* (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6C650U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6C590U)));
     return target(p0, p1);
 }
 
-// RVA 0x6C670; ?DispatchLocalReAlloc@@YAPEAXPEAXII0PEAPEAX@Z; PDB internal.
+// RVA 0x6C5B0; ?DispatchLocalReAlloc@@YAPEAXPEAXII0PEAPEAX@Z; PDB internal.
 [[nodiscard]] inline void* global_DispatchLocalReAlloc(void* p0, std::uint32_t p1, std::uint32_t p2, void* p3, void* p4) {
     using Fn = void* (*)(void*, std::uint32_t, std::uint32_t, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6C670U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6C5B0U)));
     return target(p0, p1, p2, p3, p4);
 }
 
-// RVA 0x6C690; ?DispatchLocalSize@@YAIPEAX0@Z; PDB internal.
+// RVA 0x6C5D0; ?DispatchLocalSize@@YAIPEAX0@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_DispatchLocalSize(void* p0, void* p1) {
     using Fn = std::uint32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6C690U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6C5D0U)));
     return target(p0, p1);
 }
 
-// RVA 0x6C6B0; ?DispatchLocalUnlock@@YAHPEAX0@Z; PDB internal.
+// RVA 0x6C5F0; ?DispatchLocalUnlock@@YAHPEAX0@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_DispatchLocalUnlock(void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6C6B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6C5F0U)));
     return target(p0, p1);
 }
 
-// RVA 0x6F990; ?wil_RtlStagingConfig_RecordFeatureUsage@@YAJIIH@Z; PDB internal.
+// RVA 0x6F8D0; ?wil_RtlStagingConfig_RecordFeatureUsage@@YAJIIH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_wil_RtlStagingConfig_RecordFeatureUsage(std::uint32_t p0, std::uint32_t p1, std::int32_t p2) {
     using Fn = std::int32_t (*)(std::uint32_t, std::uint32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6F990U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6F8D0U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x6FA00; ?wil_StagingConfig_RecordFeatureUsage@@YAJIIH@Z; PDB internal.
+// RVA 0x6F940; ?wil_StagingConfig_RecordFeatureUsage@@YAJIIH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_wil_StagingConfig_RecordFeatureUsage(std::uint32_t p0, std::uint32_t p1, std::int32_t p2) {
     using Fn = std::int32_t (*)(std::uint32_t, std::uint32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6FA00U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6F940U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x6FA90; ?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ; PDB internal.
+// RVA 0x6F9D0; ?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ; PDB internal.
 [[nodiscard]] inline void* global_wil_details_GetNtDllModuleHandle() {
     using Fn = void* (*)();
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6FA90U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6F9D0U)));
     return target();
 }
 
-// RVA 0x6FAC8; ?wil_details_NtQueryWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@Z; PDB internal.
+// RVA 0x6FA08; ?wil_details_NtQueryWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_wil_details_NtQueryWnfStateData(const void* p0, const void* p1, const void* p2, void* p3, void* p4, void* p5) {
     using Fn = std::int32_t (*)(const void*, const void*, const void*, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6FAC8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6FA08U)));
     return target(p0, p1, p2, p3, p4, p5);
 }
 
-// RVA 0x6FB50; ?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z; PDB internal.
+// RVA 0x6FA90; ?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_wil_details_NtUpdateWnfStateData(const void* p0, const void* p1, std::uint32_t p2, const void* p3, const void* p4, std::uint32_t p5, std::uint32_t p6) {
     using Fn = std::int32_t (*)(const void*, const void*, std::uint32_t, const void*, const void*, std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6FB50U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6FA90U)));
     return target(p0, p1, p2, p3, p4, p5, p6);
 }
 
-// RVA 0x6FBEC; ?wil_details_RtlRegisterFeatureConfigurationChangeNotification@@YAJP6AXPEAX@Z0PEA_KPEAPEAX@Z; PDB internal.
+// RVA 0x6FB2C; ?wil_details_RtlRegisterFeatureConfigurationChangeNotification@@YAJP6AXPEAX@Z0PEA_KPEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_wil_details_RtlRegisterFeatureConfigurationChangeNotification(void* p0, void* p1, void* p2, void* p3) {
     using Fn = std::int32_t (*)(void*, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6FBECU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6FB2CU)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x6FD14; ?wil_details_StagingConfig_FireNotification@@YAJPEAUwil_details_StagingConfig@@IGH@Z; PDB internal.
+// RVA 0x6FC54; ?wil_details_StagingConfig_FireNotification@@YAJPEAUwil_details_StagingConfig@@IGH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_wil_details_StagingConfig_FireNotification(void* p0, std::uint32_t p1, std::uint16_t p2, std::int32_t p3) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint16_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6FD14U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6FC54U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x6FEC0; ?wil_details_StagingConfig_Free@@YAXPEAUwil_details_StagingConfig@@@Z; PDB internal.
+// RVA 0x6FE00; ?wil_details_StagingConfig_Free@@YAXPEAUwil_details_StagingConfig@@@Z; PDB internal.
 inline void global_wil_details_StagingConfig_Free(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6FEC0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6FE00U)));
     target(p0);
 }
 
-// RVA 0x70408; ?SetLastDDEMLError@@YAXPEAUtagCL_INSTANCE_INFO@@K@Z; PDB internal.
+// RVA 0x70348; ?SetLastDDEMLError@@YAXPEAUtagCL_INSTANCE_INFO@@K@Z; PDB internal.
 inline void global_SetLastDDEMLError(void* p0, std::uint32_t p1) {
     using Fn = void (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70408U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70348U)));
     target(p0, p1);
 }
 
-// RVA 0x70630; ?GetLpszItem@@YAPEAGPEAUtagLBIV@@H@Z; PDB internal.
+// RVA 0x70570; ?GetLpszItem@@YAPEAGPEAUtagLBIV@@H@Z; PDB internal.
 [[nodiscard]] inline void* global_GetLpszItem(void* p0, std::int32_t p1) {
     using Fn = void* (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70630U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70570U)));
     return target(p0, p1);
 }
 
-// RVA 0x70670; ?LBCalcAllocNeeded@@YAHPEAUtagLBIV@@HPEAI@Z; PDB internal.
+// RVA 0x705B0; ?LBCalcAllocNeeded@@YAHPEAUtagLBIV@@HPEAI@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_LBCalcAllocNeeded(void* p0, std::int32_t p1, void* p2) {
     using Fn = std::int32_t (*)(void*, std::int32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70670U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x705B0U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x70774; ?LBGetText@@YAHPEAUtagLBIV@@HHHPEAG@Z; PDB internal.
+// RVA 0x706B4; ?LBGetText@@YAHPEAUtagLBIV@@HHHPEAG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_LBGetText(void* p0, std::int32_t p1, std::int32_t p2, std::int32_t p3, void* p4) {
     using Fn = std::int32_t (*)(void*, std::int32_t, std::int32_t, std::int32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70774U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x706B4U)));
     return target(p0, p1, p2, p3, p4);
 }
 
-// RVA 0x70888; ?LBlstrcmpi@@YAHPEAG0K@Z; PDB internal.
+// RVA 0x707C8; ?LBlstrcmpi@@YAHPEAG0K@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_LBlstrcmpi(void* p0, void* p1, std::uint32_t p2) {
     using Fn = std::int32_t (*)(void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70888U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x707C8U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x70924; ?xxxLBBinarySearchString@@YAHPEAUtagLBIV@@PEAG@Z; PDB internal.
+// RVA 0x70864; ?xxxLBBinarySearchString@@YAHPEAUtagLBIV@@PEAG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_xxxLBBinarySearchString(void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70924U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70864U)));
     return target(p0, p1);
 }
 
-// RVA 0x70A5C; ?xxxLBInitStorage@@YAJPEAUtagLBIV@@HHH@Z; PDB internal.
+// RVA 0x7099C; ?xxxLBInitStorage@@YAJPEAUtagLBIV@@HHH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_xxxLBInitStorage(void* p0, std::int32_t p1, std::int32_t p2, std::int32_t p3) {
     using Fn = std::int32_t (*)(void*, std::int32_t, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70A5CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7099CU)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x70B20; ?xxxLBResetContent@@YAHPEAUtagLBIV@@@Z; PDB internal.
+// RVA 0x70A60; ?xxxLBResetContent@@YAHPEAUtagLBIV@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_xxxLBResetContent(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70B20U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70A60U)));
     return target(p0);
 }
 
-// RVA 0x70BF8; ?xxxLBSetCount@@YAHPEAUtagLBIV@@H@Z; PDB internal.
+// RVA 0x70B38; ?xxxLBSetCount@@YAHPEAUtagLBIV@@H@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_xxxLBSetCount(void* p0, std::int32_t p1) {
     using Fn = std::int32_t (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70BF8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70B38U)));
     return target(p0, p1);
 }
 
-// RVA 0x70D98; ?xxxLBoxCtlDelete@@YAHPEAUtagLBIV@@H@Z; PDB internal.
+// RVA 0x70CD8; ?xxxLBoxCtlDelete@@YAHPEAUtagLBIV@@H@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_xxxLBoxCtlDelete(void* p0, std::int32_t p1) {
     using Fn = std::int32_t (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70D98U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70CD8U)));
     return target(p0, p1);
 }
 
-// RVA 0x710D4; ?xxxLBoxDeleteItem@@YAXPEAUtagLBIV@@H@Z; PDB internal.
+// RVA 0x71014; ?xxxLBoxDeleteItem@@YAXPEAUtagLBIV@@H@Z; PDB internal.
 inline void global_xxxLBoxDeleteItem(void* p0, std::int32_t p1) {
     using Fn = void (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x710D4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71014U)));
     target(p0, p1);
 }
 
-// RVA 0x71148; ?Compare@@YAHPEBG0K@Z; PDB internal.
+// RVA 0x71088; ?Compare@@YAHPEBG0K@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_Compare(const void* p0, const void* p1, std::uint32_t p2) {
     using Fn = std::int32_t (*)(const void*, const void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71148U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71088U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x71340; ?IsSelected@@YAHPEAUtagLBIV@@HI@Z; PDB internal.
+// RVA 0x71280; ?IsSelected@@YAHPEAUtagLBIV@@HI@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_IsSelected(void* p0, std::int32_t p1, std::uint32_t p2) {
     using Fn = std::int32_t (*)(void*, std::int32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71340U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71280U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x713C0; ?LBGetDC@@YAHPEAUtagLBIV@@@Z; PDB internal.
+// RVA 0x71300; ?LBGetDC@@YAHPEAUtagLBIV@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_LBGetDC(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x713C0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71300U)));
     return target(p0);
 }
 
-// RVA 0x7140C; ?LBGetItemRect@@YAHPEAUtagLBIV@@HPEAUtagRECT@@@Z; PDB internal.
+// RVA 0x7134C; ?LBGetItemRect@@YAHPEAUtagLBIV@@HPEAUtagRECT@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_LBGetItemRect(void* p0, std::int32_t p1, void* p2) {
     using Fn = std::int32_t (*)(void*, std::int32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7140CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7134CU)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x715BC; ?LBGetScrollFlags@@YAKPEAUtagLBIV@@K@Z; PDB internal.
+// RVA 0x714FC; ?LBGetScrollFlags@@YAKPEAUtagLBIV@@K@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_LBGetScrollFlags(void* p0, std::uint32_t p1) {
     using Fn = std::uint32_t (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x715BCU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x714FCU)));
     return target(p0, p1);
 }
 
-// RVA 0x71630; ?LBInitDC@@YAXPEAUtagLBIV@@@Z; PDB internal.
+// RVA 0x71570; ?LBInitDC@@YAXPEAUtagLBIV@@@Z; PDB internal.
 inline void global_LBInitDC(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71630U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71570U)));
     target(p0);
 }
 
-// RVA 0x7199C; ?LBTermDC@@YAXPEAUtagLBIV@@@Z; PDB internal.
+// RVA 0x718DC; ?LBTermDC@@YAXPEAUtagLBIV@@@Z; PDB internal.
 inline void global_LBTermDC(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7199CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x718DCU)));
     target(p0);
 }
 
-// RVA 0x719E4; ?LBoxGetSelItems@@YAHPEAUtagLBIV@@HHPEAH@Z; PDB internal.
+// RVA 0x71924; ?LBoxGetSelItems@@YAHPEAUtagLBIV@@HHPEAH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_LBoxGetSelItems(void* p0, std::int32_t p1, std::int32_t p2, void* p3) {
     using Fn = std::int32_t (*)(void*, std::int32_t, std::int32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x719E4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71924U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x71A7C; ?LastFullVisible@@YAHPEAUtagLBIV@@@Z; PDB internal.
+// RVA 0x719BC; ?LastFullVisible@@YAHPEAUtagLBIV@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_LastFullVisible(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71A7CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x719BCU)));
     return target(p0);
 }
 
-// RVA 0x71ADC; ?SetSelected@@YAXPEAUtagLBIV@@HHI@Z; PDB internal.
+// RVA 0x71A1C; ?SetSelected@@YAXPEAUtagLBIV@@HHI@Z; PDB internal.
 inline void global_SetSelected(void* p0, std::int32_t p1, std::int32_t p2, std::uint32_t p3) {
     using Fn = void (*)(void*, std::int32_t, std::int32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71ADCU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71A1CU)));
     target(p0, p1, p2, p3);
 }
 
-// RVA 0x71B6C; ?xxxAlterHilite@@YAXPEAUtagLBIV@@HHHHH@Z; PDB internal.
+// RVA 0x71AAC; ?xxxAlterHilite@@YAXPEAUtagLBIV@@HHHHH@Z; PDB internal.
 inline void global_xxxAlterHilite(void* p0, std::int32_t p1, std::int32_t p2, std::int32_t p3, std::int32_t p4, std::int32_t p5) {
     using Fn = void (*)(void*, std::int32_t, std::int32_t, std::int32_t, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71B6CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71AACU)));
     target(p0, p1, p2, p3, p4, p5);
 }
 
-// RVA 0x71CA4; ?xxxCaretDestroy@@YAXPEAUtagLBIV@@@Z; PDB internal.
+// RVA 0x71BE4; ?xxxCaretDestroy@@YAXPEAUtagLBIV@@@Z; PDB internal.
 inline void global_xxxCaretDestroy(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71CA4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71BE4U)));
     target(p0);
 }
 
-// RVA 0x71D10; ?xxxFindString@@YAHPEAUtagLBIV@@PEAGHHH@Z; PDB internal.
+// RVA 0x71C50; ?xxxFindString@@YAHPEAUtagLBIV@@PEAGHHH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_xxxFindString(void* p0, void* p1, std::int32_t p2, std::int32_t p3, std::int32_t p4) {
     using Fn = std::int32_t (*)(void*, void*, std::int32_t, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71D10U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71C50U)));
     return target(p0, p1, p2, p3, p4);
 }
 
-// RVA 0x71EC8; ?xxxInsureVisible@@YAXPEAUtagLBIV@@HH@Z; PDB internal.
+// RVA 0x71E08; ?xxxInsureVisible@@YAXPEAUtagLBIV@@HH@Z; PDB internal.
 inline void global_xxxInsureVisible(void* p0, std::int32_t p1, std::int32_t p2) {
     using Fn = void (*)(void*, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71EC8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71E08U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x71F70; ?xxxInvertLBItem@@YAXPEAUtagLBIV@@HH@Z; PDB internal.
+// RVA 0x71EB0; ?xxxInvertLBItem@@YAXPEAUtagLBIV@@HH@Z; PDB internal.
 inline void global_xxxInvertLBItem(void* p0, std::int32_t p1, std::int32_t p2) {
     using Fn = void (*)(void*, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71F70U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71EB0U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x720C8; ?xxxLBBlockHilite@@YAXPEAUtagLBIV@@HH@Z; PDB internal.
+// RVA 0x72008; ?xxxLBBlockHilite@@YAXPEAUtagLBIV@@HH@Z; PDB internal.
 inline void global_xxxLBBlockHilite(void* p0, std::int32_t p1, std::int32_t p2) {
     using Fn = void (*)(void*, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x720C8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x72008U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x72190; ?xxxLBButtonUp@@YAXPEAUtagLBIV@@I@Z; PDB internal.
+// RVA 0x720D0; ?xxxLBButtonUp@@YAXPEAUtagLBIV@@I@Z; PDB internal.
 inline void global_xxxLBButtonUp(void* p0, std::uint32_t p1) {
     using Fn = void (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x72190U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x720D0U)));
     target(p0, p1);
 }
 
-// RVA 0x7232C; ?xxxLBDrawLBItem@@YAXPEAUtagLBIV@@HPEAUtagRECT@@HPEAUHBRUSH__@@@Z; PDB internal.
+// RVA 0x7226C; ?xxxLBDrawLBItem@@YAXPEAUtagLBIV@@HPEAUtagRECT@@HPEAUHBRUSH__@@@Z; PDB internal.
 inline void global_xxxLBDrawLBItem(void* p0, std::int32_t p1, void* p2, std::int32_t p3, void* p4) {
     using Fn = void (*)(void*, std::int32_t, void*, std::int32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7232CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7226CU)));
     target(p0, p1, p2, p3, p4);
 }
 
-// RVA 0x72540; ?xxxLBGetBrush@@YAPEAUHBRUSH__@@PEAUtagLBIV@@PEAPEAU1@@Z; PDB internal.
+// RVA 0x72480; ?xxxLBGetBrush@@YAPEAUHBRUSH__@@PEAUtagLBIV@@PEAPEAU1@@Z; PDB internal.
 [[nodiscard]] inline void* global_xxxLBGetBrush(void* p0, void* p1) {
     using Fn = void* (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x72540U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x72480U)));
     return target(p0, p1);
 }
 
-// RVA 0x7261C; ?xxxLBPaint@@YAXPEAUtagLBIV@@PEAUHDC__@@PEAUtagRECT@@@Z; PDB internal.
+// RVA 0x7255C; ?xxxLBPaint@@YAXPEAUtagLBIV@@PEAUHDC__@@PEAUtagRECT@@@Z; PDB internal.
 inline void global_xxxLBPaint(void* p0, void* p1, void* p2) {
     using Fn = void (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7261CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7255CU)));
     target(p0, p1, p2);
 }
 
-// RVA 0x72850; ?xxxLBSelRange@@YAXPEAUtagLBIV@@HHH@Z; PDB internal.
+// RVA 0x72790; ?xxxLBSelRange@@YAXPEAUtagLBIV@@HHH@Z; PDB internal.
 inline void global_xxxLBSelRange(void* p0, std::int32_t p1, std::int32_t p2, std::int32_t p3) {
     using Fn = void (*)(void*, std::int32_t, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x72850U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x72790U)));
     target(p0, p1, p2, p3);
 }
 
-// RVA 0x72920; ?xxxLBSetCaret@@YAXPEAUtagLBIV@@H@Z; PDB internal.
+// RVA 0x72860; ?xxxLBSetCaret@@YAXPEAUtagLBIV@@H@Z; PDB internal.
 inline void global_xxxLBSetCaret(void* p0, std::int32_t p1) {
     using Fn = void (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x72920U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x72860U)));
     target(p0, p1);
 }
 
-// RVA 0x72B10; ?xxxLBSetCurSel@@YAHPEAUtagLBIV@@H@Z; PDB internal.
+// RVA 0x72A50; ?xxxLBSetCurSel@@YAHPEAUtagLBIV@@H@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_xxxLBSetCurSel(void* p0, std::int32_t p1) {
     using Fn = std::int32_t (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x72B10U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x72A50U)));
     return target(p0, p1);
 }
 
-// RVA 0x72C20; ?xxxLBSetRedraw@@YAXPEAUtagLBIV@@H@Z; PDB internal.
+// RVA 0x72B60; ?xxxLBSetRedraw@@YAXPEAUtagLBIV@@H@Z; PDB internal.
 inline void global_xxxLBSetRedraw(void* p0, std::int32_t p1) {
     using Fn = void (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x72C20U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x72B60U)));
     target(p0, p1);
 }
 
-// RVA 0x72CB0; ?xxxLBSetSel@@YAJPEAUtagLBIV@@HH@Z; PDB internal.
+// RVA 0x72BF0; ?xxxLBSetSel@@YAJPEAUtagLBIV@@HH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_xxxLBSetSel(void* p0, std::int32_t p1, std::int32_t p2) {
     using Fn = std::int32_t (*)(void*, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x72CB0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x72BF0U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x72F10; ?xxxLBoxCtlCharInput@@YAXPEAUtagLBIV@@IH@Z; PDB internal.
+// RVA 0x72E50; ?xxxLBoxCtlCharInput@@YAXPEAUtagLBIV@@IH@Z; PDB internal.
 inline void global_xxxLBoxCtlCharInput(void* p0, std::uint32_t p1, std::int32_t p2) {
     using Fn = void (*)(void*, std::uint32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x72F10U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x72E50U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x73244; ?xxxLBoxCtlKeyInput@@YAXPEAUtagLBIV@@II@Z; PDB internal.
+// RVA 0x73184; ?xxxLBoxCtlKeyInput@@YAXPEAUtagLBIV@@II@Z; PDB internal.
 inline void global_xxxLBoxCtlKeyInput(void* p0, std::uint32_t p1, std::uint32_t p2) {
     using Fn = void (*)(void*, std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73244U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73184U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x73970; ?xxxLBoxCtlScroll@@YAXPEAUtagLBIV@@HH@Z; PDB internal.
+// RVA 0x738B0; ?xxxLBoxCtlScroll@@YAXPEAUtagLBIV@@HH@Z; PDB internal.
 inline void global_xxxLBoxCtlScroll(void* p0, std::int32_t p1, std::int32_t p2) {
     using Fn = void (*)(void*, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73970U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x738B0U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x73ACC; ?xxxLBoxDrawItem@@YAXPEAUtagLBIV@@HIIPEAUtagRECT@@@Z; PDB internal.
+// RVA 0x73A0C; ?xxxLBoxDrawItem@@YAXPEAUtagLBIV@@HIIPEAUtagRECT@@@Z; PDB internal.
 inline void global_xxxLBoxDrawItem(void* p0, std::int32_t p1, std::uint32_t p2, std::uint32_t p3, void* p4) {
     using Fn = void (*)(void*, std::int32_t, std::uint32_t, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73ACCU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73A0CU)));
     target(p0, p1, p2, p3, p4);
 }
 
-// RVA 0x73BC4; ?xxxNotifyOwner@@YAXPEAUtagLBIV@@H@Z; PDB internal.
+// RVA 0x73B04; ?xxxNotifyOwner@@YAXPEAUtagLBIV@@H@Z; PDB internal.
 inline void global_xxxNotifyOwner(void* p0, std::int32_t p1) {
     using Fn = void (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73BC4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73B04U)));
     target(p0, p1);
 }
 
-// RVA 0x73C04; ?xxxResetWorld@@YAXPEAUtagLBIV@@HHH@Z; PDB internal.
+// RVA 0x73B44; ?xxxResetWorld@@YAXPEAUtagLBIV@@HHH@Z; PDB internal.
 inline void global_xxxResetWorld(void* p0, std::int32_t p1, std::int32_t p2, std::int32_t p3) {
     using Fn = void (*)(void*, std::int32_t, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73C04U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73B44U)));
     target(p0, p1, p2, p3);
 }
 
-// RVA 0x73D1C; ?xxxSetISelBase@@YAXPEAUtagLBIV@@H@Z; PDB internal.
+// RVA 0x73C5C; ?xxxSetISelBase@@YAXPEAUtagLBIV@@H@Z; PDB internal.
 inline void global_xxxSetISelBase(void* p0, std::int32_t p1) {
     using Fn = void (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73D1CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73C5CU)));
     target(p0, p1);
 }
 
-// RVA 0x74630; ?ChopText@@YAPEAGPEAUtagWND@@HPEAG@Z; PDB internal.
+// RVA 0x74570; ?ChopText@@YAPEAGPEAUtagWND@@HPEAG@Z; PDB internal.
 [[nodiscard]] inline void* global_ChopText(void* p0, std::int32_t p1, void* p2) {
     using Fn = void* (*)(void*, std::int32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74630U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74570U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x74808; ?DlgDirSelectHelper@@YAHPEAGHPEAUHWND__@@@Z; PDB internal.
+// RVA 0x74748; ?DlgDirSelectHelper@@YAHPEAGHPEAUHWND__@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_DlgDirSelectHelper(void* p0, std::int32_t p1, void* p2) {
     using Fn = std::int32_t (*)(void*, std::int32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74808U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74748U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x749D8; ?LB_CreateLBLine@@YAXPEAU_WIN32_FIND_DATAW@@PEAG@Z; PDB internal.
+// RVA 0x74918; ?LB_CreateLBLine@@YAXPEAU_WIN32_FIND_DATAW@@PEAG@Z; PDB internal.
 inline void global_LB_CreateLBLine(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x749D8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74918U)));
     target(p0, p1);
 }
 
-// RVA 0x74AE0; ?xxxDlgDirListHelper@@YAHPEAUtagWND@@PEAGPEAEHHIH@Z; PDB internal.
+// RVA 0x74A20; ?xxxDlgDirListHelper@@YAHPEAUtagWND@@PEAGPEAEHHIH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_xxxDlgDirListHelper(void* p0, void* p1, void* p2, std::int32_t p3, std::int32_t p4, std::uint32_t p5, std::int32_t p6) {
     using Fn = std::int32_t (*)(void*, void*, void*, std::int32_t, std::int32_t, std::uint32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74AE0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74A20U)));
     return target(p0, p1, p2, p3, p4, p5, p6);
 }
 
-// RVA 0x75060; ?xxxLbDir@@YAHPEAUtagLBIV@@IPEAG@Z; PDB internal.
+// RVA 0x74FA0; ?xxxLbDir@@YAHPEAUtagLBIV@@IPEAG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_xxxLbDir(void* p0, std::uint32_t p1, void* p2) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x75060U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74FA0U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x75308; ?xxxLbInsertFile@@YAHPEAUtagLBIV@@PEAG@Z; PDB internal.
+// RVA 0x75248; ?xxxLbInsertFile@@YAHPEAUtagLBIV@@PEAG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_xxxLbInsertFile(void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x75308U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x75248U)));
     return target(p0, p1);
 }
 
-// RVA 0x75628; ?LBCalcItemRowsAndColumns@@YAXPEAUtagLBIV@@@Z; PDB internal.
+// RVA 0x75568; ?LBCalcItemRowsAndColumns@@YAXPEAUtagLBIV@@@Z; PDB internal.
 inline void global_LBCalcItemRowsAndColumns(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x75628U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x75568U)));
     target(p0);
 }
 
-// RVA 0x756A4; ?xxxLBoxCtlHScrollMultiColumn@@YAXPEAUtagLBIV@@HH@Z; PDB internal.
+// RVA 0x755E4; ?xxxLBoxCtlHScrollMultiColumn@@YAXPEAUtagLBIV@@HH@Z; PDB internal.
 inline void global_xxxLBoxCtlHScrollMultiColumn(void* p0, std::int32_t p1, std::int32_t p2) {
     using Fn = void (*)(void*, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x756A4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x755E4U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x757A4; ?LBGetSetItemHeightHandler@@YAHPEAUtagLBIV@@IHI@Z; PDB internal.
+// RVA 0x756E4; ?LBGetSetItemHeightHandler@@YAHPEAUtagLBIV@@IHI@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_LBGetSetItemHeightHandler(void* p0, std::uint32_t p1, std::int32_t p2, std::uint32_t p3) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, std::int32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x757A4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x756E4U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x75880; ?LBSetTabStops@@YAHPEAUtagLBIV@@IPEAH@Z; PDB internal.
+// RVA 0x757C0; ?LBSetTabStops@@YAHPEAUtagLBIV@@IPEAH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_LBSetTabStops(void* p0, std::uint32_t p1, void* p2) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x75880U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x757C0U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x75998; ?CItemInWindowVarOwnerDraw@@YAHPEAUtagLBIV@@H@Z; PDB internal.
+// RVA 0x758D8; ?CItemInWindowVarOwnerDraw@@YAHPEAUtagLBIV@@H@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_CItemInWindowVarOwnerDraw(void* p0, std::int32_t p1) {
     using Fn = std::int32_t (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x75998U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x758D8U)));
     return target(p0, p1);
 }
 
-// RVA 0x75A40; ?LBCalcVarITopScrollAmt@@YAHPEAUtagLBIV@@HH@Z; PDB internal.
+// RVA 0x75980; ?LBCalcVarITopScrollAmt@@YAHPEAUtagLBIV@@HH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_LBCalcVarITopScrollAmt(void* p0, std::int32_t p1, std::int32_t p2) {
     using Fn = std::int32_t (*)(void*, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x75A40U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x75980U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x75AC4; ?LBGetVariableHeightItemHeight@@YAHPEAUtagLBIV@@H@Z; PDB internal.
+// RVA 0x75A04; ?LBGetVariableHeightItemHeight@@YAHPEAUtagLBIV@@H@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_LBGetVariableHeightItemHeight(void* p0, std::int32_t p1) {
     using Fn = std::int32_t (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x75AC4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x75A04U)));
     return target(p0, p1);
 }
 
-// RVA 0x75B1C; ?LBPage@@YAHPEAUtagLBIV@@HH@Z; PDB internal.
+// RVA 0x75A5C; ?LBPage@@YAHPEAUtagLBIV@@HH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_LBPage(void* p0, std::int32_t p1, std::int32_t p2) {
     using Fn = std::int32_t (*)(void*, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x75B1CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x75A5CU)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x76338; ?MDIActivateDlgSize@@YAXPEAUHWND__@@HH@Z; PDB internal.
+// RVA 0x76278; ?MDIActivateDlgSize@@YAXPEAUHWND__@@HH@Z; PDB internal.
 inline void global_MDIActivateDlgSize(void* p0, std::int32_t p1, std::int32_t p2) {
     using Fn = void (*)(void*, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x76338U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x76278U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x76528; ?xxxInitActivateDlg@@YAXPEAUHWND__@@PEAUtagWND@@@Z; PDB internal.
+// RVA 0x76468; ?xxxInitActivateDlg@@YAXPEAUHWND__@@PEAUtagWND@@@Z; PDB internal.
 inline void global_xxxInitActivateDlg(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x76528U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x76468U)));
     target(p0, p1);
 }
 
-// RVA 0x766CC; ?ArrangeWindows@@YAGPEAUHWND__@@IPEBUtagRECT@@IPEBQEAU1@P6AHPEAUHMONITOR__@@PEAUHDC__@@PEAU2@_J@Z@Z; PDB internal.
+// RVA 0x7660C; ?ArrangeWindows@@YAGPEAUHWND__@@IPEBUtagRECT@@IPEBQEAU1@P6AHPEAUHMONITOR__@@PEAUHDC__@@PEAU2@_J@Z@Z; PDB internal.
 [[nodiscard]] inline std::uint16_t global_ArrangeWindows(void* p0, std::uint32_t p1, const void* p2, std::uint32_t p3, const void* p4, void* p5) {
     using Fn = std::uint16_t (*)(void*, std::uint32_t, const void*, std::uint32_t, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x766CCU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7660CU)));
     return target(p0, p1, p2, p3, p4, p5);
 }
 
-// RVA 0x76914; ?ByteOutsetRect@@YAXPEAUtagRECT@@@Z; PDB internal.
+// RVA 0x76854; ?ByteOutsetRect@@YAXPEAUtagRECT@@@Z; PDB internal.
 inline void global_ByteOutsetRect(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x76914U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x76854U)));
     target(p0);
 }
 
-// RVA 0x76948; ?CalcClientScrolling@@YAXPEAUHWND__@@IH@Z; PDB internal.
+// RVA 0x76888; ?CalcClientScrolling@@YAXPEAUHWND__@@IH@Z; PDB internal.
 inline void global_CalcClientScrolling(void* p0, std::uint32_t p1, std::int32_t p2) {
     using Fn = void (*)(void*, std::uint32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x76948U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x76888U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x77058; ?GetParentArrangeRect@@YAXPEAUtagARRANGEWINDOWSDATA@@PEAUtagMONITOR@@PEAUtagRECT@@@Z; PDB internal.
+// RVA 0x76F98; ?GetParentArrangeRect@@YAXPEAUtagARRANGEWINDOWSDATA@@PEAUtagMONITOR@@PEAUtagRECT@@@Z; PDB internal.
 inline void global_GetParentArrangeRect(void* p0, void* p1, void* p2) {
     using Fn = void (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x77058U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x76F98U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x77110; ?ScrollMDIChildren@@YAXPEAUHWND__@@HIH@Z; PDB internal.
+// RVA 0x77050; ?ScrollMDIChildren@@YAXPEAUHWND__@@HIH@Z; PDB internal.
 inline void global_ScrollMDIChildren(void* p0, std::int32_t p1, std::uint32_t p2, std::int32_t p3) {
     using Fn = void (*)(void*, std::int32_t, std::uint32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x77110U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x77050U)));
     target(p0, p1, p2, p3);
 }
 
-// RVA 0x77650; ?UnmaximizeChildWindows@@YAHPEAUHWND__@@@Z; PDB internal.
+// RVA 0x77590; ?UnmaximizeChildWindows@@YAHPEAUHWND__@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_UnmaximizeChildWindows(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x77650U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x77590U)));
     return target(p0);
 }
 
-// RVA 0x777E0; ?ValidatePositionableWindow@@YAPEAUtagWND@@PEAUHWND__@@PEAU1@1KPEAUtagMONITOR@@PEAK@Z; PDB internal.
+// RVA 0x77720; ?ValidatePositionableWindow@@YAPEAUtagWND@@PEAUHWND__@@PEAU1@1KPEAUtagMONITOR@@PEAK@Z; PDB internal.
 [[nodiscard]] inline void* global_ValidatePositionableWindow(void* p0, void* p1, void* p2, std::uint32_t p3, void* p4, void* p5) {
     using Fn = void* (*)(void*, void*, void*, std::uint32_t, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x777E0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x77720U)));
     return target(p0, p1, p2, p3, p4, p5);
 }
 
-// RVA 0x77914; ?xxxMDINext@@YAXPEAUtagWND@@0H@Z; PDB internal.
+// RVA 0x77854; ?xxxMDINext@@YAXPEAUtagWND@@0H@Z; PDB internal.
 inline void global_xxxMDINext(void* p0, void* p1, std::int32_t p2) {
     using Fn = void (*)(void*, void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x77914U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x77854U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x78090; ?DragLeave@tagMNIDROPTARGET@@UEAAJXZ; PDB internal.
+// RVA 0x77FD0; ?DragLeave@tagMNIDROPTARGET@@UEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t tagMNIDROPTARGET_DragLeave(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x78090U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x77FD0U)));
     return target(self);
 }
 
-// RVA 0x782A8; ?LoadOLEOnce@@YAJXZ; PDB internal.
+// RVA 0x781E8; ?LoadOLEOnce@@YAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t global_LoadOLEOnce() {
     using Fn = std::int32_t (*)();
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x782A8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x781E8U)));
     return target();
 }
 
-// RVA 0x78400; ?QueryInterface@tagMNIDROPTARGET@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+// RVA 0x78340; ?QueryInterface@tagMNIDROPTARGET@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t tagMNIDROPTARGET_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x78400U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x78340U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x78480; ?Release@tagMNIDROPTARGET@@UEAAKXZ; PDB internal.
+// RVA 0x783C0; ?Release@tagMNIDROPTARGET@@UEAAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t tagMNIDROPTARGET_Release(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x78480U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x783C0U)));
     return target(self);
 }
 
-// RVA 0x785D4; ?BltColor@@YAXPEAUHDC__@@PEAUHBRUSH__@@0HHHHHHI@Z; PDB internal.
+// RVA 0x78514; ?BltColor@@YAXPEAUHDC__@@PEAUHBRUSH__@@0HHHHHHI@Z; PDB internal.
 inline void global_BltColor(void* p0, void* p1, void* p2, std::int32_t p3, std::int32_t p4, std::int32_t p5, std::int32_t p6, std::int32_t p7, std::int32_t p8, std::uint32_t p9) {
     using Fn = void (*)(void*, void*, void*, std::int32_t, std::int32_t, std::int32_t, std::int32_t, std::int32_t, std::int32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x785D4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x78514U)));
     target(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9);
 }
 
-// RVA 0x78834; ?MonitorConv@@YAXPEAUtagCONV_INFO@@H@Z; PDB internal.
+// RVA 0x78774; ?MonitorConv@@YAXPEAUtagCONV_INFO@@H@Z; PDB internal.
 inline void global_MonitorConv(void* p0, std::int32_t p1) {
     using Fn = void (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x78834U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x78774U)));
     target(p0, p1);
 }
 
-// RVA 0x78978; ?MonitorLink@@YAXPEAUtagCL_INSTANCE_INFO@@HHGGGGHPEAUHCONV__@@1@Z; PDB internal.
+// RVA 0x788B8; ?MonitorLink@@YAXPEAUtagCL_INSTANCE_INFO@@HHGGGGHPEAUHCONV__@@1@Z; PDB internal.
 inline void global_MonitorLink(void* p0, std::int32_t p1, std::int32_t p2, std::uint16_t p3, std::uint16_t p4, std::uint16_t p5, std::uint16_t p6, std::int32_t p7, void* p8, void* p9) {
     using Fn = void (*)(void*, std::int32_t, std::int32_t, std::uint16_t, std::uint16_t, std::uint16_t, std::uint16_t, std::int32_t, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x78978U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x788B8U)));
     target(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9);
 }
 
-// RVA 0x78AF4; ?MonitorStringHandle@@YAXPEAUtagCL_INSTANCE_INFO@@PEAUHSZ__@@K@Z; PDB internal.
+// RVA 0x78A34; ?MonitorStringHandle@@YAXPEAUtagCL_INSTANCE_INFO@@PEAUHSZ__@@K@Z; PDB internal.
 inline void global_MonitorStringHandle(void* p0, void* p1, std::uint32_t p2) {
     using Fn = void (*)(void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x78AF4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x78A34U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x78C60; ?CreateLogSource@@YAJXZ; PDB internal.
+// RVA 0x78BA0; ?CreateLogSource@@YAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t global_CreateLogSource() {
     using Fn = std::int32_t (*)();
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x78C60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x78BA0U)));
     return target();
 }
 
-// RVA 0x78D90; ?DrawCommandRectangle@@YAXPEAUHWND__@@@Z; PDB internal.
+// RVA 0x78CD0; ?DrawCommandRectangle@@YAXPEAUHWND__@@@Z; PDB internal.
 inline void global_DrawCommandRectangle(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x78D90U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x78CD0U)));
     target(p0);
 }
 
-// RVA 0x78F08; ?EndTaskModalDialog@@YAXPEAUHWND__@@@Z; PDB internal.
+// RVA 0x78E48; ?EndTaskModalDialog@@YAXPEAUHWND__@@@Z; PDB internal.
 inline void global_EndTaskModalDialog(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x78F08U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x78E48U)));
     target(p0);
 }
 
-// RVA 0x78F8C; ?ErrorMessageInst@@YAHPEAU_MSGBOXDATA@@@Z; PDB internal.
+// RVA 0x78ECC; ?ErrorMessageInst@@YAHPEAU_MSGBOXDATA@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ErrorMessageInst(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x78F8CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x78ECCU)));
     return target(p0);
 }
 
-// RVA 0x79274; ?LogMessageBox@@YAHPEAU_ERROR_ELEMENT@@@Z; PDB internal.
+// RVA 0x791B4; ?LogMessageBox@@YAHPEAU_ERROR_ELEMENT@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_LogMessageBox(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x79274U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x791B4U)));
     return target(p0);
 }
 
-// RVA 0x79408; ?MB_AddPushButtons@@YAPEAEPEAUDLGITEMTEMPLATE@@PEAU_MSGBOXDATA@@II@Z; PDB internal.
+// RVA 0x79348; ?MB_AddPushButtons@@YAPEAEPEAUDLGITEMTEMPLATE@@PEAU_MSGBOXDATA@@II@Z; PDB internal.
 [[nodiscard]] inline void* global_MB_AddPushButtons(void* p0, void* p1, std::uint32_t p2, std::uint32_t p3) {
     using Fn = void* (*)(void*, void*, std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x79408U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x79348U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x79534; ?MB_CalcDialogSize@@YAXPEAUtagMONITOR@@PEAUHDC__@@PEAU_MSGBOXDATA@@HHHHPEAH333@Z; PDB internal.
+// RVA 0x79474; ?MB_CalcDialogSize@@YAXPEAUtagMONITOR@@PEAUHDC__@@PEAU_MSGBOXDATA@@HHHHPEAH333@Z; PDB internal.
 inline void global_MB_CalcDialogSize(void* p0, void* p1, void* p2, std::int32_t p3, std::int32_t p4, std::int32_t p5, std::int32_t p6, void* p7, void* p8, void* p9, void* p10) {
     using Fn = void (*)(void*, void*, void*, std::int32_t, std::int32_t, std::int32_t, std::int32_t, void*, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x79534U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x79474U)));
     target(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10);
 }
 
-// RVA 0x7979C; ?MB_CopyToClipboard@@YAXPEAUHWND__@@@Z; PDB internal.
+// RVA 0x796DC; ?MB_CopyToClipboard@@YAXPEAUHWND__@@@Z; PDB internal.
 inline void global_MB_CopyToClipboard(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7979CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x796DCU)));
     target(p0);
 }
 
-// RVA 0x79D8C; ?MB_FindDlgTemplateSize@@YAIPEAU_MSGBOXDATA@@@Z; PDB internal.
+// RVA 0x79CCC; ?MB_FindDlgTemplateSize@@YAIPEAU_MSGBOXDATA@@@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_MB_FindDlgTemplateSize(void* p0) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x79D8CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x79CCCU)));
     return target(p0);
 }
 
-// RVA 0x79E78; ?MB_GetMaxButtonSize@@YAGPEAUHDC__@@I@Z; PDB internal.
+// RVA 0x79DB8; ?MB_GetMaxButtonSize@@YAGPEAUHDC__@@I@Z; PDB internal.
 [[nodiscard]] inline std::uint16_t global_MB_GetMaxButtonSize(void* p0, std::uint32_t p1) {
     using Fn = std::uint16_t (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x79E78U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x79DB8U)));
     return target(p0, p1);
 }
 
-// RVA 0x79F44; ?MB_UpdateDlgHdr@@YAPEAEPEAUDLGTEMPLATE@@PEAU_MSGBOXDATA@@JJEHHHHPEAGI@Z; PDB internal.
+// RVA 0x79E84; ?MB_UpdateDlgHdr@@YAPEAEPEAUDLGTEMPLATE@@PEAU_MSGBOXDATA@@JJEHHHHPEAGI@Z; PDB internal.
 [[nodiscard]] inline void* global_MB_UpdateDlgHdr(void* p0, void* p1, std::int32_t p2, std::int32_t p3, std::uint8_t p4, std::int32_t p5, std::int32_t p6, std::int32_t p7, std::int32_t p8, void* p9, std::uint32_t p10) {
     using Fn = void* (*)(void*, void*, std::int32_t, std::int32_t, std::uint8_t, std::int32_t, std::int32_t, std::int32_t, std::int32_t, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x79F44U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x79E84U)));
     return target(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10);
 }
 
-// RVA 0x7A090; ?MB_UpdateDlgItem@@YAPEAEPEAUDLGITEMTEMPLATE@@PEAU_MSGBOXDATA@@HJJHHHHPEAGIH@Z; PDB internal.
+// RVA 0x79FD0; ?MB_UpdateDlgItem@@YAPEAEPEAUDLGITEMTEMPLATE@@PEAU_MSGBOXDATA@@HJJHHHHPEAGIH@Z; PDB internal.
 [[nodiscard]] inline void* global_MB_UpdateDlgItem(void* p0, void* p1, std::int32_t p2, std::int32_t p3, std::int32_t p4, std::int32_t p5, std::int32_t p6, std::int32_t p7, std::int32_t p8, void* p9, std::uint32_t p10, std::int32_t p11) {
     using Fn = void* (*)(void*, void*, std::int32_t, std::int32_t, std::int32_t, std::int32_t, std::int32_t, std::int32_t, std::int32_t, void*, std::uint32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7A090U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x79FD0U)));
     return target(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11);
 }
 
-// RVA 0x7A204; ?MessageBoxWorker@@YAHPEAU_MSGBOXDATA@@@Z; PDB internal.
+// RVA 0x7A144; ?MessageBoxWorker@@YAHPEAU_MSGBOXDATA@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_MessageBoxWorker(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7A204U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7A144U)));
     return target(p0);
 }
 
-// RVA 0x7A5B4; ?SendHelpMessage@@YAXPEAUHWND__@@HHPEAXKP6AXPEAUtagHELPINFO@@@Z@Z; PDB internal.
+// RVA 0x7A4F4; ?SendHelpMessage@@YAXPEAUHWND__@@HHPEAXKP6AXPEAUtagHELPINFO@@@Z@Z; PDB internal.
 inline void global_SendHelpMessage(void* p0, std::int32_t p1, std::int32_t p2, void* p3, std::uint32_t p4, void* p5) {
     using Fn = void (*)(void*, std::int32_t, std::int32_t, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7A5B4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7A4F4U)));
     target(p0, p1, p2, p3, p4, p5);
 }
 
-// RVA 0x7A640; ?ServiceMessageBox@@YAHPEBG0IK@Z; PDB internal.
+// RVA 0x7A580; ?ServiceMessageBox@@YAHPEBG0IK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ServiceMessageBox(const void* p0, const void* p1, std::uint32_t p2, std::uint32_t p3) {
     using Fn = std::int32_t (*)(const void*, const void*, std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7A640U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7A580U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x7A874; ?StartTaskModalDialog@@YAXPEAUHWND__@@@Z; PDB internal.
+// RVA 0x7A7B4; ?StartTaskModalDialog@@YAXPEAUHWND__@@@Z; PDB internal.
 inline void global_StartTaskModalDialog(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7A874U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7A7B4U)));
     target(p0);
 }
 
-// RVA 0x7BD20; ?InitTask@@YAHIKKPEBD0KKKKKKK@Z; PDB internal.
+// RVA 0x7BC60; ?InitTask@@YAHIKKPEBD0KKKKKKK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_InitTask(std::uint32_t p0, std::uint32_t p1, std::uint32_t p2, const void* p3, const void* p4, std::uint32_t p5, std::uint32_t p6, std::uint32_t p7, std::uint32_t p8, std::uint32_t p9, std::uint32_t p10, std::uint32_t p11) {
     using Fn = std::int32_t (*)(std::uint32_t, std::uint32_t, std::uint32_t, const void*, const void*, std::uint32_t, std::uint32_t, std::uint32_t, std::uint32_t, std::uint32_t, std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7BD20U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7BC60U)));
     return target(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11);
 }
 
-// RVA 0x7BD50; ?PowerSuspendResumeCallback@@YAKPEAXK0@Z; PDB internal.
+// RVA 0x7BC90; ?PowerSuspendResumeCallback@@YAKPEAXK0@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_PowerSuspendResumeCallback(void* p0, std::uint32_t p1, void* p2) {
     using Fn = std::uint32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7BD50U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7BC90U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x7BE00; ?RealDrawCaption@@YAHPEAUHWND__@@PEAUHDC__@@PEBUtagRECT@@I@Z; PDB internal.
+// RVA 0x7BD40; ?RealDrawCaption@@YAHPEAUHWND__@@PEAUHDC__@@PEBUtagRECT@@I@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_RealDrawCaption(void* p0, void* p1, const void* p2, std::uint32_t p3) {
     using Fn = std::int32_t (*)(void*, void*, const void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7BE00U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7BD40U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x7D188; ?EnterReaderMode@@YAHPEAUtagREADERMODE@@@Z; PDB internal.
+// RVA 0x7D0C8; ?EnterReaderMode@@YAHPEAUtagREADERMODE@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_EnterReaderMode(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7D188U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7D0C8U)));
     return target(p0);
 }
 
-// RVA 0x7D2DC; ?FScrollEnabled@@YAHPEAUtagWND@@H@Z; PDB internal.
+// RVA 0x7D21C; ?FScrollEnabled@@YAHPEAUtagWND@@H@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_FScrollEnabled(void* p0, std::int32_t p1) {
     using Fn = std::int32_t (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7D2DCU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7D21CU)));
     return target(p0, p1);
 }
 
-// RVA 0x7D32C; ?ReaderFeedback@@YAXPEAUtagWND@@PEAUtagREADERINFO@@@Z; PDB internal.
+// RVA 0x7D26C; ?ReaderFeedback@@YAXPEAUtagWND@@PEAUtagREADERINFO@@@Z; PDB internal.
 inline void global_ReaderFeedback(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7D32CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7D26CU)));
     target(p0, p1);
 }
 
-// RVA 0x7D5C4; ?ReaderSetCursor@@YAXPEAUtagREADERINFO@@I@Z; PDB internal.
+// RVA 0x7D504; ?ReaderSetCursor@@YAXPEAUtagREADERINFO@@I@Z; PDB internal.
 inline void global_ReaderSetCursor(void* p0, std::uint32_t p1) {
     using Fn = void (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7D5C4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7D504U)));
     target(p0, p1);
 }
 
-// RVA 0x7DBD4; ?ParseReasonCode@@YAHPEAGPEAK@Z; PDB internal.
+// RVA 0x7DB14; ?ParseReasonCode@@YAHPEAGPEAK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ParseReasonCode(void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7DBD4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7DB14U)));
     return target(p0, p1);
 }
 
-// RVA 0x7E1F0; ?xxxNextAniIconStep@@YAXPEAUtagSTAT@@@Z; PDB internal.
+// RVA 0x7E130; ?xxxNextAniIconStep@@YAXPEAUtagSTAT@@@Z; PDB internal.
 inline void global_xxxNextAniIconStep(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7E1F0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7E130U)));
     target(p0);
 }
 
-// RVA 0x7E2B4; ?xxxSetStaticImage@@YAPEAXPEAUtagSTAT@@PEAXH@Z; PDB internal.
+// RVA 0x7E1F4; ?xxxSetStaticImage@@YAPEAXPEAUtagSTAT@@PEAXH@Z; PDB internal.
 [[nodiscard]] inline void* global_xxxSetStaticImage(void* p0, void* p1, std::int32_t p2) {
     using Fn = void* (*)(void*, void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7E2B4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7E1F4U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x7E51C; ?xxxStaticLoadImage@@YAXPEAUtagSTAT@@PEAG@Z; PDB internal.
+// RVA 0x7E45C; ?xxxStaticLoadImage@@YAXPEAUtagSTAT@@PEAG@Z; PDB internal.
 inline void global_xxxStaticLoadImage(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7E51CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7E45CU)));
     target(p0, p1);
 }
 
-// RVA 0x7E69C; ?AllocAndSetDDEData@@YAPEAXPEAEKGG@Z; PDB internal.
+// RVA 0x7E5DC; ?AllocAndSetDDEData@@YAPEAXPEAEKGG@Z; PDB internal.
 [[nodiscard]] inline void* global_AllocAndSetDDEData(void* p0, std::uint32_t p1, std::uint16_t p2, std::uint16_t p3) {
     using Fn = void* (*)(void*, std::uint32_t, std::uint16_t, std::uint16_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7E69CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7E5DCU)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x7F1DC; ?ClStartAdvise@@YAHPEAUtagXACT_INFO@@@Z; PDB internal.
+// RVA 0x7F11C; ?ClStartAdvise@@YAHPEAUtagXACT_INFO@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ClStartAdvise(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7F1DCU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7F11CU)));
     return target(p0);
 }
 
-// RVA 0x7F2D4; ?ClStartExecute@@YAHPEAUtagXACT_INFO@@@Z; PDB internal.
+// RVA 0x7F214; ?ClStartExecute@@YAHPEAUtagXACT_INFO@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ClStartExecute(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7F2D4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7F214U)));
     return target(p0);
 }
 
-// RVA 0x7F380; ?ClStartPoke@@YAHPEAUtagXACT_INFO@@@Z; PDB internal.
+// RVA 0x7F2C0; ?ClStartPoke@@YAHPEAUtagXACT_INFO@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ClStartPoke(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7F380U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7F2C0U)));
     return target(p0);
 }
 
-// RVA 0x7F418; ?ClStartRequest@@YAHPEAUtagXACT_INFO@@@Z; PDB internal.
+// RVA 0x7F358; ?ClStartRequest@@YAHPEAUtagXACT_INFO@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ClStartRequest(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7F418U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7F358U)));
     return target(p0);
 }
 
-// RVA 0x7F4B0; ?ClStartUnadvise@@YAHPEAUtagXACT_INFO@@@Z; PDB internal.
+// RVA 0x7F3F0; ?ClStartUnadvise@@YAHPEAUtagXACT_INFO@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ClStartUnadvise(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7F4B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7F3F0U)));
     return target(p0);
 }
 
-// RVA 0x7F5A0; ?CloseTransaction@@YAXPEAUtagCONV_INFO@@G@Z; PDB internal.
+// RVA 0x7F4E0; ?CloseTransaction@@YAXPEAUtagCONV_INFO@@G@Z; PDB internal.
 inline void global_CloseTransaction(void* p0, std::uint16_t p1) {
     using Fn = void (*)(void*, std::uint16_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7F5A0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7F4E0U)));
     target(p0, p1);
 }
 
-// RVA 0x7F634; ?ExtractDDEDataInfo@@YAHPEAXPEAG1@Z; PDB internal.
+// RVA 0x7F574; ?ExtractDDEDataInfo@@YAHPEAXPEAG1@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ExtractDDEDataInfo(void* p0, void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7F634U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7F574U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x7F69C; ?MaybeTranslateExecuteData@@YAPEAXPEAXHHH@Z; PDB internal.
+// RVA 0x7F5DC; ?MaybeTranslateExecuteData@@YAPEAXPEAXHHH@Z; PDB internal.
 [[nodiscard]] inline void* global_MaybeTranslateExecuteData(void* p0, std::int32_t p1, std::int32_t p2, std::int32_t p3) {
     using Fn = void* (*)(void*, std::int32_t, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7F69CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7F5DCU)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x80438; ?SvStartAdviseUpdate@@YAHPEAUtagXACT_INFO@@K@Z; PDB internal.
+// RVA 0x80378; ?SvStartAdviseUpdate@@YAHPEAUtagXACT_INFO@@K@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_SvStartAdviseUpdate(void* p0, std::uint32_t p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x80438U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x80378U)));
     return target(p0, p1);
 }
 
-// RVA 0x80634; ?TransactionComplete@@YAHPEAUtagXACT_INFO@@PEAUHDDEDATA__@@@Z; PDB internal.
+// RVA 0x80574; ?TransactionComplete@@YAHPEAUtagXACT_INFO@@PEAUHDDEDATA__@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_TransactionComplete(void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x80634U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x80574U)));
     return target(p0, p1);
 }
 
-// RVA 0x807C8; ?UnpackAndFreeDDEMLDataHandle@@YAPEAXPEAUHDDEDATA__@@H@Z; PDB internal.
+// RVA 0x80708; ?UnpackAndFreeDDEMLDataHandle@@YAPEAXPEAUHDDEDATA__@@H@Z; PDB internal.
 [[nodiscard]] inline void* global_UnpackAndFreeDDEMLDataHandle(void* p0, std::int32_t p1) {
     using Fn = void* (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x807C8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x80708U)));
     return target(p0, p1);
 }
 
-// RVA 0x80860; ?_ValidatePointerTargetingInput@@YAHPEBUtagTOUCH_HIT_TESTING_INPUT@@@Z; PDB internal.
+// RVA 0x807A0; ?_ValidatePointerTargetingInput@@YAHPEBUtagTOUCH_HIT_TESTING_INPUT@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global__ValidatePointerTargetingInput(const void* p0) {
     using Fn = std::int32_t (*)(const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x80860U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x807A0U)));
     return target(p0);
 }
 
-// RVA 0x810E8; ?FreeUMHandleEntry@@YAXPEAUtagUMHANDLELIST@@PEAUtagUMHANDLEENTRY@@@Z; PDB internal.
+// RVA 0x81028; ?FreeUMHandleEntry@@YAXPEAUtagUMHANDLELIST@@PEAUtagUMHANDLEENTRY@@@Z; PDB internal.
 inline void global_FreeUMHandleEntry(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x810E8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x81028U)));
     target(p0, p1);
 }
 
-// RVA 0x81188; ?GrowUMHandleList@@YAHPEAUtagUMHANDLELIST@@@Z; PDB internal.
+// RVA 0x810C8; ?GrowUMHandleList@@YAHPEAUtagUMHANDLELIST@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_GrowUMHandleList(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x81188U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x810C8U)));
     return target(p0);
 }
 
-// RVA 0x81278; ?LockUMHandleList@@YAHPEAUtagUMHANDLELIST@@@Z; PDB internal.
+// RVA 0x811B8; ?LockUMHandleList@@YAHPEAUtagUMHANDLELIST@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_LockUMHandleList(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x81278U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x811B8U)));
     return target(p0);
 }
 
-// RVA 0x81364; ?UMHandleActiveEntryFromHandle@@YAPEAUtagUMHANDLEENTRY@@QEAUtagUMHANDLELIST@@PEAX@Z; PDB internal.
+// RVA 0x812A4; ?UMHandleActiveEntryFromHandle@@YAPEAUtagUMHANDLEENTRY@@QEAUtagUMHANDLELIST@@PEAX@Z; PDB internal.
 [[nodiscard]] inline void* global_UMHandleActiveEntryFromHandle(const void* p0, void* p1) {
     using Fn = void* (*)(const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x81364U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x812A4U)));
     return target(p0, p1);
 }
 
-// RVA 0x81398; ?UnlockUMHandleList@@YAHPEAUtagUMHANDLELIST@@@Z; PDB internal.
+// RVA 0x812D8; ?UnlockUMHandleList@@YAHPEAUtagUMHANDLELIST@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_UnlockUMHandleList(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x81398U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x812D8U)));
     return target(p0);
 }
 
-// RVA 0x813E0; ?AddLink@@YAHPEAUtagCONV_INFO@@GGG@Z; PDB internal.
+// RVA 0x81320; ?AddLink@@YAHPEAUtagCONV_INFO@@GGG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_AddLink(void* p0, std::uint16_t p1, std::uint16_t p2, std::uint16_t p3) {
     using Fn = std::int32_t (*)(void*, std::uint16_t, std::uint16_t, std::uint16_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x813E0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x81320U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x815C8; ?DeleteLinkCount@@YAXPEAUtagCL_INSTANCE_INFO@@PEAUtagLINK_COUNT@@@Z; PDB internal.
+// RVA 0x81508; ?DeleteLinkCount@@YAXPEAUtagCL_INSTANCE_INFO@@PEAUtagLINK_COUNT@@@Z; PDB internal.
 inline void global_DeleteLinkCount(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x815C8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x81508U)));
     target(p0, p1);
 }
 
-// RVA 0x81664; ?GetCurrentProcessName@@YAHPEAGH@Z; PDB internal.
+// RVA 0x815A4; ?GetCurrentProcessName@@YAHPEAGH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_GetCurrentProcessName(void* p0, std::int32_t p1) {
     using Fn = std::int32_t (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x81664U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x815A4U)));
     return target(p0, p1);
 }
 
-// RVA 0x81840; ?AnimDec@@YAHHHH@Z; PDB internal.
+// RVA 0x81780; ?AnimDec@@YAHHHH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_AnimDec(std::int32_t p0, std::int32_t p1, std::int32_t p2) {
     using Fn = std::int32_t (*)(std::int32_t, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x81840U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x81780U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x81870; ?AnimInc@@YAHHHH@Z; PDB internal.
+// RVA 0x817B0; ?AnimInc@@YAHHHH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_AnimInc(std::int32_t p0, std::int32_t p1, std::int32_t p2) {
     using Fn = std::int32_t (*)(std::int32_t, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x81870U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x817B0U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x81890; ?AnimateBlend@@YAHPEAUtagWND@@PEAUHDC__@@1KHH@Z; PDB internal.
+// RVA 0x817D0; ?AnimateBlend@@YAHPEAUtagWND@@PEAUHDC__@@1KHH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_AnimateBlend(void* p0, void* p1, void* p2, std::uint32_t p3, std::int32_t p4, std::int32_t p5) {
     using Fn = std::int32_t (*)(void*, void*, void*, std::uint32_t, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x81890U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x817D0U)));
     return target(p0, p1, p2, p3, p4, p5);
 }
 
-// RVA 0x81BF0; ?EnableOrDisableMMCSSForDelegateOrIHT@@YAXXZ; PDB internal.
+// RVA 0x81B30; ?EnableOrDisableMMCSSForDelegateOrIHT@@YAXXZ; PDB internal.
 inline void global_EnableOrDisableMMCSSForDelegateOrIHT() {
     using Fn = void (*)();
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x81BF0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x81B30U)));
     target();
 }
 
-// RVA 0x81CD4; ?ShowWindowNoRepaint@@YAXPEAUtagWND@@@Z; PDB internal.
+// RVA 0x81C14; ?ShowWindowNoRepaint@@YAXPEAUtagWND@@@Z; PDB internal.
 inline void global_ShowWindowNoRepaint(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x81CD4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x81C14U)));
     target(p0);
 }
 
-// RVA 0x81D30; ?SmoothScrollWindowEx@@YAHPEAUHWND__@@HHPEBUtagRECT@@1PEAUHRGN__@@PEAU2@KK@Z; PDB internal.
+// RVA 0x81C70; ?SmoothScrollWindowEx@@YAHPEAUHWND__@@HHPEBUtagRECT@@1PEAUHRGN__@@PEAU2@KK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_SmoothScrollWindowEx(void* p0, std::int32_t p1, std::int32_t p2, const void* p3, const void* p4, void* p5, void* p6, std::uint32_t p7, std::uint32_t p8) {
     using Fn = std::int32_t (*)(void*, std::int32_t, std::int32_t, const void*, const void*, void*, void*, std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x81D30U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x81C70U)));
     return target(p0, p1, p2, p3, p4, p5, p6, p7, p8);
 }
 
-// RVA 0x8246C; ?TakeWindowSnapshot@@YAPEAUHBITMAP__@@PEAUHWND__@@PEAUHDC__@@1@Z; PDB internal.
+// RVA 0x823AC; ?TakeWindowSnapshot@@YAPEAUHBITMAP__@@PEAUHWND__@@PEAUHDC__@@1@Z; PDB internal.
 [[nodiscard]] inline void* global_TakeWindowSnapshot(void* p0, void* p1, void* p2) {
     using Fn = void* (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8246CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x823ACU)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x83680; ?AbandonTransaction@@YAXPEAUtagCONV_INFO@@PEAUtagXACT_INFO@@@Z; PDB internal.
+// RVA 0x835C0; ?AbandonTransaction@@YAXPEAUtagCONV_INFO@@PEAUtagXACT_INFO@@@Z; PDB internal.
 inline void global_AbandonTransaction(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x83680U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x835C0U)));
     target(p0, p1);
 }
 
-// RVA 0x836A8; ?GetConvContext@@YAXPEAUHWND__@@PEAJ@Z; PDB internal.
+// RVA 0x835E8; ?GetConvContext@@YAXPEAUHWND__@@PEAJ@Z; PDB internal.
 inline void global_GetConvContext(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x836A8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x835E8U)));
     target(p0, p1);
 }
 
-// RVA 0x836F0; ?LinkTransaction@@YAXPEAUtagXACT_INFO@@@Z; PDB internal.
+// RVA 0x83630; ?LinkTransaction@@YAXPEAUtagXACT_INFO@@@Z; PDB internal.
 inline void global_LinkTransaction(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x836F0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x83630U)));
     target(p0);
 }
 
-// RVA 0x8371C; ?UnlinkTransaction@@YAXPEAUtagXACT_INFO@@@Z; PDB internal.
+// RVA 0x8365C; ?UnlinkTransaction@@YAXPEAUtagXACT_INFO@@@Z; PDB internal.
 inline void global_UnlinkTransaction(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8371CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8365CU)));
     target(p0);
 }
 
-// RVA 0x83744; ?UpdateLinkIfChanged@@YAHPEAUtagADVISE_LINK@@PEAUtagXACT_INFO@@PEAUtagCONV_INFO@@0PEAHK@Z; PDB internal.
+// RVA 0x83684; ?UpdateLinkIfChanged@@YAHPEAUtagADVISE_LINK@@PEAUtagXACT_INFO@@PEAUtagCONV_INFO@@0PEAHK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_UpdateLinkIfChanged(void* p0, void* p1, void* p2, void* p3, void* p4, std::uint32_t p5) {
     using Fn = std::int32_t (*)(void*, void*, void*, void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x83744U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x83684U)));
     return target(p0, p1, p2, p3, p4, p5);
 }
 
-// RVA 0x8383C; ?ValidateTransaction@@YAHPEAUHCONV__@@PEAXPEAPEAUtagCONV_INFO@@PEAPEAUtagXACT_INFO@@@Z; PDB internal.
+// RVA 0x8377C; ?ValidateTransaction@@YAHPEAUHCONV__@@PEAXPEAPEAUtagCONV_INFO@@PEAPEAUtagXACT_INFO@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ValidateTransaction(void* p0, void* p1, void* p2, void* p3) {
     using Fn = std::int32_t (*)(void*, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8383CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8377CU)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x84614; ?StringDuplicateA@@YAPEADPEBD@Z; PDB internal.
+// RVA 0x84554; ?StringDuplicateA@@YAPEADPEBD@Z; PDB internal.
 [[nodiscard]] inline void* global_StringDuplicateA(const void* p0) {
     using Fn = void* (*)(const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x84614U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x84554U)));
     return target(p0);
 }
 
-// RVA 0x85314; ?GetSystemModulePath@@YAIKPEAGKPEBG@Z; PDB internal.
+// RVA 0x85254; ?GetSystemModulePath@@YAIKPEAGKPEBG@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_GetSystemModulePath(std::uint32_t p0, void* p1, std::uint32_t p2, const void* p3) {
     using Fn = std::uint32_t (*)(std::uint32_t, void*, std::uint32_t, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x85314U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x85254U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x85400; ?IMEIndicatorGetMenuIDData@@YAHPEAIPEAK@Z; PDB internal.
+// RVA 0x85340; ?IMEIndicatorGetMenuIDData@@YAHPEAIPEAK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_IMEIndicatorGetMenuIDData(void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x85400U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x85340U)));
     return target(p0, p1);
 }
 
-// RVA 0x857EC; ?ImeRunHelp@@YAXPEAG@Z; PDB internal.
+// RVA 0x8572C; ?ImeRunHelp@@YAXPEAG@Z; PDB internal.
 inline void global_ImeRunHelp(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x857ECU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8572CU)));
     target(p0);
 }
 
-// RVA 0x86020; ?CleanupWinpropManager@UserWindowPropMangerClassA@@SAXXZ; PDB internal.
+// RVA 0x85F60; ?CleanupWinpropManager@UserWindowPropMangerClassA@@SAXXZ; PDB internal.
 inline void UserWindowPropMangerClassA_CleanupWinpropManager() {
     using Fn = void (*)();
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86020U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x85F60U)));
     target();
 }
 
-// RVA 0x8613C; ?CreateAndSetSharedWindowProp@UserWindowPropMangerClassA@@AEAAPEAU_SHAREDPROP@@PEAUtagCLIENTWNDINFO@@GPEAX@Z; PDB internal.
+// RVA 0x8607C; ?CreateAndSetSharedWindowProp@UserWindowPropMangerClassA@@AEAAPEAU_SHAREDPROP@@PEAUtagCLIENTWNDINFO@@GPEAX@Z; PDB internal.
 [[nodiscard]] inline void* UserWindowPropMangerClassA_CreateAndSetSharedWindowProp(void* self, void* p0, std::uint16_t p1, void* p2) {
     using Fn = void* (*)(void*, void*, std::uint16_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8613CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8607CU)));
     return target(self, p0, p1, p2);
 }
 
-// RVA 0x86254; ?Delete@?$HashTable@PEAX@@QEAAXAEAUHashTableIter@1@@Z; PDB internal.
+// RVA 0x86194; ?Delete@?$HashTable@PEAX@@QEAAXAEAUHashTableIter@1@@Z; PDB internal.
 inline void HashTable_void____Delete(void* self, void* p0) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86254U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86194U)));
     target(self, p0);
 }
 
-// RVA 0x862A0; ?GetUserWindowProp@UserWindowPropMangerClassA@@SAPEAXPEAUtagWND@@PEBD@Z; PDB internal.
+// RVA 0x861E0; ?GetUserWindowProp@UserWindowPropMangerClassA@@SAPEAXPEAUtagWND@@PEBD@Z; PDB internal.
 [[nodiscard]] inline void* UserWindowPropMangerClassA_GetUserWindowProp(void* p0, const void* p1) {
     using Fn = void* (*)(void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x862A0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x861E0U)));
     return target(p0, p1);
 }
 
-// RVA 0x863C8; ?IsSharedProp@UserWindowPropMangerClassA@@AEAAGPEBD@Z; PDB internal.
+// RVA 0x86308; ?IsSharedProp@UserWindowPropMangerClassA@@AEAAGPEBD@Z; PDB internal.
 [[nodiscard]] inline std::uint16_t UserWindowPropMangerClassA_IsSharedProp(void* self, const void* p0) {
     using Fn = std::uint16_t (*)(void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x863C8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86308U)));
     return target(self, p0);
 }
 
-// RVA 0x864A0; ?RemoveSharedWindowProp@UserWindowPropMangerClassA@@AEAAPEAXPEAUtagWND@@G@Z; PDB internal.
+// RVA 0x863E0; ?RemoveSharedWindowProp@UserWindowPropMangerClassA@@AEAAPEAXPEAUtagWND@@G@Z; PDB internal.
 [[nodiscard]] inline void* UserWindowPropMangerClassA_RemoveSharedWindowProp(void* self, void* p0, std::uint16_t p1) {
     using Fn = void* (*)(void*, void*, std::uint16_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x864A0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x863E0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x864A0; ?RemoveSharedWindowProp@UserWindowPropMangerClassW@@AEAAPEAXPEAUtagWND@@G@Z; PDB internal.
+// RVA 0x863E0; ?RemoveSharedWindowProp@UserWindowPropMangerClassW@@AEAAPEAXPEAUtagWND@@G@Z; PDB internal.
 [[nodiscard]] inline void* UserWindowPropMangerClassW_RemoveSharedWindowProp(void* self, void* p0, std::uint16_t p1) {
     using Fn = void* (*)(void*, void*, std::uint16_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x864A0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x863E0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x86520; ?RemoveUserWindowProp@UserWindowPropMangerClassA@@SAPEAXPEAUtagWND@@PEBD@Z; PDB internal.
+// RVA 0x86460; ?RemoveUserWindowProp@UserWindowPropMangerClassA@@SAPEAXPEAUtagWND@@PEBD@Z; PDB internal.
 [[nodiscard]] inline void* UserWindowPropMangerClassA_RemoveUserWindowProp(void* p0, const void* p1) {
     using Fn = void* (*)(void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86520U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86460U)));
     return target(p0, p1);
 }
 
-// RVA 0x86600; ?SetUserWindowProp@UserWindowPropMangerClassA@@SAHPEAUtagWND@@PEBDPEAX@Z; PDB internal.
+// RVA 0x86540; ?SetUserWindowProp@UserWindowPropMangerClassA@@SAHPEAUtagWND@@PEBDPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t UserWindowPropMangerClassA_SetUserWindowProp(void* p0, const void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86600U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86540U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x86784; ?CleanupWinpropManager@UserWindowPropMangerClassW@@SAXXZ; PDB internal.
+// RVA 0x866C4; ?CleanupWinpropManager@UserWindowPropMangerClassW@@SAXXZ; PDB internal.
 inline void UserWindowPropMangerClassW_CleanupWinpropManager() {
     using Fn = void (*)();
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86784U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x866C4U)));
     target();
 }
 
-// RVA 0x868A0; ?RemoveUserWindowProp@UserWindowPropMangerClassW@@SAPEAXPEAUtagWND@@PEBG@Z; PDB internal.
+// RVA 0x867E0; ?RemoveUserWindowProp@UserWindowPropMangerClassW@@SAPEAXPEAUtagWND@@PEBG@Z; PDB internal.
 [[nodiscard]] inline void* UserWindowPropMangerClassW_RemoveUserWindowProp(void* p0, const void* p1) {
     using Fn = void* (*)(void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x868A0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x867E0U)));
     return target(p0, p1);
 }
 
-// RVA 0x869C4; ?AddInputSinkToVisual@@YAJPEAUIVisualInternal@Internal@Composition@UI@Windows@@PEAPEAX@Z; PDB internal.
+// RVA 0x86904; ?AddInputSinkToVisual@@YAJPEAUIVisualInternal@Internal@Composition@UI@Windows@@PEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_AddInputSinkToVisual(void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x869C4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86904U)));
     return target(p0, p1);
 }
 
-// RVA 0x86AE0; ?CreatePalmRejectionDelayZone@@YAJPEAUIInspectable@@PEBUtagRECT@@HPEAK@Z; PE export.
+// RVA 0x86A20; ?CreatePalmRejectionDelayZone@@YAJPEAUIInspectable@@PEBUtagRECT@@HPEAK@Z; PE export.
 [[nodiscard]] inline std::int32_t global_CreatePalmRejectionDelayZone(void* p0, const void* p1, std::int32_t p2, void* p3) {
     using Fn = std::int32_t (*)(void*, const void*, std::int32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86AE0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86A20U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x86BB8; ?CreatePalmRejectionDelayZoneInternal@@YAJPEAUIVisualInternal@Internal@Composition@UI@Windows@@PEBUtagRECT@@01HPEAK@Z; PDB internal.
+// RVA 0x86AF8; ?CreatePalmRejectionDelayZoneInternal@@YAJPEAUIVisualInternal@Internal@Composition@UI@Windows@@PEBUtagRECT@@01HPEAK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_CreatePalmRejectionDelayZoneInternal(void* p0, const void* p1, void* p2, const void* p3, std::int32_t p4, void* p5) {
     using Fn = std::int32_t (*)(void*, const void*, void*, const void*, std::int32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86BB8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86AF8U)));
     return target(p0, p1, p2, p3, p4, p5);
 }
 
-// RVA 0x86C80; ?CreatePalmRejectionDelayZoneWithViewportClipping@@YAHPEAUIInspectable@@PEBUtagRECT@@01HPEAK@Z; PE export.
+// RVA 0x86BC0; ?CreatePalmRejectionDelayZoneWithViewportClipping@@YAHPEAUIInspectable@@PEBUtagRECT@@01HPEAK@Z; PE export.
 [[nodiscard]] inline std::int32_t global_CreatePalmRejectionDelayZoneWithViewportClipping(void* p0, const void* p1, void* p2, const void* p3, std::int32_t p4, void* p5) {
     using Fn = std::int32_t (*)(void*, const void*, void*, const void*, std::int32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86C80U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86BC0U)));
     return target(p0, p1, p2, p3, p4, p5);
 }
 
-// RVA 0x86DE0; ?DestroyPalmRejectionDelayZone@@YAJK@Z; PE export.
+// RVA 0x86D20; ?DestroyPalmRejectionDelayZone@@YAJK@Z; PE export.
 [[nodiscard]] inline std::int32_t global_DestroyPalmRejectionDelayZone(std::uint32_t p0) {
     using Fn = std::int32_t (*)(std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86DE0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86D20U)));
     return target(p0);
 }
 
-// RVA 0x86E10; ?DirectedYield@@YAXK@Z; PDB internal.
+// RVA 0x86D50; ?DirectedYield@@YAXK@Z; PDB internal.
 inline void global_DirectedYield(std::uint32_t p0) {
     using Fn = void (*)(std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86E10U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86D50U)));
     target(p0);
 }
 
-// RVA 0x86E94; ?GetClientKeyboardType@@YAHPEAU_CLIENTKEYBOARDTYPE@@@Z; PDB internal.
+// RVA 0x86DD4; ?GetClientKeyboardType@@YAHPEAU_CLIENTKEYBOARDTYPE@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_GetClientKeyboardType(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86E94U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86DD4U)));
     return target(p0);
 }
 
-// RVA 0x86FB8; ?GetClipboardCodePage@@YAIKK@Z; PDB internal.
+// RVA 0x86EF8; ?GetClipboardCodePage@@YAIKK@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_GetClipboardCodePage(std::uint32_t p0, std::uint32_t p1) {
     using Fn = std::uint32_t (*)(std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86FB8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86EF8U)));
     return target(p0, p1);
 }
 
-// RVA 0x87038; ?GetServerIMEKeyboardLayout@@YAKPEAG@Z; PDB internal.
+// RVA 0x86F78; ?GetServerIMEKeyboardLayout@@YAKPEAG@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_GetServerIMEKeyboardLayout(void* p0) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x87038U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86F78U)));
     return target(p0);
 }
 
-// RVA 0x8778C; ?InternalRelease@?$ComPtr@UIVisual@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ; PDB internal.
+// RVA 0x876CC; ?InternalRelease@?$ComPtr@UIVisual@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t ComPtr_struct_Windows__UI__Composition__IVisual__InternalRelease(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8778CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x876CCU)));
     return target(self);
 }
 
-// RVA 0x8778C; ?InternalRelease@?$ComPtr@UIVisualInternal@Internal@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ; PDB internal.
+// RVA 0x876CC; ?InternalRelease@?$ComPtr@UIVisualInternal@Internal@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t ComPtr_struct_Windows__UI__Composition__Internal__IVisualInternal__InternalRelease(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8778CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x876CCU)));
     return target(self);
 }
 
-// RVA 0x877C0; ?RegisterClassWOWA@@YAGPEAUtagWNDCLASSA@@PEAUtagWOWCLS@@@Z; PDB internal.
+// RVA 0x87700; ?RegisterClassWOWA@@YAGPEAUtagWNDCLASSA@@PEAUtagWOWCLS@@@Z; PDB internal.
 [[nodiscard]] inline std::uint16_t global_RegisterClassWOWA(void* p0, void* p1) {
     using Fn = std::uint16_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x877C0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x87700U)));
     return target(p0, p1);
 }
 
-// RVA 0x87828; ?SetWindowState@@YAXPEAUtagWND@@I@Z; PDB internal.
+// RVA 0x87768; ?SetWindowState@@YAXPEAUtagWND@@I@Z; PDB internal.
 inline void global_SetWindowState(void* p0, std::uint32_t p1) {
     using Fn = void (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x87828U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x87768U)));
     target(p0, p1);
 }
 
-// RVA 0x87AF0; ?WOWCleanup@@YAHPEAXK@Z; PDB internal.
+// RVA 0x87A30; ?WOWCleanup@@YAHPEAXK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_WOWCleanup(void* p0, std::uint32_t p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x87AF0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x87A30U)));
     return target(p0, p1);
 }
 
-// RVA 0x87B10; ?WOWModuleUnload@@YAHPEAX@Z; PDB internal.
+// RVA 0x87A50; ?WOWModuleUnload@@YAHPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_WOWModuleUnload(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x87B10U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x87A50U)));
     return target(p0);
 }
 
-// RVA 0x87B30; ?WowGetDefWindowProcBits@@YAGPEAEG@Z; PDB internal.
+// RVA 0x87A70; ?WowGetDefWindowProcBits@@YAGPEAEG@Z; PDB internal.
 [[nodiscard]] inline std::uint16_t global_WowGetDefWindowProcBits(void* p0, std::uint16_t p1) {
     using Fn = std::uint16_t (*)(void*, std::uint16_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x87B30U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x87A70U)));
     return target(p0, p1);
 }
 
-// RVA 0x89064; ?SetVideoTimeout@@YAHK@Z; PDB internal.
+// RVA 0x88FA4; ?SetVideoTimeout@@YAHK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_SetVideoTimeout(std::uint32_t p0) {
     using Fn = std::int32_t (*)(std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x89064U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x88FA4U)));
     return target(p0);
 }
 
-// RVA 0x8B0C4; ?GetMenuItemInfoInternalA@@YAHPEAUHMENU__@@IHPEAUtagMENUITEMINFOW@@@Z; PDB internal.
+// RVA 0x8B004; ?GetMenuItemInfoInternalA@@YAHPEAUHMENU__@@IHPEAUtagMENUITEMINFOW@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_GetMenuItemInfoInternalA(void* p0, std::uint32_t p1, std::int32_t p2, void* p3) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, std::int32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8B0C4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8B004U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x8D4A4; ?AddNextContiguousRectangle@@YAPEAPEAUtagRECT@@PEAPEAU1@0I@Z; PDB internal.
+// RVA 0x8D3E4; ?AddNextContiguousRectangle@@YAPEAPEAUtagRECT@@PEAPEAU1@0I@Z; PDB internal.
 [[nodiscard]] inline void* global_AddNextContiguousRectangle(void* p0, void* p1, std::uint32_t p2) {
     using Fn = void* (*)(void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8D4A4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8D3E4U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x8D6B4; ?CenterRectangles@@YAXPEAUtagRECT@@I@Z; PDB internal.
+// RVA 0x8D5F4; ?CenterRectangles@@YAXPEAUtagRECT@@I@Z; PDB internal.
 inline void global_CenterRectangles(void* p0, std::uint32_t p1) {
     using Fn = void (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8D6B4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8D5F4U)));
     target(p0, p1);
 }
 
-// RVA 0x8D75C; ?RemoveGaps@@YAHPEAUtagRECT@@I@Z; PDB internal.
+// RVA 0x8D69C; ?RemoveGaps@@YAHPEAUtagRECT@@I@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_RemoveGaps(void* p0, std::uint32_t p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8D75CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8D69CU)));
     return target(p0, p1);
 }
 
-// RVA 0x8D8F0; ?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z; PDB internal.
+// RVA 0x8D830; ?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z; PDB internal.
 [[nodiscard]] inline void* global_RemoveOverlap(void* p0, void* p1, void* p2) {
     using Fn = void* (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8D8F0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8D830U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x8DAB0; ?RemoveOverlaps@@YAXPEAUtagRECT@@I@Z; PDB internal.
+// RVA 0x8D9F0; ?RemoveOverlaps@@YAXPEAUtagRECT@@I@Z; PDB internal.
 inline void global_RemoveOverlaps(void* p0, std::uint32_t p1) {
     using Fn = void (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8DAB0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8D9F0U)));
     target(p0, p1);
 }
 
-// RVA 0x8DCB4; ?DrawBox@@YAHPEAUHDC__@@PEAUtagRECT@@I@Z; PDB internal.
+// RVA 0x8DBF4; ?DrawBox@@YAHPEAUHDC__@@PEAUtagRECT@@I@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_DrawBox(void* p0, void* p1, std::uint32_t p2) {
     using Fn = std::int32_t (*)(void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8DCB4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8DBF4U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x8DFDC; ?DrawDiagonal@@YAHPEAUHDC__@@PEAUtagRECT@@PEAUHBRUSH__@@2I@Z; PDB internal.
+// RVA 0x8DF1C; ?DrawDiagonal@@YAHPEAUHDC__@@PEAUtagRECT@@PEAUHBRUSH__@@2I@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_DrawDiagonal(void* p0, void* p1, void* p2, void* p3, std::uint32_t p4) {
     using Fn = std::int32_t (*)(void*, void*, void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8DFDCU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8DF1CU)));
     return target(p0, p1, p2, p3, p4);
 }
 
-// RVA 0x8E0A4; ?DrawDiagonalLine@@YAKPEAUHDC__@@PEAUtagRECT@@HHI@Z; PDB internal.
+// RVA 0x8DFE4; ?DrawDiagonalLine@@YAKPEAUHDC__@@PEAUtagRECT@@HHI@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_DrawDiagonalLine(void* p0, void* p1, std::int32_t p2, std::int32_t p3, std::uint32_t p4) {
     using Fn = std::uint32_t (*)(void*, void*, std::int32_t, std::int32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8E0A4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8DFE4U)));
     return target(p0, p1, p2, p3, p4);
 }
 
-// RVA 0x8E334; ?DrawGrip@@YAHPEAUHDC__@@PEAUtagRECT@@I@Z; PDB internal.
+// RVA 0x8E274; ?DrawGrip@@YAHPEAUHDC__@@PEAUtagRECT@@I@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_DrawGrip(void* p0, void* p1, std::uint32_t p2) {
     using Fn = std::int32_t (*)(void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8E334U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8E274U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x8E4C4; ?DrawIt@@YAHPEAUHDC__@@PEAUtagRECT@@IG@Z; PDB internal.
+// RVA 0x8E404; ?DrawIt@@YAHPEAUHDC__@@PEAUtagRECT@@IG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_DrawIt(void* p0, void* p1, std::uint32_t p2, std::uint16_t p3) {
     using Fn = std::int32_t (*)(void*, void*, std::uint32_t, std::uint16_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8E4C4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8E404U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x8E60C; ?DrawMenuMark@@YAHPEAUHDC__@@PEAUtagRECT@@II@Z; PDB internal.
+// RVA 0x8E54C; ?DrawMenuMark@@YAHPEAUHDC__@@PEAUtagRECT@@II@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_DrawMenuMark(void* p0, void* p1, std::uint32_t p2, std::uint32_t p3) {
     using Fn = std::int32_t (*)(void*, void*, std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8E60CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8E54CU)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x8E724; ?DrawScrollArrow@@YAHPEAUHDC__@@PEAUtagRECT@@I@Z; PDB internal.
+// RVA 0x8E664; ?DrawScrollArrow@@YAHPEAUHDC__@@PEAUtagRECT@@I@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_DrawScrollArrow(void* p0, void* p1, std::uint32_t p2) {
     using Fn = std::int32_t (*)(void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8E724U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8E664U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x8E754; ?FillTriangle@@YAHPEAUHDC__@@PEAUtagRECT@@PEAUHBRUSH__@@I@Z; PDB internal.
+// RVA 0x8E694; ?FillTriangle@@YAHPEAUHDC__@@PEAUtagRECT@@PEAUHBRUSH__@@I@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_FillTriangle(void* p0, void* p1, void* p2, std::uint32_t p3) {
     using Fn = std::int32_t (*)(void*, void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8E754U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8E694U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x8E7F4; ?FlipUserTextOutW@@YAHPEAUHDC__@@HHPEBGH@Z; PDB internal.
+// RVA 0x8E734; ?FlipUserTextOutW@@YAHPEAUHDC__@@HHPEBGH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_FlipUserTextOutW(void* p0, std::int32_t p1, std::int32_t p2, const void* p3, std::int32_t p4) {
     using Fn = std::int32_t (*)(void*, std::int32_t, std::int32_t, const void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8E7F4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8E734U)));
     return target(p0, p1, p2, p3, p4);
 }
 
-// RVA 0x8E920; ?GetCaptionChar@@YAGI@Z; PDB internal.
+// RVA 0x8E860; ?GetCaptionChar@@YAGI@Z; PDB internal.
 [[nodiscard]] inline std::uint16_t global_GetCaptionChar(std::uint32_t p0) {
     using Fn = std::uint16_t (*)(std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8E920U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8E860U)));
     return target(p0);
 }
 
-// RVA 0x8F050; ?AddPathEllipsis@@YAHPEAUHDC__@@PEAGHIHHPEAUDRAWTEXTDATA@@H@Z; PDB internal.
+// RVA 0x8EF90; ?AddPathEllipsis@@YAHPEAUHDC__@@PEAGHIHHPEAUDRAWTEXTDATA@@H@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_AddPathEllipsis(void* p0, void* p1, std::int32_t p2, std::uint32_t p3, std::int32_t p4, std::int32_t p5, void* p6, std::int32_t p7) {
     using Fn = std::int32_t (*)(void*, void*, std::int32_t, std::uint32_t, std::int32_t, std::int32_t, void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8F050U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8EF90U)));
     return target(p0, p1, p2, p3, p4, p5, p6, p7);
 }
 
-// RVA 0x8F240; ?UserIsFELineBreakEnd@@YAHG@Z; PDB internal.
+// RVA 0x8F180; ?UserIsFELineBreakEnd@@YAHG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_UserIsFELineBreakEnd(std::uint16_t p0) {
     using Fn = std::int32_t (*)(std::uint16_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8F240U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8F180U)));
     return target(p0);
 }
 
-// RVA 0x8F3B0; ?UserTextOutWInternal@@YAHPEAUHDC__@@HHPEBGIK@Z; PDB internal.
+// RVA 0x8F2F0; ?UserTextOutWInternal@@YAHPEAUHDC__@@HHPEBGIK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_UserTextOutWInternal(void* p0, std::int32_t p1, std::int32_t p2, const void* p3, std::uint32_t p4, std::uint32_t p5) {
     using Fn = std::int32_t (*)(void*, std::int32_t, std::int32_t, const void*, std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8F3B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8F2F0U)));
     return target(p0, p1, p2, p3, p4, p5);
 }
 
-// RVA 0x8F518; ?IsDynamicDpiEnabled@@YAHXZ; PDB internal.
+// RVA 0x8F458; ?IsDynamicDpiEnabled@@YAHXZ; PDB internal.
 [[nodiscard]] inline std::int32_t global_IsDynamicDpiEnabled() {
     using Fn = std::int32_t (*)();
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8F518U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8F458U)));
     return target();
 }
 
-// RVA 0x8FB70; ?IsHelpParent@@YAHPEAUtagWND@@@Z; PDB internal.
+// RVA 0x8FAB0; ?IsHelpParent@@YAHPEAUtagWND@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_IsHelpParent(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8FB70U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8FAB0U)));
     return target(p0);
 }
 

@@ -1,11 +1,11 @@
 {"/rva":625288,"/size":0,"/vaddr":6443076232,"@id":"??_C@_06OLMBOMJH@Rotate@"}
 {"/rva":5656,"/size":0,"/vaddr":6442456600,"@id":"?CvtDec@@YAXHPEAPEAG@Z"}
-{"/rva":158868,"/size":0,"/vaddr":6442609812,"@id":"?InternalEnumProps@@YAHPEAUHWND__@@P6AH0PEBGPEAX@Z_JI@Z"}
+{"/rva":158852,"/size":0,"/vaddr":6442609796,"@id":"?InternalEnumProps@@YAHPEAUHWND__@@P6AH0PEBGPEAX@Z_JI@Z"}
 {"/rva":40052,"/size":300,"/vaddr":6442490996,"@id":"?SendRegisterMessageToClass@@YAXGIGPEAUHWND__@@H@Z"}
-{"/rva":556192,"/size":176,"/vaddr":6443007136,"@id":"ChildWindowFromPoint"}
-{"/rva":184080,"/size":0,"/vaddr":6442635024,"@id":"DdeSetQualityOfService"}
-{"/rva":212832,"/size":0,"/vaddr":6442663776,"@id":"GetExtendedPointerDeviceProperty"}
-{"/rva":155520,"/size":124,"/vaddr":6442606464,"@id":"RemovePropW"}
+{"/rva":556000,"/size":176,"/vaddr":6443006944,"@id":"ChildWindowFromPoint"}
+{"/rva":184032,"/size":0,"/vaddr":6442634976,"@id":"DdeSetQualityOfService"}
+{"/rva":212784,"/size":0,"/vaddr":6442663728,"@id":"GetExtendedPointerDeviceProperty"}
+{"/rva":155504,"/size":124,"/vaddr":6442606448,"@id":"RemovePropW"}
 {"/rva":599040,"/size":0,"/vaddr":6443049984,"@id":"__imp_GetCurrentThreadId"}
 {"/rva":603920,"/size":0,"/vaddr":6443054864,"@id":"__imp_NtInputSpaceRegionFromPoint"}
 {"/rva":603792,"/size":0,"/vaddr":6443054736,"@id":"__imp_NtUserLockWindowStation"}

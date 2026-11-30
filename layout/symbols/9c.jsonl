@@ -1,13 +1,13 @@
-{"/rva":167932,"/size":0,"/vaddr":6442618876,"@id":"??0UserWindowPropMangerClassA@@AEAA@XZ"}
+{"/rva":167884,"/size":0,"/vaddr":6442618828,"@id":"??0UserWindowPropMangerClassA@@AEAA@XZ"}
 {"/rva":616008,"/size":0,"/vaddr":6443066952,"@id":"??_C@_19FKLFLPMF@?$AAt?$AAr?$AAu?$AAe@"}
-{"/rva":444016,"/size":32,"/vaddr":6442894960,"@id":"?DispatchLocalReAlloc@@YAPEAXPEAXII0PEAPEAX@Z"}
-{"/rva":579824,"/size":448,"/vaddr":6443030768,"@id":"?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z"}
+{"/rva":443824,"/size":32,"/vaddr":6442894768,"@id":"?DispatchLocalReAlloc@@YAPEAXPEAXII0PEAPEAX@Z"}
+{"/rva":579632,"/size":448,"/vaddr":6443030576,"@id":"?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z"}
 {"/rva":112296,"/size":80,"/vaddr":6442563240,"@id":"?SetFeKeyboardFlags@@YAXGPEAUtagFE_KEYBOARDS@@@Z"}
-{"/rva":364860,"/size":300,"/vaddr":6442815804,"@id":"?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z"}
+{"/rva":364668,"/size":300,"/vaddr":6442815612,"@id":"?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z"}
 {"/rva":735808,"/size":0,"/vaddr":6443186752,"@id":"?pfn16GlobalFree@@3P6AXG@ZEA"}
 {"/procedure_size":77,"/rva":88268,"/size":77,"/vaddr":6442539212,"@id":"CreateIcoCur"}
-{"/procedure_size":265,"/rva":168372,"/size":265,"/vaddr":6442619316,"@id":"ImeBroadCastMsg"}
-{"/rva":215136,"/size":16,"/vaddr":6442666080,"@id":"RegisterBSDRWindow"}
+{"/procedure_size":265,"/rva":168324,"/size":265,"/vaddr":6442619268,"@id":"ImeBroadCastMsg"}
+{"/rva":215088,"/size":16,"/vaddr":6442666032,"@id":"RegisterBSDRWindow"}
 {"/rva":598640,"/size":0,"/vaddr":6443049584,"@id":"__imp_DisableThreadLibraryCalls"}
 {"/rva":597832,"/size":0,"/vaddr":6443048776,"@id":"__imp_GetWindowExtEx"}
 {"/rva":598528,"/size":0,"/vaddr":6443049472,"@id":"__imp_GlobalFlags"}
@@ -16,4 +16,4 @@
 {"/rva":604368,"/size":0,"/vaddr":6443055312,"@id":"__imp_NtUserGetPointerDeviceInputSpace"}
 {"/rva":603064,"/size":0,"/vaddr":6443054008,"@id":"__imp_NtUserSetFeatureReportResponse"}
 {"/rva":601800,"/size":0,"/vaddr":6443052744,"@id":"__imp_NtUserUpdatePerUserSystemParameters"}
-{"/rva":224520,"/size":0,"/vaddr":6442675464,"@id":"_tlgDefineProvider_annotation__Tlgg_hInputTraceProviderProv"}
+{"/rva":224336,"/size":0,"/vaddr":6442675280,"@id":"_tlgDefineProvider_annotation__Tlgg_hInputTraceProviderProv"}
