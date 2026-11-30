@@ -1,8 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":384032,"/size":192,"@id":"?ECGetControlBrush@@YAPEAUHBRUSH__@@PEAUtagED@@PEAUHDC__@@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478532,"/size":396,"@id":"?MDIActivateDlgInit@@YAXPEAUHWND__@@_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":229552,"/size":45,"@id":"DispatchMessageWorker$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552528,"/size":32,"@id":"GetKBCodePage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":232050,"/size":21,"@id":"GetMenu$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50048,"/size":816,"@id":"GetWindowTextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550264,"/size":83,"@id":"StringCopyWorkerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588408,"/size":12,"@id":"UserSetLastError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69072,"/size":256,"@id":"GetWindowTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110275,"/size":18,"@id":"__imp_load_MsgWaitForMultipleObjects"}

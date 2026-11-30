@@ -1,9 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":215344,"/size":16,"@id":"#ordinal2638"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325952,"/size":80,"@id":"?Call@CGetMessageHook@@UEAA_JH_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117628,"/size":116,"@id":"?GlobalToLocalAtom@@YAGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68624,"/size":211,"@id":"?RealGetScrollInfo@@YAHPEAUHWND__@@HPEAUtagSCROLLINFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511460,"/size":76,"@id":"?StaticNotifyParent@@YA_JPEAUtagWND@@0H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215376,"/size":16,"@id":"ControlMagnification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354240,"/size":352,"@id":"DdeQueryNextServer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184656,"/size":112,"@id":"GetUserObjectInformationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218368,"/size":16,"@id":"NtRIMAddInputObserver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106283,"/size":18,"@id":"__imp_load_BlockInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117366,"/size":18,"@id":"__imp_load_GetThreadDesktop"}

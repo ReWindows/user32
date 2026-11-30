@@ -1,8 +1,2 @@
-{"@id":"?ECGetControlBrush@@YAPEAUHBRUSH__@@PEAUtagED@@PEAUHDC__@@J@Z","symbol_ids":["?ECGetControlBrush@@YAPEAUHBRUSH__@@PEAUtagED@@PEAUHDC__@@J@Z"]}
-{"@id":"?MDIActivateDlgInit@@YAXPEAUHWND__@@_J@Z","symbol_ids":["?MDIActivateDlgInit@@YAXPEAUHWND__@@_J@Z"]}
-{"@id":"DispatchMessageWorker$filt$0","symbol_ids":["DispatchMessageWorker$filt$0"]}
-{"@id":"GetKBCodePage","symbol_ids":["GetKBCodePage"]}
-{"@id":"GetMenu$filt$0","symbol_ids":["GetMenu$filt$0"]}
-{"@id":"GetWindowTextW","symbol_ids":["GetWindowTextW"]}
-{"@id":"StringCopyWorkerW","symbol_ids":["StringCopyWorkerW"]}
-{"@id":"UserSetLastError","symbol_ids":["UserSetLastError"]}
+{"@id":"GetWindowTextW","symbol_ids":["GetWindowTextW","GetWindowTextW_Forwarder"]}
+{"@id":"__imp_load_MsgWaitForMultipleObjects","symbol_ids":["__imp_load_MsgWaitForMultipleObjects"]}
