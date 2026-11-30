@@ -1,6 +1,5 @@
 {"@id":"?IsLocalHookInstalled@CLocalHookManager@@SA_NH@Z","symbol_ids":["?IsLocalHookInstalled@CLocalHookManager@@SA_NH@Z","CLocalHookManager::IsLocalHookInstalled"]}
 {"@id":"?MLIchToLine@@YAHPEAUtagED@@K@Z","symbol_ids":["?MLIchToLine@@YAHPEAUtagED@@K@Z"]}
-{"@id":"?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z","symbol_ids":["?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z"]}
 {"@id":"CloseWindowStation","symbol_ids":["CloseWindowStation","NtUserCloseWindowStation"]}
 {"@id":"GetInputState","symbol_ids":["GetInputState"]}
 {"@id":"ScrollChildren","symbol_ids":["ScrollChildren"]}

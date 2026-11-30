@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":372048,"/size":720,"@id":"?GetDialogDpiScaledSize@@YAHPEAUtagWND@@IPEAUtagSIZE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":404904,"/size":1656,"@id":"?MLBuildchLines@@YAXPEAUtagED@@KHHPEAJ1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366672,"/size":720,"@id":"?GetDialogDpiScaledSize@@YAHPEAUtagWND@@IPEAUtagSIZE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398852,"/size":1656,"@id":"?MLBuildchLines@@YAXPEAUtagED@@KHHPEAJ1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77784,"/size":84,"@id":"?SetThreadDpiAwarenessContextFromWindow@@YAKPEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542944,"/size":208,"@id":"GetScrollRange"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186672,"/size":64,"@id":"LoadRemoteFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134112,"/size":48,"@id":"MsgWaitForMultipleObjects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219744,"/size":16,"@id":"NtUserShowWindowAsync"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176560,"/size":112,"@id":"ShutdownBlockReasonCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529440,"/size":208,"@id":"GetScrollRange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186640,"/size":64,"@id":"LoadRemoteFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134080,"/size":48,"@id":"MsgWaitForMultipleObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219696,"/size":16,"@id":"NtUserShowWindowAsync"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176528,"/size":112,"@id":"ShutdownBlockReasonCreate"}

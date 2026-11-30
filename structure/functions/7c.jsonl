@@ -1,6 +1,5 @@
 {"@id":"?CopyGestureInfoHandle@@YAHPEAUHGESTUREINFO__@@PEAPEAU1@@Z","symbol_ids":["?CopyGestureInfoHandle@@YAHPEAUHGESTUREINFO__@@PEAPEAU1@@Z"]}
 {"@id":"?ECGetEditDC@@YAPEAUHDC__@@PEAUtagED@@H@Z","symbol_ids":["?ECGetEditDC@@YAPEAUHDC__@@PEAUtagED@@H@Z"]}
-{"@id":"?EnsureSubscribedToUsageFlush@EnabledStateManager@details@wil@@QEAAXP6AXPEAX@Z@Z","symbol_ids":["?EnsureSubscribedToUsageFlush@EnabledStateManager@details@wil@@QEAAXP6AXPEAX@Z@Z"]}
 {"@id":"?GetUserWindowProp@UserWindowPropMangerClassW@@SAPEAXPEAUtagWND@@PEBG@Z","symbol_ids":["?GetUserWindowProp@UserWindowPropMangerClassW@@SAPEAXPEAUtagWND@@PEBG@Z","UserWindowPropMangerClassW::GetUserWindowProp"]}
 {"@id":"?IMEIndicatorGetMenuIDData@@YAHPEAIPEAK@Z","symbol_ids":["?IMEIndicatorGetMenuIDData@@YAHPEAIPEAK@Z"]}
 {"@id":"?ImeIsUsableContext@@YAHPEAUHWND__@@PEAUHIMC__@@@Z","symbol_ids":["?ImeIsUsableContext@@YAHPEAUHWND__@@PEAUHIMC__@@@Z"]}
@@ -11,4 +10,3 @@
 {"@id":"SendNotifyMessageA","symbol_ids":["SendNotifyMessageA"]}
 {"@id":"UnregisterPointerInputTarget","symbol_ids":["UnregisterPointerInputTarget"]}
 {"@id":"__security_check_cookie","symbol_ids":["__security_check_cookie"]}
-{"@id":"wil_RtlStagingConfig_QueryFeatureState","symbol_ids":["wil_RtlStagingConfig_QueryFeatureState"]}

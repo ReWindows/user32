@@ -12,4 +12,3 @@
 {"@id":"SetMagnificationDesktopColorEffect","symbol_ids":["SetMagnificationDesktopColorEffect"]}
 {"@id":"SetProgmanWindow","symbol_ids":["SetProgmanWindow"]}
 {"@id":"SetRectEmpty","symbol_ids":["SetRectEmpty"]}
-{"@id":"wil_QueryFeatureState","symbol_ids":["wil_QueryFeatureState"]}

@@ -10,4 +10,3 @@
 {"@id":"GetWindowTextA$filt$0","symbol_ids":["GetWindowTextA$filt$0"]}
 {"@id":"ToUnicode","symbol_ids":["ToUnicode"]}
 {"@id":"WowServerLoadCreateMenu","symbol_ids":["WowServerLoadCreateMenu"]}
-{"@id":"wil_StagingConfig_RecordFeatureUsage","symbol_ids":["wil_StagingConfig_RecordFeatureUsage"]}
