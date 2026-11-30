@@ -1,12 +1,5 @@
-{"@id":"?IsLocalHookInstalled@CLocalHookManager@@SA_NH@Z","symbol_ids":["?IsLocalHookInstalled@CLocalHookManager@@SA_NH@Z"]}
-{"@id":"?MLIchToLine@@YAHPEAUtagED@@K@Z","symbol_ids":["?MLIchToLine@@YAHPEAUtagED@@K@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_06_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_06_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
-{"@id":"CloseWindowStation","symbol_ids":["CloseWindowStation","NtUserCloseWindowStation"]}
-{"@id":"GetInputState","symbol_ids":["GetInputState"]}
-{"@id":"ScrollChildren","symbol_ids":["ScrollChildren"]}
-{"@id":"VkKeyScanA","symbol_ids":["VkKeyScanA"]}
-{"@id":"__ClientCopyImage","symbol_ids":["__ClientCopyImage"]}
-{"@id":"__ClientGetMessageMPH","symbol_ids":["__ClientGetMessageMPH"]}
-{"@id":"__imp_load_PowerSetActiveScheme","symbol_ids":["__imp_load_PowerSetActiveScheme"]}
-{"@id":"`SmartStretchDIBits'::`1'::filt$1","symbol_ids":["`SmartStretchDIBits'::`1'::filt$1"]}
-{"@id":"`ValidateConnectParameters'::`1'::filt$0","symbol_ids":["`ValidateConnectParameters'::`1'::filt$0"]}
+{"@id":"CloseWindowStation","symbol_ids":["CloseWindowStation","CloseWindowStation_Forwarder"]}
+{"@id":"VkKeyScanA","symbol_ids":["VkKeyScanA","VkKeyScanA_Forwarder"]}
+{"@id":"__imp_load_IsWinEventHookInstalled","symbol_ids":["__imp_load_IsWinEventHookInstalled"]}
+{"@id":"__imp_load_PrintWindow","symbol_ids":["__imp_load_PrintWindow"]}
+{"@id":"__imp_load_SetProcessDPIAware","symbol_ids":["__imp_load_SetProcessDPIAware"]}
