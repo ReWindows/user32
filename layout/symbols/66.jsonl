@@ -1,11 +1,11 @@
 {"/rva":140864,"/size":1428,"/vaddr":6442591808,"@id":"?RtlLoadObjectFromDIBFile@@YAPEAXPEBGPEAGKKI@Z"}
-{"/rva":473676,"/size":116,"/vaddr":6442924620,"@id":"?_ValidatePointerTargetingInput@@YAHPEBUtagTOUCH_HIT_TESTING_INPUT@@@Z"}
+{"/rva":473660,"/size":116,"/vaddr":6442924604,"@id":"?_ValidatePointerTargetingInput@@YAHPEBUtagTOUCH_HIT_TESTING_INPUT@@@Z"}
 {"/rva":665572,"/size":0,"/vaddr":6443116516,"@id":"?szSLASHSTARDOTSTAR@@3PAGA"}
-{"/rva":434376,"/size":308,"/vaddr":6442885320,"@id":"?xxxLBSetFont@@YAXPEAUtagLBIV@@PEAXH@Z"}
-{"/rva":154192,"/size":80,"/vaddr":6442605136,"@id":"GetKeyboardLayout"}
+{"/rva":434360,"/size":308,"/vaddr":6442885304,"@id":"?xxxLBSetFont@@YAXPEAUtagLBIV@@PEAXH@Z"}
+{"/rva":154176,"/size":80,"/vaddr":6442605120,"@id":"GetKeyboardLayout"}
 {"/rva":123520,"/size":240,"/vaddr":6442574464,"@id":"GetMenuItemInfoW"}
-{"/rva":201648,"/size":16,"/vaddr":6442652592,"@id":"NtUserHandleDelegatedInput"}
-{"/rva":334240,"/size":128,"/vaddr":6442785184,"@id":"PackDDElParam"}
+{"/rva":201632,"/size":16,"/vaddr":6442652576,"@id":"NtUserHandleDelegatedInput"}
+{"/rva":334224,"/size":128,"/vaddr":6442785168,"@id":"PackDDElParam"}
 {"/rva":540968,"/size":0,"/vaddr":6442991912,"@id":"__imp_ConvertDefaultLocale"}
 {"/rva":546248,"/size":0,"/vaddr":6442997192,"@id":"__imp_NtUserGetCurrentInputMessageSource"}
 {"/rva":545480,"/size":0,"/vaddr":6442996424,"@id":"__imp_NtUserLogicalToPhysicalPoint"}
@@ -13,5 +13,5 @@
 {"/rva":542728,"/size":0,"/vaddr":6442993672,"@id":"__imp_NtUserVkKeyScanEx"}
 {"/rva":540544,"/size":0,"/vaddr":6442991488,"@id":"__imp_ReadFile"}
 {"/rva":540152,"/size":0,"/vaddr":6442991096,"@id":"__imp_SetStretchBltMode"}
-{"/procedure_size":21,"/rva":210775,"/size":21,"/vaddr":6442661719,"@id":"`ConvertDIBIcon'::`1'::filt$0"}
-{"/rva":173984,"/size":0,"/vaddr":6442624928,"@id":"dummyImmGetContext"}
+{"/procedure_size":21,"/rva":210759,"/size":21,"/vaddr":6442661703,"@id":"`ConvertDIBIcon'::`1'::filt$0"}
+{"/rva":173968,"/size":0,"/vaddr":6442624912,"@id":"dummyImmGetContext"}

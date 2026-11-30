@@ -1,6 +1,6 @@
-{"/rva":200384,"/size":0,"/vaddr":6442651328,"@id":"#ordinal2611"}
+{"/rva":200368,"/size":0,"/vaddr":6442651312,"@id":"#ordinal2611"}
 {"/rva":565784,"/size":0,"/vaddr":6443016728,"@id":"??_C@_1DK@FLFNLOEK@?$AAS?$AAe?$AAr?$AAv?$AAi?$AAc?$AAe?$AA?9?$AA0?$AAx?$AA0?$AA0?$AA0?$AA0?$AA0?$AA0?$AA0?$AA0?$AA?9?$AA0?$AA0?$AA0?$AA0?$AA0?$AA0?$AA0?$AA0?$AA$?$AA?$AA@"}
-{"/rva":337552,"/size":276,"/vaddr":6442788496,"@id":"?_GetNextDlgGroupItem@@YAPEAUtagWND@@PEAU1@0H@Z"}
+{"/rva":337536,"/size":276,"/vaddr":6442788480,"@id":"?_GetNextDlgGroupItem@@YAPEAUtagWND@@PEAU1@0H@Z"}
 {"/rva":665472,"/size":0,"/vaddr":6443116416,"@id":"?pfnLocalReAlloc@@3P6APEAXPEAXII0PEAPEAX@ZEA"}
 {"/rva":669600,"/size":0,"/vaddr":6443120544,"@id":"?pfnWowGetProcModule@@3P6AGK@ZEA"}
 {"/rva":135168,"/size":32,"/vaddr":6442586112,"@id":"CheckDBCSEnabledExt"}
@@ -8,12 +8,12 @@
 {"/rva":95328,"/size":32,"/vaddr":6442546272,"@id":"EnumDisplaySettingsW"}
 {"/procedure_size":30,"/rva":63044,"/size":30,"/vaddr":6442513988,"@id":"GetIcoCurWidth"}
 {"/rva":57584,"/size":1456,"/vaddr":6442508528,"@id":"GetWindowInfo"}
-{"/rva":513056,"/size":80,"/vaddr":6442964000,"@id":"GetWindowTextLengthA"}
-{"/procedure_size":21,"/rva":210112,"/size":21,"/vaddr":6442661056,"@id":"GetWindowTextW$filt$0"}
-{"/procedure_size":327,"/rva":151852,"/size":327,"/vaddr":6442602796,"@id":"InternalEnumProps"}
+{"/rva":513040,"/size":80,"/vaddr":6442963984,"@id":"GetWindowTextLengthA"}
+{"/procedure_size":21,"/rva":210096,"/size":21,"/vaddr":6442661040,"@id":"GetWindowTextW$filt$0"}
+{"/procedure_size":327,"/rva":151836,"/size":327,"/vaddr":6442602780,"@id":"InternalEnumProps"}
 {"/rva":130928,"/size":352,"/vaddr":6442581872,"@id":"MonitorFromWindow"}
-{"/rva":201184,"/size":16,"/vaddr":6442652128,"@id":"NtUserGetPointerFrameArrivalTimes"}
-{"/rva":203104,"/size":0,"/vaddr":6442654048,"@id":"NtUserSetFeatureReportResponse"}
+{"/rva":201168,"/size":16,"/vaddr":6442652112,"@id":"NtUserGetPointerFrameArrivalTimes"}
+{"/rva":203088,"/size":0,"/vaddr":6442654032,"@id":"NtUserSetFeatureReportResponse"}
 {"/procedure_size":810,"/rva":129616,"/size":810,"/vaddr":6442580560,"@id":"RealSystemParametersInfoW"}
 {"/rva":130832,"/size":96,"/vaddr":6442581776,"@id":"__fnINOUTSTYLECHANGE"}
 {"/rva":541736,"/size":0,"/vaddr":6442992680,"@id":"__imp_EventUnregister"}

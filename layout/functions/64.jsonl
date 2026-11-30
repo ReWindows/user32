@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":522236,"/size":188,"@id":"?DrawDiagonal@@YAHPEAUHDC__@@PEAUtagRECT@@PEAUHBRUSH__@@2I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405680,"/size":4048,"@id":"?ListBoxWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522220,"/size":188,"@id":"?DrawDiagonal@@YAHPEAUHDC__@@PEAUtagRECT@@PEAUHBRUSH__@@2I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405664,"/size":4048,"@id":"?ListBoxWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39504,"/size":3366,"@id":"?RealDefWindowProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310984,"/size":416,"@id":"?xxxCBCompleteEditWindow@@YAXPEAUtagCBox@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310968,"/size":416,"@id":"?xxxCBCompleteEditWindow@@YAXPEAUtagCBox@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":109856,"/size":900,"@id":"ClientThreadSetup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161648,"/size":32,"@id":"DestroyCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161632,"/size":32,"@id":"DestroyCursor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97040,"/size":8,"@id":"EnumDesktopsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200688,"/size":16,"@id":"GetCursorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527296,"/size":60,"@id":"GetWindowBorders"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168800,"/size":32,"@id":"SetCaretPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200672,"/size":16,"@id":"GetCursorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527280,"/size":60,"@id":"GetWindowBorders"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168784,"/size":32,"@id":"SetCaretPos"}

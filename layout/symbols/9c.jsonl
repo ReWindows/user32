@@ -1,12 +1,12 @@
 {"/rva":555784,"/size":0,"/vaddr":6443006728,"@id":"??_C@_0BG@HKJMAPDL@ImmSetStatusWindowPos?$AA@"}
-{"/rva":501120,"/size":16,"/vaddr":6442952064,"@id":"?DispatchLocalReAlloc@@YAPEAXPEAXII0PEAPEAX@Z"}
-{"/rva":520548,"/size":420,"/vaddr":6442971492,"@id":"?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z"}
+{"/rva":501104,"/size":16,"/vaddr":6442952048,"@id":"?DispatchLocalReAlloc@@YAPEAXPEAXII0PEAPEAX@Z"}
+{"/rva":520532,"/size":420,"/vaddr":6442971476,"@id":"?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z"}
 {"/rva":102452,"/size":68,"/vaddr":6442553396,"@id":"?SetFeKeyboardFlags@@YAXGPEAUtagFE_KEYBOARDS@@@Z"}
-{"/rva":333404,"/size":248,"/vaddr":6442784348,"@id":"?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z"}
+{"/rva":333388,"/size":248,"/vaddr":6442784332,"@id":"?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z"}
 {"/rva":669640,"/size":0,"/vaddr":6443120584,"@id":"?pfn16GlobalFree@@3P6AXG@ZEA"}
 {"/procedure_size":70,"/rva":65124,"/size":70,"/vaddr":6442516068,"@id":"CreateIcoCur"}
 {"/procedure_size":252,"/rva":20876,"/size":252,"/vaddr":6442471820,"@id":"ImeBroadCastMsg"}
-{"/rva":202496,"/size":16,"/vaddr":6442653440,"@id":"RegisterBSDRWindow"}
+{"/rva":202480,"/size":16,"/vaddr":6442653424,"@id":"RegisterBSDRWindow"}
 {"/rva":540872,"/size":0,"/vaddr":6442991816,"@id":"__imp_DisableThreadLibraryCalls"}
 {"/rva":540040,"/size":0,"/vaddr":6442990984,"@id":"__imp_GetWindowExtEx"}
 {"/rva":540728,"/size":0,"/vaddr":6442991672,"@id":"__imp_GlobalFlags"}

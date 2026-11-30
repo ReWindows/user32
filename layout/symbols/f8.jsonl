@@ -1,13 +1,13 @@
-{"/rva":199808,"/size":0,"/vaddr":6442650752,"@id":"#ordinal2563"}
+{"/rva":199792,"/size":0,"/vaddr":6442650736,"@id":"#ordinal2563"}
 {"/rva":557928,"/size":0,"/vaddr":6443008872,"@id":"??_C@_01IDAFKMJL@_?$AA@"}
-{"/rva":177728,"/size":80,"/vaddr":6442628672,"@id":"?MDIClientWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/rva":396828,"/size":264,"/vaddr":6442847772,"@id":"?MLUndo@@YAHPEAUtagED@@@Z"}
-{"/rva":165456,"/size":64,"/vaddr":6442616400,"@id":"?RealSetWindowRgn@@YAHPEAUHWND__@@PEAUHRGN__@@H@Z"}
+{"/rva":177712,"/size":80,"/vaddr":6442628656,"@id":"?MDIClientWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":396812,"/size":264,"/vaddr":6442847756,"@id":"?MLUndo@@YAHPEAUtagED@@@Z"}
+{"/rva":165440,"/size":64,"/vaddr":6442616384,"@id":"?RealSetWindowRgn@@YAHPEAUHWND__@@PEAUHRGN__@@H@Z"}
 {"/rva":104588,"/size":132,"/vaddr":6442555532,"@id":"?StringCchCopyNW@@YAJPEAG_KPEBG1@Z"}
 {"/rva":9216,"/size":0,"/vaddr":6442460160,"@id":"?ValidateCHandle@@YA_KPEAXKK@Z"}
-{"/rva":203584,"/size":0,"/vaddr":6442654528,"@id":"NtUserShowScrollBar"}
-{"/rva":203232,"/size":16,"/vaddr":6442654176,"@id":"SetMagnificationLensCtxInformation"}
-{"/rva":165712,"/size":176,"/vaddr":6442616656,"@id":"__ClientFreeLibrary"}
+{"/rva":203568,"/size":0,"/vaddr":6442654512,"@id":"NtUserShowScrollBar"}
+{"/rva":203216,"/size":16,"/vaddr":6442654160,"@id":"SetMagnificationLensCtxInformation"}
+{"/rva":165696,"/size":176,"/vaddr":6442616640,"@id":"__ClientFreeLibrary"}
 {"/rva":541624,"/size":0,"/vaddr":6442992568,"@id":"__imp_CharLowerBuffA"}
 {"/rva":540640,"/size":0,"/vaddr":6442991584,"@id":"__imp_LocalFree"}
 {"/rva":543720,"/size":0,"/vaddr":6442994664,"@id":"__imp_NtRIMSetTestModeStatus"}
@@ -15,4 +15,4 @@
 {"/rva":543200,"/size":0,"/vaddr":6442994144,"@id":"__imp_NtUserNotifyWinEvent"}
 {"/rva":542136,"/size":0,"/vaddr":6442993080,"@id":"__imp_RtlInitializeCriticalSection"}
 {"/rva":541672,"/size":0,"/vaddr":6442992616,"@id":"__imp_Sleep"}
-{"/procedure_size":71,"/rva":210400,"/size":71,"/vaddr":6442661344,"@id":"`UserCallWinProc'::`1'::fin$0"}
+{"/procedure_size":71,"/rva":210384,"/size":71,"/vaddr":6442661328,"@id":"`UserCallWinProc'::`1'::fin$0"}
