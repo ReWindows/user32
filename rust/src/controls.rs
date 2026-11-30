@@ -9,7 +9,7 @@ unsafe extern "C" {
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_GUserWinPropList@@QEAAPEAXI@Z
 pub unsafe fn UserWinPropList_scalar_deleting_destructor(this: *mut UserWinPropList, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x285ac);
+    let address = crate::resolve(0x2853c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut UserWinPropList, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
