@@ -1,3 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19712,"/size":256,"@id":"GetMenuItemID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88896,"/size":256,"@id":"RegisterPointerInputTarget"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119176,"/size":139,"@id":"__imp_load_RIMQueryDevicePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310624,"/size":752,"@id":"?BNCalcRect@@YAXPEAUtagWND@@PEAUHDC__@@PEAUtagRECT@@HI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381248,"/size":176,"@id":"?DbcsCombine@@YAGPEAUHWND__@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100816,"/size":332,"@id":"?InitProcessDpiAwareness@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457232,"/size":144,"@id":"?LBInitDC@@YAXPEAUtagLBIV@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175552,"/size":44,"@id":"BroadcastSystemMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173456,"/size":144,"@id":"GetMenuItemID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509184,"/size":32,"@id":"MITSetLastInputRecipient"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329184,"/size":32,"@id":"RegisterPointerInputTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183824,"/size":32,"@id":"SetTaskmanWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226700,"/size":21,"@id":"`ConvertDIBIcon'::`1'::filt$1"}

@@ -1,2 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":115719,"/size":18,"@id":"__imp_load_FindWindowW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110815,"/size":18,"@id":"__imp_load_GetClipCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211792,"/size":16,"@id":"#ordinal2621"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107220,"/size":48,"@id":"??0HashTableIter@?$HashTable@_N@@AEAA@PEAU_RTL_DYNAMIC_HASH_TABLE_ENTRY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138868,"/size":124,"@id":"?CommonLoadMenu@@YAPEAUHMENU__@@PEAUHINSTANCE__@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425336,"/size":1092,"@id":"?SLKeyDown@@YAXPEAUtagED@@KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493972,"/size":140,"@id":"?SendHelpMessage@@YAXPEAUHWND__@@HHPEAXKP6AXPEAUtagHELPINFO@@@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451524,"/size":104,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164432,"/size":480,"@id":"DrawStateW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538112,"/size":32,"@id":"IMPQueryIMEA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216944,"/size":16,"@id":"NtUserMessageCall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215296,"/size":16,"@id":"NtUserRegisterSessionPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476096,"/size":80,"@id":"SetMagnificationDesktopSamplingMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172380,"/size":84,"@id":"_GetSubMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158672,"/size":128,"@id":"__AllocAndInitClientWindowInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154672,"/size":96,"@id":"__fnINLPWINDOWPOS"}
