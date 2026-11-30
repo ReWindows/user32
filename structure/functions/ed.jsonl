@@ -7,6 +7,7 @@
 {"@id":"GetClassLongA","symbol_ids":["GetClassLongA"]}
 {"@id":"GetContextHelpId","symbol_ids":["GetContextHelpId"]}
 {"@id":"GetDlgItemTextW","symbol_ids":["GetDlgItemTextW"]}
+{"@id":"GetDpiDepSysMetCacheMetricSlot","symbol_ids":["GetDpiDepSysMetCacheMetricSlot"]}
 {"@id":"GetInternalWindowPos","symbol_ids":["GetInternalWindowPos","NtUserGetInternalWindowPos"]}
 {"@id":"InvalidateRgn","symbol_ids":["InvalidateRgn","NtUserInvalidateRgn"]}
 {"@id":"NtRIMDeviceIoControl","symbol_ids":["NtRIMDeviceIoControl","RIMDeviceIoControl"]}

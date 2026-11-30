@@ -2,6 +2,7 @@
 {"@id":"?LBCalcVarITopScrollAmt@@YAHPEAUtagLBIV@@HH@Z","symbol_ids":["?LBCalcVarITopScrollAmt@@YAHPEAUtagLBIV@@HH@Z"]}
 {"@id":"?MLEnsureCaretVisible@@YAHPEAUtagED@@@Z","symbol_ids":["?MLEnsureCaretVisible@@YAHPEAUtagED@@@Z"]}
 {"@id":"?MLScroll@@YAJPEAUtagED@@HHHH@Z","symbol_ids":["?MLScroll@@YAJPEAUtagED@@HHHH@Z"]}
+{"@id":"?TryGetDwordIFEO@@YAHPEBGPEAK@Z","symbol_ids":["?TryGetDwordIFEO@@YAHPEBGPEAK@Z"]}
 {"@id":"CreateWindowInBand","symbol_ids":["CreateWindowInBand"]}
 {"@id":"DrawTextExW","symbol_ids":["DrawTextExW"]}
 {"@id":"MenuItemFromPoint","symbol_ids":["MenuItemFromPoint","NtUserMenuItemFromPoint"]}

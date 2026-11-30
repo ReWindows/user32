@@ -7,3 +7,4 @@
 {"@id":"NtUserSetProcessLaunchForegroundPolicy","symbol_ids":["NtUserSetProcessLaunchForegroundPolicy","SetProcessLaunchForegroundPolicy"]}
 {"@id":"NtUserUnhookWinEvent","symbol_ids":["NtUserUnhookWinEvent","UnhookWinEvent"]}
 {"@id":"RegisterDeviceNotificationA$filt$0","symbol_ids":["RegisterDeviceNotificationA$filt$0"]}
+{"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation","symbol_ids":["TraceLoggingRegisterEx_EventRegister_EventSetInformation"]}

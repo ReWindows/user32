@@ -2,7 +2,7 @@
 {"@id":"?ECGetEditDC@@YAPEAUHDC__@@PEAUtagED@@H@Z","symbol_ids":["?ECGetEditDC@@YAPEAUHDC__@@PEAUtagED@@H@Z"]}
 {"@id":"?GetUserWindowProp@UserWindowPropMangerClassW@@SAPEAXPEAUtagWND@@PEBG@Z","symbol_ids":["?GetUserWindowProp@UserWindowPropMangerClassW@@SAPEAXPEAUtagWND@@PEBG@Z"]}
 {"@id":"?IMEIndicatorGetMenuIDData@@YAHPEAIPEAK@Z","symbol_ids":["?IMEIndicatorGetMenuIDData@@YAHPEAIPEAK@Z"]}
-{"@id":"?ImeIsUsableContext@@YAHPEAUHWND__@@PEAUHIMC__@@@Z","symbol_ids":["?ImeIsUsableContext@@YAHPEAUHWND__@@PEAUHIMC__@@@Z","ImeIsUsableContext"]}
+{"@id":"?ImeIsUsableContext@@YAHPEAUHWND__@@PEAUHIMC__@@@Z","symbol_ids":["?ImeIsUsableContext@@YAHPEAUHWND__@@PEAUHIMC__@@@Z"]}
 {"@id":"?LoadAcc@@YAPEAXPEAUHINSTANCE__@@PEAX@Z","symbol_ids":["?LoadAcc@@YAPEAXPEAUHINSTANCE__@@PEAX@Z"]}
 {"@id":"?SpontaneousClientMessage@@YAHPEAUtagCL_CONV_INFO@@I_J@Z","symbol_ids":["?SpontaneousClientMessage@@YAHPEAUtagCL_CONV_INFO@@I_J@Z"]}
 {"@id":"MNLookUpItem","symbol_ids":["MNLookUpItem"]}
