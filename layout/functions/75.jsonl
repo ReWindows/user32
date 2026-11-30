@@ -1,10 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":213056,"/size":16,"@id":"#ordinal2650"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445616,"/size":48,"@id":"?<lambda_invoker_cdecl>@<lambda_0ae89f7ca77040da3af7dd229dfecfb4>@@CAJU__WIL__WNF_STATE_NAME@@KPEAU__WIL__WNF_TYPE_ID@@PEAXPEBXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7440,"/size":109,"@id":"?Remove@?$CBaseLocalHook@$03@@UEAA_NPEAPEAVILocalHook@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484384,"/size":400,"@id":"?ScrollMDIChildren@@YAXPEAUHWND__@@HIH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206784,"/size":376,"@id":"BuildReasonArray"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507888,"/size":80,"@id":"CharToOemBuffA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77104,"/size":796,"@id":"GetClientRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145904,"/size":96,"@id":"IsZoomed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555680,"/size":32,"@id":"RegisterUserHungAppHandlers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":489424,"/size":80,"@id":"__ClientLoadOLE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7440,"/size":256,"@id":"CharToOemBuffA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69328,"/size":272,"@id":"GetClientRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63216,"/size":240,"@id":"IsZoomed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115346,"/size":18,"@id":"__imp_load_GetClassInfoExW"}
