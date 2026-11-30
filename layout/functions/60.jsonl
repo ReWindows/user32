@@ -1,5 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":165840,"/size":32,"@id":"#ordinal2597"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347496,"/size":112,"@id":"?ECAnsiPrev@@YAPEADPEAUtagED@@PEAD1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373012,"/size":580,"@id":"?MLIchToXYPos@@YAXPEAUtagED@@PEAUHDC__@@KHPEAUtagPOINT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134800,"/size":112,"@id":"SetMenuItemInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509312,"/size":64,"@id":"SetWindowRgnEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42416,"/size":256,"@id":"IsDialogMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67392,"/size":256,"@id":"SetMenuItemInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129463,"/size":13,"@id":"__imp_load_SubtractRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125445,"/size":12,"@id":"__imp_load_ToUnicodeEx"}

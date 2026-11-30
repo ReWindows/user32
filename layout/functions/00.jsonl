@@ -1,9 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":183564,"/size":292,"@id":"?AppendToWindowsMenu@@YAHPEAUtagWND@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83832,"/size":261,"@id":"?CommonOpenWindowStation@@YAPEAUHWINSTA__@@PEBU_UNICODE_STRING@@HK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476592,"/size":144,"@id":"?GetCurrentProcessName@@YAHPEAGH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10192,"/size":112,"@id":"?LocalToGlobalAtom@@YAGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450096,"/size":868,"@id":"?MB_DlgProc@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204992,"/size":16,"@id":"NtUserRegisterErrorReportingDialog"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148480,"/size":464,"@id":"QueryDisplayConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164272,"/size":32,"@id":"ShowCaret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161024,"/size":96,"@id":"_TlgEnableCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24544,"/size":224,"@id":"GetDesktopWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93248,"/size":288,"@id":"QueryDisplayConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33504,"/size":240,"@id":"ShowCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4256,"/size":128,"@id":"_TlgEnableCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124324,"/size":133,"@id":"__imp_load_ChangeWindowMessageFilterEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134140,"/size":12,"@id":"__imp_load_RIMDeviceIoControl"}

@@ -1,10 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":206384,"/size":16,"@id":"#ordinal2585"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167296,"/size":77,"@id":"?DDEMLMotherWndProc@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348628,"/size":768,"@id":"?ECDeleteText@@YAKPEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345032,"/size":524,"@id":"?ECSize@@YAXPEAUtagED@@PEAUtagRECT@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493104,"/size":16,"@id":"CharLowerBuffA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147408,"/size":256,"@id":"EnableScrollBar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158592,"/size":12,"@id":"EnumPropsExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":365048,"/size":52,"@id":"IS_UI_LANGID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530096,"/size":840,"@id":"TouchTargetingCreateContact"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209406,"/size":21,"@id":"`SmartStretchDIBits'::`1'::filt$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79552,"/size":240,"@id":"EnableScrollBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18784,"/size":256,"@id":"EnumPropsExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128672,"/size":78,"@id":"IsSetDoubleClickTimePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122402,"/size":12,"@id":"__imp_load_GetDialogBaseUnits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129379,"/size":12,"@id":"__imp_load_IntersectRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128084,"/size":12,"@id":"__imp_load_LockWorkStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120370,"/size":12,"@id":"__imp_load_SetWindowPos"}

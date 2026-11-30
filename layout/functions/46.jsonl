@@ -1,6 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":4820,"/size":109,"@id":"?ApplyFunctionToObjects@@YAXKKP6AHPEAX@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":287008,"/size":100,"@id":"?GetAlignment@@YAGPEAUtagWND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154116,"/size":456,"@id":"?InitOemXlateTables@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193648,"/size":32,"@id":"?RealMDIRedrawFrame@@YAXPEAUHWND__@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463936,"/size":16,"@id":"MITSynthesizeMouseWheel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443088,"/size":272,"@id":"TranslateMDISysAccel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67888,"/size":240,"@id":"SetMenuDefaultItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113088,"/size":3,"@id":"_TlgDefineProvider_annotation__Tlgg_hForwarderLoggingProviderProv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125240,"/size":133,"@id":"__imp_load_GetKeyNameTextW"}
