@@ -1,8 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":261328,"/size":148,"@id":"#ordinal2557"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20624,"/size":876,"@id":"?ConvertPNGToDIBIcon@@YAPEAXPEAEK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524924,"/size":400,"@id":"?CopyBitmap@@YAPEAUHBITMAP__@@PEAU1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482216,"/size":340,"@id":"?CreateHook@CHookFactory@@SAPEAVILocalHook@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464496,"/size":80,"@id":"?GetColorObjects@Scrollbar@@YAPEAUHBRUSH__@@PEAUtagWND@@PEAUHDC__@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58320,"/size":80,"@id":"DefDlgProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468640,"/size":16,"@id":"DwmWindowNotificationsEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469904,"/size":16,"@id":"GetRegisteredRawInputDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72832,"/size":112,"@id":"#ordinal2557"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38496,"/size":112,"@id":"DefDlgProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22071,"/size":18,"@id":"__imp_load_CopyRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8868,"/size":18,"@id":"__imp_load_LockWindowUpdate"}

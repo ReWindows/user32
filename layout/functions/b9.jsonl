@@ -1,11 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":238304,"/size":48,"@id":"#ordinal2527"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308388,"/size":144,"@id":"?AllocLookasideEntry@@YAPEAXPEAU_LOOKASIDE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536320,"/size":312,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc02@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543144,"/size":204,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122812,"/size":1784,"@id":"?SLEditWndProc@@YA_JPEAUHWND__@@PEAUtagED@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552960,"/size":108,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456236,"/size":48,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42064,"/size":400,"@id":"DefWindowProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471280,"/size":16,"@id":"NtRIMGetPhysicalDeviceRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142688,"/size":208,"@id":"__ClientGetListboxString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":643584,"/size":176,"@id":"__fnINSIZECLIPBRD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81248,"/size":112,"@id":"DefWindowProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8138,"/size":18,"@id":"__imp_load_DlgDirListW"}

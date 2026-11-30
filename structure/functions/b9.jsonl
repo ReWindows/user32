@@ -1,11 +1,2 @@
-{"@id":"#ordinal2527","symbol_ids":["#ordinal2527","InternalEnumDesktopWindows"]}
-{"@id":"?AllocLookasideEntry@@YAPEAXPEAU_LOOKASIDE@@@Z","symbol_ids":["?AllocLookasideEntry@@YAPEAXPEAU_LOOKASIDE@@@Z"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc02@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc02@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
-{"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z","symbol_ids":["?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"]}
-{"@id":"?SLEditWndProc@@YA_JPEAUHWND__@@PEAUtagED@@I_K_J@Z","symbol_ids":["?SLEditWndProc@@YA_JPEAUHWND__@@PEAUtagED@@I_K_J@Z"]}
-{"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z","symbol_ids":["?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"]}
-{"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z","symbol_ids":["?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"]}
-{"@id":"DefWindowProcW","symbol_ids":["DefWindowProcW"]}
-{"@id":"NtRIMGetPhysicalDeviceRect","symbol_ids":["NtRIMGetPhysicalDeviceRect","RIMGetPhysicalDeviceRect"]}
-{"@id":"__ClientGetListboxString","symbol_ids":["__ClientGetListboxString"]}
-{"@id":"__fnINSIZECLIPBRD","symbol_ids":["__fnINSIZECLIPBRD"]}
+{"@id":"DefWindowProcW","symbol_ids":["DefWindowProcW","DefWindowProcW_Forwarder"]}
+{"@id":"__imp_load_DlgDirListW","symbol_ids":["__imp_load_DlgDirListW"]}
