@@ -1,4 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":70912,"/size":256,"@id":"GetAsyncKeyState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177248,"/size":256,"@id":"IsWindowEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17791,"/size":18,"@id":"__imp_load_GrayStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8100,"/size":18,"@id":"__imp_load_MessageBoxA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237764,"/size":180,"@id":"?CliReadRegistryValue@@YAKPEAXPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19856,"/size":332,"@id":"?ECSetText@@YAHPEAUtagED@@PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333644,"/size":68,"@id":"?GetIcoCurHeight@@YAKKHIK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447564,"/size":804,"@id":"?SLChar@@YAXPEAUtagED@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349584,"/size":740,"@id":"?fnEMGETSEL@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498624,"/size":208,"@id":"EndTask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451344,"/size":336,"@id":"GetAsyncKeyState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100848,"/size":80,"@id":"IsWindowEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473232,"/size":16,"@id":"NtUserQuerySendMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474960,"/size":16,"@id":"NtUserSetWindowPlacement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86304,"/size":192,"@id":"_EndUserApiHook"}
