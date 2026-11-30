@@ -1,8 +1,3 @@
-{"@id":"#ordinal2577","symbol_ids":["#ordinal2577","EnablePerMonitorDialogScaling"]}
-{"@id":"?AcquireGlobalGdiResources@@YAHXZ","symbol_ids":["?AcquireGlobalGdiResources@@YAHXZ","AcquireGlobalGdiResources"]}
-{"@id":"?AppendReason@@YAHPEAU_REASONDATA@@PEAU_REASON@@@Z","symbol_ids":["?AppendReason@@YAHPEAU_REASONDATA@@PEAU_REASON@@@Z","AppendReason"]}
-{"@id":"?BuildHwndList@@YAKPEAUHDESK__@@PEAUHWND__@@HHKPEAPEAU_tagHWNDCACHE@@@Z","symbol_ids":["?BuildHwndList@@YAKPEAUHDESK__@@PEAUHWND__@@HHKPEAPEAU_tagHWNDCACHE@@@Z","BuildHwndList"]}
-{"@id":"?ChildMinMaxInfo@@YAXPEAUtagWND@@PEAUtagMINMAXINFO@@@Z","symbol_ids":["?ChildMinMaxInfo@@YAXPEAUtagWND@@PEAUtagMINMAXINFO@@@Z","ChildMinMaxInfo"]}
-{"@id":"?LookupIconIdFromDirectoryWorker@@YAHPEAEHHHKPEAK@Z","symbol_ids":["?LookupIconIdFromDirectoryWorker@@YAHPEAEHHHKPEAK@Z","LookupIconIdFromDirectoryWorker"]}
-{"@id":"?Pel32Checked@@YAKPEAEI0@Z","symbol_ids":["?Pel32Checked@@YAKPEAEI0@Z"]}
-{"@id":"OpenDesktopW","symbol_ids":["OpenDesktopW"]}
+{"@id":"OpenDesktopW","symbol_ids":["OpenDesktopW","OpenDesktopW_Forwarder"]}
+{"@id":"__imp_load_GetDisplayConfigBufferSizes","symbol_ids":["__imp_load_GetDisplayConfigBufferSizes"]}
+{"@id":"__imp_load_HideCaret","symbol_ids":["__imp_load_HideCaret"]}

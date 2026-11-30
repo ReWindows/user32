@@ -1,4 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":504960,"/size":16,"@id":"?DispatchLocalReAlloc@@YAPEAXPEAXII0PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525116,"/size":440,"@id":"?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120164,"/size":68,"@id":"?SetFeKeyboardFlags@@YAXGPEAUtagFE_KEYBOARDS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333616,"/size":248,"@id":"?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121112,"/size":80,"@id":"IsDialogBoxParamAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124721,"/size":12,"@id":"__imp_load_MapVirtualKeyW"}

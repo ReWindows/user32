@@ -1,9 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":193472,"/size":16,"@id":"#ordinal2615"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316316,"/size":108,"@id":"?CBNcCreateHandler@@YAJPEAUtagCBox@@PEAUtagWND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417424,"/size":52,"@id":"?LBTermDC@@YAXPEAUtagLBIV@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160912,"/size":100,"@id":"?TSFRangeFromEvent@@YAKKW4TSFLocality@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436424,"/size":64,"@id":"?xxxLBoxDoDeleteItems@@YAXPEAUtagLBIV@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":531948,"/size":64,"@id":"GetPrimaryMonitorWorkRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125056,"/size":96,"@id":"GetShellWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61004,"/size":164,"@id":"_AdjustWindowRectEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199462,"/size":21,"@id":"`SmartStretchDIBits'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130384,"/size":80,"@id":"IsOpenDesktopWPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123324,"/size":12,"@id":"__imp_load_DrawIconEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118914,"/size":12,"@id":"__imp_load_EnumPropsW"}

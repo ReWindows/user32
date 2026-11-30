@@ -1,10 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":500560,"/size":32,"@id":"#ordinal2575"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154544,"/size":16,"@id":"#ordinal2599"}
-{"/cfg_edges":[],"/instructions":[],"/rva":305344,"/size":192,"@id":"?ComboBoxMsgOKInInit@@YAHIPEA_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122672,"/size":324,"@id":"?GetActiveKeyboardName@@YAXPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411132,"/size":256,"@id":"?LBGetText@@YAHPEAUtagLBIV@@HHHPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411388,"/size":400,"@id":"?xxxLBBinarySearchString@@YAHPEAUtagLBIV@@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445424,"/size":32,"@id":"GetMenuContextHelpId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8336,"/size":32,"@id":"ValidateRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505840,"/size":144,"@id":"__ClientExtTextOutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191936,"/size":328,"@id":"__report_gsfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101120,"/size":256,"@id":"InternalClipCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46976,"/size":256,"@id":"ValidateRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4096,"/size":160,"@id":"_TlgWrite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122641,"/size":12,"@id":"__imp_load_ValidateRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117648,"/size":384,"@id":"__report_gsfailure"}

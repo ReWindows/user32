@@ -1,10 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":159592,"/size":83,"@id":"?GetResizeBorderWidthForDpiWithAppCompat2@@YAHIK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54028,"/size":108,"@id":"?HowManyColors@@YAHPEFAUtagBITMAPINFOHEADER@@HPEAPEAEPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":285220,"/size":40,"@id":"?IsPushButton@@YAIPEAUtagWND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29928,"/size":148,"@id":"?RegisterService@@YAXHGPEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192816,"/size":16,"@id":"ChangeWindowMessageFilterEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193232,"/size":16,"@id":"DoSoundDisconnect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194288,"/size":16,"@id":"GetPointerDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159296,"/size":96,"@id":"GetUpdateRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195088,"/size":16,"@id":"InjectKeyboardInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159008,"/size":16,"@id":"SetCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52640,"/size":256,"@id":"ChangeWindowMessageFilterEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44672,"/size":256,"@id":"GetUpdateRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110768,"/size":256,"@id":"InjectKeyboardInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99200,"/size":240,"@id":"SetCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132627,"/size":12,"@id":"__imp_load_InjectMouseInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124769,"/size":135,"@id":"__imp_load_ModifyMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124131,"/size":133,"@id":"__imp_load_ToAscii"}

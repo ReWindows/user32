@@ -1,5 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":99204,"/size":164,"@id":"?CallNextHookInChain@CLocalHookManager@@SA_JPEAUHHOOK__@@H_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335272,"/size":144,"@id":"?DLURectFromRect@@YA?AUtagRECT@@U1@UtagSIZE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447800,"/size":324,"@id":"?MonitorLink@@YAXPEAUtagCL_INSTANCE_INFO@@HHGGGGHPEAUHCONV__@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445520,"/size":144,"@id":"SetMenuItemBitmaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502400,"/size":128,"@id":"SetThreadDpiHostingBehavior"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129879,"/size":133,"@id":"__imp_load_GetUserObjectInformationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132531,"/size":12,"@id":"__imp_load_InjectKeyboardInput"}

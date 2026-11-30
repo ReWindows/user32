@@ -1,5 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":203304,"/size":92,"@id":"?GetCurrentFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_Servicing_26585994@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_NPEAW4wil_details_CachedHasNotificationState@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334052,"/size":284,"@id":"?_ClientFreeDDEHandle@@YAHPEAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186784,"/size":32,"@id":"DrawMenuBar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130016,"/size":48,"@id":"GetClassNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7780,"/size":60,"@id":"GetResizableBorderWidthForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26512,"/size":256,"@id":"GetClassNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127360,"/size":12,"@id":"__imp_load_FreeDDElParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118950,"/size":12,"@id":"__imp_load_GetWindowLongA"}

@@ -1,10 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":193520,"/size":16,"@id":"#ordinal2709"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528276,"/size":264,"@id":"?DrawMenuMark@@YAHPEAUHDC__@@PEAUtagRECT@@II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528540,"/size":44,"@id":"?DrawScrollArrow@@YAHPEAUHDC__@@PEAUtagRECT@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324676,"/size":44,"@id":"?NeedsDisplayWarning@@YAHIII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421320,"/size":444,"@id":"?xxxLBSetCaret@@YAXPEAUtagLBIV@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144672,"/size":128,"@id":"GetThreadDpiAwarenessContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206736,"/size":21,"@id":"GetWindowRect$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165664,"/size":32,"@id":"SetCursorPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165712,"/size":128,"@id":"__ClientImmLoadLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198487,"/size":12,"@id":"__imp_load_EdpSetEnterpriseIdForClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20064,"/size":240,"@id":"SetCursorPos"}
