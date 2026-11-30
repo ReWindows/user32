@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":207840,"/size":32,"@id":"NtUserShowWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211008,"/size":32,"@id":"NtUserUnregisterClass"}
 {"/cfg_edges":[],"/instructions":[],"/rva":241120,"/size":32,"@id":"NtUserWindowFromPhysicalPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580412,"/size":116,"@id":"_FindProp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580396,"/size":116,"@id":"_FindProp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134752,"/size":608,"@id":"_MapWindowPoints"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88784,"/size":412,"@id":"_SetWindowLongPtr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100692,"/size":168,"@id":"xxxRemoveDefaultButton"}

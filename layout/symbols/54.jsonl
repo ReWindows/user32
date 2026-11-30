@@ -1,7 +1,7 @@
 {"/rva":240864,"/size":0,"/vaddr":6442691808,"@id":"#ordinal2585"}
 {"/rva":601584,"/size":0,"/vaddr":6443052528,"@id":"??_C@_08EPDNLFJN@ImmIsIME?$AA@"}
 {"/rva":613388,"/size":0,"/vaddr":6443064332,"@id":"??_C@_13LNPOMHLG@?$AAo?$AA?$AA@"}
-{"/rva":564128,"/size":0,"/vaddr":6443015072,"@id":"CharLowerBuffA"}
+{"/rva":564112,"/size":0,"/vaddr":6443015056,"@id":"CharLowerBuffA"}
 {"/rva":190464,"/size":128,"/vaddr":6442641408,"@id":"EnableScrollBar"}
 {"/rva":156192,"/size":20,"/vaddr":6442607136,"@id":"EnumPropsExW"}
 {"/rva":423000,"/size":60,"/vaddr":6442873944,"@id":"IS_UI_LANGID"}
@@ -13,7 +13,7 @@
 {"/rva":234272,"/size":0,"/vaddr":6442685216,"@id":"NtUserGetGestureInfo"}
 {"/rva":237184,"/size":0,"/vaddr":6442688128,"@id":"NtUserModifyWindowTouchCapability"}
 {"/rva":238368,"/size":0,"/vaddr":6442689312,"@id":"NtUserRemoteRedrawScreen"}
-{"/rva":576720,"/size":844,"/vaddr":6443027664,"@id":"TouchTargetingCreateContact"}
+{"/rva":576704,"/size":844,"/vaddr":6443027648,"@id":"TouchTargetingCreateContact"}
 {"/rva":221216,"/size":32,"/vaddr":6442672160,"@id":"ZwGdiDdDDIOutputDuplPresent"}
 {"/rva":214144,"/size":32,"/vaddr":6442665088,"@id":"ZwGdiDeleteColorSpace"}
 {"/rva":229184,"/size":32,"/vaddr":6442680128,"@id":"ZwGdiResetDC"}

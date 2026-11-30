@@ -11,7 +11,7 @@
 {"/rva":212640,"/size":0,"/vaddr":6442663584,"@id":"NtUserPaintMenuBar"}
 {"/rva":239744,"/size":0,"/vaddr":6442690688,"@id":"NtUserSetThreadInputBlocked"}
 {"/rva":239840,"/size":0,"/vaddr":6442690784,"@id":"NtUserSetWindowBand"}
-{"/rva":571440,"/size":816,"/vaddr":6443022384,"@id":"RealDrawFrameControl"}
+{"/rva":571424,"/size":816,"/vaddr":6443022368,"@id":"RealDrawFrameControl"}
 {"/rva":15696,"/size":480,"/vaddr":6442466640,"@id":"RepositionRect"}
 {"/rva":212256,"/size":0,"/vaddr":6442663200,"@id":"SetWindowPlacement"}
 {"/rva":103508,"/size":44,"/vaddr":6442554452,"@id":"SkipSz"}

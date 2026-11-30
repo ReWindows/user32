@@ -6,10 +6,10 @@
 {"/rva":344816,"/size":64,"/vaddr":6442795760,"@id":"GetPointerFramePenInfoHistory"}
 {"/rva":458800,"/size":92,"/vaddr":6442909744,"@id":"GetRawInputBuffer"}
 {"/rva":341728,"/size":60,"/vaddr":6442792672,"@id":"GetWindowModuleFileNameW"}
-{"/rva":550816,"/size":84,"/vaddr":6443001760,"@id":"GetWindowWord"}
-{"/rva":473752,"/size":372,"/vaddr":6442924696,"@id":"ISelFromPt"}
+{"/rva":550800,"/size":84,"/vaddr":6443001744,"@id":"GetWindowWord"}
+{"/rva":473736,"/size":372,"/vaddr":6442924680,"@id":"ISelFromPt"}
 {"/rva":9184,"/size":48,"/vaddr":6442460128,"@id":"InternalEnumThreadWindows"}
-{"/rva":474244,"/size":68,"/vaddr":6442925188,"@id":"LBGetDC"}
+{"/rva":474228,"/size":68,"/vaddr":6442925172,"@id":"LBGetDC"}
 {"/rva":456636,"/size":280,"/vaddr":6442907580,"@id":"MLCreate"}
 {"/rva":220224,"/size":0,"/vaddr":6442671168,"@id":"NtGdiDdDDIGetSharedResourceAdapterLuid"}
 {"/rva":222944,"/size":0,"/vaddr":6442673888,"@id":"NtGdiDdDDIWaitForSynchronizationObject"}

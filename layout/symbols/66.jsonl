@@ -2,7 +2,7 @@
 {"/rva":204144,"/size":16,"/vaddr":6442655088,"@id":"GetCharABCWidthsA"}
 {"/rva":154320,"/size":76,"/vaddr":6442605264,"@id":"GetKeyboardLayout"}
 {"/rva":132224,"/size":240,"/vaddr":6442583168,"@id":"GetMenuItemInfoW"}
-{"/rva":561896,"/size":212,"/vaddr":6443012840,"@id":"GetSystemModulePath"}
+{"/rva":561880,"/size":212,"/vaddr":6443012824,"@id":"GetSystemModulePath"}
 {"/rva":219552,"/size":0,"/vaddr":6442670496,"@id":"NtGdiDdDDIEscape"}
 {"/rva":227744,"/size":0,"/vaddr":6442678688,"@id":"NtGdiGetOPMRandomNumber"}
 {"/rva":206112,"/size":0,"/vaddr":6442657056,"@id":"NtUserCallHwndLock"}

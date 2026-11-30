@@ -6,5 +6,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":227296,"/size":32,"@id":"NtGdiGetEudcTimeStampEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205024,"/size":32,"@id":"NtUserSetSensorPresence"}
 {"/cfg_edges":[],"/instructions":[],"/rva":240000,"/size":32,"@id":"NtUserSetWindowRgnEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530528,"/size":1136,"@id":"ReaderWndProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588844,"/size":38,"@id":"SrpGetEnterpriseId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530512,"/size":1136,"@id":"ReaderWndProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588828,"/size":38,"@id":"SrpGetEnterpriseId"}

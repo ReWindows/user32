@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":532624,"/size":80,"@id":"#ordinal1552"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532608,"/size":80,"@id":"#ordinal1552"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335648,"/size":16,"@id":"AllowForegroundActivation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505808,"/size":160,"@id":"ChangeMenuW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505792,"/size":160,"@id":"ChangeMenuW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207616,"/size":32,"@id":"ExcludeUpdateRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139184,"/size":192,"@id":"FindWindowExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217632,"/size":32,"@id":"NtGdiD3dContextCreate"}

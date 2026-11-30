@@ -4,7 +4,7 @@
 {"/rva":205376,"/size":0,"/vaddr":6442656320,"@id":"GetDC"}
 {"/rva":143856,"/size":240,"/vaddr":6442594800,"@id":"GetDlgCtrlID"}
 {"/rva":205920,"/size":0,"/vaddr":6442656864,"@id":"KillTimer"}
-{"/rva":511400,"/size":312,"/vaddr":6442962344,"@id":"MB_AddPushButtons"}
+{"/rva":511384,"/size":312,"/vaddr":6442962328,"@id":"MB_AddPushButtons"}
 {"/rva":220960,"/size":0,"/vaddr":6442671904,"@id":"NtGdiDdDDIOpenSwapChain"}
 {"/rva":210592,"/size":0,"/vaddr":6442661536,"@id":"NtUserBuildNameList"}
 {"/rva":205728,"/size":0,"/vaddr":6442656672,"@id":"NtUserCallMsgFilter"}

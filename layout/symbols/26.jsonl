@@ -2,7 +2,7 @@
 {"/rva":162624,"/size":288,"/vaddr":6442613568,"@id":"CreateWindowInBand"}
 {"/rva":122144,"/size":48,"/vaddr":6442573088,"@id":"DrawTextExW"}
 {"/rva":408380,"/size":1112,"/vaddr":6442859324,"@id":"ECInsertText"}
-{"/rva":557728,"/size":64,"/vaddr":6443008672,"@id":"GetWindowModuleFileNameA"}
+{"/rva":557712,"/size":64,"/vaddr":6443008656,"@id":"GetWindowModuleFileNameA"}
 {"/rva":237120,"/size":0,"/vaddr":6442688064,"@id":"MenuItemFromPoint"}
 {"/rva":218336,"/size":0,"/vaddr":6442669280,"@id":"NtGdiDdDDIAcquireKeyedMutex2"}
 {"/rva":211552,"/size":0,"/vaddr":6442662496,"@id":"NtGdiGetCharWidthInfo"}
@@ -14,6 +14,6 @@
 {"/rva":222848,"/size":32,"/vaddr":6442673792,"@id":"ZwGdiDdDDIUpdateGpuVirtualAddress"}
 {"/rva":235808,"/size":32,"/vaddr":6442686752,"@id":"ZwUserGhostWindowFromHungWindow"}
 {"/rva":208832,"/size":32,"/vaddr":6442659776,"@id":"ZwUserSetParent"}
-{"/rva":575936,"/size":56,"/vaddr":6443026880,"@id":"_GetParent"}
+{"/rva":575920,"/size":56,"/vaddr":6443026864,"@id":"_GetParent"}
 {"/rva":157936,"/size":112,"/vaddr":6442608880,"@id":"__fnHkINLPKBDLLHOOKSTRUCT"}
 {"/rva":593208,"/size":0,"/vaddr":6443044152,"@id":"__guard_dispatch_icall_fptr"}

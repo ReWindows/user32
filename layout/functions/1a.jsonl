@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":125808,"/size":512,"@id":"DT_InitDrawTextInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554896,"/size":688,"@id":"DdePostAdvise"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554880,"/size":688,"@id":"DdePostAdvise"}
 {"/cfg_edges":[],"/instructions":[],"/rva":241520,"/size":28,"@id":"DefWindowProcW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411952,"/size":48,"@id":"ECSaveUndo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543664,"/size":304,"@id":"EvaluateProximityToRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":576380,"/size":40,"@id":"FindCharPosition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543648,"/size":304,"@id":"EvaluateProximityToRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576364,"/size":40,"@id":"FindCharPosition"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87936,"/size":76,"@id":"GetWindowTextLengthW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462888,"/size":140,"@id":"HelpMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213504,"/size":32,"@id":"NtGdiBeginPath"}
@@ -12,6 +12,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":212768,"/size":32,"@id":"NtUserGetCursorFrameInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204992,"/size":32,"@id":"NtUserYieldTask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203344,"/size":32,"@id":"__imp_load_PowerGetActiveScheme"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528048,"/size":80,"@id":"keybd_event"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508048,"/size":80,"@id":"mndtQueryInterface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528032,"/size":80,"@id":"keybd_event"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508032,"/size":80,"@id":"mndtQueryInterface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179560,"/size":516,"@id":"xxxMDIActivate"}

@@ -5,12 +5,12 @@
 {"/rva":234688,"/size":0,"/vaddr":6442685632,"@id":"GetMouseMovePointsEx"}
 {"/rva":10272,"/size":0,"/vaddr":6442461216,"@id":"IsCharAlphaW"}
 {"/rva":71984,"/size":32,"/vaddr":6442522928,"@id":"IsInsideUserApiHook"}
-{"/rva":537956,"/size":392,"/vaddr":6442988900,"@id":"MaybeTranslateExecuteData"}
+{"/rva":537940,"/size":392,"/vaddr":6442988884,"@id":"MaybeTranslateExecuteData"}
 {"/rva":225344,"/size":0,"/vaddr":6442676288,"@id":"NtGdiEngCopyBits"}
 {"/rva":229536,"/size":0,"/vaddr":6442680480,"@id":"NtGdiSelectClipPath"}
 {"/rva":234720,"/size":0,"/vaddr":6442685664,"@id":"NtUserGetPhysicalDeviceRect"}
 {"/rva":237312,"/size":0,"/vaddr":6442688256,"@id":"NtUserOpenThreadDesktop"}
-{"/rva":528880,"/size":16,"/vaddr":6442979824,"@id":"SetLastErrorEx"}
+{"/rva":528864,"/size":16,"/vaddr":6442979808,"@id":"SetLastErrorEx"}
 {"/rva":239872,"/size":0,"/vaddr":6442690816,"@id":"SetWindowCompositionAttribute"}
 {"/rva":339844,"/size":60,"/vaddr":6442790788,"@id":"SetWindowState"}
 {"/rva":696544,"/size":0,"/vaddr":6443147488,"@id":"TempConvContext"}

@@ -19,9 +19,9 @@
 {"/rva":231008,"/size":0,"/vaddr":6442681952,"@id":"NtQueryCompositionSurfaceBinding"}
 {"/rva":214016,"/size":0,"/vaddr":6442664960,"@id":"NtUserChangeClipboardChain"}
 {"/rva":214048,"/size":0,"/vaddr":6442664992,"@id":"NtUserSetClipboardViewer"}
-{"/rva":497408,"/size":120,"/vaddr":6442948352,"@id":"SetMagnificationInputTransform"}
+{"/rva":497392,"/size":120,"/vaddr":6442948336,"@id":"SetMagnificationInputTransform"}
 {"/procedure_size":28,"/rva":242720,"/size":28,"/vaddr":6442693664,"@id":"SetScrollInfo$fin$0"}
-{"/procedure_size":184,"/rva":524224,"/size":184,"/vaddr":6442975168,"@id":"StringExHandleOtherFlagsW"}
+{"/procedure_size":184,"/rva":524208,"/size":184,"/vaddr":6442975152,"@id":"StringExHandleOtherFlagsW"}
 {"/rva":216384,"/size":32,"/vaddr":6442667328,"@id":"ZwDCompositionWaitForChannel"}
 {"/rva":223584,"/size":32,"/vaddr":6442674528,"@id":"ZwGdiDdGetMoCompBuffInfo"}
 {"/rva":226752,"/size":32,"/vaddr":6442677696,"@id":"ZwGdiGetCertificate"}

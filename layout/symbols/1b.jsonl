@@ -16,5 +16,5 @@
 {"/rva":229504,"/size":32,"/vaddr":6442680448,"@id":"ZwGdiSelectBrush"}
 {"/rva":205376,"/size":32,"/vaddr":6442656320,"@id":"ZwUserGetDC"}
 {"/rva":240960,"/size":32,"/vaddr":6442691904,"@id":"ZwUserValidateHandleSecure"}
-{"/rva":484632,"/size":460,"/vaddr":6442935576,"@id":"xxxNewITopEx"}
+{"/rva":484616,"/size":460,"/vaddr":6442935560,"@id":"xxxNewITopEx"}
 {"/rva":592336,"/size":0,"/vaddr":6443043280,"@id":"api-ms-win-core-windowserrorreporting-l1-1-0_NULL_THUNK_DATA"}

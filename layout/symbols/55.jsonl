@@ -1,5 +1,5 @@
 {"/rva":602624,"/size":0,"/vaddr":6443053568,"@id":"??_C@_19BDKLHPGC@?$AA?4?$AAc?$AAm?$AAd?$AA?$AA@"}
-{"/rva":564256,"/size":32,"/vaddr":6443015200,"@id":"DisplayConfigSetDeviceInfo"}
+{"/rva":564240,"/size":32,"/vaddr":6443015184,"@id":"DisplayConfigSetDeviceInfo"}
 {"/rva":154656,"/size":16,"/vaddr":6442605600,"@id":"GetFocus"}
 {"/rva":379968,"/size":32,"/vaddr":6442830912,"@id":"MapVirtualKeyExW"}
 {"/rva":216128,"/size":0,"/vaddr":6442667072,"@id":"NtDCompositionTelemetryAnimationScenarioBegin"}
@@ -7,7 +7,7 @@
 {"/rva":222496,"/size":0,"/vaddr":6442673440,"@id":"NtGdiDdDDIShareObjects"}
 {"/rva":225056,"/size":0,"/vaddr":6442676000,"@id":"NtGdiEnableEudc"}
 {"/rva":235392,"/size":0,"/vaddr":6442686336,"@id":"NtUserGetRegisteredRawInputDevices"}
-{"/rva":532912,"/size":0,"/vaddr":6442983856,"@id":"RIMGetPhysicalDeviceRect"}
+{"/rva":532896,"/size":0,"/vaddr":6442983840,"@id":"RIMGetPhysicalDeviceRect"}
 {"/rva":174704,"/size":16,"/vaddr":6442625648,"@id":"RegisterShellHookWindow"}
 {"/rva":319536,"/size":68,"/vaddr":6442770480,"@id":"SkipChunk"}
 {"/rva":170592,"/size":112,"/vaddr":6442621536,"@id":"UpdateLayeredWindow"}

@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":217344,"/size":32,"@id":"NtGdiCreateBitmapFromDxSurface2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":229376,"/size":32,"@id":"NtGdiSTROBJ_dwGetCodePage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":238432,"/size":32,"@id":"NtUserRemoveClipboardFormatListener"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588020,"/size":164,"@id":"QueryEnterpriseIds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588004,"/size":164,"@id":"QueryEnterpriseIds"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150272,"/size":144,"@id":"RemovePropW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":585880,"/size":262,"@id":"SerializerLookupKeyValueStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":585864,"/size":262,"@id":"SerializerLookupKeyValueStart"}

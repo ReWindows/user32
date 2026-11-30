@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":390800,"/size":80,"@id":"DefDlgProcA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558976,"/size":272,"@id":"DrawCaptionTempA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":586772,"/size":352,"@id":"GetEnterpriseId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558960,"/size":272,"@id":"DrawCaptionTempA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586756,"/size":352,"@id":"GetEnterpriseId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185772,"/size":140,"@id":"MDICheckCascadeRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":221760,"/size":32,"@id":"NtGdiDdDDIReclaimAllocations2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":226656,"/size":32,"@id":"NtGdiFullscreenControl"}

@@ -1,10 +1,10 @@
 {"/rva":336640,"/size":0,"/vaddr":6442787584,"@id":"#ordinal2700"}
-{"/rva":564192,"/size":0,"/vaddr":6443015136,"@id":"IsCharLowerA"}
+{"/rva":564176,"/size":0,"/vaddr":6443015120,"@id":"IsCharLowerA"}
 {"/rva":236928,"/size":0,"/vaddr":6442687872,"@id":"LogicalToPhysicalPoint"}
 {"/rva":209568,"/size":0,"/vaddr":6442660512,"@id":"NtGdiUnrealizeObject"}
 {"/rva":212512,"/size":0,"/vaddr":6442663456,"@id":"NtUserRealInternalGetMessage"}
-{"/rva":532912,"/size":0,"/vaddr":6442983856,"@id":"RIMGetDevicePreparsedData"}
-{"/rva":532912,"/size":0,"/vaddr":6442983856,"@id":"RIMRegisterForInput"}
+{"/rva":532896,"/size":0,"/vaddr":6442983840,"@id":"RIMGetDevicePreparsedData"}
+{"/rva":532896,"/size":0,"/vaddr":6442983840,"@id":"RIMRegisterForInput"}
 {"/rva":166800,"/size":96,"/vaddr":6442617744,"@id":"RegisterDeviceNotificationWorker"}
 {"/rva":235264,"/size":32,"/vaddr":6442686208,"@id":"ZwUserGetRawInputData"}
 {"/rva":52256,"/size":2080,"/vaddr":6442503200,"@id":"_InitializeImmEntryTable"}

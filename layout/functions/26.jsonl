@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":212800,"/size":32,"@id":"NtUserGetAltTabInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178388,"/size":64,"@id":"RecalculateScrollRanges"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129488,"/size":368,"@id":"SendMessageTimeoutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575936,"/size":56,"@id":"_GetParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575920,"/size":56,"@id":"_GetParent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157936,"/size":112,"@id":"__fnHkINLPKBDLLHOOKSTRUCT"}

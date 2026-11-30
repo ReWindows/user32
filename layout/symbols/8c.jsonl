@@ -7,9 +7,9 @@
 {"/rva":230784,"/size":0,"/vaddr":6442681728,"@id":"NtOpenCompositionSurfaceSectionInfo"}
 {"/rva":230816,"/size":0,"/vaddr":6442681760,"@id":"NtOpenCompositionSurfaceSwapChainHandleInfo"}
 {"/rva":233280,"/size":0,"/vaddr":6442684224,"@id":"NtUserDwmKernelStartup"}
-{"/rva":525744,"/size":96,"/vaddr":6442976688,"@id":"RegisterSuspendResumeNotification"}
+{"/rva":525728,"/size":96,"/vaddr":6442976672,"@id":"RegisterSuspendResumeNotification"}
 {"/rva":205952,"/size":32,"/vaddr":6442656896,"@id":"ZwUserBuildHwndList"}
 {"/rva":206592,"/size":32,"/vaddr":6442657536,"@id":"ZwUserSetScrollInfo"}
 {"/rva":591656,"/size":0,"/vaddr":6443042600,"@id":"__imp_TerminateProcess"}
 {"/rva":241392,"/size":0,"/vaddr":6442692336,"@id":"dummyImmIsIME"}
-{"/rva":526304,"/size":640,"/vaddr":6442977248,"@id":"fnCBGETEDITSEL"}
+{"/rva":526288,"/size":640,"/vaddr":6442977232,"@id":"fnCBGETEDITSEL"}

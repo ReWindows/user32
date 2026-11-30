@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":157252,"/size":348,"@id":"ChangeDispSettingsNotificationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":566272,"/size":732,"@id":"DrawBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566256,"/size":732,"@id":"DrawBox"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396220,"/size":128,"@id":"ECGetText"}
-{"/cfg_edges":[],"/instructions":[],"/rva":570928,"/size":148,"@id":"FillTriangle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570912,"/size":148,"@id":"FillTriangle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214464,"/size":32,"@id":"NtDCompositionAttachMouseWheelToHwnd"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215264,"/size":32,"@id":"NtDCompositionGetFrameSurfaceUpdates"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231648,"/size":32,"@id":"NtTokenManagerThread"}

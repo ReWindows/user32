@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":240032,"/size":32,"@id":"#ordinal2579"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233056,"/size":32,"@id":"DrawAnimatedRects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561376,"/size":64,"@id":"IMPQueryIMEW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561360,"/size":64,"@id":"IMPQueryIMEW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215424,"/size":32,"@id":"NtDCompositionRegisterVirtualDesktopVisual"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215552,"/size":32,"@id":"NtDCompositionRemoveVisualChild"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227232,"/size":32,"@id":"NtGdiGetEmbUFI"}
@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":237088,"/size":32,"@id":"NtUserMagSetContextInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6096,"/size":348,"@id":"Scale824"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203744,"/size":128,"@id":"__tailMerge_api_ms_win_power_base_l1_1_0_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527200,"/size":608,"@id":"fnIMECONTROL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527184,"/size":608,"@id":"fnIMECONTROL"}

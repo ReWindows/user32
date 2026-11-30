@@ -2,7 +2,7 @@
 {"/rva":380720,"/size":44,"/vaddr":6442831664,"@id":"ExitWindowsThread"}
 {"/rva":141328,"/size":288,"/vaddr":6442592272,"@id":"InternalGetWindow"}
 {"/rva":392992,"/size":464,"/vaddr":6442843936,"@id":"IsDialogMessageA"}
-{"/rva":475876,"/size":80,"/vaddr":6442926820,"@id":"LastFullVisible"}
+{"/rva":475860,"/size":80,"/vaddr":6442926804,"@id":"LastFullVisible"}
 {"/rva":221664,"/size":0,"/vaddr":6442672608,"@id":"NtGdiDdDDIQueryVidPnExclusiveOwnership"}
 {"/rva":210304,"/size":0,"/vaddr":6442661248,"@id":"NtGdiDdDestroySurface"}
 {"/rva":224128,"/size":0,"/vaddr":6442675072,"@id":"NtGdiDdUnlock"}
@@ -10,13 +10,13 @@
 {"/rva":233472,"/size":0,"/vaddr":6442684416,"@id":"NtUserEnableTouchPad"}
 {"/rva":148896,"/size":544,"/vaddr":6442599840,"@id":"Scale424"}
 {"/rva":130880,"/size":112,"/vaddr":6442581824,"@id":"SetMenuItemInfoW"}
-{"/rva":525936,"/size":64,"/vaddr":6442976880,"@id":"SetWindowRgnEx"}
+{"/rva":525920,"/size":64,"/vaddr":6442976864,"@id":"SetWindowRgnEx"}
 {"/rva":216288,"/size":32,"/vaddr":6442667232,"@id":"ZwDCompositionTelemetryTouchInteractionEnd"}
 {"/rva":219872,"/size":32,"/vaddr":6442670816,"@id":"ZwGdiDdDDIGetDisplayModeList"}
 {"/rva":223232,"/size":32,"/vaddr":6442674176,"@id":"ZwGdiDdEndMoCompFrame"}
 {"/rva":207328,"/size":32,"/vaddr":6442658272,"@id":"ZwGdiDoPalette"}
 {"/rva":230944,"/size":32,"/vaddr":6442681888,"@id":"ZwQueryCompositionInputSinkLuid"}
 {"/rva":209312,"/size":32,"/vaddr":6442660256,"@id":"ZwUserGetUpdateRgn"}
-{"/rva":507392,"/size":112,"/vaddr":6442958336,"@id":"mndtDragLeave"}
+{"/rva":507376,"/size":112,"/vaddr":6442958320,"@id":"mndtDragLeave"}
 {"/rva":696688,"/size":0,"/vaddr":6443147632,"@id":"pcHighContrastScheme"}
 {"/rva":355512,"/size":416,"/vaddr":6442806456,"@id":"xxxCBCompleteEditWindow"}

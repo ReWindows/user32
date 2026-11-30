@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":235168,"/size":32,"@id":"#ordinal2521"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336128,"/size":16,"@id":"#ordinal2561"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398032,"/size":124,"@id":"ECInitInsert"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510228,"/size":116,"@id":"EndTaskModalDialog"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510212,"/size":116,"@id":"EndTaskModalDialog"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190264,"/size":72,"@id":"GetDPIServerInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222336,"/size":32,"@id":"NtGdiDdDDISetStereoEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":224160,"/size":32,"@id":"NtGdiDdUpdateOverlay"}

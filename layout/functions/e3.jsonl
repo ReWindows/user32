@@ -13,7 +13,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":238400,"/size":32,"@id":"NtUserRemoteStopScreenUpdates"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212448,"/size":32,"@id":"NtUserSetWindowWord"}
 {"/cfg_edges":[],"/instructions":[],"/rva":240160,"/size":32,"@id":"NtUserShutdownBlockReasonQuery"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529800,"/size":132,"@id":"ReaderFeedback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529784,"/size":132,"@id":"ReaderFeedback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40016,"/size":56,"@id":"ReleaseDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67264,"/size":752,"@id":"SendMessageWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":242235,"/size":63,"@id":"_MonitorFromRect$filt$1"}

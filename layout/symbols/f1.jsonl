@@ -1,9 +1,9 @@
 {"/rva":602968,"/size":0,"/vaddr":6443053912,"@id":"??_C@_1CG@OGNFGGLN@?$AAk?$AAe?$AAy?$AAb?$AAo?$AAa?$AAr?$AAd?$AAl?$AAa?$AAy?$AAo?$AAu?$AAt?$AA?4?$AAi?$AAn?$AAi?$AA?$AA@"}
-{"/rva":586272,"/size":104,"/vaddr":6443037216,"@id":"CalcEnterpriseIdsBufferSize"}
+{"/rva":586256,"/size":104,"/vaddr":6443037200,"@id":"CalcEnterpriseIdsBufferSize"}
 {"/rva":370176,"/size":256,"/vaddr":6442821120,"@id":"DdeConnect"}
 {"/rva":421680,"/size":160,"/vaddr":6442872624,"@id":"EditWndProcA"}
 {"/rva":202416,"/size":16,"/vaddr":6442653360,"@id":"IsCharAlphaNumericAStub"}
-{"/rva":492100,"/size":132,"/vaddr":6442943044,"@id":"LBSetCItemFullMax"}
+{"/rva":492084,"/size":132,"/vaddr":6442943028,"@id":"LBSetCItemFullMax"}
 {"/rva":442520,"/size":164,"/vaddr":6442893464,"@id":"MLUpdateiCaretLine"}
 {"/rva":216288,"/size":0,"/vaddr":6442667232,"@id":"NtDCompositionTelemetryTouchInteractionEnd"}
 {"/rva":221984,"/size":0,"/vaddr":6442672928,"@id":"NtGdiDdDDISetAllocationPriority"}
@@ -13,7 +13,7 @@
 {"/rva":209824,"/size":0,"/vaddr":6442660768,"@id":"NtGdiSetLayout"}
 {"/rva":229952,"/size":0,"/vaddr":6442680896,"@id":"NtGdiSetPixelFormat"}
 {"/rva":237952,"/size":0,"/vaddr":6442688896,"@id":"RegisterPointerDeviceNotifications"}
-{"/rva":564288,"/size":36,"/vaddr":6443015232,"@id":"SetDisplayConfig"}
+{"/rva":564272,"/size":36,"/vaddr":6443015216,"@id":"SetDisplayConfig"}
 {"/rva":156000,"/size":32,"/vaddr":6442606944,"@id":"SetTimer"}
 {"/rva":241120,"/size":0,"/vaddr":6442692064,"@id":"WindowFromPhysicalPoint"}
 {"/rva":220128,"/size":32,"/vaddr":6442671072,"@id":"ZwGdiDdDDIGetScanLine"}

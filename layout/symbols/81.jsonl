@@ -1,5 +1,5 @@
 {"/rva":598456,"/size":0,"/vaddr":6443049400,"@id":"??_C@_1BC@KHABBIHB@?$AAe?$AAx?$AAp?$AAl?$AAo?$AAr?$AAe?$AAr?$AA?$AA@"}
-{"/rva":505968,"/size":128,"/vaddr":6442956912,"@id":"DrawMenuBarTemp"}
+{"/rva":505952,"/size":128,"/vaddr":6442956896,"@id":"DrawMenuBarTemp"}
 {"/rva":187968,"/size":304,"/vaddr":6442638912,"@id":"EndDialog"}
 {"/rva":211840,"/size":0,"/vaddr":6442662784,"@id":"GetWindowPlacement"}
 {"/rva":218368,"/size":0,"/vaddr":6442669312,"@id":"NtGdiDdDDIAcquireSwapChain"}
@@ -8,7 +8,7 @@
 {"/rva":339072,"/size":64,"/vaddr":6442790016,"@id":"PostUIActions"}
 {"/rva":172640,"/size":128,"/vaddr":6442623584,"@id":"SetWindowStationUser"}
 {"/rva":154396,"/size":100,"/vaddr":6442605340,"@id":"UninitializeUMHandleList"}
-{"/rva":561760,"/size":80,"/vaddr":6443012704,"@id":"WINNLSEnableIME"}
+{"/rva":561744,"/size":80,"/vaddr":6443012688,"@id":"WINNLSEnableIME"}
 {"/rva":214880,"/size":32,"/vaddr":6442665824,"@id":"ZwDCompositionDestroyConnection"}
 {"/rva":216800,"/size":32,"/vaddr":6442667744,"@id":"ZwGdiBRUSHOBJ_hGetColorTransform"}
 {"/rva":229984,"/size":32,"/vaddr":6442680928,"@id":"ZwGdiSetRectRgn"}

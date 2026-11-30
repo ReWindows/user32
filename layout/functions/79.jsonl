@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":86592,"/size":100,"@id":"GetDlgItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96304,"/size":3456,"@id":"InternalCreateDialog"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156736,"/size":48,"@id":"InternalGetWindowText"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469236,"/size":108,"@id":"LBGetItemData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469220,"/size":108,"@id":"LBGetItemData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27376,"/size":1440,"@id":"LoadBmp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":228608,"/size":32,"@id":"NtGdiMirrorWindowOrg"}
 {"/cfg_edges":[],"/instructions":[],"/rva":389612,"/size":268,"@id":"_ClientCopyDDEOut1"}

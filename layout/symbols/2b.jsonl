@@ -2,7 +2,7 @@
 {"/rva":160732,"/size":52,"/vaddr":6442611676,"@id":"AdjustQsBits"}
 {"/rva":128772,"/size":88,"/vaddr":6442579716,"@id":"DT_AdjustWhiteSpaces"}
 {"/rva":399736,"/size":1416,"/vaddr":6442850680,"@id":"ECSetFont"}
-{"/rva":564208,"/size":0,"/vaddr":6443015152,"@id":"IsCharLowerW"}
+{"/rva":564192,"/size":0,"/vaddr":6443015136,"@id":"IsCharLowerW"}
 {"/rva":451836,"/size":0,"/vaddr":6442902780,"@id":"MLMoveSelectionRestricted"}
 {"/rva":14348,"/size":468,"/vaddr":6442465292,"@id":"MenuLoadChicagoTemplates"}
 {"/rva":229184,"/size":0,"/vaddr":6442680128,"@id":"NtGdiResetDC"}
@@ -12,7 +12,7 @@
 {"/rva":212192,"/size":0,"/vaddr":6442663136,"@id":"SetActiveWindow"}
 {"/rva":215840,"/size":32,"/vaddr":6442666784,"@id":"ZwDCompositionSetResourceDeletedNotificationTag"}
 {"/rva":217184,"/size":32,"/vaddr":6442668128,"@id":"ZwGdiClearBrushAttributes"}
-{"/rva":579908,"/size":504,"/vaddr":6443030852,"@id":"_TTUpdateRankWithSegment"}
+{"/rva":579892,"/size":504,"/vaddr":6443030836,"@id":"_TTUpdateRankWithSegment"}
 {"/rva":33344,"/size":16,"/vaddr":6442484288,"@id":"_UnlockResource"}
 {"/rva":592480,"/size":0,"/vaddr":6443043424,"@id":"__imp_CsrFreeCaptureBuffer"}
 {"/rva":591312,"/size":0,"/vaddr":6443042256,"@id":"__imp_GetModuleFileNameW"}

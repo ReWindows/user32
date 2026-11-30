@@ -3,9 +3,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":143824,"/size":32,"@id":"CopyRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408212,"/size":68,"@id":"ECGetModKeys"}
 {"/cfg_edges":[],"/instructions":[],"/rva":425664,"/size":276,"@id":"MLChangeSelection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517296,"/size":352,"@id":"MessageBoxTimeoutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517280,"/size":352,"@id":"MessageBoxTimeoutA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207680,"/size":32,"@id":"NtGdiExtGetObjectW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207136,"/size":32,"@id":"NtGdiLineTo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208960,"/size":32,"@id":"NtUserGetClassName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213280,"/size":32,"@id":"NtUserSetMenuDefaultItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544900,"/size":152,"@id":"TransferUMHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544884,"/size":152,"@id":"TransferUMHandle"}

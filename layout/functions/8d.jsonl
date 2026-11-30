@@ -10,5 +10,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":211168,"/size":32,"@id":"NtUserSetClassLong"}
 {"/cfg_edges":[],"/instructions":[],"/rva":239168,"/size":32,"@id":"NtUserSetImeInfoEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341788,"/size":164,"@id":"SetVideoTimeout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579032,"/size":140,"@id":"_TTAddLineAndSegmentIntersection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579016,"/size":140,"@id":"_TTAddLineAndSegmentIntersection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362566,"/size":36,"@id":"xxxCBUpdateListBoxWindow$fin$0"}

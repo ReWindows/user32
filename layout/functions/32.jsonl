@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":224640,"/size":32,"@id":"NtGdiDvpGetVideoPortConnectInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205248,"/size":32,"@id":"NtUserGetMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170048,"/size":32,"@id":"PostQuitMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":532896,"/size":16,"@id":"RIMAddInputObserver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532880,"/size":16,"@id":"RIMAddInputObserver"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174624,"/size":48,"@id":"RegisterLogonProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":578168,"/size":592,"@id":"TouchTargetingRankForRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578152,"/size":592,"@id":"TouchTargetingRankForRect"}

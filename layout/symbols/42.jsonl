@@ -1,6 +1,6 @@
 {"/rva":157120,"/size":132,"/vaddr":6442608064,"@id":"ChangeDisplaySettingsExW"}
 {"/rva":45268,"/size":132,"/vaddr":6442496212,"@id":"EdpContextSetProcessEdpState"}
-{"/rva":582992,"/size":52,"/vaddr":6443033936,"@id":"EdpContextUpdateEdpIsActiveCacheCallback"}
+{"/rva":582976,"/size":52,"/vaddr":6443033920,"@id":"EdpContextUpdateEdpIsActiveCacheCallback"}
 {"/rva":210848,"/size":0,"/vaddr":6442661792,"@id":"GetDoubleClickTime"}
 {"/rva":235104,"/size":0,"/vaddr":6442686048,"@id":"GetPriorityClipboardFormat"}
 {"/rva":236448,"/size":0,"/vaddr":6442687392,"@id":"InjectTouchInput"}
@@ -12,7 +12,7 @@
 {"/rva":210336,"/size":0,"/vaddr":6442661280,"@id":"NtUserCloseDesktop"}
 {"/rva":232576,"/size":0,"/vaddr":6442683520,"@id":"NtUserDeferWindowPosAndBand"}
 {"/rva":238048,"/size":0,"/vaddr":6442688992,"@id":"NtUserRegisterServicesProcess"}
-{"/rva":566132,"/size":140,"/vaddr":6443017076,"@id":"RemoveOverlaps"}
+{"/rva":566116,"/size":140,"/vaddr":6443017060,"@id":"RemoveOverlaps"}
 {"/rva":148412,"/size":484,"/vaddr":6442599356,"@id":"ScaleDIB"}
 {"/rva":220576,"/size":32,"/vaddr":6442671520,"@id":"ZwGdiDdDDINetDispStartMiracastDisplayDevice"}
 {"/rva":225440,"/size":32,"/vaddr":6442676384,"@id":"ZwGdiEngCreateDeviceBitmap"}

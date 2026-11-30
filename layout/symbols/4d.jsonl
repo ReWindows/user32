@@ -11,7 +11,7 @@
 {"/rva":230560,"/size":0,"/vaddr":6442681504,"@id":"NtGdiXFORMOBJ_iGetXform"}
 {"/rva":211200,"/size":0,"/vaddr":6442662144,"@id":"NtUserGetMenuBarInfo"}
 {"/rva":175168,"/size":32,"/vaddr":6442626112,"@id":"RegisterTouchWindow"}
-{"/procedure_size":234,"/rva":585640,"/size":234,"/vaddr":6443036584,"@id":"SerializerLookup"}
+{"/procedure_size":234,"/rva":585624,"/size":234,"/vaddr":6443036568,"@id":"SerializerLookup"}
 {"/rva":221504,"/size":32,"/vaddr":6442672448,"@id":"ZwGdiDdDDIQueryClockCalibration"}
 {"/rva":225344,"/size":32,"/vaddr":6442676288,"@id":"ZwGdiEngCopyBits"}
 {"/rva":227136,"/size":32,"/vaddr":6442678080,"@id":"ZwGdiGetDeviceWidth"}
@@ -28,4 +28,4 @@
 {"/rva":592856,"/size":0,"/vaddr":6443043800,"@id":"__imp_RtlMultiByteToUnicodeN"}
 {"/rva":16448,"/size":208,"/vaddr":6442467392,"@id":"__xxxClientExpandStringW"}
 {"/rva":694448,"/size":0,"/vaddr":6443145392,"@id":"ghbrBlack"}
-{"/rva":477164,"/size":316,"/vaddr":6442928108,"@id":"xxxInvertLBItem"}
+{"/rva":477148,"/size":316,"/vaddr":6442928092,"@id":"xxxInvertLBItem"}

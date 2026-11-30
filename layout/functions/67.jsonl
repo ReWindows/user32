@@ -5,9 +5,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":214368,"/size":32,"@id":"NtCreateImplicitCompositionInputSink"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214144,"/size":32,"@id":"NtGdiDeleteColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":238528,"/size":32,"@id":"NtUserResolveDesktopForWOW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588184,"/size":192,"@id":"QueryFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588168,"/size":192,"@id":"QueryFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448072,"/size":300,"@id":"SLGetClipRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558384,"/size":48,"@id":"SetDlgItemTextA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528896,"/size":364,"@id":"SetSysColorsTemp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558368,"/size":48,"@id":"SetDlgItemTextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528880,"/size":364,"@id":"SetSysColorsTemp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174816,"/size":48,"@id":"__ClientLoadLocalT1Fonts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176716,"/size":372,"@id":"xxxChildResize"}

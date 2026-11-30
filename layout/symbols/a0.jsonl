@@ -16,4 +16,4 @@
 {"/rva":591984,"/size":0,"/vaddr":6443042928,"@id":"__imp_CharLowerW"}
 {"/rva":590144,"/size":0,"/vaddr":6443041088,"@id":"__imp_GetPaletteEntries"}
 {"/rva":592232,"/size":0,"/vaddr":6443043176,"@id":"__imp_ReleaseSRWLockExclusive"}
-{"/rva":494828,"/size":1096,"/vaddr":6442945772,"@id":"xxxLBSize"}
+{"/rva":494812,"/size":1096,"/vaddr":6442945756,"@id":"xxxLBSize"}

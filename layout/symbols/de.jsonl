@@ -4,7 +4,7 @@
 {"/rva":91840,"/size":48,"/vaddr":6442542784,"@id":"EnumThreadWindows"}
 {"/rva":55328,"/size":64,"/vaddr":6442506272,"@id":"GetMenuItemCount"}
 {"/rva":613480,"/size":0,"/vaddr":6443064424,"@id":"IID_IUnknown"}
-{"/rva":25136,"/size":804,"/vaddr":6442476080,"@id":"IconFromBestImage"}
+{"/rva":25136,"/size":808,"/vaddr":6442476080,"@id":"IconFromBestImage"}
 {"/rva":105008,"/size":112,"/vaddr":6442555952,"@id":"IncLocalAtomCount"}
 {"/rva":216704,"/size":0,"/vaddr":6442667648,"@id":"NtGdiAnyLinkedFonts"}
 {"/rva":217984,"/size":0,"/vaddr":6442668928,"@id":"NtGdiDdAlphaBlt"}

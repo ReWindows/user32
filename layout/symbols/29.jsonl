@@ -2,7 +2,7 @@
 {"/rva":605856,"/size":0,"/vaddr":6443056800,"@id":"??_C@_1CG@NNNJPMPC@?$AAD?$AAD?$AAE?$AAM?$AAL?$AAU?$AAn?$AAi?$AAc?$AAo?$AAd?$AAe?$AAS?$AAe?$AAr?$AAv?$AAe?$AAr?$AA?$AA@"}
 {"/rva":232000,"/size":0,"/vaddr":6442682944,"@id":"CalculatePopupWindowPosition"}
 {"/rva":127816,"/size":220,"/vaddr":6442578760,"@id":"DT_DrawStr"}
-{"/rva":545612,"/size":132,"/vaddr":6442996556,"@id":"DeleteLinkCount"}
+{"/rva":545596,"/size":132,"/vaddr":6442996540,"@id":"DeleteLinkCount"}
 {"/rva":170768,"/size":0,"/vaddr":6442621712,"@id":"IsCharAlphaNumericW"}
 {"/rva":338864,"/size":48,"/vaddr":6442789808,"@id":"LoadKeyboardLayoutEx"}
 {"/rva":219008,"/size":0,"/vaddr":6442669952,"@id":"NtGdiDdDDICreateOutputDupl"}

@@ -10,10 +10,10 @@
 {"/rva":214208,"/size":0,"/vaddr":6442665152,"@id":"NtBindCompositionSurface"}
 {"/rva":209120,"/size":0,"/vaddr":6442660064,"@id":"NtGdiGetTextFaceW"}
 {"/rva":206656,"/size":0,"/vaddr":6442657600,"@id":"NtUserCreateCaret"}
-{"/rva":529932,"/size":388,"/vaddr":6442980876,"@id":"ReaderMouseMove"}
+{"/rva":529916,"/size":388,"/vaddr":6442980860,"@id":"ReaderMouseMove"}
 {"/rva":150416,"/size":160,"/vaddr":6442601360,"@id":"SetPropW"}
 {"/rva":54896,"/size":176,"/vaddr":6442505840,"@id":"SetWindowLongW"}
-{"/rva":523664,"/size":460,"/vaddr":6442974608,"@id":"StringCbPrintfExW"}
+{"/rva":523648,"/size":460,"/vaddr":6442974592,"@id":"StringCbPrintfExW"}
 {"/rva":218528,"/size":32,"/vaddr":6442669472,"@id":"ZwGdiDdDDICheckMonitorPowerState"}
 {"/rva":222272,"/size":32,"/vaddr":6442673216,"@id":"ZwGdiDdDDISetQueuedLimit"}
 {"/rva":213536,"/size":32,"/vaddr":6442664480,"@id":"ZwGdiEndPath"}
@@ -23,5 +23,5 @@
 {"/rva":148288,"/size":124,"/vaddr":6442599232,"@id":"__fnDWORDOPTINLPMSG"}
 {"/rva":590856,"/size":0,"/vaddr":6443041800,"@id":"__imp_AddAtomA"}
 {"/rva":604528,"/size":0,"/vaddr":6443055472,"@id":"__sz_WINSTA_dll"}
-{"/rva":527968,"/size":80,"/vaddr":6442978912,"@id":"fnTOUCH"}
+{"/rva":527952,"/size":80,"/vaddr":6442978896,"@id":"fnTOUCH"}
 {"/rva":328568,"/size":72,"/vaddr":6442779512,"@id":"xxxBNSetCapture"}

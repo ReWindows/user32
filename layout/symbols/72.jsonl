@@ -12,4 +12,4 @@
 {"/rva":207488,"/size":32,"/vaddr":6442658432,"@id":"ZwUserSetProp"}
 {"/rva":592720,"/size":0,"/vaddr":6443043664,"@id":"__imp_wcstoul"}
 {"/rva":697872,"/size":0,"/vaddr":6443148816,"@id":"ghinstOLE"}
-{"/rva":495924,"/size":72,"/vaddr":6442946868,"@id":"xxxLBoxDoDeleteItems"}
+{"/rva":495908,"/size":72,"/vaddr":6442946852,"@id":"xxxLBoxDoDeleteItems"}

@@ -1,8 +1,8 @@
 {"/rva":601400,"/size":0,"/vaddr":6443052344,"@id":"??_C@_0N@OLIMKHEA@ImmNotifyIME?$AA@"}
 {"/rva":126320,"/size":1496,"/vaddr":6442577264,"@id":"DT_GetLineBreak"}
 {"/rva":342624,"/size":32,"/vaddr":6442793568,"@id":"DesktopWndProcA"}
-{"/rva":474124,"/size":120,"/vaddr":6442925068,"@id":"IsSelected"}
-{"/rva":469124,"/size":112,"/vaddr":6442920068,"@id":"LBCalcAllocNeeded"}
+{"/rva":474108,"/size":120,"/vaddr":6442925052,"@id":"IsSelected"}
+{"/rva":469108,"/size":112,"/vaddr":6442920052,"@id":"LBCalcAllocNeeded"}
 {"/rva":215072,"/size":0,"/vaddr":6442666016,"@id":"NtDCompositionGetAnimationTime"}
 {"/rva":217312,"/size":0,"/vaddr":6442668256,"@id":"NtGdiCreateBitmapFromDxSurface"}
 {"/rva":209952,"/size":0,"/vaddr":6442660896,"@id":"NtGdiCreateDIBSection"}

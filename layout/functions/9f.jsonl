@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":333484,"/size":212,"@id":"AllocGestureDataCopy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166272,"/size":464,"@id":"DrawStateW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561312,"/size":64,"@id":"IMPQueryIMEA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561296,"/size":64,"@id":"IMPQueryIMEA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81204,"/size":836,"@id":"ImeSetContextHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218016,"/size":32,"@id":"NtGdiDdAttachSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":221056,"/size":32,"@id":"NtGdiDdDDIOpenSyncObjectNtHandleFromName"}

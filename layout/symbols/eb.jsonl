@@ -1,6 +1,6 @@
 {"/rva":93892,"/size":112,"/vaddr":6442544836,"@id":"CtfLoadThreadLayout"}
 {"/rva":10384,"/size":80,"/vaddr":6442461328,"@id":"DeferredDesktopRotation"}
-{"/rva":475488,"/size":52,"/vaddr":6442926432,"@id":"LBReleaseDC"}
+{"/rva":475472,"/size":52,"/vaddr":6442926416,"@id":"LBReleaseDC"}
 {"/rva":207456,"/size":0,"/vaddr":6442658400,"@id":"NtGdiCreateCompatibleBitmap"}
 {"/rva":228448,"/size":0,"/vaddr":6442679392,"@id":"NtGdiInitSpool"}
 {"/rva":213984,"/size":0,"/vaddr":6442664928,"@id":"NtGdiSetFontEnumeration"}
@@ -9,7 +9,7 @@
 {"/rva":208128,"/size":0,"/vaddr":6442659072,"@id":"NtUserGetSystemMenu"}
 {"/rva":240640,"/size":0,"/vaddr":6442691584,"@id":"NtUserUnregisterUserApiHook"}
 {"/rva":205760,"/size":0,"/vaddr":6442656704,"@id":"NtUserValidateTimerCallback"}
-{"/rva":528704,"/size":80,"/vaddr":6442979648,"@id":"OemToCharBuffW"}
+{"/rva":528688,"/size":80,"/vaddr":6442979632,"@id":"OemToCharBuffW"}
 {"/rva":202384,"/size":32,"/vaddr":6442653328,"@id":"SetManipulationInputTarget"}
 {"/rva":162352,"/size":80,"/vaddr":6442613296,"@id":"ToUnicodeEx"}
 {"/rva":216704,"/size":32,"/vaddr":6442667648,"@id":"ZwGdiAnyLinkedFonts"}

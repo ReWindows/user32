@@ -7,4 +7,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":224672,"/size":32,"@id":"NtGdiDvpGetVideoPortField"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205504,"/size":32,"@id":"NtUserGetProp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335600,"/size":32,"@id":"SetWindowsHookA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484632,"/size":460,"@id":"xxxNewITopEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484616,"/size":460,"@id":"xxxNewITopEx"}

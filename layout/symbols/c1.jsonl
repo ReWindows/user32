@@ -1,9 +1,9 @@
 {"/rva":602640,"/size":0,"/vaddr":6443053584,"@id":"??_C@_19PINKOIBI@?$AA?4?$AAb?$AAa?$AAt?$AA?$AA@"}
-{"/rva":473504,"/size":112,"/vaddr":6442924448,"@id":"CItemInWindow"}
+{"/rva":473488,"/size":112,"/vaddr":6442924432,"@id":"CItemInWindow"}
 {"/rva":186912,"/size":208,"/vaddr":6442637856,"@id":"ChangeDisplaySettingsExA"}
-{"/rva":505648,"/size":160,"/vaddr":6442956592,"@id":"ChangeMenuA"}
+{"/rva":505632,"/size":160,"/vaddr":6442956576,"@id":"ChangeMenuA"}
 {"/rva":206048,"/size":0,"/vaddr":6442656992,"@id":"HideCaret"}
-{"/rva":475740,"/size":136,"/vaddr":6442926684,"@id":"LBoxGetSelItems"}
+{"/rva":475724,"/size":136,"/vaddr":6442926668,"@id":"LBoxGetSelItems"}
 {"/rva":216960,"/size":0,"/vaddr":6442667904,"@id":"NtGdiCLIPOBJ_bEnum"}
 {"/rva":223904,"/size":0,"/vaddr":6442674848,"@id":"NtGdiDdReleaseDC"}
 {"/rva":225152,"/size":0,"/vaddr":6442676096,"@id":"NtGdiEndPage"}

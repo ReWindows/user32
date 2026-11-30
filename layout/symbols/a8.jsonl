@@ -21,4 +21,4 @@
 {"/rva":592728,"/size":0,"/vaddr":6443043672,"@id":"__imp_NtRaiseHardError"}
 {"/rva":592800,"/size":0,"/vaddr":6443043744,"@id":"__imp_wcstol"}
 {"/rva":241392,"/size":0,"/vaddr":6442692336,"@id":"dummyImmWINNLSGetEnableStatus"}
-{"/rva":476992,"/size":172,"/vaddr":6442927936,"@id":"xxxInsureVisible"}
+{"/rva":476976,"/size":172,"/vaddr":6442927920,"@id":"xxxInsureVisible"}

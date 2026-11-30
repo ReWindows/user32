@@ -2,5 +2,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":343872,"/size":32,"@id":"MenuWndProcA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217184,"/size":32,"@id":"NtGdiClearBrushAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231360,"/size":32,"@id":"NtSetCompositionSurfaceOutOfFrameDirectFlipNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506576,"/size":144,"@id":"SetMenuItemBitmaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506560,"/size":144,"@id":"SetMenuItemBitmaps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":242788,"/size":27,"@id":"VersionRegisterClass$fin$0"}

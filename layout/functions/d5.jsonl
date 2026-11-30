@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":336144,"/size":32,"@id":"#ordinal2584"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128376,"/size":216,"@id":"DT_GetExtentMinusPrefixes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509000,"/size":328,"@id":"MonitorLink"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508984,"/size":328,"@id":"MonitorLink"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215616,"/size":32,"@id":"NtDCompositionRetireFrame"}
 {"/cfg_edges":[],"/instructions":[],"/rva":221920,"/size":32,"@id":"NtGdiDdDDIRender"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231520,"/size":32,"@id":"NtTokenManagerGetAnalogExclusiveSurfaceUpdates"}

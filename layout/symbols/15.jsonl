@@ -1,6 +1,6 @@
 {"/rva":240032,"/size":0,"/vaddr":6442690976,"@id":"#ordinal2579"}
 {"/rva":233056,"/size":0,"/vaddr":6442684000,"@id":"DrawAnimatedRects"}
-{"/rva":561376,"/size":64,"/vaddr":6443012320,"@id":"IMPQueryIMEW"}
+{"/rva":561360,"/size":64,"/vaddr":6443012304,"@id":"IMPQueryIMEW"}
 {"/rva":215424,"/size":0,"/vaddr":6442666368,"@id":"NtDCompositionRegisterVirtualDesktopVisual"}
 {"/rva":215552,"/size":0,"/vaddr":6442666496,"@id":"NtDCompositionRemoveVisualChild"}
 {"/rva":227232,"/size":0,"/vaddr":6442678176,"@id":"NtGdiGetEmbUFI"}
@@ -15,5 +15,5 @@
 {"/rva":591608,"/size":0,"/vaddr":6443042552,"@id":"__imp_ExpandEnvironmentStringsW"}
 {"/rva":590288,"/size":0,"/vaddr":6443041232,"@id":"__imp_GetBkMode"}
 {"/rva":203744,"/size":128,"/vaddr":6442654688,"@id":"__tailMerge_api_ms_win_power_base_l1_1_0_dll"}
-{"/rva":527200,"/size":608,"/vaddr":6442978144,"@id":"fnIMECONTROL"}
+{"/rva":527184,"/size":608,"/vaddr":6442978128,"@id":"fnIMECONTROL"}
 {"/rva":697120,"/size":0,"/vaddr":6443148064,"@id":"grgbDwpLiteHookMsg"}

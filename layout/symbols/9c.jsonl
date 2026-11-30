@@ -7,7 +7,7 @@
 {"/rva":228128,"/size":0,"/vaddr":6442679072,"@id":"NtGdiGetTextExtentExW"}
 {"/rva":237760,"/size":0,"/vaddr":6442688704,"@id":"RegisterBSDRWindow"}
 {"/rva":696192,"/size":0,"/vaddr":6443147136,"@id":"StaticLookaside"}
-{"/rva":541296,"/size":460,"/vaddr":6442992240,"@id":"SvStartAdviseUpdate"}
+{"/rva":541280,"/size":460,"/vaddr":6442992224,"@id":"SvStartAdviseUpdate"}
 {"/rva":349164,"/size":92,"/vaddr":6442800108,"@id":"TransferTouchInput"}
 {"/rva":219008,"/size":32,"/vaddr":6442669952,"@id":"ZwGdiDdDDICreateOutputDupl"}
 {"/rva":226784,"/size":32,"/vaddr":6442677728,"@id":"ZwGdiGetCertificateByHandle"}

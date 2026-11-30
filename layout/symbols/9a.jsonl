@@ -1,9 +1,9 @@
 {"/rva":601728,"/size":0,"/vaddr":6443052672,"@id":"??_C@_0L@PGFOMHLI@ImmEscapeW?$AA@"}
-{"/rva":464576,"/size":0,"/vaddr":6442915520,"@id":"ComboListBoxWndProcA"}
+{"/rva":464512,"/size":0,"/vaddr":6442915456,"@id":"ComboListBoxWndProcA"}
 {"/rva":189728,"/size":388,"/vaddr":6442640672,"@id":"GetClipboardData"}
 {"/rva":143440,"/size":80,"/vaddr":6442594384,"@id":"GetMessageW"}
 {"/rva":56032,"/size":768,"/vaddr":6442506976,"@id":"ImeWndProcWorker"}
-{"/rva":464576,"/size":160,"/vaddr":6442915520,"@id":"ListBoxWndProcA"}
+{"/rva":464512,"/size":148,"/vaddr":6442915456,"@id":"ListBoxWndProcA"}
 {"/rva":437104,"/size":908,"/vaddr":6442888048,"@id":"MLMouseToIch"}
 {"/rva":222656,"/size":0,"/vaddr":6442673600,"@id":"NtGdiDdDDISignalSynchronizationObjectFromGpu"}
 {"/rva":223136,"/size":0,"/vaddr":6442674080,"@id":"NtGdiDdDestroyD3DBuffer"}

@@ -6,10 +6,10 @@
 {"/rva":224640,"/size":0,"/vaddr":6442675584,"@id":"NtGdiDvpGetVideoPortConnectInfo"}
 {"/rva":205248,"/size":0,"/vaddr":6442656192,"@id":"NtUserGetMessage"}
 {"/rva":170048,"/size":32,"/vaddr":6442620992,"@id":"PostQuitMessage"}
-{"/rva":532896,"/size":16,"/vaddr":6442983840,"@id":"RIMAddInputObserver"}
+{"/rva":532880,"/size":16,"/vaddr":6442983824,"@id":"RIMAddInputObserver"}
 {"/rva":174624,"/size":48,"/vaddr":6442625568,"@id":"RegisterLogonProcess"}
 {"/rva":147376,"/size":92,"/vaddr":6442598320,"@id":"RegisterWindowMessageA"}
-{"/rva":578168,"/size":592,"/vaddr":6443029112,"@id":"TouchTargetingRankForRect"}
+{"/rva":578152,"/size":592,"/vaddr":6443029096,"@id":"TouchTargetingRankForRect"}
 {"/rva":225632,"/size":32,"/vaddr":6442676576,"@id":"ZwGdiEngDeleteSurface"}
 {"/rva":236992,"/size":32,"/vaddr":6442687936,"@id":"ZwUserMNDragOver"}
 {"/rva":214080,"/size":32,"/vaddr":6442665024,"@id":"ZwUserShowWindowAsync"}

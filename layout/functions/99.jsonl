@@ -8,11 +8,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":181604,"/size":120,"@id":"MDIRedrawFrame"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214208,"/size":32,"@id":"NtBindCompositionSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209120,"/size":32,"@id":"NtGdiGetTextFaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529932,"/size":388,"@id":"ReaderMouseMove"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529916,"/size":388,"@id":"ReaderMouseMove"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150416,"/size":160,"@id":"SetPropW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54896,"/size":176,"@id":"SetWindowLongW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523664,"/size":460,"@id":"StringCbPrintfExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523648,"/size":460,"@id":"StringCbPrintfExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86692,"/size":76,"@id":"_GetDlgItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148288,"/size":124,"@id":"__fnDWORDOPTINLPMSG"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527968,"/size":80,"@id":"fnTOUCH"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527952,"/size":80,"@id":"fnTOUCH"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328568,"/size":72,"@id":"xxxBNSetCapture"}

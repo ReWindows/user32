@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":234400,"/size":32,"@id":"NtUserGetImeInfoEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236768,"/size":32,"@id":"NtUserLinkDpiCursor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190960,"/size":16,"@id":"RealMDIRedrawFrame"}
-{"/cfg_edges":[],"/instructions":[],"/rva":489232,"/size":1296,"@id":"xxxDlgDirListHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489216,"/size":1296,"@id":"xxxDlgDirListHelper"}

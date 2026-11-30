@@ -4,9 +4,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":344816,"/size":64,"@id":"GetPointerFramePenInfoHistory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458800,"/size":92,"@id":"GetRawInputBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341728,"/size":60,"@id":"GetWindowModuleFileNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550816,"/size":84,"@id":"GetWindowWord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473752,"/size":372,"@id":"ISelFromPt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474244,"/size":68,"@id":"LBGetDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550800,"/size":84,"@id":"GetWindowWord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473736,"/size":372,"@id":"ISelFromPt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474228,"/size":68,"@id":"LBGetDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456636,"/size":280,"@id":"MLCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220224,"/size":32,"@id":"NtGdiDdDDIGetSharedResourceAdapterLuid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222944,"/size":32,"@id":"NtGdiDdDDIWaitForSynchronizationObject"}

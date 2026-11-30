@@ -2,8 +2,8 @@
 {"/rva":117440,"/size":624,"/vaddr":6442568384,"@id":"CalcWakeMask"}
 {"/rva":183584,"/size":36,"/vaddr":6442634528,"@id":"DefFrameProcW"}
 {"/rva":609960,"/size":0,"/vaddr":6443060904,"@id":"DefaultHotKeyTableK"}
-{"/rva":488096,"/size":240,"/vaddr":6442939040,"@id":"DlgDirListA"}
-{"/rva":580572,"/size":104,"/vaddr":6443031516,"@id":"EdpContextBuildEdpEnterpriseContext"}
+{"/rva":488080,"/size":240,"/vaddr":6442939024,"@id":"DlgDirListA"}
+{"/rva":580556,"/size":104,"/vaddr":6443031500,"@id":"EdpContextBuildEdpEnterpriseContext"}
 {"/rva":215776,"/size":0,"/vaddr":6442666720,"@id":"NtDCompositionSetResourceBufferProperty"}
 {"/rva":218848,"/size":0,"/vaddr":6442669792,"@id":"NtGdiDdDDICreateContextVirtual"}
 {"/rva":223008,"/size":0,"/vaddr":6442673952,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromGpu"}

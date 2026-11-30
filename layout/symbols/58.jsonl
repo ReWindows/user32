@@ -1,12 +1,12 @@
-{"/rva":528304,"/size":112,"/vaddr":6442979248,"@id":"CharToOemW"}
+{"/rva":528288,"/size":112,"/vaddr":6442979232,"@id":"CharToOemW"}
 {"/rva":349696,"/size":368,"/vaddr":6442800640,"@id":"ComboBoxWndProcA"}
 {"/rva":36032,"/size":172,"/vaddr":6442486976,"@id":"CopyBmp"}
 {"/rva":459812,"/size":392,"/vaddr":6442910756,"@id":"CopyDDEData"}
 {"/rva":381424,"/size":416,"/vaddr":6442832368,"@id":"DrawTextExA"}
 {"/rva":402664,"/size":712,"/vaddr":6442853608,"@id":"EcImeRequestHandler"}
 {"/rva":175360,"/size":16,"/vaddr":6442626304,"@id":"EnablePerMonitorMenuScaling"}
-{"/rva":559328,"/size":160,"/vaddr":6443010272,"@id":"GetClipboardFormatNameA"}
-{"/procedure_size":746,"/rva":584192,"/size":746,"/vaddr":6443035136,"@id":"GetProcessAppIdAttributeValue"}
+{"/rva":559312,"/size":160,"/vaddr":6443010256,"@id":"GetClipboardFormatNameA"}
+{"/procedure_size":746,"/rva":584176,"/size":746,"/vaddr":6443035120,"@id":"GetProcessAppIdAttributeValue"}
 {"/rva":217728,"/size":0,"/vaddr":6442668672,"@id":"NtGdiD3dValidateTextureStageState"}
 {"/rva":224768,"/size":0,"/vaddr":6442675712,"@id":"NtGdiDvpGetVideoPortLine"}
 {"/rva":206528,"/size":0,"/vaddr":6442657472,"@id":"NtGdiExtSelectClipRgn"}
@@ -15,7 +15,7 @@
 {"/rva":235008,"/size":0,"/vaddr":6442685952,"@id":"NtUserGetPointerInputTransform"}
 {"/rva":235360,"/size":0,"/vaddr":6442686304,"@id":"NtUserGetRawPointerDeviceData"}
 {"/rva":173536,"/size":44,"/vaddr":6442624480,"@id":"OpenClipboard"}
-{"/procedure_size":126,"/rva":524416,"/size":126,"/vaddr":6442975360,"@id":"StringVPrintfWorkerW"}
+{"/procedure_size":126,"/rva":524400,"/size":126,"/vaddr":6442975344,"@id":"StringVPrintfWorkerW"}
 {"/rva":340640,"/size":144,"/vaddr":6442791584,"@id":"TranslateAcceleratorA"}
 {"/rva":215968,"/size":32,"/vaddr":6442666912,"@id":"ZwDCompositionSetResourceReferenceArrayProperty"}
 {"/rva":232736,"/size":32,"/vaddr":6442683680,"@id":"ZwUserDisableImmersiveOwner"}

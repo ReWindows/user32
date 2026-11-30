@@ -2,7 +2,7 @@
 {"/rva":399104,"/size":340,"/vaddr":6442850048,"@id":"ECResultStrHandler"}
 {"/rva":42128,"/size":528,"/vaddr":6442493072,"@id":"GetClassInfoExW"}
 {"/rva":153040,"/size":48,"/vaddr":6442603984,"@id":"GetLastInputInfo"}
-{"/rva":561440,"/size":80,"/vaddr":6443012384,"@id":"IMPSetIMEA"}
+{"/rva":561424,"/size":80,"/vaddr":6443012368,"@id":"IMPSetIMEA"}
 {"/rva":338944,"/size":32,"/vaddr":6442789888,"@id":"MessageBeep"}
 {"/rva":217856,"/size":0,"/vaddr":6442668800,"@id":"NtGdiDDCCIGetVCPFeature"}
 {"/rva":225568,"/size":0,"/vaddr":6442676512,"@id":"NtGdiEngDeletePalette"}
@@ -13,7 +13,7 @@
 {"/rva":229888,"/size":0,"/vaddr":6442680832,"@id":"NtGdiSetOPMSigningKeyAndSequenceNumbers"}
 {"/rva":233632,"/size":0,"/vaddr":6442684576,"@id":"NtUserGetAppImeLevel"}
 {"/rva":211840,"/size":0,"/vaddr":6442662784,"@id":"NtUserGetWindowPlacement"}
-{"/rva":587524,"/size":496,"/vaddr":6443038468,"@id":"QueryAttributes"}
+{"/rva":587508,"/size":496,"/vaddr":6443038452,"@id":"QueryAttributes"}
 {"/rva":240896,"/size":0,"/vaddr":6442691840,"@id":"UpdateWindowTransform"}
 {"/rva":219520,"/size":32,"/vaddr":6442670464,"@id":"ZwGdiDdDDIEnumAdapters2"}
 {"/rva":210176,"/size":32,"/vaddr":6442661120,"@id":"ZwGdiDdDeleteSurfaceObject"}

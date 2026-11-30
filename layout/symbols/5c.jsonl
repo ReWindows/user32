@@ -1,4 +1,4 @@
-{"/rva":586376,"/size":168,"/vaddr":6443037320,"@id":"CopyEnterpriseIds"}
+{"/rva":586360,"/size":168,"/vaddr":6443037304,"@id":"CopyEnterpriseIds"}
 {"/rva":346288,"/size":48,"/vaddr":6442797232,"@id":"CreateIconFromResource"}
 {"/rva":233280,"/size":0,"/vaddr":6442684224,"@id":"DwmKernelStartup"}
 {"/rva":418368,"/size":3312,"/vaddr":6442869312,"@id":"EditWndProc"}

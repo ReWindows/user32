@@ -14,6 +14,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":239360,"/size":32,"@id":"NtUserSetMenuContextHelpId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169712,"/size":272,"@id":"RegisterMessagePumpHook"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186400,"/size":60,"@id":"SendMessageTimeoutA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523468,"/size":196,"@id":"StartTaskModalDialog"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523452,"/size":196,"@id":"StartTaskModalDialog"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376800,"/size":128,"@id":"__fnHkINLPDEBUGHOOKSTRUCT"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360056,"/size":116,"@id":"xxxCBMessageItemHandler"}

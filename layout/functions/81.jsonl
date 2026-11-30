@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":505968,"/size":128,"@id":"DrawMenuBarTemp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505952,"/size":128,"@id":"DrawMenuBarTemp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187968,"/size":304,"@id":"EndDialog"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211840,"/size":32,"@id":"GetWindowPlacement"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218368,"/size":32,"@id":"NtGdiDdDDIAcquireSwapChain"}
@@ -6,5 +6,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":226816,"/size":32,"@id":"NtGdiGetCertificateSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172640,"/size":128,"@id":"SetWindowStationUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154396,"/size":100,"@id":"UninitializeUMHandleList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561760,"/size":80,"@id":"WINNLSEnableIME"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561744,"/size":80,"@id":"WINNLSEnableIME"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375056,"/size":128,"@id":"__ClientCharToWchar"}

@@ -2,7 +2,7 @@
 {"/rva":601384,"/size":0,"/vaddr":6443052328,"@id":"??_C@_0L@JGAMEFKO@ImmLockIMC?$AA@"}
 {"/rva":604016,"/size":0,"/vaddr":6443054960,"@id":"??_C@_1IC@GFMMHGDL@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAN?$AAT?$AA?2?$AAC?$AAu@"}
 {"/rva":171808,"/size":16,"/vaddr":6442622752,"@id":"CharLowerWStub"}
-{"/rva":488336,"/size":96,"/vaddr":6442939280,"@id":"DlgDirListW"}
+{"/rva":488320,"/size":96,"/vaddr":6442939264,"@id":"DlgDirListW"}
 {"/rva":122288,"/size":3520,"/vaddr":6442573232,"@id":"DrawTextExWorker"}
 {"/rva":345328,"/size":80,"/vaddr":6442796272,"@id":"GetPointerTouchInfoHistory"}
 {"/rva":214112,"/size":0,"/vaddr":6442665056,"@id":"NtGdiCreateColorSpace"}
@@ -12,7 +12,7 @@
 {"/rva":210624,"/size":0,"/vaddr":6442661568,"@id":"NtGdiSetPixel"}
 {"/rva":233248,"/size":0,"/vaddr":6442684192,"@id":"NtUserDwmKernelShutdown"}
 {"/rva":234592,"/size":0,"/vaddr":6442685536,"@id":"NtUserGetListBoxInfo"}
-{"/rva":25940,"/size":100,"/vaddr":6442476884,"@id":"ReadFilePtrCopy"}
+{"/rva":25944,"/size":100,"/vaddr":6442476888,"@id":"ReadFilePtrCopy"}
 {"/rva":227584,"/size":32,"/vaddr":6442678528,"@id":"ZwGdiGetLinkedUFIs"}
 {"/rva":208480,"/size":32,"/vaddr":6442659424,"@id":"ZwUserGetObjectInformation"}
 {"/rva":240256,"/size":32,"/vaddr":6442691200,"@id":"ZwUserSlicerControl"}

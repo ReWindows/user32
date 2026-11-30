@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":188720,"/size":224,"@id":"CreateCursor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188944,"/size":432,"@id":"CreateIcoCurIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581864,"/size":144,"@id":"EdpContextGetSourceAppIdForClipboard"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516096,"/size":400,"@id":"MB_UpdateDlgItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581848,"/size":144,"@id":"EdpContextGetSourceAppIdForClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516080,"/size":400,"@id":"MB_UpdateDlgItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215392,"/size":32,"@id":"NtDCompositionRegisterThumbnailVisual"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215904,"/size":32,"@id":"NtDCompositionSetResourceHandleProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216192,"/size":32,"@id":"NtDCompositionTelemetryAnimationScenarioUnreference"}

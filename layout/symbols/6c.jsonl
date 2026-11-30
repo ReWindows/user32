@@ -11,7 +11,7 @@
 {"/rva":218112,"/size":0,"/vaddr":6442669056,"@id":"NtGdiDdColorControl"}
 {"/rva":205952,"/size":0,"/vaddr":6442656896,"@id":"NtUserBuildHwndList"}
 {"/rva":239328,"/size":0,"/vaddr":6442690272,"@id":"NtUserSetMenu"}
-{"/rva":560032,"/size":144,"/vaddr":6443010976,"@id":"RemovePropA"}
+{"/rva":560016,"/size":144,"/vaddr":6443010960,"@id":"RemovePropA"}
 {"/rva":463416,"/size":104,"/vaddr":6442914360,"@id":"SendWinHelpMessage"}
 {"/rva":88768,"/size":16,"/vaddr":6442539712,"@id":"SetWindowLongPtrW"}
 {"/rva":221248,"/size":32,"/vaddr":6442672192,"@id":"ZwGdiDdDDIOutputDuplReleaseFrame"}

@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":371280,"/size":272,"@id":"DdeDisconnectList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10512,"/size":32,"@id":"GetClipboardFormatNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130752,"/size":128,"@id":"InsertMenuW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":531664,"/size":416,"@id":"IsSETEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497900,"/size":236,"@id":"MDIActivateDlgProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531648,"/size":416,"@id":"IsSETEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497884,"/size":236,"@id":"MDIActivateDlgProcWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205312,"/size":32,"@id":"NtGdiBitBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":221824,"/size":32,"@id":"NtGdiDdDDIReleaseKeyedMutex2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":240896,"/size":32,"@id":"NtUserUpdateWindowTransform"}

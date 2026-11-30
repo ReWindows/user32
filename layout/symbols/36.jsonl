@@ -1,5 +1,5 @@
 {"/rva":602928,"/size":0,"/vaddr":6443053872,"@id":"??_C@_1BI@CMEFKPBA@?$AAS?$AAu?$AAb?$AAs?$AAt?$AAi?$AAt?$AAu?$AAt?$AAe?$AAs?$AA?$AA@"}
-{"/rva":498988,"/size":744,"/vaddr":6442949932,"@id":"ArrangeWindows"}
+{"/rva":498972,"/size":744,"/vaddr":6442949916,"@id":"ArrangeWindows"}
 {"/rva":112616,"/size":220,"/vaddr":6442563560,"@id":"CliGetPreloadKeyboardLayouts"}
 {"/rva":166060,"/size":116,"/vaddr":6442617004,"@id":"FreeLookasideEntry"}
 {"/rva":336524,"/size":116,"/vaddr":6442787468,"@id":"GetClipboardCodePage"}

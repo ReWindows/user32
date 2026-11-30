@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":159404,"/size":132,"@id":"AllocLookasideEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9328,"/size":64,"@id":"CheckDlgButton"}
-{"/cfg_edges":[],"/instructions":[],"/rva":583576,"/size":156,"@id":"InitializeLocalizedStrings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583560,"/size":156,"@id":"InitializeLocalizedStrings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216096,"/size":32,"@id":"NtDCompositionSynchronize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209024,"/size":32,"@id":"NtGdiDdBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218944,"/size":32,"@id":"NtGdiDdDDICreateKeyedMutex"}

@@ -1,6 +1,6 @@
 {"/rva":603728,"/size":0,"/vaddr":6443054672,"@id":"??_C@_1JE@KLMCAJI@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo@"}
 {"/rva":663023,"/size":0,"/vaddr":6443113967,"@id":"DefWindowProcW#1"}
-{"/rva":586544,"/size":228,"/vaddr":6443037488,"@id":"GetEnterpriseContext"}
+{"/rva":586528,"/size":228,"/vaddr":6443037472,"@id":"GetEnterpriseContext"}
 {"/rva":337520,"/size":16,"/vaddr":6442788464,"@id":"GetWinStationInfo"}
 {"/rva":79504,"/size":512,"/vaddr":6442530448,"@id":"GetWindowFrameMetricInternal"}
 {"/rva":219520,"/size":0,"/vaddr":6442670464,"@id":"NtGdiDdDDIEnumAdapters2"}

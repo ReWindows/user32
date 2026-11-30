@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":204144,"/size":16,"@id":"GetCharABCWidthsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154320,"/size":76,"@id":"GetKeyboardLayout"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132224,"/size":240,"@id":"GetMenuItemInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561896,"/size":212,"@id":"GetSystemModulePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561880,"/size":212,"@id":"GetSystemModulePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":219552,"/size":32,"@id":"NtGdiDdDDIEscape"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227744,"/size":32,"@id":"NtGdiGetOPMRandomNumber"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206112,"/size":32,"@id":"NtUserCallHwndLock"}

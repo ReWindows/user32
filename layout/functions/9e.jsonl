@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":80016,"/size":96,"@id":"GetAppCompatFlags2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55920,"/size":112,"@id":"ImeWndProcW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236224,"/size":32,"@id":"InitializePointerDeviceInjection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464880,"/size":4036,"@id":"ListBoxWndProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464864,"/size":4036,"@id":"ListBoxWndProcWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217920,"/size":32,"@id":"NtGdiDDCCISetVCPFeature"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220096,"/size":32,"@id":"NtGdiDdDDIGetRuntimeData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222048,"/size":32,"@id":"NtGdiDdDDISetContextSchedulingPriority"}

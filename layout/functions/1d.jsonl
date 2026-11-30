@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":108128,"/size":56,"@id":"CloseKeyboardLayoutFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":584068,"/size":124,"@id":"EdpContextGetProcessUniqueAppIdAttributeValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584052,"/size":124,"@id":"EdpContextGetProcessUniqueAppIdAttributeValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342080,"/size":160,"@id":"GetMenuInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204128,"/size":16,"@id":"GetTextExtentPointW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558112,"/size":128,"@id":"ModifyMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558096,"/size":128,"@id":"ModifyMenuA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208160,"/size":32,"@id":"NtGdiDrawStream"}
 {"/cfg_edges":[],"/instructions":[],"/rva":228320,"/size":32,"@id":"NtGdiHT_Get8BPPFormatPalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190928,"/size":32,"@id":"RegisterSystemThread"}
@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":179076,"/size":76,"@id":"_GetMenuState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204582,"/size":14,"@id":"__C_specific_handler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359836,"/size":220,"@id":"xxxCBKillFocusHelper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481772,"/size":472,"@id":"xxxLBoxCtlHScroll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481756,"/size":472,"@id":"xxxLBoxCtlHScroll"}

@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":175360,"/size":16,"@id":"#ordinal2702"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197252,"/size":124,"@id":"AppendReason"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194608,"/size":16,"@id":"CharLowerBuffW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537484,"/size":148,"@id":"ClStartRequest"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26904,"/size":312,"@id":"CreateDpiCursors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":582008,"/size":112,"@id":"EdpContextIsAccessExplicitlyAllowedForContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537468,"/size":148,"@id":"ClStartRequest"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26908,"/size":308,"@id":"CreateDpiCursors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581992,"/size":112,"@id":"EdpContextIsAccessExplicitlyAllowedForContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233568,"/size":32,"@id":"FlashWindowEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":234944,"/size":32,"@id":"GetPointerFrameArrivalTimes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147700,"/size":220,"@id":"InitClsMenuNameA"}

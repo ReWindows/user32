@@ -3,7 +3,7 @@
 {"/rva":399444,"/size":292,"/vaddr":6442850388,"@id":"ECSetCaretHandler"}
 {"/rva":461792,"/size":332,"/vaddr":6442912736,"@id":"FreeDDEData"}
 {"/rva":87488,"/size":128,"/vaddr":6442538432,"@id":"GetMenu"}
-{"/rva":587124,"/size":400,"/vaddr":6443038068,"@id":"GetPointersOfAttributesValues"}
+{"/rva":587108,"/size":400,"/vaddr":6443038052,"@id":"GetPointersOfAttributesValues"}
 {"/rva":46144,"/size":160,"/vaddr":6442497088,"@id":"InitInstrument"}
 {"/rva":190688,"/size":64,"/vaddr":6442641632,"@id":"LoadBitmapA"}
 {"/rva":236864,"/size":0,"/vaddr":6442687808,"@id":"LockWorkStation"}
@@ -14,7 +14,7 @@
 {"/rva":235136,"/size":0,"/vaddr":6442686080,"@id":"NtUserGetProcessDpiAwareness"}
 {"/rva":239680,"/size":0,"/vaddr":6442690624,"@id":"NtUserSetSystemCursor"}
 {"/rva":240032,"/size":0,"/vaddr":6442690976,"@id":"NtUserSetWindowShowState"}
-{"/rva":497296,"/size":112,"/vaddr":6442948240,"@id":"SetMagnificationDesktopMagnification"}
+{"/rva":497280,"/size":112,"/vaddr":6442948224,"@id":"SetMagnificationDesktopMagnification"}
 {"/rva":190768,"/size":32,"/vaddr":6442641712,"@id":"ShowOwnedPopups"}
 {"/rva":220608,"/size":32,"/vaddr":6442671552,"@id":"ZwGdiDdDDINetDispStopMiracastDisplayDevice"}
 {"/rva":211072,"/size":32,"/vaddr":6442662016,"@id":"ZwGdiRectInRegion"}
@@ -22,4 +22,4 @@
 {"/rva":375600,"/size":96,"/vaddr":6442826544,"@id":"__ClientFindMnemChar"}
 {"/rva":590672,"/size":0,"/vaddr":6443041616,"@id":"__imp_DeleteEnhMetaFile"}
 {"/rva":590752,"/size":0,"/vaddr":6443041696,"@id":"__imp_GdiCreateLocalMetaFilePict"}
-{"/rva":533328,"/size":584,"/vaddr":6442984272,"@id":"xxxSetStaticImage"}
+{"/rva":533312,"/size":584,"/vaddr":6442984256,"@id":"xxxSetStaticImage"}

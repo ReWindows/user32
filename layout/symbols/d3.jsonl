@@ -4,14 +4,14 @@
 {"/rva":101504,"/size":744,"/vaddr":6442552448,"@id":"CreateDlgFont"}
 {"/rva":662981,"/size":0,"/vaddr":6443113925,"@id":"DefWindowProcA#1"}
 {"/rva":194320,"/size":112,"/vaddr":6442645264,"@id":"EdpContextSubscribeEdpIsActiveCache"}
-{"/rva":562308,"/size":884,"/vaddr":6443013252,"@id":"ImeControlHandler"}
+{"/rva":562292,"/size":884,"/vaddr":6443013236,"@id":"ImeControlHandler"}
 {"/rva":30372,"/size":124,"/vaddr":6442481316,"@id":"LookupIconIdFromDirectoryWorker"}
 {"/rva":219168,"/size":0,"/vaddr":6442670112,"@id":"NtGdiDdDDIDestroyAllocation"}
 {"/rva":233376,"/size":0,"/vaddr":6442684320,"@id":"NtUserEnableIAMAccess"}
 {"/rva":235264,"/size":0,"/vaddr":6442686208,"@id":"NtUserGetRawInputData"}
 {"/rva":206240,"/size":0,"/vaddr":6442657184,"@id":"NtUserShowCaret"}
 {"/rva":113408,"/size":64,"/vaddr":6442564352,"@id":"OpenWindowStationW"}
-{"/rva":505340,"/size":308,"/vaddr":6442956284,"@id":"ValidatePositionableWindow"}
+{"/rva":505324,"/size":308,"/vaddr":6442956268,"@id":"ValidatePositionableWindow"}
 {"/rva":214432,"/size":32,"/vaddr":6442665376,"@id":"ZwDCompositionAddVisualChild"}
 {"/rva":215552,"/size":32,"/vaddr":6442666496,"@id":"ZwDCompositionRemoveVisualChild"}
 {"/rva":215872,"/size":32,"/vaddr":6442666816,"@id":"ZwDCompositionSetResourceFloatProperty"}
@@ -20,4 +20,4 @@
 {"/rva":204632,"/size":108,"/vaddr":6442655576,"@id":"__GSHandlerCheckCommon"}
 {"/rva":694232,"/size":0,"/vaddr":6443145176,"@id":"pfnLocalAlloc"}
 {"/rva":602736,"/size":0,"/vaddr":6443053680,"@id":"szKLAttributes"}
-{"/rva":471432,"/size":380,"/vaddr":6442922376,"@id":"xxxLBSetCount"}
+{"/rva":471416,"/size":380,"/vaddr":6442922360,"@id":"xxxLBSetCount"}

@@ -1,5 +1,5 @@
 {"/rva":162576,"/size":48,"/vaddr":6442613520,"@id":"BeginDeferWindowPos"}
-{"/rva":564128,"/size":16,"/vaddr":6443015072,"@id":"CharLowerBuffAStub"}
+{"/rva":564112,"/size":16,"/vaddr":6443015056,"@id":"CharLowerBuffAStub"}
 {"/rva":363472,"/size":124,"/vaddr":6442814416,"@id":"DlgDirSelectComboBoxExW"}
 {"/rva":336176,"/size":64,"/vaddr":6442787120,"@id":"FlashWindow"}
 {"/rva":207424,"/size":0,"/vaddr":6442658368,"@id":"NtUserEnumDisplayMonitors"}

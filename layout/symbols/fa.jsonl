@@ -1,4 +1,4 @@
-{"/rva":508172,"/size":276,"/vaddr":6442959116,"@id":"BltColor"}
+{"/rva":508156,"/size":276,"/vaddr":6442959100,"@id":"BltColor"}
 {"/rva":119952,"/size":352,"/vaddr":6442570896,"@id":"GetPropW"}
 {"/rva":214304,"/size":0,"/vaddr":6442665248,"@id":"NtCreateCompositionInputSink"}
 {"/rva":219488,"/size":0,"/vaddr":6442670432,"@id":"NtGdiDdDDIEnumAdapters"}

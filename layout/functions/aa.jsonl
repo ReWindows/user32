@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":18016,"/size":204,"@id":"__fnOUTSTRING"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203680,"/size":32,"@id":"__imp_load_PowerSettingUnregisterNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204908,"/size":12,"@id":"memcpy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470016,"/size":184,"@id":"xxxLBInitStorage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470000,"/size":184,"@id":"xxxLBInitStorage"}
