@@ -1,5 +1,6 @@
-{"@id":"ChildWindowFromPoint","symbol_ids":["ChildWindowFromPoint","ChildWindowFromPoint_Forwarder"]}
-{"@id":"IsGetCapturePresent","symbol_ids":["IsGetCapturePresent","IsGetDoubleClickTimePresent","IsReleaseCapturePresent","IsSetCapturePresent","IsTrackMouseEventPresent"]}
-{"@id":"RemovePropW","symbol_ids":["RemovePropW","RemovePropW_Forwarder"]}
-{"@id":"__imp_load_DefMDIChildProcW","symbol_ids":["__imp_load_DefMDIChildProcW"]}
-{"@id":"__imp_load_GetQueueStatusReadonly","symbol_ids":["__imp_load_GetQueueStatusReadonly"]}
+{"@id":"?CvtDec@@YAXHPEAPEAG@Z","symbol_ids":["?CvtDec@@YAXHPEAPEAG@Z"]}
+{"@id":"?InternalEnumProps@@YAHPEAUHWND__@@P6AH0PEBGPEAX@Z_JI@Z","symbol_ids":["?InternalEnumProps@@YAHPEAUHWND__@@P6AH0PEBGPEAX@Z_JI@Z"]}
+{"@id":"?SendRegisterMessageToClass@@YAXGIGPEAUHWND__@@H@Z","symbol_ids":["?SendRegisterMessageToClass@@YAXGIGPEAUHWND__@@H@Z"]}
+{"@id":"ChildWindowFromPoint","symbol_ids":["ChildWindowFromPoint"]}
+{"@id":"GetExtendedPointerDeviceProperty","symbol_ids":["GetExtendedPointerDeviceProperty","NtUserGetExtendedPointerDeviceProperty"]}
+{"@id":"RemovePropW","symbol_ids":["RemovePropW"]}

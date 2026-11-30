@@ -1,4 +1,9 @@
-{"@id":"?UserRtlFreeMem@@YAXPEAX@Z","symbol_ids":["?UserRtlFreeMem@@YAXPEAX@Z"]}
-{"@id":"SetProcessDPIAware","symbol_ids":["SetProcessDPIAware","SetProcessDPIAware_Forwarder"]}
-{"@id":"SetProcessDpiAwarenessInternal","symbol_ids":["SetProcessDpiAwarenessInternal","SetProcessDpiAwarenessInternal_Forwarder"]}
-{"@id":"__imp_load_SetFeatureReportResponse","symbol_ids":["__imp_load_SetFeatureReportResponse"]}
+{"@id":"?FillTriangle@@YAHPEAUHDC__@@PEAUtagRECT@@PEAUHBRUSH__@@I@Z","symbol_ids":["?FillTriangle@@YAHPEAUHDC__@@PEAUtagRECT@@PEAUHBRUSH__@@I@Z"]}
+{"@id":"DdeCreateStringHandleA","symbol_ids":["DdeCreateStringHandleA"]}
+{"@id":"EnableScrollBar$fin$0","symbol_ids":["EnableScrollBar$fin$0"]}
+{"@id":"NtUserSetForegroundRedirectionForActivationObject","symbol_ids":["NtUserSetForegroundRedirectionForActivationObject","SetForegroundRedirectionForActivationObject"]}
+{"@id":"NtUserUnregisterHotKey","symbol_ids":["NtUserUnregisterHotKey","UnregisterHotKey"]}
+{"@id":"SetProcessDPIAware","symbol_ids":["SetProcessDPIAware"]}
+{"@id":"SetProcessDpiAwarenessInternal","symbol_ids":["SetProcessDpiAwarenessInternal"]}
+{"@id":"UserClientDllInitialize","symbol_ids":["UserClientDllInitialize"]}
+{"@id":"WPP_SF_qdDdddddddddddd","symbol_ids":["WPP_SF_qdDdddddddddddd"]}

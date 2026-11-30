@@ -1,4 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":60016,"/size":256,"@id":"UpdateWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60272,"/size":272,"@id":"ValidateRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26612,"/size":18,"@id":"__imp_load_GetLayeredWindowAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12476,"/size":139,"@id":"__imp_load_UnregisterHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478192,"/size":16,"@id":"#ordinal2531"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378480,"/size":4720,"@id":"?ComboBoxWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":620856,"/size":132,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_Future@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401720,"/size":195,"@id":"?_GetWindowWord@@YAGPEAUtagWND@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586296,"/size":96,"@id":"ConstrainWindowSIZERECT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306556,"/size":1316,"@id":"GetActiveKeyboardName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347216,"/size":48,"@id":"GetCPD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52940,"/size":328,"@id":"GetMonitorRectForDpiContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29824,"/size":88,"@id":"UpdateWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610540,"/size":132,"@id":"WPP_SF_ddddd"}

@@ -1,5 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":210208,"/size":256,"@id":"IsProcessDPIAware"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29837,"/size":18,"@id":"__imp_load_CreateWindowStationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16211,"/size":18,"@id":"__imp_load_DrawStateA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6794,"/size":18,"@id":"__imp_load_ReuseDDElParam"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25465,"/size":18,"@id":"__imp_load_SetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535532,"/size":44,"@id":"??0last_error_context@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195868,"/size":564,"@id":"?CreateScreenBitmap@@YAPEAUHBITMAP__@@HHIIPEADPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500280,"/size":56,"@id":"?DisconnectConv@@YAXPEAUtagCONV_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581068,"/size":80,"@id":"?FScrollEnabled@@YAHPEAUtagWND@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68048,"/size":112,"@id":"?RealDefWindowProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483712,"/size":496,"@id":"?Scale424@@YAXPEAKPEAEJ1JHHHH1JHHJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610188,"/size":48,"@id":"Feature_GetForegroundWindowInUserMode__private_IsEnabledDeviceUsage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34080,"/size":172,"@id":"IsDialogMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330288,"/size":128,"@id":"IsProcessDPIAware"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477952,"/size":16,"@id":"NtUserReleaseDwmHitTestWaiters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375744,"/size":96,"@id":"__fnSHELLWINDOWMANAGEMENTNOTIFY"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480245,"/size":139,"@id":"__imp_load_I_ScRegisterDeviceNotification"}
