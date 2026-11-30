@@ -1,11 +1,4 @@
-{"@id":"DispatchMessageW","symbol_ids":["DispatchMessageW"]}
-{"@id":"DisplayConfigGetDeviceInfo","symbol_ids":["DisplayConfigGetDeviceInfo"]}
-{"@id":"ECMergeUndoInsertInfo","symbol_ids":["ECMergeUndoInsertInfo"]}
-{"@id":"GetForegroundWindow","symbol_ids":["GetForegroundWindow","NtUserGetForegroundWindow"]}
-{"@id":"GetGUIThreadInfo","symbol_ids":["GetGUIThreadInfo","NtUserGetGUIThreadInfo"]}
-{"@id":"InternalCreateDataHandle","symbol_ids":["InternalCreateDataHandle"]}
-{"@id":"RegisterTouchWindow","symbol_ids":["RegisterTouchWindow"]}
-{"@id":"__ClientCopyDDEOut1","symbol_ids":["__ClientCopyDDEOut1"]}
-{"@id":"__fnINLPUAHDRAWMENU","symbol_ids":["__fnINLPUAHDRAWMENU","__fnINLPUAHINITMENU","__fnINLPUAHNCPAINTMENUPOPUP","__fnINOUTNEXTMENU"]}
-{"@id":"__xxxClientExpandStringW","symbol_ids":["__xxxClientExpandStringW"]}
-{"@id":"xxxInvertLBItem","symbol_ids":["xxxInvertLBItem"]}
+{"@id":"DispatchMessageW","symbol_ids":["DispatchMessageW","DispatchMessageW_Forwarder"]}
+{"@id":"DisplayConfigGetDeviceInfo","symbol_ids":["DisplayConfigGetDeviceInfo","DisplayConfigGetDeviceInfo_Forwarder"]}
+{"@id":"GetForegroundWindow","symbol_ids":["GetForegroundWindow","GetForegroundWindow_Forwarder"]}
+{"@id":"GetGUIThreadInfo","symbol_ids":["GetGUIThreadInfo","GetGUIThreadInfo_Forwarder"]}

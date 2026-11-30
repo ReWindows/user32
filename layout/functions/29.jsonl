@@ -1,6 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":211520,"/size":16,"@id":"CalculatePopupWindowPosition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134856,"/size":212,"@id":"DT_DrawStr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588604,"/size":132,"@id":"DeleteLinkCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199344,"/size":16,"@id":"IsCharAlphaNumericW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608528,"/size":48,"@id":"LoadKeyboardLayoutEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172640,"/size":64,"@id":"RegisterDeviceNotificationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54800,"/size":16,"@id":"ToAsciiEx#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70240,"/size":32,"@id":"__imp_load_SetClassLongA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71776,"/size":32,"@id":"__imp_load_SetThreadDesktop"}

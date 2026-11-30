@@ -1,3 +1,4 @@
-{"@id":"ChildWindowFromPoint","symbol_ids":["ChildWindowFromPoint"]}
-{"@id":"IsPushButton","symbol_ids":["IsPushButton"]}
-{"@id":"RemovePropW","symbol_ids":["RemovePropW"]}
+{"@id":"ChildWindowFromPoint","symbol_ids":["ChildWindowFromPoint","GetMenu","SendMessageTimeoutA"]}
+{"@id":"CreateDesktopW#1","symbol_ids":["CreateDesktopW"]}
+{"@id":"IsGetCapturePresent","symbol_ids":["IsGetCapturePresent","IsGetDoubleClickTimePresent","IsReleaseCapturePresent","IsSetCapturePresent","IsTrackMouseEventPresent"]}
+{"@id":"RemovePropW","symbol_ids":["RemovePropW","RemovePropW_Forwarder"]}

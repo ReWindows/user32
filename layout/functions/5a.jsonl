@@ -1,7 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":169488,"/size":32,"@id":"GetMessageTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359680,"/size":64,"@id":"GetPointerFrameInfoHistory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413888,"/size":312,"@id":"ProcessSyncDDEMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180800,"/size":20,"@id":"SetCaretBlinkTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351652,"/size":192,"@id":"SetEnableState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609732,"/size":100,"@id":"StringCbCatNW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346380,"/size":96,"@id":"xxxBNGetDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57728,"/size":16,"@id":"DispatchMessageA#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21136,"/size":48,"@id":"GetMessageTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9296,"/size":64,"@id":"SetCaretBlinkTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68304,"/size":32,"@id":"__imp_load_GetAncestor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61648,"/size":32,"@id":"__imp_load_ReleaseDwmHitTestWaiters"}

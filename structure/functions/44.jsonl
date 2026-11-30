@@ -1,4 +1,3 @@
-{"@id":"DlgDirListW","symbol_ids":["DlgDirListW"]}
-{"@id":"DrawTextExWorker","symbol_ids":["DrawTextExWorker"]}
-{"@id":"GetPointerTouchInfoHistory","symbol_ids":["GetPointerTouchInfoHistory"]}
-{"@id":"ReadFilePtrCopy","symbol_ids":["ReadFilePtrCopy"]}
+{"@id":"__imp_load_EvaluateProximityToPolygon","symbol_ids":["__imp_load_EvaluateProximityToPolygon"]}
+{"@id":"__imp_load_GetLastInputInfo","symbol_ids":["__imp_load_GetLastInputInfo"]}
+{"@id":"__imp_load_TrackMouseEvent","symbol_ids":["__imp_load_TrackMouseEvent"]}

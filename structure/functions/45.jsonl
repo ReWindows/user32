@@ -1,9 +1,6 @@
-{"@id":"AdjustWindowRectExForDpi","symbol_ids":["AdjustWindowRectExForDpi"]}
-{"@id":"CreateSystemThreads","symbol_ids":["CreateSystemThreads"]}
-{"@id":"ImeWndCreateHandler","symbol_ids":["ImeWndCreateHandler"]}
-{"@id":"LoadIcoCur","symbol_ids":["LoadIcoCur"]}
-{"@id":"NtUserSetShellWindowEx","symbol_ids":["NtUserSetShellWindowEx","SetShellWindowEx"]}
-{"@id":"NtUserWaitForRedirectionStartComplete","symbol_ids":["NtUserWaitForRedirectionStartComplete","WaitForRedirectionStartComplete"]}
-{"@id":"TranslateAccelerator","symbol_ids":["TranslateAccelerator","TranslateAcceleratorA"]}
-{"@id":"__tailMerge_api_ms_win_service_private_l1_1_1_dll","symbol_ids":["__tailMerge_api_ms_win_service_private_l1_1_1_dll"]}
-{"@id":"__xxxClientCallDelegateThread","symbol_ids":["__xxxClientCallDelegateThread"]}
+{"@id":"GetAsyncKeyState#1","symbol_ids":["GetAsyncKeyState"]}
+{"@id":"GetGestureConfig#1","symbol_ids":["GetGestureConfig"]}
+{"@id":"IntersectRect#1","symbol_ids":["IntersectRect"]}
+{"@id":"SetClassLongPtrW#1","symbol_ids":["SetClassLongPtrW"]}
+{"@id":"__imp_load_DeleteMenu","symbol_ids":["__imp_load_DeleteMenu"]}
+{"@id":"__imp_load_SetClipboardData","symbol_ids":["__imp_load_SetClipboardData"]}

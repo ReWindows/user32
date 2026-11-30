@@ -1,7 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":324120,"/size":620,"@id":"CliSaveImeHotKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172288,"/size":160,"@id":"CreateWindowInBandEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437808,"/size":140,"@id":"ECLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":593436,"/size":100,"@id":"FChildVisible"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6148,"/size":252,"@id":"PaintRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83748,"/size":80,"@id":"_EndDManipHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502544,"/size":584,"@id":"xxxSetLBScrollParms"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72848,"/size":16,"@id":"DestroyCursor#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48864,"/size":16,"@id":"SetCaretBlinkTime#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75200,"/size":32,"@id":"__imp_load_GetSysColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76352,"/size":32,"@id":"__imp_load_RIMGetDevicePreparsedDataLockfree"}

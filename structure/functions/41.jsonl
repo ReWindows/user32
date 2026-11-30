@@ -1,5 +1,4 @@
-{"@id":"EnumWindowStationsA","symbol_ids":["EnumWindowStationsA"]}
-{"@id":"IsMenu","symbol_ids":["IsMenu"]}
-{"@id":"LBGetSetItemHeightHandler","symbol_ids":["LBGetSetItemHeightHandler"]}
-{"@id":"REBASESHAREDPTR","symbol_ids":["REBASESHAREDPTR"]}
-{"@id":"SetConvContext","symbol_ids":["SetConvContext"]}
+{"@id":"?MBToWCSEx@@YAHGPEBDHPEAPEAGHH@Z","symbol_ids":["?MBToWCSEx@@YAHGPEBDHPEAPEAGHH@Z"]}
+{"@id":"DrawTextExW#1","symbol_ids":["DrawTextExW"]}
+{"@id":"IsMenu","symbol_ids":["IsMenu","IsMenu_Forwarder"]}
+{"@id":"__tailMerge_ext_ms_win_ntuser_chartranslation_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_ntuser_chartranslation_l1_1_0_dll"]}

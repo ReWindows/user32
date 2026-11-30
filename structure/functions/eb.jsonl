@@ -1,6 +1,3 @@
-{"@id":"CtfLoadThreadLayout","symbol_ids":["CtfLoadThreadLayout"]}
-{"@id":"LBReleaseDC","symbol_ids":["LBReleaseDC"]}
-{"@id":"NtUserUnregisterUserApiHook","symbol_ids":["NtUserUnregisterUserApiHook","UnregisterUserApiHook"]}
-{"@id":"OemToCharBuffW","symbol_ids":["OemToCharBuffW"]}
-{"@id":"SetManipulationInputTarget","symbol_ids":["SetManipulationInputTarget"]}
-{"@id":"ToUnicodeEx","symbol_ids":["ToUnicodeEx"]}
+{"@id":"ToUnicodeEx","symbol_ids":["ToUnicodeEx","ToUnicodeEx_Forwarder"]}
+{"@id":"__imp_load_CheckDlgButton","symbol_ids":["__imp_load_CheckDlgButton"]}
+{"@id":"__imp_load_GetClassInfoExA","symbol_ids":["__imp_load_GetClassInfoExA"]}
