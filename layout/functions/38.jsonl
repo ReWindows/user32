@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":295828,"/size":176,"@id":"?CallNextHookInChain@CLocalHookManager@@SA_JPEAUHHOOK__@@H_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341740,"/size":176,"@id":"?DLURectFromRect@@YA?AUtagRECT@@U1@UtagSIZE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490648,"/size":380,"@id":"?MonitorLink@@YAXPEAUtagCL_INSTANCE_INFO@@HHGGGGHPEAUHCONV__@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191008,"/size":16,"@id":"NtUserShellSetWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297540,"/size":176,"@id":"?CallNextHookInChain@CLocalHookManager@@SA_JPEAUHHOOK__@@H_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342444,"/size":176,"@id":"?DLURectFromRect@@YA?AUtagRECT@@U1@UtagSIZE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490872,"/size":380,"@id":"?MonitorLink@@YAXPEAUtagCL_INSTANCE_INFO@@HHGGGGHPEAUHCONV__@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191136,"/size":16,"@id":"NtUserShellSetWindowPos"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15696,"/size":144,"@id":"SetMenuItemBitmaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347648,"/size":144,"@id":"SetThreadDpiHostingBehavior"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348352,"/size":144,"@id":"SetThreadDpiHostingBehavior"}

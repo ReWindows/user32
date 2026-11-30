@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":521104,"/size":148,"@id":"?CloseTransaction@@YAXPEAUtagCONV_INFO@@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362796,"/size":132,"@id":"?ECInvalidateClient@@YAXPEAUtagED@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355488,"/size":72,"@id":"?EcImeGetDocFeedMax@@YAKPEAUtagED@@PEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193308,"/size":192,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_ConvertDIBIconDBZ@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511952,"/size":208,"@id":"?IsActiveSessionCountLimited@@YA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":439424,"/size":112,"@id":"?TryGetPointer@SemaphoreValue@details_abi@wil@@SAJPEBGPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521344,"/size":148,"@id":"?CloseTransaction@@YAXPEAUtagCONV_INFO@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363500,"/size":132,"@id":"?ECInvalidateClient@@YAXPEAUtagED@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356192,"/size":72,"@id":"?EcImeGetDocFeedMax@@YAKPEAUtagED@@PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194528,"/size":192,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_ConvertDIBIconDBZ@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512192,"/size":208,"@id":"?IsActiveSessionCountLimited@@YA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439648,"/size":112,"@id":"?TryGetPointer@SemaphoreValue@details_abi@wil@@SAJPEBGPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15184,"/size":172,"@id":"?UnInitDManipHook@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323280,"/size":140,"@id":"?xxxCBNcDestroyHandler@@YAXPEAUtagWND@@PEAUtagCBox@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189696,"/size":16,"@id":"NtUserRegisterDManipHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323984,"/size":140,"@id":"?xxxCBNcDestroyHandler@@YAXPEAUtagWND@@PEAUtagCBox@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189824,"/size":16,"@id":"NtUserRegisterDManipHook"}

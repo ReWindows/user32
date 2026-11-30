@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":421344,"/size":128,"@id":"?<lambda_invoker_cdecl>@<lambda_5035b992506f4af81a770c5842624510>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555420,"/size":112,"@id":"??0UserWindowPropMangerClassA@@AEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421568,"/size":128,"@id":"?<lambda_invoker_cdecl>@<lambda_5035b992506f4af81a770c5842624510>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555660,"/size":112,"@id":"??0UserWindowPropMangerClassA@@AEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86844,"/size":87,"@id":"?GetThreadDefCursorSize@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":595552,"/size":436,"@id":"?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595792,"/size":436,"@id":"?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26548,"/size":80,"@id":"?SetFeKeyboardFlags@@YAXGPEAUtagFE_KEYBOARDS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303552,"/size":52,"@id":"?WilApi_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339860,"/size":300,"@id":"?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305264,"/size":52,"@id":"?WilApi_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340564,"/size":300,"@id":"?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z"}

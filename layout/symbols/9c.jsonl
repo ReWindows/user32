@@ -1,14 +1,14 @@
-{"/rva":421344,"/size":128,"/vaddr":6442872288,"@id":"?<lambda_invoker_cdecl>@<lambda_5035b992506f4af81a770c5842624510>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
-{"/rva":555420,"/size":0,"/vaddr":6443006364,"@id":"??0UserWindowPropMangerClassA@@AEAA@XZ"}
+{"/rva":421568,"/size":128,"/vaddr":6442872512,"@id":"?<lambda_invoker_cdecl>@<lambda_5035b992506f4af81a770c5842624510>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
+{"/rva":555660,"/size":0,"/vaddr":6443006604,"@id":"??0UserWindowPropMangerClassA@@AEAA@XZ"}
 {"/rva":634480,"/size":0,"/vaddr":6443085424,"@id":"??_C@_19FKLFLPMF@?$AAt?$AAr?$AAu?$AAe@"}
 {"/rva":86844,"/size":0,"/vaddr":6442537788,"@id":"?GetThreadDefCursorSize@@YAHXZ"}
-{"/rva":595552,"/size":436,"/vaddr":6443046496,"@id":"?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z"}
+{"/rva":595792,"/size":436,"/vaddr":6443046736,"@id":"?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z"}
 {"/rva":26548,"/size":80,"/vaddr":6442477492,"@id":"?SetFeKeyboardFlags@@YAXGPEAUtagFE_KEYBOARDS@@@Z"}
-{"/rva":303552,"/size":52,"/vaddr":6442754496,"@id":"?WilApi_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
-{"/rva":339860,"/size":300,"/vaddr":6442790804,"@id":"?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z"}
+{"/rva":305264,"/size":52,"/vaddr":6442756208,"@id":"?WilApi_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
+{"/rva":340564,"/size":300,"/vaddr":6442791508,"@id":"?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z"}
 {"/procedure_size":85,"/rva":80548,"/size":85,"/vaddr":6442531492,"@id":"CreateIcoCur"}
 {"/procedure_size":221,"/rva":114768,"/size":221,"/vaddr":6442565712,"@id":"ImeBroadCastMsg"}
-{"/rva":189680,"/size":16,"/vaddr":6442640624,"@id":"RegisterBSDRWindow"}
+{"/rva":189808,"/size":16,"/vaddr":6442640752,"@id":"RegisterBSDRWindow"}
 {"/rva":615048,"/size":0,"/vaddr":6443065992,"@id":"__imp_DisableThreadLibraryCalls"}
 {"/rva":614216,"/size":0,"/vaddr":6443065160,"@id":"__imp_GetWindowExtEx"}
 {"/rva":614936,"/size":0,"/vaddr":6443065880,"@id":"__imp_GlobalFlags"}
@@ -17,4 +17,4 @@
 {"/rva":621504,"/size":0,"/vaddr":6443072448,"@id":"__imp_NtUserGetPointerDeviceInputSpace"}
 {"/rva":620192,"/size":0,"/vaddr":6443071136,"@id":"__imp_NtUserSetFeatureReportResponse"}
 {"/rva":617216,"/size":0,"/vaddr":6443068160,"@id":"__imp_NtUserUpdatePerUserSystemParameters"}
-{"/rva":443100,"/size":0,"/vaddr":6442894044,"@id":"_tlgDefineProvider_annotation__Tlgg_hInputTraceProviderProv"}
+{"/rva":443324,"/size":0,"/vaddr":6442894268,"@id":"_tlgDefineProvider_annotation__Tlgg_hInputTraceProviderProv"}
