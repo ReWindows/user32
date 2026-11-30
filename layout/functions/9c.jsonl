@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":71152,"/size":560,"@id":"AdjustWindowRectExInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313200,"/size":64,"@id":"AreTimerProcExceptionsSuppressed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29260,"/size":80,"@id":"CreateIcoCur"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83904,"/size":272,"@id":"ImeBroadCastMsg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207984,"/size":16,"@id":"NtGdiGetCertificate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208640,"/size":16,"@id":"NtGdiGetTextExtentExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519344,"/size":460,"@id":"SvStartAdviseUpdate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":327340,"/size":92,"@id":"TransferTouchInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71312,"/size":560,"@id":"AdjustWindowRectExInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312864,"/size":64,"@id":"AreTimerProcExceptionsSuppressed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29360,"/size":80,"@id":"CreateIcoCur"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84064,"/size":272,"@id":"ImeBroadCastMsg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208096,"/size":16,"@id":"NtGdiGetCertificate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208752,"/size":16,"@id":"NtGdiGetTextExtentExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519184,"/size":460,"@id":"SvStartAdviseUpdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327052,"/size":92,"@id":"TransferTouchInput"}

@@ -10,6 +10,5 @@
 {"@id":"SkipIDorString","symbol_ids":["SkipIDorString"]}
 {"@id":"StringCchCopyNW","symbol_ids":["StringCchCopyNW"]}
 {"@id":"UserCallWinProc","symbol_ids":["UserCallWinProc"]}
-{"@id":"_GetWindowCallbackFromHWND","symbol_ids":["_GetWindowCallbackFromHWND"]}
 {"@id":"xxxInitActivateDlg","symbol_ids":["xxxInitActivateDlg"]}
 {"@id":"xxxLBInvalidateRect","symbol_ids":["xxxLBInvalidateRect"]}

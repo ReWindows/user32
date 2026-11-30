@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":546804,"/size":1580,"@id":"DrawDiagonalLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546612,"/size":1580,"@id":"DrawDiagonalLine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9200,"/size":112,"@id":"GetUpdateRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556476,"/size":96,"@id":"MapClientNeuterToClientPfn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199280,"/size":16,"@id":"NtGdiGetDIBitsInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209200,"/size":16,"@id":"NtGdiRoundRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137456,"/size":128,"@id":"RegisterClassA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37104,"/size":48,"@id":"RegisterClassExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159680,"/size":208,"@id":"UnregisterMessagePumpHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149552,"/size":16,"@id":"WindowFromDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556284,"/size":96,"@id":"MapClientNeuterToClientPfn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199392,"/size":16,"@id":"NtGdiGetDIBitsInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209312,"/size":16,"@id":"NtGdiRoundRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137328,"/size":128,"@id":"RegisterClassA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37264,"/size":48,"@id":"RegisterClassExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159792,"/size":208,"@id":"UnregisterMessagePumpHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149424,"/size":16,"@id":"WindowFromDC"}

@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":439568,"/size":96,"@id":"DdeUnaccessData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474432,"/size":224,"@id":"GetMagnificationDesktopColorEffect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315120,"/size":64,"@id":"GetUserObjectSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210112,"/size":16,"@id":"NtQueryCompositionSurfaceStatistics"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213248,"/size":16,"@id":"NtUserPaintMonitor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439280,"/size":96,"@id":"DdeUnaccessData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474240,"/size":224,"@id":"GetMagnificationDesktopColorEffect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314784,"/size":64,"@id":"GetUserObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210224,"/size":16,"@id":"NtQueryCompositionSurfaceStatistics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213360,"/size":16,"@id":"NtUserPaintMonitor"}
