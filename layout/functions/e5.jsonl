@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":66640,"/size":96,"@id":"AdjustWindowRectEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478496,"/size":3376,"@id":"AnimateWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169780,"/size":92,"@id":"ExitWindowsWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304388,"/size":348,"@id":"ForwardGestureMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144672,"/size":96,"@id":"__fnINOUTLPPOINT5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66736,"/size":96,"@id":"AdjustWindowRectEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478688,"/size":3376,"@id":"AnimateWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169892,"/size":92,"@id":"ExitWindowsWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304564,"/size":348,"@id":"ForwardGestureMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144784,"/size":96,"@id":"__fnINOUTLPPOINT5"}

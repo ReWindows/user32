@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":493760,"/size":32,"@id":"#ordinal2584"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493952,"/size":32,"@id":"#ordinal2584"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20512,"/size":268,"@id":"DT_GetExtentMinusPrefixes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454920,"/size":324,"@id":"MonitorLink"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216400,"/size":16,"@id":"NtUserUndelegateInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144080,"/size":16,"@id":"RealEnableScrollBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455112,"/size":324,"@id":"MonitorLink"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216528,"/size":16,"@id":"NtUserUndelegateInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144192,"/size":16,"@id":"RealEnableScrollBar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22256,"/size":768,"@id":"xxxStaticPaint"}

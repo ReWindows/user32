@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":114504,"/size":200,"@id":"BitBltSysBmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107396,"/size":604,"@id":"ConvertDIBBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500480,"/size":16,"@id":"DispatchLocalSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213232,"/size":16,"@id":"GetAncestor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173920,"/size":32,"@id":"LoadLocalFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":92896,"/size":128,"@id":"RegisterClassW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497728,"/size":16,"@id":"SetUserObjectInformationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433396,"/size":56,"@id":"xxxNotifyOwner"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114616,"/size":200,"@id":"BitBltSysBmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107508,"/size":604,"@id":"ConvertDIBBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500672,"/size":16,"@id":"DispatchLocalSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213360,"/size":16,"@id":"GetAncestor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174048,"/size":32,"@id":"LoadLocalFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93008,"/size":128,"@id":"RegisterClassW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497920,"/size":16,"@id":"SetUserObjectInformationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433572,"/size":56,"@id":"xxxNotifyOwner"}
