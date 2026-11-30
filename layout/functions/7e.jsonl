@@ -1,3 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":101072,"/size":256,"@id":"CloseClipboard"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106960,"/size":272,"@id":"GetClipboardFormatNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86336,"/size":304,"@id":"InsertMenuW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611836,"/size":36,"@id":"??_V_SHAREDPROP@@SAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188036,"/size":912,"@id":"?ConvertDIBBitmap@@YAPEAUHBITMAP__@@PEFAUtagBITMAPINFOHEADER@@KKKIPEAU2@PEAPEAU2@PEAPEADPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386900,"/size":650,"@id":"?DrawBox@@YAHPEAUHDC__@@PEAUtagRECT@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257440,"/size":134,"@id":"?ECGetBrush@@YAPEAUHBRUSH__@@PEAUtagED@@PEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577832,"/size":340,"@id":"?EnterReaderMode@@YAHPEAUtagREADERMODE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96108,"/size":84,"@id":"?ImeMarkUsedContext@@YAXPEAUHWND__@@PEAUHIMC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579952,"/size":256,"@id":"?RealEnableScrollBar@@YAHPEAUHWND__@@II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334504,"/size":384,"@id":"?xxxChildResize@@YAXPEAUtagWND@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":392320,"/size":32,"@id":"CloseClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498768,"/size":288,"@id":"DdeDisconnectList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371344,"/size":32,"@id":"GetClipboardFormatNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98352,"/size":160,"@id":"InsertMenuW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406912,"/size":216,"@id":"IsSETEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95584,"/size":80,"@id":"PtiCurrent"}

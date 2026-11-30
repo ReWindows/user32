@@ -1,5 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":53168,"/size":288,"@id":"SendDlgItemMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17119,"/size":18,"@id":"__imp_load_ExitWindowsEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25627,"/size":18,"@id":"__imp_load_KillTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20565,"/size":18,"@id":"__imp_load_LockWindowStation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34594,"/size":18,"@id":"__imp_load_RIMGetDevicePropertiesLockfree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434896,"/size":20,"@id":"#ordinal2568"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204944,"/size":48,"@id":"?AdjustQsBits@@YAKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362732,"/size":228,"@id":"?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327256,"/size":83,"@id":"?IsSelected@@YAHPEAUtagLBIV@@HI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":650752,"/size":124,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_09_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588272,"/size":252,"@id":"?SBPosFromPx@Scrollbar@@YAHQEAUtagSBCALC@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436704,"/size":128,"@id":"CreateMDIWindowW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475760,"/size":16,"@id":"NtUserSetMirrorRendering"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356112,"/size":80,"@id":"SendDlgItemMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":623824,"/size":160,"@id":"__ClientCopyDDEIn1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624416,"/size":80,"@id":"__ClientGetDDEHookData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477092,"/size":18,"@id":"__imp_load_PowerWriteACValueIndex"}

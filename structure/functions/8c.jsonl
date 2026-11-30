@@ -1,6 +1,11 @@
-{"@id":"DefRawInputProc","symbol_ids":["DefRawInputProc","DefRawInputProc_Forwarder"]}
-{"@id":"RegisterSuspendResumeNotification","symbol_ids":["RegisterSuspendResumeNotification","RegisterSuspendResumeNotification_Forwarder"]}
-{"@id":"__imp_load_AllowSetForegroundWindow","symbol_ids":["__imp_load_AllowSetForegroundWindow"]}
-{"@id":"__imp_load_CheckRadioButton","symbol_ids":["__imp_load_CheckRadioButton"]}
-{"@id":"__imp_load_EnumDesktopsW","symbol_ids":["__imp_load_EnumDesktopsW"]}
-{"@id":"__imp_load_ScreenToClient","symbol_ids":["__imp_load_ScreenToClient"]}
+{"@id":"#ordinal2553","symbol_ids":["#ordinal2553","ToUnicodeExNonDestructive"]}
+{"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U2@U2@U2@U2@U?$_tlgWrapSz@G@@U3@U3@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@4444AEBU?$_tlgWrapSz@G@@55@Z","symbol_ids":["??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U2@U2@U2@U2@U?$_tlgWrapSz@G@@U3@U3@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@4444AEBU?$_tlgWrapSz@G@@55@Z"]}
+{"@id":"??0heap_buffer@details_abi@wil@@QEAA@$$QEAU012@@Z","symbol_ids":["??0heap_buffer@details_abi@wil@@QEAA@$$QEAU012@@Z"]}
+{"@id":"?CreateLogSource@@YAJXZ","symbol_ids":["?CreateLogSource@@YAJXZ"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_WOSFixes@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_WOSFixes@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
+{"@id":"?GetThreadLocalDataCache@details_abi@wil@@YAPEAUThreadLocalData@12@_N@Z","symbol_ids":["?GetThreadLocalDataCache@details_abi@wil@@YAPEAUThreadLocalData@12@_N@Z"]}
+{"@id":"?Iterate@RawUsageIndex@details_abi@wil@@QEBA_NV?$function@$$A6A_NPEAX_K01I@Z@wistd@@@Z","symbol_ids":["?Iterate@RawUsageIndex@details_abi@wil@@QEBA_NV?$function@$$A6A_NPEAX_K01I@Z@wistd@@@Z"]}
+{"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$0A@@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z","symbol_ids":["?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$0A@@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"]}
+{"@id":"DefRawInputProc","symbol_ids":["DefRawInputProc"]}
+{"@id":"MapVisualRelativePoints","symbol_ids":["MapVisualRelativePoints","NtMapVisualRelativePoints"]}
+{"@id":"RegisterSuspendResumeNotification","symbol_ids":["RegisterSuspendResumeNotification"]}

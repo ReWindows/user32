@@ -1,7 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":225328,"/size":320,"@id":"DllMain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149872,"/size":288,"@id":"EnumDisplayDevicesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51472,"/size":304,"@id":"MessageBoxExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89376,"/size":272,"@id":"SetMenuInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14001,"/size":18,"@id":"__imp_load_GetMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10506,"/size":139,"@id":"__imp_load_GetPhysicalCursorPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25591,"/size":18,"@id":"__imp_load_ScrollWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28268,"/size":120,"@id":"?FreeLookasideEntry@@YAXPEAU_LOOKASIDE@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32960,"/size":848,"@id":"?GetWindowWorker@@YAPEAUtagWND@@PEAU1@IH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575616,"/size":128,"@id":"?RealDrawCaption@@YAHPEAUHWND__@@PEAUHDC__@@PEBUtagRECT@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295568,"/size":736,"@id":"DisplayExitWindowsWarnings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330064,"/size":240,"@id":"EnumDisplayDevicesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575024,"/size":48,"@id":"MessageBoxExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476464,"/size":16,"@id":"NtUserUnlockWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369232,"/size":76,"@id":"SetMenuInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660208,"/size":21,"@id":"`LoadCursorIconFromFileMap'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548180,"/size":140,"@id":"wil_details_NtUpdateWnfStateData"}
