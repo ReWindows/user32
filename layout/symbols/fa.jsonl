@@ -1,5 +1,5 @@
 {"/rva":187200,"/size":0,"/vaddr":6442638144,"@id":"#ordinal2704"}
-{"/rva":640832,"/size":0,"/vaddr":6443091776,"@id":"??_C@_09FLKFJBLM@ntdll?4dll@"}
+{"/rva":640840,"/size":0,"/vaddr":6443091784,"@id":"??_C@_09FLKFJBLM@ntdll?4dll@"}
 {"/rva":654304,"/size":0,"/vaddr":6443105248,"@id":"??_C@_1BO@ICNAFHAE@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AA?5?$AAM?$AAa?$AAn?$AAa?$AAg?$AAe?$AAr@"}
 {"/rva":542912,"/size":40,"/vaddr":6442993856,"@id":"?AbandonTransaction@@YAXPEAUtagCONV_INFO@@PEAUtagXACT_INFO@@@Z"}
 {"/rva":558316,"/size":168,"/vaddr":6443009260,"@id":"?Insert@?$HashTable@PEAX@@QEAA_N_KPEAX@Z"}
@@ -10,6 +10,6 @@
 {"/rva":186800,"/size":16,"/vaddr":6442637744,"@id":"NtUserCopyAcceleratorTable"}
 {"/rva":11440,"/size":32,"/vaddr":6442462384,"@id":"ShowCaretStub"}
 {"/rva":13072,"/size":80,"/vaddr":6442464016,"@id":"__fnHkINLPMOUSEHOOKSTRUCTEX"}
-{"/rva":618240,"/size":0,"/vaddr":6443069184,"@id":"__imp_CopyMetaFileW"}
-{"/rva":626128,"/size":0,"/vaddr":6443077072,"@id":"__imp_NtUserGetAutoRotationState"}
-{"/rva":624744,"/size":0,"/vaddr":6443075688,"@id":"__imp_NtUserRegisterTouchPadCapable"}
+{"/rva":618208,"/size":0,"/vaddr":6443069152,"@id":"__imp_CopyMetaFileW"}
+{"/rva":626096,"/size":0,"/vaddr":6443077040,"@id":"__imp_NtUserGetAutoRotationState"}
+{"/rva":624712,"/size":0,"/vaddr":6443075656,"@id":"__imp_NtUserRegisterTouchPadCapable"}

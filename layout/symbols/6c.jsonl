@@ -4,7 +4,7 @@
 {"/rva":654728,"/size":0,"/vaddr":6443105672,"@id":"??_C@_0CH@KDLBKGJD@?$HL7B051648?9D996?9466B?981C5?947E032@"}
 {"/rva":354940,"/size":216,"/vaddr":6442805884,"@id":"?ECSetPasswordChar@@YAXPEAUtagED@@I@Z"}
 {"/rva":468432,"/size":0,"/vaddr":6442919376,"@id":"?MDIActivateDlgProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/rva":769512,"/size":0,"/vaddr":6443220456,"@id":"?szERROR@@3PAGA"}
+{"/rva":765384,"/size":0,"/vaddr":6443216328,"@id":"?szERROR@@3PAGA"}
 {"/rva":449976,"/size":312,"/vaddr":6442900920,"@id":"?xxxAlterHilite@@YAXPEAUtagLBIV@@HHHHH@Z"}
 {"/rva":11500,"/size":116,"/vaddr":6442462444,"@id":"?xxxSaveDlgFocus@@YAHPEAUtagWND@@@Z"}
 {"/rva":134128,"/size":36,"/vaddr":6442585072,"@id":"CreateDialogIndirectParamW"}
@@ -14,11 +14,11 @@
 {"/rva":187232,"/size":16,"/vaddr":6442638176,"@id":"NtUserEnableMouseInPointerForWindow"}
 {"/rva":551072,"/size":176,"/vaddr":6443002016,"@id":"RemovePropA"}
 {"/rva":89232,"/size":16,"/vaddr":6442540176,"@id":"SetWindowLongPtrW"}
-{"/rva":719800,"/size":0,"/vaddr":6443170744,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-appinit-l1-1-0"}
+{"/rva":719688,"/size":0,"/vaddr":6443170632,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-appinit-l1-1-0"}
 {"/rva":149920,"/size":80,"/vaddr":6442600864,"@id":"__fnHkINDWORD"}
-{"/rva":623640,"/size":0,"/vaddr":6443074584,"@id":"__imp_NtUserGetDManipHookInitFunction"}
-{"/rva":620528,"/size":0,"/vaddr":6443071472,"@id":"__imp_RtlSetLastWin32Error"}
+{"/rva":623608,"/size":0,"/vaddr":6443074552,"@id":"__imp_NtUserGetDManipHookInitFunction"}
+{"/rva":620496,"/size":0,"/vaddr":6443071440,"@id":"__imp_RtlSetLastWin32Error"}
 {"/procedure_size":21,"/rva":201605,"/size":21,"/vaddr":6442652549,"@id":"`ConvertDIBBitmap'::`1'::filt$1"}
-{"/rva":769096,"/size":0,"/vaddr":6443220040,"@id":"g_pfnResultLoggingCallback"}
-{"/rva":766704,"/size":0,"/vaddr":6443217648,"@id":"ghbrWhite"}
-{"/rva":619744,"/size":0,"/vaddr":6443070688,"@id":"api-ms-win-core-processthreads-l1-1-1_NULL_THUNK_DATA"}
+{"/rva":764968,"/size":0,"/vaddr":6443215912,"@id":"g_pfnResultLoggingCallback"}
+{"/rva":762608,"/size":0,"/vaddr":6443213552,"@id":"ghbrWhite"}
+{"/rva":619712,"/size":0,"/vaddr":6443070656,"@id":"api-ms-win-core-processthreads-l1-1-1_NULL_THUNK_DATA"}

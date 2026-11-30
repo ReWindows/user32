@@ -10,7 +10,7 @@
 {"/procedure_size":70,"/rva":130020,"/size":70,"/vaddr":6442580964,"@id":"LBEvent"}
 {"/rva":187648,"/size":16,"/vaddr":6442638592,"@id":"NtUserGetComboBoxInfo"}
 {"/rva":333600,"/size":592,"/vaddr":6442784544,"@id":"UserLpkPSMTextOut"}
-{"/rva":619208,"/size":0,"/vaddr":6443070152,"@id":"__imp_LocalSize"}
-{"/rva":622856,"/size":0,"/vaddr":6443073800,"@id":"__imp_NtUserGetCursorPos"}
-{"/rva":626024,"/size":0,"/vaddr":6443076968,"@id":"__imp_NtUserGetDesktopID"}
-{"/rva":624480,"/size":0,"/vaddr":6443075424,"@id":"__imp_NtUserSetFocus"}
+{"/rva":619176,"/size":0,"/vaddr":6443070120,"@id":"__imp_LocalSize"}
+{"/rva":622824,"/size":0,"/vaddr":6443073768,"@id":"__imp_NtUserGetCursorPos"}
+{"/rva":625992,"/size":0,"/vaddr":6443076936,"@id":"__imp_NtUserGetDesktopID"}
+{"/rva":624448,"/size":0,"/vaddr":6443075392,"@id":"__imp_NtUserSetFocus"}

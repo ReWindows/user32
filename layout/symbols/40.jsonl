@@ -9,10 +9,10 @@
 {"/rva":188352,"/size":0,"/vaddr":6442639296,"@id":"GetProcessUIContextInformation"}
 {"/rva":189808,"/size":0,"/vaddr":6442640752,"@id":"NtRIMGetDeviceProperties"}
 {"/rva":589696,"/size":80,"/vaddr":6443040640,"@id":"SendDlgItemMessageA"}
-{"/rva":687048,"/size":0,"/vaddr":6443137992,"@id":"__DELAY_IMPORT_DESCRIPTOR_msimg32_dll"}
-{"/rva":626264,"/size":0,"/vaddr":6443077208,"@id":"__imp_NtUserEnableNonClientDpiScaling"}
-{"/rva":626152,"/size":0,"/vaddr":6443077096,"@id":"__imp_NtUserFrostCrashedWindow"}
-{"/rva":622248,"/size":0,"/vaddr":6443073192,"@id":"__imp_NtUserGetUpdateRect"}
-{"/rva":622688,"/size":0,"/vaddr":6443073632,"@id":"__imp_NtUserGetWindowTrackInfoAsync"}
-{"/rva":625312,"/size":0,"/vaddr":6443076256,"@id":"__imp_NtUserIsMouseInputEnabled"}
-{"/rva":621944,"/size":0,"/vaddr":6443072888,"@id":"__imp_NtUserMapVirtualKeyEx"}
+{"/rva":686936,"/size":0,"/vaddr":6443137880,"@id":"__DELAY_IMPORT_DESCRIPTOR_msimg32_dll"}
+{"/rva":626232,"/size":0,"/vaddr":6443077176,"@id":"__imp_NtUserEnableNonClientDpiScaling"}
+{"/rva":626120,"/size":0,"/vaddr":6443077064,"@id":"__imp_NtUserFrostCrashedWindow"}
+{"/rva":622216,"/size":0,"/vaddr":6443073160,"@id":"__imp_NtUserGetUpdateRect"}
+{"/rva":622656,"/size":0,"/vaddr":6443073600,"@id":"__imp_NtUserGetWindowTrackInfoAsync"}
+{"/rva":625280,"/size":0,"/vaddr":6443076224,"@id":"__imp_NtUserIsMouseInputEnabled"}
+{"/rva":621912,"/size":0,"/vaddr":6443072856,"@id":"__imp_NtUserMapVirtualKeyEx"}

@@ -1,5 +1,5 @@
 {"/rva":189376,"/size":0,"/vaddr":6442640320,"@id":"#ordinal2715"}
-{"/rva":638832,"/size":0,"/vaddr":6443089776,"@id":"??_C@_1BI@LMBALDDC@?$AAp?$AAe?$AAr?$AA?5?$AAm?$AAo?$AAn?$AAi?$AAt?$AAo?$AAr@"}
+{"/rva":638800,"/size":0,"/vaddr":6443089744,"@id":"??_C@_1BI@LMBALDDC@?$AAp?$AAe?$AAr?$AA?5?$AAm?$AAo?$AAn?$AAi?$AAt?$AAo?$AAr@"}
 {"/rva":466200,"/size":200,"/vaddr":6442917144,"@id":"?LBPage@@YAHPEAUtagLBIV@@HH@Z"}
 {"/rva":309400,"/size":104,"/vaddr":6442760344,"@id":"?TransferTouchInput@@YAPEAUHTOUCHINPUT__@@PEAU1@_K@Z"}
 {"/rva":37856,"/size":0,"/vaddr":6442488800,"@id":"?_MonitorFromWindowInternal@@YAPEAUtagMONITOR@@PEAUtagWND@@KH@Z"}
@@ -16,7 +16,7 @@
 {"/rva":606476,"/size":152,"/vaddr":6443057420,"@id":"SizeBoxHwnd"}
 {"/rva":191968,"/size":16,"/vaddr":6442642912,"@id":"WindowFromPoint"}
 {"/procedure_size":51,"/rva":134020,"/size":51,"/vaddr":6442584964,"@id":"_FindDlgItem"}
-{"/rva":622032,"/size":0,"/vaddr":6443072976,"@id":"__imp_NtUserDrawCaptionTemp"}
-{"/rva":625840,"/size":0,"/vaddr":6443076784,"@id":"__imp_NtUserGetOwnerTransformedMonitorRect"}
-{"/rva":625776,"/size":0,"/vaddr":6443076720,"@id":"__imp_NtUserGetPointerDeviceRects"}
-{"/rva":802824,"/size":0,"/vaddr":6443253768,"@id":"MSIMG32_NULL_THUNK_DATA_DLA"}
+{"/rva":622000,"/size":0,"/vaddr":6443072944,"@id":"__imp_NtUserDrawCaptionTemp"}
+{"/rva":625808,"/size":0,"/vaddr":6443076752,"@id":"__imp_NtUserGetOwnerTransformedMonitorRect"}
+{"/rva":625744,"/size":0,"/vaddr":6443076688,"@id":"__imp_NtUserGetPointerDeviceRects"}
+{"/rva":798728,"/size":0,"/vaddr":6443249672,"@id":"MSIMG32_NULL_THUNK_DATA_DLA"}

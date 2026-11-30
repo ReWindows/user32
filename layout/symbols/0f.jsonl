@@ -1,4 +1,4 @@
-{"/rva":639392,"/size":0,"/vaddr":6443090336,"@id":"??_C@_1M@PIGKLJLL@?$AA?$CF?$AAs?$AA?2?$AA?$CF?$AAd@"}
+{"/rva":639360,"/size":0,"/vaddr":6443090304,"@id":"??_C@_1M@PIGKLJLL@?$AA?$CF?$AAs?$AA?2?$AA?$CF?$AAd@"}
 {"/rva":133624,"/size":0,"/vaddr":6442584568,"@id":"?DlgSetFocus@@YAXPEAUHWND__@@@Z"}
 {"/rva":563836,"/size":128,"/vaddr":6443014780,"@id":"?GetClipboardCodePage@@YAIKK@Z"}
 {"/rva":76096,"/size":0,"/vaddr":6442527040,"@id":"?GetIcoCurWidth@@YAKKHIK@Z"}
@@ -18,13 +18,13 @@
 {"/rva":186944,"/size":16,"/vaddr":6442637888,"@id":"NtUserDestroyDCompositionHwndTarget"}
 {"/rva":411600,"/size":144,"/vaddr":6442862544,"@id":"PrivateExtractIconExA"}
 {"/rva":189808,"/size":16,"/vaddr":6442640752,"@id":"RIMGetDeviceProperties"}
-{"/rva":617832,"/size":0,"/vaddr":6443068776,"@id":"__imp_GetDIBColorTable"}
-{"/rva":617800,"/size":0,"/vaddr":6443068744,"@id":"__imp_GetObjectW"}
-{"/rva":625032,"/size":0,"/vaddr":6443075976,"@id":"__imp_NtRIMDeviceIoControl"}
-{"/rva":626288,"/size":0,"/vaddr":6443077232,"@id":"__imp_NtUserEnableMouseInPointer"}
-{"/rva":626224,"/size":0,"/vaddr":6443077168,"@id":"__imp_NtUserEnableWindowGDIScaledDpiMessage"}
-{"/rva":621952,"/size":0,"/vaddr":6443072896,"@id":"__imp_NtUserEnumDisplayDevices"}
-{"/rva":625880,"/size":0,"/vaddr":6443076824,"@id":"__imp_NtUserGetListBoxInfo"}
-{"/rva":625440,"/size":0,"/vaddr":6443076384,"@id":"__imp_NtUserInitializeInputDeviceInjection"}
+{"/rva":617800,"/size":0,"/vaddr":6443068744,"@id":"__imp_GetDIBColorTable"}
+{"/rva":617768,"/size":0,"/vaddr":6443068712,"@id":"__imp_GetObjectW"}
+{"/rva":625000,"/size":0,"/vaddr":6443075944,"@id":"__imp_NtRIMDeviceIoControl"}
+{"/rva":626256,"/size":0,"/vaddr":6443077200,"@id":"__imp_NtUserEnableMouseInPointer"}
+{"/rva":626192,"/size":0,"/vaddr":6443077136,"@id":"__imp_NtUserEnableWindowGDIScaledDpiMessage"}
+{"/rva":621920,"/size":0,"/vaddr":6443072864,"@id":"__imp_NtUserEnumDisplayDevices"}
+{"/rva":625848,"/size":0,"/vaddr":6443076792,"@id":"__imp_NtUserGetListBoxInfo"}
+{"/rva":625408,"/size":0,"/vaddr":6443076352,"@id":"__imp_NtUserInitializeInputDeviceInjection"}
 {"/rva":584816,"/size":112,"/vaddr":6443035760,"@id":"__xxxClientCallDevCallbackSimple"}
 {"/procedure_size":71,"/rva":201998,"/size":71,"/vaddr":6442652942,"@id":"`UserCallDlgProcCheckWow'::`1'::fin$0"}

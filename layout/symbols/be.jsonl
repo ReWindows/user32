@@ -11,8 +11,8 @@
 {"/rva":161232,"/size":176,"/vaddr":6442612176,"@id":"SendMessageCallbackW"}
 {"/rva":167184,"/size":32,"/vaddr":6442618128,"@id":"SetWindowCompositionAttributeStub"}
 {"/rva":584432,"/size":112,"/vaddr":6443035376,"@id":"__fnSHELLSYNCDISPLAYCHANGED"}
-{"/rva":624464,"/size":0,"/vaddr":6443075408,"@id":"__imp_NtUserSetForegroundWindowForApplication"}
-{"/rva":620712,"/size":0,"/vaddr":6443071656,"@id":"__imp_RtlInitStrongEnumerationHashTable"}
+{"/rva":624432,"/size":0,"/vaddr":6443075376,"@id":"__imp_NtUserSetForegroundWindowForApplication"}
+{"/rva":620680,"/size":0,"/vaddr":6443071624,"@id":"__imp_RtlInitStrongEnumerationHashTable"}
 {"/rva":193249,"/size":18,"/vaddr":6442644193,"@id":"__imp_load_EdpSetSourceIsEnlightenedForClipboard"}
 {"/procedure_size":21,"/rva":565821,"/size":21,"/vaddr":6443016765,"@id":"`InnerGrayStringAorW'::`1'::filt$1"}
-{"/rva":619768,"/size":0,"/vaddr":6443070712,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":619736,"/size":0,"/vaddr":6443070680,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}

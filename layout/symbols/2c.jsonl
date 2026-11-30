@@ -1,4 +1,4 @@
-{"/rva":637936,"/size":0,"/vaddr":6443088880,"@id":"??_C@_0BC@JINGPGID@ImmRegisterClient@"}
+{"/rva":637904,"/size":0,"/vaddr":6443088848,"@id":"??_C@_0BC@JINGPGID@ImmRegisterClient@"}
 {"/rva":653096,"/size":0,"/vaddr":6443104040,"@id":"??_C@_1BI@PKOCHLJN@?$AA?$FL?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAh?$AAs?$AA?$CJ?$AA?$FN?$AA?6@"}
 {"/rva":49068,"/size":0,"/vaddr":6442500012,"@id":"?InitProcessGdiScaling@@YAXXZ"}
 {"/rva":123164,"/size":180,"/vaddr":6442574108,"@id":"?MakeInstSpecificAtom@@YAGGPEAUHWND__@@@Z"}
@@ -6,7 +6,7 @@
 {"/rva":440148,"/size":180,"/vaddr":6442891092,"@id":"?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z"}
 {"/rva":442452,"/size":16,"/vaddr":6442893396,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
 {"/rva":218512,"/size":192,"/vaddr":6442669456,"@id":"?fnHkINLPCWPRETSTRUCTA@@YA_JPEAUtagWND@@I_K_J1@Z"}
-{"/rva":763600,"/size":0,"/vaddr":6443214544,"@id":"?gmph@@3UtagMESSAGEPUMPHOOK@@A"}
+{"/rva":759504,"/size":0,"/vaddr":6443210448,"@id":"?gmph@@3UtagMESSAGEPUMPHOOK@@A"}
 {"/procedure_size":559,"/rva":19564,"/size":559,"/vaddr":6442470508,"@id":"LoadNaturalInputHandler"}
 {"/rva":187664,"/size":16,"/vaddr":6442638608,"@id":"NtUserGetCurrentInputMessageSource"}
 {"/rva":190704,"/size":0,"/vaddr":6442641648,"@id":"NtUserSetDesktopColorTransform"}
@@ -14,6 +14,6 @@
 {"/rva":191728,"/size":0,"/vaddr":6442642672,"@id":"NtUserUnhookWinEvent"}
 {"/procedure_size":21,"/rva":589652,"/size":21,"/vaddr":6443040596,"@id":"RegisterDeviceNotificationA$filt$0"}
 {"/rva":154548,"/size":188,"/vaddr":6442605492,"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation"}
-{"/rva":719380,"/size":0,"/vaddr":6443170324,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-1-0"}
-{"/rva":625120,"/size":0,"/vaddr":6443076064,"@id":"__imp_NtUserPaintMonitor"}
-{"/rva":622768,"/size":0,"/vaddr":6443073712,"@id":"__imp_NtUserSystemParametersInfoForDpi"}
+{"/rva":719268,"/size":0,"/vaddr":6443170212,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-1-0"}
+{"/rva":625088,"/size":0,"/vaddr":6443076032,"@id":"__imp_NtUserPaintMonitor"}
+{"/rva":622736,"/size":0,"/vaddr":6443073680,"@id":"__imp_NtUserSystemParametersInfoForDpi"}

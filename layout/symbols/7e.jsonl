@@ -1,6 +1,6 @@
 {"/rva":616072,"/size":0,"/vaddr":6443067016,"@id":"??_7CGetMessageHook@@6B@"}
-{"/rva":638056,"/size":0,"/vaddr":6443089000,"@id":"??_C@_0BE@NEOMLMGC@ImmSetActiveContext@"}
-{"/rva":640600,"/size":0,"/vaddr":6443091544,"@id":"??_C@_0BF@NPHHEHP@NtUpdateWnfStateData@"}
+{"/rva":638024,"/size":0,"/vaddr":6443088968,"@id":"??_C@_0BE@NEOMLMGC@ImmSetActiveContext@"}
+{"/rva":640568,"/size":0,"/vaddr":6443091512,"@id":"??_C@_0BF@NPHHEHP@NtUpdateWnfStateData@"}
 {"/rva":82496,"/size":0,"/vaddr":6442533440,"@id":"?ConvertDIBBitmap@@YAPEAUHBITMAP__@@PEFAUtagBITMAPINFOHEADER@@KKKIPEAU2@PEAPEAU2@PEAPEADPEAK@Z"}
 {"/rva":598820,"/size":808,"/vaddr":6443049764,"@id":"?DrawBox@@YAHPEAUHDC__@@PEAUtagRECT@@I@Z"}
 {"/rva":360812,"/size":180,"/vaddr":6442811756,"@id":"?ECGetBrush@@YAPEAUHBRUSH__@@PEAUtagED@@PEAUHDC__@@@Z"}
@@ -8,7 +8,7 @@
 {"/rva":114488,"/size":80,"/vaddr":6442565432,"@id":"?ImeMarkUsedContext@@YAXPEAUHWND__@@PEAUHIMC__@@@Z"}
 {"/rva":177200,"/size":32,"/vaddr":6442628144,"@id":"?RealEnableScrollBar@@YAHPEAUHWND__@@II@Z"}
 {"/rva":442592,"/size":36,"/vaddr":6442893536,"@id":"?__move@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"}
-{"/rva":766732,"/size":0,"/vaddr":6443217676,"@id":"?gfForcedPerMonitorDpiAware@@3HA"}
+{"/rva":762636,"/size":0,"/vaddr":6443213580,"@id":"?gfForcedPerMonitorDpiAware@@3HA"}
 {"/rva":482212,"/size":528,"/vaddr":6442933156,"@id":"?xxxChildResize@@YAXPEAUtagWND@@I@Z"}
 {"/rva":16448,"/size":0,"/vaddr":6442467392,"@id":"CloseClipboard"}
 {"/rva":568592,"/size":240,"/vaddr":6443019536,"@id":"CreatePalmRejectionDelayZone"}
@@ -18,5 +18,5 @@
 {"/rva":185344,"/size":192,"/vaddr":6442636288,"@id":"IsSETEnabled"}
 {"/rva":188160,"/size":16,"/vaddr":6442639104,"@id":"NtUserGetPointerDevice"}
 {"/rva":111060,"/size":52,"/vaddr":6442562004,"@id":"PtiCurrent"}
-{"/rva":618256,"/size":0,"/vaddr":6443069200,"@id":"__imp_CreatePalette"}
-{"/rva":618888,"/size":0,"/vaddr":6443069832,"@id":"__imp_IsDebuggerPresent"}
+{"/rva":618224,"/size":0,"/vaddr":6443069168,"@id":"__imp_CreatePalette"}
+{"/rva":618856,"/size":0,"/vaddr":6443069800,"@id":"__imp_IsDebuggerPresent"}

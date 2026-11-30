@@ -5,12 +5,12 @@
 {"/rva":378580,"/size":264,"/vaddr":6442829524,"@id":"?MLCalcXOffset@@YAHPEAUtagED@@PEAUHDC__@@H@Z"}
 {"/rva":107576,"/size":116,"/vaddr":6442558520,"@id":"?SendOrCallDefWindowProc@@YA_JPEAUHWND__@@I_K_JH@Z"}
 {"/rva":101220,"/size":60,"/vaddr":6442552164,"@id":"?ValidateHwndNoRip@@YAPEAUtagWND@@PEAUHWND__@@@Z"}
-{"/rva":761856,"/size":0,"/vaddr":6443212800,"@id":"?gdmaniph@@3UtagDMANIPHOOK@@A"}
+{"/rva":757760,"/size":0,"/vaddr":6443208704,"@id":"?gdmaniph@@3UtagDMANIPHOOK@@A"}
 {"/rva":575840,"/size":48,"/vaddr":6443026784,"@id":"BroadcastSystemMessageExW"}
 {"/procedure_size":461,"/rva":76192,"/size":461,"/vaddr":6442527136,"@id":"GetBestImage"}
 {"/rva":588256,"/size":304,"/vaddr":6443039200,"@id":"GetMonitorInfoA"}
 {"/rva":215024,"/size":18,"/vaddr":6442665968,"@id":"IsCharUpperWStub"}
 {"/rva":186976,"/size":0,"/vaddr":6442637920,"@id":"NtUserRemoveInjectionDevice"}
 {"/rva":30736,"/size":152,"/vaddr":6442481680,"@id":"PostMessageW"}
-{"/rva":619896,"/size":0,"/vaddr":6443070840,"@id":"__imp_FoldStringW"}
-{"/rva":623040,"/size":0,"/vaddr":6443073984,"@id":"__imp_NtUserCheckAccessForIntegrityLevel"}
+{"/rva":619864,"/size":0,"/vaddr":6443070808,"@id":"__imp_FoldStringW"}
+{"/rva":623008,"/size":0,"/vaddr":6443073952,"@id":"__imp_NtUserCheckAccessForIntegrityLevel"}

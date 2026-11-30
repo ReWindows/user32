@@ -2,7 +2,7 @@
 {"/rva":118768,"/size":0,"/vaddr":6442569712,"@id":"?DDEMLMotherWndProc@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/rva":359080,"/size":760,"/vaddr":6442810024,"@id":"?ECDeleteText@@YAKPEAUtagED@@@Z"}
 {"/rva":355156,"/size":556,"/vaddr":6442806100,"@id":"?ECSize@@YAXPEAUtagED@@PEAUtagRECT@@H@Z"}
-{"/rva":766512,"/size":0,"/vaddr":6443217456,"@id":"?gpac@@3PEAUtagACCELCACHE@@EA"}
+{"/rva":762416,"/size":0,"/vaddr":6443213360,"@id":"?gpac@@3PEAUtagACCELCACHE@@EA"}
 {"/rva":214864,"/size":0,"/vaddr":6442665808,"@id":"CharLowerBuffA"}
 {"/rva":118864,"/size":160,"/vaddr":6442569808,"@id":"EnableScrollBar"}
 {"/rva":164912,"/size":20,"/vaddr":6442615856,"@id":"EnumPropsExW"}
@@ -11,9 +11,9 @@
 {"/rva":187120,"/size":16,"/vaddr":6442638064,"@id":"NtUserDwmGetRemoteSessionOcclusionEvent"}
 {"/rva":610056,"/size":548,"/vaddr":6443061000,"@id":"TouchTargetingCreateContact"}
 {"/rva":583936,"/size":128,"/vaddr":6443034880,"@id":"__fnPOPTINLPUINT"}
-{"/rva":622328,"/size":0,"/vaddr":6443073272,"@id":"__imp_NtUserCreateDesktopEx"}
-{"/rva":623920,"/size":0,"/vaddr":6443074864,"@id":"__imp_NtUserWindowFromPhysicalPoint"}
-{"/rva":621280,"/size":0,"/vaddr":6443072224,"@id":"__imp_RtlDeactivateActivationContextUnsafeFast"}
-{"/rva":763968,"/size":0,"/vaddr":6443214912,"@id":"__security_cookie"}
-{"/rva":639536,"/size":0,"/vaddr":6443090480,"@id":"__sz_api_ms_win_power_setting_l1_1_0_dll"}
+{"/rva":622296,"/size":0,"/vaddr":6443073240,"@id":"__imp_NtUserCreateDesktopEx"}
+{"/rva":623888,"/size":0,"/vaddr":6443074832,"@id":"__imp_NtUserWindowFromPhysicalPoint"}
+{"/rva":621248,"/size":0,"/vaddr":6443072192,"@id":"__imp_RtlDeactivateActivationContextUnsafeFast"}
+{"/rva":759872,"/size":0,"/vaddr":6443210816,"@id":"__security_cookie"}
+{"/rva":639504,"/size":0,"/vaddr":6443090448,"@id":"__sz_api_ms_win_power_setting_l1_1_0_dll"}
 {"/procedure_size":21,"/rva":201440,"/size":21,"/vaddr":6442652384,"@id":"`SmartStretchDIBits'::`1'::filt$2"}

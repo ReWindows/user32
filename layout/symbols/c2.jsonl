@@ -1,5 +1,5 @@
 {"/rva":424824,"/size":36,"/vaddr":6442875768,"@id":"??1?$unique_ptr@V?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@Uprocess_heap_deleter@3@@wistd@@QEAA@XZ"}
-{"/rva":638680,"/size":0,"/vaddr":6443089624,"@id":"??_C@_0CB@JOJOEKHB@ImmPutImeMenuItemsIntoMappedFil@"}
+{"/rva":638648,"/size":0,"/vaddr":6443089592,"@id":"??_C@_0CB@JOJOEKHB@ImmPutImeMenuItemsIntoMappedFil@"}
 {"/rva":654288,"/size":0,"/vaddr":6443105232,"@id":"??_C@_1BA@HAGKAIOE@?$AAC?$AAa?$AAp?$AAt?$AAu?$AAr?$AAe@"}
 {"/rva":518092,"/size":276,"/vaddr":6442969036,"@id":"?AllocAndSetDDEData@@YAPEAXPEAEKGG@Z"}
 {"/rva":85448,"/size":344,"/vaddr":6442536392,"@id":"?Convert1BppToMonoBitmap@@YAPEAUHBITMAP__@@PEAUHDC__@@PEAU1@@Z"}
@@ -8,7 +8,7 @@
 {"/rva":391360,"/size":320,"/vaddr":6442842304,"@id":"?MLMoveSelection@@YAKPEAUtagED@@KH@Z"}
 {"/rva":50560,"/size":0,"/vaddr":6442501504,"@id":"?ParseDpiAwarenessElement@@YA?AW4DPI_MANIFEST_VALUE@@XZ"}
 {"/rva":523020,"/size":132,"/vaddr":6442973964,"@id":"?SpontaneousServerMessage@@YAHPEAUtagSVR_CONV_INFO@@I_J@Z"}
-{"/rva":769364,"/size":0,"/vaddr":6443220308,"@id":"?atomMDIActivateProp@@3GA"}
+{"/rva":765236,"/size":0,"/vaddr":6443216180,"@id":"?atomMDIActivateProp@@3GA"}
 {"/rva":420944,"/size":48,"/vaddr":6442871888,"@id":"DdeQueryStringW"}
 {"/rva":178368,"/size":64,"/vaddr":6442629312,"@id":"InternalEnumChildWindows"}
 {"/rva":151728,"/size":256,"/vaddr":6442602672,"@id":"IsWinEventHookInstalled"}
@@ -17,8 +17,8 @@
 {"/rva":130112,"/size":76,"/vaddr":6442581056,"@id":"NotifyWinEvent"}
 {"/rva":188096,"/size":16,"/vaddr":6442639040,"@id":"NtUserGetMouseMovePointsEx"}
 {"/rva":333504,"/size":96,"/vaddr":6442784448,"@id":"TabbedTextOutW"}
-{"/rva":626112,"/size":0,"/vaddr":6443077056,"@id":"__imp_NtUserGetCaretBlinkTime"}
-{"/rva":626072,"/size":0,"/vaddr":6443077016,"@id":"__imp_NtUserGetComboBoxInfo"}
-{"/rva":624848,"/size":0,"/vaddr":6443075792,"@id":"__imp_NtUserRegisterBSDRWindow"}
-{"/rva":624304,"/size":0,"/vaddr":6443075248,"@id":"__imp_NtUserSetProcessWindowStation"}
+{"/rva":626080,"/size":0,"/vaddr":6443077024,"@id":"__imp_NtUserGetCaretBlinkTime"}
+{"/rva":626040,"/size":0,"/vaddr":6443076984,"@id":"__imp_NtUserGetComboBoxInfo"}
+{"/rva":624816,"/size":0,"/vaddr":6443075760,"@id":"__imp_NtUserRegisterBSDRWindow"}
+{"/rva":624272,"/size":0,"/vaddr":6443075216,"@id":"__imp_NtUserSetProcessWindowStation"}
 {"/rva":185572,"/size":60,"/vaddr":6442636516,"@id":"__raise_securityfailure"}

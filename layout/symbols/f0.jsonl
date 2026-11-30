@@ -2,7 +2,7 @@
 {"/rva":565848,"/size":56,"/vaddr":6443016792,"@id":"?InternalRelease@?$ComPtr@UIVisualInternal@Internal@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":376680,"/size":1900,"/vaddr":6442827624,"@id":"?MLBuildchLines@@YAXPEAUtagED@@KHHPEAJ1@Z"}
 {"/rva":104872,"/size":120,"/vaddr":6442555816,"@id":"?SetThreadDpiAwarenessContextFromWindow@@YAKPEAUHWND__@@@Z"}
-{"/rva":766672,"/size":0,"/vaddr":6443217616,"@id":"?pdiLocal@@3PEAUtagDESKTOPINFO@@EA"}
+{"/rva":762576,"/size":0,"/vaddr":6443213520,"@id":"?pdiLocal@@3PEAUtagDESKTOPINFO@@EA"}
 {"/rva":214336,"/size":214,"/vaddr":6442665280,"@id":"GetScrollRange"}
 {"/rva":178768,"/size":64,"/vaddr":6442629712,"@id":"LoadRemoteFonts"}
 {"/rva":152656,"/size":144,"/vaddr":6442603600,"@id":"MsgWaitForMultipleObjects"}
@@ -11,7 +11,7 @@
 {"/rva":191408,"/size":0,"/vaddr":6442642352,"@id":"NtUserShellHandwritingDelegateInput"}
 {"/rva":191568,"/size":0,"/vaddr":6442642512,"@id":"NtUserShowWindowAsync"}
 {"/rva":169216,"/size":112,"/vaddr":6442620160,"@id":"ShutdownBlockReasonCreate"}
-{"/rva":621720,"/size":0,"/vaddr":6443072664,"@id":"__imp_NtUserModifyWindowTouchCapability"}
-{"/rva":621928,"/size":0,"/vaddr":6443072872,"@id":"__imp_NtUserRegisterWindowMessage"}
-{"/rva":618872,"/size":0,"/vaddr":6443069816,"@id":"__imp_OutputDebugStringW"}
-{"/rva":802936,"/size":0,"/vaddr":6443253880,"@id":"api-ms-win-power-setting-l1-1-0_NULL_THUNK_DATA_DLA"}
+{"/rva":621688,"/size":0,"/vaddr":6443072632,"@id":"__imp_NtUserModifyWindowTouchCapability"}
+{"/rva":621896,"/size":0,"/vaddr":6443072840,"@id":"__imp_NtUserRegisterWindowMessage"}
+{"/rva":618840,"/size":0,"/vaddr":6443069784,"@id":"__imp_OutputDebugStringW"}
+{"/rva":798840,"/size":0,"/vaddr":6443249784,"@id":"api-ms-win-power-setting-l1-1-0_NULL_THUNK_DATA_DLA"}

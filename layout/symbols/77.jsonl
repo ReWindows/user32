@@ -2,10 +2,10 @@
 {"/rva":190672,"/size":0,"/vaddr":6442641616,"@id":"#ordinal2639"}
 {"/rva":424036,"/size":156,"/vaddr":6442874980,"@id":"??0?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAA@$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@2@$$QEAVSemaphoreValue@12@@Z"}
 {"/rva":653312,"/size":0,"/vaddr":6443104256,"@id":"??_C@_0BB@LGBABCDD@RegisterDragDrop@"}
-{"/rva":637680,"/size":0,"/vaddr":6443088624,"@id":"??_C@_0O@EDFBNPJF@ImmIMPGetIMEA@"}
+{"/rva":637648,"/size":0,"/vaddr":6443088592,"@id":"??_C@_0O@EDFBNPJF@ImmIMPGetIMEA@"}
 {"/rva":301528,"/size":136,"/vaddr":6442752472,"@id":"?CheckAndRunLocalHooks@@YAXPEAUHWND__@@W4_WM_VALUE@@_K_J@Z"}
 {"/rva":444672,"/size":112,"/vaddr":6442895616,"@id":"?LBCalcAllocNeeded@@YAHPEAUtagLBIV@@HPEAI@Z"}
-{"/rva":769200,"/size":0,"/vaddr":6443220144,"@id":"?g_pfnRaiseFailFastException@details@wil@@3P6AXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@ZEA"}
+{"/rva":765072,"/size":0,"/vaddr":6443216016,"@id":"?g_pfnRaiseFailFastException@details@wil@@3P6AXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@ZEA"}
 {"/procedure_size":21,"/rva":202688,"/size":21,"/vaddr":6442653632,"@id":"ClientToScreen$filt$0"}
 {"/rva":321184,"/size":256,"/vaddr":6442772128,"@id":"DlgDirListComboBoxA"}
 {"/rva":173840,"/size":64,"/vaddr":6442624784,"@id":"GetAppCompatFlags"}
@@ -17,8 +17,8 @@
 {"/procedure_size":35,"/rva":7376,"/size":35,"/vaddr":6442458320,"@id":"RealMsgWaitForMultipleObjectsEx"}
 {"/rva":107692,"/size":116,"/vaddr":6442558636,"@id":"TestWindowProcess"}
 {"/procedure_size":66,"/rva":20784,"/size":66,"/vaddr":6442471728,"@id":"UpdatePerUserImmEnabling"}
-{"/rva":618584,"/size":0,"/vaddr":6443069528,"@id":"__imp_GetDIBits"}
-{"/rva":619200,"/size":0,"/vaddr":6443070144,"@id":"__imp_GlobalReAlloc"}
-{"/rva":623728,"/size":0,"/vaddr":6443074672,"@id":"__imp_NtUserMessageCall"}
-{"/rva":623032,"/size":0,"/vaddr":6443073976,"@id":"__imp_NtUserSetWindowState"}
+{"/rva":618552,"/size":0,"/vaddr":6443069496,"@id":"__imp_GetDIBits"}
+{"/rva":619168,"/size":0,"/vaddr":6443070112,"@id":"__imp_GlobalReAlloc"}
+{"/rva":623696,"/size":0,"/vaddr":6443074640,"@id":"__imp_NtUserMessageCall"}
+{"/rva":623000,"/size":0,"/vaddr":6443073944,"@id":"__imp_NtUserSetWindowState"}
 {"/procedure_size":201,"/rva":171824,"/size":201,"/vaddr":6442622768,"@id":"fnINDEVICECHANGE"}

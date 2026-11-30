@@ -7,10 +7,10 @@
 {"/procedure_size":43,"/rva":118168,"/size":43,"/vaddr":6442569112,"@id":"GetParentDialog"}
 {"/procedure_size":1757,"/rva":41552,"/size":1757,"/vaddr":6442492496,"@id":"RealGetSystemMetrics"}
 {"/procedure_size":85,"/rva":12140,"/size":85,"/vaddr":6442463084,"@id":"ValidateMENUINFO"}
-{"/rva":621016,"/size":0,"/vaddr":6443071960,"@id":"__imp_NtQuerySystemInformation"}
-{"/rva":620600,"/size":0,"/vaddr":6443071544,"@id":"__imp_NtSetValueKey"}
-{"/rva":623784,"/size":0,"/vaddr":6443074728,"@id":"__imp_NtUserGetAtomName"}
-{"/rva":626040,"/size":0,"/vaddr":6443076984,"@id":"__imp_NtUserGetDCEx"}
-{"/rva":622912,"/size":0,"/vaddr":6443073856,"@id":"__imp_NtUserQueryDisplayConfig"}
-{"/rva":623840,"/size":0,"/vaddr":6443074784,"@id":"__imp_NtUserReleaseCapture"}
+{"/rva":620984,"/size":0,"/vaddr":6443071928,"@id":"__imp_NtQuerySystemInformation"}
+{"/rva":620568,"/size":0,"/vaddr":6443071512,"@id":"__imp_NtSetValueKey"}
+{"/rva":623752,"/size":0,"/vaddr":6443074696,"@id":"__imp_NtUserGetAtomName"}
+{"/rva":626008,"/size":0,"/vaddr":6443076952,"@id":"__imp_NtUserGetDCEx"}
+{"/rva":622880,"/size":0,"/vaddr":6443073824,"@id":"__imp_NtUserQueryDisplayConfig"}
+{"/rva":623808,"/size":0,"/vaddr":6443074752,"@id":"__imp_NtUserReleaseCapture"}
 {"/rva":199927,"/size":12,"/vaddr":6442650871,"@id":"memcmp"}

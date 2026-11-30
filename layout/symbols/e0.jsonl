@@ -20,7 +20,7 @@
 {"/rva":549888,"/size":112,"/vaddr":6443000832,"@id":"GetKeyboardLayoutNameA"}
 {"/rva":177856,"/size":64,"/vaddr":6442628800,"@id":"GetKeyboardLayoutNameW"}
 {"/rva":304176,"/size":80,"/vaddr":6442755120,"@id":"GetPointerPenInfoHistory"}
-{"/rva":620376,"/size":0,"/vaddr":6443071320,"@id":"__imp_CloseThreadpoolTimer"}
-{"/rva":618480,"/size":0,"/vaddr":6443069424,"@id":"__imp_GetViewportExtEx"}
-{"/rva":623600,"/size":0,"/vaddr":6443074544,"@id":"__imp_NtUserGetCPD"}
-{"/rva":622280,"/size":0,"/vaddr":6443073224,"@id":"__imp_NtUserMsgWaitForMultipleObjectsEx"}
+{"/rva":620344,"/size":0,"/vaddr":6443071288,"@id":"__imp_CloseThreadpoolTimer"}
+{"/rva":618448,"/size":0,"/vaddr":6443069392,"@id":"__imp_GetViewportExtEx"}
+{"/rva":623568,"/size":0,"/vaddr":6443074512,"@id":"__imp_NtUserGetCPD"}
+{"/rva":622248,"/size":0,"/vaddr":6443073192,"@id":"__imp_NtUserMsgWaitForMultipleObjectsEx"}

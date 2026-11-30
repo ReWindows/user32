@@ -11,8 +11,8 @@
 {"/rva":189760,"/size":16,"/vaddr":6442640704,"@id":"RIMFreeInputBuffer"}
 {"/rva":513632,"/size":32,"/vaddr":6442964576,"@id":"ReasonCodeNeedsComment"}
 {"/rva":581232,"/size":128,"/vaddr":6443032176,"@id":"__fnINLPHELPINFOSTRUCT"}
-{"/rva":620104,"/size":0,"/vaddr":6443071048,"@id":"__imp_CharPrevA"}
-{"/rva":622840,"/size":0,"/vaddr":6443073784,"@id":"__imp_NtUserRegisterLogonProcess"}
-{"/rva":622152,"/size":0,"/vaddr":6443073096,"@id":"__imp_NtUserSetClipboardViewer"}
+{"/rva":620072,"/size":0,"/vaddr":6443071016,"@id":"__imp_CharPrevA"}
+{"/rva":622808,"/size":0,"/vaddr":6443073752,"@id":"__imp_NtUserRegisterLogonProcess"}
+{"/rva":622120,"/size":0,"/vaddr":6443073064,"@id":"__imp_NtUserSetClipboardViewer"}
 {"/rva":195920,"/size":204,"/vaddr":6442646864,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}
 {"/rva":196960,"/size":160,"/vaddr":6442647904,"@id":"wil_details_MapReportingKind"}

@@ -17,7 +17,7 @@
 {"/procedure_size":163,"/rva":134164,"/size":163,"/vaddr":6442585108,"@id":"GrowMem"}
 {"/rva":552272,"/size":32,"/vaddr":6443003216,"@id":"IMPGetIMEW"}
 {"/rva":187744,"/size":16,"/vaddr":6442638688,"@id":"NtUserGetDesktopID"}
-{"/rva":621760,"/size":0,"/vaddr":6443072704,"@id":"__imp_NtUserEnableIAMAccess"}
-{"/rva":625768,"/size":0,"/vaddr":6443076712,"@id":"__imp_NtUserGetPointerDevices"}
-{"/rva":625416,"/size":0,"/vaddr":6443076360,"@id":"__imp_NtUserInitializeTouchInjection"}
-{"/rva":765832,"/size":0,"/vaddr":6443216776,"@id":"g_wil_details_pfnRtlQueryFeatureConfiguration"}
+{"/rva":621728,"/size":0,"/vaddr":6443072672,"@id":"__imp_NtUserEnableIAMAccess"}
+{"/rva":625736,"/size":0,"/vaddr":6443076680,"@id":"__imp_NtUserGetPointerDevices"}
+{"/rva":625384,"/size":0,"/vaddr":6443076328,"@id":"__imp_NtUserInitializeTouchInjection"}
+{"/rva":761736,"/size":0,"/vaddr":6443212680,"@id":"g_wil_details_pfnRtlQueryFeatureConfiguration"}

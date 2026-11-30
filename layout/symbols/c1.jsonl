@@ -13,7 +13,7 @@
 {"/rva":191184,"/size":0,"/vaddr":6442642128,"@id":"NtUserSetProcessWindowStation"}
 {"/rva":550352,"/size":512,"/vaddr":6443001296,"@id":"PostMessageA"}
 {"/rva":179088,"/size":32,"/vaddr":6442630032,"@id":"RegisterWindowArrangementCallout"}
-{"/rva":620096,"/size":0,"/vaddr":6443071040,"@id":"__imp_IsCharUpperA"}
+{"/rva":620064,"/size":0,"/vaddr":6443071008,"@id":"__imp_IsCharUpperA"}
 {"/rva":585024,"/size":80,"/vaddr":6443035968,"@id":"__xxxClientEnableMMCSS"}
 {"/rva":179536,"/size":16,"/vaddr":6442630480,"@id":"dummyIMPSetIMEA"}
 {"/rva":180112,"/size":16,"/vaddr":6442631056,"@id":"dummyImmSetStatusWindowPos"}
