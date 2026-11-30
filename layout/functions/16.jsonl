@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9251,"/size":18,"@id":"__imp_load_SetWindowRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478272,"/size":16,"@id":"#ordinal2657"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514528,"/size":64,"@id":"?ECIsAncestorActive@@YAHPEAUtagWND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468856,"/size":36,"@id":"?GetPSBInfo@NonClient@Scrollbar@@YAPEAUtagSBINFO@@PEBUtagWND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17636,"/size":306,"@id":"?GetResourceBpp@@YAIPEAUtagRESDIR@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280704,"/size":96,"@id":"?_BeginIfHookedDManipHook@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323824,"/size":96,"@id":"__fnHkINLPMSLLHOOKSTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624232,"/size":344,"@id":"wil_details_RecordCachedUsage"}

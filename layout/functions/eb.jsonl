@@ -1,4 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":39232,"/size":272,"@id":"OemToCharBuffW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75888,"/size":320,"@id":"ToUnicodeEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7571,"/size":18,"@id":"__imp_load_CheckDlgButton"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28929,"/size":18,"@id":"__imp_load_GetClassInfoExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":631660,"/size":276,"@id":"?AddInputSinkToVisual@@YAJPEAUIVisualInternal@Internal@Composition@UI@Windows@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466228,"/size":420,"@id":"?FreeDDEData@@YAXPEAXHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402636,"/size":36,"@id":"?GestureIDFromWParam@@YAK_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651856,"/size":380,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_05_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564208,"/size":680,"@id":"?xxxLbDir@@YAHPEAUtagLBIV@@IPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507408,"/size":48,"@id":"GetDialogControlDpiChangeBehavior"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478624,"/size":16,"@id":"NtUserShellMigrateWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478960,"/size":16,"@id":"NtUserUnregisterUserApiHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390608,"/size":80,"@id":"OemToCharBuffW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339360,"/size":80,"@id":"ToUnicodeEx"}

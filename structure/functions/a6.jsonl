@@ -1,5 +1,8 @@
-{"@id":"#ordinal2574","symbol_ids":["#ordinal2574","IsShellManagedWindow_Forwarder"]}
-{"@id":"IsChangeDisplaySettingsAPresent","symbol_ids":["IsChangeDisplaySettingsAPresent","IsChangeDisplaySettingsExAPresent","IsChangeDisplaySettingsExWPresent","IsChangeDisplaySettingsWPresent","IsDisplayConfigGetDeviceInfoPresent","IsDisplayConfigSetDeviceInfoPresent","IsEnumDisplayDevicesAPresent","IsEnumDisplayDevicesWPresent","IsEnumDisplayMonitorsPresent","IsEnumDisplaySettingsExWPresent","IsGetDisplayConfigBufferSizesPresent","IsGetMonitorInfoAPresent","IsGetMonitorInfoWPresent","IsMonitorFromPointPresent","IsMonitorFromRectPresent","IsMonitorFromWindowPresent","IsQueryDisplayConfigPresent","IsSetDisplayConfigPresent"]}
-{"@id":"__imp_load_GetDpiForSystem","symbol_ids":["__imp_load_GetDpiForSystem"]}
-{"@id":"__imp_load_GetTouchInputInfo","symbol_ids":["__imp_load_GetTouchInputInfo"]}
-{"@id":"__imp_load_ShowScrollBar","symbol_ids":["__imp_load_ShowScrollBar"]}
+{"@id":"#ordinal2526","symbol_ids":["#ordinal2526","InternalEnumThreadWindows"]}
+{"@id":"#ordinal2574","symbol_ids":["#ordinal2574","IsShellManagedWindow"]}
+{"@id":"#ordinal2635","symbol_ids":["#ordinal2635","IsWindowGdiScaledX"]}
+{"@id":"?ECEnableDisableIME@@YAXPEAUtagED@@@Z","symbol_ids":["?ECEnableDisableIME@@YAXPEAUtagED@@@Z"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_CadTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_CadTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfVar@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfVar@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
+{"@id":"GetDpiFromDpiAwarenessContext","symbol_ids":["GetDpiFromDpiAwarenessContext"]}
+{"@id":"NtUserWindowFromDC","symbol_ids":["NtUserWindowFromDC","WindowFromDC"]}
