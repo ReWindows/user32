@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":194720,"/size":16,"@id":"#ordinal2542"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385996,"/size":44,"@id":"??0last_error_context@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433160,"/size":44,"@id":"??0last_error_context@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86948,"/size":389,"@id":"?CreateScreenBitmap@@YAPEAUHBITMAP__@@HHIIPEADPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334428,"/size":44,"@id":"?DisconnectConv@@YAXPEAUtagCONV_INFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521204,"/size":80,"@id":"?FScrollEnabled@@YAHPEAUtagWND@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333788,"/size":44,"@id":"?DisconnectConv@@YAXPEAUtagCONV_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519188,"/size":80,"@id":"?FScrollEnabled@@YAHPEAUtagWND@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179072,"/size":78,"@id":"?RealDefWindowProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303312,"/size":496,"@id":"?Scale424@@YAXPEAKPEAEJ1JHHHH1JHHJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354448,"/size":472,"@id":"IsDialogMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302672,"/size":496,"@id":"?Scale424@@YAXPEAKPEAEJ1JHHHH1JHHJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353808,"/size":472,"@id":"IsDialogMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153456,"/size":96,"@id":"IsProcessDPIAware"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194784,"/size":16,"@id":"NtUserReleaseDwmHitTestWaiters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171248,"/size":112,"@id":"__fnSHELLWINDOWMANAGEMENTNOTIFY"}

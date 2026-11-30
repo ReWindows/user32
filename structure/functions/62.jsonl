@@ -2,7 +2,6 @@
 {"@id":"??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z","symbol_ids":["??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"]}
 {"@id":"?CallWindowServiceCallback@@YAXPEAUHWND__@@@Z","symbol_ids":["?CallWindowServiceCallback@@YAXPEAUHWND__@@@Z"]}
 {"@id":"?CliSaveImeHotKey@@YAHKIIPEAUHKL__@@H@Z","symbol_ids":["?CliSaveImeHotKey@@YAHKIIPEAUHKL__@@H@Z"]}
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_GB18030_USER32_EditLimit@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_GB18030_USER32_EditLimit@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?LBlstrcmpi@@YAHPEAG0K@Z","symbol_ids":["?LBlstrcmpi@@YAHPEAG0K@Z"]}
 {"@id":"?LoadOLEOnce@@YAJXZ","symbol_ids":["?LoadOLEOnce@@YAJXZ"]}
 {"@id":"?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ","symbol_ids":["?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ"]}
