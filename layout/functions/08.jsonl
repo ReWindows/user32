@@ -1,4 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":71600,"/size":80,"@id":"#ordinal2688"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93536,"/size":96,"@id":"SetWindowLongA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26224,"/size":18,"@id":"__imp_load_EnumWindows"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25419,"/size":18,"@id":"__imp_load_SetCursorPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163220,"/size":252,"@id":"?ExtractIconFromICO@@YAIPEAGHHHPEAPEAUHICON__@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548116,"/size":224,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_GE_EssentialsBundle_N@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297288,"/size":776,"@id":"?LoadNaturalInputHandler@@YAP6A_JPEAUHWND__@@I_K_J@ZXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121064,"/size":168,"@id":"GetCurrentThreadCompositedDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":649952,"/size":32,"@id":"GetWinStationInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314672,"/size":20,"@id":"SetWindowLongA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263920,"/size":96,"@id":"__fnDWORD"}
