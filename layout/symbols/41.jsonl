@@ -1,9 +1,9 @@
-{"/rva":547656,"/size":0,"/vaddr":6442998600,"@id":"??_C@_0L@PMONEPC@ImmLoadIME?$AA@"}
-{"/rva":152032,"/size":16,"/vaddr":6442602976,"@id":"CharUpperWStub"}
-{"/rva":11216,"/size":32,"/vaddr":6442462160,"@id":"EnumWindowStationsA"}
-{"/rva":512192,"/size":64,"/vaddr":6442963136,"@id":"FunctionalizeDisplayConfig"}
-{"/rva":54528,"/size":32,"/vaddr":6442505472,"@id":"IsMenu"}
-{"/rva":440220,"/size":196,"/vaddr":6442891164,"@id":"LBGetSetItemHeightHandler"}
+{"/rva":547400,"/size":0,"/vaddr":6442998344,"@id":"??_C@_0L@PMONEPC@ImmLoadIME?$AA@"}
+{"/rva":157248,"/size":16,"/vaddr":6442608192,"@id":"CharUpperWStub"}
+{"/rva":11120,"/size":32,"/vaddr":6442462064,"@id":"EnumWindowStationsA"}
+{"/rva":512880,"/size":64,"/vaddr":6442963824,"@id":"FunctionalizeDisplayConfig"}
+{"/rva":54112,"/size":32,"/vaddr":6442505056,"@id":"IsMenu"}
+{"/rva":440908,"/size":196,"/vaddr":6442891852,"@id":"LBGetSetItemHeightHandler"}
 {"/rva":533808,"/size":0,"/vaddr":6442984752,"@id":"__imp_NtSetSecurityObject"}
 {"/rva":536960,"/size":0,"/vaddr":6442987904,"@id":"__imp_NtUserQuerySendMessage"}
 {"/rva":534504,"/size":0,"/vaddr":6442985448,"@id":"__imp_NtUserSetClipboardData"}

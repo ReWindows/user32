@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":214464,"/size":16,"@id":"GetGuiResources"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195760,"/size":192,"@id":"GetRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215424,"/size":16,"@id":"InitializePointerDeviceInjectionEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216144,"/size":16,"@id":"NtUserRegisterHotKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171344,"/size":192,"@id":"RegisterDManipHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444064,"/size":208,"@id":"SetMagnificationDesktopColorEffect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497584,"/size":32,"@id":"SetProgmanWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144208,"/size":32,"@id":"SetRectEmpty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214848,"/size":16,"@id":"GetGuiResources"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196144,"/size":192,"@id":"GetRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215808,"/size":16,"@id":"InitializePointerDeviceInjectionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216528,"/size":16,"@id":"NtUserRegisterHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171328,"/size":192,"@id":"RegisterDManipHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444752,"/size":208,"@id":"SetMagnificationDesktopColorEffect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498304,"/size":32,"@id":"SetProgmanWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149696,"/size":32,"@id":"SetRectEmpty"}

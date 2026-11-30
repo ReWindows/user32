@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":327472,"/size":256,"@id":"DdeConnect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371136,"/size":144,"@id":"EditWndProcA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440416,"/size":144,"@id":"LBSetCItemFullMax"}
-{"/cfg_edges":[],"/instructions":[],"/rva":391200,"/size":176,"@id":"MLUpdateiCaretLine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512320,"/size":48,"@id":"SetDisplayConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151328,"/size":32,"@id":"SetTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328032,"/size":256,"@id":"DdeConnect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371696,"/size":144,"@id":"EditWndProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441104,"/size":144,"@id":"LBSetCItemFullMax"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391784,"/size":176,"@id":"MLUpdateiCaretLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513008,"/size":48,"@id":"SetDisplayConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156816,"/size":32,"@id":"SetTimer"}

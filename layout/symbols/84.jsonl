@@ -1,10 +1,10 @@
-{"/rva":448880,"/size":128,"/vaddr":6442899824,"@id":"CreateMDIWindowA"}
-{"/rva":520572,"/size":80,"/vaddr":6442971516,"@id":"EnumPwndDlgChildProc"}
-{"/rva":66552,"/size":104,"/vaddr":6442517496,"@id":"GetResizeBorderWidthInternal"}
-{"/rva":175104,"/size":0,"/vaddr":6442626048,"@id":"VTagOutput"}
-{"/rva":217552,"/size":16,"/vaddr":6442668496,"@id":"WaitMessage"}
-{"/rva":166352,"/size":80,"/vaddr":6442617296,"@id":"__ClientWaitMessageExMPH"}
-{"/rva":143968,"/size":240,"/vaddr":6442594912,"@id":"__fnINLPCREATESTRUCT"}
+{"/rva":449568,"/size":128,"/vaddr":6442900512,"@id":"CreateMDIWindowA"}
+{"/rva":521260,"/size":80,"/vaddr":6442972204,"@id":"EnumPwndDlgChildProc"}
+{"/rva":66136,"/size":104,"/vaddr":6442517080,"@id":"GetResizeBorderWidthInternal"}
+{"/rva":175552,"/size":0,"/vaddr":6442626496,"@id":"VTagOutput"}
+{"/rva":217936,"/size":16,"/vaddr":6442668880,"@id":"WaitMessage"}
+{"/rva":167536,"/size":80,"/vaddr":6442618480,"@id":"__ClientWaitMessageExMPH"}
+{"/rva":149456,"/size":240,"/vaddr":6442600400,"@id":"__fnINLPCREATESTRUCT"}
 {"/rva":532400,"/size":0,"/vaddr":6442983344,"@id":"__imp_GlobalFree"}
 {"/rva":538336,"/size":0,"/vaddr":6442989280,"@id":"__imp_NtUserCalcMenuBar"}
 {"/rva":537552,"/size":0,"/vaddr":6442988496,"@id":"__imp_NtUserGetProcessUIContextInformation"}

@@ -7,3 +7,4 @@
 {"@id":"GetMagnificationDesktopMagnification","symbol_ids":["GetMagnificationDesktopMagnification"]}
 {"@id":"GrowMem","symbol_ids":["GrowMem"]}
 {"@id":"IMPGetIMEW","symbol_ids":["IMPGetIMEW"]}
+{"@id":"ULongLongSub","symbol_ids":["ULongLongSub"]}

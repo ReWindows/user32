@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":466320,"/size":368,"@id":"ClRespAdviseAck"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342496,"/size":112,"@id":"GetCharsetEnumProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37808,"/size":720,"@id":"GetClassLongW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191600,"/size":80,"@id":"MDIClientWndProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465344,"/size":16,"@id":"RIMAreSiblingDevices"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95240,"/size":808,"@id":"VerNtUserCreateWindowEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467008,"/size":368,"@id":"ClRespAdviseAck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343056,"/size":112,"@id":"GetCharsetEnumProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37392,"/size":720,"@id":"GetClassLongW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191504,"/size":80,"@id":"MDIClientWndProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466032,"/size":16,"@id":"RIMAreSiblingDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103928,"/size":808,"@id":"VerNtUserCreateWindowEx"}

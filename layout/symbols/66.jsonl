@@ -1,9 +1,9 @@
-{"/rva":297756,"/size":220,"/vaddr":6442748700,"@id":"BNMultiExtent"}
-{"/rva":152656,"/size":80,"/vaddr":6442603600,"@id":"GetKeyboardLayout"}
-{"/rva":135248,"/size":240,"/vaddr":6442586192,"@id":"GetMenuItemInfoW"}
-{"/rva":491136,"/size":208,"/vaddr":6442942080,"@id":"GetSystemModulePath"}
-{"/rva":215280,"/size":16,"/vaddr":6442666224,"@id":"NtUserHandleDelegatedInput"}
-{"/rva":340784,"/size":128,"/vaddr":6442791728,"@id":"PackDDElParam"}
+{"/rva":298188,"/size":220,"/vaddr":6442749132,"@id":"BNMultiExtent"}
+{"/rva":157872,"/size":80,"/vaddr":6442608816,"@id":"GetKeyboardLayout"}
+{"/rva":140736,"/size":240,"/vaddr":6442591680,"@id":"GetMenuItemInfoW"}
+{"/rva":491856,"/size":208,"/vaddr":6442942800,"@id":"GetSystemModulePath"}
+{"/rva":215664,"/size":16,"/vaddr":6442666608,"@id":"NtUserHandleDelegatedInput"}
+{"/rva":341344,"/size":128,"/vaddr":6442792288,"@id":"PackDDElParam"}
 {"/rva":532680,"/size":0,"/vaddr":6442983624,"@id":"__imp_ConvertDefaultLocale"}
 {"/rva":537848,"/size":0,"/vaddr":6442988792,"@id":"__imp_NtUserGetCurrentInputMessageSource"}
 {"/rva":537080,"/size":0,"/vaddr":6442988024,"@id":"__imp_NtUserLogicalToPhysicalPoint"}
@@ -11,4 +11,4 @@
 {"/rva":534360,"/size":0,"/vaddr":6442985304,"@id":"__imp_NtUserVkKeyScanEx"}
 {"/rva":532280,"/size":0,"/vaddr":6442983224,"@id":"__imp_ReadFile"}
 {"/rva":531896,"/size":0,"/vaddr":6442982840,"@id":"__imp_SetStretchBltMode"}
-{"/rva":175104,"/size":0,"/vaddr":6442626048,"@id":"dummyImmGetContext"}
+{"/rva":175552,"/size":0,"/vaddr":6442626496,"@id":"dummyImmGetContext"}

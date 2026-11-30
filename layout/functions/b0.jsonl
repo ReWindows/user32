@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":174720,"/size":32,"@id":"#ordinal2564"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409824,"/size":304,"@id":"DdeGetData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10512,"/size":436,"@id":"DdeNameService"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496736,"/size":32,"@id":"IsValidDpiAwarenessContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216800,"/size":16,"@id":"NtUserSetLayeredWindowAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334448,"/size":44,"@id":"PSMTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504944,"/size":80,"@id":"__xxxClientCallMsgRoutingInfoCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175104,"/size":32,"@id":"#ordinal2564"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410416,"/size":304,"@id":"DdeGetData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10416,"/size":436,"@id":"DdeNameService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497456,"/size":32,"@id":"IsValidDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217184,"/size":16,"@id":"NtUserSetLayeredWindowAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335008,"/size":44,"@id":"PSMTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505664,"/size":80,"@id":"__xxxClientCallMsgRoutingInfoCallback"}

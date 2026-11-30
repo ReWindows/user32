@@ -4,6 +4,7 @@
 {"@id":"GetPointerDevices","symbol_ids":["GetPointerDevices","NtUserGetPointerDevices"]}
 {"@id":"GetPointerType","symbol_ids":["GetPointerType","NtUserGetPointerType"]}
 {"@id":"IsNonImmersiveBand","symbol_ids":["IsNonImmersiveBand"]}
+{"@id":"Pel24Checked","symbol_ids":["Pel24Checked"]}
 {"@id":"SetMenu","symbol_ids":["SetMenu"]}
 {"@id":"SetThreadDpiAwarenessContext","symbol_ids":["SetThreadDpiAwarenessContext"]}
 {"@id":"WinHelpW","symbol_ids":["WinHelpW"]}

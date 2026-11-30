@@ -1,12 +1,12 @@
-{"/rva":548384,"/size":0,"/vaddr":6442999328,"@id":"??_C@_1DA@POACEFPD@?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAS?$AAt?$AAa?$AAt?$AAi?$AAo?$AAn?$AAs?$AA?$AA@"}
-{"/rva":164244,"/size":192,"/vaddr":6442615188,"@id":"BitBltSysBmp"}
-{"/rva":107648,"/size":624,"/vaddr":6442558592,"@id":"ConvertDIBBitmap"}
-{"/rva":500592,"/size":16,"/vaddr":6442951536,"@id":"DispatchLocalSize"}
-{"/rva":214160,"/size":0,"/vaddr":6442665104,"@id":"GetAncestor"}
-{"/rva":174848,"/size":32,"/vaddr":6442625792,"@id":"LoadLocalFonts"}
-{"/rva":92832,"/size":128,"/vaddr":6442543776,"@id":"RegisterClassW"}
-{"/rva":312224,"/size":312,"/vaddr":6442763168,"@id":"SendTouchFrame"}
-{"/rva":497840,"/size":16,"/vaddr":6442948784,"@id":"SetUserObjectInformationW"}
+{"/rva":548128,"/size":0,"/vaddr":6442999072,"@id":"??_C@_1DA@POACEFPD@?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAS?$AAt?$AAa?$AAt?$AAi?$AAo?$AAn?$AAs?$AA?$AA@"}
+{"/rva":166148,"/size":204,"/vaddr":6442617092,"@id":"BitBltSysBmp"}
+{"/rva":116360,"/size":840,"/vaddr":6442567304,"@id":"ConvertDIBBitmap"}
+{"/rva":501312,"/size":16,"/vaddr":6442952256,"@id":"DispatchLocalSize"}
+{"/rva":214544,"/size":0,"/vaddr":6442665488,"@id":"GetAncestor"}
+{"/rva":175232,"/size":32,"/vaddr":6442626176,"@id":"LoadLocalFonts"}
+{"/rva":101520,"/size":128,"/vaddr":6442552464,"@id":"RegisterClassW"}
+{"/rva":312784,"/size":312,"/vaddr":6442763728,"@id":"SendTouchFrame"}
+{"/rva":498560,"/size":16,"/vaddr":6442949504,"@id":"SetUserObjectInformationW"}
 {"/rva":531696,"/size":0,"/vaddr":6442982640,"@id":"__imp_GetTextFaceAliasW"}
 {"/rva":531112,"/size":0,"/vaddr":6442982056,"@id":"__imp_IntersectClipRect"}
 {"/rva":536112,"/size":0,"/vaddr":6442987056,"@id":"__imp_NtUserAlterWindowStyle"}
@@ -14,4 +14,4 @@
 {"/rva":534904,"/size":0,"/vaddr":6442985848,"@id":"__imp_NtUserInternalGetWindowText"}
 {"/rva":536992,"/size":0,"/vaddr":6442987936,"@id":"__imp_NtUserPrintWindow"}
 {"/rva":661024,"/size":0,"/vaddr":6443111968,"@id":"gcsAvrt"}
-{"/rva":433492,"/size":56,"/vaddr":6442884436,"@id":"xxxNotifyOwner"}
+{"/rva":434180,"/size":56,"/vaddr":6442885124,"@id":"xxxNotifyOwner"}
