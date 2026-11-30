@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":131156,"/size":44,"@id":"?RepaintButton@@YAXPEAUtagBUTN@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499880,"/size":84,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483552,"/size":420,"@id":"?xxxMDINext@@YAXPEAUtagWND@@0H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500120,"/size":84,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483792,"/size":420,"@id":"?xxxMDINext@@YAXPEAUtagWND@@0H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177024,"/size":160,"@id":"CreateWindowExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15104,"/size":32,"@id":"EnableWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129104,"/size":324,"@id":"EnumDisplaySettingsExW"}
@@ -8,6 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":189264,"/size":16,"@id":"NtUserPaintMenuBar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190992,"/size":16,"@id":"NtUserSetThreadInputBlocked"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191008,"/size":16,"@id":"NtUserSetWindowBand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":603440,"/size":912,"@id":"RealDrawFrameControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603680,"/size":912,"@id":"RealDrawFrameControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60496,"/size":216,"@id":"__ClientLoadImage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161136,"/size":100,"@id":"_tlgEnableCallback"}

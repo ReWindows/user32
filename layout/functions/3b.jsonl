@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":514048,"/size":96,"@id":"#ordinal2566"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424608,"/size":88,"@id":"??1UsageIndexes@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514288,"/size":96,"@id":"#ordinal2566"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424848,"/size":88,"@id":"??1UsageIndexes@details_abi@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147568,"/size":219,"@id":"?DT_DrawStr@@YAHPEAUHDC__@@HHPEBGHHIPEAUDRAWTEXTDATA@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14624,"/size":80,"@id":"GetMenuStringW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152992,"/size":64,"@id":"InSendMessageEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189200,"/size":16,"@id":"MoveWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333888,"/size":672,"@id":"UserLpkTabbedTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214514,"/size":297,"@id":"UserScaleRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334128,"/size":672,"@id":"UserLpkTabbedTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214706,"/size":297,"@id":"UserScaleRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163520,"/size":64,"@id":"__xxxClientFreeWindowClassExtraBytes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200966,"/size":21,"@id":"`ObjectFromDIBResource'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201158,"/size":21,"@id":"`ObjectFromDIBResource'::`1'::filt$0"}

@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":190656,"/size":16,"@id":"#ordinal2592"}
-{"/cfg_edges":[],"/instructions":[],"/rva":299296,"/size":64,"@id":"??_E?$CBaseLocalHook@$02@@MEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":287488,"/size":148,"@id":"?ButtonWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299536,"/size":64,"@id":"??_E?$CBaseLocalHook@$02@@MEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287728,"/size":148,"@id":"?ButtonWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117896,"/size":43,"@id":"?GetParentDialog@@YAPEAUtagWND@@PEAU1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429768,"/size":52,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417240,"/size":156,"@id":"?HelpMenu@@YAIPEAUHWND__@@PEAUtagPOINT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":439516,"/size":176,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430008,"/size":52,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417480,"/size":156,"@id":"?HelpMenu@@YAIPEAUHWND__@@PEAUtagPOINT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439756,"/size":176,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123072,"/size":64,"@id":"EnumDesktopWindows"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187312,"/size":16,"@id":"GetCaretPos"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190224,"/size":16,"@id":"NtUserSetAdditionalForegroundBoostProcesses"}

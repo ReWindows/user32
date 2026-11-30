@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":556572,"/size":60,"@id":"??_GUserWinPropList@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556812,"/size":60,"@id":"??_GUserWinPropList@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64492,"/size":44,"@id":"?GetNextFilePtr@@YAPEAEQEAU_FILEINFO@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4112,"/size":567,"@id":"?RealSystemParametersInfoA@@YAHIIPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451652,"/size":532,"@id":"?xxxLBDrawLBItem@@YAXPEAUtagLBIV@@HPEAUtagRECT@@HPEAUHBRUSH__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451892,"/size":532,"@id":"?xxxLBDrawLBItem@@YAXPEAUtagLBIV@@HPEAUtagRECT@@HPEAUHBRUSH__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37800,"/size":856,"@id":"_MonitorFromRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179936,"/size":12,"@id":"dummySendIMEMessageExAW"}

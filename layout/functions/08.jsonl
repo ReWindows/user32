@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":411104,"/size":192,"@id":"?ExtractIconFromICO@@YAIPEAGHHHPEAPEAUHICON__@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411344,"/size":192,"@id":"?ExtractIconFromICO@@YAIPEAGHHHPEAPEAUHICON__@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19564,"/size":559,"@id":"?LoadNaturalInputHandler@@YAP6A_JPEAUHWND__@@I_K_J@ZXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43620,"/size":136,"@id":"GetCurrentThreadCompositedDpi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572064,"/size":32,"@id":"GetWinStationInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572304,"/size":32,"@id":"GetWinStationInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13488,"/size":32,"@id":"SetWindowLongA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143504,"/size":112,"@id":"__fnDWORD"}
