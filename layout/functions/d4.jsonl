@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":354680,"/size":232,"@id":"?ECCalcChangeSelection@@YAHPEAUtagED@@KKPEAUtagBLOCK@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354696,"/size":232,"@id":"?ECCalcChangeSelection@@YAHPEAUtagED@@KKPEAUtagBLOCK@@1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43436,"/size":88,"@id":"?GetRegistryKeyDWORDValue@@YAKPEAG0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160112,"/size":24,"@id":"FindWindowW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87872,"/size":212,"@id":"GetClassWord"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188496,"/size":16,"@id":"InitializeGenericHidInjection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209712,"/size":18,"@id":"IsCharUpperW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209728,"/size":18,"@id":"IsCharUpperW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189600,"/size":16,"@id":"NtRIMSetExtendedDeviceProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189264,"/size":16,"@id":"NtUserQueryBSDRWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561712,"/size":112,"@id":"ScrollDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561728,"/size":112,"@id":"ScrollDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167856,"/size":104,"@id":"__ClientImmProcessKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":566816,"/size":160,"@id":"__ClientPrinterThunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566832,"/size":160,"@id":"__ClientPrinterThunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153408,"/size":120,"@id":"__fnINOUTNCCALCSIZE"}

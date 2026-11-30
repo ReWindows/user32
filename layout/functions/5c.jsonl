@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":450488,"/size":472,"@id":"?ChopText@@YAPEAGPEAUtagWND@@HPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455164,"/size":272,"@id":"?LBSetTabStops@@YAHPEAUtagLBIV@@IPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":375548,"/size":292,"@id":"?MLChangeSelection@@YAXPEAUtagED@@PEAUHDC__@@KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313736,"/size":92,"@id":"?xxxCBGetTextLengthHelper@@YAJPEAUtagCBox@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303344,"/size":48,"@id":"CreateIconFromResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450504,"/size":472,"@id":"?ChopText@@YAPEAGPEAUtagWND@@HPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455180,"/size":272,"@id":"?LBSetTabStops@@YAHPEAUtagLBIV@@IPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375564,"/size":292,"@id":"?MLChangeSelection@@YAXPEAUtagED@@PEAUHDC__@@KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313752,"/size":92,"@id":"?xxxCBGetTextLengthHelper@@YAJPEAUtagCBox@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303360,"/size":48,"@id":"CreateIconFromResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186768,"/size":16,"@id":"DwmKernelStartup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369504,"/size":3312,"@id":"EditWndProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306352,"/size":64,"@id":"GetTouchInputInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369520,"/size":3312,"@id":"EditWndProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306368,"/size":64,"@id":"GetTouchInputInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107968,"/size":336,"@id":"GetWindowLongPtrA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179072,"/size":16,"@id":"dummyCtfImmHideToolbarWnd"}

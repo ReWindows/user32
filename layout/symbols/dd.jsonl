@@ -1,14 +1,14 @@
 {"/rva":623600,"/size":0,"/vaddr":6443074544,"@id":"??_C@_0M@BENCEGID@WilError_03@"}
-{"/rva":547840,"/size":124,"/vaddr":6442998784,"@id":"?InitWinpropManagerInSecondPhase@UserWindowPropMangerClassA@@AEAAXXZ"}
+{"/rva":547856,"/size":124,"/vaddr":6442998800,"@id":"?InitWinpropManagerInSecondPhase@UserWindowPropMangerClassA@@AEAAXXZ"}
 {"/rva":16644,"/size":156,"/vaddr":6442467588,"@id":"?LoadIcons@@YAHXZ"}
-{"/rva":312348,"/size":292,"/vaddr":6442763292,"@id":"?xxxCBCommandHandler@@YAJPEAUtagCBox@@KPEAUHWND__@@@Z"}
-{"/rva":544736,"/size":32,"/vaddr":6442995680,"@id":"CharPrevExAStub"}
-{"/rva":306208,"/size":144,"/vaddr":6442757152,"@id":"CloseTouchInputHandle"}
-{"/rva":539280,"/size":16,"/vaddr":6442990224,"@id":"FindWindowExA"}
-{"/rva":210272,"/size":32,"/vaddr":6442661216,"@id":"LockSetForegroundWindow"}
+{"/rva":312364,"/size":292,"/vaddr":6442763308,"@id":"?xxxCBCommandHandler@@YAJPEAUtagCBox@@KPEAUHWND__@@@Z"}
+{"/rva":544752,"/size":32,"/vaddr":6442995696,"@id":"CharPrevExAStub"}
+{"/rva":306224,"/size":144,"/vaddr":6442757168,"@id":"CloseTouchInputHandle"}
+{"/rva":539296,"/size":16,"/vaddr":6442990240,"@id":"FindWindowExA"}
+{"/rva":210288,"/size":32,"/vaddr":6442661232,"@id":"LockSetForegroundWindow"}
 {"/rva":36432,"/size":256,"/vaddr":6442487376,"@id":"SubtractRect"}
-{"/rva":570144,"/size":144,"/vaddr":6443021088,"@id":"__fnINLPUAHDRAWMENUITEM"}
-{"/rva":614136,"/size":0,"/vaddr":6443065080,"@id":"__imp_NtUserAcquireInteractiveControlBackgroundAccess"}
-{"/rva":614144,"/size":0,"/vaddr":6443065088,"@id":"__imp_NtUserDrawIconEx"}
+{"/rva":570160,"/size":144,"/vaddr":6443021104,"@id":"__fnINLPUAHDRAWMENUITEM"}
+{"/rva":614144,"/size":0,"/vaddr":6443065088,"@id":"__imp_NtUserAcquireInteractiveControlBackgroundAccess"}
+{"/rva":614152,"/size":0,"/vaddr":6443065096,"@id":"__imp_NtUserDrawIconEx"}
 {"/procedure_size":348,"/rva":183384,"/size":348,"/vaddr":6442634328,"@id":"_tlgWriteTemplate<long __cdecl(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,unsigned int,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer,_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapSz<unsigned short>,_tlgWrapSz<unsigned short>,_tlgWrapSz<unsigned short> >"}
 {"/rva":606392,"/size":0,"/vaddr":6443057336,"@id":"api-ms-win-core-delayload-l1-1-0_NULL_THUNK_DATA"}

@@ -6,5 +6,6 @@
 {"@id":"CheckProcessSession","symbol_ids":["CheckProcessSession","NtUserCheckProcessSession"]}
 {"@id":"GetMessageA","symbol_ids":["GetMessageA"]}
 {"@id":"GetMonitorInfoW","symbol_ids":["GetMonitorInfoW"]}
+{"@id":"NtUserShellRegisterHotKey","symbol_ids":["NtUserShellRegisterHotKey","ShellRegisterHotKey"]}
 {"@id":"SetDoubleClickTime","symbol_ids":["SetDoubleClickTime"]}
 {"@id":"SetWindowLongPtrA","symbol_ids":["SetWindowLongPtrA"]}

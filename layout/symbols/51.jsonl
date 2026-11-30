@@ -1,11 +1,11 @@
 {"/rva":176896,"/size":0,"/vaddr":6442627840,"@id":"#ordinal2581"}
 {"/rva":165752,"/size":0,"/vaddr":6442616696,"@id":"?AddInstance@@YAPEAXPEAX@Z"}
-{"/rva":546804,"/size":284,"/vaddr":6442997748,"@id":"?CleanupWinpropManager@UserWindowPropMangerClassA@@SAXXZ"}
-{"/rva":410628,"/size":268,"/vaddr":6442861572,"@id":"?CopyPalette@@YAPEAUHPALETTE__@@PEAU1@@Z"}
+{"/rva":546820,"/size":284,"/vaddr":6442997764,"@id":"?CleanupWinpropManager@UserWindowPropMangerClassA@@SAXXZ"}
+{"/rva":410644,"/size":268,"/vaddr":6442861588,"@id":"?CopyPalette@@YAPEAUHPALETTE__@@PEAU1@@Z"}
 {"/rva":144080,"/size":0,"/vaddr":6442595024,"@id":"?GetNextWordbreak@@YAPEBGKPEBG0KPEAUDRAWTEXTDATA@@@Z"}
-{"/rva":438400,"/size":568,"/vaddr":6442889344,"@id":"?LBPrintCallback@@YAHPEAUHDC__@@_J_KHH@Z"}
-{"/rva":430584,"/size":184,"/vaddr":6442881528,"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"}
-{"/rva":498528,"/size":80,"/vaddr":6442949472,"@id":"CharToOemA"}
+{"/rva":438416,"/size":568,"/vaddr":6442889360,"@id":"?LBPrintCallback@@YAHPEAUHDC__@@_J_KHH@Z"}
+{"/rva":430600,"/size":184,"/vaddr":6442881544,"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"}
+{"/rva":498544,"/size":80,"/vaddr":6442949488,"@id":"CharToOemA"}
 {"/rva":25392,"/size":80,"/vaddr":6442476336,"@id":"CtxInitUser32"}
 {"/rva":7440,"/size":144,"/vaddr":6442458384,"@id":"EnableMenuItem"}
 {"/rva":188624,"/size":0,"/vaddr":6442639568,"@id":"InjectMouseInput"}
@@ -15,7 +15,7 @@
 {"/rva":65336,"/size":136,"/vaddr":6442516280,"@id":"RtlGetExpWinVer"}
 {"/rva":10896,"/size":164,"/vaddr":6442461840,"@id":"SetDialogDpiChangeBehavior"}
 {"/rva":190496,"/size":16,"/vaddr":6442641440,"@id":"SetGestureConfig"}
-{"/rva":614168,"/size":0,"/vaddr":6443065112,"@id":"__guard_check_icall_fptr"}
+{"/rva":614176,"/size":0,"/vaddr":6443065120,"@id":"__guard_check_icall_fptr"}
 {"/rva":611184,"/size":0,"/vaddr":6443062128,"@id":"__imp_NtUserBuildNameList"}
 {"/rva":610864,"/size":0,"/vaddr":6443061808,"@id":"__imp_NtUserUpdateInstance"}
-{"/procedure_size":28,"/rva":197886,"/size":28,"/vaddr":6442648830,"@id":"__xxxClientBroadcastThemeChange$fin$0"}
+{"/procedure_size":28,"/rva":197902,"/size":28,"/vaddr":6442648846,"@id":"__xxxClientBroadcastThemeChange$fin$0"}

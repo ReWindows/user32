@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":190128,"/size":16,"@id":"#ordinal2627"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359932,"/size":64,"@id":"?ECIsDBCSLeadByte@@YAHPEAUtagED@@E@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359948,"/size":64,"@id":"?ECIsDBCSLeadByte@@YAHPEAUtagED@@E@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112124,"/size":913,"@id":"?ImeSetContextHandler@@YA_JPEAUtagIMEUI@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428540,"/size":300,"@id":"?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213864,"/size":65536,"@id":"?UserIsFELineBreakEnd@@YAHG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303600,"/size":160,"@id":"DialogBoxParamW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428556,"/size":300,"@id":"?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213880,"/size":65536,"@id":"?UserIsFELineBreakEnd@@YAHG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303616,"/size":160,"@id":"DialogBoxParamW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183904,"/size":180,"@id":"EnumDisplayDevicesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187776,"/size":16,"@id":"GetPointerDeviceCursors"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189872,"/size":16,"@id":"NtUserRegisterTasklist"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178464,"/size":32,"@id":"RemoveClipboardFormatListener"}
-{"/cfg_edges":[],"/instructions":[],"/rva":567296,"/size":144,"@id":"__fnGESTURE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567312,"/size":144,"@id":"__fnGESTURE"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160336,"/size":96,"@id":"__xxxClientAllocWindowClassExtraBytes"}

@@ -1,15 +1,15 @@
 {"/rva":624848,"/size":0,"/vaddr":6443075792,"@id":"??_C@_0N@PDIACEGP@ImmUnlockIMC@"}
 {"/rva":641712,"/size":0,"/vaddr":6443092656,"@id":"??_C@_1BM@LEKCJPPD@?$AAU?$AAI?$AAA?$AA_?$AAH?$AAW?$AAN?$AAD?$AAW?$AAi?$AAd?$AAt?$AAh@"}
 {"/rva":114688,"/size":0,"/vaddr":6442565632,"@id":"?ImeBroadCastMsg@@YAHPEAUtagIMEUI@@I_K_J@Z"}
-{"/rva":288544,"/size":100,"/vaddr":6442739488,"@id":"?InitDst8@@YAXPEAUtagBITMAPINFOHEADER@@@Z"}
+{"/rva":288560,"/size":100,"/vaddr":6442739504,"@id":"?InitDst8@@YAXPEAUtagBITMAPINFOHEADER@@@Z"}
 {"/rva":45540,"/size":0,"/vaddr":6442496484,"@id":"?InitInstrument@@YAHPEAK@Z"}
-{"/rva":208592,"/size":224,"/vaddr":6442659536,"@id":"?LoadAvrt@@YAHXZ"}
+{"/rva":208608,"/size":224,"/vaddr":6442659552,"@id":"?LoadAvrt@@YAHXZ"}
 {"/rva":115416,"/size":0,"/vaddr":6442566360,"@id":"?_EndDManipHook@@YAXXZ"}
-{"/rva":331824,"/size":28,"/vaddr":6442782768,"@id":"DdeInitializeA"}
+{"/rva":331840,"/size":28,"/vaddr":6442782784,"@id":"DdeInitializeA"}
 {"/rva":178496,"/size":32,"/vaddr":6442629440,"@id":"GetClipboardOwnerStub"}
-{"/rva":564304,"/size":128,"/vaddr":6443015248,"@id":"ModifyMenuW"}
+{"/rva":564320,"/size":128,"/vaddr":6443015264,"@id":"ModifyMenuW"}
 {"/rva":187584,"/size":16,"/vaddr":6442638528,"@id":"NtUserGetKeyboardLayoutList"}
-{"/rva":613592,"/size":0,"/vaddr":6443064536,"@id":"__imp_NtUserEndMenu"}
+{"/rva":613600,"/size":0,"/vaddr":6443064544,"@id":"__imp_NtUserEndMenu"}
 {"/rva":610360,"/size":0,"/vaddr":6443061304,"@id":"__imp_NtUserGetMessagePos"}
 {"/rva":611528,"/size":0,"/vaddr":6443062472,"@id":"__imp_NtUserShutdownReasonDestroy"}
 {"/rva":607304,"/size":0,"/vaddr":6443058248,"@id":"__imp_RegSetValueExW"}
@@ -19,4 +19,4 @@
 {"/rva":786464,"/size":0,"/vaddr":6443237408,"@id":"__imp_WinStationGetLoggedOnCount"}
 {"/rva":185592,"/size":140,"/vaddr":6442636536,"@id":"__report_securityfailure"}
 {"/rva":179120,"/size":16,"/vaddr":6442630064,"@id":"dummyCtfImmSetDefaultRemoteKeyboardLayout"}
-{"/rva":596076,"/size":324,"/vaddr":6443047020,"@id":"xxxLoadSysMenu"}
+{"/rva":596092,"/size":324,"/vaddr":6443047036,"@id":"xxxLoadSysMenu"}

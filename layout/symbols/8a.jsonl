@@ -1,6 +1,6 @@
-{"/rva":292976,"/size":132,"/vaddr":6442743920,"@id":"??$Write@U?$_tlgWrapSz@D@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@D@@@Z"}
+{"/rva":292992,"/size":132,"/vaddr":6442743936,"@id":"??$Write@U?$_tlgWrapSz@D@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@D@@@Z"}
 {"/rva":626248,"/size":0,"/vaddr":6443077192,"@id":"??_C@_19GPGAIFNL@?$AA?4?$AAi?$AAc?$AAo@"}
-{"/rva":475648,"/size":448,"/vaddr":6442926592,"@id":"CheckMenuRadioItem"}
+{"/rva":475664,"/size":448,"/vaddr":6442926608,"@id":"CheckMenuRadioItem"}
 {"/rva":18928,"/size":224,"/vaddr":6442469872,"@id":"CsrBroadcastSystemMessageExW"}
 {"/procedure_size":25,"/rva":75568,"/size":25,"/vaddr":6442526512,"@id":"GetIcoCurHeight"}
 {"/rva":176864,"/size":32,"/vaddr":6442627808,"@id":"GetMessagePos"}
@@ -11,7 +11,7 @@
 {"/rva":115680,"/size":160,"/vaddr":6442566624,"@id":"_GetMenuDefaultItem"}
 {"/procedure_size":244,"/rva":107712,"/size":244,"/vaddr":6442558656,"@id":"_GetWindowLong"}
 {"/rva":605632,"/size":0,"/vaddr":6443056576,"@id":"__imp_GetViewportOrgEx"}
-{"/rva":613400,"/size":0,"/vaddr":6443064344,"@id":"__imp_NtUserGetDisplayAutoRotationPreferencesByProcessId"}
-{"/rva":613144,"/size":0,"/vaddr":6443064088,"@id":"__imp_NtUserGetPointerInputTransform"}
+{"/rva":613408,"/size":0,"/vaddr":6443064352,"@id":"__imp_NtUserGetDisplayAutoRotationPreferencesByProcessId"}
+{"/rva":613152,"/size":0,"/vaddr":6443064096,"@id":"__imp_NtUserGetPointerInputTransform"}
 {"/rva":611424,"/size":0,"/vaddr":6443062368,"@id":"__imp_NtUserUnregisterUserApiHook"}
-{"/rva":192749,"/size":18,"/vaddr":6442643693,"@id":"__imp_load_EdpGetAppLockerUniqueAppIdentifier"}
+{"/rva":192765,"/size":18,"/vaddr":6442643709,"@id":"__imp_load_EdpGetAppLockerUniqueAppIdentifier"}

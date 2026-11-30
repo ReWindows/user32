@@ -1,12 +1,12 @@
-{"/rva":589780,"/size":160,"/vaddr":6443040724,"@id":"?FillTriangle@@YAHPEAUHDC__@@PEAUtagRECT@@PEAUHBRUSH__@@I@Z"}
+{"/rva":589796,"/size":160,"/vaddr":6443040740,"@id":"?FillTriangle@@YAHPEAUHDC__@@PEAUtagRECT@@PEAUHBRUSH__@@I@Z"}
 {"/rva":161140,"/size":60,"/vaddr":6442612084,"@id":"?InitializeUMHandleList@@YAJPEAUtagUMHANDLELIST@@@Z"}
-{"/rva":417360,"/size":32,"/vaddr":6442868304,"@id":"DdeCreateStringHandleA"}
-{"/procedure_size":28,"/rva":197322,"/size":28,"/vaddr":6442648266,"@id":"EnableScrollBar$fin$0"}
+{"/rva":417376,"/size":32,"/vaddr":6442868320,"@id":"DdeCreateStringHandleA"}
+{"/procedure_size":28,"/rva":197338,"/size":28,"/vaddr":6442648282,"@id":"EnableScrollBar$fin$0"}
 {"/procedure_size":422,"/rva":144080,"/size":422,"/vaddr":6442595024,"@id":"GetNextWordbreak"}
 {"/rva":188448,"/size":16,"/vaddr":6442639392,"@id":"NtUserHungWindowFromGhostWindow"}
 {"/rva":188624,"/size":16,"/vaddr":6442639568,"@id":"NtUserInjectMouseInput"}
 {"/rva":190448,"/size":0,"/vaddr":6442641392,"@id":"NtUserSetForegroundRedirectionForActivationObject"}
-{"/rva":191296,"/size":0,"/vaddr":6442642240,"@id":"NtUserUnregisterHotKey"}
+{"/rva":191312,"/size":0,"/vaddr":6442642256,"@id":"NtUserUnregisterHotKey"}
 {"/rva":13024,"/size":48,"/vaddr":6442463968,"@id":"SetProcessDPIAware"}
 {"/rva":50848,"/size":80,"/vaddr":6442501792,"@id":"SetProcessDpiAwarenessInternal"}
 {"/procedure_size":861,"/rva":132144,"/size":861,"/vaddr":6442583088,"@id":"StaticWndProcWorker"}
@@ -14,6 +14,6 @@
 {"/rva":605600,"/size":0,"/vaddr":6443056544,"@id":"__imp_CreatePen"}
 {"/rva":607144,"/size":0,"/vaddr":6443058088,"@id":"__imp_ExitThread"}
 {"/rva":606936,"/size":0,"/vaddr":6443057880,"@id":"__imp_GetSystemDefaultLangID"}
-{"/rva":612952,"/size":0,"/vaddr":6443063896,"@id":"__imp_NtUserGetWindowDC"}
-{"/rva":611840,"/size":0,"/vaddr":6443062784,"@id":"__imp_NtUserSetGestureConfig"}
-{"/rva":609736,"/size":0,"/vaddr":6443060680,"@id":"__imp_NtUserSwitchDesktop"}
+{"/rva":612960,"/size":0,"/vaddr":6443063904,"@id":"__imp_NtUserGetWindowDC"}
+{"/rva":611848,"/size":0,"/vaddr":6443062792,"@id":"__imp_NtUserSetGestureConfig"}
+{"/rva":609744,"/size":0,"/vaddr":6443060688,"@id":"__imp_NtUserSwitchDesktop"}

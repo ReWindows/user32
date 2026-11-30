@@ -1,10 +1,10 @@
 {"/rva":628288,"/size":0,"/vaddr":6443079232,"@id":"??_C@_09FJIIHIEE@MDIClient@"}
 {"/rva":643016,"/size":0,"/vaddr":6443093960,"@id":"??_C@_13LFIEIAHP@?$AAp@"}
-{"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"?CreateAndSetSharedWindowProp@UserWindowPropMangerClassA@@AEAAPEAU_SHAREDPROP@@PEAUtagCLIENTWNDINFO@@GPEAX@Z"}
-{"/rva":500832,"/size":148,"/vaddr":6442951776,"@id":"?ReaderProcInternal@@YAJ_JHHH@Z"}
-{"/rva":548624,"/size":0,"/vaddr":6442999568,"@id":"?RemoveSharedWindowProp@UserWindowPropMangerClassA@@AEAAPEAXPEAUtagWND@@G@Z"}
-{"/rva":315756,"/size":64,"/vaddr":6442766700,"@id":"?xxxCBInvertStaticWindow@@YAXPEAUtagCBox@@HPEAUHDC__@@@Z"}
-{"/rva":584288,"/size":48,"/vaddr":6443035232,"@id":"DisplayConfigSetDeviceInfo"}
+{"/rva":547104,"/size":0,"/vaddr":6442998048,"@id":"?CreateAndSetSharedWindowProp@UserWindowPropMangerClassA@@AEAAPEAU_SHAREDPROP@@PEAUtagCLIENTWNDINFO@@GPEAX@Z"}
+{"/rva":500848,"/size":148,"/vaddr":6442951792,"@id":"?ReaderProcInternal@@YAJ_JHHH@Z"}
+{"/rva":548640,"/size":0,"/vaddr":6442999584,"@id":"?RemoveSharedWindowProp@UserWindowPropMangerClassA@@AEAAPEAXPEAUtagWND@@G@Z"}
+{"/rva":315772,"/size":64,"/vaddr":6442766716,"@id":"?xxxCBInvertStaticWindow@@YAXPEAUtagCBox@@HPEAUHDC__@@@Z"}
+{"/rva":584304,"/size":48,"/vaddr":6443035248,"@id":"DisplayConfigSetDeviceInfo"}
 {"/rva":135456,"/size":48,"/vaddr":6442586400,"@id":"GetFocus"}
 {"/rva":173728,"/size":32,"/vaddr":6442624672,"@id":"MapVirtualKeyExW"}
 {"/rva":188048,"/size":16,"/vaddr":6442638992,"@id":"NtUserGetRegisteredRawInputDevices"}
@@ -13,6 +13,6 @@
 {"/rva":178304,"/size":32,"/vaddr":6442629248,"@id":"RegisterShellHookWindow"}
 {"/rva":176192,"/size":112,"/vaddr":6442627136,"@id":"UpdateLayeredWindow"}
 {"/rva":605672,"/size":0,"/vaddr":6443056616,"@id":"__imp_GdiConvertAndCheckDC"}
-{"/rva":613928,"/size":0,"/vaddr":6443064872,"@id":"__imp_NtUserCompositionInputSinkViewInstanceIdFromPoint"}
-{"/rva":610024,"/size":0,"/vaddr":6443060968,"@id":"__imp_NtUserRegisterSiblingFrostWindow"}
+{"/rva":613936,"/size":0,"/vaddr":6443064880,"@id":"__imp_NtUserCompositionInputSinkViewInstanceIdFromPoint"}
+{"/rva":610032,"/size":0,"/vaddr":6443060976,"@id":"__imp_NtUserRegisterSiblingFrostWindow"}
 {"/rva":608224,"/size":0,"/vaddr":6443059168,"@id":"__imp_RtlCreateHashTable"}

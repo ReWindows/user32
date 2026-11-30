@@ -1,11 +1,11 @@
 {"/rva":625008,"/size":0,"/vaddr":6443075952,"@id":"??_C@_0O@HPILKKJJ@ImmProcessKey@"}
 {"/rva":639640,"/size":0,"/vaddr":6443090584,"@id":"??_C@_1CC@NCIPMFAO@?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAu?$AA?$CJ?$AA?2?$AA?$CF?$AAh?$AAs?$AA?$CB?$AA?$CF?$AAp?$AA?3@"}
-{"/rva":552496,"/size":48,"/vaddr":6443003440,"@id":"?ClearWindowState@@YAXPEAUtagWND@@I@Z"}
+{"/rva":552512,"/size":48,"/vaddr":6443003456,"@id":"?ClearWindowState@@YAXPEAUtagWND@@I@Z"}
 {"/rva":81544,"/size":0,"/vaddr":6442532488,"@id":"?DIBFromBitmap@@YAPEAXPEAUHBITMAP__@@PEAUHDC__@@PEAK@Z"}
 {"/rva":16288,"/size":0,"/vaddr":6442467232,"@id":"CountClipboardFormats"}
-{"/rva":318240,"/size":176,"/vaddr":6442769184,"@id":"DlgDirSelectComboBoxExA"}
+{"/rva":318256,"/size":176,"/vaddr":6442769200,"@id":"DlgDirSelectComboBoxExA"}
 {"/rva":188144,"/size":16,"/vaddr":6442639088,"@id":"NtUserGetTitleBarInfo"}
 {"/rva":189936,"/size":0,"/vaddr":6442640880,"@id":"NtUserRemoveMenu"}
 {"/rva":158368,"/size":0,"/vaddr":6442609312,"@id":"RegisterClipboardFormatW"}
 {"/rva":158688,"/size":32,"/vaddr":6442609632,"@id":"SetWindowsHookExW"}
-{"/rva":610000,"/size":0,"/vaddr":6443060944,"@id":"__imp_NtUserCreateWindowEx"}
+{"/rva":610008,"/size":0,"/vaddr":6443060952,"@id":"__imp_NtUserCreateWindowEx"}

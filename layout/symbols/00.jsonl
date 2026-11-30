@@ -1,9 +1,9 @@
 {"/rva":622944,"/size":0,"/vaddr":6443073888,"@id":"??_C@_1DA@FKJDDCGN@?$AAK?$AAe?$AAy?$AAb?$AAo?$AAa?$AAr?$AAd?$AA?5?$AAL?$AAa?$AAy?$AAo?$AAu?$AAt@"}
-{"/rva":457252,"/size":340,"/vaddr":6442908196,"@id":"?AppendToWindowsMenu@@YAHPEAUtagWND@@0@Z"}
+{"/rva":457268,"/size":340,"/vaddr":6442908212,"@id":"?AppendToWindowsMenu@@YAHPEAUtagWND@@0@Z"}
 {"/rva":18628,"/size":0,"/vaddr":6442469572,"@id":"?CommonOpenWindowStation@@YAPEAUHWINSTA__@@PEBU_UNICODE_STRING@@HK@Z"}
-{"/rva":520132,"/size":172,"/vaddr":6442971076,"@id":"?GetCurrentProcessName@@YAHPEAGH@Z"}
+{"/rva":520148,"/size":172,"/vaddr":6442971092,"@id":"?GetCurrentProcessName@@YAHPEAGH@Z"}
 {"/rva":28164,"/size":124,"/vaddr":6442479108,"@id":"?LocalToGlobalAtom@@YAGG@Z"}
-{"/rva":485424,"/size":944,"/vaddr":6442936368,"@id":"?MB_DlgProc@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":485440,"/size":944,"/vaddr":6442936384,"@id":"?MB_DlgProc@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/procedure_size":63,"/rva":84924,"/size":63,"/vaddr":6442535868,"@id":"AcquireGlobalGdiResources"}
 {"/rva":30000,"/size":144,"/vaddr":6442480944,"@id":"GetDesktopWindow"}
 {"/rva":188512,"/size":16,"/vaddr":6442639456,"@id":"NtUserInitializeInputDeviceInjection"}
@@ -12,5 +12,5 @@
 {"/rva":11312,"/size":0,"/vaddr":6442462256,"@id":"ShowCaret"}
 {"/procedure_size":141,"/rva":10168,"/size":141,"/vaddr":6442461112,"@id":"_ClientEventCallback"}
 {"/rva":605688,"/size":0,"/vaddr":6443056632,"@id":"__imp_CreateSolidBrush"}
-{"/rva":613376,"/size":0,"/vaddr":6443064320,"@id":"__imp_NtUserGetForegroundWindow"}
+{"/rva":613384,"/size":0,"/vaddr":6443064328,"@id":"__imp_NtUserGetForegroundWindow"}
 {"/rva":610808,"/size":0,"/vaddr":6443061752,"@id":"__imp_NtUserSetDialogPointer"}
