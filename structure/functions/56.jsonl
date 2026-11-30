@@ -6,7 +6,6 @@
 {"@id":"?_LoadKeyboardLayoutEx@@YAPEAUHKL__@@PEAXIIPEAUtagKBDTABLE_MULT_INTERNAL@@PEAU1@PEBGII@Z","symbol_ids":["?_LoadKeyboardLayoutEx@@YAPEAUHKL__@@PEAXIIPEAUtagKBDTABLE_MULT_INTERNAL@@PEAU1@PEBGII@Z"]}
 {"@id":"CharUpperBuffA","symbol_ids":["CharUpperBuffA","CharUpperBuffAStub"]}
 {"@id":"DrawPushButton","symbol_ids":["DrawPushButton"]}
-{"@id":"Feature_NonBlockingWnfBroadcastSystemMessage__private_IsEnabledDeviceUsage","symbol_ids":["Feature_NonBlockingWnfBroadcastSystemMessage__private_IsEnabledDeviceUsage"]}
 {"@id":"SetPropA","symbol_ids":["SetPropA"]}
 {"@id":"__ClientCallDummyCallback","symbol_ids":["__ClientCallDummyCallback"]}
 {"@id":"__fnINCNTOUTSTRINGNULL","symbol_ids":["__fnINCNTOUTSTRINGNULL"]}

@@ -1,4 +1,5 @@
 {"@id":"?PrivateEnumProc@@YAHPEAUHINSTANCE__@@PEBG1_J@Z","symbol_ids":["?PrivateEnumProc@@YAHPEAUHINSTANCE__@@PEBG1_J@Z","PrivateEnumProc"]}
 {"@id":"DwmLockScreenUpdates","symbol_ids":["DwmLockScreenUpdates"]}
+{"@id":"Feature_HiberbootSessionInputFix__private_IsEnabledFallback","symbol_ids":["Feature_HiberbootSessionInputFix__private_IsEnabledFallback"]}
 {"@id":"QdcCompat::FindModeArrayEntry","symbol_ids":["QdcCompat::FindModeArrayEntry"]}
 {"@id":"RtlInitLargeAnsiString","symbol_ids":["RtlInitLargeAnsiString"]}

@@ -3,6 +3,7 @@
 {"@id":"?RemoveSharedWindowProp@UserWindowPropMangerClassA@@AEAAPEAXPEAUtagWND@@G@Z","symbol_ids":["?RemoveSharedWindowProp@UserWindowPropMangerClassA@@AEAAPEAXPEAUtagWND@@G@Z","?RemoveSharedWindowProp@UserWindowPropMangerClassW@@AEAAPEAXPEAUtagWND@@G@Z"]}
 {"@id":"?xxxCBInvertStaticWindow@@YAXPEAUtagCBox@@HPEAUHDC__@@@Z","symbol_ids":["?xxxCBInvertStaticWindow@@YAXPEAUtagCBox@@HPEAUHDC__@@@Z"]}
 {"@id":"DisplayConfigSetDeviceInfo","symbol_ids":["DisplayConfigSetDeviceInfo"]}
+{"@id":"Feature_DiscardSuspendedDeviceChangeMsg__private_IsEnabledFallback","symbol_ids":["Feature_DiscardSuspendedDeviceChangeMsg__private_IsEnabledFallback"]}
 {"@id":"GetFocus","symbol_ids":["GetFocus"]}
 {"@id":"MapVirtualKeyExW","symbol_ids":["MapVirtualKeyExW"]}
 {"@id":"RegisterShellHookWindow","symbol_ids":["RegisterShellHookWindow"]}
