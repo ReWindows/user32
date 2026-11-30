@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":217840,"/size":304,"@id":"InitializePointerDeviceInjection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33840,"/size":84,"@id":"IsEvaluateProximityToPolygonPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217568,"/size":304,"@id":"InitializePointerDeviceInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33824,"/size":84,"@id":"IsEvaluateProximityToPolygonPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6130,"/size":18,"@id":"__imp_load_GetCaretPos"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8914,"/size":18,"@id":"__imp_load_GetUpdateRect"}

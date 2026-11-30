@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":47376,"/size":272,"@id":"EndDialog"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171344,"/size":272,"@id":"GetWindowPlacement"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137072,"/size":288,"@id":"SetWindowStationUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47360,"/size":272,"@id":"EndDialog"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171072,"/size":272,"@id":"GetWindowPlacement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137056,"/size":288,"@id":"SetWindowStationUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6425,"/size":18,"@id":"__imp_load_CharToOemBuffA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21383,"/size":18,"@id":"__imp_load_DisableImmersiveOwner"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16651,"/size":18,"@id":"__imp_load_FlashWindowEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30012,"/size":20,"@id":"__imp_load_OpenDesktopW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29996,"/size":20,"@id":"__imp_load_OpenDesktopW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7949,"/size":18,"@id":"__imp_load_SetDlgItemTextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26450,"/size":18,"@id":"__imp_load_UpdateWindowTrackingInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26432,"/size":18,"@id":"__imp_load_UpdateWindowTrackingInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9269,"/size":18,"@id":"__imp_load_ValidateRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5251,"/size":21,"@id":"_initterm"}

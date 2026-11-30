@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":48432,"/size":288,"@id":"GetDlgItemInt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86064,"/size":288,"@id":"InsertMenuItemW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48416,"/size":288,"@id":"GetDlgItemInt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86048,"/size":288,"@id":"InsertMenuItemW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9392,"/size":84,"@id":"IsCreateCursorPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230340,"/size":36,"@id":"__GSHandlerCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230068,"/size":36,"@id":"__GSHandlerCheck"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16597,"/size":18,"@id":"__imp_load_AddClipboardFormatListener"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7715,"/size":18,"@id":"__imp_load_SetDlgItemTextA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20920,"/size":18,"@id":"__imp_load_SetWindowBand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28927,"/size":18,"@id":"__imp_load_SetWindowLongA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28911,"/size":18,"@id":"__imp_load_SetWindowLongA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11833,"/size":18,"@id":"__imp_load_ToUnicode"}

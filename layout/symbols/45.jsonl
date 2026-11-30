@@ -1,4 +1,4 @@
-{"/rva":208880,"/size":288,"/vaddr":6442659824,"@id":"GetDpiForMonitorInternal_Forwarder"}
+{"/rva":208608,"/size":288,"/vaddr":6442659552,"@id":"GetDpiForMonitorInternal_Forwarder"}
 {"/rva":24808,"/size":0,"/vaddr":6442475752,"@id":"IsGetTitleBarInfoPresent"}
 {"/rva":24472,"/size":0,"/vaddr":6442475416,"@id":"IsScrollWindowPresent"}
 {"/rva":377680,"/size":0,"/vaddr":6442828624,"@id":"__hmod__ext_ms_win_ntuser_rotationmanager_l1_1_2_dll"}
@@ -6,6 +6,6 @@
 {"/rva":393264,"/size":0,"/vaddr":6442844208,"@id":"__imp_SetCaretPos"}
 {"/rva":20475,"/size":18,"/vaddr":6442471419,"@id":"__imp_load_CompositionInputSinkViewInstanceIdFromPoint"}
 {"/rva":13929,"/size":18,"/vaddr":6442464873,"@id":"__imp_load_DeleteMenu"}
-{"/rva":33538,"/size":18,"/vaddr":6442484482,"@id":"__imp_load_GetPointerFrameTouchInfo"}
+{"/rva":33522,"/size":18,"/vaddr":6442484466,"@id":"__imp_load_GetPointerFrameTouchInfo"}
 {"/rva":16705,"/size":18,"/vaddr":6442467649,"@id":"__imp_load_SetClipboardData"}
 {"/rva":252656,"/size":0,"/vaddr":6442703600,"@id":"__sz_ext_ms_win_rtcore_ntuser_dpi_l1_2_1_dll"}

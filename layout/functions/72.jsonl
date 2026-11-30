@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":92528,"/size":288,"@id":"GetMessageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151840,"/size":272,"@id":"GetMonitorInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92512,"/size":288,"@id":"GetMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151824,"/size":272,"@id":"GetMonitorInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12636,"/size":84,"@id":"IsAppendMenuAPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122608,"/size":256,"@id":"SetDoubleClickTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197264,"/size":272,"@id":"SetWindowLongPtrA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122592,"/size":256,"@id":"SetDoubleClickTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196992,"/size":272,"@id":"SetWindowLongPtrA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7931,"/size":18,"@id":"__imp_load_GetDlgItemTextW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16795,"/size":18,"@id":"__imp_load_ScrollWindowEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13551,"/size":18,"@id":"__imp_load_TrackPopupMenuEx"}

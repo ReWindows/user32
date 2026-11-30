@@ -1,10 +1,10 @@
 {"/rva":255632,"/size":0,"/vaddr":6442706576,"@id":"??_C@_1BM@EGHPFBPD@?$AAG?$AAe?$AAt?$AAD?$AAl?$AAg?$AAI?$AAt?$AAe?$AAm?$AAI?$AAn?$AAt@"}
 {"/rva":267424,"/size":0,"/vaddr":6442718368,"@id":"??_C@_1DM@KCBLOPEI@?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AAP?$AAe?$AAr?$AAU?$AAs?$AAe?$AAr?$AAS?$AAy@"}
 {"/rva":267088,"/size":0,"/vaddr":6442718032,"@id":"??_C@_1EE@LPGBHOE@?$AAD?$AAw?$AAm?$AAG?$AAe?$AAt?$AAR?$AAe?$AAm?$AAo?$AAt?$AAe?$AAS?$AAe?$AAs@"}
-{"/rva":101856,"/size":0,"/vaddr":6442552800,"@id":"CountClipboardFormats"}
-{"/rva":46224,"/size":0,"/vaddr":6442497168,"@id":"DlgDirSelectComboBoxExA"}
-{"/rva":114544,"/size":0,"/vaddr":6442565488,"@id":"RegisterClipboardFormatW"}
-{"/rva":186400,"/size":0,"/vaddr":6442637344,"@id":"SetWindowsHookExW"}
+{"/rva":101840,"/size":0,"/vaddr":6442552784,"@id":"CountClipboardFormats"}
+{"/rva":46208,"/size":0,"/vaddr":6442497152,"@id":"DlgDirSelectComboBoxExA"}
+{"/rva":114528,"/size":0,"/vaddr":6442565472,"@id":"RegisterClipboardFormatW"}
+{"/rva":186128,"/size":0,"/vaddr":6442637072,"@id":"SetWindowsHookExW"}
 {"/rva":394792,"/size":0,"/vaddr":6442845736,"@id":"__imp_DeleteMenu"}
 {"/rva":396296,"/size":0,"/vaddr":6442847240,"@id":"__imp_GetWindowBand"}
 {"/rva":393368,"/size":0,"/vaddr":6442844312,"@id":"__imp_PackDDElParam"}
@@ -13,5 +13,5 @@
 {"/rva":15345,"/size":18,"/vaddr":6442466289,"@id":"__imp_load_InSendMessageEx"}
 {"/rva":13983,"/size":18,"/vaddr":6442464927,"@id":"__imp_load_InsertMenuItemW"}
 {"/rva":17870,"/size":18,"/vaddr":6442468814,"@id":"__imp_load_ReleaseCapture"}
-{"/rva":29125,"/size":18,"/vaddr":6442480069,"@id":"__imp_load_UnregisterClassW"}
-{"/rva":225920,"/size":12,"/vaddr":6442676864,"@id":"_tlgDefineProvider_annotation__Tlgg_hForwarderLoggingProviderProv"}
+{"/rva":29109,"/size":18,"/vaddr":6442480053,"@id":"__imp_load_UnregisterClassW"}
+{"/rva":225648,"/size":12,"/vaddr":6442676592,"@id":"_tlgDefineProvider_annotation__Tlgg_hForwarderLoggingProviderProv"}

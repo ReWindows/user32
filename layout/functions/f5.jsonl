@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":151024,"/size":272,"@id":"EnumDisplaySettingsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171072,"/size":272,"@id":"GetWindowInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172160,"/size":256,"@id":"GetWindowTextLengthA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152912,"/size":272,"@id":"MonitorFromWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151008,"/size":272,"@id":"EnumDisplaySettingsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170800,"/size":272,"@id":"GetWindowInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171888,"/size":256,"@id":"GetWindowTextLengthA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152896,"/size":272,"@id":"MonitorFromWindow"}

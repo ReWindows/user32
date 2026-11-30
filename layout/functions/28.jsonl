@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":5956,"/size":84,"@id":"IsCreateCaretPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88576,"/size":272,"@id":"RemoveMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88560,"/size":272,"@id":"RemoveMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10645,"/size":19,"@id":"__imp_load_CopyAcceleratorTableA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27116,"/size":18,"@id":"__imp_load_RemovePropW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28891,"/size":18,"@id":"__imp_load_SetClassLongPtrA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27098,"/size":18,"@id":"__imp_load_RemovePropW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28875,"/size":18,"@id":"__imp_load_SetClassLongPtrA"}

@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":149344,"/size":256,"@id":"DisplayConfigSetDeviceInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167424,"/size":256,"@id":"GetFocus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73952,"/size":272,"@id":"MapVirtualKeyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188560,"/size":384,"@id":"UpdateLayeredWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32980,"/size":139,"@id":"__imp_load_SetSysColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149328,"/size":256,"@id":"DisplayConfigSetDeviceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167152,"/size":256,"@id":"GetFocus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73936,"/size":272,"@id":"MapVirtualKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188288,"/size":384,"@id":"UpdateLayeredWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32964,"/size":139,"@id":"__imp_load_SetSysColors"}

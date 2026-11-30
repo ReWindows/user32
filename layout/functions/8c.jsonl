@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":139472,"/size":272,"@id":"DefRawInputProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123392,"/size":272,"@id":"RegisterSuspendResumeNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27633,"/size":18,"@id":"__imp_load_AllowSetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139456,"/size":272,"@id":"DefRawInputProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123376,"/size":272,"@id":"RegisterSuspendResumeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27615,"/size":18,"@id":"__imp_load_AllowSetForegroundWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8165,"/size":18,"@id":"__imp_load_CheckRadioButton"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30621,"/size":139,"@id":"__imp_load_EnumDesktopsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27152,"/size":18,"@id":"__imp_load_ScreenToClient"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30605,"/size":139,"@id":"__imp_load_EnumDesktopsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27134,"/size":18,"@id":"__imp_load_ScreenToClient"}

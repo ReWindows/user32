@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":108320,"/size":272,"@id":"GetGestureInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147360,"/size":288,"@id":"MsgWaitForMultipleObjectsEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26774,"/size":18,"@id":"__imp_load_EnableShellWindowManagementBehavior"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108304,"/size":272,"@id":"GetGestureInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147344,"/size":288,"@id":"MsgWaitForMultipleObjectsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26756,"/size":18,"@id":"__imp_load_EnableShellWindowManagementBehavior"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21064,"/size":18,"@id":"__imp_load_SendTouchFrame"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25946,"/size":18,"@id":"__imp_load_SoundSentry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25928,"/size":18,"@id":"__imp_load_SoundSentry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16741,"/size":18,"@id":"__imp_load_mouse_event"}

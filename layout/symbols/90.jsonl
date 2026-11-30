@@ -1,9 +1,9 @@
 {"/rva":273768,"/size":0,"/vaddr":6442724712,"@id":"??_C@_1BG@EFNOEJPM@?$AAE?$AAn?$AAu?$AAm?$AAP?$AAr?$AAo?$AAp?$AAs?$AAW@"}
 {"/rva":274184,"/size":0,"/vaddr":6442725128,"@id":"??_C@_1BO@CKAEDCLG@?$AAS?$AAc?$AAr?$AAe?$AAe?$AAn?$AAT?$AAo?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt@"}
 {"/rva":24724,"/size":84,"/vaddr":6442475668,"@id":"IsGetDpiForWindowPresent"}
-{"/rva":220112,"/size":272,"/vaddr":6442671056,"@id":"RIMGetDevicePreparsedDataLockfree_Forwarder"}
-{"/rva":179824,"/size":272,"/vaddr":6442630768,"@id":"RegisterWindowArrangementCallout_Forwarder"}
-{"/rva":203904,"/size":256,"/vaddr":6442654848,"@id":"SetProcessWindowStation_Forwarder"}
+{"/rva":219840,"/size":272,"/vaddr":6442670784,"@id":"RIMGetDevicePreparsedDataLockfree_Forwarder"}
+{"/rva":179552,"/size":272,"/vaddr":6442630496,"@id":"RegisterWindowArrangementCallout_Forwarder"}
+{"/rva":203632,"/size":256,"/vaddr":6442654576,"@id":"SetProcessWindowStation_Forwarder"}
 {"/rva":393528,"/size":0,"/vaddr":6442844472,"@id":"__imp_CreateDialogIndirectParamA"}
 {"/rva":393624,"/size":0,"/vaddr":6442844568,"@id":"__imp_DlgDirListA"}
 {"/rva":393984,"/size":0,"/vaddr":6442844928,"@id":"__imp_DrawFrameControl"}
