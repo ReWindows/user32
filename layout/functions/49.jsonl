@@ -1,4 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":86928,"/size":256,"@id":"CopyRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97312,"/size":240,"@id":"OpenInputDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125505,"/size":12,"@id":"__imp_load_GetKeyboardLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120226,"/size":12,"@id":"__imp_load_SetWindowTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5296,"/size":144,"@id":"#ordinal2558"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519596,"/size":164,"@id":"?CenterRectangles@@YAXPEAUtagRECT@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405088,"/size":144,"@id":"?ComboListBoxWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339964,"/size":1032,"@id":"?ECImeComposition@@YA_JPEAUtagED@@_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441896,"/size":360,"@id":"?UnmaximizeChildWindows@@YAHPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147376,"/size":32,"@id":"CopyRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210336,"/size":21,"@id":"GetParent$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455456,"/size":336,"@id":"MessageBoxTimeoutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205728,"/size":16,"@id":"NtUserSetMenuDefaultItem"}

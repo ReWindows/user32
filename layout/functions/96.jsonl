@@ -1,5 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":131688,"/size":78,"@id":"IsCloseDesktopPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47488,"/size":240,"@id":"LockWindowUpdate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122631,"/size":12,"@id":"__imp_load_IsDialogMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130282,"/size":133,"@id":"__imp_load_SetDisplayConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113440,"/size":16,"@id":"wvsprintfA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447172,"/size":304,"@id":"?DrawCommandRectangle@@YAXPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106456,"/size":332,"@id":"?_NextControl@@YAPEAUtagWND@@PEAU1@0I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425732,"/size":2068,"@id":"?xxxTrackMouse@@YAXPEAUtagLBIV@@IUtagPOINT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202704,"/size":16,"@id":"DwmValidateWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337664,"/size":124,"@id":"GetNextDlgGroupItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204624,"/size":16,"@id":"LockWindowUpdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156704,"/size":952,"@id":"wvsprintfA"}

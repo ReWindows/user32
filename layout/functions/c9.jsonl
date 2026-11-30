@@ -1,3 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":120214,"/size":12,"@id":"__imp_load_ChildWindowFromPointEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119710,"/size":12,"@id":"__imp_load_EndDeferWindowPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121130,"/size":12,"@id":"__imp_load_InitializeTouchInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204592,"/size":16,"@id":"#ordinal2538"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89824,"/size":292,"@id":"?CliImmInitializeHotKeys@@YAXKPEAUHKL__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463776,"/size":16,"@id":"DWMSetInputSystemOutputConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209137,"/size":28,"@id":"DefWindowProcA$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126496,"/size":32,"@id":"EnumDisplaySettingsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210448,"/size":21,"@id":"IsIconic$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498528,"/size":112,"@id":"SetUserObjectInformationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491008,"/size":16,"@id":"WINNLSGetEnableStatus"}
