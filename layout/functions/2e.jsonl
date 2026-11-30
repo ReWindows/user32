@@ -1,3 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":133440,"/size":80,"@id":"IsInitializeGenericHidInjectionPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130680,"/size":12,"@id":"__imp_load_EnumDisplaySettingsExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133863,"/size":12,"@id":"__imp_load_RIMAddInputObserver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298400,"/size":32,"@id":"?DesktopWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414668,"/size":420,"@id":"?LBGetItemRect@@YAHPEAUtagLBIV@@HPEAUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293664,"/size":448,"@id":"?Scale424@@YAXPEAKPEAEJHHHH1JHHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497040,"/size":32,"@id":"GetAwarenessFromDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505104,"/size":224,"@id":"__xxxClientCallNonMinUserCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207953,"/size":6,"@id":"memcmp"}

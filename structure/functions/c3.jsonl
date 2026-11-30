@@ -1,3 +1,6 @@
-{"@id":"GetAncestor","symbol_ids":["GetAncestor","GetAncestor_Forwarder"]}
-{"@id":"RegisterClassW","symbol_ids":["RegisterClassW","RegisterClassW_Forwarder"]}
-{"@id":"_decode_pointer","symbol_ids":["_decode_pointer"]}
+{"@id":"?BitBltSysBmp@@YAHPEAUHDC__@@HHI@Z","symbol_ids":["?BitBltSysBmp@@YAHPEAUHDC__@@HHI@Z","BitBltSysBmp"]}
+{"@id":"?MB_UpdateDlgHdr@@YAPEAEPEAUDLGTEMPLATE@@PEAU_MSGBOXDATA@@JJEHHHHPEAGI@Z","symbol_ids":["?MB_UpdateDlgHdr@@YAPEAEPEAUDLGTEMPLATE@@PEAU_MSGBOXDATA@@JJEHHHHPEAGI@Z"]}
+{"@id":"GetAncestor","symbol_ids":["GetAncestor","NtUserGetAncestor"]}
+{"@id":"LoadLocalFonts","symbol_ids":["LoadLocalFonts"]}
+{"@id":"RegisterClassW","symbol_ids":["RegisterClassW"]}
+{"@id":"SetUserObjectInformationW","symbol_ids":["SetUserObjectInformationW"]}
