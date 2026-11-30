@@ -1,4 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":151180,"/size":1752,"@id":"?wvsprintfA_worker@@YAHPEADPEBD0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164800,"/size":84,"@id":"IsAddClipboardFormatListenerPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30672,"/size":256,"@id":"LoadAcceleratorsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163444,"/size":139,"@id":"__imp_load_RegisterWindowMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207600,"/size":16,"@id":"#ordinal2589"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208736,"/size":16,"@id":"#ordinal2593"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206528,"/size":16,"@id":"#ordinal2644"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212984,"/size":534,"@id":"?ConvertDIBBitmap@@YAPEAUHBITMAP__@@PEFAUtagBITMAPINFOHEADER@@KKKIPEAPEAU2@PEAPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367348,"/size":76,"@id":"?ECClearText@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360572,"/size":112,"@id":"?ECInitInsert@@YAXPEAUtagED@@PEAUHKL__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74532,"/size":140,"@id":"?SendMessageToUI@@YA_JPEAUtagIMEUI@@I_K_JH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512800,"/size":112,"@id":"CreateWindowStationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158048,"/size":128,"@id":"InitializeLpkHooks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161200,"/size":56,"@id":"LoadAcceleratorsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209456,"/size":16,"@id":"NtRIMGetDevicePreparsedDataLockfree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517488,"/size":112,"@id":"__ClientCallLocalMouseHooks"}
