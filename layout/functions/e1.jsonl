@@ -1,3 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":21040,"/size":256,"@id":"FillRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142832,"/size":256,"@id":"RIMUpdateInputObserverRegistration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156433,"/size":19,"@id":"__imp_load_GetCaretBlinkTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512156,"/size":128,"@id":"?StringCbCatNW@@YAJPEAG_KPEBG1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307052,"/size":1272,"@id":"?_ClientEventCallback@@YAKPEAUtagCL_INSTANCE_INFO@@PEAUtagEVENT_PACKET@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30704,"/size":872,"@id":"CreateWindowInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144784,"/size":112,"@id":"FillRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502944,"/size":32,"@id":"IMPGetIMEA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209872,"/size":16,"@id":"NtUserTrackMouseEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218518,"/size":63,"@id":"_MonitorFromPoint$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210914,"/size":139,"@id":"__imp_load_WinStationGetLoggedOnCount"}

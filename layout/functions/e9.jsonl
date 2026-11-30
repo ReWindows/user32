@@ -1,3 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":125504,"/size":256,"@id":"GetClassLongW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144592,"/size":256,"@id":"RIMAreSiblingDevices"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165630,"/size":18,"@id":"__imp_load_RemoveClipboardFormatListener"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420608,"/size":64,"@id":"?ApplyFreeDataHandle@@YAHPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423968,"/size":52,"@id":"?EnumHwndDlgChildProc@@YAHPEAUHWND__@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94960,"/size":196,"@id":"GetClassLongW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220667,"/size":28,"@id":"`MDIRedrawFrame'::`1'::fin$0"}
