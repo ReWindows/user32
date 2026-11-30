@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":331580,"/size":248,"@id":"?InitProcessGdiScaling@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234756,"/size":180,"@id":"?MakeInstSpecificAtom@@YAGGPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529808,"/size":208,"@id":"?ParseInstSpecificAtom@@YAPEAUHWND__@@GPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545072,"/size":164,"@id":"?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546748,"/size":16,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223888,"/size":208,"@id":"?fnHkINLPCWPRETSTRUCTA@@YA_JPEAUtagWND@@I_K_J1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474320,"/size":16,"@id":"NtUserSetDesktopColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474720,"/size":16,"@id":"NtUserSetProcessLaunchForegroundPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475360,"/size":16,"@id":"NtUserUnhookWinEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":646611,"/size":21,"@id":"RegisterDeviceNotificationA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333712,"/size":192,"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":597968,"/size":104,"@id":"WPP_SF_ddq"}

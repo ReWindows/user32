@@ -1,3 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":64640,"/size":272,"@id":"FillRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226176,"/size":288,"@id":"RIMUpdateInputObserverRegistration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5937,"/size":19,"@id":"__imp_load_GetCaretBlinkTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":617956,"/size":380,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_PackagedComElevationSupport@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76796,"/size":76,"@id":"?IsDpiValid@@YA_NI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":630300,"/size":144,"@id":"?StringCbCatNW@@YAJPEAG_KPEBG1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412864,"/size":1332,"@id":"?_ClientEventCallback@@YAKPEAUtagCL_INSTANCE_INFO@@PEAUtagEVENT_PACKET@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457908,"/size":104,"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163492,"/size":1056,"@id":"CreateWindowInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49376,"/size":128,"@id":"FillRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":620592,"/size":32,"@id":"IMPGetIMEA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475312,"/size":16,"@id":"NtUserTrackMouseEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":644172,"/size":75,"@id":"_MonitorFromPoint$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476475,"/size":18,"@id":"__imp_load_WinStationGetLoggedOnCount"}

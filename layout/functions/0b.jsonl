@@ -1,4 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":159040,"/size":304,"@id":"CallWindowProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68240,"/size":272,"@id":"CopyAcceleratorTableA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28938,"/size":18,"@id":"__imp_load_GetClassLongW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17665,"/size":18,"@id":"__imp_load_WaitForInputIdle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":639680,"/size":428,"@id":"?RemoveGaps@@YAHPEAUtagRECT@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95824,"/size":848,"@id":"CallWindowProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408640,"/size":144,"@id":"CopyAcceleratorTableA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458928,"/size":32,"@id":"DdeQueryStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":637392,"/size":232,"@id":"DrawCaptionTempW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351876,"/size":48,"@id":"GetNonChildAncestor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474224,"/size":16,"@id":"NtUserSetTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":643099,"/size":12,"@id":"memset"}

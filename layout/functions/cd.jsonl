@@ -1,5 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":159616,"/size":272,"@id":"ChildWindowFromPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18148,"/size":84,"@id":"IsGetCapturePresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182320,"/size":256,"@id":"RemovePropW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26562,"/size":18,"@id":"__imp_load_DefMDIChildProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20841,"/size":18,"@id":"__imp_load_GetQueueStatusReadonly"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429832,"/size":104,"@id":"?CvtDec@@YAXHPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350788,"/size":492,"@id":"?InternalEnumProps@@YAHPEAUHWND__@@P6AH0PEBGPEAX@Z_JI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53752,"/size":296,"@id":"?SendRegisterMessageToClass@@YAXGIGPEAUHWND__@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356320,"/size":96,"@id":"ChildWindowFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471424,"/size":16,"@id":"GetExtendedPointerDeviceProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317488,"/size":160,"@id":"RemovePropW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":647135,"/size":44,"@id":"`RealGetScrollInfo'::`1'::filt$0"}
