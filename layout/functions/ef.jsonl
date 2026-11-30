@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":186400,"/size":16,"@id":"#ordinal2633"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49544,"/size":103,"@id":"?ParseGdiScalingElement@@YAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20528,"/size":66,"@id":"?UpdatePerUserImmEnabling@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437232,"/size":112,"@id":"?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438352,"/size":48,"@id":"?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437280,"/size":112,"@id":"?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438400,"/size":48,"@id":"?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16224,"/size":32,"@id":"EnumWindowStationsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546464,"/size":48,"@id":"GetAltTabInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546512,"/size":48,"@id":"GetAltTabInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45488,"/size":44,"@id":"QdcCompat::GetNextModeArrayEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510416,"/size":32,"@id":"ReasonCodeNeedsBugID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510464,"/size":32,"@id":"ReasonCodeNeedsBugID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179664,"/size":16,"@id":"dummyImmSetOpenStatus"}

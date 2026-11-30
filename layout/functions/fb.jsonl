@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":190816,"/size":16,"@id":"#ordinal2622"}
-{"/cfg_edges":[],"/instructions":[],"/rva":291328,"/size":448,"@id":"?Scale824@@YAXPEAKPEAEJ1JHHHH1JHHJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481092,"/size":476,"@id":"?xxxSetFrameTitle@@YAXPEAUtagWND@@0PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291376,"/size":448,"@id":"?Scale824@@YAXPEAKPEAEJ1JHHHH1JHHJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481140,"/size":476,"@id":"?xxxSetFrameTitle@@YAXPEAUtagWND@@0PEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176608,"/size":32,"@id":"GetKeyNameTextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569904,"/size":32,"@id":"GetProcessDefaultLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573280,"/size":256,"@id":"ToAsciiEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569952,"/size":32,"@id":"GetProcessDefaultLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573328,"/size":256,"@id":"ToAsciiEx"}

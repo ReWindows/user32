@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":463712,"/size":176,"@id":"#ordinal2002"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463760,"/size":176,"@id":"#ordinal2002"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190176,"/size":16,"@id":"NtUserSetClassWord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":414624,"/size":1008,"@id":"WinHelpA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580688,"/size":112,"@id":"__fnINOUTNEXTMENU"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197376,"/size":27,"@id":"`BitmapFromDIB'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414672,"/size":1008,"@id":"WinHelpA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580736,"/size":112,"@id":"__fnINOUTNEXTMENU"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197424,"/size":27,"@id":"`BitmapFromDIB'::`1'::filt$0"}
