@@ -1,4 +1,10 @@
-{"@id":"DestroyWindow","symbol_ids":["DestroyWindow","DestroyWindow_Forwarder"]}
-{"@id":"__imp_load_DlgDirListA","symbol_ids":["__imp_load_DlgDirListA"]}
-{"@id":"__imp_load_GetMonitorInfoA","symbol_ids":["__imp_load_GetMonitorInfoA"]}
-{"@id":"__imp_load_MapWindowPoints","symbol_ids":["__imp_load_MapWindowPoints"]}
+{"@id":"??1SemaphoreValue@details_abi@wil@@QEAA@XZ","symbol_ids":["??1SemaphoreValue@details_abi@wil@@QEAA@XZ"]}
+{"@id":"?ECWord@@YAXPEAUtagED@@KHPEAK1@Z","symbol_ids":["?ECWord@@YAXPEAUtagED@@KHPEAK1@Z"]}
+{"@id":"?FocusSetIMCContext@@YAXPEAUHWND__@@H@Z","symbol_ids":["?FocusSetIMCContext@@YAXPEAUHWND__@@H@Z"]}
+{"@id":"?InitPropListForWnd@UserWindowPropMangerClassW@@CA_NPEAUtagCLIENTWNDINFO@@@Z","symbol_ids":["?InitPropListForWnd@UserWindowPropMangerClassW@@CA_NPEAUtagCLIENTWNDINFO@@@Z"]}
+{"@id":"?PackAndPostMessage@@YAKPEAUHWND__@@II0_J_K2@Z","symbol_ids":["?PackAndPostMessage@@YAKPEAUHWND__@@II0_J_K2@Z"]}
+{"@id":"?SLScrollText@@YAHPEAUtagED@@PEAUHDC__@@@Z","symbol_ids":["?SLScrollText@@YAHPEAUtagED@@PEAUHDC__@@@Z"]}
+{"@id":"DdeDisconnect","symbol_ids":["DdeDisconnect"]}
+{"@id":"DestroyWindow","symbol_ids":["DestroyWindow","NtUserDestroyWindow"]}
+{"@id":"__ClientLpkDrawTextEx","symbol_ids":["__ClientLpkDrawTextEx"]}
+{"@id":"__fnIMECONTROL","symbol_ids":["__fnIMECONTROL"]}

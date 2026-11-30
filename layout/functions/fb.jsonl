@@ -1,6 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":70528,"/size":272,"@id":"GetKeyNameTextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169248,"/size":256,"@id":"GetProcessDefaultLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34220,"/size":84,"@id":"IsInitializeInputDeviceInjectionPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75312,"/size":304,"@id":"ToAsciiEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17407,"/size":18,"@id":"__imp_load_MessageBeep"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34772,"/size":18,"@id":"__imp_load_RIMRegisterForInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478880,"/size":16,"@id":"#ordinal2622"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310328,"/size":299,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_DefaultKeyboardInputProfile@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52032,"/size":32,"@id":"?REBASESHAREDPTR@@YAPEAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484736,"/size":448,"@id":"?Scale824@@YAXPEAKPEAEJ1JHHHH1JHHJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350700,"/size":580,"@id":"?xxxSetFrameTitle@@YAXPEAUtagWND@@0PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412320,"/size":32,"@id":"GetKeyNameTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469088,"/size":20,"@id":"GetProcessDefaultLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396144,"/size":288,"@id":"ToAsciiEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472120,"/size":248,"@id":"WPP_SF_ddsdddd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":597724,"/size":172,"@id":"WPP_SF_qddddddd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490552,"/size":352,"@id":"wil_details_GetCurrentFeatureEnabledState"}

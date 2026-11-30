@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":101856,"/size":256,"@id":"CountClipboardFormats"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46224,"/size":288,"@id":"DlgDirSelectComboBoxExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114544,"/size":256,"@id":"RegisterClipboardFormatW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186400,"/size":288,"@id":"SetWindowsHookExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15345,"/size":18,"@id":"__imp_load_InSendMessageEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13983,"/size":18,"@id":"__imp_load_InsertMenuItemW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17870,"/size":18,"@id":"__imp_load_ReleaseCapture"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29125,"/size":18,"@id":"__imp_load_UnregisterClassW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225920,"/size":12,"@id":"_tlgDefineProvider_annotation__Tlgg_hForwarderLoggingProviderProv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352480,"/size":48,"@id":"?ClearWindowState@@YAXPEAUtagWND@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196432,"/size":520,"@id":"?DIBFromBitmap@@YAPEAXPEAUHBITMAP__@@PEAUHDC__@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407424,"/size":32,"@id":"CountClipboardFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497392,"/size":176,"@id":"DlgDirSelectComboBoxExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477968,"/size":16,"@id":"NtUserRemoveMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355696,"/size":80,"@id":"RegisterClipboardFormatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356112,"/size":32,"@id":"SetWindowsHookExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":596568,"/size":280,"@id":"WPP_SF_ddddddddddddddd"}

@@ -1,7 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29216,"/size":84,"@id":"IsEnumDesktopsAPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8408,"/size":205,"@id":"IsLoadBitmapAPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6371,"/size":18,"@id":"__imp_load_CharToOemBuffW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28819,"/size":18,"@id":"__imp_load_GetClassInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34947,"/size":18,"@id":"__imp_load_InitializePointerDeviceInjection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21993,"/size":18,"@id":"__imp_load_SetRectEmpty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30284,"/size":18,"@id":"__imp_load_SwitchDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437520,"/size":20,"@id":"#ordinal2561"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474064,"/size":16,"@id":"#ordinal2708"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390236,"/size":1076,"@id":"?BuildUserDefinedReasonArray@@YAHPEAU_REASONDATA@@PEAUHKEY__@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273504,"/size":1134,"@id":"?ECInsertText@@YAHPEAUtagED@@PEADPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209856,"/size":64,"@id":"?IsInsideMessagePumpHook@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564904,"/size":232,"@id":"?xxxLbInsertFile@@YAHPEAUtagLBIV@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154308,"/size":164,"@id":"GetDPIServerInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477472,"/size":16,"@id":"NtRIMObserveNextInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373152,"/size":112,"@id":"__ClientLoadMenu"}
