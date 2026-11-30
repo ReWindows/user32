@@ -1,4 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":71872,"/size":96,"@id":"#ordinal1502"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47968,"/size":80,"@id":"CreateAcceleratorTableA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98048,"/size":80,"@id":"GetWindowDpiAwarenessContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48048,"/size":96,"@id":"LoadAcceleratorsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152960,"/size":400,"@id":"#ordinal1502"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460088,"/size":148,"@id":"?RunHookChain@CLocalHookManager@@SA_JHH_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484608,"/size":528,"@id":"?Scale48@@YAXPEAKPEAEJ1JHHHH1JHHJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311664,"/size":96,"@id":"?fnTOUCH@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383024,"/size":32,"@id":"CharLowerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490112,"/size":144,"@id":"CreateAcceleratorTableA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263504,"/size":416,"@id":"GetWindowDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357104,"/size":64,"@id":"LoadAcceleratorsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532752,"/size":192,"@id":"PrivateExtractIconsA"}

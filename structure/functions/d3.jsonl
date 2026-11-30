@@ -1,6 +1,6 @@
-{"@id":"OpenWindowStationW","symbol_ids":["OpenWindowStationW","OpenWindowStationW_Forwarder"]}
+{"@id":"??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z","symbol_ids":["??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z"]}
+{"@id":"?FixupCallbackPointers@@YAXPEAU_CAPTUREBUF@@@Z","symbol_ids":["?FixupCallbackPointers@@YAXPEAU_CAPTUREBUF@@@Z"]}
+{"@id":"?GetCursorHeight@@YAHXZ","symbol_ids":["?GetCursorHeight@@YAHXZ"]}
+{"@id":"OpenWindowStationW","symbol_ids":["OpenWindowStationW"]}
+{"@id":"_MonitorFromRect$filt$2","symbol_ids":["_MonitorFromRect$filt$2"]}
 {"@id":"__GSHandlerCheckCommon","symbol_ids":["__GSHandlerCheckCommon"]}
-{"@id":"__imp_load_GetPropW","symbol_ids":["__imp_load_GetPropW"]}
-{"@id":"__imp_load_GetWindowLongPtrW","symbol_ids":["__imp_load_GetWindowLongPtrW"]}
-{"@id":"__imp_load_RegisterSuspendResumeNotification","symbol_ids":["__imp_load_RegisterSuspendResumeNotification"]}
-{"@id":"__imp_load_SetWindowCompositionAttribute","symbol_ids":["__imp_load_SetWindowCompositionAttribute"]}

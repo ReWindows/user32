@@ -1,4 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":103536,"/size":128,"@id":"GetUserObjectSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65664,"/size":80,"@id":"SetProcessRestrictionExemption"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20272,"/size":18,"@id":"__imp_load_GetLatestInputMessageData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27978,"/size":18,"@id":"__imp_load_GetWindowTextLengthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606892,"/size":264,"@id":"?DrawScrollBar@Scrollbar@@YAXPEAUtagWND@@PEAUHDC__@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388616,"/size":313,"@id":"?ECSetMargin@@YAXPEAUtagED@@IJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341268,"/size":332,"@id":"?GetRegistryKeyValue@@YAKPEAG0PEAU_KEY_VALUE_PARTIAL_INFORMATION@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15584,"/size":192,"@id":"?ImeWndCreateHandler@@YAJPEAUtagIMEUI@@PEAUtagCREATESTRUCTW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530740,"/size":196,"@id":"?MLSetHandle@@YAXPEAUtagED@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554024,"/size":92,"@id":"?NtStatusToHr@details@wil@@YAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562192,"/size":40,"@id":"?UninitUser32WndProcWorker@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563708,"/size":88,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_Future@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535136,"/size":128,"@id":"DdeUnaccessData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474192,"/size":16,"@id":"EnableNonClientDpiScaling"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581792,"/size":240,"@id":"GetMagnificationDesktopColorEffect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154672,"/size":64,"@id":"GetUserObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476480,"/size":16,"@id":"NtUserPaintMonitor"}

@@ -1,6 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36272,"/size":112,"@id":"CharToOemBuffA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83120,"/size":96,"@id":"GetClientRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86384,"/size":80,"@id":"IsZoomed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28425,"/size":139,"@id":"__imp_load_GetClassInfoExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17271,"/size":18,"@id":"__imp_load_GetMenuBarInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25545,"/size":18,"@id":"__imp_load_PhysicalToLogicalPointForPerMonitorDPI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474848,"/size":16,"@id":"#ordinal2650"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518624,"/size":16,"@id":"?<lambda_invoker_cdecl>@<lambda_0374aa0a5d1201b2358c6bce99369c58>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587360,"/size":48,"@id":"??0tagMNIDROPTARGET@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":585568,"/size":384,"@id":"?ScrollMDIChildren@@YAXPEAUHWND__@@HIH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300320,"/size":424,"@id":"BuildReasonArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357024,"/size":80,"@id":"CharToOemBuffA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390560,"/size":560,"@id":"GetClientRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266096,"/size":348,"@id":"IsZoomed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588256,"/size":80,"@id":"__ClientLoadOLE"}
