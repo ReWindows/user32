@@ -1,9 +1,9 @@
-{"/rva":623852,"/size":0,"/vaddr":6443074796,"@id":"??_C@_05ONJLGLMB@MSAA_@"}
-{"/rva":344052,"/size":224,"/vaddr":6442794996,"@id":"?xxxCBKillFocusHelper@@YAXPEAUtagCBox@@@Z"}
-{"/rva":625208,"/size":0,"/vaddr":6443076152,"@id":"GUID_VIDEO_SUBGROUP"}
-{"/rva":213248,"/size":16,"/vaddr":6442664192,"@id":"NtUserGetMenuItemRect"}
-{"/procedure_size":644,"/rva":102704,"/size":644,"/vaddr":6442553648,"@id":"ParseDpiAwarenessElement"}
-{"/rva":76840,"/size":68,"/vaddr":6442527784,"@id":"SetValidatedThreadDpiAwarenessContext"}
+{"/rva":623820,"/size":0,"/vaddr":6443074764,"@id":"??_C@_05ONJLGLMB@MSAA_@"}
+{"/rva":343748,"/size":224,"/vaddr":6442794692,"@id":"?xxxCBKillFocusHelper@@YAXPEAUtagCBox@@@Z"}
+{"/rva":625160,"/size":0,"/vaddr":6443076104,"@id":"GUID_VIDEO_SUBGROUP"}
+{"/rva":216720,"/size":16,"/vaddr":6442667664,"@id":"NtUserGetMenuItemRect"}
+{"/procedure_size":644,"/rva":104400,"/size":644,"/vaddr":6442555344,"@id":"ParseDpiAwarenessElement"}
+{"/rva":79080,"/size":68,"/vaddr":6442530024,"@id":"SetValidatedThreadDpiAwarenessContext"}
 {"/rva":600080,"/size":0,"/vaddr":6443051024,"@id":"__imp_NtUserGetPrecisionTouchPadConfiguration"}
 {"/rva":596824,"/size":0,"/vaddr":6443047768,"@id":"__imp_NtUserUpdateInputContext"}
 {"/rva":729800,"/size":0,"/vaddr":6443180744,"@id":"fpLpkDrawTextEx"}

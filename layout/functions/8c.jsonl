@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":556912,"/size":128,"@id":"#ordinal2553"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215520,"/size":16,"@id":"#ordinal2626"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555248,"/size":128,"@id":"#ordinal2553"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218992,"/size":16,"@id":"#ordinal2626"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4104,"/size":376,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U2@U2@U2@U2@U?$_tlgWrapSz@G@@U3@U3@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@4444AEBU?$_tlgWrapSz@G@@55@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491376,"/size":304,"@id":"?CreateLogSource@@YAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558368,"/size":32,"@id":"DefRawInputProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214624,"/size":16,"@id":"MapVisualRelativePoints"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507264,"/size":112,"@id":"RegisterSuspendResumeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489712,"/size":304,"@id":"?CreateLogSource@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556704,"/size":32,"@id":"DefRawInputProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218096,"/size":16,"@id":"MapVisualRelativePoints"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505600,"/size":112,"@id":"RegisterSuspendResumeNotification"}

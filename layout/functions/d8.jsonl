@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":214368,"/size":16,"@id":"#ordinal2703"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534864,"/size":64,"@id":"?AbandonEnumerateProc@@YAHPEAUHWND__@@_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129056,"/size":96,"@id":"?DT_AdjustWhiteSpaces@@YAPEBGPEBGPEAHI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48592,"/size":944,"@id":"IsDialogMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555152,"/size":144,"@id":"LoadKeyboardLayoutA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227612,"/size":28,"@id":"_AdjustWindowRectEx$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217840,"/size":16,"@id":"#ordinal2703"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533200,"/size":64,"@id":"?AbandonEnumerateProc@@YAHPEAUHWND__@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130384,"/size":96,"@id":"?DT_AdjustWhiteSpaces@@YAPEBGPEBGPEAHI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47408,"/size":2272,"@id":"IsDialogMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553488,"/size":144,"@id":"LoadKeyboardLayoutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231073,"/size":28,"@id":"_AdjustWindowRectEx$fin$0"}

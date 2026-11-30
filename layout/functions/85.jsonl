@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":492188,"/size":744,"@id":"?ErrorMessageInst@@YAHPEAU_MSGBOXDATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15256,"/size":120,"@id":"?GetACPCharSet@@YAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452928,"/size":72,"@id":"?ReportFailure_Hr@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223352,"/size":244,"@id":"?wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState@@YA?ATwil_details_FeatureStateCache@@PEAT1@T1@PEBUwil_details_FeatureDescriptor@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213184,"/size":16,"@id":"GetLayeredWindowAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213360,"/size":16,"@id":"GetPointerDeviceInputSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216112,"/size":16,"@id":"NtUserSetKeyboardState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490524,"/size":744,"@id":"?ErrorMessageInst@@YAHPEAU_MSGBOXDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12984,"/size":116,"@id":"?GetACPCharSet@@YAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448848,"/size":72,"@id":"?ReportFailure_Hr@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227032,"/size":244,"@id":"?wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState@@YA?ATwil_details_FeatureStateCache@@PEAT1@T1@PEBUwil_details_FeatureDescriptor@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216656,"/size":16,"@id":"GetLayeredWindowAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216832,"/size":16,"@id":"GetPointerDeviceInputSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219584,"/size":16,"@id":"NtUserSetKeyboardState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7776,"/size":48,"@id":"ReportInertia"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169824,"/size":96,"@id":"__fnINLPCOMPAREITEMSTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172672,"/size":96,"@id":"__fnINLPCOMPAREITEMSTRUCT"}

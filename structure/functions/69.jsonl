@@ -3,7 +3,7 @@
 {"@id":"?GetActualNegA@@YAIPEAUHDC__@@PEAUtagED@@HPEADKHPEAUSTRIPINFO@@@Z","symbol_ids":["?GetActualNegA@@YAIPEAUHDC__@@PEAUtagED@@HPEADKHPEAUSTRIPINFO@@@Z"]}
 {"@id":"?ImeWndProcW@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?ImeWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"]}
 {"@id":"?LoadKeyboardLayoutWorker@@YAPEAUHKL__@@PEAU1@PEBGGIH@Z","symbol_ids":["?LoadKeyboardLayoutWorker@@YAPEAUHKL__@@PEAU1@PEBGGIH@Z","LoadKeyboardLayoutWorker"]}
-{"@id":"?UserCallWinProcCheckWow@@YA_JPEAU_ACTIVATION_CONTEXT@@P6A_JPEAUtagWND@@I_K_J@ZPEAUHWND__@@W4_WM_VALUE@@23PEAXH@Z","symbol_ids":["?UserCallWinProcCheckWow@@YA_JPEAU_ACTIVATION_CONTEXT@@P6A_JPEAUtagWND@@I_K_J@ZPEAUHWND__@@W4_WM_VALUE@@23PEAXH@Z","UserCallWinProcCheckWow"]}
+{"@id":"?UserCallWinProcCheckWow@@YA_JPEAU_ACTIVATION_CONTEXT@@P6A_JPEAUtagWND@@I_K_J@ZPEAUHWND__@@W4_WM_VALUE@@23PEAXH@Z","symbol_ids":["?UserCallWinProcCheckWow@@YA_JPEAU_ACTIVATION_CONTEXT@@P6A_JPEAUtagWND@@I_K_J@ZPEAUHWND__@@W4_WM_VALUE@@23PEAXH@Z"]}
 {"@id":"GetGestureConfig","symbol_ids":["GetGestureConfig","NtUserGetGestureConfig"]}
 {"@id":"IsWindowEnabled$filt$0","symbol_ids":["IsWindowEnabled$filt$0"]}
 {"@id":"LockWindowStation","symbol_ids":["LockWindowStation","NtUserLockWindowStation"]}

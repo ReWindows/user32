@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":184192,"/size":16,"@id":"#ordinal1554"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445664,"/size":48,"@id":"?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":402880,"/size":500,"@id":"EditWndProcWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":583940,"/size":80,"@id":"GetWindowBordersForDpi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325696,"/size":32,"@id":"SetWindowsHookA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187408,"/size":16,"@id":"#ordinal1554"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441584,"/size":48,"@id":"?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398800,"/size":500,"@id":"EditWndProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583572,"/size":80,"@id":"GetWindowBordersForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325392,"/size":32,"@id":"SetWindowsHookA"}
