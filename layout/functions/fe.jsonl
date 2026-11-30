@@ -1,5 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":623280,"/size":60,"@id":"??_GUserWinPropList@@QEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12200,"/size":44,"@id":"?GetNextFilePtr@@YAPEAEQEAU_FILEINFO@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303936,"/size":1618,"@id":"?RealSystemParametersInfoA@@YAHIIPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":376060,"/size":576,"@id":"?xxxLBDrawLBItem@@YAXPEAUtagLBIV@@HPEAUtagRECT@@HPEAUHBRUSH__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85584,"/size":2580,"@id":"_MonitorFromRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67664,"/size":80,"@id":"TrackMouseEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25934,"/size":18,"@id":"__imp_load_AnimateWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21126,"/size":18,"@id":"__imp_load_DwmGetDxRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27531,"/size":18,"@id":"__imp_load_GetWindowRect"}

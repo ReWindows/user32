@@ -1,12 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":532088,"/size":132,"@id":"??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485464,"/size":136,"@id":"?DisableDpiCursorScaling@Cursor@InputTraceLogging@@SAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457120,"/size":116,"@id":"?GestureIdToString@InputTraceLogging@@CAPEBDK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467488,"/size":16,"@id":"AttachThreadInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350752,"/size":32,"@id":"CharNextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42512,"/size":1456,"@id":"DispatchMessageWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337680,"/size":32,"@id":"FindWindowA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366912,"/size":80,"@id":"GetPointerInfoHistory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":634736,"/size":48,"@id":"TileChildWindows"}
-{"/cfg_edges":[],"/instructions":[],"/rva":601292,"/size":204,"@id":"WPP_SF_qddds"}
-{"/cfg_edges":[],"/instructions":[],"/rva":635904,"/size":96,"@id":"__ClientEventCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":650998,"/size":21,"@id":"`ReadIconGuts'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59648,"/size":96,"@id":"AttachThreadInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82624,"/size":96,"@id":"FindWindowA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99456,"/size":96,"@id":"GetPointerInfoHistory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7616,"/size":18,"@id":"__imp_load_DlgDirSelectComboBoxExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34672,"/size":18,"@id":"__imp_load_RIMGetDeviceProperties"}
