@@ -1,5 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":143056,"/size":32,"@id":"EnumWindowStationsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":599728,"/size":48,"@id":"GetAltTabInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":574736,"/size":16,"@id":"ReasonCodeNeedsBugID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56752,"/size":556,"@id":"RegisterDefaultClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417908,"/size":420,"@id":"RepositionDescendants"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56640,"/size":16,"@id":"DeleteMenu#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66848,"/size":16,"@id":"GetCursorPos#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56896,"/size":32,"@id":"__imp_load_GetMenuItemInfoW"}

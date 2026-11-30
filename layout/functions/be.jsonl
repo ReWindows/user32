@@ -1,7 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":620896,"/size":240,"@id":"GetMenuItemInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67984,"/size":80,"@id":"IsWindowUnicode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188152,"/size":500,"@id":"MDIAddSysMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463220,"/size":212,"@id":"MLLine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488092,"/size":132,"@id":"PciiFromHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159312,"/size":136,"@id":"SendMessageCallbackW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216592,"/size":32,"@id":"__imp_load_EdpSetSourceIsEnlightenedForClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19248,"/size":112,"@id":"GetMenuItemInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33600,"/size":64,"@id":"IsWindowUnicode"}

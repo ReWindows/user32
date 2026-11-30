@@ -1,8 +1,7 @@
-{"@id":"ArrangeIconicWindows","symbol_ids":["ArrangeIconicWindows"]}
-{"@id":"GetClassNameA","symbol_ids":["GetClassNameA"]}
-{"@id":"GetDPIMonitorRect","symbol_ids":["GetDPIMonitorRect"]}
-{"@id":"InflateRect","symbol_ids":["InflateRect"]}
-{"@id":"PostQuitMessage","symbol_ids":["PostQuitMessage"]}
-{"@id":"RIMAddInputObserver","symbol_ids":["RIMAddInputObserver"]}
-{"@id":"RegisterLogonProcess","symbol_ids":["RegisterLogonProcess"]}
-{"@id":"TouchTargetingRankForRect","symbol_ids":["TouchTargetingRankForRect"]}
+{"@id":"GetClassNameA","symbol_ids":["GetClassNameA","GetClassNameA_Forwarder"]}
+{"@id":"InflateRect","symbol_ids":["InflateRect","InflateRect_Forwarder"]}
+{"@id":"IsChangeDisplaySettingsExWPresent","symbol_ids":["IsChangeDisplaySettingsExWPresent","IsDisplayConfigGetDeviceInfoPresent","IsDisplayConfigSetDeviceInfoPresent","IsEnumDisplayDevicesWPresent","IsEnumDisplayMonitorsPresent","IsEnumDisplaySettingsExWPresent","IsEnumDisplaySettingsWPresent","IsGetDisplayConfigBufferSizesPresent","IsGetMonitorInfoWPresent","IsGetSystemMetricsPresent","IsIsProcessDPIAwarePresent","IsMonitorFromPointPresent","IsMonitorFromRectPresent","IsMonitorFromWindowPresent","IsQueryDisplayConfigPresent","IsSetDisplayConfigPresent","IsSetProcessDPIAwarePresent","IsSystemParametersInfoAPresent","IsSystemParametersInfoWPresent"]}
+{"@id":"PostQuitMessage","symbol_ids":["PostQuitMessage","PostQuitMessage_Forwarder"]}
+{"@id":"RIMAddInputObserver","symbol_ids":["RIMAddInputObserver","RIMAddInputObserver_Forwarder"]}
+{"@id":"RegisterWindowMessageA","symbol_ids":["RegisterWindowMessageA","RegisterWindowMessageA_Forwarder"]}
+{"@id":"__imp_load_GetWindowDisplayAffinity","symbol_ids":["__imp_load_GetWindowDisplayAffinity"]}

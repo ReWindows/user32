@@ -1,8 +1,6 @@
-{"@id":"BitBltSysBmp","symbol_ids":["BitBltSysBmp"]}
-{"@id":"ConvertDIBBitmap","symbol_ids":["ConvertDIBBitmap"]}
-{"@id":"DispatchLocalSize","symbol_ids":["DispatchLocalSize"]}
-{"@id":"GetAncestor","symbol_ids":["GetAncestor","NtUserGetAncestor"]}
-{"@id":"LoadLocalFonts","symbol_ids":["LoadLocalFonts"]}
-{"@id":"RegisterClassW","symbol_ids":["RegisterClassW"]}
-{"@id":"SetUserObjectInformationW","symbol_ids":["SetUserObjectInformationW"]}
-{"@id":"xxxNotifyOwner","symbol_ids":["xxxNotifyOwner"]}
+{"@id":"GetAncestor","symbol_ids":["GetAncestor","GetAncestor_Forwarder"]}
+{"@id":"IsDialogMessageW#1","symbol_ids":["IsDialogMessageW"]}
+{"@id":"MonitorFromPoint#1","symbol_ids":["MonitorFromPoint"]}
+{"@id":"RegisterClassW","symbol_ids":["RegisterClassW","RegisterClassW_Forwarder"]}
+{"@id":"__tailMerge_ext_ms_win_ntuser_windowclass_l1_1_1_dll","symbol_ids":["__tailMerge_ext_ms_win_ntuser_windowclass_l1_1_1_dll"]}
+{"@id":"_decode_pointer","symbol_ids":["_decode_pointer"]}

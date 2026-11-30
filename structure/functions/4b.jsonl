@@ -1,11 +1,4 @@
-{"@id":"#ordinal2552","symbol_ids":["#ordinal2552","RegisterKeyboardCorrectionCallout"]}
-{"@id":"DDEMLServerWndProc","symbol_ids":["DDEMLServerWndProc"]}
-{"@id":"DeferWindowPosAndBand","symbol_ids":["DeferWindowPosAndBand"]}
-{"@id":"DrawIcon","symbol_ids":["DrawIcon"]}
-{"@id":"GetClipboardSequenceNumber","symbol_ids":["GetClipboardSequenceNumber","GetClipboardSequenceNumberStub"]}
-{"@id":"GetWindowBand","symbol_ids":["GetWindowBand","NtUserGetWindowBand"]}
-{"@id":"HMValidateHandleNoSecure","symbol_ids":["HMValidateHandleNoSecure"]}
-{"@id":"IsDPIAbsoluteSysMet","symbol_ids":["IsDPIAbsoluteSysMet"]}
-{"@id":"TileWindows","symbol_ids":["TileWindows"]}
-{"@id":"_GetChildControl","symbol_ids":["_GetChildControl"]}
-{"@id":"_GetWindowLongPtr","symbol_ids":["_GetWindowLongPtr"]}
+{"@id":"GetClipboardSequenceNumber","symbol_ids":["GetClipboardSequenceNumber","GetClipboardSequenceNumber_Forwarder"]}
+{"@id":"__imp_load_GetClassNameW","symbol_ids":["__imp_load_GetClassNameW"]}
+{"@id":"__imp_load_GetDoubleClickTime","symbol_ids":["__imp_load_GetDoubleClickTime"]}
+{"@id":"__imp_load_SetCaretPos","symbol_ids":["__imp_load_SetCaretPos"]}

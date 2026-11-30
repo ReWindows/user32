@@ -1,3 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":214336,"/size":16,"@id":"NtUserSetSystemMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126464,"/size":320,"@id":"SystemParametersInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55040,"/size":928,"@id":"_GetClientRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60432,"/size":16,"@id":"GetTouchInputInfo#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60096,"/size":16,"@id":"RegisterClipboardFormatW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22224,"/size":64,"@id":"RegisterWindowMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43984,"/size":96,"@id":"SystemParametersInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76736,"/size":32,"@id":"__imp_load_RIMUnregisterForInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60736,"/size":32,"@id":"__imp_load_SetScrollPos"}

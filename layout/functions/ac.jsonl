@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":574768,"/size":80,"@id":"#ordinal1552"}
-{"/cfg_edges":[],"/instructions":[],"/rva":604272,"/size":32,"@id":"AllowForegroundActivation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541440,"/size":160,"@id":"ChangeMenuW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211600,"/size":16,"@id":"ExcludeUpdateRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136624,"/size":192,"@id":"FindWindowExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379408,"/size":4112,"@id":"xxxCBShowListBoxWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31168,"/size":112,"@id":"FindWindowExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56016,"/size":16,"@id":"GetMenuState#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51328,"/size":96,"@id":"IsCheckRadioButtonPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55248,"/size":32,"@id":"__imp_load_CreateAcceleratorTableW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74624,"/size":32,"@id":"__imp_load_DisplayConfigSetDeviceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54672,"/size":32,"@id":"__imp_load_GetKeyboardType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74912,"/size":32,"@id":"__imp_load_GetMonitorInfoW"}

@@ -1,8 +1,5 @@
-{"@id":"#ordinal1551","symbol_ids":["#ordinal1551","DwmSetRedirSurfacePresentFlags"]}
-{"@id":"ECIsCharNumeric","symbol_ids":["ECIsCharNumeric"]}
-{"@id":"GlobalToLocalAtom","symbol_ids":["GlobalToLocalAtom"]}
-{"@id":"ParseReasonCode","symbol_ids":["ParseReasonCode"]}
-{"@id":"StringCbCopyA","symbol_ids":["StringCbCopyA","StringCchCopyA"]}
-{"@id":"SystemParametersInfoA$fin$0","symbol_ids":["SystemParametersInfoA$fin$0"]}
-{"@id":"__ClientLoadLibrary","symbol_ids":["__ClientLoadLibrary"]}
-{"@id":"xxxLbDir","symbol_ids":["xxxLbDir"]}
+{"@id":"CloseGestureInfoHandle#1","symbol_ids":["CloseGestureInfoHandle"]}
+{"@id":"FreeDDElParam#1","symbol_ids":["FreeDDElParam"]}
+{"@id":"IsChangeWindowMessageFilterExPresent","symbol_ids":["IsChangeWindowMessageFilterExPresent","IsCopyIconPresent","IsCopyImagePresent","IsCreateIconIndirectPresent","IsDestroyIconPresent","IsDrawIconExPresent","IsFillRectPresent","IsFrameRectPresent","IsGetIconInfoPresent","IsGetPhysicalCursorPosPresent","IsGetSysColorBrushPresent","IsInvertRectPresent","IsLoadIconAPresent","IsLoadIconWPresent","IsLoadImageAPresent","IsLoadImageWPresent","IsSetPhysicalCursorPosPresent"]}
+{"@id":"RIMAreSiblingDevices#1","symbol_ids":["RIMAreSiblingDevices"]}
+{"@id":"RedrawWindow#1","symbol_ids":["RedrawWindow"]}

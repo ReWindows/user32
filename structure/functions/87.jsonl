@@ -1,10 +1,6 @@
-{"@id":"AbandonEnumerateProc","symbol_ids":["AbandonEnumerateProc"]}
-{"@id":"AttachThreadInput","symbol_ids":["AttachThreadInput","NtUserAttachThreadInput"]}
-{"@id":"CharNextW","symbol_ids":["CharNextW","CharNextWStub"]}
-{"@id":"DispatchMessageWorker","symbol_ids":["DispatchMessageWorker"]}
-{"@id":"FindWindowA","symbol_ids":["FindWindowA","WOWFindWindow"]}
-{"@id":"GetPointerInfoHistory","symbol_ids":["GetPointerInfoHistory"]}
-{"@id":"IsFontNotGood","symbol_ids":["IsFontNotGood"]}
-{"@id":"MLStripCrCrLf","symbol_ids":["MLStripCrCrLf"]}
-{"@id":"TileChildWindows","symbol_ids":["TileChildWindows"]}
-{"@id":"__ClientEventCallback","symbol_ids":["__ClientEventCallback"]}
+{"@id":"AttachThreadInput","symbol_ids":["AttachThreadInput","AttachThreadInput_Forwarder"]}
+{"@id":"FindWindowA","symbol_ids":["FindWindowA","FindWindowA_Forwarder"]}
+{"@id":"RegisterPowerSettingNotification#1","symbol_ids":["RegisterPowerSettingNotification"]}
+{"@id":"ShowOwnedPopups#1","symbol_ids":["ShowOwnedPopups"]}
+{"@id":"WindowFromPoint#1","symbol_ids":["WindowFromPoint"]}
+{"@id":"__imp_load_RIMGetDeviceProperties","symbol_ids":["__imp_load_RIMGetDeviceProperties"]}

@@ -1,5 +1,4 @@
-{"@id":"#ordinal2527","symbol_ids":["#ordinal2527","InternalEnumDesktopWindows"]}
-{"@id":"DefWindowProcW","symbol_ids":["DefWindowProcW"]}
-{"@id":"TimerProcExceptionFilter","symbol_ids":["TimerProcExceptionFilter"]}
-{"@id":"__ClientGetListboxString","symbol_ids":["__ClientGetListboxString"]}
-{"@id":"__fnINSIZECLIPBRD","symbol_ids":["__fnINSIZECLIPBRD"]}
+{"@id":"DefWindowProcW","symbol_ids":["DefWindowProcW","DefWindowProcW_Forwarder"]}
+{"@id":"DialogBoxIndirectParamA#1","symbol_ids":["DialogBoxIndirectParamA"]}
+{"@id":"GetWindowPlacement#1","symbol_ids":["GetWindowPlacement"]}
+{"@id":"VkKeyScanExW#1","symbol_ids":["VkKeyScanExW"]}

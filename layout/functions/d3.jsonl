@@ -1,10 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":129996,"/size":372,"@id":"AddEllipsisAndDrawLine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110164,"/size":740,"@id":"CreateDlgFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":602268,"/size":816,"@id":"ImeControlHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29908,"/size":112,"@id":"LookupIconIdFromDirectoryWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121088,"/size":64,"@id":"OpenWindowStationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540960,"/size":320,"@id":"ValidatePositionableWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87600,"/size":48,"@id":"_BeginIfHookedUserApiHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217893,"/size":63,"@id":"_MonitorFromRect$filt$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216728,"/size":100,"@id":"__GSHandlerCheckCommon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500228,"/size":380,"@id":"xxxLBSetCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56544,"/size":16,"@id":"AppendMenuW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64400,"/size":16,"@id":"DefWindowProcA#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52720,"/size":16,"@id":"LoadBitmapW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40864,"/size":96,"@id":"OpenWindowStationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77456,"/size":112,"@id":"__GSHandlerCheckCommon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66288,"/size":32,"@id":"__imp_load_GetPropW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69824,"/size":32,"@id":"__imp_load_GetWindowLongPtrW"}

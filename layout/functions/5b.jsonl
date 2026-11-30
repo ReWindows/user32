@@ -1,7 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":178800,"/size":48,"@id":"BroadcastSystemMessageExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30344,"/size":472,"@id":"GetBestImage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81984,"/size":928,"@id":"GetMonitorInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213696,"/size":16,"@id":"NtUserRemoveInjectionDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":111184,"/size":148,"@id":"PostMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":593148,"/size":1752,"@id":"SmoothScrollWindowEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372700,"/size":5872,"@id":"xxxCBInternalUpdateEditWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60336,"/size":16,"@id":"AddClipboardFormatListener#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59856,"/size":16,"@id":"GetClipboardViewer#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54512,"/size":16,"@id":"GetKeyState#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21792,"/size":112,"@id":"PostMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60112,"/size":32,"@id":"__imp_load_GetClipboardFormatNameW"}

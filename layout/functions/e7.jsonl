@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":48224,"/size":312,"@id":"GetImmFileName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118340,"/size":664,"@id":"GetKeyboardDllName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149440,"/size":16,"@id":"RealSetScrollInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166784,"/size":32,"@id":"ReplyMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149920,"/size":48,"@id":"SetRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":587264,"/size":52,"@id":"UnlockUMHandleList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361904,"/size":208,"@id":"WowServerLoadCreateCursorIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55280,"/size":16,"@id":"CreateAcceleratorTableW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30672,"/size":64,"@id":"EnableShellWindowManagementBehavior"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55040,"/size":16,"@id":"GetLastInputInfo#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61008,"/size":16,"@id":"MessageBeep#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71072,"/size":16,"@id":"OpenDesktopA#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22288,"/size":64,"@id":"ReplyMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28800,"/size":112,"@id":"SetRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54384,"/size":32,"@id":"__imp_load_RegisterHotKey"}

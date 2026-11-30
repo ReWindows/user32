@@ -1,3 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":432572,"/size":688,"@id":"ECDoIMEMenuCommand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44600,"/size":56,"@id":"FixupCallbackPointers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370904,"/size":304,"@id":"xxxCBCommandHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33264,"/size":64,"@id":"IsChildWindowDpiMessageEnabled"}

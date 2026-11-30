@@ -1,8 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14288,"/size":332,"@id":"BitBltSysBmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36860,"/size":628,"@id":"ConvertDIBBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612096,"/size":16,"@id":"DispatchLocalSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211648,"/size":16,"@id":"GetAncestor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182048,"/size":32,"@id":"LoadLocalFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45584,"/size":128,"@id":"RegisterClassW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608816,"/size":16,"@id":"SetUserObjectInformationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513932,"/size":64,"@id":"xxxNotifyOwner"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31408,"/size":80,"@id":"GetAncestor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51120,"/size":16,"@id":"IsDialogMessageW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74800,"/size":16,"@id":"MonitorFromPoint#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38672,"/size":64,"@id":"RegisterClassW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69056,"/size":128,"@id":"__tailMerge_ext_ms_win_ntuser_windowclass_l1_1_1_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47828,"/size":16,"@id":"_decode_pointer"}

@@ -1,4 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":165044,"/size":124,"@id":"AllocLookasideEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8528,"/size":64,"@id":"CheckDlgButton"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217504,"/size":71,"@id":"UserCallWinProc$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615216,"/size":192,"@id":"__fnINPAINTCLIPBRD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9632,"/size":96,"@id":"CheckDlgButton"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60240,"/size":16,"@id":"IsClipboardFormatAvailable#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65504,"/size":16,"@id":"IsZoomed#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46096,"/size":96,"@id":"RIMGetSourceProcessId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76912,"/size":16,"@id":"RIMGetSourceProcessId#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69280,"/size":16,"@id":"UnregisterClassA#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54896,"/size":16,"@id":"VkKeyScanW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60496,"/size":32,"@id":"__imp_load_DrawTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50096,"/size":32,"@id":"__imp_load_GetDlgItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73872,"/size":32,"@id":"__imp_load_RegisterRawInputDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62720,"/size":32,"@id":"__imp_load_SetRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69872,"/size":32,"@id":"__imp_load_SetWindowLongPtrA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64096,"/size":128,"@id":"__tailMerge_ext_ms_win_ntuser_window_l1_1_4_dll"}

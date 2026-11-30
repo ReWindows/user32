@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":204160,"/size":340,"@id":"BuildReasonArray"}
-{"/cfg_edges":[],"/instructions":[],"/rva":570272,"/size":80,"@id":"CharToOemBuffA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54112,"/size":928,"@id":"GetClientRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":617248,"/size":32,"@id":"InitTask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78544,"/size":100,"@id":"IsZoomed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608240,"/size":20,"@id":"RegisterUserHungAppHandlers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":404744,"/size":440,"@id":"ValidateConnectParameters"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543600,"/size":64,"@id":"__ClientLoadOLE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9552,"/size":80,"@id":"CharToOemBuffA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31488,"/size":80,"@id":"GetClientRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60816,"/size":16,"@id":"GetScrollPos#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33792,"/size":64,"@id":"IsZoomed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70272,"/size":16,"@id":"SetClassLongA#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69536,"/size":32,"@id":"__imp_load_GetClassInfoExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61264,"/size":32,"@id":"__imp_load_GetMenuBarInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67056,"/size":32,"@id":"__imp_load_PhysicalToLogicalPointForPerMonitorDPI"}

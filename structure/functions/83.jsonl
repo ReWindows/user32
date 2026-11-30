@@ -1,6 +1,10 @@
-{"@id":"CharUpperBuffW","symbol_ids":["CharUpperBuffW","CharUpperBuffWStub"]}
-{"@id":"CheckWindowThreadDesktop","symbol_ids":["CheckWindowThreadDesktop","NtUserCheckWindowThreadDesktop"]}
-{"@id":"GetWindowCompositionInfo","symbol_ids":["GetWindowCompositionInfo","NtUserGetWindowCompositionInfo"]}
-{"@id":"IsEdpUtilGetEnterpriseContextByProcessPresent","symbol_ids":["IsEdpUtilGetEnterpriseContextByProcessPresent"]}
-{"@id":"PackTouchHitTestingProximityEvaluation","symbol_ids":["PackTouchHitTestingProximityEvaluation"]}
-{"@id":"SetParent","symbol_ids":["SetParent","SetParentStub"]}
+{"@id":"GetPriorityClipboardFormat#1","symbol_ids":["GetPriorityClipboardFormat"]}
+{"@id":"InsertMenuItemW#1","symbol_ids":["InsertMenuItemW"]}
+{"@id":"IsActivateKeyboardLayoutPresent","symbol_ids":["IsActivateKeyboardLayoutPresent","IsBlockInputPresent","IsCopyAcceleratorTableWPresent","IsCreateAcceleratorTableWPresent","IsDestroyAcceleratorTablePresent","IsGetAsyncKeyStatePresent","IsGetKeyNameTextWPresent","IsGetKeyStatePresent","IsGetKeyboardLayoutListPresent","IsGetKeyboardLayoutNameWPresent","IsGetKeyboardLayoutPresent","IsGetKeyboardTypePresent","IsGetLastInputInfoPresent","IsLoadAcceleratorsWPresent","IsMapVirtualKeyAPresent","IsMapVirtualKeyExWPresent","IsMapVirtualKeyWPresent","IsRegisterHotKeyPresent","IsSendInputPresent","IsSetKeyboardStatePresent","IsToAsciiExPresent","IsToAsciiPresent","IsToUnicodeExPresent","IsTranslateAcceleratorWPresent","IsUnregisterHotKeyPresent","IsVkKeyScanAPresent","IsVkKeyScanExWPresent","IsVkKeyScanWPresent"]}
+{"@id":"PackTouchHitTestingProximityEvaluation","symbol_ids":["PackTouchHitTestingProximityEvaluation","PackTouchHitTestingProximityEvaluation_Forwarder"]}
+{"@id":"RIMDeviceIoControl#1","symbol_ids":["RIMDeviceIoControl"]}
+{"@id":"RegisterRawInputDevices","symbol_ids":["RegisterRawInputDevices","RegisterRawInputDevices_Forwarder"]}
+{"@id":"SetParent","symbol_ids":["SetParent","SetParent_Forwarder"]}
+{"@id":"ShowWindowAsync","symbol_ids":["ShowWindowAsync","ShowWindowAsync_Forwarder"]}
+{"@id":"__imp_load_CloseWindowStation","symbol_ids":["__imp_load_CloseWindowStation"]}
+{"@id":"__imp_load_ShowWindow","symbol_ids":["__imp_load_ShowWindow"]}

@@ -1,11 +1,5 @@
-{"@id":"ClientFrame","symbol_ids":["ClientFrame"]}
-{"@id":"ComboBoxWndProcW","symbol_ids":["ComboBoxWndProcW"]}
-{"@id":"ECPrevIch","symbol_ids":["ECPrevIch"]}
-{"@id":"GetMenuStringA","symbol_ids":["GetMenuStringA"]}
-{"@id":"GetTabbedTextExtentW","symbol_ids":["GetTabbedTextExtentW"]}
-{"@id":"MLUndo","symbol_ids":["MLUndo"]}
-{"@id":"OffsetRect","symbol_ids":["OffsetRect"]}
-{"@id":"SystemParametersInfoA","symbol_ids":["SystemParametersInfoA"]}
-{"@id":"WowGetModuleHandle","symbol_ids":["WowGetModuleHandle"]}
-{"@id":"__fnINOUTLPMEASUREITEMSTRUCT","symbol_ids":["__fnINOUTLPMEASUREITEMSTRUCT"]}
-{"@id":"xxxResetWorld","symbol_ids":["xxxResetWorld"]}
+{"@id":"DestroyIcon","symbol_ids":["DestroyIcon","DestroyIcon_Forwarder"]}
+{"@id":"GetUserObjectSecurity#1","symbol_ids":["GetUserObjectSecurity"]}
+{"@id":"OffsetRect","symbol_ids":["OffsetRect","OffsetRect_Forwarder"]}
+{"@id":"SystemParametersInfoA","symbol_ids":["SystemParametersInfoA","SystemParametersInfoA_Forwarder"]}
+{"@id":"__imp_load_GetClipboardOwner","symbol_ids":["__imp_load_GetClipboardOwner"]}

@@ -1,9 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":623924,"/size":168,"@id":"CenterRectangles"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492304,"/size":32,"@id":"DdeCmpStringHandles"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354416,"/size":32,"@id":"EnumPropsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87920,"/size":352,"@id":"GetWindowRgnBox"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173424,"/size":64,"@id":"IsGUIThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":414064,"/size":80,"@id":"IsValidGlobalHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355760,"/size":416,"@id":"PreprocessGestureMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509260,"/size":452,"@id":"xxxLBSetSel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501596,"/size":116,"@id":"xxxLBoxDeleteItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13248,"/size":80,"@id":"GetWindowRgnBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68480,"/size":16,"@id":"GhostWindowFromHungWindow#1"}

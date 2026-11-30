@@ -1,3 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":40152,"/size":280,"@id":"Convert1BppToMonoBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117812,"/size":528,"@id":"LoadNaturalInputHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214720,"/size":16,"@id":"NtUserUnhookWinEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56256,"/size":16,"@id":"CheckMenuItem#1"}

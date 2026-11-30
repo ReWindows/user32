@@ -1,11 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":203672,"/size":424,"@id":"CsrTestShutdownPrivilege"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492336,"/size":32,"@id":"DdeCreateStringHandleA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218530,"/size":28,"@id":"EnableScrollBar$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24548,"/size":44,"@id":"GetCursorBitCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134688,"/size":540,"@id":"GetNextWordbreak"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214768,"/size":16,"@id":"NtUserUnregisterHotKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175584,"/size":96,"@id":"SetProcessDPIAware"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42640,"/size":48,"@id":"SetProcessDpiAwarenessInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4496,"/size":928,"@id":"StaticWndProcWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581704,"/size":348,"@id":"SvSpontExecute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48672,"/size":56,"@id":"UserClientDllInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67616,"/size":16,"@id":"FindWindowW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56400,"/size":16,"@id":"GetMenuItemID#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72944,"/size":16,"@id":"InternalClipCursor#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43840,"/size":48,"@id":"SetProcessDPIAware"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77072,"/size":32,"@id":"__imp_load_SetFeatureReportResponse"}
