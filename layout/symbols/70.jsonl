@@ -16,4 +16,4 @@
 {"/rva":541800,"/size":0,"/vaddr":6442992744,"@id":"__imp_EventRegister"}
 {"/rva":545968,"/size":0,"/vaddr":6442996912,"@id":"__imp_NtUserGetRawInputDeviceList"}
 {"/rva":540488,"/size":0,"/vaddr":6442991432,"@id":"__imp_UnhandledExceptionFilter"}
-{"/procedure_size":21,"/rva":208124,"/size":21,"/vaddr":6442659068,"@id":"`CopyDibHdr'::`1'::filt$0"}
+{"/procedure_size":21,"/rva":208134,"/size":21,"/vaddr":6442659078,"@id":"`CopyDibHdr'::`1'::filt$0"}

@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":140656,"/size":810,"@id":"?RealSystemParametersInfoW@@YAHIIPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395496,"/size":232,"@id":"?SLSetFocus@@YAXPEAUtagED@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159472,"/size":93,"@id":"?UninitializeUMHandleList@@YAXPEAUtagUMHANDLELIST@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208616,"/size":168,"@id":"GetImageTuple"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208624,"/size":168,"@id":"GetImageTuple"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513984,"/size":64,"@id":"GetWindowModuleFileName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328416,"/size":528,"@id":"UserLpkPSMTextOut"}

@@ -4,7 +4,7 @@
 {"/rva":140656,"/size":0,"/vaddr":6442591600,"@id":"?RealSystemParametersInfoW@@YAHIIPEAXI@Z"}
 {"/rva":395496,"/size":232,"/vaddr":6442846440,"@id":"?SLSetFocus@@YAXPEAUtagED@@@Z"}
 {"/rva":159472,"/size":0,"/vaddr":6442610416,"@id":"?UninitializeUMHandleList@@YAXPEAUtagUMHANDLELIST@@@Z"}
-{"/procedure_size":168,"/rva":208616,"/size":168,"/vaddr":6442659560,"@id":"GetImageTuple"}
+{"/procedure_size":168,"/rva":208624,"/size":168,"/vaddr":6442659568,"@id":"GetImageTuple"}
 {"/rva":513984,"/size":0,"/vaddr":6442964928,"@id":"GetWindowModuleFileName"}
 {"/rva":202224,"/size":16,"/vaddr":6442653168,"@id":"NtUserGetComboBoxInfo"}
 {"/rva":328416,"/size":528,"/vaddr":6442779360,"@id":"UserLpkPSMTextOut"}

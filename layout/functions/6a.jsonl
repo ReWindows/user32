@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":201632,"/size":16,"@id":"DestroyMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6928,"/size":72,"@id":"GetPointerInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203088,"/size":16,"@id":"GetWindowCompositionAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208784,"/size":20,"@id":"MicrosoftTelemetryAssertTriggeredNoArgs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208792,"/size":20,"@id":"MicrosoftTelemetryAssertTriggeredNoArgs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21696,"/size":108,"@id":"SendMessageA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171312,"/size":16,"@id":"VkKeyScanW"}

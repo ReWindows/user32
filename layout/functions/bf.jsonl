@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":202208,"/size":16,"@id":"GetClipboardAccessToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174992,"/size":16,"@id":"GetRawInputDeviceInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202896,"/size":16,"@id":"GetRawInputDeviceList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208804,"/size":716,"@id":"MicrosoftTelemetryAssertTriggeredWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208812,"/size":708,"@id":"MicrosoftTelemetryAssertTriggeredWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204640,"/size":16,"@id":"NtUserSetDisplayAutoRotationPreferences"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491296,"/size":32,"@id":"SetClassLongA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":533548,"/size":264,"@id":"TouchTargetingSnapToSegment"}
