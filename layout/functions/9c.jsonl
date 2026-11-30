@@ -1,2 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":118078,"/size":18,"@id":"__imp_load_GetPointerDeviceProperties"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106643,"/size":18,"@id":"__imp_load_MapVirtualKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170812,"/size":112,"@id":"??0UserWindowPropMangerClassA@@AEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449520,"/size":32,"@id":"?DispatchLocalReAlloc@@YAPEAXPEAXII0PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584304,"/size":448,"@id":"?RemoveOverlap@@YAPEAUtagRECT@@PEAU1@00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114296,"/size":80,"@id":"?SetFeKeyboardFlags@@YAXGPEAUtagFE_KEYBOARDS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462120,"/size":56,"@id":"?WilApi_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370060,"/size":300,"@id":"?_ClientCopyDDEOut1@@YAPEAXPEAUtagINTDDEINFO@@@Z"}

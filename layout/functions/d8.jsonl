@@ -1,2 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15376,"/size":256,"@id":"LoadKeyboardLayoutA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108516,"/size":18,"@id":"__imp_load_CountClipboardFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218032,"/size":16,"@id":"#ordinal2703"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542656,"/size":64,"@id":"?AbandonEnumerateProc@@YAHPEAUHWND__@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130624,"/size":96,"@id":"?DT_AdjustWhiteSpaces@@YAPEBGPEBGPEAHI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47440,"/size":2256,"@id":"IsDialogMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562944,"/size":144,"@id":"LoadKeyboardLayoutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236481,"/size":28,"@id":"_AdjustWindowRectEx$fin$0"}

@@ -1,2 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":101040,"/size":1920,"@id":"?wvsprintfW_worker@@YAHPEAGPEBGPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70640,"/size":272,"@id":"ScreenToClient"}
+{"/cfg_edges":[],"/instructions":[],"/rva":591184,"/size":228,"@id":"#ordinal2555"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37168,"/size":64,"@id":"#ordinal2573"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85492,"/size":130,"@id":"?GetCurrentThreadCompositedDpi@@YAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153408,"/size":852,"@id":"?IconFromBestImage@@YAPEAUHICON__@@U_FILEINFO@@PEAUtagICONFILEHEADER@@PEAUtagNEWHEADER@@HHI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226792,"/size":144,"@id":"?LoadCursorIconFromResource@@YAPEAXPEAEKPEBGHHI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513072,"/size":96,"@id":"?fnGESTURE@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362288,"/size":256,"@id":"GetTabbedTextExtentA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217392,"/size":16,"@id":"GetTopLevelWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75664,"/size":524,"@id":"ScreenToClient"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549920,"/size":32,"@id":"SendIMEMessageExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197828,"/size":140,"@id":"TextAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81452,"/size":404,"@id":"_MonitorFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76188,"/size":52,"@id":"_ScreenToClient"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497296,"/size":144,"@id":"__ClientRegisterDragDrop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183248,"/size":96,"@id":"mouse_event"}
