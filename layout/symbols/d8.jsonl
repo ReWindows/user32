@@ -3,7 +3,7 @@
 {"/rva":30576,"/size":256,"/vaddr":6442481520,"@id":"GetPointerDevices_Forwarder"}
 {"/rva":41648,"/size":0,"/vaddr":6442492592,"@id":"IsDialogMessageW"}
 {"/rva":133520,"/size":0,"/vaddr":6442584464,"@id":"IsInjectMouseInputPresent"}
-{"/rva":122168,"/size":0,"/vaddr":6442573112,"@id":"IsSendDlgItemMessageWPresent"}
+{"/rva":121928,"/size":0,"/vaddr":6442572872,"@id":"IsSendDlgItemMessageWPresent"}
 {"/rva":60096,"/size":0,"/vaddr":6442511040,"@id":"LoadKeyboardLayoutA"}
 {"/rva":109712,"/size":256,"/vaddr":6442560656,"@id":"RIMGetSourceProcessId_Forwarder"}
 {"/rva":136568,"/size":0,"/vaddr":6442587512,"@id":"__imp_EventSetInformation"}

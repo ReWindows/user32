@@ -7,8 +7,8 @@
 {"/rva":88672,"/size":256,"/vaddr":6442539616,"@id":"EqualRect_Forwarder"}
 {"/rva":119404,"/size":0,"/vaddr":6442570348,"@id":"IsChildWindowFromPointExPresent"}
 {"/rva":129144,"/size":0,"/vaddr":6442580088,"@id":"IsIsRectEmptyPresent"}
-{"/rva":125880,"/size":0,"/vaddr":6442576824,"@id":"IsSetMenuItemInfoWPresent"}
-{"/rva":122836,"/size":80,"/vaddr":6442573780,"@id":"IsValidateRgnPresent"}
+{"/rva":126120,"/size":0,"/vaddr":6442577064,"@id":"IsSetMenuItemInfoWPresent"}
+{"/rva":122916,"/size":80,"/vaddr":6442573860,"@id":"IsValidateRgnPresent"}
 {"/rva":113376,"/size":0,"/vaddr":6442564320,"@id":"SetPropA"}
 {"/rva":219660,"/size":0,"/vaddr":6442670604,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
 {"/rva":228800,"/size":0,"/vaddr":6442679744,"@id":"__hmod__ext_ms_win_ntuser_keyboard_l1_3_0_dll"}

@@ -1,7 +1,7 @@
 {"/rva":153520,"/size":0,"/vaddr":6442604464,"@id":"??_C@_1CK@KJJMKLPJ@?$AAU?$AAn?$AAl?$AAo?$AAa?$AAd?$AAK?$AAe?$AAy?$AAb?$AAo?$AAa?$AAr?$AAd?$AAL?$AAa?$AAy?$AAo?$AAu?$AAt?$AA?$AA@"}
 {"/rva":32336,"/size":0,"/vaddr":6442483280,"@id":"CreateCaret"}
 {"/rva":113584,"/size":0,"/vaddr":6442564528,"@id":"DrawStateA"}
-{"/rva":122836,"/size":0,"/vaddr":6442573780,"@id":"IsUpdateWindowPresent"}
+{"/rva":122916,"/size":0,"/vaddr":6442573860,"@id":"IsUpdateWindowPresent"}
 {"/rva":89440,"/size":224,"/vaddr":6442540384,"@id":"IsWinEventHookInstalled_Forwarder"}
 {"/rva":38144,"/size":0,"/vaddr":6442489088,"@id":"SetDlgItemTextW"}
 {"/rva":29840,"/size":0,"/vaddr":6442480784,"@id":"UnhookWinEvent"}

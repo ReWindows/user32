@@ -4,7 +4,7 @@
 {"/rva":86928,"/size":0,"/vaddr":6442537872,"@id":"CopyRect"}
 {"/rva":65568,"/size":240,"/vaddr":6442516512,"@id":"DeleteMenu_Forwarder"}
 {"/rva":5904,"/size":256,"/vaddr":6442456848,"@id":"GetMessageW_Forwarder"}
-{"/rva":127236,"/size":0,"/vaddr":6442578180,"@id":"IsSetClipboardDataPresent"}
+{"/rva":127476,"/size":0,"/vaddr":6442578420,"@id":"IsSetClipboardDataPresent"}
 {"/rva":97312,"/size":0,"/vaddr":6442548256,"@id":"OpenInputDesktop"}
 {"/rva":90928,"/size":256,"/vaddr":6442541872,"@id":"SystemParametersInfoW_Forwarder"}
 {"/rva":183764,"/size":0,"/vaddr":6442634708,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_draw_l1_1_2_dll"}

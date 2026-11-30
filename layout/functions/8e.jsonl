@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":42928,"/size":256,"@id":"DrawFrameControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123876,"/size":80,"@id":"IsFrameRectPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123956,"/size":78,"@id":"IsFrameRectPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":80016,"/size":320,"@id":"PrivateExtractIconsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108672,"/size":336,"@id":"RIMDeviceIoControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119854,"/size":12,"@id":"__imp_load_IsWindowEnabled"}

@@ -1,5 +1,5 @@
 {"/rva":147408,"/size":0,"/vaddr":6442598352,"@id":"??_C@_1BO@PHIBJAFC@?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt?$AAT?$AAo?$AAS?$AAc?$AAr?$AAe?$AAe?$AAn?$AA?$AA@"}
-{"/rva":123956,"/size":0,"/vaddr":6442574900,"@id":"IsDrawIconExPresent"}
+{"/rva":123876,"/size":0,"/vaddr":6442574820,"@id":"IsDrawIconExPresent"}
 {"/rva":133520,"/size":0,"/vaddr":6442584464,"@id":"IsRIMRegisterForInputPresent"}
 {"/rva":119404,"/size":0,"/vaddr":6442570348,"@id":"IsSetMessageExtraInfoPresent"}
 {"/rva":84544,"/size":0,"/vaddr":6442535488,"@id":"TrackMouseEvent"}

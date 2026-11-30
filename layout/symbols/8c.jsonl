@@ -1,7 +1,7 @@
 {"/rva":4912,"/size":256,"/vaddr":6442455856,"@id":"GetRawInputDeviceInfoW_Forwarder"}
 {"/rva":39136,"/size":256,"/vaddr":6442490080,"@id":"IsDlgButtonChecked_Forwarder"}
 {"/rva":130204,"/size":0,"/vaddr":6442581148,"@id":"IsEnumDisplaySettingsWPresent"}
-{"/rva":122836,"/size":0,"/vaddr":6442573780,"@id":"IsGetUpdateRectPresent"}
+{"/rva":122916,"/size":0,"/vaddr":6442573860,"@id":"IsGetUpdateRectPresent"}
 {"/rva":136432,"/size":0,"/vaddr":6442587376,"@id":"__imp_TerminateProcess"}
 {"/rva":120502,"/size":12,"/vaddr":6442571446,"@id":"__imp_load_AllowSetForegroundWindow"}
 {"/rva":122800,"/size":12,"/vaddr":6442573744,"@id":"__imp_load_CheckRadioButton"}

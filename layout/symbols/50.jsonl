@@ -4,7 +4,7 @@
 {"/rva":113584,"/size":0,"/vaddr":6442564528,"@id":"GetInputDesktop"}
 {"/rva":113584,"/size":0,"/vaddr":6442564528,"@id":"HandleDelegatedInput"}
 {"/rva":113376,"/size":0,"/vaddr":6442564320,"@id":"HungWindowFromGhostWindow"}
-{"/rva":125880,"/size":0,"/vaddr":6442576824,"@id":"IsEndMenuPresent"}
+{"/rva":126120,"/size":0,"/vaddr":6442577064,"@id":"IsEndMenuPresent"}
 {"/rva":119404,"/size":0,"/vaddr":6442570348,"@id":"IsIsWindowPresent"}
 {"/rva":30080,"/size":256,"/vaddr":6442481024,"@id":"RegisterPointerDeviceNotifications_Forwarder"}
 {"/rva":113584,"/size":0,"/vaddr":6442564528,"@id":"SetWindowsHookExA"}

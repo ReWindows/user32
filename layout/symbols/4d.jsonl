@@ -9,7 +9,7 @@
 {"/rva":17104,"/size":0,"/vaddr":6442468048,"@id":"GetForegroundWindow"}
 {"/rva":27504,"/size":0,"/vaddr":6442478448,"@id":"GetGUIThreadInfo"}
 {"/rva":131688,"/size":0,"/vaddr":6442582632,"@id":"IsCreateDesktopWPresent"}
-{"/rva":123956,"/size":0,"/vaddr":6442574900,"@id":"IsDestroyIconPresent"}
+{"/rva":123876,"/size":0,"/vaddr":6442574820,"@id":"IsDestroyIconPresent"}
 {"/rva":130124,"/size":0,"/vaddr":6442581068,"@id":"IsDisplayConfigGetDeviceInfoPresent"}
 {"/rva":113584,"/size":0,"/vaddr":6442564528,"@id":"RegisterTouchWindow"}
 {"/rva":136608,"/size":0,"/vaddr":6442587552,"@id":"__imp_RtlMultiByteToUnicodeN"}

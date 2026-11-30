@@ -1,5 +1,5 @@
 {"/rva":150496,"/size":0,"/vaddr":6442601440,"@id":"??_C@_1CC@JNKELONN@?$AAC?$AAh?$AAe?$AAc?$AAk?$AAR?$AAa?$AAd?$AAi?$AAo?$AAB?$AAu?$AAt?$AAt?$AAo?$AAn?$AA?$AA@"}
-{"/rva":122836,"/size":0,"/vaddr":6442573780,"@id":"IsEndPaintPresent"}
+{"/rva":122916,"/size":0,"/vaddr":6442573860,"@id":"IsEndPaintPresent"}
 {"/rva":18288,"/size":240,"/vaddr":6442469232,"@id":"RemovePropW_Forwarder"}
 {"/rva":184276,"/size":0,"/vaddr":6442635220,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_misc_l1_5_0_dll"}
 {"/rva":241312,"/size":0,"/vaddr":6442692256,"@id":"__imp_SetWinEventHook"}

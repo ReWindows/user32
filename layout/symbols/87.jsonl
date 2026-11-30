@@ -7,7 +7,7 @@
 {"/rva":113376,"/size":0,"/vaddr":6442564320,"@id":"FindWindowA"}
 {"/rva":113584,"/size":0,"/vaddr":6442564528,"@id":"GetPointerInfoHistory"}
 {"/rva":32080,"/size":256,"/vaddr":6442483024,"@id":"InjectTouchInput_Forwarder"}
-{"/rva":122168,"/size":0,"/vaddr":6442573112,"@id":"IsIsDlgButtonCheckedPresent"}
+{"/rva":121928,"/size":0,"/vaddr":6442572872,"@id":"IsIsDlgButtonCheckedPresent"}
 {"/rva":69168,"/size":272,"/vaddr":6442520112,"@id":"ModifyMenuA_Forwarder"}
 {"/rva":240976,"/size":0,"/vaddr":6442691920,"@id":"__imp_GetDesktopWindow"}
 {"/rva":237728,"/size":0,"/vaddr":6442688672,"@id":"__imp_GetDlgItem"}

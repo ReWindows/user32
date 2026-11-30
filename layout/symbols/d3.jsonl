@@ -2,7 +2,7 @@
 {"/rva":157936,"/size":0,"/vaddr":6442608880,"@id":"??_C@_1DI@JLABJLPA@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs?$AAe?$AAr?$AA?9?$AAs?$AAe?$AAr?$AAv?$AAe?$AAr?$AA?9?$AAl?$AA1?$AA?$AA@"}
 {"/rva":12560,"/size":240,"/vaddr":6442463504,"@id":"DestroyWindow_Forwarder"}
 {"/rva":87424,"/size":256,"/vaddr":6442538368,"@id":"IntersectRect_Forwarder"}
-{"/rva":127236,"/size":0,"/vaddr":6442578180,"@id":"IsSetScrollInfoPresent"}
+{"/rva":127476,"/size":0,"/vaddr":6442578420,"@id":"IsSetScrollInfoPresent"}
 {"/rva":89664,"/size":272,"/vaddr":6442540608,"@id":"MsgWaitForMultipleObjects_Forwarder"}
 {"/rva":99008,"/size":0,"/vaddr":6442549952,"@id":"OpenWindowStationW"}
 {"/rva":134264,"/size":120,"/vaddr":6442585208,"@id":"__GSHandlerCheckCommon"}

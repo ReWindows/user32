@@ -2,7 +2,7 @@
 {"/rva":113376,"/size":0,"/vaddr":6442564320,"@id":"GetClassNameA"}
 {"/rva":87184,"/size":0,"/vaddr":6442538128,"@id":"InflateRect"}
 {"/rva":130124,"/size":0,"/vaddr":6442581068,"@id":"IsChangeDisplaySettingsExWPresent"}
-{"/rva":127236,"/size":0,"/vaddr":6442578180,"@id":"IsEnableScrollBarPresent"}
+{"/rva":127476,"/size":0,"/vaddr":6442578420,"@id":"IsEnableScrollBarPresent"}
 {"/rva":127316,"/size":0,"/vaddr":6442578260,"@id":"IsPackDDElParamPresent"}
 {"/rva":9408,"/size":0,"/vaddr":6442460352,"@id":"PostQuitMessage"}
 {"/rva":105600,"/size":0,"/vaddr":6442556544,"@id":"RIMAddInputObserver"}

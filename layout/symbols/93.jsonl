@@ -1,5 +1,5 @@
 {"/rva":147760,"/size":0,"/vaddr":6442598704,"@id":"??_C@_1BO@DADPGAFF@?$AAG?$AAe?$AAt?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAL?$AAo?$AAn?$AAg?$AAW?$AA?$AA@"}
-{"/rva":122836,"/size":0,"/vaddr":6442573780,"@id":"IsSetWindowRgnPresent"}
+{"/rva":122916,"/size":0,"/vaddr":6442573860,"@id":"IsSetWindowRgnPresent"}
 {"/rva":93248,"/size":288,"/vaddr":6442544192,"@id":"QueryDisplayConfig_Forwarder"}
 {"/rva":20064,"/size":0,"/vaddr":6442471008,"@id":"SetCursorPos"}
 {"/rva":66112,"/size":288,"/vaddr":6442517056,"@id":"TrackPopupMenuEx_Forwarder"}

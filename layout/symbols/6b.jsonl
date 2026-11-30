@@ -2,7 +2,7 @@
 {"/rva":16368,"/size":0,"/vaddr":6442467312,"@id":"EnableWindow"}
 {"/rva":91968,"/size":0,"/vaddr":6442542912,"@id":"EnumDisplaySettingsExW"}
 {"/rva":44928,"/size":256,"/vaddr":6442495872,"@id":"GetUpdateRgn_Forwarder"}
-{"/rva":122088,"/size":0,"/vaddr":6442573032,"@id":"IsIsDialogMessageWPresent"}
+{"/rva":122168,"/size":0,"/vaddr":6442573112,"@id":"IsIsDialogMessageWPresent"}
 {"/rva":131608,"/size":80,"/vaddr":6442582552,"@id":"IsOpenInputDesktopPresent"}
 {"/rva":113376,"/size":0,"/vaddr":6442564320,"@id":"SetWindowPlacement"}
 {"/rva":117920,"/size":64,"/vaddr":6442568864,"@id":"_DllMainCRTStartup"}

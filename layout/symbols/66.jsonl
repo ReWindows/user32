@@ -8,7 +8,7 @@
 {"/rva":31840,"/size":240,"/vaddr":6442482784,"@id":"InitializeTouchInjection_Forwarder"}
 {"/rva":124816,"/size":0,"/vaddr":6442575760,"@id":"IsGetKeyboardLayoutPresent"}
 {"/rva":133520,"/size":0,"/vaddr":6442584464,"@id":"IsRIMOnTimerNotificationPresent"}
-{"/rva":127236,"/size":80,"/vaddr":6442578180,"@id":"IsShowScrollBarPresent"}
+{"/rva":127476,"/size":78,"/vaddr":6442578420,"@id":"IsShowScrollBarPresent"}
 {"/rva":84064,"/size":0,"/vaddr":6442535008,"@id":"PackDDElParam"}
 {"/rva":241368,"/size":0,"/vaddr":6442692312,"@id":"__imp_GetPointerFrameInfoHistory"}
 {"/rva":130608,"/size":12,"/vaddr":6442581552,"@id":"__imp_load_EnumDisplayDevicesW"}

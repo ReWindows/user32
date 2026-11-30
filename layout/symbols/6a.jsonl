@@ -3,7 +3,7 @@
 {"/rva":63328,"/size":0,"/vaddr":6442514272,"@id":"DestroyMenu"}
 {"/rva":91968,"/size":256,"/vaddr":6442542912,"@id":"EnumDisplaySettingsExW_Forwarder"}
 {"/rva":31328,"/size":0,"/vaddr":6442482272,"@id":"GetPointerInfo"}
-{"/rva":127396,"/size":0,"/vaddr":6442578340,"@id":"IsGetClipboardViewerPresent"}
+{"/rva":127236,"/size":0,"/vaddr":6442578180,"@id":"IsGetClipboardViewerPresent"}
 {"/rva":113376,"/size":0,"/vaddr":6442564320,"@id":"SendMessageA"}
 {"/rva":57168,"/size":0,"/vaddr":6442508112,"@id":"VkKeyScanW"}
 {"/rva":219500,"/size":0,"/vaddr":6442670444,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}

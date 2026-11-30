@@ -5,7 +5,7 @@
 {"/rva":17568,"/size":224,"/vaddr":6442468512,"@id":"AllowSetForegroundWindow_Forwarder"}
 {"/rva":113584,"/size":0,"/vaddr":6442564528,"@id":"DlgDirListW"}
 {"/rva":119404,"/size":0,"/vaddr":6442570348,"@id":"IsGetAncestorPresent"}
-{"/rva":122168,"/size":0,"/vaddr":6442573112,"@id":"IsSendDlgItemMessageAPresent"}
+{"/rva":121928,"/size":0,"/vaddr":6442572872,"@id":"IsSendDlgItemMessageAPresent"}
 {"/rva":53408,"/size":272,"/vaddr":6442504352,"@id":"ToAscii_Forwarder"}
 {"/rva":239112,"/size":0,"/vaddr":6442690056,"@id":"__imp_CloseClipboard"}
 {"/rva":237704,"/size":0,"/vaddr":6442688648,"@id":"__imp_GetDlgCtrlID"}

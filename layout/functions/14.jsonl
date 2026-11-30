@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":113584,"/size":24,"@id":"?DdeAbandonTransaction@@YAHKPEAUHCONV__@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11616,"/size":448,"@id":"CreateWindowExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122836,"/size":80,"@id":"IsBeginPaintPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122916,"/size":80,"@id":"IsBeginPaintPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6640,"/size":272,"@id":"PeekMessageW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105280,"/size":320,"@id":"RIMReadInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73600,"/size":256,"@id":"SetClipboardData"}

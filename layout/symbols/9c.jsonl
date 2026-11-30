@@ -1,6 +1,6 @@
 {"/rva":156536,"/size":0,"/vaddr":6442607480,"@id":"??_C@_1CA@OHPCDBLH@?$AAG?$AAe?$AAt?$AAG?$AAu?$AAi?$AAR?$AAe?$AAs?$AAo?$AAu?$AAr?$AAc?$AAe?$AAs?$AA?$AA@"}
 {"/rva":155840,"/size":0,"/vaddr":6442606784,"@id":"??_C@_1DM@HKJJPDII@?$AAR?$AAe?$AAm?$AAo?$AAv?$AAe?$AAC?$AAl?$AAi?$AAp?$AAb?$AAo?$AAa?$AAr?$AAd?$AAF?$AAo?$AAr?$AAm?$AAa?$AAt?$AAL?$AAi?$AAs?$AAt?$AAe?$AAn?$AAe?$AAr?$AA?$AA@"}
-{"/rva":121928,"/size":80,"/vaddr":6442572872,"@id":"IsDialogBoxParamAPresent"}
+{"/rva":122008,"/size":80,"/vaddr":6442572952,"@id":"IsDialogBoxParamAPresent"}
 {"/rva":228760,"/size":0,"/vaddr":6442679704,"@id":"__hmod__ext_ms_win_ntuser_gui_l1_3_0_dll"}
 {"/rva":136392,"/size":0,"/vaddr":6442587336,"@id":"__imp_DisableThreadLibraryCalls"}
 {"/rva":241032,"/size":0,"/vaddr":6442691976,"@id":"__imp_SetWindowsHookExW"}

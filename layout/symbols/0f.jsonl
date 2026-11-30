@@ -6,7 +6,7 @@
 {"/rva":130124,"/size":0,"/vaddr":6442581068,"@id":"IsDisplayConfigSetDeviceInfoPresent"}
 {"/rva":125960,"/size":0,"/vaddr":6442576904,"@id":"IsGetMenuInfoPresent"}
 {"/rva":131688,"/size":0,"/vaddr":6442582632,"@id":"IsOpenWindowStationWPresent"}
-{"/rva":123876,"/size":80,"/vaddr":6442574820,"@id":"IsSetPhysicalCursorPosPresent"}
+{"/rva":123956,"/size":78,"/vaddr":6442574900,"@id":"IsSetPhysicalCursorPosPresent"}
 {"/rva":124816,"/size":0,"/vaddr":6442575760,"@id":"IsUnregisterHotKeyPresent"}
 {"/rva":107408,"/size":0,"/vaddr":6442558352,"@id":"RIMGetDeviceProperties"}
 {"/rva":87936,"/size":256,"/vaddr":6442538880,"@id":"SubtractRect_Forwarder"}

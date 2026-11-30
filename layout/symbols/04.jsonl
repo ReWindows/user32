@@ -4,7 +4,7 @@
 {"/rva":75984,"/size":0,"/vaddr":6442526928,"@id":"EnumClipboardFormats"}
 {"/rva":25760,"/size":256,"/vaddr":6442476704,"@id":"FindWindowExW_Forwarder"}
 {"/rva":99728,"/size":0,"/vaddr":6442550672,"@id":"GetProcessWindowStation"}
-{"/rva":122168,"/size":0,"/vaddr":6442573112,"@id":"IsEndDialogPresent"}
+{"/rva":121928,"/size":0,"/vaddr":6442572872,"@id":"IsEndDialogPresent"}
 {"/rva":119404,"/size":0,"/vaddr":6442570348,"@id":"IsGetActiveWindowPresent"}
 {"/rva":50224,"/size":0,"/vaddr":6442501168,"@id":"LoadIconW"}
 {"/rva":215046,"/size":0,"/vaddr":6442665990,"@id":"LoadStringA"}

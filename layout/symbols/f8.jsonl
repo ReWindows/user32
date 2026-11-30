@@ -1,8 +1,8 @@
 {"/rva":160640,"/size":0,"/vaddr":6442611584,"@id":"??_C@_1BE@FBBMAAPL@?$AAR?$AAe?$AAl?$AAe?$AAa?$AAs?$AAe?$AAD?$AAC?$AA?$AA@"}
 {"/rva":63104,"/size":224,"/vaddr":6442514048,"@id":"CreatePopupMenu_Forwarder"}
-{"/rva":127396,"/size":0,"/vaddr":6442578340,"@id":"IsChangeClipboardChainPresent"}
+{"/rva":127236,"/size":0,"/vaddr":6442578180,"@id":"IsChangeClipboardChainPresent"}
 {"/rva":123796,"/size":80,"/vaddr":6442574740,"@id":"IsDrawIconPresent"}
-{"/rva":123876,"/size":0,"/vaddr":6442574820,"@id":"IsGetSysColorBrushPresent"}
+{"/rva":123956,"/size":0,"/vaddr":6442574900,"@id":"IsGetSysColorBrushPresent"}
 {"/rva":129144,"/size":0,"/vaddr":6442580088,"@id":"IsSetRectPresent"}
 {"/rva":238416,"/size":0,"/vaddr":6442689360,"@id":"__imp_GetKeyboardLayoutList"}
 {"/rva":133414,"/size":12,"/vaddr":6442584358,"@id":"__imp_load_RegisterTouchHitTestingWindow"}

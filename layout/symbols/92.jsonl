@@ -2,7 +2,7 @@
 {"/rva":146888,"/size":0,"/vaddr":6442597832,"@id":"??_C@_1CA@GDCJGDG@?$AAI?$AAs?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAE?$AAn?$AAa?$AAb?$AAl?$AAe?$AAd?$AA?$AA@"}
 {"/rva":145400,"/size":0,"/vaddr":6442596344,"@id":"??_C@_1CO@EAFJDFPF@?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAe?$AAr?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAM?$AAe?$AAs?$AAs?$AAa?$AAg?$AAe?$AAW?$AA?$AA@"}
 {"/rva":119404,"/size":0,"/vaddr":6442570348,"@id":"IsPhysicalToLogicalPointPresent"}
-{"/rva":127476,"/size":78,"/vaddr":6442578420,"@id":"IsScrollDCPresent"}
+{"/rva":127396,"/size":80,"/vaddr":6442578340,"@id":"IsScrollDCPresent"}
 {"/rva":88928,"/size":256,"/vaddr":6442539872,"@id":"PtInRect_Forwarder"}
 {"/rva":43440,"/size":0,"/vaddr":6442494384,"@id":"UpdateWindow"}
 {"/rva":46464,"/size":0,"/vaddr":6442497408,"@id":"ValidateRect"}

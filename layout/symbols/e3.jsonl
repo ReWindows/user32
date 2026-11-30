@@ -6,7 +6,7 @@
 {"/rva":113584,"/size":0,"/vaddr":6442564528,"@id":"GetPropA"}
 {"/rva":103392,"/size":224,"/vaddr":6442554336,"@id":"GetSysColor_Forwarder"}
 {"/rva":27248,"/size":0,"/vaddr":6442478192,"@id":"GetWindow"}
-{"/rva":122836,"/size":0,"/vaddr":6442573780,"@id":"IsInvalidateRgnPresent"}
+{"/rva":122916,"/size":0,"/vaddr":6442573860,"@id":"IsInvalidateRgnPresent"}
 {"/rva":94016,"/size":0,"/vaddr":6442544960,"@id":"MonitorFromPoint"}
 {"/rva":103136,"/size":0,"/vaddr":6442554080,"@id":"ReleaseDC"}
 {"/rva":67392,"/size":256,"/vaddr":6442518336,"@id":"SetMenuItemInfoW_Forwarder"}

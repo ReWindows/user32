@@ -3,7 +3,7 @@
 {"/rva":150616,"/size":0,"/vaddr":6442601560,"@id":"??_C@_1CI@MKMJBDNC@?$AAS?$AAe?$AAn?$AAd?$AAD?$AAl?$AAg?$AAI?$AAt?$AAe?$AAm?$AAM?$AAe?$AAs?$AAs?$AAa?$AAg?$AAe?$AAW?$AA?$AA@"}
 {"/rva":214346,"/size":0,"/vaddr":6442665290,"@id":"IsCharLowerW"}
 {"/rva":125960,"/size":0,"/vaddr":6442576904,"@id":"IsGetMenuItemInfoAPresent"}
-{"/rva":127236,"/size":0,"/vaddr":6442578180,"@id":"IsGetTouchInputInfoPresent"}
+{"/rva":127476,"/size":0,"/vaddr":6442578420,"@id":"IsGetTouchInputInfoPresent"}
 {"/rva":119404,"/size":0,"/vaddr":6442570348,"@id":"IsGetWindowThreadProcessIdPresent"}
 {"/rva":108672,"/size":336,"/vaddr":6442559616,"@id":"RIMDeviceIoControl_Forwarder"}
 {"/rva":16864,"/size":0,"/vaddr":6442467808,"@id":"SetActiveWindow"}

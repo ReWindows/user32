@@ -4,7 +4,7 @@
 {"/rva":37136,"/size":256,"/vaddr":6442488080,"@id":"GetDlgItem_Forwarder"}
 {"/rva":15360,"/size":0,"/vaddr":6442466304,"@id":"GetQueueStatus"}
 {"/rva":214402,"/size":0,"/vaddr":6442665346,"@id":"IsCharUpperA"}
-{"/rva":122168,"/size":0,"/vaddr":6442573112,"@id":"IsGetDlgItemTextWPresent"}
+{"/rva":121928,"/size":0,"/vaddr":6442572872,"@id":"IsGetDlgItemTextWPresent"}
 {"/rva":130124,"/size":0,"/vaddr":6442581068,"@id":"IsMonitorFromWindowPresent"}
 {"/rva":119404,"/size":0,"/vaddr":6442570348,"@id":"IsSetWindowLongAPresent"}
 {"/rva":183924,"/size":0,"/vaddr":6442634868,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_gui_l1_3_0_dll"}

@@ -5,7 +5,7 @@
 {"/rva":73856,"/size":0,"/vaddr":6442524800,"@id":"GetClipboardData"}
 {"/rva":5904,"/size":0,"/vaddr":6442456848,"@id":"GetMessageW"}
 {"/rva":99728,"/size":224,"/vaddr":6442550672,"@id":"GetProcessWindowStation_Forwarder"}
-{"/rva":125880,"/size":0,"/vaddr":6442576824,"@id":"IsGetMenuStringWPresent"}
+{"/rva":126120,"/size":0,"/vaddr":6442577064,"@id":"IsGetMenuStringWPresent"}
 {"/rva":131688,"/size":78,"/vaddr":6442582632,"@id":"IsSwitchDesktopPresent"}
 {"/rva":228704,"/size":0,"/vaddr":6442679648,"@id":"__hmod__ext_ms_win_ntuser_draw_l1_1_2_dll"}
 {"/rva":238200,"/size":0,"/vaddr":6442689144,"@id":"__imp_DestroyIcon"}

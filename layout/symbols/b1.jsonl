@@ -3,5 +3,5 @@
 {"/rva":208257,"/size":0,"/vaddr":6442659201,"@id":"CharNextA"}
 {"/rva":87184,"/size":240,"/vaddr":6442538128,"@id":"InflateRect_Forwarder"}
 {"/rva":46208,"/size":0,"/vaddr":6442497152,"@id":"InvalidateRect"}
-{"/rva":122008,"/size":80,"/vaddr":6442572952,"@id":"IsIsDialogMessageAPresent"}
+{"/rva":122088,"/size":80,"/vaddr":6442573032,"@id":"IsIsDialogMessageAPresent"}
 {"/rva":131688,"/size":0,"/vaddr":6442582632,"@id":"IsSetProcessWindowStationPresent"}

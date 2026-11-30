@@ -3,7 +3,7 @@
 {"/rva":161696,"/size":0,"/vaddr":6442612640,"@id":"??_C@_1CK@JOPBDHBK@?$AAR?$AAI?$AAM?$AAA?$AAr?$AAe?$AAS?$AAi?$AAb?$AAl?$AAi?$AAn?$AAg?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AAs?$AA?$AA@"}
 {"/rva":42928,"/size":0,"/vaddr":6442493872,"@id":"DrawFrameControl"}
 {"/rva":15136,"/size":224,"/vaddr":6442466080,"@id":"GetFocus_Forwarder"}
-{"/rva":123876,"/size":0,"/vaddr":6442574820,"@id":"IsFrameRectPresent"}
+{"/rva":123956,"/size":0,"/vaddr":6442574900,"@id":"IsFrameRectPresent"}
 {"/rva":133520,"/size":0,"/vaddr":6442584464,"@id":"IsRIMFreeInputBufferPresent"}
 {"/rva":13056,"/size":272,"/vaddr":6442464000,"@id":"MoveWindow_Forwarder"}
 {"/rva":80016,"/size":0,"/vaddr":6442530960,"@id":"PrivateExtractIconsW"}

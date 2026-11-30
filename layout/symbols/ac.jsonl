@@ -1,6 +1,6 @@
 {"/rva":113584,"/size":0,"/vaddr":6442564528,"@id":"ExcludeUpdateRgn"}
 {"/rva":25760,"/size":0,"/vaddr":6442476704,"@id":"FindWindowExW"}
-{"/rva":122088,"/size":0,"/vaddr":6442573032,"@id":"IsCheckRadioButtonPresent"}
+{"/rva":122168,"/size":0,"/vaddr":6442573112,"@id":"IsCheckRadioButtonPresent"}
 {"/rva":132140,"/size":80,"/vaddr":6442583084,"@id":"IsClipCursorPresent"}
 {"/rva":133440,"/size":80,"/vaddr":6442584384,"@id":"IsInjectGenericHidInputPresent"}
 {"/rva":125433,"/size":12,"/vaddr":6442576377,"@id":"__imp_load_CreateAcceleratorTableW"}

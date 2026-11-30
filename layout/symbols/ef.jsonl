@@ -1,4 +1,4 @@
-{"/rva":123956,"/size":78,"/vaddr":6442574900,"@id":"IsLoadImageWPresent"}
+{"/rva":123876,"/size":80,"/vaddr":6442574820,"@id":"IsLoadImageWPresent"}
 {"/rva":133520,"/size":0,"/vaddr":6442584464,"@id":"IsRIMRemoveInputObserverPresent"}
 {"/rva":132876,"/size":78,"/vaddr":6442583820,"@id":"IsReleaseDCPresent"}
 {"/rva":101152,"/size":256,"/vaddr":6442552096,"@id":"LoadCursorA_Forwarder"}

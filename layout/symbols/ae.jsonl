@@ -1,7 +1,7 @@
 {"/rva":152592,"/size":0,"/vaddr":6442603536,"@id":"??_C@_1BI@NMPEFBC@?$AAT?$AAo?$AAU?$AAn?$AAi?$AAc?$AAo?$AAd?$AAe?$AAE?$AAx?$AA?$AA@"}
 {"/rva":158752,"/size":0,"/vaddr":6442609696,"@id":"??_C@_1DI@DOCNFNIC@?$AAG?$AAe?$AAt?$AAD?$AAi?$AAs?$AAp?$AAl?$AAa?$AAy?$AAC?$AAo?$AAn?$AAf?$AAi?$AAg?$AAB?$AAu?$AAf?$AAf?$AAe?$AAr?$AAS?$AAi?$AAz?$AAe?$AAs?$AA?$AA@"}
 {"/rva":31088,"/size":240,"/vaddr":6442482032,"@id":"GetPointerFrameTouchInfo_Forwarder"}
-{"/rva":123876,"/size":0,"/vaddr":6442574820,"@id":"IsGetPhysicalCursorPosPresent"}
+{"/rva":123956,"/size":0,"/vaddr":6442574900,"@id":"IsGetPhysicalCursorPosPresent"}
 {"/rva":120980,"/size":0,"/vaddr":6442571924,"@id":"IsGetPointerInfoPresent"}
 {"/rva":124896,"/size":0,"/vaddr":6442575840,"@id":"IsLoadKeyboardLayoutWPresent"}
 {"/rva":133520,"/size":0,"/vaddr":6442584464,"@id":"IsRIMSetTestModeStatusPresent"}

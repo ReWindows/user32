@@ -4,8 +4,8 @@
 {"/rva":51568,"/size":0,"/vaddr":6442502512,"@id":"DrawIconEx"}
 {"/rva":100928,"/size":0,"/vaddr":6442551872,"@id":"GetCursor"}
 {"/rva":113584,"/size":0,"/vaddr":6442564528,"@id":"GetPointerFrameInfo"}
-{"/rva":125880,"/size":0,"/vaddr":6442576824,"@id":"IsAppendMenuWPresent"}
-{"/rva":122168,"/size":0,"/vaddr":6442573112,"@id":"IsSetDlgItemTextAPresent"}
+{"/rva":126120,"/size":0,"/vaddr":6442577064,"@id":"IsAppendMenuWPresent"}
+{"/rva":121928,"/size":0,"/vaddr":6442572872,"@id":"IsSetDlgItemTextAPresent"}
 {"/rva":32816,"/size":224,"/vaddr":6442483760,"@id":"SetCaretBlinkTime_Forwarder"}
 {"/rva":241192,"/size":0,"/vaddr":6442692136,"@id":"__imp_CallWindowProcW"}
 {"/rva":239336,"/size":0,"/vaddr":6442690280,"@id":"__imp_LockWorkStation"}

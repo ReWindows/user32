@@ -3,7 +3,7 @@
 {"/rva":147896,"/size":0,"/vaddr":6442598840,"@id":"??_C@_1CE@JDKEPMKM@?$AAG?$AAe?$AAt?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAL?$AAo?$AAn?$AAg?$AAP?$AAt?$AAr?$AAW?$AA?$AA@"}
 {"/rva":140648,"/size":0,"/vaddr":6442591592,"@id":"??_C@_1DK@DMAMKPMI@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs?$AAe?$AAr?$AA?9?$AAg?$AAu?$AAi?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA1?$AA?$AA@"}
 {"/rva":114012,"/size":1744,"/vaddr":6442564956,"@id":"?wvsprintfA_worker@@YAHPEADPEBD0@Z"}
-{"/rva":127396,"/size":0,"/vaddr":6442578340,"@id":"IsAddClipboardFormatListenerPresent"}
+{"/rva":127236,"/size":0,"/vaddr":6442578180,"@id":"IsAddClipboardFormatListenerPresent"}
 {"/rva":58608,"/size":0,"/vaddr":6442509552,"@id":"LoadAcceleratorsW"}
 {"/rva":58608,"/size":256,"/vaddr":6442509552,"@id":"LoadAcceleratorsW_Forwarder"}
 {"/rva":105280,"/size":320,"/vaddr":6442556224,"@id":"RIMReadInput_Forwarder"}

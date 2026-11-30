@@ -5,8 +5,8 @@
 {"/rva":113376,"/size":0,"/vaddr":6442564320,"@id":"GetClassInfoExA"}
 {"/rva":90208,"/size":0,"/vaddr":6442541152,"@id":"GetSystemMetrics"}
 {"/rva":43680,"/size":240,"/vaddr":6442494624,"@id":"GetWindowDC_Forwarder"}
-{"/rva":122916,"/size":0,"/vaddr":6442573860,"@id":"IsDrawFrameControlPresent"}
-{"/rva":123956,"/size":0,"/vaddr":6442574900,"@id":"IsLoadIconWPresent"}
+{"/rva":122836,"/size":0,"/vaddr":6442573780,"@id":"IsDrawFrameControlPresent"}
+{"/rva":123876,"/size":0,"/vaddr":6442574820,"@id":"IsLoadIconWPresent"}
 {"/rva":106896,"/size":256,"/vaddr":6442557840,"@id":"RIMGetDevicePreparsedData_Forwarder"}
 {"/rva":113376,"/size":0,"/vaddr":6442564320,"@id":"RealGetWindowClassA"}
 {"/rva":55728,"/size":0,"/vaddr":6442506672,"@id":"UnregisterHotKey"}

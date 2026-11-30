@@ -1,7 +1,7 @@
 {"/rva":156160,"/size":0,"/vaddr":6442607104,"@id":"??_C@_1BO@JECPDAOM@?$AAS?$AAc?$AAr?$AAo?$AAl?$AAl?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAE?$AAx?$AA?$AA@"}
 {"/rva":150536,"/size":0,"/vaddr":6442601480,"@id":"??_C@_1CG@BJBDFEDH@?$AAI?$AAs?$AAD?$AAl?$AAg?$AAB?$AAu?$AAt?$AAt?$AAo?$AAn?$AAC?$AAh?$AAe?$AAc?$AAk?$AAe?$AAd?$AA?$AA@"}
 {"/rva":161120,"/size":0,"/vaddr":6442612064,"@id":"??_C@_1CI@OLMMNHPJ@?$AAR?$AAI?$AAM?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAe?$AAr?$AAF?$AAo?$AAr?$AAI?$AAn?$AAp?$AAu?$AAt?$AA?$AA@"}
-{"/rva":127236,"/size":0,"/vaddr":6442578180,"@id":"IsAttachThreadInputPresent"}
+{"/rva":127476,"/size":0,"/vaddr":6442578420,"@id":"IsAttachThreadInputPresent"}
 {"/rva":132220,"/size":78,"/vaddr":6442583164,"@id":"IsShowCursorPresent"}
 {"/rva":124816,"/size":0,"/vaddr":6442575760,"@id":"IsToUnicodeExPresent"}
 {"/rva":113376,"/size":0,"/vaddr":6442564320,"@id":"SetActiveImmersiveWindow"}

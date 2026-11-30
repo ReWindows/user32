@@ -3,7 +3,7 @@
 {"/rva":64560,"/size":0,"/vaddr":6442515504,"@id":"GetMenuItemCount"}
 {"/rva":124896,"/size":0,"/vaddr":6442575840,"@id":"IsGetKeyboardLayoutNameAPresent"}
 {"/rva":119404,"/size":0,"/vaddr":6442570348,"@id":"IsGetTopWindowPresent"}
-{"/rva":123956,"/size":0,"/vaddr":6442574900,"@id":"IsLoadIconAPresent"}
+{"/rva":123876,"/size":0,"/vaddr":6442574820,"@id":"IsLoadIconAPresent"}
 {"/rva":133520,"/size":0,"/vaddr":6442584464,"@id":"IsRemoveInjectionDevicePresent"}
 {"/rva":119404,"/size":0,"/vaddr":6442570348,"@id":"IsScreenToClientPresent"}
 {"/rva":127316,"/size":80,"/vaddr":6442578260,"@id":"IsWinHelpWPresent"}

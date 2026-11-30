@@ -1,6 +1,6 @@
 {"/rva":48976,"/size":0,"/vaddr":6442499920,"@id":"FillRect"}
-{"/rva":123956,"/size":0,"/vaddr":6442574900,"@id":"IsFillRectPresent"}
-{"/rva":123956,"/size":0,"/vaddr":6442574900,"@id":"IsGetIconInfoPresent"}
+{"/rva":123876,"/size":0,"/vaddr":6442574820,"@id":"IsFillRectPresent"}
+{"/rva":123876,"/size":0,"/vaddr":6442574820,"@id":"IsGetIconInfoPresent"}
 {"/rva":105904,"/size":0,"/vaddr":6442556848,"@id":"RIMUpdateInputObserverRegistration"}
 {"/rva":79312,"/size":240,"/vaddr":6442530256,"@id":"ShowScrollBar_Forwarder"}
 {"/rva":228896,"/size":0,"/vaddr":6442679840,"@id":"__hmod__ext_ms_win_ntuser_misc_l1_5_0_dll"}

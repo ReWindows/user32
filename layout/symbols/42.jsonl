@@ -5,8 +5,8 @@
 {"/rva":84784,"/size":0,"/vaddr":6442535728,"@id":"GetDoubleClickTime"}
 {"/rva":75248,"/size":0,"/vaddr":6442526192,"@id":"GetPriorityClipboardFormat"}
 {"/rva":32080,"/size":0,"/vaddr":6442483024,"@id":"InjectTouchInput"}
-{"/rva":126120,"/size":0,"/vaddr":6442577064,"@id":"IsCreateMenuPresent"}
-{"/rva":122088,"/size":0,"/vaddr":6442573032,"@id":"IsMapDialogRectPresent"}
+{"/rva":125880,"/size":0,"/vaddr":6442576824,"@id":"IsCreateMenuPresent"}
+{"/rva":122168,"/size":0,"/vaddr":6442573112,"@id":"IsMapDialogRectPresent"}
 {"/rva":133520,"/size":0,"/vaddr":6442584464,"@id":"IsRIMAddInputObserverPresent"}
 {"/rva":238512,"/size":0,"/vaddr":6442689456,"@id":"__imp_GetKeyNameTextW"}
 {"/rva":241344,"/size":0,"/vaddr":6442692288,"@id":"__imp_InjectTouchInput"}

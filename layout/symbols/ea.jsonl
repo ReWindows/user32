@@ -1,9 +1,9 @@
 {"/rva":160624,"/size":0,"/vaddr":6442611568,"@id":"??_C@_1BA@COKMJAJC@?$AAG?$AAe?$AAt?$AAD?$AAC?$AAE?$AAx?$AA?$AA@"}
 {"/rva":120980,"/size":0,"/vaddr":6442571924,"@id":"IsGetCurrentInputMessageSourcePresent"}
-{"/rva":127236,"/size":0,"/vaddr":6442578180,"@id":"IsIsClipboardFormatAvailablePresent"}
+{"/rva":127476,"/size":0,"/vaddr":6442578420,"@id":"IsIsClipboardFormatAvailablePresent"}
 {"/rva":125960,"/size":0,"/vaddr":6442576904,"@id":"IsLoadMenuAPresent"}
-{"/rva":122168,"/size":0,"/vaddr":6442573112,"@id":"IsMessageBoxIndirectWPresent"}
-{"/rva":122836,"/size":0,"/vaddr":6442573780,"@id":"IsRedrawWindowPresent"}
+{"/rva":121928,"/size":0,"/vaddr":6442572872,"@id":"IsMessageBoxIndirectWPresent"}
+{"/rva":122916,"/size":0,"/vaddr":6442573860,"@id":"IsRedrawWindowPresent"}
 {"/rva":237880,"/size":0,"/vaddr":6442688824,"@id":"__imp_IsDialogMessageW"}
 {"/rva":241296,"/size":0,"/vaddr":6442692240,"@id":"__imp_MoveWindow"}
 {"/rva":123364,"/size":12,"/vaddr":6442574308,"@id":"__imp_load_DrawFrameControl"}

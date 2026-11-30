@@ -1,7 +1,7 @@
 {"/rva":146624,"/size":0,"/vaddr":6442597568,"@id":"??_C@_1CA@DOOKBKJB@?$AAI?$AAs?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAV?$AAi?$AAs?$AAi?$AAb?$AAl?$AAe?$AA?$AA@"}
 {"/rva":45952,"/size":0,"/vaddr":6442496896,"@id":"GetWindowRgnBox"}
 {"/rva":113584,"/size":0,"/vaddr":6442564528,"@id":"IsGUIThread"}
-{"/rva":122168,"/size":78,"/vaddr":6442573112,"@id":"IsSetDlgItemTextWPresent"}
+{"/rva":121928,"/size":80,"/vaddr":6442572872,"@id":"IsSetDlgItemTextWPresent"}
 {"/rva":14672,"/size":240,"/vaddr":6442465616,"@id":"SetFocus_Forwarder"}
 {"/rva":239880,"/size":0,"/vaddr":6442690824,"@id":"__imp_InitializePointerDeviceInjectionEx"}
 {"/rva":239256,"/size":0,"/vaddr":6442690200,"@id":"__imp_SetScrollPos"}

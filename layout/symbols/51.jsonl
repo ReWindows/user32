@@ -8,7 +8,7 @@
 {"/rva":45952,"/size":256,"/vaddr":6442496896,"@id":"GetWindowRgnBox_Forwarder"}
 {"/rva":111536,"/size":0,"/vaddr":6442562480,"@id":"InjectMouseInput"}
 {"/rva":87424,"/size":0,"/vaddr":6442538368,"@id":"IntersectRect"}
-{"/rva":122168,"/size":0,"/vaddr":6442573112,"@id":"IsCreateDialogParamWPresent"}
+{"/rva":121928,"/size":0,"/vaddr":6442572872,"@id":"IsCreateDialogParamWPresent"}
 {"/rva":127316,"/size":0,"/vaddr":6442578260,"@id":"IsMessageBeepPresent"}
 {"/rva":130880,"/size":0,"/vaddr":6442581824,"@id":"IsOpenDesktopAPresent"}
 {"/rva":119404,"/size":0,"/vaddr":6442570348,"@id":"IsSetWindowLongPtrWPresent"}

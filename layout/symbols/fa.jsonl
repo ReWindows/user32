@@ -3,7 +3,7 @@
 {"/rva":22304,"/size":256,"/vaddr":6442473248,"@id":"ChildWindowFromPointEx_Forwarder"}
 {"/rva":18048,"/size":0,"/vaddr":6442468992,"@id":"GetPropW"}
 {"/rva":70224,"/size":272,"/vaddr":6442521168,"@id":"GetUserObjectSecurity_Forwarder"}
-{"/rva":127236,"/size":0,"/vaddr":6442578180,"@id":"IsGetClipboardOwnerPresent"}
+{"/rva":127476,"/size":0,"/vaddr":6442578420,"@id":"IsGetClipboardOwnerPresent"}
 {"/rva":41408,"/size":240,"/vaddr":6442492352,"@id":"MessageBoxIndirectW_Forwarder"}
 {"/rva":184180,"/size":0,"/vaddr":6442635124,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_menu_l1_1_1_dll"}
 {"/rva":229016,"/size":0,"/vaddr":6442679960,"@id":"__hmod__ext_ms_win_ntuser_sysparams_ext_l1_1_0_dll"}

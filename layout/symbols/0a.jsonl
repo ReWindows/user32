@@ -5,7 +5,7 @@
 {"/rva":49744,"/size":0,"/vaddr":6442500688,"@id":"GetSysColorBrush"}
 {"/rva":113376,"/size":0,"/vaddr":6442564320,"@id":"GhostWindowFromHungWindow"}
 {"/rva":124816,"/size":0,"/vaddr":6442575760,"@id":"IsBlockInputPresent"}
-{"/rva":125880,"/size":0,"/vaddr":6442576824,"@id":"IsGetSystemMenuPresent"}
+{"/rva":126120,"/size":0,"/vaddr":6442577064,"@id":"IsGetSystemMenuPresent"}
 {"/rva":120756,"/size":0,"/vaddr":6442571700,"@id":"IsSetWinEventHookPresent"}
 {"/rva":53920,"/size":240,"/vaddr":6442504864,"@id":"MapVirtualKeyA_Forwarder"}
 {"/rva":79040,"/size":272,"/vaddr":6442529984,"@id":"SetScrollRange_Forwarder"}

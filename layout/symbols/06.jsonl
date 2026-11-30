@@ -3,7 +3,7 @@
 {"/rva":98752,"/size":0,"/vaddr":6442549696,"@id":"CreateWindowStationW"}
 {"/rva":113584,"/size":0,"/vaddr":6442564528,"@id":"DlgDirListComboBoxW"}
 {"/rva":70496,"/size":240,"/vaddr":6442521440,"@id":"ExitWindowsEx_Forwarder"}
-{"/rva":127236,"/size":0,"/vaddr":6442578180,"@id":"IsGetScrollInfoPresent"}
+{"/rva":127476,"/size":0,"/vaddr":6442578420,"@id":"IsGetScrollInfoPresent"}
 {"/rva":129144,"/size":0,"/vaddr":6442580088,"@id":"IsPtInRectPresent"}
 {"/rva":94272,"/size":0,"/vaddr":6442545216,"@id":"MonitorFromRect"}
 {"/rva":78528,"/size":0,"/vaddr":6442529472,"@id":"SetScrollPos"}

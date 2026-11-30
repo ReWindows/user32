@@ -1,6 +1,6 @@
 {"/rva":147112,"/size":0,"/vaddr":6442598056,"@id":"??_C@_1BC@OJGIKBBN@?$AAG?$AAe?$AAt?$AAP?$AAr?$AAo?$AAp?$AAW?$AA?$AA@"}
 {"/rva":62384,"/size":0,"/vaddr":6442513328,"@id":"GetMenuState"}
-{"/rva":127236,"/size":0,"/vaddr":6442578180,"@id":"IsGetGestureInfoPresent"}
+{"/rva":127476,"/size":0,"/vaddr":6442578420,"@id":"IsGetGestureInfoPresent"}
 {"/rva":124816,"/size":0,"/vaddr":6442575760,"@id":"IsMapVirtualKeyExWPresent"}
 {"/rva":28272,"/size":0,"/vaddr":6442479216,"@id":"UnhookWindowsHookEx"}
 {"/procedure_size":34,"/rva":134488,"/size":34,"/vaddr":6442585432,"@id":"__DllMainCRTStartup$filt$3"}

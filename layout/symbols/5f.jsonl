@@ -4,7 +4,7 @@
 {"/rva":67648,"/size":240,"/vaddr":6442518592,"@id":"GetMenuDefaultItem_Forwarder"}
 {"/rva":10128,"/size":240,"/vaddr":6442461072,"@id":"InSendMessageEx_Forwarder"}
 {"/rva":119404,"/size":0,"/vaddr":6442570348,"@id":"IsGetPropWPresent"}
-{"/rva":127396,"/size":80,"/vaddr":6442578340,"@id":"IsWinHelpAPresent"}
+{"/rva":127236,"/size":80,"/vaddr":6442578180,"@id":"IsWinHelpAPresent"}
 {"/rva":75744,"/size":0,"/vaddr":6442526688,"@id":"RemoveClipboardFormatListener"}
 {"/rva":86688,"/size":240,"/vaddr":6442537632,"@id":"SetRectEmpty_Forwarder"}
 {"/rva":66112,"/size":0,"/vaddr":6442517056,"@id":"TrackPopupMenuEx"}

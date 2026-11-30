@@ -2,4 +2,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":93536,"/size":240,"@id":"DisplayConfigGetDeviceInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17104,"/size":224,"@id":"GetForegroundWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27504,"/size":256,"@id":"GetGUIThreadInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123956,"/size":78,"@id":"IsDestroyIconPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123876,"/size":80,"@id":"IsDestroyIconPresent"}

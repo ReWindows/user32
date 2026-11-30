@@ -3,7 +3,7 @@
 {"/rva":113584,"/size":0,"/vaddr":6442564528,"@id":"DwmGetRemoteSessionOcclusionEvent"}
 {"/rva":6912,"/size":224,"/vaddr":6442457856,"@id":"GetMessagePos_Forwarder"}
 {"/rva":119404,"/size":0,"/vaddr":6442570348,"@id":"IsGetCursorPosPresent"}
-{"/rva":122168,"/size":0,"/vaddr":6442573112,"@id":"IsMessageBoxIndirectAPresent"}
+{"/rva":121928,"/size":0,"/vaddr":6442572872,"@id":"IsMessageBoxIndirectAPresent"}
 {"/rva":129556,"/size":78,"/vaddr":6442580500,"@id":"IsNotifyWinEventPresent"}
 {"/rva":96272,"/size":256,"/vaddr":6442547216,"@id":"OpenDesktopA_Forwarder"}
 {"/rva":29536,"/size":304,"/vaddr":6442480480,"@id":"SetWinEventHook_Forwarder"}

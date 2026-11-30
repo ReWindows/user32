@@ -3,10 +3,10 @@
 {"/rva":142152,"/size":0,"/vaddr":6442593096,"@id":"??_C@_1DM@KBKANDDN@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs?$AAe?$AAr?$AA?9?$AAm?$AAi?$AAs?$AAc?$AA?9?$AAl?$AA1?$AA?9?$AA5?$AA?9?$AA1?$AA?$AA@"}
 {"/rva":22304,"/size":0,"/vaddr":6442473248,"@id":"ChildWindowFromPointEx"}
 {"/rva":40192,"/size":240,"/vaddr":6442491136,"@id":"GetDlgCtrlID_Forwarder"}
-{"/rva":125880,"/size":0,"/vaddr":6442576824,"@id":"IsCheckMenuRadioItemPresent"}
+{"/rva":126120,"/size":0,"/vaddr":6442577064,"@id":"IsCheckMenuRadioItemPresent"}
 {"/rva":124736,"/size":0,"/vaddr":6442575680,"@id":"IsCreateAcceleratorTableWPresent"}
 {"/rva":133520,"/size":0,"/vaddr":6442584464,"@id":"IsRIMUpdateInputObserverRegistrationPresent"}
-{"/rva":122836,"/size":0,"/vaddr":6442573780,"@id":"IsValidateRectPresent"}
+{"/rva":122916,"/size":0,"/vaddr":6442573860,"@id":"IsValidateRectPresent"}
 {"/rva":106160,"/size":0,"/vaddr":6442557104,"@id":"RIMRemoveInputObserver"}
 {"/rva":130728,"/size":12,"/vaddr":6442581672,"@id":"__imp_load_EnumDisplayMonitors"}
 {"/rva":133426,"/size":14,"/vaddr":6442584370,"@id":"__imp_load_EvaluateProximityToRect"}

@@ -1,7 +1,7 @@
 {"/rva":160192,"/size":0,"/vaddr":6442611136,"@id":"??_C@_1EG@PHKBPBHD@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAr?$AAt?$AAc?$AAo?$AAr?$AAe?$AA?9?$AAn?$AAt?$AAu?$AAs?$AAe?$AAr?$AA?9?$AAc?$AAu?$AAr?$AAs?$AAo?$AAr?$AA?9@"}
 {"/rva":25248,"/size":256,"/vaddr":6442476192,"@id":"EnumChildWindows_Forwarder"}
 {"/rva":113584,"/size":0,"/vaddr":6442564528,"@id":"EnumDesktopsA"}
-{"/rva":122168,"/size":0,"/vaddr":6442573112,"@id":"IsCreateDialogIndirectParamWPresent"}
+{"/rva":121928,"/size":0,"/vaddr":6442572872,"@id":"IsCreateDialogIndirectParamWPresent"}
 {"/rva":119404,"/size":0,"/vaddr":6442570348,"@id":"IsGetParentPresent"}
 {"/rva":119404,"/size":0,"/vaddr":6442570348,"@id":"IsIsWindowVisiblePresent"}
 {"/rva":111040,"/size":0,"/vaddr":6442561984,"@id":"SetFeatureReportResponse"}

@@ -3,7 +3,7 @@
 {"/rva":113584,"/size":0,"/vaddr":6442564528,"@id":"DefMDIChildProcW"}
 {"/rva":40432,"/size":224,"/vaddr":6442491376,"@id":"GetDialogBaseUnits_Forwarder"}
 {"/rva":113376,"/size":0,"/vaddr":6442564320,"@id":"GetTitleBarInfo"}
-{"/rva":122168,"/size":0,"/vaddr":6442573112,"@id":"IsCreateDialogIndirectParamAPresent"}
+{"/rva":121928,"/size":0,"/vaddr":6442572872,"@id":"IsCreateDialogIndirectParamAPresent"}
 {"/rva":125960,"/size":0,"/vaddr":6442576904,"@id":"IsModifyMenuAPresent"}
 {"/rva":133520,"/size":0,"/vaddr":6442584464,"@id":"IsRIMOnPnpNotificationPresent"}
 {"/rva":240624,"/size":0,"/vaddr":6442691568,"@id":"__imp_SetWindowLongA"}

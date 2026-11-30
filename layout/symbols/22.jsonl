@@ -2,7 +2,7 @@
 {"/rva":152848,"/size":0,"/vaddr":6442603792,"@id":"??_C@_1CC@JGFJNGHC@?$AAG?$AAe?$AAt?$AAA?$AAs?$AAy?$AAn?$AAc?$AAK?$AAe?$AAy?$AAS?$AAt?$AAa?$AAt?$AAe?$AA?$AA@"}
 {"/rva":75504,"/size":240,"/vaddr":6442526448,"@id":"AddClipboardFormatListener_Forwarder"}
 {"/rva":12304,"/size":0,"/vaddr":6442463248,"@id":"IsChild"}
-{"/rva":122088,"/size":0,"/vaddr":6442573032,"@id":"IsGetDlgItemIntPresent"}
+{"/rva":122168,"/size":0,"/vaddr":6442573112,"@id":"IsGetDlgItemIntPresent"}
 {"/rva":133520,"/size":0,"/vaddr":6442584464,"@id":"IsRIMGetDevicePropertiesLockfreePresent"}
 {"/rva":127316,"/size":0,"/vaddr":6442578260,"@id":"IsRegisterClipboardFormatWPresent"}
 {"/rva":132220,"/size":0,"/vaddr":6442583164,"@id":"IsSetCursorPresent"}

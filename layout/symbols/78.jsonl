@@ -4,7 +4,7 @@
 {"/rva":148480,"/size":0,"/vaddr":6442599424,"@id":"??_C@_1CE@MGAFJLON@?$AAS?$AAe?$AAt?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AAH?$AAo?$AAo?$AAk?$AAE?$AAx?$AAW?$AA?$AA@"}
 {"/rva":113584,"/size":0,"/vaddr":6442564528,"@id":"GetDpiForMonitorInternal"}
 {"/rva":112304,"/size":288,"/vaddr":6442563248,"@id":"InitializePointerDeviceInjectionEx_Forwarder"}
-{"/rva":125880,"/size":0,"/vaddr":6442576824,"@id":"IsCheckMenuItemPresent"}
+{"/rva":126120,"/size":0,"/vaddr":6442577064,"@id":"IsCheckMenuItemPresent"}
 {"/rva":119404,"/size":0,"/vaddr":6442570348,"@id":"IsUnregisterClassWPresent"}
 {"/rva":29280,"/size":0,"/vaddr":6442480224,"@id":"RealGetWindowClassW"}
 {"/rva":82880,"/size":224,"/vaddr":6442533824,"@id":"ReleaseDwmHitTestWaiters_Forwarder"}

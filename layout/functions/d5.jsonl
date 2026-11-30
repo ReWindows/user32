@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":122168,"/size":78,"@id":"IsCheckDlgButtonPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121928,"/size":80,"@id":"IsCheckDlgButtonPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132220,"/size":78,"@id":"IsDestroyCursorPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117984,"/size":304,"@id":"__DllMainCRTStartup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123593,"/size":12,"@id":"__imp_load_DrawFocusRect"}

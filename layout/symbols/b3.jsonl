@@ -3,7 +3,7 @@
 {"/rva":76720,"/size":272,"/vaddr":6442527664,"@id":"DrawTextW_Forwarder"}
 {"/rva":95296,"/size":0,"/vaddr":6442546240,"@id":"EnumDisplayMonitors"}
 {"/rva":74560,"/size":240,"/vaddr":6442525504,"@id":"GetClipboardFormatNameW_Forwarder"}
-{"/rva":127236,"/size":0,"/vaddr":6442578180,"@id":"IsOpenClipboardPresent"}
+{"/rva":127476,"/size":0,"/vaddr":6442578420,"@id":"IsOpenClipboardPresent"}
 {"/rva":74080,"/size":240,"/vaddr":6442525024,"@id":"RegisterClipboardFormatA_Forwarder"}
 {"/rva":229152,"/size":0,"/vaddr":6442680096,"@id":"__hmod__ext_ms_win_ntuser_touch_hittest_l1_1_0_dll"}
 {"/rva":136376,"/size":0,"/vaddr":6442587320,"@id":"__imp_GetProcessHeap"}

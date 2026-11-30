@@ -7,7 +7,7 @@
 {"/rva":39136,"/size":0,"/vaddr":6442490080,"@id":"IsDlgButtonChecked"}
 {"/rva":125960,"/size":0,"/vaddr":6442576904,"@id":"IsGetMenuStringAPresent"}
 {"/rva":120980,"/size":0,"/vaddr":6442571924,"@id":"IsGetPointerTypePresent"}
-{"/rva":125880,"/size":0,"/vaddr":6442576824,"@id":"IsGetSubMenuPresent"}
+{"/rva":126120,"/size":0,"/vaddr":6442577064,"@id":"IsGetSubMenuPresent"}
 {"/rva":183444,"/size":0,"/vaddr":6442634388,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_rawinput_l1_1_0_dll"}
 {"/rva":219700,"/size":0,"/vaddr":6442670644,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-crt-l1-1-0"}
 {"/rva":240096,"/size":0,"/vaddr":6442691040,"@id":"__imp_ChangeDisplaySettingsW"}
