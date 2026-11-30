@@ -4,7 +4,7 @@
 {"/rva":212080,"/size":0,"/vaddr":6442663024,"@id":"EndMenu"}
 {"/rva":369444,"/size":188,"/vaddr":6442820388,"@id":"GetMessageBoxFontForDPI"}
 {"/rva":382352,"/size":200,"/vaddr":6442833296,"@id":"GetNegABCwidthInfo"}
-{"/rva":537520,"/size":128,"/vaddr":6442988464,"@id":"InsertMenuA"}
+{"/rva":537568,"/size":128,"/vaddr":6442988512,"@id":"InsertMenuA"}
 {"/rva":204000,"/size":0,"/vaddr":6442654944,"@id":"NtGdiConfigureOPMProtectedOutput"}
 {"/rva":205872,"/size":0,"/vaddr":6442656816,"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle"}
 {"/rva":207184,"/size":0,"/vaddr":6442658128,"@id":"NtGdiDdGetMoCompGuids"}

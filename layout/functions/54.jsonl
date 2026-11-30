@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":544384,"/size":16,"@id":"CharLowerBuffA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544400,"/size":16,"@id":"CharLowerBuffA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177680,"/size":128,"@id":"EnableScrollBar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148496,"/size":20,"@id":"EnumPropsExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401976,"/size":60,"@id":"IS_UI_LANGID"}
@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":212464,"/size":16,"@id":"NtUserGetGestureInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213920,"/size":16,"@id":"NtUserModifyWindowTouchCapability"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214512,"/size":16,"@id":"NtUserRemoteRedrawScreen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557616,"/size":844,"@id":"TouchTargetingCreateContact"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557632,"/size":844,"@id":"TouchTargetingCreateContact"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305164,"/size":704,"@id":"xxxBNPaint"}

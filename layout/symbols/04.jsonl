@@ -15,7 +15,7 @@
 {"/rva":215008,"/size":0,"/vaddr":6442665952,"@id":"NtUserSetMenuContextHelpId"}
 {"/rva":159056,"/size":272,"/vaddr":6442610000,"@id":"RegisterMessagePumpHook"}
 {"/rva":149744,"/size":60,"/vaddr":6442600688,"@id":"SendMessageTimeoutA"}
-{"/rva":502028,"/size":196,"/vaddr":6442952972,"@id":"StartTaskModalDialog"}
+{"/rva":502044,"/size":196,"/vaddr":6442952988,"@id":"StartTaskModalDialog"}
 {"/rva":204176,"/size":16,"/vaddr":6442655120,"@id":"ZwGdiCreateSessionMappedDIBSection"}
 {"/rva":209136,"/size":16,"/vaddr":6442660080,"@id":"ZwGdiGetMiterLimit"}
 {"/rva":212704,"/size":16,"/vaddr":6442663648,"@id":"ZwUserGetPointerCursorId"}

@@ -12,12 +12,12 @@
 {"/rva":101632,"/size":96,"/vaddr":6442552576,"@id":"OpenWindowStationA"}
 {"/rva":154372,"/size":316,"/vaddr":6442605316,"@id":"ProcessRegistrationMessage"}
 {"/rva":197472,"/size":0,"/vaddr":6442648416,"@id":"RIMFreeInputBuffer"}
-{"/rva":511168,"/size":16,"/vaddr":6442962112,"@id":"ReasonCodeNeedsComment"}
+{"/rva":511216,"/size":16,"/vaddr":6442962160,"@id":"ReasonCodeNeedsComment"}
 {"/rva":4720,"/size":80,"/vaddr":6442455664,"@id":"StaticWndProcW"}
 {"/rva":209008,"/size":16,"/vaddr":6442659952,"@id":"ZwGdiGetFontFileInfo"}
 {"/rva":211312,"/size":16,"/vaddr":6442662256,"@id":"ZwUserBuildPropList"}
 {"/rva":200560,"/size":16,"/vaddr":6442651504,"@id":"ZwUserCloseDesktop"}
 {"/rva":202224,"/size":16,"/vaddr":6442653168,"@id":"ZwUserModifyUserStartupInfoFlags"}
 {"/rva":197888,"/size":16,"/vaddr":6442648832,"@id":"ZwUserYieldTask"}
-{"/rva":357936,"/size":0,"/vaddr":6442808880,"@id":"__fnINLPHELPINFOSTRUCT"}
+{"/rva":358224,"/size":0,"/vaddr":6442809168,"@id":"__fnINLPHELPINFOSTRUCT"}
 {"/rva":567464,"/size":0,"/vaddr":6443018408,"@id":"__imp_CharPrevA"}

@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":204432,"/size":16,"@id":"NtGdiDdColorControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198368,"/size":16,"@id":"NtUserBuildHwndList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214992,"/size":16,"@id":"NtUserSetMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540272,"/size":144,"@id":"RemovePropA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540288,"/size":144,"@id":"RemovePropA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442008,"/size":104,"@id":"SendWinHelpMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85168,"/size":16,"@id":"SetWindowLongPtrW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120128,"/size":64,"@id":"__fnHkINDWORD"}

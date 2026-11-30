@@ -2,7 +2,7 @@
 {"/rva":378080,"/size":340,"/vaddr":6442829024,"@id":"ECResultStrHandler"}
 {"/rva":90080,"/size":528,"/vaddr":6442541024,"@id":"GetClassInfoExW"}
 {"/rva":145312,"/size":48,"/vaddr":6442596256,"@id":"GetLastInputInfo"}
-{"/rva":541696,"/size":80,"/vaddr":6442992640,"@id":"IMPSetIMEA"}
+{"/rva":541712,"/size":80,"/vaddr":6442992656,"@id":"IMPSetIMEA"}
 {"/rva":317088,"/size":32,"/vaddr":6442768032,"@id":"MessageBeep"}
 {"/rva":204304,"/size":0,"/vaddr":6442655248,"@id":"NtGdiDDCCIGetVCPFeature"}
 {"/rva":208144,"/size":0,"/vaddr":6442659088,"@id":"NtGdiEngDeletePalette"}

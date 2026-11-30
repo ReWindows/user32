@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":199680,"/size":16,"@id":"NtGdiPolyPatBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211616,"/size":16,"@id":"NtUserDeferWindowPosAndBand"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214352,"/size":16,"@id":"NtUserRegisterServicesProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546436,"/size":140,"@id":"RemoveOverlaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546452,"/size":140,"@id":"RemoveOverlaps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158128,"/size":512,"@id":"ScaleDIB"}

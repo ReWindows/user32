@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":89216,"/size":336,"@id":"#ordinal2536"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194144,"/size":32,"@id":"#ordinal2567"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161648,"/size":16,"@id":"CreatePopupMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503120,"/size":167,"@id":"DrawCaption"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503136,"/size":167,"@id":"DrawCaption"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12320,"/size":1344,"@id":"DrawEdge"}
 {"/cfg_edges":[],"/instructions":[],"/rva":386276,"/size":92,"@id":"ECFindXORblks"}
 {"/cfg_edges":[],"/instructions":[],"/rva":381524,"/size":68,"@id":"EcImeGetDocFeedMax"}
@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":77832,"/size":56,"@id":"IsMsgOverride"}
 {"/cfg_edges":[],"/instructions":[],"/rva":296432,"/size":48,"@id":"LoadCursorFromFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191548,"/size":92,"@id":"LoadCursorsAndIcons"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495664,"/size":192,"@id":"MessageBoxIndirectW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495680,"/size":192,"@id":"MessageBoxIndirectW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203584,"/size":16,"@id":"NtDesktopCaptureBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207344,"/size":16,"@id":"NtGdiDdSetColorKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208464,"/size":16,"@id":"NtGdiEudcLoadUnloadLink"}

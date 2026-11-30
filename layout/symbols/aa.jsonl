@@ -16,4 +16,4 @@
 {"/rva":17664,"/size":200,"/vaddr":6442468608,"@id":"__fnOUTSTRING"}
 {"/rva":196576,"/size":32,"/vaddr":6442647520,"@id":"__imp_load_PowerSettingUnregisterNotification"}
 {"/rva":197820,"/size":12,"/vaddr":6442648764,"@id":"memcpy"}
-{"/rva":448592,"/size":184,"/vaddr":6442899536,"@id":"xxxLBInitStorage"}
+{"/rva":448608,"/size":184,"/vaddr":6442899552,"@id":"xxxLBInitStorage"}

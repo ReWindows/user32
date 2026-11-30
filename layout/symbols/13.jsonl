@@ -10,9 +10,9 @@
 {"/rva":202720,"/size":0,"/vaddr":6442653664,"@id":"NtDCompositionCreateConnection"}
 {"/rva":202368,"/size":0,"/vaddr":6442653312,"@id":"NtGdiSetBitmapDimension"}
 {"/rva":200416,"/size":0,"/vaddr":6442651360,"@id":"NtUserDestroyWindow"}
-{"/rva":511712,"/size":0,"/vaddr":6442962656,"@id":"RIMOnPnpNotification"}
+{"/rva":511760,"/size":0,"/vaddr":6442962704,"@id":"RIMOnPnpNotification"}
 {"/rva":76304,"/size":32,"/vaddr":6442527248,"@id":"RealAdjustWindowRectEx"}
-{"/rva":483540,"/size":360,"/vaddr":6442934484,"@id":"UnmaximizeChildWindows"}
+{"/rva":483556,"/size":360,"/vaddr":6442934500,"@id":"UnmaximizeChildWindows"}
 {"/rva":137008,"/size":368,"/vaddr":6442587952,"@id":"UnregisterClassA"}
 {"/rva":205872,"/size":16,"/vaddr":6442656816,"@id":"ZwGdiDdDDIOpenSyncObjectFromNtHandle"}
 {"/rva":207680,"/size":16,"/vaddr":6442658624,"@id":"ZwGdiDvpGetVideoPortConnectInfo"}

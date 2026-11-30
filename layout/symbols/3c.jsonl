@@ -1,10 +1,10 @@
 {"/rva":583320,"/size":0,"/vaddr":6443034264,"@id":"??_C@_06KJMEDNIB@Static?$AA@"}
 {"/rva":587864,"/size":0,"/vaddr":6443038808,"@id":"??_C@_13MIIMMPPF@?$AAy?$AA?$AA@"}
-{"/rva":529072,"/size":160,"/vaddr":6442980016,"@id":"CreateWindowIndirect"}
-{"/rva":523232,"/size":156,"/vaddr":6442974176,"@id":"FreeUMHandleEntry"}
+{"/rva":529120,"/size":160,"/vaddr":6442980064,"@id":"CreateWindowIndirect"}
+{"/rva":523280,"/size":156,"/vaddr":6442974224,"@id":"FreeUMHandleEntry"}
 {"/rva":51628,"/size":116,"/vaddr":6442502572,"@id":"HMValidateSharedHandle"}
 {"/rva":20080,"/size":112,"/vaddr":6442471024,"@id":"LoadMenuW"}
-{"/rva":496524,"/size":852,"/vaddr":6442947468,"@id":"MessageBoxWorker"}
+{"/rva":496540,"/size":852,"/vaddr":6442947484,"@id":"MessageBoxWorker"}
 {"/rva":202352,"/size":0,"/vaddr":6442653296,"@id":"NtGdiExtEscape"}
 {"/rva":208512,"/size":0,"/vaddr":6442659456,"@id":"NtGdiFONTOBJ_cGetGlyphs"}
 {"/rva":211552,"/size":0,"/vaddr":6442662496,"@id":"NtUserCreateDesktopEx"}

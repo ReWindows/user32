@@ -1,7 +1,7 @@
 {"/rva":213696,"/size":0,"/vaddr":6442664640,"@id":"#ordinal2538"}
 {"/rva":13764,"/size":140,"/vaddr":6442464708,"@id":"AddAccResource"}
 {"/rva":120368,"/size":112,"/vaddr":6442571312,"@id":"CallHookWithSEH"}
-{"/rva":544432,"/size":16,"/vaddr":6442995376,"@id":"CharUpperBuffAStub"}
+{"/rva":544448,"/size":16,"/vaddr":6442995392,"@id":"CharUpperBuffAStub"}
 {"/procedure_size":28,"/rva":217044,"/size":28,"/vaddr":6442667988,"@id":"DefWindowProcA$fin$0"}
 {"/rva":134784,"/size":32,"/vaddr":6442585728,"@id":"EnumDisplaySettingsA"}
 {"/rva":321664,"/size":64,"/vaddr":6442772608,"@id":"ForceResetUserApiHook"}
@@ -14,7 +14,7 @@
 {"/rva":215200,"/size":0,"/vaddr":6442666144,"@id":"SetThreadInputBlocked"}
 {"/rva":317840,"/size":112,"/vaddr":6442768784,"@id":"SetUserObjectInformationA"}
 {"/rva":215376,"/size":0,"/vaddr":6442666320,"@id":"ShowSystemCursor"}
-{"/rva":542096,"/size":56,"/vaddr":6442993040,"@id":"WINNLSGetEnableStatus"}
+{"/rva":542112,"/size":56,"/vaddr":6442993056,"@id":"WINNLSGetEnableStatus"}
 {"/rva":214048,"/size":16,"/vaddr":6442664992,"@id":"ZwUserPrintWindow"}
 {"/rva":565336,"/size":0,"/vaddr":6443016280,"@id":"__imp_CreateRectRgn"}
 {"/rva":565432,"/size":0,"/vaddr":6443016376,"@id":"__imp_PolyPatBlt"}

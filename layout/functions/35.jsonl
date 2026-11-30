@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":147748,"/size":348,"@id":"ChangeDispSettingsNotificationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546576,"/size":732,"@id":"DrawBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546592,"/size":732,"@id":"DrawBox"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375196,"/size":128,"@id":"ECGetText"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551232,"/size":148,"@id":"FillTriangle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551248,"/size":148,"@id":"FillTriangle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202992,"/size":16,"@id":"NtDCompositionGetFrameSurfaceUpdates"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211152,"/size":16,"@id":"NtTokenManagerThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212640,"/size":16,"@id":"NtUserGetMenuIndex"}

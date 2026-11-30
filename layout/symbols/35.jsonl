@@ -1,7 +1,7 @@
 {"/rva":147748,"/size":348,"/vaddr":6442598692,"@id":"ChangeDispSettingsNotificationW"}
-{"/rva":546576,"/size":732,"/vaddr":6442997520,"@id":"DrawBox"}
+{"/rva":546592,"/size":732,"/vaddr":6442997536,"@id":"DrawBox"}
 {"/rva":375196,"/size":128,"/vaddr":6442826140,"@id":"ECGetText"}
-{"/rva":551232,"/size":148,"/vaddr":6443002176,"@id":"FillTriangle"}
+{"/rva":551248,"/size":148,"/vaddr":6443002192,"@id":"FillTriangle"}
 {"/rva":202992,"/size":0,"/vaddr":6442653936,"@id":"NtDCompositionGetFrameSurfaceUpdates"}
 {"/rva":211152,"/size":0,"/vaddr":6442662096,"@id":"NtTokenManagerThread"}
 {"/rva":212640,"/size":0,"/vaddr":6442663584,"@id":"NtUserGetMenuIndex"}

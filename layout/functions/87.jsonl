@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":531824,"/size":64,"@id":"AbandonEnumerateProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531872,"/size":64,"@id":"AbandonEnumerateProc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201680,"/size":16,"@id":"AttachThreadInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155968,"/size":16,"@id":"CharNextW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65744,"/size":848,"@id":"DispatchMessageWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539264,"/size":32,"@id":"FindWindowA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504720,"/size":32,"@id":"FindWindowA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323552,"/size":80,"@id":"GetPointerInfoHistory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176688,"/size":272,"@id":"IsFontNotGood"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435164,"/size":212,"@id":"MLStripCrCrLf"}

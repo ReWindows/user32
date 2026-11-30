@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":212080,"/size":16,"@id":"EndMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369444,"/size":188,"@id":"GetMessageBoxFontForDPI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":382352,"/size":200,"@id":"GetNegABCwidthInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537520,"/size":128,"@id":"InsertMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537568,"/size":128,"@id":"InsertMenuA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204000,"/size":16,"@id":"NtGdiConfigureOPMProtectedOutput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205872,"/size":16,"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207184,"/size":16,"@id":"NtGdiDdGetMoCompGuids"}

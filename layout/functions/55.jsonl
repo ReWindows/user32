@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":544560,"/size":32,"@id":"DisplayConfigSetDeviceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544576,"/size":32,"@id":"DisplayConfigSetDeviceInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144384,"/size":16,"@id":"GetFocus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358944,"/size":32,"@id":"MapVirtualKeyExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203440,"/size":16,"@id":"NtDCompositionTelemetryAnimationScenarioBegin"}

@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":202464,"/size":16,"@id":"NtGdiDeleteColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214576,"/size":16,"@id":"NtUserResolveDesktopForWOW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427240,"/size":300,"@id":"SLGetClipRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538032,"/size":48,"@id":"SetDlgItemTextA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507456,"/size":364,"@id":"SetSysColorsTemp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538080,"/size":48,"@id":"SetDlgItemTextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507504,"/size":364,"@id":"SetSysColorsTemp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193856,"/size":48,"@id":"__ClientLoadLocalT1Fonts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163692,"/size":372,"@id":"xxxChildResize"}

@@ -1,6 +1,6 @@
 {"/rva":214080,"/size":0,"/vaddr":6442665024,"@id":"#ordinal2508"}
 {"/rva":573896,"/size":0,"/vaddr":6443024840,"@id":"??_C@_0BI@OGENGOJK@CtfImmRestoreToolbarWnd?$AA@"}
-{"/rva":528992,"/size":80,"/vaddr":6442979936,"@id":"AnyPopup"}
+{"/rva":529040,"/size":80,"/vaddr":6442979984,"@id":"AnyPopup"}
 {"/rva":174416,"/size":320,"/vaddr":6442625360,"@id":"ChangeDispSettingsNotificationA"}
 {"/rva":383652,"/size":228,"/vaddr":6442834596,"@id":"ECCalcChangeSelection"}
 {"/rva":160336,"/size":16,"/vaddr":6442611280,"@id":"GetActiveWindow"}
@@ -10,7 +10,7 @@
 {"/rva":208320,"/size":0,"/vaddr":6442659264,"@id":"NtGdiEngStretchBlt"}
 {"/rva":199584,"/size":0,"/vaddr":6442650528,"@id":"NtGdiMaskBlt"}
 {"/rva":212912,"/size":0,"/vaddr":6442663856,"@id":"NtUserGetProcessUIContextInformation"}
-{"/rva":504560,"/size":80,"/vaddr":6442955504,"@id":"ToUnicode"}
+{"/rva":504576,"/size":80,"/vaddr":6442955520,"@id":"ToUnicode"}
 {"/rva":326640,"/size":32,"/vaddr":6442777584,"@id":"WowServerLoadCreateMenu"}
 {"/rva":210816,"/size":16,"/vaddr":6442661760,"@id":"ZwQueryCompositionInputSinkViewId"}
 {"/rva":198912,"/size":16,"/vaddr":6442649856,"@id":"ZwUserFindExistingCursorIcon"}
@@ -20,4 +20,4 @@
 {"/rva":668972,"/size":0,"/vaddr":6443119916,"@id":"gcCallDManipHook"}
 {"/rva":668748,"/size":0,"/vaddr":6443119692,"@id":"gcCallUserApiHook"}
 {"/rva":578424,"/size":0,"/vaddr":6443029368,"@id":"szICSLib"}
-{"/rva":454664,"/size":312,"/vaddr":6442905608,"@id":"xxxAlterHilite"}
+{"/rva":454680,"/size":312,"/vaddr":6442905624,"@id":"xxxAlterHilite"}

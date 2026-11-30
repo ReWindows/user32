@@ -1,6 +1,6 @@
 {"/rva":585600,"/size":0,"/vaddr":6443036544,"@id":"??_C@_1BC@OPKBGBJE@?$AAE?$AA0?$AA0?$AA1?$AA0?$AA4?$AA1?$AA2?$AA?$AA@"}
 {"/rva":113032,"/size":240,"/vaddr":6442563976,"@id":"DT_BreakAWord"}
-{"/rva":467240,"/size":452,"/vaddr":6442918184,"@id":"DlgDirSelectHelper"}
+{"/rva":467256,"/size":452,"/vaddr":6442918200,"@id":"DlgDirSelectHelper"}
 {"/rva":212208,"/size":0,"/vaddr":6442663152,"@id":"GetClipCursor"}
 {"/rva":213184,"/size":0,"/vaddr":6442664128,"@id":"GetWindowFeedbackSetting"}
 {"/rva":359740,"/size":292,"/vaddr":6442810684,"@id":"IsSeShutdownNameEnabled"}

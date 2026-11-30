@@ -2,7 +2,7 @@
 {"/rva":110496,"/size":624,"/vaddr":6442561440,"@id":"CalcWakeMask"}
 {"/rva":170640,"/size":36,"/vaddr":6442621584,"@id":"DefFrameProcW"}
 {"/rva":584416,"/size":0,"/vaddr":6443035360,"@id":"DefaultHotKeyTableK"}
-{"/rva":466672,"/size":240,"/vaddr":6442917616,"@id":"DlgDirListA"}
+{"/rva":466688,"/size":240,"/vaddr":6442917632,"@id":"DlgDirListA"}
 {"/rva":203248,"/size":0,"/vaddr":6442654192,"@id":"NtDCompositionSetResourceBufferProperty"}
 {"/rva":204800,"/size":0,"/vaddr":6442655744,"@id":"NtGdiDdDDICreateContextVirtual"}
 {"/rva":206864,"/size":0,"/vaddr":6442657808,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromGpu"}

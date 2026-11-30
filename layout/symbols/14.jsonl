@@ -1,10 +1,10 @@
 {"/rva":586928,"/size":0,"/vaddr":6443037872,"@id":"??_C@_1EC@CCJGKDIL@?$AA?$CF?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt?$AA?$CF?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?2?$AAu?$AAs?$AAe?$AAr?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":44944,"/size":144,"/vaddr":6442495888,"@id":"CreateWindowExW"}
 {"/rva":141120,"/size":112,"/vaddr":6442592064,"@id":"CtfHookProcWorker"}
-{"/rva":536864,"/size":64,"/vaddr":6442987808,"@id":"GetClassLongPtrA"}
+{"/rva":536912,"/size":64,"/vaddr":6442987856,"@id":"GetClassLongPtrA"}
 {"/rva":25596,"/size":68,"/vaddr":6442476540,"@id":"GetIcoCurBpp"}
 {"/rva":110000,"/size":320,"/vaddr":6442560944,"@id":"PeekMessageW"}
-{"/rva":511712,"/size":0,"/vaddr":6442962656,"@id":"RIMReadInput"}
+{"/rva":511760,"/size":0,"/vaddr":6442962704,"@id":"RIMReadInput"}
 {"/rva":194208,"/size":336,"/vaddr":6442645152,"@id":"SetClipboardData"}
 {"/rva":323200,"/size":16,"/vaddr":6442774144,"@id":"SetMessageExtraInfo"}
 {"/rva":313552,"/size":16,"/vaddr":6442764496,"@id":"SetWindowsHookW"}

@@ -1,12 +1,12 @@
 {"/rva":211696,"/size":0,"/vaddr":6442662640,"@id":"#ordinal2529"}
 {"/rva":197872,"/size":0,"/vaddr":6442648816,"@id":"#ordinal2559"}
-{"/rva":514176,"/size":496,"/vaddr":6442965120,"@id":"ClRespRequestData"}
+{"/rva":514224,"/size":496,"/vaddr":6442965168,"@id":"ClRespRequestData"}
 {"/rva":389032,"/size":76,"/vaddr":6442839976,"@id":"ECIsDBCSLeadByte"}
 {"/rva":166032,"/size":100,"/vaddr":6442616976,"@id":"GetMenuState"}
 {"/rva":194000,"/size":80,"/vaddr":6442644944,"@id":"GetTaskmanWindow"}
 {"/rva":205776,"/size":0,"/vaddr":6442656720,"@id":"NtGdiDdDDIOpenKeyedMutex"}
 {"/rva":198688,"/size":0,"/vaddr":6442649632,"@id":"NtUserSetScrollInfo"}
-{"/rva":546012,"/size":424,"/vaddr":6442996956,"@id":"RemoveOverlap"}
+{"/rva":546028,"/size":424,"/vaddr":6442996972,"@id":"RemoveOverlap"}
 {"/rva":139232,"/size":228,"/vaddr":6442590176,"@id":"RtlCaptureAnsiString"}
 {"/rva":199696,"/size":0,"/vaddr":6442650640,"@id":"UnhookWindowsHookEx"}
 {"/rva":206992,"/size":16,"/vaddr":6442657936,"@id":"ZwGdiDdFlip"}

@@ -17,7 +17,7 @@
 {"/rva":203744,"/size":16,"/vaddr":6442654688,"@id":"ZwGdiArcInternal"}
 {"/rva":199952,"/size":16,"/vaddr":6442650896,"@id":"ZwGdiGetTextFaceW"}
 {"/rva":212848,"/size":16,"/vaddr":6442663792,"@id":"ZwUserGetPointerType"}
-{"/rva":561308,"/size":116,"/vaddr":6443012252,"@id":"_FindProp"}
+{"/rva":561324,"/size":116,"/vaddr":6443012268,"@id":"_FindProp"}
 {"/rva":127088,"/size":608,"/vaddr":6442578032,"@id":"_MapWindowPoints"}
 {"/rva":85184,"/size":416,"/vaddr":6442536128,"@id":"_SetWindowLongPtr"}
 {"/rva":566352,"/size":0,"/vaddr":6443017296,"@id":"__imp_DelayLoadFailureHook"}

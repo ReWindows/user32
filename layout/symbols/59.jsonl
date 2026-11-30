@@ -1,8 +1,8 @@
 {"/rva":213280,"/size":0,"/vaddr":6442664224,"@id":"#ordinal2539"}
-{"/rva":538672,"/size":272,"/vaddr":6442989616,"@id":"CallMsgFilterA"}
+{"/rva":538720,"/size":272,"/vaddr":6442989664,"@id":"CallMsgFilterA"}
 {"/rva":212128,"/size":0,"/vaddr":6442663072,"@id":"FrostCrashedWindow"}
-{"/rva":544480,"/size":16,"/vaddr":6442995424,"@id":"IsCharAlphaWStub"}
-{"/rva":544496,"/size":16,"/vaddr":6442995440,"@id":"IsCharLowerAStub"}
+{"/rva":544496,"/size":16,"/vaddr":6442995440,"@id":"IsCharAlphaWStub"}
+{"/rva":544512,"/size":16,"/vaddr":6442995456,"@id":"IsCharLowerAStub"}
 {"/rva":434848,"/size":316,"/vaddr":6442885792,"@id":"MLSetTabStops"}
 {"/rva":203120,"/size":0,"/vaddr":6442654064,"@id":"NtDCompositionRemoveCrossDeviceVisualChild"}
 {"/rva":208992,"/size":0,"/vaddr":6442659936,"@id":"NtGdiGetFontFileData"}
@@ -10,7 +10,7 @@
 {"/rva":211760,"/size":0,"/vaddr":6442662704,"@id":"NtUserDisplayConfigGetDeviceInfo"}
 {"/rva":213184,"/size":0,"/vaddr":6442664128,"@id":"NtUserGetWindowFeedbackSetting"}
 {"/rva":215424,"/size":0,"/vaddr":6442666368,"@id":"NtUserShutdownReasonDestroy"}
-{"/rva":508880,"/size":144,"/vaddr":6442959824,"@id":"ReaderProcInternal"}
+{"/rva":508928,"/size":144,"/vaddr":6442959872,"@id":"ReaderProcInternal"}
 {"/rva":214368,"/size":0,"/vaddr":6442665312,"@id":"RegisterSessionPort"}
 {"/rva":202784,"/size":16,"/vaddr":6442653728,"@id":"ZwDCompositionDestroyChannel"}
 {"/rva":203248,"/size":16,"/vaddr":6442654192,"@id":"ZwDCompositionSetResourceBufferProperty"}

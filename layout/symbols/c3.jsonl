@@ -17,4 +17,4 @@
 {"/rva":565608,"/size":0,"/vaddr":6443016552,"@id":"__imp_GetTextFaceAliasW"}
 {"/rva":565272,"/size":0,"/vaddr":6443016216,"@id":"__imp_IntersectClipRect"}
 {"/rva":669184,"/size":0,"/vaddr":6443120128,"@id":"gcsAvrt"}
-{"/rva":463668,"/size":64,"/vaddr":6442914612,"@id":"xxxNotifyOwner"}
+{"/rva":463684,"/size":64,"/vaddr":6442914628,"@id":"xxxNotifyOwner"}

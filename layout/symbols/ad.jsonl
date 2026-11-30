@@ -1,7 +1,7 @@
 {"/rva":128000,"/size":0,"/vaddr":6442578944,"@id":"#ordinal2572"}
 {"/rva":583592,"/size":0,"/vaddr":6443034536,"@id":"??_C@_1M@GCMBNJNI@?$AAG?$AAh?$AAo?$AAs?$AAt?$AA?$AA@"}
 {"/rva":133984,"/size":32,"/vaddr":6442584928,"@id":"EnumDesktopsA"}
-{"/rva":551380,"/size":240,"/vaddr":6443002324,"@id":"FlipUserTextOutW"}
+{"/rva":551396,"/size":240,"/vaddr":6443002340,"@id":"FlipUserTextOutW"}
 {"/rva":5812,"/size":88,"/vaddr":6442456756,"@id":"IsVisible"}
 {"/rva":145808,"/size":80,"/vaddr":6442596752,"@id":"IsWindowRedirectedForPrint"}
 {"/rva":418520,"/size":236,"/vaddr":6442869464,"@id":"MLPasteText"}
@@ -10,10 +10,10 @@
 {"/rva":204656,"/size":0,"/vaddr":6442655600,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport"}
 {"/rva":208064,"/size":0,"/vaddr":6442659008,"@id":"NtGdiEngCreateClip"}
 {"/rva":202320,"/size":0,"/vaddr":6442653264,"@id":"NtUserEnumDisplaySettings"}
-{"/rva":541936,"/size":80,"/vaddr":6442992880,"@id":"SendIMEMessageExW"}
+{"/rva":541952,"/size":80,"/vaddr":6442992896,"@id":"SendIMEMessageExW"}
 {"/rva":214848,"/size":0,"/vaddr":6442665792,"@id":"SetFeatureReportResponse"}
 {"/rva":215472,"/size":0,"/vaddr":6442666416,"@id":"SoundSentry"}
-{"/rva":502684,"/size":100,"/vaddr":6442953628,"@id":"StringCbPrintfW"}
+{"/rva":502700,"/size":100,"/vaddr":6442953644,"@id":"StringCbPrintfW"}
 {"/rva":81168,"/size":100,"/vaddr":6442532112,"@id":"TranslateMessage"}
 {"/rva":206256,"/size":16,"/vaddr":6442657200,"@id":"ZwGdiDdDDIReclaimAllocations2"}
 {"/rva":215136,"/size":16,"/vaddr":6442666080,"@id":"ZwUserSetShellWindowEx"}

@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":326800,"/size":320,"@id":"ForwardTouchMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212608,"/size":16,"@id":"GetLayeredWindowAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201728,"/size":16,"@id":"NtUserSetKeyboardState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":535320,"/size":240,"@id":"UpdateLinkIfChanged"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535368,"/size":240,"@id":"UpdateLinkIfChanged"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369060,"/size":268,"@id":"_ClientFreeDDEHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560068,"/size":344,"@id":"_TTIntersectLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560084,"/size":344,"@id":"_TTIntersectLine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356720,"/size":112,"@id":"__fnINLPCOMPAREITEMSTRUCT"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339036,"/size":76,"@id":"xxxCBNotifyParent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373660,"/size":492,"@id":"xxxGotoNextMnem"}

@@ -15,7 +15,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":210832,"/size":16,"@id":"NtQueryCompositionSurfaceBinding"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202416,"/size":16,"@id":"NtUserSetClipboardViewer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217296,"/size":28,"@id":"SetScrollInfo$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502784,"/size":184,"@id":"StringExHandleOtherFlagsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502800,"/size":184,"@id":"StringExHandleOtherFlagsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356944,"/size":144,"@id":"__fnINLPKDRAWSWITCHWND"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196768,"/size":32,"@id":"__imp_load_PowerUnregisterSuspendResumeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339112,"/size":300,"@id":"xxxCBPaint"}

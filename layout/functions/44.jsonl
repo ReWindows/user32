@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":466912,"/size":96,"@id":"DlgDirListW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466928,"/size":96,"@id":"DlgDirListW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113776,"/size":2576,"@id":"DrawTextExWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323872,"/size":80,"@id":"GetPointerTouchInfoHistory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202448,"/size":16,"@id":"NtGdiCreateColorSpace"}

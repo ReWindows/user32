@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":541776,"/size":80,"@id":"IMPSetIMEW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541792,"/size":80,"@id":"IMPSetIMEW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322396,"/size":324,"@id":"MenuWndProcWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207920,"/size":16,"@id":"NtGdiEndGdiRendering"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212448,"/size":16,"@id":"NtUserGetGestureExtArgs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":92080,"/size":160,"@id":"RegisterService"}
 {"/cfg_edges":[],"/instructions":[],"/rva":310256,"/size":480,"@id":"Scale48"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556452,"/size":256,"@id":"_HasCaptionIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556468,"/size":256,"@id":"_HasCaptionIcon"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195804,"/size":24,"@id":"__report_rangecheckfailure"}

@@ -1,7 +1,7 @@
 {"/rva":573920,"/size":0,"/vaddr":6443024864,"@id":"??_C@_0BC@JMOFLDPH@CtfImmTIMActivate?$AA@"}
 {"/rva":574504,"/size":0,"/vaddr":6443025448,"@id":"??_C@_0L@JGAMEFKO@ImmLockIMC?$AA@"}
 {"/rva":161120,"/size":16,"/vaddr":6442612064,"@id":"CharLowerWStub"}
-{"/rva":466912,"/size":96,"/vaddr":6442917856,"@id":"DlgDirListW"}
+{"/rva":466928,"/size":96,"/vaddr":6442917872,"@id":"DlgDirListW"}
 {"/rva":113776,"/size":2576,"/vaddr":6442564720,"@id":"DrawTextExWorker"}
 {"/rva":323872,"/size":80,"/vaddr":6442774816,"@id":"GetPointerTouchInfoHistory"}
 {"/rva":202448,"/size":0,"/vaddr":6442653392,"@id":"NtGdiCreateColorSpace"}

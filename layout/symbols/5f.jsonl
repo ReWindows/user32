@@ -13,7 +13,7 @@
 {"/rva":214544,"/size":0,"/vaddr":6442665488,"@id":"RemoveClipboardFormatListener"}
 {"/rva":156224,"/size":208,"/vaddr":6442607168,"@id":"RtlCaptureLargeAnsiString"}
 {"/rva":587432,"/size":0,"/vaddr":6443038376,"@id":"STATUS_LOG_ERROR_MSG_DESC"}
-{"/rva":517832,"/size":464,"/vaddr":6442968776,"@id":"SvSpontAdvise"}
+{"/rva":517880,"/size":464,"/vaddr":6442968824,"@id":"SvSpontAdvise"}
 {"/rva":215520,"/size":0,"/vaddr":6442666464,"@id":"TrackPopupMenuEx"}
 {"/rva":205888,"/size":16,"/vaddr":6442656832,"@id":"ZwGdiDdDDIOpenSyncObjectFromNtHandle2"}
 {"/rva":206560,"/size":16,"/vaddr":6442657504,"@id":"ZwGdiDdDDISetVidPnSourceHwProtection"}
@@ -24,4 +24,4 @@
 {"/rva":565976,"/size":0,"/vaddr":6443016920,"@id":"__imp_SetLayoutWidth"}
 {"/rva":567736,"/size":0,"/vaddr":6443018680,"@id":"__imp_wcsrchr"}
 {"/rva":668608,"/size":0,"/vaddr":6443119552,"@id":"grgbDlgLiteHookMsg"}
-{"/rva":450540,"/size":828,"/vaddr":6442901484,"@id":"xxxLBoxCtlDelete"}
+{"/rva":450556,"/size":828,"/vaddr":6442901500,"@id":"xxxLBoxCtlDelete"}

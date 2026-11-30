@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":354304,"/size":64,"@id":"__ClientCopyDDEOut1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143904,"/size":128,"@id":"__fnINLPUAHDRAWMENU"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191264,"/size":208,"@id":"__xxxClientExpandStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455740,"/size":316,"@id":"xxxInvertLBItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455756,"/size":316,"@id":"xxxInvertLBItem"}

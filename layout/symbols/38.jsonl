@@ -2,7 +2,7 @@
 {"/rva":322336,"/size":32,"/vaddr":6442773280,"@id":"MenuWndProcA"}
 {"/rva":203968,"/size":0,"/vaddr":6442654912,"@id":"NtGdiClearBrushAttributes"}
 {"/rva":211008,"/size":0,"/vaddr":6442661952,"@id":"NtSetCompositionSurfaceOutOfFrameDirectFlipNotification"}
-{"/rva":485136,"/size":144,"/vaddr":6442936080,"@id":"SetMenuItemBitmaps"}
+{"/rva":485152,"/size":144,"/vaddr":6442936096,"@id":"SetMenuItemBitmaps"}
 {"/procedure_size":27,"/rva":217330,"/size":27,"/vaddr":6442668274,"@id":"VersionRegisterClass$fin$0"}
 {"/rva":202416,"/size":16,"/vaddr":6442653360,"@id":"ZwUserSetClipboardViewer"}
 {"/rva":565680,"/size":0,"/vaddr":6443016624,"@id":"__imp_GetTextCharset"}

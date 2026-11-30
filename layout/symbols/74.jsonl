@@ -1,6 +1,6 @@
 {"/rva":314848,"/size":96,"/vaddr":6442765792,"@id":"GetProgmanWindow"}
 {"/rva":127824,"/size":48,"/vaddr":6442578768,"@id":"IsRectEmpty"}
-{"/rva":493120,"/size":240,"/vaddr":6442944064,"@id":"MB_FindDlgTemplateSize"}
+{"/rva":493136,"/size":240,"/vaddr":6442944080,"@id":"MB_FindDlgTemplateSize"}
 {"/rva":434348,"/size":256,"/vaddr":6442885292,"@id":"MLSetHandle"}
 {"/rva":200112,"/size":0,"/vaddr":6442651056,"@id":"NtGdiExtCreateRegion"}
 {"/rva":209968,"/size":0,"/vaddr":6442660912,"@id":"NtGdiSTROBJ_bEnum"}
@@ -13,7 +13,7 @@
 {"/rva":215088,"/size":16,"/vaddr":6442666032,"@id":"ZwUserSetProcessDpiAwareness"}
 {"/rva":372840,"/size":140,"/vaddr":6442823784,"@id":"_PrevControl"}
 {"/rva":567808,"/size":0,"/vaddr":6443018752,"@id":"__imp_RtlRunEncodeUnicodeString"}
-{"/rva":538304,"/size":192,"/vaddr":6442989248,"@id":"fnHkINLPCWPRETSTRUCTA"}
+{"/rva":538352,"/size":192,"/vaddr":6442989296,"@id":"fnHkINLPCWPRETSTRUCTA"}
 {"/rva":663584,"/size":0,"/vaddr":6443114528,"@id":"gImmApiEntries"}
 {"/rva":578008,"/size":0,"/vaddr":6443028952,"@id":"szRegHKL"}
-{"/rva":450388,"/size":152,"/vaddr":6442901332,"@id":"xxxLBShowHideScrollBars"}
+{"/rva":450404,"/size":152,"/vaddr":6442901348,"@id":"xxxLBShowHideScrollBars"}

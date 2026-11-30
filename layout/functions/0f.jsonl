@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":538944,"/size":48,"@id":"ChangeDisplaySettingsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538992,"/size":48,"@id":"ChangeDisplaySettingsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363552,"/size":544,"@id":"DDEMLClientWndProc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439568,"/size":304,"@id":"DdeCreateDataHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":308192,"/size":416,"@id":"DdeEnableCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70872,"/size":200,"@id":"HMValidateHandleNoRip"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554232,"/size":1480,"@id":"InternalGetRealClientRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554248,"/size":1480,"@id":"InternalGetRealClientRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203408,"/size":16,"@id":"NtDCompositionSubmitDWMBatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206720,"/size":16,"@id":"NtGdiDdDDISubmitCommand"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198928,"/size":16,"@id":"NtGdiGetDCDword"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437072,"/size":144,"@id":"PrivateExtractIconExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553352,"/size":352,"@id":"UserIsFELineBreakEnd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553368,"/size":352,"@id":"UserIsFELineBreakEnd"}

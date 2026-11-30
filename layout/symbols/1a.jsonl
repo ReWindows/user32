@@ -1,10 +1,10 @@
 {"/rva":667840,"/size":0,"/vaddr":6443118784,"@id":"ComboboxLookaside"}
 {"/rva":116352,"/size":512,"/vaddr":6442567296,"@id":"DT_InitDrawTextInfo"}
-{"/rva":533728,"/size":688,"/vaddr":6442984672,"@id":"DdePostAdvise"}
+{"/rva":533776,"/size":688,"/vaddr":6442984720,"@id":"DdePostAdvise"}
 {"/procedure_size":28,"/rva":216608,"/size":28,"/vaddr":6442667552,"@id":"DefWindowProcW$fin$0"}
 {"/rva":390928,"/size":48,"/vaddr":6442841872,"@id":"ECSaveUndo"}
-{"/rva":522416,"/size":304,"/vaddr":6442973360,"@id":"EvaluateProximityToRect"}
-{"/rva":557276,"/size":40,"/vaddr":6443008220,"@id":"FindCharPosition"}
+{"/rva":522464,"/size":304,"/vaddr":6442973408,"@id":"EvaluateProximityToRect"}
+{"/rva":557292,"/size":40,"/vaddr":6443008236,"@id":"FindCharPosition"}
 {"/rva":84048,"/size":76,"/vaddr":6442534992,"@id":"GetWindowTextLengthW"}
 {"/rva":441480,"/size":140,"/vaddr":6442892424,"@id":"HelpMenu"}
 {"/rva":567640,"/size":0,"/vaddr":6443018584,"@id":"NlsAnsiCodePage"}
@@ -20,6 +20,6 @@
 {"/rva":567720,"/size":0,"/vaddr":6443018664,"@id":"__imp_LdrFlushAlternateResourceModules"}
 {"/rva":568080,"/size":0,"/vaddr":6443019024,"@id":"__imp_NtCreateKey"}
 {"/rva":196240,"/size":32,"/vaddr":6442647184,"@id":"__imp_load_PowerGetActiveScheme"}
-{"/rva":506608,"/size":80,"/vaddr":6442957552,"@id":"keybd_event"}
-{"/rva":486608,"/size":80,"/vaddr":6442937552,"@id":"mndtQueryInterface"}
+{"/rva":506656,"/size":80,"/vaddr":6442957600,"@id":"keybd_event"}
+{"/rva":486624,"/size":80,"/vaddr":6442937568,"@id":"mndtQueryInterface"}
 {"/rva":166616,"/size":516,"/vaddr":6442617560,"@id":"xxxMDIActivate"}

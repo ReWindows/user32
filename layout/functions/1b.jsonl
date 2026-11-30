@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":511504,"/size":96,"@id":"#ordinal1554"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511552,"/size":96,"@id":"#ordinal1554"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400960,"/size":460,"@id":"EditWndProcWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99992,"/size":316,"@id":"GetSizeDialogTemplate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351856,"/size":400,"@id":"InitiateEnumerationProc"}
@@ -7,4 +7,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":207696,"/size":16,"@id":"NtGdiDvpGetVideoPortField"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198144,"/size":16,"@id":"NtUserGetProp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":313520,"/size":32,"@id":"SetWindowsHookA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463208,"/size":460,"@id":"xxxNewITopEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463224,"/size":460,"@id":"xxxNewITopEx"}

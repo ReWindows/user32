@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":204400,"/size":16,"@id":"NtGdiDdBeginMoCompFrame"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205248,"/size":16,"@id":"NtGdiDdDDIGetContextSchedulingPriority"}
 {"/cfg_edges":[],"/instructions":[],"/rva":296264,"/size":56,"@id":"NumToHexAscii"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540096,"/size":176,"@id":"RealGetWindowClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540112,"/size":176,"@id":"RealGetWindowClass"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111256,"/size":136,"@id":"RtlWCSMessageWParamCharToMB"}
 {"/cfg_edges":[],"/instructions":[],"/rva":82724,"/size":252,"@id":"SendRegisterMessageToClass"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334792,"/size":36,"@id":"xxxCBCompleteEditWindow$fin$1"}

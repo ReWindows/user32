@@ -10,6 +10,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":200640,"/size":16,"@id":"NtGdiExtCreatePen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208576,"/size":16,"@id":"NtGdiFONTOBJ_pvTrueTypeFontFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209584,"/size":16,"@id":"NtGdiMakeInfoDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482320,"/size":48,"@id":"TileWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482336,"/size":48,"@id":"TileWindows"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98108,"/size":92,"@id":"_GetChildControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53520,"/size":128,"@id":"_GetWindowLongPtr"}

@@ -4,11 +4,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":84532,"/size":140,"@id":"ImeNotifyHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213424,"/size":16,"@id":"InitializeInputDeviceInjection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177196,"/size":84,"@id":"MapServerToClientPfn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495056,"/size":96,"@id":"MessageBoxA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495072,"/size":96,"@id":"MessageBoxA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203872,"/size":16,"@id":"NtGdiCLIPOBJ_cEnumStart"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201008,"/size":16,"@id":"NtGdiDdCreateSurfaceEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210560,"/size":16,"@id":"NtGdiUpdateTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":310736,"/size":480,"@id":"Scale88"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454532,"/size":132,"@id":"SetSelected"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454548,"/size":132,"@id":"SetSelected"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357216,"/size":128,"@id":"__fnINOUTMENUGETOBJECT"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358432,"/size":112,"@id":"__xxxClientCallManipulationThread"}

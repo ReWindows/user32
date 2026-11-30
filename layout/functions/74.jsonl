@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":314848,"/size":96,"@id":"GetProgmanWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127824,"/size":48,"@id":"IsRectEmpty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493120,"/size":240,"@id":"MB_FindDlgTemplateSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493136,"/size":240,"@id":"MB_FindDlgTemplateSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434348,"/size":256,"@id":"MLSetHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200112,"/size":16,"@id":"NtGdiExtCreateRegion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209968,"/size":16,"@id":"NtGdiSTROBJ_bEnum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213952,"/size":16,"@id":"NtUserNotifyIMEStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141552,"/size":208,"@id":"UnionRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372840,"/size":140,"@id":"_PrevControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538304,"/size":192,"@id":"fnHkINLPCWPRETSTRUCTA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450388,"/size":152,"@id":"xxxLBShowHideScrollBars"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538352,"/size":192,"@id":"fnHkINLPCWPRETSTRUCTA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450404,"/size":152,"@id":"xxxLBShowHideScrollBars"}

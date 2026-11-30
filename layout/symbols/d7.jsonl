@@ -6,7 +6,7 @@
 {"/rva":206144,"/size":0,"/vaddr":6442657088,"@id":"NtGdiDdDDIQueryRemoteVidPnSourceFromGdiDisplayName"}
 {"/rva":209936,"/size":0,"/vaddr":6442660880,"@id":"NtGdiResizePalette"}
 {"/rva":210896,"/size":0,"/vaddr":6442661840,"@id":"NtRIMGetDevicePreparsedDataLockfree"}
-{"/rva":544240,"/size":144,"/vaddr":6442995184,"@id":"SyncSoftKbdState"}
+{"/rva":544256,"/size":144,"/vaddr":6442995200,"@id":"SyncSoftKbdState"}
 {"/rva":97024,"/size":64,"/vaddr":6442547968,"@id":"ValidateHSZ"}
 {"/rva":206032,"/size":16,"/vaddr":6442656976,"@id":"ZwGdiDdDDIPollDisplayChildren"}
 {"/rva":565600,"/size":0,"/vaddr":6443016544,"@id":"__imp_SetBrushOrgEx"}

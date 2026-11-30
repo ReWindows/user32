@@ -14,7 +14,7 @@
 {"/rva":208576,"/size":0,"/vaddr":6442659520,"@id":"NtGdiFONTOBJ_pvTrueTypeFontFile"}
 {"/rva":209584,"/size":0,"/vaddr":6442660528,"@id":"NtGdiMakeInfoDC"}
 {"/rva":201872,"/size":0,"/vaddr":6442652816,"@id":"NtUserEmptyClipboard"}
-{"/rva":482320,"/size":48,"/vaddr":6442933264,"@id":"TileWindows"}
+{"/rva":482336,"/size":48,"/vaddr":6442933280,"@id":"TileWindows"}
 {"/rva":209408,"/size":16,"/vaddr":6442660352,"@id":"ZwGdiGetUFI"}
 {"/rva":211056,"/size":16,"/vaddr":6442662000,"@id":"ZwTokenManagerCreateCompositionTokenHandle"}
 {"/rva":199856,"/size":16,"/vaddr":6442650800,"@id":"ZwUserGetControlBrush"}

@@ -12,7 +12,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":198992,"/size":16,"@id":"NtGdiGetAppClipBox"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212896,"/size":16,"@id":"NtUserGetProcessDpiAwareness"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215168,"/size":16,"@id":"NtUserSetSystemCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475872,"/size":112,"@id":"SetMagnificationDesktopMagnification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475888,"/size":112,"@id":"SetMagnificationDesktopMagnification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177920,"/size":32,"@id":"ShowOwnedPopups"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354464,"/size":96,"@id":"__ClientFindMnemChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512080,"/size":584,"@id":"xxxSetStaticImage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512128,"/size":584,"@id":"xxxSetStaticImage"}

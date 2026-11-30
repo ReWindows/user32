@@ -2,7 +2,7 @@
 {"/rva":574112,"/size":0,"/vaddr":6443025056,"@id":"??_C@_0O@HPILKKJJ@ImmProcessKey?$AA@"}
 {"/rva":585440,"/size":0,"/vaddr":6443036384,"@id":"??_C@_1BG@HBJIMMNM@?$AAk?$AAb?$AAd?$AAj?$AAp?$AAn?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
 {"/rva":198720,"/size":0,"/vaddr":6442649664,"@id":"CreateCaret"}
-{"/rva":487008,"/size":272,"/vaddr":6442937952,"@id":"DrawStateA"}
+{"/rva":487024,"/size":272,"/vaddr":6442937968,"@id":"DrawStateA"}
 {"/rva":212656,"/size":0,"/vaddr":6442663600,"@id":"GetMenuItemRect"}
 {"/rva":204144,"/size":0,"/vaddr":6442655088,"@id":"NtGdiCreateRoundRectRgn"}
 {"/rva":204720,"/size":0,"/vaddr":6442655664,"@id":"NtGdiDdDDICheckVidPnExclusiveOwnership"}

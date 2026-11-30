@@ -4,9 +4,9 @@
 {"/rva":211808,"/size":0,"/vaddr":6442662752,"@id":"DoSoundDisconnect"}
 {"/rva":212720,"/size":0,"/vaddr":6442663664,"@id":"GetPointerDevice"}
 {"/rva":89552,"/size":104,"/vaddr":6442540496,"@id":"GetUpdateRect"}
-{"/rva":543860,"/size":300,"/vaddr":6442994804,"@id":"ImeSelectHandler"}
+{"/rva":543876,"/size":300,"/vaddr":6442994820,"@id":"ImeSelectHandler"}
 {"/rva":213504,"/size":0,"/vaddr":6442664448,"@id":"InjectKeyboardInput"}
-{"/rva":467692,"/size":116,"/vaddr":6442918636,"@id":"LB_CreateLBLine"}
+{"/rva":467708,"/size":116,"/vaddr":6442918652,"@id":"LB_CreateLBLine"}
 {"/rva":202592,"/size":0,"/vaddr":6442653536,"@id":"NtDCompositionAddVisualChild"}
 {"/rva":206352,"/size":0,"/vaddr":6442657296,"@id":"NtGdiDdDDIReserveGpuVirtualAddress"}
 {"/rva":199392,"/size":0,"/vaddr":6442650336,"@id":"NtGdiHfontCreate"}
@@ -23,5 +23,5 @@
 {"/rva":209648,"/size":16,"/vaddr":6442660592,"@id":"ZwGdiMonoBitmap"}
 {"/rva":212736,"/size":16,"/vaddr":6442663680,"@id":"ZwUserGetPointerDeviceCursors"}
 {"/rva":214720,"/size":16,"/vaddr":6442665664,"@id":"ZwUserSetClassWord"}
-{"/rva":473088,"/size":316,"/vaddr":6442924032,"@id":"xxxLBSetFont"}
+{"/rva":473104,"/size":316,"/vaddr":6442924048,"@id":"xxxLBSetFont"}
 {"/rva":712768,"/size":0,"/vaddr":6443163712,"@id":"api-ms-win-power-base-l1-1-0_NULL_THUNK_DATA_DLA"}

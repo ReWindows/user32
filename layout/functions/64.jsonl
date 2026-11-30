@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":212304,"/size":16,"@id":"GetCursorInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24472,"/size":212,"@id":"GetIconIdEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122504,"/size":232,"@id":"GetMenuItemInfoInternalA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553944,"/size":72,"@id":"GetWindowBorders"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553960,"/size":72,"@id":"GetWindowBorders"}
 {"/cfg_edges":[],"/instructions":[],"/rva":404404,"/size":264,"@id":"MLCalcXOffset"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206096,"/size":16,"@id":"NtGdiDdDDIQueryAdapterInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207488,"/size":16,"@id":"NtGdiDescribePixelFormat"}
@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":424668,"/size":1020,"@id":"SLDrawText"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161088,"/size":32,"@id":"SetCaretPos"}
 {"/cfg_edges":[],"/instructions":[],"/rva":300400,"/size":4168,"@id":"xxxBNDrawText"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457124,"/size":204,"@id":"xxxLBGetBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457140,"/size":204,"@id":"xxxLBGetBrush"}

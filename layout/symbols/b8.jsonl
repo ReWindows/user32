@@ -1,7 +1,7 @@
 {"/rva":574584,"/size":0,"/vaddr":6443025528,"@id":"??_C@_0BH@FLLDEODD@ImmSetCompositionFontW?$AA@"}
 {"/rva":573840,"/size":0,"/vaddr":6443024784,"@id":"??_C@_0BM@EBPEEMIC@CtfImmDispatchDefImeMessage?$AA@"}
 {"/rva":211216,"/size":0,"/vaddr":6442662160,"@id":"AddClipboardFormatListener"}
-{"/rva":524912,"/size":784,"/vaddr":6442975856,"@id":"AnimateBlend"}
+{"/rva":524960,"/size":784,"/vaddr":6442975904,"@id":"AnimateBlend"}
 {"/rva":33560,"/size":464,"/vaddr":6442484504,"@id":"DIBFromBitmap"}
 {"/rva":169944,"/size":696,"/vaddr":6442620888,"@id":"DialogBox2"}
 {"/rva":86320,"/size":556,"/vaddr":6442537264,"@id":"EnumWindowsWorker"}
@@ -12,7 +12,7 @@
 {"/rva":201984,"/size":0,"/vaddr":6442652928,"@id":"NtUserGetGUIThreadInfo"}
 {"/rva":214208,"/size":0,"/vaddr":6442665152,"@id":"NtUserRegisterBSDRWindow"}
 {"/rva":215072,"/size":0,"/vaddr":6442666016,"@id":"NtUserSetPrecisionTouchPadConfiguration"}
-{"/rva":556964,"/size":216,"/vaddr":6443007908,"@id":"PSMGetTextExtent"}
+{"/rva":556980,"/size":216,"/vaddr":6443007924,"@id":"PSMGetTextExtent"}
 {"/rva":192992,"/size":192,"/vaddr":6442643936,"@id":"RegisterUserApiHook"}
 {"/rva":211296,"/size":16,"/vaddr":6442662240,"@id":"ZwUserBuildHimcList"}
 {"/rva":198000,"/size":16,"/vaddr":6442648944,"@id":"ZwUserCallNoParam"}

@@ -3,9 +3,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":211840,"/size":16,"@id":"DragObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198320,"/size":16,"@id":"EndPaint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323488,"/size":64,"@id":"GetPointerFrameTouchInfoHistory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523600,"/size":52,"@id":"LockUMHandleList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496432,"/size":92,"@id":"MessageBoxW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523648,"/size":52,"@id":"LockUMHandleList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496448,"/size":92,"@id":"MessageBoxW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200272,"/size":16,"@id":"NtGdiGetTextExtent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198336,"/size":16,"@id":"NtUserSetCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507344,"/size":96,"@id":"OemToCharW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507392,"/size":96,"@id":"OemToCharW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216000,"/size":16,"@id":"mndtAddRef"}

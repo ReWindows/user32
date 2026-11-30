@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":149004,"/size":52,"@id":"AdjustQsBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119368,"/size":88,"@id":"DT_AdjustWhiteSpaces"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378712,"/size":1416,"@id":"ECSetFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544512,"/size":16,"@id":"IsCharLowerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544528,"/size":16,"@id":"IsCharLowerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":417332,"/size":160,"@id":"MLMoveSelectionRestricted"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11372,"/size":468,"@id":"MenuLoadChicagoTemplates"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209920,"/size":16,"@id":"NtGdiResetDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215056,"/size":16,"@id":"NtUserSetObjectInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198128,"/size":16,"@id":"NtUserTranslateMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15152,"/size":1472,"@id":"RtlLoadObjectFromDIBFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560804,"/size":504,"@id":"_TTUpdateRankWithSegment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538496,"/size":176,"@id":"fnHkINLPCWPSTRUCTA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560820,"/size":504,"@id":"_TTUpdateRankWithSegment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538544,"/size":176,"@id":"fnHkINLPCWPSTRUCTA"}

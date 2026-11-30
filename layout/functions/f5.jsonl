@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":131840,"/size":32,"@id":"CheckDBCSEnabledExt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193564,"/size":148,"@id":"CheckValidLayoutName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127872,"/size":128,"@id":"DispatchHookW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":549964,"/size":352,"@id":"DrawGrip"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549980,"/size":352,"@id":"DrawGrip"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134464,"/size":32,"@id":"EnumDisplaySettingsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508268,"/size":92,"@id":"FScrollEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508316,"/size":92,"@id":"FScrollEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26444,"/size":144,"@id":"GetIcoCurWidth"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73456,"/size":1168,"@id":"GetWindowInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537440,"/size":80,"@id":"GetWindowTextLengthA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537488,"/size":80,"@id":"GetWindowTextLengthA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148516,"/size":332,"@id":"InternalEnumProps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61056,"/size":336,"@id":"MonitorFromWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203616,"/size":16,"@id":"NtGdiAbortDoc"}
@@ -17,4 +17,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":125616,"/size":832,"@id":"RealSystemParametersInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352592,"/size":532,"@id":"UnlinkConvFromOthers"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129232,"/size":128,"@id":"__fnINOUTSTYLECHANGE"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464128,"/size":2092,"@id":"xxxTrackMouse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464144,"/size":2092,"@id":"xxxTrackMouse"}

@@ -15,4 +15,4 @@
 {"/rva":566520,"/size":0,"/vaddr":6443017464,"@id":"__imp_LocalReAlloc"}
 {"/rva":216064,"/size":0,"/vaddr":6442667008,"@id":"dummyImmSetCompositionStringAW"}
 {"/rva":665824,"/size":0,"/vaddr":6443116768,"@id":"pfnFindResourceExA"}
-{"/rva":467808,"/size":1296,"/vaddr":6442918752,"@id":"xxxDlgDirListHelper"}
+{"/rva":467824,"/size":1296,"/vaddr":6442918768,"@id":"xxxDlgDirListHelper"}

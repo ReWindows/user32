@@ -1,5 +1,5 @@
 {"/rva":317760,"/size":0,"/vaddr":6442768704,"@id":"#ordinal2570"}
-{"/rva":523908,"/size":456,"/vaddr":6442974852,"@id":"AddLink"}
+{"/rva":523956,"/size":456,"/vaddr":6442974900,"@id":"AddLink"}
 {"/rva":211424,"/size":0,"/vaddr":6442662368,"@id":"CheckProcessForClipboardAccess"}
 {"/rva":194928,"/size":64,"/vaddr":6442645872,"@id":"CreateDesktopA"}
 {"/rva":363200,"/size":128,"/vaddr":6442814144,"@id":"DdeImpersonateClient"}

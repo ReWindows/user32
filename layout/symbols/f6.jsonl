@@ -20,4 +20,4 @@
 {"/rva":650688,"/size":0,"/vaddr":6443101632,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
 {"/rva":568192,"/size":0,"/vaddr":6443019136,"@id":"__imp_RtlFindActivationContextSectionString"}
 {"/rva":216064,"/size":0,"/vaddr":6442667008,"@id":"dummyImmActivateLayout"}
-{"/rva":486688,"/size":44,"/vaddr":6442937632,"@id":"mndtRelease"}
+{"/rva":486704,"/size":44,"/vaddr":6442937648,"@id":"mndtRelease"}

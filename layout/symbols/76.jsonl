@@ -1,5 +1,5 @@
 {"/rva":190356,"/size":412,"/vaddr":6442641300,"@id":"BuildUserDefinedReasonArray"}
-{"/rva":443252,"/size":60,"/vaddr":6442894196,"@id":"GetLpszItem"}
+{"/rva":443408,"/size":64,"/vaddr":6442894352,"@id":"GetLpszItem"}
 {"/rva":433432,"/size":168,"/vaddr":6442884376,"@id":"MLGetLine"}
 {"/rva":203680,"/size":0,"/vaddr":6442654624,"@id":"NtGdiAddRemoteFontToDC"}
 {"/rva":200656,"/size":0,"/vaddr":6442651600,"@id":"NtGdiCreatePaletteInternal"}
