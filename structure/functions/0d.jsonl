@@ -1,9 +1,2 @@
-{"@id":"?CliGetPreloadKeyboardLayouts@@YAXPEAUtagFE_KEYBOARDS@@@Z","symbol_ids":["?CliGetPreloadKeyboardLayouts@@YAXPEAUtagFE_KEYBOARDS@@@Z"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_MoveCLIENTINFORWIntoTEB@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_MoveCLIENTINFORWIntoTEB@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
-{"@id":"?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z","symbol_ids":["?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z"]}
-{"@id":"?VerifyScrollBarCode@@YA_NHQEBD@Z","symbol_ids":["?VerifyScrollBarCode@@YA_NHQEBD@Z"]}
-{"@id":"?_GetChildControl@@YAPEAUtagWND@@PEAU1@0@Z","symbol_ids":["?_GetChildControl@@YAPEAUtagWND@@PEAU1@0@Z"]}
-{"@id":"?xxxLBButtonUp@@YAXPEAUtagLBIV@@I@Z","symbol_ids":["?xxxLBButtonUp@@YAXPEAUtagLBIV@@I@Z"]}
-{"@id":"DrawFocusRect","symbol_ids":["DrawFocusRect"]}
-{"@id":"GetLogicalDpiFromMonitor","symbol_ids":["GetLogicalDpiFromMonitor"]}
-{"@id":"IsServerSideWindow","symbol_ids":["IsServerSideWindow"]}
+{"@id":"DrawFocusRect","symbol_ids":["DrawFocusRect","DrawFocusRect_Forwarder"]}
+{"@id":"__imp_load_VkKeyScanW","symbol_ids":["__imp_load_VkKeyScanW"]}
