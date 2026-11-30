@@ -1,9 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":471488,"/size":16,"@id":"#ordinal2650"}
-{"/cfg_edges":[],"/instructions":[],"/rva":617920,"/size":16,"@id":"?<lambda_invoker_cdecl>@<lambda_0374aa0a5d1201b2358c6bce99369c58>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":568992,"/size":48,"@id":"??0tagMNIDROPTARGET@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":567216,"/size":384,"@id":"?ScrollMDIChildren@@YAXPEAUHWND__@@HIH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369312,"/size":424,"@id":"BuildReasonArray"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346768,"/size":80,"@id":"CharToOemBuffA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62976,"/size":880,"@id":"GetClientRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297296,"/size":416,"@id":"IsZoomed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569872,"/size":80,"@id":"__ClientLoadOLE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38208,"/size":272,"@id":"CharToOemBuffA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168352,"/size":272,"@id":"GetClientRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178544,"/size":256,"@id":"IsZoomed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28745,"/size":139,"@id":"__imp_load_GetClassInfoExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17575,"/size":18,"@id":"__imp_load_GetMenuBarInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25865,"/size":18,"@id":"__imp_load_PhysicalToLogicalPointForPerMonitorDPI"}

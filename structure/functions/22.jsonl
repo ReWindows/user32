@@ -1,10 +1,7 @@
-{"@id":"#ordinal2524","symbol_ids":["#ordinal2524","InternalEnumWindows"]}
-{"@id":"?GetWindowData@@YA_KPEAUtagWND@@HH@Z","symbol_ids":["?GetWindowData@@YA_KPEAUtagWND@@HH@Z"]}
-{"@id":"?MDIClientWndProcA@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?MDIClientWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"]}
-{"@id":"?MLPaint@@YAXPEAUtagED@@PEAUHDC__@@PEAUtagRECT@@@Z","symbol_ids":["?MLPaint@@YAXPEAUtagED@@PEAUHDC__@@PEAUtagRECT@@@Z","MLPaint"]}
-{"@id":"?SLGetClipRect@@YAXPEAUtagED@@PEAUHDC__@@KHPEAUtagRECT@@@Z","symbol_ids":["?SLGetClipRect@@YAXPEAUtagED@@PEAUHDC__@@KHPEAUtagRECT@@@Z"]}
-{"@id":"CreateDialogIndirectParamAorW","symbol_ids":["CreateDialogIndirectParamAorW"]}
-{"@id":"InitializeUnicodeString","symbol_ids":["InitializeUnicodeString"]}
-{"@id":"IsChild","symbol_ids":["IsChild"]}
-{"@id":"RecordShutdownReason","symbol_ids":["RecordShutdownReason"]}
-{"@id":"wvsprintfW","symbol_ids":["wvsprintfW"]}
+{"@id":"IsChild","symbol_ids":["IsChild","IsChild_Forwarder"]}
+{"@id":"RIMGetDevicePreparsedDataLockfree","symbol_ids":["RIMGetDevicePreparsedDataLockfree","RIMGetDevicePreparsedDataLockfree_Forwarder"]}
+{"@id":"RecordShutdownReason","symbol_ids":["RecordShutdownReason","RecordShutdownReason_Forwarder"]}
+{"@id":"__imp_load_GetCapture","symbol_ids":["__imp_load_GetCapture"]}
+{"@id":"__imp_load_GetClassInfoW","symbol_ids":["__imp_load_GetClassInfoW"]}
+{"@id":"__imp_load_GetPointerDevice","symbol_ids":["__imp_load_GetPointerDevice"]}
+{"@id":"__imp_load_SetCaretBlinkTime","symbol_ids":["__imp_load_SetCaretBlinkTime"]}

@@ -1,6 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":401008,"/size":237,"@id":"?DDEMLClientWndProc@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326692,"/size":436,"@id":"?GetTooltipSizeAndPoint@@YA_NPEAUHFONT__@@PEBGPEAUtagSIZE@@PEAUtagPOINT@@PEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":402608,"/size":112,"@id":"?wil_details_GetKernelBaseProcAddress@@YAP6A_JXZPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":645188,"/size":21,"@id":"GetSubMenu$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":419200,"/size":20,"@id":"IsCharLowerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":600500,"/size":116,"@id":"WPP_SF_qlDD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183408,"/size":256,"@id":"SetActiveWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27390,"/size":18,"@id":"__imp_load_IsChildWindowDpiMessageEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27979,"/size":18,"@id":"__imp_load_ShowWindowAsync"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23141,"/size":18,"@id":"__imp_load_UnhookWinEvent"}

@@ -1,14 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":470896,"/size":16,"@id":"#ordinal2606"}
-{"/cfg_edges":[],"/instructions":[],"/rva":531520,"/size":284,"@id":"??$ReportFailure_Return@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357576,"/size":328,"@id":"?InitializeNtdllUserPfn@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47344,"/size":1564,"@id":"?LoadBmp@@YAPEAUHBITMAP__@@PEAUHINSTANCE__@@PEBGHHI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38316,"/size":84,"@id":"?xxxLBInvalidateRect@@YAHPEAUtagLBIV@@PEAUtagRECT@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504680,"/size":132,"@id":"CallWin32uFunction<int __cdecl(tagINPUT_MESSAGE_DATA *),&`GetLatestInputMessageData'::`2'::exportName,tagINPUT_MESSAGE_DATA *>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":645467,"/size":21,"@id":"CreateIconFromResourceEx$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471216,"/size":16,"@id":"GetClipCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471344,"/size":16,"@id":"GetDCompositionHwndBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":643408,"/size":21,"@id":"GetTopWindow$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472224,"/size":16,"@id":"GetWindowFeedbackSetting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":645806,"/size":21,"@id":"RtlGetExpWinVer$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335344,"/size":96,"@id":"__fnINOUTLPSIZE"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485580,"/size":96,"@id":"wil_RtlStagingConfig_RecordFeatureUsage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207152,"/size":256,"@id":"GetClipCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60384,"/size":288,"@id":"RedrawWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67968,"/size":272,"@id":"SetPhysicalCursorPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26886,"/size":18,"@id":"__imp_load_DefMDIChildProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10445,"/size":18,"@id":"__imp_load_DestroyIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31072,"/size":20,"@id":"__imp_load_ShowCursor"}

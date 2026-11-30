@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":471888,"/size":16,"@id":"#ordinal2653"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507256,"/size":308,"@id":"?ECResultStrHandler@@YAHPEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78624,"/size":64,"@id":"?_BeginIfHookedUserApiHook@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562288,"/size":96,"@id":"DlgDirListW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194032,"/size":5536,"@id":"DrawTextExWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371520,"/size":80,"@id":"GetPointerTouchInfoHistory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46256,"/size":288,"@id":"DlgDirListW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34133,"/size":19,"@id":"__imp_load_EvaluateProximityToPolygon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12644,"/size":18,"@id":"__imp_load_GetLastInputInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20787,"/size":18,"@id":"__imp_load_GetPointerIdForPromotion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18437,"/size":18,"@id":"__imp_load_SetDoubleClickTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18455,"/size":18,"@id":"__imp_load_TrackMouseEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20257,"/size":139,"@id":"__imp_load_UnlockWindowStation"}

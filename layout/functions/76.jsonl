@@ -1,6 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":467752,"/size":72,"@id":"?GetCharABCWidthsAorW@@YAXPEAUtagED@@PEAUHDC__@@IIPEAU_ABC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5028,"/size":1372,"@id":"?MLInsertText@@YAKPEAUtagED@@PEADKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474496,"/size":16,"@id":"NtUserSetGestureConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475600,"/size":16,"@id":"NtUserWindowFromPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503920,"/size":208,"@id":"SetDlgItemInt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333552,"/size":92,"@id":"__fnGETTEXTLENGTHS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54400,"/size":288,"@id":"SetDlgItemInt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17413,"/size":18,"@id":"__imp_load_ChangeClipboardChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17431,"/size":18,"@id":"__imp_load_GetScrollRange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12199,"/size":18,"@id":"__imp_load_MapVirtualKeyA"}
