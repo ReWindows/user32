@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":427980,"/size":68,"@id":"?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557504,"/size":124,"@id":"?InitWinpropManagerInSecondPhase@UserWindowPropMangerClassA@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547840,"/size":124,"@id":"?InitWinpropManagerInSecondPhase@UserWindowPropMangerClassA@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16644,"/size":156,"@id":"?LoadIcons@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316124,"/size":292,"@id":"?xxxCBCommandHandler@@YAJPEAUtagCBox@@KPEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309984,"/size":144,"@id":"CloseTouchInputHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548944,"/size":16,"@id":"FindWindowExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211120,"/size":32,"@id":"LockSetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312348,"/size":292,"@id":"?xxxCBCommandHandler@@YAJPEAUtagCBox@@KPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306208,"/size":144,"@id":"CloseTouchInputHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539280,"/size":16,"@id":"FindWindowExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210272,"/size":32,"@id":"LockSetForegroundWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36432,"/size":256,"@id":"SubtractRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579808,"/size":144,"@id":"__fnINLPUAHDRAWMENUITEM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570144,"/size":144,"@id":"__fnINLPUAHDRAWMENUITEM"}
