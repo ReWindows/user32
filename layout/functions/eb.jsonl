@@ -1,2 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":55632,"/size":304,"@id":"ToUnicodeEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137142,"/size":18,"@id":"__imp_load_CheckDlgButton"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183424,"/size":16,"@id":"?DefaultPostDispatchProc@@YAX_JPEBUtagMSG@@1PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423584,"/size":332,"@id":"?FreeDDEData@@YAXPEAXHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314988,"/size":36,"@id":"?GestureIDFromWParam@@YAK_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446924,"/size":624,"@id":"?xxxLbDir@@YAHPEAUtagLBIV@@IPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357808,"/size":48,"@id":"GetDialogControlDpiChangeBehavior"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212960,"/size":16,"@id":"NtUserUnregisterUserApiHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474000,"/size":80,"@id":"OemToCharBuffW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168768,"/size":80,"@id":"ToUnicodeEx"}

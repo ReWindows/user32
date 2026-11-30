@@ -1,3 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":99120,"/size":240,"@id":"#ordinal2616"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14336,"/size":224,"@id":"BeginDeferWindowPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134978,"/size":18,"@id":"__imp_load_SendMessageTimeoutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208368,"/size":16,"@id":"#ordinal2616"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428256,"/size":160,"@id":"?ComboListBoxWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367904,"/size":196,"@id":"?GetNegABCwidthInfo@@YAHPEAUtagED@@PEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353284,"/size":60,"@id":"?ProcessTerminateMsg@@YAXPEAUtagCONV_INFO@@PEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383364,"/size":44,"@id":"?ULongSub@@YAJKKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171152,"/size":48,"@id":"BeginDeferWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336752,"/size":128,"@id":"DlgDirSelectComboBoxExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517472,"/size":64,"@id":"FlashWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478592,"/size":16,"@id":"MITCoreMsgKSend"}

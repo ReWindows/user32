@@ -1,4 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":127896,"/size":1752,"@id":"?wvsprintfA_worker@@YAHPEADPEBD0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143004,"/size":84,"@id":"IsAddClipboardFormatListenerPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59792,"/size":256,"@id":"LoadAcceleratorsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133700,"/size":18,"@id":"__imp_load_RegisterWindowMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209776,"/size":16,"@id":"#ordinal2589"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210864,"/size":16,"@id":"#ordinal2593"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208768,"/size":16,"@id":"#ordinal2644"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369796,"/size":76,"@id":"?ECClearText@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363032,"/size":112,"@id":"?ECInitInsert@@YAXPEAUtagED@@PEAUHKL__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79208,"/size":136,"@id":"?SendMessageToUI@@YA_JPEAUtagIMEUI@@I_K_JH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517200,"/size":112,"@id":"CreateWindowStationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163056,"/size":128,"@id":"InitializeLpkHooks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165040,"/size":56,"@id":"LoadAcceleratorsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522032,"/size":112,"@id":"__ClientCallLocalMouseHooks"}

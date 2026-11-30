@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":65776,"/size":490,"@id":"?InitProcessGdiScaling@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173804,"/size":164,"@id":"?MakeInstSpecificAtom@@YAGGPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427216,"/size":176,"@id":"?ParseInstSpecificAtom@@YAPEAUHWND__@@GPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533184,"/size":192,"@id":"?fnHkINLPCWPRETSTRUCTA@@YA_JPEAUtagWND@@I_K_J1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212064,"/size":16,"@id":"NtUserSetDesktopColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212896,"/size":16,"@id":"NtUserUnhookWinEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535239,"/size":21,"@id":"RegisterDeviceNotificationA$filt$0"}

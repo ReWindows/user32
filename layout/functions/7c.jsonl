@@ -1,4 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":146911,"/size":18,"@id":"__imp_load_IsShellManagedWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151165,"/size":18,"@id":"__imp_load_LoadCursorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143340,"/size":18,"@id":"__imp_load_UnregisterDeviceNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132224,"/size":36,"@id":"__security_check_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314308,"/size":324,"@id":"?CopyGestureInfoHandle@@YAHPEAUHGESTUREINFO__@@PEAPEAU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372544,"/size":108,"@id":"?ECGetEditDC@@YAPEAUHDC__@@PEAUtagED@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72476,"/size":233,"@id":"?GetUserWindowProp@UserWindowPropMangerClassW@@SAPEAXPEAUtagWND@@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506760,"/size":180,"@id":"?IMEIndicatorGetMenuIDData@@YAHPEAIPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104296,"/size":72,"@id":"?ImeIsUsableContext@@YAHPEAUHWND__@@PEAUHIMC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165096,"/size":424,"@id":"?LoadAcc@@YAPEAXPEAUHINSTANCE__@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214524,"/size":44,"@id":"?Pel4Checked@@YAEPEAEI0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484448,"/size":80,"@id":"?SpontaneousClientMessage@@YAHPEAUtagCL_CONV_INFO@@I_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100136,"/size":312,"@id":"MNLookUpItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211648,"/size":16,"@id":"NtUserRegisterTouchHitTestingWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197600,"/size":64,"@id":"SendNotifyMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321408,"/size":32,"@id":"UnregisterPointerInputTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207472,"/size":36,"@id":"__security_check_cookie"}
