@@ -1,6 +1,6 @@
 {"/rva":645408,"/size":0,"/vaddr":6443096352,"@id":"??_C@_0BB@IEDKBENO@ImmConfigureIMEW@"}
-{"/rva":661256,"/size":0,"/vaddr":6443112200,"@id":"??_C@_0BL@JCIJNLFN@RtlNtStatusToDosErrorNoTeb@"}
-{"/rva":664456,"/size":0,"/vaddr":6443115400,"@id":"??_C@_19LJDFFCJJ@?$AA?$CF?$AAs?$AA?$CF?$AAs@"}
+{"/rva":661240,"/size":0,"/vaddr":6443112184,"@id":"??_C@_0BL@JCIJNLFN@RtlNtStatusToDosErrorNoTeb@"}
+{"/rva":664392,"/size":0,"/vaddr":6443115336,"@id":"??_C@_19LJDFFCJJ@?$AA?$CF?$AAs?$AA?$CF?$AAs@"}
 {"/rva":609788,"/size":200,"/vaddr":6443060732,"@id":"?DrawDiagonal@@YAHPEAUHDC__@@PEAUtagRECT@@PEAUHBRUSH__@@2I@Z"}
 {"/rva":309160,"/size":88,"/vaddr":6442760104,"@id":"?GetLocalCollection@CLocalHookManager@@CAPEAUtagLOCALHOOKCOLLECTION@@XZ"}
 {"/rva":130896,"/size":0,"/vaddr":6442581840,"@id":"?ListBoxWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}

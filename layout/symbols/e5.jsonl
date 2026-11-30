@@ -1,9 +1,9 @@
 {"/rva":650408,"/size":0,"/vaddr":6443101352,"@id":"??_C@_0BD@DIGNIDFK@DDEMLUnicodeClient@"}
-{"/rva":649656,"/size":0,"/vaddr":6443100600,"@id":"??_C@_0N@HDJPOELP@FNID_LISTBOX@"}
+{"/rva":649688,"/size":0,"/vaddr":6443100632,"@id":"??_C@_0N@HDJPOELP@FNID_LISTBOX@"}
 {"/rva":608468,"/size":140,"/vaddr":6443059412,"@id":"?RemoveOverlaps@@YAXPEAUtagRECT@@I@Z"}
 {"/rva":596892,"/size":260,"/vaddr":6443047836,"@id":"?RtlCaptureLargeAnsiString@@YAHPEAU_LARGE_IN_STRING@@PEBDH@Z"}
-{"/rva":775036,"/size":0,"/vaddr":6443225980,"@id":"?s_hrErrorLast@?1??RecordFailFast@details@wil@@YAHJ@Z@4JC"}
-{"/rva":777968,"/size":0,"/vaddr":6443228912,"@id":"?s_instance@UserWindowPropMangerClassW@@0PEAV1@EA"}
+{"/rva":775044,"/size":0,"/vaddr":6443225988,"@id":"?s_hrErrorLast@?1??RecordFailFast@details@wil@@YAHJ@Z@4JC"}
+{"/rva":777952,"/size":0,"/vaddr":6443228896,"@id":"?s_instance@UserWindowPropMangerClassW@@0PEAV1@EA"}
 {"/rva":297956,"/size":280,"/vaddr":6442748900,"@id":"?xxxBNInitDC@@YAPEAUHBRUSH__@@PEAUtagBUTN@@PEAUHDC__@@@Z"}
 {"/rva":119584,"/size":112,"/vaddr":6442570528,"@id":"AdjustWindowRectEx"}
 {"/rva":543264,"/size":5264,"/vaddr":6442994208,"@id":"AnimateWindow"}
@@ -11,8 +11,8 @@
 {"/rva":197768,"/size":84,"/vaddr":6442648712,"@id":"IsQueryWin32SubsystemHostPresent"}
 {"/rva":191440,"/size":16,"/vaddr":6442642384,"@id":"RemoveInjectionDevice"}
 {"/rva":585552,"/size":144,"/vaddr":6443036496,"@id":"ToUnicodeExNonDestructive"}
-{"/rva":727652,"/size":0,"/vaddr":6443178596,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-2"}
-{"/rva":727692,"/size":0,"/vaddr":6443178636,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-3"}
+{"/rva":727636,"/size":0,"/vaddr":6443178580,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-2"}
+{"/rva":727676,"/size":0,"/vaddr":6443178620,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-3"}
 {"/rva":165040,"/size":112,"/vaddr":6442615984,"@id":"__fnINOUTLPPOINT5"}
 {"/rva":632576,"/size":0,"/vaddr":6443083520,"@id":"__imp_NtUserSetKeyboardState"}
 {"/rva":631576,"/size":0,"/vaddr":6443082520,"@id":"__imp_NtUserSetWindowContextHelpId"}

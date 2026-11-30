@@ -1,5 +1,5 @@
 {"/rva":566416,"/size":48,"/vaddr":6443017360,"@id":"??0HashTableIter@?$HashTable@PEAX@@AEAA@PEAU_RTL_DYNAMIC_HASH_TABLE_ENTRY@@@Z"}
-{"/rva":662936,"/size":0,"/vaddr":6443113880,"@id":"??_C@_0BG@ENBOCIEO@AvSetMmThreadPriority@"}
+{"/rva":662920,"/size":0,"/vaddr":6443113864,"@id":"??_C@_0BG@ENBOCIEO@AvSetMmThreadPriority@"}
 {"/rva":645792,"/size":0,"/vaddr":6443096736,"@id":"??_C@_0BG@NLBNDLKE@ImmSetCandidateWindow@"}
 {"/rva":174216,"/size":216,"/vaddr":6442625160,"@id":"?CommonCreateDesktop@@YAPEAUHDESK__@@PEAU_UNICODE_STRING@@0PEAU_devicemodeW@@KKPEAU_SECURITY_ATTRIBUTES@@K@Z"}
 {"/rva":611844,"/size":300,"/vaddr":6443062788,"@id":"?FlipUserTextOutW@@YAHPEAUHDC__@@HHPEBGH@Z"}
@@ -18,8 +18,8 @@
 {"/rva":180256,"/size":32,"/vaddr":6442631200,"@id":"SetForegroundWindow"}
 {"/rva":190596,"/size":32,"/vaddr":6442641540,"@id":"_DllMainCRTStartupForGS2"}
 {"/rva":161312,"/size":112,"/vaddr":6442612256,"@id":"__ClientCallWinEventProc"}
-{"/rva":727192,"/size":0,"/vaddr":6443178136,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":728052,"/size":0,"/vaddr":6443178996,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":727176,"/size":0,"/vaddr":6443178120,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":728036,"/size":0,"/vaddr":6443178980,"@id":"__NULL_IMPORT_DESCRIPTOR"}
 {"/rva":627496,"/size":0,"/vaddr":6443078440,"@id":"__imp_GetModuleFileNameA"}
 {"/rva":630944,"/size":0,"/vaddr":6443081888,"@id":"__imp_NtUserCreateSystemThreads"}
 {"/rva":634448,"/size":0,"/vaddr":6443085392,"@id":"__imp_NtUserEnableMouseInPointerForWindow"}

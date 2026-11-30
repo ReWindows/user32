@@ -1,8 +1,8 @@
-{"/rva":649672,"/size":0,"/vaddr":6443100616,"@id":"??_C@_09MHDGDMDJ@FNID_EDIT@"}
+{"/rva":649640,"/size":0,"/vaddr":6443100584,"@id":"??_C@_09MHDGDMDJ@FNID_EDIT@"}
 {"/rva":495872,"/size":156,"/vaddr":6442946816,"@id":"?Drop@tagMNIDROPTARGET@@UEAAJPEAUIDataObject@@KU_POINTL@@PEAK@Z"}
 {"/rva":31440,"/size":96,"/vaddr":6442482384,"@id":"?RealAdjustWindowRectEx@@YAHPEAUtagRECT@@KHK@Z"}
 {"/rva":777384,"/size":0,"/vaddr":6443228328,"@id":"?g_wil_details_kernelbaseModuleHandle@@3PEAUHINSTANCE__@@EA"}
-{"/rva":777808,"/size":0,"/vaddr":6443228752,"@id":"?s_pfnRtlNtStatusToDosErrorNoTeb@?1??RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z@4P6AKJ@_EEA"}
+{"/rva":777792,"/size":0,"/vaddr":6443228736,"@id":"?s_pfnRtlNtStatusToDosErrorNoTeb@?1??RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z@4P6AKJ@_EEA"}
 {"/rva":133832,"/size":0,"/vaddr":6442584776,"@id":"?xxxLBoxCtlHScroll@@YAXPEAUtagLBIV@@HH@Z"}
 {"/rva":429232,"/size":32,"/vaddr":6442880176,"@id":"DdeCmpStringHandles"}
 {"/rva":304656,"/size":32,"/vaddr":6442755600,"@id":"EnumPropsA"}

@@ -4,7 +4,7 @@
 {"/rva":513472,"/size":176,"/vaddr":6442964416,"@id":"?PowerSuspendResumeCallback@@YAKPEAXK0@Z"}
 {"/rva":508012,"/size":204,"/vaddr":6442958956,"@id":"?StartTaskModalDialog@@YAXPEAUHWND__@@@Z"}
 {"/rva":108000,"/size":0,"/vaddr":6442558944,"@id":"?ValidateHwnd@@YAPEAUtagWND@@PEAUHWND__@@@Z"}
-{"/rva":775052,"/size":0,"/vaddr":6443225996,"@id":"?bImmInitializing@@3HA"}
+{"/rva":775060,"/size":0,"/vaddr":6443226004,"@id":"?bImmInitializing@@3HA"}
 {"/rva":326096,"/size":1511,"/vaddr":6442777040,"@id":"?xxxCBInternalUpdateEditWindow@@YAXPEAUtagCBox@@PEAUHDC__@@@Z"}
 {"/rva":177616,"/size":32,"/vaddr":6442628560,"@id":"GetMessageTime"}
 {"/rva":222720,"/size":64,"/vaddr":6442673664,"@id":"GetPointerFrameInfoHistory"}

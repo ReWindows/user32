@@ -4,9 +4,9 @@
 {"/rva":562684,"/size":236,"/vaddr":6443013628,"@id":"?GetSystemModulePath@@YAIKPEAGKPEBG@Z"}
 {"/rva":416940,"/size":156,"/vaddr":6442867884,"@id":"?MLLineLength@@YAKPEAUtagED@@K@Z"}
 {"/rva":69136,"/size":56,"/vaddr":6442520080,"@id":"?ReadFilePtr@@YAHPEAU_FILEINFO@@PEAPEAXK@Z"}
-{"/rva":774960,"/size":0,"/vaddr":6443225904,"@id":"?gfDpiAwarenessInitialized@@3HA"}
-{"/rva":774984,"/size":0,"/vaddr":6443225928,"@id":"?pciiList@@3PEAUtagCL_INSTANCE_INFO@@EA"}
-{"/rva":694880,"/size":0,"/vaddr":6443145824,"@id":"Feature_NI_EssentialsBundle_A__private_descriptor"}
+{"/rva":774968,"/size":0,"/vaddr":6443225912,"@id":"?gfDpiAwarenessInitialized@@3HA"}
+{"/rva":774992,"/size":0,"/vaddr":6443225936,"@id":"?pciiList@@3PEAUtagCL_INSTANCE_INFO@@EA"}
+{"/rva":694864,"/size":0,"/vaddr":6443145808,"@id":"Feature_NI_EssentialsBundle_A__private_descriptor"}
 {"/rva":560976,"/size":0,"/vaddr":6443011920,"@id":"RealGetWindowClass"}
 {"/rva":142624,"/size":128,"/vaddr":6442593568,"@id":"RtlWCSMessageWParamCharToMB"}
 {"/procedure_size":520,"/rva":30064,"/size":520,"/vaddr":6442481008,"@id":"SendRegisterMessageToClass"}

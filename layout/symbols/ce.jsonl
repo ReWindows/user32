@@ -3,9 +3,9 @@
 {"/rva":347096,"/size":328,"/vaddr":6442798040,"@id":"?ProcessSyncDDEMessage@@YAHPEAUtagCONV_INFO@@I_J@Z"}
 {"/rva":446704,"/size":96,"/vaddr":6442897648,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
 {"/rva":64240,"/size":0,"/vaddr":6442515184,"@id":"?VerNtUserCreateWindowEx@@YAPEAUHWND__@@KPEAU_LARGE_STRING@@0KHHHHPEAU1@PEAUHMENU__@@PEAX3W4ZBID@@KK@Z"}
-{"/rva":777904,"/size":0,"/vaddr":6443228848,"@id":"?g_pMirrorLoadedNotifyA@@3P6AXPEBG@ZEA"}
+{"/rva":777888,"/size":0,"/vaddr":6443228832,"@id":"?g_pMirrorLoadedNotifyA@@3P6AXPEBG@ZEA"}
 {"/rva":774888,"/size":0,"/vaddr":6443225832,"@id":"?gdwRegisteredClassesMask@@3KA"}
-{"/rva":777712,"/size":0,"/vaddr":6443228656,"@id":"?s_fModuleValid@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4_NC"}
+{"/rva":777704,"/size":0,"/vaddr":6443228648,"@id":"?s_fModuleValid@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4_NC"}
 {"/rva":454136,"/size":180,"/vaddr":6442905080,"@id":"?xxxLBInitStorage@@YAJPEAUtagLBIV@@HHH@Z"}
 {"/rva":466732,"/size":56,"/vaddr":6442917676,"@id":"?xxxNotifyOwner@@YAXPEAUtagLBIV@@H@Z"}
 {"/rva":191136,"/size":0,"/vaddr":6442642080,"@id":"CloseDesktop"}

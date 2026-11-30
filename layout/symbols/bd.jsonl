@@ -1,5 +1,5 @@
 {"/procedure_size":122,"/rva":566184,"/size":122,"/vaddr":6443017128,"@id":"<lambda_9043e73a5c93de4afc6ba695ae3fa9a2>::operator()<HashTable<void *>,unsigned __int64 &>"}
-{"/rva":661540,"/size":0,"/vaddr":6443112484,"@id":"??_C@_05OILEHMGB@LogHr@"}
+{"/rva":661524,"/size":0,"/vaddr":6443112468,"@id":"??_C@_05OILEHMGB@LogHr@"}
 {"/rva":646056,"/size":0,"/vaddr":6443097000,"@id":"??_C@_0BJ@ONKIJFKB@ImmSetCompositionStringW@"}
 {"/rva":648768,"/size":0,"/vaddr":6443099712,"@id":"??_C@_1DE@MIOCIBNF@?$AAf?$AAo?$AAr?$AAc?$AAe?$AAF?$AAo?$AAc?$AAu?$AAs?$AAB?$AAa?$AAs?$AAe?$AAd@"}
 {"/rva":319312,"/size":176,"/vaddr":6442770256,"@id":"?ComboBoxWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
@@ -17,7 +17,7 @@
 {"/rva":161872,"/size":80,"/vaddr":6442612816,"@id":"RegisterWindowMessageW"}
 {"/rva":144880,"/size":352,"/vaddr":6442595824,"@id":"SystemParametersInfoW"}
 {"/rva":103192,"/size":104,"/vaddr":6442554136,"@id":"_GetClientRect"}
-{"/rva":727492,"/size":0,"/vaddr":6443178436,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
+{"/rva":727476,"/size":0,"/vaddr":6443178420,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
 {"/rva":626184,"/size":0,"/vaddr":6443077128,"@id":"__imp_GetDCOrgEx"}
 {"/rva":623472,"/size":0,"/vaddr":6443074416,"@id":"apfnDispatch"}
-{"/rva":695600,"/size":0,"/vaddr":6443146544,"@id":"wtdccm_NULL_THUNK_DATA_DLN"}
+{"/rva":695584,"/size":0,"/vaddr":6443146528,"@id":"wtdccm_NULL_THUNK_DATA_DLN"}

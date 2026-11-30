@@ -4,7 +4,7 @@
 {"/rva":183472,"/size":0,"/vaddr":6442634416,"@id":"?GetHookType@?$CBaseLocalHook@$03@@UEBAIXZ"}
 {"/rva":49732,"/size":0,"/vaddr":6442500676,"@id":"?InitializeNtdllUserPfn@@YAHXZ"}
 {"/rva":75068,"/size":0,"/vaddr":6442526012,"@id":"?LoadBmp@@YAPEAUHBITMAP__@@PEAUHINSTANCE__@@PEBGHHI@Z"}
-{"/rva":774944,"/size":0,"/vaddr":6443225888,"@id":"?gPackedProcessDpiInfo@@3KA"}
+{"/rva":774952,"/size":0,"/vaddr":6443225896,"@id":"?gPackedProcessDpiInfo@@3KA"}
 {"/rva":132912,"/size":0,"/vaddr":6442583856,"@id":"?xxxLBInvalidateRect@@YAHPEAUtagLBIV@@PEAUtagRECT@@H@Z"}
 {"/procedure_size":21,"/rva":211561,"/size":21,"/vaddr":6442662505,"@id":"CreateIconFromResourceEx$filt$0"}
 {"/rva":192064,"/size":0,"/vaddr":6442643008,"@id":"GetClipCursor"}

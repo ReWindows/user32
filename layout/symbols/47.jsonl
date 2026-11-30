@@ -5,7 +5,7 @@
 {"/rva":130736,"/size":160,"/vaddr":6442581680,"@id":"?ListBoxWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/rva":356772,"/size":280,"/vaddr":6442807716,"@id":"?PaintRect@@YAHPEAUHWND__@@0PEAUHDC__@@PEAUHBRUSH__@@PEAUtagRECT@@@Z"}
 {"/rva":135648,"/size":0,"/vaddr":6442586592,"@id":"?StaticWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
-{"/rva":775096,"/size":0,"/vaddr":6443226040,"@id":"Feature_BackportGetActiveWindowInUserMode__private_featureState"}
+{"/rva":775104,"/size":0,"/vaddr":6443226048,"@id":"Feature_BackportGetActiveWindowInUserMode__private_featureState"}
 {"/procedure_size":510,"/rva":50024,"/size":510,"/vaddr":6442500968,"@id":"InitProcessGdiScaling"}
 {"/rva":194080,"/size":0,"/vaddr":6442645024,"@id":"NtUserPrintWindow"}
 {"/rva":196128,"/size":16,"/vaddr":6442647072,"@id":"NtUserSlicerControl"}

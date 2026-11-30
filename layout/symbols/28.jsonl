@@ -1,4 +1,4 @@
-{"/rva":664144,"/size":0,"/vaddr":6443115088,"@id":"??_C@_1O@KDKHOMIO@?$AA?$CF?$AA8?$AA?4?$AA8?$AAl?$AAx@"}
+{"/rva":664128,"/size":0,"/vaddr":6443115072,"@id":"??_C@_1O@KDKHOMIO@?$AA?$CF?$AA8?$AA?4?$AA8?$AAl?$AAx@"}
 {"/rva":150376,"/size":0,"/vaddr":6442601320,"@id":"?AddEllipsisAndDrawLine@@YAHPEAUHDC__@@HPEAGHKPEAUDRAWTEXTDATA@@H@Z"}
 {"/rva":364432,"/size":720,"/vaddr":6442815376,"@id":"?EcImeRequestHandler@@YA_JPEAUtagED@@_K_J@Z"}
 {"/rva":300816,"/size":156,"/vaddr":6442751760,"@id":"?EnableEnumProc@@YAHPEAUHWND__@@PEAUtagENABLE_ENUM_STRUCT@@@Z"}
@@ -6,7 +6,7 @@
 {"/rva":40360,"/size":0,"/vaddr":6442491304,"@id":"?GetCurrentThreadCompositedDpiContext@@YAKXZ"}
 {"/rva":421440,"/size":128,"/vaddr":6442872384,"@id":"?PciiFromHandle@@YAPEAUtagCL_INSTANCE_INFO@@PEAX@Z"}
 {"/rva":776688,"/size":0,"/vaddr":6443227632,"@id":"?StaticLookaside@@3U_LOOKASIDE@@A"}
-{"/rva":777824,"/size":0,"/vaddr":6443228768,"@id":"?s_hrErrorLast@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
+{"/rva":777808,"/size":0,"/vaddr":6443228752,"@id":"?s_hrErrorLast@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
 {"/rva":300408,"/size":76,"/vaddr":6442751352,"@id":"?xxxButtonNotifyParent@@YAXPEAUtagWND@@I@Z"}
 {"/procedure_size":570,"/rva":65080,"/size":570,"/vaddr":6442516024,"@id":"ClassNameToVersion"}
 {"/procedure_size":546,"/rva":168704,"/size":546,"/vaddr":6442619648,"@id":"InternalDdeInitialize"}

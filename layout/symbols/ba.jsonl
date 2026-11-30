@@ -4,7 +4,7 @@
 {"/rva":470292,"/size":172,"/vaddr":6442921236,"@id":"?LB_CreateLBLine@@YAXPEAU_WIN32_FIND_DATAW@@PEAG@Z"}
 {"/rva":177916,"/size":0,"/vaddr":6442628860,"@id":"?LoadICSLibrary@@YAPEAUHINSTANCE__@@XZ"}
 {"/rva":410084,"/size":420,"/vaddr":6442861028,"@id":"?SLIchToLeftXPos@@YAHPEAUtagED@@PEAUHDC__@@K@Z"}
-{"/rva":777704,"/size":0,"/vaddr":6443228648,"@id":"?lastThread@?1??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4IC"}
+{"/rva":777696,"/size":0,"/vaddr":6443228640,"@id":"?lastThread@?1??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4IC"}
 {"/rva":521248,"/size":128,"/vaddr":6442972192,"@id":"EnterReaderModeHelper"}
 {"/rva":192208,"/size":0,"/vaddr":6442643152,"@id":"GetDesktopID"}
 {"/rva":13520,"/size":32,"/vaddr":6442464464,"@id":"VkKeyScanExW"}

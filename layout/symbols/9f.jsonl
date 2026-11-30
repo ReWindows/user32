@@ -3,7 +3,7 @@
 {"/rva":158116,"/size":60,"/vaddr":6442609060,"@id":"?CommonLoadMenu@@YAPEAUHMENU__@@PEAUHINSTANCE__@@PEAX@Z"}
 {"/rva":410900,"/size":1228,"/vaddr":6442861844,"@id":"?SLKeyDown@@YAXPEAUtagED@@KH@Z"}
 {"/rva":507304,"/size":144,"/vaddr":6442958248,"@id":"?SendHelpMessage@@YAXPEAUHWND__@@HHPEAXKP6AXPEAUtagHELPINFO@@@Z@Z"}
-{"/rva":774904,"/size":0,"/vaddr":6443225848,"@id":"?cInstAllocated@@3IA"}
+{"/rva":774920,"/size":0,"/vaddr":6443225864,"@id":"?cInstAllocated@@3IA"}
 {"/rva":497504,"/size":2260,"/vaddr":6442948448,"@id":"DrawStateW"}
 {"/rva":562416,"/size":32,"/vaddr":6443013360,"@id":"IMPQueryIMEA"}
 {"/procedure_size":913,"/rva":114956,"/size":913,"/vaddr":6442565900,"@id":"ImeSetContextHandler"}

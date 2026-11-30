@@ -1,6 +1,6 @@
 {"/rva":578752,"/size":0,"/vaddr":6443029696,"@id":"#ordinal2640"}
 {"/rva":645984,"/size":0,"/vaddr":6443096928,"@id":"??_C@_0BI@OGENGOJK@CtfImmRestoreToolbarWnd@"}
-{"/rva":664120,"/size":0,"/vaddr":6443115064,"@id":"??_C@_1BG@HBJIMMNM@?$AAk?$AAb?$AAd?$AAj?$AAp?$AAn?$AA?4?$AAd?$AAl?$AAl@"}
+{"/rva":664080,"/size":0,"/vaddr":6443115024,"@id":"??_C@_1BG@HBJIMMNM@?$AAk?$AAb?$AAd?$AAj?$AAp?$AAn?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":308208,"/size":0,"/vaddr":6442759152,"@id":"??_ECGetMessageHook@@UEAAPEAXI@Z"}
 {"/rva":530288,"/size":240,"/vaddr":6442981232,"@id":"?ClStartUnadvise@@YAHPEAUtagXACT_INFO@@@Z"}
 {"/rva":479996,"/size":420,"/vaddr":6442930940,"@id":"?xxxInitActivateDlg@@YAXPEAUHWND__@@PEAUtagWND@@@Z"}

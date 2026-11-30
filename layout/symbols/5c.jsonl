@@ -3,7 +3,7 @@
 {"/rva":206172,"/size":276,"/vaddr":6442657116,"@id":"?GetTooltipString@@YAPEBGW4tagTOOLTIPID@@@Z"}
 {"/rva":474044,"/size":272,"/vaddr":6442924988,"@id":"?LBSetTabStops@@YAHPEAUtagLBIV@@IPEAH@Z"}
 {"/rva":387452,"/size":292,"/vaddr":6442838396,"@id":"?MLChangeSelection@@YAXPEAUtagED@@PEAUHDC__@@KK@Z"}
-{"/rva":775008,"/size":0,"/vaddr":6443225952,"@id":"?aHandleEntry@@3PEAUtagCHANDLEENTRY@@EA"}
+{"/rva":775016,"/size":0,"/vaddr":6443225960,"@id":"?aHandleEntry@@3PEAUtagCHANDLEENTRY@@EA"}
 {"/rva":777360,"/size":0,"/vaddr":6443228304,"@id":"?g_moduleFailureReportFlags@wil@@3W4WilFailureReportFlags@@A"}
 {"/rva":325640,"/size":92,"/vaddr":6442776584,"@id":"?xxxCBGetTextLengthHelper@@YAJPEAUtagCBox@@H@Z"}
 {"/rva":315248,"/size":48,"/vaddr":6442766192,"@id":"CreateIconFromResource"}

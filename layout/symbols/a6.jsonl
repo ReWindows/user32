@@ -3,7 +3,7 @@
 {"/rva":90960,"/size":0,"/vaddr":6442541904,"@id":"#ordinal2635"}
 {"/rva":357824,"/size":264,"/vaddr":6442808768,"@id":"?ECEnableDisableIME@@YAXPEAUtagED@@@Z"}
 {"/rva":776296,"/size":0,"/vaddr":6443227240,"@id":"?gdwEMIControl@@3KA"}
-{"/rva":777792,"/size":0,"/vaddr":6443228736,"@id":"?s_pfnFailureNotifyWatchers@?1??WilFailureNotifyWatchers@details@wil@@YAXIPEBUWilFailureReport@@PEAUWilFailureReportInformation@@@Z@4P6AXI01@_EEA"}
+{"/rva":777776,"/size":0,"/vaddr":6443228720,"@id":"?s_pfnFailureNotifyWatchers@?1??WilFailureNotifyWatchers@details@wil@@YAXIPEBUWilFailureReport@@PEAUWilFailureReportInformation@@@Z@4P6AXI01@_EEA"}
 {"/rva":356240,"/size":48,"/vaddr":6442807184,"@id":"GetDpiFromDpiAwarenessContext"}
 {"/rva":191376,"/size":16,"/vaddr":6442642320,"@id":"NtUserDeleteMenu"}
 {"/rva":192432,"/size":16,"/vaddr":6442643376,"@id":"NtUserGetInternalWindowPos"}
@@ -13,4 +13,4 @@
 {"/rva":631752,"/size":0,"/vaddr":6443082696,"@id":"__imp_NtUserGetPointerInfoList"}
 {"/rva":630512,"/size":0,"/vaddr":6443081456,"@id":"__imp_NtUserLW_LoadFonts"}
 {"/rva":184384,"/size":16,"/vaddr":6442635328,"@id":"dummyImmLockImeDpi"}
-{"/rva":696528,"/size":0,"/vaddr":6443147472,"@id":"MSIMG32_NULL_THUNK_DATA_DLB"}
+{"/rva":696512,"/size":0,"/vaddr":6443147456,"@id":"MSIMG32_NULL_THUNK_DATA_DLB"}

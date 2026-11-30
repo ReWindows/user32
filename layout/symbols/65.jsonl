@@ -18,4 +18,4 @@
 {"/rva":628960,"/size":0,"/vaddr":6443079904,"@id":"__imp_RtlQueryPackageClaims"}
 {"/rva":627120,"/size":0,"/vaddr":6443078064,"@id":"__imp_SetFileTime"}
 {"/rva":628840,"/size":0,"/vaddr":6443079784,"@id":"__imp_wcsncmp"}
-{"/rva":696576,"/size":0,"/vaddr":6443147520,"@id":"ext-ms-win-edputil-policy-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":696560,"/size":0,"/vaddr":6443147504,"@id":"ext-ms-win-edputil-policy-l1-1-0_NULL_THUNK_DATA_DLB"}

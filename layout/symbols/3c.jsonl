@@ -14,7 +14,7 @@
 {"/rva":158048,"/size":68,"/vaddr":6442608992,"@id":"LoadMenuW"}
 {"/rva":16608,"/size":32,"/vaddr":6442467552,"@id":"ReleaseCapture"}
 {"/procedure_size":222,"/rva":605636,"/size":222,"/vaddr":6443056580,"@id":"SdcCompat::TranslateWddm13VirtualCloneTopologySdcv1Call"}
-{"/rva":695176,"/size":0,"/vaddr":6443146120,"@id":"__DELAY_IMPORT_DESCRIPTOR_winsta_dll"}
+{"/rva":695160,"/size":0,"/vaddr":6443146104,"@id":"__DELAY_IMPORT_DESCRIPTOR_winsta_dll"}
 {"/rva":629672,"/size":0,"/vaddr":6443080616,"@id":"__imp_NtUserDrawCaption"}
 {"/rva":631536,"/size":0,"/vaddr":6443082480,"@id":"__imp_NtUserFillWindow"}
 {"/rva":647920,"/size":0,"/vaddr":6443098864,"@id":"__sz_wtdccm_dll"}

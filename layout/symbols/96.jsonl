@@ -1,9 +1,9 @@
-{"/rva":664800,"/size":0,"/vaddr":6443115744,"@id":"??_C@_19HKLPDE@?$AA?4?$AAb?$AAm?$AAp@"}
+{"/rva":664784,"/size":0,"/vaddr":6443115728,"@id":"??_C@_19HKLPDE@?$AA?4?$AAb?$AAm?$AAp@"}
 {"/rva":537272,"/size":304,"/vaddr":6442988216,"@id":"?AllocUMHandle@@YAPEAUtagUMHANDLEENTRY@@PEAUtagUMHANDLELIST@@_KIPEAX@Z"}
 {"/rva":501136,"/size":376,"/vaddr":6442952080,"@id":"?DrawCommandRectangle@@YAXPEAUHWND__@@@Z"}
 {"/rva":444524,"/size":32,"/vaddr":6442895468,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
 {"/rva":127672,"/size":0,"/vaddr":6442578616,"@id":"?_NextControl@@YAPEAUtagWND@@PEAU1@0I@Z"}
-{"/rva":777708,"/size":0,"/vaddr":6443228652,"@id":"?depth@?4??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4JC"}
+{"/rva":777700,"/size":0,"/vaddr":6443228644,"@id":"?depth@?4??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4JC"}
 {"/rva":467192,"/size":2176,"/vaddr":6442918136,"@id":"?xxxTrackMouse@@YAXPEAUtagLBIV@@IUtagPOINT@@@Z"}
 {"/rva":191648,"/size":0,"/vaddr":6442642592,"@id":"DwmValidateWindow"}
 {"/rva":203076,"/size":40,"/vaddr":6442654020,"@id":"Feature_BackportGetActiveWindowInUserMode__private_IsEnabledDeviceUsage"}

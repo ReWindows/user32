@@ -1,5 +1,5 @@
 {"/rva":648088,"/size":0,"/vaddr":6443099032,"@id":"??_C@_0BG@LJJEOHNN@RtlNotifyFeatureUsage@"}
-{"/rva":662872,"/size":0,"/vaddr":6443113816,"@id":"??_C@_0BO@INDCFIDG@AvSetMmThreadCharacteristicsW@"}
+{"/rva":662856,"/size":0,"/vaddr":6443113800,"@id":"??_C@_0BO@INDCFIDG@AvSetMmThreadCharacteristicsW@"}
 {"/rva":134564,"/size":0,"/vaddr":6442585508,"@id":"?RepaintButton@@YAXPEAUtagBUTN@@@Z"}
 {"/rva":508680,"/size":84,"/vaddr":6442959624,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
 {"/rva":492352,"/size":420,"/vaddr":6442943296,"@id":"?xxxMDINext@@YAXPEAUtagWND@@0H@Z"}
@@ -18,7 +18,7 @@
 {"/rva":195824,"/size":16,"/vaddr":6442646768,"@id":"SetWindowPlacement"}
 {"/procedure_size":92,"/rva":25232,"/size":92,"/vaddr":6442476176,"@id":"StringCchCopyW"}
 {"/rva":61728,"/size":216,"/vaddr":6442512672,"@id":"__ClientLoadImage"}
-{"/rva":727292,"/size":0,"/vaddr":6443178236,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":727276,"/size":0,"/vaddr":6443178220,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":634400,"/size":0,"/vaddr":6443085344,"@id":"__imp_NtUserEnableTouchPad"}
 {"/rva":634016,"/size":0,"/vaddr":6443084960,"@id":"__imp_NtUserGetMouseMovePointsEx"}
 {"/rva":630488,"/size":0,"/vaddr":6443081432,"@id":"__imp_NtUserGetUnpredictedMessagePos"}

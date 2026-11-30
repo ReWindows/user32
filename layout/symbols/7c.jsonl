@@ -1,4 +1,4 @@
-{"/rva":661488,"/size":0,"/vaddr":6443112432,"@id":"??_C@_09FBNMMHMJ@Exception@"}
+{"/rva":661472,"/size":0,"/vaddr":6443112416,"@id":"??_C@_09FBNMMHMJ@Exception@"}
 {"/rva":645552,"/size":0,"/vaddr":6443096496,"@id":"??_C@_0BD@ICDMHILM@ImmWINNLSEnableIME@"}
 {"/rva":645232,"/size":0,"/vaddr":6443096176,"@id":"??_C@_0O@KHDIFFJD@ImmIMPSetIMEW@"}
 {"/rva":305756,"/size":296,"/vaddr":6442756700,"@id":"?CopyGestureInfoHandle@@YAHPEAUHGESTUREINFO__@@PEAPEAU1@@Z"}
@@ -22,6 +22,6 @@
 {"/rva":631376,"/size":0,"/vaddr":6443082320,"@id":"__imp_NtUserHideCursorNoCapture"}
 {"/rva":632584,"/size":0,"/vaddr":6443083528,"@id":"__imp_NtUserSetInternalWindowPos"}
 {"/rva":632408,"/size":0,"/vaddr":6443083352,"@id":"__imp_NtUserSetWindowCompositionTransition"}
-{"/rva":665312,"/size":0,"/vaddr":6443116256,"@id":"__pfnDefaultDliFailureHook2"}
+{"/rva":665296,"/size":0,"/vaddr":6443116240,"@id":"__pfnDefaultDliFailureHook2"}
 {"/rva":190000,"/size":36,"/vaddr":6442640944,"@id":"__security_check_cookie"}
 {"/rva":198296,"/size":300,"/vaddr":6442649240,"@id":"wil_RtlStagingConfig_QueryFeatureState"}

@@ -1,6 +1,6 @@
 {"/rva":433432,"/size":36,"/vaddr":6442884376,"@id":"??1?$unique_ptr@V?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@Uprocess_heap_deleter@3@@wistd@@QEAA@XZ"}
 {"/rva":646248,"/size":0,"/vaddr":6443097192,"@id":"??_C@_0CB@JOJOEKHB@ImmPutImeMenuItemsIntoMappedFil@"}
-{"/rva":662960,"/size":0,"/vaddr":6443113904,"@id":"??_C@_1BA@HAGKAIOE@?$AAC?$AAa?$AAp?$AAt?$AAu?$AAr?$AAe@"}
+{"/rva":662944,"/size":0,"/vaddr":6443113888,"@id":"??_C@_1BA@HAGKAIOE@?$AAC?$AAa?$AAp?$AAt?$AAu?$AAr?$AAe@"}
 {"/rva":526588,"/size":276,"/vaddr":6442977532,"@id":"?AllocAndSetDDEData@@YAPEAXPEAEKGG@Z"}
 {"/rva":87416,"/size":344,"/vaddr":6442538360,"@id":"?Convert1BppToMonoBitmap@@YAPEAUHBITMAP__@@PEAUHDC__@@PEAU1@@Z"}
 {"/rva":344592,"/size":240,"/vaddr":6442795536,"@id":"?DDEMLServerWndProc@@YA_JPEAUHWND__@@I_K_J@Z"}

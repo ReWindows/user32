@@ -1,4 +1,4 @@
-{"/rva":649568,"/size":0,"/vaddr":6443100512,"@id":"??_C@_0BA@LINHOBCH@FNID_MESSAGEWND@"}
+{"/rva":649528,"/size":0,"/vaddr":6443100472,"@id":"??_C@_0BA@LINHOBCH@FNID_MESSAGEWND@"}
 {"/rva":775536,"/size":0,"/vaddr":6443226480,"@id":"?ButtonLookaside@@3U_LOOKASIDE@@A"}
 {"/rva":176944,"/size":32,"/vaddr":6442627888,"@id":"?DispatchDefWindowProcW@@YA_JPEAUtagWND@@I_K_J1@Z"}
 {"/rva":361432,"/size":332,"/vaddr":6442812376,"@id":"?ECSetCaretHandler@@YAXPEAUtagED@@@Z"}
@@ -14,7 +14,7 @@
 {"/rva":194768,"/size":16,"/vaddr":6442645712,"@id":"NtUserRegisterTouchPadCapable"}
 {"/rva":9456,"/size":140,"/vaddr":6442460400,"@id":"PostThreadMessageA"}
 {"/rva":561360,"/size":176,"/vaddr":6443012304,"@id":"SendMessageCallbackA"}
-{"/rva":664784,"/size":0,"/vaddr":6443115728,"@id":"_GUID_117e202d_a859_4c89_873b_c2aa566788e3"}
+{"/rva":664768,"/size":0,"/vaddr":6443115712,"@id":"_GUID_117e202d_a859_4c89_873b_c2aa566788e3"}
 {"/rva":180880,"/size":112,"/vaddr":6442631824,"@id":"__fnEMPTY"}
 {"/rva":589344,"/size":96,"/vaddr":6443040288,"@id":"__fnGETWINDOWDATA"}
 {"/rva":629208,"/size":0,"/vaddr":6443080152,"@id":"__imp_CsrClientConnectToServer"}

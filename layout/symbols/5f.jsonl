@@ -12,7 +12,7 @@
 {"/rva":192736,"/size":16,"/vaddr":6442643680,"@id":"NtUserGetPointerFrameTimes"}
 {"/rva":194736,"/size":0,"/vaddr":6442645680,"@id":"NtUserRegisterTasklist"}
 {"/rva":183056,"/size":0,"/vaddr":6442634000,"@id":"RemoveClipboardFormatListener"}
-{"/rva":662616,"/size":0,"/vaddr":6443113560,"@id":"STATUS_LOG_ERROR_MSG_DESC"}
+{"/rva":662600,"/size":0,"/vaddr":6443113544,"@id":"STATUS_LOG_ERROR_MSG_DESC"}
 {"/rva":196176,"/size":16,"/vaddr":6442647120,"@id":"TrackPopupMenuEx"}
 {"/rva":773896,"/size":0,"/vaddr":6443224840,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivfzkUdrmwldhUxlivUigoUxorvmgUlyquivUznwGEUkivxlnkOlyq@w32crtl"}
 {"/rva":589200,"/size":144,"/vaddr":6443040144,"@id":"__fnGESTURE"}

@@ -5,7 +5,7 @@
 {"/rva":311136,"/size":28,"/vaddr":6442762080,"@id":"?MenuWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/rva":7376,"/size":0,"/vaddr":6442458320,"@id":"?RealMsgWaitForMultipleObjectsEx@@YAKKPEBQEAXKKK@Z"}
 {"/rva":413740,"/size":284,"/vaddr":6442864684,"@id":"?SLPaint@@YAXPEAUtagED@@PEAUHDC__@@@Z"}
-{"/rva":774996,"/size":0,"/vaddr":6443225940,"@id":"?iFirstFree@@3HA"}
+{"/rva":775004,"/size":0,"/vaddr":6443225948,"@id":"?iFirstFree@@3HA"}
 {"/rva":463376,"/size":128,"/vaddr":6442914320,"@id":"?xxxLBoxCaretBlinker@@YAXPEAUHWND__@@I_KK@Z"}
 {"/rva":31904,"/size":100,"/vaddr":6442482848,"@id":"GetAppCompatFlags2"}
 {"/rva":193392,"/size":0,"/vaddr":6442644336,"@id":"InitializePointerDeviceInjection"}

@@ -14,6 +14,6 @@
 {"/rva":195424,"/size":16,"/vaddr":6442646368,"@id":"SetInternalWindowPos"}
 {"/rva":195552,"/size":16,"/vaddr":6442646496,"@id":"SetMirrorRendering"}
 {"/procedure_size":54,"/rva":115956,"/size":54,"/vaddr":6442566900,"@id":"_GetClassLongPtr"}
-{"/rva":695048,"/size":0,"/vaddr":6443145992,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_power_setting_l1_1_0_dll"}
+{"/rva":695032,"/size":0,"/vaddr":6443145976,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_power_setting_l1_1_0_dll"}
 {"/rva":626320,"/size":0,"/vaddr":6443077264,"@id":"__imp_GdiDllInitialize"}
 {"/rva":184144,"/size":16,"/vaddr":6442635088,"@id":"dummyImmFreeLayout"}

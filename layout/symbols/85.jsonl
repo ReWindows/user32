@@ -3,7 +3,7 @@
 {"/rva":129512,"/size":116,"/vaddr":6442580456,"@id":"?GetACPCharSet@@YAIXZ"}
 {"/rva":777192,"/size":0,"/vaddr":6443228136,"@id":"?gbDisableDpiCursorScaling@@3HA"}
 {"/rva":451680,"/size":104,"/vaddr":6442902624,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z"}
-{"/rva":775104,"/size":0,"/vaddr":6443226048,"@id":"Feature_NI_EssentialsBundle_A__private_featureState"}
+{"/rva":775112,"/size":0,"/vaddr":6443226056,"@id":"Feature_NI_EssentialsBundle_A__private_featureState"}
 {"/rva":192480,"/size":0,"/vaddr":6442643424,"@id":"GetLayeredWindowAttributes"}
 {"/rva":192656,"/size":0,"/vaddr":6442643600,"@id":"GetPointerDeviceInputSpace"}
 {"/rva":181488,"/size":32,"/vaddr":6442632432,"@id":"GetWindowTrackInfoAsync"}
