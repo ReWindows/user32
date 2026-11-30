@@ -1,9 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":171312,"/size":32,"@id":"#ordinal2586"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8720,"/size":401,"@id":"?LoadCursorIconFromFileMap@@YAPEAXPEAU_FILEINFO@@PEAPEAGKKKPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316364,"/size":432,"@id":"?PreprocessGestureMessage@@YAHI_KPEA_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322816,"/size":208,"@id":"?WOWLoadBitmapA@@YAPEAUHBITMAP__@@PEAUHINSTANCE__@@PEBDPEAEK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171568,"/size":552,"@id":"GetClipboardData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358960,"/size":80,"@id":"GetDialogDpiChangeBehavior"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146064,"/size":128,"@id":"GetMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210064,"/size":16,"@id":"NtUserUnregisterSessionPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522064,"/size":64,"@id":"__ClientCopyDDEOut2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54144,"/size":224,"@id":"GetClipboardData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43040,"/size":256,"@id":"GetMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169492,"/size":84,"@id":"IsGetKeyboardStatePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174324,"/size":18,"@id":"__imp_load_DestroyWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175803,"/size":18,"@id":"__imp_load_GetClassLongPtrA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172889,"/size":139,"@id":"__imp_load_IsZoomed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159932,"/size":18,"@id":"__imp_load_LoadIconA"}

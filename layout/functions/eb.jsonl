@@ -1,8 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":178176,"/size":16,"@id":"?DefaultPostDispatchProc@@YAX_JPEBUtagMSG@@1PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424624,"/size":332,"@id":"?FreeDDEData@@YAXPEAXHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218044,"/size":372,"@id":"?wil_details_RecordUsageInPropertyCache@@YA?AUwil_details_RecordUsageResult@@PEATwil_details_FeaturePropertyCache@@W4wil_details_ServiceReportingKind@@II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447836,"/size":624,"@id":"?xxxLbDir@@YAHPEAUtagLBIV@@IPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358912,"/size":48,"@id":"GetDialogControlDpiChangeBehavior"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210080,"/size":16,"@id":"NtUserUnregisterUserApiHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474688,"/size":80,"@id":"OemToCharBuffW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161616,"/size":80,"@id":"ToUnicodeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26512,"/size":304,"@id":"ToUnicodeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157558,"/size":18,"@id":"__imp_load_CheckDlgButton"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175587,"/size":18,"@id":"__imp_load_GetClassInfoExA"}

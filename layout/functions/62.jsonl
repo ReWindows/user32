@@ -1,12 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":206448,"/size":16,"@id":"#ordinal2609"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172724,"/size":220,"@id":"?CallWindowServiceCallback@@YAXPEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303472,"/size":600,"@id":"?CliSaveImeHotKey@@YAHKIIPEAUHKL__@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460116,"/size":332,"@id":"?LoadOLEOnce@@YAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151036,"/size":223,"@id":"?RtlCaptureAnsiString@@YAHPEAU_IN_STRING@@PEBDH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22644,"/size":292,"@id":"?VersionRegisterClass@@YAHPEAG0PEAU_ACTIVATION_CONTEXT@@PEAPEAUHINSTANCE__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186436,"/size":337,"@id":"?xxxMDIActivate@@YAXPEAUtagWND@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206224,"/size":16,"@id":"GetDCEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164688,"/size":64,"@id":"IsImmersiveProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518112,"/size":32,"@id":"IsQueueAttached"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6944,"/size":32,"@id":"SwitchToThisWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11012,"/size":44,"@id":"wcsncpycch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135136,"/size":256,"@id":"GetDCEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70320,"/size":224,"@id":"IsQueueAttached"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114000,"/size":240,"@id":"SwitchToThisWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176028,"/size":139,"@id":"__imp_load_OpenDesktopA"}

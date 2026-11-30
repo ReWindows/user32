@@ -1,10 +1,3 @@
-{"@id":"?CreateDpiCursors@@YAXPEAUHICON__@@PEAUHINSTANCE__@@PEBGKKK@Z","symbol_ids":["?CreateDpiCursors@@YAXPEAUHICON__@@PEAUHINSTANCE__@@PEBGKKK@Z","CreateDpiCursors"]}
-{"@id":"?ExtractIconFromBMP@@YAIPEAGHHHPEAPEAUHICON__@@I@Z","symbol_ids":["?ExtractIconFromBMP@@YAIPEAGHHHPEAPEAUHICON__@@I@Z"]}
-{"@id":"?GetRegistryKeyWtoIValue@@YAKPEAG0@Z","symbol_ids":["?GetRegistryKeyWtoIValue@@YAKPEAG0@Z"]}
-{"@id":"?SetEnableState@@YAHPEAUtagCONV_INFO@@I@Z","symbol_ids":["?SetEnableState@@YAHPEAUtagCONV_INFO@@I@Z"]}
-{"@id":"CharUpperW","symbol_ids":["CharUpperW","CharUpperWStub"]}
-{"@id":"GetClientRect$filt$0","symbol_ids":["GetClientRect$filt$0"]}
-{"@id":"QdcCompat::FilterQdcPaths","symbol_ids":["QdcCompat::FilterQdcPaths"]}
-{"@id":"UnregisterClassA","symbol_ids":["UnregisterClassA"]}
-{"@id":"_MonitorFromPoint$filt$2","symbol_ids":["_MonitorFromPoint$filt$2"]}
-{"@id":"__fnPOWERBROADCAST","symbol_ids":["__fnPOWERBROADCAST"]}
+{"@id":"RIMOnPnpNotification","symbol_ids":["RIMOnPnpNotification","RIMOnPnpNotification_Forwarder"]}
+{"@id":"UnregisterClassA","symbol_ids":["UnregisterClassA","UnregisterClassA_Forwarder"]}
+{"@id":"__imp_load_GetDCEx","symbol_ids":["__imp_load_GetDCEx"]}

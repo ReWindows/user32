@@ -1,8 +1,3 @@
-{"@id":"#ordinal2557","symbol_ids":["#ordinal2557","TransformPoint"]}
-{"@id":"?ConvertPNGToDIBIcon@@YAPEAXPEAEK@Z","symbol_ids":["?ConvertPNGToDIBIcon@@YAPEAXPEAEK@Z","ConvertPNGToDIBIcon"]}
-{"@id":"?CopyBitmap@@YAPEAUHBITMAP__@@PEAU1@@Z","symbol_ids":["?CopyBitmap@@YAPEAUHBITMAP__@@PEAU1@@Z"]}
-{"@id":"?CreateHook@CHookFactory@@SAPEAVILocalHook@@I@Z","symbol_ids":["?CreateHook@CHookFactory@@SAPEAVILocalHook@@I@Z","CHookFactory::CreateHook"]}
-{"@id":"?Scale48@@YAXPEAKPEAEJHHHH1JHHJ@Z","symbol_ids":["?Scale48@@YAXPEAKPEAEJHHHH1JHHJ@Z"]}
-{"@id":"?wil_details_SetPropertyCacheUsageCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z","symbol_ids":["?wil_details_SetPropertyCacheUsageCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z"]}
-{"@id":"DefDlgProcW","symbol_ids":["DefDlgProcW"]}
-{"@id":"GetRegisteredRawInputDevices","symbol_ids":["GetRegisteredRawInputDevices","NtUserGetRegisteredRawInputDevices"]}
+{"@id":"#ordinal2557","symbol_ids":["#ordinal2557","TransformPoint_Forwarder"]}
+{"@id":"__imp_load_CopyRect","symbol_ids":["__imp_load_CopyRect"]}
+{"@id":"__imp_load_LockWindowUpdate","symbol_ids":["__imp_load_LockWindowUpdate"]}
