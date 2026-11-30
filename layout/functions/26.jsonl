@@ -1,11 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":180172,"/size":99,"@id":"?ExitWindowsWorker@@YAHIH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474656,"/size":132,"@id":"?LBCalcVarITopScrollAmt@@YAHPEAUtagLBIV@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407696,"/size":348,"@id":"?MLEnsureCaretVisible@@YAHPEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415800,"/size":1684,"@id":"?MLScroll@@YAJPEAUtagED@@HHHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102164,"/size":80,"@id":"?TryGetDwordIFEO@@YAHPEBGPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24512,"/size":160,"@id":"CreateWindowInBand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124896,"/size":48,"@id":"DrawTextExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214544,"/size":16,"@id":"MenuItemFromPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133872,"/size":272,"@id":"SendMessageTimeoutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581248,"/size":52,"@id":"_GetParent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557200,"/size":96,"@id":"__fnHkINLPKBDLLHOOKSTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12848,"/size":256,"@id":"SendInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56704,"/size":320,"@id":"SendMessageTimeoutW"}
