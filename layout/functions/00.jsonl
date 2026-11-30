@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":188720,"/size":292,"@id":"?AppendToWindowsMenu@@YAHPEAUtagWND@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188704,"/size":292,"@id":"?AppendToWindowsMenu@@YAHPEAUtagWND@@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123392,"/size":261,"@id":"?CommonOpenWindowStation@@YAPEAUHWINSTA__@@PEBU_UNICODE_STRING@@HK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490720,"/size":144,"@id":"?GetCurrentProcessName@@YAHPEAGH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490704,"/size":144,"@id":"?GetCurrentProcessName@@YAHPEAGH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174556,"/size":104,"@id":"?LocalToGlobalAtom@@YAGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463904,"/size":872,"@id":"?MB_DlgProc@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211344,"/size":16,"@id":"NtUserRegisterErrorReportingDialog"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463888,"/size":872,"@id":"?MB_DlgProc@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211328,"/size":16,"@id":"NtUserRegisterErrorReportingDialog"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152576,"/size":432,"@id":"QueryDisplayConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163408,"/size":32,"@id":"ShowCaret"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165328,"/size":96,"@id":"_TlgEnableCallback"}

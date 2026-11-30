@@ -1,14 +1,14 @@
-{"/rva":211440,"/size":0,"/vaddr":6442662384,"@id":"#ordinal2542"}
+{"/rva":211424,"/size":0,"/vaddr":6442662368,"@id":"#ordinal2542"}
 {"/rva":182944,"/size":0,"/vaddr":6442633888,"@id":"?CreateScreenBitmap@@YAPEAUHBITMAP__@@HHIIPEADPEAH@Z"}
-{"/rva":339244,"/size":40,"/vaddr":6442790188,"@id":"?DisconnectConv@@YAXPEAUtagCONV_INFO@@@Z"}
-{"/rva":473892,"/size":76,"/vaddr":6442924836,"@id":"?FScrollEnabled@@YAHPEAUtagWND@@H@Z"}
+{"/rva":339228,"/size":40,"/vaddr":6442790172,"@id":"?DisconnectConv@@YAXPEAUtagCONV_INFO@@@Z"}
+{"/rva":473876,"/size":76,"/vaddr":6442924820,"@id":"?FScrollEnabled@@YAHPEAUtagWND@@H@Z"}
 {"/rva":73328,"/size":0,"/vaddr":6442524272,"@id":"?RealDefWindowProcA@@YA_JPEAUHWND__@@I_K_J@Z"}
 {"/rva":696768,"/size":0,"/vaddr":6443147712,"@id":"?pfnFindResourceExW@@3P6APEAXPEAXPEBG1G@ZEA"}
 {"/rva":181968,"/size":32,"/vaddr":6442632912,"@id":"EnablePerMonitorDialogScaling"}
-{"/rva":357264,"/size":0,"/vaddr":6442808208,"@id":"IsDialogMessage"}
+{"/rva":357248,"/size":0,"/vaddr":6442808192,"@id":"IsDialogMessage"}
 {"/rva":141024,"/size":128,"/vaddr":6442591968,"@id":"IsProcessDPIAware"}
 {"/procedure_size":401,"/rva":10936,"/size":401,"/vaddr":6442461880,"@id":"LoadCursorIconFromFileMap"}
-{"/rva":211504,"/size":0,"/vaddr":6442662448,"@id":"NtUserReleaseDwmHitTestWaiters"}
+{"/rva":211488,"/size":0,"/vaddr":6442662432,"@id":"NtUserReleaseDwmHitTestWaiters"}
 {"/rva":172400,"/size":96,"/vaddr":6442623344,"@id":"__fnSHELLWINDOWMANAGEMENTNOTIFY"}
 {"/rva":561520,"/size":0,"/vaddr":6443012464,"@id":"__imp_GlobalUnlock"}
 {"/rva":567976,"/size":0,"/vaddr":6443018920,"@id":"__imp_NtUserBlockInput"}
@@ -16,4 +16,4 @@
 {"/rva":565552,"/size":0,"/vaddr":6443016496,"@id":"__imp_NtUserGetControlBrush"}
 {"/rva":566992,"/size":0,"/vaddr":6443017936,"@id":"__imp_NtUserGetTitleBarInfo"}
 {"/rva":565592,"/size":0,"/vaddr":6443016536,"@id":"__imp_NtUserWindowFromPoint"}
-{"/rva":213418,"/size":139,"/vaddr":6442664362,"@id":"__imp_load_I_ScRegisterDeviceNotification"}
+{"/rva":213402,"/size":139,"/vaddr":6442664346,"@id":"__imp_load_I_ScRegisterDeviceNotification"}

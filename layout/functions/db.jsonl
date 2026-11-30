@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":189900,"/size":19,"@id":"?ClearWindowState@@YAXPEAUtagWND@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218060,"/size":496,"@id":"?DIBFromBitmap@@YAPEAXPEAUHBITMAP__@@PEAUHDC__@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189884,"/size":19,"@id":"?ClearWindowState@@YAXPEAUtagWND@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218044,"/size":496,"@id":"?DIBFromBitmap@@YAPEAXPEAUHBITMAP__@@PEAUHDC__@@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178336,"/size":24,"@id":"CountClipboardFormats"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335760,"/size":160,"@id":"DlgDirSelectComboBoxExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211520,"/size":16,"@id":"NtUserRemoveMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335744,"/size":160,"@id":"DlgDirSelectComboBoxExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211504,"/size":16,"@id":"NtUserRemoveMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160176,"/size":64,"@id":"RegisterClipboardFormatW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175760,"/size":32,"@id":"SetWindowsHookExW"}

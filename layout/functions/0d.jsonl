@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":118908,"/size":228,"@id":"?CliGetPreloadKeyboardLayouts@@YAXPEAUtagFE_KEYBOARDS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114768,"/size":96,"@id":"?_GetChildControl@@YAPEAUtagWND@@PEAU1@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434340,"/size":400,"@id":"?xxxLBButtonUp@@YAXPEAUtagLBIV@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197328,"/size":84,"@id":"DrawFocusRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434324,"/size":400,"@id":"?xxxLBButtonUp@@YAXPEAUtagLBIV@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197312,"/size":84,"@id":"DrawFocusRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160512,"/size":80,"@id":"IsServerSideWindow"}

@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":209472,"/size":16,"@id":"#ordinal2512"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209456,"/size":16,"@id":"#ordinal2512"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117604,"/size":125,"@id":"?FixupDlgLogFont@@YAHPEAUHDC__@@PEAUtagLOGFONTW@@PEAUDLGTEMPLATE2@@EPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418720,"/size":468,"@id":"?SLUndo@@YAHPEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210096,"/size":16,"@id":"GetScrollBarInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210112,"/size":16,"@id":"GetSystemDpiForProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418704,"/size":468,"@id":"?SLUndo@@YAHPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210080,"/size":16,"@id":"GetScrollBarInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210096,"/size":16,"@id":"GetSystemDpiForProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44136,"/size":248,"@id":"GetWindowBordersForDpiWithCompatFlags2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5808,"/size":112,"@id":"GetWindowRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503728,"/size":224,"@id":"MapVirtualKeyExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212608,"/size":16,"@id":"NtUserSignalRedirectionStartComplete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219680,"/size":75,"@id":"_MonitorFromRect$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503712,"/size":224,"@id":"MapVirtualKeyExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212592,"/size":16,"@id":"NtUserSignalRedirectionStartComplete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219664,"/size":75,"@id":"_MonitorFromRect$filt$0"}

@@ -1,12 +1,12 @@
-{"/rva":542032,"/size":144,"/vaddr":6442992976,"@id":"?RemoveOverlaps@@YAXPEAUtagRECT@@I@Z"}
+{"/rva":542016,"/size":144,"/vaddr":6442992960,"@id":"?RemoveOverlaps@@YAXPEAUtagRECT@@I@Z"}
 {"/rva":178360,"/size":0,"/vaddr":6442629304,"@id":"?RtlCaptureLargeAnsiString@@YAHPEAU_LARGE_IN_STRING@@PEBDH@Z"}
 {"/rva":697056,"/size":0,"/vaddr":6443148000,"@id":"?s_instance@UserWindowPropMangerClassW@@0PEAV1@EA"}
-{"/rva":305220,"/size":236,"/vaddr":6442756164,"@id":"?xxxBNInitDC@@YAPEAUHBRUSH__@@PEAUtagBUTN@@PEAUHDC__@@@Z"}
+{"/rva":305204,"/size":236,"/vaddr":6442756148,"@id":"?xxxBNInitDC@@YAPEAUHBRUSH__@@PEAUtagBUTN@@PEAUHDC__@@@Z"}
 {"/rva":101664,"/size":112,"/vaddr":6442552608,"@id":"AdjustWindowRectEx"}
-{"/rva":494528,"/size":3248,"/vaddr":6442945472,"@id":"AnimateWindow"}
+{"/rva":494512,"/size":3248,"/vaddr":6442945456,"@id":"AnimateWindow"}
 {"/procedure_size":92,"/rva":179636,"/size":92,"/vaddr":6442630580,"@id":"ExitWindowsWorker"}
-{"/rva":208704,"/size":16,"/vaddr":6442659648,"@id":"RemoveInjectionDevice"}
-{"/rva":519200,"/size":128,"/vaddr":6442970144,"@id":"ToUnicodeExNonDestructive"}
+{"/rva":208688,"/size":16,"/vaddr":6442659632,"@id":"RemoveInjectionDevice"}
+{"/rva":519184,"/size":128,"/vaddr":6442970128,"@id":"ToUnicodeExNonDestructive"}
 {"/rva":658340,"/size":0,"/vaddr":6443109284,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-3"}
 {"/rva":156624,"/size":0,"/vaddr":6442607568,"@id":"__fnINOUTLPPOINT5"}
 {"/rva":566032,"/size":0,"/vaddr":6443016976,"@id":"__imp_NtUserSetKeyboardState"}

@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":374896,"/size":284,"@id":"?ECResetTextInfo@@YAXPEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":382024,"/size":320,"@id":"?NextWordCallBack@@YAXPEAUtagED@@KHPEAK1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356196,"/size":464,"@id":"?RepositionDescendants@@YAPEAXPEAXPEAUtagWND@@UtagSIZE@@2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208336,"/size":16,"@id":"CheckProcessSession"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374880,"/size":284,"@id":"?ECResetTextInfo@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382008,"/size":320,"@id":"?NextWordCallBack@@YAXPEAUtagED@@KHPEAK1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356180,"/size":464,"@id":"?RepositionDescendants@@YAPEAXPEAXPEAUtagWND@@UtagSIZE@@2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208320,"/size":16,"@id":"CheckProcessSession"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166176,"/size":152,"@id":"GetMessageA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40416,"/size":736,"@id":"GetMonitorInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182032,"/size":16,"@id":"MITCoreMsgKOpenConnectionTo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518192,"/size":32,"@id":"SetDoubleClickTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518176,"/size":32,"@id":"SetDoubleClickTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":181456,"/size":32,"@id":"SetWindowLongPtrA"}

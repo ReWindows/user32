@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":550056,"/size":92,"@id":"?IsHelpParent@@YAHPEAUtagWND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465544,"/size":372,"@id":"?MB_UpdateDlgItem@@YAPEAEPEAUDLGITEMTEMPLATE@@PEAU_MSGBOXDATA@@HJJHHHHPEAGIH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550040,"/size":92,"@id":"?IsHelpParent@@YAHPEAUtagWND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465528,"/size":372,"@id":"?MB_UpdateDlgItem@@YAPEAEPEAUDLGITEMTEMPLATE@@PEAU_MSGBOXDATA@@HJJHHHHPEAGIH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25204,"/size":268,"@id":"?ReadIconFromFileMap@@YAPEAUHICON__@@PEAU_FILEINFO@@HKKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477248,"/size":48,"@id":"CreateSyntheticPointerDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477232,"/size":48,"@id":"CreateSyntheticPointerDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182864,"/size":16,"@id":"DdeGetQualityOfService"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159792,"/size":48,"@id":"GetCapture"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130416,"/size":416,"@id":"GetParent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210384,"/size":16,"@id":"GetWindowRgnEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212064,"/size":16,"@id":"NtUserSetInternalWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210368,"/size":16,"@id":"GetWindowRgnEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212048,"/size":16,"@id":"NtUserSetInternalWindowPos"}

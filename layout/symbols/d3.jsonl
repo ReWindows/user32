@@ -5,10 +5,10 @@
 {"/procedure_size":646,"/rva":116764,"/size":646,"/vaddr":6442567708,"@id":"CreateDlgFont"}
 {"/rva":642177,"/size":0,"/vaddr":6443093121,"@id":"DefWindowProcA#1"}
 {"/procedure_size":106,"/rva":53932,"/size":106,"/vaddr":6442504876,"@id":"LookupIconIdFromDirectoryWorker"}
-{"/rva":208928,"/size":16,"/vaddr":6442659872,"@id":"NtUserEnableIAMAccess"}
-{"/rva":210016,"/size":16,"/vaddr":6442660960,"@id":"NtUserGetRawInputData"}
-{"/rva":210512,"/size":16,"/vaddr":6442661456,"@id":"NtUserInitializeGenericHidInjection"}
+{"/rva":208912,"/size":16,"/vaddr":6442659856,"@id":"NtUserEnableIAMAccess"}
+{"/rva":210000,"/size":16,"/vaddr":6442660944,"@id":"NtUserGetRawInputData"}
+{"/rva":210496,"/size":16,"/vaddr":6442661440,"@id":"NtUserInitializeGenericHidInjection"}
 {"/rva":123328,"/size":64,"/vaddr":6442574272,"@id":"OpenWindowStationW"}
-{"/procedure_size":75,"/rva":219755,"/size":75,"/vaddr":6442670699,"@id":"_MonitorFromRect$filt$2"}
-{"/rva":218796,"/size":100,"/vaddr":6442669740,"@id":"__GSHandlerCheckCommon"}
+{"/procedure_size":75,"/rva":219739,"/size":75,"/vaddr":6442670683,"@id":"_MonitorFromRect$filt$2"}
+{"/rva":218780,"/size":100,"/vaddr":6442669724,"@id":"__GSHandlerCheckCommon"}
 {"/rva":565976,"/size":0,"/vaddr":6443016920,"@id":"__imp_NtUserSetPrecisionTouchPadConfiguration"}
