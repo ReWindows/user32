@@ -1,4 +1,4 @@
-{"/rva":580424,"/size":0,"/vaddr":6443031368,"@id":"??_C@_1CK@LNIBBAIG@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAG?$AAd?$AAi?$AAD?$AAP?$AAI?$AAS?$AAc?$AAa?$AAl?$AAi?$AAn?$AAg?$AA?$AA@"}
+{"/rva":580256,"/size":0,"/vaddr":6443031200,"@id":"??_C@_1CK@LNIBBAIG@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAG?$AAd?$AAi?$AAD?$AAP?$AAI?$AAS?$AAc?$AAa?$AAl?$AAi?$AAn?$AAg?$AA?$AA@"}
 {"/rva":696904,"/size":0,"/vaddr":6443147848,"@id":"?aInstance@@3PEAPEAXEA"}
 {"/rva":14308,"/size":0,"/vaddr":6442465252,"@id":"?xxxNewITopEx@@YAXPEAUtagLBIV@@HK@Z"}
 {"/rva":162736,"/size":80,"/vaddr":6442613680,"@id":"ConsoleControl"}
@@ -9,8 +9,8 @@
 {"/rva":163824,"/size":48,"/vaddr":6442614768,"@id":"InternalGetWindowText"}
 {"/procedure_size":902,"/rva":42428,"/size":902,"/vaddr":6442493372,"@id":"LoadBmp"}
 {"/rva":202912,"/size":32,"/vaddr":6442653856,"@id":"SetClipboardViewerStub"}
-{"/rva":566712,"/size":0,"/vaddr":6443017656,"@id":"__imp_NtIsOneCoreTransformMode"}
-{"/rva":566024,"/size":0,"/vaddr":6443016968,"@id":"__imp_NtSetPointerDeviceInputSpace"}
-{"/rva":563416,"/size":0,"/vaddr":6443014360,"@id":"__imp_RtlReleaseActivationContext"}
-{"/rva":563272,"/size":0,"/vaddr":6443014216,"@id":"__imp_RtlRunDecodeUnicodeString"}
+{"/rva":566696,"/size":0,"/vaddr":6443017640,"@id":"__imp_NtIsOneCoreTransformMode"}
+{"/rva":566008,"/size":0,"/vaddr":6443016952,"@id":"__imp_NtSetPointerDeviceInputSpace"}
+{"/rva":563400,"/size":0,"/vaddr":6443014344,"@id":"__imp_RtlReleaseActivationContext"}
+{"/rva":563256,"/size":0,"/vaddr":6443014200,"@id":"__imp_RtlRunDecodeUnicodeString"}
 {"/rva":182944,"/size":0,"/vaddr":6442633888,"@id":"dummyCtfImmGetCompatibleKeyboardLayout"}

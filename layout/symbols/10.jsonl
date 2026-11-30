@@ -1,8 +1,8 @@
 {"/rva":132352,"/size":0,"/vaddr":6442583296,"@id":"?DestroyIMEUI@@YAXPEAUtagIMEUI@@@Z"}
-{"/rva":375632,"/size":64,"/vaddr":6442826576,"@id":"?ECReleaseEditDC@@YAXPEAUtagED@@PEAUHDC__@@H@Z"}
+{"/rva":375184,"/size":64,"/vaddr":6442826128,"@id":"?ECReleaseEditDC@@YAXPEAUtagED@@PEAUHDC__@@H@Z"}
 {"/rva":125316,"/size":92,"/vaddr":6442576260,"@id":"?LoadCursorsAndIcons@@YAHXZ"}
 {"/rva":115892,"/size":196,"/vaddr":6442566836,"@id":"?OpenKeyboardLayoutFile@@YAPEAXPEAGGPEAI111PEAUtagKBDTABLE_MULT_INTERNAL@@@Z"}
-{"/rva":459856,"/size":64,"/vaddr":6442910800,"@id":"?Release@tagMNIDROPTARGET@@UEAAKXZ"}
+{"/rva":459408,"/size":64,"/vaddr":6442910352,"@id":"?Release@tagMNIDROPTARGET@@UEAAKXZ"}
 {"/rva":16696,"/size":152,"/vaddr":6442467640,"@id":"?xxxLBShowHideScrollBars@@YAXPEAUtagLBIV@@@Z"}
 {"/rva":104608,"/size":16,"/vaddr":6442555552,"@id":"DispatchMessageA"}
 {"/rva":130256,"/size":160,"/vaddr":6442581200,"@id":"GetRealWindowOwner"}
@@ -10,10 +10,10 @@
 {"/rva":210208,"/size":0,"/vaddr":6442661152,"@id":"InitializeInputDeviceInjection"}
 {"/rva":210480,"/size":0,"/vaddr":6442661424,"@id":"IsOneCoreTransformMode"}
 {"/rva":201200,"/size":80,"/vaddr":6442652144,"@id":"MapServerToClientPfn"}
-{"/rva":469520,"/size":96,"/vaddr":6442920464,"@id":"MessageBoxA"}
+{"/rva":469072,"/size":96,"/vaddr":6442920016,"@id":"MessageBoxA"}
 {"/rva":208272,"/size":16,"/vaddr":6442659216,"@id":"NtUserDeferWindowDpiChanges"}
-{"/rva":525792,"/size":96,"/vaddr":6442976736,"@id":"__fnINOUTMENUGETOBJECT"}
-{"/rva":560632,"/size":0,"/vaddr":6443011576,"@id":"__imp_DeleteMetaFile"}
-{"/rva":567208,"/size":0,"/vaddr":6443018152,"@id":"__imp_NtUserGetPointerCursorId"}
+{"/rva":525344,"/size":96,"/vaddr":6442976288,"@id":"__fnINOUTMENUGETOBJECT"}
+{"/rva":560616,"/size":0,"/vaddr":6443011560,"@id":"__imp_DeleteMetaFile"}
+{"/rva":567192,"/size":0,"/vaddr":6443018136,"@id":"__imp_NtUserGetPointerCursorId"}
 {"/rva":213849,"/size":18,"/vaddr":6442664793,"@id":"__imp_load_EdpClearClipboardMetaData"}
-{"/rva":591984,"/size":0,"/vaddr":6443042928,"@id":"__pfnDliFailureHook2"}
+{"/rva":591824,"/size":0,"/vaddr":6443042768,"@id":"__pfnDliFailureHook2"}

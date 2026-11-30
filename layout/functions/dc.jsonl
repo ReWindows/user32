@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":54264,"/size":897,"@id":"?CopyIcoCur@@YAPEAUHICON__@@PEAU1@HHHI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405032,"/size":32,"@id":"?MLShiftchLines@@YAXPEAUtagED@@KH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341140,"/size":128,"@id":"?SetCommonStateFlags@@YAXPEAUHWND__@@0PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404584,"/size":32,"@id":"?MLShiftchLines@@YAXPEAUtagED@@KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340692,"/size":128,"@id":"?SetCommonStateFlags@@YAXPEAUHWND__@@0PEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":109364,"/size":285,"@id":"?ThunkedMenuItemInfo@@YAHPEAUHMENU__@@IHHPEAUtagMENUITEMINFOW@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160352,"/size":80,"@id":"CopyIcon"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209568,"/size":16,"@id":"GetPointerDevices"}
@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":181728,"/size":32,"@id":"SetMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150096,"/size":368,"@id":"SetThreadDpiAwarenessContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196144,"/size":176,"@id":"WinHelpW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219931,"/size":37,"@id":"wcscmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219483,"/size":37,"@id":"wcscmp"}

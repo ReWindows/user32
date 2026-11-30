@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":462336,"/size":680,"@id":"?ErrorMessageInst@@YAHPEAU_MSGBOXDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461888,"/size":680,"@id":"?ErrorMessageInst@@YAHPEAU_MSGBOXDATA@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118424,"/size":104,"@id":"?GetACPCharSet@@YAIXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209360,"/size":16,"@id":"GetLayeredWindowAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211760,"/size":16,"@id":"NtUserSetKeyboardState"}

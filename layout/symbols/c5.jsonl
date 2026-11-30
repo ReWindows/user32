@@ -1,4 +1,4 @@
-{"/rva":450192,"/size":0,"/vaddr":6442901136,"@id":"#ordinal2002"}
+{"/rva":449744,"/size":0,"/vaddr":6442900688,"@id":"#ordinal2002"}
 {"/rva":168840,"/size":120,"/vaddr":6442619784,"@id":"?_SetWindowsHookEx@@YAPEAUHHOOK__@@PEAXPEAGKHP6A_JXZK@Z"}
 {"/procedure_size":283,"/rva":193300,"/size":283,"/vaddr":6442644244,"@id":"DefFrameProcWorker"}
 {"/procedure_size":399,"/rva":21592,"/size":399,"/vaddr":6442472536,"@id":"MenuLoadWinTemplates"}
@@ -10,9 +10,9 @@
 {"/rva":196320,"/size":368,"/vaddr":6442647264,"@id":"WinHelpA"}
 {"/rva":7584,"/size":84,"/vaddr":6442458528,"@id":"__fnINOUTNEXTMENU"}
 {"/rva":733384,"/size":0,"/vaddr":6443184328,"@id":"__imp_EdpSetEnterpriseIdForClipboard"}
-{"/rva":560120,"/size":0,"/vaddr":6443011064,"@id":"__imp_GetBkColor"}
-{"/rva":567728,"/size":0,"/vaddr":6443018672,"@id":"__imp_NtUserDoSoundDisconnect"}
-{"/rva":566472,"/size":0,"/vaddr":6443017416,"@id":"__imp_NtUserRealChildWindowFromPoint"}
-{"/rva":563728,"/size":0,"/vaddr":6443014672,"@id":"__imp_NtUserSetImeOwnerWindow"}
-{"/rva":579904,"/size":0,"/vaddr":6443030848,"@id":"__sz_api_ms_win_power_base_l1_1_0_dll"}
+{"/rva":560104,"/size":0,"/vaddr":6443011048,"@id":"__imp_GetBkColor"}
+{"/rva":567712,"/size":0,"/vaddr":6443018656,"@id":"__imp_NtUserDoSoundDisconnect"}
+{"/rva":566456,"/size":0,"/vaddr":6443017400,"@id":"__imp_NtUserRealChildWindowFromPoint"}
+{"/rva":563712,"/size":0,"/vaddr":6443014656,"@id":"__imp_NtUserSetImeOwnerWindow"}
+{"/rva":579888,"/size":0,"/vaddr":6443030832,"@id":"__sz_api_ms_win_power_base_l1_1_0_dll"}
 {"/procedure_size":21,"/rva":216098,"/size":21,"/vaddr":6442667042,"@id":"`BitmapFromDIB'::`1'::filt$0"}

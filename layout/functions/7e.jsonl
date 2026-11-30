@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":543524,"/size":744,"@id":"?DrawBox@@YAHPEAUHDC__@@PEAUtagRECT@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371808,"/size":164,"@id":"?ECGetBrush@@YAPEAUHBRUSH__@@PEAUtagED@@PEAUHDC__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474520,"/size":332,"@id":"?EnterReaderMode@@YAHPEAUtagREADERMODE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543076,"/size":744,"@id":"?DrawBox@@YAHPEAUHDC__@@PEAUtagRECT@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371360,"/size":164,"@id":"?ECGetBrush@@YAPEAUHBRUSH__@@PEAUtagED@@PEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474072,"/size":332,"@id":"?EnterReaderMode@@YAHPEAUtagREADERMODE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104776,"/size":72,"@id":"?ImeMarkUsedContext@@YAXPEAUHWND__@@PEAUHIMC__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170016,"/size":16,"@id":"?RealEnableScrollBar@@YAHPEAUHWND__@@II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185716,"/size":285,"@id":"?xxxChildResize@@YAXPEAUtagWND@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":181536,"/size":32,"@id":"CloseClipboard"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343952,"/size":272,"@id":"DdeDisconnectList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343504,"/size":272,"@id":"DdeDisconnectList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":181504,"/size":16,"@id":"GetClipboardFormatNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113696,"/size":128,"@id":"InsertMenuW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477472,"/size":448,"@id":"IsSETEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477024,"/size":448,"@id":"IsSETEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104168,"/size":56,"@id":"PtiCurrent"}

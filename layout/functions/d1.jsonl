@@ -2,6 +2,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":19924,"/size":92,"@id":"?ReadChunk@@YAHPEAU_FILEINFO@@PEAU_RTAG@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41152,"/size":288,"@id":"CreateIconFromResourceEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208976,"/size":16,"@id":"GetCaretBlinkTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221472,"/size":21,"@id":"GetWindowLongW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221248,"/size":21,"@id":"IsWindow$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323664,"/size":32,"@id":"LookupIconIdFromDirectory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221024,"/size":21,"@id":"GetWindowLongW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220800,"/size":21,"@id":"IsWindow$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323216,"/size":32,"@id":"LookupIconIdFromDirectory"}

@@ -1,6 +1,6 @@
-{"/rva":576776,"/size":0,"/vaddr":6443027720,"@id":"??_C@_1BG@JEHLEJDO@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAl?$AAd?$AA?$CF?$AAw?$AAs?$AA?$AA@"}
+{"/rva":576760,"/size":0,"/vaddr":6443027704,"@id":"??_C@_1BG@JEHLEJDO@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAl?$AAd?$AA?$CF?$AAw?$AAs?$AA?$AA@"}
 {"/rva":13284,"/size":0,"/vaddr":6442464228,"@id":"?InternalFindWindowExA@@YAPEAUHWND__@@PEAU1@0PEBD1K@Z"}
-{"/rva":427996,"/size":212,"/vaddr":6442878940,"@id":"?SetLastDDEMLError@@YAXPEAUtagCL_INSTANCE_INFO@@K@Z"}
+{"/rva":427548,"/size":212,"/vaddr":6442878492,"@id":"?SetLastDDEMLError@@YAXPEAUtagCL_INSTANCE_INFO@@K@Z"}
 {"/rva":188296,"/size":0,"/vaddr":6442639240,"@id":"?ShiftMenuIDs@@YAXPEAUtagWND@@0@Z"}
 {"/rva":30484,"/size":124,"/vaddr":6442481428,"@id":"?StringDuplicateW@@YAPEAGPEBG@Z"}
 {"/rva":692528,"/size":0,"/vaddr":6443143472,"@id":"?gDefaultClasses@@3PAUtagDEFAULTCLASS@@A"}
@@ -9,9 +9,9 @@
 {"/rva":8736,"/size":112,"/vaddr":6442459680,"@id":"GetNextDlgTabItem"}
 {"/rva":88192,"/size":384,"/vaddr":6442539136,"@id":"MapWindowPoints"}
 {"/procedure_size":575,"/rva":103080,"/size":575,"/vaddr":6442554024,"@id":"UserCallDlgProcCheckWow"}
-{"/rva":658368,"/size":0,"/vaddr":6443109312,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
-{"/rva":526432,"/size":144,"/vaddr":6442977376,"@id":"__fnSENTDDEMSG"}
-{"/rva":562248,"/size":0,"/vaddr":6443013192,"@id":"__imp_CharPrevW"}
-{"/rva":561744,"/size":0,"/vaddr":6443012688,"@id":"__imp_GetUserDefaultLCID"}
-{"/rva":567048,"/size":0,"/vaddr":6443017992,"@id":"__imp_NtUserGetSystemMenu"}
-{"/rva":562488,"/size":0,"/vaddr":6443013432,"@id":"__imp_SetEvent"}
+{"/rva":658160,"/size":0,"/vaddr":6443109104,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
+{"/rva":525984,"/size":144,"/vaddr":6442976928,"@id":"__fnSENTDDEMSG"}
+{"/rva":562264,"/size":0,"/vaddr":6443013208,"@id":"__imp_CharPrevW"}
+{"/rva":561728,"/size":0,"/vaddr":6443012672,"@id":"__imp_GetUserDefaultLCID"}
+{"/rva":567032,"/size":0,"/vaddr":6443017976,"@id":"__imp_NtUserGetSystemMenu"}
+{"/rva":562472,"/size":0,"/vaddr":6443013416,"@id":"__imp_SetEvent"}

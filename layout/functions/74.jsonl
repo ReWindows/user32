@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":197996,"/size":196,"@id":"?SendMessageTimeoutWorker@@YA_JPEAUHWND__@@I_K_JIIPEA_KH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193696,"/size":245,"@id":"?StaticCallback@@YAHPEAUHDC__@@_J_KHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198320,"/size":151,"@id":"?fnEMSETSEL@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":222782,"/size":21,"@id":"GetLastActivePopup$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517648,"/size":96,"@id":"GetProgmanWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222334,"/size":21,"@id":"GetLastActivePopup$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517200,"/size":96,"@id":"GetProgmanWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142208,"/size":48,"@id":"IsRectEmpty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156480,"/size":208,"@id":"UnionRect"}

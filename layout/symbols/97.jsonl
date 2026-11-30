@@ -6,10 +6,10 @@
 {"/procedure_size":44,"/rva":155636,"/size":44,"/vaddr":6442606580,"@id":"QdcCompat::FindModeArrayEntry"}
 {"/rva":180912,"/size":64,"/vaddr":6442631856,"@id":"RtlInitLargeAnsiString"}
 {"/rva":212304,"/size":16,"/vaddr":6442663248,"@id":"SkipPointerFrameMessages"}
-{"/rva":504064,"/size":32,"/vaddr":6442955008,"@id":"WOWFindWindow"}
-{"/rva":560264,"/size":0,"/vaddr":6443011208,"@id":"__imp_GdiPrinterThunk"}
-{"/rva":561368,"/size":0,"/vaddr":6443012312,"@id":"__imp_GetLogicalDrives"}
-{"/rva":562856,"/size":0,"/vaddr":6443013800,"@id":"__imp_NtQuerySecurityObject"}
-{"/rva":565984,"/size":0,"/vaddr":6443016928,"@id":"__imp_NtSetShellCursorState"}
-{"/rva":560464,"/size":0,"/vaddr":6443011408,"@id":"__imp_Rectangle"}
-{"/rva":561584,"/size":0,"/vaddr":6443012528,"@id":"api-ms-win-core-kernel32-legacy-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":503616,"/size":32,"/vaddr":6442954560,"@id":"WOWFindWindow"}
+{"/rva":560248,"/size":0,"/vaddr":6443011192,"@id":"__imp_GdiPrinterThunk"}
+{"/rva":561344,"/size":0,"/vaddr":6443012288,"@id":"__imp_GetLogicalDrives"}
+{"/rva":562840,"/size":0,"/vaddr":6443013784,"@id":"__imp_NtQuerySecurityObject"}
+{"/rva":565968,"/size":0,"/vaddr":6443016912,"@id":"__imp_NtSetShellCursorState"}
+{"/rva":560448,"/size":0,"/vaddr":6443011392,"@id":"__imp_Rectangle"}
+{"/rva":561568,"/size":0,"/vaddr":6443012512,"@id":"api-ms-win-core-kernel32-legacy-l1-1-0_NULL_THUNK_DATA"}
