@@ -1,6 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":60240,"/size":80,"@id":"DrawMenuBar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":92064,"/size":112,"@id":"GetClassNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27747,"/size":139,"@id":"__imp_load_AdjustWindowRectEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6472,"/size":18,"@id":"__imp_load_FreeDDElParam"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28863,"/size":18,"@id":"__imp_load_GetWindowLongA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28405,"/size":18,"@id":"__imp_load_RegisterClassExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500548,"/size":316,"@id":"?_ClientFreeDDEHandle@@YAHPEAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430496,"/size":32,"@id":"DrawMenuBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283904,"/size":64,"@id":"GetClassNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94832,"/size":60,"@id":"GetResizableBorderWidthForDpi"}

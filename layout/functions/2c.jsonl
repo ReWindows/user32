@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":644240,"/size":308,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc1Perf@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326588,"/size":248,"@id":"?InitProcessGdiScaling@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162268,"/size":180,"@id":"?MakeInstSpecificAtom@@YAGGPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529328,"/size":208,"@id":"?ParseInstSpecificAtom@@YAPEAUHWND__@@GPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546112,"/size":164,"@id":"?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547916,"/size":16,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150784,"/size":208,"@id":"?fnHkINLPCWPRETSTRUCTA@@YA_JPEAUtagWND@@I_K_J1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471856,"/size":16,"@id":"NtUserSetDesktopColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472256,"/size":16,"@id":"NtUserSetProcessLaunchForegroundPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472896,"/size":16,"@id":"NtUserUnhookWinEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654094,"/size":21,"@id":"RegisterDeviceNotificationA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329596,"/size":196,"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599328,"/size":104,"@id":"WPP_SF_ddq"}

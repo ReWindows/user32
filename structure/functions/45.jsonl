@@ -1,4 +1,10 @@
-{"@id":"__imp_load_CompositionInputSinkViewInstanceIdFromPoint","symbol_ids":["__imp_load_CompositionInputSinkViewInstanceIdFromPoint"]}
-{"@id":"__imp_load_DeleteMenu","symbol_ids":["__imp_load_DeleteMenu"]}
-{"@id":"__imp_load_GetPointerFrameTouchInfo","symbol_ids":["__imp_load_GetPointerFrameTouchInfo"]}
-{"@id":"__imp_load_SetClipboardData","symbol_ids":["__imp_load_SetClipboardData"]}
+{"@id":"#ordinal2637","symbol_ids":["#ordinal2637","NtSetShellCursorState"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_02_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_02_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
+{"@id":"?_DefSetText@@YAHPEAUHWND__@@PEBGH@Z","symbol_ids":["?_DefSetText@@YAHPEAUHWND__@@PEBGH@Z"]}
+{"@id":"?_TTAddLineAndSegmentIntersection@@YAXUtagPOINT@@0JJJJPEAU1@PEAH@Z","symbol_ids":["?_TTAddLineAndSegmentIntersection@@YAXUtagPOINT@@0JJJJPEAU1@PEAH@Z"]}
+{"@id":"AdjustWindowRectExForDpi","symbol_ids":["AdjustWindowRectExForDpi"]}
+{"@id":"CreateSystemThreads","symbol_ids":["CreateSystemThreads"]}
+{"@id":"NtUserSetShellWindowEx","symbol_ids":["NtUserSetShellWindowEx","SetShellWindowEx"]}
+{"@id":"NtUserWaitForRedirectionStartComplete","symbol_ids":["NtUserWaitForRedirectionStartComplete","WaitForRedirectionStartComplete"]}
+{"@id":"TranslateAccelerator","symbol_ids":["TranslateAccelerator","TranslateAcceleratorA"]}
+{"@id":"__xxxClientCallDelegateThread","symbol_ids":["__xxxClientCallDelegateThread"]}

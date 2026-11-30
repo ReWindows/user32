@@ -1,4 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":102304,"/size":80,"@id":"RIMOnPnpNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94016,"/size":96,"@id":"UnregisterClassA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6049,"/size":18,"@id":"__imp_load_CharToOemW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31499,"/size":21,"@id":"__imp_load_GetDCEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24452,"/size":484,"@id":"?CreateDpiCursors@@YAXPEAUHICON__@@PEAUHINSTANCE__@@PEBGKKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523740,"/size":612,"@id":"?ExtractIconFromBMP@@YAIPEAGHHHPEAPEAUHICON__@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397356,"/size":104,"@id":"?GetRegistryKeyWtoIValue@@YAKPEAG0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478440,"/size":196,"@id":"?SetEnableState@@YAHPEAUtagCONV_INFO@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503076,"/size":142,"@id":"CallWin32uFunction<int __cdecl(_LUID *,enum LOW_LATENCY_PROFILE_REQUEST_REASON),&`RequestLowLatencyProfile'::`2'::exportName,_LUID *,enum LOW_LATENCY_PROFILE_REQUEST_REASON>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342608,"/size":32,"@id":"CharUpperW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654160,"/size":21,"@id":"GetClientRect$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183136,"/size":492,"@id":"UnregisterClassA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":652891,"/size":81,"@id":"_MonitorFromPoint$filt$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146800,"/size":304,"@id":"__fnPOWERBROADCAST"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474661,"/size":139,"@id":"__imp_load_QueryWin32SubsystemHost"}

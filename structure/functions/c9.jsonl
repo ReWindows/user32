@@ -1,7 +1,10 @@
-{"@id":"EnumDisplaySettingsA","symbol_ids":["EnumDisplaySettingsA","EnumDisplaySettingsA_Forwarder"]}
-{"@id":"IsCancelShutdownPresent","symbol_ids":["IsCancelShutdownPresent","IsCreateWindowInBandPresent","IsDisableImmersiveOwnerPresent","IsDwmGetDxRgnPresent","IsDwmGetRemoteSessionOcclusionEventPresent","IsDwmGetRemoteSessionOcclusionStatePresent","IsDwmLockScreenUpdatesPresent","IsGetClipboardAccessTokenPresent","IsGetHimetricScaleFactorFromPixelLocationPresent","IsGetWindowBandPresent","IsGetWindowCompositionAttributePresent","IsHidePointerContactVisualizationPresent","IsIsShellFrameWindowPresent","IsIsShellManagedWindowPresent","IsIsThreadDesktopCompositedPresent","IsLockWindowStationPresent","IsPromotePointerPresent","IsRegisterNaturalInputHandlerPresent","IsSendGesturePresent","IsSendTouchFramePresent","IsSetWindowCompositionAttributePresent","IsUnlockWindowStationPresent","IsWaitForRedirectionStartCompletePresent"]}
-{"@id":"SetThreadInputBlocked","symbol_ids":["SetThreadInputBlocked","SetThreadInputBlocked_Forwarder"]}
-{"@id":"__imp_load_ChildWindowFromPointEx","symbol_ids":["__imp_load_ChildWindowFromPointEx"]}
-{"@id":"__imp_load_EndDeferWindowPos","symbol_ids":["__imp_load_EndDeferWindowPos"]}
-{"@id":"__imp_load_InitializeTouchInjection","symbol_ids":["__imp_load_InitializeTouchInjection"]}
-{"@id":"__imp_load_SetWindowStationUser","symbol_ids":["__imp_load_SetWindowStationUser"]}
+{"@id":"#ordinal2538","symbol_ids":["#ordinal2538","NtUserLayoutCompleted"]}
+{"@id":"?CliImmInitializeHotKeys@@YAXKPEAUHKL__@@@Z","symbol_ids":["?CliImmInitializeHotKeys@@YAXKPEAUHKL__@@@Z","CliImmInitializeHotKeys"]}
+{"@id":"?InternalFindWindowExW@@YAPEAUHWND__@@PEAU1@0PEBG1@Z","symbol_ids":["?InternalFindWindowExW@@YAPEAUHWND__@@PEAU1@0PEBG1@Z","FindWindowExW"]}
+{"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z","symbol_ids":["?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"]}
+{"@id":"DefWindowProcA$fin$0","symbol_ids":["DefWindowProcA$fin$0"]}
+{"@id":"EnumDisplaySettingsA","symbol_ids":["EnumDisplaySettingsA"]}
+{"@id":"IsIconic$filt$0","symbol_ids":["IsIconic$filt$0"]}
+{"@id":"SetUserObjectInformationA","symbol_ids":["SetUserObjectInformationA"]}
+{"@id":"WINNLSGetEnableStatus","symbol_ids":["WINNLSGetEnableStatus"]}
+{"@id":"WPP_SF_D","symbol_ids":["WPP_SF_D","WPP_SF_d"]}
