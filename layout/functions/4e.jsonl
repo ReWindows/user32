@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":523072,"/size":348,"@id":"?DrawGrip@@YAHPEAUHDC__@@PEAUtagRECT@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351388,"/size":60,"@id":"?ECGetModKeys@@YAHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62496,"/size":465,"@id":"?GetBestImage@@YAIPEAUtagRESDIR@@IHHIH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383764,"/size":236,"@id":"?SLCalcXOffsetSpecial@@YAHPEAUtagED@@PEAUHDC__@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383916,"/size":236,"@id":"?SLCalcXOffsetSpecial@@YAHPEAUtagED@@PEAUHDC__@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186092,"/size":36,"@id":"?SP_ReverseW@@YAXPEAG0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470536,"/size":464,"@id":"?SvSpontAdvise@@YAHPEAUtagSVR_CONV_INFO@@_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156552,"/size":172,"@id":"?xxxRestoreDlgFocus@@YAHPEAUtagWND@@@Z"}

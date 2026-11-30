@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":77444,"/size":300,"@id":"?CliGetImeHotKeysFromRegistry@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":391012,"/size":160,"@id":"?SLKillFocus@@YAXPEAUtagED@@PEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391164,"/size":160,"@id":"?SLKillFocus@@YAXPEAUtagED@@PEAUHWND__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210037,"/size":21,"@id":"GetWindowLongA$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464400,"/size":16,"@id":"MITSetManipulationInputTarget"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203312,"/size":16,"@id":"NtUserSetProcessRestrictionExemption"}

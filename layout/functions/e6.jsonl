@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":204064,"/size":16,"@id":"NtUserRealInternalGetMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464032,"/size":16,"@id":"RIMGetDevicePreparsedData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171648,"/size":96,"@id":"RIMRegisterForInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504688,"/size":96,"@id":"__fnOUTDWORDINDWORD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504848,"/size":96,"@id":"__fnOUTDWORDINDWORD"}

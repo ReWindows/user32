@@ -12,7 +12,7 @@
 {"/procedure_size":263,"/rva":71328,"/size":263,"/vaddr":6442522272,"@id":"InitProcessDpiAwareness"}
 {"/rva":200160,"/size":16,"/vaddr":6442651104,"@id":"NtUserDwmGetRemoteSessionOcclusionEvent"}
 {"/rva":530624,"/size":840,"/vaddr":6442981568,"@id":"TouchTargetingCreateContact"}
-{"/rva":504784,"/size":0,"/vaddr":6442955728,"@id":"__fnPOPTINLPUINT"}
+{"/rva":504944,"/size":0,"/vaddr":6442955888,"@id":"__fnPOPTINLPUINT"}
 {"/rva":542960,"/size":0,"/vaddr":6442993904,"@id":"__imp_NtUserCreateDesktopEx"}
 {"/rva":544560,"/size":0,"/vaddr":6442995504,"@id":"__imp_NtUserWindowFromPhysicalPoint"}
 {"/rva":542432,"/size":0,"/vaddr":6442993376,"@id":"__imp_RtlDeactivateActivationContextUnsafeFast"}

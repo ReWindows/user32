@@ -10,7 +10,7 @@
 {"/rva":201568,"/size":16,"/vaddr":6442652512,"@id":"NtUserGetWindowMinimizeRect"}
 {"/rva":202288,"/size":16,"/vaddr":6442653232,"@id":"OpenThreadDesktop"}
 {"/procedure_size":507,"/rva":514948,"/size":507,"/vaddr":6442965892,"@id":"SdcCompat::ConvertDisplayConfigToInternalPaths"}
-{"/rva":504592,"/size":96,"/vaddr":6442955536,"@id":"__fnKEYBOARDCORRECTIONCALLOUT"}
+{"/rva":504752,"/size":96,"/vaddr":6442955696,"@id":"__fnKEYBOARDCORRECTIONCALLOUT"}
 {"/rva":540424,"/size":0,"/vaddr":6442991368,"@id":"__imp_AddAtomW"}
 {"/rva":540600,"/size":0,"/vaddr":6442991544,"@id":"__imp_CloseHandle"}
 {"/rva":541760,"/size":0,"/vaddr":6442992704,"@id":"__imp_EventWrite"}

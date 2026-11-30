@@ -11,7 +11,7 @@
 {"/rva":202176,"/size":16,"/vaddr":6442653120,"@id":"NtUserLogicalToPhysicalPoint"}
 {"/rva":188016,"/size":96,"/vaddr":6442638960,"@id":"__ClientGetTextExtentPointW"}
 {"/rva":503136,"/size":80,"/vaddr":6442954080,"@id":"__fnHkINLPRECT"}
-{"/rva":504784,"/size":0,"/vaddr":6442955728,"@id":"__fnINLPHLPSTRUCT"}
+{"/rva":504944,"/size":0,"/vaddr":6442955888,"@id":"__fnINLPHLPSTRUCT"}
 {"/rva":541080,"/size":0,"/vaddr":6442992024,"@id":"__imp_GetPrivateProfileStringW"}
 {"/rva":543736,"/size":0,"/vaddr":6442994680,"@id":"__imp_NtRIMGetDevicePreparsedDataLockfree"}
 {"/rva":542840,"/size":0,"/vaddr":6442993784,"@id":"__imp_NtUserGetUpdatedClipboardFormats"}

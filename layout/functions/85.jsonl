@@ -2,4 +2,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":108276,"/size":108,"@id":"?GetACPCharSet@@YAIXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200944,"/size":16,"@id":"GetLayeredWindowAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203184,"/size":16,"@id":"NtUserSetKeyboardState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503792,"/size":80,"@id":"__fnINLPCOMPAREITEMSTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503952,"/size":80,"@id":"__fnINLPCOMPAREITEMSTRUCT"}

@@ -1,8 +1,8 @@
 {"/rva":134352,"/size":0,"/vaddr":6442585296,"@id":"#ordinal2565"}
-{"/rva":145220,"/size":28,"/vaddr":6442596164,"@id":"?GetCursorBitCount@@YAGU_FILEINFO@@IPEAE@Z"}
+{"/rva":145212,"/size":36,"/vaddr":6442596156,"@id":"?GetCursorBitCount@@YAGU_FILEINFO@@IPEAE@Z"}
 {"/rva":429172,"/size":124,"/vaddr":6442880116,"@id":"?LB_CreateLBLine@@YAXPEAU_WIN32_FIND_DATAW@@PEAG@Z"}
 {"/rva":197204,"/size":0,"/vaddr":6442648148,"@id":"?LoadICSLibrary@@YAPEAUHINSTANCE__@@XZ"}
-{"/rva":389156,"/size":392,"/vaddr":6442840100,"@id":"?SLIchToLeftXPos@@YAHPEAUtagED@@PEAUHDC__@@K@Z"}
+{"/rva":389308,"/size":392,"/vaddr":6442840252,"@id":"?SLIchToLeftXPos@@YAHPEAUtagED@@PEAUHDC__@@K@Z"}
 {"/rva":462416,"/size":120,"/vaddr":6442913360,"@id":"EnterReaderModeHelper"}
 {"/rva":200704,"/size":0,"/vaddr":6442651648,"@id":"GetDesktopID"}
 {"/rva":5264,"/size":32,"/vaddr":6442456208,"@id":"VkKeyScanExW"}

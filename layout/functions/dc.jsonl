@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":66880,"/size":903,"@id":"?CopyIcoCur@@YAPEAUHICON__@@PEAU1@HHHI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383232,"/size":24,"@id":"?MLShiftchLines@@YAXPEAUtagED@@KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383384,"/size":24,"@id":"?MLShiftchLines@@YAXPEAUtagED@@KH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320876,"/size":124,"@id":"?SetCommonStateFlags@@YAXPEAUHWND__@@0PEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123228,"/size":285,"@id":"?ThunkedMenuItemInfo@@YAHPEAUHMENU__@@IHHPEAUtagMENUITEMINFOW@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154256,"/size":80,"@id":"CopyIcon"}

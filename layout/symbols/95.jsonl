@@ -2,12 +2,12 @@
 {"/rva":324656,"/size":40,"/vaddr":6442775600,"@id":"?ExitWindowsThread@@YAKPEAX@Z"}
 {"/rva":334800,"/size":112,"/vaddr":6442785744,"@id":"?GetCharsetEnumProc@@YAHPEAUtagLOGFONTW@@PEAUtagTEXTMETRICW@@K_J@Z"}
 {"/rva":55296,"/size":0,"/vaddr":6442506240,"@id":"?RealGetSystemMetrics@@YAHH@Z"}
-{"/rva":391868,"/size":660,"/vaddr":6442842812,"@id":"?SLMouseToIch@@YAKPEAUtagED@@PEAUHDC__@@PEAUtagPOINT@@@Z"}
+{"/rva":392020,"/size":660,"/vaddr":6442842964,"@id":"?SLMouseToIch@@YAKPEAUtagED@@PEAUHDC__@@PEAUtagPOINT@@@Z"}
 {"/rva":133408,"/size":64,"/vaddr":6442584352,"@id":"CheckDlgButton"}
 {"/procedure_size":21,"/rva":209632,"/size":21,"/vaddr":6442660576,"@id":"GetHimetricScaleFactorFromPixelLocation$filt$0"}
 {"/rva":201392,"/size":16,"/vaddr":6442652336,"@id":"NtUserGetThreadDesktop"}
 {"/rva":464112,"/size":16,"/vaddr":6442915056,"@id":"RIMGetSourceProcessId"}
-{"/rva":504272,"/size":176,"/vaddr":6442955216,"@id":"__fnINPAINTCLIPBRD"}
+{"/rva":504432,"/size":176,"/vaddr":6442955376,"@id":"__fnINPAINTCLIPBRD"}
 {"/rva":545184,"/size":0,"/vaddr":6442996128,"@id":"__imp_NtUserSendInput"}
 {"/rva":544336,"/size":0,"/vaddr":6442995280,"@id":"__imp_NtUserSetMenu"}
 {"/rva":540104,"/size":0,"/vaddr":6442991048,"@id":"__imp_RestoreDC"}

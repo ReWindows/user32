@@ -1,5 +1,5 @@
 {"/rva":66880,"/size":0,"/vaddr":6442517824,"@id":"?CopyIcoCur@@YAPEAUHICON__@@PEAU1@HHHI@Z"}
-{"/rva":383232,"/size":24,"/vaddr":6442834176,"@id":"?MLShiftchLines@@YAXPEAUtagED@@KH@Z"}
+{"/rva":383384,"/size":24,"/vaddr":6442834328,"@id":"?MLShiftchLines@@YAXPEAUtagED@@KH@Z"}
 {"/rva":320876,"/size":124,"/vaddr":6442771820,"@id":"?SetCommonStateFlags@@YAXPEAUHWND__@@0PEAG@Z"}
 {"/rva":123228,"/size":0,"/vaddr":6442574172,"@id":"?ThunkedMenuItemInfo@@YAHPEAUHMENU__@@IHHPEAUtagMENUITEMINFOW@@H@Z"}
 {"/rva":154256,"/size":80,"/vaddr":6442605200,"@id":"CopyIcon"}

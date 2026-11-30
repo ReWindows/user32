@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":14480,"/size":845,"@id":"?DT_GetLineBreak@@YAPEAGPEAUHDC__@@PEBGHKPEAHPEAUDRAWTEXTDATA@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355672,"/size":336,"@id":"?ECSetText@@YAHPEAUtagED@@PEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63012,"/size":30,"@id":"?GetIcoCurHeight@@YAKKHIK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384552,"/size":792,"@id":"?SLChar@@YAXPEAUtagED@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384704,"/size":792,"@id":"?SLChar@@YAXPEAUtagED@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22720,"/size":158,"@id":"?fnEMGETSEL@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":325744,"/size":176,"@id":"EndTask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140096,"/size":240,"@id":"GetAsyncKeyState"}
