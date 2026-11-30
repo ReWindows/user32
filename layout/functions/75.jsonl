@@ -1,8 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8256,"/size":102,"@id":"?Remove@?$CBaseLocalHook@$03@@UEAA_NPEAPEAVILocalHook@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454272,"/size":400,"@id":"?ScrollMDIChildren@@YAXPEAUHWND__@@HIH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204304,"/size":344,"@id":"BuildReasonArray"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472768,"/size":80,"@id":"CharToOemBuffA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127712,"/size":1296,"@id":"GetClientRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99088,"/size":92,"@id":"IsZoomed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518384,"/size":32,"@id":"RegisterUserHungAppHandlers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459312,"/size":64,"@id":"__ClientLoadOLE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35648,"/size":240,"@id":"CharToOemBuffA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20256,"/size":256,"@id":"GetClientRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133736,"/size":18,"@id":"__imp_load_GetClassInfoExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144194,"/size":18,"@id":"__imp_load_GetMenuBarInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146947,"/size":18,"@id":"__imp_load_IsQueueAttached"}
