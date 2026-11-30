@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":559440,"/size":308,"@id":"?AddInputSinkToVisual@@YAJPEAUIVisualInternal@Internal@Composition@UI@Windows@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559376,"/size":308,"@id":"?AddInputSinkToVisual@@YAJPEAUIVisualInternal@Internal@Composition@UI@Windows@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178864,"/size":16,"@id":"?DefaultPostDispatchProc@@YAX_JPEBUtagMSG@@1PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410480,"/size":420,"@id":"?FreeDDEData@@YAXPEAXHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294112,"/size":36,"@id":"?GestureIDFromWParam@@YAK_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460320,"/size":660,"@id":"?xxxLbDir@@YAHPEAUtagLBIV@@IPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340688,"/size":48,"@id":"GetDialogControlDpiChangeBehavior"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410416,"/size":420,"@id":"?FreeDDEData@@YAXPEAXHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294048,"/size":36,"@id":"?GestureIDFromWParam@@YAK_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460256,"/size":660,"@id":"?xxxLbDir@@YAHPEAUtagLBIV@@IPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340624,"/size":48,"@id":"GetDialogControlDpiChangeBehavior"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191024,"/size":16,"@id":"NtUserShellMigrateWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191360,"/size":16,"@id":"NtUserUnregisterUserApiHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506336,"/size":96,"@id":"OemToCharBuffW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506272,"/size":96,"@id":"OemToCharBuffW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6912,"/size":80,"@id":"ToUnicodeEx"}

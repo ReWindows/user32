@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":163328,"/size":32,"@id":"#ordinal2569"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418152,"/size":116,"@id":"??$ReportFailure_Hr@$01@details@wil@@YAXPEAXIPEBD110J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418088,"/size":116,"@id":"??$ReportFailure_Hr@$01@details@wil@@YAXPEAXIPEBD110J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51092,"/size":78,"@id":"??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398184,"/size":396,"@id":"?SLInsertText@@YAKPEAUtagED@@PEADK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398120,"/size":396,"@id":"?SLInsertText@@YAKPEAUtagED@@PEADK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38872,"/size":296,"@id":"FindNCHit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101644,"/size":68,"@id":"GetCurrentThreadDesktopWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":571280,"/size":112,"@id":"OpenWindowStationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510496,"/size":32,"@id":"ReasonCodeNeedsComment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579376,"/size":128,"@id":"__fnINLPHELPINFOSTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571216,"/size":112,"@id":"OpenWindowStationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510432,"/size":32,"@id":"ReasonCodeNeedsComment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579312,"/size":128,"@id":"__fnINLPHELPINFOSTRUCT"}
