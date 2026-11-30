@@ -1,11 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":474688,"/size":16,"@id":"#ordinal2611"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519720,"/size":116,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_09_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189396,"/size":220,"@id":"?_GetNextDlgGroupItem@@YAPEAUtagWND@@PEAU1@0H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318240,"/size":24,"@id":"CheckDBCSEnabledExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325072,"/size":336,"@id":"EnumDisplaySettingsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":489472,"/size":32,"@id":"Feature_TouchpadPublicApis3__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456272,"/size":528,"@id":"GetWindowInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105760,"/size":40,"@id":"GetWindowTextLengthA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655538,"/size":21,"@id":"GetWindowTextW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42992,"/size":720,"@id":"MonitorFromWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478160,"/size":16,"@id":"NtUserSetFeatureReportResponse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77552,"/size":96,"@id":"EnumDisplaySettingsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84560,"/size":96,"@id":"GetWindowInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84960,"/size":80,"@id":"GetWindowTextLengthA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78176,"/size":80,"@id":"MonitorFromWindow"}

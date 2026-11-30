@@ -1,12 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":477920,"/size":16,"@id":"#ordinal2531"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377904,"/size":4764,"@id":"?ComboBoxWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":630404,"/size":164,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_Future@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388836,"/size":192,"@id":"?_GetWindowWord@@YAGPEAUtagWND@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555940,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_MoveCLIENTINFORWIntoTEB@@@details@wil@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":596784,"/size":96,"@id":"ConstrainWindowSIZERECT"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509296,"/size":144,"@id":"ConvertPrimaryPointerToMouseDrag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159992,"/size":580,"@id":"GetActiveKeyboardName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345548,"/size":36,"@id":"GetCPD"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41688,"/size":376,"@id":"GetMonitorRectForDpiContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353792,"/size":96,"@id":"UpdateWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":627580,"/size":132,"@id":"WPP_SF_ddddd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45168,"/size":80,"@id":"UpdateWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45248,"/size":96,"@id":"ValidateRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26602,"/size":18,"@id":"__imp_load_GetLayeredWindowAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12412,"/size":139,"@id":"__imp_load_UnregisterHotKey"}

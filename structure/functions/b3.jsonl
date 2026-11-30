@@ -1,7 +1,3 @@
-{"@id":"?DoScroll@Scrollbar@@YAXPEAUtagWND@@0HHHH@Z","symbol_ids":["?DoScroll@Scrollbar@@YAXPEAUtagWND@@0HHHH@Z"]}
-{"@id":"?FindMnemChar@@YAHPEAGGHH@Z","symbol_ids":["?FindMnemChar@@YAHPEAGGHH@Z"]}
-{"@id":"?GetHookChainHeadOfType@CLocalHookManager@@CAPEAPEAVILocalHook@@PEAUtagLOCALHOOKCOLLECTION@@I@Z","symbol_ids":["?GetHookChainHeadOfType@CLocalHookManager@@CAPEAPEAVILocalHook@@PEAUtagLOCALHOOKCOLLECTION@@I@Z"]}
-{"@id":"?InternalCreateDataHandle@@YAPEAUHDDEDATA__@@PEAUtagCL_INSTANCE_INFO@@PEAEKKKGG@Z","symbol_ids":["?InternalCreateDataHandle@@YAPEAUHDDEDATA__@@PEAUtagCL_INSTANCE_INFO@@PEAEKKKGG@Z"]}
-{"@id":"EnumDisplayMonitors","symbol_ids":["EnumDisplayMonitors","NtUserEnumDisplayMonitors"]}
-{"@id":"GetMenuItemID$filt$0","symbol_ids":["GetMenuItemID$filt$0"]}
-{"@id":"`InnerGrayStringAorW'::`1'::filt$0","symbol_ids":["`InnerGrayStringAorW'::`1'::filt$0"]}
+{"@id":"EnumDisplayMonitors","symbol_ids":["EnumDisplayMonitors","EnumDisplayMonitors_Forwarder"]}
+{"@id":"__imp_load_CallMsgFilterW","symbol_ids":["__imp_load_CallMsgFilterW"]}
+{"@id":"__imp_load_PostMessageW","symbol_ids":["__imp_load_PostMessageW"]}

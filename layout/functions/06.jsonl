@@ -1,15 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":272448,"/size":144,"@id":"?BNReleaseDC@@YAXPEAUtagBUTN@@PEAUHDC__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25936,"/size":680,"@id":"?ClassNameToVersion@@YAPEAGPEBGPEAGIPEAPEAGPEAPEAU_ACTIVATION_CONTEXT@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541432,"/size":296,"@id":"?CreateFromValueInternal@SemaphoreValue@details_abi@wil@@AEAAJPEBG_N_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39864,"/size":1316,"@id":"?ImeSystemHandler@@YA_JPEAUtagIMEUI@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499744,"/size":352,"@id":"?WaitForZombieTerminate@@YAHPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190072,"/size":144,"@id":"?_PrevControl@@YAPEAUtagWND@@PEAU1@0I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508824,"/size":160,"@id":"CallWin32uFunction<int __cdecl(void *,void *,enum UI_RESTRICTION_EXCEPTION),&`GrantJobUIRestrictionException'::`2'::exportName,void *,void *,enum UI_RESTRICTION_EXCEPTION>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406416,"/size":92,"@id":"CreateWindowStationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496736,"/size":96,"@id":"DlgDirListComboBoxW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318048,"/size":192,"@id":"DwmGetDxSharedSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475392,"/size":16,"@id":"GetMagnificationLensCtxInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42528,"/size":80,"@id":"MonitorFromRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":251520,"/size":184,"@id":"SetScrollPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451120,"/size":196,"@id":"UnpackDDElParam"}
-{"/cfg_edges":[],"/instructions":[],"/rva":646144,"/size":96,"@id":"__xxxClientDrawScrollBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94960,"/size":112,"@id":"CreateWindowStationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39360,"/size":128,"@id":"DlgDirListComboBoxW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18652,"/size":84,"@id":"IsCheckProcessForClipboardAccessPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78096,"/size":80,"@id":"MonitorFromRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65856,"/size":112,"@id":"SetScrollPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37536,"/size":112,"@id":"UnpackDDElParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7670,"/size":18,"@id":"__imp_load_DlgDirSelectExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32289,"/size":139,"@id":"__imp_load_GetCurrentDpiInfoForWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27016,"/size":18,"@id":"__imp_load_GhostWindowFromHungWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13505,"/size":18,"@id":"__imp_load_InsertMenuW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15461,"/size":18,"@id":"__imp_load_SetMessageQueue"}
