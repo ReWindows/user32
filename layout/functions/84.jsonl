@@ -1,11 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":614008,"/size":168,"@id":"?ClStartExecute@@YAHPEAUtagXACT_INFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333776,"/size":64,"@id":"?CtfHookProcWorker@@YA_JH_K_J0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":624176,"/size":232,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_PackagedComElevationSupport@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5940,"/size":176,"@id":"?MLUpdateiCaretLine@@YAXPEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98288,"/size":817,"@id":"?_GetWindowLongPtr@@YA_KPEAUtagWND@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552352,"/size":88,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423168,"/size":128,"@id":"CreateMDIWindowA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":651311,"/size":21,"@id":"GetMenuItemCount$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345008,"/size":144,"@id":"WppInitUm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318080,"/size":80,"@id":"__ClientWaitMessageExMPH"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217584,"/size":256,"@id":"__fnINLPCREATESTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90960,"/size":64,"@id":"WaitMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24218,"/size":18,"@id":"__imp_load_EnumDisplayDevicesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20856,"/size":18,"@id":"__imp_load_IsResizeLayoutSynchronizationEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23930,"/size":18,"@id":"__imp_load_SystemParametersInfoA"}
