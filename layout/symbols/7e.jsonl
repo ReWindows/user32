@@ -6,7 +6,7 @@
 {"/rva":38048,"/size":80,"/vaddr":6442488992,"@id":"?ImeMarkUsedContext@@YAXPEAUHWND__@@PEAUHIMC__@@@Z"}
 {"/rva":446492,"/size":264,"/vaddr":6442897436,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
 {"/rva":171248,"/size":32,"/vaddr":6442622192,"@id":"?RealEnableScrollBar@@YAHPEAUHWND__@@II@Z"}
-{"/rva":725896,"/size":0,"/vaddr":6443176840,"@id":"?gfForcedPerMonitorDpiAware@@3HA"}
+{"/rva":725904,"/size":0,"/vaddr":6443176848,"@id":"?gfForcedPerMonitorDpiAware@@3HA"}
 {"/rva":192260,"/size":0,"/vaddr":6442643204,"@id":"?xxxChildResize@@YAXPEAUtagWND@@I@Z"}
 {"/rva":185392,"/size":0,"/vaddr":6442636336,"@id":"CloseClipboard"}
 {"/rva":353440,"/size":288,"/vaddr":6442804384,"@id":"DdeDisconnectList"}

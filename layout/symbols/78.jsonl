@@ -2,7 +2,7 @@
 {"/rva":321964,"/size":88,"/vaddr":6442772908,"@id":"??1PerfRegion@InputTraceLogging@@QEAA@XZ"}
 {"/rva":617100,"/size":0,"/vaddr":6443068044,"@id":"??_C@_04LLODKBCK@Zoom@"}
 {"/rva":374228,"/size":140,"/vaddr":6442825172,"@id":"?ECIsCharNumeric@@YAHPEAUtagED@@K@Z"}
-{"/rva":725872,"/size":0,"/vaddr":6443176816,"@id":"?ghImm32@@3PEAUHINSTANCE__@@EA"}
+{"/rva":725880,"/size":0,"/vaddr":6443176824,"@id":"?ghImm32@@3PEAUHINSTANCE__@@EA"}
 {"/rva":18864,"/size":192,"/vaddr":6442469808,"@id":"CategoryMaskFromEvent"}
 {"/rva":215200,"/size":0,"/vaddr":6442666144,"@id":"DestroyDCompositionHwndTarget"}
 {"/rva":163792,"/size":48,"/vaddr":6442614736,"@id":"GetDpiForMonitorInternal"}

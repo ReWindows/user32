@@ -1,7 +1,7 @@
 {"/rva":611488,"/size":0,"/vaddr":6443062432,"@id":"??_C@_1BA@CIHEGHHL@?$AAL?$AAi?$AAs?$AAt?$AAB?$AAo?$AAx@"}
 {"/rva":387940,"/size":816,"/vaddr":6442838884,"@id":"?ECSetIMEMenu@@YAHPEAUHMENU__@@PEAUHWND__@@UEditMenuItemState@@@Z"}
 {"/rva":12448,"/size":0,"/vaddr":6442463392,"@id":"?LBSetCItemFullMax@@YAXPEAUtagLBIV@@@Z"}
-{"/rva":726032,"/size":0,"/vaddr":6443176976,"@id":"?gpfnInitMPH@@3P6AHKPEAX@ZEA"}
+{"/rva":726040,"/size":0,"/vaddr":6443176984,"@id":"?gpfnInitMPH@@3P6AHKPEAX@ZEA"}
 {"/rva":559696,"/size":48,"/vaddr":6443010640,"@id":"GetAltTabInfoW"}
 {"/rva":174000,"/size":64,"/vaddr":6442624944,"@id":"LoadCursorA"}
 {"/rva":140416,"/size":88,"/vaddr":6442591360,"@id":"LoadMenuIndirectW"}
@@ -11,7 +11,7 @@
 {"/rva":219168,"/size":16,"/vaddr":6442670112,"@id":"SetInternalWindowPos"}
 {"/rva":219280,"/size":16,"/vaddr":6442670224,"@id":"SetMirrorRendering"}
 {"/procedure_size":54,"/rva":165476,"/size":54,"/vaddr":6442616420,"@id":"_GetClassLongPtr"}
-{"/rva":652440,"/size":0,"/vaddr":6443103384,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_power_setting_l1_1_0_dll"}
+{"/rva":652432,"/size":0,"/vaddr":6443103376,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_power_setting_l1_1_0_dll"}
 {"/rva":589304,"/size":0,"/vaddr":6443040248,"@id":"__imp_GdiDllInitialize"}
 {"/rva":595312,"/size":0,"/vaddr":6443046256,"@id":"__imp_NtUserQueryActivationObject"}
 {"/rva":187008,"/size":0,"/vaddr":6442637952,"@id":"dummyImmFreeLayout"}

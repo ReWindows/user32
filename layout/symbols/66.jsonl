@@ -1,4 +1,4 @@
-{"/rva":618636,"/size":0,"/vaddr":6443069580,"@id":"??_C@_13HOIJIPNN@?$AA?5@"}
+{"/rva":618612,"/size":0,"/vaddr":6443069556,"@id":"??_C@_13HOIJIPNN@?$AA?5@"}
 {"/rva":150068,"/size":1524,"/vaddr":6442601012,"@id":"?RtlLoadObjectFromDIBFile@@YAPEAXPEBGPEAGKKI@Z"}
 {"/rva":517856,"/size":128,"/vaddr":6442968800,"@id":"?_ValidatePointerTargetingInput@@YAHPEBUtagTOUCH_HIT_TESTING_INPUT@@@Z"}
 {"/rva":727472,"/size":0,"/vaddr":6443178416,"@id":"?s_processLocalData@?1??WilInitialize_Result@wil@@YAXW4WilInitializeCommand@2@@Z@4PAEA"}

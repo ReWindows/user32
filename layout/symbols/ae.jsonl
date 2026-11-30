@@ -1,6 +1,6 @@
 {"/rva":619620,"/size":0,"/vaddr":6443070564,"@id":"??_C@_05ONJLGLMB@MSAA_@"}
 {"/rva":343236,"/size":224,"/vaddr":6442794180,"@id":"?xxxCBKillFocusHelper@@YAXPEAUtagCBox@@@Z"}
-{"/rva":620968,"/size":0,"/vaddr":6443071912,"@id":"GUID_VIDEO_SUBGROUP"}
+{"/rva":620976,"/size":0,"/vaddr":6443071920,"@id":"GUID_VIDEO_SUBGROUP"}
 {"/rva":216320,"/size":16,"/vaddr":6442667264,"@id":"NtUserGetMenuItemRect"}
 {"/procedure_size":644,"/rva":104068,"/size":644,"/vaddr":6442555012,"@id":"ParseDpiAwarenessElement"}
 {"/rva":78968,"/size":68,"/vaddr":6442529912,"@id":"SetValidatedThreadDpiAwarenessContext"}

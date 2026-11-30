@@ -4,8 +4,8 @@
 {"/rva":8692,"/size":0,"/vaddr":6442459636,"@id":"?CallNextHookInChain@CLocalHookManager@@SA_JPEAUHHOOK__@@H_K_J@Z"}
 {"/rva":366496,"/size":176,"/vaddr":6442817440,"@id":"?DLURectFromRect@@YA?AUtagRECT@@U1@UtagSIZE@@@Z"}
 {"/rva":485368,"/size":380,"/vaddr":6442936312,"@id":"?MonitorLink@@YAXPEAUtagCL_INSTANCE_INFO@@HHGGGGHPEAUHCONV__@@1@Z"}
-{"/rva":725968,"/size":0,"/vaddr":6443176912,"@id":"?g_pfnImeWndProcW@@3P6A_JPEAUHWND__@@I_K_J@ZEA"}
-{"/rva":726016,"/size":0,"/vaddr":6443176960,"@id":"?gfSentMixedModeTelemetry@@3HA"}
+{"/rva":725976,"/size":0,"/vaddr":6443176920,"@id":"?g_pfnImeWndProcW@@3P6A_JPEAUHWND__@@I_K_J@ZEA"}
+{"/rva":726024,"/size":0,"/vaddr":6443176968,"@id":"?gfSentMixedModeTelemetry@@3HA"}
 {"/rva":218224,"/size":0,"/vaddr":6442669168,"@id":"NtRIMRegisterForInput"}
 {"/rva":7072,"/size":144,"/vaddr":6442458016,"@id":"SetMenuItemBitmaps"}
 {"/rva":550736,"/size":144,"/vaddr":6443001680,"@id":"SetThreadDpiHostingBehavior"}

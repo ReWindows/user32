@@ -20,5 +20,5 @@
 {"/rva":591544,"/size":0,"/vaddr":6443042488,"@id":"__imp_RtlSetLastWin32Error"}
 {"/procedure_size":21,"/rva":224779,"/size":21,"/vaddr":6442675723,"@id":"`ConvertDIBBitmap'::`1'::filt$1"}
 {"/rva":728120,"/size":0,"/vaddr":6443179064,"@id":"g_pfnResultLoggingCallback"}
-{"/rva":725856,"/size":0,"/vaddr":6443176800,"@id":"ghbrWhite"}
+{"/rva":725872,"/size":0,"/vaddr":6443176816,"@id":"ghbrWhite"}
 {"/rva":590808,"/size":0,"/vaddr":6443041752,"@id":"api-ms-win-core-processthreads-l1-1-1_NULL_THUNK_DATA"}

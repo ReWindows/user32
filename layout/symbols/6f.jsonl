@@ -20,4 +20,4 @@
 {"/rva":592384,"/size":0,"/vaddr":6443043328,"@id":"__imp_NtClose"}
 {"/rva":593800,"/size":0,"/vaddr":6443044744,"@id":"__imp_NtUserSetInformationThread"}
 {"/rva":723220,"/size":0,"/vaddr":6443174164,"@id":"gDefaultDpiContext"}
-{"/rva":652896,"/size":0,"/vaddr":6443103840,"@id":"ext-ms-win-edputil-policy-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":652888,"/size":0,"/vaddr":6443103832,"@id":"ext-ms-win-edputil-policy-l1-1-0_NULL_THUNK_DATA_DLN"}
