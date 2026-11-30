@@ -1,10 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":138204,"/size":268,"@id":"?CheckImageSize@@YAHPEFAUtagBITMAPINFOHEADER@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":630752,"/size":192,"@id":"?CreatePalmRejectionDelayZoneInternal@@YAJPEAUIVisualInternal@Internal@Composition@UI@Windows@@PEBUtagRECT@@01HPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324120,"/size":454,"@id":"?SendMessageTimeoutWorker@@YA_JPEAUHWND__@@I_K_JIIPEA_KH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190480,"/size":312,"@id":"?StaticCallback@@YAHPEAUHDC__@@_J_KHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548180,"/size":460,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355248,"/size":505,"@id":"?fnEMSETSEL@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":648339,"/size":21,"@id":"GetLastActivePopup$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":634240,"/size":96,"@id":"GetProgmanWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304096,"/size":48,"@id":"IsRectEmpty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308288,"/size":208,"@id":"UnionRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144736,"/size":256,"@id":"IsRectEmpty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146352,"/size":272,"@id":"UnionRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":232688,"/size":18,"@id":"__DllMainCRTStartup$filt$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10337,"/size":18,"@id":"__imp_load_LoadIconW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30789,"/size":18,"@id":"__imp_load_OpenInputDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35591,"/size":139,"@id":"__imp_load_RIMSetExtendedDeviceProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33013,"/size":18,"@id":"__imp_load_SetProcessDpiAwarenessContext"}

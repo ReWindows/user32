@@ -1,10 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":85744,"/size":48,"@id":"#ordinal2572"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469584,"/size":16,"@id":"#ordinal2588"}
-{"/cfg_edges":[],"/instructions":[],"/rva":262004,"/size":720,"@id":"?FreeConversationResources@@YAXPEAUtagCONV_INFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":629124,"/size":164,"@id":"?InitWinpropManagerInSecondPhase@UserWindowPropMangerClassW@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553476,"/size":160,"@id":"?LBSetItemData@@YAHPEAUtagLBIV@@H_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462944,"/size":20,"@id":"EnumDesktopsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32816,"/size":80,"@id":"IsVisible"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338864,"/size":44,"@id":"IsWindowRedirectedForPrint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":623056,"/size":32,"@id":"SendIMEMessageExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60160,"/size":160,"@id":"TranslateMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200592,"/size":272,"@id":"EnumDesktopsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226720,"/size":272,"@id":"SetFeatureReportResponse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189472,"/size":256,"@id":"SoundSentry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100960,"/size":256,"@id":"TranslateMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31507,"/size":18,"@id":"__imp_load_GetCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18630,"/size":18,"@id":"__imp_load_RegisterPowerSettingNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7956,"/size":18,"@id":"__imp_load_SendDlgItemMessageA"}

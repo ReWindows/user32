@@ -1,5 +1,3 @@
-{"@id":"#ordinal2661","symbol_ids":["#ordinal2661","NtUserSetDpiForWindow"]}
-{"@id":"?ApplyFreeDataHandle@@YAHPEAX@Z","symbol_ids":["?ApplyFreeDataHandle@@YAHPEAX@Z"]}
-{"@id":"?EnumHwndDlgChildProc@@YAHPEAUHWND__@@_J@Z","symbol_ids":["?EnumHwndDlgChildProc@@YAHPEAUHWND__@@_J@Z"]}
-{"@id":"GetClassLongW","symbol_ids":["GetClassLongW"]}
-{"@id":"`MDIRedrawFrame'::`1'::fin$0","symbol_ids":["`MDIRedrawFrame'::`1'::fin$0"]}
+{"@id":"GetClassLongW","symbol_ids":["GetClassLongW","GetClassLongW_Forwarder"]}
+{"@id":"__imp_load_LookupIconIdFromDirectory","symbol_ids":["__imp_load_LookupIconIdFromDirectory"]}
+{"@id":"__imp_load_RemoveClipboardFormatListener","symbol_ids":["__imp_load_RemoveClipboardFormatListener"]}

@@ -1,3 +1,4 @@
-{"@id":"?PrivateEnumProc@@YAHPEAUHINSTANCE__@@PEBG1_J@Z","symbol_ids":["?PrivateEnumProc@@YAHPEAUHINSTANCE__@@PEBG1_J@Z"]}
-{"@id":"DwmLockScreenUpdates","symbol_ids":["DwmLockScreenUpdates"]}
-{"@id":"Feature_TouchpadPublicApis2__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_TouchpadPublicApis2__private_IsEnabledDeviceUsageNoInline"]}
+{"@id":"DwmLockScreenUpdates","symbol_ids":["DwmLockScreenUpdates","DwmLockScreenUpdates_Forwarder"]}
+{"@id":"__imp_load_GetWindowLongW","symbol_ids":["__imp_load_GetWindowLongW"]}
+{"@id":"__imp_load_GetWindowPlacement","symbol_ids":["__imp_load_GetWindowPlacement"]}
+{"@id":"__imp_load_ToAsciiEx","symbol_ids":["__imp_load_ToAsciiEx"]}
