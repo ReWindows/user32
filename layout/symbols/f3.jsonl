@@ -10,8 +10,8 @@
 {"/rva":86200,"/size":88,"/vaddr":6442537144,"@id":"ReadChunk"}
 {"/rva":398436,"/size":1080,"/vaddr":6442849380,"@id":"SLKeyDown"}
 {"/rva":166592,"/size":16,"/vaddr":6442617536,"@id":"SetCursorStub"}
-{"/rva":498384,"/size":32,"/vaddr":6442949328,"@id":"SetProcessDefaultLayout"}
-{"/rva":512864,"/size":96,"/vaddr":6442963808,"@id":"SetWindowTextA"}
+{"/rva":498400,"/size":32,"/vaddr":6442949344,"@id":"SetProcessDefaultLayout"}
+{"/rva":512880,"/size":96,"/vaddr":6442963824,"@id":"SetWindowTextA"}
 {"/rva":156688,"/size":0,"/vaddr":6442607632,"@id":"__fnOUTLPCOMBOBOXINFO"}
 {"/rva":532704,"/size":0,"/vaddr":6442983648,"@id":"__imp_GetLocaleInfoW"}
 {"/rva":536784,"/size":0,"/vaddr":6442987728,"@id":"__imp_NtUserSetActivationFilter"}

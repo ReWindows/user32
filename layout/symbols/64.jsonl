@@ -4,8 +4,8 @@
 {"/rva":11392,"/size":8,"/vaddr":6442462336,"@id":"EnumDesktopsW"}
 {"/rva":214800,"/size":0,"/vaddr":6442665744,"@id":"GetCursorInfo"}
 {"/rva":111332,"/size":184,"/vaddr":6442562276,"@id":"GetIconIdEx"}
-{"/rva":511116,"/size":500,"/vaddr":6442962060,"@id":"GetMenuItemInfoInternalA"}
-{"/rva":519752,"/size":96,"/vaddr":6442970696,"@id":"GetWindowBorders"}
+{"/rva":511132,"/size":500,"/vaddr":6442962076,"@id":"GetMenuItemInfoInternalA"}
+{"/rva":519768,"/size":96,"/vaddr":6442970712,"@id":"GetWindowBorders"}
 {"/rva":375392,"/size":260,"/vaddr":6442826336,"@id":"MLCalcXOffset"}
 {"/rva":394840,"/size":1000,"/vaddr":6442845784,"@id":"SLDrawText"}
 {"/rva":168640,"/size":32,"/vaddr":6442619584,"@id":"SetCaretPos"}
@@ -16,4 +16,4 @@
 {"/rva":533544,"/size":0,"/vaddr":6442984488,"@id":"__imp_memcpy"}
 {"/rva":661944,"/size":0,"/vaddr":6443112888,"@id":"g_pMirrorLoadedNotifyW"}
 {"/rva":202428,"/size":720,"/vaddr":6442653372,"@id":"xxxBNDrawText"}
-{"/rva":427836,"/size":200,"/vaddr":6442878780,"@id":"xxxLBGetBrush"}
+{"/rva":427852,"/size":200,"/vaddr":6442878796,"@id":"xxxLBGetBrush"}

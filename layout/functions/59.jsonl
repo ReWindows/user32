@@ -2,5 +2,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":214640,"/size":16,"@id":"FrostCrashedWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":404824,"/size":320,"@id":"MLSetTabStops"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217696,"/size":16,"@id":"NtUserShutdownReasonDestroy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463536,"/size":136,"@id":"ReaderProcInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463552,"/size":136,"@id":"ReaderProcInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218309,"/size":12,"@id":"__imp_load_PowerSettingRegisterNotification"}

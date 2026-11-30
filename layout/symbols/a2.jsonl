@@ -1,4 +1,4 @@
-{"/rva":495328,"/size":0,"/vaddr":6442946272,"@id":"#ordinal2569"}
+{"/rva":495344,"/size":0,"/vaddr":6442946288,"@id":"#ordinal2569"}
 {"/rva":558808,"/size":0,"/vaddr":6443009752,"@id":"??_C@_1BC@PNBEMOHK@?$AAE?$AA0?$AA0?$AA1?$AA0?$AA4?$AA1?$AA1?$AA?$AA@"}
 {"/rva":76456,"/size":224,"/vaddr":6442527400,"@id":"CliSetSingleHotKey"}
 {"/rva":170940,"/size":68,"/vaddr":6442621884,"@id":"DlgSetFocus"}
@@ -7,9 +7,9 @@
 {"/rva":307436,"/size":228,"/vaddr":6442758380,"@id":"GetMouseKeyState"}
 {"/rva":82112,"/size":80,"/vaddr":6442533056,"@id":"OpenWindowStationA"}
 {"/rva":9592,"/size":328,"/vaddr":6442460536,"@id":"ProcessRegistrationMessage"}
-{"/rva":466176,"/size":16,"/vaddr":6442917120,"@id":"RIMFreeInputBuffer"}
-{"/rva":465856,"/size":16,"/vaddr":6442916800,"@id":"ReasonCodeNeedsComment"}
+{"/rva":466192,"/size":16,"/vaddr":6442917136,"@id":"RIMFreeInputBuffer"}
+{"/rva":465872,"/size":16,"/vaddr":6442916816,"@id":"ReasonCodeNeedsComment"}
 {"/rva":56208,"/size":80,"/vaddr":6442507152,"@id":"StaticWndProcW"}
-{"/rva":504992,"/size":0,"/vaddr":6442955936,"@id":"__fnINLPHELPINFOSTRUCT"}
+{"/rva":505008,"/size":0,"/vaddr":6442955952,"@id":"__fnINLPHELPINFOSTRUCT"}
 {"/rva":533304,"/size":0,"/vaddr":6442984248,"@id":"__imp_CharPrevA"}
 {"/rva":534440,"/size":0,"/vaddr":6442985384,"@id":"__imp_NtUserSetClipboardViewer"}

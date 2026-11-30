@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":24936,"/size":120,"@id":"AllocLookasideEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147376,"/size":64,"@id":"CheckDlgButton"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466272,"/size":16,"@id":"RIMGetSourceProcessId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466288,"/size":16,"@id":"RIMGetSourceProcessId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220663,"/size":68,"@id":"UserCallWinProc$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504400,"/size":176,"@id":"__fnINPAINTCLIPBRD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504416,"/size":176,"@id":"__fnINPAINTCLIPBRD"}

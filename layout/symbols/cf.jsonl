@@ -6,12 +6,12 @@
 {"/rva":159872,"/size":80,"/vaddr":6442610816,"@id":"DeferWindowPos"}
 {"/rva":170480,"/size":180,"/vaddr":6442621424,"@id":"ExitWindowsEx"}
 {"/rva":210384,"/size":0,"/vaddr":6442661328,"@id":"GetUpdatedClipboardFormats"}
-{"/rva":424180,"/size":124,"/vaddr":6442875124,"@id":"LBInitDC"}
+{"/rva":424196,"/size":124,"/vaddr":6442875140,"@id":"LBInitDC"}
 {"/rva":180832,"/size":252,"/vaddr":6442631776,"@id":"MakeMenuItem"}
 {"/rva":217776,"/size":0,"/vaddr":6442668720,"@id":"NtUserSoundSentry"}
 {"/rva":100332,"/size":52,"/vaddr":6442551276,"@id":"ReadFilePtr"}
 {"/rva":163424,"/size":40,"/vaddr":6442614368,"@id":"RealGetQueueStatus"}
-{"/rva":508480,"/size":160,"/vaddr":6442959424,"@id":"_CreateWindowEx"}
+{"/rva":508496,"/size":160,"/vaddr":6442959440,"@id":"_CreateWindowEx"}
 {"/rva":537048,"/size":0,"/vaddr":6442987992,"@id":"__imp_NtUserNavigateFocus"}
 {"/rva":536824,"/size":0,"/vaddr":6442987768,"@id":"__imp_NtUserReportInertia"}
 {"/rva":533672,"/size":0,"/vaddr":6442984616,"@id":"__imp_RtlResetNtUserPfn"}

@@ -1,6 +1,6 @@
 {"/rva":547584,"/size":0,"/vaddr":6442998528,"@id":"??_C@_0BC@JINGPGID@ImmRegisterClient?$AA@"}
 {"/rva":8608,"/size":176,"/vaddr":6442459552,"@id":"DdeFreeStringHandle"}
-{"/rva":501376,"/size":16,"/vaddr":6442952320,"@id":"DispatchLocalFree"}
+{"/rva":501392,"/size":16,"/vaddr":6442952336,"@id":"DispatchLocalFree"}
 {"/rva":214240,"/size":0,"/vaddr":6442665184,"@id":"DoSoundConnect"}
 {"/rva":189808,"/size":48,"/vaddr":6442640752,"@id":"EnumClipboardFormats"}
 {"/rva":215392,"/size":0,"/vaddr":6442666336,"@id":"GetProcessWindowStation"}
@@ -11,8 +11,8 @@
 {"/rva":217328,"/size":0,"/vaddr":6442668272,"@id":"NtUserSetMenuContextHelpId"}
 {"/rva":169296,"/size":272,"/vaddr":6442620240,"@id":"RegisterMessagePumpHook"}
 {"/rva":185040,"/size":52,"/vaddr":6442635984,"@id":"SendMessageTimeoutA"}
-{"/rva":460368,"/size":188,"/vaddr":6442911312,"@id":"StartTaskModalDialog"}
-{"/rva":503168,"/size":96,"/vaddr":6442954112,"@id":"__fnHkINLPDEBUGHOOKSTRUCT"}
+{"/rva":460384,"/size":188,"/vaddr":6442911328,"@id":"StartTaskModalDialog"}
+{"/rva":503184,"/size":96,"/vaddr":6442954128,"@id":"__fnHkINLPDEBUGHOOKSTRUCT"}
 {"/rva":533800,"/size":0,"/vaddr":6442984744,"@id":"__imp_NtOpenDirectoryObject"}
 {"/rva":534448,"/size":0,"/vaddr":6442985392,"@id":"__imp_NtUserChangeClipboardChain"}
 {"/rva":536968,"/size":0,"/vaddr":6442987912,"@id":"__imp_NtUserQueryBSDRWindow"}

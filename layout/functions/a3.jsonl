@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":494080,"/size":16,"@id":"CharPrevExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494096,"/size":16,"@id":"CharPrevExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209508,"/size":172,"@id":"EnableMMCSSForRIT"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458480,"/size":48,"@id":"MB_GetString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458496,"/size":48,"@id":"MB_GetString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":219904,"/size":57,"@id":"MonitorFromPoint$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20080,"/size":336,"@id":"NeedsEndEllipsis"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216944,"/size":16,"@id":"NtUserSetActiveWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":461904,"/size":80,"@id":"OemToCharBuffA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461920,"/size":80,"@id":"OemToCharBuffA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38160,"/size":144,"@id":"RealDefWindowProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471312,"/size":340,"@id":"SvRespAdviseDataAck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471328,"/size":340,"@id":"SvRespAdviseDataAck"}
 {"/cfg_edges":[],"/instructions":[],"/rva":326564,"/size":124,"@id":"xxxCBNcDestroyHandler"}

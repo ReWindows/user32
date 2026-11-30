@@ -1,9 +1,9 @@
 {"/rva":547400,"/size":0,"/vaddr":6442998344,"@id":"??_C@_0L@PMONEPC@ImmLoadIME?$AA@"}
 {"/rva":157216,"/size":16,"/vaddr":6442608160,"@id":"CharUpperWStub"}
 {"/rva":11120,"/size":32,"/vaddr":6442462064,"@id":"EnumWindowStationsA"}
-{"/rva":512992,"/size":64,"/vaddr":6442963936,"@id":"FunctionalizeDisplayConfig"}
+{"/rva":513008,"/size":64,"/vaddr":6442963952,"@id":"FunctionalizeDisplayConfig"}
 {"/rva":54112,"/size":32,"/vaddr":6442505056,"@id":"IsMenu"}
-{"/rva":441020,"/size":196,"/vaddr":6442891964,"@id":"LBGetSetItemHeightHandler"}
+{"/rva":441036,"/size":196,"/vaddr":6442891980,"@id":"LBGetSetItemHeightHandler"}
 {"/rva":533808,"/size":0,"/vaddr":6442984752,"@id":"__imp_NtSetSecurityObject"}
 {"/rva":536960,"/size":0,"/vaddr":6442987904,"@id":"__imp_NtUserQuerySendMessage"}
 {"/rva":534504,"/size":0,"/vaddr":6442985448,"@id":"__imp_NtUserSetClipboardData"}

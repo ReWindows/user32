@@ -7,7 +7,7 @@
 {"/rva":43200,"/size":368,"/vaddr":6442494144,"@id":"MapWindowPoints"}
 {"/rva":530256,"/size":0,"/vaddr":6442981200,"@id":"ScaleProc"}
 {"/rva":59680,"/size":536,"/vaddr":6442510624,"@id":"UserCallDlgProcCheckWow"}
-{"/rva":505264,"/size":144,"/vaddr":6442956208,"@id":"__fnSENTDDEMSG"}
+{"/rva":505280,"/size":144,"/vaddr":6442956224,"@id":"__fnSENTDDEMSG"}
 {"/rva":533168,"/size":0,"/vaddr":6442984112,"@id":"__imp_CharPrevW"}
 {"/rva":532696,"/size":0,"/vaddr":6442983640,"@id":"__imp_GetUserDefaultLCID"}
 {"/rva":537480,"/size":0,"/vaddr":6442988424,"@id":"__imp_NtUserGetSystemMenu"}

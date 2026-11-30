@@ -12,7 +12,7 @@
 {"/rva":217024,"/size":16,"/vaddr":6442667968,"@id":"NtUserSetChildWindowNoActivate"}
 {"/rva":217616,"/size":0,"/vaddr":6442668560,"@id":"NtUserSetWindowWord"}
 {"/rva":217712,"/size":0,"/vaddr":6442668656,"@id":"NtUserShutdownBlockReasonQuery"}
-{"/rva":463064,"/size":88,"/vaddr":6442914008,"@id":"ReaderFeedback"}
+{"/rva":463080,"/size":88,"/vaddr":6442914024,"@id":"ReaderFeedback"}
 {"/rva":122528,"/size":56,"/vaddr":6442573472,"@id":"ReleaseDC"}
 {"/rva":44576,"/size":1088,"/vaddr":6442495520,"@id":"SendMessageWorker"}
 {"/procedure_size":63,"/rva":220330,"/size":63,"/vaddr":6442671274,"@id":"_MonitorFromRect$filt$1"}

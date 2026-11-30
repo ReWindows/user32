@@ -6,15 +6,15 @@
 {"/rva":212608,"/size":80,"/vaddr":6442663552,"@id":"GetPointerFrameInfo"}
 {"/rva":312344,"/size":276,"/vaddr":6442763288,"@id":"GetTouchInputInfoWorker"}
 {"/rva":82192,"/size":280,"/vaddr":6442533136,"@id":"LoadKeyboardLayoutWorker"}
-{"/rva":445884,"/size":500,"/vaddr":6442896828,"@id":"MDIActivateDlgSize"}
+{"/rva":445900,"/size":500,"/vaddr":6442896844,"@id":"MDIActivateDlgSize"}
 {"/rva":214624,"/size":16,"/vaddr":6442665568,"@id":"NtUserFlashWindowEx"}
 {"/rva":215792,"/size":16,"/vaddr":6442666736,"@id":"NtUserHidePointerContactVisualization"}
 {"/rva":215840,"/size":16,"/vaddr":6442666784,"@id":"NtUserImpersonateDdeClientWindow"}
 {"/rva":216896,"/size":16,"/vaddr":6442667840,"@id":"NtUserSendInteractiveControlHapticsReport"}
-{"/rva":498144,"/size":32,"/vaddr":6442949088,"@id":"RegisterFrostWindow"}
+{"/rva":498160,"/size":32,"/vaddr":6442949104,"@id":"RegisterFrostWindow"}
 {"/rva":403352,"/size":128,"/vaddr":6442854296,"@id":"SLSetSelection"}
 {"/rva":331340,"/size":124,"/vaddr":6442782284,"@id":"SetCommonStateFlags"}
-{"/rva":498320,"/size":32,"/vaddr":6442949264,"@id":"SetDeskWallpaper"}
+{"/rva":498336,"/size":32,"/vaddr":6442949280,"@id":"SetDeskWallpaper"}
 {"/rva":621596,"/size":0,"/vaddr":6443072540,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
 {"/rva":535256,"/size":0,"/vaddr":6442986200,"@id":"__imp_NtMITSynthesizeMouseInput"}
 {"/rva":534256,"/size":0,"/vaddr":6442985200,"@id":"__imp_NtQueryValueKey"}
@@ -22,4 +22,4 @@
 {"/rva":537248,"/size":0,"/vaddr":6442988192,"@id":"__imp_NtUserInjectKeyboardInput"}
 {"/rva":534200,"/size":0,"/vaddr":6442985144,"@id":"__imp_RtlUnicodeToMultiByteN"}
 {"/rva":175664,"/size":0,"/vaddr":6442626608,"@id":"dummyImmGetDefaultIMEWnd"}
-{"/rva":426780,"/size":192,"/vaddr":6442877724,"@id":"xxxLBBlockHilite"}
+{"/rva":426796,"/size":192,"/vaddr":6442877740,"@id":"xxxLBBlockHilite"}

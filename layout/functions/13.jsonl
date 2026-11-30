@@ -3,9 +3,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":359124,"/size":364,"@id":"ECGetDBCSVector"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122756,"/size":136,"@id":"FindExistingCursorIcon"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203684,"/size":96,"@id":"GetAlignment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466304,"/size":16,"@id":"RIMOnPnpNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466320,"/size":16,"@id":"RIMOnPnpNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61376,"/size":96,"@id":"RealAdjustWindowRectEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452064,"/size":360,"@id":"UnmaximizeChildWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452080,"/size":360,"@id":"UnmaximizeChildWindows"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151232,"/size":368,"@id":"UnregisterClassA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220021,"/size":60,"@id":"_MonitorFromPoint$filt$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88608,"/size":248,"@id":"__fnPOWERBROADCAST"}

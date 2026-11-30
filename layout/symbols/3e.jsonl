@@ -1,6 +1,6 @@
 {"/rva":217152,"/size":0,"/vaddr":6442668096,"@id":"#ordinal2532"}
 {"/rva":206928,"/size":0,"/vaddr":6442657872,"@id":"#ordinal2535"}
-{"/rva":513056,"/size":0,"/vaddr":6442964000,"@id":"#ordinal2619"}
+{"/rva":513072,"/size":0,"/vaddr":6442964016,"@id":"#ordinal2619"}
 {"/rva":216096,"/size":0,"/vaddr":6442667040,"@id":"#ordinal2705"}
 {"/rva":11936,"/size":400,"/vaddr":6442462880,"@id":"CallNextHookEx"}
 {"/rva":170880,"/size":32,"/vaddr":6442621824,"@id":"CountClipboardFormatsStub"}
@@ -12,9 +12,9 @@
 {"/rva":216656,"/size":0,"/vaddr":6442667600,"@id":"NtUserRegisterPointerDeviceNotifications"}
 {"/rva":216432,"/size":16,"/vaddr":6442667376,"@id":"PaintMenuBar"}
 {"/rva":392268,"/size":236,"/vaddr":6442843212,"@id":"SLCalcXOffsetSpecial"}
-{"/rva":485336,"/size":248,"/vaddr":6442936280,"@id":"TakeWindowSnapshot"}
+{"/rva":485352,"/size":248,"/vaddr":6442936296,"@id":"TakeWindowSnapshot"}
 {"/rva":531936,"/size":0,"/vaddr":6442982880,"@id":"__imp_CreateDCW"}
 {"/rva":531976,"/size":0,"/vaddr":6442982920,"@id":"__imp_DeleteObject"}
 {"/rva":534136,"/size":0,"/vaddr":6442985080,"@id":"__imp_NtQueryVirtualMemory"}
 {"/rva":536624,"/size":0,"/vaddr":6442987568,"@id":"__imp_NtUserSetInteractiveControlFocus"}
-{"/rva":426972,"/size":392,"/vaddr":6442877916,"@id":"xxxLBButtonUp"}
+{"/rva":426988,"/size":392,"/vaddr":6442877932,"@id":"xxxLBButtonUp"}

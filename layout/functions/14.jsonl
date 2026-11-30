@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":156504,"/size":184,"@id":"AppModelPolicy_GetPolicy_Internal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103248,"/size":140,"@id":"CreateWindowExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153712,"/size":48,"@id":"CtfHookProcWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510736,"/size":64,"@id":"GetClassLongPtrA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510752,"/size":64,"@id":"GetClassLongPtrA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112456,"/size":56,"@id":"GetIcoCurBpp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134288,"/size":336,"@id":"PeekMessageW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174352,"/size":16,"@id":"RIMReadInput"}

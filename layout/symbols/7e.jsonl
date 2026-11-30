@@ -5,8 +5,8 @@
 {"/rva":329248,"/size":272,"/vaddr":6442780192,"@id":"DdeDisconnectList"}
 {"/rva":6096,"/size":16,"/vaddr":6442457040,"@id":"GetClipboardFormatNameW"}
 {"/rva":139984,"/size":128,"/vaddr":6442590928,"@id":"InsertMenuW"}
-{"/rva":464912,"/size":408,"/vaddr":6442915856,"@id":"IsSETEnabled"}
-{"/rva":445656,"/size":228,"/vaddr":6442896600,"@id":"MDIActivateDlgProcWorker"}
+{"/rva":464928,"/size":408,"/vaddr":6442915872,"@id":"IsSETEnabled"}
+{"/rva":445672,"/size":228,"/vaddr":6442896616,"@id":"MDIActivateDlgProcWorker"}
 {"/rva":215232,"/size":16,"/vaddr":6442666176,"@id":"NtUserGetPointerDevice"}
 {"/rva":60648,"/size":56,"/vaddr":6442511592,"@id":"PtiCurrent"}
 {"/rva":402256,"/size":632,"/vaddr":6442853200,"@id":"SLScrollText"}

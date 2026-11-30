@@ -13,5 +13,5 @@
 {"/rva":537240,"/size":0,"/vaddr":6442988184,"@id":"__imp_NtUserInjectMouseInput"}
 {"/rva":534984,"/size":0,"/vaddr":6442985928,"@id":"__imp_NtUserPaintDesktop"}
 {"/rva":534664,"/size":0,"/vaddr":6442985608,"@id":"__imp_NtUserShutdownBlockReasonCreate"}
-{"/rva":433840,"/size":452,"/vaddr":6442884784,"@id":"xxxNewITopEx"}
+{"/rva":433856,"/size":452,"/vaddr":6442884800,"@id":"xxxNewITopEx"}
 {"/rva":533480,"/size":0,"/vaddr":6442984424,"@id":"api-ms-win-core-windowserrorreporting-l1-1-0_NULL_THUNK_DATA"}

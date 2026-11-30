@@ -3,7 +3,7 @@
 {"/rva":304408,"/size":216,"/vaddr":6442755352,"@id":"AllocGestureDataCopy"}
 {"/rva":71124,"/size":76,"/vaddr":6442522068,"@id":"CheckForGdiScalingIFEO"}
 {"/rva":13632,"/size":576,"/vaddr":6442464576,"@id":"DrawStateW"}
-{"/rva":491728,"/size":32,"/vaddr":6442942672,"@id":"IMPQueryIMEA"}
+{"/rva":491744,"/size":32,"/vaddr":6442942688,"@id":"IMPQueryIMEA"}
 {"/rva":28112,"/size":820,"/vaddr":6442479056,"@id":"ImeSetContextHandler"}
 {"/rva":218096,"/size":16,"/vaddr":6442669040,"@id":"NtUserMessageCall"}
 {"/rva":216704,"/size":0,"/vaddr":6442667648,"@id":"NtUserRegisterSessionPort"}

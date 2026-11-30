@@ -6,5 +6,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":215120,"/size":16,"@id":"GetMagnificationLensCtxInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30832,"/size":40,"@id":"MonitorFromRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190080,"/size":80,"@id":"SetScrollPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483500,"/size":84,"@id":"ShowWindowNoRepaint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483516,"/size":84,"@id":"ShowWindowNoRepaint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341776,"/size":192,"@id":"UnpackDDElParam"}

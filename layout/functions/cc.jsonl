@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":485644,"/size":52,"@id":"AbandonTransaction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485660,"/size":52,"@id":"AbandonTransaction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212784,"/size":48,"@id":"CallWindowProcA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214096,"/size":16,"@id":"CreateAcceleratorTableW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485696,"/size":208,"@id":"DdeAbandonTransaction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485712,"/size":208,"@id":"DdeAbandonTransaction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204032,"/size":304,"@id":"DrawFrame"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496336,"/size":32,"@id":"GetWindowContextHelpId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477144,"/size":216,"@id":"GrowUMHandleList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496352,"/size":32,"@id":"GetWindowContextHelpId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477160,"/size":216,"@id":"GrowUMHandleList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215952,"/size":16,"@id":"InjectDeviceInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6836,"/size":60,"@id":"IsMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":389016,"/size":216,"@id":"MLReplaceSel"}

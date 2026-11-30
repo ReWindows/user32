@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":213760,"/size":16,"@id":"#ordinal2616"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163584,"/size":32,"@id":"BeginDeferWindowPos"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324720,"/size":124,"@id":"DlgDirSelectComboBoxExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":494736,"/size":64,"@id":"FlashWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466432,"/size":16,"@id":"MITCoreMsgKSend"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494752,"/size":64,"@id":"FlashWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466448,"/size":16,"@id":"MITCoreMsgKSend"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146720,"/size":368,"@id":"RealGetScrollInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152292,"/size":748,"@id":"RegisterClassExWOWA"}

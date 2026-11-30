@@ -5,10 +5,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":158720,"/size":48,"@id":"GetDpiForMonitorInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158000,"/size":48,"@id":"RealGetWindowClassW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309520,"/size":32,"@id":"RegisterPointerInputTargetEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450880,"/size":928,"@id":"TileWindowsEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450896,"/size":928,"@id":"TileWindowsEnum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155776,"/size":80,"@id":"TranslateMessageEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332640,"/size":352,"@id":"WaitForZombieTerminate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":219139,"/size":12,"@id":"__imp_load_EdpIsUIPolicyEvaluationEnabledForThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213484,"/size":228,"@id":"__security_init_cookie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427364,"/size":472,"@id":"xxxLBDrawLBItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431480,"/size":1776,"@id":"xxxLBoxCtlKeyInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427380,"/size":472,"@id":"xxxLBDrawLBItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431496,"/size":1776,"@id":"xxxLBoxCtlKeyInput"}

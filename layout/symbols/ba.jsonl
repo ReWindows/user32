@@ -1,6 +1,6 @@
 {"/rva":148272,"/size":0,"/vaddr":6442599216,"@id":"#ordinal2565"}
 {"/rva":364212,"/size":2808,"/vaddr":6442815156,"@id":"ECTabTheTextOut"}
-{"/rva":462880,"/size":120,"/vaddr":6442913824,"@id":"EnterReaderModeHelper"}
+{"/rva":462896,"/size":120,"/vaddr":6442913840,"@id":"EnterReaderModeHelper"}
 {"/rva":214848,"/size":0,"/vaddr":6442665792,"@id":"GetDesktopID"}
 {"/rva":208892,"/size":228,"/vaddr":6442659836,"@id":"GetRemoteInputLanguage"}
 {"/rva":24868,"/size":68,"/vaddr":6442475812,"@id":"ImeIsUsableContext"}
@@ -12,4 +12,4 @@
 {"/rva":535576,"/size":0,"/vaddr":6442986520,"@id":"__imp_NtUserSetThreadDesktop"}
 {"/rva":218611,"/size":12,"/vaddr":6442669555,"@id":"__imp_load_I_ScUnregisterDeviceNotification"}
 {"/rva":175664,"/size":0,"/vaddr":6442626608,"@id":"dummyImmLockIMC"}
-{"/rva":454336,"/size":48,"/vaddr":6442905280,"@id":"mndtDragEnter"}
+{"/rva":454352,"/size":48,"/vaddr":6442905296,"@id":"mndtDragEnter"}

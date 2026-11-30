@@ -3,9 +3,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":212608,"/size":80,"@id":"GetPointerFrameInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":312344,"/size":276,"@id":"GetTouchInputInfoWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":82192,"/size":280,"@id":"LoadKeyboardLayoutWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445884,"/size":500,"@id":"MDIActivateDlgSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498144,"/size":32,"@id":"RegisterFrostWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445900,"/size":500,"@id":"MDIActivateDlgSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498160,"/size":32,"@id":"RegisterFrostWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":403352,"/size":128,"@id":"SLSetSelection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331340,"/size":124,"@id":"SetCommonStateFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498320,"/size":32,"@id":"SetDeskWallpaper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426780,"/size":192,"@id":"xxxLBBlockHilite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498336,"/size":32,"@id":"SetDeskWallpaper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426796,"/size":192,"@id":"xxxLBBlockHilite"}

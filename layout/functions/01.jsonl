@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":221112,"/size":28,"@id":"SystemParametersInfoForDpi$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220928,"/size":28,"@id":"SystemParametersInfoW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220592,"/size":71,"@id":"UserCallWinProcCheckWow$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505408,"/size":112,"@id":"__fnTOUCH"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505424,"/size":112,"@id":"__fnTOUCH"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154496,"/size":48,"@id":"wsprintfA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202176,"/size":252,"@id":"xxxDrawButton"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441888,"/size":948,"@id":"xxxLBCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441904,"/size":948,"@id":"xxxLBCreate"}

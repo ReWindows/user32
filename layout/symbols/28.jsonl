@@ -2,7 +2,7 @@
 {"/rva":195312,"/size":144,"/vaddr":6442646256,"@id":"ConvertMemHandle"}
 {"/rva":408384,"/size":56,"/vaddr":6442859328,"@id":"GetFullUserHandle"}
 {"/rva":129548,"/size":500,"/vaddr":6442580492,"@id":"InternalDdeInitialize"}
-{"/rva":494160,"/size":0,"/vaddr":6442945104,"@id":"IsCharAlphaA"}
+{"/rva":494176,"/size":0,"/vaddr":6442945120,"@id":"IsCharAlphaA"}
 {"/rva":214192,"/size":16,"/vaddr":6442665136,"@id":"NtUserDestroyMenu"}
 {"/rva":215392,"/size":16,"/vaddr":6442666336,"@id":"NtUserGetProcessWindowStation"}
 {"/rva":217248,"/size":16,"/vaddr":6442668192,"@id":"NtUserSetInteractiveCtrlRotationAngle"}

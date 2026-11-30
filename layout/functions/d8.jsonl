@@ -2,5 +2,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":14720,"/size":152,"@id":"DT_AdjustBreakForSurrogatesAndVariationSelectors"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189916,"/size":116,"@id":"DeleteClientClipboardHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26816,"/size":560,"@id":"IsDialogMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497600,"/size":144,"@id":"LoadKeyboardLayoutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497616,"/size":144,"@id":"LoadKeyboardLayoutA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220802,"/size":28,"@id":"_AdjustWindowRectEx$fin$0"}

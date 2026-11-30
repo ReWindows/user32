@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":478560,"/size":32,"@id":"AnimDec"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478576,"/size":32,"@id":"AnimDec"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333072,"/size":640,"@id":"DisplayExitWindowsWarnings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159360,"/size":192,"@id":"EnumDisplayDevicesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25380,"/size":76,"@id":"ImeMarkUsedContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":391028,"/size":432,"@id":"MLSetCaretPosition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458624,"/size":48,"@id":"MessageBoxExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458640,"/size":48,"@id":"MessageBoxExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217872,"/size":16,"@id":"NtUserUnlockWindowStation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498000,"/size":144,"@id":"RegisterClassWOWA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453568,"/size":64,"@id":"SetMenuInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498016,"/size":144,"@id":"RegisterClassWOWA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453584,"/size":64,"@id":"SetMenuInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85532,"/size":164,"@id":"_GetNextDlgTabItem"}

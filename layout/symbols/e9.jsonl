@@ -1,8 +1,8 @@
-{"/rva":467120,"/size":368,"/vaddr":6442918064,"@id":"ClRespAdviseAck"}
+{"/rva":467136,"/size":368,"/vaddr":6442918080,"@id":"ClRespAdviseAck"}
 {"/rva":343168,"/size":112,"/vaddr":6442794112,"@id":"GetCharsetEnumProc"}
 {"/rva":37392,"/size":720,"/vaddr":6442488336,"@id":"GetClassLongW"}
 {"/rva":191616,"/size":80,"/vaddr":6442642560,"@id":"MDIClientWndProcW"}
-{"/rva":466144,"/size":16,"/vaddr":6442917088,"@id":"RIMAreSiblingDevices"}
+{"/rva":466160,"/size":16,"/vaddr":6442917104,"@id":"RIMAreSiblingDevices"}
 {"/rva":105192,"/size":808,"/vaddr":6442556136,"@id":"VerNtUserCreateWindowEx"}
 {"/rva":533336,"/size":0,"/vaddr":6442984280,"@id":"__imp_CharUpperBuffA"}
 {"/rva":535072,"/size":0,"/vaddr":6442986016,"@id":"__imp_NtUserSetClassLong"}

@@ -12,4 +12,4 @@
 {"/rva":538096,"/size":0,"/vaddr":6442989040,"@id":"__imp_NtUserDragObject"}
 {"/rva":535232,"/size":0,"/vaddr":6442986176,"@id":"__imp_NtUserTransformRect"}
 {"/rva":661848,"/size":0,"/vaddr":6443112792,"@id":"g_pfnImeWndProcW"}
-{"/rva":419584,"/size":1076,"/vaddr":6442870528,"@id":"xxxLBInsertItem"}
+{"/rva":419600,"/size":1076,"/vaddr":6442870544,"@id":"xxxLBInsertItem"}

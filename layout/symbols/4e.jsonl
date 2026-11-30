@@ -6,11 +6,11 @@
 {"/rva":71200,"/size":272,"/vaddr":6442522144,"@id":"InitializeNtdllUserPfn"}
 {"/rva":381664,"/size":580,"/vaddr":6442832608,"@id":"MLIchToXYPos"}
 {"/rva":216352,"/size":16,"/vaddr":6442667296,"@id":"NtUserMenuItemFromPoint"}
-{"/rva":483488,"/size":12,"/vaddr":6442934432,"@id":"SetCancelRotationDelayHintWindow"}
+{"/rva":483504,"/size":12,"/vaddr":6442934448,"@id":"SetCancelRotationDelayHintWindow"}
 {"/rva":166928,"/size":128,"/vaddr":6442617872,"@id":"StringDuplicateW"}
-{"/rva":519744,"/size":8,"/vaddr":6442970688,"@id":"UserTextOutWInternal"}
+{"/rva":519760,"/size":8,"/vaddr":6442970704,"@id":"UserTextOutWInternal"}
 {"/rva":532128,"/size":0,"/vaddr":6442983072,"@id":"__imp_GetAtomNameW"}
 {"/rva":532672,"/size":0,"/vaddr":6442983616,"@id":"__imp_GetThreadLocale"}
 {"/rva":534744,"/size":0,"/vaddr":6442985688,"@id":"__imp_NtUserInitializeClientPfnArrays"}
 {"/rva":536288,"/size":0,"/vaddr":6442987232,"@id":"__imp_NtUserUnregisterSessionPort"}
-{"/rva":428864,"/size":424,"/vaddr":6442879808,"@id":"xxxLBSetCaret"}
+{"/rva":428880,"/size":424,"/vaddr":6442879824,"@id":"xxxLBSetCaret"}

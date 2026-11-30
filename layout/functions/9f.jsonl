@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":304408,"/size":216,"@id":"AllocGestureDataCopy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71124,"/size":76,"@id":"CheckForGdiScalingIFEO"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13632,"/size":576,"@id":"DrawStateW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491728,"/size":32,"@id":"IMPQueryIMEA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491744,"/size":32,"@id":"IMPQueryIMEA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28112,"/size":820,"@id":"ImeSetContextHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218096,"/size":16,"@id":"NtUserMessageCall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216704,"/size":16,"@id":"NtUserRegisterSessionPort"}

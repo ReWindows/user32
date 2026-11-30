@@ -2,5 +2,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":216864,"/size":16,"@id":"#ordinal2537"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130048,"/size":160,"@id":"AddInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175408,"/size":32,"@id":"SetSysColors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501696,"/size":128,"@id":"__ClientCopyDDEIn2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454976,"/size":40,"@id":"mndtRelease"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501712,"/size":128,"@id":"__ClientCopyDDEIn2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454992,"/size":40,"@id":"mndtRelease"}

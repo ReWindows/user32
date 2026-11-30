@@ -1,8 +1,8 @@
 {"/rva":214992,"/size":0,"/vaddr":6442665936,"@id":"#ordinal2590"}
-{"/rva":516072,"/size":600,"/vaddr":6442967016,"@id":"DrawDiagonalLine"}
-{"/rva":494704,"/size":32,"/vaddr":6442945648,"@id":"EnableModernAppWindowKeyboardIntercept"}
+{"/rva":516088,"/size":600,"/vaddr":6442967032,"@id":"DrawDiagonalLine"}
+{"/rva":494720,"/size":32,"/vaddr":6442945664,"@id":"EnableModernAppWindowKeyboardIntercept"}
 {"/rva":5072,"/size":112,"/vaddr":6442456016,"@id":"GetUpdateRgn"}
-{"/rva":521244,"/size":96,"/vaddr":6442972188,"@id":"MapClientNeuterToClientPfn"}
+{"/rva":521260,"/size":96,"/vaddr":6442972204,"@id":"MapClientNeuterToClientPfn"}
 {"/rva":213808,"/size":16,"/vaddr":6442664752,"@id":"NtUserBroadcastThemeChangeEvent"}
 {"/rva":214304,"/size":16,"/vaddr":6442665248,"@id":"NtUserDrawAnimatedRects"}
 {"/rva":215600,"/size":16,"/vaddr":6442666544,"@id":"NtUserGetObjectInformation"}

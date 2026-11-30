@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":159840,"/size":32,"@id":"#ordinal2582"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171824,"/size":32,"@id":"CreateCaret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455296,"/size":264,"@id":"DrawStateA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455312,"/size":264,"@id":"DrawStateA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215152,"/size":16,"@id":"GetMenuItemRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217936,"/size":16,"@id":"NtUserUpdateDefaultDesktopThumbnail"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210176,"/size":48,"@id":"SetDlgItemTextW"}

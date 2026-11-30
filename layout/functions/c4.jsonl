@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":213936,"/size":16,"@id":"ChildWindowFromPointEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495456,"/size":16,"@id":"GetSendMessageReceiver"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492176,"/size":176,"@id":"IMEIndicatorGetMenuIDData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495472,"/size":16,"@id":"GetSendMessageReceiver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492192,"/size":176,"@id":"IMEIndicatorGetMenuIDData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378820,"/size":2372,"@id":"MLEditWndProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456156,"/size":320,"@id":"MonitorStringHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466336,"/size":16,"@id":"RIMRemoveInputObserver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456172,"/size":320,"@id":"MonitorStringHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466352,"/size":16,"@id":"RIMRemoveInputObserver"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169584,"/size":96,"@id":"__fnOUTLPTITLEBARINFOEX"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433256,"/size":344,"@id":"xxxLBoxCtlScroll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433272,"/size":344,"@id":"xxxLBoxCtlScroll"}

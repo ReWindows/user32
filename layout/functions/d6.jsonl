@@ -2,9 +2,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":351108,"/size":292,"@id":"ECResultStrHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102224,"/size":512,"@id":"GetClassInfoExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156224,"/size":48,"@id":"GetLastInputInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491792,"/size":32,"@id":"IMPSetIMEA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466416,"/size":16,"@id":"MITCoreMsgKGetConnectionHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497824,"/size":32,"@id":"MessageBeep"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491808,"/size":32,"@id":"IMPSetIMEA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466432,"/size":16,"@id":"MITCoreMsgKGetConnectionHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497840,"/size":32,"@id":"MessageBeep"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311228,"/size":36,"@id":"ULongLongAdd"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187808,"/size":112,"@id":"__fnINLPMDICREATESTRUCT"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156096,"/size":128,"@id":"__fnNCDESTROY"}

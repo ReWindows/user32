@@ -1,5 +1,5 @@
 {"/rva":214400,"/size":0,"/vaddr":6442665344,"@id":"#ordinal2704"}
-{"/rva":455016,"/size":280,"/vaddr":6442905960,"@id":"BltColor"}
+{"/rva":455032,"/size":280,"/vaddr":6442905976,"@id":"BltColor"}
 {"/rva":138480,"/size":336,"/vaddr":6442589424,"@id":"GetPropW"}
 {"/rva":214080,"/size":16,"/vaddr":6442665024,"@id":"NtUserCopyAcceleratorTable"}
 {"/rva":392072,"/size":172,"/vaddr":6442843016,"@id":"SLCalcStringWidth"}

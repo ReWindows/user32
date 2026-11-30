@@ -4,10 +4,10 @@
 {"/rva":216192,"/size":16,"/vaddr":6442667136,"@id":"NtUserIsTouchWindow"}
 {"/rva":217280,"/size":0,"/vaddr":6442668224,"@id":"NtUserSetKeyboardState"}
 {"/rva":216832,"/size":16,"/vaddr":6442667776,"@id":"ReportInertia"}
-{"/rva":488992,"/size":236,"/vaddr":6442939936,"@id":"UpdateLinkIfChanged"}
+{"/rva":489008,"/size":236,"/vaddr":6442939952,"@id":"UpdateLinkIfChanged"}
 {"/rva":342900,"/size":268,"/vaddr":6442793844,"@id":"_ClientFreeDDEHandle"}
-{"/rva":524040,"/size":316,"/vaddr":6442974984,"@id":"_TTIntersectLine"}
-{"/rva":503920,"/size":80,"/vaddr":6442954864,"@id":"__fnINLPCOMPAREITEMSTRUCT"}
+{"/rva":524056,"/size":316,"/vaddr":6442975000,"@id":"_TTIntersectLine"}
+{"/rva":503936,"/size":80,"/vaddr":6442954880,"@id":"__fnINLPCOMPAREITEMSTRUCT"}
 {"/rva":533216,"/size":0,"/vaddr":6442984160,"@id":"__imp_CharUpperW"}
 {"/rva":531656,"/size":0,"/vaddr":6442982600,"@id":"__imp_GetTextExtentPointA"}
 {"/rva":538256,"/size":0,"/vaddr":6442989200,"@id":"__imp_NtUserClipCursor"}

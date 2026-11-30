@@ -4,7 +4,7 @@
 {"/rva":98336,"/size":0,"/vaddr":6442549280,"@id":"LoadMenuIndirectA"}
 {"/rva":215568,"/size":16,"/vaddr":6442666512,"@id":"NtUserGetTopLevelWindow"}
 {"/rva":216464,"/size":0,"/vaddr":6442667408,"@id":"NtUserPhysicalToLogicalPoint"}
-{"/rva":461696,"/size":128,"/vaddr":6442912640,"@id":"OemKeyScan"}
+{"/rva":461712,"/size":128,"/vaddr":6442912656,"@id":"OemKeyScan"}
 {"/rva":77952,"/size":96,"/vaddr":6442528896,"@id":"OpenDesktopA"}
 {"/rva":104236,"/size":64,"/vaddr":6442555180,"@id":"RtlInitLargeUnicodeString"}
 {"/rva":172784,"/size":80,"/vaddr":6442623728,"@id":"__ClientGetCharsetInfo"}

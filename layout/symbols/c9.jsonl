@@ -9,9 +9,9 @@
 {"/rva":308340,"/size":332,"/vaddr":6442759284,"@id":"ScrollBarWndProcWorker"}
 {"/rva":344960,"/size":224,"/vaddr":6442795904,"@id":"SendMessageFontToDescendants"}
 {"/rva":217472,"/size":16,"/vaddr":6442668416,"@id":"SetThreadInputBlocked"}
-{"/rva":498560,"/size":112,"/vaddr":6442949504,"@id":"SetUserObjectInformationA"}
+{"/rva":498576,"/size":112,"/vaddr":6442949520,"@id":"SetUserObjectInformationA"}
 {"/rva":217648,"/size":16,"/vaddr":6442668592,"@id":"ShowSystemCursor"}
-{"/rva":491952,"/size":16,"/vaddr":6442942896,"@id":"WINNLSGetEnableStatus"}
+{"/rva":491968,"/size":16,"/vaddr":6442942912,"@id":"WINNLSGetEnableStatus"}
 {"/rva":531384,"/size":0,"/vaddr":6442982328,"@id":"__imp_CreateRectRgn"}
 {"/rva":535456,"/size":0,"/vaddr":6442986400,"@id":"__imp_NtRIMUnregisterForInput"}
 {"/rva":538176,"/size":0,"/vaddr":6442989120,"@id":"__imp_NtUserDelegateCapturePointers"}

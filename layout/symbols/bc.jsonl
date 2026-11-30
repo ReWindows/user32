@@ -1,7 +1,7 @@
 {"/rva":547832,"/size":0,"/vaddr":6442998776,"@id":"??_C@_0O@LLKAOAEE@ImmIMPSetIMEA?$AA@"}
 {"/rva":134800,"/size":864,"/vaddr":6442585744,"@id":"CalcWakeMask"}
 {"/rva":182144,"/size":32,"/vaddr":6442633088,"@id":"DefFrameProcW"}
-{"/rva":437248,"/size":240,"/vaddr":6442888192,"@id":"DlgDirListA"}
+{"/rva":437264,"/size":240,"/vaddr":6442888208,"@id":"DlgDirListA"}
 {"/rva":214720,"/size":16,"/vaddr":6442665664,"@id":"NtUserGetCaretPos"}
 {"/rva":215984,"/size":16,"/vaddr":6442666928,"@id":"NtUserInjectKeyboardInput"}
 {"/rva":401184,"/size":252,"/vaddr":6442852128,"@id":"SLPaint"}

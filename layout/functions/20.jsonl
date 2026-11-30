@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":216976,"/size":16,"@id":"#ordinal2522"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506560,"/size":48,"@id":"ChangeDisplaySettingsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506576,"/size":48,"@id":"ChangeDisplaySettingsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":308848,"/size":64,"@id":"GetPointerFramePenInfoHistory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":407840,"/size":88,"@id":"GetRawInputBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501120,"/size":56,"@id":"GetWindowModuleFileNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483392,"/size":96,"@id":"GetWindowWord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423100,"/size":364,"@id":"ISelFromPt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423576,"/size":64,"@id":"LBGetDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501136,"/size":56,"@id":"GetWindowModuleFileNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483408,"/size":96,"@id":"GetWindowWord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423116,"/size":364,"@id":"ISelFromPt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423592,"/size":64,"@id":"LBGetDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405628,"/size":264,"@id":"MLCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96832,"/size":496,"@id":"Scale3232"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162288,"/size":128,"@id":"SetWindowRgn"}

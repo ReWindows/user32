@@ -2,10 +2,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":212416,"/size":96,"@id":"DwmGetDxRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159600,"/size":48,"@id":"GetCapture"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139184,"/size":416,"@id":"GetParent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450008,"/size":104,"@id":"GetParentArrangeRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450024,"/size":104,"@id":"GetParentArrangeRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215744,"/size":16,"@id":"GetWindowRgnEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":381568,"/size":96,"@id":"MLIchToLine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217264,"/size":16,"@id":"NtUserSetInternalWindowPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471188,"/size":124,"@id":"SpontaneousServerMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471204,"/size":124,"@id":"SpontaneousServerMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12848,"/size":224,"@id":"fnPOWERBROADCAST"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205868,"/size":172,"@id":"xxxStaticLoadImage"}

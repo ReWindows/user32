@@ -1,10 +1,10 @@
-{"/rva":485644,"/size":52,"/vaddr":6442936588,"@id":"AbandonTransaction"}
+{"/rva":485660,"/size":52,"/vaddr":6442936604,"@id":"AbandonTransaction"}
 {"/rva":212784,"/size":48,"/vaddr":6442663728,"@id":"CallWindowProcA"}
 {"/rva":214096,"/size":0,"/vaddr":6442665040,"@id":"CreateAcceleratorTableW"}
-{"/rva":485696,"/size":208,"/vaddr":6442936640,"@id":"DdeAbandonTransaction"}
+{"/rva":485712,"/size":208,"/vaddr":6442936656,"@id":"DdeAbandonTransaction"}
 {"/rva":204032,"/size":304,"/vaddr":6442654976,"@id":"DrawFrame"}
-{"/rva":496336,"/size":32,"/vaddr":6442947280,"@id":"GetWindowContextHelpId"}
-{"/rva":477144,"/size":216,"/vaddr":6442928088,"@id":"GrowUMHandleList"}
+{"/rva":496352,"/size":32,"/vaddr":6442947296,"@id":"GetWindowContextHelpId"}
+{"/rva":477160,"/size":216,"/vaddr":6442928104,"@id":"GrowUMHandleList"}
 {"/rva":215952,"/size":0,"/vaddr":6442666896,"@id":"InjectDeviceInput"}
 {"/rva":6836,"/size":60,"/vaddr":6442457780,"@id":"IsMetaFile"}
 {"/rva":389016,"/size":216,"/vaddr":6442839960,"@id":"MLReplaceSel"}

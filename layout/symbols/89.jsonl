@@ -2,7 +2,7 @@
 {"/rva":6032,"/size":0,"/vaddr":6442456976,"@id":"#ordinal2600"}
 {"/rva":550036,"/size":0,"/vaddr":6443000980,"@id":"??_C@_15CMBHNMLL@?$AA?5?$AA?$CI?$AA?$AA@"}
 {"/rva":98336,"/size":0,"/vaddr":6442549280,"@id":"CreateMenuFromResource"}
-{"/rva":437584,"/size":176,"/vaddr":6442888528,"@id":"DlgDirSelectExA"}
+{"/rva":437600,"/size":176,"/vaddr":6442888544,"@id":"DlgDirSelectExA"}
 {"/rva":350816,"/size":292,"/vaddr":6442801760,"@id":"ECNcDestroyHandler"}
 {"/rva":157136,"/size":80,"/vaddr":6442608080,"@id":"GetProcessDpiAwarenessInternal"}
 {"/rva":217088,"/size":16,"/vaddr":6442668032,"@id":"NtUserSetCoreWindowPartner"}

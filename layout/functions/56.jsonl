@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":188944,"/size":144,"@id":"SetPropA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373680,"/size":24,"@id":"ULongSub"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134624,"/size":176,"@id":"_PeekMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505104,"/size":160,"@id":"__fnINCNTOUTSTRINGNULL"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505520,"/size":80,"@id":"__xxxClientCallDefaultInputHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505120,"/size":160,"@id":"__fnINCNTOUTSTRINGNULL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505536,"/size":80,"@id":"__xxxClientCallDefaultInputHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":219712,"/size":32,"@id":"_guard_dispatch_icall_nop"}

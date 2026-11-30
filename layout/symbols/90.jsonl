@@ -1,9 +1,9 @@
 {"/rva":215456,"/size":0,"/vaddr":6442666400,"@id":"GetRawPointerDeviceData"}
 {"/rva":214480,"/size":16,"/vaddr":6442665424,"@id":"NtUserEnableResizeLayoutSynchronization"}
 {"/rva":215584,"/size":16,"/vaddr":6442666528,"@id":"NtUserGetTouchValidationStatus"}
-{"/rva":502912,"/size":144,"/vaddr":6442953856,"@id":"__fnCOPYGLOBALDATA"}
+{"/rva":502928,"/size":144,"/vaddr":6442953872,"@id":"__fnCOPYGLOBALDATA"}
 {"/rva":138944,"/size":160,"/vaddr":6442589888,"@id":"__fnHkINLPMSG"}
-{"/rva":503744,"/size":176,"/vaddr":6442954688,"@id":"__fnINCNTOUTSTRING"}
+{"/rva":503760,"/size":176,"/vaddr":6442954704,"@id":"__fnINCNTOUTSTRING"}
 {"/rva":658960,"/size":0,"/vaddr":6443109904,"@id":"__hmod__api_ms_win_power_setting_l1_1_0_dll"}
 {"/rva":538144,"/size":0,"/vaddr":6442989088,"@id":"__imp_NtUserDestroyMenu"}
 {"/rva":535728,"/size":0,"/vaddr":6442986672,"@id":"__imp_NtUserIsClipboardFormatAvailable"}

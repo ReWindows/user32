@@ -5,10 +5,10 @@
 {"/rva":214288,"/size":0,"/vaddr":6442665232,"@id":"DragObject"}
 {"/rva":214576,"/size":0,"/vaddr":6442665520,"@id":"EndPaint"}
 {"/rva":308992,"/size":64,"/vaddr":6442759936,"@id":"GetPointerFrameTouchInfoHistory"}
-{"/rva":477360,"/size":44,"/vaddr":6442928304,"@id":"LockUMHandleList"}
-{"/rva":459664,"/size":84,"/vaddr":6442910608,"@id":"MessageBoxW"}
+{"/rva":477376,"/size":44,"/vaddr":6442928320,"@id":"LockUMHandleList"}
+{"/rva":459680,"/size":84,"/vaddr":6442910624,"@id":"MessageBoxW"}
 {"/rva":214560,"/size":16,"/vaddr":6442665504,"@id":"NtUserEndMenu"}
-{"/rva":462064,"/size":80,"/vaddr":6442913008,"@id":"OemToCharW"}
+{"/rva":462080,"/size":80,"/vaddr":6442913024,"@id":"OemToCharW"}
 {"/rva":216624,"/size":16,"/vaddr":6442667568,"@id":"RegisterErrorReportingDialog"}
 {"/rva":534080,"/size":0,"/vaddr":6442985024,"@id":"__imp_CsrAllocateMessagePointer"}
 {"/rva":533128,"/size":0,"/vaddr":6442984072,"@id":"__imp_GetStringTypeW"}

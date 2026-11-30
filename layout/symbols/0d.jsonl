@@ -1,6 +1,6 @@
 {"/rva":557600,"/size":0,"/vaddr":6443008544,"@id":"??_C@_19FGKAJLAG@?$AA?$AN?$AA?6?$AA?$CF?$AAs?$AA?$AA@"}
 {"/rva":558376,"/size":0,"/vaddr":6443009320,"@id":"??_C@_1BO@ICNAFHAE@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AA?5?$AAM?$AAa?$AAn?$AAa?$AAg?$AAe?$AAr?$AA?$AA@"}
-{"/rva":501408,"/size":16,"/vaddr":6442952352,"@id":"DispatchLocalReAlloc"}
+{"/rva":501424,"/size":16,"/vaddr":6442952368,"@id":"DispatchLocalReAlloc"}
 {"/rva":170032,"/size":80,"/vaddr":6442620976,"@id":"DrawFocusRect"}
 {"/rva":367184,"/size":176,"/vaddr":6442818128,"@id":"ECUpdateFormat"}
 {"/rva":301792,"/size":80,"/vaddr":6442752736,"@id":"InitDst8"}

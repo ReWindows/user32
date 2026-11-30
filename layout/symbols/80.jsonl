@@ -11,7 +11,7 @@
 {"/rva":77904,"/size":48,"/vaddr":6442528848,"@id":"SetProcessDPIAware"}
 {"/rva":79824,"/size":32,"/vaddr":6442530768,"@id":"SetProcessDpiAwarenessInternal"}
 {"/rva":56288,"/size":1184,"/vaddr":6442507232,"@id":"StaticWndProcWorker"}
-{"/rva":472116,"/size":340,"/vaddr":6442923060,"@id":"SvSpontExecute"}
+{"/rva":472132,"/size":340,"/vaddr":6442923076,"@id":"SvSpontExecute"}
 {"/rva":68960,"/size":52,"/vaddr":6442519904,"@id":"UserClientDllInitialize"}
 {"/rva":531456,"/size":0,"/vaddr":6442982400,"@id":"__imp_CreatePen"}
 {"/rva":532888,"/size":0,"/vaddr":6442983832,"@id":"__imp_ExitThread"}

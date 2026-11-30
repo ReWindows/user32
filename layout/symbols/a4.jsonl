@@ -3,7 +3,7 @@
 {"/rva":313904,"/size":176,"/vaddr":6442764848,"@id":"ComboBoxWndProcW"}
 {"/rva":162080,"/size":16,"/vaddr":6442613024,"@id":"DestroyIcon"}
 {"/rva":362260,"/size":284,"/vaddr":6442813204,"@id":"ECPrevIch"}
-{"/rva":511616,"/size":80,"/vaddr":6442962560,"@id":"GetMenuStringA"}
+{"/rva":511632,"/size":80,"/vaddr":6442962576,"@id":"GetMenuStringA"}
 {"/rva":335056,"/size":64,"/vaddr":6442786000,"@id":"GetTabbedTextExtentW"}
 {"/rva":405364,"/size":264,"/vaddr":6442856308,"@id":"MLUndo"}
 {"/rva":214096,"/size":16,"/vaddr":6442665040,"@id":"NtUserCreateAcceleratorTable"}
@@ -15,4 +15,4 @@
 {"/rva":537304,"/size":0,"/vaddr":6442988248,"@id":"__imp_NtUserInitializeGenericHidInjection"}
 {"/rva":537040,"/size":0,"/vaddr":6442987984,"@id":"__imp_NtUserOpenInputDesktop"}
 {"/rva":657264,"/size":0,"/vaddr":6443108208,"@id":"pfnLocalUnlock"}
-{"/rva":434348,"/size":272,"/vaddr":6442885292,"@id":"xxxResetWorld"}
+{"/rva":434364,"/size":272,"/vaddr":6442885308,"@id":"xxxResetWorld"}

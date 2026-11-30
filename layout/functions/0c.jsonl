@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":410832,"/size":96,"@id":"DdeUnaccessData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214464,"/size":16,"@id":"EnableNonClientDpiScaling"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444336,"/size":224,"@id":"GetMagnificationDesktopColorEffect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496240,"/size":64,"@id":"GetUserObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444352,"/size":224,"@id":"GetMagnificationDesktopColorEffect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496256,"/size":64,"@id":"GetUserObjectSecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216448,"/size":16,"@id":"NtUserPaintMonitor"}

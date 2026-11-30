@@ -11,4 +11,4 @@
 {"/rva":533056,"/size":0,"/vaddr":6442984000,"@id":"__imp_RegCloseKey"}
 {"/rva":532872,"/size":0,"/vaddr":6442983816,"@id":"__imp_SetCurrentDirectoryW"}
 {"/rva":656144,"/size":0,"/vaddr":6443107088,"@id":"gDefaultClasses"}
-{"/rva":422332,"/size":540,"/vaddr":6442873276,"@id":"xxxSetLBScrollParms"}
+{"/rva":422348,"/size":540,"/vaddr":6442873292,"@id":"xxxSetLBScrollParms"}

@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":422872,"/size":104,"@id":"CItemInWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422888,"/size":104,"@id":"CItemInWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186448,"/size":204,"@id":"ChangeDisplaySettingsExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452784,"/size":160,"@id":"ChangeMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452800,"/size":160,"@id":"ChangeMenuA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161040,"/size":32,"@id":"HideCaret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425052,"/size":144,"@id":"LBoxGetSelItems"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425068,"/size":144,"@id":"LBoxGetSelItems"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216592,"/size":16,"@id":"NtUserRedrawWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217424,"/size":16,"@id":"NtUserSetProcessWindowStation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162576,"/size":176,"@id":"PostMessageA"}

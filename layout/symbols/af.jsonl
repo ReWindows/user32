@@ -1,6 +1,6 @@
 {"/rva":214496,"/size":0,"/vaddr":6442665440,"@id":"#ordinal2544"}
 {"/rva":139600,"/size":128,"/vaddr":6442590544,"@id":"CheckMenuItem"}
-{"/rva":501360,"/size":16,"/vaddr":6442952304,"@id":"DispatchLocalAlloc"}
+{"/rva":501376,"/size":16,"/vaddr":6442952320,"@id":"DispatchLocalAlloc"}
 {"/rva":190032,"/size":48,"/vaddr":6442640976,"@id":"FrameRect"}
 {"/rva":160432,"/size":80,"/vaddr":6442611376,"@id":"InSendMessage"}
 {"/rva":413500,"/size":172,"/vaddr":6442864444,"@id":"ParseInstSpecificAtom"}
@@ -13,7 +13,7 @@
 {"/rva":536024,"/size":0,"/vaddr":6442986968,"@id":"__imp_NtUserRealWaitMessageEx"}
 {"/rva":536864,"/size":0,"/vaddr":6442987808,"@id":"__imp_NtUserRegisterTouchHitTestingWindow"}
 {"/rva":218152,"/size":0,"/vaddr":6442669096,"@id":"__tailMerge_api_ms_win_power_setting_l1_1_0_dll"}
-{"/rva":506480,"/size":80,"/vaddr":6442957424,"@id":"__xxxClientUpdateDpi"}
+{"/rva":506496,"/size":80,"/vaddr":6442957440,"@id":"__xxxClientUpdateDpi"}
 {"/rva":559056,"/size":0,"/vaddr":6443010000,"@id":"aiClassWow"}
 {"/rva":175664,"/size":0,"/vaddr":6442626608,"@id":"dummyImmSetCompositionFontW"}
 {"/rva":660024,"/size":0,"/vaddr":6443110968,"@id":"gEventSource"}

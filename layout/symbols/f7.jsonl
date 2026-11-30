@@ -1,13 +1,13 @@
 {"/rva":550464,"/size":0,"/vaddr":6443001408,"@id":"??_C@_1EC@NOBLIPJE@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAe?$AAd?$AAp?$AAu?$AAt?$AAi?$AAl?$AA?9?$AAp?$AAo?$AAl?$AAi?$AAc?$AAy?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA1@"}
 {"/rva":213872,"/size":0,"/vaddr":6442664816,"@id":"ChangeWindowMessageFilterEx"}
-{"/rva":501440,"/size":16,"/vaddr":6442952384,"@id":"DispatchLocalUnlock"}
+{"/rva":501456,"/size":16,"/vaddr":6442952400,"@id":"DispatchLocalUnlock"}
 {"/rva":214256,"/size":0,"/vaddr":6442665200,"@id":"DoSoundDisconnect"}
 {"/rva":215232,"/size":0,"/vaddr":6442666176,"@id":"GetPointerDevice"}
 {"/rva":167072,"/size":112,"/vaddr":6442618016,"@id":"GetUpdateRect"}
-{"/rva":493564,"/size":292,"/vaddr":6442944508,"@id":"ImeSelectHandler"}
+{"/rva":493580,"/size":292,"/vaddr":6442944524,"@id":"ImeSelectHandler"}
 {"/rva":215984,"/size":0,"/vaddr":6442666928,"@id":"InjectKeyboardInput"}
-{"/rva":438252,"/size":108,"/vaddr":6442889196,"@id":"LB_CreateLBLine"}
+{"/rva":438268,"/size":108,"/vaddr":6442889212,"@id":"LB_CreateLBLine"}
 {"/rva":111668,"/size":316,"/vaddr":6442562612,"@id":"RtlGetIdFromDirectory"}
 {"/rva":166592,"/size":0,"/vaddr":6442617536,"@id":"SetCursor"}
-{"/rva":442836,"/size":312,"/vaddr":6442893780,"@id":"xxxLBSetFont"}
+{"/rva":442852,"/size":312,"/vaddr":6442893796,"@id":"xxxLBSetFont"}
 {"/rva":692288,"/size":0,"/vaddr":6443143232,"@id":"api-ms-win-power-base-l1-1-0_NULL_THUNK_DATA_DLA"}

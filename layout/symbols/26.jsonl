@@ -2,12 +2,12 @@
 {"/rva":95776,"/size":272,"/vaddr":6442546720,"@id":"CreateWindowInBand"}
 {"/rva":15184,"/size":48,"/vaddr":6442466128,"@id":"DrawTextExW"}
 {"/rva":359720,"/size":1080,"/vaddr":6442810664,"@id":"ECInsertText"}
-{"/rva":511984,"/size":64,"/vaddr":6442962928,"@id":"GetWindowModuleFileNameA"}
+{"/rva":512000,"/size":64,"/vaddr":6442962944,"@id":"GetWindowModuleFileNameA"}
 {"/rva":216352,"/size":0,"/vaddr":6442667296,"@id":"MenuItemFromPoint"}
 {"/rva":178556,"/size":64,"/vaddr":6442629500,"@id":"RecalculateScrollRanges"}
 {"/rva":216880,"/size":16,"/vaddr":6442667824,"@id":"SendInput"}
 {"/rva":8288,"/size":320,"/vaddr":6442459232,"@id":"SendMessageTimeoutW"}
-{"/rva":521120,"/size":52,"/vaddr":6442972064,"@id":"_GetParent"}
+{"/rva":521136,"/size":52,"/vaddr":6442972080,"@id":"_GetParent"}
 {"/rva":161488,"/size":80,"/vaddr":6442612432,"@id":"__fnHkINLPKBDLLHOOKSTRUCT"}
 {"/rva":538424,"/size":0,"/vaddr":6442989368,"@id":"__guard_dispatch_icall_fptr"}
 {"/rva":535208,"/size":0,"/vaddr":6442986152,"@id":"__imp_NtUserSBGetParms"}

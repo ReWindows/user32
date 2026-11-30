@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":170880,"/size":32,"@id":"CountClipboardFormats"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324560,"/size":160,"@id":"DlgDirSelectComboBoxExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362168,"/size":92,"@id":"ECNextIch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478220,"/size":148,"@id":"GetCurrentProcessName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478236,"/size":148,"@id":"GetCurrentProcessName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216816,"/size":16,"@id":"NtUserRemoveMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156976,"/size":64,"@id":"RegisterClipboardFormatW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159952,"/size":20,"@id":"SetWindowsHookExW"}

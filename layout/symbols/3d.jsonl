@@ -1,9 +1,9 @@
 {"/rva":188272,"/size":220,"/vaddr":6442639216,"@id":"CreateCursor"}
 {"/rva":188492,"/size":452,"/vaddr":6442639436,"@id":"CreateIcoCurIndirect"}
-{"/rva":465952,"/size":128,"/vaddr":6442916896,"@id":"DwmGetRedirSurfaceUpdateId"}
+{"/rva":465968,"/size":128,"/vaddr":6442916912,"@id":"DwmGetRedirSurfaceUpdateId"}
 {"/rva":199540,"/size":412,"/vaddr":6442650484,"@id":"MB_UpdateDlgItem"}
 {"/rva":213824,"/size":16,"/vaddr":6442664768,"@id":"NtUserCalcMenuBar"}
 {"/rva":218128,"/size":6,"/vaddr":6442669072,"@id":"NtUserRealWaitMessageEx"}
-{"/rva":500016,"/size":32,"/vaddr":6442950960,"@id":"UserRealizePalette"}
+{"/rva":500032,"/size":32,"/vaddr":6442950976,"@id":"UserRealizePalette"}
 {"/rva":621656,"/size":0,"/vaddr":6443072600,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
 {"/rva":531728,"/size":0,"/vaddr":6442982672,"@id":"__imp_GdiCreateLocalEnhMetaFile"}

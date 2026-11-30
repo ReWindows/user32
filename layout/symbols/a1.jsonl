@@ -1,14 +1,14 @@
 {"/rva":207600,"/size":64,"/vaddr":6442658544,"@id":"CompareReasons"}
 {"/rva":214064,"/size":0,"/vaddr":6442665008,"@id":"ControlMagnification"}
 {"/rva":329520,"/size":336,"/vaddr":6442780464,"@id":"DdeQueryNextServer"}
-{"/rva":494640,"/size":32,"/vaddr":6442945584,"@id":"DirectedYield"}
+{"/rva":494656,"/size":32,"/vaddr":6442945600,"@id":"DirectedYield"}
 {"/rva":338228,"/size":212,"/vaddr":6442789172,"@id":"DumpDDEMessage"}
 {"/rva":169936,"/size":96,"/vaddr":6442620880,"@id":"GetUserObjectInformationA"}
 {"/rva":215760,"/size":16,"/vaddr":6442666704,"@id":"NtUserGhostWindowFromHungWindow"}
 {"/rva":90876,"/size":284,"/vaddr":6442541820,"@id":"ResetUserApiHook"}
 {"/rva":401032,"/size":152,"/vaddr":6442851976,"@id":"SLMoveSelectionRestricted"}
 {"/rva":217072,"/size":16,"/vaddr":6442668016,"@id":"SetCoreWindow"}
-{"/rva":505104,"/size":160,"/vaddr":6442956048,"@id":"__fnPOUTLPINT"}
+{"/rva":505120,"/size":160,"/vaddr":6442956064,"@id":"__fnPOUTLPINT"}
 {"/rva":535280,"/size":0,"/vaddr":6442986224,"@id":"__imp_NtMITDisableMouseIntercept"}
 {"/rva":537976,"/size":0,"/vaddr":6442988920,"@id":"__imp_NtUserEnableWindowResizeOptimization"}
 {"/rva":536560,"/size":0,"/vaddr":6442987504,"@id":"__imp_NtUserSetMirrorRendering"}

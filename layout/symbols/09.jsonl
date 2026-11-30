@@ -7,7 +7,7 @@
 {"/rva":217744,"/size":0,"/vaddr":6442668688,"@id":"NtUserDiscardPointerFrameMessages"}
 {"/rva":218048,"/size":0,"/vaddr":6442668992,"@id":"NtUserWaitMessage"}
 {"/rva":140412,"/size":292,"/vaddr":6442591356,"@id":"ThunkedMenuItemInfo"}
-{"/rva":488956,"/size":36,"/vaddr":6442939900,"@id":"UnlinkTransaction"}
+{"/rva":488972,"/size":36,"/vaddr":6442939916,"@id":"UnlinkTransaction"}
 {"/rva":621876,"/size":0,"/vaddr":6443072820,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-private-l1-1-1"}
 {"/rva":531808,"/size":0,"/vaddr":6442982752,"@id":"__imp_GdiGetCharDimensions"}
 {"/rva":533432,"/size":0,"/vaddr":6442984376,"@id":"__imp_GetTickCount"}

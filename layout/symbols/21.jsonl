@@ -1,13 +1,13 @@
 {"/rva":210336,"/size":0,"/vaddr":6442661280,"@id":"CharPrevA"}
 {"/rva":98416,"/size":144,"/vaddr":6442549360,"@id":"CommonLoadMenu"}
-{"/rva":501392,"/size":16,"/vaddr":6442952336,"@id":"DispatchLocalLock"}
+{"/rva":501408,"/size":16,"/vaddr":6442952352,"@id":"DispatchLocalLock"}
 {"/rva":215104,"/size":0,"/vaddr":6442666048,"@id":"GetListBoxInfo"}
-{"/rva":495472,"/size":736,"/vaddr":6442946416,"@id":"GetServerIMEKeyboardLayout"}
+{"/rva":495488,"/size":736,"/vaddr":6442946432,"@id":"GetServerIMEKeyboardLayout"}
 {"/rva":215520,"/size":0,"/vaddr":6442666464,"@id":"GetSystemMenu"}
 {"/rva":129328,"/size":132,"/vaddr":6442580272,"@id":"LoadAndSendWatermarkStrings"}
 {"/rva":215712,"/size":16,"/vaddr":6442666656,"@id":"NtUserGetWindowMinimizeRect"}
 {"/rva":216416,"/size":16,"/vaddr":6442667360,"@id":"OpenThreadDesktop"}
-{"/rva":504720,"/size":96,"/vaddr":6442955664,"@id":"__fnKEYBOARDCORRECTIONCALLOUT"}
+{"/rva":504736,"/size":96,"/vaddr":6442955680,"@id":"__fnKEYBOARDCORRECTIONCALLOUT"}
 {"/rva":532112,"/size":0,"/vaddr":6442983056,"@id":"__imp_AddAtomW"}
 {"/rva":532344,"/size":0,"/vaddr":6442983288,"@id":"__imp_CloseHandle"}
 {"/rva":533504,"/size":0,"/vaddr":6442984448,"@id":"__imp_EventWrite"}

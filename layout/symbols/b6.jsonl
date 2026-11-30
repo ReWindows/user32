@@ -2,11 +2,11 @@
 {"/rva":212416,"/size":96,"/vaddr":6442663360,"@id":"DwmGetDxRgn"}
 {"/rva":159600,"/size":48,"/vaddr":6442610544,"@id":"GetCapture"}
 {"/rva":139184,"/size":416,"/vaddr":6442590128,"@id":"GetParent"}
-{"/rva":450008,"/size":104,"/vaddr":6442900952,"@id":"GetParentArrangeRect"}
+{"/rva":450024,"/size":104,"/vaddr":6442900968,"@id":"GetParentArrangeRect"}
 {"/rva":215744,"/size":0,"/vaddr":6442666688,"@id":"GetWindowRgnEx"}
 {"/rva":381568,"/size":96,"/vaddr":6442832512,"@id":"MLIchToLine"}
 {"/rva":217264,"/size":0,"/vaddr":6442668208,"@id":"NtUserSetInternalWindowPos"}
-{"/rva":471188,"/size":124,"/vaddr":6442922132,"@id":"SpontaneousServerMessage"}
+{"/rva":471204,"/size":124,"/vaddr":6442922148,"@id":"SpontaneousServerMessage"}
 {"/rva":533176,"/size":0,"/vaddr":6442984120,"@id":"__imp_CharLowerBuffW"}
 {"/rva":531256,"/size":0,"/vaddr":6442982200,"@id":"__imp_GdiProcessSetup"}
 {"/rva":531648,"/size":0,"/vaddr":6442982592,"@id":"__imp_GetCharWidthA"}

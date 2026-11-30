@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":144560,"/size":272,"@id":"#ordinal2572"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213728,"/size":16,"@id":"#ordinal2588"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11152,"/size":12,"@id":"EnumDesktopsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517948,"/size":232,"@id":"FlipUserTextOutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517964,"/size":232,"@id":"FlipUserTextOutW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20848,"/size":84,"@id":"IsVisible"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158048,"/size":80,"@id":"IsWindowRedirectedForPrint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":388764,"/size":252,"@id":"MLPasteText"}
 {"/cfg_edges":[],"/instructions":[],"/rva":391736,"/size":24,"@id":"MLShiftchLines"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491888,"/size":32,"@id":"SendIMEMessageExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":461000,"/size":92,"@id":"StringCbPrintfW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491904,"/size":32,"@id":"SendIMEMessageExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461016,"/size":92,"@id":"StringCbPrintfW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24688,"/size":96,"@id":"TranslateMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136832,"/size":384,"@id":"fnHkINLPCWPSTRUCTW"}
