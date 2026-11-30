@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":169072,"/size":20,"@id":"#ordinal2597"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294624,"/size":128,"@id":"?Call@?$CBaseLocalHook@$02@@UEAA_JH_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354848,"/size":136,"@id":"?ECAnsiPrev@@YAPEADPEAUtagED@@PEAD1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556080,"/size":56,"@id":"?InternalRelease@?$ComPtr@UIVisual@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":382024,"/size":616,"@id":"?MLIchToXYPos@@YAXPEAUtagED@@PEAUHDC__@@KHPEAUtagPOINT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171248,"/size":128,"@id":"SetMenuItemInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176240,"/size":32,"@id":"SetShellChangeNotifyWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497888,"/size":80,"@id":"SetWindowRgnEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171152,"/size":32,"@id":"#ordinal2597"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293776,"/size":128,"@id":"?Call@?$CBaseLocalHook@$02@@UEAA_JH_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351808,"/size":136,"@id":"?ECAnsiPrev@@YAPEADPEAUtagED@@PEAD1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551952,"/size":56,"@id":"?InternalRelease@?$ComPtr@UIVisual@Composition@UI@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378984,"/size":616,"@id":"?MLIchToXYPos@@YAXPEAUtagED@@PEAUHDC__@@KHPEAUtagPOINT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171968,"/size":128,"@id":"SetMenuItemInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177872,"/size":32,"@id":"SetShellChangeNotifyWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494768,"/size":80,"@id":"SetWindowRgnEx"}
