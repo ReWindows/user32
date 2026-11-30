@@ -1,0 +1,11 @@
+{"@id":"?ClRespRequestData@@YAHPEAUtagXACT_INFO@@I_J@Z","symbol_ids":["?ClRespRequestData@@YAHPEAUtagXACT_INFO@@I_J@Z"]}
+{"@id":"?IsSeShutdownNameEnabled@@YAHXZ","symbol_ids":["?IsSeShutdownNameEnabled@@YAHXZ"]}
+{"@id":"?MLReplaceSel@@YAXPEAUtagED@@PEAD@Z","symbol_ids":["?MLReplaceSel@@YAXPEAUtagED@@PEAD@Z"]}
+{"@id":"?ParseReasonCode@@YAHPEAGPEAK@Z","symbol_ids":["?ParseReasonCode@@YAHPEAGPEAK@Z"]}
+{"@id":"?RegisterClassExWOWA@@YAGPEAUtagWNDCLASSEXA@@PEAUtagWOWCLS@@GKH@Z","symbol_ids":["?RegisterClassExWOWA@@YAGPEAUtagWNDCLASSEXA@@PEAUtagWOWCLS@@GKH@Z"]}
+{"@id":"?TestShutdownPrivilege@@YAHPEAX@Z","symbol_ids":["?TestShutdownPrivilege@@YAHPEAX@Z","TestShutdownPrivilege"]}
+{"@id":"?xxxCBGetFocusHelper@@YAXPEAUtagCBox@@@Z","symbol_ids":["?xxxCBGetFocusHelper@@YAXPEAUtagCBox@@@Z"]}
+{"@id":"ChildWindowFromPointEx","symbol_ids":["ChildWindowFromPointEx","NtUserChildWindowFromPointEx"]}
+{"@id":"GetSendMessageReceiver","symbol_ids":["GetSendMessageReceiver"]}
+{"@id":"WPP_SF_ddddddd","symbol_ids":["WPP_SF_ddddddd"]}
+{"@id":"__fnOUTLPTITLEBARINFOEX","symbol_ids":["__fnOUTLPTITLEBARINFOEX"]}

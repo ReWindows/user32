@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":533624,"/size":280,"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574400,"/size":160,"@id":"?fnINPAINTCLIPBRD@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62400,"/size":2784,"@id":"DefDlgProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317792,"/size":140,"@id":"DestroyReasons"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451008,"/size":160,"@id":"DialogBoxParamA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330176,"/size":36,"@id":"GetDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289520,"/size":368,"@id":"GetDlgCtrlID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474560,"/size":16,"@id":"KillTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477056,"/size":16,"@id":"NtUserTrackPopupMenuEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":632508,"/size":21,"@id":"RegisterDeviceNotificationW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389920,"/size":192,"@id":"SystemParametersInfoForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322912,"/size":96,"@id":"__xxxClientCallDitThread"}

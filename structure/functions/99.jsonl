@@ -1,0 +1,11 @@
+{"@id":"?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CA@PEAX@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CA@PEAX@Z"]}
+{"@id":"?DrawIt@@YAHPEAUHDC__@@PEAUtagRECT@@IG@Z","symbol_ids":["?DrawIt@@YAHPEAUHDC__@@PEAUtagRECT@@IG@Z","DrawIt"]}
+{"@id":"?InternalDdeQueryString@@YAKKPEAUHSZ__@@PEAXKH@Z","symbol_ids":["?InternalDdeQueryString@@YAKKPEAUHSZ__@@PEAXKH@Z"]}
+{"@id":"AllowSetForegroundWindow","symbol_ids":["AllowSetForegroundWindow"]}
+{"@id":"DdeAddData","symbol_ids":["DdeAddData"]}
+{"@id":"GetMessageExtraInfo","symbol_ids":["GetMessageExtraInfo"]}
+{"@id":"GetSystemMetrics$fin$0","symbol_ids":["GetSystemMetrics$fin$0"]}
+{"@id":"GetTopWindow","symbol_ids":["GetTopWindow"]}
+{"@id":"SetPropW","symbol_ids":["SetPropW"]}
+{"@id":"SetWindowLongW","symbol_ids":["SetWindowLongW"]}
+{"@id":"__fnDWORDOPTINLPMSG","symbol_ids":["__fnDWORDOPTINLPMSG"]}

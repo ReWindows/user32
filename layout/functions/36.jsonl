@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":472576,"/size":16,"@id":"#ordinal2615"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493192,"/size":100,"@id":"?CBNcCreateHandler@@YAJPEAUtagCBox@@PEAUtagWND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468708,"/size":72,"@id":"?LBTermDC@@YAXPEAUtagLBIV@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538536,"/size":264,"@id":"?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604888,"/size":152,"@id":"?TSFRangeFromEvent@@YAKKW4TSFLocality@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103172,"/size":524,"@id":"?ValidateMENUITEMINFO@@YAHPEAUtagMENUITEMINFOW@@0KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15160,"/size":72,"@id":"?xxxLBoxDoDeleteItems@@YAXPEAUtagLBIV@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359504,"/size":96,"@id":"GetShellWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8984,"/size":180,"@id":"_AdjustWindowRectEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398480,"/size":112,"@id":"__fnSHELLWINDOWMANAGEMENTCALLOUT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":631780,"/size":21,"@id":"`SmartStretchDIBits'::`1'::filt$0"}

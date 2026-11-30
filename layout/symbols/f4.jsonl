@@ -1,0 +1,16 @@
+{"/rva":718760,"/size":0,"/vaddr":6443169704,"@id":"??_C@_1CA@GLIJBCFK@?$AAK?$AAe?$AAy?$AAb?$AAo?$AAa?$AAr?$AAd?$AA?5?$AAL?$AAa?$AAy?$AAo?$AAu?$AAt@"}
+{"/rva":545628,"/size":112,"/vaddr":6442996572,"@id":"?create@?$semaphore_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEAAJJJPEBGKPEAU_SECURITY_ATTRIBUTES@@PEA_N@Z"}
+{"/rva":834224,"/size":0,"/vaddr":6443285168,"@id":"?gpfnAvRevertMmThreadCharacteristics@@3P6AHPEAX@ZEA"}
+{"/rva":343088,"/size":32,"/vaddr":6442794032,"@id":"DefMDIChildProcA"}
+{"/rva":474064,"/size":0,"/vaddr":6442925008,"@id":"HiliteMenuItem"}
+{"/rva":374272,"/size":32,"/vaddr":6442825216,"@id":"LoadImageW"}
+{"/rva":475392,"/size":0,"/vaddr":6442926336,"@id":"NtUserRegisterCloakedNotification"}
+{"/rva":574752,"/size":640,"/vaddr":6443025696,"@id":"PaintDesktop"}
+{"/rva":580456,"/size":80,"/vaddr":6443031400,"@id":"WPP_SF_qq"}
+{"/rva":413184,"/size":112,"/vaddr":6442864128,"@id":"__fnTOUCHHITTESTING"}
+{"/rva":687928,"/size":0,"/vaddr":6443138872,"@id":"__imp_NtUserCreateWindowStation"}
+{"/rva":689088,"/size":0,"/vaddr":6443140032,"@id":"__imp_NtUserEnableWindow"}
+{"/rva":689928,"/size":0,"/vaddr":6443140872,"@id":"__imp_NtUserSetShellWindowEx"}
+{"/rva":690224,"/size":0,"/vaddr":6443141168,"@id":"__imp_NtUserSetTimer"}
+{"/rva":686376,"/size":0,"/vaddr":6443137320,"@id":"__imp_RtlFreeUnicodeString"}
+{"/procedure_size":13,"/rva":631355,"/size":13,"/vaddr":6443082299,"@id":"`_GetChildControl'::`1'::filt$0"}

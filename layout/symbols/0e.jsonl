@@ -1,0 +1,15 @@
+{"/rva":717088,"/size":0,"/vaddr":6443168032,"@id":"??_C@_0N@IPNIBBKM@SB_ENDSCROLL@"}
+{"/rva":712864,"/size":0,"/vaddr":6443163808,"@id":"??_C@_1BC@MCJHOCDG@?$AAH?$AAo?$AAt?$AA?5?$AAK?$AAe?$AAy?$AAs@"}
+{"/rva":703072,"/size":0,"/vaddr":6443154016,"@id":"??_C@_1O@KFLILLAF@?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm@"}
+{"/rva":312896,"/size":264,"/vaddr":6442763840,"@id":"?CliSetSingleHotKey@@YAHPEAU_KEY_BASIC_INFORMATION@@PEAX@Z"}
+{"/rva":834528,"/size":0,"/vaddr":6443285472,"@id":"?g_pfnEditWndProcW@@3P6A_JPEAUHWND__@@I_K_J@ZEA"}
+{"/rva":486448,"/size":32,"/vaddr":6442937392,"@id":"RegisterEdgy"}
+{"/rva":402480,"/size":0,"/vaddr":6442853424,"@id":"SetThreadDesktop"}
+{"/rva":829232,"/size":0,"/vaddr":6443280176,"@id":"WPP_GLOBAL_Control"}
+{"/rva":684584,"/size":0,"/vaddr":6443135528,"@id":"__imp_HeapAlloc"}
+{"/rva":684640,"/size":0,"/vaddr":6443135584,"@id":"__imp_LocalReAlloc"}
+{"/rva":691824,"/size":0,"/vaddr":6443142768,"@id":"__imp_NtUserEnumDisplayMonitors"}
+{"/rva":688024,"/size":0,"/vaddr":6443138968,"@id":"__imp_NtUserGetQueueStatus"}
+{"/rva":689976,"/size":0,"/vaddr":6443140920,"@id":"__imp_NtUserSetProcessInteractionFlags"}
+{"/rva":685784,"/size":0,"/vaddr":6443136728,"@id":"__imp_WaitForSingleObjectEx"}
+{"/rva":392720,"/size":0,"/vaddr":6442843664,"@id":"dummyImmSetCompositionStringAW"}

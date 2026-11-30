@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":388720,"/size":32,"@id":"?DispatchDefWindowProcW@@YA_JPEAUtagWND@@I_K_J1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506168,"/size":332,"@id":"?ECSetCaretHandler@@YAXPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584324,"/size":268,"@id":"?EnableArrows@Control@Scrollbar@@YAHPEAUtagWND@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507724,"/size":296,"@id":"?HanjaKeyHandler@@YAHPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431708,"/size":612,"@id":"?HitTestScrollBar@Scrollbar@@YAHPEAUtagWND@@HUtagPOINT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430216,"/size":424,"@id":"?MDICompleteChildCreation@@YAHPEAUHWND__@@PEAUHMENU__@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445328,"/size":464,"@id":"?MLSetCaretPosition@@YAXPEAUtagED@@PEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518984,"/size":32,"@id":"?SLCalcXOffsetLeft@@YAHPEAUtagED@@PEAUHDC__@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543204,"/size":208,"@id":"?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459904,"/size":32,"@id":"DisableProcessWindowsGhosting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578416,"/size":432,"@id":"GetScrollPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176704,"/size":224,"@id":"PostThreadMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607600,"/size":144,"@id":"SendMessageCallbackA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":622256,"/size":96,"@id":"__fnGETWINDOWDATA"}

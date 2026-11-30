@@ -1,0 +1,17 @@
+{"/rva":604504,"/size":152,"/vaddr":6443055448,"@id":"?DeleteLinkCount@@YAXPEAUtagCL_INSTANCE_INFO@@PEAUtagLINK_COUNT@@@Z"}
+{"/rva":833328,"/size":0,"/vaddr":6443284272,"@id":"?grgbDwpLiteHookMsg@@3PAEA"}
+{"/rva":229328,"/size":736,"/vaddr":6442680272,"@id":"DdePostAdvise"}
+{"/procedure_size":28,"/rva":630592,"/size":28,"/vaddr":6443081536,"@id":"DefWindowProcW$fin$0"}
+{"/rva":251296,"/size":312,"/vaddr":6442702240,"@id":"EvaluateProximityToRect"}
+{"/rva":628372,"/size":40,"/vaddr":6443079316,"@id":"FindCharPosition"}
+{"/rva":77424,"/size":96,"/vaddr":6442528368,"@id":"GetWindowTextLengthW"}
+{"/rva":686096,"/size":0,"/vaddr":6443137040,"@id":"NlsAnsiCodePage"}
+{"/rva":475232,"/size":16,"/vaddr":6442926176,"@id":"RIMRegisterForInputEx"}
+{"/rva":685848,"/size":0,"/vaddr":6443136792,"@id":"__imp_GetSystemWindowsDirectoryW"}
+{"/rva":686448,"/size":0,"/vaddr":6443137392,"@id":"__imp_LdrFlushAlternateResourceModules"}
+{"/rva":686168,"/size":0,"/vaddr":6443137112,"@id":"__imp_NtCreateKey"}
+{"/rva":688528,"/size":0,"/vaddr":6443139472,"@id":"__imp_NtUserDisplayConfigSetDeviceInfo"}
+{"/rva":688336,"/size":0,"/vaddr":6443139280,"@id":"__imp_NtUserEnableModernAppWindowKeyboardIntercept"}
+{"/rva":690152,"/size":0,"/vaddr":6443141096,"@id":"__imp_NtUserSetDisplayAutoRotationPreferences"}
+{"/rva":477714,"/size":18,"/vaddr":6442928658,"@id":"__imp_load_PowerGetActiveScheme"}
+{"/rva":432832,"/size":92,"/vaddr":6442883776,"@id":"keybd_event"}

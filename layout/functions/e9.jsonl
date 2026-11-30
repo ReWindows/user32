@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":476096,"/size":16,"@id":"#ordinal2661"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523760,"/size":76,"@id":"?ApplyFreeDataHandle@@YAHPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526096,"/size":100,"@id":"?EnumHwndDlgChildProc@@YAHPEAUHWND__@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92848,"/size":160,"@id":"GetClassLongW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":632779,"/size":28,"@id":"`MDIRedrawFrame'::`1'::fin$0"}

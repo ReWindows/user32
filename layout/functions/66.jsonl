@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":186568,"/size":1232,"@id":"?CopyIcoCur@@YAPEAUHICON__@@PEAU1@HHHIH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541616,"/size":44,"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213672,"/size":1624,"@id":"?RtlLoadObjectFromDIBFile@@YAPEAXPEBGPEAGKKI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251608,"/size":120,"@id":"?_ValidatePointerTargetingInput@@YAHPEBUtagTOUCH_HIT_TESTING_INPUT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19448,"/size":348,"@id":"?xxxLBSetFont@@YAXPEAUtagLBIV@@PEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324992,"/size":112,"@id":"GetKeyboardLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102032,"/size":268,"@id":"GetMenuItemInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432528,"/size":128,"@id":"PackDDElParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":631563,"/size":21,"@id":"`ConvertDIBIcon'::`1'::filt$0"}

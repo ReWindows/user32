@@ -1,0 +1,15 @@
+{"/rva":473584,"/size":0,"/vaddr":6442924528,"@id":"#ordinal2653"}
+{"/rva":710808,"/size":0,"/vaddr":6443161752,"@id":"??_C@_0BN@DEFCDLII@RtlQueryFeatureConfiguration@"}
+{"/rva":711400,"/size":0,"/vaddr":6443162344,"@id":"??_C@_0O@FOKJHFOI@SetScrollInfo@"}
+{"/rva":702768,"/size":0,"/vaddr":6443153712,"@id":"??_C@_19DOGDICKI@?$AA?4?$AAe?$AAx?$AAe@"}
+{"/rva":505860,"/size":308,"/vaddr":6442956804,"@id":"?ECResultStrHandler@@YAHPEAUtagED@@@Z"}
+{"/rva":68624,"/size":64,"/vaddr":6442519568,"@id":"?_BeginIfHookedUserApiHook@@YAHXZ"}
+{"/rva":374960,"/size":32,"/vaddr":6442825904,"@id":"CharLowerWStub"}
+{"/rva":560960,"/size":96,"/vaddr":6443011904,"@id":"DlgDirListW"}
+{"/rva":144880,"/size":3680,"/vaddr":6442595824,"@id":"DrawTextExWorker"}
+{"/rva":388752,"/size":80,"/vaddr":6442839696,"@id":"GetPointerTouchInfoHistory"}
+{"/rva":472416,"/size":16,"/vaddr":6442923360,"@id":"NtUserDwmKernelShutdown"}
+{"/rva":473312,"/size":16,"/vaddr":6442924256,"@id":"NtUserGetListBoxInfo"}
+{"/rva":686936,"/size":0,"/vaddr":6443137880,"@id":"__imp_NtOpenKey"}
+{"/rva":692416,"/size":0,"/vaddr":6443143360,"@id":"__imp_NtUserAddVisualIdentifier"}
+{"/rva":692408,"/size":0,"/vaddr":6443143352,"@id":"__imp_NtUserApplyWindowAction"}

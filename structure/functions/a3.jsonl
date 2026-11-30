@@ -1,0 +1,13 @@
+{"@id":"?EnableOrDisableMMCSSForDelegateOrIHT@@YAXXZ","symbol_ids":["?EnableOrDisableMMCSSForDelegateOrIHT@@YAXXZ","EnableOrDisableMMCSSForDelegateOrIHT"]}
+{"@id":"?LBGetItemData@@YA_JPEAUtagLBIV@@H@Z","symbol_ids":["?LBGetItemData@@YA_JPEAUtagLBIV@@H@Z"]}
+{"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z","symbol_ids":["?ResultStringSize@details@wil@@YA_KPEBG@Z"]}
+{"@id":"?_GetClassLongPtr@@YA_KPEAUtagWND@@HH@Z","symbol_ids":["?_GetClassLongPtr@@YA_KPEAUtagWND@@HH@Z"]}
+{"@id":"?xxxLBSetRedraw@@YAXPEAUtagLBIV@@H@Z","symbol_ids":["?xxxLBSetRedraw@@YAXPEAUtagLBIV@@H@Z","xxxLBSetRedraw"]}
+{"@id":"CharPrevExA","symbol_ids":["CharPrevExA","CharPrevExAStub"]}
+{"@id":"InitializeUnicodeString$filt$0","symbol_ids":["InitializeUnicodeString$filt$0"]}
+{"@id":"MB_GetString","symbol_ids":["MB_GetString"]}
+{"@id":"MonitorFromPoint$filt$0","symbol_ids":["MonitorFromPoint$filt$0"]}
+{"@id":"NtUserRegisterForCustomDockTargets","symbol_ids":["NtUserRegisterForCustomDockTargets","RegisterForCustomDockTargets"]}
+{"@id":"NtUserSetActiveWindow","symbol_ids":["NtUserSetActiveWindow","SetActiveWindow"]}
+{"@id":"OemToCharBuffA","symbol_ids":["OemToCharBuffA"]}
+{"@id":"__xxxClientInitPSBInfo","symbol_ids":["__xxxClientInitPSBInfo"]}

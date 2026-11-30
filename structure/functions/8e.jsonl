@@ -1,0 +1,11 @@
+{"@id":"?CalcClientScrolling@@YAXPEAUHWND__@@IH@Z","symbol_ids":["?CalcClientScrolling@@YAXPEAUHWND__@@IH@Z"]}
+{"@id":"?DrawGroove@Scrollbar@@YAXPEAUHDC__@@PEAUHBRUSH__@@QEAUtagRECT@@H@Z","symbol_ids":["?DrawGroove@Scrollbar@@YAXPEAUHDC__@@PEAUHBRUSH__@@QEAUtagRECT@@H@Z"]}
+{"@id":"?HasExtension@@YAKPEAG@Z","symbol_ids":["?HasExtension@@YAKPEAG@Z"]}
+{"@id":"?SLCreate@@YAJPEAUtagED@@PEAUtagCREATESTRUCTW@@@Z","symbol_ids":["?SLCreate@@YAJPEAUtagED@@PEAUtagCREATESTRUCTW@@@Z"]}
+{"@id":"?xxxCBMessageItemHandler@@YA_JPEAUtagCBox@@IPEAX@Z","symbol_ids":["?xxxCBMessageItemHandler@@YA_JPEAUtagCBox@@IPEAX@Z"]}
+{"@id":"?xxxLBInsertItem@@YAHPEAUtagLBIV@@PEAGHI@Z","symbol_ids":["?xxxLBInsertItem@@YAHPEAUtagLBIV@@PEAGHI@Z","xxxLBInsertItem"]}
+{"@id":"DrawFrameControl","symbol_ids":["DrawFrameControl"]}
+{"@id":"PrivateExtractIconsW","symbol_ids":["PrivateExtractIconsW"]}
+{"@id":"SetClassLongPtrA","symbol_ids":["SetClassLongPtrA"]}
+{"@id":"SetProcessDpiAwarenessContext","symbol_ids":["SetProcessDpiAwarenessContext"]}
+{"@id":"SwapMouseButton","symbol_ids":["SwapMouseButton"]}

@@ -1,0 +1,15 @@
+{"@id":"#ordinal2594","symbol_ids":["#ordinal2594","NtUserSetInteractiveCtrlRotationAngle"]}
+{"@id":"#ordinal2617","symbol_ids":["#ordinal2617","NtUserIsResizeLayoutSynchronizationEnabled"]}
+{"@id":"?InitClientDrawing@@YAHXZ","symbol_ids":["?InitClientDrawing@@YAHXZ"]}
+{"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z","symbol_ids":["?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"]}
+{"@id":"GetDialogBaseUnits","symbol_ids":["GetDialogBaseUnits"]}
+{"@id":"GetDlgItemTextA","symbol_ids":["GetDlgItemTextA"]}
+{"@id":"GetLastActivePopup","symbol_ids":["GetLastActivePopup"]}
+{"@id":"GetMonitorWorkRect","symbol_ids":["GetMonitorWorkRect"]}
+{"@id":"IsClipboardFormatAvailable","symbol_ids":["IsClipboardFormatAvailable","IsClipboardFormatAvailableStub"]}
+{"@id":"SetShellWindow","symbol_ids":["SetShellWindow"]}
+{"@id":"SetWindowTextW","symbol_ids":["SetWindowTextW"]}
+{"@id":"ShowStartGlass","symbol_ids":["ShowStartGlass"]}
+{"@id":"UnregisterDeviceNotification","symbol_ids":["UnregisterDeviceNotification"]}
+{"@id":"WPP_SF_qs","symbol_ids":["WPP_SF_qs"]}
+{"@id":"__ClientAddFontResourceW","symbol_ids":["__ClientAddFontResourceW"]}

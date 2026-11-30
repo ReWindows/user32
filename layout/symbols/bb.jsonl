@@ -1,0 +1,14 @@
+{"/rva":398688,"/size":0,"/vaddr":6442849632,"@id":"#ordinal2713"}
+{"/rva":711776,"/size":0,"/vaddr":6443162720,"@id":"??_C@_1EC@GGKHOIPB@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAe?$AAd?$AAp?$AAu@"}
+{"/rva":714752,"/size":0,"/vaddr":6443165696,"@id":"??_C@_1O@ECDFCEKO@?$AAS?$AAt?$AAa?$AAt?$AAi?$AAc@"}
+{"/rva":355296,"/size":144,"/vaddr":6442806240,"@id":"?CreateLocalMemHandle@@YAPEAXPEAX@Z"}
+{"/rva":538288,"/size":192,"/vaddr":6442989232,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
+{"/rva":435152,"/size":32,"/vaddr":6442886096,"@id":"DdeInitializeW"}
+{"/rva":472928,"/size":16,"/vaddr":6442923872,"@id":"NtUserGetClipboardMetadata"}
+{"/rva":476848,"/size":0,"/vaddr":6442927792,"@id":"NtUserShowCursor"}
+{"/procedure_size":196,"/rva":391396,"/size":196,"/vaddr":6442842340,"@id":"Scrollbar::EnableScrollBar"}
+{"/rva":452192,"/size":52,"/vaddr":6442903136,"@id":"SetDisplayConfig2"}
+{"/rva":155632,"/size":584,"/vaddr":6442606576,"@id":"TabbedTextOutA"}
+{"/rva":388352,"/size":96,"/vaddr":6442839296,"@id":"__fnOUTLPSCROLLBARINFO"}
+{"/rva":683792,"/size":0,"/vaddr":6443134736,"@id":"__imp_GetPixel"}
+{"/rva":688408,"/size":0,"/vaddr":6443139352,"@id":"__imp_NtUserSystemParametersInfo"}

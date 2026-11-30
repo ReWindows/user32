@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":472240,"/size":16,"@id":"#ordinal2529"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473392,"/size":16,"@id":"#ordinal2559"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459960,"/size":168,"@id":"?CItemInWindowVarOwnerDraw@@YAHPEAUtagLBIV@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304700,"/size":1296,"@id":"?CommonCreateWindowStation@@YAPEAUHWINSTA__@@PEAU_UNICODE_STRING@@KKPEAU_SECURITY_ATTRIBUTES@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410136,"/size":296,"@id":"?GetRemoteInputLanguage@@YAHPEAG0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99760,"/size":120,"@id":"GetMenuState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433344,"/size":96,"@id":"GetTaskmanWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363136,"/size":64,"@id":"UnhookWindowsHookEx"}

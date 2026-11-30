@@ -1,0 +1,6 @@
+{"@id":"?ExtractIconFromICO@@YAIPEAGHHHPEAPEAUHICON__@@I@Z","symbol_ids":["?ExtractIconFromICO@@YAIPEAGHHHPEAPEAUHICON__@@I@Z"]}
+{"@id":"?LoadNaturalInputHandler@@YAP6A_JPEAUHWND__@@I_K_J@ZXZ","symbol_ids":["?LoadNaturalInputHandler@@YAP6A_JPEAUHWND__@@I_K_J@ZXZ"]}
+{"@id":"GetCurrentThreadCompositedDpi","symbol_ids":["GetCurrentThreadCompositedDpi"]}
+{"@id":"GetWinStationInfo","symbol_ids":["GetWinStationInfo"]}
+{"@id":"SetWindowLongA","symbol_ids":["SetWindowLongA"]}
+{"@id":"__fnDWORD","symbol_ids":["__fnDWORD","__fnEMPTY"]}

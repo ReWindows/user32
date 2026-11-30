@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":452192,"/size":52,"@id":"#ordinal2618"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416640,"/size":324,"@id":"?SvRespAdviseDataAck@@YAHPEAUtagXACT_INFO@@I_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466772,"/size":84,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346320,"/size":256,"@id":"?xxxMDIDestroy@@YAXPEAUtagWND@@PEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200352,"/size":100,"@id":"GetDpiCacheSlot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473344,"/size":16,"@id":"GetMenuBarInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473920,"/size":16,"@id":"GetWindowDisplayAffinity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90256,"/size":416,"@id":"GetWindowLongW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424624,"/size":52,"@id":"IsDlgButtonChecked"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468960,"/size":36,"@id":"MessageBoxExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621488,"/size":32,"@id":"__ClientDeliverUserApc"}

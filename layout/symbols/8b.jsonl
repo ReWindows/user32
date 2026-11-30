@@ -1,0 +1,16 @@
+{"/rva":568304,"/size":128,"/vaddr":6443019248,"@id":"?Drop@tagMNIDROPTARGET@@UEAAJPEAUIDataObject@@KU_POINTL@@PEAK@Z"}
+{"/rva":191920,"/size":96,"/vaddr":6442642864,"@id":"?RealAdjustWindowRectEx@@YAHPEAUtagRECT@@KHK@Z"}
+{"/rva":834744,"/size":0,"/vaddr":6443285688,"@id":"?s_pfnRtlNtStatusToDosErrorNoTeb@?1??RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z@4P6AKJ@_EEA"}
+{"/rva":401984,"/size":0,"/vaddr":6442852928,"@id":"?xxxLBoxCtlHScroll@@YAXPEAUtagLBIV@@HH@Z"}
+{"/rva":411280,"/size":32,"/vaddr":6442862224,"@id":"DdeCmpStringHandles"}
+{"/rva":462384,"/size":20,"/vaddr":6442913328,"@id":"EnumPropsA"}
+{"/rva":357504,"/size":592,"/vaddr":6442808448,"@id":"GetWindowRgnBox"}
+{"/rva":367472,"/size":96,"/vaddr":6442818416,"@id":"IsGUIThread"}
+{"/rva":609168,"/size":92,"/vaddr":6443060112,"@id":"__CleanupClientWindowInfoAndFree"}
+{"/rva":684832,"/size":0,"/vaddr":6443135776,"@id":"__imp_FreeLibrary"}
+{"/rva":688680,"/size":0,"/vaddr":6443139624,"@id":"__imp_NtUserDeferWindowPosAndBand"}
+{"/rva":692120,"/size":0,"/vaddr":6443143064,"@id":"__imp_NtUserDelegateInput"}
+{"/rva":691080,"/size":0,"/vaddr":6443142024,"@id":"__imp_NtUserInjectDeviceInput"}
+{"/rva":690056,"/size":0,"/vaddr":6443141000,"@id":"__imp_NtUserSetInteractiveCtrlRotationAngle"}
+{"/rva":868592,"/size":0,"/vaddr":6443319536,"@id":"__imp_QueryWin32SubsystemHost"}
+{"/rva":685312,"/size":0,"/vaddr":6443136256,"@id":"__imp_RegCreateKeyExW"}

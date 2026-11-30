@@ -1,0 +1,11 @@
+{"/rva":476096,"/size":0,"/vaddr":6442927040,"@id":"#ordinal2661"}
+{"/rva":710768,"/size":0,"/vaddr":6443161712,"@id":"??_C@_1BA@KEBPLKBI@?$AA?$CG?$AA?$CF?$AAd?$AA?5?$AA?$CF?$AAw?$AAs@"}
+{"/rva":523760,"/size":76,"/vaddr":6442974704,"@id":"?ApplyFreeDataHandle@@YAHPEAX@Z"}
+{"/rva":526096,"/size":100,"/vaddr":6442977040,"@id":"?EnumHwndDlgChildProc@@YAHPEAUHWND__@@_J@Z"}
+{"/rva":92848,"/size":160,"/vaddr":6442543792,"@id":"GetClassLongW"}
+{"/rva":474976,"/size":16,"/vaddr":6442925920,"@id":"RIMAreSiblingDevices"}
+{"/rva":685552,"/size":0,"/vaddr":6443136496,"@id":"__imp_CharUpperBuffA"}
+{"/rva":687600,"/size":0,"/vaddr":6443138544,"@id":"__imp_NtUserSetClassLong"}
+{"/rva":685344,"/size":0,"/vaddr":6443136288,"@id":"__imp_RegGetValueW"}
+{"/procedure_size":28,"/rva":632779,"/size":28,"/vaddr":6443083723,"@id":"`MDIRedrawFrame'::`1'::fin$0"}
+{"/rva":685064,"/size":0,"/vaddr":6443136008,"@id":"api-ms-win-core-memory-l1-1-0_NULL_THUNK_DATA"}

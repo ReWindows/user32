@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":415020,"/size":1140,"@id":"?CalcClientScrolling@@YAXPEAUHWND__@@IH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4624,"/size":268,"@id":"?DrawGroove@Scrollbar@@YAXPEAUHDC__@@PEAUHBRUSH__@@QEAUtagRECT@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109580,"/size":568,"@id":"?HasExtension@@YAKPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522592,"/size":224,"@id":"?SLCreate@@YAJPEAUtagED@@PEAUtagCREATESTRUCTW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421356,"/size":116,"@id":"?xxxCBMessageItemHandler@@YA_JPEAUtagCBox@@IPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55064,"/size":1075,"@id":"?xxxLBInsertItem@@YAHPEAUtagLBIV@@PEAGHI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10048,"/size":192,"@id":"DrawFrameControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108592,"/size":988,"@id":"PrivateExtractIconsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412640,"/size":272,"@id":"SetClassLongPtrA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61184,"/size":176,"@id":"SetProcessDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468848,"/size":20,"@id":"SwapMouseButton"}

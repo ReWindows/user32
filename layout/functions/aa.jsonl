@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":476416,"/size":16,"@id":"#ordinal2595"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584592,"/size":128,"@id":"?GetDisableFlags@NonClient@Scrollbar@@YAIPEAUtagWND@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414804,"/size":216,"@id":"?GrowMem@@YAHPEAUtagLBIV@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451944,"/size":168,"@id":"?SLSetSelection@@YAXPEAUtagED@@KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84272,"/size":1426,"@id":"?SendMessageWorker@@YA_JPEAUtagWND@@I_K_JH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473872,"/size":16,"@id":"GetUserObjectInformationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447936,"/size":20,"@id":"RegisterGhostWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168656,"/size":184,"@id":"__fnOUTSTRING"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477539,"/size":139,"@id":"__imp_load_PowerSettingUnregisterNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":628995,"/size":12,"@id":"memcpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355056,"/size":240,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}

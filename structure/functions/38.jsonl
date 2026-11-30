@@ -1,0 +1,5 @@
+{"@id":"?DLURectFromRect@@YA?AUtagRECT@@U1@UtagSIZE@@@Z","symbol_ids":["?DLURectFromRect@@YA?AUtagRECT@@U1@UtagSIZE@@@Z"]}
+{"@id":"?MonitorLink@@YAXPEAUtagCL_INSTANCE_INFO@@HHGGGGHPEAUHCONV__@@1@Z","symbol_ids":["?MonitorLink@@YAXPEAUtagCL_INSTANCE_INFO@@HHGGGGHPEAUHCONV__@@1@Z"]}
+{"@id":"NtUserShellSetWindowPos","symbol_ids":["NtUserShellSetWindowPos","ShellSetWindowPos"]}
+{"@id":"SetMenuItemBitmaps","symbol_ids":["SetMenuItemBitmaps"]}
+{"@id":"SetThreadDpiHostingBehavior","symbol_ids":["SetThreadDpiHostingBehavior"]}

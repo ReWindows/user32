@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":416400,"/size":60,"@id":"#ordinal2620"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564980,"/size":60,"@id":"?ByteOutsetRect@@YAXPEAUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237784,"/size":360,"@id":"?CreateHandle@@YAPEAX_KKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411424,"/size":848,"@id":"?TileWindowsEnum@@YAHPEAUHMONITOR__@@PEAUHDC__@@PEAUtagRECT@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341856,"/size":491,"@id":"?fnINDEVICECHANGE@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567504,"/size":144,"@id":"DrawMenuBarTemp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132160,"/size":436,"@id":"EndDialog"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473968,"/size":16,"@id":"GetWindowPlacement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420608,"/size":80,"@id":"SetWindowStationUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608272,"/size":32,"@id":"WINNLSEnableIME"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621104,"/size":144,"@id":"__ClientCharToWchar"}

@@ -1,0 +1,11 @@
+{"@id":"?ComboBoxWndProcW@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?ComboBoxWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"]}
+{"@id":"?CopyDDEData@@YAPEAXPEAXH@Z","symbol_ids":["?CopyDDEData@@YAPEAXPEAXH@Z"]}
+{"@id":"?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z","symbol_ids":["?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z"]}
+{"@id":"?GetIcoCurBpp@@YAKI@Z","symbol_ids":["?GetIcoCurBpp@@YAKI@Z"]}
+{"@id":"?MDIRemoveSysMenu@@YAHPEAUHMENU__@@PEAUHWND__@@@Z","symbol_ids":["?MDIRemoveSysMenu@@YAHPEAUHMENU__@@PEAUHWND__@@@Z"]}
+{"@id":"?MLDeleteText@@YAKPEAUtagED@@@Z","symbol_ids":["?MLDeleteText@@YAKPEAUtagED@@@Z"]}
+{"@id":"?xxxPressButton@@YAXPEAUtagCBox@@H@Z","symbol_ids":["?xxxPressButton@@YAXPEAUtagCBox@@H@Z"]}
+{"@id":"NtRIMGetDevicePreparsedData","symbol_ids":["NtRIMGetDevicePreparsedData","RIMGetDevicePreparsedData"]}
+{"@id":"NtUserSetSystemMenu","symbol_ids":["NtUserSetSystemMenu","SetSystemMenu"]}
+{"@id":"SystemParametersInfoW","symbol_ids":["SystemParametersInfoW"]}
+{"@id":"_GetClientRect","symbol_ids":["_GetClientRect"]}

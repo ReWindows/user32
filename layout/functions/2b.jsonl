@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":412272,"/size":237,"@id":"?DDEMLClientWndProc@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320660,"/size":436,"@id":"?GetTooltipSizeAndPoint@@YA_NPEAUHFONT__@@PEBGPEAUtagSIZE@@PEAUtagPOINT@@PEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413984,"/size":112,"@id":"?wil_details_GetKernelBaseProcAddress@@YAP6A_JXZPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":631197,"/size":21,"@id":"GetSubMenu$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426240,"/size":20,"@id":"IsCharLowerW"}

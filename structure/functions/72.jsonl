@@ -1,0 +1,13 @@
+{"@id":"?ECResetTextInfo@@YAXPEAUtagED@@@Z","symbol_ids":["?ECResetTextInfo@@YAXPEAUtagED@@@Z"]}
+{"@id":"?FormatNtStatusMsg@details@wil@@YAXJPEAGK@Z","symbol_ids":["?FormatNtStatusMsg@details@wil@@YAXJPEAGK@Z"]}
+{"@id":"?NextWordCallBack@@YAXPEAUtagED@@KHPEAK1@Z","symbol_ids":["?NextWordCallBack@@YAXPEAUtagED@@KHPEAK1@Z"]}
+{"@id":"?RepositionDescendants@@YAPEAXPEAXPEAUtagWND@@UtagSIZE@@2@Z","symbol_ids":["?RepositionDescendants@@YAPEAXPEAXPEAUtagWND@@UtagSIZE@@2@Z"]}
+{"@id":"?Scale88@@YAXPEAKPEAEJ1JHHHH1JHHJJ@Z","symbol_ids":["?Scale88@@YAXPEAKPEAEJ1JHHHH1JHHJJ@Z"]}
+{"@id":"CheckProcessSession","symbol_ids":["CheckProcessSession","NtUserCheckProcessSession"]}
+{"@id":"GetMessageA","symbol_ids":["GetMessageA"]}
+{"@id":"GetMonitorInfoW","symbol_ids":["GetMonitorInfoW"]}
+{"@id":"NtUserRaiseLowerShellWindow","symbol_ids":["NtUserRaiseLowerShellWindow","RaiseLowerShellWindow"]}
+{"@id":"NtUserShellRegisterHotKey","symbol_ids":["NtUserShellRegisterHotKey","ShellRegisterHotKey"]}
+{"@id":"SetDoubleClickTime","symbol_ids":["SetDoubleClickTime"]}
+{"@id":"SetWindowLongPtrA","symbol_ids":["SetWindowLongPtrA"]}
+{"@id":"WPP_SF_sDdd","symbol_ids":["WPP_SF_sDdd"]}

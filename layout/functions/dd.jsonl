@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":474144,"/size":16,"@id":"#ordinal2669"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533504,"/size":68,"@id":"?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315156,"/size":156,"@id":"?LoadIcons@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488192,"/size":292,"@id":"?xxxCBCommandHandler@@YAJPEAUtagCBox@@KPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174528,"/size":220,"@id":"CloseTouchInputHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388336,"/size":16,"@id":"FindWindowExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433472,"/size":32,"@id":"LockSetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342688,"/size":320,"@id":"SubtractRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378688,"/size":144,"@id":"__fnINLPUAHDRAWMENUITEM"}

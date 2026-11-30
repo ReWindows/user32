@@ -1,0 +1,6 @@
+{"@id":"#ordinal2526","symbol_ids":["#ordinal2526","InternalEnumThreadWindows"]}
+{"@id":"#ordinal2574","symbol_ids":["#ordinal2574","IsShellManagedWindow"]}
+{"@id":"#ordinal2635","symbol_ids":["#ordinal2635","IsWindowGdiScaledX"]}
+{"@id":"?ECEnableDisableIME@@YAXPEAUtagED@@@Z","symbol_ids":["?ECEnableDisableIME@@YAXPEAUtagED@@@Z"]}
+{"@id":"GetDpiFromDpiAwarenessContext","symbol_ids":["GetDpiFromDpiAwarenessContext"]}
+{"@id":"NtUserWindowFromDC","symbol_ids":["NtUserWindowFromDC","WindowFromDC"]}

@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":576572,"/size":100,"@id":"?ReaderFeedback@@YAXPEAUtagWND@@PEAUtagREADERINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601316,"/size":416,"@id":"?SvSpontPoke@@YAHPEAUtagSVR_CONV_INFO@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624560,"/size":48,"@id":"BroadcastSystemMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416192,"/size":28,"@id":"DdeCreateStringHandleW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142864,"/size":144,"@id":"DrawTextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350176,"/size":24,"@id":"GetCursorPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212108,"/size":88,"@id":"GetMaxTrackSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123344,"/size":32,"@id":"LoadBitmapW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":632535,"/size":21,"@id":"`RegisterDeviceNotificationWorker'::`1'::filt$0"}

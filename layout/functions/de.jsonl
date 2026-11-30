@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":599456,"/size":152,"@id":"?ClStartPoke@@YAHPEAUtagXACT_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281864,"/size":2904,"@id":"?ECTabTheTextOut@@YAIPEAUHDC__@@HHHHPEADHKPEAUtagED@@HHPEAUSTRIPINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183436,"/size":188,"@id":"?FindExistingCursorIcon@@YAPEAUHICON__@@PEAGPEBGPEAUtagCURSORFIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536708,"/size":132,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222852,"/size":328,"@id":"?TakeWindowSnapshot@@YAPEAUHBITMAP__@@PEAUHWND__@@PEAUHDC__@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104256,"/size":148,"@id":"AppendMenuW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":232928,"/size":48,"@id":"EnumThreadWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101072,"/size":80,"@id":"GetMenuItemCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605264,"/size":96,"@id":"RemoveThreadTSFEventAwareness"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385480,"/size":2289,"@id":"SdcCompat::SetDisplayConfigValidateParamsUserMode"}

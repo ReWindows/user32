@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":398688,"/size":32,"@id":"#ordinal2713"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355296,"/size":144,"@id":"?CreateLocalMemHandle@@YAPEAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538288,"/size":192,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435152,"/size":32,"@id":"DdeInitializeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476848,"/size":16,"@id":"NtUserShowCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155632,"/size":584,"@id":"TabbedTextOutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388352,"/size":96,"@id":"__fnOUTLPSCROLLBARINFO"}

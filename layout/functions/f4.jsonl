@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":545628,"/size":112,"@id":"?create@?$semaphore_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEAAJJJPEBGKPEAU_SECURITY_ATTRIBUTES@@PEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343088,"/size":32,"@id":"DefMDIChildProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474064,"/size":16,"@id":"HiliteMenuItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374272,"/size":32,"@id":"LoadImageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475392,"/size":16,"@id":"NtUserRegisterCloakedNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574752,"/size":640,"@id":"PaintDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580456,"/size":80,"@id":"WPP_SF_qq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":631355,"/size":13,"@id":"`_GetChildControl'::`1'::filt$0"}

@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":617728,"/size":368,"@id":"#ordinal2641"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472288,"/size":16,"@id":"#ordinal2651"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223180,"/size":980,"@id":"?AnimateBlend@@YAHPEAUtagWND@@PEAUHDC__@@1KHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497984,"/size":64,"@id":"?ExitWindowsThread@@YAKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436176,"/size":128,"@id":"?GetCharsetEnumProc@@YAHPEAUtagLOGFONTW@@PEAUtagTEXTMETRICW@@K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206496,"/size":1456,"@id":"?RealGetSystemMetrics@@YAHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271512,"/size":668,"@id":"?SLMouseToIch@@YAKPEAUtagED@@PEAUHDC__@@PEAUtagPOINT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420112,"/size":124,"@id":"?TransferGestureInfo@@YAPEAUHGESTUREINFO__@@PEAU1@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425888,"/size":64,"@id":"CheckDlgButton"}
+{"/cfg_edges":[],"/instructions":[],"/rva":632299,"/size":21,"@id":"GetHimetricScaleFactorFromPixelLocation$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156304,"/size":92,"@id":"WppCleanupUm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":622832,"/size":208,"@id":"__fnINPAINTCLIPBRD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":623920,"/size":112,"@id":"__xxxClientEndScroll"}

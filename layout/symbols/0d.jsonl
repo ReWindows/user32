@@ -1,0 +1,15 @@
+{"/rva":704288,"/size":0,"/vaddr":6443155232,"@id":"??_C@_0BA@JKBKHOF@ImmIMPQueryIMEA@"}
+{"/rva":700352,"/size":0,"/vaddr":6443151296,"@id":"??_C@_1BC@GAGKICDE@?$AAd?$AAp?$AAi?$AAA?$AAw?$AAa?$AAr?$AAe@"}
+{"/rva":313444,"/size":268,"/vaddr":6442764388,"@id":"?CliGetPreloadKeyboardLayouts@@YAXPEAUtagFE_KEYBOARDS@@@Z"}
+{"/rva":541968,"/size":80,"/vaddr":6442992912,"@id":"?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z"}
+{"/rva":421220,"/size":136,"/vaddr":6442872164,"@id":"?VerifyScrollBarCode@@YA_NHQEBD@Z"}
+{"/rva":134560,"/size":88,"/vaddr":6442585504,"@id":"?_GetChildControl@@YAPEAUtagWND@@PEAU1@0@Z"}
+{"/rva":831440,"/size":0,"/vaddr":6443282384,"@id":"?g_pfnDebugBreak@details@wil@@3P6AXX_EEA"}
+{"/rva":550800,"/size":380,"/vaddr":6443001744,"@id":"?xxxLBButtonUp@@YAXPEAUtagLBIV@@I@Z"}
+{"/rva":365680,"/size":84,"/vaddr":6442816624,"@id":"DrawFocusRect"}
+{"/rva":53600,"/size":28,"/vaddr":6442504544,"@id":"GetLogicalDpiFromMonitor"}
+{"/rva":359456,"/size":48,"/vaddr":6442810400,"@id":"IsServerSideWindow"}
+{"/rva":472896,"/size":16,"/vaddr":6442923840,"@id":"NtUserGetClipCursor"}
+{"/rva":786392,"/size":0,"/vaddr":6443237336,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}
+{"/rva":689048,"/size":0,"/vaddr":6443139992,"@id":"__imp_NtUserConsoleControl"}
+{"/procedure_size":505,"/rva":377632,"/size":505,"/vaddr":6442828576,"@id":"fnEMSETSEL"}

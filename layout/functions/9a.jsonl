@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":476224,"/size":16,"@id":"#ordinal2586"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529312,"/size":44,"@id":"??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160936,"/size":633,"@id":"?IsDisplaySettingsGroupPolicyFlagSet@@YAHPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180676,"/size":722,"@id":"?LoadCursorIconFromFileMap@@YAPEAXPEAU_FILEINFO@@PEAPEAGKKKPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173848,"/size":456,"@id":"?PreprocessGestureMessage@@YAHI_KPEA_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351936,"/size":1592,"@id":"GetClipboardData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503376,"/size":80,"@id":"GetDialogDpiChangeBehavior"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234048,"/size":196,"@id":"GetMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477136,"/size":16,"@id":"NtUserUnregisterSessionPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621408,"/size":80,"@id":"__ClientCopyDDEOut2"}

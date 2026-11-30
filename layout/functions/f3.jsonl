@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":370832,"/size":40,"@id":"#ordinal2510"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468160,"/size":476,"@id":"?AddLink@@YAHPEAUtagCONV_INFO@@GGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610860,"/size":204,"@id":"?InitWinpropManager@UserWindowPropMangerClassA@@SAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":613992,"/size":392,"@id":"?RemoveUserWindowProp@UserWindowPropMangerClassW@@SAPEAXPEAUtagWND@@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245640,"/size":584,"@id":"?_GetClassLong@@YAKPEAUtagWND@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554656,"/size":248,"@id":"?xxxLBoxDrawItem@@YAXPEAUtagLBIV@@HIIPEAUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438048,"/size":144,"@id":"CheckRadioButton"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244096,"/size":1120,"@id":"GetClassLongPtrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444688,"/size":32,"@id":"SetProcessDefaultLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398160,"/size":48,"@id":"SetWindowTextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594160,"/size":160,"@id":"WPP_SF_qsD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369888,"/size":96,"@id":"__fnOUTLPCOMBOBOXINFO"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435568,"/size":176,"@id":"_tlgWriteTransfer_EventWriteTransfer"}

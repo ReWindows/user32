@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":379136,"/size":176,"@id":"?ComboBoxWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524236,"/size":496,"@id":"?CopyDDEData@@YAPEAXPEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532740,"/size":76,"@id":"?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206228,"/size":120,"@id":"?GetIcoCurBpp@@YAKI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442164,"/size":300,"@id":"?MDIRemoveSysMenu@@YAHPEAUHMENU__@@PEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281064,"/size":688,"@id":"?MLDeleteText@@YAKPEAUtagED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464036,"/size":192,"@id":"?xxxPressButton@@YAXPEAUtagCBox@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475040,"/size":16,"@id":"NtRIMGetDevicePreparsedData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476528,"/size":16,"@id":"NtUserSetSystemMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68432,"/size":192,"@id":"SystemParametersInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53956,"/size":108,"@id":"_GetClientRect"}

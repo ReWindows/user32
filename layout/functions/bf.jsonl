@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":473728,"/size":16,"@id":"#ordinal2614"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388880,"/size":80,"@id":"?CompareReasons@@YAHPEBX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532720,"/size":20,"@id":"?DebugBreak@details@wil@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532888,"/size":200,"@id":"?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414316,"/size":324,"@id":"?GetClientKeyboardType@@YAHPEAU_CLIENTKEYBOARDTYPE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568864,"/size":324,"@id":"?MonitorConv@@YAXPEAUtagCONV_INFO@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171088,"/size":432,"@id":"?fnHkINLPCWPRETSTRUCTW@@YA_JPEAUtagWND@@I_K_J1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467136,"/size":256,"@id":"?xxxLBoxCtlHScrollMultiColumn@@YAXPEAUtagLBIV@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472912,"/size":16,"@id":"GetClipboardAccessToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388624,"/size":32,"@id":"GetRawInputDeviceInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473680,"/size":16,"@id":"GetRawInputDeviceList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476064,"/size":16,"@id":"NtUserSetDisplayAutoRotationPreferences"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607744,"/size":32,"@id":"SetClassLongA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254400,"/size":272,"@id":"TouchTargetingSnapToSegment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395536,"/size":140,"@id":"WaitForInputIdle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264000,"/size":72,"@id":"_IsWindowVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439248,"/size":192,"@id":"__xxxClientBroadcastThemeChange"}

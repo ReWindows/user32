@@ -1,0 +1,14 @@
+{"/rva":717768,"/size":0,"/vaddr":6443168712,"@id":"??_C@_0BP@GBBKIDKM@UIA_WindowVisibilityOverridden@"}
+{"/rva":717872,"/size":0,"/vaddr":6443168816,"@id":"??_C@_0CH@GIPDFHMA@?$HL51B76210?97912?943EC?9948A?9BF867C@"}
+{"/rva":708336,"/size":0,"/vaddr":6443159280,"@id":"??_C@_1GM@BJMCFIBK@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4@"}
+{"/rva":502144,"/size":176,"/vaddr":6442953088,"@id":"?DLURectFromRect@@YA?AUtagRECT@@U1@UtagSIZE@@@Z"}
+{"/rva":569188,"/size":380,"/vaddr":6443020132,"@id":"?MonitorLink@@YAXPEAUtagCL_INSTANCE_INFO@@HHGGGGHPEAUHCONV__@@1@Z"}
+{"/rva":715360,"/size":0,"/vaddr":6443166304,"@id":"?__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_2@@3U__WIL__WNF_STATE_NAME@@B"}
+{"/rva":834832,"/size":0,"/vaddr":6443285776,"@id":"?g_pfnImeWndProcW@@3P6A_JPEAUHWND__@@I_K_J@ZEA"}
+{"/rva":834496,"/size":0,"/vaddr":6443285440,"@id":"?gfSentMixedModeTelemetry@@3HA"}
+{"/rva":476832,"/size":0,"/vaddr":6442927776,"@id":"NtUserShellSetWindowPos"}
+{"/rva":106656,"/size":144,"/vaddr":6442557600,"@id":"SetMenuItemBitmaps"}
+{"/rva":403888,"/size":144,"/vaddr":6442854832,"@id":"SetThreadDpiHostingBehavior"}
+{"/rva":684008,"/size":0,"/vaddr":6443134952,"@id":"__imp_GetTextCharset"}
+{"/rva":690920,"/size":0,"/vaddr":6443141864,"@id":"__imp_NtUserIsWindowDisplayChangeSuppressed"}
+{"/rva":685296,"/size":0,"/vaddr":6443136240,"@id":"__imp_RegQueryValueExW"}

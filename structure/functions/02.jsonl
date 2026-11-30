@@ -1,0 +1,17 @@
+{"@id":"#ordinal2582","symbol_ids":["#ordinal2582","ScheduleDispatchNotification"]}
+{"@id":"#ordinal2642","symbol_ids":["#ordinal2642","NtUserForceWindowToDpiForTest"]}
+{"@id":"#ordinal2658","symbol_ids":["#ordinal2658","NtUserSetDesktopVisualInputSink"]}
+{"@id":"<lambda_3cac434e817a7052e0d8feb6e2e8a5f6>::operator()","symbol_ids":["<lambda_3cac434e817a7052e0d8feb6e2e8a5f6>::operator()"]}
+{"@id":"?LBGetSetItemHeightHandler@@YAHPEAUtagLBIV@@IHI@Z","symbol_ids":["?LBGetSetItemHeightHandler@@YAHPEAUtagLBIV@@IHI@Z","LBGetSetItemHeightHandler"]}
+{"@id":"?MLMouseToIch@@YAKPEAUtagED@@PEAUHDC__@@PEAUtagPOINT@@PEAK@Z","symbol_ids":["?MLMouseToIch@@YAKPEAUtagED@@PEAUHDC__@@PEAUtagPOINT@@PEAK@Z"]}
+{"@id":"?ReleaseModuleReference@WindowServicesCommon@@YAXP6AXPEAUHWND__@@@Z@Z","symbol_ids":["?ReleaseModuleReference@WindowServicesCommon@@YAXP6AXPEAUHWND__@@@Z@Z"]}
+{"@id":"?TrackBox@Scrollbar@@YAXPEAUtagWND@@I_K_JPEAUtagSBCALC@@H@Z","symbol_ids":["?TrackBox@Scrollbar@@YAXPEAUtagWND@@I_K_JPEAUtagSBCALC@@H@Z"]}
+{"@id":"CreateCaret","symbol_ids":["CreateCaret","CreateCaretStub"]}
+{"@id":"DrawStateA","symbol_ids":["DrawStateA"]}
+{"@id":"GetMenuItemRect","symbol_ids":["GetMenuItemRect","NtUserGetMenuItemRect"]}
+{"@id":"IsWindowVisible$filt$0","symbol_ids":["IsWindowVisible$filt$0"]}
+{"@id":"NtUserUpdateDefaultDesktopThumbnail","symbol_ids":["NtUserUpdateDefaultDesktopThumbnail","UpdateDefaultDesktopThumbnail"]}
+{"@id":"SetDlgItemTextW","symbol_ids":["SetDlgItemTextW"]}
+{"@id":"UnregisterPowerSettingNotification","symbol_ids":["UnregisterPowerSettingNotification"]}
+{"@id":"__GSHandlerCheck_SEH","symbol_ids":["__GSHandlerCheck_SEH"]}
+{"@id":"`CallHookWithSEH'::`1'::filt$0","symbol_ids":["`CallHookWithSEH'::`1'::filt$0"]}

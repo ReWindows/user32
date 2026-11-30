@@ -1,0 +1,10 @@
+{"@id":"#ordinal2524","symbol_ids":["#ordinal2524","InternalEnumWindows"]}
+{"@id":"?GetWindowData@@YA_KPEAUtagWND@@HH@Z","symbol_ids":["?GetWindowData@@YA_KPEAUtagWND@@HH@Z","GetWindowData"]}
+{"@id":"?MDIClientWndProcA@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?MDIClientWndProcA@@YA_JPEAUHWND__@@I_K_J@Z"]}
+{"@id":"?MLPaint@@YAXPEAUtagED@@PEAUHDC__@@PEAUtagRECT@@@Z","symbol_ids":["?MLPaint@@YAXPEAUtagED@@PEAUHDC__@@PEAUtagRECT@@@Z","MLPaint"]}
+{"@id":"?SLGetClipRect@@YAXPEAUtagED@@PEAUHDC__@@KHPEAUtagRECT@@@Z","symbol_ids":["?SLGetClipRect@@YAXPEAUtagED@@PEAUHDC__@@KHPEAUtagRECT@@@Z"]}
+{"@id":"CreateDialogIndirectParamAorW","symbol_ids":["CreateDialogIndirectParamAorW"]}
+{"@id":"InitializeUnicodeString","symbol_ids":["InitializeUnicodeString"]}
+{"@id":"IsChild","symbol_ids":["IsChild"]}
+{"@id":"RecordShutdownReason","symbol_ids":["RecordShutdownReason"]}
+{"@id":"wvsprintfW","symbol_ids":["wvsprintfW"]}

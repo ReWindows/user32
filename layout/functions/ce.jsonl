@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":314880,"/size":148,"@id":"?CliSetDefaultImeHotKeys@@YAXPEBU_tagIMEHOTKEY@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533088,"/size":40,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526692,"/size":444,"@id":"?LaunchHelp@@YAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500624,"/size":336,"@id":"?ProcessSyncDDEMessage@@YAHPEAUtagCONV_INFO@@I_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541888,"/size":80,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116724,"/size":984,"@id":"?VerNtUserCreateWindowEx@@YAPEAUHWND__@@KPEAU_LARGE_STRING@@0KHHHHPEAU1@PEAUHMENU__@@PEAX3W4ZBID@@KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547372,"/size":180,"@id":"?xxxLBInitStorage@@YAJPEAUtagLBIV@@HHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467472,"/size":56,"@id":"?xxxNotifyOwner@@YAXPEAUtagLBIV@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471904,"/size":16,"@id":"CloseDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472304,"/size":16,"@id":"DragDetect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472320,"/size":16,"@id":"DragObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472704,"/size":16,"@id":"EndPaint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442080,"/size":64,"@id":"GetPointerFrameTouchInfoHistory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":630720,"/size":21,"@id":"GetWindowInfo$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405104,"/size":96,"@id":"MessageBoxW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398752,"/size":96,"@id":"OemToCharW"}

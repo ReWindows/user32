@@ -1,0 +1,14 @@
+{"/rva":714712,"/size":0,"/vaddr":6443165656,"@id":"??_C@_1BE@ECHJLGKM@?$AAM?$AAD?$AAI?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt@"}
+{"/rva":168840,"/size":44,"/vaddr":6442619784,"@id":"?FixupCallbackPointers@@YAXPEAU_CAPTUREBUF@@@Z"}
+{"/rva":321096,"/size":376,"/vaddr":6442772040,"@id":"?GetCursorHeight@@YAHXZ"}
+{"/procedure_size":2265,"/rva":151348,"/size":2265,"/vaddr":6442602292,"@id":"AddEllipsisAndDrawLine"}
+{"/procedure_size":901,"/rva":129356,"/size":901,"/vaddr":6442580300,"@id":"CreateDlgFont"}
+{"/rva":769366,"/size":0,"/vaddr":6443220310,"@id":"DefWindowProcA#1"}
+{"/rva":473488,"/size":16,"/vaddr":6442924432,"@id":"NtUserGetPointerDeviceOrientation"}
+{"/rva":473664,"/size":16,"/vaddr":6442924608,"@id":"NtUserGetRawInputData"}
+{"/rva":474160,"/size":16,"/vaddr":6442925104,"@id":"NtUserInitializeGenericHidInjection"}
+{"/rva":181856,"/size":76,"/vaddr":6442632800,"@id":"OpenWindowStationW"}
+{"/procedure_size":87,"/rva":629735,"/size":87,"/vaddr":6443080679,"@id":"_MonitorFromRect$filt$2"}
+{"/rva":628732,"/size":100,"/vaddr":6443079676,"@id":"__GSHandlerCheckCommon"}
+{"/rva":688280,"/size":0,"/vaddr":6443139224,"@id":"__imp_NtUserEnableMouseInPointerForThread"}
+{"/rva":691632,"/size":0,"/vaddr":6443142576,"@id":"__imp_NtUserGetExtendedPointerDeviceProperty"}

@@ -1,0 +1,15 @@
+{"/rva":704896,"/size":0,"/vaddr":6443155840,"@id":"??_C@_0BA@LMHEKCC@ImmGetImeInfoEx@"}
+{"/rva":269496,"/size":0,"/vaddr":6442720440,"@id":"?ECSetEditClip@@YAXPEAUtagED@@PEAUHDC__@@H@Z"}
+{"/rva":172340,"/size":372,"/vaddr":6442623284,"@id":"?GetTouchInputInfoWorker@@YAHPEAUHTOUCHINPUT__@@IPEAUtagTOUCHINPUT@@H@Z"}
+{"/rva":346752,"/size":76,"/vaddr":6442797696,"@id":"?RecalculateScrollRanges@@YAXPEAUtagWND@@H@Z"}
+{"/rva":459452,"/size":176,"/vaddr":6442910396,"@id":"?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z"}
+{"/rva":11592,"/size":120,"/vaddr":6442462536,"@id":"?xxxButtonDrawNewState@@YAXPEAUtagBUTN@@PEAUHDC__@@PEAUHBRUSH__@@I@Z"}
+{"/rva":474096,"/size":0,"/vaddr":6442925040,"@id":"ImpersonateDdeClientWindow"}
+{"/rva":41104,"/size":384,"/vaddr":6442492048,"@id":"IsWindow"}
+{"/rva":472528,"/size":16,"/vaddr":6442923472,"@id":"NtUserEnableMouseInputForCursorSuppression"}
+{"/rva":472976,"/size":16,"/vaddr":6442923920,"@id":"NtUserGetCursor"}
+{"/rva":474944,"/size":16,"/vaddr":6442925888,"@id":"QuerySendMessage"}
+{"/rva":786672,"/size":0,"/vaddr":6443237616,"@id":"__IMPORT_DESCRIPTOR_KERNELBASE"}
+{"/rva":684616,"/size":0,"/vaddr":6443135560,"@id":"__imp_GlobalAlloc"}
+{"/rva":684664,"/size":0,"/vaddr":6443135608,"@id":"__imp_LocalUnlock"}
+{"/rva":690752,"/size":0,"/vaddr":6443141696,"@id":"__imp_NtUserPerMonitorDPIPhysicalToLogicalPoint"}

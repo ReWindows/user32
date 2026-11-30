@@ -1,0 +1,13 @@
+{"@id":"?CItemInWindow@@YAHPEAUtagLBIV@@H@Z","symbol_ids":["?CItemInWindow@@YAHPEAUtagLBIV@@H@Z"]}
+{"@id":"?CopyImageFromRes@@YAPEAUHICON__@@PEAG0PEAUtagCURSORFIND@@I@Z","symbol_ids":["?CopyImageFromRes@@YAPEAUHICON__@@PEAG0PEAUtagCURSORFIND@@I@Z"]}
+{"@id":"?ImeRunHelp@@YAXPEAG@Z","symbol_ids":["?ImeRunHelp@@YAXPEAG@Z"]}
+{"@id":"?LBCalcItemRowsAndColumns@@YAXPEAUtagLBIV@@@Z","symbol_ids":["?LBCalcItemRowsAndColumns@@YAXPEAUtagLBIV@@@Z"]}
+{"@id":"ChangeDisplaySettingsExW","symbol_ids":["ChangeDisplaySettingsExW"]}
+{"@id":"GetDoubleClickTime","symbol_ids":["GetDoubleClickTime","NtUserGetDoubleClickTime"]}
+{"@id":"GetMouseMessageString","symbol_ids":["GetMouseMessageString"]}
+{"@id":"GetPriorityClipboardFormat","symbol_ids":["GetPriorityClipboardFormat","GetPriorityClipboardFormatStub"]}
+{"@id":"InjectTouchInput","symbol_ids":["InjectTouchInput","NtUserInjectTouchInput"]}
+{"@id":"NtRIMRegisterForInputEx","symbol_ids":["NtRIMRegisterForInputEx","RIMRegisterForInputEx"]}
+{"@id":"NtUserRegisterServicesProcess","symbol_ids":["NtUserRegisterServicesProcess","RegisterServicesProcess"]}
+{"@id":"WPP_SF_qsDdd","symbol_ids":["WPP_SF_qsDdd"]}
+{"@id":"`IconFromBestImage'::`1'::filt$1","symbol_ids":["`IconFromBestImage'::`1'::filt$1"]}

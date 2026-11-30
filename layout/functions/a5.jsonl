@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":435184,"/size":20,"@id":"#ordinal2561"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471728,"/size":16,"@id":"#ordinal2708"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317932,"/size":1076,"@id":"?BuildUserDefinedReasonArray@@YAHPEAU_REASONDATA@@PEAUHKEY__@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274096,"/size":1134,"@id":"?ECInsertText@@YAHPEAUtagED@@PEADPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210448,"/size":64,"@id":"?IsInsideMessagePumpHook@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560472,"/size":232,"@id":"?xxxLbInsertFile@@YAHPEAUtagLBIV@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154948,"/size":164,"@id":"GetDPIServerInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475136,"/size":16,"@id":"NtRIMObserveNextInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373984,"/size":112,"@id":"__ClientLoadMenu"}

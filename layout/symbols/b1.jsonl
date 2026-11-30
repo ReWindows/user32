@@ -1,0 +1,16 @@
+{"/rva":710024,"/size":0,"/vaddr":6443160968,"@id":"??_C@_15CMBHNMLL@?$AA?5?$AA?$CI@"}
+{"/rva":718840,"/size":0,"/vaddr":6443169784,"@id":"??_C@_1CG@ECHCOIBH@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":480144,"/size":208,"/vaddr":6442931088,"@id":"?BNMultiDraw@@YAHPEAUHDC__@@_J_KHH@Z"}
+{"/rva":445840,"/size":140,"/vaddr":6442896784,"@id":"?Compare@@YAHPEBG0K@Z"}
+{"/rva":346828,"/size":0,"/vaddr":6442797772,"@id":"?MDIAddSysMenu@@YAHPEAUHMENU__@@PEAUHWND__@@@Z"}
+{"/rva":60904,"/size":280,"/vaddr":6442511848,"@id":"?ParseDpiAwareElement@@YA?AW4DPI_MANIFEST_VALUE@@XZ"}
+{"/rva":369856,"/size":0,"/vaddr":6442820800,"@id":"CharNextA"}
+{"/procedure_size":21,"/rva":631035,"/size":21,"/vaddr":6443081979,"@id":"GetClassLongW$filt$0"}
+{"/rva":474352,"/size":0,"/vaddr":6442925296,"@id":"InvalidateRect"}
+{"/rva":473888,"/size":16,"/vaddr":6442924832,"@id":"NtUserGetWindowCompositionInfo"}
+{"/rva":476048,"/size":0,"/vaddr":6442926992,"@id":"NtUserSetDialogControlDpiChangeBehavior"}
+{"/rva":476832,"/size":16,"/vaddr":6442927776,"@id":"ShellSetWindowPos"}
+{"/rva":255776,"/size":464,"/vaddr":6442706720,"@id":"WCSToMBEx"}
+{"/rva":167168,"/size":0,"/vaddr":6442618112,"@id":"__fnINSTRING"}
+{"/rva":688216,"/size":0,"/vaddr":6443139160,"@id":"__imp_NtUserSetProcessDefaultLayout"}
+{"/rva":684488,"/size":0,"/vaddr":6443135432,"@id":"api-ms-win-core-errorhandling-l1-1-2_NULL_THUNK_DATA"}

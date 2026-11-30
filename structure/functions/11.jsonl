@@ -1,0 +1,12 @@
+{"@id":"?CliReadRegistryValue@@YAKPEAXPEBG@Z","symbol_ids":["?CliReadRegistryValue@@YAKPEAXPEBG@Z"]}
+{"@id":"?DT_GetLineBreak@@YAPEAGPEAUHDC__@@PEBGHKPEAHPEAUDRAWTEXTDATA@@H@Z","symbol_ids":["?DT_GetLineBreak@@YAPEAGPEAUHDC__@@PEBGHKPEAHPEAUDRAWTEXTDATA@@H@Z","DT_GetLineBreak"]}
+{"@id":"?ECSetText@@YAHPEAUtagED@@PEAD@Z","symbol_ids":["?ECSetText@@YAHPEAUtagED@@PEAD@Z"]}
+{"@id":"?GetIcoCurHeight@@YAKKHIK@Z","symbol_ids":["?GetIcoCurHeight@@YAKKHIK@Z"]}
+{"@id":"?SLChar@@YAXPEAUtagED@@K@Z","symbol_ids":["?SLChar@@YAXPEAUtagED@@K@Z"]}
+{"@id":"?fnEMGETSEL@@YA_JPEAUHWND__@@I_K_J1KH@Z","symbol_ids":["?fnEMGETSEL@@YA_JPEAUHWND__@@I_K_J1KH@Z"]}
+{"@id":"EndTask","symbol_ids":["EndTask"]}
+{"@id":"GetAsyncKeyState","symbol_ids":["GetAsyncKeyState"]}
+{"@id":"IsWindowEnabled","symbol_ids":["IsWindowEnabled"]}
+{"@id":"NtUserQuerySendMessage","symbol_ids":["NtUserQuerySendMessage","QuerySendMessage"]}
+{"@id":"NtUserSetWindowPlacement","symbol_ids":["NtUserSetWindowPlacement","SetWindowPlacement"]}
+{"@id":"_EndUserApiHook","symbol_ids":["_EndUserApiHook"]}

@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":476256,"/size":16,"@id":"#ordinal2594"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474464,"/size":16,"@id":"#ordinal2617"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314796,"/size":84,"@id":"?InitClientDrawing@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540364,"/size":500,"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155504,"/size":48,"@id":"GetDialogBaseUnits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624672,"/size":80,"@id":"GetDlgItemTextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358096,"/size":96,"@id":"GetLastActivePopup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48152,"/size":504,"@id":"GetMonitorWorkRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375296,"/size":32,"@id":"IsClipboardFormatAvailable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447808,"/size":32,"@id":"SetShellWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358960,"/size":112,"@id":"SetWindowTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619760,"/size":32,"@id":"ShowStartGlass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":392736,"/size":68,"@id":"UnregisterDeviceNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580536,"/size":128,"@id":"WPP_SF_qs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166032,"/size":128,"@id":"__ClientAddFontResourceW"}

@@ -1,0 +1,12 @@
+{"@id":"#ordinal2700","symbol_ids":["#ordinal2700","GetDialogBaseUnits96"]}
+{"@id":"?PromoteToTouch@Pointer@InputTraceLogging@@SAXPEAUHWND__@@IPEBUtagTOUCHINPUT@@@Z","symbol_ids":["?PromoteToTouch@Pointer@InputTraceLogging@@SAXPEAUHWND__@@IPEBUtagTOUCHINPUT@@@Z","InputTraceLogging::Pointer::PromoteToTouch"]}
+{"@id":"?SwitchWindowsMenus@@YAHPEAUHMENU__@@00@Z","symbol_ids":["?SwitchWindowsMenus@@YAHPEAUHMENU__@@00@Z","SwitchWindowsMenus"]}
+{"@id":"?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","symbol_ids":["?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"]}
+{"@id":"GetMonitorWorkRectForDpi","symbol_ids":["GetMonitorWorkRectForDpi"]}
+{"@id":"IsCharLowerA","symbol_ids":["IsCharLowerA","IsCharLowerAStub"]}
+{"@id":"LogicalToPhysicalPoint","symbol_ids":["LogicalToPhysicalPoint","NtUserLogicalToPhysicalPoint"]}
+{"@id":"NtRIMFreeInputBuffer","symbol_ids":["NtRIMFreeInputBuffer","RIMFreeInputBuffer"]}
+{"@id":"NtUserRealInternalGetMessage","symbol_ids":["NtUserRealInternalGetMessage"]}
+{"@id":"RIMRegisterForInput","symbol_ids":["RIMRegisterForInput"]}
+{"@id":"__fnOUTDWORDINDWORD","symbol_ids":["__fnOUTDWORDINDWORD"]}
+{"@id":"`anonymous namespace'::SetWindowServicesFlag","symbol_ids":["`anonymous namespace'::SetWindowServicesFlag"]}

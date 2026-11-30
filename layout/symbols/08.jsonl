@@ -1,0 +1,14 @@
+{"/rva":710784,"/size":0,"/vaddr":6443161728,"@id":"??_C@_19NMPHGKFO@?$AA?$CG?$AA?$CF?$AAd?$AA?5@"}
+{"/rva":113032,"/size":248,"/vaddr":6442563976,"@id":"?ExtractIconFromICO@@YAIPEAGHHHPEAPEAUHICON__@@I@Z"}
+{"/rva":315752,"/size":776,"/vaddr":6442766696,"@id":"?LoadNaturalInputHandler@@YAP6A_JPEAUHWND__@@I_K_J@ZXZ"}
+{"/rva":833472,"/size":0,"/vaddr":6443284416,"@id":"?guiContextInfo@@3UPROCESS_UICONTEXT_INFORMATION@@A"}
+{"/rva":769408,"/size":0,"/vaddr":6443220352,"@id":"DefWindowProcW#1"}
+{"/rva":52228,"/size":156,"/vaddr":6442503172,"@id":"GetCurrentThreadCompositedDpi"}
+{"/rva":618688,"/size":32,"/vaddr":6443069632,"@id":"GetWinStationInfo"}
+{"/rva":444784,"/size":32,"/vaddr":6442895728,"@id":"SetWindowLongA"}
+{"/rva":288048,"/size":0,"/vaddr":6442738992,"@id":"__fnDWORD"}
+{"/rva":690576,"/size":0,"/vaddr":6443141520,"@id":"__imp_NtRIMReadInput"}
+{"/rva":686144,"/size":0,"/vaddr":6443137088,"@id":"__imp_NtYieldExecution"}
+{"/rva":684480,"/size":0,"/vaddr":6443135424,"@id":"__imp_RaiseFailFastException"}
+{"/rva":683752,"/size":0,"/vaddr":6443134696,"@id":"__imp_SetPaletteEntries"}
+{"/rva":684848,"/size":0,"/vaddr":6443135792,"@id":"__imp_SizeofResource"}

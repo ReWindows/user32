@@ -1,0 +1,12 @@
+{"@id":"#ordinal2709","symbol_ids":["#ordinal2709","NtUserEnableWindowGDIScaledDpiMessage"]}
+{"@id":"?CopyLogFontWtoA@@YAXPEAUtagLOGFONTA@@PEAUtagLOGFONTW@@@Z","symbol_ids":["?CopyLogFontWtoA@@YAXPEAUtagLOGFONTA@@PEAUtagLOGFONTW@@@Z"]}
+{"@id":"?DrawMenuMark@@YAHPEAUHDC__@@PEAUtagRECT@@II@Z","symbol_ids":["?DrawMenuMark@@YAHPEAUHDC__@@PEAUtagRECT@@II@Z"]}
+{"@id":"?DrawScrollArrow@@YAHPEAUHDC__@@PEAUtagRECT@@I@Z","symbol_ids":["?DrawScrollArrow@@YAHPEAUHDC__@@PEAUtagRECT@@I@Z"]}
+{"@id":"?InitWinpropManager@UserWindowPropMangerClassW@@SAXXZ","symbol_ids":["?InitWinpropManager@UserWindowPropMangerClassW@@SAXXZ"]}
+{"@id":"?NeedsDisplayWarning@@YAHIII@Z","symbol_ids":["?NeedsDisplayWarning@@YAHIII@Z"]}
+{"@id":"?xxxLBSetCaret@@YAXPEAUtagLBIV@@H@Z","symbol_ids":["?xxxLBSetCaret@@YAXPEAUtagLBIV@@H@Z","xxxLBSetCaret"]}
+{"@id":"GetThreadDpiAwarenessContext","symbol_ids":["GetThreadDpiAwarenessContext"]}
+{"@id":"GetWindowRect$filt$0","symbol_ids":["GetWindowRect$filt$0"]}
+{"@id":"WPP_SF_qddddddddd","symbol_ids":["WPP_SF_qddddddddd"]}
+{"@id":"__ClientImmLoadLayout","symbol_ids":["__ClientImmLoadLayout"]}
+{"@id":"__imp_load_EdpSetEnterpriseIdForClipboard","symbol_ids":["__imp_load_EdpSetEnterpriseIdForClipboard"]}

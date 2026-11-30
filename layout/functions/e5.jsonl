@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":455228,"/size":1076,"@id":"?GetScrollBarInfo@Scrollbar@@YAHPEAUtagWND@@JPEAUtagSCROLLBARINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586088,"/size":392,"@id":"?RecalcTrackRect@Scrollbar@@YAXPEAUtagSBTRACK@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441352,"/size":200,"@id":"?RemoveOverlaps@@YAXPEAUtagRECT@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122728,"/size":268,"@id":"?RtlCaptureLargeAnsiString@@YAHPEAU_LARGE_IN_STRING@@PEBDH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20596,"/size":296,"@id":"?xxxBNInitDC@@YAPEAUHBRUSH__@@PEAUtagBUTN@@PEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8864,"/size":120,"@id":"AdjustWindowRectEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218000,"/size":4320,"@id":"AnimateWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478648,"/size":205,"@id":"IsQueryWin32SubsystemHostPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328608,"/size":96,"@id":"__fnINOUTLPPOINT5"}

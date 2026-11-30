@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":392720,"/size":16,"@id":"#ordinal1554"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546024,"/size":484,"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275616,"/size":416,"@id":"EditWndProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200452,"/size":456,"@id":"GetWindowBordersForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483584,"/size":32,"@id":"SetWindowsHookA"}

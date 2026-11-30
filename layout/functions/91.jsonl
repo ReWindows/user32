@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":617504,"/size":224,"@id":"#ordinal2640"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599760,"/size":236,"@id":"?ClStartUnadvise@@YAHPEAUtagXACT_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563976,"/size":436,"@id":"?xxxInitActivateDlg@@YAXPEAUHWND__@@PEAUtagWND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416160,"/size":32,"@id":"ActivateKeyboardLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409184,"/size":160,"@id":"CreateDialogParamW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528640,"/size":208,"@id":"DdeKeepStringHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242160,"/size":944,"@id":"EnumWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436032,"/size":112,"@id":"FreeDDElParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473280,"/size":16,"@id":"GetKeyboardState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474224,"/size":16,"@id":"InjectGenericHidInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439456,"/size":48,"@id":"TrackPopupMenu"}

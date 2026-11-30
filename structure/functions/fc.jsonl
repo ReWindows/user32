@@ -1,0 +1,10 @@
+{"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_CRITICAL_SECTION@@P6AXPEAU1@@Z$1?LeaveCriticalSection@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ","symbol_ids":["??1?$unique_storage@U?$resource_policy@PEAU_RTL_CRITICAL_SECTION@@P6AXPEAU1@@Z$1?LeaveCriticalSection@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"]}
+{"@id":"?Call@CMouseHook@@UEAA_JH_K_J@Z","symbol_ids":["?Call@CMouseHook@@UEAA_JH_K_J@Z"]}
+{"@id":"?ECMergeUndoInsertInfo@@YAXPEAUtagUNDO@@KK@Z","symbol_ids":["?ECMergeUndoInsertInfo@@YAXPEAUtagUNDO@@KK@Z"]}
+{"@id":"AppendMenuA","symbol_ids":["AppendMenuA"]}
+{"@id":"DestroyCaret","symbol_ids":["DestroyCaret"]}
+{"@id":"GetPointerPenInfo","symbol_ids":["GetPointerPenInfo"]}
+{"@id":"HMValidateHandleWithDescriptor","symbol_ids":["HMValidateHandleWithDescriptor"]}
+{"@id":"InitializeTouchInjection","symbol_ids":["InitializeTouchInjection","NtUserInitializeTouchInjection"]}
+{"@id":"__fnINOUTLPSCROLLINFO","symbol_ids":["__fnINOUTLPSCROLLINFO"]}
+{"@id":"__imp_load_EdpCanCallerAccessWin32Clipboard","symbol_ids":["__imp_load_EdpCanCallerAccessWin32Clipboard"]}
