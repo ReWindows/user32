@@ -5,7 +5,8 @@
 {"@id":"GetMenuInfo","symbol_ids":["GetMenuInfo"]}
 {"@id":"ModifyMenuA","symbol_ids":["ModifyMenuA"]}
 {"@id":"RegisterSystemThread","symbol_ids":["RegisterSystemThread"]}
+{"@id":"SetMessageQueue","symbol_ids":["SetMessageQueue"]}
 {"@id":"SetWinEventHook","symbol_ids":["SetWinEventHook"]}
 {"@id":"_GetMenuState","symbol_ids":["_GetMenuState"]}
 {"@id":"__C_specific_handler","symbol_ids":["__C_specific_handler"]}
-{"@id":"_tlgDefineProvider_annotation__Tlgg_User32TraceLoggingProviderProv","symbol_ids":["_tlgDefineProvider_annotation__Tlgg_User32TraceLoggingProviderProv","_tlgDefineProvider_annotation__Tlgg_hInputTraceProviderProv","_tlgDefineProvider_annotation__Tlgg_hOCTLoggingProviderProv","_tlgDefineProvider_annotation__Tlgmtaum_hTelemetryAssertDiagTrackProv","_tlgDefineProvider_annotation__Tlgmtaum_hTelemetryAssertProv"]}
+{"@id":"_tlgDefineProvider_annotation__Tlgg_User32TraceLoggingProviderProv","symbol_ids":["_tlgDefineProvider_annotation__Tlgg_User32TraceLoggingProviderProv","_tlgDefineProvider_annotation__Tlgg_hInputTraceProviderProv","_tlgDefineProvider_annotation__Tlgg_hOCTLoggingProviderProv"]}

@@ -6,4 +6,5 @@
 {"@id":"CharNextExA","symbol_ids":["CharNextExA","CharNextExAStub"]}
 {"@id":"CreateIconIndirect","symbol_ids":["CreateIconIndirect"]}
 {"@id":"GetResizableBorderHeightForDpi","symbol_ids":["GetResizableBorderHeightForDpi"]}
+{"@id":"UnregisterPointerInputTargetEx","symbol_ids":["UnregisterPointerInputTargetEx"]}
 {"@id":"`xxxCBUpdateListBoxWindow'::`1'::fin$0","symbol_ids":["`xxxCBUpdateListBoxWindow'::`1'::fin$0"]}

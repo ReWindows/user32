@@ -10,3 +10,4 @@
 {"@id":"SetWindowStationUser","symbol_ids":["SetWindowStationUser"]}
 {"@id":"WINNLSEnableIME","symbol_ids":["WINNLSEnableIME"]}
 {"@id":"__ClientCharToWchar","symbol_ids":["__ClientCharToWchar"]}
+{"@id":"__fnINLPUAHINITMENU","symbol_ids":["__fnINLPUAHINITMENU"]}

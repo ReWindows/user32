@@ -1,4 +1,4 @@
-{"@id":"??1last_error_context@wil@@QEAA@XZ","symbol_ids":["??1last_error_context@wil@@QEAA@XZ"]}
+{"@id":"?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z","symbol_ids":["?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z"]}
 {"@id":"?InitializeClientWndInfo@ClientWindowInfoClass@@SA_NPEAUtagCLIENTWNDINFO@@@Z","symbol_ids":["?InitializeClientWndInfo@ClientWindowInfoClass@@SA_NPEAUtagCLIENTWNDINFO@@@Z"]}
 {"@id":"?MLInsertCrCrLf@@YAHPEAUtagED@@@Z","symbol_ids":["?MLInsertCrCrLf@@YAHPEAUtagED@@@Z"]}
 {"@id":"?UserTextOutWInternal@@YAHPEAUHDC__@@HHPEBGIK@Z","symbol_ids":["?UserTextOutWInternal@@YAHPEAUHDC__@@HHPEBGIK@Z"]}
@@ -12,4 +12,4 @@
 {"@id":"SetMagnificationDesktopColorEffect","symbol_ids":["SetMagnificationDesktopColorEffect"]}
 {"@id":"SetProgmanWindow","symbol_ids":["SetProgmanWindow"]}
 {"@id":"SetRectEmpty","symbol_ids":["SetRectEmpty"]}
-{"@id":"wil_QueryFeatureState","symbol_ids":["wil_QueryFeatureState"]}
+{"@id":"__fnINOUTLPWINDOWPOS","symbol_ids":["__fnINOUTLPWINDOWPOS"]}

@@ -1,4 +1,5 @@
 {"@id":"?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CAXPEAX@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CAXPEAX@Z"]}
+{"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z","symbol_ids":["?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z"]}
 {"@id":"?fnINPAINTCLIPBRD@@YA_JPEAUHWND__@@I_K_J1KH@Z","symbol_ids":["?fnINPAINTCLIPBRD@@YA_JPEAUHWND__@@I_K_J1KH@Z","?fnINSIZECLIPBRD@@YA_JPEAUHWND__@@I_K_J1KH@Z"]}
 {"@id":"DefDlgProcWorker","symbol_ids":["DefDlgProcWorker"]}
 {"@id":"DestroyReasons","symbol_ids":["DestroyReasons"]}

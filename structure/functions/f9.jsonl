@@ -10,4 +10,5 @@
 {"@id":"UpdateLayeredWindowIndirect","symbol_ids":["UpdateLayeredWindowIndirect"]}
 {"@id":"__ClientGetDDEFlags","symbol_ids":["__ClientGetDDEFlags"]}
 {"@id":"__fnHkOPTINLPEVENTMSG","symbol_ids":["__fnHkOPTINLPEVENTMSG"]}
+{"@id":"_guard_xfg_dispatch_icall_nop","symbol_ids":["_guard_xfg_dispatch_icall_nop"]}
 {"@id":"`VersionRegisterClass'::`1'::fin$0","symbol_ids":["`VersionRegisterClass'::`1'::fin$0"]}

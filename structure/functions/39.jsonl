@@ -11,3 +11,4 @@
 {"@id":"GetWindowRect","symbol_ids":["GetWindowRect"]}
 {"@id":"__ClientRevokeDragDrop","symbol_ids":["__ClientRevokeDragDrop"]}
 {"@id":"__imp_load_EdpSetSourceAppIdForClipboard","symbol_ids":["__imp_load_EdpSetSourceAppIdForClipboard"]}
+{"@id":"dummyImmSetConversionStatus","symbol_ids":["dummyImmSetConversionStatus"]}

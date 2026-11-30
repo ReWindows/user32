@@ -1,4 +1,4 @@
-{"@id":"#ordinal2640","symbol_ids":["#ordinal2640","?CreatePalmRejectionDelayZone@@YAJPEAUIInspectable@@PEBUtagRECT@@HPEAK@Z"]}
+{"@id":"#ordinal2640","symbol_ids":["#ordinal2640","CreatePalmRejectionDelayZone"]}
 {"@id":"?ClStartUnadvise@@YAHPEAUtagXACT_INFO@@@Z","symbol_ids":["?ClStartUnadvise@@YAHPEAUtagXACT_INFO@@@Z"]}
 {"@id":"?xxxInitActivateDlg@@YAXPEAUHWND__@@PEAUtagWND@@@Z","symbol_ids":["?xxxInitActivateDlg@@YAXPEAUHWND__@@PEAUtagWND@@@Z"]}
 {"@id":"ActivateKeyboardLayout","symbol_ids":["ActivateKeyboardLayout","ActivateKeyboardLayoutStub"]}

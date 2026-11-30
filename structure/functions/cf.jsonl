@@ -8,3 +8,4 @@
 {"@id":"ExitWindowsEx","symbol_ids":["ExitWindowsEx"]}
 {"@id":"GetUpdatedClipboardFormats","symbol_ids":["GetUpdatedClipboardFormats","GetUpdatedClipboardFormatsStub"]}
 {"@id":"NtUserSoundSentry","symbol_ids":["NtUserSoundSentry","SoundSentry"]}
+{"@id":"dummyIMPGetIMEW","symbol_ids":["dummyIMPGetIMEW","dummyIMPSetIMEW"]}

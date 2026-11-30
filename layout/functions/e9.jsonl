@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":440560,"/size":76,"@id":"?ApplyFreeDataHandle@@YAHPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444464,"/size":56,"@id":"?EnumHwndDlgChildProc@@YAHPEAUHWND__@@_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75216,"/size":100,"@id":"GetClassLongW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":237691,"/size":28,"@id":"`MDIRedrawFrame'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208048,"/size":16,"@id":"#ordinal2661"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435392,"/size":76,"@id":"?ApplyFreeDataHandle@@YAHPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439328,"/size":56,"@id":"?EnumHwndDlgChildProc@@YAHPEAUHWND__@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76480,"/size":208,"@id":"GetClassLongW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214598,"/size":28,"@id":"`MDIRedrawFrame'::`1'::fin$0"}

@@ -1,4 +1,6 @@
 {"@id":"#ordinal2609","symbol_ids":["#ordinal2609","NtUserGetInteractiveCtrlSupportedWaveforms"]}
+{"@id":"?<lambda_invoker_cdecl>@<lambda_d51448ba32f8ef42e59400edd4566183>@@CAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_d51448ba32f8ef42e59400edd4566183>@@CAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"]}
+{"@id":"??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z","symbol_ids":["??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"]}
 {"@id":"?CallWindowServiceCallback@@YAXPEAUHWND__@@@Z","symbol_ids":["?CallWindowServiceCallback@@YAXPEAUHWND__@@@Z"]}
 {"@id":"?CliSaveImeHotKey@@YAHKIIPEAUHKL__@@H@Z","symbol_ids":["?CliSaveImeHotKey@@YAHKIIPEAUHKL__@@H@Z"]}
 {"@id":"?LBlstrcmpi@@YAHPEAG0K@Z","symbol_ids":["?LBlstrcmpi@@YAHPEAG0K@Z"]}
@@ -9,6 +11,5 @@
 {"@id":"?xxxMDIActivate@@YAXPEAUtagWND@@0@Z","symbol_ids":["?xxxMDIActivate@@YAXPEAUtagWND@@0@Z","xxxMDIActivate"]}
 {"@id":"GetDCEx","symbol_ids":["GetDCEx","NtUserGetDCEx"]}
 {"@id":"IsImmersiveProcess","symbol_ids":["IsImmersiveProcess"]}
-{"@id":"IsQueueAttached","symbol_ids":["IsQueueAttached"]}
 {"@id":"SwitchToThisWindow","symbol_ids":["SwitchToThisWindow"]}
 {"@id":"wcsncpycch","symbol_ids":["wcsncpycch"]}

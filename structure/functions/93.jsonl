@@ -8,3 +8,4 @@
 {"@id":"GetWindowRect$filt$0","symbol_ids":["GetWindowRect$filt$0"]}
 {"@id":"__ClientImmLoadLayout","symbol_ids":["__ClientImmLoadLayout"]}
 {"@id":"__imp_load_EdpSetEnterpriseIdForClipboard","symbol_ids":["__imp_load_EdpSetEnterpriseIdForClipboard"]}
+{"@id":"dummyImmGetImeInfoEx","symbol_ids":["dummyImmGetImeInfoEx"]}

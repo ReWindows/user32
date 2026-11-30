@@ -12,4 +12,3 @@
 {"@id":"NtUserSendInput","symbol_ids":["NtUserSendInput","SendInput"]}
 {"@id":"NtUserSetFocus","symbol_ids":["NtUserSetFocus","SetFocus"]}
 {"@id":"SizeBoxHwnd","symbol_ids":["SizeBoxHwnd"]}
-{"@id":"wil_details_StagingConfig_FireNotification","symbol_ids":["wil_details_StagingConfig_FireNotification"]}

@@ -7,4 +7,6 @@
 {"@id":"LogicalToPhysicalPoint","symbol_ids":["LogicalToPhysicalPoint","NtUserLogicalToPhysicalPoint"]}
 {"@id":"NtRIMFreeInputBuffer","symbol_ids":["NtRIMFreeInputBuffer","RIMFreeInputBuffer"]}
 {"@id":"NtUserRealInternalGetMessage","symbol_ids":["NtUserRealInternalGetMessage"]}
+{"@id":"RIMRegisterForInput","symbol_ids":["RIMRegisterForInput"]}
 {"@id":"__fnOUTDWORDINDWORD","symbol_ids":["__fnOUTDWORDINDWORD"]}
+{"@id":"`anonymous namespace'::SetWindowServicesFlag","symbol_ids":["`anonymous namespace'::SetWindowServicesFlag"]}

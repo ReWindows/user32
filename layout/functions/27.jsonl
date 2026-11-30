@@ -1,3 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":224368,"/size":80,"@id":"?BitmapSize@@YAHJJJPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":331376,"/size":28,"@id":"?DesktopWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23184,"/size":160,"@id":"CreateWindowInBandEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320512,"/size":28,"@id":"?DesktopWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23248,"/size":160,"@id":"CreateWindowInBandEx"}

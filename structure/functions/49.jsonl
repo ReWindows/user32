@@ -7,3 +7,4 @@
 {"@id":"GetParent$filt$0","symbol_ids":["GetParent$filt$0"]}
 {"@id":"MessageBoxTimeoutA","symbol_ids":["MessageBoxTimeoutA"]}
 {"@id":"NtUserSetMenuDefaultItem","symbol_ids":["NtUserSetMenuDefaultItem","SetMenuDefaultItem"]}
+{"@id":"dummyImmSetCompositionWindow","symbol_ids":["dummyImmSetCompositionWindow"]}

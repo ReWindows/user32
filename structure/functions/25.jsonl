@@ -1,5 +1,5 @@
 {"@id":"?ChangeDispSettingsNotificationA@@YAXPEAU_UNICODE_STRING@@PEAU_devicemodeW@@KJ@Z","symbol_ids":["?ChangeDispSettingsNotificationA@@YAXPEAU_UNICODE_STRING@@PEAU_devicemodeW@@KJ@Z","ChangeDispSettingsNotificationA"]}
-{"@id":"?ConvertDIBIcon@@YAPEAUHICON__@@PEAUtagBITMAPINFOHEADER@@KPEAUHINSTANCE__@@PEBGHKKI@Z","symbol_ids":["?ConvertDIBIcon@@YAPEAUHICON__@@PEAUtagBITMAPINFOHEADER@@KPEAUHINSTANCE__@@PEBGHKKI@Z"]}
+{"@id":"?ConvertDIBIcon@@YAPEAUHICON__@@PEAUtagBITMAPINFOHEADER@@KPEAUHINSTANCE__@@PEBGHKKI@Z","symbol_ids":["?ConvertDIBIcon@@YAPEAUHICON__@@PEAUtagBITMAPINFOHEADER@@KPEAUHINSTANCE__@@PEBGHKKI@Z","ConvertDIBIcon"]}
 {"@id":"?DispatchLocalSize@@YAIPEAX0@Z","symbol_ids":["?DispatchLocalSize@@YAIPEAX0@Z"]}
 {"@id":"?RealGetSystemMetricsForDpi@@YAHHI@Z","symbol_ids":["?RealGetSystemMetricsForDpi@@YAHHI@Z","RealGetSystemMetricsForDpi"]}
 {"@id":"?ValidateInstance@@YAPEAUtagCL_INSTANCE_INFO@@PEAX@Z","symbol_ids":["?ValidateInstance@@YAPEAUtagCL_INSTANCE_INFO@@PEAX@Z"]}
@@ -9,3 +9,4 @@
 {"@id":"IsInDesktopWindowBand","symbol_ids":["IsInDesktopWindowBand"]}
 {"@id":"MapVirtualKeyA","symbol_ids":["MapVirtualKeyA"]}
 {"@id":"SetClassLongW","symbol_ids":["SetClassLongW"]}
+{"@id":"dummyImmPutImeMenuItemsIntoMappedFile","symbol_ids":["dummyImmPutImeMenuItemsIntoMappedFile"]}

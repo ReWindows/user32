@@ -3,7 +3,6 @@
 {"@id":"?FilteredProcessRedirectingWndProcWorker@@YA_JPEAUHWND__@@I_K_JH@Z","symbol_ids":["?FilteredProcessRedirectingWndProcWorker@@YA_JPEAUHWND__@@I_K_JH@Z"]}
 {"@id":"?InitHStrings@@YAXPEAUtagLBIV@@@Z","symbol_ids":["?InitHStrings@@YAXPEAUtagLBIV@@@Z"]}
 {"@id":"?MDIRedrawFrame@@YAXPEAUHWND__@@H@Z","symbol_ids":["?MDIRedrawFrame@@YAXPEAUHWND__@@H@Z","MDIRedrawFrame"]}
-{"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_K@Z","symbol_ids":["?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_K@Z"]}
 {"@id":"?StringCbCopyA@@YAJPEAD_KPEBD@Z","symbol_ids":["?StringCbCopyA@@YAJPEAD_KPEBD@Z","?StringCchCopyA@@YAJPEAD_KPEBD@Z"]}
 {"@id":"CreateDesktopW","symbol_ids":["CreateDesktopW"]}
 {"@id":"GetQueueStatus","symbol_ids":["GetQueueStatus"]}
@@ -12,3 +11,4 @@
 {"@id":"SetSystemCursor","symbol_ids":["SetSystemCursor"]}
 {"@id":"_AdjustWindowRectExForDpi","symbol_ids":["_AdjustWindowRectExForDpi"]}
 {"@id":"`SendRegisterMessageToClass'::`1'::filt$0","symbol_ids":["`SendRegisterMessageToClass'::`1'::filt$0"]}
+{"@id":"dummyImmGetConversionStatus","symbol_ids":["dummyImmGetConversionStatus"]}

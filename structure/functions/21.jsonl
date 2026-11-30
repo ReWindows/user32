@@ -6,4 +6,3 @@
 {"@id":"GetListBoxInfo","symbol_ids":["GetListBoxInfo","NtUserGetListBoxInfo"]}
 {"@id":"GetSystemMenu","symbol_ids":["GetSystemMenu","NtUserGetSystemMenu"]}
 {"@id":"SdcCompat::ConvertDisplayConfigToInternalPaths","symbol_ids":["SdcCompat::ConvertDisplayConfigToInternalPaths"]}
-{"@id":"__fnKEYBOARDCORRECTIONCALLOUT","symbol_ids":["__fnKEYBOARDCORRECTIONCALLOUT"]}

@@ -9,3 +9,4 @@
 {"@id":"?xxxLBoxDeleteItem@@YAXPEAUtagLBIV@@H@Z","symbol_ids":["?xxxLBoxDeleteItem@@YAXPEAUtagLBIV@@H@Z"]}
 {"@id":"SetSysColors","symbol_ids":["SetSysColors"]}
 {"@id":"__ClientCopyDDEIn2","symbol_ids":["__ClientCopyDDEIn2"]}
+{"@id":"dummyImmActivateLayout","symbol_ids":["dummyImmActivateLayout","dummyImmIsIME","dummyImmLoadIME"]}

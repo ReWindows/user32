@@ -7,4 +7,4 @@
 {"@id":"InvalidateRect","symbol_ids":["InvalidateRect","NtUserInvalidateRect"]}
 {"@id":"NtUserSetDialogControlDpiChangeBehavior","symbol_ids":["NtUserSetDialogControlDpiChangeBehavior","SetDialogControlDpiChangeBehavior"]}
 {"@id":"WCSToMBEx","symbol_ids":["WCSToMBEx"]}
-{"@id":"__fnINSTRING","symbol_ids":["__fnINSTRING","__fnINSTRINGNULL"]}
+{"@id":"__fnINSTRING","symbol_ids":["__fnINSTRING"]}

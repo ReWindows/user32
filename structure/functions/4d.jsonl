@@ -1,3 +1,4 @@
+{"@id":"??$ReportFailure_Hr@$00@details@wil@@YAXPEAXIPEBD110J@Z","symbol_ids":["??$ReportFailure_Hr@$00@details@wil@@YAXPEAXIPEBD110J@Z"]}
 {"@id":"?AnimInc@@YAHHHH@Z","symbol_ids":["?AnimInc@@YAHHHH@Z"]}
 {"@id":"?ComboBoxDBCharHandler@@YA_JPEAUtagCBox@@PEAUHWND__@@I_K_J@Z","symbol_ids":["?ComboBoxDBCharHandler@@YA_JPEAUtagCBox@@PEAUHWND__@@I_K_J@Z"]}
 {"@id":"?MLLine@@YAKPEAUtagED@@K@Z","symbol_ids":["?MLLine@@YAKPEAUtagED@@K@Z"]}
@@ -11,6 +12,6 @@
 {"@id":"IsInDesktopWindowBand$filt$0","symbol_ids":["IsInDesktopWindowBand$filt$0"]}
 {"@id":"RegisterTouchWindow","symbol_ids":["RegisterTouchWindow"]}
 {"@id":"__ClientCopyDDEOut1","symbol_ids":["__ClientCopyDDEOut1"]}
-{"@id":"__fnINLPUAHDRAWMENU","symbol_ids":["__fnINLPUAHDRAWMENU","__fnINLPUAHINITMENU","__fnINLPUAHNCPAINTMENUPOPUP","__fnINOUTNEXTMENU"]}
+{"@id":"__fnINLPUAHDRAWMENU","symbol_ids":["__fnINLPUAHDRAWMENU"]}
 {"@id":"__xxxClientExpandStringW","symbol_ids":["__xxxClientExpandStringW"]}
 {"@id":"`UserCallWinProcCheckWow'::`1'::fin$0","symbol_ids":["`UserCallWinProcCheckWow'::`1'::fin$0"]}

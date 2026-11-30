@@ -1,6 +1,7 @@
 {"@id":"??_GUserWinPropList@@QEAAPEAXI@Z","symbol_ids":["??_GUserWinPropList@@QEAAPEAXI@Z"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UniformDpiProgrammingModel@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UniformDpiProgrammingModel@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetNextFilePtr@@YAPEAEQEAU_FILEINFO@@K@Z","symbol_ids":["?GetNextFilePtr@@YAPEAEQEAU_FILEINFO@@K@Z"]}
 {"@id":"?RealSystemParametersInfoA@@YAHIIPEAXI@Z","symbol_ids":["?RealSystemParametersInfoA@@YAHIIPEAXI@Z","RealSystemParametersInfoA"]}
 {"@id":"?xxxLBDrawLBItem@@YAXPEAUtagLBIV@@HPEAUtagRECT@@HPEAUHBRUSH__@@@Z","symbol_ids":["?xxxLBDrawLBItem@@YAXPEAUtagLBIV@@HPEAUtagRECT@@HPEAUHBRUSH__@@@Z"]}
-{"@id":"GetScreenRectForDpiContext","symbol_ids":["GetScreenRectForDpiContext"]}
 {"@id":"_MonitorFromRect","symbol_ids":["_MonitorFromRect"]}
+{"@id":"dummySendIMEMessageExAW","symbol_ids":["dummySendIMEMessageExAW"]}

@@ -7,3 +7,4 @@
 {"@id":"EditWndProc","symbol_ids":["EditWndProc"]}
 {"@id":"GetTouchInputInfo","symbol_ids":["GetTouchInputInfo"]}
 {"@id":"GetWindowLongPtrA","symbol_ids":["GetWindowLongPtrA"]}
+{"@id":"dummyCtfImmHideToolbarWnd","symbol_ids":["dummyCtfImmHideToolbarWnd"]}

@@ -2,4 +2,5 @@
 {"@id":"?_SetWindowsHookEx@@YAPEAUHHOOK__@@PEAXPEAGKHP6A_JXZK@Z","symbol_ids":["?_SetWindowsHookEx@@YAPEAUHHOOK__@@PEAXPEAGKHP6A_JXZK@Z"]}
 {"@id":"NtUserSetClassWord","symbol_ids":["NtUserSetClassWord","SetClassWord"]}
 {"@id":"WinHelpA","symbol_ids":["WinHelpA"]}
+{"@id":"__fnINOUTNEXTMENU","symbol_ids":["__fnINOUTNEXTMENU"]}
 {"@id":"`BitmapFromDIB'::`1'::filt$0","symbol_ids":["`BitmapFromDIB'::`1'::filt$0"]}

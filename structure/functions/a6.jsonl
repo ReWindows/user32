@@ -4,3 +4,4 @@
 {"@id":"?ECEnableDisableIME@@YAXPEAUtagED@@@Z","symbol_ids":["?ECEnableDisableIME@@YAXPEAUtagED@@@Z"]}
 {"@id":"GetDpiFromDpiAwarenessContext","symbol_ids":["GetDpiFromDpiAwarenessContext"]}
 {"@id":"NtUserWindowFromDC","symbol_ids":["NtUserWindowFromDC","WindowFromDC"]}
+{"@id":"dummyImmLockImeDpi","symbol_ids":["dummyImmLockImeDpi"]}

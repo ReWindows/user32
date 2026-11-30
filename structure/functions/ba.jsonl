@@ -7,3 +7,4 @@
 {"@id":"GetDesktopID","symbol_ids":["GetDesktopID","NtUserGetDesktopID"]}
 {"@id":"VkKeyScanExW","symbol_ids":["VkKeyScanExW"]}
 {"@id":"__imp_load_I_ScUnregisterDeviceNotification","symbol_ids":["__imp_load_I_ScUnregisterDeviceNotification"]}
+{"@id":"dummyImmLockIMC","symbol_ids":["dummyImmLockIMC"]}

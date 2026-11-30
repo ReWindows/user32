@@ -8,4 +8,5 @@
 {"@id":"GetWindowContextHelpId","symbol_ids":["GetWindowContextHelpId"]}
 {"@id":"InjectDeviceInput","symbol_ids":["InjectDeviceInput","NtUserInjectDeviceInput"]}
 {"@id":"NtUserSetWindowFeedbackSetting","symbol_ids":["NtUserSetWindowFeedbackSetting","SetWindowFeedbackSetting"]}
+{"@id":"__fnOUTDWORDDWORD","symbol_ids":["__fnOUTDWORDDWORD"]}
 {"@id":"`ReadIconGuts'::`1'::filt$1","symbol_ids":["`ReadIconGuts'::`1'::filt$1"]}

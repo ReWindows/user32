@@ -2,7 +2,9 @@
 {"@id":"?ECNcCreate@@YAHPEAUtagED@@PEAUtagWND@@PEAUtagCREATESTRUCTW@@@Z","symbol_ids":["?ECNcCreate@@YAHPEAUtagED@@PEAUtagWND@@PEAUtagCREATESTRUCTW@@@Z"]}
 {"@id":"?GetImmFileName@@YAXPEAGI@Z","symbol_ids":["?GetImmFileName@@YAXPEAGI@Z","GetImmFileName"]}
 {"@id":"?MLCalcXOffset@@YAHPEAUtagED@@PEAUHDC__@@H@Z","symbol_ids":["?MLCalcXOffset@@YAHPEAUtagED@@PEAUHDC__@@H@Z"]}
+{"@id":"?SendOrCallDefWindowProc@@YA_JPEAUHWND__@@I_K_JH@Z","symbol_ids":["?SendOrCallDefWindowProc@@YA_JPEAUHWND__@@I_K_JH@Z"]}
 {"@id":"?ValidateHwndNoRip@@YAPEAUtagWND@@PEAUHWND__@@@Z","symbol_ids":["?ValidateHwndNoRip@@YAPEAUtagWND@@PEAUHWND__@@@Z"]}
+{"@id":"?wil_details_RtlRegisterFeatureConfigurationChangeNotification@@YAJP6AXPEAX@Z0PEA_KPEAPEAX@Z","symbol_ids":["?wil_details_RtlRegisterFeatureConfigurationChangeNotification@@YAJP6AXPEAX@Z0PEA_KPEAPEAX@Z"]}
 {"@id":"BroadcastSystemMessageExW","symbol_ids":["BroadcastSystemMessageExW"]}
 {"@id":"GetMonitorInfoA","symbol_ids":["GetMonitorInfoA"]}
 {"@id":"PostMessageW","symbol_ids":["PostMessageW"]}

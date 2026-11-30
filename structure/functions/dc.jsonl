@@ -1,7 +1,7 @@
-{"@id":"?CopyIcoCur@@YAPEAUHICON__@@PEAU1@HHHI@Z","symbol_ids":["?CopyIcoCur@@YAPEAUHICON__@@PEAU1@HHHI@Z"]}
 {"@id":"?MLShiftchLines@@YAXPEAUtagED@@KH@Z","symbol_ids":["?MLShiftchLines@@YAXPEAUtagED@@KH@Z"]}
 {"@id":"?SetCommonStateFlags@@YAXPEAUHWND__@@0PEAG@Z","symbol_ids":["?SetCommonStateFlags@@YAXPEAUHWND__@@0PEAG@Z"]}
 {"@id":"?ThunkedMenuItemInfo@@YAHPEAUHMENU__@@IHHPEAUtagMENUITEMINFOW@@H@Z","symbol_ids":["?ThunkedMenuItemInfo@@YAHPEAUHMENU__@@IHHPEAUtagMENUITEMINFOW@@H@Z","ThunkedMenuItemInfo"]}
+{"@id":"CalculatePresentationVSync","symbol_ids":["CalculatePresentationVSync"]}
 {"@id":"CopyIcon","symbol_ids":["CopyIcon"]}
 {"@id":"GetPointerDevices","symbol_ids":["GetPointerDevices","NtUserGetPointerDevices"]}
 {"@id":"GetPointerType","symbol_ids":["GetPointerType","NtUserGetPointerType"]}
@@ -10,4 +10,3 @@
 {"@id":"SetThreadDpiAwarenessContext","symbol_ids":["SetThreadDpiAwarenessContext"]}
 {"@id":"WinHelpW","symbol_ids":["WinHelpW"]}
 {"@id":"wcscmp","symbol_ids":["wcscmp"]}
-{"@id":"wil_details_StagingConfig_Load","symbol_ids":["wil_details_StagingConfig_Load"]}

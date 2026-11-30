@@ -3,7 +3,7 @@
 {"@id":"?ECSetPasswordChar@@YAXPEAUtagED@@I@Z","symbol_ids":["?ECSetPasswordChar@@YAXPEAUtagED@@I@Z"]}
 {"@id":"?MDIActivateDlgProcA@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?MDIActivateDlgProcA@@YA_JPEAUHWND__@@I_K_J@Z","?MDIActivateDlgProcW@@YA_JPEAUHWND__@@I_K_J@Z"]}
 {"@id":"?xxxAlterHilite@@YAXPEAUtagLBIV@@HHHHH@Z","symbol_ids":["?xxxAlterHilite@@YAXPEAUtagLBIV@@HHHHH@Z"]}
-{"@id":"?xxxSaveDlgFocus@@YAHPEAUtagWND@@@Z","symbol_ids":["?xxxSaveDlgFocus@@YAHPEAUtagWND@@@Z"]}
+{"@id":"?xxxSaveDlgFocus@@YAHPEAUtagWND@@@Z","symbol_ids":["?xxxSaveDlgFocus@@YAHPEAUtagWND@@@Z","xxxSaveDlgFocus"]}
 {"@id":"CreateDialogIndirectParamW","symbol_ids":["CreateDialogIndirectParamW"]}
 {"@id":"GetIconInfoExA","symbol_ids":["GetIconInfoExA"]}
 {"@id":"GetWindowThreadProcessId","symbol_ids":["GetWindowThreadProcessId"]}

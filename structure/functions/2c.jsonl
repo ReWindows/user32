@@ -5,6 +5,7 @@
 {"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ","symbol_ids":["?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"]}
 {"@id":"?fnHkINLPCWPRETSTRUCTA@@YA_JPEAUtagWND@@I_K_J1@Z","symbol_ids":["?fnHkINLPCWPRETSTRUCTA@@YA_JPEAUtagWND@@I_K_J1@Z"]}
 {"@id":"NtUserSetDesktopColorTransform","symbol_ids":["NtUserSetDesktopColorTransform","SetDesktopColorTransform"]}
+{"@id":"NtUserSetProcessLaunchForegroundPolicy","symbol_ids":["NtUserSetProcessLaunchForegroundPolicy","SetProcessLaunchForegroundPolicy"]}
 {"@id":"NtUserUnhookWinEvent","symbol_ids":["NtUserUnhookWinEvent","UnhookWinEvent"]}
 {"@id":"RegisterDeviceNotificationA$filt$0","symbol_ids":["RegisterDeviceNotificationA$filt$0","RegisterDeviceNotificationW$filt$0"]}
 {"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation","symbol_ids":["TraceLoggingRegisterEx_EventRegister_EventSetInformation"]}

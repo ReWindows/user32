@@ -2,5 +2,6 @@
 {"@id":"?InternalEnumProps@@YAHPEAUHWND__@@P6AH0PEBGPEAX@Z_JI@Z","symbol_ids":["?InternalEnumProps@@YAHPEAUHWND__@@P6AH0PEBGPEAX@Z_JI@Z","InternalEnumProps"]}
 {"@id":"?SendRegisterMessageToClass@@YAXGIGPEAUHWND__@@H@Z","symbol_ids":["?SendRegisterMessageToClass@@YAXGIGPEAUHWND__@@H@Z"]}
 {"@id":"ChildWindowFromPoint","symbol_ids":["ChildWindowFromPoint"]}
+{"@id":"DdeSetQualityOfService","symbol_ids":["DdeSetQualityOfService"]}
 {"@id":"GetExtendedPointerDeviceProperty","symbol_ids":["GetExtendedPointerDeviceProperty","NtUserGetExtendedPointerDeviceProperty"]}
 {"@id":"RemovePropW","symbol_ids":["RemovePropW"]}

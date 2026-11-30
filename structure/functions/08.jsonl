@@ -1,6 +1,6 @@
-{"@id":"?ExtractIconFromICO@@YAIPEAGHHHPEAPEAUHICON__@@I@Z","symbol_ids":["?ExtractIconFromICO@@YAIPEAGHHHPEAPEAUHICON__@@I@Z"]}
+{"@id":"?ExtractIconFromICO@@YAIPEAGHHHPEAPEAUHICON__@@I@Z","symbol_ids":["?ExtractIconFromICO@@YAIPEAGHHHPEAPEAUHICON__@@I@Z","ExtractIconFromICO"]}
 {"@id":"?LoadNaturalInputHandler@@YAP6A_JPEAUHWND__@@I_K_J@ZXZ","symbol_ids":["?LoadNaturalInputHandler@@YAP6A_JPEAUHWND__@@I_K_J@ZXZ","LoadNaturalInputHandler"]}
+{"@id":"GetCurrentThreadCompositedDpi","symbol_ids":["GetCurrentThreadCompositedDpi"]}
 {"@id":"GetWinStationInfo","symbol_ids":["GetWinStationInfo"]}
 {"@id":"SetWindowLongA","symbol_ids":["SetWindowLongA"]}
 {"@id":"__fnDWORD","symbol_ids":["__fnDWORD"]}
-{"@id":"wil_details_StagingConfig_AreAnyFeaturesConfigured","symbol_ids":["wil_details_StagingConfig_AreAnyFeaturesConfigured"]}

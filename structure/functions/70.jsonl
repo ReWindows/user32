@@ -1,10 +1,10 @@
 {"@id":"?AddRef@tagMNIDROPTARGET@@UEAAKXZ","symbol_ids":["?AddRef@tagMNIDROPTARGET@@UEAAKXZ"]}
 {"@id":"?DirectedYield@@YAXK@Z","symbol_ids":["?DirectedYield@@YAXK@Z"]}
-{"@id":"?EnsureSubscribedToStateChangesUnderLock@FeatureStateManager@details@wil@@CAJAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU__WIL__WNF_USER_SUBSCRIPTION@@P6AXPEAU1@@Z$1?UnsubscribeWilWnf@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@U__WIL__WNF_STATE_NAME@@PEAX@Z","symbol_ids":["?EnsureSubscribedToStateChangesUnderLock@FeatureStateManager@details@wil@@CAJAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU__WIL__WNF_USER_SUBSCRIPTION@@P6AXPEAU1@@Z$1?UnsubscribeWilWnf@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@U__WIL__WNF_STATE_NAME@@PEAX@Z"]}
 {"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ","symbol_ids":["?GetCurrentModuleName@details@wil@@YAPEBDXZ"]}
 {"@id":"?MDIActivateDlgSize@@YAXPEAUHWND__@@HH@Z","symbol_ids":["?MDIActivateDlgSize@@YAXPEAUHWND__@@HH@Z"]}
 {"@id":"?SvStartAdviseUpdate@@YAHPEAUtagXACT_INFO@@K@Z","symbol_ids":["?SvStartAdviseUpdate@@YAHPEAUtagXACT_INFO@@K@Z"]}
 {"@id":"?ValidateHSZ@@YAKPEAUHSZ__@@@Z","symbol_ids":["?ValidateHSZ@@YAKPEAUHSZ__@@@Z","ValidateHSZ"]}
+{"@id":"?wil_details_FeatureReporting_IncrementOpportunityInCache@@YAXPEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@IPEAUwil_details_RecordUsageResult@@@Z","symbol_ids":["?wil_details_FeatureReporting_IncrementOpportunityInCache@@YAXPEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@IPEAUwil_details_RecordUsageResult@@@Z"]}
 {"@id":"EdpGetEdpEnforcementLevel2","symbol_ids":["EdpGetEdpEnforcementLevel2"]}
 {"@id":"GetCIMSSM","symbol_ids":["GetCIMSSM","NtUserGetCIMSSM"]}
 {"@id":"GetGestureInfo","symbol_ids":["GetGestureInfo"]}

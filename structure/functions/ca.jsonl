@@ -9,3 +9,4 @@
 {"@id":"GetWindowTextA","symbol_ids":["GetWindowTextA"]}
 {"@id":"LoadMenuA","symbol_ids":["LoadMenuA"]}
 {"@id":"_ClientToScreen","symbol_ids":["_ClientToScreen"]}
+{"@id":"__fnINPGESTURENOTIFYSTRUCT","symbol_ids":["__fnINPGESTURENOTIFYSTRUCT"]}
