@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":226992,"/size":304,"@id":"GetUserObjectSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118272,"/size":256,"@id":"SetProcessRestrictionExemption"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20715,"/size":18,"@id":"__imp_load_GetLatestInputMessageData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28298,"/size":18,"@id":"__imp_load_GetWindowTextLengthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103600,"/size":128,"@id":"GetUserObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65680,"/size":80,"@id":"SetProcessRestrictionExemption"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20411,"/size":18,"@id":"__imp_load_GetLatestInputMessageData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27994,"/size":18,"@id":"__imp_load_GetWindowTextLengthW"}

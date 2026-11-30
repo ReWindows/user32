@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":42688,"/size":304,"@id":"CreateDialogIndirectParamW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174912,"/size":272,"@id":"GetWindowThreadProcessId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182064,"/size":256,"@id":"RemovePropA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199504,"/size":272,"@id":"SetWindowLongPtrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38000,"/size":128,"@id":"CreateDialogIndirectParamW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85328,"/size":96,"@id":"GetWindowThreadProcessId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87696,"/size":80,"@id":"RemovePropA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93824,"/size":96,"@id":"SetWindowLongPtrW"}

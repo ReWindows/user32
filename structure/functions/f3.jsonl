@@ -4,4 +4,3 @@
 {"@id":"SetWindowTextA","symbol_ids":["SetWindowTextA","SetWindowTextA_Forwarder"]}
 {"@id":"__imp_load_GetKeyboardLayoutList","symbol_ids":["__imp_load_GetKeyboardLayoutList"]}
 {"@id":"__imp_load_GetMenuInfo","symbol_ids":["__imp_load_GetMenuInfo"]}
-{"@id":"_tlgWriteTransfer_EventWriteTransfer","symbol_ids":["_tlgWriteTransfer_EventWriteTransfer"]}

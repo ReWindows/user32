@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":20805,"/size":18,"@id":"__imp_load_CompositionInputSinkViewInstanceIdFromPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14169,"/size":18,"@id":"__imp_load_DeleteMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33850,"/size":18,"@id":"__imp_load_GetPointerFrameTouchInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16945,"/size":18,"@id":"__imp_load_SetClipboardData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20501,"/size":18,"@id":"__imp_load_CompositionInputSinkViewInstanceIdFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13865,"/size":18,"@id":"__imp_load_DeleteMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33546,"/size":18,"@id":"__imp_load_GetPointerFrameTouchInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16641,"/size":18,"@id":"__imp_load_SetClipboardData"}

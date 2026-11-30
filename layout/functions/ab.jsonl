@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":206640,"/size":256,"@id":"ClipCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161376,"/size":304,"@id":"DefFrameProcA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20607,"/size":18,"@id":"__imp_load_DwmGetRemoteSessionOcclusionEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32874,"/size":139,"@id":"__imp_load_GetDpiForMonitorInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96416,"/size":80,"@id":"ClipCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80656,"/size":128,"@id":"DefFrameProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20303,"/size":18,"@id":"__imp_load_DwmGetRemoteSessionOcclusionEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32570,"/size":139,"@id":"__imp_load_GetDpiForMonitorInternal"}

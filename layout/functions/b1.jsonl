@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":58512,"/size":272,"@id":"InvalidateRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9100,"/size":18,"@id":"__imp_load_ExcludeUpdateRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20589,"/size":18,"@id":"__imp_load_RegisterMessagePumpHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44256,"/size":112,"@id":"InvalidateRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8796,"/size":18,"@id":"__imp_load_ExcludeUpdateRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20285,"/size":18,"@id":"__imp_load_RegisterMessagePumpHook"}

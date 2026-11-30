@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":116544,"/size":256,"@id":"ReleaseDwmHitTestWaiters"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121664,"/size":288,"@id":"WinHelpA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15338,"/size":18,"@id":"__imp_load_PeekMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65056,"/size":64,"@id":"ReleaseDwmHitTestWaiters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66944,"/size":128,"@id":"WinHelpA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15034,"/size":18,"@id":"__imp_load_PeekMessageW"}

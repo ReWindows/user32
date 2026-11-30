@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":207152,"/size":256,"@id":"GetClipCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60384,"/size":288,"@id":"RedrawWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67968,"/size":272,"@id":"SetPhysicalCursorPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26886,"/size":18,"@id":"__imp_load_DefMDIChildProcA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10445,"/size":18,"@id":"__imp_load_DestroyIcon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31072,"/size":20,"@id":"__imp_load_ShowCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96576,"/size":80,"@id":"GetClipCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44944,"/size":128,"@id":"RedrawWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47792,"/size":80,"@id":"SetPhysicalCursorPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26582,"/size":18,"@id":"__imp_load_DefMDIChildProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10141,"/size":18,"@id":"__imp_load_DestroyIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30768,"/size":20,"@id":"__imp_load_ShowCursor"}

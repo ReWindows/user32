@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":202000,"/size":256,"@id":"CloseDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141968,"/size":272,"@id":"DragDetect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56352,"/size":272,"@id":"EndPaint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53536,"/size":288,"@id":"MessageBoxW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39840,"/size":272,"@id":"OemToCharW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20823,"/size":18,"@id":"__imp_load_CancelShutdown"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17845,"/size":18,"@id":"__imp_load_IsTouchWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17611,"/size":18,"@id":"__imp_load_PrivateExtractIconsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94752,"/size":80,"@id":"CloseDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73520,"/size":96,"@id":"DragDetect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43456,"/size":96,"@id":"EndPaint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42320,"/size":128,"@id":"MessageBoxW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36928,"/size":96,"@id":"OemToCharW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20519,"/size":18,"@id":"__imp_load_CancelShutdown"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17541,"/size":18,"@id":"__imp_load_IsTouchWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17307,"/size":18,"@id":"__imp_load_PrivateExtractIconsW"}

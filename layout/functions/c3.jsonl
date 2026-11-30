@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":137680,"/size":256,"@id":"#ordinal2649"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181520,"/size":272,"@id":"#ordinal2666"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168080,"/size":272,"@id":"GetAncestor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134560,"/size":256,"@id":"LoadLocalFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197344,"/size":256,"@id":"RegisterClassW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13665,"/size":18,"@id":"__imp_load_HiliteMenuItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4984,"/size":16,"@id":"_decode_pointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72048,"/size":80,"@id":"#ordinal2649"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87536,"/size":80,"@id":"#ordinal2666"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83136,"/size":80,"@id":"GetAncestor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71104,"/size":64,"@id":"LoadLocalFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93056,"/size":80,"@id":"RegisterClassW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13361,"/size":18,"@id":"__imp_load_HiliteMenuItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4680,"/size":16,"@id":"_decode_pointer"}

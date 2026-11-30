@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":156592,"/size":288,"@id":"AdjustWindowRectEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157408,"/size":272,"@id":"AnimateWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226464,"/size":256,"@id":"RemoveInjectionDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27174,"/size":18,"@id":"__imp_load_BeginDeferWindowPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33031,"/size":18,"@id":"__imp_load_GetThreadDpiAwarenessContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21214,"/size":18,"@id":"__imp_load_GetWindowDPI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78848,"/size":112,"@id":"AdjustWindowRectEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79136,"/size":96,"@id":"AnimateWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103408,"/size":80,"@id":"RemoveInjectionDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26870,"/size":18,"@id":"__imp_load_BeginDeferWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32727,"/size":18,"@id":"__imp_load_GetThreadDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20910,"/size":18,"@id":"__imp_load_GetWindowDPI"}
