@@ -2,7 +2,7 @@
 {"/rva":468144,"/size":472,"/vaddr":6442919088,"@id":"?ChopText@@YAPEAGPEAUtagWND@@HPEAG@Z"}
 {"/rva":472832,"/size":280,"/vaddr":6442923776,"@id":"?LBSetTabStops@@YAHPEAUtagLBIV@@IPEAH@Z"}
 {"/rva":400772,"/size":292,"/vaddr":6442851716,"@id":"?MLChangeSelection@@YAXPEAUtagED@@PEAUHDC__@@KK@Z"}
-{"/rva":725936,"/size":0,"/vaddr":6443176880,"@id":"?aHandleEntry@@3PEAUtagCHANDLEENTRY@@EA"}
+{"/rva":725944,"/size":0,"/vaddr":6443176888,"@id":"?aHandleEntry@@3PEAUtagCHANDLEENTRY@@EA"}
 {"/rva":341148,"/size":92,"/vaddr":6442792092,"@id":"?xxxCBGetTextLengthHelper@@YAJPEAUtagCBox@@H@Z"}
 {"/rva":331328,"/size":48,"/vaddr":6442782272,"@id":"CreateIconFromResource"}
 {"/rva":215424,"/size":0,"/vaddr":6442666368,"@id":"DwmKernelStartup"}

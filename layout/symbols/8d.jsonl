@@ -21,4 +21,4 @@
 {"/rva":596560,"/size":0,"/vaddr":6443047504,"@id":"__imp_NtUserDwmKernelStartup"}
 {"/rva":595440,"/size":0,"/vaddr":6443046384,"@id":"__imp_NtUserLogicalToPerMonitorDPIPhysicalPoint"}
 {"/rva":592152,"/size":0,"/vaddr":6443043096,"@id":"__imp_RtlNtStatusToDosError"}
-{"/rva":652808,"/size":0,"/vaddr":6443103752,"@id":"api-ms-win-service-private-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":652800,"/size":0,"/vaddr":6443103744,"@id":"api-ms-win-service-private-l1-1-0_NULL_THUNK_DATA_DLN"}

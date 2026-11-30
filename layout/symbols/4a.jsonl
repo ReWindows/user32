@@ -21,4 +21,4 @@
 {"/procedure_size":21,"/rva":231662,"/size":21,"/vaddr":6442682606,"@id":"`RegisterDeviceNotificationWorker'::`1'::filt$0"}
 {"/rva":187008,"/size":0,"/vaddr":6442637952,"@id":"dummyImmConfigureIMEW"}
 {"/rva":187008,"/size":0,"/vaddr":6442637952,"@id":"dummyImmRegisterClient"}
-{"/rva":652704,"/size":0,"/vaddr":6443103648,"@id":"WINSTA_NULL_THUNK_DATA_DLN"}
+{"/rva":652696,"/size":0,"/vaddr":6443103640,"@id":"WINSTA_NULL_THUNK_DATA_DLN"}

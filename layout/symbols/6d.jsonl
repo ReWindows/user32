@@ -14,7 +14,7 @@
 {"/rva":219952,"/size":0,"/vaddr":6442670896,"@id":"NtUserUpdateWindowInputSinkHints"}
 {"/rva":219296,"/size":16,"/vaddr":6442670240,"@id":"SetPointerDeviceInputSpace"}
 {"/rva":727680,"/size":0,"/vaddr":6443178624,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxuxorvmgxlivUdrmwldhUxlivUmgfhviUxorvmgUwzbglmzUlyquivUznwGEUkivxlnkOlyq@user32"}
-{"/rva":652536,"/size":0,"/vaddr":6443103480,"@id":"__DELAY_IMPORT_DESCRIPTOR_MSIMG32_dll"}
+{"/rva":652528,"/size":0,"/vaddr":6443103472,"@id":"__DELAY_IMPORT_DESCRIPTOR_MSIMG32_dll"}
 {"/rva":684152,"/size":0,"/vaddr":6443135096,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sidebyside-l1-1-0"}
 {"/rva":589480,"/size":0,"/vaddr":6443040424,"@id":"__imp_CreateFontIndirectW"}
 {"/rva":591000,"/size":0,"/vaddr":6443041944,"@id":"__imp_IsCharAlphaNumericW"}

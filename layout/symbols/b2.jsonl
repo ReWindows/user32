@@ -10,7 +10,7 @@
 {"/rva":6292,"/size":60,"/vaddr":6442457236,"@id":"GetResizableBorderHeightForDpi"}
 {"/rva":216032,"/size":16,"/vaddr":6442666976,"@id":"NtUserGetDoubleClickTime"}
 {"/rva":327856,"/size":48,"/vaddr":6442778800,"@id":"UnregisterPointerInputTargetEx"}
-{"/rva":621000,"/size":0,"/vaddr":6443071944,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
+{"/rva":620992,"/size":0,"/vaddr":6443071936,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
 {"/rva":589744,"/size":0,"/vaddr":6443040688,"@id":"__imp_BitBlt"}
 {"/rva":596744,"/size":0,"/vaddr":6443047688,"@id":"__imp_NtUserCreateDCompositionHwndTarget"}
 {"/rva":596448,"/size":0,"/vaddr":6443047392,"@id":"__imp_NtUserEndDeferWindowPosEx"}
