@@ -1,12 +1,12 @@
 {"/rva":114488,"/size":164,"/vaddr":6442565432,"@id":"CliReadRegistryValue"}
-{"/rva":598160,"/size":136,"/vaddr":6443049104,"@id":"DdeSetUserHandle"}
-{"/rva":416160,"/size":368,"/vaddr":6442867104,"@id":"GetDlgItemInt"}
+{"/rva":598144,"/size":136,"/vaddr":6443049088,"@id":"DdeSetUserHandle"}
+{"/rva":416144,"/size":368,"/vaddr":6442867088,"@id":"GetDlgItemInt"}
 {"/rva":136848,"/size":116,"/vaddr":6442587792,"@id":"InsertMenuItemW"}
-{"/rva":464936,"/size":312,"/vaddr":6442915880,"@id":"MLMoveSelection"}
-{"/rva":160940,"/size":160,"/vaddr":6442611884,"@id":"SetWindowsHookExAW"}
-{"/rva":560080,"/size":8992,"/vaddr":6443011024,"@id":"SoftModalMessageBox"}
+{"/rva":464920,"/size":312,"/vaddr":6442915864,"@id":"MLMoveSelection"}
+{"/rva":160924,"/size":160,"/vaddr":6442611868,"@id":"SetWindowsHookExAW"}
+{"/rva":560064,"/size":8992,"/vaddr":6443011008,"@id":"SoftModalMessageBox"}
 {"/rva":706900,"/size":0,"/vaddr":6443157844,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_edputil_policy_l1_1_0_dll"}
-{"/rva":215780,"/size":36,"/vaddr":6442666724,"@id":"__GSHandlerCheck"}
+{"/rva":215764,"/size":36,"/vaddr":6442666708,"@id":"__GSHandlerCheck"}
 {"/rva":651976,"/size":0,"/vaddr":6443102920,"@id":"__imp_CharNextW"}
 {"/rva":651360,"/size":0,"/vaddr":6443102304,"@id":"__imp_EnumResourceNamesExW"}
 {"/rva":650640,"/size":0,"/vaddr":6443101584,"@id":"__imp_GetTextExtentPointW"}
@@ -14,5 +14,5 @@
 {"/rva":656416,"/size":0,"/vaddr":6443107360,"@id":"__imp_NtUserFlashWindowEx"}
 {"/rva":655936,"/size":0,"/vaddr":6443106880,"@id":"__imp_NtUserGetWindowBand"}
 {"/rva":652056,"/size":0,"/vaddr":6443103000,"@id":"__imp_lstrlenW"}
-{"/rva":619184,"/size":176,"/vaddr":6443070128,"@id":"fnCOPYGLOBALDATA"}
+{"/rva":619168,"/size":176,"/vaddr":6443070112,"@id":"fnCOPYGLOBALDATA"}
 {"/rva":707088,"/size":0,"/vaddr":6443158032,"@id":"api-ms-win-power-setting-l1-1-0_NULL_THUNK_DATA_DLN"}

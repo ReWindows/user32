@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":604720,"/size":32,"@id":"#ordinal2584"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604704,"/size":32,"@id":"#ordinal2584"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134880,"/size":192,"@id":"DT_GetExtentMinusPrefixes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545240,"/size":328,"@id":"MonitorLink"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150512,"/size":16,"@id":"RealEnableScrollBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545224,"/size":328,"@id":"MonitorLink"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150496,"/size":16,"@id":"RealEnableScrollBar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5604,"/size":544,"@id":"xxxStaticPaint"}

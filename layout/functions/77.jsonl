@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":212944,"/size":16,"@id":"#ordinal2507"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384464,"/size":240,"@id":"DlgDirListComboBoxA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174496,"/size":64,"@id":"GetAppCompatFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359008,"/size":80,"@id":"GetPointerFrameTouchInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212928,"/size":16,"@id":"#ordinal2507"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384448,"/size":240,"@id":"DlgDirListComboBoxA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174480,"/size":64,"@id":"GetAppCompatFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358992,"/size":80,"@id":"GetPointerFrameTouchInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42208,"/size":40,"@id":"IsValidKernelDpiAwarenessContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212656,"/size":16,"@id":"NtUserRegisterRawInputDevices"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145888,"/size":448,"@id":"RealMsgWaitForMultipleObjectsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212640,"/size":16,"@id":"NtUserRegisterRawInputDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145872,"/size":448,"@id":"RealMsgWaitForMultipleObjectsEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":82032,"/size":88,"@id":"TestWindowProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100336,"/size":196,"@id":"fnINDEVICECHANGE"}

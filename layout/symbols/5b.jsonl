@@ -1,11 +1,11 @@
 {"/rva":669096,"/size":0,"/vaddr":6443120040,"@id":"??_C@_0BD@HHCPFINJ@DDEMLUnicodeServer?$AA@"}
-{"/rva":177904,"/size":48,"/vaddr":6442628848,"@id":"BroadcastSystemMessageExW"}
+{"/rva":177888,"/size":48,"/vaddr":6442628832,"@id":"BroadcastSystemMessageExW"}
 {"/rva":30324,"/size":472,"/vaddr":6442481268,"@id":"GetBestImage"}
 {"/rva":81008,"/size":928,"/vaddr":6442531952,"@id":"GetMonitorInfoA"}
-{"/rva":604048,"/size":16,"/vaddr":6443054992,"@id":"IsCharUpperWStub"}
-{"/rva":212784,"/size":0,"/vaddr":6442663728,"@id":"NtUserRemoveInjectionDevice"}
+{"/rva":604032,"/size":16,"/vaddr":6443054976,"@id":"IsCharUpperWStub"}
+{"/rva":212768,"/size":0,"/vaddr":6442663712,"@id":"NtUserRemoveInjectionDevice"}
 {"/rva":110496,"/size":148,"/vaddr":6442561440,"@id":"PostMessageW"}
-{"/rva":593036,"/size":1752,"/vaddr":6443043980,"@id":"SmoothScrollWindowEx"}
+{"/rva":593020,"/size":1752,"/vaddr":6443043964,"@id":"SmoothScrollWindowEx"}
 {"/rva":651928,"/size":0,"/vaddr":6443102872,"@id":"__imp_FoldStringW"}
 {"/rva":654192,"/size":0,"/vaddr":6443105136,"@id":"__imp_NtUserCheckAccessForIntegrityLevel"}
-{"/rva":372444,"/size":5872,"/vaddr":6442823388,"@id":"xxxCBInternalUpdateEditWindow"}
+{"/rva":372428,"/size":5872,"/vaddr":6442823372,"@id":"xxxCBInternalUpdateEditWindow"}

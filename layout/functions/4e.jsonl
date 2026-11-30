@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":360736,"/size":32,"@id":"#ordinal2598"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210448,"/size":16,"@id":"DwmGetRemoteSessionOcclusionEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360720,"/size":32,"@id":"#ordinal2598"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210432,"/size":16,"@id":"DwmGetRemoteSessionOcclusionEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49396,"/size":280,"@id":"InitializeNtdllUserPfn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458640,"/size":568,"@id":"MLIchToXYPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176436,"/size":124,"@id":"StringDuplicateW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":634496,"/size":16,"@id":"UserTextOutWInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508292,"/size":436,"@id":"xxxLBSetCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458624,"/size":568,"@id":"MLIchToXYPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176420,"/size":124,"@id":"StringDuplicateW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":634480,"/size":16,"@id":"UserTextOutWInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508276,"/size":436,"@id":"xxxLBSetCaret"}

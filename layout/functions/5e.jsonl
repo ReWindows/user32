@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":8752,"/size":32,"@id":"#ordinal2568"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536240,"/size":816,"@id":"CascadeWindowsEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536224,"/size":816,"@id":"CascadeWindowsEnum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120464,"/size":268,"@id":"CommonOpenWindowStation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537184,"/size":128,"@id":"CreateMDIWindowW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213328,"/size":16,"@id":"NtUserSetMirrorRendering"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537168,"/size":128,"@id":"CreateMDIWindowW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213312,"/size":16,"@id":"NtUserSetMirrorRendering"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6800,"/size":80,"@id":"SendDlgItemMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612144,"/size":128,"@id":"__ClientCopyDDEIn1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612848,"/size":80,"@id":"__ClientGetDDEHookData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214288,"/size":32,"@id":"__imp_load_PowerWriteACValueIndex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378364,"/size":76,"@id":"xxxCBInvertStaticWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612128,"/size":128,"@id":"__ClientCopyDDEIn1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612832,"/size":80,"@id":"__ClientGetDDEHookData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214272,"/size":32,"@id":"__imp_load_PowerWriteACValueIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378348,"/size":76,"@id":"xxxCBInvertStaticWindow"}

@@ -1,10 +1,10 @@
-{"/rva":211440,"/size":0,"/vaddr":6442662384,"@id":"#ordinal2521"}
-{"/rva":604688,"/size":0,"/vaddr":6443055632,"@id":"#ordinal2561"}
-{"/rva":209968,"/size":0,"/vaddr":6442660912,"@id":"#ordinal2708"}
-{"/rva":423160,"/size":112,"/vaddr":6442874104,"@id":"ECInitInsert"}
-{"/rva":546472,"/size":120,"/vaddr":6442997416,"@id":"EndTaskModalDialog"}
+{"/rva":211424,"/size":0,"/vaddr":6442662368,"@id":"#ordinal2521"}
+{"/rva":604672,"/size":0,"/vaddr":6443055616,"@id":"#ordinal2561"}
+{"/rva":209952,"/size":0,"/vaddr":6442660896,"@id":"#ordinal2708"}
+{"/rva":423144,"/size":112,"/vaddr":6442874088,"@id":"ECInitInsert"}
+{"/rva":546456,"/size":120,"/vaddr":6442997400,"@id":"EndTaskModalDialog"}
 {"/rva":135352,"/size":232,"/vaddr":6442586296,"@id":"GetDPIServerInfo"}
-{"/rva":154040,"/size":104,"/vaddr":6442604984,"@id":"StringDuplicateA"}
+{"/rva":154024,"/size":104,"/vaddr":6442604968,"@id":"StringDuplicateA"}
 {"/rva":17504,"/size":100,"/vaddr":6442468448,"@id":"__ClientLoadMenu"}
 {"/rva":736192,"/size":0,"/vaddr":6443187136,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l1-1-0"}
 {"/rva":655760,"/size":0,"/vaddr":6443106704,"@id":"__imp_NtUserInjectPointerInput"}

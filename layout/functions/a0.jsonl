@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":362944,"/size":316,"@id":"#ordinal1502"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180400,"/size":16,"@id":"CharLowerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359808,"/size":128,"@id":"CreateAcceleratorTableA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362928,"/size":316,"@id":"#ordinal1502"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180384,"/size":16,"@id":"CharLowerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359792,"/size":128,"@id":"CreateAcceleratorTableA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6400,"/size":80,"@id":"GetWindowDpiAwarenessContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361088,"/size":56,"@id":"LoadAcceleratorsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361072,"/size":56,"@id":"LoadAcceleratorsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103680,"/size":48,"@id":"PowerNotificationCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":487152,"/size":176,"@id":"PrivateExtractIconsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525320,"/size":2448,"@id":"xxxLBSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487136,"/size":176,"@id":"PrivateExtractIconsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525304,"/size":2448,"@id":"xxxLBSize"}

@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":616768,"/size":16,"@id":"GetKeyNameTextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181472,"/size":32,"@id":"GetProcessDefaultLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460628,"/size":260,"@id":"MLInsertchLine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476996,"/size":396,"@id":"SLIchToLeftXPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609968,"/size":240,"@id":"ToAsciiEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188024,"/size":168,"@id":"xxxMDINext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616752,"/size":16,"@id":"GetKeyNameTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181456,"/size":32,"@id":"GetProcessDefaultLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460612,"/size":260,"@id":"MLInsertchLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476980,"/size":396,"@id":"SLIchToLeftXPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609952,"/size":240,"@id":"ToAsciiEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188008,"/size":168,"@id":"xxxMDINext"}

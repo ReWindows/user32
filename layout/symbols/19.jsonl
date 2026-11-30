@@ -1,12 +1,12 @@
-{"/rva":574736,"/size":0,"/vaddr":6443025680,"@id":"#ordinal1550"}
+{"/rva":574720,"/size":0,"/vaddr":6443025664,"@id":"#ordinal1550"}
 {"/rva":668688,"/size":0,"/vaddr":6443119632,"@id":"??_C@_08NGGNOKDJ@ComboBox?$AA@"}
-{"/rva":354320,"/size":32,"/vaddr":6442805264,"@id":"EnumPropsExA"}
-{"/procedure_size":57,"/rva":216855,"/size":57,"/vaddr":6442667799,"@id":"MonitorFromRect$filt$0"}
-{"/rva":361296,"/size":176,"/vaddr":6442812240,"@id":"WOWFindResourceExWCover"}
+{"/rva":354304,"/size":32,"/vaddr":6442805248,"@id":"EnumPropsExA"}
+{"/procedure_size":57,"/rva":216839,"/size":57,"/vaddr":6442667783,"@id":"MonitorFromRect$filt$0"}
+{"/rva":361280,"/size":176,"/vaddr":6442812224,"@id":"WOWFindResourceExWCover"}
 {"/rva":651600,"/size":0,"/vaddr":6443102544,"@id":"__imp_MapViewOfFileEx"}
 {"/rva":653176,"/size":0,"/vaddr":6443104120,"@id":"__imp_NtUserGetRawInputDeviceInfo"}
 {"/rva":654152,"/size":0,"/vaddr":6443105096,"@id":"__imp_NtUserMNDragOver"}
 {"/rva":655080,"/size":0,"/vaddr":6443106024,"@id":"__imp_NtUserSetProcessRestrictionExemption"}
-{"/rva":216224,"/size":0,"/vaddr":6442667168,"@id":"dummyIMPGetIMEA"}
+{"/rva":216208,"/size":0,"/vaddr":6442667152,"@id":"dummyIMPGetIMEA"}
 {"/rva":767808,"/size":0,"/vaddr":6443218752,"@id":"pfnGetExpWinVer"}
 {"/rva":121152,"/size":368,"/vaddr":6442572096,"@id":"xxxCheckDefPushButton"}

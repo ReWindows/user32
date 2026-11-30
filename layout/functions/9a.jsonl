@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":174560,"/size":32,"@id":"#ordinal2586"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493360,"/size":160,"@id":"ComboListBoxWndProcA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196816,"/size":324,"@id":"GetClipboardData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149568,"/size":96,"@id":"GetMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174544,"/size":32,"@id":"#ordinal2586"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493344,"/size":160,"@id":"ComboListBoxWndProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196800,"/size":324,"@id":"GetClipboardData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149552,"/size":96,"@id":"GetMessageW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58000,"/size":768,"@id":"ImeWndProcWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464036,"/size":900,"@id":"MLMouseToIch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213872,"/size":16,"@id":"NtUserUnregisterSessionPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612464,"/size":64,"@id":"__ClientCopyDDEOut2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371600,"/size":359,"@id":"xxxCBGetTextHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464020,"/size":900,"@id":"MLMouseToIch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213856,"/size":16,"@id":"NtUserUnregisterSessionPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612448,"/size":64,"@id":"__ClientCopyDDEOut2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371584,"/size":359,"@id":"xxxCBGetTextHelper"}

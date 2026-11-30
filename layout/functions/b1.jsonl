@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":164992,"/size":16,"@id":"CharNextA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488032,"/size":312,"@id":"CopyBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212080,"/size":16,"@id":"InvalidateRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471776,"/size":560,"@id":"SLChangeSelection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482612,"/size":240,"@id":"SLSetFocus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168588,"/size":308,"@id":"VersionRegisterClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143680,"/size":320,"@id":"WCSToMBEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166016,"/size":96,"@id":"__fnINSTRING"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164976,"/size":16,"@id":"CharNextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488016,"/size":312,"@id":"CopyBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212064,"/size":16,"@id":"InvalidateRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471760,"/size":560,"@id":"SLChangeSelection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482596,"/size":240,"@id":"SLSetFocus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168572,"/size":308,"@id":"VersionRegisterClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143664,"/size":320,"@id":"WCSToMBEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166000,"/size":96,"@id":"__fnINSTRING"}

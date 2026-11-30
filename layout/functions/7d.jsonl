@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":527840,"/size":160,"@id":"CItemInWindowVarOwnerDraw"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197584,"/size":32,"@id":"DrawMenuBar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149024,"/size":48,"@id":"GetClassNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527824,"/size":160,"@id":"CItemInWindowVarOwnerDraw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197568,"/size":32,"@id":"DrawMenuBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149008,"/size":48,"@id":"GetClassNameW"}

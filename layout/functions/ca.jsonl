@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":175532,"/size":196,"@id":"CommonCreateDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175516,"/size":196,"@id":"CommonCreateDesktop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33836,"/size":1368,"@id":"ConvertDIBIcon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201664,"/size":32,"@id":"EnableSessionForMMCSS"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201712,"/size":224,"@id":"GetReasonTitleFromReasonCode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211584,"/size":16,"@id":"GetThreadDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201648,"/size":32,"@id":"EnableSessionForMMCSS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201696,"/size":224,"@id":"GetReasonTitleFromReasonCode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211568,"/size":16,"@id":"GetThreadDesktop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95792,"/size":192,"@id":"GetWindowTextA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356752,"/size":68,"@id":"LoadMenuA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185356,"/size":140,"@id":"SwitchWindowsMenus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":642072,"/size":60,"@id":"_ClientToScreen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356736,"/size":68,"@id":"LoadMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185340,"/size":140,"@id":"SwitchWindowsMenus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642056,"/size":60,"@id":"_ClientToScreen"}

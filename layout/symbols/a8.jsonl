@@ -1,13 +1,13 @@
-{"/rva":212144,"/size":0,"/vaddr":6442663088,"@id":"#ordinal2520"}
+{"/rva":212128,"/size":0,"/vaddr":6442663072,"@id":"#ordinal2520"}
 {"/rva":663160,"/size":0,"/vaddr":6443114104,"@id":"??_C@_0N@PDIACEGP@ImmUnlockIMC?$AA@"}
 {"/rva":666176,"/size":0,"/vaddr":6443117120,"@id":"??_C@_1M@JCICNEMC@?$AA?$CI?$AA?$CF?$AA?$CD?$AAp?$AA?$CJ?$AA?$AA@"}
 {"/rva":63888,"/size":1024,"/vaddr":6442514832,"@id":"ClientToScreen"}
-{"/rva":359936,"/size":48,"/vaddr":6442810880,"@id":"CreateDialogIndirectParamA"}
+{"/rva":359920,"/size":48,"/vaddr":6442810864,"@id":"CreateDialogIndirectParamA"}
 {"/rva":71792,"/size":320,"/vaddr":6442522736,"@id":"DispatchClientMessage"}
-{"/procedure_size":28,"/rva":217346,"/size":28,"/vaddr":6442668290,"@id":"GetScrollInfo$fin$0"}
+{"/procedure_size":28,"/rva":217330,"/size":28,"/vaddr":6442668274,"@id":"GetScrollInfo$fin$0"}
 {"/rva":112232,"/size":168,"/vaddr":6442563176,"@id":"InternalDdeCreateStringHandle"}
 {"/rva":20048,"/size":112,"/vaddr":6442470992,"@id":"LookupIconIdFromDirectoryEx"}
-{"/rva":160416,"/size":32,"/vaddr":6442611360,"@id":"MapVirtualKeyW"}
+{"/rva":160400,"/size":32,"/vaddr":6442611344,"@id":"MapVirtualKeyW"}
 {"/rva":652328,"/size":0,"/vaddr":6443103272,"@id":"__imp_CheckTokenMembership"}
 {"/rva":649896,"/size":0,"/vaddr":6443100840,"@id":"__imp_CreateDIBSection"}
 {"/rva":652544,"/size":0,"/vaddr":6443103488,"@id":"__imp_NtDeleteValueKey"}
@@ -15,5 +15,5 @@
 {"/rva":653920,"/size":0,"/vaddr":6443104864,"@id":"__imp_NtUserGetKeyNameText"}
 {"/rva":655952,"/size":0,"/vaddr":6443106896,"@id":"__imp_NtUserGetTouchValidationStatus"}
 {"/rva":652632,"/size":0,"/vaddr":6443103576,"@id":"__imp_wcstol"}
-{"/rva":216224,"/size":0,"/vaddr":6442667168,"@id":"dummyImmWINNLSGetEnableStatus"}
-{"/rva":505672,"/size":172,"/vaddr":6442956616,"@id":"xxxInsureVisible"}
+{"/rva":216208,"/size":0,"/vaddr":6442667152,"@id":"dummyImmWINNLSGetEnableStatus"}
+{"/rva":505656,"/size":172,"/vaddr":6442956600,"@id":"xxxInsureVisible"}
