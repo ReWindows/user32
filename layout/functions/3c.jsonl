@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":54976,"/size":96,"@id":"LoadMenuW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67456,"/size":64,"@id":"ReleaseCapture"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26818,"/size":18,"@id":"__imp_load_IsHungAppWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24220,"/size":18,"@id":"__imp_load_MonitorFromRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21036,"/size":18,"@id":"__imp_load_TransformRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54944,"/size":96,"@id":"LoadMenuW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67424,"/size":64,"@id":"ReleaseCapture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26782,"/size":18,"@id":"__imp_load_IsHungAppWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24184,"/size":18,"@id":"__imp_load_MonitorFromRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21000,"/size":18,"@id":"__imp_load_TransformRect"}

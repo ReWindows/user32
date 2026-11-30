@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":91040,"/size":64,"@id":"WaitMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24238,"/size":18,"@id":"__imp_load_EnumDisplayDevicesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20874,"/size":18,"@id":"__imp_load_IsResizeLayoutSynchronizationEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23950,"/size":18,"@id":"__imp_load_SystemParametersInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90864,"/size":64,"@id":"WaitMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24202,"/size":18,"@id":"__imp_load_EnumDisplayDevicesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20838,"/size":18,"@id":"__imp_load_IsResizeLayoutSynchronizationEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23914,"/size":18,"@id":"__imp_load_SystemParametersInfoA"}

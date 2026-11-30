@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":73824,"/size":112,"@id":"GetRawInputDeviceInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47152,"/size":96,"@id":"InvertRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67520,"/size":80,"@id":"SetCapture"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22163,"/size":18,"@id":"__imp_load_InflateRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33530,"/size":18,"@id":"__imp_load_InjectTouchInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27623,"/size":18,"@id":"__imp_load_LogicalToPhysicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73648,"/size":112,"@id":"GetRawInputDeviceInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47120,"/size":96,"@id":"InvertRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67488,"/size":80,"@id":"SetCapture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22127,"/size":18,"@id":"__imp_load_InflateRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33494,"/size":18,"@id":"__imp_load_InjectTouchInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27587,"/size":18,"@id":"__imp_load_LogicalToPhysicalPoint"}

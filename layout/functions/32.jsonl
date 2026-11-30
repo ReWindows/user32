@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":79312,"/size":80,"@id":"ArrangeIconicWindows"}
-{"/cfg_edges":[],"/instructions":[],"/rva":92032,"/size":112,"@id":"GetClassNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74448,"/size":96,"@id":"InflateRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57824,"/size":64,"@id":"PostQuitMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101536,"/size":160,"@id":"RIMAddInputObserver"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58112,"/size":80,"@id":"RegisterWindowMessageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25725,"/size":139,"@id":"__imp_load_GetWindowDisplayAffinity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79136,"/size":80,"@id":"ArrangeIconicWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91856,"/size":112,"@id":"GetClassNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74272,"/size":96,"@id":"InflateRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57792,"/size":64,"@id":"PostQuitMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101360,"/size":160,"@id":"RIMAddInputObserver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58080,"/size":80,"@id":"RegisterWindowMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25689,"/size":139,"@id":"__imp_load_GetWindowDisplayAffinity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16749,"/size":18,"@id":"__imp_load_SetWindowContextHelpId"}

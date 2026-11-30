@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35760,"/size":48,"@id":"GetCaretBlinkTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47728,"/size":80,"@id":"LookupIconIdFromDirectory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35728,"/size":48,"@id":"GetCaretBlinkTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47696,"/size":80,"@id":"LookupIconIdFromDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6454,"/size":18,"@id":"__imp_load_DdeClientTransaction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35132,"/size":18,"@id":"__imp_load_InjectGenericHidInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35096,"/size":18,"@id":"__imp_load_InjectGenericHidInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18446,"/size":18,"@id":"__imp_load_UnregisterPowerSettingNotification"}

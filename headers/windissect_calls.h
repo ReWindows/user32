@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 3530900651U || rva >= image_size) return nullptr;
+if (live_timestamp != 3222236149U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,40 +34,40 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "0bb42345819f60ccca699e53e17e766c188b613e223758582e5ac531152c9c07"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "371943d1e17ab6cd2053e4c5b827714bb1164c75b0808cfd15500818704cedba"; }
 
-// RVA 0x1962C; ?MBToWCSEx@@YAHGPEBDHPEAPEAGHH@Z; PDB internal.
+// RVA 0x1955C; ?MBToWCSEx@@YAHGPEBDHPEAPEAGHH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_MBToWCSEx(std::uint16_t p0, const void* p1, std::int32_t p2, void* p3, std::int32_t p4, std::int32_t p5) {
     using Fn = std::int32_t (*)(std::uint16_t, const void*, std::int32_t, void*, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1962CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1955CU)));
     return target(p0, p1, p2, p3, p4, p5);
 }
 
-// RVA 0x196F4; ?UserRtlFreeMem@@YAXPEAX@Z; PDB internal.
+// RVA 0x19628; ?UserRtlFreeMem@@YAXPEAX@Z; PDB internal.
 inline void global_UserRtlFreeMem(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x196F4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x19628U)));
     target(p0);
 }
 
-// RVA 0x19728; ?WCSToMBEx@@YAHGPEBGHPEAPEADHH@Z; PDB internal.
+// RVA 0x1965C; ?WCSToMBEx@@YAHGPEBGHPEAPEADHH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_WCSToMBEx(std::uint16_t p0, const void* p1, std::int32_t p2, void* p3, std::int32_t p4, std::int32_t p5) {
     using Fn = std::int32_t (*)(std::uint16_t, const void*, std::int32_t, void*, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x19728U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1965CU)));
     return target(p0, p1, p2, p3, p4, p5);
 }
 
-// RVA 0x19804; ?wvsprintfA_worker@@YAHPEADPEBD0@Z; PDB internal.
+// RVA 0x19738; ?wvsprintfA_worker@@YAHPEADPEBD0@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_wvsprintfA_worker(void* p0, const void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x19804U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x19738U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x19EC4; ?wvsprintfW_worker@@YAHPEAGPEBGPEAD@Z; PDB internal.
+// RVA 0x19E14; ?wvsprintfW_worker@@YAHPEAGPEBGPEAD@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_wvsprintfW_worker(void* p0, const void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x19EC4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x19E14U)));
     return target(p0, p1, p2);
 }
 

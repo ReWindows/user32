@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":94288,"/size":112,"@id":"EnumDesktopsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103600,"/size":112,"@id":"SetFeatureReportResponse"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90432,"/size":64,"@id":"SoundSentry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59504,"/size":80,"@id":"TranslateMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31223,"/size":18,"@id":"__imp_load_GetCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94112,"/size":112,"@id":"EnumDesktopsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103392,"/size":112,"@id":"SetFeatureReportResponse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90256,"/size":64,"@id":"SoundSentry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59472,"/size":80,"@id":"TranslateMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31187,"/size":18,"@id":"__imp_load_GetCursor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18326,"/size":18,"@id":"__imp_load_RegisterPowerSettingNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7652,"/size":18,"@id":"__imp_load_SendDlgItemMessageA"}

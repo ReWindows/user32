@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":62224,"/size":64,"@id":"GetClipboardViewer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49248,"/size":80,"@id":"GetKeyboardLayoutNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49328,"/size":80,"@id":"GetKeyboardLayoutNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62192,"/size":64,"@id":"GetClipboardViewer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49216,"/size":80,"@id":"GetKeyboardLayoutNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49296,"/size":80,"@id":"GetKeyboardLayoutNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5754,"/size":18,"@id":"__imp_load_CreateCaret"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11985,"/size":18,"@id":"__imp_load_GetKeyboardLayoutNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16623,"/size":18,"@id":"__imp_load_GetScrollBarInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35464,"/size":18,"@id":"__imp_load_InitializeGenericHidInjection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23064,"/size":139,"@id":"__imp_load_NotifyWinEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35428,"/size":18,"@id":"__imp_load_InitializeGenericHidInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23028,"/size":139,"@id":"__imp_load_NotifyWinEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17649,"/size":18,"@id":"__imp_load_SetScrollInfo"}

@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":77920,"/size":96,"@id":"GetMonitorInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22200,"/size":84,"@id":"IsDeferredDesktopRotationPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24936,"/size":205,"@id":"IsRegisterForTooltipDismissNotificationPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57712,"/size":112,"@id":"PostMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77744,"/size":96,"@id":"GetMonitorInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22164,"/size":84,"@id":"IsDeferredDesktopRotationPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24900,"/size":205,"@id":"IsRegisterForTooltipDismissNotificationPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57680,"/size":112,"@id":"PostMessageW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16785,"/size":18,"@id":"__imp_load_GetClipboardFormatNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10702,"/size":18,"@id":"__imp_load_LoadAcceleratorsA"}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29244,"/size":84,"@id":"IsEnumDesktopsAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29208,"/size":84,"@id":"IsEnumDesktopsAPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8344,"/size":205,"@id":"IsLoadBitmapAPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6067,"/size":18,"@id":"__imp_load_CharToOemBuffW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28847,"/size":18,"@id":"__imp_load_GetClassInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34975,"/size":18,"@id":"__imp_load_InitializePointerDeviceInjection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22037,"/size":18,"@id":"__imp_load_SetRectEmpty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30312,"/size":18,"@id":"__imp_load_SwitchDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28811,"/size":18,"@id":"__imp_load_GetClassInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34939,"/size":18,"@id":"__imp_load_InitializePointerDeviceInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22001,"/size":18,"@id":"__imp_load_SetRectEmpty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30276,"/size":18,"@id":"__imp_load_SwitchDesktop"}

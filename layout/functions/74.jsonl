@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":74656,"/size":80,"@id":"IsRectEmpty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75248,"/size":112,"@id":"UnionRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108768,"/size":18,"@id":"__DllMainCRTStartup$filt$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74480,"/size":80,"@id":"IsRectEmpty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75072,"/size":112,"@id":"UnionRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108720,"/size":18,"@id":"__DllMainCRTStartup$filt$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10033,"/size":18,"@id":"__imp_load_LoadIconW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30505,"/size":18,"@id":"__imp_load_OpenInputDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35307,"/size":139,"@id":"__imp_load_RIMSetExtendedDeviceProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32729,"/size":18,"@id":"__imp_load_SetProcessDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30469,"/size":18,"@id":"__imp_load_OpenInputDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35271,"/size":139,"@id":"__imp_load_RIMSetExtendedDeviceProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32693,"/size":18,"@id":"__imp_load_SetProcessDpiAwarenessContext"}

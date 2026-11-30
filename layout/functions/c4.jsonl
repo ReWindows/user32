@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":79920,"/size":112,"@id":"ChildWindowFromPointEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79744,"/size":112,"@id":"ChildWindowFromPointEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6760,"/size":205,"@id":"IsMessageBoxTimeoutAPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103120,"/size":80,"@id":"RIMRemoveInputObserver"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24184,"/size":18,"@id":"__imp_load_EnumDisplayMonitors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33988,"/size":139,"@id":"__imp_load_EvaluateProximityToRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26710,"/size":18,"@id":"__imp_load_FindWindowExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24413,"/size":19,"@id":"__imp_load_GetWindowTextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26170,"/size":18,"@id":"__imp_load_SetLayeredWindowAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102928,"/size":80,"@id":"RIMRemoveInputObserver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24148,"/size":18,"@id":"__imp_load_EnumDisplayMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33952,"/size":139,"@id":"__imp_load_EvaluateProximityToRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26674,"/size":18,"@id":"__imp_load_FindWindowExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24377,"/size":19,"@id":"__imp_load_GetWindowTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26134,"/size":18,"@id":"__imp_load_SetLayeredWindowAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5615,"/size":18,"@id":"__imp_load_ShowCaret"}

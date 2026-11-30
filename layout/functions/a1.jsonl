@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":94496,"/size":128,"@id":"GetUserObjectInformationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94320,"/size":128,"@id":"GetUserObjectInformationA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11859,"/size":18,"@id":"__imp_load_BlockInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10877,"/size":19,"@id":"__imp_load_GetInputLocaleInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30577,"/size":18,"@id":"__imp_load_GetThreadDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30541,"/size":18,"@id":"__imp_load_GetThreadDesktop"}

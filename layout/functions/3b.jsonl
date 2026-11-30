@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":89328,"/size":128,"@id":"#ordinal2566"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53664,"/size":128,"@id":"GetMenuStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57216,"/size":64,"@id":"InSendMessageEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32924,"/size":84,"@id":"IsGetSysColorPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87120,"/size":128,"@id":"MoveWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26206,"/size":18,"@id":"__imp_load_CreateWindowExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89152,"/size":128,"@id":"#ordinal2566"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53632,"/size":128,"@id":"GetMenuStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57184,"/size":64,"@id":"InSendMessageEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32888,"/size":84,"@id":"IsGetSysColorPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86944,"/size":128,"@id":"MoveWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26170,"/size":18,"@id":"__imp_load_CreateWindowExA"}

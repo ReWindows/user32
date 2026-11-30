@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":81680,"/size":64,"@id":"DisableProcessWindowsGhosting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63056,"/size":80,"@id":"GetScrollPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57888,"/size":112,"@id":"PostThreadMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81504,"/size":64,"@id":"DisableProcessWindowsGhosting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63024,"/size":80,"@id":"GetScrollPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57856,"/size":112,"@id":"PostThreadMessageA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17001,"/size":18,"@id":"__imp_load_DrawStateW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33620,"/size":18,"@id":"__imp_load_GetPointerInputTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33584,"/size":18,"@id":"__imp_load_GetPointerInputTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17235,"/size":18,"@id":"__imp_load_GetScrollPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20802,"/size":18,"@id":"__imp_load_UnregisterMessagePumpHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20766,"/size":18,"@id":"__imp_load_UnregisterMessagePumpHook"}

@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":92976,"/size":80,"@id":"RegisterClassExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37456,"/size":112,"@id":"ReuseDDElParam"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88320,"/size":128,"@id":"SetCoalescableTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68032,"/size":80,"@id":"UnregisterSuspendResumeNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21584,"/size":20,"@id":"__imp_load_GetRawInputDeviceList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92800,"/size":80,"@id":"RegisterClassExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37424,"/size":112,"@id":"ReuseDDElParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88144,"/size":128,"@id":"SetCoalescableTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68000,"/size":80,"@id":"UnregisterSuspendResumeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21548,"/size":20,"@id":"__imp_load_GetRawInputDeviceList"}

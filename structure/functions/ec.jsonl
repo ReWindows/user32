@@ -2,7 +2,6 @@
 {"@id":"DeleteMenu","symbol_ids":["DeleteMenu","DeleteMenu_Forwarder"]}
 {"@id":"GetKeyboardLayoutList","symbol_ids":["GetKeyboardLayoutList","GetKeyboardLayoutList_Forwarder"]}
 {"@id":"GetSystemMetricsForDpi","symbol_ids":["GetSystemMetricsForDpi","GetSystemMetricsForDpi_Forwarder"]}
-{"@id":"IsDwmGetThreadDesktopIDPresent","symbol_ids":["IsDwmGetThreadDesktopIDPresent","IsGetKeyboardInputThreadIdPresent","IsGetLatestInputMessageDataPresent","IsGetPointerIdForPromotionPresent","IsGetPointerTouchpadInfoHistoryPresent","IsGetPointerTouchpadInfoPresent","IsRegisterTouchpadCapableThreadPresent","IsRegisterTouchpadCapableWindowPresent"]}
 {"@id":"IsTouchWindow","symbol_ids":["IsTouchWindow","IsTouchWindow_Forwarder"]}
 {"@id":"RIMObserveNextInput","symbol_ids":["RIMObserveNextInput","RIMObserveNextInput_Forwarder"]}
 {"@id":"RIMUnregisterForInput","symbol_ids":["RIMUnregisterForInput","RIMUnregisterForInput_Forwarder"]}

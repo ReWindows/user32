@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":80208,"/size":80,"@id":"CloseWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50656,"/size":128,"@id":"ToAscii"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25599,"/size":18,"@id":"__imp_load_EnumPropsExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80032,"/size":80,"@id":"CloseWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50624,"/size":128,"@id":"ToAscii"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25563,"/size":18,"@id":"__imp_load_EnumPropsExA"}

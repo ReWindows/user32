@@ -1,9 +1,9 @@
-{"/rva":95712,"/size":0,"/vaddr":6442546656,"@id":"GetUserObjectInformationW"}
-{"/rva":94736,"/size":96,"/vaddr":6442545680,"@id":"OpenWindowStationA_Forwarder"}
-{"/rva":66800,"/size":80,"/vaddr":6442517744,"@id":"UnregisterDeviceNotification_Forwarder"}
+{"/rva":95536,"/size":0,"/vaddr":6442546480,"@id":"GetUserObjectInformationW"}
+{"/rva":94560,"/size":96,"/vaddr":6442545504,"@id":"OpenWindowStationA_Forwarder"}
+{"/rva":66768,"/size":80,"/vaddr":6442517712,"@id":"UnregisterDeviceNotification_Forwarder"}
 {"/rva":205944,"/size":0,"/vaddr":6442656888,"@id":"__imp_GetAsyncKeyState"}
 {"/rva":206104,"/size":0,"/vaddr":6442657048,"@id":"__imp_ToUnicode"}
 {"/rva":6103,"/size":18,"/vaddr":6442457047,"@id":"__imp_load_CharToOemA"}
 {"/rva":7940,"/size":18,"/vaddr":6442458884,"@id":"__imp_load_DefDlgProcW"}
-{"/rva":33147,"/size":21,"/vaddr":6442484091,"@id":"__imp_load_SetUserObjectSecurity"}
-{"/rva":32198,"/size":0,"/vaddr":6442483142,"@id":"__tailMerge_ext_ms_win_rtcore_ntuser_dpi_l1_2_1_dll"}
+{"/rva":33111,"/size":21,"/vaddr":6442484055,"@id":"__imp_load_SetUserObjectSecurity"}
+{"/rva":32162,"/size":0,"/vaddr":6442483106,"@id":"__tailMerge_ext_ms_win_rtcore_ntuser_dpi_l1_2_1_dll"}

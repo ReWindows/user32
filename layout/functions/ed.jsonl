@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":68192,"/size":64,"@id":"CancelShutdown"}
-{"/cfg_edges":[],"/instructions":[],"/rva":91712,"/size":80,"@id":"GetClassLongA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40720,"/size":112,"@id":"GetDlgItemTextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44384,"/size":112,"@id":"InvalidateRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58000,"/size":112,"@id":"PostThreadMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68160,"/size":64,"@id":"CancelShutdown"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91536,"/size":80,"@id":"GetClassLongA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40688,"/size":112,"@id":"GetDlgItemTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44352,"/size":112,"@id":"InvalidateRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57968,"/size":112,"@id":"PostThreadMessageW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12214,"/size":18,"@id":"__imp_load_GetKeyboardState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20483,"/size":18,"@id":"__imp_load_LoadLocalFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20447,"/size":18,"@id":"__imp_load_LoadLocalFonts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7832,"/size":18,"@id":"__imp_load_SendDlgItemMessageW"}

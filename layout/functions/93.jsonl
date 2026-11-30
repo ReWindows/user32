@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":69648,"/size":80,"@id":"#ordinal2809"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98160,"/size":64,"@id":"GetThreadDpiAwarenessContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88448,"/size":80,"@id":"SetCursorPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69552,"/size":80,"@id":"#ordinal2809"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97984,"/size":64,"@id":"GetThreadDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88272,"/size":80,"@id":"SetCursorPos"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16839,"/size":18,"@id":"__imp_load_FlashWindow"}

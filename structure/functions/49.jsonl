@@ -6,4 +6,3 @@
 {"@id":"__imp_load_GetKeyboardLayout","symbol_ids":["__imp_load_GetKeyboardLayout"]}
 {"@id":"__imp_load_IsThreadDesktopComposited","symbol_ids":["__imp_load_IsThreadDesktopComposited"]}
 {"@id":"__imp_load_SetWindowTextW","symbol_ids":["__imp_load_SetWindowTextW"]}
-{"@id":"__imp_load_UpdateWindowInputSinkHints","symbol_ids":["__imp_load_UpdateWindowInputSinkHints"]}

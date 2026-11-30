@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":46576,"/size":112,"@id":"FillRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103392,"/size":128,"@id":"RIMUpdateInputObserverRegistration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46544,"/size":112,"@id":"FillRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103200,"/size":112,"@id":"RIMUpdateInputObserverRegistration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5633,"/size":19,"@id":"__imp_load_GetCaretBlinkTime"}

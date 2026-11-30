@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":41024,"/size":112,"@id":"GetNextDlgTabItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87008,"/size":112,"@id":"MapWindowPoints"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26620,"/size":18,"@id":"__imp_load_GetWindowTextA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24202,"/size":18,"@id":"__imp_load_MonitorFromWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40992,"/size":112,"@id":"GetNextDlgTabItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86832,"/size":112,"@id":"MapWindowPoints"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26584,"/size":18,"@id":"__imp_load_GetWindowTextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24166,"/size":18,"@id":"__imp_load_MonitorFromWindow"}

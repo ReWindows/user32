@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":70064,"/size":80,"@id":"#ordinal2541"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68336,"/size":128,"@id":"#ordinal2550"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59920,"/size":80,"@id":"CloseGestureInfoHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81440,"/size":160,"@id":"DeferWindowPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61584,"/size":80,"@id":"ExitWindowsEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33548,"/size":18,"@id":"__imp_load_GetPointerInfoHistory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69968,"/size":80,"@id":"#ordinal2541"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68304,"/size":128,"@id":"#ordinal2550"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59888,"/size":80,"@id":"CloseGestureInfoHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81264,"/size":160,"@id":"DeferWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61552,"/size":80,"@id":"ExitWindowsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33512,"/size":18,"@id":"__imp_load_GetPointerInfoHistory"}

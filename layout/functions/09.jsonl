@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":48736,"/size":80,"@id":"DestroyAcceleratorTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46896,"/size":96,"@id":"GetIconInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27304,"/size":18,"@id":"__imp_load_HungWindowFromGhostWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29883,"/size":18,"@id":"__imp_load_OpenWindowStationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48704,"/size":80,"@id":"DestroyAcceleratorTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46864,"/size":96,"@id":"GetIconInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27268,"/size":18,"@id":"__imp_load_HungWindowFromGhostWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29847,"/size":18,"@id":"__imp_load_OpenWindowStationW"}

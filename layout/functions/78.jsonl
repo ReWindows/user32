@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":97888,"/size":112,"@id":"GetDpiForMonitorInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102464,"/size":96,"@id":"RIMQueryDevicePath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":92784,"/size":112,"@id":"RealGetWindowClassW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73440,"/size":64,"@id":"WaitForRedirectionStartComplete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97712,"/size":112,"@id":"GetDpiForMonitorInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102288,"/size":96,"@id":"RIMQueryDevicePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92608,"/size":112,"@id":"RealGetWindowClassW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73264,"/size":64,"@id":"WaitForRedirectionStartComplete"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16767,"/size":18,"@id":"__imp_load_GetClipboardData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25419,"/size":18,"@id":"__imp_load_GetCursorPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25383,"/size":18,"@id":"__imp_load_GetCursorPos"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13739,"/size":18,"@id":"__imp_load_GetMenuCheckMarkDimensions"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26728,"/size":18,"@id":"__imp_load_SwitchToThisWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4712,"/size":223,"@id":"__security_init_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26692,"/size":18,"@id":"__imp_load_SwitchToThisWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4712,"/size":229,"@id":"__security_init_cookie"}

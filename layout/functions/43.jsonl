@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":62096,"/size":64,"@id":"GetClipboardOwner"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62720,"/size":64,"@id":"GetOpenClipboardWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43888,"/size":80,"@id":"GetWindowDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31624,"/size":84,"@id":"IsGetDCPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24166,"/size":18,"@id":"__imp_load_GetSystemMetrics"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28865,"/size":18,"@id":"__imp_load_RegisterClassA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62064,"/size":64,"@id":"GetClipboardOwner"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62688,"/size":64,"@id":"GetOpenClipboardWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43856,"/size":80,"@id":"GetWindowDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31588,"/size":84,"@id":"IsGetDCPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24130,"/size":18,"@id":"__imp_load_GetSystemMetrics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28829,"/size":18,"@id":"__imp_load_RegisterClassA"}

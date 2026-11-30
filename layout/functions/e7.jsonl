@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":58272,"/size":80,"@id":"ReplyMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75008,"/size":128,"@id":"SetRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58240,"/size":80,"@id":"ReplyMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74832,"/size":128,"@id":"SetRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11787,"/size":18,"@id":"__imp_load_LoadKeyboardLayoutA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11877,"/size":18,"@id":"__imp_load_RegisterHotKey"}

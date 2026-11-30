@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":12075,"/size":139,"@id":"__imp_load_CopyAcceleratorTableW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8156,"/size":20,"@id":"__imp_load_CreateDialogParamW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33952,"/size":18,"@id":"__imp_load_PackTouchHitTestingProximityEvaluation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26008,"/size":18,"@id":"__imp_load_SetActiveImmersiveWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22543,"/size":139,"@id":"__imp_load_SetDisplayAutoRotationPreferences"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33916,"/size":18,"@id":"__imp_load_PackTouchHitTestingProximityEvaluation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25972,"/size":18,"@id":"__imp_load_SetActiveImmersiveWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22507,"/size":139,"@id":"__imp_load_SetDisplayAutoRotationPreferences"}

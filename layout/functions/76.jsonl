@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":42720,"/size":112,"@id":"SetDlgItemInt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42688,"/size":112,"@id":"SetDlgItemInt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17109,"/size":18,"@id":"__imp_load_ChangeClipboardChain"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17127,"/size":18,"@id":"__imp_load_GetScrollRange"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11895,"/size":18,"@id":"__imp_load_MapVirtualKeyA"}

@@ -1,8 +1,8 @@
-{"/rva":79392,"/size":80,"/vaddr":6442530336,"@id":"BeginDeferWindowPos_Forwarder"}
-{"/rva":73600,"/size":96,"/vaddr":6442524544,"@id":"DragDetect_Forwarder"}
-{"/rva":21796,"/size":0,"/vaddr":6442472740,"@id":"IsSetRectEmptyPresent"}
-{"/rva":47248,"/size":0,"/vaddr":6442498192,"@id":"LoadIconA"}
-{"/rva":41408,"/size":0,"/vaddr":6442492352,"@id":"MapDialogRect"}
-{"/rva":209104,"/size":0,"/vaddr":6442660048,"@id":"__imp_DefWindowProcA"}
-{"/rva":210256,"/size":0,"/vaddr":6442661200,"@id":"__imp_UnregisterClassA"}
+{"/rva":79216,"/size":80,"/vaddr":6442530160,"@id":"BeginDeferWindowPos_Forwarder"}
+{"/rva":73424,"/size":96,"/vaddr":6442524368,"@id":"DragDetect_Forwarder"}
+{"/rva":21760,"/size":0,"/vaddr":6442472704,"@id":"IsSetRectEmptyPresent"}
+{"/rva":47216,"/size":0,"/vaddr":6442498160,"@id":"LoadIconA"}
+{"/rva":41376,"/size":0,"/vaddr":6442492320,"@id":"MapDialogRect"}
+{"/rva":209088,"/size":0,"/vaddr":6442660032,"@id":"__imp_DefWindowProcA"}
+{"/rva":210240,"/size":0,"/vaddr":6442661184,"@id":"__imp_UnregisterClassA"}
 {"/rva":14648,"/size":18,"/vaddr":6442465592,"@id":"__imp_load_CallMsgFilterA"}
