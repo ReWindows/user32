@@ -1,4 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":104180,"/size":52,"@id":"?UserRtlFreeMem@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98368,"/size":64,"@id":"SetProcessDPIAware"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98512,"/size":80,"@id":"SetProcessDpiAwarenessInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34764,"/size":18,"@id":"__imp_load_SetFeatureReportResponse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":742136,"/size":168,"@id":"?FillTriangle@@YAHPEAUHDC__@@PEAUtagRECT@@PEAUHBRUSH__@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332060,"/size":52,"@id":"?InitializeUMHandleList@@YAJPEAUtagUMHANDLELIST@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527888,"/size":32,"@id":"DdeCreateStringHandleA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":745965,"/size":28,"@id":"EnableScrollBar$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470464,"/size":16,"@id":"NtUserSetForegroundRedirectionForActivationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471360,"/size":16,"@id":"NtUserUnregisterHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347888,"/size":48,"@id":"SetProcessDPIAware"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352992,"/size":96,"@id":"SetProcessDpiAwarenessInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320848,"/size":64,"@id":"UserClientDllInitialize"}

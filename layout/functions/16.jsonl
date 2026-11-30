@@ -1,1 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9187,"/size":18,"@id":"__imp_load_SetWindowRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470720,"/size":16,"@id":"#ordinal2657"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586480,"/size":400,"@id":"?DeleteMenu@Menus@@YA_NPEAUHMENU__@@II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609452,"/size":900,"@id":"?DrawMenu@Menus@@YAXPEAUHDC__@@PEAUtagUMENU@@HH_NPEAUHWND__@@2I3@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508960,"/size":64,"@id":"?ECIsAncestorActive@@YAHPEAUtagWND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568720,"/size":132,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_LocPerfVal@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464220,"/size":36,"@id":"?GetPSBInfo@NonClient@Scrollbar@@YAPEAUtagSBINFO@@PEBUtagWND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33980,"/size":306,"@id":"?GetResourceBpp@@YAIPEAUtagRESDIR@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481160,"/size":72,"@id":"?ValidateHandleImpl@Menus@@YAPEAUtagUMENU@@PEAUHMENU__@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81952,"/size":92,"@id":"?_BeginIfHookedDManipHook@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611564,"/size":25,"@id":"Menus::FindUAHCacheEntryLocked"}
+{"/cfg_edges":[],"/instructions":[],"/rva":630316,"/size":49,"@id":"Menus::GetScrollArrowHeight"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295104,"/size":96,"@id":"__fnHkINLPMSLLHOOKSTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550308,"/size":332,"@id":"wil_details_RecordCachedUsage"}

@@ -1,1 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":26494,"/size":18,"@id":"__imp_load_SetWindowDisplayAffinity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466800,"/size":16,"@id":"#ordinal2670"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175560,"/size":104,"@id":"?BestSetLastDDEMLError@@YAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423896,"/size":296,"@id":"?ECPrevIch@@YAKPEAUtagED@@PEADK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583012,"/size":608,"@id":"?EndMenu@Menus@@YAXPEAUtagUMENUSTATE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461620,"/size":156,"@id":"?MLLineLength@@YAKPEAUtagED@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8596,"/size":56,"@id":"?ReadFilePtr@@YAHPEAU_FILEINFO@@PEAPEAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395472,"/size":112,"@id":"Logon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":602464,"/size":146,"@id":"Menus::ClearUAHCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642012,"/size":208,"@id":"Menus::SetMenuTop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226672,"/size":224,"@id":"RealGetWindowClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75844,"/size":124,"@id":"RtlWCSMessageWParamCharToMB"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475008,"/size":228,"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache"}

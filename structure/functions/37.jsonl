@@ -1,8 +1,15 @@
-{"@id":"ChangeClipboardChain","symbol_ids":["ChangeClipboardChain","ChangeClipboardChain_Forwarder"]}
-{"@id":"DdeClientTransaction","symbol_ids":["DdeClientTransaction","DdeClientTransaction_Forwarder"]}
-{"@id":"GetPointerDeviceRects","symbol_ids":["GetPointerDeviceRects","GetPointerDeviceRects_Forwarder"]}
-{"@id":"GetWindowLongPtrW","symbol_ids":["GetWindowLongPtrW","GetWindowLongPtrW_Forwarder"]}
-{"@id":"LogicalToPhysicalPointForPerMonitorDPI","symbol_ids":["LogicalToPhysicalPointForPerMonitorDPI","LogicalToPhysicalPointForPerMonitorDPI_Forwarder"]}
-{"@id":"__imp_load_CheckMenuRadioItem","symbol_ids":["__imp_load_CheckMenuRadioItem"]}
-{"@id":"__imp_load_MessageBoxIndirectW","symbol_ids":["__imp_load_MessageBoxIndirectW"]}
-{"@id":"__imp_load_RIMRegisterForInputEx","symbol_ids":["__imp_load_RIMRegisterForInputEx"]}
+{"@id":"<lambda_c3a9ea51112eca2c73c2575dd52bea0e>::operator()<HashTable<void *>,unsigned short &>","symbol_ids":["<lambda_c3a9ea51112eca2c73c2575dd52bea0e>::operator()<HashTable<void *>,unsigned short &>","<lambda_d95372074aefd6889307dbcb5ec37323>::operator()<HashTable<void *>,unsigned short &>"]}
+{"@id":"??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z","symbol_ids":["??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z"]}
+{"@id":"?GetDialogMonitor@@YAPEAUtagMONITOR@@PEAUHWND__@@K@Z","symbol_ids":["?GetDialogMonitor@@YAPEAUtagMONITOR@@PEAUHWND__@@K@Z"]}
+{"@id":"?InsertMenuItemW@Menus@@YA_NPEAUHMENU__@@I_NPEBUtagMENUITEMINFOW@@K@Z","symbol_ids":["?InsertMenuItemW@Menus@@YA_NPEAUHMENU__@@I_NPEBUtagMENUITEMINFOW@@K@Z"]}
+{"@id":"?SendOpenStatusNotify@@YAXPEAUtagIMEUI@@PEAUHWND__@@H@Z","symbol_ids":["?SendOpenStatusNotify@@YAXPEAUtagIMEUI@@PEAUHWND__@@H@Z","SendOpenStatusNotify"]}
+{"@id":"?TransactionComplete@@YAHPEAUtagXACT_INFO@@PEAUHDDEDATA__@@@Z","symbol_ids":["?TransactionComplete@@YAHPEAUtagXACT_INFO@@PEAUHDDEDATA__@@@Z"]}
+{"@id":"CallWin32uFunction<int __cdecl(enum COREMESSAGINGK_ENDPOINT_ID,tagMsgRoutingInfo *),&`RegisterCoreMessagingEndPoint'::`2'::exportName,enum COREMESSAGINGK_ENDPOINT_ID,tagMsgRoutingInfo *>","symbol_ids":["CallWin32uFunction<int __cdecl(enum COREMESSAGINGK_ENDPOINT_ID,tagMsgRoutingInfo *),&`RegisterCoreMessagingEndPoint'::`2'::exportName,enum COREMESSAGINGK_ENDPOINT_ID,tagMsgRoutingInfo *>"]}
+{"@id":"ChangeClipboardChain","symbol_ids":["ChangeClipboardChain","ChangeClipboardChainStub"]}
+{"@id":"DdeClientTransaction","symbol_ids":["DdeClientTransaction"]}
+{"@id":"GetPointerDeviceRects","symbol_ids":["GetPointerDeviceRects","NtUserGetPointerDeviceRects"]}
+{"@id":"GetWindowLongPtrW","symbol_ids":["GetWindowLongPtrW"]}
+{"@id":"LogicalToPhysicalPointForPerMonitorDPI","symbol_ids":["LogicalToPhysicalPointForPerMonitorDPI","NtUserLogicalToPerMonitorDPIPhysicalPoint"]}
+{"@id":"__ClientThreadSetup","symbol_ids":["__ClientThreadSetup"]}
+{"@id":"__fnINWPARAMDBCSCHAR","symbol_ids":["__fnINWPARAMDBCSCHAR"]}
+{"@id":"__imp_load_EdpGetClipboardAccessDeniedData","symbol_ids":["__imp_load_EdpGetClipboardAccessDeniedData"]}

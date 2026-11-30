@@ -1,4 +1,9 @@
-{"@id":"CallWindowProcW","symbol_ids":["CallWindowProcW","CallWindowProcW_Forwarder"]}
-{"@id":"CopyAcceleratorTableA","symbol_ids":["CopyAcceleratorTableA","CopyAcceleratorTableA_Forwarder"]}
-{"@id":"__imp_load_GetClassLongW","symbol_ids":["__imp_load_GetClassLongW"]}
-{"@id":"__imp_load_WaitForInputIdle","symbol_ids":["__imp_load_WaitForInputIdle"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_GE_EssentialsBundle_R@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_GE_EssentialsBundle_R@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
+{"@id":"?RemoveGaps@@YAHPEAUtagRECT@@I@Z","symbol_ids":["?RemoveGaps@@YAHPEAUtagRECT@@I@Z"]}
+{"@id":"CallWindowProcW","symbol_ids":["CallWindowProcW"]}
+{"@id":"CopyAcceleratorTableA","symbol_ids":["CopyAcceleratorTableA"]}
+{"@id":"DdeQueryStringA","symbol_ids":["DdeQueryStringA"]}
+{"@id":"DrawCaptionTempW","symbol_ids":["DrawCaptionTempW"]}
+{"@id":"GetNonChildAncestor","symbol_ids":["GetNonChildAncestor"]}
+{"@id":"NtUserSetTimer","symbol_ids":["NtUserSetTimer","SetCoalescableTimer"]}
+{"@id":"memset","symbol_ids":["memset"]}

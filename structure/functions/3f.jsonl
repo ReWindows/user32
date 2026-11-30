@@ -1,3 +1,12 @@
-{"@id":"CloseWindow","symbol_ids":["CloseWindow","CloseWindow_Forwarder"]}
-{"@id":"ToAscii","symbol_ids":["ToAscii","ToAscii_Forwarder"]}
-{"@id":"__imp_load_EnumPropsExA","symbol_ids":["__imp_load_EnumPropsExA"]}
+{"@id":"#ordinal2548","symbol_ids":["#ordinal2548","?GetPrecisionTouchPadConfiguration@@YAHPEAUtagTOUCHPAD_PARAMETERS_V2@@@Z"]}
+{"@id":"#ordinal2591","symbol_ids":["#ordinal2591","NtUserSendInteractiveControlHapticsReport"]}
+{"@id":"?ECGetDBCSVector@@YAHPEAUtagED@@PEAUHDC__@@E@Z","symbol_ids":["?ECGetDBCSVector@@YAHPEAUtagED@@PEAUHDC__@@E@Z","ECGetDBCSVector"]}
+{"@id":"?ECGetText@@YAKPEAUtagED@@KPEADH@Z","symbol_ids":["?ECGetText@@YAKPEAUtagED@@KPEADH@Z"]}
+{"@id":"?LBGetDC@@YAHPEAUtagLBIV@@@Z","symbol_ids":["?LBGetDC@@YAHPEAUtagLBIV@@@Z"]}
+{"@id":"?LinkTransaction@@YAXPEAUtagXACT_INFO@@@Z","symbol_ids":["?LinkTransaction@@YAXPEAUtagXACT_INFO@@@Z"]}
+{"@id":"?__clone@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z","symbol_ids":["?__clone@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z","?__move@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"]}
+{"@id":"?xxxCBSetDroppedSize@@YAXPEAUtagCBox@@PEAUtagRECT@@@Z","symbol_ids":["?xxxCBSetDroppedSize@@YAXPEAUtagCBox@@PEAUtagRECT@@@Z"]}
+{"@id":"CloseWindow","symbol_ids":["CloseWindow"]}
+{"@id":"ToAscii","symbol_ids":["ToAscii"]}
+{"@id":"__fnINOUTDRAG","symbol_ids":["__fnINOUTDRAG"]}
+{"@id":"__imp_load_PowerWriteDCValueIndex","symbol_ids":["__imp_load_PowerWriteDCValueIndex"]}
