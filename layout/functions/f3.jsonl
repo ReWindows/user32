@@ -1,5 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":106373,"/size":18,"@id":"__imp_load_GetKeyboardLayoutList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107524,"/size":18,"@id":"__imp_load_GetMenuInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117808,"/size":18,"@id":"__imp_load_GetPointerTouchInfoHistory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117844,"/size":18,"@id":"__imp_load_IsMouseInPointerEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4104,"/size":168,"@id":"_tlgWriteTransfer_EventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172416,"/size":48,"@id":"#ordinal2510"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528672,"/size":488,"@id":"?AddLink@@YAHPEAUtagCONV_INFO@@GGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550368,"/size":224,"@id":"?RemoveUserWindowProp@UserWindowPropMangerClassW@@SAPEAXPEAUtagWND@@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160464,"/size":32,"@id":"?SP_Reverse@@YAXPEAD0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71396,"/size":84,"@id":"?_GetClassLong@@YAKPEAUtagWND@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473100,"/size":248,"@id":"?xxxLBoxDrawItem@@YAXPEAUtagLBIV@@HIIPEAUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4608,"/size":160,"@id":"CheckRadioButton"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162192,"/size":68,"@id":"GetClassLongPtrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558480,"/size":32,"@id":"SetProcessDefaultLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571712,"/size":96,"@id":"SetWindowTextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156592,"/size":96,"@id":"__fnOUTLPCOMBOBOXINFO"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324252,"/size":164,"@id":"_tlgWriteTransfer_EventWriteTransfer"}

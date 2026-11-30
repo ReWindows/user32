@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":113019,"/size":21,"@id":"__imp_load_SetWindowRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213872,"/size":16,"@id":"#ordinal2657"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385140,"/size":76,"@id":"?ECIsAncestorActive@@YAHPEAUtagWND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83652,"/size":72,"@id":"?GetResourceBpp@@YAIPEAUtagRESDIR@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75096,"/size":68,"@id":"?_BeginIfHookedDManipHook@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563792,"/size":96,"@id":"__fnHkINLPMSLLHOOKSTRUCT"}
