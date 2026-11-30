@@ -1,7 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":74576,"/size":80,"@id":"IsRectEmpty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75168,"/size":112,"@id":"UnionRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108688,"/size":18,"@id":"__DllMainCRTStartup$filt$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10033,"/size":18,"@id":"__imp_load_LoadIconW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30485,"/size":18,"@id":"__imp_load_OpenInputDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35287,"/size":139,"@id":"__imp_load_RIMSetExtendedDeviceProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32709,"/size":18,"@id":"__imp_load_SetProcessDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19332,"/size":268,"@id":"?CheckImageSize@@YAHPEFAUtagBITMAPINFOHEADER@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":633728,"/size":192,"@id":"?CreatePalmRejectionDelayZoneInternal@@YAJPEAUIVisualInternal@Internal@Composition@UI@Windows@@PEBUtagRECT@@01HPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314232,"/size":454,"@id":"?SendMessageTimeoutWorker@@YA_JPEAUHWND__@@I_K_JIIPEA_KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209488,"/size":312,"@id":"?StaticCallback@@YAHPEAUHDC__@@_J_KHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551828,"/size":460,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353152,"/size":505,"@id":"?fnEMSETSEL@@YA_JPEAUHWND__@@I_K_J1KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":653927,"/size":21,"@id":"GetLastActivePopup$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":639664,"/size":96,"@id":"GetProgmanWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272640,"/size":48,"@id":"IsRectEmpty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277424,"/size":208,"@id":"UnionRect"}

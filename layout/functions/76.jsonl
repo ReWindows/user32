@@ -1,4 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":42704,"/size":112,"@id":"SetDlgItemInt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17109,"/size":18,"@id":"__imp_load_ChangeClipboardChain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17127,"/size":18,"@id":"__imp_load_GetScrollRange"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11895,"/size":18,"@id":"__imp_load_MapVirtualKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466016,"/size":64,"@id":"?GetCharABCWidthsAorW@@YAXPEAUtagED@@PEAUHDC__@@IIPEAU_ABC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440692,"/size":1392,"@id":"?MLInsertText@@YAKPEAUtagED@@PEADKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472384,"/size":16,"@id":"NtUserSetGestureConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473488,"/size":16,"@id":"NtUserWindowFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502160,"/size":208,"@id":"SetDlgItemInt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322432,"/size":92,"@id":"__fnGETTEXTLENGTHS"}

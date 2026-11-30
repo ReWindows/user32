@@ -1,6 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":51664,"/size":112,"@id":"AppendMenuA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35680,"/size":64,"@id":"DestroyCaret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99808,"/size":80,"@id":"InitializeTouchInjection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20429,"/size":18,"@id":"__imp_load_GetKeyboardInputThreadId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13379,"/size":18,"@id":"__imp_load_GetMenuItemRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14612,"/size":18,"@id":"__imp_load_PostThreadMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532420,"/size":36,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_CRITICAL_SECTION@@P6AXPEAU1@@Z$1?LeaveCriticalSection@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482768,"/size":16,"@id":"?Call@CMouseHook@@UEAA_JH_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459636,"/size":168,"@id":"?ECMergeUndoInsertInfo@@YAXPEAUtagUNDO@@KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375440,"/size":160,"@id":"AppendMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390224,"/size":32,"@id":"DestroyCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349360,"/size":96,"@id":"GetPointerPenInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65776,"/size":432,"@id":"HMValidateHandleWithDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470352,"/size":16,"@id":"InitializeTouchInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611624,"/size":228,"@id":"WPP_SF_qsllll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332336,"/size":96,"@id":"__fnINOUTLPSCROLLINFO"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474625,"/size":18,"@id":"__imp_load_EdpCanCallerAccessWin32Clipboard"}
