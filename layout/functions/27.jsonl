@@ -1,2 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":326192,"/size":28,"@id":"?DesktopWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24672,"/size":160,"@id":"CreateWindowInBandEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113876,"/size":140,"@id":"__imp_load_GetSysColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119158,"/size":18,"@id":"__imp_load_RIMGetDevicePreparsedDataLockfree"}

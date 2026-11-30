@@ -1,9 +1,2 @@
-{"@id":"#ordinal2522","symbol_ids":["#ordinal2522","NtUserSetBrokeredForeground"]}
-{"@id":"?LazyInitClientDrawing@@YAHXZ","symbol_ids":["?LazyInitClientDrawing@@YAHXZ","LazyInitClientDrawing"]}
-{"@id":"?fnINWPARAMDBCSCHAR@@YA_JPEAUHWND__@@I_K_J1KH@Z","symbol_ids":["?fnINWPARAMDBCSCHAR@@YA_JPEAUHWND__@@I_K_J1KH@Z","fnINWPARAMDBCSCHAR"]}
-{"@id":"ChangeDisplaySettingsW","symbol_ids":["ChangeDisplaySettingsW"]}
-{"@id":"GetPointerFramePenInfoHistory","symbol_ids":["GetPointerFramePenInfoHistory"]}
-{"@id":"GetRawInputBuffer","symbol_ids":["GetRawInputBuffer"]}
-{"@id":"GetWindowModuleFileNameW","symbol_ids":["GetWindowModuleFileNameW"]}
-{"@id":"GetWindowWord","symbol_ids":["GetWindowWord"]}
-{"@id":"SetWindowRgn","symbol_ids":["SetWindowRgn"]}
+{"@id":"SetWindowRgn","symbol_ids":["SetWindowRgn","SetWindowRgn_Forwarder"]}
+{"@id":"__imp_load_RemoveInjectionDevice","symbol_ids":["__imp_load_RemoveInjectionDevice"]}

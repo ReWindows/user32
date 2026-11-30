@@ -1,10 +1,5 @@
-{"@id":"#ordinal2507","symbol_ids":["#ordinal2507","NtUserSetAutoRotation"]}
-{"@id":"#ordinal2639","symbol_ids":["#ordinal2639","NtSetCursorInputSpace"]}
-{"@id":"?LBCalcAllocNeeded@@YAHPEAUtagLBIV@@HPEAI@Z","symbol_ids":["?LBCalcAllocNeeded@@YAHPEAUtagLBIV@@HPEAI@Z"]}
-{"@id":"ClientToScreen$filt$0","symbol_ids":["ClientToScreen$filt$0"]}
-{"@id":"DlgDirListComboBoxA","symbol_ids":["DlgDirListComboBoxA"]}
-{"@id":"EventUnregister","symbol_ids":["EventUnregister"]}
-{"@id":"GetAppCompatFlags","symbol_ids":["GetAppCompatFlags"]}
-{"@id":"GetPointerFrameTouchInfo","symbol_ids":["GetPointerFrameTouchInfo"]}
-{"@id":"NtUserRegisterRawInputDevices","symbol_ids":["NtUserRegisterRawInputDevices","RegisterRawInputDevices"]}
-{"@id":"TestWindowProcess","symbol_ids":["TestWindowProcess"]}
+{"@id":"GetPointerFrameTouchInfo","symbol_ids":["GetPointerFrameTouchInfo","GetPointerFrameTouchInfo_Forwarder"]}
+{"@id":"__imp_load_CloseDesktop","symbol_ids":["__imp_load_CloseDesktop"]}
+{"@id":"__imp_load_MsgWaitForMultipleObjectsEx","symbol_ids":["__imp_load_MsgWaitForMultipleObjectsEx"]}
+{"@id":"__imp_load_RIMOnPnpNotification","symbol_ids":["__imp_load_RIMOnPnpNotification"]}
+{"@id":"__imp_load_RegisterClipboardFormatA","symbol_ids":["__imp_load_RegisterClipboardFormatA"]}

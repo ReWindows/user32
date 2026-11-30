@@ -1,6 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":379368,"/size":60,"@id":"?GetCharABCWidthsAorW@@YAXPEAUtagED@@PEAUHDC__@@IIPEAU_ABC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407840,"/size":1332,"@id":"?MLInsertText@@YAKPEAUtagED@@PEADKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215872,"/size":16,"@id":"NtUserSetGestureConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216864,"/size":16,"@id":"NtUserWindowFromPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5472,"/size":184,"@id":"SetDlgItemInt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163632,"/size":96,"@id":"__fnGETTEXTLENGTHS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106319,"/size":18,"@id":"__imp_load_MapVirtualKeyA"}
