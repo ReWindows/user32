@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":186736,"/size":16,"@id":"#ordinal2529"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187840,"/size":16,"@id":"#ordinal2559"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465756,"/size":160,"@id":"?CItemInWindowVarOwnerDraw@@YAHPEAUtagLBIV@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22484,"/size":702,"@id":"?CommonCreateWindowStation@@YAPEAUHWINSTA__@@PEAU_UNICODE_STRING@@KKPEAU_SECURITY_ATTRIBUTES@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184212,"/size":268,"@id":"?GetRemoteInputLanguage@@YAHPEAG0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187008,"/size":16,"@id":"#ordinal2529"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188112,"/size":16,"@id":"#ordinal2559"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465820,"/size":160,"@id":"?CItemInWindowVarOwnerDraw@@YAHPEAUtagLBIV@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22484,"/size":980,"@id":"?CommonCreateWindowStation@@YAPEAUHWINSTA__@@PEAU_UNICODE_STRING@@KKPEAU_SECURITY_ATTRIBUTES@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184484,"/size":268,"@id":"?GetRemoteInputLanguage@@YAHPEAG0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7664,"/size":104,"@id":"GetMenuState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178192,"/size":80,"@id":"GetTaskmanWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168432,"/size":48,"@id":"UnhookWindowsHookEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178464,"/size":80,"@id":"GetTaskmanWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168704,"/size":48,"@id":"UnhookWindowsHookEx"}
