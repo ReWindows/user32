@@ -1,9 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":632648,"/size":168,"@id":"?FillTriangle@@YAHPEAUHDC__@@PEAUtagRECT@@PEAUHBRUSH__@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":533120,"/size":32,"@id":"DdeCreateStringHandleA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":637863,"/size":28,"@id":"EnableScrollBar$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478496,"/size":16,"@id":"NtUserSetForegroundRedirectionForActivationObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479440,"/size":16,"@id":"NtUserUnregisterHotKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378064,"/size":48,"@id":"SetProcessDPIAware"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383184,"/size":96,"@id":"SetProcessDpiAwarenessInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363808,"/size":64,"@id":"UserClientDllInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":596932,"/size":284,"@id":"WPP_SF_qdDdddddddddddd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226132,"/size":52,"@id":"?UserRtlFreeMem@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210464,"/size":256,"@id":"SetProcessDPIAware"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210976,"/size":256,"@id":"SetProcessDpiAwarenessInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34736,"/size":18,"@id":"__imp_load_SetFeatureReportResponse"}

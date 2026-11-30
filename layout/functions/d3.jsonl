@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":168168,"/size":44,"@id":"?FixupCallbackPointers@@YAXPEAU_CAPTUREBUF@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":300680,"/size":376,"@id":"?GetCursorHeight@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579220,"/size":28,"@id":"Feature_NonBlockingWnfBroadcastSystemMessage__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181216,"/size":76,"@id":"OpenWindowStationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":634887,"/size":87,"@id":"_MonitorFromRect$filt$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":633884,"/size":100,"@id":"__GSHandlerCheckCommon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203632,"/size":272,"@id":"OpenWindowStationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230376,"/size":136,"@id":"__GSHandlerCheckCommon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27296,"/size":139,"@id":"__imp_load_GetPropW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29053,"/size":18,"@id":"__imp_load_GetWindowLongPtrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18492,"/size":18,"@id":"__imp_load_RegisterSuspendResumeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20974,"/size":18,"@id":"__imp_load_SetWindowCompositionAttribute"}
