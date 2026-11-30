@@ -8,3 +8,4 @@
 {"@id":"GetMagnificationDesktopColorEffect","symbol_ids":["GetMagnificationDesktopColorEffect"]}
 {"@id":"GetUserObjectSecurity","symbol_ids":["GetUserObjectSecurity"]}
 {"@id":"NtUserPaintMonitor","symbol_ids":["NtUserPaintMonitor","PaintMonitor"]}
+{"@id":"`ConvertDIBBitmap'::`1'::filt$2","symbol_ids":["`ConvertDIBBitmap'::`1'::filt$2"]}

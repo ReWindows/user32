@@ -1,2 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":343748,"/size":224,"@id":"?xxxCBKillFocusHelper@@YAXPEAUtagCBox@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79080,"/size":68,"@id":"SetValidatedThreadDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349780,"/size":224,"@id":"?xxxCBKillFocusHelper@@YAXPEAUtagCBox@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78968,"/size":68,"@id":"SetValidatedThreadDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227184,"/size":136,"@id":"wil_details_NtQueryWnfStateData"}

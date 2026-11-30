@@ -1,7 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":370656,"/size":332,"@id":"?FindMnemChar@@YAHPEAGGHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376688,"/size":332,"@id":"?FindMnemChar@@YAHPEAGGHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8652,"/size":34,"@id":"?GetHookChainHeadOfType@CLocalHookManager@@CAPEAPEAVILocalHook@@PEAUtagLOCALHOOKCOLLECTION@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437140,"/size":472,"@id":"?InternalCreateDataHandle@@YAPEAUHDDEDATA__@@PEAUtagCL_INSTANCE_INFO@@PEAEKKKGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":564264,"/size":208,"@id":"?wil_details_FeatureReporting_ReportUsageToServiceDirect@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216096,"/size":16,"@id":"EnumDisplayMonitors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":232077,"/size":21,"@id":"GetMenuItemID$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":549866,"/size":21,"@id":"`InnerGrayStringAorW'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443172,"/size":472,"@id":"?InternalCreateDataHandle@@YAPEAUHDDEDATA__@@PEAUtagCL_INSTANCE_INFO@@PEAEKKKGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217520,"/size":16,"@id":"EnumDisplayMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238754,"/size":21,"@id":"GetMenuItemID$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553338,"/size":21,"@id":"`InnerGrayStringAorW'::`1'::filt$0"}

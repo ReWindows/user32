@@ -8,3 +8,4 @@
 {"@id":"PostQuitMessage","symbol_ids":["PostQuitMessage"]}
 {"@id":"RegisterLogonProcess","symbol_ids":["RegisterLogonProcess"]}
 {"@id":"TouchTargetingRankForRect","symbol_ids":["TouchTargetingRankForRect"]}
+{"@id":"wil_details_RtlSubscribeWnfStateChangeNotification","symbol_ids":["wil_details_RtlSubscribeWnfStateChangeNotification"]}

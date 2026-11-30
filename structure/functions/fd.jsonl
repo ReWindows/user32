@@ -4,3 +4,4 @@
 {"@id":"LoadCursorA","symbol_ids":["LoadCursorA"]}
 {"@id":"MakeThreadTSFEventAware","symbol_ids":["MakeThreadTSFEventAware"]}
 {"@id":"PeekMessageA","symbol_ids":["PeekMessageA"]}
+{"@id":"wil_details_StagingConfigFeature_HasUniqueState","symbol_ids":["wil_details_StagingConfigFeature_HasUniqueState"]}

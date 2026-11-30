@@ -1,3 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":360416,"/size":640,"@id":"?DDEMLClientWndProc@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":232023,"/size":21,"@id":"GetSubMenu$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543216,"/size":32,"@id":"IsCharLowerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366448,"/size":640,"@id":"?DDEMLClientWndProc@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224364,"/size":12,"@id":"Feature_Servicing_TopDownDIB__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238700,"/size":21,"@id":"GetSubMenu$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546688,"/size":32,"@id":"IsCharLowerW"}

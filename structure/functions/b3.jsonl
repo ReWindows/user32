@@ -1,7 +1,6 @@
 {"@id":"?FindMnemChar@@YAHPEAGGHH@Z","symbol_ids":["?FindMnemChar@@YAHPEAGGHH@Z"]}
 {"@id":"?GetHookChainHeadOfType@CLocalHookManager@@CAPEAPEAVILocalHook@@PEAUtagLOCALHOOKCOLLECTION@@I@Z","symbol_ids":["?GetHookChainHeadOfType@CLocalHookManager@@CAPEAPEAVILocalHook@@PEAUtagLOCALHOOKCOLLECTION@@I@Z","CLocalHookManager::GetHookChainHeadOfType"]}
 {"@id":"?InternalCreateDataHandle@@YAPEAUHDDEDATA__@@PEAUtagCL_INSTANCE_INFO@@PEAEKKKGG@Z","symbol_ids":["?InternalCreateDataHandle@@YAPEAUHDDEDATA__@@PEAUtagCL_INSTANCE_INFO@@PEAEKKKGG@Z"]}
-{"@id":"?wil_details_FeatureReporting_ReportUsageToServiceDirect@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_K@Z","symbol_ids":["?wil_details_FeatureReporting_ReportUsageToServiceDirect@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_K@Z"]}
 {"@id":"EnumDisplayMonitors","symbol_ids":["EnumDisplayMonitors","NtUserEnumDisplayMonitors"]}
 {"@id":"GetMenuItemID$filt$0","symbol_ids":["GetMenuItemID$filt$0"]}
 {"@id":"`InnerGrayStringAorW'::`1'::filt$0","symbol_ids":["`InnerGrayStringAorW'::`1'::filt$0"]}

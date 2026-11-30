@@ -1,2 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":109892,"/size":256,"@id":"?CliSetSingleHotKey@@YAHPEAU_KEY_BASIC_INFORMATION@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183824,"/size":32,"@id":"SetThreadDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110948,"/size":256,"@id":"?CliSetSingleHotKey@@YAHPEAU_KEY_BASIC_INFORMATION@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185248,"/size":32,"@id":"SetThreadDesktop"}

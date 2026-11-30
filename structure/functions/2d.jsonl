@@ -4,7 +4,6 @@
 {"@id":"?InitPropListForWnd@UserWindowPropMangerClassW@@CA_NPEAUtagCLIENTWNDINFO@@@Z","symbol_ids":["?InitPropListForWnd@UserWindowPropMangerClassW@@CA_NPEAUtagCLIENTWNDINFO@@@Z","UserWindowPropMangerClassW::InitPropListForWnd"]}
 {"@id":"?PackAndPostMessage@@YAKPEAUHWND__@@II0_J_K2@Z","symbol_ids":["?PackAndPostMessage@@YAKPEAUHWND__@@II0_J_K2@Z"]}
 {"@id":"?SLScrollText@@YAHPEAUtagED@@PEAUHDC__@@@Z","symbol_ids":["?SLScrollText@@YAHPEAUtagED@@PEAUHDC__@@@Z"]}
-{"@id":"?wil_details_StagingConfig_Load@@YAJPEAUwil_details_StagingConfig@@W4wil_FeatureStore@@_KPEAXH@Z","symbol_ids":["?wil_details_StagingConfig_Load@@YAJPEAUwil_details_StagingConfig@@W4wil_FeatureStore@@_KPEAXH@Z"]}
 {"@id":"DdeDisconnect","symbol_ids":["DdeDisconnect"]}
 {"@id":"DestroyWindow","symbol_ids":["DestroyWindow","NtUserDestroyWindow"]}
 {"@id":"__ClientLpkDrawTextEx","symbol_ids":["__ClientLpkDrawTextEx"]}

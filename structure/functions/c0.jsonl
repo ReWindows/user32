@@ -1,5 +1,5 @@
 {"@id":"#ordinal2557","symbol_ids":["#ordinal2557","TransformPoint"]}
-{"@id":"?ConvertPNGToDIBIcon@@YAPEAXPEAEK@Z","symbol_ids":["?ConvertPNGToDIBIcon@@YAPEAXPEAEK@Z","ConvertPNGToDIBIcon"]}
+{"@id":"?ConvertPNGToDIBIcon@@YAPEAXPEAEK@Z","symbol_ids":["?ConvertPNGToDIBIcon@@YAPEAXPEAEK@Z"]}
 {"@id":"?CopyBitmap@@YAPEAUHBITMAP__@@PEAU1@@Z","symbol_ids":["?CopyBitmap@@YAPEAUHBITMAP__@@PEAU1@@Z"]}
 {"@id":"?CreateHook@CHookFactory@@SAPEAVILocalHook@@I@Z","symbol_ids":["?CreateHook@CHookFactory@@SAPEAVILocalHook@@I@Z","CHookFactory::CreateHook"]}
 {"@id":"?Scale48@@YAXPEAKPEAEJHHHH1JHHJ@Z","symbol_ids":["?Scale48@@YAXPEAKPEAEJHHHH1JHHJ@Z"]}

@@ -1,3 +1,4 @@
+{"@id":"?BitmapWidth_OLD@@YAHJJPEAJ@Z","symbol_ids":["?BitmapWidth_OLD@@YAHJJPEAJ@Z"]}
 {"@id":"?CallHookWithSEH@@YA_KPEAU_GENERICHOOKHEADER@@PEAXPEAK_K@Z","symbol_ids":["?CallHookWithSEH@@YA_KPEAU_GENERICHOOKHEADER@@PEAXPEAK_K@Z"]}
 {"@id":"?GetWindowStationName@@YAXPEAG_KPEAU_UNICODE_STRING@@@Z","symbol_ids":["?GetWindowStationName@@YAXPEAG_KPEAU_UNICODE_STRING@@@Z"]}
 {"@id":"?InitUserApiHook@@YAHPEAUHINSTANCE__@@P6AHKPEAX@Z@Z","symbol_ids":["?InitUserApiHook@@YAHPEAUHINSTANCE__@@P6AHKPEAX@Z@Z","InitUserApiHook"]}
@@ -9,3 +10,4 @@
 {"@id":"GetUnpredictedMessagePos","symbol_ids":["GetUnpredictedMessagePos"]}
 {"@id":"NtUserSetWindowCompositionTransition","symbol_ids":["NtUserSetWindowCompositionTransition","SetWindowCompositionTransition"]}
 {"@id":"NtUserUpdateWindowInputSinkHints","symbol_ids":["NtUserUpdateWindowInputSinkHints","UpdateWindowInputSinkHints"]}
+{"@id":"wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath","symbol_ids":["wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath"]}

@@ -4,3 +4,4 @@
 {"@id":"GetKeyNameTextW","symbol_ids":["GetKeyNameTextW"]}
 {"@id":"GetProcessDefaultLayout","symbol_ids":["GetProcessDefaultLayout"]}
 {"@id":"ToAsciiEx","symbol_ids":["ToAsciiEx"]}
+{"@id":"wil_details_GetCurrentFeatureEnabledState","symbol_ids":["wil_details_GetCurrentFeatureEnabledState"]}

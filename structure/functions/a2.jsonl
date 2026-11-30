@@ -6,3 +6,5 @@
 {"@id":"OpenWindowStationA","symbol_ids":["OpenWindowStationA"]}
 {"@id":"ReasonCodeNeedsComment","symbol_ids":["ReasonCodeNeedsComment"]}
 {"@id":"__fnINLPHELPINFOSTRUCT","symbol_ids":["__fnINLPHELPINFOSTRUCT","__fnINLPHLPSTRUCT","__fnINPGESTURENOTIFYSTRUCT","__fnPOPTINLPUINT","__fnTOUCHHITTESTING"]}
+{"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect","symbol_ids":["wil_details_FeatureReporting_ReportUsageToServiceDirect"]}
+{"@id":"wil_details_MapReportingKind","symbol_ids":["wil_details_MapReportingKind"]}
