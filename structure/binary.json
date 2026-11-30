@@ -1,12 +1,15 @@
 {
   "dependencies": [
-    "ntdll.dll"
+    "GDI32.dll",
+    "KERNELBASE.dll",
+    "ntdll.dll",
+    "win32u.dll"
   ],
   "file": "user32.dll",
   "machine": "0x8664",
   "pdb_age": 1,
-  "pdb_guid": "13B46E7CE754EE52304314334DE56134",
+  "pdb_guid": "2097C08B57B0C29AC9B2AA54850CC5EF",
   "pdb_name": "user32.pdb",
-  "sha256": "fea477d99c456bda1bf85a0799ec98e64d58f604cc88931d48fec0720bcecfc5",
-  "timestamp": "162988306"
+  "sha256": "5a88813d37cd9e4eb544704602efd92a0d627d4f94e04c76f1f2f20f7fcf5616",
+  "timestamp": "1797785927"
 }

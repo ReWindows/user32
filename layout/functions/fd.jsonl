@@ -1,3 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":115024,"/size":256,"@id":"LoadCursorA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147797,"/size":18,"@id":"__imp_load_EqualRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144518,"/size":18,"@id":"__imp_load_WinHelpA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375772,"/size":792,"@id":"?ECSetIMEMenu@@YAHPEAUHMENU__@@PEAUHWND__@@UEditMenuItemState@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14480,"/size":67,"@id":"?LBSetCItemFullMax@@YAXPEAUtagLBIV@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527152,"/size":48,"@id":"GetAltTabInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39872,"/size":60,"@id":"LoadCursorA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175296,"/size":112,"@id":"MakeThreadTSFEventAware"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104224,"/size":384,"@id":"PeekMessageA"}

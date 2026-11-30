@@ -1,3 +1,14 @@
+{"@id":"#ordinal2511","symbol_ids":["#ordinal2511","NtUserSetFallbackForeground"]}
+{"@id":"?InternalFreeDataHandle@@YAHPEAUHDDEDATA__@@H@Z","symbol_ids":["?InternalFreeDataHandle@@YAHPEAUHDDEDATA__@@H@Z"]}
+{"@id":"?MB_AddPushButtons@@YAPEAEPEAUDLGITEMTEMPLATE@@PEAU_MSGBOXDATA@@II@Z","symbol_ids":["?MB_AddPushButtons@@YAPEAEPEAUDLGITEMTEMPLATE@@PEAU_MSGBOXDATA@@II@Z"]}
+{"@id":"?MLMoveSelectionRestricted@@YAKPEAUtagED@@KH@Z","symbol_ids":["?MLMoveSelectionRestricted@@YAKPEAUtagED@@KH@Z","?SLMoveSelectionRestricted@@YAKPEAUtagED@@KH@Z"]}
+{"@id":"?RegisterDefaultClass@@YAHPEBGH@Z","symbol_ids":["?RegisterDefaultClass@@YAHPEBGH@Z","RegisterDefaultClass"]}
+{"@id":"?ServiceMessageBox@@YAHPEBG0IK@Z","symbol_ids":["?ServiceMessageBox@@YAHPEBG0IK@Z"]}
+{"@id":"GetMouseMovePointsEx","symbol_ids":["GetMouseMovePointsEx","NtUserGetMouseMovePointsEx"]}
+{"@id":"IsCharAlphaW","symbol_ids":["IsCharAlphaW","IsCharAlphaWStub"]}
+{"@id":"NtUserOpenThreadDesktop","symbol_ids":["NtUserOpenThreadDesktop","OpenThreadDesktop"]}
 {"@id":"SetLastErrorEx","symbol_ids":["SetLastErrorEx"]}
-{"@id":"SetWindowCompositionAttribute","symbol_ids":["SetWindowCompositionAttribute","SetWindowCompositionAttribute_Forwarder"]}
-{"@id":"__imp_load_SystemParametersInfoW","symbol_ids":["__imp_load_SystemParametersInfoW"]}
+{"@id":"SetWindowCompositionAttribute","symbol_ids":["SetWindowCompositionAttribute","SetWindowCompositionAttributeStub"]}
+{"@id":"UserRegisterWowHandlers","symbol_ids":["UserRegisterWowHandlers"]}
+{"@id":"_UserClientDllInitialize","symbol_ids":["_UserClientDllInitialize"]}
+{"@id":"__imp_load_WinStationQueryInformationW","symbol_ids":["__imp_load_WinStationQueryInformationW"]}

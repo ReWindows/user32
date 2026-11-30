@@ -1,5 +1,6 @@
-{"@id":"GetKeyNameTextW","symbol_ids":["GetKeyNameTextW","GetKeyNameTextW_Forwarder"]}
-{"@id":"IsInitializeInputDeviceInjectionPresent","symbol_ids":["IsInitializeInputDeviceInjectionPresent","IsInitializePointerDeviceInjectionPresent","IsInjectDeviceInputPresent","IsInjectKeyboardInputPresent","IsInjectMouseInputPresent","IsInjectPointerInputPresent","IsRIMAddInputObserverPresent","IsRIMAreSiblingDevicesPresent","IsRIMDeviceIoControlPresent","IsRIMEnableMonitorMappingForDevicePresent","IsRIMFreeInputBufferPresent","IsRIMGetDevicePreparsedDataLockfreePresent","IsRIMGetDevicePreparsedDataPresent","IsRIMGetDevicePropertiesLockfreePresent","IsRIMGetDevicePropertiesPresent","IsRIMGetPhysicalDeviceRectPresent","IsRIMGetSourceProcessIdPresent","IsRIMObserveNextInputPresent","IsRIMOnPnpNotificationPresent","IsRIMOnTimerNotificationPresent","IsRIMReadInputPresent","IsRIMRegisterForInputPresent","IsRIMRemoveInputObserverPresent","IsRIMSetTestModeStatusPresent","IsRIMUnregisterForInputPresent","IsRIMUpdateInputObserverRegistrationPresent","IsRemoveInjectionDevicePresent","IsSetFeatureReportResponsePresent"]}
-{"@id":"ToAsciiEx","symbol_ids":["ToAsciiEx","ToAsciiEx_Forwarder"]}
-{"@id":"__imp_load_MessageBeep","symbol_ids":["__imp_load_MessageBeep"]}
-{"@id":"__imp_load_RIMRegisterForInput","symbol_ids":["__imp_load_RIMRegisterForInput"]}
+{"@id":"#ordinal2622","symbol_ids":["#ordinal2622","NtUserSetTargetForResourceBrokering"]}
+{"@id":"?_TTUpdateRankWithSegment@@YAXJJJJPEAUtagPOINT@@PEAGUtagRECT@@PEBUtagTOUCHTARGETINGCONTACT@@@Z","symbol_ids":["?_TTUpdateRankWithSegment@@YAXJJJJPEAUtagPOINT@@PEAGUtagRECT@@PEBUtagTOUCHTARGETINGCONTACT@@@Z"]}
+{"@id":"?xxxSetFrameTitle@@YAXPEAUtagWND@@0PEAG@Z","symbol_ids":["?xxxSetFrameTitle@@YAXPEAUtagWND@@0PEAG@Z","xxxSetFrameTitle"]}
+{"@id":"GetKeyNameTextW","symbol_ids":["GetKeyNameTextW"]}
+{"@id":"GetProcessDefaultLayout","symbol_ids":["GetProcessDefaultLayout"]}
+{"@id":"ToAsciiEx","symbol_ids":["ToAsciiEx"]}
