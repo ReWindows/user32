@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":524960,"/size":140,"@id":"?FillTriangle@@YAHPEAUHDC__@@PEAUtagRECT@@PEAUHBRUSH__@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405680,"/size":32,"@id":"DdeCreateStringHandleA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212432,"/size":28,"@id":"EnableScrollBar$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205424,"/size":16,"@id":"NtUserUnregisterHotKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88768,"/size":48,"@id":"SetProcessDPIAware"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78112,"/size":80,"@id":"SetProcessDpiAwarenessInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71264,"/size":64,"@id":"UserClientDllInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524608,"/size":140,"@id":"?FillTriangle@@YAHPEAUHDC__@@PEAUtagRECT@@PEAUHBRUSH__@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405328,"/size":32,"@id":"DdeCreateStringHandleA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212672,"/size":28,"@id":"EnableScrollBar$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203856,"/size":16,"@id":"NtUserUnregisterHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169984,"/size":48,"@id":"SetProcessDPIAware"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75632,"/size":80,"@id":"SetProcessDpiAwarenessInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68784,"/size":64,"@id":"UserClientDllInitialize"}

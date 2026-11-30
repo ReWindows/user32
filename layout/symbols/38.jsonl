@@ -1,7 +1,7 @@
-{"/rva":336024,"/size":148,"/vaddr":6442786968,"@id":"?DLURectFromRect@@YA?AUtagRECT@@U1@UtagSIZE@@@Z"}
-{"/rva":447560,"/size":324,"/vaddr":6442898504,"@id":"?MonitorLink@@YAXPEAUtagCL_INSTANCE_INFO@@HHGGGGHPEAUHCONV__@@1@Z"}
+{"/rva":335576,"/size":148,"/vaddr":6442786520,"@id":"?DLURectFromRect@@YA?AUtagRECT@@U1@UtagSIZE@@@Z"}
+{"/rva":447208,"/size":324,"/vaddr":6442898152,"@id":"?MonitorLink@@YAXPEAUtagCL_INSTANCE_INFO@@HHGGGGHPEAUHCONV__@@1@Z"}
 {"/rva":668176,"/size":0,"/vaddr":6443119120,"@id":"?g_pfnImeWndProcW@@3P6A_JPEAUHWND__@@I_K_J@ZEA"}
 {"/rva":668164,"/size":0,"/vaddr":6443119108,"@id":"?gfSentMixedModeTelemetry@@3HA"}
-{"/rva":445296,"/size":144,"/vaddr":6442896240,"@id":"SetMenuItemBitmaps"}
-{"/rva":540096,"/size":0,"/vaddr":6442991040,"@id":"__imp_GetTextCharset"}
-{"/rva":541320,"/size":0,"/vaddr":6442992264,"@id":"__imp_RegQueryValueExW"}
+{"/rva":444944,"/size":144,"/vaddr":6442895888,"@id":"SetMenuItemBitmaps"}
+{"/rva":540088,"/size":0,"/vaddr":6442991032,"@id":"__imp_GetTextCharset"}
+{"/rva":541304,"/size":0,"/vaddr":6442992248,"@id":"__imp_RegQueryValueExW"}
