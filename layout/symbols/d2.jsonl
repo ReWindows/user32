@@ -1,4 +1,4 @@
-{"/rva":494880,"/size":224,"/vaddr":6442945824,"@id":"MessageBoxTimeoutW"}
+{"/rva":495072,"/size":224,"/vaddr":6442946016,"@id":"MessageBoxTimeoutW"}
 {"/rva":202320,"/size":0,"/vaddr":6442653264,"@id":"NtGdiDdDDIAdjustFullscreenGamma"}
 {"/rva":203408,"/size":0,"/vaddr":6442654352,"@id":"NtGdiDdDDINetDispStartMiracastDisplayDeviceEx"}
 {"/rva":203872,"/size":0,"/vaddr":6442654816,"@id":"NtGdiDdDDIQueryClockCalibration"}
@@ -20,4 +20,4 @@
 {"/rva":209904,"/size":16,"/vaddr":6442660848,"@id":"ZwUserGetAutoRotationState"}
 {"/rva":647352,"/size":0,"/vaddr":6443098296,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-1"}
 {"/rva":150384,"/size":144,"/vaddr":6442601328,"@id":"__fnOUTLPRECT"}
-{"/rva":562728,"/size":0,"/vaddr":6443013672,"@id":"__imp_IsValidLocale"}
+{"/rva":562736,"/size":0,"/vaddr":6443013680,"@id":"__imp_IsValidLocale"}

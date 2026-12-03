@@ -8,13 +8,13 @@
 {"/rva":213456,"/size":0,"/vaddr":6442664400,"@id":"NtUserUpdateLayeredWindow"}
 {"/rva":76416,"/size":96,"/vaddr":6442527360,"@id":"RealDefWindowProcA"}
 {"/rva":153248,"/size":64,"/vaddr":6442604192,"@id":"RegisterDeviceNotificationW"}
-{"/rva":316496,"/size":32,"/vaddr":6442767440,"@id":"RegisterKeyboardCorrectionCallout"}
+{"/rva":316560,"/size":32,"/vaddr":6442767504,"@id":"RegisterKeyboardCorrectionCallout"}
 {"/rva":213488,"/size":0,"/vaddr":6442664432,"@id":"UpdateWindowInputSinkHints"}
 {"/rva":202368,"/size":16,"/vaddr":6442653312,"@id":"ZwGdiDdDDICheckExclusiveOwnership"}
 {"/rva":204912,"/size":16,"/vaddr":6442655856,"@id":"ZwGdiDdGetMoCompFormats"}
 {"/rva":206192,"/size":16,"/vaddr":6442657136,"@id":"ZwGdiEnumObjects"}
 {"/rva":208576,"/size":16,"/vaddr":6442659520,"@id":"ZwQueryCompositionSurfaceBinding"}
 {"/rva":199152,"/size":16,"/vaddr":6442650096,"@id":"ZwUserTrackMouseEvent"}
-{"/rva":353952,"/size":112,"/vaddr":6442804896,"@id":"__ClientWOWTask16SchedNotify"}
+{"/rva":354144,"/size":112,"/vaddr":6442805088,"@id":"__ClientWOWTask16SchedNotify"}
 {"/rva":563728,"/size":0,"/vaddr":6443014672,"@id":"__imp_RtlGetThreadLangIdByIndex"}
 {"/rva":661696,"/size":0,"/vaddr":6443112640,"@id":"hmodUser"}

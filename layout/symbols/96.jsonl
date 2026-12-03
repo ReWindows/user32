@@ -1,8 +1,8 @@
 {"/rva":570664,"/size":0,"/vaddr":6443021608,"@id":"??_C@_0O@KCHCFLMC@ImmGetContext?$AA@"}
-{"/rva":349820,"/size":40,"/vaddr":6442800764,"@id":"DisconnectConv"}
+{"/rva":350012,"/size":40,"/vaddr":6442800956,"@id":"DisconnectConv"}
 {"/rva":209728,"/size":0,"/vaddr":6442660672,"@id":"DwmValidateWindow"}
-{"/rva":371104,"/size":128,"/vaddr":6442822048,"@id":"GetNextDlgGroupItem"}
-{"/rva":441076,"/size":288,"/vaddr":6442892020,"@id":"InternalDdeQueryString"}
+{"/rva":371296,"/size":128,"/vaddr":6442822240,"@id":"GetNextDlgGroupItem"}
+{"/rva":441268,"/size":288,"/vaddr":6442892212,"@id":"InternalDdeQueryString"}
 {"/rva":199840,"/size":0,"/vaddr":6442650784,"@id":"LockWindowUpdate"}
 {"/rva":201872,"/size":0,"/vaddr":6442652816,"@id":"NtGdiCreateOPMProtectedOutputs"}
 {"/rva":202256,"/size":0,"/vaddr":6442653200,"@id":"NtGdiDdDDIAbandonSwapChain"}
@@ -19,4 +19,4 @@
 {"/rva":564232,"/size":0,"/vaddr":6443015176,"@id":"__imp_RtlInitUnicodeString"}
 {"/rva":84240,"/size":176,"/vaddr":6442535184,"@id":"fnEMGETSEL"}
 {"/rva":140864,"/size":964,"/vaddr":6442591808,"@id":"wvsprintfA"}
-{"/rva":340144,"/size":368,"/vaddr":6442791088,"@id":"xxxPressButton"}
+{"/rva":340336,"/size":368,"/vaddr":6442791280,"@id":"xxxPressButton"}

@@ -9,7 +9,7 @@
 {"/rva":206224,"/size":16,"/vaddr":6442657168,"@id":"ZwGdiExtFloodFill"}
 {"/rva":206928,"/size":16,"/vaddr":6442657872,"@id":"ZwGdiGetOPMInformation"}
 {"/rva":207952,"/size":16,"/vaddr":6442658896,"@id":"ZwGdiSetFontXform"}
-{"/rva":354064,"/size":144,"/vaddr":6442805008,"@id":"__fnCOPYGLOBALDATA"}
+{"/rva":354256,"/size":144,"/vaddr":6442805200,"@id":"__fnCOPYGLOBALDATA"}
 {"/rva":118192,"/size":176,"/vaddr":6442569136,"@id":"__fnHkINLPMSG"}
 {"/rva":8992,"/size":208,"/vaddr":6442459936,"@id":"__fnINCNTOUTSTRING"}
 {"/rva":663184,"/size":0,"/vaddr":6443114128,"@id":"__hmod__api_ms_win_power_setting_l1_1_0_dll"}

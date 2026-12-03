@@ -1,7 +1,7 @@
-{"/rva":534480,"/size":80,"/vaddr":6442985424,"@id":"AppendMenuA"}
+{"/rva":534672,"/size":80,"/vaddr":6442985616,"@id":"AppendMenuA"}
 {"/rva":159520,"/size":16,"/vaddr":6442610464,"@id":"DestroyCaret"}
 {"/rva":102148,"/size":64,"/vaddr":6442553092,"@id":"GetNaturalInputHandler"}
-{"/rva":322528,"/size":80,"/vaddr":6442773472,"@id":"GetPointerPenInfo"}
+{"/rva":322720,"/size":80,"/vaddr":6442773664,"@id":"GetPointerPenInfo"}
 {"/rva":211200,"/size":0,"/vaddr":6442662144,"@id":"InitializeTouchInjection"}
 {"/rva":201248,"/size":0,"/vaddr":6442652192,"@id":"NtDCompositionTelemetryTouchInteractionBegin"}
 {"/rva":202928,"/size":0,"/vaddr":6442653872,"@id":"NtGdiDdDDIFlipOverlay"}
@@ -12,7 +12,7 @@
 {"/rva":205056,"/size":16,"/vaddr":6442656000,"@id":"ZwGdiDdReleaseDC"}
 {"/rva":210080,"/size":16,"/vaddr":6442661024,"@id":"ZwUserGetDesktopID"}
 {"/rva":211408,"/size":16,"/vaddr":6442662352,"@id":"ZwUserIsTouchWindow"}
-{"/rva":646932,"/size":0,"/vaddr":6443097876,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-1"}
+{"/rva":646952,"/size":0,"/vaddr":6443097896,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-1"}
 {"/rva":149184,"/size":128,"/vaddr":6442600128,"@id":"__fnINOUTLPSCROLLINFO"}
 {"/rva":663208,"/size":0,"/vaddr":6443114152,"@id":"__hmod__MSIMG32_dll"}
 {"/rva":561160,"/size":0,"/vaddr":6443012104,"@id":"__imp_GetDeviceCaps"}

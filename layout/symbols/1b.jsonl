@@ -1,8 +1,8 @@
-{"/rva":510208,"/size":0,"/vaddr":6442961152,"@id":"#ordinal1554"}
+{"/rva":510400,"/size":0,"/vaddr":6442961344,"@id":"#ordinal1554"}
 {"/rva":579080,"/size":0,"/vaddr":6443030024,"@id":"??_C@_1BA@CIHEGHHL@?$AAL?$AAi?$AAs?$AAt?$AAB?$AAo?$AAx?$AA?$AA@"}
-{"/rva":399632,"/size":460,"/vaddr":6442850576,"@id":"EditWndProcWorker"}
+{"/rva":399824,"/size":460,"/vaddr":6442850768,"@id":"EditWndProcWorker"}
 {"/rva":98616,"/size":316,"/vaddr":6442549560,"@id":"GetSizeDialogTemplate"}
-{"/rva":350528,"/size":400,"/vaddr":6442801472,"@id":"InitiateEnumerationProc"}
+{"/rva":350720,"/size":400,"/vaddr":6442801664,"@id":"InitiateEnumerationProc"}
 {"/rva":201456,"/size":0,"/vaddr":6442652400,"@id":"NtGdiAngleArc"}
 {"/rva":204896,"/size":0,"/vaddr":6442655840,"@id":"NtGdiDdGetMoCompBuffInfo"}
 {"/rva":205440,"/size":0,"/vaddr":6442656384,"@id":"NtGdiDvpGetVideoPortField"}
@@ -16,5 +16,5 @@
 {"/rva":207824,"/size":16,"/vaddr":6442658768,"@id":"ZwGdiSelectBrush"}
 {"/rva":195824,"/size":16,"/vaddr":6442646768,"@id":"ZwUserGetDC"}
 {"/rva":213536,"/size":16,"/vaddr":6442664480,"@id":"ZwUserValidateHandleSecure"}
-{"/rva":461864,"/size":460,"/vaddr":6442912808,"@id":"xxxNewITopEx"}
+{"/rva":462056,"/size":460,"/vaddr":6442913000,"@id":"xxxNewITopEx"}
 {"/rva":563496,"/size":0,"/vaddr":6443014440,"@id":"api-ms-win-core-windowserrorreporting-l1-1-0_NULL_THUNK_DATA"}

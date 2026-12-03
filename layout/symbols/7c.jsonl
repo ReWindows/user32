@@ -4,7 +4,7 @@
 {"/rva":208736,"/size":0,"/vaddr":6442659680,"@id":"NtSetCompositionSurfaceIndependentFlipInfo"}
 {"/rva":212160,"/size":0,"/vaddr":6442663104,"@id":"NtUserRegisterTouchHitTestingWindow"}
 {"/rva":170576,"/size":108,"/vaddr":6442621520,"@id":"SendNotifyMessageA"}
-{"/rva":322912,"/size":16,"/vaddr":6442773856,"@id":"UnregisterPointerInputTarget"}
+{"/rva":323104,"/size":16,"/vaddr":6442774048,"@id":"UnregisterPointerInputTarget"}
 {"/procedure_size":57,"/rva":214822,"/size":57,"/vaddr":6442665766,"@id":"UserCallDlgProcCheckWow$fin$0"}
 {"/rva":78328,"/size":152,"/vaddr":6442529272,"@id":"ValidateDialogPwnd"}
 {"/rva":95904,"/size":76,"/vaddr":6442546848,"@id":"ValidateInstance"}

@@ -1,8 +1,8 @@
 {"/rva":575072,"/size":0,"/vaddr":6443026016,"@id":"??_C@_13DIBMAFH@?$AA?$CJ?$AA?$AA@"}
-{"/rva":521644,"/size":292,"/vaddr":6442972588,"@id":"AllocUMHandle"}
+{"/rva":521836,"/size":292,"/vaddr":6442972780,"@id":"AllocUMHandle"}
 {"/rva":85228,"/size":364,"/vaddr":6442536172,"@id":"BuildHwndList"}
 {"/rva":174688,"/size":40,"/vaddr":6442625632,"@id":"GetDialogBaseUnits"}
-{"/rva":535632,"/size":80,"/vaddr":6442986576,"@id":"GetDlgItemTextA"}
+{"/rva":535824,"/size":80,"/vaddr":6442986768,"@id":"GetDlgItemTextA"}
 {"/rva":79408,"/size":112,"/vaddr":6442530352,"@id":"GetLastActivePopup"}
 {"/rva":50836,"/size":204,"/vaddr":6442501780,"@id":"InitClsMenuNameW"}
 {"/rva":196416,"/size":0,"/vaddr":6442647360,"@id":"IsClipboardFormatAvailable"}
@@ -10,9 +10,9 @@
 {"/rva":205008,"/size":0,"/vaddr":6442655952,"@id":"NtGdiDdQueryMoCompStatus"}
 {"/rva":209920,"/size":0,"/vaddr":6442660864,"@id":"NtUserGetCIMSSM"}
 {"/rva":197968,"/size":0,"/vaddr":6442648912,"@id":"NtUserSetThreadDesktop"}
-{"/rva":316784,"/size":16,"/vaddr":6442767728,"@id":"SetShellWindow"}
+{"/rva":316848,"/size":16,"/vaddr":6442767792,"@id":"SetShellWindow"}
 {"/rva":84128,"/size":112,"/vaddr":6442535072,"@id":"SetWindowTextW"}
-{"/rva":316960,"/size":20,"/vaddr":6442767904,"@id":"ShowStartGlass"}
+{"/rva":317152,"/size":20,"/vaddr":6442768096,"@id":"ShowStartGlass"}
 {"/rva":143476,"/size":156,"/vaddr":6442594420,"@id":"TraceLoggingRegisterEx"}
 {"/rva":158384,"/size":64,"/vaddr":6442609328,"@id":"UnregisterDeviceNotification"}
 {"/rva":201664,"/size":16,"/vaddr":6442652608,"@id":"ZwGdiChangeGhostFont"}

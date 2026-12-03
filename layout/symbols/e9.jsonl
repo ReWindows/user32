@@ -1,5 +1,5 @@
-{"/rva":511920,"/size":384,"/vaddr":6442962864,"@id":"ClRespAdviseAck"}
-{"/rva":368000,"/size":116,"/vaddr":6442818944,"@id":"GetCharsetEnumProc"}
+{"/rva":512112,"/size":384,"/vaddr":6442963056,"@id":"ClRespAdviseAck"}
+{"/rva":368192,"/size":116,"/vaddr":6442819136,"@id":"GetCharsetEnumProc"}
 {"/rva":58672,"/size":336,"/vaddr":6442509616,"@id":"GetClassLongW"}
 {"/rva":210160,"/size":0,"/vaddr":6442661104,"@id":"GetDpiMetrics"}
 {"/rva":161792,"/size":80,"/vaddr":6442612736,"@id":"MDIClientWndProcW"}
@@ -10,7 +10,7 @@
 {"/rva":208256,"/size":0,"/vaddr":6442659200,"@id":"NtGdiUnloadPrinterDriver"}
 {"/rva":208784,"/size":0,"/vaddr":6442659728,"@id":"NtTokenManagerConfirmOutstandingAnalogToken"}
 {"/rva":213568,"/size":0,"/vaddr":6442664512,"@id":"NtUserWaitForInputIdle"}
-{"/rva":510368,"/size":0,"/vaddr":6442961312,"@id":"RIMAreSiblingDevices"}
+{"/rva":510592,"/size":0,"/vaddr":6442961536,"@id":"RIMAreSiblingDevices"}
 {"/rva":46636,"/size":820,"/vaddr":6442497580,"@id":"VerNtUserCreateWindowEx"}
 {"/rva":198112,"/size":16,"/vaddr":6442649056,"@id":"ZwGdiCreateDIBSection"}
 {"/rva":201824,"/size":16,"/vaddr":6442652768,"@id":"ZwGdiCreateEllipticRgn"}
@@ -19,5 +19,5 @@
 {"/rva":205456,"/size":16,"/vaddr":6442656400,"@id":"ZwGdiDvpGetVideoPortFlipStatus"}
 {"/rva":563400,"/size":0,"/vaddr":6443014344,"@id":"__imp_CharUpperBuffA"}
 {"/rva":561776,"/size":0,"/vaddr":6443012720,"@id":"__imp_GdiClearStockObjectCache"}
-{"/rva":563064,"/size":0,"/vaddr":6443014008,"@id":"__imp_RegGetValueW"}
+{"/rva":563104,"/size":0,"/vaddr":6443014048,"@id":"__imp_RegGetValueW"}
 {"/rva":664096,"/size":0,"/vaddr":6443115040,"@id":"gcsClassRegister"}

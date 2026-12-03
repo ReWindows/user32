@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":212128,"/size":16,"@id":"#ordinal2542"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194752,"/size":16,"@id":"GetTextExtentPointA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370640,"/size":464,"@id":"IsDialogMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370832,"/size":464,"@id":"IsDialogMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127376,"/size":32,"@id":"IsProcessDPIAware"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179600,"/size":404,"@id":"LoadCursorIconFromFileMap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201664,"/size":16,"@id":"NtGdiChangeGhostFont"}

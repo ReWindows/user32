@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":214464,"/size":33,"@id":"DispatchMessageWorker$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313856,"/size":16,"@id":"GetKBCodePage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":439988,"/size":132,"@id":"GetNextDlgHelpItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214464,"/size":30,"@id":"DispatchMessageWorker$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313920,"/size":16,"@id":"GetKBCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440180,"/size":132,"@id":"GetNextDlgHelpItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58064,"/size":556,"@id":"GetWindowTextW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205536,"/size":16,"@id":"NtGdiDvpReleaseNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205568,"/size":16,"@id":"NtGdiDvpWaitForVideoPortSync"}
@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":206352,"/size":16,"@id":"NtGdiFONTOBJ_vGetInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206512,"/size":16,"@id":"NtGdiGetCharABCWidthsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104760,"/size":76,"@id":"StringCopyWorkerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371956,"/size":376,"@id":"xxxGNM_FindNextMnem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372148,"/size":376,"@id":"xxxGNM_FindNextMnem"}

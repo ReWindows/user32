@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":210496,"/size":16,"@id":"GetPointerDeviceProperties"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452208,"/size":512,"@id":"LBPrintCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452400,"/size":512,"@id":"LBPrintCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186160,"/size":48,"@id":"LoadKeyboardLayoutW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202496,"/size":16,"@id":"NtGdiDdDDIConfigureSharedResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205792,"/size":16,"@id":"NtGdiEngCreateBitmap"}
@@ -11,5 +11,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":104672,"/size":88,"@id":"StringCchCopyNW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66772,"/size":884,"@id":"UserCallWinProc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87764,"/size":332,"@id":"_GetWindowCallbackFromHWND"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475848,"/size":372,"@id":"xxxInitActivateDlg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455984,"/size":88,"@id":"xxxLBInvalidateRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476040,"/size":372,"@id":"xxxInitActivateDlg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456176,"/size":88,"@id":"xxxLBInvalidateRect"}

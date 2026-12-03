@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":473228,"/size":160,"@id":"CItemInWindowVarOwnerDraw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473420,"/size":160,"@id":"CItemInWindowVarOwnerDraw"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175744,"/size":16,"@id":"DrawMenuBar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129296,"/size":48,"@id":"GetClassNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205296,"/size":16,"@id":"NtGdiDrawEscape"}

@@ -4,9 +4,9 @@
 {"/rva":307936,"/size":164,"/vaddr":6442758880,"@id":"EnableEnumProc"}
 {"/rva":151168,"/size":128,"/vaddr":6442602112,"@id":"GetMenuItemID"}
 {"/rva":201024,"/size":0,"/vaddr":6442651968,"@id":"NtDCompositionSetResourceDeletedNotificationTag"}
-{"/rva":322848,"/size":32,"/vaddr":6442773792,"@id":"RegisterPointerInputTarget"}
+{"/rva":323040,"/size":32,"/vaddr":6442773984,"@id":"RegisterPointerInputTarget"}
 {"/rva":191648,"/size":16,"/vaddr":6442642592,"@id":"SetTaskmanWindow"}
-{"/rva":324976,"/size":176,"/vaddr":6442775920,"@id":"WOWLoadBitmapA"}
+{"/rva":325168,"/size":176,"/vaddr":6442776112,"@id":"WOWLoadBitmapA"}
 {"/rva":209456,"/size":16,"/vaddr":6442660400,"@id":"ZwUserDisableProcessWindowFiltering"}
 {"/rva":210368,"/size":16,"/vaddr":6442661312,"@id":"ZwUserGetListBoxInfo"}
 {"/rva":195728,"/size":16,"/vaddr":6442646672,"@id":"ZwUserInvalidateRect"}

@@ -1,11 +1,11 @@
-{"/rva":485404,"/size":276,"/vaddr":6442936348,"@id":"BltColor"}
+{"/rva":485596,"/size":276,"/vaddr":6442936540,"@id":"BltColor"}
 {"/rva":110704,"/size":344,"/vaddr":6442561648,"@id":"GetPropW"}
 {"/rva":200272,"/size":0,"/vaddr":6442651216,"@id":"NtCreateCompositionInputSink"}
 {"/rva":202864,"/size":0,"/vaddr":6442653808,"@id":"NtGdiDdDDIEnumAdapters"}
 {"/rva":197296,"/size":0,"/vaddr":6442648240,"@id":"NtGdiGetRgnBox"}
 {"/rva":196368,"/size":0,"/vaddr":6442647312,"@id":"NtUserCopyAcceleratorTable"}
 {"/rva":198032,"/size":0,"/vaddr":6442648976,"@id":"NtUserSetWindowFNID"}
-{"/rva":420332,"/size":184,"/vaddr":6442871276,"@id":"SLCalcStringWidth"}
+{"/rva":420684,"/size":184,"/vaddr":6442871628,"@id":"SLCalcStringWidth"}
 {"/rva":206016,"/size":16,"/vaddr":6442656960,"@id":"ZwGdiEngMarkBandingSurface"}
 {"/rva":195808,"/size":16,"/vaddr":6442646752,"@id":"ZwGdiGetCharSet"}
 {"/rva":197536,"/size":16,"/vaddr":6442648480,"@id":"ZwUserCreateWindowEx"}

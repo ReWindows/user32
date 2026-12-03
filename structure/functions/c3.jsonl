@@ -6,4 +6,5 @@
 {"@id":"NtGdiDdDDISetSyncRefreshCountWaitTarget","symbol_ids":["NtGdiDdDDISetSyncRefreshCountWaitTarget","ZwGdiDdDDISetSyncRefreshCountWaitTarget"]}
 {"@id":"NtGdiGetPath","symbol_ids":["NtGdiGetPath","ZwGdiGetPath"]}
 {"@id":"RegisterClassW","symbol_ids":["RegisterClassW"]}
+{"@id":"SetUserObjectInformationW","symbol_ids":["SetUserObjectInformationW"]}
 {"@id":"xxxNotifyOwner","symbol_ids":["xxxNotifyOwner"]}

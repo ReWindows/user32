@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":312848,"/size":144,"@id":"ChildWindowFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312912,"/size":144,"@id":"ChildWindowFromPoint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":299612,"/size":48,"@id":"IsPushButton"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201792,"/size":16,"@id":"NtGdiCreateBitmapFromDxSurface2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207760,"/size":16,"@id":"NtGdiSTROBJ_dwGetCodePage"}

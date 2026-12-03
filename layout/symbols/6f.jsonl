@@ -3,7 +3,7 @@
 {"/rva":312672,"/size":96,"/vaddr":6442763616,"@id":"AdjustWindowRect"}
 {"/rva":192736,"/size":240,"/vaddr":6442643680,"@id":"CreateDesktopExA"}
 {"/rva":167168,"/size":48,"/vaddr":6442618112,"@id":"DialogBoxIndirectParamW"}
-{"/procedure_size":33,"/rva":214512,"/size":33,"/vaddr":6442665456,"@id":"DispatchClientMessage$filt$0"}
+{"/procedure_size":30,"/rva":214512,"/size":30,"/vaddr":6442665456,"@id":"DispatchClientMessage$filt$0"}
 {"/procedure_size":57,"/rva":214386,"/size":57,"/vaddr":6442665330,"@id":"MonitorFromWindow$filt$0"}
 {"/rva":200672,"/size":0,"/vaddr":6442651616,"@id":"NtDCompositionGetConnectionBatch"}
 {"/rva":201104,"/size":0,"/vaddr":6442652048,"@id":"NtDCompositionSetResourceReferenceProperty"}
@@ -19,7 +19,7 @@
 {"/rva":210064,"/size":16,"/vaddr":6442661008,"@id":"ZwUserGetDManipHookInitFunction"}
 {"/rva":211824,"/size":16,"/vaddr":6442662768,"@id":"ZwUserPromotePointer"}
 {"/rva":195872,"/size":16,"/vaddr":6442646816,"@id":"ZwUserTranslateMessage"}
-{"/rva":355280,"/size":112,"/vaddr":6442806224,"@id":"__fnINDESTROYCLIPBRD"}
+{"/rva":355264,"/size":112,"/vaddr":6442806208,"@id":"__fnINDESTROYCLIPBRD"}
 {"/rva":147648,"/size":0,"/vaddr":6442598592,"@id":"__fnOPTOUTLPDWORDOPTOUTLPDWORD"}
 {"/rva":561200,"/size":0,"/vaddr":6443012144,"@id":"__imp_ExtSelectClipRgn"}
 {"/rva":564200,"/size":0,"/vaddr":6443015144,"@id":"__imp_NtClose"}

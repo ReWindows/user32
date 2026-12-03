@@ -2,7 +2,7 @@
 {"/rva":582568,"/size":0,"/vaddr":6443033512,"@id":"??_C@_0O@CBKGIDNG@OleInitialize?$AA@"}
 {"/rva":53312,"/size":688,"/vaddr":6442504256,"@id":"DefWindowProcW"}
 {"/rva":190928,"/size":48,"/vaddr":6442641872,"@id":"InternalEnumDesktopWindows"}
-{"/rva":543184,"/size":16,"/vaddr":6442994128,"@id":"IsCharUpperAStub"}
+{"/rva":543376,"/size":16,"/vaddr":6442994320,"@id":"IsCharUpperAStub"}
 {"/rva":201392,"/size":0,"/vaddr":6442652336,"@id":"NtGdiAddEmbFontToDC"}
 {"/rva":203376,"/size":0,"/vaddr":6442654320,"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceSupport"}
 {"/rva":204640,"/size":0,"/vaddr":6442655584,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent2"}
@@ -14,7 +14,7 @@
 {"/rva":197520,"/size":16,"/vaddr":6442648464,"@id":"ZwGdiGetTextMetricsW"}
 {"/rva":11040,"/size":252,"/vaddr":6442461984,"@id":"__ClientGetListboxString"}
 {"/rva":141920,"/size":0,"/vaddr":6442592864,"@id":"__fnINLPUAHNCPAINTMENUPOPUP"}
-{"/rva":356336,"/size":160,"/vaddr":6442807280,"@id":"__fnINSIZECLIPBRD"}
+{"/rva":356320,"/size":160,"/vaddr":6442807264,"@id":"__fnINSIZECLIPBRD"}
 {"/rva":563352,"/size":0,"/vaddr":6443014296,"@id":"__imp_CharNextA"}
 {"/rva":561592,"/size":0,"/vaddr":6443012536,"@id":"__imp_GdiGetCodePage"}
 {"/rva":661656,"/size":0,"/vaddr":6443112600,"@id":"pfnFindResourceExW"}

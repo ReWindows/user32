@@ -1,6 +1,6 @@
 {"/rva":209792,"/size":0,"/vaddr":6442660736,"@id":"#ordinal2519"}
 {"/rva":171888,"/size":48,"/vaddr":6442622832,"@id":"BringWindowToTop"}
-{"/rva":387140,"/size":492,"/vaddr":6442838084,"@id":"ECInvalidateClient"}
+{"/rva":387332,"/size":492,"/vaddr":6442838276,"@id":"ECInvalidateClient"}
 {"/rva":132832,"/size":512,"/vaddr":6442583776,"@id":"EnumDisplaySettingsExA"}
 {"/rva":175536,"/size":96,"/vaddr":6442626480,"@id":"GetKeyboardType"}
 {"/rva":134336,"/size":304,"/vaddr":6442585280,"@id":"GetPropA"}
@@ -16,7 +16,7 @@
 {"/rva":212448,"/size":0,"/vaddr":6442663392,"@id":"NtUserSetChildWindowNoActivate"}
 {"/rva":199360,"/size":0,"/vaddr":6442650304,"@id":"NtUserSetWindowWord"}
 {"/rva":213152,"/size":0,"/vaddr":6442664096,"@id":"NtUserShutdownBlockReasonQuery"}
-{"/rva":507064,"/size":132,"/vaddr":6442958008,"@id":"ReaderFeedback"}
+{"/rva":507256,"/size":132,"/vaddr":6442958200,"@id":"ReaderFeedback"}
 {"/rva":33264,"/size":64,"/vaddr":6442484208,"@id":"ReleaseDC"}
 {"/rva":62992,"/size":752,"/vaddr":6442513936,"@id":"SendMessageWorker"}
 {"/rva":200352,"/size":16,"/vaddr":6442651296,"@id":"ZwDCompositionBeginFrame"}

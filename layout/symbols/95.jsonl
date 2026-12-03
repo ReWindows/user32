@@ -8,6 +8,6 @@
 {"/procedure_size":57,"/rva":214623,"/size":57,"/vaddr":6442665567,"@id":"UserCallWinProc$fin$0"}
 {"/rva":211712,"/size":16,"/vaddr":6442662656,"@id":"ZwUserOpenInputDesktop"}
 {"/rva":198272,"/size":16,"/vaddr":6442649216,"@id":"ZwUserSetCursorIconData"}
-{"/rva":356016,"/size":192,"/vaddr":6442806960,"@id":"__fnINPAINTCLIPBRD"}
+{"/rva":356128,"/size":192,"/vaddr":6442807072,"@id":"__fnINPAINTCLIPBRD"}
 {"/rva":561640,"/size":0,"/vaddr":6443012584,"@id":"__imp_RestoreDC"}
 {"/rva":581104,"/size":0,"/vaddr":6443032048,"@id":"szOneChar"}

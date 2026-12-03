@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":197088,"/size":16,"@id":"NtGdiPatBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212192,"/size":16,"@id":"NtUserRegisterUserApiHook"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79668,"/size":556,"@id":"UserCallDlgProcCheckWow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356736,"/size":160,"@id":"__fnSENTDDEMSG"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356928,"/size":160,"@id":"__fnSENTDDEMSG"}

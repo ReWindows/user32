@@ -1,6 +1,6 @@
 {"/rva":582520,"/size":0,"/vaddr":6443033464,"@id":"??_C@_1BA@POLEIGAF@?$AAx?$AA?3?$AA?2?$AA?4?$AA?4?$AA?4?$AA?2?$AA?$AA@"}
-{"/rva":540432,"/size":80,"/vaddr":6442991376,"@id":"IMPSetIMEW"}
-{"/rva":321292,"/size":324,"/vaddr":6442772236,"@id":"MenuWndProcWorker"}
+{"/rva":540624,"/size":80,"/vaddr":6442991568,"@id":"IMPSetIMEW"}
+{"/rva":321484,"/size":324,"/vaddr":6442772428,"@id":"MenuWndProcWorker"}
 {"/rva":205664,"/size":0,"/vaddr":6442656608,"@id":"NtGdiEndGdiRendering"}
 {"/rva":209776,"/size":0,"/vaddr":6442660720,"@id":"NtUserEnableMouseInPointer"}
 {"/rva":209968,"/size":0,"/vaddr":6442660912,"@id":"NtUserGetClipboardAccessToken"}
@@ -11,5 +11,5 @@
 {"/rva":309456,"/size":448,"/vaddr":6442760400,"@id":"Scale48"}
 {"/rva":200000,"/size":16,"/vaddr":6442650944,"@id":"ZwGdiAddFontMemResourceEx"}
 {"/rva":209168,"/size":16,"/vaddr":6442660112,"@id":"ZwUserCheckProcessForClipboardAccess"}
-{"/rva":555108,"/size":256,"/vaddr":6443006052,"@id":"_HasCaptionIcon"}
+{"/rva":555300,"/size":256,"/vaddr":6443006244,"@id":"_HasCaptionIcon"}
 {"/rva":193548,"/size":24,"/vaddr":6442644492,"@id":"__report_rangecheckfailure"}

@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":315888,"/size":16,"@id":"#ordinal2562"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315952,"/size":16,"@id":"#ordinal2562"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209184,"/size":16,"@id":"CheckProcessSession"}
 {"/cfg_edges":[],"/instructions":[],"/rva":109136,"/size":136,"@id":"GetMessageA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42992,"/size":464,"@id":"GetMonitorInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200032,"/size":16,"@id":"NtGdiGetSystemPaletteUse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197792,"/size":16,"@id":"NtUserGetUpdateRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316688,"/size":32,"@id":"SetDoubleClickTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316752,"/size":32,"@id":"SetDoubleClickTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90608,"/size":20,"@id":"SetWindowLongPtrA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473156,"/size":72,"@id":"xxxLBoxDoDeleteItems"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473348,"/size":72,"@id":"xxxLBoxDoDeleteItems"}

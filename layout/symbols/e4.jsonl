@@ -4,7 +4,7 @@
 {"/rva":209104,"/size":0,"/vaddr":6442660048,"@id":"NtUserCanBrokerForceForeground"}
 {"/rva":212176,"/size":0,"/vaddr":6442663120,"@id":"NtUserRegisterTouchPadCapable"}
 {"/rva":149632,"/size":128,"/vaddr":6442600576,"@id":"PostThreadMessageA"}
-{"/rva":539088,"/size":208,"/vaddr":6442990032,"@id":"SendMessageCallbackA"}
+{"/rva":539280,"/size":208,"/vaddr":6442990224,"@id":"SendMessageCallbackA"}
 {"/rva":204880,"/size":16,"/vaddr":6442655824,"@id":"ZwGdiDdGetInternalMoCompInfo"}
 {"/rva":205168,"/size":16,"/vaddr":6442656112,"@id":"ZwGdiDdUnlock"}
 {"/rva":196912,"/size":16,"/vaddr":6442647856,"@id":"ZwUserSBGetParms"}

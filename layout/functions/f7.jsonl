@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":212480,"/size":16,"@id":"#ordinal2571"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209136,"/size":16,"@id":"ChangeWindowMessageFilterEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319120,"/size":16,"@id":"DispatchLocalUnlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319312,"/size":16,"@id":"DispatchLocalUnlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209552,"/size":16,"@id":"DoSoundDisconnect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210464,"/size":16,"@id":"GetPointerDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88096,"/size":104,"@id":"GetUpdateRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542516,"/size":300,"@id":"ImeSelectHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542708,"/size":300,"@id":"ImeSelectHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211248,"/size":16,"@id":"InjectKeyboardInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466348,"/size":116,"@id":"LB_CreateLBLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466540,"/size":116,"@id":"LB_CreateLBLine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200336,"/size":16,"@id":"NtDCompositionAddVisualChild"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204096,"/size":16,"@id":"NtGdiDdDDIReserveGpuVirtualAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197136,"/size":16,"@id":"NtGdiHfontCreate"}
@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":208816,"/size":16,"@id":"NtTokenManagerDeleteOutstandingDirectFlipTokens"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24528,"/size":304,"@id":"RtlGetIdFromDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102012,"/size":93,"@id":"StringValidateDestAndLengthW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471744,"/size":316,"@id":"xxxLBSetFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471936,"/size":316,"@id":"xxxLBSetFont"}

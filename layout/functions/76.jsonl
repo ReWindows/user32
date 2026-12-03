@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":188100,"/size":412,"@id":"BuildUserDefinedReasonArray"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441888,"/size":64,"@id":"GetLpszItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":432072,"/size":168,"@id":"MLGetLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441936,"/size":64,"@id":"GetLpszItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432264,"/size":168,"@id":"MLGetLine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201424,"/size":16,"@id":"NtGdiAddRemoteFontToDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198400,"/size":16,"@id":"NtGdiCreatePaletteInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202272,"/size":16,"@id":"NtGdiDdDDIAcquireKeyedMutex"}

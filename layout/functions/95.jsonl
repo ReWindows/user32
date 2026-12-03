@@ -5,4 +5,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":202592,"/size":16,"@id":"NtGdiDdDDICreateKeyedMutex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199584,"/size":16,"@id":"NtUserProcessConnect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214623,"/size":57,"@id":"UserCallWinProc$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356016,"/size":192,"@id":"__fnINPAINTCLIPBRD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356128,"/size":192,"@id":"__fnINPAINTCLIPBRD"}

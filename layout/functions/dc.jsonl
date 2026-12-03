@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":19184,"/size":80,"@id":"CopyIcon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383368,"/size":772,"@id":"ECDeleteText"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552512,"/size":88,"@id":"GetAppCompatFlags2WithDPIAware"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383560,"/size":772,"@id":"ECDeleteText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552704,"/size":88,"@id":"GetAppCompatFlags2WithDPIAware"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210528,"/size":16,"@id":"GetPointerDevices"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210592,"/size":16,"@id":"GetPointerType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":110108,"/size":36,"@id":"IsNonImmersiveBand"}

@@ -7,9 +7,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":208208,"/size":16,"@id":"NtGdiSwapBuffers"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208688,"/size":16,"@id":"NtRIMUpdateInputObserverRegistration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158800,"/size":16,"@id":"SetForegroundWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441540,"/size":204,"@id":"SetLastDDEMLError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441732,"/size":204,"@id":"SetLastDDEMLError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164148,"/size":196,"@id":"ShiftMenuIDs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7920,"/size":224,"@id":"StaticCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193712,"/size":32,"@id":"_DllMainCRTStartupForGS2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125712,"/size":128,"@id":"__ClientCallWinEventProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345912,"/size":104,"@id":"xxxCBPosition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346104,"/size":104,"@id":"xxxCBPosition"}

@@ -1,6 +1,6 @@
 {"/rva":573056,"/size":0,"/vaddr":6443024000,"@id":"??_C@_1HA@DFEGABBL@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo@"}
 {"/rva":195200,"/size":16,"/vaddr":6442646144,"@id":"DelayLoadFailureHook"}
-{"/rva":384140,"/size":756,"/vaddr":6442835084,"@id":"ECDoIMEMenuCommand"}
+{"/rva":384332,"/size":756,"/vaddr":6442835276,"@id":"ECDoIMEMenuCommand"}
 {"/rva":17640,"/size":44,"/vaddr":6442468584,"@id":"FixupCallbackPointers"}
 {"/rva":211344,"/size":0,"/vaddr":6442662288,"@id":"IsChildWindowDpiMessageEnabled"}
 {"/rva":207152,"/size":0,"/vaddr":6442658096,"@id":"NtGdiGetUFI"}
@@ -18,4 +18,4 @@
 {"/rva":663192,"/size":0,"/vaddr":6443114136,"@id":"__hmod__api_ms_win_power_base_l1_1_0_dll"}
 {"/rva":561384,"/size":0,"/vaddr":6443012328,"@id":"__imp_SetBoundsRect"}
 {"/rva":575840,"/size":0,"/vaddr":6443026784,"@id":"rgstk"}
-{"/rva":332744,"/size":304,"/vaddr":6442783688,"@id":"xxxCBCommandHandler"}
+{"/rva":332936,"/size":304,"/vaddr":6442783880,"@id":"xxxCBCommandHandler"}

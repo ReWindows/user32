@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":151024,"/size":144,"@id":"CreateWindowExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":389648,"/size":544,"@id":"ECSetEditClip"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389840,"/size":544,"@id":"ECSetEditClip"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155952,"/size":32,"@id":"EnableWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132512,"/size":288,"@id":"EnumDisplaySettingsExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204544,"/size":16,"@id":"NtGdiDdDDIUpdateOverlay"}
@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":199456,"/size":16,"@id":"NtUserPaintMenuBar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212944,"/size":16,"@id":"NtUserSetThreadInputBlocked"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212992,"/size":16,"@id":"NtUserSetWindowBand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550400,"/size":816,"@id":"RealDrawFrameControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550592,"/size":816,"@id":"RealDrawFrameControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11760,"/size":480,"@id":"RepositionRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98444,"/size":52,"@id":"SkipSz"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103408,"/size":80,"@id":"StringCchCopyW"}

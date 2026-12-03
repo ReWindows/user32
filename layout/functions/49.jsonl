@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":213296,"/size":16,"@id":"#ordinal2558"}
 {"/cfg_edges":[],"/instructions":[],"/rva":299360,"/size":148,"@id":"ButtonWndProcA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129792,"/size":32,"@id":"CopyRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385860,"/size":68,"@id":"ECGetModKeys"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403312,"/size":276,"@id":"MLChangeSelection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":494528,"/size":352,"@id":"MessageBoxTimeoutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386052,"/size":68,"@id":"ECGetModKeys"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403504,"/size":276,"@id":"MLChangeSelection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494720,"/size":352,"@id":"MessageBoxTimeoutA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196976,"/size":16,"@id":"NtGdiExtGetObjectW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196704,"/size":16,"@id":"NtGdiLineTo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197616,"/size":16,"@id":"NtUserGetClassName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199776,"/size":16,"@id":"NtUserSetMenuDefaultItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522356,"/size":152,"@id":"TransferUMHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522548,"/size":152,"@id":"TransferUMHandle"}

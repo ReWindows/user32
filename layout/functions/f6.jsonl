@@ -5,5 +5,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":197872,"/size":16,"@id":"NtGdiComputeXformCoefficients"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202960,"/size":16,"@id":"NtGdiDdDDIGetCachedHybridQueryValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159840,"/size":32,"@id":"SetSysColors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352848,"/size":128,"@id":"__ClientCopyDDEIn2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485360,"/size":44,"@id":"mndtRelease"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353040,"/size":128,"@id":"__ClientCopyDDEIn2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485552,"/size":44,"@id":"mndtRelease"}

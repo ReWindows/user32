@@ -1,7 +1,7 @@
 {"/rva":212128,"/size":0,"/vaddr":6442663072,"@id":"#ordinal2542"}
 {"/rva":158480,"/size":32,"/vaddr":6442609424,"@id":"EnablePerMonitorDialogScaling"}
 {"/rva":194752,"/size":16,"/vaddr":6442645696,"@id":"GetTextExtentPointA"}
-{"/rva":370640,"/size":0,"/vaddr":6442821584,"@id":"IsDialogMessage"}
+{"/rva":370832,"/size":0,"/vaddr":6442821776,"@id":"IsDialogMessage"}
 {"/rva":127376,"/size":32,"/vaddr":6442578320,"@id":"IsProcessDPIAware"}
 {"/rva":179600,"/size":404,"/vaddr":6442630544,"@id":"LoadCursorIconFromFileMap"}
 {"/rva":201664,"/size":0,"/vaddr":6442652608,"@id":"NtGdiChangeGhostFont"}

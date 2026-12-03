@@ -3,10 +3,10 @@
 {"/rva":154960,"/size":16,"/vaddr":6442605904,"@id":"GetMessageTime"}
 {"/rva":8144,"/size":64,"/vaddr":6442459088,"@id":"GetPointerFrameInfoHistory"}
 {"/rva":211584,"/size":0,"/vaddr":6442662528,"@id":"NtUserMagControl"}
-{"/rva":365156,"/size":328,"/vaddr":6442816100,"@id":"ProcessSyncDDEMessage"}
+{"/rva":365348,"/size":328,"/vaddr":6442816292,"@id":"ProcessSyncDDEMessage"}
 {"/rva":159536,"/size":32,"/vaddr":6442610480,"@id":"SetCaretBlinkTime"}
 {"/rva":308100,"/size":192,"/vaddr":6442759044,"@id":"SetEnableState"}
-{"/rva":316980,"/size":140,"/vaddr":6442767924,"@id":"StringCbCatNW"}
+{"/rva":317172,"/size":140,"/vaddr":6442768116,"@id":"StringCbCatNW"}
 {"/rva":201952,"/size":16,"/vaddr":6442652896,"@id":"ZwGdiD3dContextDestroy"}
 {"/rva":203120,"/size":16,"/vaddr":6442654064,"@id":"ZwGdiDdDDIGetProcessSchedulingPriorityClass"}
 {"/rva":204688,"/size":16,"/vaddr":6442655632,"@id":"ZwGdiDdDestroyFullscreenSprite"}

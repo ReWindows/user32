@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":64080,"/size":16,"@id":"DispatchMessageW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152272,"/size":32,"@id":"DisplayConfigGetDeviceInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388752,"/size":140,"@id":"ECMergeUndoInsertInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388944,"/size":140,"@id":"ECMergeUndoInsertInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196624,"/size":16,"@id":"GetForegroundWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199728,"/size":16,"@id":"GetGUIThreadInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":439356,"/size":404,"@id":"InternalCreateDataHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439548,"/size":404,"@id":"InternalCreateDataHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201136,"/size":16,"@id":"NtDCompositionSignalGpuFence"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208352,"/size":16,"@id":"NtGdiXFORMOBJ_iGetXform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159808,"/size":32,"@id":"RegisterTouchWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352976,"/size":64,"@id":"__ClientCopyDDEOut1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353168,"/size":64,"@id":"__ClientCopyDDEOut1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141920,"/size":128,"@id":"__fnINLPUAHDRAWMENU"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189008,"/size":208,"@id":"__xxxClientExpandStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454396,"/size":316,"@id":"xxxInvertLBItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454588,"/size":316,"@id":"xxxInvertLBItem"}

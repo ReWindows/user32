@@ -2,12 +2,12 @@
 {"/rva":129856,"/size":32,"/vaddr":6442580800,"@id":"CheckDBCSEnabledExt"}
 {"/rva":191308,"/size":148,"/vaddr":6442642252,"@id":"CheckValidLayoutName"}
 {"/rva":125888,"/size":128,"/vaddr":6442576832,"@id":"DispatchHookW"}
-{"/rva":548620,"/size":352,"/vaddr":6442999564,"@id":"DrawGrip"}
+{"/rva":548812,"/size":352,"/vaddr":6442999756,"@id":"DrawGrip"}
 {"/rva":132480,"/size":32,"/vaddr":6442583424,"@id":"EnumDisplaySettingsW"}
-{"/rva":506972,"/size":92,"/vaddr":6442957916,"@id":"FScrollEnabled"}
+{"/rva":507164,"/size":92,"/vaddr":6442958108,"@id":"FScrollEnabled"}
 {"/rva":26172,"/size":144,"/vaddr":6442477116,"@id":"GetIcoCurWidth"}
 {"/rva":71808,"/size":1168,"/vaddr":6442522752,"@id":"GetWindowInfo"}
-{"/rva":536144,"/size":80,"/vaddr":6442987088,"@id":"GetWindowTextLengthA"}
+{"/rva":536336,"/size":80,"/vaddr":6442987280,"@id":"GetWindowTextLengthA"}
 {"/rva":146532,"/size":332,"/vaddr":6442597476,"@id":"InternalEnumProps"}
 {"/rva":59408,"/size":336,"/vaddr":6442510352,"@id":"MonitorFromWindow"}
 {"/rva":201360,"/size":0,"/vaddr":6442652304,"@id":"NtGdiAbortDoc"}
@@ -17,7 +17,7 @@
 {"/rva":210544,"/size":0,"/vaddr":6442661488,"@id":"NtUserGetPointerFrameArrivalTimes"}
 {"/rva":212592,"/size":0,"/vaddr":6442663536,"@id":"NtUserSetFeatureReportResponse"}
 {"/rva":123632,"/size":832,"/vaddr":6442574576,"@id":"RealSystemParametersInfoW"}
-{"/rva":351264,"/size":532,"/vaddr":6442802208,"@id":"UnlinkConvFromOthers"}
+{"/rva":351456,"/size":532,"/vaddr":6442802400,"@id":"UnlinkConvFromOthers"}
 {"/rva":209840,"/size":16,"/vaddr":6442660784,"@id":"ZwUserEvent"}
 {"/rva":213520,"/size":16,"/vaddr":6442664464,"@id":"ZwUserUserHandleGrantAccess"}
 {"/rva":127248,"/size":128,"/vaddr":6442578192,"@id":"__fnINOUTSTYLECHANGE"}
@@ -27,6 +27,6 @@
 {"/rva":664656,"/size":0,"/vaddr":6443115600,"@id":"gcLoadUserApiHook"}
 {"/rva":663968,"/size":0,"/vaddr":6443114912,"@id":"gcsClipboard"}
 {"/rva":582208,"/size":0,"/vaddr":6443033152,"@id":"gwszNullStr"}
-{"/rva":462784,"/size":2092,"/vaddr":6442913728,"@id":"xxxTrackMouse"}
+{"/rva":462976,"/size":2092,"/vaddr":6442913920,"@id":"xxxTrackMouse"}
 {"/rva":619352,"/size":0,"/vaddr":6443070296,"@id":"WINSTA_NULL_THUNK_DATA_DLB"}
 {"/rva":562392,"/size":0,"/vaddr":6443013336,"@id":"api-ms-win-core-handle-l1-1-0_NULL_THUNK_DATA"}

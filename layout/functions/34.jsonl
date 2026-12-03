@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":198528,"/size":16,"@id":"NtGdiSetBitmapBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213456,"/size":16,"@id":"NtUserUpdateLayeredWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76416,"/size":96,"@id":"RealDefWindowProcA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353952,"/size":112,"@id":"__ClientWOWTask16SchedNotify"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354144,"/size":112,"@id":"__ClientWOWTask16SchedNotify"}

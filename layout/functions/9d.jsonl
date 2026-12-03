@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":546164,"/size":1580,"@id":"DrawDiagonalLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546356,"/size":1580,"@id":"DrawDiagonalLine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9200,"/size":112,"@id":"GetUpdateRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555836,"/size":96,"@id":"MapClientNeuterToClientPfn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556028,"/size":96,"@id":"MapClientNeuterToClientPfn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197776,"/size":16,"@id":"NtGdiGetDIBitsInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207696,"/size":16,"@id":"NtGdiRoundRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135952,"/size":128,"@id":"RegisterClassA"}

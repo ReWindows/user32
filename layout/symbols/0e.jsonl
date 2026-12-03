@@ -13,6 +13,6 @@
 {"/rva":211984,"/size":16,"/vaddr":6442662928,"@id":"ZwUserRegisterEdgy"}
 {"/rva":198688,"/size":16,"/vaddr":6442649632,"@id":"ZwUserScrollWindowEx"}
 {"/rva":562448,"/size":0,"/vaddr":6443013392,"@id":"__imp_LocalReAlloc"}
-{"/rva":213776,"/size":0,"/vaddr":6442664720,"@id":"dummyImmSetCompositionStringAW"}
+{"/rva":213760,"/size":0,"/vaddr":6442664704,"@id":"dummyImmSetCompositionStringAW"}
 {"/rva":661728,"/size":0,"/vaddr":6443112672,"@id":"pfnFindResourceExA"}
-{"/rva":466464,"/size":1296,"/vaddr":6442917408,"@id":"xxxDlgDirListHelper"}
+{"/rva":466656,"/size":1296,"/vaddr":6442917600,"@id":"xxxDlgDirListHelper"}

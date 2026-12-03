@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":132032,"/size":32,"@id":"EnumWindowStationsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537968,"/size":48,"@id":"GetAltTabInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538160,"/size":48,"@id":"GetAltTabInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200528,"/size":16,"@id":"NtDCompositionDestroyChannel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196352,"/size":16,"@id":"NtGdiGetRandomRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198080,"/size":16,"@id":"NtUserThunkedMenuItemInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509856,"/size":16,"@id":"ReasonCodeNeedsBugID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510048,"/size":16,"@id":"ReasonCodeNeedsBugID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51040,"/size":560,"@id":"RegisterDefaultClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370000,"/size":428,"@id":"RepositionDescendants"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370192,"/size":428,"@id":"RepositionDescendants"}

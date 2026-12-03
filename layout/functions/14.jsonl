@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":43456,"/size":144,"@id":"CreateWindowExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139136,"/size":112,"@id":"CtfHookProcWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":535568,"/size":64,"@id":"GetClassLongPtrA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535760,"/size":64,"@id":"GetClassLongPtrA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25324,"/size":68,"@id":"GetIcoCurBpp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108016,"/size":320,"@id":"PeekMessageW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191952,"/size":336,"@id":"SetClipboardData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322096,"/size":16,"@id":"SetMessageExtraInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322288,"/size":16,"@id":"SetMessageExtraInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":312656,"/size":16,"@id":"SetWindowsHookW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194272,"/size":16,"@id":"SizeofResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27344,"/size":12,"@id":"_LockResource"}

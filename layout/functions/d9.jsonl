@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":209440,"/size":16,"@id":"#ordinal2529"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195616,"/size":16,"@id":"#ordinal2559"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512880,"/size":496,"@id":"ClRespRequestData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":387704,"/size":76,"@id":"ECIsDBCSLeadByte"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513072,"/size":496,"@id":"ClRespRequestData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387896,"/size":76,"@id":"ECIsDBCSLeadByte"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163760,"/size":100,"@id":"GetMenuState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191744,"/size":80,"@id":"GetTaskmanWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203520,"/size":16,"@id":"NtGdiDdDDIOpenKeyedMutex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196432,"/size":16,"@id":"NtUserSetScrollInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544668,"/size":424,"@id":"RemoveOverlap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544860,"/size":424,"@id":"RemoveOverlap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137248,"/size":228,"@id":"RtlCaptureAnsiString"}

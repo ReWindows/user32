@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":209072,"/size":16,"@id":"CalculatePopupWindowPosition"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116504,"/size":220,"@id":"DT_DrawStr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523068,"/size":132,"@id":"DeleteLinkCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523260,"/size":132,"@id":"DeleteLinkCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175856,"/size":16,"@id":"IsCharAlphaNumericW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316048,"/size":48,"@id":"LoadKeyboardLayoutEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316112,"/size":48,"@id":"LoadKeyboardLayoutEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202624,"/size":16,"@id":"NtGdiDdDDICreateOutputDupl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207056,"/size":16,"@id":"NtGdiGetServerMetaFileBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198672,"/size":16,"@id":"NtGdiRectInRegion"}

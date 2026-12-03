@@ -2,7 +2,7 @@
 {"/rva":570408,"/size":0,"/vaddr":6443021352,"@id":"??_C@_0N@PDIACEGP@ImmUnlockIMC?$AA@"}
 {"/rva":574696,"/size":0,"/vaddr":6443025640,"@id":"??_C@_1M@JCICNEMC@?$AA?$CI?$AA?$CF?$AA?$CD?$AAp?$AA?$CJ?$AA?$AA@"}
 {"/rva":49120,"/size":1020,"/vaddr":6442500064,"@id":"ClientToScreen"}
-{"/rva":323184,"/size":48,"/vaddr":6442774128,"@id":"CreateDialogIndirectParamA"}
+{"/rva":323376,"/size":48,"/vaddr":6442774320,"@id":"CreateDialogIndirectParamA"}
 {"/rva":64944,"/size":304,"/vaddr":6442515888,"@id":"DispatchClientMessage"}
 {"/procedure_size":28,"/rva":214885,"/size":28,"/vaddr":6442665829,"@id":"GetScrollInfo$fin$0"}
 {"/rva":95736,"/size":168,"/vaddr":6442546680,"@id":"InternalDdeCreateStringHandle"}
@@ -20,5 +20,5 @@
 {"/rva":563984,"/size":0,"/vaddr":6443014928,"@id":"__imp_NtDeleteValueKey"}
 {"/rva":564256,"/size":0,"/vaddr":6443015200,"@id":"__imp_NtRaiseHardError"}
 {"/rva":564088,"/size":0,"/vaddr":6443015032,"@id":"__imp_wcstol"}
-{"/rva":213776,"/size":0,"/vaddr":6442664720,"@id":"dummyImmWINNLSGetEnableStatus"}
-{"/rva":454224,"/size":172,"/vaddr":6442905168,"@id":"xxxInsureVisible"}
+{"/rva":213760,"/size":0,"/vaddr":6442664704,"@id":"dummyImmWINNLSGetEnableStatus"}
+{"/rva":454416,"/size":172,"/vaddr":6442905360,"@id":"xxxInsureVisible"}

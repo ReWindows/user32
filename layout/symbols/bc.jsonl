@@ -2,13 +2,13 @@
 {"/rva":108512,"/size":624,"/vaddr":6442559456,"@id":"CalcWakeMask"}
 {"/rva":168368,"/size":36,"/vaddr":6442619312,"@id":"DefFrameProcW"}
 {"/rva":580232,"/size":0,"/vaddr":6443031176,"@id":"DefaultHotKeyTableK"}
-{"/rva":465328,"/size":240,"/vaddr":6442916272,"@id":"DlgDirListA"}
+{"/rva":465520,"/size":240,"/vaddr":6442916464,"@id":"DlgDirListA"}
 {"/rva":200992,"/size":0,"/vaddr":6442651936,"@id":"NtDCompositionSetResourceBufferProperty"}
 {"/rva":202544,"/size":0,"/vaddr":6442653488,"@id":"NtGdiDdDDICreateContextVirtual"}
 {"/rva":204608,"/size":0,"/vaddr":6442655552,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromGpu"}
 {"/rva":209936,"/size":0,"/vaddr":6442660880,"@id":"NtUserGetCaretPos"}
 {"/rva":211248,"/size":0,"/vaddr":6442662192,"@id":"NtUserInjectKeyboardInput"}
-{"/rva":429644,"/size":256,"/vaddr":6442880588,"@id":"SLPaint"}
+{"/rva":429836,"/size":256,"/vaddr":6442880780,"@id":"SLPaint"}
 {"/rva":147820,"/size":212,"/vaddr":6442598764,"@id":"SendMessageTimeoutWorker"}
 {"/rva":39176,"/size":136,"/vaddr":6442490120,"@id":"StringCchPrintfW"}
 {"/rva":207488,"/size":16,"/vaddr":6442658432,"@id":"ZwGdiPATHOBJ_vEnumStartClipLines"}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":314704,"/size":16,"@id":"GetWinStationInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314768,"/size":16,"@id":"GetWinStationInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":72976,"/size":496,"@id":"GetWindowFrameMetricInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202880,"/size":16,"@id":"NtGdiDdDDIEnumAdapters2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204528,"/size":16,"@id":"NtGdiDdDDIUpdateGpuVirtualAddress"}

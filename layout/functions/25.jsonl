@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":209392,"/size":16,"@id":"#ordinal2503"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543120,"/size":16,"@id":"IsCharAlphaNumericA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543312,"/size":16,"@id":"IsCharAlphaNumericA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189216,"/size":76,"@id":"IsInDesktopWindowBand"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166612,"/size":76,"@id":"MDIRemoveSysMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538448,"/size":96,"@id":"MapVirtualKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538640,"/size":96,"@id":"MapVirtualKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200624,"/size":16,"@id":"NtDCompositionEnableMMCSS"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201632,"/size":16,"@id":"NtGdiCLIPOBJ_ppoGetPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199744,"/size":16,"@id":"NtGdiCloseFigure"}

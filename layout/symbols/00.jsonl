@@ -10,9 +10,9 @@
 {"/rva":208032,"/size":16,"/vaddr":6442658976,"@id":"ZwGdiSetPUMPDOBJ"}
 {"/rva":209920,"/size":16,"/vaddr":6442660864,"@id":"ZwUserGetCIMSSM"}
 {"/rva":210608,"/size":16,"/vaddr":6442661552,"@id":"ZwUserGetPrecisionTouchPadConfiguration"}
-{"/rva":559068,"/size":392,"/vaddr":6443010012,"@id":"_TTIntersectSegmentAndLine"}
+{"/rva":559260,"/size":392,"/vaddr":6443010204,"@id":"_TTIntersectSegmentAndLine"}
 {"/rva":144496,"/size":156,"/vaddr":6442595440,"@id":"_TlgEnableCallback"}
 {"/rva":561736,"/size":0,"/vaddr":6443012680,"@id":"__imp_CreateSolidBrush"}
 {"/rva":666120,"/size":0,"/vaddr":6443117064,"@id":"gatomReaderMode"}
 {"/rva":573736,"/size":0,"/vaddr":6443024680,"@id":"szKLFile"}
-{"/rva":456072,"/size":560,"/vaddr":6442907016,"@id":"xxxLBPaint"}
+{"/rva":456264,"/size":560,"/vaddr":6442907208,"@id":"xxxLBPaint"}

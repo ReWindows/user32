@@ -1,7 +1,7 @@
 {"/rva":145764,"/size":348,"/vaddr":6442596708,"@id":"ChangeDispSettingsNotificationW"}
-{"/rva":545232,"/size":732,"/vaddr":6442996176,"@id":"DrawBox"}
-{"/rva":373868,"/size":128,"/vaddr":6442824812,"@id":"ECGetText"}
-{"/rva":549888,"/size":148,"/vaddr":6443000832,"@id":"FillTriangle"}
+{"/rva":545424,"/size":732,"/vaddr":6442996368,"@id":"DrawBox"}
+{"/rva":374060,"/size":128,"/vaddr":6442825004,"@id":"ECGetText"}
+{"/rva":550080,"/size":148,"/vaddr":6443001024,"@id":"FillTriangle"}
 {"/rva":200736,"/size":0,"/vaddr":6442651680,"@id":"NtDCompositionGetFrameSurfaceUpdates"}
 {"/rva":208896,"/size":0,"/vaddr":6442659840,"@id":"NtTokenManagerThread"}
 {"/rva":210384,"/size":0,"/vaddr":6442661328,"@id":"NtUserGetMenuIndex"}
@@ -17,5 +17,5 @@
 {"/rva":563192,"/size":0,"/vaddr":6443014136,"@id":"__imp_IsCharUpperW"}
 {"/rva":194352,"/size":32,"/vaddr":6442645296,"@id":"__imp_load_PowerRegisterSuspendResumeNotification"}
 {"/rva":583888,"/size":0,"/vaddr":6443034832,"@id":"aCNS11643_SmallVariants_EndBreak"}
-{"/rva":213776,"/size":0,"/vaddr":6442664720,"@id":"dummyImmGetCompositionFontW"}
+{"/rva":213760,"/size":0,"/vaddr":6442664704,"@id":"dummyImmGetCompositionFontW"}
 {"/rva":661704,"/size":0,"/vaddr":6443112648,"@id":"gpsi"}

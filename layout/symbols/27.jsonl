@@ -1,7 +1,7 @@
 {"/rva":294856,"/size":620,"/vaddr":6442745800,"@id":"CliSaveImeHotKey"}
 {"/rva":154064,"/size":160,"/vaddr":6442605008,"@id":"CreateWindowInBandEx"}
-{"/rva":387780,"/size":144,"/vaddr":6442838724,"@id":"ECLock"}
-{"/rva":528024,"/size":88,"/vaddr":6442978968,"@id":"FChildVisible"}
+{"/rva":387972,"/size":144,"/vaddr":6442838916,"@id":"ECLock"}
+{"/rva":528216,"/size":88,"/vaddr":6442979160,"@id":"FChildVisible"}
 {"/rva":139828,"/size":716,"/vaddr":6442590772,"@id":"MixRGB"}
 {"/rva":201232,"/size":0,"/vaddr":6442652176,"@id":"NtDCompositionTelemetrySetApplicationId"}
 {"/rva":201408,"/size":0,"/vaddr":6442652352,"@id":"NtGdiAddFontResourceW"}
@@ -18,4 +18,4 @@
 {"/rva":563048,"/size":0,"/vaddr":6443013992,"@id":"__imp_RegCloseKey"}
 {"/rva":562896,"/size":0,"/vaddr":6443013840,"@id":"__imp_SetCurrentDirectoryW"}
 {"/rva":659968,"/size":0,"/vaddr":6443110912,"@id":"gDefaultClasses"}
-{"/rva":450140,"/size":596,"/vaddr":6442901084,"@id":"xxxSetLBScrollParms"}
+{"/rva":450332,"/size":596,"/vaddr":6442901276,"@id":"xxxSetLBScrollParms"}

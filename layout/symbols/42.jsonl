@@ -10,7 +10,7 @@
 {"/rva":198304,"/size":0,"/vaddr":6442649248,"@id":"NtUserCloseDesktop"}
 {"/rva":209360,"/size":0,"/vaddr":6442660304,"@id":"NtUserDeferWindowPosAndBand"}
 {"/rva":212096,"/size":0,"/vaddr":6442663040,"@id":"NtUserRegisterServicesProcess"}
-{"/rva":545092,"/size":140,"/vaddr":6442996036,"@id":"RemoveOverlaps"}
+{"/rva":545284,"/size":140,"/vaddr":6442996228,"@id":"RemoveOverlaps"}
 {"/rva":156144,"/size":480,"/vaddr":6442607088,"@id":"ScaleDIB"}
 {"/rva":203392,"/size":16,"/vaddr":6442654336,"@id":"ZwGdiDdDDINetDispStartMiracastDisplayDevice"}
 {"/rva":205824,"/size":16,"/vaddr":6442656768,"@id":"ZwGdiEngCreateDeviceBitmap"}
@@ -22,7 +22,7 @@
 {"/rva":647072,"/size":0,"/vaddr":6443098016,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l2-1-0"}
 {"/rva":708680,"/size":0,"/vaddr":6443159624,"@id":"__imp_PowerSettingUnregisterNotification"}
 {"/rva":563584,"/size":0,"/vaddr":6443014528,"@id":"__imp_RtlAllocateHeap"}
-{"/rva":213776,"/size":0,"/vaddr":6442664720,"@id":"dummyImmGetOpenStatus"}
+{"/rva":213760,"/size":0,"/vaddr":6442664704,"@id":"dummyImmGetOpenStatus"}
 {"/rva":665000,"/size":0,"/vaddr":6443115944,"@id":"gpfnInitMPH"}
 {"/rva":583624,"/size":0,"/vaddr":6443034568,"@id":"szIndicDLL"}
 {"/rva":573416,"/size":0,"/vaddr":6443024360,"@id":"szNaturalInputHandlerKey"}

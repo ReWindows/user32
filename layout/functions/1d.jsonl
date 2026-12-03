@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":100192,"/size":64,"@id":"CloseKeyboardLayoutFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319136,"/size":160,"@id":"GetMenuInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319328,"/size":160,"@id":"GetMenuInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194768,"/size":16,"@id":"GetTextExtentPointW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536464,"/size":128,"@id":"ModifyMenuA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536656,"/size":128,"@id":"ModifyMenuA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197216,"/size":16,"@id":"NtGdiDrawStream"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207232,"/size":16,"@id":"NtGdiHT_Get8BPPFormatPalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175808,"/size":32,"@id":"RegisterSystemThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147328,"/size":224,"@id":"SetWinEventHook"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163860,"/size":76,"@id":"_GetMenuState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195238,"/size":14,"@id":"__C_specific_handler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337372,"/size":220,"@id":"xxxCBKillFocusHelper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459004,"/size":472,"@id":"xxxLBoxCtlHScroll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337564,"/size":220,"@id":"xxxCBKillFocusHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459196,"/size":472,"@id":"xxxLBoxCtlHScroll"}

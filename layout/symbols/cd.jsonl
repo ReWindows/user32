@@ -1,5 +1,5 @@
 {"/rva":569504,"/size":0,"/vaddr":6443020448,"@id":"??_C@_1BI@LMBALDDC@?$AAp?$AAe?$AAr?$AA?5?$AAm?$AAo?$AAn?$AAi?$AAt?$AAo?$AAr?$AA?$AA@"}
-{"/rva":312848,"/size":144,"/vaddr":6442763792,"@id":"ChildWindowFromPoint"}
+{"/rva":312912,"/size":144,"/vaddr":6442763856,"@id":"ChildWindowFromPoint"}
 {"/rva":27328,"/size":0,"/vaddr":6442478272,"@id":"DdeSetQualityOfService"}
 {"/rva":299612,"/size":48,"/vaddr":6442750556,"@id":"IsPushButton"}
 {"/rva":201792,"/size":0,"/vaddr":6442652736,"@id":"NtGdiCreateBitmapFromDxSurface2"}
@@ -11,6 +11,6 @@
 {"/rva":207328,"/size":16,"/vaddr":6442658272,"@id":"ZwGdiMakeInfoDC"}
 {"/rva":208960,"/size":16,"/vaddr":6442659904,"@id":"ZwUserAddClipboardFormatListener"}
 {"/rva":196192,"/size":16,"/vaddr":6442647136,"@id":"ZwUserCallHwndLock"}
-{"/rva":563000,"/size":0,"/vaddr":6443013944,"@id":"__imp_GetCurrentThreadId"}
+{"/rva":562992,"/size":0,"/vaddr":6443013936,"@id":"__imp_GetCurrentThreadId"}
 {"/rva":665816,"/size":0,"/vaddr":6443116760,"@id":"gfForcedPerMonitorDpiAware"}
-{"/rva":661408,"/size":0,"/vaddr":6443112352,"@id":"pfnLocalFree"}
+{"/rva":661424,"/size":0,"/vaddr":6443112368,"@id":"pfnLocalFree"}

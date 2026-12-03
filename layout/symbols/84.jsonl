@@ -1,9 +1,9 @@
-{"/rva":479696,"/size":128,"/vaddr":6442930640,"@id":"CreateMDIWindowA"}
-{"/rva":555972,"/size":84,"/vaddr":6443006916,"@id":"EnumPwndDlgChildProc"}
+{"/rva":479888,"/size":128,"/vaddr":6442930832,"@id":"CreateMDIWindowA"}
+{"/rva":556164,"/size":84,"/vaddr":6443007108,"@id":"EnumPwndDlgChildProc"}
 {"/rva":73568,"/size":84,"/vaddr":6442524512,"@id":"GetResizeBorderWidthInternal"}
 {"/rva":203968,"/size":0,"/vaddr":6442654912,"@id":"NtGdiDdDDIQueryVideoMemoryInfo"}
 {"/rva":196336,"/size":0,"/vaddr":6442647280,"@id":"NtUserCallTwoParam"}
-{"/rva":213776,"/size":0,"/vaddr":6442664720,"@id":"VTagOutput"}
+{"/rva":213760,"/size":0,"/vaddr":6442664704,"@id":"VTagOutput"}
 {"/rva":195856,"/size":0,"/vaddr":6442646800,"@id":"WaitMessage"}
 {"/rva":202352,"/size":16,"/vaddr":6442653296,"@id":"ZwGdiDdDDIChangeVideoMemoryReservation"}
 {"/rva":203648,"/size":16,"/vaddr":6442654592,"@id":"ZwGdiDdDDIOpenSyncObjectNtHandleFromName"}

@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":551216,"/size":496,"@id":"AddPathEllipsis"}
-{"/cfg_edges":[],"/instructions":[],"/rva":380264,"/size":48,"@id":"EcImeGetDocFeedMin"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551408,"/size":496,"@id":"AddPathEllipsis"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380456,"/size":48,"@id":"EcImeGetDocFeedMin"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148400,"/size":64,"@id":"GetMenuDefaultItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85652,"/size":444,"@id":"ImeSystemHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204624,"/size":16,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent"}

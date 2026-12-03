@@ -18,5 +18,5 @@
 {"/rva":646892,"/size":0,"/vaddr":6443097836,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
 {"/rva":561296,"/size":0,"/vaddr":6443012240,"@id":"__imp_GetDCOrgEx"}
 {"/rva":571920,"/size":0,"/vaddr":6443022864,"@id":"apfnDispatch"}
-{"/rva":661384,"/size":0,"/vaddr":6443112328,"@id":"pfnFreeResource"}
+{"/rva":661392,"/size":0,"/vaddr":6443112336,"@id":"pfnFreeResource"}
 {"/rva":583128,"/size":0,"/vaddr":6443034072,"@id":"szDMREnable"}
