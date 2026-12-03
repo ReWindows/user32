@@ -1,13 +1,3 @@
-{"@id":"?ClRespAdviseAck@@YAHPEAUtagXACT_INFO@@I_J@Z","symbol_ids":["?ClRespAdviseAck@@YAHPEAUtagXACT_INFO@@I_J@Z"]}
-{"@id":"?GetMenuInfo@Menus@@YA_NPEAUHMENU__@@PEAUtagMENUINFO@@@Z","symbol_ids":["?GetMenuInfo@Menus@@YA_NPEAUHMENU__@@PEAUtagMENUINFO@@@Z"]}
-{"@id":"?MDIRemoveSysMenu@Menus@@YA_NPEAUHMENU__@@PEAUHWND__@@@Z","symbol_ids":["?MDIRemoveSysMenu@Menus@@YA_NPEAUHMENU__@@PEAUHWND__@@@Z"]}
-{"@id":"?ValidateConnectParameters@@YAHPEAXPEAPEAUtagCL_INSTANCE_INFO@@PEAPEAUHSZ__@@PEAU2@PEAGPEAPEAUtagCONVCONTEXT@@PEAPEAUHWND__@@PEAUHCONVLIST__@@@Z","symbol_ids":["?ValidateConnectParameters@@YAHPEAXPEAPEAUtagCL_INSTANCE_INFO@@PEAPEAUHSZ__@@PEAU2@PEAGPEAPEAUtagCONVCONTEXT@@PEAPEAUHWND__@@PEAUHCONVLIST__@@@Z"]}
-{"@id":"?xxxCBHideListBoxWindow@@YAHPEAUtagCBox@@HH@Z","symbol_ids":["?xxxCBHideListBoxWindow@@YAHPEAUtagCBox@@HH@Z"]}
-{"@id":"DdeGetLastError","symbol_ids":["DdeGetLastError"]}
-{"@id":"EndDeferWindowPosEx","symbol_ids":["EndDeferWindowPosEx","NtUserEndDeferWindowPosEx"]}
-{"@id":"GetClassLongPtrA$filt$0","symbol_ids":["GetClassLongPtrA$filt$0"]}
-{"@id":"GetCurrentThreadDesktopHwnd","symbol_ids":["GetCurrentThreadDesktopHwnd","GetDesktopWindow"]}
-{"@id":"LoadIconA","symbol_ids":["LoadIconA"]}
-{"@id":"MapDialogRect","symbol_ids":["MapDialogRect"]}
-{"@id":"Menus::GetSelectedOrFirstValid","symbol_ids":["Menus::GetSelectedOrFirstValid"]}
-{"@id":"Menus::UAHDrawMenuItem","symbol_ids":["Menus::UAHDrawMenuItem"]}
+{"@id":"LoadIconA","symbol_ids":["LoadIconA","LoadIconA_Forwarder"]}
+{"@id":"MapDialogRect","symbol_ids":["MapDialogRect","MapDialogRect_Forwarder"]}
+{"@id":"__imp_load_CallMsgFilterA","symbol_ids":["__imp_load_CallMsgFilterA"]}

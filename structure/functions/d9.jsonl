@@ -1,11 +1,6 @@
-{"@id":"#ordinal2529","symbol_ids":["#ordinal2529","NtUserDisableImmersiveOwner"]}
-{"@id":"#ordinal2559","symbol_ids":["#ordinal2559","NtUserGetOwnerTransformedMonitorRect"]}
-{"@id":"??0DXGADAPTERSOURCEHASH@@QEAA@XZ","symbol_ids":["??0DXGADAPTERSOURCEHASH@@QEAA@XZ"]}
-{"@id":"?CItemInWindowVarOwnerDraw@@YAHPEAUtagLBIV@@H@Z","symbol_ids":["?CItemInWindowVarOwnerDraw@@YAHPEAUtagLBIV@@H@Z"]}
-{"@id":"?CalcMenuBar@Menus@@YAIPEAUHWND__@@HHHPEBUtagRECT@@@Z","symbol_ids":["?CalcMenuBar@Menus@@YAIPEAUHWND__@@HHHPEBUtagRECT@@@Z"]}
-{"@id":"?CommonCreateWindowStation@@YAPEAUHWINSTA__@@PEAU_UNICODE_STRING@@KKPEAU_SECURITY_ATTRIBUTES@@@Z","symbol_ids":["?CommonCreateWindowStation@@YAPEAUHWINSTA__@@PEAU_UNICODE_STRING@@KKPEAU_SECURITY_ATTRIBUTES@@@Z"]}
-{"@id":"?GetRemoteInputLanguage@@YAHPEAG0@Z","symbol_ids":["?GetRemoteInputLanguage@@YAHPEAG0@Z"]}
-{"@id":"GetMenuState","symbol_ids":["GetMenuState"]}
-{"@id":"GetTaskmanWindow","symbol_ids":["GetTaskmanWindow"]}
-{"@id":"Menus::DoMenuDragDrop","symbol_ids":["Menus::DoMenuDragDrop"]}
-{"@id":"UnhookWindowsHookEx","symbol_ids":["UnhookWindowsHookEx"]}
+{"@id":"#ordinal2529","symbol_ids":["#ordinal2529","DisableImmersiveOwner_Forwarder"]}
+{"@id":"GetMenuState","symbol_ids":["GetMenuState","GetMenuState_Forwarder"]}
+{"@id":"IsIsThreadMessageQueueAttachedPresent","symbol_ids":["IsIsThreadMessageQueueAttachedPresent","IsLoadLocalFontsPresent","IsLoadRemoteFontsPresent","IsRecordShutdownReasonPresent","IsSetThreadInputBlockedPresent","IsSetWindowStationUserPresent","IsSwitchDesktopWithFadePresent","IsUpdatePerUserSystemParametersPresent"]}
+{"@id":"UnhookWindowsHookEx","symbol_ids":["UnhookWindowsHookEx","UnhookWindowsHookEx_Forwarder"]}
+{"@id":"__DllMainCRTStartup$filt$3","symbol_ids":["__DllMainCRTStartup$filt$3"]}
+{"@id":"__imp_load_GetClipboardAccessToken","symbol_ids":["__imp_load_GetClipboardAccessToken"]}

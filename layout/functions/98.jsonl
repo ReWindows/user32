@@ -1,9 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":511480,"/size":84,"@id":"?ECInOutReconversionMode@@YAXPEAUtagED@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16064,"/size":96,"@id":"?GetLUIDDosDrivesOnly@@YAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":711916,"/size":52,"@id":"?Init@?$HashTable@_N@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":571852,"/size":240,"@id":"?MDIActivateDlgProcWorker@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384184,"/size":208,"@id":"?ShutdownConversation@@YAXPEAUtagCONV_INFO@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134004,"/size":656,"@id":"?xxxLBSize@@YAXPEAUtagLBIV@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504272,"/size":132,"@id":"CallWin32uFunction<int __cdecl(tagDOMENUOP *),&`NtUserDoMenuOperation'::`2'::exportName,tagDOMENUOP *>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312752,"/size":69,"@id":"DeviceNotificationCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":644984,"/size":184,"@id":"WPP_SF_qdsd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97056,"/size":80,"@id":"RegisterTouchHitTestingWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70864,"/size":80,"@id":"UnlockWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29187,"/size":18,"@id":"__imp_load_GetClassWord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26222,"/size":18,"@id":"__imp_load_GetTitleBarInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35462,"/size":18,"@id":"__imp_load_InjectDeviceInput"}

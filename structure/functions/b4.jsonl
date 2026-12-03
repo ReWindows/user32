@@ -1,12 +1,1 @@
-{"@id":"<lambda_3c445382891879fb3223034f728f94dc>::operator()","symbol_ids":["<lambda_3c445382891879fb3223034f728f94dc>::operator()"]}
-{"@id":"?DrawSize@Scrollbar@@YAXPEAUtagWND@@PEAUHDC__@@HH@Z","symbol_ids":["?DrawSize@Scrollbar@@YAXPEAUtagWND@@PEAUHDC__@@HH@Z"]}
-{"@id":"?ECInvalidateClient@@YAXPEAUtagED@@H@Z","symbol_ids":["?ECInvalidateClient@@YAXPEAUtagED@@H@Z"]}
-{"@id":"?EcImeGetDocFeedMax@@YAKPEAUtagED@@PEAD@Z","symbol_ids":["?EcImeGetDocFeedMax@@YAKPEAUtagED@@PEAD@Z"]}
-{"@id":"?IsActiveSessionCountLimited@@YA_NXZ","symbol_ids":["?IsActiveSessionCountLimited@@YA_NXZ"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_UxAccOptimization@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_UxAccOptimization@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
-{"@id":"?TryGetPointer@SemaphoreValue@details_abi@wil@@SAJPEBGPEAPEAX@Z","symbol_ids":["?TryGetPointer@SemaphoreValue@details_abi@wil@@SAJPEBGPEAPEAX@Z"]}
-{"@id":"?UnInitDManipHook@@YAHXZ","symbol_ids":["?UnInitDManipHook@@YAHXZ"]}
-{"@id":"?xxxCBNcDestroyHandler@@YAXPEAUtagWND@@PEAUtagCBox@@@Z","symbol_ids":["?xxxCBNcDestroyHandler@@YAXPEAUtagWND@@PEAUtagCBox@@@Z"]}
-{"@id":"Menus::HasAnotherMnemonicMatch","symbol_ids":["Menus::HasAnotherMnemonicMatch"]}
-{"@id":"Menus::SetUAHItemMetrics","symbol_ids":["Menus::SetUAHItemMetrics"]}
-{"@id":"NtUserRegisterDManipHook","symbol_ids":["NtUserRegisterDManipHook","RegisterDManipHook"]}
+{"@id":"__imp_load_LoadMenuIndirectA","symbol_ids":["__imp_load_LoadMenuIndirectA"]}

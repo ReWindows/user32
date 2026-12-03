@@ -1,9 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":4324,"/size":136,"@id":"??$Write@U?$_tlgWrapSz@D@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@D@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443296,"/size":96,"@id":"CheckMenuRadioItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146656,"/size":208,"@id":"CsrBroadcastSystemMessageExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":714816,"/size":28,"@id":"GetCurrentMonitorTopologyId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355088,"/size":20,"@id":"GetMessagePos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17996,"/size":284,"@id":"RtlMBMessageWParamCharToWCS"}
-{"/cfg_edges":[],"/instructions":[],"/rva":638152,"/size":112,"@id":"WPP_SF_qqDq"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336428,"/size":148,"@id":"_GetMenuDefaultItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477037,"/size":18,"@id":"__imp_load_EdpGetAppLockerUniqueAppIdentifier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50960,"/size":112,"@id":"CheckMenuRadioItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55488,"/size":64,"@id":"GetMessagePos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22089,"/size":18,"@id":"__imp_load_OffsetRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17577,"/size":18,"@id":"__imp_load_ScrollDC"}

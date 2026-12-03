@@ -1,3 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":608944,"/size":1096,"@id":"?PaintMenuBar@Menus@@YAIPEAUHWND__@@PEAUHDC__@@HHHK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36112,"/size":768,"@id":"?PrivateEnumProc@@YAHPEAUHINSTANCE__@@PEBG1_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434256,"/size":32,"@id":"DwmLockScreenUpdates"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66976,"/size":64,"@id":"DwmLockScreenUpdates"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29205,"/size":19,"@id":"__imp_load_GetWindowLongW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26960,"/size":18,"@id":"__imp_load_GetWindowPlacement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12304,"/size":18,"@id":"__imp_load_ToAsciiEx"}

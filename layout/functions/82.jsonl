@@ -1,14 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":471280,"/size":16,"@id":"#ordinal2606"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440144,"/size":360,"@id":"?InitializeNtdllUserPfn@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170336,"/size":1612,"@id":"?LoadBmp@@YAPEAUHBITMAP__@@PEAUHINSTANCE__@@PEBGHHI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138512,"/size":72,"@id":"?xxxLBInvalidateRect@@YAHPEAUtagLBIV@@PEAUtagRECT@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504412,"/size":132,"@id":"CallWin32uFunction<int __cdecl(tagINPUT_MESSAGE_DATA *),&`GetLatestInputMessageData'::`2'::exportName,tagINPUT_MESSAGE_DATA *>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":734343,"/size":21,"@id":"CreateIconFromResourceEx$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471600,"/size":16,"@id":"GetClipCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471728,"/size":16,"@id":"GetDCompositionHwndBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":735360,"/size":21,"@id":"GetTopWindow$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472576,"/size":16,"@id":"GetWindowFeedbackSetting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":603688,"/size":623,"@id":"Menus::DrawItemBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":736336,"/size":21,"@id":"RtlGetExpWinVer$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325696,"/size":112,"@id":"__fnINOUTLPSIZE"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479036,"/size":100,"@id":"wil_RtlStagingConfig_RecordFeatureUsage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93312,"/size":80,"@id":"GetClipCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44208,"/size":96,"@id":"RedrawWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46896,"/size":80,"@id":"SetPhysicalCursorPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26582,"/size":18,"@id":"__imp_load_DefMDIChildProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10141,"/size":18,"@id":"__imp_load_DestroyIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19361,"/size":139,"@id":"__imp_load_DwmGetThreadDesktopID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30768,"/size":20,"@id":"__imp_load_ShowCursor"}

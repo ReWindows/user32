@@ -1,12 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":61648,"/size":496,"@id":"?CreateDpiCursors@@YAXPEAUHICON__@@PEAUHINSTANCE__@@PEBGKKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527612,"/size":628,"@id":"?ExtractIconFromBMP@@YAIPEAGHHHPEAPEAUHICON__@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539252,"/size":384,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc03@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":327072,"/size":104,"@id":"?GetRegistryKeyWtoIValue@@YAKPEAG0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480120,"/size":192,"@id":"?SetEnableState@@YAHPEAUtagCONV_INFO@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504124,"/size":142,"@id":"CallWin32uFunction<int __cdecl(_LUID *,enum LOW_LATENCY_PROFILE_REQUEST_REASON),&`RequestLowLatencyProfile'::`2'::exportName,_LUID *,enum LOW_LATENCY_PROFILE_REQUEST_REASON>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345344,"/size":32,"@id":"CharUpperW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737280,"/size":21,"@id":"GetClientRect$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172832,"/size":480,"@id":"UnregisterClassA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":736099,"/size":85,"@id":"_MonitorFromPoint$filt$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10272,"/size":272,"@id":"__fnPOWERBROADCAST"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477317,"/size":139,"@id":"__imp_load_QueryWin32SubsystemHost"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98880,"/size":80,"@id":"RIMOnPnpNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90864,"/size":96,"@id":"UnregisterClassA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6049,"/size":18,"@id":"__imp_load_CharToOemW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31499,"/size":21,"@id":"__imp_load_GetDCEx"}

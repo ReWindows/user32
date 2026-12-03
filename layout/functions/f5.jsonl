@@ -1,10 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":471344,"/size":16,"@id":"#ordinal2611"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515704,"/size":128,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_09_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183592,"/size":200,"@id":"?_GetNextDlgGroupItem@@YAPEAUtagWND@@PEAU1@0H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":293440,"/size":32,"@id":"CheckDBCSEnabledExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301520,"/size":320,"@id":"EnumDisplaySettingsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445616,"/size":560,"@id":"GetWindowInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101536,"/size":48,"@id":"GetWindowTextLengthA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":735490,"/size":21,"@id":"GetWindowTextW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104112,"/size":704,"@id":"MonitorFromWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474672,"/size":16,"@id":"NtUserSetFeatureReportResponse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75136,"/size":96,"@id":"EnumDisplaySettingsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81744,"/size":96,"@id":"GetWindowInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82144,"/size":80,"@id":"GetWindowTextLengthA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75760,"/size":80,"@id":"MonitorFromWindow"}

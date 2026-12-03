@@ -1,13 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":282428,"/size":180,"@id":"?CallNaturalInputHandler@@YA_JPEAUHWND__@@I_K_JH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":622380,"/size":332,"@id":"?DismissMenu@Menus@@YAXPEAUtagUMENUSTATE@@W4MenuDismissReason@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580524,"/size":52,"@id":"?GetMenuItemCount@Menus@@YAHPEAUHMENU__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":674400,"/size":496,"@id":"?RealSetScrollInfo@@YAHPEAUHWND__@@HPEBUtagSCROLLINFO@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522148,"/size":132,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_09_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450252,"/size":232,"@id":"?SLPaste@@YAXPEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":728432,"/size":64,"@id":"BroadcastSystemMessageExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504848,"/size":158,"@id":"CallWin32uFunction<int __cdecl(enum GUI_SYSTEM_INFORMATION_CLASS,void *,unsigned long),&`SetGUISystemInformation'::`2'::exportName,enum GUI_SYSTEM_INFORMATION_CLASS,void *,unsigned long>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244864,"/size":336,"@id":"GetRawInputDeviceInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385616,"/size":64,"@id":"InvertRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21744,"/size":300,"@id":"LoadPreloadKeyboardLayouts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429536,"/size":32,"@id":"UnregisterTouchWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374976,"/size":92,"@id":"__fnHkINLPCBTACTIVATESTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71456,"/size":96,"@id":"GetRawInputDeviceInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46272,"/size":96,"@id":"InvertRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65376,"/size":80,"@id":"SetCapture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22143,"/size":18,"@id":"__imp_load_InflateRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33510,"/size":18,"@id":"__imp_load_InjectTouchInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27603,"/size":18,"@id":"__imp_load_LogicalToPhysicalPoint"}
