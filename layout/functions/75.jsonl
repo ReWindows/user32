@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":187760,"/size":340,"@id":"BuildReasonArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505392,"/size":80,"@id":"CharToOemBuffA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47872,"/size":848,"@id":"GetClientRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502144,"/size":32,"@id":"InitTask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51600,"/size":112,"@id":"IsZoomed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198624,"/size":16,"@id":"NtGdiCreateClientObj"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206080,"/size":16,"@id":"NtGdiEngStretchBltROP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210320,"/size":16,"@id":"NtUserGetKeyNameText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316528,"/size":32,"@id":"RegisterUserHungAppHandlers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351796,"/size":444,"@id":"ValidateConnectParameters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484320,"/size":64,"@id":"__ClientLoadOLE"}

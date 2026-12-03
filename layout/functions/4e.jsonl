@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":209664,"/size":16,"@id":"DwmGetRemoteSessionOcclusionEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41972,"/size":280,"@id":"InitializeNtdllUserPfn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409348,"/size":580,"@id":"MLIchToXYPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200480,"/size":16,"@id":"NtDCompositionCreateDwmChannel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157656,"/size":120,"@id":"StringDuplicateW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552496,"/size":16,"@id":"UserTextOutWInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456836,"/size":436,"@id":"xxxLBSetCaret"}

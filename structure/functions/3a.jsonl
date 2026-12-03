@@ -1,0 +1,13 @@
+{"@id":"ChangeWindowMessageFilter","symbol_ids":["ChangeWindowMessageFilter"]}
+{"@id":"CheckForQueuedMessages","symbol_ids":["CheckForQueuedMessages"]}
+{"@id":"CliImmSetHotKey","symbol_ids":["CliImmSetHotKey"]}
+{"@id":"ComboBoxMsgOKInInit","symbol_ids":["ComboBoxMsgOKInInit"]}
+{"@id":"DrawCaption$fin$0","symbol_ids":["DrawCaption$fin$0"]}
+{"@id":"ErrorMessageInst","symbol_ids":["ErrorMessageInst"]}
+{"@id":"GetActualNegA","symbol_ids":["GetActualNegA"]}
+{"@id":"GetClassInfoExA","symbol_ids":["GetClassInfoExA"]}
+{"@id":"GetSystemMetrics","symbol_ids":["GetSystemMetrics"]}
+{"@id":"NtGdiSetBoundsRect","symbol_ids":["NtGdiSetBoundsRect","ZwGdiSetBoundsRect"]}
+{"@id":"SendHelpMessage","symbol_ids":["SendHelpMessage"]}
+{"@id":"SendOpenStatusNotify","symbol_ids":["SendOpenStatusNotify"]}
+{"@id":"_TlgDefineProvider_annotation__Tlgg_User32TraceLoggingProviderProv","symbol_ids":["_TlgDefineProvider_annotation__Tlgg_User32TraceLoggingProviderProv"]}

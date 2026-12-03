@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":166992,"/size":176,"@id":"DialogBoxParamW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394660,"/size":1356,"@id":"ECWord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129888,"/size":448,"@id":"EnumDisplayDevicesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320320,"/size":240,"@id":"ForceResetDManipHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121760,"/size":912,"@id":"GetMenuItemInfoInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210480,"/size":16,"@id":"GetPointerDeviceCursors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207856,"/size":16,"@id":"NtGdiSelectPen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209616,"/size":16,"@id":"NtUserDrawCaption"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212144,"/size":16,"@id":"NtUserRegisterTasklist"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326116,"/size":268,"@id":"PreprocessTouchInputMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154240,"/size":208,"@id":"RtlCaptureLargeAnsiString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516536,"/size":464,"@id":"SvSpontAdvise"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354208,"/size":128,"@id":"__fnGESTURE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449196,"/size":828,"@id":"xxxLBoxCtlDelete"}

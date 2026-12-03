@@ -1,0 +1,11 @@
+{"@id":"CommonCreateWindowStation","symbol_ids":["CommonCreateWindowStation"]}
+{"@id":"NtGdiDdDDIOpenResource","symbol_ids":["NtGdiDdDDIOpenResource","ZwGdiDdDDIOpenResource"]}
+{"@id":"NtGdiFillRgn","symbol_ids":["NtGdiFillRgn","ZwGdiFillRgn"]}
+{"@id":"NtSetCompositionSurfaceBufferCompositionMode","symbol_ids":["NtSetCompositionSurfaceBufferCompositionMode","ZwSetCompositionSurfaceBufferCompositionMode"]}
+{"@id":"NtUserBitBltSysBmp","symbol_ids":["NtUserBitBltSysBmp","ZwUserBitBltSysBmp"]}
+{"@id":"NtUserGetDManipHookInitFunction","symbol_ids":["NtUserGetDManipHookInitFunction","ZwUserGetDManipHookInitFunction"]}
+{"@id":"RealAdjustWindowRectExForDpi","symbol_ids":["RealAdjustWindowRectExForDpi"]}
+{"@id":"SetCursorPos","symbol_ids":["SetCursorPos"]}
+{"@id":"StaticWndProcA","symbol_ids":["StaticWndProcA"]}
+{"@id":"TransferGestureInfo","symbol_ids":["TransferGestureInfo"]}
+{"@id":"__ClientImmLoadLayout","symbol_ids":["__ClientImmLoadLayout"]}

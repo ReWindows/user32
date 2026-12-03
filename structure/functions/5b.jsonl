@@ -1,0 +1,11 @@
+{"@id":"BroadcastSystemMessageExW","symbol_ids":["BroadcastSystemMessageExW"]}
+{"@id":"GetBestImage","symbol_ids":["GetBestImage"]}
+{"@id":"GetMonitorInfoA","symbol_ids":["GetMonitorInfoA"]}
+{"@id":"NtGdiDdDDIEvict","symbol_ids":["NtGdiDdDDIEvict","ZwGdiDdDDIEvict"]}
+{"@id":"NtGdiDdDestroyMoComp","symbol_ids":["NtGdiDdDestroyMoComp","ZwGdiDdDestroyMoComp"]}
+{"@id":"NtGdiRemoveFontResourceW","symbol_ids":["NtGdiRemoveFontResourceW","ZwGdiRemoveFontResourceW"]}
+{"@id":"NtUserOpenWindowStation","symbol_ids":["NtUserOpenWindowStation","ZwUserOpenWindowStation"]}
+{"@id":"NtUserSetSystemTimer","symbol_ids":["NtUserSetSystemTimer","ZwUserSetSystemTimer"]}
+{"@id":"PostMessageW","symbol_ids":["PostMessageW"]}
+{"@id":"SmoothScrollWindowEx","symbol_ids":["SmoothScrollWindowEx"]}
+{"@id":"xxxCBInternalUpdateEditWindow","symbol_ids":["xxxCBInternalUpdateEditWindow"]}

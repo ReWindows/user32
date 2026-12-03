@@ -1,0 +1,10 @@
+{"@id":"CreateWindowStationA","symbol_ids":["CreateWindowStationA"]}
+{"@id":"InitializeLpkHooks","symbol_ids":["InitializeLpkHooks"]}
+{"@id":"LoadAcceleratorsW","symbol_ids":["LoadAcceleratorsW"]}
+{"@id":"MDIClientWndProcWorker","symbol_ids":["MDIClientWndProcWorker"]}
+{"@id":"NtGdiBRUSHOBJ_pvGetRbrush","symbol_ids":["NtGdiBRUSHOBJ_pvGetRbrush","ZwGdiBRUSHOBJ_pvGetRbrush"]}
+{"@id":"NtGdiDdDDIQueryRemoteVidPnSourceFromGdiDisplayName","symbol_ids":["NtGdiDdDDIQueryRemoteVidPnSourceFromGdiDisplayName","ZwGdiDdDDIQueryRemoteVidPnSourceFromGdiDisplayName"]}
+{"@id":"NtGdiResizePalette","symbol_ids":["NtGdiResizePalette","ZwGdiResizePalette"]}
+{"@id":"NtRIMGetDevicePreparsedDataLockfree","symbol_ids":["NtRIMGetDevicePreparsedDataLockfree","ZwRIMGetDevicePreparsedDataLockfree"]}
+{"@id":"SyncSoftKbdState","symbol_ids":["SyncSoftKbdState"]}
+{"@id":"ValidateHSZ","symbol_ids":["ValidateHSZ"]}

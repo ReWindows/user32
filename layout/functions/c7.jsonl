@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":210496,"/size":16,"@id":"GetPointerDeviceProperties"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452208,"/size":512,"@id":"LBPrintCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186160,"/size":48,"@id":"LoadKeyboardLayoutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202496,"/size":16,"@id":"NtGdiDdDDIConfigureSharedResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205792,"/size":16,"@id":"NtGdiEngCreateBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207264,"/size":16,"@id":"NtGdiIcmBrushInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195920,"/size":16,"@id":"NtUserQueryWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211920,"/size":16,"@id":"NtUserRealChildWindowFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149392,"/size":48,"@id":"ScrollWindowEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98932,"/size":44,"@id":"SkipIDorString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104672,"/size":88,"@id":"StringCchCopyNW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66772,"/size":884,"@id":"UserCallWinProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87764,"/size":332,"@id":"_GetWindowCallbackFromHWND"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475848,"/size":372,"@id":"xxxInitActivateDlg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455984,"/size":88,"@id":"xxxLBInvalidateRect"}

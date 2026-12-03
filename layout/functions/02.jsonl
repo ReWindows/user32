@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":140800,"/size":16,"@id":"#ordinal2582"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196464,"/size":16,"@id":"CreateCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485680,"/size":272,"@id":"DrawStateA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210400,"/size":16,"@id":"GetMenuItemRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201888,"/size":16,"@id":"NtGdiCreateRoundRectRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202464,"/size":16,"@id":"NtGdiDdDDICheckVidPnExclusiveOwnership"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203920,"/size":16,"@id":"NtGdiDdDDIQueryResourceInfoFromNtHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209520,"/size":16,"@id":"NtUserDisplayConfigSetDeviceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213408,"/size":16,"@id":"NtUserUpdateDefaultDesktopThumbnail"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94320,"/size":48,"@id":"SetDlgItemTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158016,"/size":48,"@id":"UnregisterPowerSettingNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195396,"/size":156,"@id":"__GSHandlerCheck_SEH"}

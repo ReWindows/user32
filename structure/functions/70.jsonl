@@ -1,0 +1,12 @@
+{"@id":"GetCIMSSM","symbol_ids":["GetCIMSSM","NtUserGetCIMSSM","ZwUserGetCIMSSM"]}
+{"@id":"GetGestureInfo","symbol_ids":["GetGestureInfo"]}
+{"@id":"ImeWndProcA","symbol_ids":["ImeWndProcA"]}
+{"@id":"InternalEnumObjects","symbol_ids":["InternalEnumObjects"]}
+{"@id":"MB_CalcDialogSize","symbol_ids":["MB_CalcDialogSize"]}
+{"@id":"MsgWaitForMultipleObjectsEx","symbol_ids":["MsgWaitForMultipleObjectsEx"]}
+{"@id":"NtGdiDdDDIPinDirectFlipResources","symbol_ids":["NtGdiDdDDIPinDirectFlipResources","ZwGdiDdDDIPinDirectFlipResources"]}
+{"@id":"NtGdiDdDDIPresent","symbol_ids":["NtGdiDdDDIPresent","ZwGdiDdDDIPresent"]}
+{"@id":"NtNotifyPresentToCompositionSurface","symbol_ids":["NtNotifyPresentToCompositionSurface","ZwNotifyPresentToCompositionSurface"]}
+{"@id":"NtUserRegisterPointerInputTarget","symbol_ids":["NtUserRegisterPointerInputTarget","ZwUserRegisterPointerInputTarget"]}
+{"@id":"_ClientCopyDDEIn1","symbol_ids":["_ClientCopyDDEIn1"]}
+{"@id":"_GetWindowRect","symbol_ids":["_GetWindowRect"]}

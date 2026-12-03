@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":537376,"/size":272,"@id":"CallMsgFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134976,"/size":48,"@id":"GetClassInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314624,"/size":16,"@id":"GetUnpredictedMessagePos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211424,"/size":16,"@id":"IsWindowBroadcastingDpiToChildren"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420024,"/size":144,"@id":"MLSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203280,"/size":16,"@id":"NtGdiDdDDILock2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212960,"/size":16,"@id":"NtUserSetThreadLayoutHandles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199808,"/size":16,"@id":"NtUserSetWinEventHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213024,"/size":16,"@id":"NtUserSetWindowCompositionTransition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213488,"/size":16,"@id":"NtUserUpdateWindowInputSinkHints"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184080,"/size":72,"@id":"SetFeKeyboardFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462668,"/size":116,"@id":"xxxSetISelBase"}

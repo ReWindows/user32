@@ -1,0 +1,10 @@
+{"@id":"#ordinal1554","symbol_ids":["#ordinal1554","DwmHintDxUpdate"]}
+{"@id":"EditWndProcWorker","symbol_ids":["EditWndProcWorker"]}
+{"@id":"GetSizeDialogTemplate","symbol_ids":["GetSizeDialogTemplate"]}
+{"@id":"InitiateEnumerationProc","symbol_ids":["InitiateEnumerationProc"]}
+{"@id":"NtGdiAngleArc","symbol_ids":["NtGdiAngleArc","ZwGdiAngleArc"]}
+{"@id":"NtGdiDdGetMoCompBuffInfo","symbol_ids":["NtGdiDdGetMoCompBuffInfo","ZwGdiDdGetMoCompBuffInfo"]}
+{"@id":"NtGdiDvpGetVideoPortField","symbol_ids":["NtGdiDvpGetVideoPortField","ZwGdiDvpGetVideoPortField"]}
+{"@id":"NtUserGetProp","symbol_ids":["NtUserGetProp","ZwUserGetProp"]}
+{"@id":"SetWindowsHookA","symbol_ids":["SetWindowsHookA"]}
+{"@id":"xxxNewITopEx","symbol_ids":["xxxNewITopEx"]}

@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":441952,"/size":160,"@id":"ComboListBoxWndProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175008,"/size":288,"@id":"GetClipboardData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129216,"/size":80,"@id":"GetMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52352,"/size":768,"@id":"ImeWndProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414752,"/size":908,"@id":"MLMouseToIch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204432,"/size":16,"@id":"NtGdiDdDDISignalSynchronizationObjectFromGpu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204672,"/size":16,"@id":"NtGdiDdDestroyD3DBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196928,"/size":16,"@id":"NtUserGetIconInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213376,"/size":16,"@id":"NtUserUnregisterSessionPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213632,"/size":16,"@id":"NtValidateCompositionSurfaceHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353040,"/size":64,"@id":"__ClientCopyDDEOut2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333696,"/size":340,"@id":"xxxCBGetTextHelper"}

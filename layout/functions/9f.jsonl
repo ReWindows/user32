@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":310508,"/size":212,"@id":"AllocGestureDataCopy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154448,"/size":464,"@id":"DrawStateW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540224,"/size":64,"@id":"IMPQueryIMEA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74784,"/size":864,"@id":"ImeSetContextHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202128,"/size":16,"@id":"NtGdiDdAttachSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203648,"/size":16,"@id":"NtGdiDdDDIOpenSyncObjectNtHandleFromName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206816,"/size":16,"@id":"NtGdiGetGlyphIndicesWInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209328,"/size":16,"@id":"NtUserCreateWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210800,"/size":16,"@id":"NtUserGetTouchInputInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195776,"/size":16,"@id":"NtUserMessageCall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212112,"/size":16,"@id":"NtUserRegisterSessionPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180956,"/size":268,"@id":"ReadIconFromFileMap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5644,"/size":88,"@id":"StaticRepaint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150964,"/size":60,"@id":"_GetSubMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139408,"/size":112,"@id":"__fnINLPWINDOWPOS"}

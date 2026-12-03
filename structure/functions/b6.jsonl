@@ -1,0 +1,16 @@
+{"@id":"DdeGetQualityOfService","symbol_ids":["DdeGetQualityOfService","DdeSetQualityOfService","SetMessageQueue","_UnlockResource"]}
+{"@id":"GetCapture","symbol_ids":["GetCapture"]}
+{"@id":"GetParent","symbol_ids":["GetParent"]}
+{"@id":"GetParentArrangeRect","symbol_ids":["GetParentArrangeRect"]}
+{"@id":"GetWindowRgnEx","symbol_ids":["GetWindowRgnEx","NtUserGetWindowRgnEx","ZwUserGetWindowRgnEx"]}
+{"@id":"MLIchToLine","symbol_ids":["MLIchToLine"]}
+{"@id":"NtDCompositionCurrentBatchId","symbol_ids":["NtDCompositionCurrentBatchId","ZwDCompositionCurrentBatchId"]}
+{"@id":"NtGdiCreateSolidBrush","symbol_ids":["NtGdiCreateSolidBrush","ZwGdiCreateSolidBrush"]}
+{"@id":"NtGdiDdDDICreatePagingQueue","symbol_ids":["NtGdiDdDDICreatePagingQueue","ZwGdiDdDDICreatePagingQueue"]}
+{"@id":"NtGdiQueryFonts","symbol_ids":["NtGdiQueryFonts","ZwGdiQueryFonts"]}
+{"@id":"NtTokenManagerGetOutOfFrameDirectFlipSurfaceUpdates","symbol_ids":["NtTokenManagerGetOutOfFrameDirectFlipSurfaceUpdates","ZwTokenManagerGetOutOfFrameDirectFlipSurfaceUpdates"]}
+{"@id":"NtUserSetCursorIconData","symbol_ids":["NtUserSetCursorIconData","ZwUserSetCursorIconData"]}
+{"@id":"NtUserSetInternalWindowPos","symbol_ids":["NtUserSetInternalWindowPos","SetInternalWindowPos","ZwUserSetInternalWindowPos"]}
+{"@id":"SpontaneousServerMessage","symbol_ids":["SpontaneousServerMessage"]}
+{"@id":"fnPOWERBROADCAST","symbol_ids":["fnPOWERBROADCAST"]}
+{"@id":"xxxStaticLoadImage","symbol_ids":["xxxStaticLoadImage"]}

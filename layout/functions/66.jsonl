@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":298656,"/size":584,"@id":"BNMultiExtent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194784,"/size":16,"@id":"GetCharABCWidthsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143632,"/size":80,"@id":"GetKeyboardLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121520,"/size":240,"@id":"GetMenuItemInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540808,"/size":212,"@id":"GetSystemModulePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202896,"/size":16,"@id":"NtGdiDdDDIEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206944,"/size":16,"@id":"NtGdiGetOPMRandomNumber"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196192,"/size":16,"@id":"NtUserCallHwndLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366256,"/size":128,"@id":"PackDDElParam"}

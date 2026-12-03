@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":7576,"/size":344,"@id":"ClientFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327600,"/size":352,"@id":"ComboBoxWndProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388984,"/size":272,"@id":"ECPrevIch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535712,"/size":80,"@id":"GetMenuStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359744,"/size":80,"@id":"GetTabbedTextExtentW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434016,"/size":268,"@id":"MLUndo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201920,"/size":16,"@id":"NtGdiCreateSessionMappedDIBSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206528,"/size":16,"@id":"NtGdiGetCharacterPlacementW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199136,"/size":16,"@id":"NtGdiOpenDCW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208176,"/size":16,"@id":"NtGdiStrokeAndFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198960,"/size":16,"@id":"NtUserOpenClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80224,"/size":48,"@id":"OffsetRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67744,"/size":204,"@id":"SystemParametersInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34384,"/size":92,"@id":"WowGetModuleHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169616,"/size":128,"@id":"__fnINOUTLPMEASUREITEMSTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462388,"/size":280,"@id":"xxxResetWorld"}

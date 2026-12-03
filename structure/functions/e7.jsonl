@@ -1,0 +1,8 @@
+{"@id":"GetImmFileName","symbol_ids":["GetImmFileName"]}
+{"@id":"GetKeyboardDllName","symbol_ids":["GetKeyboardDllName"]}
+{"@id":"NtUserSetImeHotKey","symbol_ids":["NtUserSetImeHotKey","ZwUserSetImeHotKey"]}
+{"@id":"RealSetScrollInfo","symbol_ids":["RealSetScrollInfo"]}
+{"@id":"ReplyMessage","symbol_ids":["ReplyMessage"]}
+{"@id":"SetRect","symbol_ids":["SetRect"]}
+{"@id":"UnlockUMHandleList","symbol_ids":["UnlockUMHandleList"]}
+{"@id":"WowServerLoadCreateCursorIcon","symbol_ids":["WowServerLoadCreateCursorIcon"]}

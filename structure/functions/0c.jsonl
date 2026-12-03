@@ -1,0 +1,5 @@
+{"@id":"DdeUnaccessData","symbol_ids":["DdeUnaccessData"]}
+{"@id":"GetMagnificationDesktopColorEffect","symbol_ids":["GetMagnificationDesktopColorEffect"]}
+{"@id":"GetUserObjectSecurity","symbol_ids":["GetUserObjectSecurity"]}
+{"@id":"NtQueryCompositionSurfaceStatistics","symbol_ids":["NtQueryCompositionSurfaceStatistics","ZwQueryCompositionSurfaceStatistics"]}
+{"@id":"NtUserPaintMonitor","symbol_ids":["NtUserPaintMonitor","PaintMonitor","ZwUserPaintMonitor"]}

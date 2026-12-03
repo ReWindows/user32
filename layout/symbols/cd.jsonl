@@ -1,0 +1,16 @@
+{"/rva":569504,"/size":0,"/vaddr":6443020448,"@id":"??_C@_1BI@LMBALDDC@?$AAp?$AAe?$AAr?$AA?5?$AAm?$AAo?$AAn?$AAi?$AAt?$AAo?$AAr?$AA?$AA@"}
+{"/rva":312848,"/size":144,"/vaddr":6442763792,"@id":"ChildWindowFromPoint"}
+{"/rva":27328,"/size":0,"/vaddr":6442478272,"@id":"DdeSetQualityOfService"}
+{"/rva":299612,"/size":48,"/vaddr":6442750556,"@id":"IsPushButton"}
+{"/rva":201792,"/size":0,"/vaddr":6442652736,"@id":"NtGdiCreateBitmapFromDxSurface2"}
+{"/rva":207760,"/size":0,"/vaddr":6442658704,"@id":"NtGdiSTROBJ_dwGetCodePage"}
+{"/rva":212288,"/size":0,"/vaddr":6442663232,"@id":"NtUserRemoveClipboardFormatListener"}
+{"/rva":212304,"/size":0,"/vaddr":6442663248,"@id":"NtUserReportInertia"}
+{"/rva":138848,"/size":144,"/vaddr":6442589792,"@id":"RemovePropW"}
+{"/rva":203152,"/size":16,"/vaddr":6442654096,"@id":"ZwGdiDdDDIGetRuntimeData"}
+{"/rva":207328,"/size":16,"/vaddr":6442658272,"@id":"ZwGdiMakeInfoDC"}
+{"/rva":208960,"/size":16,"/vaddr":6442659904,"@id":"ZwUserAddClipboardFormatListener"}
+{"/rva":196192,"/size":16,"/vaddr":6442647136,"@id":"ZwUserCallHwndLock"}
+{"/rva":563000,"/size":0,"/vaddr":6443013944,"@id":"__imp_GetCurrentThreadId"}
+{"/rva":665816,"/size":0,"/vaddr":6443116760,"@id":"gfForcedPerMonitorDpiAware"}
+{"/rva":661408,"/size":0,"/vaddr":6443112352,"@id":"pfnLocalFree"}

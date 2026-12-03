@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":327952,"/size":4792,"@id":"ComboBoxWndProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156128,"/size":16,"@id":"DispatchMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110304,"/size":192,"@id":"GetRealWindowOwner"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82884,"/size":140,"@id":"ImeNotifyHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211168,"/size":16,"@id":"InitializeInputDeviceInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174924,"/size":84,"@id":"MapServerToClientPfn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493728,"/size":96,"@id":"MessageBoxA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201616,"/size":16,"@id":"NtGdiCLIPOBJ_cEnumStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198752,"/size":16,"@id":"NtGdiDdCreateSurfaceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208304,"/size":16,"@id":"NtGdiUpdateTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309904,"/size":416,"@id":"Scale88"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453188,"/size":132,"@id":"SetSelected"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355888,"/size":128,"@id":"__fnINOUTMENUGETOBJECT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357104,"/size":112,"@id":"__xxxClientCallManipulationThread"}

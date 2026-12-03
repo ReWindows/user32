@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":543284,"/size":540,"@id":"AddNextContiguousRectangle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487152,"/size":308,"@id":"DrawCommandRectangle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432832,"/size":156,"@id":"MLLineLength"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204016,"/size":16,"@id":"NtGdiDdDDIReleaseKeyedMutex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211792,"/size":16,"@id":"NtUserPrintWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199760,"/size":16,"@id":"NtUserSetWindowsHookAW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316560,"/size":96,"@id":"ScrollWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536784,"/size":112,"@id":"SetMenuItemInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303988,"/size":248,"@id":"xxxBNInitDC"}

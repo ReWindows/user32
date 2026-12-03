@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":316800,"/size":80,"@id":"#ordinal2570"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522612,"/size":456,"@id":"AddLink"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209168,"/size":16,"@id":"CheckProcessForClipboardAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192672,"/size":64,"@id":"CreateDesktopA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361872,"/size":128,"@id":"DdeImpersonateClient"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439936,"/size":52,"@id":"EnumHwndDlgChildProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314832,"/size":80,"@id":"GrayStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128464,"/size":304,"@id":"IsIconic"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205200,"/size":16,"@id":"NtGdiDdWaitForVerticalBlank"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205952,"/size":16,"@id":"NtGdiEngFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206960,"/size":16,"@id":"NtGdiGetObjectBitmapHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308400,"/size":220,"@id":"_ClientGetDDEHookData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213760,"/size":16,"@id":"dummyCtfImmTIMActivate"}

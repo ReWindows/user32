@@ -1,0 +1,15 @@
+{"@id":"ECCchInWidth","symbol_ids":["ECCchInWidth"]}
+{"@id":"EnableMouseInPointer","symbol_ids":["EnableMouseInPointer","NtUserEnableMouseInPointer","ZwUserEnableMouseInPointer"]}
+{"@id":"ExtractDDEDataInfo","symbol_ids":["ExtractDDEDataInfo"]}
+{"@id":"GetClassWOWWords","symbol_ids":["GetClassWOWWords"]}
+{"@id":"GetComboBoxInfo","symbol_ids":["GetComboBoxInfo","NtUserGetComboBoxInfo","ZwUserGetComboBoxInfo"]}
+{"@id":"InternalDialogBox","symbol_ids":["InternalDialogBox"]}
+{"@id":"IsTopLevelWindow","symbol_ids":["IsTopLevelWindow","NtUserIsTopLevelWindow","ZwUserIsTopLevelWindow"]}
+{"@id":"MBToWCSExt","symbol_ids":["MBToWCSExt"]}
+{"@id":"NtGdiDdDDIDestroyAllocation2","symbol_ids":["NtGdiDdDDIDestroyAllocation2","ZwGdiDdDDIDestroyAllocation2"]}
+{"@id":"NtUserSendInput","symbol_ids":["NtUserSendInput","SendInput","ZwUserSendInput"]}
+{"@id":"NtUserSetFocus","symbol_ids":["NtUserSetFocus","SetFocus","ZwUserSetFocus"]}
+{"@id":"ReadIconGuts","symbol_ids":["ReadIconGuts"]}
+{"@id":"ServiceMessageBox","symbol_ids":["ServiceMessageBox"]}
+{"@id":"SizeBoxHwnd","symbol_ids":["SizeBoxHwnd"]}
+{"@id":"_FindDlgItem","symbol_ids":["_FindDlgItem"]}

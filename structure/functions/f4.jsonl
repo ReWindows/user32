@@ -1,0 +1,7 @@
+{"@id":"DefMDIChildProcA","symbol_ids":["DefMDIChildProcA"]}
+{"@id":"DefWindowProcWorker","symbol_ids":["DefWindowProcWorker"]}
+{"@id":"HiliteMenuItem","symbol_ids":["HiliteMenuItem","NtUserHiliteMenuItem","ZwUserHiliteMenuItem"]}
+{"@id":"LoadImageW","symbol_ids":["LoadImageW"]}
+{"@id":"NtGdiGetTextMetricsW","symbol_ids":["NtGdiGetTextMetricsW","ZwGdiGetTextMetricsW"]}
+{"@id":"NtGdiMakeFontDir","symbol_ids":["NtGdiMakeFontDir","ZwGdiMakeFontDir"]}
+{"@id":"PaintDesktop","symbol_ids":["PaintDesktop"]}

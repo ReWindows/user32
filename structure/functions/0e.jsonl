@@ -1,0 +1,9 @@
+{"@id":"NtGdiDdDDIGetOverlayState","symbol_ids":["NtGdiDdDDIGetOverlayState","ZwGdiDdDDIGetOverlayState"]}
+{"@id":"NtGdiDdDDIGetScanLine","symbol_ids":["NtGdiDdDDIGetScanLine","ZwGdiDdDDIGetScanLine"]}
+{"@id":"NtGdiDdFlipToGDISurface","symbol_ids":["NtGdiDdFlipToGDISurface","ZwGdiDdFlipToGDISurface"]}
+{"@id":"NtGdiGetDCforBitmap","symbol_ids":["NtGdiGetDCforBitmap","ZwGdiGetDCforBitmap"]}
+{"@id":"NtGdiGetSuggestedOPMProtectedOutputArraySize","symbol_ids":["NtGdiGetSuggestedOPMProtectedOutputArraySize","ZwGdiGetSuggestedOPMProtectedOutputArraySize"]}
+{"@id":"NtUserGetImeInfoEx","symbol_ids":["NtUserGetImeInfoEx","ZwUserGetImeInfoEx"]}
+{"@id":"NtUserLinkDpiCursor","symbol_ids":["NtUserLinkDpiCursor","ZwUserLinkDpiCursor"]}
+{"@id":"RealMDIRedrawFrame","symbol_ids":["RealMDIRedrawFrame"]}
+{"@id":"xxxDlgDirListHelper","symbol_ids":["xxxDlgDirListHelper"]}

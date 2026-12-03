@@ -1,0 +1,10 @@
+{"@id":"#ordinal2001","symbol_ids":["#ordinal2001","SetMagnificationInputTransform"]}
+{"@id":"CharNextExA","symbol_ids":["CharNextExA","CharNextExAStub"]}
+{"@id":"CreateIconIndirect","symbol_ids":["CreateIconIndirect"]}
+{"@id":"FindAccResource","symbol_ids":["FindAccResource"]}
+{"@id":"LBCalcVarITopScrollAmt","symbol_ids":["LBCalcVarITopScrollAmt"]}
+{"@id":"NtDCompositionDestroyConnection","symbol_ids":["NtDCompositionDestroyConnection","ZwDCompositionDestroyConnection"]}
+{"@id":"NtGdiEqualRgn","symbol_ids":["NtGdiEqualRgn","ZwGdiEqualRgn"]}
+{"@id":"NtGdiSetTextJustification","symbol_ids":["NtGdiSetTextJustification","ZwGdiSetTextJustification"]}
+{"@id":"xxxButtonDrawCheck","symbol_ids":["xxxButtonDrawCheck"]}
+{"@id":"xxxCBCompleteEditWindow$fin$0","symbol_ids":["xxxCBCompleteEditWindow$fin$0"]}

@@ -1,0 +1,13 @@
+{"@id":"CalculatePopupWindowPosition","symbol_ids":["CalculatePopupWindowPosition","NtUserCalculatePopupWindowPosition","ZwUserCalculatePopupWindowPosition"]}
+{"@id":"DT_DrawStr","symbol_ids":["DT_DrawStr"]}
+{"@id":"DeleteLinkCount","symbol_ids":["DeleteLinkCount"]}
+{"@id":"IsCharAlphaNumericW","symbol_ids":["IsCharAlphaNumericW","IsCharAlphaNumericWStub"]}
+{"@id":"LoadKeyboardLayoutEx","symbol_ids":["LoadKeyboardLayoutEx"]}
+{"@id":"NtGdiDdDDICreateOutputDupl","symbol_ids":["NtGdiDdDDICreateOutputDupl","ZwGdiDdDDICreateOutputDupl"]}
+{"@id":"NtGdiGetServerMetaFileBits","symbol_ids":["NtGdiGetServerMetaFileBits","ZwGdiGetServerMetaFileBits"]}
+{"@id":"NtGdiRectInRegion","symbol_ids":["NtGdiRectInRegion","ZwGdiRectInRegion"]}
+{"@id":"NtGdiStartPage","symbol_ids":["NtGdiStartPage","ZwGdiStartPage"]}
+{"@id":"NtGdiStretchBlt","symbol_ids":["NtGdiStretchBlt","ZwGdiStretchBlt"]}
+{"@id":"NtUserAlterWindowStyle","symbol_ids":["NtUserAlterWindowStyle","ZwUserAlterWindowStyle"]}
+{"@id":"NtUserHwndSetRedirectionInfo","symbol_ids":["NtUserHwndSetRedirectionInfo","ZwUserHwndSetRedirectionInfo"]}
+{"@id":"RegisterDeviceNotificationA","symbol_ids":["RegisterDeviceNotificationA","RegisterDeviceNotificationW"]}

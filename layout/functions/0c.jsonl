@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":438928,"/size":96,"@id":"DdeUnaccessData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473792,"/size":224,"@id":"GetMagnificationDesktopColorEffect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314640,"/size":64,"@id":"GetUserObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208608,"/size":16,"@id":"NtQueryCompositionSurfaceStatistics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211744,"/size":16,"@id":"NtUserPaintMonitor"}

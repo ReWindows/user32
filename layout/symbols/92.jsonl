@@ -1,0 +1,14 @@
+{"/rva":212432,"/size":0,"/vaddr":6442663376,"@id":"#ordinal2531"}
+{"/rva":382000,"/size":112,"/vaddr":6442832944,"@id":"ECAdjustIch"}
+{"/rva":382208,"/size":116,"/vaddr":6442833152,"@id":"ECAnsiPrev"}
+{"/rva":170256,"/size":96,"/vaddr":6442621200,"@id":"FindWinHelpWindow"}
+{"/rva":97668,"/size":328,"/vaddr":6442548612,"@id":"GetActiveKeyboardName"}
+{"/rva":158880,"/size":32,"/vaddr":6442609824,"@id":"GetCPD"}
+{"/rva":452772,"/size":152,"/vaddr":6442903716,"@id":"LBSetItemData"}
+{"/rva":51712,"/size":128,"/vaddr":6442502656,"@id":"UpdateWindow"}
+{"/rva":198928,"/size":0,"/vaddr":6442649872,"@id":"ValidateRect"}
+{"/rva":208592,"/size":16,"/vaddr":6442659536,"@id":"ZwQueryCompositionSurfaceRenderingRealization"}
+{"/rva":208816,"/size":16,"/vaddr":6442659760,"@id":"ZwTokenManagerDeleteOutstandingDirectFlipTokens"}
+{"/rva":563392,"/size":0,"/vaddr":6443014336,"@id":"__imp_IsCharAlphaNumericA"}
+{"/rva":562024,"/size":0,"/vaddr":6443012968,"@id":"__imp_PatBlt"}
+{"/rva":213776,"/size":0,"/vaddr":6442664720,"@id":"dummyIMPSetIMEW"}

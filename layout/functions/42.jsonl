@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":145632,"/size":132,"@id":"ChangeDisplaySettingsExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198560,"/size":16,"@id":"GetDoubleClickTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210624,"/size":16,"@id":"GetPriorityClipboardFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211296,"/size":16,"@id":"InjectTouchInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160196,"/size":276,"@id":"ModifyMenuItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200352,"/size":16,"@id":"NtDCompositionBeginFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200768,"/size":16,"@id":"NtDCompositionOpenSharedResourceHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207168,"/size":16,"@id":"NtGdiGetUFIPathname"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197424,"/size":16,"@id":"NtGdiPolyPatBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209360,"/size":16,"@id":"NtUserDeferWindowPosAndBand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212096,"/size":16,"@id":"NtUserRegisterServicesProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545092,"/size":140,"@id":"RemoveOverlaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156144,"/size":480,"@id":"ScaleDIB"}

@@ -1,0 +1,16 @@
+{"/rva":528160,"/size":192,"/vaddr":6442979104,"@id":"GetScrollRange"}
+{"/rva":191696,"/size":48,"/vaddr":6442642640,"@id":"LoadRemoteFonts"}
+{"/rva":126592,"/size":208,"/vaddr":6442577536,"@id":"MsgWaitForMultipleObjects"}
+{"/rva":202064,"/size":0,"/vaddr":6442653008,"@id":"NtGdiDDCCISaveCurrentSettings"}
+{"/rva":203392,"/size":0,"/vaddr":6442654336,"@id":"NtGdiDdDDINetDispStartMiracastDisplayDevice"}
+{"/rva":205552,"/size":0,"/vaddr":6442656496,"@id":"NtGdiDvpUpdateVideoPort"}
+{"/rva":206192,"/size":0,"/vaddr":6442657136,"@id":"NtGdiEnumObjects"}
+{"/rva":198976,"/size":0,"/vaddr":6442649920,"@id":"NtGdiGetStockObject"}
+{"/rva":200176,"/size":0,"/vaddr":6442651120,"@id":"NtUserShowWindowAsync"}
+{"/rva":141828,"/size":48,"/vaddr":6442592772,"@id":"SP_GetFmtValue"}
+{"/rva":188912,"/size":96,"/vaddr":6442639856,"@id":"ShutdownBlockReasonCreate"}
+{"/rva":201888,"/size":16,"/vaddr":6442652832,"@id":"ZwGdiCreateRoundRectRgn"}
+{"/rva":206176,"/size":16,"/vaddr":6442657120,"@id":"ZwGdiEnumFonts"}
+{"/rva":209600,"/size":16,"/vaddr":6442660544,"@id":"ZwUserDrawAnimatedRects"}
+{"/rva":333544,"/size":152,"/vaddr":6442784488,"@id":"xxxCBGetFocusHelper"}
+{"/rva":708728,"/size":0,"/vaddr":6443159672,"@id":"api-ms-win-power-setting-l1-1-0_NULL_THUNK_DATA_DLA"}

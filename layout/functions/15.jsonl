@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":213088,"/size":16,"@id":"#ordinal2579"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209600,"/size":16,"@id":"DrawAnimatedRects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540288,"/size":64,"@id":"IMPQueryIMEW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200816,"/size":16,"@id":"NtDCompositionRegisterVirtualDesktopVisual"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200880,"/size":16,"@id":"NtDCompositionRemoveVisualChild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206688,"/size":16,"@id":"NtGdiGetEmbUFI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199344,"/size":16,"@id":"NtGdiGetRasterizerCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210848,"/size":16,"@id":"NtUserGetWOWClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211616,"/size":16,"@id":"NtUserMagSetContextInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4112,"/size":348,"@id":"Scale824"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194384,"/size":128,"@id":"__tailMerge_api_ms_win_power_base_l1_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504464,"/size":608,"@id":"fnIMECONTROL"}

@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":534608,"/size":48,"@id":"BroadcastSystemMessageExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441744,"/size":144,"@id":"ComboListBoxWndProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535792,"/size":288,"@id":"GetRawInputDeviceInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550336,"/size":64,"@id":"InvertRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183092,"/size":224,"@id":"LoadPreloadKeyboardLayouts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202384,"/size":16,"@id":"NtGdiDdDDICheckMonitorPowerState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206848,"/size":16,"@id":"NtGdiGetKerningPairs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207808,"/size":16,"@id":"NtGdiScaleWindowExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198576,"/size":16,"@id":"NtUserEnableScrollBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503360,"/size":16,"@id":"UnregisterTouchWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177584,"/size":112,"@id":"__fnHkINLPCBTACTIVATESTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468384,"/size":188,"@id":"xxxLbInsertFile"}

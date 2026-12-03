@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":198944,"/size":16,"@id":"CloseClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348816,"/size":272,"@id":"DdeDisconnectList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10128,"/size":16,"@id":"GetClipboardFormatNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120064,"/size":128,"@id":"InsertMenuW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508928,"/size":416,"@id":"IsSETEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475132,"/size":236,"@id":"MDIActivateDlgProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195792,"/size":16,"@id":"NtGdiBitBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204032,"/size":16,"@id":"NtGdiDdDDIReleaseKeyedMutex2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213504,"/size":16,"@id":"NtUserUpdateWindowTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213584,"/size":16,"@id":"NtUserWaitForMsgAndEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58620,"/size":52,"@id":"PtiCurrent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430736,"/size":648,"@id":"SLScrollText"}

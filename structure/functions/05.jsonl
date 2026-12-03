@@ -1,0 +1,14 @@
+{"@id":"AnimDec","symbol_ids":["AnimDec"]}
+{"@id":"DisplayExitWindowsWarnings","symbol_ids":["DisplayExitWindowsWarnings"]}
+{"@id":"EnumDisplayDevicesW","symbol_ids":["EnumDisplayDevicesW"]}
+{"@id":"ImeMarkUsedContext","symbol_ids":["ImeMarkUsedContext"]}
+{"@id":"MLSetCaretPosition","symbol_ids":["MLSetCaretPosition"]}
+{"@id":"MessageBoxExA","symbol_ids":["MessageBoxExA"]}
+{"@id":"NtGdiDdDDICacheHybridQueryValue","symbol_ids":["NtGdiDdDDICacheHybridQueryValue","ZwGdiDdDDICacheHybridQueryValue"]}
+{"@id":"NtGdiDvpGetVideoPortInputFormats","symbol_ids":["NtGdiDvpGetVideoPortInputFormats","ZwGdiDvpGetVideoPortInputFormats"]}
+{"@id":"NtGdiEnumFonts","symbol_ids":["NtGdiEnumFonts","ZwGdiEnumFonts"]}
+{"@id":"NtUserBuildPropList","symbol_ids":["NtUserBuildPropList","ZwUserBuildPropList"]}
+{"@id":"NtUserUnlockWindowStation","symbol_ids":["NtUserUnlockWindowStation","UnlockWindowStation","ZwUserUnlockWindowStation"]}
+{"@id":"RegisterClassWOWA","symbol_ids":["RegisterClassWOWA"]}
+{"@id":"SetMenuInfo","symbol_ids":["SetMenuInfo"]}
+{"@id":"_GetNextDlgTabItem","symbol_ids":["_GetNextDlgTabItem"]}

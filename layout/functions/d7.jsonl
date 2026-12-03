@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":192976,"/size":112,"@id":"CreateWindowStationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143904,"/size":128,"@id":"InitializeLpkHooks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18496,"/size":96,"@id":"LoadAcceleratorsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161872,"/size":1300,"@id":"MDIClientWndProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201552,"/size":16,"@id":"NtGdiBRUSHOBJ_pvGetRbrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203888,"/size":16,"@id":"NtGdiDdDDIQueryRemoteVidPnSourceFromGdiDisplayName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207680,"/size":16,"@id":"NtGdiResizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208640,"/size":16,"@id":"NtRIMGetDevicePreparsedDataLockfree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542896,"/size":144,"@id":"SyncSoftKbdState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95648,"/size":64,"@id":"ValidateHSZ"}

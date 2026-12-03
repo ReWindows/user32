@@ -1,0 +1,11 @@
+{"@id":"CliReadRegistryValue","symbol_ids":["CliReadRegistryValue"]}
+{"@id":"DdeSetUserHandle","symbol_ids":["DdeSetUserHandle"]}
+{"@id":"GetDlgItemInt","symbol_ids":["GetDlgItemInt"]}
+{"@id":"InsertMenuItemW","symbol_ids":["InsertMenuItemW"]}
+{"@id":"MLMoveSelection","symbol_ids":["MLMoveSelection"]}
+{"@id":"NtGdiOffsetRgn","symbol_ids":["NtGdiOffsetRgn","ZwGdiOffsetRgn"]}
+{"@id":"NtUserGetCPD","symbol_ids":["NtUserGetCPD","ZwUserGetCPD"]}
+{"@id":"SetWindowsHookExAW","symbol_ids":["SetWindowsHookExAW"]}
+{"@id":"SoftModalMessageBox","symbol_ids":["SoftModalMessageBox"]}
+{"@id":"__GSHandlerCheck","symbol_ids":["__GSHandlerCheck"]}
+{"@id":"fnCOPYGLOBALDATA","symbol_ids":["fnCOPYGLOBALDATA"]}

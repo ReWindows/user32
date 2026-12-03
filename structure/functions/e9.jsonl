@@ -1,0 +1,14 @@
+{"@id":"ClRespAdviseAck","symbol_ids":["ClRespAdviseAck"]}
+{"@id":"GetCharsetEnumProc","symbol_ids":["GetCharsetEnumProc"]}
+{"@id":"GetClassLongW","symbol_ids":["GetClassLongW"]}
+{"@id":"GetDpiMetrics","symbol_ids":["GetDpiMetrics","NtUserGetDpiSystemMetrics","ZwUserGetDpiSystemMetrics"]}
+{"@id":"MDIClientWndProcW","symbol_ids":["MDIClientWndProcW"]}
+{"@id":"NtGdiConvertMetafileRect","symbol_ids":["NtGdiConvertMetafileRect","ZwGdiConvertMetafileRect"]}
+{"@id":"NtGdiDdDDICreateDCFromMemory","symbol_ids":["NtGdiDdDDICreateDCFromMemory","ZwGdiDdDDICreateDCFromMemory"]}
+{"@id":"NtGdiDvpCanCreateVideoPort","symbol_ids":["NtGdiDvpCanCreateVideoPort","ZwGdiDvpCanCreateVideoPort"]}
+{"@id":"NtGdiScaleViewportExtEx","symbol_ids":["NtGdiScaleViewportExtEx","ZwGdiScaleViewportExtEx"]}
+{"@id":"NtGdiUnloadPrinterDriver","symbol_ids":["NtGdiUnloadPrinterDriver","ZwGdiUnloadPrinterDriver"]}
+{"@id":"NtTokenManagerConfirmOutstandingAnalogToken","symbol_ids":["NtTokenManagerConfirmOutstandingAnalogToken","ZwTokenManagerConfirmOutstandingAnalogToken"]}
+{"@id":"NtUserWaitForInputIdle","symbol_ids":["NtUserWaitForInputIdle","ZwUserWaitForInputIdle"]}
+{"@id":"RIMAreSiblingDevices","symbol_ids":["RIMAreSiblingDevices","RIMDeviceIoControl","RIMGetDevicePreparsedData","RIMGetDeviceProperties","RIMOnPnpNotification","RIMOnTimerNotification","RIMReadInput","RIMRegisterForInput","RIMSetTestModeStatus","RIMUnregisterForInput"]}
+{"@id":"VerNtUserCreateWindowEx","symbol_ids":["VerNtUserCreateWindowEx"]}

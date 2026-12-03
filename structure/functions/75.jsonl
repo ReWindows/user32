@@ -1,0 +1,11 @@
+{"@id":"BuildReasonArray","symbol_ids":["BuildReasonArray"]}
+{"@id":"CharToOemBuffA","symbol_ids":["CharToOemBuffA"]}
+{"@id":"GetClientRect","symbol_ids":["GetClientRect"]}
+{"@id":"InitTask","symbol_ids":["InitTask"]}
+{"@id":"IsZoomed","symbol_ids":["IsZoomed"]}
+{"@id":"NtGdiCreateClientObj","symbol_ids":["NtGdiCreateClientObj","ZwGdiCreateClientObj"]}
+{"@id":"NtGdiEngStretchBltROP","symbol_ids":["NtGdiEngStretchBltROP","ZwGdiEngStretchBltROP"]}
+{"@id":"NtUserGetKeyNameText","symbol_ids":["NtUserGetKeyNameText","ZwUserGetKeyNameText"]}
+{"@id":"RegisterUserHungAppHandlers","symbol_ids":["RegisterUserHungAppHandlers"]}
+{"@id":"ValidateConnectParameters","symbol_ids":["ValidateConnectParameters"]}
+{"@id":"__ClientLoadOLE","symbol_ids":["__ClientLoadOLE"]}

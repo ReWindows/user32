@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":198544,"/size":16,"@id":"CloseWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382964,"/size":76,"@id":"ECClearText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528112,"/size":48,"@id":"GetInputState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200976,"/size":16,"@id":"NtDCompositionSetResourceAnimationProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201296,"/size":16,"@id":"NtDCompositionUpdatePointerCapture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204384,"/size":16,"@id":"NtGdiDdDDISharedPrimaryUnLockNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205984,"/size":16,"@id":"NtGdiEngLineTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208928,"/size":16,"@id":"NtUpdateInputSinkTransforms"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480208,"/size":44,"@id":"ScrollChildren"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539792,"/size":96,"@id":"VkKeyScanA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19776,"/size":80,"@id":"__ClientCopyImage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138064,"/size":144,"@id":"__ClientGetMessageMPH"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194208,"/size":32,"@id":"__imp_load_PowerSetActiveScheme"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484736,"/size":368,"@id":"mndtDragOver"}

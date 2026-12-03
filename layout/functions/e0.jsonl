@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":190416,"/size":128,"@id":"CallUserpExitWindowsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437664,"/size":176,"@id":"DdeAccessData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213776,"/size":16,"@id":"DefaultOWP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383296,"/size":72,"@id":"ECCutText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209984,"/size":16,"@id":"GetClipboardViewer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538352,"/size":96,"@id":"GetKeyboardLayoutNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159424,"/size":40,"@id":"GetKeyboardLayoutNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322608,"/size":80,"@id":"GetPointerPenInfoHistory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381224,"/size":356,"@id":"HanjaKeyHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200256,"/size":16,"@id":"NtCompositionInputThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200448,"/size":16,"@id":"NtDCompositionCreateChannel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200080,"/size":16,"@id":"NtUserPaintDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359928,"/size":312,"@id":"TabTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560080,"/size":36,"@id":"_GetProp"}

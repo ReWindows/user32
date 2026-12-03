@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":512304,"/size":272,"@id":"ClRespExecuteAck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310384,"/size":32,"@id":"EnumPropsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189384,"/size":296,"@id":"LoadIcons"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201488,"/size":16,"@id":"NtGdiArcInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203552,"/size":16,"@id":"NtGdiDdDDIOpenNtHandleFromName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204416,"/size":16,"@id":"NtGdiDdDDISignalSynchronizationObjectFromCpu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198416,"/size":16,"@id":"NtGdiSetBrushOrg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197552,"/size":16,"@id":"NtUserSetParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429900,"/size":188,"@id":"SLPaste"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536656,"/size":80,"@id":"SendDlgItemMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318624,"/size":16,"@id":"WOWModuleUnload"}

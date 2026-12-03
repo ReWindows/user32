@@ -1,0 +1,16 @@
+{"/rva":209392,"/size":0,"/vaddr":6442660336,"@id":"#ordinal2503"}
+{"/rva":543120,"/size":0,"/vaddr":6442994064,"@id":"IsCharAlphaNumericA"}
+{"/rva":189216,"/size":76,"/vaddr":6442640160,"@id":"IsInDesktopWindowBand"}
+{"/rva":166612,"/size":76,"/vaddr":6442617556,"@id":"MDIRemoveSysMenu"}
+{"/rva":538448,"/size":96,"/vaddr":6442989392,"@id":"MapVirtualKeyA"}
+{"/rva":200624,"/size":0,"/vaddr":6442651568,"@id":"NtDCompositionEnableMMCSS"}
+{"/rva":201632,"/size":0,"/vaddr":6442652576,"@id":"NtGdiCLIPOBJ_ppoGetPath"}
+{"/rva":199744,"/size":0,"/vaddr":6442650688,"@id":"NtGdiCloseFigure"}
+{"/rva":54000,"/size":3504,"/vaddr":6442504944,"@id":"RealDefWindowProcWorker"}
+{"/rva":175728,"/size":16,"/vaddr":6442626672,"@id":"SetClassLongW"}
+{"/rva":123064,"/size":232,"/vaddr":6442574008,"@id":"SetMenuItemInfoStruct"}
+{"/rva":211776,"/size":16,"/vaddr":6442662720,"@id":"ZwUserPhysicalToLogicalPoint"}
+{"/rva":563384,"/size":0,"/vaddr":6443014328,"@id":"__imp_CharPrevExA"}
+{"/rva":561616,"/size":0,"/vaddr":6443012560,"@id":"__imp_GdiAddFontResourceW"}
+{"/rva":563712,"/size":0,"/vaddr":6443014656,"@id":"__imp_strcpy_s"}
+{"/rva":213776,"/size":0,"/vaddr":6442664720,"@id":"dummyImmPutImeMenuItemsIntoMappedFile"}

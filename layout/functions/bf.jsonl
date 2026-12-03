@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":513800,"/size":588,"@id":"ClSpontAdviseData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514388,"/size":236,"@id":"ClStartAdvise"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209968,"/size":16,"@id":"GetClipboardAccessToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178000,"/size":16,"@id":"GetRawInputDeviceInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210736,"/size":16,"@id":"GetRawInputDeviceList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212528,"/size":16,"@id":"NtUserSetDisplayAutoRotationPreferences"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434776,"/size":408,"@id":"SLUndo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177536,"/size":48,"@id":"SP_GetFmtValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539296,"/size":32,"@id":"SetClassLongA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558312,"/size":272,"@id":"TouchTargetingSnapToSegment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159200,"/size":80,"@id":"WaitForInputIdle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318640,"/size":144,"@id":"WowGetDefWindowProcBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59008,"/size":400,"@id":"_GetClassData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555544,"/size":76,"@id":"_IsWindowVisible"}

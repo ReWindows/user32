@@ -1,0 +1,12 @@
+{"@id":"ComboBoxDBCharHandler","symbol_ids":["ComboBoxDBCharHandler"]}
+{"@id":"CreateWindowInBand","symbol_ids":["CreateWindowInBand"]}
+{"@id":"DrawTextExW","symbol_ids":["DrawTextExW"]}
+{"@id":"ECInsertText","symbol_ids":["ECInsertText"]}
+{"@id":"MenuItemFromPoint","symbol_ids":["MenuItemFromPoint","NtUserMenuItemFromPoint","ZwUserMenuItemFromPoint"]}
+{"@id":"NtGdiDdDDIAcquireKeyedMutex2","symbol_ids":["NtGdiDdDDIAcquireKeyedMutex2","ZwGdiDdDDIAcquireKeyedMutex2"]}
+{"@id":"NtGdiGetCharWidthInfo","symbol_ids":["NtGdiGetCharWidthInfo","ZwGdiGetCharWidthInfo"]}
+{"@id":"NtUserGetAltTabInfo","symbol_ids":["NtUserGetAltTabInfo","ZwUserGetAltTabInfo"]}
+{"@id":"RecalculateScrollRanges","symbol_ids":["RecalculateScrollRanges"]}
+{"@id":"SendMessageTimeoutW","symbol_ids":["SendMessageTimeoutW"]}
+{"@id":"_GetParent","symbol_ids":["_GetParent"]}
+{"@id":"__fnHkINLPKBDLLHOOKSTRUCT","symbol_ids":["__fnHkINLPKBDLLHOOKSTRUCT"]}

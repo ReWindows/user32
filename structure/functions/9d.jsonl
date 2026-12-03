@@ -1,0 +1,9 @@
+{"@id":"DrawDiagonalLine","symbol_ids":["DrawDiagonalLine"]}
+{"@id":"GetUpdateRgn","symbol_ids":["GetUpdateRgn"]}
+{"@id":"MapClientNeuterToClientPfn","symbol_ids":["MapClientNeuterToClientPfn"]}
+{"@id":"NtGdiGetDIBitsInternal","symbol_ids":["NtGdiGetDIBitsInternal","ZwGdiGetDIBitsInternal"]}
+{"@id":"NtGdiRoundRect","symbol_ids":["NtGdiRoundRect","ZwGdiRoundRect"]}
+{"@id":"RegisterClassA","symbol_ids":["RegisterClassA"]}
+{"@id":"RegisterClassExW","symbol_ids":["RegisterClassExW"]}
+{"@id":"UnregisterMessagePumpHook","symbol_ids":["UnregisterMessagePumpHook"]}
+{"@id":"WindowFromDC","symbol_ids":["WindowFromDC"]}

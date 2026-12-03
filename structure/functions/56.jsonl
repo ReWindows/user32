@@ -1,0 +1,12 @@
+{"@id":"#ordinal2516","symbol_ids":["#ordinal2516","NtUserDelegateCapturePointers","ZwUserDelegateCapturePointers"]}
+{"@id":"CharUpperBuffA","symbol_ids":["CharUpperBuffA","CharUpperBuffAStub"]}
+{"@id":"DrawPushButton","symbol_ids":["DrawPushButton"]}
+{"@id":"MakeInstSpecificAtom","symbol_ids":["MakeInstSpecificAtom"]}
+{"@id":"NtDCompositionSetResourceCallbackId","symbol_ids":["NtDCompositionSetResourceCallbackId","ZwDCompositionSetResourceCallbackId"]}
+{"@id":"NtGdiGetCharWidthW","symbol_ids":["NtGdiGetCharWidthW","ZwGdiGetCharWidthW"]}
+{"@id":"SLSetCaretPosition","symbol_ids":["SLSetCaretPosition"]}
+{"@id":"SetPropA","symbol_ids":["SetPropA"]}
+{"@id":"_PeekMessage","symbol_ids":["_PeekMessage"]}
+{"@id":"__fnINCNTOUTSTRINGNULL","symbol_ids":["__fnINCNTOUTSTRINGNULL","__fnPOUTLPINT"]}
+{"@id":"__xxxClientCallDefaultInputHandler","symbol_ids":["__xxxClientCallDefaultInputHandler"]}
+{"@id":"_guard_dispatch_icall_nop","symbol_ids":["_guard_dispatch_icall_nop"]}

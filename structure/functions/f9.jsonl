@@ -1,0 +1,15 @@
+{"@id":"DLURectFromRect","symbol_ids":["DLURectFromRect"]}
+{"@id":"DdeFreeDataHandle","symbol_ids":["DdeFreeDataHandle"]}
+{"@id":"EmptyClipboard","symbol_ids":["EmptyClipboard","NtUserEmptyClipboard","ZwUserEmptyClipboard"]}
+{"@id":"EndMenu","symbol_ids":["EndMenu","NtUserEndMenu","ZwUserEndMenu"]}
+{"@id":"GetMessageBoxFontForDPI","symbol_ids":["GetMessageBoxFontForDPI"]}
+{"@id":"GetNegABCwidthInfo","symbol_ids":["GetNegABCwidthInfo"]}
+{"@id":"InsertMenuA","symbol_ids":["InsertMenuA"]}
+{"@id":"NtGdiConfigureOPMProtectedOutput","symbol_ids":["NtGdiConfigureOPMProtectedOutput","ZwGdiConfigureOPMProtectedOutput"]}
+{"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle","symbol_ids":["NtGdiDdDDIOpenSyncObjectFromNtHandle","ZwGdiDdDDIOpenSyncObjectFromNtHandle"]}
+{"@id":"NtGdiDdGetMoCompGuids","symbol_ids":["NtGdiDdGetMoCompGuids","ZwGdiDdGetMoCompGuids"]}
+{"@id":"NtGdiSetMetaRgn","symbol_ids":["NtGdiSetMetaRgn","ZwGdiSetMetaRgn"]}
+{"@id":"SwitchDesktop","symbol_ids":["SwitchDesktop"]}
+{"@id":"UpdateLayeredWindowIndirect","symbol_ids":["UpdateLayeredWindowIndirect"]}
+{"@id":"__ClientGetDDEFlags","symbol_ids":["__ClientGetDDEFlags"]}
+{"@id":"__fnHkOPTINLPEVENTMSG","symbol_ids":["__fnHkOPTINLPEVENTMSG"]}

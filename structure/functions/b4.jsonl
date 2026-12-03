@@ -1,0 +1,7 @@
+{"@id":"DelayLoadFailureHook","symbol_ids":["DelayLoadFailureHook"]}
+{"@id":"ECDoIMEMenuCommand","symbol_ids":["ECDoIMEMenuCommand"]}
+{"@id":"FixupCallbackPointers","symbol_ids":["FixupCallbackPointers"]}
+{"@id":"IsChildWindowDpiMessageEnabled","symbol_ids":["IsChildWindowDpiMessageEnabled","NtUserIsChildWindowDpiMessageEnabled","ZwUserIsChildWindowDpiMessageEnabled"]}
+{"@id":"NtGdiGetUFI","symbol_ids":["NtGdiGetUFI","ZwGdiGetUFI"]}
+{"@id":"NtUserRegisterDManipHook","symbol_ids":["NtUserRegisterDManipHook","ZwUserRegisterDManipHook"]}
+{"@id":"xxxCBCommandHandler","symbol_ids":["xxxCBCommandHandler"]}

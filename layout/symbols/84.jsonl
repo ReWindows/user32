@@ -1,0 +1,16 @@
+{"/rva":479696,"/size":128,"/vaddr":6442930640,"@id":"CreateMDIWindowA"}
+{"/rva":555972,"/size":84,"/vaddr":6443006916,"@id":"EnumPwndDlgChildProc"}
+{"/rva":73568,"/size":84,"/vaddr":6442524512,"@id":"GetResizeBorderWidthInternal"}
+{"/rva":203968,"/size":0,"/vaddr":6442654912,"@id":"NtGdiDdDDIQueryVideoMemoryInfo"}
+{"/rva":196336,"/size":0,"/vaddr":6442647280,"@id":"NtUserCallTwoParam"}
+{"/rva":213776,"/size":0,"/vaddr":6442664720,"@id":"VTagOutput"}
+{"/rva":195856,"/size":0,"/vaddr":6442646800,"@id":"WaitMessage"}
+{"/rva":202352,"/size":16,"/vaddr":6442653296,"@id":"ZwGdiDdDDIChangeVideoMemoryReservation"}
+{"/rva":203648,"/size":16,"/vaddr":6442654592,"@id":"ZwGdiDdDDIOpenSyncObjectNtHandleFromName"}
+{"/rva":199312,"/size":16,"/vaddr":6442650256,"@id":"ZwGdiSetMiterLimit"}
+{"/rva":196080,"/size":16,"/vaddr":6442647024,"@id":"ZwUserSetCursor"}
+{"/rva":157776,"/size":96,"/vaddr":6442608720,"@id":"__ClientWaitMessageExMPH"}
+{"/rva":133824,"/size":256,"/vaddr":6442584768,"@id":"__fnINLPCREATESTRUCT"}
+{"/rva":562424,"/size":0,"/vaddr":6443013368,"@id":"__imp_GlobalFree"}
+{"/rva":664384,"/size":0,"/vaddr":6443115328,"@id":"grgbWndLiteHookMsg"}
+{"/rva":563008,"/size":0,"/vaddr":6443013952,"@id":"api-ms-win-core-processthreads-l1-1-2_NULL_THUNK_DATA"}

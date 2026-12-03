@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":347712,"/size":256,"@id":"DdeConnect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399328,"/size":160,"@id":"EditWndProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469332,"/size":132,"@id":"LBSetCItemFullMax"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420168,"/size":164,"@id":"MLUpdateiCaretLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201264,"/size":16,"@id":"NtDCompositionTelemetryTouchInteractionEnd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204112,"/size":16,"@id":"NtGdiDdDDISetAllocationPriority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205072,"/size":16,"@id":"NtGdiDdRenderMoComp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206096,"/size":16,"@id":"NtGdiEngStrokeAndFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207600,"/size":16,"@id":"NtGdiPtVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198048,"/size":16,"@id":"NtGdiSetLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208048,"/size":16,"@id":"NtGdiSetPixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212672,"/size":16,"@id":"NtUserSetImmersiveBackgroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543248,"/size":36,"@id":"SetDisplayConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140688,"/size":32,"@id":"SetTimer"}

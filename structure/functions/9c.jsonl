@@ -1,0 +1,7 @@
+{"@id":"AdjustWindowRectExInternal","symbol_ids":["AdjustWindowRectExInternal"]}
+{"@id":"CreateIcoCur","symbol_ids":["CreateIcoCur"]}
+{"@id":"ImeBroadCastMsg","symbol_ids":["ImeBroadCastMsg"]}
+{"@id":"NtGdiGetCertificate","symbol_ids":["NtGdiGetCertificate","ZwGdiGetCertificate"]}
+{"@id":"NtGdiGetTextExtentExW","symbol_ids":["NtGdiGetTextExtentExW","ZwGdiGetTextExtentExW"]}
+{"@id":"SvStartAdviseUpdate","symbol_ids":["SvStartAdviseUpdate"]}
+{"@id":"TransferTouchInput","symbol_ids":["TransferTouchInput"]}

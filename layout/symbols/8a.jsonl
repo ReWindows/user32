@@ -1,0 +1,15 @@
+{"/procedure_size":26,"/rva":214960,"/size":26,"/vaddr":6442665904,"@id":"CallHookWithSEH$filt$0"}
+{"/rva":8576,"/size":352,"/vaddr":6442459520,"@id":"CheckMenuRadioItem"}
+{"/rva":189872,"/size":208,"/vaddr":6442640816,"@id":"CsrBroadcastSystemMessageExW"}
+{"/rva":26028,"/size":144,"/vaddr":6442476972,"@id":"GetIcoCurHeight"}
+{"/rva":154224,"/size":16,"/vaddr":6442605168,"@id":"GetMessagePos"}
+{"/rva":195696,"/size":0,"/vaddr":6442646640,"@id":"NtUserCallOneParam"}
+{"/rva":199552,"/size":0,"/vaddr":6442650496,"@id":"NtUserGetCaretBlinkTime"}
+{"/rva":210096,"/size":0,"/vaddr":6442661040,"@id":"NtUserGetDisplayAutoRotationPreferences"}
+{"/rva":149944,"/size":200,"/vaddr":6442600888,"@id":"RtlMBMessageWParamCharToWCS"}
+{"/rva":200288,"/size":16,"/vaddr":6442651232,"@id":"ZwCreateCompositionSurfaceHandle"}
+{"/rva":205440,"/size":16,"/vaddr":6442656384,"@id":"ZwGdiDvpGetVideoPortField"}
+{"/rva":213584,"/size":16,"/vaddr":6442664528,"@id":"ZwUserWaitForMsgAndEvent"}
+{"/rva":148464,"/size":144,"/vaddr":6442599408,"@id":"_GetMenuDefaultItem"}
+{"/rva":60368,"/size":176,"/vaddr":6442511312,"@id":"_GetWindowLong"}
+{"/rva":561352,"/size":0,"/vaddr":6443012296,"@id":"__imp_GetViewportOrgEx"}

@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":210432,"/size":16,"@id":"#ordinal2545"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98344,"/size":100,"@id":"GetACPCharSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137696,"/size":264,"@id":"MBToWCSEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200656,"/size":16,"@id":"NtDCompositionGetChannels"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203424,"/size":16,"@id":"NtGdiDdDDINetDispStopMiracastDisplayDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199072,"/size":16,"@id":"NtGdiModifyWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208592,"/size":16,"@id":"NtQueryCompositionSurfaceRenderingRealization"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196304,"/size":16,"@id":"NtUserVkKeyScanEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351056,"/size":208,"@id":"ShutdownConversation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27356,"/size":128,"@id":"SplFreeResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214992,"/size":28,"@id":"SystemParametersInfoW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214560,"/size":57,"@id":"UserCallWinProcCheckWow$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356896,"/size":128,"@id":"__fnTOUCH"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140816,"/size":48,"@id":"wsprintfA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306900,"/size":620,"@id":"xxxDrawButton"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469992,"/size":1752,"@id":"xxxLBCreate"}
