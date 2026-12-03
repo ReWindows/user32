@@ -1,8 +1,8 @@
-{"/rva":326792,"/size":252,"/vaddr":6442777736,"@id":"ComboBoxDBCharHandler"}
+{"/rva":326984,"/size":252,"/vaddr":6442777928,"@id":"ComboBoxDBCharHandler"}
 {"/rva":151920,"/size":288,"/vaddr":6442602864,"@id":"CreateWindowInBand"}
 {"/rva":111648,"/size":48,"/vaddr":6442562592,"@id":"DrawTextExW"}
-{"/rva":386028,"/size":1112,"/vaddr":6442836972,"@id":"ECInsertText"}
-{"/rva":536080,"/size":64,"/vaddr":6442987024,"@id":"GetWindowModuleFileNameA"}
+{"/rva":386220,"/size":1112,"/vaddr":6442837164,"@id":"ECInsertText"}
+{"/rva":536272,"/size":64,"/vaddr":6442987216,"@id":"GetWindowModuleFileNameA"}
 {"/rva":211632,"/size":0,"/vaddr":6442662576,"@id":"MenuItemFromPoint"}
 {"/rva":202288,"/size":0,"/vaddr":6442653232,"@id":"NtGdiDdDDIAcquireKeyedMutex2"}
 {"/rva":198912,"/size":0,"/vaddr":6442649856,"@id":"NtGdiGetCharWidthInfo"}
@@ -14,6 +14,6 @@
 {"/rva":204528,"/size":16,"/vaddr":6442655472,"@id":"ZwGdiDdDDIUpdateGpuVirtualAddress"}
 {"/rva":210976,"/size":16,"/vaddr":6442661920,"@id":"ZwUserGhostWindowFromHungWindow"}
 {"/rva":197552,"/size":16,"/vaddr":6442648496,"@id":"ZwUserSetParent"}
-{"/rva":555488,"/size":56,"/vaddr":6443006432,"@id":"_GetParent"}
+{"/rva":555680,"/size":56,"/vaddr":6443006624,"@id":"_GetParent"}
 {"/rva":147216,"/size":112,"/vaddr":6442598160,"@id":"__fnHkINLPKBDLLHOOKSTRUCT"}
 {"/rva":564320,"/size":0,"/vaddr":6443015264,"@id":"__guard_dispatch_icall_fptr"}

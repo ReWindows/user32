@@ -4,10 +4,10 @@
 {"/rva":574392,"/size":0,"/vaddr":6443025336,"@id":"??_C@_1BA@NPEHGALP@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAw?$AAs?$AA?$AA@"}
 {"/rva":64080,"/size":16,"/vaddr":6442515024,"@id":"DispatchMessageW"}
 {"/rva":152272,"/size":32,"/vaddr":6442603216,"@id":"DisplayConfigGetDeviceInfo"}
-{"/rva":388752,"/size":140,"/vaddr":6442839696,"@id":"ECMergeUndoInsertInfo"}
+{"/rva":388944,"/size":140,"/vaddr":6442839888,"@id":"ECMergeUndoInsertInfo"}
 {"/rva":196624,"/size":0,"/vaddr":6442647568,"@id":"GetForegroundWindow"}
 {"/rva":199728,"/size":0,"/vaddr":6442650672,"@id":"GetGUIThreadInfo"}
-{"/rva":439356,"/size":404,"/vaddr":6442890300,"@id":"InternalCreateDataHandle"}
+{"/rva":439548,"/size":404,"/vaddr":6442890492,"@id":"InternalCreateDataHandle"}
 {"/rva":201136,"/size":0,"/vaddr":6442652080,"@id":"NtDCompositionSignalGpuFence"}
 {"/rva":208352,"/size":0,"/vaddr":6442659296,"@id":"NtGdiXFORMOBJ_iGetXform"}
 {"/rva":198736,"/size":0,"/vaddr":6442649680,"@id":"NtUserGetMenuBarInfo"}
@@ -19,7 +19,7 @@
 {"/rva":211872,"/size":16,"/vaddr":6442662816,"@id":"ZwUserQueryInformationThread"}
 {"/rva":212704,"/size":16,"/vaddr":6442663648,"@id":"ZwUserSetLayeredWindowAttributes"}
 {"/rva":195936,"/size":16,"/vaddr":6442646880,"@id":"ZwUserTranslateAccelerator"}
-{"/rva":352976,"/size":64,"/vaddr":6442803920,"@id":"__ClientCopyDDEOut1"}
+{"/rva":353168,"/size":64,"/vaddr":6442804112,"@id":"__ClientCopyDDEOut1"}
 {"/rva":647192,"/size":0,"/vaddr":6443098136,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-obsolete-l1-1-0"}
 {"/rva":141920,"/size":0,"/vaddr":6442592864,"@id":"__fnINLPUAHDRAWMENU"}
 {"/rva":561632,"/size":0,"/vaddr":6443012576,"@id":"__imp_ExtTextOutW"}
@@ -28,4 +28,4 @@
 {"/rva":564144,"/size":0,"/vaddr":6443015088,"@id":"__imp_RtlMultiByteToUnicodeN"}
 {"/rva":189008,"/size":208,"/vaddr":6442639952,"@id":"__xxxClientExpandStringW"}
 {"/rva":661680,"/size":0,"/vaddr":6443112624,"@id":"ghbrBlack"}
-{"/rva":454396,"/size":316,"/vaddr":6442905340,"@id":"xxxInvertLBItem"}
+{"/rva":454588,"/size":316,"/vaddr":6442905532,"@id":"xxxInvertLBItem"}

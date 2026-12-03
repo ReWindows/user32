@@ -9,7 +9,7 @@
 {"/rva":205152,"/size":0,"/vaddr":6442656096,"@id":"NtGdiDdUnattachSurface"}
 {"/rva":197600,"/size":0,"/vaddr":6442648544,"@id":"NtUserGetControlBrush"}
 {"/rva":212896,"/size":0,"/vaddr":6442663840,"@id":"NtUserSetSysColors"}
-{"/rva":521424,"/size":104,"/vaddr":6442972368,"@id":"PackTouchHitTestingProximityEvaluation"}
+{"/rva":521616,"/size":104,"/vaddr":6442972560,"@id":"PackTouchHitTestingProximityEvaluation"}
 {"/rva":212080,"/size":0,"/vaddr":6442663024,"@id":"RegisterRawInputDevices"}
 {"/rva":197552,"/size":0,"/vaddr":6442648496,"@id":"SetParent"}
 {"/rva":200176,"/size":0,"/vaddr":6442651120,"@id":"ShowWindowAsync"}
@@ -18,5 +18,5 @@
 {"/rva":210048,"/size":16,"/vaddr":6442660992,"@id":"ZwUserGetCursorInfo"}
 {"/rva":212144,"/size":16,"/vaddr":6442663088,"@id":"ZwUserRegisterTasklist"}
 {"/rva":213664,"/size":16,"/vaddr":6442664608,"@id":"ZwUserSetClassLongPtr"}
-{"/rva":562584,"/size":0,"/vaddr":6443013528,"@id":"__imp_GetProcAddress"}
+{"/rva":562592,"/size":0,"/vaddr":6443013536,"@id":"__imp_GetProcAddress"}
 {"/rva":564032,"/size":0,"/vaddr":6443014976,"@id":"__imp_RtlInitAnsiString"}

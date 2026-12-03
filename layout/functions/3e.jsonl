@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":212560,"/size":16,"@id":"#ordinal2532"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527936,"/size":88,"@id":"#ordinal2535"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528128,"/size":88,"@id":"#ordinal2535"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86736,"/size":624,"@id":"CallNextHookEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159664,"/size":16,"@id":"CreateMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84608,"/size":64,"@id":"EnumChildWindows"}
@@ -9,6 +9,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":208992,"/size":16,"@id":"NtUserAutoPromoteMouseInPointer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212032,"/size":16,"@id":"NtUserRegisterManipulationThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212048,"/size":16,"@id":"NtUserRegisterPointerDeviceNotifications"}
-{"/cfg_edges":[],"/instructions":[],"/rva":420548,"/size":244,"@id":"SLCalcXOffsetSpecial"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530272,"/size":256,"@id":"TakeWindowSnapshot"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454908,"/size":392,"@id":"xxxLBButtonUp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420900,"/size":244,"@id":"SLCalcXOffsetSpecial"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530464,"/size":256,"@id":"TakeWindowSnapshot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455100,"/size":392,"@id":"xxxLBButtonUp"}

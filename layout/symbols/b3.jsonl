@@ -1,6 +1,6 @@
 {"/rva":578952,"/size":0,"/vaddr":6443029896,"@id":"??_C@_1O@MHJJMELH@?$AAB?$AAu?$AAt?$AAt?$AAo?$AAn?$AA?$AA@"}
 {"/rva":196848,"/size":0,"/vaddr":6442647792,"@id":"EnumDisplayMonitors"}
-{"/rva":411608,"/size":1888,"/vaddr":6442862552,"@id":"MLKeyDown"}
+{"/rva":411800,"/size":1888,"/vaddr":6442862744,"@id":"MLKeyDown"}
 {"/rva":200000,"/size":0,"/vaddr":6442650944,"@id":"NtGdiAddFontMemResourceEx"}
 {"/rva":202640,"/size":0,"/vaddr":6442653584,"@id":"NtGdiDdDDICreateOverlay"}
 {"/rva":205120,"/size":0,"/vaddr":6442656064,"@id":"NtGdiDdSetGammaRamp"}
@@ -10,7 +10,7 @@
 {"/rva":210832,"/size":0,"/vaddr":6442661776,"@id":"NtUserGetUpdatedClipboardFormats"}
 {"/rva":197120,"/size":0,"/vaddr":6442648064,"@id":"NtUserSetWindowLong"}
 {"/rva":171852,"/size":36,"/vaddr":6442622796,"@id":"SP_ReverseW"}
-{"/rva":519212,"/size":404,"/vaddr":6442970156,"@id":"TransactionComplete"}
+{"/rva":519404,"/size":404,"/vaddr":6442970348,"@id":"TransactionComplete"}
 {"/rva":203216,"/size":16,"/vaddr":6442654160,"@id":"ZwGdiDdDDIGetSharedResourceAdapterLuid"}
 {"/rva":205904,"/size":16,"/vaddr":6442656848,"@id":"ZwGdiEngDeletePath"}
 {"/rva":207216,"/size":16,"/vaddr":6442658160,"@id":"ZwGdiHLSurfSetInformation"}
@@ -19,6 +19,6 @@
 {"/rva":661784,"/size":0,"/vaddr":6443112728,"@id":"gfEMIEnable"}
 {"/rva":664736,"/size":0,"/vaddr":6443115680,"@id":"grgbWndDManipHookMsg"}
 {"/rva":664152,"/size":0,"/vaddr":6443115096,"@id":"guiContextInfo"}
-{"/rva":453724,"/size":76,"/vaddr":6442904668,"@id":"xxxCheckRedraw"}
+{"/rva":453916,"/size":76,"/vaddr":6442904860,"@id":"xxxCheckRedraw"}
 {"/rva":562136,"/size":0,"/vaddr":6443013080,"@id":"api-ms-win-core-appinit-l1-1-0_NULL_THUNK_DATA"}
 {"/rva":562672,"/size":0,"/vaddr":6443013616,"@id":"api-ms-win-core-libraryloader-l1-2-0_NULL_THUNK_DATA"}

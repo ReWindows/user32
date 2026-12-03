@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":368448,"/size":80,"@id":"DefDlgProcA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537696,"/size":272,"@id":"DrawCaptionTempA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368640,"/size":80,"@id":"DefDlgProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537888,"/size":272,"@id":"DrawCaptionTempA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171228,"/size":140,"@id":"MDICheckCascadeRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204000,"/size":16,"@id":"NtGdiDdDDIReclaimAllocations2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206432,"/size":16,"@id":"NtGdiFullscreenControl"}
@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":208272,"/size":16,"@id":"NtGdiUnmapMemFont"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211648,"/size":16,"@id":"NtUserMinMaximize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196832,"/size":16,"@id":"NtUserSetCapture"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321616,"/size":32,"@id":"ScrollBarWndProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321808,"/size":32,"@id":"ScrollBarWndProcA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191104,"/size":48,"@id":"SetUserObjectSecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65248,"/size":1200,"@id":"UserCallWinProcCheckWow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195168,"/size":32,"@id":"__imp_load_WinStationSendMessageW"}

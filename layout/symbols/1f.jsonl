@@ -7,8 +7,8 @@
 {"/rva":211040,"/size":0,"/vaddr":6442661984,"@id":"NtUserHiliteMenuItem"}
 {"/rva":212016,"/size":0,"/vaddr":6442662960,"@id":"NtUserRegisterHotKey"}
 {"/rva":190544,"/size":192,"/vaddr":6442641488,"@id":"RegisterDManipHook"}
-{"/rva":474320,"/size":208,"/vaddr":6442925264,"@id":"SetMagnificationDesktopColorEffect"}
-{"/rva":316768,"/size":16,"/vaddr":6442767712,"@id":"SetProgmanWindow"}
+{"/rva":474512,"/size":208,"/vaddr":6442925456,"@id":"SetMagnificationDesktopColorEffect"}
+{"/rva":316832,"/size":16,"/vaddr":6442767776,"@id":"SetProgmanWindow"}
 {"/rva":129824,"/size":32,"/vaddr":6442580768,"@id":"SetRectEmpty"}
 {"/rva":200816,"/size":16,"/vaddr":6442651760,"@id":"ZwDCompositionRegisterVirtualDesktopVisual"}
 {"/rva":197040,"/size":16,"/vaddr":6442647984,"@id":"ZwGdiCreatePen"}
@@ -18,5 +18,5 @@
 {"/rva":197088,"/size":16,"/vaddr":6442648032,"@id":"ZwGdiPatBlt"}
 {"/rva":207872,"/size":16,"/vaddr":6442658816,"@id":"ZwGdiSetBitmapAttributes"}
 {"/rva":138208,"/size":128,"/vaddr":6442589152,"@id":"__fnINOUTLPWINDOWPOS"}
-{"/rva":562928,"/size":0,"/vaddr":6443013872,"@id":"__imp_GetCurrentProcessId"}
+{"/rva":562952,"/size":0,"/vaddr":6443013896,"@id":"__imp_GetCurrentProcessId"}
 {"/rva":563488,"/size":0,"/vaddr":6443014432,"@id":"__imp_WerpNotifyUseStringResource"}

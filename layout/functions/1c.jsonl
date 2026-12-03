@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":100684,"/size":132,"@id":"GetWindowStationName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211104,"/size":16,"@id":"ImpersonateDdeClientWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86240,"/size":324,"@id":"IsWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440260,"/size":388,"@id":"LaunchHelp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":432240,"/size":592,"@id":"MLInsertCrCrLf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440452,"/size":388,"@id":"LaunchHelp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432432,"/size":592,"@id":"MLInsertCrCrLf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198224,"/size":16,"@id":"NtGdiDdDeleteSurfaceObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198816,"/size":16,"@id":"NtGdiDdUnlockD3D"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196224,"/size":16,"@id":"NtGdiDeleteObjectApp"}

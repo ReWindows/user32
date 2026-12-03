@@ -9,5 +9,6 @@
 {"@id":"NtUserPromoteMouseInPointer","symbol_ids":["NtUserPromoteMouseInPointer","ZwUserPromoteMouseInPointer"]}
 {"@id":"ScrollBarWndProcWorker","symbol_ids":["ScrollBarWndProcWorker"]}
 {"@id":"SendMessageFontToDescendants","symbol_ids":["SendMessageFontToDescendants"]}
+{"@id":"SetUserObjectInformationA","symbol_ids":["SetUserObjectInformationA"]}
 {"@id":"WINNLSGetEnableStatus","symbol_ids":["WINNLSGetEnableStatus"]}
 {"@id":"xxxButtonNotifyParent","symbol_ids":["xxxButtonNotifyParent"]}

@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":316256,"/size":64,"@id":"#ordinal2554"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316320,"/size":64,"@id":"#ordinal2554"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210288,"/size":16,"@id":"GetInputLocaleInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322688,"/size":80,"@id":"GetPointerTouchInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322880,"/size":80,"@id":"GetPointerTouchInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25392,"/size":40,"@id":"LoadCursorW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205648,"/size":16,"@id":"NtGdiEndDoc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205712,"/size":16,"@id":"NtGdiEngAssociateSurface"}
@@ -8,6 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":207648,"/size":16,"@id":"NtGdiRemoveMergeFont"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209008,"/size":16,"@id":"NtUserAutoRotateScreen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197824,"/size":16,"@id":"NtUserGetIconSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505808,"/size":80,"@id":"OemToCharA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510444,"/size":84,"@id":"StaticNotifyParent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318592,"/size":32,"@id":"WOWCleanup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506000,"/size":80,"@id":"OemToCharA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510636,"/size":84,"@id":"StaticNotifyParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318784,"/size":32,"@id":"WOWCleanup"}

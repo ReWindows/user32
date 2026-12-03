@@ -2,7 +2,7 @@
 {"/rva":144112,"/size":16,"/vaddr":6442595056,"@id":"CharUpperWStub"}
 {"/rva":131968,"/size":32,"/vaddr":6442582912,"@id":"EnumWindowStationsA"}
 {"/rva":51840,"/size":32,"/vaddr":6442502784,"@id":"IsMenu"}
-{"/rva":469132,"/size":200,"/vaddr":6442920076,"@id":"LBGetSetItemHeightHandler"}
+{"/rva":469324,"/size":200,"/vaddr":6442920268,"@id":"LBGetSetItemHeightHandler"}
 {"/rva":204496,"/size":0,"/vaddr":6442655440,"@id":"NtGdiDdDDIUnlock2"}
 {"/rva":204960,"/size":0,"/vaddr":6442655904,"@id":"NtGdiDdLock"}
 {"/rva":207408,"/size":0,"/vaddr":6442658352,"@id":"NtGdiMoveTo"}
@@ -10,7 +10,7 @@
 {"/rva":209152,"/size":0,"/vaddr":6442660096,"@id":"NtUserCheckAccessForIntegrityLevel"}
 {"/rva":213536,"/size":0,"/vaddr":6442664480,"@id":"NtUserValidateHandleSecure"}
 {"/rva":36048,"/size":24,"/vaddr":6442486992,"@id":"REBASESHAREDPTR"}
-{"/rva":533904,"/size":80,"/vaddr":6442984848,"@id":"SetConvContext"}
+{"/rva":534096,"/size":80,"/vaddr":6442985040,"@id":"SetConvContext"}
 {"/rva":202912,"/size":16,"/vaddr":6442653856,"@id":"ZwGdiDdDDIEvict"}
 {"/rva":197216,"/size":16,"/vaddr":6442648160,"@id":"ZwGdiDrawStream"}
 {"/rva":207376,"/size":16,"/vaddr":6442658320,"@id":"ZwGdiMirrorWindowOrg"}

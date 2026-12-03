@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":168944,"/size":160,"@id":"ButtonWndProcW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28852,"/size":160,"@id":"CheckImageSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550276,"/size":60,"@id":"GetCaptionChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550468,"/size":60,"@id":"GetCaptionChar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200784,"/size":16,"@id":"NtDCompositionReferenceSharedResourceOnDwmChannel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203728,"/size":16,"@id":"NtGdiDdDDIOutputDuplPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203936,"/size":16,"@id":"NtGdiDdDDIQueryStatistics"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198512,"/size":16,"@id":"NtGdiGetOutlineTextMetricsInternalW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369852,"/size":148,"@id":"RectFromDLURect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481952,"/size":260,"@id":"TranslateMDISysAccel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370044,"/size":148,"@id":"RectFromDLURect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482144,"/size":260,"@id":"TranslateMDISysAccel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164860,"/size":368,"@id":"xxxSetFrameTitle"}

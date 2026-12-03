@@ -1,9 +1,9 @@
 {"/rva":569840,"/size":0,"/vaddr":6443020784,"@id":"??_C@_0BC@JMOFLDPH@CtfImmTIMActivate?$AA@"}
 {"/rva":570424,"/size":0,"/vaddr":6443021368,"@id":"??_C@_0L@JGAMEFKO@ImmLockIMC?$AA@"}
 {"/rva":158848,"/size":16,"/vaddr":6442609792,"@id":"CharLowerWStub"}
-{"/rva":465568,"/size":96,"/vaddr":6442916512,"@id":"DlgDirListW"}
+{"/rva":465760,"/size":96,"/vaddr":6442916704,"@id":"DlgDirListW"}
 {"/rva":111792,"/size":2576,"/vaddr":6442562736,"@id":"DrawTextExWorker"}
-{"/rva":322768,"/size":80,"/vaddr":6442773712,"@id":"GetPointerTouchInfoHistory"}
+{"/rva":322960,"/size":80,"/vaddr":6442773904,"@id":"GetPointerTouchInfoHistory"}
 {"/rva":200192,"/size":0,"/vaddr":6442651136,"@id":"NtGdiCreateColorSpace"}
 {"/rva":204656,"/size":0,"/vaddr":6442655600,"@id":"NtGdiDdDeleteDirectDrawObject"}
 {"/rva":206768,"/size":0,"/vaddr":6442657712,"@id":"NtGdiGetFontResourceInfoInternalW"}

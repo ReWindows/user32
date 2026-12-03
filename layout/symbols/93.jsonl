@@ -9,9 +9,9 @@
 {"/rva":197248,"/size":0,"/vaddr":6442648192,"@id":"NtUserGetWindowDC"}
 {"/rva":70104,"/size":168,"/vaddr":6442521048,"@id":"RealAdjustWindowRectExForDpi"}
 {"/rva":159280,"/size":24,"/vaddr":6442610224,"@id":"SetCursorPos"}
-{"/rva":510528,"/size":80,"/vaddr":6442961472,"@id":"StaticWndProcA"}
+{"/rva":510720,"/size":80,"/vaddr":6442961664,"@id":"StaticWndProcA"}
 {"/rva":312524,"/size":100,"/vaddr":6442763468,"@id":"TransferGestureInfo"}
 {"/rva":191456,"/size":144,"/vaddr":6442642400,"@id":"__ClientImmLoadLayout"}
 {"/rva":561288,"/size":0,"/vaddr":6443012232,"@id":"__imp_CreateEllipticRgn"}
 {"/rva":563792,"/size":0,"/vaddr":6443014736,"@id":"__imp_CsrAllocateCaptureBuffer"}
-{"/rva":213776,"/size":0,"/vaddr":6442664720,"@id":"dummyImmGetImeInfoEx"}
+{"/rva":213760,"/size":0,"/vaddr":6442664704,"@id":"dummyImmGetImeInfoEx"}

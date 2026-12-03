@@ -1,5 +1,5 @@
 {"/procedure_size":46,"/rva":156624,"/size":46,"/vaddr":6442607568,"@id":"DeviceNotificationCallback"}
-{"/rva":379108,"/size":208,"/vaddr":6442830052,"@id":"ECSetPasswordChar"}
+{"/rva":379300,"/size":208,"/vaddr":6442830244,"@id":"ECSetPasswordChar"}
 {"/rva":180092,"/size":864,"/vaddr":6442631036,"@id":"LoadAniIcon"}
 {"/rva":202784,"/size":0,"/vaddr":6442653728,"@id":"NtGdiDdDDIDestroyKeyedMutex"}
 {"/rva":205264,"/size":0,"/vaddr":6442656208,"@id":"NtGdiDestroyPhysicalMonitor"}
@@ -7,7 +7,7 @@
 {"/rva":197984,"/size":0,"/vaddr":6442648928,"@id":"NtUserGetDCEx"}
 {"/rva":195648,"/size":0,"/vaddr":6442646592,"@id":"NtUserSetSensorPresence"}
 {"/rva":213072,"/size":0,"/vaddr":6442664016,"@id":"NtUserSetWindowRgnEx"}
-{"/rva":507792,"/size":1136,"/vaddr":6442958736,"@id":"ReaderWndProc"}
+{"/rva":507984,"/size":1136,"/vaddr":6442958928,"@id":"ReaderWndProc"}
 {"/rva":212160,"/size":0,"/vaddr":6442663104,"@id":"RegisterTouchHitTestingWindow"}
 {"/rva":213344,"/size":0,"/vaddr":6442664288,"@id":"UnlockWindowStation"}
 {"/rva":201632,"/size":16,"/vaddr":6442652576,"@id":"ZwGdiCLIPOBJ_ppoGetPath"}

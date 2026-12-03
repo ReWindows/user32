@@ -4,7 +4,7 @@
 {"/rva":211072,"/size":0,"/vaddr":6442662016,"@id":"NtUserHwndQueryRedirectionInfo"}
 {"/rva":70832,"/size":976,"/vaddr":6442521776,"@id":"RealGetSystemMetrics"}
 {"/rva":35216,"/size":208,"/vaddr":6442486160,"@id":"RegisterIMEClass"}
-{"/rva":319400,"/size":100,"/vaddr":6442770344,"@id":"ValidateMENUINFO"}
+{"/rva":319592,"/size":100,"/vaddr":6442770536,"@id":"ValidateMENUINFO"}
 {"/rva":202304,"/size":16,"/vaddr":6442653248,"@id":"ZwGdiDdDDIAcquireSwapChain"}
 {"/rva":203856,"/size":16,"/vaddr":6442654800,"@id":"ZwGdiDdDDIQueryAllocationResidency"}
 {"/rva":209744,"/size":16,"/vaddr":6442660688,"@id":"ZwUserEnableChildWindowDpiMessage"}

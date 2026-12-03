@@ -1,6 +1,6 @@
 {"/rva":574848,"/size":0,"/vaddr":6443025792,"@id":"??_C@_1JE@KLMCAJI@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo@"}
 {"/rva":632797,"/size":0,"/vaddr":6443083741,"@id":"DefWindowProcW#1"}
-{"/rva":314704,"/size":16,"/vaddr":6442765648,"@id":"GetWinStationInfo"}
+{"/rva":314768,"/size":16,"/vaddr":6442765712,"@id":"GetWinStationInfo"}
 {"/rva":72976,"/size":496,"/vaddr":6442523920,"@id":"GetWindowFrameMetricInternal"}
 {"/rva":202880,"/size":0,"/vaddr":6442653824,"@id":"NtGdiDdDDIEnumAdapters2"}
 {"/rva":204528,"/size":0,"/vaddr":6442655472,"@id":"NtGdiDdDDIUpdateGpuVirtualAddress"}
@@ -16,5 +16,5 @@
 {"/rva":119744,"/size":112,"/vaddr":6442570688,"@id":"__fnDWORD"}
 {"/rva":563968,"/size":0,"/vaddr":6443014912,"@id":"__imp_NtYieldExecution"}
 {"/rva":561408,"/size":0,"/vaddr":6443012352,"@id":"__imp_SetPaletteEntries"}
-{"/rva":562632,"/size":0,"/vaddr":6443013576,"@id":"__imp_SizeofResource"}
-{"/rva":661524,"/size":0,"/vaddr":6443112468,"@id":"awchSlashStar"}
+{"/rva":562640,"/size":0,"/vaddr":6443013584,"@id":"__imp_SizeofResource"}
+{"/rva":661540,"/size":0,"/vaddr":6443112484,"@id":"awchSlashStar"}

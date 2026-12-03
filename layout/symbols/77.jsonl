@@ -1,8 +1,8 @@
 {"/rva":212400,"/size":0,"/vaddr":6442663344,"@id":"#ordinal2507"}
 {"/rva":569640,"/size":0,"/vaddr":6443020584,"@id":"??_C@_1BE@CJMCDJKK@?$AAI?$AAM?$AAM?$AA3?$AA2?$AA?4?$AAD?$AAL?$AAL?$AA?$AA@"}
-{"/rva":340512,"/size":240,"/vaddr":6442791456,"@id":"DlgDirListComboBoxA"}
+{"/rva":340704,"/size":240,"/vaddr":6442791648,"@id":"DlgDirListComboBoxA"}
 {"/rva":152208,"/size":64,"/vaddr":6442603152,"@id":"GetAppCompatFlags"}
-{"/rva":322320,"/size":64,"/vaddr":6442773264,"@id":"GetPointerFrameTouchInfo"}
+{"/rva":322512,"/size":64,"/vaddr":6442773456,"@id":"GetPointerFrameTouchInfo"}
 {"/rva":202192,"/size":0,"/vaddr":6442653136,"@id":"NtGdiDdCreateD3DBuffer"}
 {"/rva":205616,"/size":0,"/vaddr":6442656560,"@id":"NtGdiEllipse"}
 {"/rva":197680,"/size":0,"/vaddr":6442648624,"@id":"NtUserDefSetText"}

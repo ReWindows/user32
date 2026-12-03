@@ -8,14 +8,14 @@
 {"/rva":208592,"/size":0,"/vaddr":6442659536,"@id":"NtQueryCompositionSurfaceRenderingRealization"}
 {"/rva":199424,"/size":0,"/vaddr":6442650368,"@id":"NtUserAttachThreadInput"}
 {"/rva":196304,"/size":0,"/vaddr":6442647248,"@id":"NtUserVkKeyScanEx"}
-{"/rva":351056,"/size":208,"/vaddr":6442802000,"@id":"ShutdownConversation"}
+{"/rva":351248,"/size":208,"/vaddr":6442802192,"@id":"ShutdownConversation"}
 {"/rva":27356,"/size":128,"/vaddr":6442478300,"@id":"SplFreeResource"}
 {"/procedure_size":28,"/rva":214992,"/size":28,"/vaddr":6442665936,"@id":"SystemParametersInfoW$fin$0"}
 {"/procedure_size":57,"/rva":214560,"/size":57,"/vaddr":6442665504,"@id":"UserCallWinProcCheckWow$fin$0"}
 {"/rva":200080,"/size":16,"/vaddr":6442651024,"@id":"ZwUserPaintDesktop"}
-{"/rva":356896,"/size":128,"/vaddr":6442807840,"@id":"__fnTOUCH"}
+{"/rva":357088,"/size":128,"/vaddr":6442808032,"@id":"__fnTOUCH"}
 {"/rva":561488,"/size":0,"/vaddr":6443012432,"@id":"__imp_GetCharABCWidthsW"}
 {"/rva":664168,"/size":0,"/vaddr":6443115112,"@id":"pfn16GlobalFree"}
 {"/rva":140816,"/size":48,"/vaddr":6442591760,"@id":"wsprintfA"}
 {"/rva":306900,"/size":620,"/vaddr":6442757844,"@id":"xxxDrawButton"}
-{"/rva":469992,"/size":1752,"/vaddr":6442920936,"@id":"xxxLBCreate"}
+{"/rva":470184,"/size":1752,"/vaddr":6442921128,"@id":"xxxLBCreate"}

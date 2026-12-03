@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":204400,"/size":16,"@id":"NtGdiDdDDISignalSynchronizationObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207936,"/size":16,"@id":"NtGdiSetDeviceGammaRamp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211120,"/size":16,"@id":"NtUserInitTask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354064,"/size":144,"@id":"__fnCOPYGLOBALDATA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354256,"/size":144,"@id":"__fnCOPYGLOBALDATA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118192,"/size":176,"@id":"__fnHkINLPMSG"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8992,"/size":208,"@id":"__fnINCNTOUTSTRING"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194816,"/size":32,"@id":"__imp_load_AlphaBlend"}

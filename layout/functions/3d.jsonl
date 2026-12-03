@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":173760,"/size":224,"@id":"CreateCursor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173984,"/size":432,"@id":"CreateIcoCurIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493328,"/size":400,"@id":"MB_UpdateDlgItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493520,"/size":400,"@id":"MB_UpdateDlgItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200800,"/size":16,"@id":"NtDCompositionRegisterThumbnailVisual"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201056,"/size":16,"@id":"NtDCompositionSetResourceHandleProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201216,"/size":16,"@id":"NtDCompositionTelemetryAnimationScenarioUnreference"}

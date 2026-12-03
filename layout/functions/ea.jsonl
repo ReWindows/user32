@@ -2,12 +2,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":159072,"/size":96,"@id":"GetRegistryKeyWtoIValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210944,"/size":16,"@id":"GetWindowMinimizeRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8928,"/size":64,"@id":"IsWindowArranged"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490372,"/size":556,"@id":"MB_CopyToClipboard"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316160,"/size":32,"@id":"NotifyOverlayWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490564,"/size":556,"@id":"MB_CopyToClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316224,"/size":32,"@id":"NotifyOverlayWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198480,"/size":16,"@id":"NtGdiCreatePatternBrushInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203856,"/size":16,"@id":"NtGdiDdDDIQueryAllocationResidency"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206240,"/size":16,"@id":"NtGdiFONTOBJ_cGetAllGlyphHandles"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207728,"/size":16,"@id":"NtGdiSTROBJ_bEnumPositionsOnly"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196880,"/size":16,"@id":"NtUserSetProp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14976,"/size":96,"@id":"__ClientGetTextExtentPointW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354464,"/size":112,"@id":"__fnHkINLPRECT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354656,"/size":112,"@id":"__fnHkINLPRECT"}

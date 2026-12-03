@@ -3,7 +3,7 @@
 {"/rva":76512,"/size":80,"/vaddr":6442527456,"@id":"DefDlgProcW"}
 {"/rva":210768,"/size":0,"/vaddr":6442661712,"@id":"GetRegisteredRawInputDevices"}
 {"/rva":175888,"/size":424,"/vaddr":6442626832,"@id":"LoadICSLibrary"}
-{"/rva":409996,"/size":1352,"/vaddr":6442860940,"@id":"MLInsertText"}
+{"/rva":410188,"/size":1352,"/vaddr":6442861132,"@id":"MLInsertText"}
 {"/rva":200944,"/size":0,"/vaddr":6442651888,"@id":"NtDCompositionSetChannelCommitCompletionEvent"}
 {"/rva":206032,"/size":0,"/vaddr":6442656976,"@id":"NtGdiEngPaint"}
 {"/rva":197904,"/size":0,"/vaddr":6442648848,"@id":"NtUserNotifyProcessCreate"}

@@ -1,10 +1,10 @@
 {"/rva":76592,"/size":1736,"/vaddr":6442527536,"@id":"DefDlgProcWorker"}
 {"/rva":189744,"/size":128,"/vaddr":6442640688,"@id":"DestroyReasons"}
-{"/rva":323776,"/size":288,"/vaddr":6442774720,"@id":"DialogBoxParamA"}
+{"/rva":323968,"/size":288,"/vaddr":6442774912,"@id":"DialogBoxParamA"}
 {"/rva":195824,"/size":0,"/vaddr":6442646768,"@id":"GetDC"}
 {"/rva":130336,"/size":240,"/vaddr":6442581280,"@id":"GetDlgCtrlID"}
 {"/rva":196096,"/size":0,"/vaddr":6442647040,"@id":"KillTimer"}
-{"/rva":488632,"/size":312,"/vaddr":6442939576,"@id":"MB_AddPushButtons"}
+{"/rva":488824,"/size":312,"/vaddr":6442939768,"@id":"MB_AddPushButtons"}
 {"/rva":203600,"/size":0,"/vaddr":6442654544,"@id":"NtGdiDdDDIOpenSwapChain"}
 {"/rva":198432,"/size":0,"/vaddr":6442649376,"@id":"NtUserBuildNameList"}
 {"/rva":196000,"/size":0,"/vaddr":6442646944,"@id":"NtUserCallMsgFilter"}

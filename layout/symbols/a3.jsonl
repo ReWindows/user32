@@ -1,16 +1,16 @@
 {"/rva":579096,"/size":0,"/vaddr":6443030040,"@id":"??_C@_07OOFFCIDH@ListBox?$AA@"}
-{"/rva":543072,"/size":0,"/vaddr":6442994016,"@id":"CharPrevExA"}
+{"/rva":543264,"/size":0,"/vaddr":6442994208,"@id":"CharPrevExA"}
 {"/rva":153468,"/size":188,"/vaddr":6442604412,"@id":"EnableMMCSSForRIT"}
-{"/rva":492032,"/size":40,"/vaddr":6442942976,"@id":"MB_GetString"}
+{"/rva":492224,"/size":40,"/vaddr":6442943168,"@id":"MB_GetString"}
 {"/procedure_size":57,"/rva":213830,"/size":57,"/vaddr":6442664774,"@id":"MonitorFromPoint$filt$0"}
 {"/rva":116724,"/size":348,"/vaddr":6442567668,"@id":"NeedsEndEllipsis"}
 {"/rva":202224,"/size":0,"/vaddr":6442653168,"@id":"NtGdiDdCreateFullscreenSprite"}
 {"/rva":203008,"/size":0,"/vaddr":6442653952,"@id":"NtGdiDdDDIGetDWMVerticalBlankEvent"}
 {"/rva":199232,"/size":0,"/vaddr":6442650176,"@id":"NtUserSetActiveWindow"}
 {"/rva":212544,"/size":0,"/vaddr":6442663488,"@id":"NtUserSetDisplayConfig"}
-{"/rva":505888,"/size":80,"/vaddr":6442956832,"@id":"OemToCharBuffA"}
+{"/rva":506080,"/size":80,"/vaddr":6442957024,"@id":"OemToCharBuffA"}
 {"/rva":53168,"/size":144,"/vaddr":6442504112,"@id":"RealDefWindowProcW"}
-{"/rva":516192,"/size":344,"/vaddr":6442967136,"@id":"SvRespAdviseDataAck"}
+{"/rva":516384,"/size":344,"/vaddr":6442967328,"@id":"SvRespAdviseDataAck"}
 {"/rva":203200,"/size":16,"/vaddr":6442654144,"@id":"ZwGdiDdDDIGetSharedPrimaryHandle"}
 {"/rva":197488,"/size":16,"/vaddr":6442648432,"@id":"ZwGdiGetDCPoint"}
 {"/rva":209824,"/size":16,"/vaddr":6442660768,"@id":"ZwUserEndMenu"}
@@ -21,5 +21,5 @@
 {"/rva":563600,"/size":0,"/vaddr":6443014544,"@id":"__imp__wtoi"}
 {"/rva":581744,"/size":0,"/vaddr":6443032688,"@id":"cDib4Vga"}
 {"/rva":582404,"/size":0,"/vaddr":6443033348,"@id":"gawcWinhelpFlags"}
-{"/rva":345788,"/size":124,"/vaddr":6442796732,"@id":"xxxCBNcDestroyHandler"}
+{"/rva":345980,"/size":124,"/vaddr":6442796924,"@id":"xxxCBNcDestroyHandler"}
 {"/rva":563184,"/size":0,"/vaddr":6443014128,"@id":"api-ms-win-core-string-l1-1-0_NULL_THUNK_DATA"}

@@ -1,15 +1,15 @@
 {"/rva":570968,"/size":0,"/vaddr":6443021912,"@id":"??_C@_0BJ@JKKENIAP@ImmWINNLSGetEnableStatus?$AA@"}
 {"/rva":200224,"/size":0,"/vaddr":6442651168,"@id":"ActivateKeyboardLayout"}
 {"/rva":98976,"/size":260,"/vaddr":6442549920,"@id":"CreateDialogParamW"}
-{"/rva":440816,"/size":192,"/vaddr":6442891760,"@id":"DdeKeepStringHandle"}
-{"/rva":373352,"/size":260,"/vaddr":6442824296,"@id":"ECCreate"}
+{"/rva":441008,"/size":192,"/vaddr":6442891952,"@id":"DdeKeepStringHandle"}
+{"/rva":373544,"/size":260,"/vaddr":6442824488,"@id":"ECCreate"}
 {"/rva":84560,"/size":48,"/vaddr":6442535504,"@id":"EnumWindows"}
-{"/rva":366064,"/size":112,"/vaddr":6442817008,"@id":"FreeDDElParam"}
+{"/rva":366256,"/size":112,"/vaddr":6442817200,"@id":"FreeDDElParam"}
 {"/rva":197568,"/size":0,"/vaddr":6442648512,"@id":"GetKeyboardState"}
 {"/rva":26864,"/size":464,"/vaddr":6442477808,"@id":"LoadDIB"}
 {"/rva":211392,"/size":0,"/vaddr":6442662336,"@id":"NtUserIsTopLevelWindow"}
-{"/rva":430348,"/size":388,"/vaddr":6442881292,"@id":"SLReplaceSel"}
-{"/rva":483952,"/size":36,"/vaddr":6442934896,"@id":"TrackPopupMenu"}
+{"/rva":430540,"/size":388,"/vaddr":6442881484,"@id":"SLReplaceSel"}
+{"/rva":484144,"/size":36,"/vaddr":6442935088,"@id":"TrackPopupMenu"}
 {"/rva":201872,"/size":16,"/vaddr":6442652816,"@id":"ZwGdiCreateOPMProtectedOutputs"}
 {"/rva":205248,"/size":16,"/vaddr":6442656192,"@id":"ZwGdiDestroyOPMProtectedOutput"}
 {"/rva":199680,"/size":16,"/vaddr":6442650624,"@id":"ZwGdiGetBitmapDimension"}
@@ -17,4 +17,4 @@
 {"/rva":562832,"/size":0,"/vaddr":6443013776,"@id":"__imp_VirtualQueryEx"}
 {"/rva":580336,"/size":0,"/vaddr":6443031280,"@id":"bmap"}
 {"/rva":660952,"/size":0,"/vaddr":6443111896,"@id":"gdmaniph"}
-{"/rva":334080,"/size":92,"/vaddr":6442785024,"@id":"xxxCBGetTextLengthHelper"}
+{"/rva":334272,"/size":92,"/vaddr":6442785216,"@id":"xxxCBGetTextLengthHelper"}

@@ -1,8 +1,8 @@
 {"/rva":582688,"/size":0,"/vaddr":6443033632,"@id":"??_C@_19FGKAJLAG@?$AA?$AN?$AA?6?$AA?$CF?$AAs?$AA?$AA@"}
 {"/rva":583560,"/size":0,"/vaddr":6443034504,"@id":"??_C@_1BO@ICNAFHAE@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AA?5?$AAM?$AAa?$AAn?$AAa?$AAg?$AAe?$AAr?$AA?$AA@"}
-{"/rva":319088,"/size":16,"/vaddr":6442770032,"@id":"DispatchLocalReAlloc"}
+{"/rva":319280,"/size":16,"/vaddr":6442770224,"@id":"DispatchLocalReAlloc"}
 {"/rva":7440,"/size":96,"/vaddr":6442458384,"@id":"DrawFocusRect"}
-{"/rva":394484,"/size":176,"/vaddr":6442845428,"@id":"ECUpdateFormat"}
+{"/rva":394676,"/size":176,"/vaddr":6442845620,"@id":"ECUpdateFormat"}
 {"/rva":308880,"/size":192,"/vaddr":6442759824,"@id":"InitDst8"}
 {"/rva":142256,"/size":80,"/vaddr":6442593200,"@id":"IsServerSideWindow"}
 {"/rva":200432,"/size":0,"/vaddr":6442651376,"@id":"NtDCompositionCreateAndBindSharedSection"}

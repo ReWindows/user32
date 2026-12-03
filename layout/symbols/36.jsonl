@@ -1,8 +1,8 @@
 {"/rva":573904,"/size":0,"/vaddr":6443024848,"@id":"??_C@_1BI@CMEFKPBA@?$AAS?$AAu?$AAb?$AAs?$AAt?$AAi?$AAt?$AAu?$AAt?$AAe?$AAs?$AA?$AA@"}
-{"/rva":476220,"/size":744,"/vaddr":6442927164,"@id":"ArrangeWindows"}
+{"/rva":476412,"/size":744,"/vaddr":6442927356,"@id":"ArrangeWindows"}
 {"/rva":183316,"/size":220,"/vaddr":6442634260,"@id":"CliGetPreloadKeyboardLayouts"}
 {"/rva":150716,"/size":116,"/vaddr":6442601660,"@id":"FreeLookasideEntry"}
-{"/rva":313676,"/size":116,"/vaddr":6442764620,"@id":"GetClipboardCodePage"}
+{"/rva":313740,"/size":116,"/vaddr":6442764684,"@id":"GetClipboardCodePage"}
 {"/rva":147552,"/size":96,"/vaddr":6442598496,"@id":"GetShellWindow"}
 {"/rva":201312,"/size":0,"/vaddr":6442652256,"@id":"NtDCompositionWaitForChannel"}
 {"/rva":199984,"/size":0,"/vaddr":6442650928,"@id":"NtUserCountClipboardFormats"}
@@ -11,7 +11,7 @@
 {"/rva":198464,"/size":0,"/vaddr":6442649408,"@id":"NtUserRegisterClassExWOW"}
 {"/rva":212432,"/size":0,"/vaddr":6442663376,"@id":"NtUserSetCalibrationData"}
 {"/rva":211760,"/size":0,"/vaddr":6442662704,"@id":"PhysicalToLogicalPointForPerMonitorDPI"}
-{"/rva":426420,"/size":392,"/vaddr":6442877364,"@id":"SLInsertText"}
+{"/rva":426772,"/size":392,"/vaddr":6442877716,"@id":"SLInsertText"}
 {"/rva":195216,"/size":0,"/vaddr":6442646160,"@id":"SetDebugErrorLevel"}
 {"/rva":213040,"/size":0,"/vaddr":6442663984,"@id":"SetWindowDisplayAffinity"}
 {"/rva":200016,"/size":16,"/vaddr":6442650960,"@id":"ZwGdiEqualRgn"}

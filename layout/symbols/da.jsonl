@@ -7,7 +7,7 @@
 {"/rva":208208,"/size":0,"/vaddr":6442659152,"@id":"NtGdiSwapBuffers"}
 {"/rva":208688,"/size":0,"/vaddr":6442659632,"@id":"NtRIMUpdateInputObserverRegistration"}
 {"/rva":158800,"/size":16,"/vaddr":6442609744,"@id":"SetForegroundWindow"}
-{"/rva":441540,"/size":204,"/vaddr":6442892484,"@id":"SetLastDDEMLError"}
+{"/rva":441732,"/size":204,"/vaddr":6442892676,"@id":"SetLastDDEMLError"}
 {"/rva":164148,"/size":196,"/vaddr":6442615092,"@id":"ShiftMenuIDs"}
 {"/rva":7920,"/size":224,"/vaddr":6442458864,"@id":"StaticCallback"}
 {"/rva":203088,"/size":16,"/vaddr":6442654032,"@id":"ZwGdiDdDDIGetPresentHistory"}
@@ -20,8 +20,8 @@
 {"/rva":125712,"/size":128,"/vaddr":6442576656,"@id":"__ClientCallWinEventProc"}
 {"/rva":646772,"/size":0,"/vaddr":6443097716,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
 {"/rva":647432,"/size":0,"/vaddr":6443098376,"@id":"__NULL_IMPORT_DESCRIPTOR"}
-{"/rva":562592,"/size":0,"/vaddr":6443013536,"@id":"__imp_GetModuleFileNameA"}
+{"/rva":562600,"/size":0,"/vaddr":6443013544,"@id":"__imp_GetModuleFileNameA"}
 {"/rva":563920,"/size":0,"/vaddr":6443014864,"@id":"__imp_RtlQueryElevationFlags"}
 {"/rva":664136,"/size":0,"/vaddr":6443115080,"@id":"gdwEMIControl"}
 {"/rva":583688,"/size":0,"/vaddr":6443034632,"@id":"szCheck"}
-{"/rva":345912,"/size":104,"/vaddr":6442796856,"@id":"xxxCBPosition"}
+{"/rva":346104,"/size":104,"/vaddr":6442797048,"@id":"xxxCBPosition"}

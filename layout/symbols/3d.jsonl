@@ -1,7 +1,7 @@
 {"/rva":173760,"/size":224,"/vaddr":6442624704,"@id":"CreateCursor"}
 {"/rva":173984,"/size":432,"/vaddr":6442624928,"@id":"CreateIcoCurIndirect"}
-{"/rva":510064,"/size":144,"/vaddr":6442961008,"@id":"DwmGetRedirSurfaceUpdateId"}
-{"/rva":493328,"/size":400,"/vaddr":6442944272,"@id":"MB_UpdateDlgItem"}
+{"/rva":510256,"/size":144,"/vaddr":6442961200,"@id":"DwmGetRedirSurfaceUpdateId"}
+{"/rva":493520,"/size":400,"/vaddr":6442944464,"@id":"MB_UpdateDlgItem"}
 {"/rva":200800,"/size":0,"/vaddr":6442651744,"@id":"NtDCompositionRegisterThumbnailVisual"}
 {"/rva":201056,"/size":0,"/vaddr":6442652000,"@id":"NtDCompositionSetResourceHandleProperty"}
 {"/rva":201216,"/size":0,"/vaddr":6442652160,"@id":"NtDCompositionTelemetryAnimationScenarioUnreference"}

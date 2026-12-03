@@ -3,11 +3,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":118368,"/size":112,"@id":"CallHookWithSEH"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214788,"/size":28,"@id":"DefWindowProcA$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132800,"/size":32,"@id":"EnumDisplaySettingsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320560,"/size":64,"@id":"ForceResetUserApiHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320752,"/size":64,"@id":"ForceResetUserApiHook"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201520,"/size":16,"@id":"NtGdiBRUSHOBJ_hGetColorTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202800,"/size":16,"@id":"NtGdiDdDDIDestroyOutputDupl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211808,"/size":16,"@id":"NtUserPromoteMouseInPointer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321676,"/size":420,"@id":"ScrollBarWndProcWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370428,"/size":212,"@id":"SendMessageFontToDescendants"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540752,"/size":56,"@id":"WINNLSGetEnableStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321868,"/size":420,"@id":"ScrollBarWndProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370620,"/size":212,"@id":"SendMessageFontToDescendants"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316944,"/size":112,"@id":"SetUserObjectInformationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540944,"/size":56,"@id":"WINNLSGetEnableStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":306812,"/size":88,"@id":"xxxButtonNotifyParent"}

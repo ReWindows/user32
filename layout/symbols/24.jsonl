@@ -1,10 +1,10 @@
-{"/rva":316256,"/size":0,"/vaddr":6442767200,"@id":"#ordinal2554"}
+{"/rva":316320,"/size":0,"/vaddr":6442767264,"@id":"#ordinal2554"}
 {"/rva":569888,"/size":0,"/vaddr":6443020832,"@id":"??_C@_0BE@IKABLEIG@ImmEnumInputContext?$AA@"}
 {"/rva":573696,"/size":0,"/vaddr":6443024640,"@id":"??_C@_19DOGDICKI@?$AA?4?$AAe?$AAx?$AAe?$AA?$AA@"}
 {"/rva":153984,"/size":16,"/vaddr":6442604928,"@id":"CharNextWStub"}
-{"/rva":510208,"/size":96,"/vaddr":6442961152,"@id":"DwmHintDxUpdate"}
+{"/rva":510400,"/size":96,"/vaddr":6442961344,"@id":"DwmHintDxUpdate"}
 {"/rva":210288,"/size":0,"/vaddr":6442661232,"@id":"GetInputLocaleInfo"}
-{"/rva":322688,"/size":80,"/vaddr":6442773632,"@id":"GetPointerTouchInfo"}
+{"/rva":322880,"/size":80,"/vaddr":6442773824,"@id":"GetPointerTouchInfo"}
 {"/rva":25392,"/size":40,"/vaddr":6442476336,"@id":"LoadCursorW"}
 {"/rva":205648,"/size":0,"/vaddr":6442656592,"@id":"NtGdiEndDoc"}
 {"/rva":205712,"/size":0,"/vaddr":6442656656,"@id":"NtGdiEngAssociateSurface"}
@@ -12,9 +12,9 @@
 {"/rva":207648,"/size":0,"/vaddr":6442658592,"@id":"NtGdiRemoveMergeFont"}
 {"/rva":209008,"/size":0,"/vaddr":6442659952,"@id":"NtUserAutoRotateScreen"}
 {"/rva":197824,"/size":0,"/vaddr":6442648768,"@id":"NtUserGetIconSize"}
-{"/rva":505808,"/size":80,"/vaddr":6442956752,"@id":"OemToCharA"}
-{"/rva":510444,"/size":84,"/vaddr":6442961388,"@id":"StaticNotifyParent"}
-{"/rva":318592,"/size":32,"/vaddr":6442769536,"@id":"WOWCleanup"}
+{"/rva":506000,"/size":80,"/vaddr":6442956944,"@id":"OemToCharA"}
+{"/rva":510636,"/size":84,"/vaddr":6442961580,"@id":"StaticNotifyParent"}
+{"/rva":318784,"/size":32,"/vaddr":6442769728,"@id":"WOWCleanup"}
 {"/rva":202656,"/size":16,"/vaddr":6442653600,"@id":"ZwGdiDdDDICreatePagingQueue"}
 {"/rva":204336,"/size":16,"/vaddr":6442655280,"@id":"ZwGdiDdDDISetVidPnSourceOwner1"}
 {"/rva":562352,"/size":0,"/vaddr":6443013296,"@id":"__imp_FindNextFileW"}

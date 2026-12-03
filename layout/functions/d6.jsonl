@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":196032,"/size":16,"@id":"BeginPaint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":376752,"/size":340,"@id":"ECResultStrHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376944,"/size":340,"@id":"ECResultStrHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88624,"/size":528,"@id":"GetClassInfoExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143328,"/size":48,"@id":"GetLastInputInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540352,"/size":80,"@id":"IMPSetIMEA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316128,"/size":32,"@id":"MessageBeep"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540544,"/size":80,"@id":"IMPSetIMEA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316192,"/size":32,"@id":"MessageBeep"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202048,"/size":16,"@id":"NtGdiDDCCIGetVCPFeature"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205888,"/size":16,"@id":"NtGdiEngDeletePalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206592,"/size":16,"@id":"NtGdiGetDeviceCaps"}

@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":326792,"/size":252,"@id":"ComboBoxDBCharHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326984,"/size":252,"@id":"ComboBoxDBCharHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151920,"/size":288,"@id":"CreateWindowInBand"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111648,"/size":48,"@id":"DrawTextExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":386028,"/size":1112,"@id":"ECInsertText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386220,"/size":1112,"@id":"ECInsertText"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211632,"/size":16,"@id":"MenuItemFromPoint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202288,"/size":16,"@id":"NtGdiDdDDIAcquireKeyedMutex2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198912,"/size":16,"@id":"NtGdiGetCharWidthInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199536,"/size":16,"@id":"NtUserGetAltTabInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163172,"/size":64,"@id":"RecalculateScrollRanges"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117696,"/size":368,"@id":"SendMessageTimeoutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555488,"/size":56,"@id":"_GetParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555680,"/size":56,"@id":"_GetParent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147216,"/size":112,"@id":"__fnHkINLPKBDLLHOOKSTRUCT"}

@@ -1,5 +1,5 @@
 {"/rva":74688,"/size":96,"/vaddr":6442525632,"@id":"AdjustWindowRectEx"}
-{"/rva":524400,"/size":3296,"/vaddr":6442975344,"@id":"AnimateWindow"}
+{"/rva":524592,"/size":3296,"/vaddr":6442975536,"@id":"AnimateWindow"}
 {"/rva":190316,"/size":100,"/vaddr":6442641260,"@id":"ExitWindowsWorker"}
 {"/rva":311148,"/size":356,"/vaddr":6442762092,"@id":"ForwardGestureMessage"}
 {"/rva":201904,"/size":0,"/vaddr":6442652848,"@id":"NtGdiCreateServerMetaFile"}
@@ -8,7 +8,7 @@
 {"/rva":206704,"/size":0,"/vaddr":6442657648,"@id":"NtGdiGetEmbedFonts"}
 {"/rva":208032,"/size":0,"/vaddr":6442658976,"@id":"NtGdiSetPUMPDOBJ"}
 {"/rva":196912,"/size":0,"/vaddr":6442647856,"@id":"NtUserSBGetParms"}
-{"/rva":317568,"/size":128,"/vaddr":6442768512,"@id":"ToUnicodeExNonDestructive"}
+{"/rva":317760,"/size":128,"/vaddr":6442768704,"@id":"ToUnicodeExNonDestructive"}
 {"/rva":201536,"/size":16,"/vaddr":6442652480,"@id":"ZwGdiBRUSHOBJ_pvAllocRbrush"}
 {"/rva":204976,"/size":16,"/vaddr":6442655920,"@id":"ZwGdiDdNotifyFullscreenSpriteUpdate"}
 {"/rva":205584,"/size":16,"/vaddr":6442656528,"@id":"ZwGdiDwmCreatedBitmapRemotingOutput"}

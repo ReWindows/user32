@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":476964,"/size":56,"@id":"ByteOutsetRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485952,"/size":280,"@id":"MonitorConv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477156,"/size":56,"@id":"ByteOutsetRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486144,"/size":280,"@id":"MonitorConv"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197264,"/size":16,"@id":"NtGdiD3dDrawPrimitives2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204192,"/size":16,"@id":"NtGdiDdDDISetDodIndirectSwapchain"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204912,"/size":16,"@id":"NtGdiDdGetMoCompFormats"}

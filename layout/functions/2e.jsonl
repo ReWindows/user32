@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":211072,"/size":16,"@id":"NtUserHwndQueryRedirectionInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70832,"/size":976,"@id":"RealGetSystemMetrics"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35216,"/size":208,"@id":"RegisterIMEClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319400,"/size":100,"@id":"ValidateMENUINFO"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319592,"/size":100,"@id":"ValidateMENUINFO"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195552,"/size":12,"@id":"memcmp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160472,"/size":344,"@id":"xxxMDIDestroy"}

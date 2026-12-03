@@ -1,9 +1,9 @@
 {"/rva":569488,"/size":0,"/vaddr":6443020432,"@id":"??_C@_19FKLFLPMF@?$AAt?$AAr?$AAu?$AAe?$AA?$AA@"}
 {"/rva":148272,"/size":128,"/vaddr":6442599216,"@id":"CommonOpenDesktop"}
 {"/rva":199984,"/size":0,"/vaddr":6442650928,"@id":"CountClipboardFormats"}
-{"/rva":340848,"/size":160,"/vaddr":6442791792,"@id":"DlgDirSelectComboBoxExA"}
-{"/rva":388892,"/size":92,"/vaddr":6442839836,"@id":"ECNextIch"}
-{"/rva":523200,"/size":144,"/vaddr":6442974144,"@id":"GetCurrentProcessName"}
+{"/rva":341040,"/size":160,"/vaddr":6442791984,"@id":"DlgDirSelectComboBoxExA"}
+{"/rva":389084,"/size":92,"/vaddr":6442840028,"@id":"ECNextIch"}
+{"/rva":523392,"/size":144,"/vaddr":6442974336,"@id":"GetCurrentProcessName"}
 {"/rva":207968,"/size":0,"/vaddr":6442658912,"@id":"NtGdiSetIcmMode"}
 {"/rva":197936,"/size":0,"/vaddr":6442648880,"@id":"NtUserGetTitleBarInfo"}
 {"/rva":199648,"/size":0,"/vaddr":6442650592,"@id":"NtUserRemoveMenu"}

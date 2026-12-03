@@ -4,7 +4,7 @@
 {"/rva":202144,"/size":0,"/vaddr":6442653088,"@id":"NtGdiDdBeginMoCompFrame"}
 {"/rva":202992,"/size":0,"/vaddr":6442653936,"@id":"NtGdiDdDDIGetContextSchedulingPriority"}
 {"/rva":295592,"/size":56,"/vaddr":6442746536,"@id":"NumToHexAscii"}
-{"/rva":538768,"/size":0,"/vaddr":6442989712,"@id":"RealGetWindowClass"}
+{"/rva":538960,"/size":0,"/vaddr":6442989904,"@id":"RealGetWindowClass"}
 {"/rva":109272,"/size":136,"/vaddr":6442560216,"@id":"RtlWCSMessageWParamCharToMB"}
 {"/rva":81076,"/size":252,"/vaddr":6442532020,"@id":"SendRegisterMessageToClass"}
 {"/rva":201136,"/size":16,"/vaddr":6442652080,"@id":"ZwDCompositionSignalGpuFence"}
@@ -18,6 +18,6 @@
 {"/rva":561392,"/size":0,"/vaddr":6443012336,"@id":"__imp_CopyEnhMetaFileW"}
 {"/rva":561304,"/size":0,"/vaddr":6443012248,"@id":"__imp_GdiFixUpHandle"}
 {"/rva":563880,"/size":0,"/vaddr":6443014824,"@id":"__imp__wcsicmp"}
-{"/rva":213776,"/size":0,"/vaddr":6442664720,"@id":"dummyImmWINNLSEnableIME"}
+{"/rva":213760,"/size":0,"/vaddr":6442664704,"@id":"dummyImmWINNLSEnableIME"}
 {"/rva":581212,"/size":0,"/vaddr":6443032156,"@id":"mpTypeIich"}
-{"/procedure_size":36,"/rva":333464,"/size":36,"/vaddr":6442784408,"@id":"xxxCBCompleteEditWindow$fin$1"}
+{"/procedure_size":36,"/rva":333656,"/size":36,"/vaddr":6442784600,"@id":"xxxCBCompleteEditWindow$fin$1"}

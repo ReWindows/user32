@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":191920,"/size":32,"@id":"#ordinal2702"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188788,"/size":124,"@id":"AppendReason"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159696,"/size":16,"@id":"CharLowerBuffW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514940,"/size":148,"@id":"ClStartRequest"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515132,"/size":148,"@id":"ClStartRequest"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20924,"/size":308,"@id":"CreateDpiCursors"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209856,"/size":16,"@id":"FlashWindowEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210544,"/size":16,"@id":"GetPointerFrameArrivalTimes"}
@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":204480,"/size":16,"@id":"NtGdiDdDDIUnlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205456,"/size":16,"@id":"NtGdiDvpGetVideoPortFlipStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199968,"/size":16,"@id":"NtUserModifyUserStartupInfoFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346016,"/size":88,"@id":"xxxCBSetDroppedSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346208,"/size":88,"@id":"xxxCBSetDroppedSize"}

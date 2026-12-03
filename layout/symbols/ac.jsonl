@@ -1,6 +1,6 @@
-{"/rva":509984,"/size":0,"/vaddr":6442960928,"@id":"#ordinal1552"}
+{"/rva":510176,"/size":0,"/vaddr":6442961120,"@id":"#ordinal1552"}
 {"/rva":312768,"/size":16,"/vaddr":6442763712,"@id":"AllowForegroundActivation"}
-{"/rva":483040,"/size":160,"/vaddr":6442933984,"@id":"ChangeMenuW"}
+{"/rva":483232,"/size":160,"/vaddr":6442934176,"@id":"ChangeMenuW"}
 {"/rva":196944,"/size":0,"/vaddr":6442647888,"@id":"ExcludeUpdateRgn"}
 {"/rva":119248,"/size":192,"/vaddr":6442570192,"@id":"FindWindowExW"}
 {"/rva":201936,"/size":0,"/vaddr":6442652880,"@id":"NtGdiD3dContextCreate"}
@@ -16,4 +16,4 @@
 {"/rva":213424,"/size":16,"/vaddr":6442664368,"@id":"ZwUserUpdateInputContext"}
 {"/rva":561328,"/size":0,"/vaddr":6443012272,"@id":"__imp_CreateBrushIndirect"}
 {"/rva":664936,"/size":0,"/vaddr":6443115880,"@id":"gfMessagePumpHook"}
-{"/rva":338084,"/size":1708,"/vaddr":6442789028,"@id":"xxxCBShowListBoxWindow"}
+{"/rva":338276,"/size":1708,"/vaddr":6442789220,"@id":"xxxCBShowListBoxWindow"}

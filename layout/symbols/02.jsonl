@@ -2,7 +2,7 @@
 {"/rva":570032,"/size":0,"/vaddr":6443020976,"@id":"??_C@_0O@HPILKKJJ@ImmProcessKey?$AA@"}
 {"/rva":581232,"/size":0,"/vaddr":6443032176,"@id":"??_C@_1BG@HBJIMMNM@?$AAk?$AAb?$AAd?$AAj?$AAp?$AAn?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
 {"/rva":196464,"/size":0,"/vaddr":6442647408,"@id":"CreateCaret"}
-{"/rva":485680,"/size":272,"/vaddr":6442936624,"@id":"DrawStateA"}
+{"/rva":485872,"/size":272,"/vaddr":6442936816,"@id":"DrawStateA"}
 {"/rva":210400,"/size":0,"/vaddr":6442661344,"@id":"GetMenuItemRect"}
 {"/rva":201888,"/size":0,"/vaddr":6442652832,"@id":"NtGdiCreateRoundRectRgn"}
 {"/rva":202464,"/size":0,"/vaddr":6442653408,"@id":"NtGdiDdDDICheckVidPnExclusiveOwnership"}
@@ -20,7 +20,7 @@
 {"/rva":195396,"/size":156,"/vaddr":6442646340,"@id":"__GSHandlerCheck_SEH"}
 {"/rva":562552,"/size":0,"/vaddr":6443013496,"@id":"__imp_RegisterWaitForInputIdle"}
 {"/rva":195216,"/size":0,"/vaddr":6442646160,"@id":"_guard_check_icall_nop"}
-{"/rva":213776,"/size":0,"/vaddr":6442664720,"@id":"dummyImmReleaseContext"}
+{"/rva":213760,"/size":0,"/vaddr":6442664704,"@id":"dummyImmReleaseContext"}
 {"/rva":665800,"/size":0,"/vaddr":6443116744,"@id":"g_pfnEditWndProcA"}
 {"/rva":665812,"/size":0,"/vaddr":6443116756,"@id":"gfForcedDialogsDpiScaling"}
 {"/rva":661664,"/size":0,"/vaddr":6443112608,"@id":"ghdcBits2"}

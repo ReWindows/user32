@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":543216,"/size":32,"@id":"DisplayConfigSetDeviceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543408,"/size":32,"@id":"DisplayConfigSetDeviceInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142400,"/size":16,"@id":"GetFocus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357616,"/size":32,"@id":"MapVirtualKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357808,"/size":32,"@id":"MapVirtualKeyExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201184,"/size":16,"@id":"NtDCompositionTelemetryAnimationScenarioBegin"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197632,"/size":16,"@id":"NtGdiAlphaBlend"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204352,"/size":16,"@id":"NtGdiDdDDIShareObjects"}

@@ -16,8 +16,8 @@
 {"/rva":209024,"/size":16,"/vaddr":6442659968,"@id":"ZwUserBlockInput"}
 {"/rva":209472,"/size":16,"/vaddr":6442660416,"@id":"ZwUserDisableThreadIme"}
 {"/rva":210944,"/size":16,"/vaddr":6442661888,"@id":"ZwUserGetWindowMinimizeRect"}
-{"/rva":352848,"/size":128,"/vaddr":6442803792,"@id":"__ClientCopyDDEIn2"}
+{"/rva":353040,"/size":128,"/vaddr":6442803984,"@id":"__ClientCopyDDEIn2"}
 {"/rva":646832,"/size":0,"/vaddr":6443097776,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
 {"/rva":564112,"/size":0,"/vaddr":6443015056,"@id":"__imp_RtlFindActivationContextSectionString"}
-{"/rva":213776,"/size":0,"/vaddr":6442664720,"@id":"dummyImmActivateLayout"}
-{"/rva":485360,"/size":44,"/vaddr":6442936304,"@id":"mndtRelease"}
+{"/rva":213760,"/size":0,"/vaddr":6442664704,"@id":"dummyImmActivateLayout"}
+{"/rva":485552,"/size":44,"/vaddr":6442936496,"@id":"mndtRelease"}

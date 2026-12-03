@@ -2,7 +2,7 @@
 {"/rva":32560,"/size":60,"/vaddr":6442483504,"@id":"BitmapWidth"}
 {"/rva":154976,"/size":28,"/vaddr":6442605920,"@id":"DdeInitializeW"}
 {"/rva":202752,"/size":0,"/vaddr":6442653696,"@id":"NtGdiDdDDIDestroyDCFromMemory"}
-{"/rva":360240,"/size":272,"/vaddr":6442811184,"@id":"TabbedTextOutA"}
+{"/rva":360432,"/size":272,"/vaddr":6442811376,"@id":"TabbedTextOutA"}
 {"/rva":201184,"/size":16,"/vaddr":6442652128,"@id":"ZwDCompositionTelemetryAnimationScenarioBegin"}
 {"/rva":196976,"/size":16,"/vaddr":6442647920,"@id":"ZwGdiExtGetObjectW"}
 {"/rva":199664,"/size":16,"/vaddr":6442650608,"@id":"ZwGdiSetBoundsRect"}

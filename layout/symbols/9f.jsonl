@@ -1,7 +1,7 @@
 {"/rva":574712,"/size":0,"/vaddr":6443025656,"@id":"??_C@_1BA@HAGKAIOE@?$AAC?$AAa?$AAp?$AAt?$AAu?$AAr?$AAe?$AA?$AA@"}
 {"/rva":310508,"/size":212,"/vaddr":6442761452,"@id":"AllocGestureDataCopy"}
 {"/rva":154448,"/size":464,"/vaddr":6442605392,"@id":"DrawStateW"}
-{"/rva":540224,"/size":64,"/vaddr":6442991168,"@id":"IMPQueryIMEA"}
+{"/rva":540416,"/size":64,"/vaddr":6442991360,"@id":"IMPQueryIMEA"}
 {"/rva":74784,"/size":864,"/vaddr":6442525728,"@id":"ImeSetContextHandler"}
 {"/rva":202128,"/size":0,"/vaddr":6442653072,"@id":"NtGdiDdAttachSurface"}
 {"/rva":203648,"/size":0,"/vaddr":6442654592,"@id":"NtGdiDdDDIOpenSyncObjectNtHandleFromName"}
@@ -22,6 +22,6 @@
 {"/rva":150964,"/size":60,"/vaddr":6442601908,"@id":"_GetSubMenu"}
 {"/rva":139408,"/size":0,"/vaddr":6442590352,"@id":"__fnINLPWINDOWPOS"}
 {"/rva":561992,"/size":0,"/vaddr":6443012936,"@id":"__imp_GetObjectType"}
-{"/rva":213776,"/size":0,"/vaddr":6442664720,"@id":"dummyImmGetCandidateWindow"}
+{"/rva":213760,"/size":0,"/vaddr":6442664704,"@id":"dummyImmGetCandidateWindow"}
 {"/rva":582448,"/size":0,"/vaddr":6443033392,"@id":"szMS_POPUPHELP"}
 {"/rva":562096,"/size":0,"/vaddr":6443013040,"@id":"GDI32_NULL_THUNK_DATA"}

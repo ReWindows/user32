@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":319088,"/size":16,"@id":"DispatchLocalReAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319280,"/size":16,"@id":"DispatchLocalReAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7440,"/size":96,"@id":"DrawFocusRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394484,"/size":176,"@id":"ECUpdateFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394676,"/size":176,"@id":"ECUpdateFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":308880,"/size":192,"@id":"InitDst8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142256,"/size":80,"@id":"IsServerSideWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200432,"/size":16,"@id":"NtDCompositionCreateAndBindSharedSection"}

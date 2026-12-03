@@ -1,7 +1,7 @@
 {"/rva":573600,"/size":0,"/vaddr":6443024544,"@id":"??_C@_19BDKLHPGC@?$AA?4?$AAc?$AAm?$AAd?$AA?$AA@"}
-{"/rva":543216,"/size":32,"/vaddr":6442994160,"@id":"DisplayConfigSetDeviceInfo"}
+{"/rva":543408,"/size":32,"/vaddr":6442994352,"@id":"DisplayConfigSetDeviceInfo"}
 {"/rva":142400,"/size":16,"/vaddr":6442593344,"@id":"GetFocus"}
-{"/rva":357616,"/size":32,"/vaddr":6442808560,"@id":"MapVirtualKeyExW"}
+{"/rva":357808,"/size":32,"/vaddr":6442808752,"@id":"MapVirtualKeyExW"}
 {"/rva":201184,"/size":0,"/vaddr":6442652128,"@id":"NtDCompositionTelemetryAnimationScenarioBegin"}
 {"/rva":197632,"/size":0,"/vaddr":6442648576,"@id":"NtGdiAlphaBlend"}
 {"/rva":204352,"/size":0,"/vaddr":6442655296,"@id":"NtGdiDdDDIShareObjects"}

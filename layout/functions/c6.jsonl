@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":114880,"/size":1408,"@id":"DT_GetLineBreak"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319984,"/size":32,"@id":"DesktopWndProcA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451356,"/size":120,"@id":"IsSelected"}
-{"/cfg_edges":[],"/instructions":[],"/rva":446356,"/size":112,"@id":"LBCalcAllocNeeded"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320176,"/size":32,"@id":"DesktopWndProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451548,"/size":120,"@id":"IsSelected"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446548,"/size":112,"@id":"LBCalcAllocNeeded"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200640,"/size":16,"@id":"NtDCompositionGetAnimationTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201776,"/size":16,"@id":"NtGdiCreateBitmapFromDxSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198112,"/size":16,"@id":"NtGdiCreateDIBSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197456,"/size":16,"@id":"NtGdiGetNearestColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428100,"/size":712,"@id":"SLMouseMotion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428452,"/size":712,"@id":"SLMouseMotion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214919,"/size":28,"@id":"SetWindowRgn$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150592,"/size":124,"@id":"__fnINOUTLPUAHMEASUREMENUITEM"}

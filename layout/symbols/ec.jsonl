@@ -5,9 +5,9 @@
 {"/rva":208960,"/size":0,"/vaddr":6442659904,"@id":"NtUserAddClipboardFormatListener"}
 {"/rva":209216,"/size":0,"/vaddr":6442660160,"@id":"NtUserChildWindowFromPointEx"}
 {"/rva":196240,"/size":0,"/vaddr":6442647184,"@id":"NtUserSetWindowPos"}
-{"/rva":510400,"/size":16,"/vaddr":6442961344,"@id":"RIMObserveNextInput"}
-{"/rva":510368,"/size":16,"/vaddr":6442961312,"@id":"RIMUnregisterForInput"}
-{"/rva":422148,"/size":1000,"/vaddr":6442873092,"@id":"SLDrawLine"}
+{"/rva":510576,"/size":16,"/vaddr":6442961520,"@id":"RIMObserveNextInput"}
+{"/rva":510592,"/size":16,"/vaddr":6442961536,"@id":"RIMUnregisterForInput"}
+{"/rva":422500,"/size":1000,"/vaddr":6442873444,"@id":"SLDrawLine"}
 {"/rva":200160,"/size":0,"/vaddr":6442651104,"@id":"SetClipboardViewer"}
 {"/rva":206288,"/size":16,"/vaddr":6442657232,"@id":"ZwGdiFONTOBJ_pfdg"}
 {"/rva":196816,"/size":16,"/vaddr":6442647760,"@id":"ZwGdiPolyPolyDraw"}
@@ -20,5 +20,5 @@
 {"/rva":212672,"/size":16,"/vaddr":6442663616,"@id":"ZwUserSetImmersiveBackgroundWindow"}
 {"/rva":561520,"/size":0,"/vaddr":6443012464,"@id":"__imp_EnumFontsW"}
 {"/rva":663792,"/size":0,"/vaddr":6443114736,"@id":"pdiLocal"}
-{"/procedure_size":36,"/rva":334036,"/size":36,"/vaddr":6442784980,"@id":"xxxCBGetTextHelper$fin$0"}
+{"/procedure_size":36,"/rva":334228,"/size":36,"/vaddr":6442785172,"@id":"xxxCBGetTextHelper$fin$0"}
 {"/rva":618784,"/size":0,"/vaddr":6443069728,"@id":"api-ms-win-service-private-l1-1-1_NULL_THUNK_DATA_DLN"}

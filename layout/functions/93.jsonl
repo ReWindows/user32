@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":210064,"/size":16,"@id":"NtUserGetDManipHookInitFunction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70104,"/size":168,"@id":"RealAdjustWindowRectExForDpi"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159280,"/size":24,"@id":"SetCursorPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510528,"/size":80,"@id":"StaticWndProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510720,"/size":80,"@id":"StaticWndProcA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":312524,"/size":100,"@id":"TransferGestureInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191456,"/size":144,"@id":"__ClientImmLoadLayout"}

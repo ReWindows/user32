@@ -1,5 +1,5 @@
-{"/rva":476964,"/size":56,"/vaddr":6442927908,"@id":"ByteOutsetRect"}
-{"/rva":485952,"/size":280,"/vaddr":6442936896,"@id":"MonitorConv"}
+{"/rva":477156,"/size":56,"/vaddr":6442928100,"@id":"ByteOutsetRect"}
+{"/rva":486144,"/size":280,"/vaddr":6442937088,"@id":"MonitorConv"}
 {"/rva":197264,"/size":0,"/vaddr":6442648208,"@id":"NtGdiD3dDrawPrimitives2"}
 {"/rva":204192,"/size":0,"/vaddr":6442655136,"@id":"NtGdiDdDDISetDodIndirectSwapchain"}
 {"/rva":204912,"/size":0,"/vaddr":6442655856,"@id":"NtGdiDdGetMoCompFormats"}
@@ -16,4 +16,4 @@
 {"/rva":210656,"/size":16,"/vaddr":6442661600,"@id":"ZwUserGetProcessUIContextInformation"}
 {"/rva":39360,"/size":508,"/vaddr":6442490304,"@id":"_MonitorFromRect"}
 {"/rva":563840,"/size":0,"/vaddr":6443014784,"@id":"__imp_RtlCompareUnicodeString"}
-{"/rva":213776,"/size":16,"/vaddr":6442664720,"@id":"dummySendIMEMessageExAW"}
+{"/rva":213760,"/size":16,"/vaddr":6442664704,"@id":"dummySendIMEMessageExAW"}

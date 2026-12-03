@@ -1,7 +1,7 @@
-{"/rva":323680,"/size":48,"/vaddr":6442774624,"@id":"CreateIconFromResource"}
+{"/rva":323872,"/size":48,"/vaddr":6442774816,"@id":"CreateIconFromResource"}
 {"/rva":209712,"/size":0,"/vaddr":6442660656,"@id":"DwmKernelStartup"}
-{"/rva":396016,"/size":3312,"/vaddr":6442846960,"@id":"EditWndProc"}
-{"/rva":325792,"/size":48,"/vaddr":6442776736,"@id":"GetTouchInputInfo"}
+{"/rva":396208,"/size":3312,"/vaddr":6442847152,"@id":"EditWndProc"}
+{"/rva":325984,"/size":48,"/vaddr":6442776928,"@id":"GetTouchInputInfo"}
 {"/rva":51936,"/size":96,"/vaddr":6442502880,"@id":"GetWindowLongPtrA"}
 {"/rva":134640,"/size":288,"/vaddr":6442585584,"@id":"IsShellManagedWindow"}
 {"/rva":201968,"/size":0,"/vaddr":6442652912,"@id":"NtGdiD3dContextDestroyAll"}
@@ -14,8 +14,8 @@
 {"/rva":211232,"/size":0,"/vaddr":6442662176,"@id":"NtUserInjectGesture"}
 {"/rva":197152,"/size":0,"/vaddr":6442648096,"@id":"NtUserMoveWindow"}
 {"/rva":212320,"/size":0,"/vaddr":6442663264,"@id":"ResolveDesktopForWOW"}
-{"/rva":420516,"/size":32,"/vaddr":6442871460,"@id":"SLCalcXOffsetLeft"}
-{"/rva":427936,"/size":164,"/vaddr":6442878880,"@id":"SLKillFocus"}
+{"/rva":420868,"/size":32,"/vaddr":6442871812,"@id":"SLCalcXOffsetLeft"}
+{"/rva":428288,"/size":164,"/vaddr":6442879232,"@id":"SLKillFocus"}
 {"/rva":202640,"/size":16,"/vaddr":6442653584,"@id":"ZwGdiDdDDICreateOverlay"}
 {"/rva":195840,"/size":16,"/vaddr":6442646784,"@id":"ZwGdiSelectBitmap"}
 {"/rva":197920,"/size":16,"/vaddr":6442648864,"@id":"ZwGdiUnrealizeObject"}
@@ -26,7 +26,7 @@
 {"/rva":561544,"/size":0,"/vaddr":6443012488,"@id":"__imp_GetTextMetricsW"}
 {"/rva":563464,"/size":0,"/vaddr":6443014408,"@id":"__imp_GetVersionExW"}
 {"/rva":563904,"/size":0,"/vaddr":6443014848,"@id":"__imp_RtlDeleteCriticalSection"}
-{"/rva":213776,"/size":0,"/vaddr":6442664720,"@id":"dummyCtfImmHideToolbarWnd"}
-{"/rva":213776,"/size":0,"/vaddr":6442664720,"@id":"dummyImmLoadIME"}
+{"/rva":213760,"/size":0,"/vaddr":6442664704,"@id":"dummyCtfImmHideToolbarWnd"}
+{"/rva":213760,"/size":0,"/vaddr":6442664704,"@id":"dummyImmLoadIME"}
 {"/rva":574240,"/size":0,"/vaddr":6443025184,"@id":"szKLKey2"}
-{"/rva":341244,"/size":2912,"/vaddr":6442792188,"@id":"xxxCBCalcControlRects"}
+{"/rva":341436,"/size":2912,"/vaddr":6442792380,"@id":"xxxCBCalcControlRects"}

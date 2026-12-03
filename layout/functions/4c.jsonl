@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":313392,"/size":20,"@id":"#ordinal2575"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313456,"/size":20,"@id":"#ordinal2575"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29200,"/size":80,"@id":"BitmapSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483712,"/size":32,"@id":"GetMenuContextHelpId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483904,"/size":32,"@id":"GetMenuContextHelpId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191224,"/size":84,"@id":"InitializeCsrUserPfn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18592,"/size":448,"@id":"LoadAcc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480128,"/size":80,"@id":"MDIClientWndProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480320,"/size":80,"@id":"MDIClientWndProcA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173544,"/size":216,"@id":"MDICompleteChildCreation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205216,"/size":16,"@id":"NtGdiDeleteColorTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9536,"/size":32,"@id":"ValidateRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172464,"/size":144,"@id":"__ClientExtTextOutW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193216,"/size":332,"@id":"__report_gsfailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458224,"/size":780,"@id":"xxxLBoxCtlCharInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458416,"/size":780,"@id":"xxxLBoxCtlCharInput"}

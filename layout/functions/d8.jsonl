@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":117472,"/size":148,"@id":"DT_AdjustBreakForSurrogatesAndVariationSelectors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313140,"/size":156,"@id":"DeleteClientClipboardHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313204,"/size":156,"@id":"DeleteClientClipboardHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73760,"/size":692,"@id":"IsDialogMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315920,"/size":128,"@id":"LoadKeyboardLayoutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315984,"/size":128,"@id":"LoadKeyboardLayoutA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205696,"/size":16,"@id":"NtGdiEngAlphaBlend"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206016,"/size":16,"@id":"NtGdiEngMarkBandingSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214754,"/size":28,"@id":"_AdjustWindowRectEx$fin$0"}
