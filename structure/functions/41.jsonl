@@ -1,11 +1,4 @@
-{"@id":"EnumWindowStationsA","symbol_ids":["EnumWindowStationsA"]}
-{"@id":"IsMenu","symbol_ids":["IsMenu"]}
-{"@id":"LBGetSetItemHeightHandler","symbol_ids":["LBGetSetItemHeightHandler"]}
-{"@id":"NtGdiDdDDIUnlock2","symbol_ids":["NtGdiDdDDIUnlock2","ZwGdiDdDDIUnlock2"]}
-{"@id":"NtGdiDdLock","symbol_ids":["NtGdiDdLock","ZwGdiDdLock"]}
-{"@id":"NtGdiMoveTo","symbol_ids":["NtGdiMoveTo","ZwGdiMoveTo"]}
-{"@id":"NtTokenManagerOpenSectionAndEvents","symbol_ids":["NtTokenManagerOpenSectionAndEvents","ZwTokenManagerOpenSectionAndEvents"]}
-{"@id":"NtUserCheckAccessForIntegrityLevel","symbol_ids":["NtUserCheckAccessForIntegrityLevel","ZwUserCheckAccessForIntegrityLevel"]}
-{"@id":"NtUserValidateHandleSecure","symbol_ids":["NtUserValidateHandleSecure","ZwUserValidateHandleSecure"]}
-{"@id":"REBASESHAREDPTR","symbol_ids":["REBASESHAREDPTR"]}
-{"@id":"SetConvContext","symbol_ids":["SetConvContext"]}
+{"@id":"?MBToWCSEx@@YAHGPEBDHPEAPEAGHH@Z","symbol_ids":["?MBToWCSEx@@YAHGPEBDHPEAPEAGHH@Z"]}
+{"@id":"EnumWindowStationsA","symbol_ids":["EnumWindowStationsA","EnumWindowStationsA_Forwarder"]}
+{"@id":"IsMenu","symbol_ids":["IsMenu","IsMenu_Forwarder"]}
+{"@id":"__imp_load_GetMenuContextHelpId","symbol_ids":["__imp_load_GetMenuContextHelpId"]}

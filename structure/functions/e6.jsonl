@@ -1,8 +1,4 @@
-{"@id":"#ordinal2700","symbol_ids":["#ordinal2700","GetDialogBaseUnits96"]}
-{"@id":"IsCharLowerA","symbol_ids":["IsCharLowerA","IsCharLowerAStub"]}
-{"@id":"LogicalToPhysicalPoint","symbol_ids":["LogicalToPhysicalPoint","NtUserLogicalToPhysicalPoint","ZwUserLogicalToPhysicalPoint"]}
-{"@id":"NtGdiUnrealizeObject","symbol_ids":["NtGdiUnrealizeObject","ZwGdiUnrealizeObject"]}
-{"@id":"NtUserRealInternalGetMessage","symbol_ids":["NtUserRealInternalGetMessage","ZwUserRealInternalGetMessage"]}
-{"@id":"RegisterDeviceNotificationWorker","symbol_ids":["RegisterDeviceNotificationWorker"]}
-{"@id":"_InitializeImmEntryTable","symbol_ids":["_InitializeImmEntryTable"]}
-{"@id":"__fnOUTDWORDINDWORD","symbol_ids":["__fnOUTDWORDINDWORD"]}
+{"@id":"LogicalToPhysicalPoint","symbol_ids":["LogicalToPhysicalPoint","LogicalToPhysicalPoint_Forwarder"]}
+{"@id":"RIMGetDevicePreparsedData","symbol_ids":["RIMGetDevicePreparsedData","RIMGetDevicePreparsedData_Forwarder"]}
+{"@id":"RIMRegisterForInput","symbol_ids":["RIMRegisterForInput","RIMRegisterForInput_Forwarder"]}
+{"@id":"__imp_load_SetTimer","symbol_ids":["__imp_load_SetTimer"]}

@@ -1,10 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":190928,"/size":48,"@id":"#ordinal2527"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53312,"/size":688,"@id":"DefWindowProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201392,"/size":16,"@id":"NtGdiAddEmbFontToDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203376,"/size":16,"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceSupport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204640,"/size":16,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207904,"/size":16,"@id":"NtGdiSetColorAdjustment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208128,"/size":16,"@id":"NtGdiSetUMPDSandboxState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208528,"/size":16,"@id":"NtQueryCompositionInputSink"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11040,"/size":252,"@id":"__ClientGetListboxString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356320,"/size":160,"@id":"__fnINSIZECLIPBRD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78464,"/size":96,"@id":"DefWindowProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8138,"/size":18,"@id":"__imp_load_DlgDirListW"}

@@ -1,13 +1,3 @@
-{"@id":"#ordinal2508","symbol_ids":["#ordinal2508","NtUserPromotePointer","ZwUserPromotePointer"]}
-{"@id":"AnyPopup","symbol_ids":["AnyPopup"]}
-{"@id":"ChangeDispSettingsNotificationA","symbol_ids":["ChangeDispSettingsNotificationA"]}
-{"@id":"ECCalcChangeSelection","symbol_ids":["ECCalcChangeSelection"]}
-{"@id":"GetActiveWindow","symbol_ids":["GetActiveWindow"]}
-{"@id":"NtDCompositionDiscardFrame","symbol_ids":["NtDCompositionDiscardFrame","ZwDCompositionDiscardFrame"]}
-{"@id":"NtDCompositionTelemetryTouchInteractionUpdate","symbol_ids":["NtDCompositionTelemetryTouchInteractionUpdate","ZwDCompositionTelemetryTouchInteractionUpdate"]}
-{"@id":"NtGdiDdGetScanLine","symbol_ids":["NtGdiDdGetScanLine","ZwGdiDdGetScanLine"]}
-{"@id":"NtGdiEngStretchBlt","symbol_ids":["NtGdiEngStretchBlt","ZwGdiEngStretchBlt"]}
-{"@id":"NtGdiMaskBlt","symbol_ids":["NtGdiMaskBlt","ZwGdiMaskBlt"]}
-{"@id":"ToUnicode","symbol_ids":["ToUnicode"]}
-{"@id":"WowServerLoadCreateMenu","symbol_ids":["WowServerLoadCreateMenu"]}
-{"@id":"xxxAlterHilite","symbol_ids":["xxxAlterHilite"]}
+{"@id":"#ordinal2508","symbol_ids":["#ordinal2508","PromotePointer_Forwarder"]}
+{"@id":"GetActiveWindow","symbol_ids":["GetActiveWindow","GetActiveWindow_Forwarder"]}
+{"@id":"ToUnicode","symbol_ids":["ToUnicode","ToUnicode_Forwarder"]}

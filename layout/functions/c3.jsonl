@@ -1,10 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14800,"/size":176,"@id":"BitBltSysBmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30188,"/size":612,"@id":"ConvertDIBBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319296,"/size":16,"@id":"DispatchLocalSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198496,"/size":16,"@id":"GetAncestor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191856,"/size":32,"@id":"LoadLocalFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204288,"/size":16,"@id":"NtGdiDdDDISetSyncRefreshCountWaitTarget"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206976,"/size":16,"@id":"NtGdiGetPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36656,"/size":128,"@id":"RegisterClassW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317056,"/size":16,"@id":"SetUserObjectInformationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462516,"/size":64,"@id":"xxxNotifyOwner"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69904,"/size":80,"@id":"#ordinal2649"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84576,"/size":80,"@id":"#ordinal2666"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80256,"/size":80,"@id":"GetAncestor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68960,"/size":64,"@id":"LoadLocalFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89904,"/size":80,"@id":"RegisterClassW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13361,"/size":18,"@id":"__imp_load_HiliteMenuItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4680,"/size":16,"@id":"_decode_pointer"}

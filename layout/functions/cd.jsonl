@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":312912,"/size":144,"@id":"ChildWindowFromPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":299612,"/size":48,"@id":"IsPushButton"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201792,"/size":16,"@id":"NtGdiCreateBitmapFromDxSurface2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207760,"/size":16,"@id":"NtGdiSTROBJ_dwGetCodePage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212288,"/size":16,"@id":"NtUserRemoveClipboardFormatListener"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138848,"/size":144,"@id":"RemovePropW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77312,"/size":96,"@id":"ChildWindowFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17844,"/size":84,"@id":"IsGetCapturePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84816,"/size":80,"@id":"RemovePropW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26258,"/size":18,"@id":"__imp_load_DefMDIChildProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20537,"/size":18,"@id":"__imp_load_GetQueueStatusReadonly"}

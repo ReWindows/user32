@@ -1,8 +1,5 @@
-{"@id":"IMPSetIMEW","symbol_ids":["IMPSetIMEW"]}
-{"@id":"MenuWndProcWorker","symbol_ids":["MenuWndProcWorker"]}
-{"@id":"NtGdiEndGdiRendering","symbol_ids":["NtGdiEndGdiRendering","ZwGdiEndGdiRendering"]}
-{"@id":"NtUserGetGestureExtArgs","symbol_ids":["NtUserGetGestureExtArgs","ZwUserGetGestureExtArgs"]}
-{"@id":"RegisterService","symbol_ids":["RegisterService"]}
-{"@id":"Scale48","symbol_ids":["Scale48"]}
-{"@id":"_HasCaptionIcon","symbol_ids":["_HasCaptionIcon"]}
-{"@id":"__report_rangecheckfailure","symbol_ids":["__report_rangecheckfailure"]}
+{"@id":"GetDpiForSystem","symbol_ids":["GetDpiForSystem","GetDpiForSystem_Forwarder"]}
+{"@id":"RegisterHotKey","symbol_ids":["RegisterHotKey","RegisterHotKey_Forwarder"]}
+{"@id":"__imp_load_GetPointerType","symbol_ids":["__imp_load_GetPointerType"]}
+{"@id":"__imp_load_InjectPointerInput","symbol_ids":["__imp_load_InjectPointerInput"]}
+{"@id":"__imp_load_SetProcessDpiAwarenessInternal","symbol_ids":["__imp_load_SetProcessDpiAwarenessInternal"]}

@@ -1,9 +1,7 @@
-{"@id":"EnumDesktopWindows","symbol_ids":["EnumDesktopWindows"]}
-{"@id":"GetCaretPos","symbol_ids":["GetCaretPos","NtUserGetCaretPos","ZwUserGetCaretPos"]}
-{"@id":"NtGdiDdDDICreateKeyedMutex2","symbol_ids":["NtGdiDdDDICreateKeyedMutex2","ZwGdiDdDDICreateKeyedMutex2"]}
-{"@id":"NtGdiDdDDIDestroySynchronizationObject","symbol_ids":["NtGdiDdDDIDestroySynchronizationObject","ZwGdiDdDDIDestroySynchronizationObject"]}
-{"@id":"NtGdiGetTransform","symbol_ids":["NtGdiGetTransform","ZwGdiGetTransform"]}
-{"@id":"NtGdiSetBitmapBits","symbol_ids":["NtGdiSetBitmapBits","ZwGdiSetBitmapBits"]}
-{"@id":"NtUserUpdateLayeredWindow","symbol_ids":["NtUserUpdateLayeredWindow","ZwUserUpdateLayeredWindow"]}
-{"@id":"RealDefWindowProcA","symbol_ids":["RealDefWindowProcA"]}
-{"@id":"__ClientWOWTask16SchedNotify","symbol_ids":["__ClientWOWTask16SchedNotify"]}
+{"@id":"EnumDesktopWindows","symbol_ids":["EnumDesktopWindows","EnumDesktopWindows_Forwarder"]}
+{"@id":"GetCaretPos","symbol_ids":["GetCaretPos","GetCaretPos_Forwarder"]}
+{"@id":"RegisterDeviceNotificationW","symbol_ids":["RegisterDeviceNotificationW","RegisterDeviceNotificationW_Forwarder"]}
+{"@id":"__imp_load_CopyImage","symbol_ids":["__imp_load_CopyImage"]}
+{"@id":"__imp_load_GetWindow","symbol_ids":["__imp_load_GetWindow"]}
+{"@id":"__imp_load_GetWindowDC","symbol_ids":["__imp_load_GetWindowDC"]}
+{"@id":"__imp_load_SetCapture","symbol_ids":["__imp_load_SetCapture"]}

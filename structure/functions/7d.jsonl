@@ -1,5 +1,6 @@
-{"@id":"CItemInWindowVarOwnerDraw","symbol_ids":["CItemInWindowVarOwnerDraw"]}
-{"@id":"DrawMenuBar","symbol_ids":["DrawMenuBar"]}
-{"@id":"GetClassNameW","symbol_ids":["GetClassNameW"]}
-{"@id":"NtGdiDrawEscape","symbol_ids":["NtGdiDrawEscape","ZwGdiDrawEscape"]}
-{"@id":"NtGdiPATHOBJ_vEnumStartClipLines","symbol_ids":["NtGdiPATHOBJ_vEnumStartClipLines","ZwGdiPATHOBJ_vEnumStartClipLines"]}
+{"@id":"DrawMenuBar","symbol_ids":["DrawMenuBar","DrawMenuBar_Forwarder"]}
+{"@id":"GetClassNameW","symbol_ids":["GetClassNameW","GetClassNameW_Forwarder"]}
+{"@id":"__imp_load_AdjustWindowRectEx","symbol_ids":["__imp_load_AdjustWindowRectEx"]}
+{"@id":"__imp_load_FreeDDElParam","symbol_ids":["__imp_load_FreeDDElParam"]}
+{"@id":"__imp_load_GetWindowLongA","symbol_ids":["__imp_load_GetWindowLongA"]}
+{"@id":"__imp_load_RegisterClassExA","symbol_ids":["__imp_load_RegisterClassExA"]}

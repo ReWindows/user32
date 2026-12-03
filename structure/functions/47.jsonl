@@ -1,9 +1,7 @@
-{"@id":"AddNextContiguousRectangle","symbol_ids":["AddNextContiguousRectangle"]}
-{"@id":"DrawCommandRectangle","symbol_ids":["DrawCommandRectangle"]}
-{"@id":"MLLineLength","symbol_ids":["MLLineLength"]}
-{"@id":"NtGdiDdDDIReleaseKeyedMutex","symbol_ids":["NtGdiDdDDIReleaseKeyedMutex","ZwGdiDdDDIReleaseKeyedMutex"]}
-{"@id":"NtUserPrintWindow","symbol_ids":["NtUserPrintWindow","PrintWindow","ZwUserPrintWindow"]}
-{"@id":"NtUserSetWindowsHookAW","symbol_ids":["NtUserSetWindowsHookAW","ZwUserSetWindowsHookAW"]}
-{"@id":"ScrollWindow","symbol_ids":["ScrollWindow"]}
-{"@id":"SetMenuItemInfoA","symbol_ids":["SetMenuItemInfoA"]}
-{"@id":"xxxBNInitDC","symbol_ids":["xxxBNInitDC"]}
+{"@id":"ScrollWindow","symbol_ids":["ScrollWindow","ScrollWindow_Forwarder"]}
+{"@id":"SetMenuItemInfoA","symbol_ids":["SetMenuItemInfoA","SetMenuItemInfoA_Forwarder"]}
+{"@id":"SetWindowPos","symbol_ids":["SetWindowPos","SetWindowPos_Forwarder"]}
+{"@id":"ShutdownBlockReasonDestroy","symbol_ids":["ShutdownBlockReasonDestroy","ShutdownBlockReasonDestroy_Forwarder"]}
+{"@id":"__imp_load_DrawTextExA","symbol_ids":["__imp_load_DrawTextExA"]}
+{"@id":"__imp_load_GetClientRect","symbol_ids":["__imp_load_GetClientRect"]}
+{"@id":"__imp_load_WindowFromPoint","symbol_ids":["__imp_load_WindowFromPoint"]}

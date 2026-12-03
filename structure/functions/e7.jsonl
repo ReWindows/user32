@@ -1,8 +1,4 @@
-{"@id":"GetImmFileName","symbol_ids":["GetImmFileName"]}
-{"@id":"GetKeyboardDllName","symbol_ids":["GetKeyboardDllName"]}
-{"@id":"NtUserSetImeHotKey","symbol_ids":["NtUserSetImeHotKey","ZwUserSetImeHotKey"]}
-{"@id":"RealSetScrollInfo","symbol_ids":["RealSetScrollInfo"]}
-{"@id":"ReplyMessage","symbol_ids":["ReplyMessage"]}
-{"@id":"SetRect","symbol_ids":["SetRect"]}
-{"@id":"UnlockUMHandleList","symbol_ids":["UnlockUMHandleList"]}
-{"@id":"WowServerLoadCreateCursorIcon","symbol_ids":["WowServerLoadCreateCursorIcon"]}
+{"@id":"ReplyMessage","symbol_ids":["ReplyMessage","ReplyMessage_Forwarder"]}
+{"@id":"SetRect","symbol_ids":["SetRect","SetRect_Forwarder"]}
+{"@id":"__imp_load_LoadKeyboardLayoutA","symbol_ids":["__imp_load_LoadKeyboardLayoutA"]}
+{"@id":"__imp_load_RegisterHotKey","symbol_ids":["__imp_load_RegisterHotKey"]}

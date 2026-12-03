@@ -1,12 +1,5 @@
-{"@id":"#ordinal2542","symbol_ids":["#ordinal2542","NtUserRegisterShellPTPListener","ZwUserRegisterShellPTPListener"]}
-{"@id":"GetTextExtentPointA","symbol_ids":["GetTextExtentPointA"]}
-{"@id":"IsDialogMessage","symbol_ids":["IsDialogMessage","IsDialogMessageA"]}
-{"@id":"IsProcessDPIAware","symbol_ids":["IsProcessDPIAware"]}
-{"@id":"LoadCursorIconFromFileMap","symbol_ids":["LoadCursorIconFromFileMap"]}
-{"@id":"NtGdiChangeGhostFont","symbol_ids":["NtGdiChangeGhostFont","ZwGdiChangeGhostFont"]}
-{"@id":"NtGdiDdDDISignalSynchronizationObjectFromGpu2","symbol_ids":["NtGdiDdDDISignalSynchronizationObjectFromGpu2","ZwGdiDdDDISignalSynchronizationObjectFromGpu2"]}
-{"@id":"NtGdiDvpDestroyVideoPort","symbol_ids":["NtGdiDvpDestroyVideoPort","ZwGdiDvpDestroyVideoPort"]}
-{"@id":"NtGdiGetPixel","symbol_ids":["NtGdiGetPixel","ZwGdiGetPixel"]}
-{"@id":"NtUserDisableThreadIme","symbol_ids":["NtUserDisableThreadIme","ZwUserDisableThreadIme"]}
-{"@id":"NtUserReleaseDwmHitTestWaiters","symbol_ids":["NtUserReleaseDwmHitTestWaiters","ReleaseDwmHitTestWaiters","ZwUserReleaseDwmHitTestWaiters"]}
-{"@id":"__imp_load_I_ScRegisterDeviceNotification","symbol_ids":["__imp_load_I_ScRegisterDeviceNotification"]}
+{"@id":"IsProcessDPIAware","symbol_ids":["IsProcessDPIAware","IsProcessDPIAware_Forwarder"]}
+{"@id":"__imp_load_CreateWindowStationW","symbol_ids":["__imp_load_CreateWindowStationW"]}
+{"@id":"__imp_load_DrawStateA","symbol_ids":["__imp_load_DrawStateA"]}
+{"@id":"__imp_load_ReuseDDElParam","symbol_ids":["__imp_load_ReuseDDElParam"]}
+{"@id":"__imp_load_SetForegroundWindow","symbol_ids":["__imp_load_SetForegroundWindow"]}

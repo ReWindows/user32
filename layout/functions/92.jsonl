@@ -1,8 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":212432,"/size":16,"@id":"#ordinal2531"}
-{"/cfg_edges":[],"/instructions":[],"/rva":382192,"/size":112,"@id":"ECAdjustIch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":382400,"/size":116,"@id":"ECAnsiPrev"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170256,"/size":96,"@id":"FindWinHelpWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97668,"/size":328,"@id":"GetActiveKeyboardName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158880,"/size":32,"@id":"GetCPD"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452964,"/size":152,"@id":"LBSetItemData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51712,"/size":128,"@id":"UpdateWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44416,"/size":80,"@id":"UpdateWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44496,"/size":96,"@id":"ValidateRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26618,"/size":18,"@id":"__imp_load_GetLayeredWindowAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12412,"/size":139,"@id":"__imp_load_UnregisterHotKey"}

@@ -1,11 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":190080,"/size":48,"@id":"BroadcastSystemMessageExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24832,"/size":492,"@id":"GetBestImage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47456,"/size":416,"@id":"GetMonitorInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202912,"/size":16,"@id":"NtGdiDdDDIEvict"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204704,"/size":16,"@id":"NtGdiDdDestroyMoComp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207632,"/size":16,"@id":"NtGdiRemoveFontResourceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198208,"/size":16,"@id":"NtUserOpenWindowStation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212928,"/size":16,"@id":"NtUserSetSystemTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94368,"/size":148,"@id":"PostMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528716,"/size":1748,"@id":"SmoothScrollWindowEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334712,"/size":2727,"@id":"xxxCBInternalUpdateEditWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75328,"/size":96,"@id":"GetMonitorInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22180,"/size":84,"@id":"IsDeferredDesktopRotationPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24916,"/size":205,"@id":"IsRegisterForTooltipDismissNotificationPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56240,"/size":96,"@id":"PostMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16785,"/size":18,"@id":"__imp_load_GetClipboardFormatNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10702,"/size":18,"@id":"__imp_load_LoadAcceleratorsA"}

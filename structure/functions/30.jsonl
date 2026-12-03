@@ -1,9 +1,1 @@
-{"@id":"CreateLocalMemHandle","symbol_ids":["CreateLocalMemHandle"]}
-{"@id":"HFill","symbol_ids":["HFill"]}
-{"@id":"NtGdiDdBeginMoCompFrame","symbol_ids":["NtGdiDdBeginMoCompFrame","ZwGdiDdBeginMoCompFrame"]}
-{"@id":"NtGdiDdDDIGetContextSchedulingPriority","symbol_ids":["NtGdiDdDDIGetContextSchedulingPriority","ZwGdiDdDDIGetContextSchedulingPriority"]}
-{"@id":"NumToHexAscii","symbol_ids":["NumToHexAscii"]}
-{"@id":"RealGetWindowClass","symbol_ids":["RealGetWindowClass","RealGetWindowClassA"]}
-{"@id":"RtlWCSMessageWParamCharToMB","symbol_ids":["RtlWCSMessageWParamCharToMB"]}
-{"@id":"SendRegisterMessageToClass","symbol_ids":["SendRegisterMessageToClass"]}
-{"@id":"xxxCBCompleteEditWindow$fin$1","symbol_ids":["xxxCBCompleteEditWindow$fin$1"]}
+{"@id":"__imp_load_SetWindowDisplayAffinity","symbol_ids":["__imp_load_SetWindowDisplayAffinity"]}

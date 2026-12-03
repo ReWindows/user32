@@ -1,13 +1,4 @@
-{"@id":"#ordinal2702","symbol_ids":["#ordinal2702","EnablePerMonitorMenuScaling"]}
-{"@id":"AppendReason","symbol_ids":["AppendReason"]}
-{"@id":"CharLowerBuffW","symbol_ids":["CharLowerBuffW","CharLowerBuffWStub"]}
-{"@id":"ClStartRequest","symbol_ids":["ClStartRequest"]}
-{"@id":"CreateDpiCursors","symbol_ids":["CreateDpiCursors"]}
-{"@id":"FlashWindowEx","symbol_ids":["FlashWindowEx","NtUserFlashWindowEx","ZwUserFlashWindowEx"]}
-{"@id":"GetPointerFrameArrivalTimes","symbol_ids":["GetPointerFrameArrivalTimes","NtUserGetPointerFrameArrivalTimes","ZwUserGetPointerFrameArrivalTimes"]}
-{"@id":"InitClsMenuNameA","symbol_ids":["InitClsMenuNameA"]}
-{"@id":"InjectPointerInput","symbol_ids":["InjectPointerInput","NtUserInjectPointerInput","ZwUserInjectPointerInput"]}
-{"@id":"NtGdiDdDDIUnlock","symbol_ids":["NtGdiDdDDIUnlock","ZwGdiDdDDIUnlock"]}
-{"@id":"NtGdiDvpGetVideoPortFlipStatus","symbol_ids":["NtGdiDvpGetVideoPortFlipStatus","ZwGdiDvpGetVideoPortFlipStatus"]}
-{"@id":"NtUserModifyUserStartupInfoFlags","symbol_ids":["NtUserModifyUserStartupInfoFlags","ZwUserModifyUserStartupInfoFlags"]}
-{"@id":"xxxCBSetDroppedSize","symbol_ids":["xxxCBSetDroppedSize"]}
+{"@id":"FlashWindowEx","symbol_ids":["FlashWindowEx","FlashWindowEx_Forwarder"]}
+{"@id":"InjectPointerInput","symbol_ids":["InjectPointerInput","InjectPointerInput_Forwarder"]}
+{"@id":"__imp_load_LoadBitmapW","symbol_ids":["__imp_load_LoadBitmapW"]}
+{"@id":"__imp_load_MessageBoxExW","symbol_ids":["__imp_load_MessageBoxExW"]}

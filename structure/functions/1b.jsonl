@@ -1,10 +1,5 @@
-{"@id":"#ordinal1554","symbol_ids":["#ordinal1554","DwmHintDxUpdate"]}
-{"@id":"EditWndProcWorker","symbol_ids":["EditWndProcWorker"]}
-{"@id":"GetSizeDialogTemplate","symbol_ids":["GetSizeDialogTemplate"]}
-{"@id":"InitiateEnumerationProc","symbol_ids":["InitiateEnumerationProc"]}
-{"@id":"NtGdiAngleArc","symbol_ids":["NtGdiAngleArc","ZwGdiAngleArc"]}
-{"@id":"NtGdiDdGetMoCompBuffInfo","symbol_ids":["NtGdiDdGetMoCompBuffInfo","ZwGdiDdGetMoCompBuffInfo"]}
-{"@id":"NtGdiDvpGetVideoPortField","symbol_ids":["NtGdiDvpGetVideoPortField","ZwGdiDvpGetVideoPortField"]}
-{"@id":"NtUserGetProp","symbol_ids":["NtUserGetProp","ZwUserGetProp"]}
-{"@id":"SetWindowsHookA","symbol_ids":["SetWindowsHookA"]}
-{"@id":"xxxNewITopEx","symbol_ids":["xxxNewITopEx"]}
+{"@id":"RealChildWindowFromPoint","symbol_ids":["RealChildWindowFromPoint","RealChildWindowFromPoint_Forwarder"]}
+{"@id":"SetMenuContextHelpId","symbol_ids":["SetMenuContextHelpId","SetMenuContextHelpId_Forwarder"]}
+{"@id":"__imp_load_GetGuiResources","symbol_ids":["__imp_load_GetGuiResources"]}
+{"@id":"__imp_load_GetMessageExtraInfo","symbol_ids":["__imp_load_GetMessageExtraInfo"]}
+{"@id":"__imp_load_InitializeInputDeviceInjection","symbol_ids":["__imp_load_InitializeInputDeviceInjection"]}

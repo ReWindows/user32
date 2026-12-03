@@ -1,10 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":495072,"/size":224,"@id":"MessageBoxTimeoutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202320,"/size":16,"@id":"NtGdiDdDDIAdjustFullscreenGamma"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203408,"/size":16,"@id":"NtGdiDdDDINetDispStartMiracastDisplayDeviceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203872,"/size":16,"@id":"NtGdiDdDDIQueryClockCalibration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197536,"/size":16,"@id":"NtUserCreateWindowEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211552,"/size":16,"@id":"NtUserMNDragLeave"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155984,"/size":88,"@id":"RegisterPowerSettingNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89904,"/size":176,"@id":"SendNotifyMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128912,"/size":288,"@id":"SetScrollInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150384,"/size":144,"@id":"__fnOUTLPRECT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41600,"/size":128,"@id":"MessageBoxTimeoutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65616,"/size":112,"@id":"RegisterPowerSettingNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57600,"/size":96,"@id":"SendNotifyMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85616,"/size":96,"@id":"SetLayeredWindowAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63792,"/size":96,"@id":"SetScrollInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26024,"/size":18,"@id":"__imp_load_GetProcessDefaultLayout"}

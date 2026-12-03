@@ -1,12 +1,5 @@
-{"@id":"CenterRectangles","symbol_ids":["CenterRectangles"]}
-{"@id":"DdeCmpStringHandles","symbol_ids":["DdeCmpStringHandles"]}
-{"@id":"EnumPropsA","symbol_ids":["EnumPropsA"]}
-{"@id":"GetWindowRgnBox","symbol_ids":["GetWindowRgnBox"]}
-{"@id":"IsGUIThread","symbol_ids":["IsGUIThread"]}
-{"@id":"IsValidGlobalHandle","symbol_ids":["IsValidGlobalHandle"]}
-{"@id":"NtGdiEngStrokePath","symbol_ids":["NtGdiEngStrokePath","ZwGdiEngStrokePath"]}
-{"@id":"NtGdiFONTOBJ_pxoGetXform","symbol_ids":["NtGdiFONTOBJ_pxoGetXform","ZwGdiFONTOBJ_pxoGetXform"]}
-{"@id":"NtUserDrawCaptionTemp","symbol_ids":["NtUserDrawCaptionTemp","ZwUserDrawCaptionTemp"]}
-{"@id":"PreprocessGestureMessage","symbol_ids":["PreprocessGestureMessage"]}
-{"@id":"xxxLBSetSel","symbol_ids":["xxxLBSetSel"]}
-{"@id":"xxxLBoxDeleteItem","symbol_ids":["xxxLBoxDeleteItem"]}
+{"@id":"EnumPropsA","symbol_ids":["EnumPropsA","EnumPropsA_Forwarder"]}
+{"@id":"GetWindowRgnBox","symbol_ids":["GetWindowRgnBox","GetWindowRgnBox_Forwarder"]}
+{"@id":"IsGUIThread","symbol_ids":["IsGUIThread","IsGUIThread_Forwarder"]}
+{"@id":"IsSendEventMessagePresent","symbol_ids":["IsSendEventMessagePresent","IsSendNotifyMessageAPresent"]}
+{"@id":"__imp_load_SetDesktopColorTransform","symbol_ids":["__imp_load_SetDesktopColorTransform"]}

@@ -1,11 +1,5 @@
-{"@id":"DispatchMessageWorker$filt$0","symbol_ids":["DispatchMessageWorker$filt$0"]}
-{"@id":"GetKBCodePage","symbol_ids":["GetKBCodePage"]}
-{"@id":"GetNextDlgHelpItem","symbol_ids":["GetNextDlgHelpItem"]}
-{"@id":"GetWindowTextW","symbol_ids":["GetWindowTextW"]}
-{"@id":"NtGdiDvpReleaseNotification","symbol_ids":["NtGdiDvpReleaseNotification","ZwGdiDvpReleaseNotification"]}
-{"@id":"NtGdiDvpWaitForVideoPortSync","symbol_ids":["NtGdiDvpWaitForVideoPortSync","ZwGdiDvpWaitForVideoPortSync"]}
-{"@id":"NtGdiEngLockSurface","symbol_ids":["NtGdiEngLockSurface","ZwGdiEngLockSurface"]}
-{"@id":"NtGdiFONTOBJ_vGetInfo","symbol_ids":["NtGdiFONTOBJ_vGetInfo","ZwGdiFONTOBJ_vGetInfo"]}
-{"@id":"NtGdiGetCharABCWidthsW","symbol_ids":["NtGdiGetCharABCWidthsW","ZwGdiGetCharABCWidthsW"]}
-{"@id":"StringCopyWorkerW","symbol_ids":["StringCopyWorkerW"]}
-{"@id":"xxxGNM_FindNextMnem","symbol_ids":["xxxGNM_FindNextMnem"]}
+{"@id":"GetWindowTextW","symbol_ids":["GetWindowTextW","GetWindowTextW_Forwarder"]}
+{"@id":"IsAdjustWindowRectPresent","symbol_ids":["IsAdjustWindowRectPresent","IsBeginDeferWindowPosPresent","IsCallWindowProcAPresent","IsCallWindowProcWPresent","IsChildWindowFromPointExPresent","IsChildWindowFromPointPresent","IsCloseWindowPresent","IsDeferWindowPosPresent","IsDisableProcessWindowsGhostingPresent","IsEnableShellWindowManagementBehaviorPresent","IsEnableWindowPresent","IsEndDeferWindowPosPresent","IsGetActiveWindowPresent","IsGetFocusPresent","IsGetMessageExtraInfoPresent","IsGetTopWindowPresent","IsGetWindowTextAPresent","IsGetWindowTrackInfoAsyncPresent","IsGhostWindowFromHungWindowPresent","IsHungWindowFromGhostWindowPresent","IsIsChildWindowDpiMessageEnabledPresent","IsIsWindowEnabledPresent","IsLogicalToPhysicalPointForPerMonitorDPIPresent","IsPhysicalToLogicalPointForPerMonitorDPIPresent","IsRealChildWindowFromPointPresent","IsRegisterWindowArrangementCalloutPresent","IsScrollWindowPresent","IsSetActiveImmersiveWindowPresent","IsSetActiveWindowPresent","IsSetFocusPresent","IsSetWindowArrangementPresent","IsShowWindowAsyncPresent","IsSwitchToThisWindowPresent","IsUpdateWindowTrackingInfoPresent","IsWaitMessagePresent"]}
+{"@id":"__imp_load_GetHimetricScaleFactorFromPixelLocation","symbol_ids":["__imp_load_GetHimetricScaleFactorFromPixelLocation"]}
+{"@id":"__imp_load_GetWindowRgnEx","symbol_ids":["__imp_load_GetWindowRgnEx"]}
+{"@id":"__imp_load_MsgWaitForMultipleObjects","symbol_ids":["__imp_load_MsgWaitForMultipleObjects"]}

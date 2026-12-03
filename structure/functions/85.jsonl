@@ -1,9 +1,4 @@
-{"@id":"ForwardTouchMessage","symbol_ids":["ForwardTouchMessage"]}
-{"@id":"GetLayeredWindowAttributes","symbol_ids":["GetLayeredWindowAttributes","NtUserGetLayeredWindowAttributes","ZwUserGetLayeredWindowAttributes"]}
-{"@id":"NtUserSetKeyboardState","symbol_ids":["NtUserSetKeyboardState","SetKeyboardState","ZwUserSetKeyboardState"]}
-{"@id":"UpdateLinkIfChanged","symbol_ids":["UpdateLinkIfChanged"]}
-{"@id":"_ClientFreeDDEHandle","symbol_ids":["_ClientFreeDDEHandle"]}
-{"@id":"_TTIntersectLine","symbol_ids":["_TTIntersectLine"]}
-{"@id":"__fnINLPCOMPAREITEMSTRUCT","symbol_ids":["__fnINLPCOMPAREITEMSTRUCT"]}
-{"@id":"xxxCBNotifyParent","symbol_ids":["xxxCBNotifyParent"]}
-{"@id":"xxxGotoNextMnem","symbol_ids":["xxxGotoNextMnem"]}
+{"@id":"GetLayeredWindowAttributes","symbol_ids":["GetLayeredWindowAttributes","GetLayeredWindowAttributes_Forwarder"]}
+{"@id":"__imp_load_CreateWindowExW","symbol_ids":["__imp_load_CreateWindowExW"]}
+{"@id":"__imp_load_DestroyMenu","symbol_ids":["__imp_load_DestroyMenu"]}
+{"@id":"__imp_load_EndMenu","symbol_ids":["__imp_load_EndMenu"]}

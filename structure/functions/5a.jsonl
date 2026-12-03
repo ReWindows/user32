@@ -1,7 +1,8 @@
-{"@id":"GetMessageTime","symbol_ids":["GetMessageTime"]}
-{"@id":"GetPointerFrameInfoHistory","symbol_ids":["GetPointerFrameInfoHistory"]}
-{"@id":"ProcessSyncDDEMessage","symbol_ids":["ProcessSyncDDEMessage"]}
-{"@id":"SetCaretBlinkTime","symbol_ids":["SetCaretBlinkTime"]}
-{"@id":"SetEnableState","symbol_ids":["SetEnableState"]}
-{"@id":"StringCbCatNW","symbol_ids":["StringCbCatNW"]}
-{"@id":"xxxBNGetDC","symbol_ids":["xxxBNGetDC"]}
+{"@id":"GetMessageTime","symbol_ids":["GetMessageTime","GetMessageTime_Forwarder"]}
+{"@id":"GetPointerFrameInfoHistory","symbol_ids":["GetPointerFrameInfoHistory","GetPointerFrameInfoHistory_Forwarder"]}
+{"@id":"IsBeginLayoutUpdatePresent","symbol_ids":["IsBeginLayoutUpdatePresent","IsCompositionInputSinkViewInstanceIdFromPointPresent","IsEnableResizeLayoutSynchronizationPresent","IsGetResizeDCompositionSynchronizationObjectPresent","IsIsResizeLayoutSynchronizationEnabledPresent"]}
+{"@id":"IsRIMOnAsyncPnpWorkNotificationPresent","symbol_ids":["IsRIMOnAsyncPnpWorkNotificationPresent","IsRIMRegisterForInputExPresent"]}
+{"@id":"SetCaretBlinkTime","symbol_ids":["SetCaretBlinkTime","SetCaretBlinkTime_Forwarder"]}
+{"@id":"__imp_load_EnumPropsExW","symbol_ids":["__imp_load_EnumPropsExW"]}
+{"@id":"__imp_load_GetAncestor","symbol_ids":["__imp_load_GetAncestor"]}
+{"@id":"__imp_load_ReleaseDwmHitTestWaiters","symbol_ids":["__imp_load_ReleaseDwmHitTestWaiters"]}

@@ -1,12 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":212128,"/size":16,"@id":"#ordinal2542"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194752,"/size":16,"@id":"GetTextExtentPointA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370832,"/size":464,"@id":"IsDialogMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127376,"/size":32,"@id":"IsProcessDPIAware"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179600,"/size":404,"@id":"LoadCursorIconFromFileMap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201664,"/size":16,"@id":"NtGdiChangeGhostFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204448,"/size":16,"@id":"NtGdiDdDDISignalSynchronizationObjectFromGpu2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205376,"/size":16,"@id":"NtGdiDvpDestroyVideoPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198704,"/size":16,"@id":"NtGdiGetPixel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209472,"/size":16,"@id":"NtUserDisableThreadIme"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212208,"/size":16,"@id":"NtUserReleaseDwmHitTestWaiters"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194544,"/size":32,"@id":"__imp_load_I_ScRegisterDeviceNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94944,"/size":64,"@id":"IsProcessDPIAware"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29845,"/size":18,"@id":"__imp_load_CreateWindowStationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16147,"/size":18,"@id":"__imp_load_DrawStateA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6490,"/size":18,"@id":"__imp_load_ReuseDDElParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25489,"/size":18,"@id":"__imp_load_SetForegroundWindow"}

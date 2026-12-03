@@ -1,13 +1,3 @@
-{"@id":"ApplyFunctionToObjects","symbol_ids":["ApplyFunctionToObjects"]}
-{"@id":"GetDCEx","symbol_ids":["GetDCEx","NtUserGetDCEx","ZwUserGetDCEx"]}
-{"@id":"GetWindowBordersWithCompatFlags2","symbol_ids":["GetWindowBordersWithCompatFlags2"]}
-{"@id":"IsImmersiveProcess","symbol_ids":["IsImmersiveProcess"]}
-{"@id":"IsQueueAttached","symbol_ids":["IsQueueAttached"]}
-{"@id":"NtDCompositionSetResourceIntegerProperty","symbol_ids":["NtDCompositionSetResourceIntegerProperty","ZwDCompositionSetResourceIntegerProperty"]}
-{"@id":"NtGdiDdDDICreateAllocation","symbol_ids":["NtGdiDdDDICreateAllocation","ZwGdiDdDDICreateAllocation"]}
-{"@id":"NtGdiDeleteClientObj","symbol_ids":["NtGdiDeleteClientObj","ZwGdiDeleteClientObj"]}
-{"@id":"NtGdiFONTOBJ_pifi","symbol_ids":["NtGdiFONTOBJ_pifi","ZwGdiFONTOBJ_pifi"]}
-{"@id":"NtUserGetClassInfoEx","symbol_ids":["NtUserGetClassInfoEx","ZwUserGetClassInfoEx"]}
-{"@id":"NtVisualCaptureBits","symbol_ids":["NtVisualCaptureBits","ZwVisualCaptureBits"]}
-{"@id":"SwitchToThisWindow","symbol_ids":["SwitchToThisWindow"]}
-{"@id":"wcsncpycch","symbol_ids":["wcsncpycch"]}
+{"@id":"GetDCEx","symbol_ids":["GetDCEx","GetDCEx_Forwarder"]}
+{"@id":"SwitchToThisWindow","symbol_ids":["SwitchToThisWindow","SwitchToThisWindow_Forwarder"]}
+{"@id":"__imp_load_OpenDesktopA","symbol_ids":["__imp_load_OpenDesktopA"]}

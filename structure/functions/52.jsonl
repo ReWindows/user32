@@ -1,11 +1,4 @@
-{"@id":"CliImmSetHotKeyWorker","symbol_ids":["CliImmSetHotKeyWorker"]}
-{"@id":"DT_DrawJustifiedLine","symbol_ids":["DT_DrawJustifiedLine"]}
-{"@id":"GetNextDlgTabItem","symbol_ids":["GetNextDlgTabItem"]}
-{"@id":"MapWindowPoints","symbol_ids":["MapWindowPoints"]}
-{"@id":"NtGdiDdDDIGetMultisampleMethodList","symbol_ids":["NtGdiDdDDIGetMultisampleMethodList","ZwGdiDdDDIGetMultisampleMethodList"]}
-{"@id":"NtGdiDdDDIReclaimAllocations","symbol_ids":["NtGdiDdDDIReclaimAllocations","ZwGdiDdDDIReclaimAllocations"]}
-{"@id":"NtGdiDdGetDriverState","symbol_ids":["NtGdiDdGetDriverState","ZwGdiDdGetDriverState"]}
-{"@id":"NtGdiPatBlt","symbol_ids":["NtGdiPatBlt","ZwGdiPatBlt"]}
-{"@id":"NtUserRegisterUserApiHook","symbol_ids":["NtUserRegisterUserApiHook","ZwUserRegisterUserApiHook"]}
-{"@id":"UserCallDlgProcCheckWow","symbol_ids":["UserCallDlgProcCheckWow"]}
-{"@id":"__fnSENTDDEMSG","symbol_ids":["__fnSENTDDEMSG"]}
+{"@id":"GetNextDlgTabItem","symbol_ids":["GetNextDlgTabItem","GetNextDlgTabItem_Forwarder"]}
+{"@id":"MapWindowPoints","symbol_ids":["MapWindowPoints","MapWindowPoints_Forwarder"]}
+{"@id":"__imp_load_GetWindowTextA","symbol_ids":["__imp_load_GetWindowTextA"]}
+{"@id":"__imp_load_MonitorFromWindow","symbol_ids":["__imp_load_MonitorFromWindow"]}

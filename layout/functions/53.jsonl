@@ -1,13 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":142416,"/size":728,"@id":"DrawIconEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7328,"/size":16,"@id":"GetCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322304,"/size":80,"@id":"GetPointerFrameInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326032,"/size":276,"@id":"GetTouchInputInfoWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183536,"/size":260,"@id":"LoadKeyboardLayoutWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475560,"/size":480,"@id":"MDIActivateDlgSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203264,"/size":16,"@id":"NtGdiDdDDILock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206992,"/size":16,"@id":"NtGdiGetPerBandInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316528,"/size":32,"@id":"RegisterFrostWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":432128,"/size":136,"@id":"SLSetSelection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351120,"/size":128,"@id":"SetCommonStateFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316720,"/size":32,"@id":"SetDeskWallpaper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454904,"/size":196,"@id":"xxxLBBlockHilite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45440,"/size":160,"@id":"DrawIconEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93472,"/size":64,"@id":"GetCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95968,"/size":96,"@id":"GetPointerFrameInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27922,"/size":18,"@id":"__imp_load_CloseWindow"}

@@ -1,11 +1,5 @@
-{"@id":"ClRespExecuteAck","symbol_ids":["ClRespExecuteAck"]}
-{"@id":"EnumPropsW","symbol_ids":["EnumPropsW"]}
-{"@id":"LoadIcons","symbol_ids":["LoadIcons"]}
-{"@id":"NtGdiArcInternal","symbol_ids":["NtGdiArcInternal","ZwGdiArcInternal"]}
-{"@id":"NtGdiDdDDIOpenNtHandleFromName","symbol_ids":["NtGdiDdDDIOpenNtHandleFromName","ZwGdiDdDDIOpenNtHandleFromName"]}
-{"@id":"NtGdiDdDDISignalSynchronizationObjectFromCpu","symbol_ids":["NtGdiDdDDISignalSynchronizationObjectFromCpu","ZwGdiDdDDISignalSynchronizationObjectFromCpu"]}
-{"@id":"NtGdiSetBrushOrg","symbol_ids":["NtGdiSetBrushOrg","ZwGdiSetBrushOrg"]}
-{"@id":"NtUserSetParent","symbol_ids":["NtUserSetParent","SetParent","ZwUserSetParent"]}
-{"@id":"SLPaste","symbol_ids":["SLPaste"]}
-{"@id":"SendDlgItemMessageA","symbol_ids":["SendDlgItemMessageA"]}
-{"@id":"WOWModuleUnload","symbol_ids":["WOWModuleUnload"]}
+{"@id":"#ordinal2707","symbol_ids":["#ordinal2707","GetWindowDPI_Forwarder"]}
+{"@id":"EnumPropsW","symbol_ids":["EnumPropsW","EnumPropsW_Forwarder"]}
+{"@id":"SendDlgItemMessageA","symbol_ids":["SendDlgItemMessageA","SendDlgItemMessageA_Forwarder"]}
+{"@id":"__imp_load_BeginPaint","symbol_ids":["__imp_load_BeginPaint"]}
+{"@id":"__imp_load_FindWindowExW","symbol_ids":["__imp_load_FindWindowExW"]}

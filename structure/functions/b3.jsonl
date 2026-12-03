@@ -1,12 +1,3 @@
-{"@id":"EnumDisplayMonitors","symbol_ids":["EnumDisplayMonitors","NtUserEnumDisplayMonitors","ZwUserEnumDisplayMonitors"]}
-{"@id":"MLKeyDown","symbol_ids":["MLKeyDown"]}
-{"@id":"NtGdiAddFontMemResourceEx","symbol_ids":["NtGdiAddFontMemResourceEx","ZwGdiAddFontMemResourceEx"]}
-{"@id":"NtGdiDdDDICreateOverlay","symbol_ids":["NtGdiDdDDICreateOverlay","ZwGdiDdDDICreateOverlay"]}
-{"@id":"NtGdiDdSetGammaRamp","symbol_ids":["NtGdiDdSetGammaRamp","ZwGdiDdSetGammaRamp"]}
-{"@id":"NtGdiSetFontXform","symbol_ids":["NtGdiSetFontXform","ZwGdiSetFontXform"]}
-{"@id":"NtQueryCompositionInputIsImplicit","symbol_ids":["NtQueryCompositionInputIsImplicit","ZwQueryCompositionInputIsImplicit"]}
-{"@id":"NtUserGetUpdateRect","symbol_ids":["NtUserGetUpdateRect","ZwUserGetUpdateRect"]}
-{"@id":"NtUserSetWindowLong","symbol_ids":["NtUserSetWindowLong","ZwUserSetWindowLong"]}
-{"@id":"SP_ReverseW","symbol_ids":["SP_ReverseW"]}
-{"@id":"TransactionComplete","symbol_ids":["TransactionComplete"]}
-{"@id":"xxxCheckRedraw","symbol_ids":["xxxCheckRedraw"]}
+{"@id":"EnumDisplayMonitors","symbol_ids":["EnumDisplayMonitors","EnumDisplayMonitors_Forwarder"]}
+{"@id":"__imp_load_CallMsgFilterW","symbol_ids":["__imp_load_CallMsgFilterW"]}
+{"@id":"__imp_load_PostMessageW","symbol_ids":["__imp_load_PostMessageW"]}

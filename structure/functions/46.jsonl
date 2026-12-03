@@ -1,10 +1,4 @@
-{"@id":"ButtonWndProcW","symbol_ids":["ButtonWndProcW"]}
-{"@id":"CheckImageSize","symbol_ids":["CheckImageSize"]}
-{"@id":"GetCaptionChar","symbol_ids":["GetCaptionChar"]}
-{"@id":"NtDCompositionReferenceSharedResourceOnDwmChannel","symbol_ids":["NtDCompositionReferenceSharedResourceOnDwmChannel","ZwDCompositionReferenceSharedResourceOnDwmChannel"]}
-{"@id":"NtGdiDdDDIOutputDuplPresent","symbol_ids":["NtGdiDdDDIOutputDuplPresent","ZwGdiDdDDIOutputDuplPresent"]}
-{"@id":"NtGdiDdDDIQueryStatistics","symbol_ids":["NtGdiDdDDIQueryStatistics","ZwGdiDdDDIQueryStatistics"]}
-{"@id":"NtGdiGetOutlineTextMetricsInternalW","symbol_ids":["NtGdiGetOutlineTextMetricsInternalW","ZwGdiGetOutlineTextMetricsInternalW"]}
-{"@id":"RectFromDLURect","symbol_ids":["RectFromDLURect"]}
-{"@id":"TranslateMDISysAccel","symbol_ids":["TranslateMDISysAccel"]}
-{"@id":"xxxSetFrameTitle","symbol_ids":["xxxSetFrameTitle"]}
+{"@id":"IsDrawAnimatedRectsPresent","symbol_ids":["IsDrawAnimatedRectsPresent","IsDrawMenuBarPresent","IsDrawStateAPresent","IsDrawStateWPresent","IsDrawTextAPresent","IsDrawTextWPresent","IsEnableMouseInPointerPresent","IsExitWindowsExPresent","IsGetClipboardFormatNameAPresent","IsGetClipboardFormatNameWPresent","IsGetGuiResourcesPresent","IsGetTabbedTextExtentAPresent","IsGetTabbedTextExtentWPresent","IsGetWindowContextHelpIdPresent","IsGrayStringAPresent","IsGrayStringWPresent","IsMessageBeepPresent","IsRegisterClipboardFormatWPresent","IsRegisterDeviceNotificationAPresent","IsRegisterDeviceNotificationWPresent","IsSetProcessRestrictionExemptionPresent","IsSetWindowContextHelpIdPresent","IsShutdownBlockReasonCreatePresent","IsShutdownBlockReasonDestroyPresent","IsTabbedTextOutAPresent","IsTabbedTextOutWPresent","IsUnregisterDeviceNotificationPresent","IsWaitForInputIdlePresent","IsWinHelpAPresent","IsWinHelpWPresent","Ismouse_eventPresent"]}
+{"@id":"SetMenuDefaultItem","symbol_ids":["SetMenuDefaultItem","SetMenuDefaultItem_Forwarder"]}
+{"@id":"TranslateMDISysAccel","symbol_ids":["TranslateMDISysAccel","TranslateMDISysAccel_Forwarder"]}
+{"@id":"__imp_load_GetKeyNameTextW","symbol_ids":["__imp_load_GetKeyNameTextW"]}

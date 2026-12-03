@@ -1,11 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":32620,"/size":360,"@id":"CreateScreenBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348848,"/size":160,"@id":"DdeDisconnect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198160,"/size":16,"@id":"DestroyWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202368,"/size":16,"@id":"NtGdiDdDDICheckExclusiveOwnership"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203120,"/size":16,"@id":"NtGdiDdDDIGetProcessSchedulingPriorityClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204800,"/size":16,"@id":"NtGdiDdGetDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206576,"/size":16,"@id":"NtGdiGetCurrentDpiInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209040,"/size":16,"@id":"NtUserBuildHimcList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8208,"/size":192,"@id":"__ClientLpkDrawTextEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355008,"/size":256,"@id":"__fnIMECONTROL"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195008,"/size":128,"@id":"__tailMerge_WINSTA_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78704,"/size":80,"@id":"DestroyWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7760,"/size":18,"@id":"__imp_load_DlgDirListA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24020,"/size":18,"@id":"__imp_load_GetMonitorInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26528,"/size":18,"@id":"__imp_load_MapWindowPoints"}

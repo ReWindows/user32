@@ -1,7 +1,0 @@
-{"@id":"Convert1BppToMonoBitmap","symbol_ids":["Convert1BppToMonoBitmap"]}
-{"@id":"LoadNaturalInputHandler","symbol_ids":["LoadNaturalInputHandler"]}
-{"@id":"NtDCompositionConnectPipe","symbol_ids":["NtDCompositionConnectPipe","ZwDCompositionConnectPipe"]}
-{"@id":"NtGdiDdDDIOutputDuplGetFrameInfo","symbol_ids":["NtGdiDdDDIOutputDuplGetFrameInfo","ZwGdiDdDDIOutputDuplGetFrameInfo"]}
-{"@id":"NtGdiEngCheckAbort","symbol_ids":["NtGdiEngCheckAbort","ZwGdiEngCheckAbort"]}
-{"@id":"NtGdiStartDoc","symbol_ids":["NtGdiStartDoc","ZwGdiStartDoc"]}
-{"@id":"NtUserUnhookWinEvent","symbol_ids":["NtUserUnhookWinEvent","UnhookWinEvent","ZwUserUnhookWinEvent"]}

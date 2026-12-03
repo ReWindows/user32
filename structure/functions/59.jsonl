@@ -1,10 +1,5 @@
-{"@id":"#ordinal2539","symbol_ids":["#ordinal2539","NtUserHidePointerContactVisualization","ZwUserHidePointerContactVisualization"]}
-{"@id":"FrostCrashedWindow","symbol_ids":["FrostCrashedWindow","NtUserFrostCrashedWindow","ZwUserFrostCrashedWindow"]}
-{"@id":"MLSetTabStops","symbol_ids":["MLSetTabStops"]}
-{"@id":"NtDCompositionRemoveCrossDeviceVisualChild","symbol_ids":["NtDCompositionRemoveCrossDeviceVisualChild","ZwDCompositionRemoveCrossDeviceVisualChild"]}
-{"@id":"NtGdiGetFontFileData","symbol_ids":["NtGdiGetFontFileData","ZwGdiGetFontFileData"]}
-{"@id":"NtGdiSetVirtualResolution","symbol_ids":["NtGdiSetVirtualResolution","ZwGdiSetVirtualResolution"]}
-{"@id":"NtUserDisplayConfigGetDeviceInfo","symbol_ids":["NtUserDisplayConfigGetDeviceInfo","ZwUserDisplayConfigGetDeviceInfo"]}
-{"@id":"NtUserShutdownReasonDestroy","symbol_ids":["NtUserShutdownReasonDestroy","ShutdownBlockReasonDestroy","ZwUserShutdownReasonDestroy"]}
-{"@id":"ReaderProcInternal","symbol_ids":["ReaderProcInternal"]}
-{"@id":"__imp_load_PowerSettingRegisterNotification","symbol_ids":["__imp_load_PowerSettingRegisterNotification"]}
+{"@id":"#ordinal2539","symbol_ids":["#ordinal2539","HidePointerContactVisualization_Forwarder"]}
+{"@id":"CallMsgFilterA","symbol_ids":["CallMsgFilterA","CallMsgFilterA_Forwarder"]}
+{"@id":"__imp_load_DialogBoxParamA","symbol_ids":["__imp_load_DialogBoxParamA"]}
+{"@id":"__imp_load_LoadImageA","symbol_ids":["__imp_load_LoadImageA"]}
+{"@id":"__imp_load_ShutdownBlockReasonCreate","symbol_ids":["__imp_load_ShutdownBlockReasonCreate"]}

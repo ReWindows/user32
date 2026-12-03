@@ -1,9 +1,4 @@
-{"@id":"AnimInc","symbol_ids":["AnimInc"]}
-{"@id":"CharLowerW","symbol_ids":["CharLowerW","CharLowerWStub"]}
-{"@id":"DrawFrameControl$fin$0","symbol_ids":["DrawFrameControl$fin$0"]}
-{"@id":"DrawIt","symbol_ids":["DrawIt"]}
-{"@id":"GrayStringA","symbol_ids":["GrayStringA"]}
-{"@id":"IsHelpParent","symbol_ids":["IsHelpParent"]}
-{"@id":"MB_UpdateDlgHdr","symbol_ids":["MB_UpdateDlgHdr"]}
-{"@id":"NtGdiDdQueryDirectDrawObject","symbol_ids":["NtGdiDdQueryDirectDrawObject","ZwGdiDdQueryDirectDrawObject"]}
-{"@id":"NtGdiSetMiterLimit","symbol_ids":["NtGdiSetMiterLimit","ZwGdiSetMiterLimit"]}
+{"@id":"GrayStringA","symbol_ids":["GrayStringA","GrayStringA_Forwarder"]}
+{"@id":"__imp_load_GetDlgItemInt","symbol_ids":["__imp_load_GetDlgItemInt"]}
+{"@id":"__imp_load_GetProcessDpiAwarenessInternal","symbol_ids":["__imp_load_GetProcessDpiAwarenessInternal"]}
+{"@id":"__imp_load_MessageBoxTimeoutA","symbol_ids":["__imp_load_MessageBoxTimeoutA"]}

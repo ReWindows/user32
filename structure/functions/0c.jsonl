@@ -1,5 +1,4 @@
-{"@id":"DdeUnaccessData","symbol_ids":["DdeUnaccessData"]}
-{"@id":"GetMagnificationDesktopColorEffect","symbol_ids":["GetMagnificationDesktopColorEffect"]}
-{"@id":"GetUserObjectSecurity","symbol_ids":["GetUserObjectSecurity"]}
-{"@id":"NtQueryCompositionSurfaceStatistics","symbol_ids":["NtQueryCompositionSurfaceStatistics","ZwQueryCompositionSurfaceStatistics"]}
-{"@id":"NtUserPaintMonitor","symbol_ids":["NtUserPaintMonitor","PaintMonitor","ZwUserPaintMonitor"]}
+{"@id":"GetUserObjectSecurity","symbol_ids":["GetUserObjectSecurity","GetUserObjectSecurity_Forwarder"]}
+{"@id":"SetProcessRestrictionExemption","symbol_ids":["SetProcessRestrictionExemption","SetProcessRestrictionExemption_Forwarder"]}
+{"@id":"__imp_load_GetLatestInputMessageData","symbol_ids":["__imp_load_GetLatestInputMessageData"]}
+{"@id":"__imp_load_GetWindowTextLengthW","symbol_ids":["__imp_load_GetWindowTextLengthW"]}

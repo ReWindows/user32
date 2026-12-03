@@ -1,12 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":147020,"/size":52,"@id":"AdjustQsBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117384,"/size":88,"@id":"DT_AdjustWhiteSpaces"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377576,"/size":1416,"@id":"ECSetFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543360,"/size":16,"@id":"IsCharLowerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416164,"/size":160,"@id":"MLMoveSelectionRestricted"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11292,"/size":468,"@id":"MenuLoadChicagoTemplates"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207664,"/size":16,"@id":"NtGdiResetDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212800,"/size":16,"@id":"NtUserSetObjectInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195872,"/size":16,"@id":"NtUserTranslateMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15072,"/size":1360,"@id":"RtlLoadObjectFromDIBFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559652,"/size":504,"@id":"_TTUpdateRankWithSegment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537392,"/size":176,"@id":"fnHkINLPCWPSTRUCTA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85184,"/size":80,"@id":"SetActiveWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27086,"/size":18,"@id":"__imp_load_IsChildWindowDpiMessageEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27675,"/size":18,"@id":"__imp_load_ShowWindowAsync"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22837,"/size":18,"@id":"__imp_load_UnhookWinEvent"}

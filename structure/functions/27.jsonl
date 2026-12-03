@@ -1,11 +1,3 @@
-{"@id":"CliSaveImeHotKey","symbol_ids":["CliSaveImeHotKey"]}
-{"@id":"CreateWindowInBandEx","symbol_ids":["CreateWindowInBandEx"]}
-{"@id":"ECLock","symbol_ids":["ECLock"]}
-{"@id":"FChildVisible","symbol_ids":["FChildVisible"]}
-{"@id":"MixRGB","symbol_ids":["MixRGB"]}
-{"@id":"NtDCompositionTelemetrySetApplicationId","symbol_ids":["NtDCompositionTelemetrySetApplicationId","ZwDCompositionTelemetrySetApplicationId"]}
-{"@id":"NtGdiAddFontResourceW","symbol_ids":["NtGdiAddFontResourceW","ZwGdiAddFontResourceW"]}
-{"@id":"NtGdiDdDDISetContextInProcessSchedulingPriority","symbol_ids":["NtGdiDdDDISetContextInProcessSchedulingPriority","ZwGdiDdDDISetContextInProcessSchedulingPriority"]}
-{"@id":"PaintRect","symbol_ids":["PaintRect"]}
-{"@id":"_EndDManipHook","symbol_ids":["_EndDManipHook"]}
-{"@id":"xxxSetLBScrollParms","symbol_ids":["xxxSetLBScrollParms"]}
+{"@id":"__imp_load_GetSysColor","symbol_ids":["__imp_load_GetSysColor"]}
+{"@id":"__imp_load_HasDeferredKeyboardInput","symbol_ids":["__imp_load_HasDeferredKeyboardInput"]}
+{"@id":"__imp_load_RIMGetDevicePreparsedDataLockfree","symbol_ids":["__imp_load_RIMGetDevicePreparsedDataLockfree"]}

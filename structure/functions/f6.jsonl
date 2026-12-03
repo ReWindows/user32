@@ -1,9 +1,4 @@
-{"@id":"#ordinal2518","symbol_ids":["#ordinal2518","RegisterNaturalInputHandler"]}
-{"@id":"#ordinal2537","symbol_ids":["#ordinal2537","NtUserSendEventMessage","ZwUserSendEventMessage"]}
-{"@id":"AddInstance","symbol_ids":["AddInstance"]}
-{"@id":"NtDCompositionSetVisualInputSink","symbol_ids":["NtDCompositionSetVisualInputSink","ZwDCompositionSetVisualInputSink"]}
-{"@id":"NtGdiComputeXformCoefficients","symbol_ids":["NtGdiComputeXformCoefficients","ZwGdiComputeXformCoefficients"]}
-{"@id":"NtGdiDdDDIGetCachedHybridQueryValue","symbol_ids":["NtGdiDdDDIGetCachedHybridQueryValue","ZwGdiDdDDIGetCachedHybridQueryValue"]}
-{"@id":"SetSysColors","symbol_ids":["SetSysColors"]}
-{"@id":"__ClientCopyDDEIn2","symbol_ids":["__ClientCopyDDEIn2"]}
-{"@id":"mndtRelease","symbol_ids":["mndtRelease"]}
+{"@id":"#ordinal2518","symbol_ids":["#ordinal2518","RegisterNaturalInputHandler_Forwarder"]}
+{"@id":"#ordinal2537","symbol_ids":["#ordinal2537","SendEventMessage_Forwarder"]}
+{"@id":"IsAttachThreadInputPresent","symbol_ids":["IsAttachThreadInputPresent","IsCloseClipboardPresent","IsCloseGestureInfoHandlePresent","IsCloseTouchInputHandlePresent","IsCountClipboardFormatsPresent","IsDrawTextExAPresent","IsDrawTextExWPresent","IsEmptyClipboardPresent","IsEnableScrollBarPresent","IsGetClipboardDataPresent","IsGetClipboardOwnerPresent","IsGetGestureConfigPresent","IsGetGestureInfoPresent","IsGetOpenClipboardWindowPresent","IsGetScrollBarInfoPresent","IsGetScrollInfoPresent","IsGetScrollPosPresent","IsGetScrollRangePresent","IsGetTouchInputInfoPresent","IsIsClipboardFormatAvailablePresent","IsIsTouchWindowPresent","IsOpenClipboardPresent","IsRegisterClipboardFormatAPresent","IsRegisterTouchWindowPresent","IsScrollWindowExPresent","IsSetClipboardDataPresent","IsSetScrollInfoPresent","IsSetScrollPosPresent","IsSetScrollRangePresent","IsShowScrollBarPresent"]}
+{"@id":"SetSysColors","symbol_ids":["SetSysColors","SetSysColors_Forwarder"]}

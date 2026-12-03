@@ -1,11 +1,3 @@
-{"@id":"CharNextA","symbol_ids":["CharNextA","CharNextAStub"]}
-{"@id":"CopyBitmap","symbol_ids":["CopyBitmap"]}
-{"@id":"InvalidateRect","symbol_ids":["InvalidateRect","NtUserInvalidateRect","ZwUserInvalidateRect"]}
-{"@id":"NtGdiDdDDIFreeGpuVirtualAddress","symbol_ids":["NtGdiDdDDIFreeGpuVirtualAddress","ZwGdiDdDDIFreeGpuVirtualAddress"]}
-{"@id":"NtGdiEngDeletePath","symbol_ids":["NtGdiEngDeletePath","ZwGdiEngDeletePath"]}
-{"@id":"NtUserRegisterEdgy","symbol_ids":["NtUserRegisterEdgy","ZwUserRegisterEdgy"]}
-{"@id":"SLChangeSelection","symbol_ids":["SLChangeSelection"]}
-{"@id":"SLSetFocus","symbol_ids":["SLSetFocus"]}
-{"@id":"VersionRegisterClass","symbol_ids":["VersionRegisterClass"]}
-{"@id":"WCSToMBEx","symbol_ids":["WCSToMBEx"]}
-{"@id":"__fnINSTRING","symbol_ids":["__fnINSTRING"]}
+{"@id":"InvalidateRect","symbol_ids":["InvalidateRect","InvalidateRect_Forwarder"]}
+{"@id":"__imp_load_ExcludeUpdateRgn","symbol_ids":["__imp_load_ExcludeUpdateRgn"]}
+{"@id":"__imp_load_RegisterMessagePumpHook","symbol_ids":["__imp_load_RegisterMessagePumpHook"]}

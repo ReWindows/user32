@@ -1,6 +1,3 @@
-{"@id":"CopyPalette","symbol_ids":["CopyPalette"]}
-{"@id":"MenuWndProcA","symbol_ids":["MenuWndProcA"]}
-{"@id":"NtGdiClearBrushAttributes","symbol_ids":["NtGdiClearBrushAttributes","ZwGdiClearBrushAttributes"]}
-{"@id":"NtSetCompositionSurfaceOutOfFrameDirectFlipNotification","symbol_ids":["NtSetCompositionSurfaceOutOfFrameDirectFlipNotification","ZwSetCompositionSurfaceOutOfFrameDirectFlipNotification"]}
-{"@id":"SetMenuItemBitmaps","symbol_ids":["SetMenuItemBitmaps"]}
-{"@id":"VersionRegisterClass$fin$0","symbol_ids":["VersionRegisterClass$fin$0"]}
+{"@id":"SetMenuItemBitmaps","symbol_ids":["SetMenuItemBitmaps","SetMenuItemBitmaps_Forwarder"]}
+{"@id":"__imp_load_GetUserObjectInformationA","symbol_ids":["__imp_load_GetUserObjectInformationA"]}
+{"@id":"__imp_load_InjectKeyboardInput","symbol_ids":["__imp_load_InjectKeyboardInput"]}

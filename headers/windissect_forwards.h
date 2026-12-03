@@ -8,4 +8,6 @@
 
 // Forward declarations (automatically generated)
 class WindissectOpaque;
+class UNWIND_INFO_V3const; 
+namespace __gshandler_internal { class _GsFailureOnError; } 
 

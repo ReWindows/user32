@@ -1,7 +1,4 @@
-{"@id":"DwmGetRemoteSessionOcclusionEvent","symbol_ids":["DwmGetRemoteSessionOcclusionEvent","NtUserDwmGetRemoteSessionOcclusionEvent","ZwUserDwmGetRemoteSessionOcclusionEvent"]}
-{"@id":"InitializeNtdllUserPfn","symbol_ids":["InitializeNtdllUserPfn"]}
-{"@id":"MLIchToXYPos","symbol_ids":["MLIchToXYPos"]}
-{"@id":"NtDCompositionCreateDwmChannel","symbol_ids":["NtDCompositionCreateDwmChannel","ZwDCompositionCreateDwmChannel"]}
-{"@id":"StringDuplicateW","symbol_ids":["StringDuplicateW"]}
-{"@id":"UserTextOutWInternal","symbol_ids":["UserTextOutWInternal"]}
-{"@id":"xxxLBSetCaret","symbol_ids":["xxxLBSetCaret"]}
+{"@id":"DwmGetRemoteSessionOcclusionEvent","symbol_ids":["DwmGetRemoteSessionOcclusionEvent","DwmGetRemoteSessionOcclusionEvent_Forwarder"]}
+{"@id":"IsNotifyWinEventPresent","symbol_ids":["IsNotifyWinEventPresent","IsSetWinEventHookPresent","IsUnhookWinEventPresent"]}
+{"@id":"__imp_load_EnableMouseInPointer","symbol_ids":["__imp_load_EnableMouseInPointer"]}
+{"@id":"__imp_load_GetPointerDeviceRects","symbol_ids":["__imp_load_GetPointerDeviceRects"]}

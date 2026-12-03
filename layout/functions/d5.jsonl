@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":117072,"/size":312,"@id":"DT_GetExtentMinusPrefixes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":486424,"/size":328,"@id":"MonitorLink"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200912,"/size":16,"@id":"NtDCompositionRetireFrame"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204080,"/size":16,"@id":"NtGdiDdDDIRender"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208832,"/size":16,"@id":"NtTokenManagerGetAnalogExclusiveSurfaceUpdates"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175872,"/size":16,"@id":"RealEnableScrollBar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5820,"/size":548,"@id":"xxxStaticPaint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6508,"/size":84,"@id":"IsCheckDlgButtonPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30872,"/size":84,"@id":"IsDestroyCursorPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4404,"/size":276,"@id":"__DllMainCRTStartup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9043,"/size":18,"@id":"__imp_load_DrawFocusRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26636,"/size":18,"@id":"__imp_load_EnumPropsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32480,"/size":18,"@id":"__imp_load_GetWindowDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31360,"/size":139,"@id":"__imp_load_ReleaseDC"}

@@ -1,9 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":465760,"/size":96,"@id":"DlgDirListW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":111792,"/size":2576,"@id":"DrawTextExWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322960,"/size":80,"@id":"GetPointerTouchInfoHistory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200192,"/size":16,"@id":"NtGdiCreateColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204656,"/size":16,"@id":"NtGdiDdDeleteDirectDrawObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206768,"/size":16,"@id":"NtGdiGetFontResourceInfoInternalW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198784,"/size":16,"@id":"NtGdiGetNearestPaletteIndex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198448,"/size":16,"@id":"NtGdiSetPixel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181280,"/size":100,"@id":"ReadFilePtrCopy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39200,"/size":112,"@id":"DlgDirListW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33829,"/size":19,"@id":"__imp_load_EvaluateProximityToPolygon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12340,"/size":18,"@id":"__imp_load_GetLastInputInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20483,"/size":18,"@id":"__imp_load_GetPointerIdForPromotion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18133,"/size":18,"@id":"__imp_load_SetDoubleClickTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18151,"/size":18,"@id":"__imp_load_TrackMouseEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19971,"/size":18,"@id":"__imp_load_UnlockWindowStation"}

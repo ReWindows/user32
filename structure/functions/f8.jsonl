@@ -1,9 +1,3 @@
-{"@id":"#ordinal2563","symbol_ids":["#ordinal2563","NtUserClearForeground","ZwUserClearForeground"]}
-{"@id":"EnterReaderMode","symbol_ids":["EnterReaderMode"]}
-{"@id":"NtGdiDDCCIGetTimingReport","symbol_ids":["NtGdiDDCCIGetTimingReport","ZwGdiDDCCIGetTimingReport"]}
-{"@id":"NtGdiDdSetOverlayPosition","symbol_ids":["NtGdiDdSetOverlayPosition","ZwGdiDdSetOverlayPosition"]}
-{"@id":"NtGdiEngTransparentBlt","symbol_ids":["NtGdiEngTransparentBlt","ZwGdiEngTransparentBlt"]}
-{"@id":"NtGdiPATHOBJ_vGetBounds","symbol_ids":["NtGdiPATHOBJ_vGetBounds","ZwGdiPATHOBJ_vGetBounds"]}
-{"@id":"NtHWCursorUpdatePointer","symbol_ids":["NtHWCursorUpdatePointer","ZwHWCursorUpdatePointer"]}
-{"@id":"NtUserShowScrollBar","symbol_ids":["NtUserShowScrollBar","ShowScrollBar","ZwUserShowScrollBar"]}
-{"@id":"__ClientFreeLibrary","symbol_ids":["__ClientFreeLibrary"]}
+{"@id":"IsDrawIconPresent","symbol_ids":["IsDrawIconPresent"]}
+{"@id":"__imp_load_PromotePointer","symbol_ids":["__imp_load_PromotePointer"]}
+{"@id":"__imp_load_RegisterTouchHitTestingWindow","symbol_ids":["__imp_load_RegisterTouchHitTestingWindow"]}

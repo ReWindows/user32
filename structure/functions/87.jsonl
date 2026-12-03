@@ -1,11 +1,5 @@
-{"@id":"AbandonEnumerateProc","symbol_ids":["AbandonEnumerateProc"]}
-{"@id":"AttachThreadInput","symbol_ids":["AttachThreadInput","NtUserAttachThreadInput","ZwUserAttachThreadInput"]}
-{"@id":"CharNextW","symbol_ids":["CharNextW","CharNextWStub"]}
-{"@id":"DispatchMessageWorker","symbol_ids":["DispatchMessageWorker"]}
-{"@id":"FindWindowA","symbol_ids":["FindWindowA","WOWFindWindow"]}
-{"@id":"GetPointerInfoHistory","symbol_ids":["GetPointerInfoHistory"]}
-{"@id":"IsFontNotGood","symbol_ids":["IsFontNotGood"]}
-{"@id":"MLStripCrCrLf","symbol_ids":["MLStripCrCrLf"]}
-{"@id":"NtGdiGetColorAdjustment","symbol_ids":["NtGdiGetColorAdjustment","ZwGdiGetColorAdjustment"]}
-{"@id":"TileChildWindows","symbol_ids":["TileChildWindows"]}
-{"@id":"__ClientEventCallback","symbol_ids":["__ClientEventCallback"]}
+{"@id":"AttachThreadInput","symbol_ids":["AttachThreadInput","AttachThreadInput_Forwarder"]}
+{"@id":"FindWindowA","symbol_ids":["FindWindowA","FindWindowA_Forwarder"]}
+{"@id":"GetPointerInfoHistory","symbol_ids":["GetPointerInfoHistory","GetPointerInfoHistory_Forwarder"]}
+{"@id":"__imp_load_DlgDirSelectComboBoxExW","symbol_ids":["__imp_load_DlgDirSelectComboBoxExW"]}
+{"@id":"__imp_load_RIMGetDeviceProperties","symbol_ids":["__imp_load_RIMGetDeviceProperties"]}

@@ -1,11 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":357792,"/size":16,"@id":"GetKeyNameTextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159872,"/size":16,"@id":"GetProcessDefaultLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411540,"/size":260,"@id":"MLInsertchLine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204240,"/size":16,"@id":"NtGdiDdDDISetQueuedLimit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196688,"/size":16,"@id":"NtGdiGetRegionData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207200,"/size":16,"@id":"NtGdiHLSurfGetInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196176,"/size":16,"@id":"NtGdiIntersectClipRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207984,"/size":16,"@id":"NtGdiSetLinkedUFIs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426372,"/size":400,"@id":"SLIchToLeftXPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317520,"/size":240,"@id":"ToAsciiEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166688,"/size":168,"@id":"xxxMDINext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48080,"/size":96,"@id":"GetKeyNameTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81168,"/size":80,"@id":"GetProcessDefaultLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34228,"/size":84,"@id":"IsInitializeInputDeviceInjectionPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49600,"/size":112,"@id":"ToAsciiEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17343,"/size":18,"@id":"__imp_load_MessageBeep"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34780,"/size":18,"@id":"__imp_load_RIMRegisterForInput"}

@@ -1,9 +1,6 @@
-{"@id":"AddPathEllipsis","symbol_ids":["AddPathEllipsis"]}
-{"@id":"EcImeGetDocFeedMin","symbol_ids":["EcImeGetDocFeedMin"]}
-{"@id":"GetMenuDefaultItem","symbol_ids":["GetMenuDefaultItem"]}
-{"@id":"ImeSystemHandler","symbol_ids":["ImeSystemHandler"]}
-{"@id":"NtGdiDdDDIWaitForVerticalBlankEvent","symbol_ids":["NtGdiDdDDIWaitForVerticalBlankEvent","ZwGdiDdDDIWaitForVerticalBlankEvent"]}
-{"@id":"NtGdiSTROBJ_vEnumStart","symbol_ids":["NtGdiSTROBJ_vEnumStart","ZwGdiSTROBJ_vEnumStart"]}
-{"@id":"NtUserSetWindowsHookEx","symbol_ids":["NtUserSetWindowsHookEx","ZwUserSetWindowsHookEx"]}
+{"@id":"#ordinal2610","symbol_ids":["#ordinal2610","CompositionInputSinkViewInstanceIdFromPoint_Forwarder"]}
+{"@id":"GetMenuDefaultItem","symbol_ids":["GetMenuDefaultItem","GetMenuDefaultItem_Forwarder"]}
 {"@id":"__delayLoadHelper2","symbol_ids":["__delayLoadHelper2"]}
-{"@id":"xxxMNCanClose","symbol_ids":["xxxMNCanClose"]}
+{"@id":"__imp_load_GetModernAppWindow","symbol_ids":["__imp_load_GetModernAppWindow"]}
+{"@id":"__imp_load_GetTabbedTextExtentA","symbol_ids":["__imp_load_GetTabbedTextExtentA"]}
+{"@id":"__imp_load_UnregisterClassA","symbol_ids":["__imp_load_UnregisterClassA"]}

@@ -1,9 +1,3 @@
-{"@id":"BroadcastSystemMessageW","symbol_ids":["BroadcastSystemMessageW"]}
-{"@id":"CliGetImeHotKeysFromRegistry","symbol_ids":["CliGetImeHotKeysFromRegistry"]}
-{"@id":"EnableEnumProc","symbol_ids":["EnableEnumProc"]}
-{"@id":"GetMenuItemID","symbol_ids":["GetMenuItemID"]}
-{"@id":"NtDCompositionSetResourceDeletedNotificationTag","symbol_ids":["NtDCompositionSetResourceDeletedNotificationTag","ZwDCompositionSetResourceDeletedNotificationTag"]}
-{"@id":"RegisterPointerInputTarget","symbol_ids":["RegisterPointerInputTarget"]}
-{"@id":"SetTaskmanWindow","symbol_ids":["SetTaskmanWindow"]}
-{"@id":"WOWLoadBitmapA","symbol_ids":["WOWLoadBitmapA"]}
-{"@id":"xxxSaveDlgFocus","symbol_ids":["xxxSaveDlgFocus"]}
+{"@id":"GetMenuItemID","symbol_ids":["GetMenuItemID","GetMenuItemID_Forwarder"]}
+{"@id":"__imp_load_RIMQueryDevicePath","symbol_ids":["__imp_load_RIMQueryDevicePath"]}
+{"@id":"_guard_dispatch_icall$thunk$10345483385596137414","symbol_ids":["_guard_dispatch_icall$thunk$10345483385596137414"]}

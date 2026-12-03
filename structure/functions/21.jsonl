@@ -1,11 +1,6 @@
-{"@id":"CharPrevA","symbol_ids":["CharPrevA","CharPrevAStub"]}
-{"@id":"CommonLoadMenu","symbol_ids":["CommonLoadMenu"]}
-{"@id":"DispatchLocalLock","symbol_ids":["DispatchLocalLock"]}
-{"@id":"GetListBoxInfo","symbol_ids":["GetListBoxInfo","NtUserGetListBoxInfo","ZwUserGetListBoxInfo"]}
-{"@id":"GetServerIMEKeyboardLayout","symbol_ids":["GetServerIMEKeyboardLayout"]}
-{"@id":"GetSystemMenu","symbol_ids":["GetSystemMenu","NtUserGetSystemMenu","ZwUserGetSystemMenu"]}
-{"@id":"LoadAndSendWatermarkStrings","symbol_ids":["LoadAndSendWatermarkStrings"]}
-{"@id":"NtGdiFONTOBJ_pfdg","symbol_ids":["NtGdiFONTOBJ_pfdg","ZwGdiFONTOBJ_pfdg"]}
-{"@id":"NtGdiGetMiterLimit","symbol_ids":["NtGdiGetMiterLimit","ZwGdiGetMiterLimit"]}
-{"@id":"NtGdiSaveDC","symbol_ids":["NtGdiSaveDC","ZwGdiSaveDC"]}
-{"@id":"__fnKEYBOARDCORRECTIONCALLOUT","symbol_ids":["__fnKEYBOARDCORRECTIONCALLOUT"]}
+{"@id":"GetSystemMenu","symbol_ids":["GetSystemMenu","GetSystemMenu_Forwarder"]}
+{"@id":"OpenThreadDesktop","symbol_ids":["OpenThreadDesktop","OpenThreadDesktop_Forwarder"]}
+{"@id":"__imp_load_CreatePopupMenu","symbol_ids":["__imp_load_CreatePopupMenu"]}
+{"@id":"__imp_load_GetWindowTextLengthA","symbol_ids":["__imp_load_GetWindowTextLengthA"]}
+{"@id":"__imp_load_RegisterDeviceNotificationA","symbol_ids":["__imp_load_RegisterDeviceNotificationA"]}
+{"@id":"__imp_load_SetWindowsHookExA","symbol_ids":["__imp_load_SetWindowsHookExA"]}

@@ -1,9 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":102112,"/size":36,"@id":"#ordinal2518"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212336,"/size":16,"@id":"#ordinal2537"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155496,"/size":168,"@id":"AddInstance"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201120,"/size":16,"@id":"NtDCompositionSetVisualInputSink"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197872,"/size":16,"@id":"NtGdiComputeXformCoefficients"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202960,"/size":16,"@id":"NtGdiDdDDIGetCachedHybridQueryValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159840,"/size":32,"@id":"SetSysColors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353040,"/size":128,"@id":"__ClientCopyDDEIn2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485552,"/size":44,"@id":"mndtRelease"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69408,"/size":64,"@id":"#ordinal2518"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56832,"/size":96,"@id":"#ordinal2537"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15720,"/size":84,"@id":"IsAttachThreadInputPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95392,"/size":96,"@id":"SetSysColors"}

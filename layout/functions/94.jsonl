@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":150832,"/size":48,"@id":"BeginDeferWindowPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341200,"/size":124,"@id":"DlgDirSelectComboBoxExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313392,"/size":64,"@id":"FlashWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198880,"/size":16,"@id":"NtUserSetWindowRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128096,"/size":368,"@id":"RealGetScrollInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136080,"/size":832,"@id":"RegisterClassExWOWA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65968,"/size":80,"@id":"#ordinal2616"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76720,"/size":80,"@id":"BeginDeferWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39408,"/size":96,"@id":"DlgDirSelectComboBoxExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59952,"/size":80,"@id":"FlashWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15371,"/size":18,"@id":"__imp_load_SendMessageTimeoutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28917,"/size":18,"@id":"__imp_load_SetClassWord"}

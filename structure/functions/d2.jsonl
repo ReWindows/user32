@@ -1,10 +1,6 @@
-{"@id":"MessageBoxTimeoutW","symbol_ids":["MessageBoxTimeoutW"]}
-{"@id":"NtGdiDdDDIAdjustFullscreenGamma","symbol_ids":["NtGdiDdDDIAdjustFullscreenGamma","ZwGdiDdDDIAdjustFullscreenGamma"]}
-{"@id":"NtGdiDdDDINetDispStartMiracastDisplayDeviceEx","symbol_ids":["NtGdiDdDDINetDispStartMiracastDisplayDeviceEx","ZwGdiDdDDINetDispStartMiracastDisplayDeviceEx"]}
-{"@id":"NtGdiDdDDIQueryClockCalibration","symbol_ids":["NtGdiDdDDIQueryClockCalibration","ZwGdiDdDDIQueryClockCalibration"]}
-{"@id":"NtUserCreateWindowEx","symbol_ids":["NtUserCreateWindowEx","ZwUserCreateWindowEx"]}
-{"@id":"NtUserMNDragLeave","symbol_ids":["NtUserMNDragLeave","ZwUserMNDragLeave"]}
-{"@id":"RegisterPowerSettingNotification","symbol_ids":["RegisterPowerSettingNotification"]}
-{"@id":"SendNotifyMessageW","symbol_ids":["SendNotifyMessageW"]}
-{"@id":"SetScrollInfo","symbol_ids":["SetScrollInfo"]}
-{"@id":"__fnOUTLPRECT","symbol_ids":["__fnOUTLPRECT"]}
+{"@id":"MessageBoxTimeoutW","symbol_ids":["MessageBoxTimeoutW","MessageBoxTimeoutW_Forwarder"]}
+{"@id":"RegisterPowerSettingNotification","symbol_ids":["RegisterPowerSettingNotification","RegisterPowerSettingNotification_Forwarder"]}
+{"@id":"SendNotifyMessageW","symbol_ids":["SendNotifyMessageW","SendNotifyMessageW_Forwarder"]}
+{"@id":"SetLayeredWindowAttributes","symbol_ids":["SetLayeredWindowAttributes","SetLayeredWindowAttributes_Forwarder"]}
+{"@id":"SetScrollInfo","symbol_ids":["SetScrollInfo","SetScrollInfo_Forwarder"]}
+{"@id":"__imp_load_GetProcessDefaultLayout","symbol_ids":["__imp_load_GetProcessDefaultLayout"]}

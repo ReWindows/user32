@@ -1,12 +1,4 @@
-{"@id":"GetRemoteKeyboardLayoutFromConfigData","symbol_ids":["GetRemoteKeyboardLayoutFromConfigData"]}
-{"@id":"GetWindowStationName","symbol_ids":["GetWindowStationName"]}
-{"@id":"ImpersonateDdeClientWindow","symbol_ids":["ImpersonateDdeClientWindow","NtUserImpersonateDdeClientWindow","ZwUserImpersonateDdeClientWindow"]}
-{"@id":"IsWindow","symbol_ids":["IsWindow"]}
-{"@id":"LaunchHelp","symbol_ids":["LaunchHelp"]}
-{"@id":"MLInsertCrCrLf","symbol_ids":["MLInsertCrCrLf"]}
-{"@id":"NtGdiDdDeleteSurfaceObject","symbol_ids":["NtGdiDdDeleteSurfaceObject","ZwGdiDdDeleteSurfaceObject"]}
-{"@id":"NtGdiDdUnlockD3D","symbol_ids":["NtGdiDdUnlockD3D","ZwGdiDdUnlockD3D"]}
-{"@id":"NtGdiDeleteObjectApp","symbol_ids":["NtGdiDeleteObjectApp","ZwGdiDeleteObjectApp"]}
-{"@id":"NtGdiEngCreatePalette","symbol_ids":["NtGdiEngCreatePalette","ZwGdiEngCreatePalette"]}
-{"@id":"NtGdiFrameRgn","symbol_ids":["NtGdiFrameRgn","ZwGdiFrameRgn"]}
-{"@id":"NtUserGetClipboardFormatName","symbol_ids":["NtUserGetClipboardFormatName","ZwUserGetClipboardFormatName"]}
+{"@id":"IsWindow","symbol_ids":["IsWindow","IsWindow_Forwarder"]}
+{"@id":"__imp_load_IsProcessDPIAware","symbol_ids":["__imp_load_IsProcessDPIAware"]}
+{"@id":"__imp_load_UnhookWindowsHookEx","symbol_ids":["__imp_load_UnhookWindowsHookEx"]}
+{"@id":"__imp_load_WindowFromPhysicalPoint","symbol_ids":["__imp_load_WindowFromPhysicalPoint"]}

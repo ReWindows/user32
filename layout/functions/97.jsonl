@@ -1,9 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":31696,"/size":364,"@id":"CopyDibHdr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":487076,"/size":268,"@id":"CreateLogSource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191664,"/size":32,"@id":"DwmLockScreenUpdates"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314976,"/size":976,"@id":"InnerGrayStringAorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200688,"/size":16,"@id":"NtDCompositionGetDeletedResources"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203904,"/size":16,"@id":"NtGdiDdDDIQueryResourceInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154000,"/size":64,"@id":"RtlInitLargeAnsiString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68936,"/size":244,"@id":"ScaleWindowRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521720,"/size":116,"@id":"_ValidatePointerTargetingInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66976,"/size":64,"@id":"DwmLockScreenUpdates"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29205,"/size":19,"@id":"__imp_load_GetWindowLongW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26960,"/size":18,"@id":"__imp_load_GetWindowPlacement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12304,"/size":18,"@id":"__imp_load_ToAsciiEx"}

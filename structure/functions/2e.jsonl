@@ -1,8 +1,7 @@
-{"@id":"GetParentDialog","symbol_ids":["GetParentDialog"]}
-{"@id":"NtGdiQueryFontAssocInfo","symbol_ids":["NtGdiQueryFontAssocInfo","ZwGdiQueryFontAssocInfo"]}
-{"@id":"NtUserHwndQueryRedirectionInfo","symbol_ids":["NtUserHwndQueryRedirectionInfo","ZwUserHwndQueryRedirectionInfo"]}
-{"@id":"RealGetSystemMetrics","symbol_ids":["RealGetSystemMetrics"]}
-{"@id":"RegisterIMEClass","symbol_ids":["RegisterIMEClass"]}
-{"@id":"ValidateMENUINFO","symbol_ids":["ValidateMENUINFO"]}
-{"@id":"memcmp","symbol_ids":["memcmp"]}
-{"@id":"xxxMDIDestroy","symbol_ids":["xxxMDIDestroy"]}
+{"@id":"#ordinal2636","symbol_ids":["#ordinal2636","GetCurrentDpiInfoForWindow_Forwarder"]}
+{"@id":"GetAwarenessFromDpiAwarenessContext","symbol_ids":["GetAwarenessFromDpiAwarenessContext","GetAwarenessFromDpiAwarenessContext_Forwarder"]}
+{"@id":"IsGetDpiForMonitorInternalPresent","symbol_ids":["IsGetDpiForMonitorInternalPresent","IsGetProcessDpiAwarenessInternalPresent","IsIsProcessDPIAwarePresent","IsSetProcessDPIAwarePresent","IsSetProcessDpiAwarenessInternalPresent"]}
+{"@id":"IsInitializeGenericHidInjectionPresent","symbol_ids":["IsInitializeGenericHidInjectionPresent","IsInitializePointerDeviceInjectionExPresent","IsInjectGenericHidInputPresent"]}
+{"@id":"__imp_load_EnumDisplaySettingsExW","symbol_ids":["__imp_load_EnumDisplaySettingsExW"]}
+{"@id":"__imp_load_GetWindowCompositionAttribute","symbol_ids":["__imp_load_GetWindowCompositionAttribute"]}
+{"@id":"__imp_load_RIMAddInputObserver","symbol_ids":["__imp_load_RIMAddInputObserver"]}

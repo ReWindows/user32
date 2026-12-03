@@ -1,8 +1,5 @@
-{"@id":"NtGdiDdGetFlipStatus","symbol_ids":["NtGdiDdGetFlipStatus","ZwGdiDdGetFlipStatus"]}
-{"@id":"NtGdiPtInRegion","symbol_ids":["NtGdiPtInRegion","ZwGdiPtInRegion"]}
-{"@id":"NtUserGetKeyboardLayoutName","symbol_ids":["NtUserGetKeyboardLayoutName","ZwUserGetKeyboardLayoutName"]}
-{"@id":"NtUserRegisterErrorReportingDialog","symbol_ids":["NtUserRegisterErrorReportingDialog","RegisterErrorReportingDialog","ZwUserRegisterErrorReportingDialog"]}
-{"@id":"QueryDisplayConfig","symbol_ids":["QueryDisplayConfig"]}
-{"@id":"_TTIntersectSegmentAndLine","symbol_ids":["_TTIntersectSegmentAndLine"]}
-{"@id":"_TlgEnableCallback","symbol_ids":["_TlgEnableCallback"]}
-{"@id":"xxxLBPaint","symbol_ids":["xxxLBPaint"]}
+{"@id":"GetDesktopWindow","symbol_ids":["GetDesktopWindow","GetDesktopWindow_Forwarder"]}
+{"@id":"QueryDisplayConfig","symbol_ids":["QueryDisplayConfig","QueryDisplayConfig_Forwarder"]}
+{"@id":"ShowCaret","symbol_ids":["ShowCaret","ShowCaret_Forwarder"]}
+{"@id":"__imp_load_ChangeWindowMessageFilterEx","symbol_ids":["__imp_load_ChangeWindowMessageFilterEx"]}
+{"@id":"__imp_load_GetClipboardFormatNameA","symbol_ids":["__imp_load_GetClipboardFormatNameA"]}

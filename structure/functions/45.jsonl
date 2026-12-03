@@ -1,12 +1,4 @@
-{"@id":"CreateSystemThreads","symbol_ids":["CreateSystemThreads"]}
-{"@id":"ImeWndCreateHandler","symbol_ids":["ImeWndCreateHandler"]}
-{"@id":"LoadIcoCur","symbol_ids":["LoadIcoCur"]}
-{"@id":"NtGdiDdDDICreateSwapChain","symbol_ids":["NtGdiDdDDICreateSwapChain","ZwGdiDdDDICreateSwapChain"]}
-{"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle2","symbol_ids":["NtGdiDdDDIOpenSyncObjectFromNtHandle2","ZwGdiDdDDIOpenSyncObjectFromNtHandle2"]}
-{"@id":"NtGdiEngCreateDeviceSurface","symbol_ids":["NtGdiEngCreateDeviceSurface","ZwGdiEngCreateDeviceSurface"]}
-{"@id":"NtGdiSelectFont","symbol_ids":["NtGdiSelectFont","ZwGdiSelectFont"]}
-{"@id":"NtUserSetShellWindowEx","symbol_ids":["NtUserSetShellWindowEx","SetShellWindowEx","ZwUserSetShellWindowEx"]}
-{"@id":"NtUserWaitForRedirectionStartComplete","symbol_ids":["NtUserWaitForRedirectionStartComplete","WaitForRedirectionStartComplete","ZwUserWaitForRedirectionStartComplete"]}
-{"@id":"TranslateAccelerator","symbol_ids":["TranslateAccelerator","TranslateAcceleratorA"]}
-{"@id":"__tailMerge_api_ms_win_service_private_l1_1_1_dll","symbol_ids":["__tailMerge_api_ms_win_service_private_l1_1_1_dll"]}
-{"@id":"__xxxClientCallDelegateThread","symbol_ids":["__xxxClientCallDelegateThread"]}
+{"@id":"__imp_load_CompositionInputSinkViewInstanceIdFromPoint","symbol_ids":["__imp_load_CompositionInputSinkViewInstanceIdFromPoint"]}
+{"@id":"__imp_load_DeleteMenu","symbol_ids":["__imp_load_DeleteMenu"]}
+{"@id":"__imp_load_GetPointerFrameTouchInfo","symbol_ids":["__imp_load_GetPointerFrameTouchInfo"]}
+{"@id":"__imp_load_SetClipboardData","symbol_ids":["__imp_load_SetClipboardData"]}

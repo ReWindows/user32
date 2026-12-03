@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":534752,"/size":48,"@id":"BroadcastSystemMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95712,"/size":24,"@id":"DdeCreateStringHandleW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359136,"/size":128,"@id":"DrawTextA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144416,"/size":32,"@id":"GetCursorPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13824,"/size":32,"@id":"LoadBitmapW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58992,"/size":112,"@id":"DrawTextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80432,"/size":80,"@id":"GetCursorPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43840,"/size":96,"@id":"LoadBitmapW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8549,"/size":139,"@id":"__imp_load_GetWindowRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20928,"/size":18,"@id":"__imp_load_SendGesture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13703,"/size":18,"@id":"__imp_load_SetMenuItemInfoW"}
