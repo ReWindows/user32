@@ -1,8 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":514400,"/size":12,"@id":"?<lambda_invoker_cdecl>@<lambda_fee8cea507d2413a58be13acfb66740a>@@CA@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49468,"/size":88,"@id":"?AcquireGlobalGdiResources@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":286452,"/size":154,"@id":"?AppendReason@@YAHPEAU_REASONDATA@@PEAU_REASON@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301140,"/size":380,"@id":"?BuildHwndList@@YAKPEAUHDESK__@@PEAUHWND__@@HHKPEAPEAU_tagHWNDCACHE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372212,"/size":232,"@id":"?ChildMinMaxInfo@@YAXPEAUtagWND@@PEAUtagMINMAXINFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474576,"/size":16,"@id":"NtUserSetCursorPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346288,"/size":92,"@id":"OpenDesktopW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":596788,"/size":112,"@id":"WPP_SF_qDDD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158480,"/size":32,"@id":"#ordinal2577"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194736,"/size":16,"@id":"FindResourceExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203248,"/size":16,"@id":"NtGdiDdDDIInvalidateCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148192,"/size":80,"@id":"OpenDesktopW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29864,"/size":152,"@id":"_SetCursorIconData"}

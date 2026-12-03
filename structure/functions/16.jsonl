@@ -1,10 +1,8 @@
-{"@id":"#ordinal2657","symbol_ids":["#ordinal2657","NtUserSetProcessMousewheelRoutingMode"]}
-{"@id":"?DeleteMenu@Menus@@YA_NPEAUHMENU__@@II@Z","symbol_ids":["?DeleteMenu@Menus@@YA_NPEAUHMENU__@@II@Z"]}
-{"@id":"?DrawMenu@Menus@@YAXPEAUHDC__@@PEAUtagUMENU@@HH_NPEAUHWND__@@2I3@Z","symbol_ids":["?DrawMenu@Menus@@YAXPEAUHDC__@@PEAUtagUMENU@@HH_NPEAUHWND__@@2I3@Z"]}
-{"@id":"?ECIsAncestorActive@@YAHPEAUtagWND@@@Z","symbol_ids":["?ECIsAncestorActive@@YAHPEAUtagWND@@@Z"]}
-{"@id":"?GetPSBInfo@NonClient@Scrollbar@@YAPEAUtagSBINFO@@PEBUtagWND@@@Z","symbol_ids":["?GetPSBInfo@NonClient@Scrollbar@@YAPEAUtagSBINFO@@PEBUtagWND@@@Z"]}
-{"@id":"?_BeginIfHookedDManipHook@@YAHXZ","symbol_ids":["?_BeginIfHookedDManipHook@@YAHXZ"]}
-{"@id":"Menus::FindUAHCacheEntryLocked","symbol_ids":["Menus::FindUAHCacheEntryLocked"]}
-{"@id":"Menus::GetScrollArrowHeight","symbol_ids":["Menus::GetScrollArrowHeight"]}
+{"@id":"CallWindowProcAorW","symbol_ids":["CallWindowProcAorW"]}
+{"@id":"CvtDec","symbol_ids":["CvtDec"]}
+{"@id":"GetWindowWorker","symbol_ids":["GetWindowWorker"]}
+{"@id":"NtGdiD3dContextDestroy","symbol_ids":["NtGdiD3dContextDestroy","ZwGdiD3dContextDestroy"]}
+{"@id":"NtGdiDdDDISetVidPnSourceOwner1","symbol_ids":["NtGdiDdDDISetVidPnSourceOwner1","ZwGdiDdDDISetVidPnSourceOwner1"]}
+{"@id":"NtGdiEngTextOut","symbol_ids":["NtGdiEngTextOut","ZwGdiEngTextOut"]}
+{"@id":"PowerSuspendResumeCallback","symbol_ids":["PowerSuspendResumeCallback"]}
 {"@id":"__fnHkINLPMSLLHOOKSTRUCT","symbol_ids":["__fnHkINLPMSLLHOOKSTRUCT"]}
-{"@id":"wil_details_RecordCachedUsage","symbol_ids":["wil_details_RecordCachedUsage"]}

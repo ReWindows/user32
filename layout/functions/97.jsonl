@@ -1,3 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":608944,"/size":1096,"@id":"?PaintMenuBar@Menus@@YAIPEAUHWND__@@PEAUHDC__@@HHHK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36112,"/size":768,"@id":"?PrivateEnumProc@@YAHPEAUHINSTANCE__@@PEBG1_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434256,"/size":32,"@id":"DwmLockScreenUpdates"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31696,"/size":364,"@id":"CopyDibHdr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486884,"/size":268,"@id":"CreateLogSource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191664,"/size":32,"@id":"DwmLockScreenUpdates"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314912,"/size":976,"@id":"InnerGrayStringAorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200688,"/size":16,"@id":"NtDCompositionGetDeletedResources"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203904,"/size":16,"@id":"NtGdiDdDDIQueryResourceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154000,"/size":64,"@id":"RtlInitLargeAnsiString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68936,"/size":244,"@id":"ScaleWindowRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521528,"/size":116,"@id":"_ValidatePointerTargetingInput"}

@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":350656,"/size":128,"@id":"#ordinal2557"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41344,"/size":768,"@id":"?ConvertPNGToDIBIcon@@YAPEAXPEAEK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528652,"/size":388,"@id":"?CopyBitmap@@YAPEAUHBITMAP__@@PEAU1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483288,"/size":340,"@id":"?CreateHook@CHookFactory@@SAPEAVILocalHook@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463240,"/size":80,"@id":"?GetColorObjects@Scrollbar@@YAPEAUHBRUSH__@@PEAUtagWND@@PEAUHDC__@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62832,"/size":96,"@id":"DefDlgProcW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471152,"/size":16,"@id":"DwmWindowNotificationsEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472384,"/size":16,"@id":"GetRegisteredRawInputDevices"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606560,"/size":397,"@id":"Menus::EnsureUAHCacheEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213280,"/size":16,"@id":"#ordinal2557"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76512,"/size":80,"@id":"DefDlgProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210768,"/size":16,"@id":"GetRegisteredRawInputDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175888,"/size":424,"@id":"LoadICSLibrary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409996,"/size":1352,"@id":"MLInsertText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200944,"/size":16,"@id":"NtDCompositionSetChannelCommitCompletionEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206032,"/size":16,"@id":"NtGdiEngPaint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197904,"/size":16,"@id":"NtUserNotifyProcessCreate"}

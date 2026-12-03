@@ -1,7 +1,12 @@
-{"@id":"??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z","symbol_ids":["??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z"]}
-{"@id":"?FixupCallbackPointers@@YAXPEAU_CAPTUREBUF@@@Z","symbol_ids":["?FixupCallbackPointers@@YAXPEAU_CAPTUREBUF@@@Z"]}
-{"@id":"?GetCursorHeight@@YAHXZ","symbol_ids":["?GetCursorHeight@@YAHXZ"]}
-{"@id":"GetMagnificationInputTransformForMonitor","symbol_ids":["GetMagnificationInputTransformForMonitor"]}
+{"@id":"AddEllipsisAndDrawLine","symbol_ids":["AddEllipsisAndDrawLine"]}
+{"@id":"CreateDlgFont","symbol_ids":["CreateDlgFont"]}
+{"@id":"ImeControlHandler","symbol_ids":["ImeControlHandler"]}
+{"@id":"LookupIconIdFromDirectoryWorker","symbol_ids":["LookupIconIdFromDirectoryWorker"]}
+{"@id":"NtGdiDdDDIDestroyAllocation","symbol_ids":["NtGdiDdDDIDestroyAllocation","ZwGdiDdDDIDestroyAllocation"]}
+{"@id":"NtUserShowCaret","symbol_ids":["NtUserShowCaret","ShowCaret","ZwUserShowCaret"]}
 {"@id":"OpenWindowStationW","symbol_ids":["OpenWindowStationW"]}
+{"@id":"ValidatePositionableWindow","symbol_ids":["ValidatePositionableWindow"]}
+{"@id":"_BeginIfHookedUserApiHook","symbol_ids":["_BeginIfHookedUserApiHook"]}
 {"@id":"_MonitorFromRect$filt$2","symbol_ids":["_MonitorFromRect$filt$2"]}
 {"@id":"__GSHandlerCheckCommon","symbol_ids":["__GSHandlerCheckCommon"]}
+{"@id":"xxxLBSetCount","symbol_ids":["xxxLBSetCount"]}

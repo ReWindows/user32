@@ -1,15 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":412176,"/size":36,"@id":"#ordinal2700"}
-{"/cfg_edges":[],"/instructions":[],"/rva":647048,"/size":40,"@id":"?IsMenuStateCurrent@Menus@@YA_NPEAUtagUMENUSTATE@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7292,"/size":37,"@id":"?PromoteToTouch@Pointer@InputTraceLogging@@SAXPEAUHWND__@@IPEBUtagTOUCHINPUT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":635532,"/size":56,"@id":"?SendMenuModeSetCursor@Menus@@YAXPEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441992,"/size":352,"@id":"?SwitchWindowsMenus@@YAHPEAUHMENU__@@00@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552496,"/size":64,"@id":"?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273984,"/size":368,"@id":"GetMonitorWorkRectForDpi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466640,"/size":32,"@id":"IsCharLowerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473280,"/size":16,"@id":"LogicalToPhysicalPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":593688,"/size":53,"@id":"Menus::GetMenuOriginWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473600,"/size":16,"@id":"NtRIMFreeInputBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475824,"/size":16,"@id":"NtUserRealInternalGetMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":672960,"/size":48,"@id":"RIMRegisterForInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370608,"/size":112,"@id":"__fnOUTDWORDINDWORD"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157240,"/size":95,"@id":"`anonymous namespace'::SetWindowServicesFlag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313792,"/size":48,"@id":"#ordinal2700"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543152,"/size":16,"@id":"IsCharLowerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211536,"/size":16,"@id":"LogicalToPhysicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197920,"/size":16,"@id":"NtGdiUnrealizeObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199392,"/size":16,"@id":"NtUserRealInternalGetMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153312,"/size":96,"@id":"RegisterDeviceNotificationWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36784,"/size":2080,"@id":"_InitializeImmEntryTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356624,"/size":112,"@id":"__fnOUTDWORDINDWORD"}

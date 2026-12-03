@@ -1,8 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":381104,"/size":32,"@id":"#ordinal2713"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361232,"/size":160,"@id":"?CreateLocalMemHandle@@YAPEAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":582904,"/size":64,"@id":"?GetItemIndex@Menus@@YAIPEAUtagUMENU@@PEAUtagUITEM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521652,"/size":192,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":420288,"/size":32,"@id":"DdeInitializeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475360,"/size":16,"@id":"NtUserShowCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":229168,"/size":288,"@id":"TabbedTextOutA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367504,"/size":112,"@id":"__fnOUTLPSCROLLBARINFO"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32560,"/size":60,"@id":"BitmapWidth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154976,"/size":28,"@id":"DdeInitializeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202752,"/size":16,"@id":"NtGdiDdDDIDestroyDCFromMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360240,"/size":272,"@id":"TabbedTextOutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9408,"/size":128,"@id":"__fnOUTLPSCROLLBARINFO"}

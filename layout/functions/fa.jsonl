@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":471168,"/size":16,"@id":"#ordinal2704"}
-{"/cfg_edges":[],"/instructions":[],"/rva":706960,"/size":40,"@id":"?AbandonTransaction@@YAXPEAUtagCONV_INFO@@PEAUtagXACT_INFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":712324,"/size":136,"@id":"?Insert@?$HashTable@PEAX@@QEAA_N_KPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547356,"/size":56,"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$01@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385088,"/size":522,"@id":"?UnlinkConvFromOthers@@YAXPEAUtagCONV_INFO@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240644,"/size":562,"@id":"?_TTUpdateRankWithSegment@@YAXJJJJ_NPEAUtagPOINT@@PEAGUtagRECT@@3PEBUtagTOUCHTARGETINGCONTACT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90752,"/size":624,"@id":"GetPropW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607656,"/size":14,"@id":"Menus::HMenuFromPMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":247536,"/size":96,"@id":"__fnHkINLPMOUSEHOOKSTRUCTEX"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485404,"/size":276,"@id":"BltColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110704,"/size":344,"@id":"GetPropW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200272,"/size":16,"@id":"NtCreateCompositionInputSink"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202864,"/size":16,"@id":"NtGdiDdDDIEnumAdapters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197296,"/size":16,"@id":"NtGdiGetRgnBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198032,"/size":16,"@id":"NtUserSetWindowFNID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420332,"/size":184,"@id":"SLCalcStringWidth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118064,"/size":64,"@id":"__fnHkINLPMOUSEHOOKSTRUCTEX"}

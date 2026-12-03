@@ -1,9 +1,9 @@
-{"@id":"?ECInOutReconversionMode@@YAXPEAUtagED@@H@Z","symbol_ids":["?ECInOutReconversionMode@@YAXPEAUtagED@@H@Z"]}
-{"@id":"?GetLUIDDosDrivesOnly@@YAKXZ","symbol_ids":["?GetLUIDDosDrivesOnly@@YAKXZ"]}
-{"@id":"?Init@?$HashTable@_N@@QEAA_NXZ","symbol_ids":["?Init@?$HashTable@_N@@QEAA_NXZ"]}
-{"@id":"?MDIActivateDlgProcWorker@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?MDIActivateDlgProcWorker@@YA_JPEAUHWND__@@I_K_J@Z"]}
-{"@id":"?ShutdownConversation@@YAXPEAUtagCONV_INFO@@H@Z","symbol_ids":["?ShutdownConversation@@YAXPEAUtagCONV_INFO@@H@Z"]}
-{"@id":"?xxxLBSize@@YAXPEAUtagLBIV@@HH@Z","symbol_ids":["?xxxLBSize@@YAXPEAUtagLBIV@@HH@Z","xxxLBSize"]}
-{"@id":"CallWin32uFunction<int __cdecl(tagDOMENUOP *),&`NtUserDoMenuOperation'::`2'::exportName,tagDOMENUOP *>","symbol_ids":["CallWin32uFunction<int __cdecl(tagDOMENUOP *),&`NtUserDoMenuOperation'::`2'::exportName,tagDOMENUOP *>"]}
 {"@id":"DeviceNotificationCallback","symbol_ids":["DeviceNotificationCallback"]}
-{"@id":"WPP_SF_qdsd","symbol_ids":["WPP_SF_qdsd"]}
+{"@id":"ECSetPasswordChar","symbol_ids":["ECSetPasswordChar"]}
+{"@id":"LoadAniIcon","symbol_ids":["LoadAniIcon"]}
+{"@id":"NtGdiDdDDIDestroyKeyedMutex","symbol_ids":["NtGdiDdDDIDestroyKeyedMutex","ZwGdiDdDDIDestroyKeyedMutex"]}
+{"@id":"NtGdiDestroyPhysicalMonitor","symbol_ids":["NtGdiDestroyPhysicalMonitor","ZwGdiDestroyPhysicalMonitor"]}
+{"@id":"NtGdiGetEudcTimeStampEx","symbol_ids":["NtGdiGetEudcTimeStampEx","ZwGdiGetEudcTimeStampEx"]}
+{"@id":"NtUserSetSensorPresence","symbol_ids":["NtUserSetSensorPresence","ZwUserSetSensorPresence"]}
+{"@id":"NtUserSetWindowRgnEx","symbol_ids":["NtUserSetWindowRgnEx","ZwUserSetWindowRgnEx"]}
+{"@id":"ReaderWndProc","symbol_ids":["ReaderWndProc"]}

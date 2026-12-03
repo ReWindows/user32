@@ -1,7 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":422468,"/size":92,"@id":"?CvtDec@@YAXHPEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348484,"/size":540,"@id":"?InternalEnumProps@@YAHPEAUHWND__@@P6AH0PEBGPEAX@Z_JI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":647700,"/size":308,"@id":"?PostMenuCommand@Menus@@YA_NPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134668,"/size":296,"@id":"?SendRegisterMessageToClass@@YAXGIGPEAUHWND__@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357024,"/size":96,"@id":"ChildWindowFromPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471808,"/size":16,"@id":"GetExtendedPointerDeviceProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":302000,"/size":160,"@id":"RemovePropW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312848,"/size":144,"@id":"ChildWindowFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299612,"/size":48,"@id":"IsPushButton"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201792,"/size":16,"@id":"NtGdiCreateBitmapFromDxSurface2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207760,"/size":16,"@id":"NtGdiSTROBJ_dwGetCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212288,"/size":16,"@id":"NtUserRemoveClipboardFormatListener"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138848,"/size":144,"@id":"RemovePropW"}

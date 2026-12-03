@@ -1,11 +1,7 @@
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_KeyboardSettings_60490815@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_KeyboardSettings_60490815@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
-{"@id":"?GetMenuInfoOld@@YAHPEAUHMENU__@@PEAUtagMENUINFO@@@Z","symbol_ids":["?GetMenuInfoOld@@YAHPEAUHMENU__@@PEAUtagMENUINFO@@@Z"]}
-{"@id":"?create@?$semaphore_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEAAJJJPEBGKPEAU_SECURITY_ATTRIBUTES@@PEA_N@Z","symbol_ids":["?create@?$semaphore_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEAAJJJPEBGKPEAU_SECURITY_ATTRIBUTES@@PEA_N@Z"]}
 {"@id":"DefMDIChildProcA","symbol_ids":["DefMDIChildProcA"]}
-{"@id":"HiliteMenuItem","symbol_ids":["HiliteMenuItem"]}
+{"@id":"DefWindowProcWorker","symbol_ids":["DefWindowProcWorker"]}
+{"@id":"HiliteMenuItem","symbol_ids":["HiliteMenuItem","NtUserHiliteMenuItem","ZwUserHiliteMenuItem"]}
 {"@id":"LoadImageW","symbol_ids":["LoadImageW"]}
-{"@id":"NtUserRegisterCloakedNotification","symbol_ids":["NtUserRegisterCloakedNotification","RegisterCloakedNotification"]}
+{"@id":"NtGdiGetTextMetricsW","symbol_ids":["NtGdiGetTextMetricsW","ZwGdiGetTextMetricsW"]}
+{"@id":"NtGdiMakeFontDir","symbol_ids":["NtGdiMakeFontDir","ZwGdiMakeFontDir"]}
 {"@id":"PaintDesktop","symbol_ids":["PaintDesktop"]}
-{"@id":"WPP_SF_qq","symbol_ids":["WPP_SF_qq"]}
-{"@id":"`_GetChildControl'::`1'::filt$0","symbol_ids":["`_GetChildControl'::`1'::filt$0"]}
-{"@id":"wil_details_IsEnabledFallback","symbol_ids":["wil_details_IsEnabledFallback"]}

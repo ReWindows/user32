@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":558964,"/size":112,"@id":"?LBoxGetSelItems@@YAHPEAUtagLBIV@@HHPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478712,"/size":56,"@id":"?NumToHexAscii@@YAXKPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":261088,"/size":48,"@id":"EqualRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485760,"/size":80,"@id":"GetPointerFrameTouchpadInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154656,"/size":352,"@id":"LoadImageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":281168,"/size":64,"@id":"TranslateAcceleratorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":722672,"/size":64,"@id":"UnloadKeyboardLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":705696,"/size":232,"@id":"_UserTestTokenForInteractive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341132,"/size":112,"@id":"CBNcCreateHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127728,"/size":48,"@id":"EqualRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194240,"/size":16,"@id":"FindResourceExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19040,"/size":96,"@id":"LoadImageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139776,"/size":52,"@id":"TranslateAcceleratorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317872,"/size":48,"@id":"UnloadKeyboardLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523344,"/size":192,"@id":"_UserTestTokenForInteractive"}

@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":501824,"/size":280,"@id":"?_ClientFreeDDEHandle@@YAHPEAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443488,"/size":64,"@id":"DrawMenuBar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280752,"/size":64,"@id":"GetClassNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112748,"/size":60,"@id":"GetResizableBorderWidthForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473228,"/size":160,"@id":"CItemInWindowVarOwnerDraw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175744,"/size":16,"@id":"DrawMenuBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129296,"/size":48,"@id":"GetClassNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205296,"/size":16,"@id":"NtGdiDrawEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207488,"/size":16,"@id":"NtGdiPATHOBJ_vEnumStartClipLines"}

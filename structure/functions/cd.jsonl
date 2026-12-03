@@ -1,7 +1,6 @@
-{"@id":"?CvtDec@@YAXHPEAPEAG@Z","symbol_ids":["?CvtDec@@YAXHPEAPEAG@Z"]}
-{"@id":"?InternalEnumProps@@YAHPEAUHWND__@@P6AH0PEBGPEAX@Z_JI@Z","symbol_ids":["?InternalEnumProps@@YAHPEAUHWND__@@P6AH0PEBGPEAX@Z_JI@Z"]}
-{"@id":"?PostMenuCommand@Menus@@YA_NPEAUHWND__@@I_K_J@Z","symbol_ids":["?PostMenuCommand@Menus@@YA_NPEAUHWND__@@I_K_J@Z"]}
-{"@id":"?SendRegisterMessageToClass@@YAXGIGPEAUHWND__@@H@Z","symbol_ids":["?SendRegisterMessageToClass@@YAXGIGPEAUHWND__@@H@Z"]}
 {"@id":"ChildWindowFromPoint","symbol_ids":["ChildWindowFromPoint"]}
-{"@id":"GetExtendedPointerDeviceProperty","symbol_ids":["GetExtendedPointerDeviceProperty","NtUserGetExtendedPointerDeviceProperty"]}
+{"@id":"IsPushButton","symbol_ids":["IsPushButton"]}
+{"@id":"NtGdiCreateBitmapFromDxSurface2","symbol_ids":["NtGdiCreateBitmapFromDxSurface2","ZwGdiCreateBitmapFromDxSurface2"]}
+{"@id":"NtGdiSTROBJ_dwGetCodePage","symbol_ids":["NtGdiSTROBJ_dwGetCodePage","ZwGdiSTROBJ_dwGetCodePage"]}
+{"@id":"NtUserRemoveClipboardFormatListener","symbol_ids":["NtUserRemoveClipboardFormatListener","RemoveClipboardFormatListener","ZwUserRemoveClipboardFormatListener"]}
 {"@id":"RemovePropW","symbol_ids":["RemovePropW"]}

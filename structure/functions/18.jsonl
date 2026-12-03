@@ -1,8 +1,5 @@
-{"@id":"?<lambda_invoker_cdecl>@<lambda_fee8cea507d2413a58be13acfb66740a>@@CA@PEAX@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_fee8cea507d2413a58be13acfb66740a>@@CA@PEAX@Z"]}
-{"@id":"?AcquireGlobalGdiResources@@YAHXZ","symbol_ids":["?AcquireGlobalGdiResources@@YAHXZ"]}
-{"@id":"?AppendReason@@YAHPEAU_REASONDATA@@PEAU_REASON@@@Z","symbol_ids":["?AppendReason@@YAHPEAU_REASONDATA@@PEAU_REASON@@@Z","AppendReason"]}
-{"@id":"?BuildHwndList@@YAKPEAUHDESK__@@PEAUHWND__@@HHKPEAPEAU_tagHWNDCACHE@@@Z","symbol_ids":["?BuildHwndList@@YAKPEAUHDESK__@@PEAUHWND__@@HHKPEAPEAU_tagHWNDCACHE@@@Z"]}
-{"@id":"?ChildMinMaxInfo@@YAXPEAUtagWND@@PEAUtagMINMAXINFO@@@Z","symbol_ids":["?ChildMinMaxInfo@@YAXPEAUtagWND@@PEAUtagMINMAXINFO@@@Z"]}
-{"@id":"NtUserSetCursorPos","symbol_ids":["NtUserSetCursorPos","SetCursorPos","SetPhysicalCursorPos"]}
+{"@id":"#ordinal2577","symbol_ids":["#ordinal2577","EnablePerMonitorDialogScaling"]}
+{"@id":"FindResourceExA","symbol_ids":["FindResourceExA"]}
+{"@id":"NtGdiDdDDIInvalidateCache","symbol_ids":["NtGdiDdDDIInvalidateCache","ZwGdiDdDDIInvalidateCache"]}
 {"@id":"OpenDesktopW","symbol_ids":["OpenDesktopW"]}
-{"@id":"WPP_SF_qDDD","symbol_ids":["WPP_SF_qDDD","WPP_SF_qddD"]}
+{"@id":"_SetCursorIconData","symbol_ids":["_SetCursorIconData"]}

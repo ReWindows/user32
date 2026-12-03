@@ -1,8 +1,6 @@
-{"@id":"?DLURectFromRect@@YA?AUtagRECT@@U1@UtagSIZE@@@Z","symbol_ids":["?DLURectFromRect@@YA?AUtagRECT@@U1@UtagSIZE@@@Z"]}
-{"@id":"?FindWindowFromPoint@Menus@@YA_KPEAUtagUPOPUPMENU@@PEAIUtagPOINT@@@Z","symbol_ids":["?FindWindowFromPoint@Menus@@YA_KPEAUtagUPOPUPMENU@@PEAIUtagPOINT@@@Z"]}
-{"@id":"?MonitorLink@@YAXPEAUtagCL_INSTANCE_INFO@@HHGGGGHPEAUHCONV__@@1@Z","symbol_ids":["?MonitorLink@@YAXPEAUtagCL_INSTANCE_INFO@@HHGGGGHPEAUHCONV__@@1@Z"]}
-{"@id":"GetDpiServerInfoForDpi","symbol_ids":["GetDpiServerInfoForDpi"]}
-{"@id":"NtUserShellSetWindowPos","symbol_ids":["NtUserShellSetWindowPos","ShellSetWindowPos"]}
+{"@id":"CopyPalette","symbol_ids":["CopyPalette"]}
+{"@id":"MenuWndProcA","symbol_ids":["MenuWndProcA"]}
+{"@id":"NtGdiClearBrushAttributes","symbol_ids":["NtGdiClearBrushAttributes","ZwGdiClearBrushAttributes"]}
+{"@id":"NtSetCompositionSurfaceOutOfFrameDirectFlipNotification","symbol_ids":["NtSetCompositionSurfaceOutOfFrameDirectFlipNotification","ZwSetCompositionSurfaceOutOfFrameDirectFlipNotification"]}
 {"@id":"SetMenuItemBitmaps","symbol_ids":["SetMenuItemBitmaps"]}
-{"@id":"SetThreadDpiHostingBehavior","symbol_ids":["SetThreadDpiHostingBehavior"]}
-{"@id":"WPP_SF_qddqD","symbol_ids":["WPP_SF_qddqD"]}
+{"@id":"VersionRegisterClass$fin$0","symbol_ids":["VersionRegisterClass$fin$0"]}

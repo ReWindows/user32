@@ -1,5 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":351300,"/size":188,"@id":"?OnPastingData@@YAXQEAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684448,"/size":172,"@id":"?SetCaretPosition@Control@Scrollbar@@YAXPEAUtagSBWND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490796,"/size":232,"@id":"?xxxCBKillFocusHelper@@YAXPEAUtagCBox@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":236144,"/size":80,"@id":"SetValidatedThreadDpiAwarenessContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555784,"/size":120,"@id":"wil_details_NtQueryWnfStateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513376,"/size":424,"@id":"ClRespUnadviseAck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439760,"/size":176,"@id":"InternalFreeDataHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474760,"/size":360,"@id":"MDIActivateDlgInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201376,"/size":16,"@id":"NtGdiAbortPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202160,"/size":16,"@id":"NtGdiDdCanCreateD3DBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202240,"/size":16,"@id":"NtGdiDdCreateMoComp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203584,"/size":16,"@id":"NtGdiDdDDIOpenResourceFromNtHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196560,"/size":16,"@id":"NtGdiExtTextOutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213136,"/size":16,"@id":"NtUserShutdownBlockReasonCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428812,"/size":672,"@id":"SLMouseToIch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73652,"/size":108,"@id":"ScaleSystemMetricForDPI"}

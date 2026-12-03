@@ -1,8 +1,13 @@
-{"@id":"??0_SHAREDPROP@@QEAA@XZ","symbol_ids":["??0_SHAREDPROP@@QEAA@XZ"]}
-{"@id":"?InitializeCsrUserPfn@@YAHXZ","symbol_ids":["?InitializeCsrUserPfn@@YAHXZ"]}
 {"@id":"DrawIconEx","symbol_ids":["DrawIconEx"]}
-{"@id":"GetCursor","symbol_ids":["GetCursor","NtUserGetCursor"]}
+{"@id":"GetCursor","symbol_ids":["GetCursor"]}
 {"@id":"GetPointerFrameInfo","symbol_ids":["GetPointerFrameInfo"]}
+{"@id":"GetTouchInputInfoWorker","symbol_ids":["GetTouchInputInfoWorker"]}
+{"@id":"LoadKeyboardLayoutWorker","symbol_ids":["LoadKeyboardLayoutWorker"]}
+{"@id":"MDIActivateDlgSize","symbol_ids":["MDIActivateDlgSize"]}
+{"@id":"NtGdiDdDDILock","symbol_ids":["NtGdiDdDDILock","ZwGdiDdDDILock"]}
+{"@id":"NtGdiGetPerBandInfo","symbol_ids":["NtGdiGetPerBandInfo","ZwGdiGetPerBandInfo"]}
 {"@id":"RegisterFrostWindow","symbol_ids":["RegisterFrostWindow"]}
+{"@id":"SLSetSelection","symbol_ids":["SLSetSelection"]}
+{"@id":"SetCommonStateFlags","symbol_ids":["SetCommonStateFlags"]}
 {"@id":"SetDeskWallpaper","symbol_ids":["SetDeskWallpaper"]}
-{"@id":"`QdcCompat::ConvertPathModalityToDisplayConfig'::`2'::AUTO::~AUTO","symbol_ids":["`QdcCompat::ConvertPathModalityToDisplayConfig'::`2'::AUTO::~AUTO"]}
+{"@id":"xxxLBBlockHilite","symbol_ids":["xxxLBBlockHilite"]}

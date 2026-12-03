@@ -1,3 +1,9 @@
-{"@id":"?PaintMenuBar@Menus@@YAIPEAUHWND__@@PEAUHDC__@@HHHK@Z","symbol_ids":["?PaintMenuBar@Menus@@YAIPEAUHWND__@@PEAUHDC__@@HHHK@Z"]}
-{"@id":"?PrivateEnumProc@@YAHPEAUHINSTANCE__@@PEBG1_J@Z","symbol_ids":["?PrivateEnumProc@@YAHPEAUHINSTANCE__@@PEBG1_J@Z"]}
+{"@id":"CopyDibHdr","symbol_ids":["CopyDibHdr"]}
+{"@id":"CreateLogSource","symbol_ids":["CreateLogSource"]}
 {"@id":"DwmLockScreenUpdates","symbol_ids":["DwmLockScreenUpdates"]}
+{"@id":"InnerGrayStringAorW","symbol_ids":["InnerGrayStringAorW"]}
+{"@id":"NtDCompositionGetDeletedResources","symbol_ids":["NtDCompositionGetDeletedResources","ZwDCompositionGetDeletedResources"]}
+{"@id":"NtGdiDdDDIQueryResourceInfo","symbol_ids":["NtGdiDdDDIQueryResourceInfo","ZwGdiDdDDIQueryResourceInfo"]}
+{"@id":"RtlInitLargeAnsiString","symbol_ids":["RtlInitLargeAnsiString"]}
+{"@id":"ScaleWindowRgn","symbol_ids":["ScaleWindowRgn"]}
+{"@id":"_ValidatePointerTargetingInput","symbol_ids":["_ValidatePointerTargetingInput"]}

@@ -1,12 +1,10 @@
-{"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z","symbol_ids":["??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"]}
-{"@id":"?CreateAndSetSharedWindowProp@UserWindowPropMangerClassA@@AEAAPEAU_SHAREDPROP@@PEAUtagCLIENTWNDINFO@@GPEAX@Z","symbol_ids":["?CreateAndSetSharedWindowProp@UserWindowPropMangerClassA@@AEAAPEAU_SHAREDPROP@@PEAUtagCLIENTWNDINFO@@GPEAX@Z","?CreateAndSetSharedWindowProp@UserWindowPropMangerClassW@@AEAAPEAU_SHAREDPROP@@PEAUtagCLIENTWNDINFO@@GPEAX@Z"]}
-{"@id":"?FindChar@Menus@@YAIPEAUtagUMENU@@IHPEAH@Z","symbol_ids":["?FindChar@Menus@@YAIPEAUtagUMENU@@IHPEAH@Z"]}
-{"@id":"?InvertScrollHilite@Scrollbar@@YAXPEAUtagWND@@PEAUtagSBTRACK@@@Z","symbol_ids":["?InvertScrollHilite@Scrollbar@@YAXPEAUtagWND@@PEAUtagSBTRACK@@@Z"]}
-{"@id":"?ReaderProcInternal@@YAJ_JHHH@Z","symbol_ids":["?ReaderProcInternal@@YAJ_JHHH@Z"]}
-{"@id":"?xxxCBInvertStaticWindow@@YAXPEAUtagCBox@@HPEAUHDC__@@@Z","symbol_ids":["?xxxCBInvertStaticWindow@@YAXPEAUtagCBox@@HPEAUHDC__@@@Z"]}
-{"@id":"CallWin32uFunction<int __cdecl(int),&`SetMaxTouchpadSensitivity'::`2'::exportName,int>","symbol_ids":["CallWin32uFunction<int __cdecl(int),&`SetMaxTouchpadSensitivity'::`2'::exportName,int>"]}
 {"@id":"DisplayConfigSetDeviceInfo","symbol_ids":["DisplayConfigSetDeviceInfo"]}
 {"@id":"GetFocus","symbol_ids":["GetFocus"]}
 {"@id":"MapVirtualKeyExW","symbol_ids":["MapVirtualKeyExW"]}
+{"@id":"NtDCompositionTelemetryAnimationScenarioBegin","symbol_ids":["NtDCompositionTelemetryAnimationScenarioBegin","ZwDCompositionTelemetryAnimationScenarioBegin"]}
+{"@id":"NtGdiAlphaBlend","symbol_ids":["NtGdiAlphaBlend","ZwGdiAlphaBlend"]}
+{"@id":"NtGdiDdDDIShareObjects","symbol_ids":["NtGdiDdDDIShareObjects","ZwGdiDdDDIShareObjects"]}
+{"@id":"NtGdiEnableEudc","symbol_ids":["NtGdiEnableEudc","ZwGdiEnableEudc"]}
 {"@id":"RegisterShellHookWindow","symbol_ids":["RegisterShellHookWindow"]}
+{"@id":"SkipChunk","symbol_ids":["SkipChunk"]}
 {"@id":"UpdateLayeredWindow","symbol_ids":["UpdateLayeredWindow"]}

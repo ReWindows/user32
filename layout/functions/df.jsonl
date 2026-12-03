@@ -1,13 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":282428,"/size":180,"@id":"?CallNaturalInputHandler@@YA_JPEAUHWND__@@I_K_JH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":622380,"/size":332,"@id":"?DismissMenu@Menus@@YAXPEAUtagUMENUSTATE@@W4MenuDismissReason@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580524,"/size":52,"@id":"?GetMenuItemCount@Menus@@YAHPEAUHMENU__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":674400,"/size":496,"@id":"?RealSetScrollInfo@@YAHPEAUHWND__@@HPEBUtagSCROLLINFO@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522148,"/size":132,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_09_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450252,"/size":232,"@id":"?SLPaste@@YAXPEAUtagED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":728432,"/size":64,"@id":"BroadcastSystemMessageExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504848,"/size":158,"@id":"CallWin32uFunction<int __cdecl(enum GUI_SYSTEM_INFORMATION_CLASS,void *,unsigned long),&`SetGUISystemInformation'::`2'::exportName,enum GUI_SYSTEM_INFORMATION_CLASS,void *,unsigned long>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244864,"/size":336,"@id":"GetRawInputDeviceInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385616,"/size":64,"@id":"InvertRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21744,"/size":300,"@id":"LoadPreloadKeyboardLayouts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429536,"/size":32,"@id":"UnregisterTouchWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374976,"/size":92,"@id":"__fnHkINLPCBTACTIVATESTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534608,"/size":48,"@id":"BroadcastSystemMessageExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441744,"/size":144,"@id":"ComboListBoxWndProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535792,"/size":288,"@id":"GetRawInputDeviceInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550336,"/size":64,"@id":"InvertRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183092,"/size":224,"@id":"LoadPreloadKeyboardLayouts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202384,"/size":16,"@id":"NtGdiDdDDICheckMonitorPowerState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206848,"/size":16,"@id":"NtGdiGetKerningPairs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207808,"/size":16,"@id":"NtGdiScaleWindowExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198576,"/size":16,"@id":"NtUserEnableScrollBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503360,"/size":16,"@id":"UnregisterTouchWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177584,"/size":112,"@id":"__fnHkINLPCBTACTIVATESTRUCT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468384,"/size":188,"@id":"xxxLbInsertFile"}

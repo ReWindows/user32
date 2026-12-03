@@ -3,7 +3,7 @@
 What `user32` looks like in every Windows build since Windows 10: its classes,
 functions, types and vtables, recovered by [Windissect](https://github.com/razecrs/windissect).
 
-260 distinct binaries so far. Each is one commit, tagged `bin-<key>`.
+261 distinct binaries so far. Each is one commit, tagged `bin-<key>`.
 `windows.json` lists every Windows build and the binary it shipped.
 
 Commits follow build numbers, not release dates. Windows 10 kept getting updates after
@@ -303,3 +303,4 @@ Binaries and PDBs come from Microsoft's symbol server, found through
 | `3035741176-E2643EBDD7D7950EA106023E3A138280-1` | Windows 10.0.28000.3086 | 3 |
 | `82991324-3730B80869F1404A07E866F2C904908D-1` | Windows 10.0.28000.3231 | 3 |
 | `972553313-2A4E2B37BA24FEB9F2784BA1E3C15482-1` | Windows 10.0.28000.3365 | 3 |
+| `1436498202-2FA2003AFA2D41E0B73066897E96FD5E-1` | Windows 10.0.10240.0 | 3 |

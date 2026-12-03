@@ -1,5 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":39196,"/size":76,"@id":"?BitmapSize@@YAHJJJPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484128,"/size":32,"@id":"?DesktopWndProcW@@YA_JPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466672,"/size":16,"@id":"?ScrollBarWndProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":688688,"/size":484,"@id":"?TrackThumb@Scrollbar@@YAXPEAUtagWND@@I_K_JPEAUtagSBCALC@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156448,"/size":160,"@id":"CreateWindowInBandEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294856,"/size":620,"@id":"CliSaveImeHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154064,"/size":160,"@id":"CreateWindowInBandEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387780,"/size":144,"@id":"ECLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528024,"/size":88,"@id":"FChildVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139828,"/size":716,"@id":"MixRGB"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201232,"/size":16,"@id":"NtDCompositionTelemetrySetApplicationId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201408,"/size":16,"@id":"NtGdiAddFontResourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204128,"/size":16,"@id":"NtGdiDdDDISetContextInProcessSchedulingPriority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6368,"/size":256,"@id":"PaintRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156072,"/size":56,"@id":"_EndDManipHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450140,"/size":596,"@id":"xxxSetLBScrollParms"}

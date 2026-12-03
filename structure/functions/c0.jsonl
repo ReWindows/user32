@@ -1,9 +1,8 @@
-{"@id":"#ordinal2557","symbol_ids":["#ordinal2557","TransformPoint"]}
-{"@id":"?ConvertPNGToDIBIcon@@YAPEAXPEAEK@Z","symbol_ids":["?ConvertPNGToDIBIcon@@YAPEAXPEAEK@Z"]}
-{"@id":"?CopyBitmap@@YAPEAUHBITMAP__@@PEAU1@@Z","symbol_ids":["?CopyBitmap@@YAPEAUHBITMAP__@@PEAU1@@Z"]}
-{"@id":"?CreateHook@CHookFactory@@SAPEAVILocalHook@@I@Z","symbol_ids":["?CreateHook@CHookFactory@@SAPEAVILocalHook@@I@Z"]}
-{"@id":"?GetColorObjects@Scrollbar@@YAPEAUHBRUSH__@@PEAUtagWND@@PEAUHDC__@@H@Z","symbol_ids":["?GetColorObjects@Scrollbar@@YAPEAUHBRUSH__@@PEAUtagWND@@PEAUHDC__@@H@Z"]}
+{"@id":"#ordinal2557","symbol_ids":["#ordinal2557","NtUserTransformPoint","ZwUserTransformPoint"]}
 {"@id":"DefDlgProcW","symbol_ids":["DefDlgProcW"]}
-{"@id":"DwmWindowNotificationsEnabled","symbol_ids":["DwmWindowNotificationsEnabled","NtUserDwmWindowNotificationsEnabled"]}
-{"@id":"GetRegisteredRawInputDevices","symbol_ids":["GetRegisteredRawInputDevices","NtUserGetRegisteredRawInputDevices"]}
-{"@id":"Menus::EnsureUAHCacheEntry","symbol_ids":["Menus::EnsureUAHCacheEntry"]}
+{"@id":"GetRegisteredRawInputDevices","symbol_ids":["GetRegisteredRawInputDevices","NtUserGetRegisteredRawInputDevices","ZwUserGetRegisteredRawInputDevices"]}
+{"@id":"LoadICSLibrary","symbol_ids":["LoadICSLibrary"]}
+{"@id":"MLInsertText","symbol_ids":["MLInsertText"]}
+{"@id":"NtDCompositionSetChannelCommitCompletionEvent","symbol_ids":["NtDCompositionSetChannelCommitCompletionEvent","ZwDCompositionSetChannelCommitCompletionEvent"]}
+{"@id":"NtGdiEngPaint","symbol_ids":["NtGdiEngPaint","ZwGdiEngPaint"]}
+{"@id":"NtUserNotifyProcessCreate","symbol_ids":["NtUserNotifyProcessCreate","ZwUserNotifyProcessCreate"]}

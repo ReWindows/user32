@@ -1,10 +1,10 @@
 {"@id":"#ordinal2001","symbol_ids":["#ordinal2001","SetMagnificationInputTransform"]}
-{"@id":"?DefWindowProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z","symbol_ids":["?DefWindowProcWorker@@YA_JPEAUtagWND@@I_K_JK@Z"]}
-{"@id":"?ECNextIch@@YAKPEAUtagED@@PEADK@Z","symbol_ids":["?ECNextIch@@YAKPEAUtagED@@PEADK@Z"]}
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_KeyboardSettings_60490815@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_KeyboardSettings_60490815@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
-{"@id":"?GetMouseKeyState@@YAGXZ","symbol_ids":["?GetMouseKeyState@@YAGXZ"]}
-{"@id":"?SLDrawText@@YAXPEAUtagED@@PEAUHDC__@@K@Z","symbol_ids":["?SLDrawText@@YAXPEAUtagED@@PEAUHDC__@@K@Z"]}
 {"@id":"CharNextExA","symbol_ids":["CharNextExA","CharNextExAStub"]}
 {"@id":"CreateIconIndirect","symbol_ids":["CreateIconIndirect"]}
-{"@id":"GetResizableBorderHeightForDpi","symbol_ids":["GetResizableBorderHeightForDpi"]}
-{"@id":"`xxxCBUpdateListBoxWindow'::`1'::fin$0","symbol_ids":["`xxxCBUpdateListBoxWindow'::`1'::fin$0"]}
+{"@id":"FindAccResource","symbol_ids":["FindAccResource"]}
+{"@id":"LBCalcVarITopScrollAmt","symbol_ids":["LBCalcVarITopScrollAmt"]}
+{"@id":"NtDCompositionDestroyConnection","symbol_ids":["NtDCompositionDestroyConnection","ZwDCompositionDestroyConnection"]}
+{"@id":"NtGdiEqualRgn","symbol_ids":["NtGdiEqualRgn","ZwGdiEqualRgn"]}
+{"@id":"NtGdiSetTextJustification","symbol_ids":["NtGdiSetTextJustification","ZwGdiSetTextJustification"]}
+{"@id":"xxxButtonDrawCheck","symbol_ids":["xxxButtonDrawCheck"]}
+{"@id":"xxxCBCompleteEditWindow$fin$0","symbol_ids":["xxxCBCompleteEditWindow$fin$0"]}

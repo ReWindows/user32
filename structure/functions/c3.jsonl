@@ -1,9 +1,9 @@
-{"@id":"#ordinal2649","symbol_ids":["#ordinal2649","NtUserSetForegroundWindowForApplication"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_GB18030_USER32_EditLimit@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_GB18030_USER32_EditLimit@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
-{"@id":"?MB_UpdateDlgHdr@@YAPEAEPEAUDLGTEMPLATE@@PEAU_MSGBOXDATA@@JJEHHHHPEAGI@Z","symbol_ids":["?MB_UpdateDlgHdr@@YAPEAEPEAUDLGTEMPLATE@@PEAU_MSGBOXDATA@@JJEHHHHPEAGI@Z"]}
-{"@id":"GetAncestor","symbol_ids":["GetAncestor","NtUserGetAncestor"]}
+{"@id":"BitBltSysBmp","symbol_ids":["BitBltSysBmp"]}
+{"@id":"ConvertDIBBitmap","symbol_ids":["ConvertDIBBitmap"]}
+{"@id":"DispatchLocalSize","symbol_ids":["DispatchLocalSize"]}
+{"@id":"GetAncestor","symbol_ids":["GetAncestor","NtUserGetAncestor","ZwUserGetAncestor"]}
 {"@id":"LoadLocalFonts","symbol_ids":["LoadLocalFonts"]}
-{"@id":"Menus::GetUAHCacheData","symbol_ids":["Menus::GetUAHCacheData"]}
+{"@id":"NtGdiDdDDISetSyncRefreshCountWaitTarget","symbol_ids":["NtGdiDdDDISetSyncRefreshCountWaitTarget","ZwGdiDdDDISetSyncRefreshCountWaitTarget"]}
+{"@id":"NtGdiGetPath","symbol_ids":["NtGdiGetPath","ZwGdiGetPath"]}
 {"@id":"RegisterClassW","symbol_ids":["RegisterClassW"]}
-{"@id":"SetUserObjectInformationW","symbol_ids":["SetUserObjectInformationW"]}
-{"@id":"WPP_SF_qqD","symbol_ids":["WPP_SF_qqD","WPP_SF_qqd"]}
+{"@id":"xxxNotifyOwner","symbol_ids":["xxxNotifyOwner"]}

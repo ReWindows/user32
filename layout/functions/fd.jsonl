@@ -1,9 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":512532,"/size":804,"@id":"?ECSetIMEMenu@@YAHPEAUHMENU__@@PEAUHWND__@@UEditMenuItemState@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320400,"/size":240,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_CustomKeyboardProfiles@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134964,"/size":60,"@id":"?LBSetCItemFullMax@@YAXPEAUtagLBIV@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550264,"/size":104,"@id":"?RetrieveUsageUnderLock@FeatureStateData@details_abi@wil@@AEAAXAEAUUsageIndexes@23@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":486000,"/size":80,"@id":"GetPointerTouchpadInfoHistory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354976,"/size":112,"@id":"LoadCursorA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":706208,"/size":96,"@id":"MakeThreadTSFEventAware"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67216,"/size":464,"@id":"PeekMessageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":677312,"/size":92,"@id":"WPP_SF_DD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357552,"/size":48,"@id":"GetAltTabInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20224,"/size":48,"@id":"LoadCursorA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413496,"/size":184,"@id":"MLKillFocus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107712,"/size":304,"@id":"PeekMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80332,"/size":60,"@id":"_GetClassLongPtr"}

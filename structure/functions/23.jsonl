@@ -1,12 +1,9 @@
-{"@id":"?<lambda_invoker_cdecl>@<lambda_aa194dc0bf891154933407eb98fb868a>@@CA@PEAX@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_aa194dc0bf891154933407eb98fb868a>@@CA@PEAX@Z"]}
-{"@id":"?ECCopy@@YAKPEAUtagED@@@Z","symbol_ids":["?ECCopy@@YAKPEAUtagED@@@Z"]}
-{"@id":"?MB_CopyToClipboard@@YAXPEAUHWND__@@@Z","symbol_ids":["?MB_CopyToClipboard@@YAXPEAUHWND__@@@Z"]}
-{"@id":"?OpenKeyboardLayoutFileWorker@@YAPEAXPEAG0PEBIPEAI2PEAUtagKBDTABLE_MULT_INTERNAL@@@Z","symbol_ids":["?OpenKeyboardLayoutFileWorker@@YAPEAXPEAG0PEBIPEAI2PEAUtagKBDTABLE_MULT_INTERNAL@@@Z","OpenKeyboardLayoutFileWorker"]}
-{"@id":"?PromoteToGesture@Pointer@InputTraceLogging@@SAXPEAUHWND__@@PEBUtagGESTUREINFO@@@Z","symbol_ids":["?PromoteToGesture@Pointer@InputTraceLogging@@SAXPEAUHWND__@@PEBUtagGESTUREINFO@@@Z"]}
+{"@id":"ECGetControlBrush","symbol_ids":["ECGetControlBrush"]}
 {"@id":"GetSubMenu","symbol_ids":["GetSubMenu"]}
-{"@id":"NtUserPhysicalToLogicalPoint","symbol_ids":["NtUserPhysicalToLogicalPoint","PhysicalToLogicalPoint"]}
+{"@id":"NtGdiBRUSHOBJ_DeleteRbrush","symbol_ids":["NtGdiBRUSHOBJ_DeleteRbrush","ZwGdiBRUSHOBJ_DeleteRbrush"]}
+{"@id":"NtUserPhysicalToLogicalPoint","symbol_ids":["NtUserPhysicalToLogicalPoint","PhysicalToLogicalPoint","ZwUserPhysicalToLogicalPoint"]}
+{"@id":"NtUserSetClipboardData","symbol_ids":["NtUserSetClipboardData","ZwUserSetClipboardData"]}
 {"@id":"OemKeyScan","symbol_ids":["OemKeyScan"]}
 {"@id":"OpenDesktopA","symbol_ids":["OpenDesktopA"]}
 {"@id":"RtlInitLargeUnicodeString","symbol_ids":["RtlInitLargeUnicodeString"]}
-{"@id":"UMDIChildResize","symbol_ids":["UMDIChildResize"]}
 {"@id":"__ClientGetCharsetInfo","symbol_ids":["__ClientGetCharsetInfo"]}
